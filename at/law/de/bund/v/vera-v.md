@@ -45,7 +45,7 @@ language_status: "official"
 § 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40198567","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40224931","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -55,33 +55,32 @@ language_status: "official"
   - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
 Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
 - 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
-- 4. Anlage A3g, wobei Folgendes gilt:
-  - a) Beschwerde ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person mit einem konkreten Begehr zu einem konkreten Geschäftsfall an ein Kreditinstitut richtet, ohne dass zu demselben Begehren bei einem Gericht oder einer Schlichtungsstelle ein Verfahren anhängig ist oder über dasselbe Begehren bereits rechtskräftig entschieden worden ist;
-  - b) Bankdienstleistung ist jede Tätigkeit im Sinne von § 1 BWG mit Ausnahme von § 1 Abs. 1 Z 21 BWG, die weder eine unter Abschnitt B der Anlage A3g fallende Wertpapierdienstleistung oder Anlagetätigkeit gemäß § 1 Z 2 WAG 2007 noch ein unter Abschnitt C der Anlage A3g fallendes Investmentgeschäft gemäß § 1 Abs. 1 Z 13 BWG oder Immobilienfondsgeschäft gemäß § 1 Abs. 1 Z 13a BWG ist;
-- 5. Abschnitte 1 bis 2D der Anlage G1, sofern:
-  - a) es sich bei dem Kreditinstitut um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt,
-  - b) seine Bilanzsumme zum 31. Dezember 2016 5 Milliarden Euro überstieg und
-  - c) es weder ein nachgeordnetes Kreditinstitut gemäß § 30 BWG oder ein einer Zentralorganisation ständig zugeordnetes Kreditinstitut gemäß § 30a BWG ist.
-CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG oder eine Zentralorganisation gemäß § 30a BWG sind, haben ausschließlich den Risikoausweis gemäß § 10b zu übermitteln. Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist.
+- 4. Anlage A3g, sofern das Kreditinstitut nicht zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt ist; eine Beschwerde im Sinne der Anlage A3g ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
+  - a) einer Bankdienstleistung gemäß § 1 Abs. 1 BWG, mit Ausnahme der Bankgeschäfte gemäß § 1 Abs. 1 Z 13, Z 13a und Z 21 BWG,
+  - b) einer Wertpapierdienstleistung gemäß § 1 Z 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017,
+  - d) eines Zahlungsdienstes gemäß § 4 Z 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018,
+  - e) der Ausstellung von E-Geld gemäß § 1 Abs. 1 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010,
+an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
+(Anm.: Z 5 aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 328)
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Risikoausweis gemäß § 74 Abs. 1 BWG gemäß der Anlage A3g zu gliedern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40198568","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40224932","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 § 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
 (2) Der Risikoausweis gemäß der Anlage A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (3) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 (4) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
-(5) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber drei Monate nach dem Meldestichtag zu übermitteln.
+(Anm.: Abs. 5 aufgehoben durch Art. 1 Z 3, BGBl. II Nr. 328)
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40211877","since":"2020-01-01","amended_by":"BGBl. II Nr. 14/2019"} -->
+<!-- {"label":"§ 6a","id":"NOR40224933","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Meldungen zu Fremdkapitalfinanzierungen von Immobilien**
 § 6a. (1) CRR-Kreditinstitute gemäß § 1a Abs. 1 Z 1 BWG mit Sitz im Inland sowie CRR-Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldungen zu privaten Wohnimmobilienfinanzierungen entsprechend der Anlage H halbjährlich auf unkonsolidierter Basis zu übermitteln.
 (2) Für die Zwecke von Meldungen gemäß Abs. 1 sind:
 - 1. Private Wohnimmobilienfinanzierung: Fremdkapitalfinanzierungen von Immobilien gemäß § 2 Z 46 BWG,
-  - a) die für den Bau oder Erwerb von Wohnimmobilien gemäß Art. 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2017/2401, ABl. Nr. L 347 vom 28.12.2017 S. 1, bestimmt sind,
+  - a) die für den Bau oder Erwerb von Wohnimmobilien gemäß Art. 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2020/873, ABl. Nr. L 204 vom 26.06.2020 S. 4, bestimmt sind,
   - b) deren Kreditnehmer eine oder mehrere, höchstens aber vier natürliche Personen als Verbraucher gemäß § 1 Abs. 1 Z 2 oder Abs. 3 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, sind, und
   - c) die
     - aa) mit einer Liegenschaft im Inland besichert werden oder
@@ -101,6 +100,17 @@ CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG od
 - 12. Einkommen: bei natürlichen Personen als Kreditnehmer das jährliche Nettoeinkommen unter Berücksichtigung von Steuern, Abgaben und regelmäßigen Transferleistungen.
 (3) Bei der Angabe des Kreditvolumens sowie bei der Berechnung der jeweiligen Kennzahlen und Indikatoren sind für die Abschnitte A bis C der Anlage H die Werte zum Zeitpunkt der Vergabe der privaten Wohnimmobilienfinanzierung heranzuziehen und für Abschnitt D der Anlage H die Werte zum Meldestichtag gemäß Abs. 4.
 (4) Meldestichtage für Meldungen gemäß Abs. 1 sind der 30. Juni für den Berichtszeitraum 1. Jänner bis 30. Juni und der 31. Dezember für den Berichtszeitraum 1. Juli bis 31. Dezember. Meldungen zu den Abschnitten A bis C der Anlage H sind anhand der im jeweiligen Berichtszeitraum neu vergebenen privaten Wohnimmobilienfinanzierungen zu erstatten. Meldungen zu Abschnitt D der Anlage H sind anhand der am jeweiligen Meldestichtag bestehenden privaten Wohnimmobilienfinanzierungen zu erstatten. Die Meldungen sind unverzüglich, spätestens aber bis zum 45. Bankarbeitstag nach dem Meldestichtag zu übermitteln.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40224938","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Meldungen von Plandaten auf unkonsolidierter Ebene**
+§ 6b. (1) Weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82, sowie Kreditinstitute gemäß § 1a Abs. 2 BWG, auf die Teil 3 der Verordnung (EU) Nr. 575/2013 anzuwenden ist und die nicht Teil einer bedeutenden Gruppe gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 sind, haben Plandaten entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage I1a, sofern die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt hat, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen;
+- 2. Anlage I1b, sofern keine Meldung gemäß Z 1 vorzunehmen ist;
+- 3. Anlage I2b.
+(2) Bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013, die übergeordnete Kreditinstitute gemäß § 30 Abs. 5 BWG sind, haben Plandaten zu Eigenmittelpositionen entsprechend der Anlage I2a zu gliedern.
+(3) Die Meldung gemäß Abs. 1 Z 1 und 2 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 1 Z 3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 2 ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
 
 ## § 6c
 <!-- {"label":"§ 6c","id":"NOR40224939","since":"2020-07-22"} -->
@@ -139,12 +149,27 @@ CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG od
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40198572","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"§ 10b","id":"NOR40224934","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
-§ 10b. (1) Übergeordnete Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG für die Kreditinstitutsgruppe entsprechend der Abschnitte 1 bis 3 der Anlage G1 zu gliedern, sofern
-- 1. es sich bei dem übergeordneten Kreditinstitut um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt und
-- 2. die konsolidierte Bilanzsumme zum 31. Dezember 2016 5 Milliarden Euro überstieg.
-(2) Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist. Soweit der Oesterreichischen Nationalbank bereits Meldeinhalte gemäß Abschnitt 3 der Anlage G1 vorliegen und diese Daten in den Meldesystemen der Oesterreichischen Nationalbank als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
+§ 10b. (1) Übergeordnete Kreditinstitute haben den Risikoausweis zu Finanzierungsplänen für die Kreditinstitutsgruppe entsprechend der Abschnitte 1 bis 5 der Anlage G1 zu gliedern, sofern
+- 1. es sich um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt,
+- 2. die konsolidierte Bilanzsumme zum 31. Dezember 2019 5 Milliarden Euro überstieg und
+- 3. § 59a BWG auf die Erstellung des Konzernabschlusses anzuwenden ist.
+(2) Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist.
+(3) Abschnitt 1B der Anlage G1 ist nur zu übermitteln, wenn Teil 6 der Verordnung (EU) Nr. 575/2013 auf den Meldepflichtigen gemäß Abs. 1 anzuwenden ist.
+
+## § 10c
+<!-- {"label":"§ 10c","id":"NOR40224940","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Meldungen von Plandaten auf konsolidierter Ebene**
+§ 10c. (1) Übergeordnete Kreditinstitute, bei denen es sich entweder um weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 oder um Kreditinstitute gemäß § 1a Abs. 2 BWG, auf die Teil 3 der Verordnung (EU) Nr. 575/2013 anzuwenden ist, handelt, haben auf Basis der konsolidierten Lage Plandaten entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage I1a, sofern das Institut einen Konzernabschluss gemäß § 59a BWG erstellt. Institute, die der Meldung gemäß § 10b unterliegen, haben keine Meldung gemäß Abschnitt B der Anlage I1a zu erstatten;
+- 2. Anlage I1b, sofern das Institut einen Konzernabschluss gemäß § 59 BWG erstellt;
+- 3. Anlage I2b.
+(2) Übergeordnete Kreditinstitute, bei denen es sich um bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 handelt, haben auf Basis der konsolidierten Lage Plandaten entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage I2a zu Eigenmittelpositionen;
+- 2. Anlage I3 zum sonstigen Ergebnis, sofern das Institut der Meldung gemäß § 10b unterliegt.
+(3) Die Meldung gemäß den Anlagen I1a, I1b und I3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2b ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2a ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
 
 ## § 10d
 <!-- {"label":"§ 10d","id":"NOR40224941","since":"2020-07-22","amended_by":"BGBl. II Nr. 328/2020"} -->
@@ -155,11 +180,11 @@ CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG od
 - 2. sofern ihre konsolidierte Bilanzsumme zum 31. Dezember 2019 5 Milliarden Euro nicht überstieg, Meldungen gemäß der Anlage J2.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40198569","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40224935","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 § 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
-(Anm.: (3)) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber drei Monate nach dem Meldestichtag zu übermitteln.
+(3) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum 15. März des auf den Meldestichtag folgenden Jahres zu übermitteln.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40140803","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
@@ -204,10 +229,10 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (2) Übergeordnete Kreditinstitute, die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen unverzüglich, spätestens aber zwei Monate nach dem Meldestichtag gemäß der Verordnung (EU) 2015/534 an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40085479","since":"2007-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40224936","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Meldetechnische Bestimmungen**
-§ 15. (1) Sofern in den Anlagen nicht anders angegeben, sind Beträge in Tausend Euro und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
+§ 15. (1) Sofern in den Anlagen nicht anders angegeben, sind Beträge in Eurocent und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
 (2) Fremdwährungspositionen sind unter Zugrundelegung des Euro-Referenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein Euro-Referenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 16
@@ -240,7 +265,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (19) § 5 Abs. 1 Z 4 und die Anlage A3g in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2021 anzuwenden. § 6a Abs. 2 Z 1 lit. a, § 6b samt Überschrift, § 10b, § 10c samt Überschrift, § 11, § 15 Abs. 1 sowie die Anlagen A1a, A3b, B1, B3b und C3b, D1, D3b und E3b, G1, I1a, I1b, I2a, I2b und I3 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden. § 5 Abs. 1 Z 5 und § 6 Abs. 5 treten mit Ablauf des 30. Dezember 2020 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Dezember 2020 anzuwenden. § 6c samt Überschrift und § 10d samt Überschrift sowie die Anlagen J1 und J2 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft, mit Ablauf des 11. Februar 2022 außer Kraft und sind erstmals auf Meldungen anzuwenden, die spätestens bis zum 11. August 2020 zu übermitteln sind sowie letztmalig auf Meldungen anzuwenden, die spätestens bis zum 11. Februar 2022 zu übermitteln sind. Die Übermittlung der Meldungen gemäß §§ 6c und 10d für den Übermittlungstermin 11. August 2020 kann bis zum 18. August 2020 erfolgen.
 
 ## Anl. 1/1a
-<!-- {"label":"Anl. 1/1a","id":"NOR40202900","since":"2018-06-05","amended_by":"BGBl. II Nr. 111/2018"} -->
+<!-- {"label":"Anl. 1/1a","id":"NOR40224944","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage A1a**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -274,7 +299,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A2 als PDF dokumentiert)
 
 ## Anl. 1/3b
-<!-- {"label":"Anl. 1/3b","id":"NOR40188376","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"Anl. 1/3b","id":"NOR40224942","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage A3b**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -313,7 +338,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A3f als PDF dokumentiert)
 
 ## Anl. 1/3g
-<!-- {"label":"Anl. 1/3g","id":"NOR40192165","since":"2017-12-31","amended_by":"BGBl. II Nr. 100/2017"} -->
+<!-- {"label":"Anl. 1/3g","id":"NOR40224943","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage A3g**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -321,7 +346,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A3g als PDF dokumentiert)
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40188380","since":"2017-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40224945","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage B1**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -330,7 +355,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage B1 als PDF dokumentiert)
 
 ## Anl. 2/3b_u._3_3b
-<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40188381","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40224946","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage B3b und C3b**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -340,15 +365,16 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage B3b und C3b als PDF dokumentiert)
 
 ## Anl. 4/1
-<!-- {"label":"Anl. 4/1","id":"NOR40116878","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 4/1","id":"NOR40224947","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage D1**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Vermögens- und Erfolgsausweis für Auslandstöchter nach § 59 BWG**
 **gemäß § 12 Abs. 1 VERA-V**
 (Anm.: Anlage D1 als PDF dokumentiert)
 
 ## Anl. 4/3b_u._5_3b
-<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40188382","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40224948","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage D3b und E3b**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -378,11 +404,11 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage F3f als PDF dokumentiert)
 
 ## Anl. 7/1
-<!-- {"label":"Anl. 7/1","id":"NOR40198573","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+<!-- {"label":"Anl. 7/1","id":"NOR40224949","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage G1**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Finanzierungspläne gemäß § 5 Abs. 1 Z 5 und § 10b VERA-V**
+**Finanzierungspläne gemäß § 10b VERA-V**
 (Anm.: Anlage G1 als PDF dokumentiert)
 
 ## Anl. 8
@@ -394,6 +420,56 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **unkonsolidiert**
 **gemäß § 6a VERA-V**
 (Anm.: Anlage H als PDF dokumentiert)
+
+## Anl. 9/1a
+<!-- {"label":"Anl. 9/1a","id":"NOR40224950","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Anlage I1a**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldungen und Plandaten**
+**zu Bilanz- und GuV-Positionen**
+**gemäß § 6b Abs. 1 Z 1 und § 10c Abs. 1 Z 1 VERA-V**
+(Anm.: Anlage I1a als PDF dokumentiert)
+
+## Anl. 9/1b
+<!-- {"label":"Anl. 9/1b","id":"NOR40224951","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Anlage I1b**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldungen und Plandaten**
+**zu Bilanz- und GuV-Positionen**
+**gemäß § 6b Abs. 1 Z 2 und § 10c Abs. 1 Z 2 VERA-V**
+(Anm.: Anlage I1b als PDF dokumentiert)
+
+## Anl. 9/2a
+<!-- {"label":"Anl. 9/2a","id":"NOR40224952","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Anlage I2a**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldungen und Plandaten**
+**zu Eigenmittelpositionen**
+**gemäß § 6b Abs. 2 und § 10c Abs. 2 Z 1 VERA-V**
+(Anm.: Anlage I2a als PDF dokumentiert)
+
+## Anl. 9/2b
+<!-- {"label":"Anl. 9/2b","id":"NOR40224953","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Anlage I2b**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldungen und Plandaten**
+**zu Eigenmittelpositionen**
+**gemäß § 6b Abs. 1 Z 3 und § 10c Abs. Z 3 VERA-V**
+(Anm.: Anlage I2b als PDF dokumentiert)
+
+## Anl. 9/3
+<!-- {"label":"Anl. 9/3","id":"NOR40224954","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Anlage I3**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldungen und Plandaten**
+**zur Gesamtergebnisrechnung**
+**gemäß § 10c Abs. 2 Z 2 VERA-V**
+(Anm.: Anlage I3 als PDF dokumentiert)
 
 ## Anl. 10/1
 <!-- {"label":"Anl. 10/1","id":"NOR40224955","since":"2020-07-22"} -->
