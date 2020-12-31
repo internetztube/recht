@@ -42,9 +42,9 @@ language_status: "official"
 § 4. Zum Abschluss des Geschäftsjahres haben die Meldungen gemäß Anlage A1 und Anlage A2 sowohl gemäß den Bestimmungen der §§ 1 und 2 als auch auf Basis der vom Wirtschaftsprüfer geprüften Daten zu erfolgen. Die Meldungen auf Basis der vom Wirtschaftsprüfer geprüften Daten haben unverzüglich, spätestens aber innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres, zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40111280","since":"2009-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40224926","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
-§ 5. Sofern in den Anlagen nicht anders angegeben, sind Beträge in Tausend Euro und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
+§ 5. Sofern in den Anlagen nicht anders angegeben, sind Beträge in Eurocent und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40111281","since":"2009-11-01"} -->
@@ -65,7 +65,7 @@ language_status: "official"
 (7) § 5 und die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40207713","since":"2018-09-21","amended_by":"BGBl. II Nr. 253/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40224928","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Anlage A1**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Festlegung der Meldungen von Zahlungsinstituten und E-Geld-Instituten (Zahlungs- und E-Geld-Institute-Meldeverordnung – ZEIMV)**
@@ -122,7 +122,6 @@ language_status: "official"
 | Hievon: aus dem Zahlungsgeschäft mit Kreditgewährung |
 | Hievon: aus der Ausgabe von Zahlungsinstrumenten (Issuing) |
 | Hievon: aus der Annahme und Abrechnung von Zahlungsvorgängen (Acquiring) |
-| Hievon: aus dem Zahlungsinstrumentegeschäft |
 | Hievon: aus dem Finanztransfergeschäft |
 | Hievon: aus Zahlungsauslösediensten |
 | Hievon: aus Kontoinformationsdiensten |
@@ -135,7 +134,6 @@ language_status: "official"
 | Hievon: aus dem Zahlungsgeschäft mit Kreditgewährung |
 | Hievon: aus der Ausgabe von Zahlungsinstrumenten (Issuing) |
 | Hievon: aus der Annahme und Abrechnung von Zahlungsvorgängen (Acquiring) |
-| Hievon: aus dem Zahlungsinstrumentegeschäft |
 | Hievon: aus dem Finanztransfergeschäft |
 | Hievon: aus Zahlungsauslösediensten |
 | Hievon: aus Kontoinformationsdiensten |
