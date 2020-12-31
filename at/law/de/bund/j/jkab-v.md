@@ -45,9 +45,9 @@ language_status: "official"
 § 6a. Die §§ 4 und 6 sind nicht anzuwenden auf übergeordnete Kreditinstitute, die zur Meldung gemäß Art. 5 der Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, verpflichtet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40085427","since":"2007-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40224929","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
-§ 7. (1) Sofern in den Anlagen nicht anders angegeben, sind Beträge in Tausend Euro und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
+§ 7. (1) Sofern in den Anlagen nicht anders angegeben, sind Beträge in Eurocent und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
