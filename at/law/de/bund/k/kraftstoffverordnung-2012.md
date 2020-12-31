@@ -456,17 +456,17 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 (3) Soweit der Verpflichtete die nach § 7a erforderlichen Angaben nicht oder nicht ordnungsgemäß mitgeteilt hat, wird entsprechend der vom Verpflichteten im vorangegangenen Kalenderjahr in Verkehr gebrachten Mengen an Kraftstoffen die für die Zielsetzungen im Verpflichtungsjahr ausschlaggebende Menge geschätzt und als Basis für die Berechnung der Höhe ders Ausgleichsbetrages per Bescheid festgelegt. Die Schätzung unterbleibt, soweit der Verpflichtete im Rahmen der Anhörung zum Festsetzungsbescheid die Mitteilung nachholt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40201659","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40229781","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 23. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Kraftstoffverordnung 1999, BGBl. II Nr. 418, in der Fassung der Verordnung BGBl. II Nr. 168/2009, außer Kraft. Ausgenommen davon ist § 6a Abs. 5, Z 1 und 2, welcher bis 31. Dezember 2012 in Kraft bleibt.
 (2) § 2 Z9, § 2 Z 17-22, § 3 Abs. 1 Z 1, 2, 3, 6, 8, § 10 Satz 1, § 11 Z 2, § 12 Abs. 1, § 13 Abs. 6 Z 8, § 19 Abs. 1 und Abs. 3, Anhang I (1), (2), (3), (5), Anhang II (1), (2), (3), (5), Anhang III (1), (2) (3), Anhang IV, Anhang VIII, Anhang X und Anhang XI in der Fassung des BGBl. II Nr. 259/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 3 Abs. 1 Z 8 und 9, sowie § 24 Z 1, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 196/2017, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (4) § 1 Abs. 1 und 2, § 2 Z 1-36, § 3 Abs. 1 Z 1, 2, 3, 5, 8, 9, 10 bis 12 und Abs. 4, §§ 5, 6 und 6a, § 7 Abs. 1 und 2, § 7a, § 8, § 9 Abs. 1 und 2, § 10 1. Satz und Z 6, § 11, §12, § 13 Abs. 2 und Abs. 2 Z 2 lit.c, § 13 Abs. 3 bis 5, Abs. 6 Z 2, Z 5, Z 9, § 13 Abs. 7 1. Satz und Abs. 8 Z 1 1. Satz und Z 2, § 14 Abs. 1 und 2, Abs. 3 2. Satz, Abs. 6 und 6a, § 17 Abs. 2, 3 und 4, § 18 Abs. 1 bis 4, § 19 Abs. 1 Z 1 lit.b und Z 3, Abs. 3 und 4, §§ 19a und 19b, § 20 Abs. 2 bis 6, §§ 21 und 22, § 23 Abs. 4 und 5, § 24 Z 3, 5 und 6, § 25, Anhänge I bis XIV in der Fassung des BGBl. II Nr. 86/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(5) Die Berichtspflichten gemäß § 20 betreffend die Angabe zum Ursprung und des Erwerbsortes von Kraftstoffen treten außer Kraft, falls die entsprechenden Bestimmungen in Richtlinie (EU) 2015/652 im Rahmen der Annahme des Vorschlags für eine Verordnung über das Governance-Systems der Energieunion zur Änderung der Richtlinie 94/22/EG, der Richtlinie 98/70/EG, der Richtlinie 2009/31/EG, der Verordnung (EG) Nr. 663/2009, der Verordnung (EG) Nr. 715/2009, der Richtlinie 2009/73/EG, der Richtlinie 2009/119/EG des Rates, der Richtlinie 2010/31/EU, der Richtlinie 2012/27/EU, der Richtlinie 2013/30/EU und der Richtlinie (EU) 2015/652 des Rates und zur Aufhebung der Verordnung (EU) Nr. 525/2013 aufgehoben werden.
+(5) § 2 Z 5 und 28, § 3 Abs. 1 Z 3, 4, 6, 8, 10 bis12, § 6 Abs. 2 und 4, § 7Abs. 1, § 7a Abs. 6 und 7, § 8 Abs. 3 bis 7, § 11 Abs. 4, § 18 Abs. 1, § 19b Abs. 1 Einleitungsteil und Z 1 und 2, Z 3 lit. b) und lit. c), Abs. 2 Z 1, Abs. 2 Z 2 lit. f, Abs. 2 Z 3, Abs. 4 Z 3, Abs. 5 und 6, § 20 Abs. 2 Einleitungsteil, Abs. 2 Z 1, Abs. 4 und 5, § 22 Abs. 1 und 3, und § 24 Z 7 Anhang II Abs. 3, Anhang III Abs. 1 bis 3, Anhang IV samt Überschrift, Tabelle und Abs. 1, Anhang VI inkl. Überschrift, Tabelle, Abs. 1 lit. a bis c (Anm.: offensichtlich Z 1 bis 3 gemeint), Anhang VIII inkl. Überschrift und Tabelle und Fußnoten 1-2, Anhang VIIIa inkl. Überschrift, Tabelle, Fussnote 1 bis 2, Anhang VIIIb inkl. Überschrift, Tabelle, Fußnote 11, Anhang VIIIc inkl. Überschriften und Unterüberschriften, Fußnote 12 bis 21, Anhang IX Tabelle, Anhang X, C. Methodologie Z 1 und Z 14 jeweils in der Fassung der Verordnung BGBl. II Nr. 630/2020 treten mit 1. Jänner 2021 in Kraft; zugleich treten § 2 Z 29 und 30, § 19b Abs. 2 Z 2 lit.k, § 20 Abs. 2 Z 1 lit. a bis c und Z 7 lit. h und Anhang XIV außer Kraft
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40201660","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40229807","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Umsetzung von Unionsrecht**
 § 24. Mit dieser Verordnung werden
@@ -476,7 +476,6 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 - 4. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1,
 - 5. die Richtlinie (EU) 2015/1513 zur Änderung der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 239 vom 15.09.2015 S. 1,
 - 6. die Richtlinie (EU) 2015/652 zur Festlegung von Berechnungsverfahren und Berichterstattungspflichten gemäß der Richtlinie 98/70 über die Qualität von Otto- und Dieselkraftstoffen, ABl. Nr. L 107 vom 25.04.2015 S. 26,
-umgesetzt.
 umgesetzt.
 
 ## § 25
@@ -679,7 +678,7 @@ Typ: Ottokraftstoff
 Die Spezifikationen werden nach Vorliegen einer europäischen Standardisierung angepasst bzw. ergänzt.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40201668","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 8","id":"NOR40229787","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIII**
 **Kraftstoffspezifikationen für Superethanol E 85 gemäß ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 1. Mai 2014**
@@ -701,12 +700,12 @@ Tabelle 1 – Anforderungen für Superethanol E 85
 | Phosphorc | mg/l | – | 0,15 |
 | Schwefelc | mg/kg | – | 10,0 |
 | Sulfat | mg/kg | – | 4,0 |
-(1) Die Prüfverfahren sind die in ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“, ausgegeben am 1. Mai 2014 genannten Verfahren.
+(Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 630/2020)
 ________________________
 1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR40201677","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 8a","id":"NOR40229788","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIa**
 **Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016;**
@@ -730,16 +729,16 @@ ________________________
 | Wassergehalt | mg/kg | – | 200 | – | 200 |
 | Gesamtverschmutzung | mg/kg | – | 24 | – | 24 |
 | Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse1 | Klasse 1 | Klasse 1 |
-| Oxidationsstabilität | g/m3 h | - 20,04 | 25 – | - 20,05 | 25 – |
+| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,05 | 25 – |
 ___________________________
 1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
 2 FAME muss die Anforderungen der EN 14214 erfüllen
 3 Der Gesamtaromatengehalt beinhaltet polycyclische aromatische Kohlenwasserstoffe. Entspricht das Produkt dem in der Tabelle angegebenen Grenzwert, entspricht es auch dem derzeit gesetzlich festgelegten Grenzwert für den Gehalt an polycyclischen aromatischen Kohlenwasserstoffen
 4 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
-5 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
+(Anm.: Fußnote 5 aufgehoben durch BGBl. II Nr. 630/2020)
 
 ## Anl. 8b
-<!-- {"label":"Anl. 8b","id":"NOR40201678","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 8b","id":"NOR40229789","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIb**
 **Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 1. Jänner 2017**
@@ -748,7 +747,7 @@ ___________________________
 | Cetanzahl | 51,0 | – |
 | Cetanindex | 46,0 | – |
 | Dichte bei 15°C | kg/m3 | 820,0 | 845,0 |
-| Polycyclische aromatische Kohlenwasserstoffe7 | %(m/m) | – | 8,0 |
+| Polycyclische aromatische Kohlenwasserstoffe | %(m/m) | – | 8,0 |
 | Schwefelgehalt | mg/kg | – | 10,0 |
 | Mangangehalt | mg/l | – | 2,0 |
 | Flammpunkt | °C | 55,0 | – |
@@ -767,14 +766,14 @@ ___________________________
 | 95%(V/V)aufgefangen bei | °C | 360 |
 __________________________
 6 Die Prüfverfahren sind die in ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge – B10 Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1.Jänner 2017 genannten Verfahren
-7 Für die Anwendung dieser Europäischen Norm sind polycyclische aromtische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
+(Anm.: Fußnote 7 aufgehoben durch BGBl. II Nr. 630/2020)
 8 FAME muss die Anforderungen der EN 14214 erfüllen
 9 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
 10 Für die Berechnung des Cetanindex werden außerdem die Gewinnungspunkte für 10% (V/V), 50% (V/V) und 90% (V/V) benötigt
 11 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
 ## Anl. 8c
-<!-- {"label":"Anl. 8c","id":"NOR40201679","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 8c","id":"NOR40229790","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIc**
 **Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) ― Anforderungen und Prüfverfahren“ vom 1. März 2016**
@@ -789,11 +788,11 @@ __________________________
 | Mangangehalt | mg/kg | – | 2,0 |
 | Polycyclische aromatische Kohlenwasserstoffe14 | % (m/m) | – | 8,0 |
 | Aschegehalt | % (m/m) | – | 0,010 |
-| Wassergehalt | mg/kg | – | 260 |
+| Wassergehalt | % (m/m) | – | 0,026 |
 | Gesamtverschmutzung15 | mg/kg | – | 24 |
 | Oxidationsstabilität | h | 20,0 |
 | Destillation16 |
-| % (V/V) aufgefangen bei 250°C | %(V/V) | 65 |
+| % (V/V) aufgefangen bei 250°C | %(V/V) | ≤65 |
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 |
 **Allgemein anwendbare Anforderungen für Kraftstoff mit hohemFAME-Gehalt (B30)**
@@ -807,11 +806,11 @@ __________________________
 | Mangangehalt | mg/l | – | 2,0 |
 | Polycyclische aromatische Kohlenwasserstoffe19 | % (m/m) | – | 8,0 |
 | Aschegehalt | % (m/m) | – | 0,010 |
-| Wassergehalt | mg/kg | – | 290 |
+| Wassergehalt | % (m/m) | – | 0,029 |
 | Gesamtverschmutzung20 | mg/kg | – | 24 |
 | Oxidationsstabilität | h | 20,0 | – |
 | Destillation21 |
-| % (V/V) aufgefangen bei 250°C | %(V/V) | 65 |
+| % (V/V) aufgefangen bei 250°C | %(V/V) | ≤65 |
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 |
 _________________________
