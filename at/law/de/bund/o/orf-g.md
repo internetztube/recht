@@ -25,28 +25,29 @@ language_status: "official"
 (5) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40119483","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 1a","id":"NOR40229179","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Begriffsbestimmungen**
 § 1a. Im Sinne dieses Gesetzes bezeichnet
-- 1. „audiovisueller Mediendienst“ eine unter der redaktionellen Verantwortung des Österreichischen Rundfunks oder einer seiner Tochtergesellschaften im Wege von Kommunikationsnetzen (§ 3 Z 11 TKG 2003, BGBl. I Nr. 70) angebotene Dienstleistung, deren Hauptzweck in der Bereitstellung von Sendungen zur Information, Unterhaltung oder Bildung der Allgemeinheit besteht;
+- 1. „audiovisueller Mediendienst“ eine unter der redaktionellen Verantwortung des Österreichischen Rundfunks oder einer seiner Tochtergesellschaften im Wege von Kommunikationsnetzen (Art. 2 Z 1 der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation, ABl. Nr. L 321 vom 17.12.2018, S. 36) angebotene Dienstleistung, bei der der Hauptzweck oder ein trennbarer Teil der Dienstleistung darin besteht, für die Allgemeinheit Sendungen zur Information, Unterhaltung oder Bildung bereitzustellen;
+- 1a. „redaktionelle Entscheidung“ eine Entscheidung, die regelmäßig im Zuge der Ausübung redaktioneller Verantwortung getroffen wird und im Zusammenhang mit dem täglichen Betrieb des Österreichischen Rundfunks steht;
 - 2. „Fernsehprogramm“ einen audiovisuellen Mediendienst, der für den zeitgleichen Empfang von Sendungen auf der Grundlage eines Sendeplans bereitgestellt wird;
 - 3. „Hörfunkprogramm“ einen unter der redaktionellen Verantwortung des Österreichischen Rundfunks angebotenen Dienst, der für den zeitgleichen Empfang von Hörfunksendungen auf der Grundlage eines Sendeplans bereitgestellt wird;
 - 4. „Abrufdienst“ einen für den Empfang von Sendungen aus einem festgelegten Katalog zu dem vom Nutzer gewählten Zeitpunkt und auf dessen individuellen Abruf bereitgestellten audiovisuellen Mediendienst;
 - 5. „Sendung“
-  - a) in Fernsehprogrammen und Abrufdiensten eine einzelne, in sich geschlossene und zeitlich begrenzte Abfolge von bewegten Bildern mit oder ohne Ton, die im Fall von Fernsehprogrammen Bestandteil eines Sendeplans oder im Fall von Abrufdiensten eines Katalogs ist;
-  - b) in Hörfunkprogrammen einen einzelnen, in sich geschlossenen und zeitlich begrenzten Bestandteil des Programms;
+  - a) in Fernsehprogrammen und Abrufdiensten eine einzelne, unabhängig von ihrer Länge in sich geschlossene Abfolge von bewegten Bildern mit oder ohne Ton, die im Fall eines Fernsehprogramms Bestandteil eines Sendeplans oder im Fall eines Abrufdienstes Bestandteil eines Katalogs ist; der Begriff schließt insbesondere Spielfilme, Videoclips, Sportberichte, Sitcoms, Dokumentationen, Nachrichten, Kunst- und Kultursendungen, Kindersendungen und Originalproduktionen ein;
+  - b) in Hörfunkprogrammen einen einzelnen, unabhängig von seiner Länge in sich geschlossenen und zeitlich begrenzten Bestandteil des Programms;
 - 6. „Kommerzielle Kommunikation“ jede Äußerung, Erwähnung oder Darstellung, die
   - a) der unmittelbaren oder mittelbaren Förderung des Absatzes von Waren und Dienstleistungen oder des Erscheinungsbilds natürlicher oder juristischer Personen, die einer wirtschaftlichen Tätigkeit nachgehen, oder
   - b) der Unterstützung einer Sache oder Idee
-dient und einer Sendung oder einem Angebot gegen Entgelt oder eine ähnliche Gegenleistung oder im Fall der lit. a als Eigenwerbung beigefügt oder darin enthalten ist. Zur kommerziellen Kommunikation zählen jedenfalls Produktplatzierung, die Darstellung von Produktionshilfen von unbedeutendem Wert, Sponsorhinweise und auch Werbung gemäß Z 8;
+dient und einer Sendung oder einem Angebot oder im Fall der lit. a auch einem nutzergenerierten Video (§ 2 Z 26b AMD-G, BGBl. I Nr. 84/2001) gegen Entgelt oder eine ähnliche Gegenleistung oder im Fall der lit. a als Eigenwerbung beigefügt oder darin enthalten ist. Zur kommerziellen Kommunikation zählen jedenfalls Produktplatzierung, die Darstellung von Produktionshilfen von unbedeutendem Wert, Sponsorhinweise und auch Werbung gemäß Z 8;
 - 7. „Schleichwerbung“ die Erwähnung oder Darstellung von Waren, Dienstleistungen, Namen, Marken oder Tätigkeiten eines Herstellers von Waren oder eines Erbringers von Dienstleistungen, wenn sie vom Österreichischen Rundfunk oder einer seiner Tochtergesellschaften absichtlich zu Werbezwecken vorgesehen ist und die Allgemeinheit hinsichtlich des eigentlichen Zweckes dieser Erwähnung oder Darstellung irreführen kann. Eine Erwähnung oder Darstellung gilt insbesondere dann als beabsichtigt, wenn sie gegen Entgelt oder eine ähnliche Gegenleistung erfolgt;
 - 8. „Fernseh- oder Hörfunkwerbung (Werbung)“
   - a) jede Äußerung bei der Ausübung eines Handels, Gewerbes, Handwerks oder freien Berufs, die gegen Entgelt oder eine ähnliche Gegenleistung oder als Eigenwerbung gesendet wird, mit dem Ziel, den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, gegen Entgelt zu fördern oder
   - b) jede Äußerung zur Unterstützung einer Sache oder Idee, die gegen Entgelt oder eine ähnliche Gegenleistung gesendet wird;
 - 9. „Teleshopping“ in Fernsehprogrammen Sendungen direkter Angebote an die Öffentlichkeit für den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen gegen Entgelt;
-- 10. „Produktplatzierung“ jede Form kommerzieller Kommunikation, die darin besteht, ein Produkt, eine Dienstleistung oder eine entsprechende Marke gegen Entgelt oder eine ähnliche Gegenleistung in eine Sendung einzubeziehen oder darauf Bezug zu nehmen, so dass diese innerhalb einer Sendung erscheinen. Nicht als Produktplatzierung gilt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise, solange die betreffenden Waren oder Dienstleistungen von unbedeutendem Wert sind.
-- 11. Sponsoring, wenn ein nicht im Bereich der Bereitstellung von audiovisuellen Mediendiensten, in der Produktion von audiovisuellen Werken oder von Hörfunkprogrammen oder sendungen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
+- 10. „Produktplatzierung“ jede Form kommerzieller Kommunikation, die darin besteht, ein Produkt, eine Dienstleistung oder eine entsprechende Marke gegen Entgelt oder eine ähnliche Gegenleistung einzubeziehen oder darauf Bezug zu nehmen, so dass diese innerhalb einer Sendung oder eines nutzergenerierten Videos (§ 2 Z 26b AMD-G) erscheinen. Nicht als Produktplatzierung gilt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise, solange die betreffenden Waren oder Dienstleistungen von unbedeutendem Wert sind;
+- 11. „Sponsoring“, wenn ein nicht im Bereich der Bereitstellung von audiovisuellen Mediendiensten, in der Produktion von audiovisuellen Werken oder von Hörfunkprogrammen oder sendungen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40172752","since":"2016-01-01","amended_by":"BGBl. I Nr. 86/2015"} -->
@@ -237,18 +238,20 @@ das neue Angebot auch ohne Auftragsvorprüfung für eine Dauer von maximal sechs
 (3) Die Aufnahme eines Probebetriebs bedarf der Genehmigung durch die Regulierungsbehörde. Diese ist zu erteilen, wenn die Voraussetzungen der Abs. 1 und 2 erfüllt sind. Die Regulierungsbehörde hat im Genehmigungsbescheid Auflagen zur Sicherstellung der Einhaltung der gesetzlichen Vorgaben der Abs. 1 und 2 zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119446","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40229181","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Weitere besondere Aufträge**
 § 5. (1) Der Österreichische Rundfunk kann seinem Auftrag nach § 4 Abs. 5a auch teilweise dadurch nachkommen, dass er Sendungen nach vorheriger vertraglicher Vereinbarung mit anderen Rundfunkveranstaltern in Gebieten der in Österreich ansässigen autochthonen Volksgruppen unter Nutzung der diesen Rundfunkveranstaltern zugeordneten Übertragungskapazitäten ausstrahlt. Das Ausmaß der auf diese Weise ausgestrahlten Sendungen ist auf Vorschlag des Generaldirektors nach Anhörung des Publikumsrates durch Beschluss des Stiftungsrates auf die Programmanteile nach § 4 Abs. 5a anzurechnen. Ebenso kann der Österreichische Rundfunk an der Gestaltung und Herstellung von Sendungen durch andere Rundfunkveranstalter, die ein auf die Interessen der Volksgruppen Bedacht nehmendes eigenständiges Programmangebot verbreiten, mitwirken. Beginn und Ende einer Ausstrahlung nach dem ersten Satz und einer Mitwirkung nach dem dritten Satz sind der Regulierungsbehörde anzuzeigen.
-(2) Die Informationssendungen des Fernsehens (§ 3 Abs. 1) sollen nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit so gestaltet sein, dass gehörlosen und gehörbehinderten Menschen das Verfolgen der Sendungen erleichtert wird. Darüber hinaus ist dafür zu sorgen, dass der jeweilige Anteil der für Hör- und Sehbehinderte barrierefrei zugänglich gemachten Sendungen durch geeignete Maßnahmen kontinuierlich gegenüber dem Stand zum 31. Dezember 2009 erhöht wird. Dazu hat der Österreichische Rundfunk bis zum 31. Dezember 2010 nach Anhörung von für den Bereich der Hör- und Sehbehinderten repräsentativen Organisationen einen Plan zum weiteren Ausbau des barrierefreien Zugangs zu den Fernsehprogrammen gemäß § 3 Abs. 1 Z 2 und zu seinem Online-Angebot einschließlich Maßnahmen zur etappenweisen Umsetzung zu erstellen. Der Plan ist zumindest jährlich zu überprüfen und gegebenenfalls anzupassen. Mittelfristig ist vom ORF eine Untertitelung aller seiner Fernsehsendungen mit Sprachinhalten anzustreben.
+(2) Jedenfalls die Informationssendungen des Fernsehens (§ 3 Abs. 1) müssen nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit so gestaltet sein, dass Menschen mit Seh- und/oder Hör-Beeinträchtigungen sowie Menschen mit intellektuellen Beeinträchtigungen, die auf einfache Sprache angewiesen sind, das Verfolgen der Sendungen erleichtert wird. Der Österreichische Rundfunk hat täglich in einem seiner Programme zwischen 9 Uhr und 22 Uhr zumindest eine Nachrichtensendung in einfacher Sprache anzubieten. Über die vorgenannten Vorgaben hinaus ist dafür zu sorgen, dass der jeweilige Anteil der für Menschen mit Seh- und/oder Hör-Beeinträchtigungen sowie für Menschen mit intellektuellen Beeinträchtigungen, die auf einfache Sprache angewiesen sind, barrierefrei zugänglich gemachten audiovisuellen Inhalte durch geeignete Maßnahmen kontinuierlich und stufenweise gegenüber dem Stand zum 31. Dezember 2020 erhöht wird. Hierbei kann der Österreichische Rundfunk im Hinblick auf Live-Inhalte wegen des bei diesen Inhalten erhöhten Aufwands zur Herstellung der Barrierefreiheit sachlich gerechtfertigte Ausnahmen vorsehen. Zur Konkretisierung aller für die Erhöhung des Anteils beabsichtigten Maßnahmen hat der Österreichische Rundfunk jährlich nach Anhörung des Publikumsrates sowie der für Menschen mit Seh- und/oder Hör-Beeinträchtigungen und für Menschen mit intellektuellen Beeinträchtigungen repräsentativen Organisationen einen Aktionsplan einschließlich eines konkreten dreijährigen Zeitplans zur jährlichen Steigerung des Anteils barrierefrei zugänglicher Sendungen (mit Ausnahme von Live-Sendungen) und seines Online-Angebots, getrennt nach den Kategorien Information, Unterhaltung, Bildung, Kunst und Kultur sowie Sport, zu erstellen. Dieser Aktionsplan ist leicht, unmittelbar und ständig zugänglich zu veröffentlichen. Die Regulierungsbehörde ist von der Veröffentlichung zu informieren. In den Kategorien Information, Kunst und Kultur sowie Bildung muss die Steigerung jährlich zumindest 2,5 vH gegenüber dem Stand zum Ende des vorangehenden Kalenderjahres betragen, in der Kategorie Unterhaltung zumindest 4 vH. Dabei ist jedenfalls der barrierefreien Ausgestaltung der Vor- und Hauptabendsendungen (19 Uhr bis 22 Uhr) aller Fernsehprogramme, den nach § 4e Abs. 1 Z 4 bereitgestellten und den nach § 4f Abs. 1 in Verbindung mit § 6b genehmigten Online-Angeboten sowie schließlich in der Kategorie Information den Bundesländersendungen, Pressekonferenzen, Sendungen zur Wahlberichterstattung und zu Wahlergebnissen sowie in den Kategorien Information und Unterhaltung den Kindersendungen erhöhte Bedeutung zuzumessen. Der Österreichische Rundfunk hat zu den im Aktionsplan festgelegten Maßnahmen jährlich bis zum 31. März des dem Berichtszeitraum folgenden Jahres über die Umsetzung und die Erhöhung des Anteils zu berichten. Für den Fall der Nichterfüllung der im Aktionsplan ausgewiesenen Maßnahmen und der in dieser Bestimmung geregelten Steigerungsrate ist zu begründen, warum die Vorhaben nicht erfüllt und die Steigerungsrate nicht erreicht werden konnte und welche Schritte in Aussicht genommen sind, um bis zum Ende des folgenden Kalenderjahres diesen Rückstand gemeinsam mit der Steigerungsrate des folgenden Kalenderjahres aufzuholen. Der Bericht ist in gleicher Weise wie der Aktionsplan zu veröffentlichen.
+(2a) Im Jahresbericht (§ 7) ist auszuführen, wie sich der Anteil der durch für die betreffende Personengruppe geeignete Maßnahmen (insbesondere Untertitelung, Gebärdensprachdolmetschung, Zweikanalton, Audiodeskription) barrierefrei zugänglich gemachten Inhalte im Online-Angebot und in den Programmen erhöht hat. Bis zum Jahr 2030 ist vom Österreichischen Rundfunk die Barrierefreiheit aller seiner Sendungen mit Sprachinhalten anzustreben.
+(2b) Die Regulierungsbehörde hat in ihrem Tätigkeitsbericht (§ 19 KOG) auch für den Österreichischen Rundfunk den Stand und die Entwicklung hinsichtlich der in Abs. 2 beschriebenen Verpflichtung mit einer vergleichsweisen Darstellung der beabsichtigten Zielwerte und der tatsächlich erreichten Werte darzustellen. Sie kann diesem Bericht unterstützt von der RTRGmbH als der auch für die audiovisuellen Mediendienste des ORF zuständigen Servicestelle nach § 20b KOG eine Stellungnahme über die weitere Verbesserung der barrierefreien Zugänglichkeit anschließen.
 (3) Das dritte österreichweit empfangbare Hörfunkprogramm hat in seinem Wortanteil vorwiegend fremdsprachig zu sein.
 (4) Über den Versorgungsauftrag hinaus kann der Österreichische Rundfunk zur Gestaltung von Sendungen oder Programmen mit anderen öffentlich-rechtlichen Rundfunkveranstaltern Kooperationen eingehen oder Gemeinschaftsunternehmen gründen. Das Eingehen von Kooperationen und die Gründung von Gemeinschaftsunternehmen sowie deren Auflösung sind der Regulierungsbehörde anzuzeigen.
 (5) Der Österreichische Rundfunk hat einen angemessenen Anteil seiner Finanzmittel für die Tätigkeiten der neun Landesstudios vorzubehalten.
 (6) Der Österreichische Rundfunk hat
 - 1. Bundes- und Landesbehörden sowie den Behörden der im jeweiligen Verbreitungsgebiet gelegenen Gemeinden für Aufrufe in Krisen- und Katastrophenfällen und andere wichtige Meldungen an die Allgemeinheit sowie
 - 2. Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen
-zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen. Die vorstehenden Regelungen gelten auch für die Verbreitung in Online-Angeboten.
+zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen. Die vorstehenden Regelungen gelten auch für die Verbreitung in Online-Angeboten. Diese Informationen sind auch so bereitzustellen, dass sie barrierefrei und einfach verständlich zugänglich sind und terrestrisch verbreitet werden.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40119491","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -391,13 +394,13 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 § 9b. Soweit der Österreichische Rundfunk ein Online-Angebot als kommerzielles Angebot (§ 8a) erbringt, ist zur eindeutigen Unterscheidbarkeit von den Online-Angeboten gemäß § 3 Abs. 5 insbesondere für eine ständige Kennzeichnung Sorge zu tragen. Ein solches kommerzielles Online-Angebot darf nicht unter den Marken „Österreichischer Rundfunk“, „ORF“ sowie sonstiger im Bereich der Erfüllung des öffentlich-rechtlichen Auftrags geschaffener oder damit verwechselbarer Marken angeboten werden. Kommerzielle Kommunikation in Angeboten nach § 3 Abs. 5 für solche kommerziellen Online-Angebote unterliegt den Bedingungen der §§ 18 und 31c.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40119452","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40229182","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **2. Abschnitt**
 **Programmgrundsätze**
 **Inhaltliche Grundsätze**
 § 10. (1) Alle Sendungen des Österreichischen Rundfunks müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten.
-(2) Die Sendungen dürfen nicht zu Hass auf Grund von Rasse, Geschlecht, Alter, Behinderung, Religion und Nationalität aufreizen.
+(2) Die Sendungen und das Onlineangebot dürfen nicht zu Hass oder Gewalt gegen eine Personengruppe oder eine einzelne Person dieser Gruppe auf Grund des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Orientierung aufstacheln und keine Aufforderung zur Begehung einer terroristischen Straftat (§ 278c StGB) enthalten.
 (3) Das Gesamtangebot hat sich um Qualität, Innovation, Integration, Gleichberechtigung und Verständigung zu bemühen.
 (4) Die umfassende Information soll zur freien individuellen und öffentlichen Meinungsbildung im Dienste des mündigen Bürgers und damit zum demokratischen Diskurs der Allgemeinheit beitragen.
 (5) Die Information hat umfassend, unabhängig, unparteilich und objektiv zu sein. Alle Nachrichten und Berichte sind sorgfältig auf Wahrheit und Herkunft zu prüfen, Nachricht und Kommentar deutlich voneinander zu trennen.
@@ -406,10 +409,16 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 (8) Als Kultursender soll der Österreichische Rundfunk sowohl Berichterstatter wie eigenständiger Produzent sein und vor allem Auftraggeber, Arbeitgeber und Forum österreichischer Kreativität und Gegenwartskunst.
 (9) Der Österreichische Rundfunk hat im Dienst von Wissenschaft und Bildung zu stehen.
 (10) Die Unterhaltung soll nicht nur die unterschiedlichen Ansprüche berücksichtigen, sondern auch den Umstand, dass sie wie kaum ein anderer Bereich Verhaltensweisen, Selbstverständnis und Identität prägt.
-(11) Das Inhaltsangebot des Österreichischen Rundfunks darf keine Inhalte umfassen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen ernsthaft beeinträchtigen können, insbesondere solche, die Pornografie oder grundlose Gewalttätigkeiten zeigen.
-(12) Bei Hörfunk- und Fernsehsendungen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit oder sonstige Maßnahmen dafür zu sorgen, dass diese Sendungen von Minderjährigen üblicherweise nicht gesehen oder gehört werden.
-(13) Die unverschlüsselte Ausstrahlung von Sendungen gemäß Abs. 12 ist durch akustische Zeichen anzukündigen oder durch optische Mittel während der gesamten Sendung kenntlich zu machen. Die Bundesregierung kann durch Verordnung die nähere Ausgestaltung optischer oder akustischer Kennzeichnungen festlegen.
-(14) Sendungen, die sich ihrem Inhalt nach überwiegend an unmündige Minderjährige richten, dürfen keine Appelle enthalten, Rufnummern für Mehrwertdienste zu wählen.
+(Anm.: Abs. 11 bis 14 aufgehoben durch Art. 3 Z 14, BGBl. I Nr. 150/2020)
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40229192","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Schutz Minderjähriger**
+§ 10a. (1) Das Inhaltsangebot des Österreichischen Rundfunks darf keine Inhalte umfassen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen ernsthaft beeinträchtigen können.
+(2) Bei Inhalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit oder durch sonstige technische Maßnahmen, wie etwa Altersverifikationstools, dafür zu sorgen, dass diese Sendungen von Minderjährigen üblicherweise nicht gesehen oder gehört werden. Diese Anforderungen gelten nicht für Nachrichten und Sendungen zur politischen Information.
+(3) Frei zugängliche Sendungen gemäß Abs. 2 sind jedenfalls am Beginn durch eindeutig als Warnhinweis identifizierbare akustische Zeichen anzukündigen und durch optische Mittel während der gesamten Sendung kenntlich zu machen. Der Österreichische Rundfunk hat zur Sicherstellung bundesweit einheitlicher Verhaltensrichtlinien Initiativen im Wege der Selbstkontrolle (§ 32a KOG) zu unterstützen und dazu beizutragen. § 39 Abs. 4 bis 6 AMDG ist mit der Maßgabe anzuwenden, dass abweichend von Abs. 5 erster Satz der Österreichische Rundfunk in seinem Jahresbericht über die Maßnahmen zur Kennzeichnung und Inhaltsbeschreibung zu berichten hat.
+(4) Sendungen, die sich ihrem Inhalt nach überwiegend an unmündige Minderjährige richten, dürfen keine Appelle enthalten, Rufnummern für Mehrwertdienste zu wählen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40119453","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -419,13 +428,13 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 (2) Der Österreichische Rundfunk hat dafür Sorge zu tragen, dass mindestens 10 vH der Sendezeit seiner Fernsehprogramme, die nicht aus Nachrichten, Sportberichten, Spielshows oder Werbe- und Teletextleistungen besteht oder alternativ mindestens 10 vH seiner Haushaltsmittel für die Programmgestaltung der Sendung europäischer Werke von Herstellern vorbehalten bleibt, die von Fernsehveranstaltern unabhängig sind. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden. Dazu muss ein angemessener Anteil neueren Werken vorbehalten bleiben, das sind Werke, die innerhalb eines Zeitraums von fünf Jahren nach ihrer Herstellung ausgestrahlt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40136840","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40229183","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Europäische Werke in Abrufdiensten**
-§ 12. Unbeschadet der Vorgaben der §§ 4e und 4f iVm den Bestimmungen des Abschnitts 1a hat im Rahmen des praktisch Durchführbaren und unter Einsatz angemessener Mittel der Hauptanteil der Sendungen der vom Österreichischen Rundfunk oder seinen Tochtergesellschaften angebotenen Abrufdienste aus europäischen Werken entsprechend Art. 1 Abs. 1 lit. n und Abs. 2 bis 4 der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1 zu bestehen.
+§ 12. Unbeschadet der Vorgaben der §§ 4e und 4f iVm den Bestimmungen des Abschnitts 1a hat im Rahmen des praktisch Durchführbaren und unter Einsatz angemessener Mittel der Hauptanteil der Sendungen der vom Österreichischen Rundfunk oder seinen Tochtergesellschaften angebotenen Abrufdienste aus europäischen Werken entsprechend Art. 1 Abs. 1 lit. n und Abs. 2 bis 4 der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, S. 69, zu bestehen. Es ist dafür Sorge zu tragen, dass diese europäischen Werke durch eine eindeutige Kennzeichnung hervorgehoben werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40119455","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40229184","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **3. Abschnitt**
 **Kommerzielle Kommunikation**
@@ -440,7 +449,7 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 - 5. rechtswidrige Praktiken fördern,
 - 6. irreführen und den Interessen der Verbraucher schaden oder
 - 7. die redaktionelle Unabhängigkeit beeinträchtigen.
-(4) Jede Form der kommerziellen Kommunikation für Spirituosen, Zigaretten oder andere Tabakerzeugnisse sowie für nur auf ärztliche Verschreibung erhältliche Arzneimittel, Medizinprodukte und therapeutische Behandlungen ist verboten. Kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und für therapeutische Behandlungen muss ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
+(4) Jede Form der kommerziellen Kommunikation für Spirituosen, Tabakerzeugnisse sowie verwandte Erzeugnisse (§ 1 TNRSG) einschließlich der zum Konsum bestimmten Geräte sowie für nur auf ärztliche Verschreibung erhältliche Arzneimittel, Medizinprodukte und therapeutische Behandlungen ist verboten. Kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und für therapeutische Behandlungen muss ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden; ebenso darf kommerzielle Kommunikation für Arzneimittel oder therapeutische Behandlungen Tieren nicht schaden.
 (5) Kommerzielle Kommunikation für alkoholische Getränke muss folgenden Kriterien entsprechen:
 - 1. Sie darf nicht speziell an Minderjährige gerichtet sein und den übermäßigen Genuss solcher Getränke fördern.
 - 2. Sie darf insbesondere nicht Minderjährige beim Alkoholgenuss darstellen.
@@ -449,17 +458,18 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 - 5. Sie darf nicht eine therapeutische, stimulierende, beruhigende oder konfliktlösende Wirkung von Alkohol suggerieren.
 - 6. Enthaltsamkeit oder Mäßigung in Bezug auf den Genuss alkoholischer Getränke darf nicht negativ dargestellt werden.
 - 7. Die Höhe des Alkoholgehalts von Getränken darf nicht als positive Eigenschaft hervorgehoben werden.
-(6) Kommerzielle Kommunikation darf Minderjährigen weder körperlichen noch seelischen Schaden zufügen und unterliegt daher folgenden Kriterien zum Schutz Minderjähriger:
+(6) Kommerzielle Kommunikation darf nicht zu körperlicher, geistiger oder sittlicher Beeinträchtigung Minderjähriger führen und unterliegt daher folgenden Kriterien zu deren Schutz:
 - 1. Sie darf keine direkten Aufrufe zu Kauf oder Miete von Waren oder Dienstleistungen an Minderjährige richten, die deren Unerfahrenheit und Leichtgläubigkeit ausnutzen.
-- 2. Sie darf Minderjährige nicht unmittelbar dazu auffordern, ihre Eltern oder Dritte zum Kauf der beworbenen Ware oder Dienstleistung zu bewegen.
+- 2. Sie darf Minderjährige nicht unmittelbar dazu anregen, ihre Eltern oder Dritte zum Kauf der beworbenen Ware oder Dienstleistung zu bewegen.
 - 3. Sie darf nicht das besondere Vertrauen ausnutzen, das Minderjährige zu Eltern, Lehrern oder anderen Vertrauenspersonen haben.
 - 4. Sie darf Minderjährige nicht ohne berechtigten Grund in gefährlichen Situationen zeigen.
 (7) Die Darstellung von Produktionshilfen oder Preisen von unbedeutendem Wert in Nachrichtensendungen und Sendungen zur politischen Information ist unzulässig.
-(8) Der Österreichische Rundfunk hat für kommerzielle Kommunikation bei und in Kindersendungen betreffend Lebensmittel und Getränke, die Nährstoffe oder Substanzen mit ernährungsbezogener oder physiologischer Wirkung wie insbesondere Fett, Transfettsäuren, Salz/Natrium und Zucker enthalten, deren übermäßige Aufnahme im Rahmen der Gesamternährung nicht empfohlen wird, Richtlinien zu erlassen. Diese bedürfen der Zustimmung des Stiftungsrates und sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen.
+(8) Der Österreichische Rundfunk hat Richtlinien über auf alkoholische Getränke bezogene kommerzielle Kommunikation zu erstellen und zu beachten. Diese Richtlinien haben Bestimmungen zu enthalten, welche Formen und Inhalte der auf solche Getränke bezogenen kommerziellen Kommunikation unangebracht sind und zielen darauf ab, die Einwirkung derartiger Kommunikation auf Minderjährige wirkungsvoll zu verringern. Die Richtlinien bedürfen der Zustimmung des Stiftungsrates und sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen. Für die Beurteilung, was unangebracht ist, sind die Erkenntnisse und Empfehlungen einer anerkannten Einrichtung der Selbstkontrolle bei der kommerziellen Kommunikation (§ 33 Abs. 3b KOG) heranzuziehen. Der Österreichische Rundfunk hat zur Sicherstellung bundesweit einheitlicher Richtlinien Initiativen im Wege der Selbstkontrolle (§ 32a KOG) zu unterstützen und dazu beizutragen.
+(8a) Der Österreichische Rundfunk hat weiters für Lebensmittel und Getränke, die Nährstoffe oder Substanzen mit ernährungsbezogener oder physiologischer Wirkung wie insbesondere Fett, Transfettsäuren, Salz/Natrium und Zucker enthalten, deren übermäßige Aufnahme im Rahmen der Gesamternährung nicht empfohlen wird, Richtlinien zu erstellen und zu beachten. Diese Richtlinien haben Bestimmungen zu enthalten, welche Formen und Inhalte der auf solche Getränke und Lebensmittel bezogenen kommerziellen Kommunikation vor, nach und in Kindersendungen unangebracht sind. Sie haben festzulegen, dass positive Eigenschaften der betreffenden Lebensmittel und Getränke nicht hervorgehoben werden dürfen. Abs. 8 dritter bis fünfter Satz ist anzuwenden.
 (9) Der Stiftungsrat kann für die kommerzielle Kommunikation weitere inhaltliche und zeitliche Beschränkungen festlegen. Derart festgelegte Richtlinien sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40119456","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40229185","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Fernseh- und Hörfunkwerbung, Werbezeiten**
 § 14. (1) Werbung muss leicht als solche erkennbar und somit vom redaktionellen Inhalt unterscheidbar sein. Sie ist durch optische, akustische oder räumliche Mittel eindeutig von anderen Programmteilen zu trennen.
@@ -475,8 +485,10 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 Die Werbung darf darüber hinaus vom Österreichischen Rundfunk nur dann ausgestrahlt werden, wenn der Auftraggeber nachweist, dass er für den Gegenstand der Werbung auch kommerzielle Kommunikation im zumindest gleichen Ausmaß bei anderen, zu Rundfunk komplementären Medienunternehmen in Auftrag gegeben hat oder geben wird.
 (5b) Der Österreichische Rundfunk hat die Regulierungsbehörde über sämtliche Vereinbarungen zur Ausstrahlung von Werbung unter Angabe von Art und Umfang der Leistung und unter Angabe des Entgelts nach Abs. 5a, einschließlich der Kooperationen nach dem letzten Satz, quartalsweise zu unterrichten.
 (6) Nicht in die jeweilige höchstzulässige Werbedauer einzurechnen ist die Dauer von
-- 1. Hinweisen des Österreichischen Rundfunks auf Sendungen seiner Programme und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind und
-- 2. Produktplatzierungen.
+- 1. Hinweisen des Österreichischen Rundfunks in einem Fernsehprogramm auf Fernsehsendungen in diesem oder einem anderen seiner Fernsehprogramme und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind,
+- 2. Hinweisen des Österreichischen Rundfunks in einem Radioprogramm auf Radiosendungen in diesem oder in einem anderen seiner Radioprogramme,
+- 3. Produktplatzierungen und
+- 4. neutralen Einzelbildern – im Fall von Radioprogrammen neutralen Trennelementen – zwischen redaktionellem Inhalt und Werbespots und zwischen Werbespots.
 (7) Die Bewerbung von Hörfunkprogrammen des Österreichischen Rundfunks in Fernsehprogrammen des Österreichischen Rundfunks (§ 3) und umgekehrt ist, sofern es sich nicht um Hinweise auf einzelne Sendungsinhalte handelt, unzulässig.
 (8) Fernsehwerbung für periodische Druckwerke darf auf den Titel (Namen des Druckwerks) und die Blattlinie, nicht aber auf deren Inhalte hinweisen. Die dafür eingeräumte Sendezeit darf nicht mehr als zwei Minuten der gesamten wöchentlichen Werbezeit betragen. Die Vergabe dieser Sendezeiten und der Tarife hat gegenüber allen Medieninhabern dieser Druckwerke zu gleichen und nichtdiskriminierenden Bedingungen zu erfolgen. Näheres regelt das Tarifwerk der kommerziellen Kommunikation (§ 23 Abs. 2 Z 8).
 (9) Auf Beiträge im Dienst der Öffentlichkeit und kostenlose Spendenaufrufe zu wohltätigen Zwecken im Programm- und Online-Angebot finden die Bestimmungen der § 13 Abs. 1, 3 und 9 sowie des § 14 Abs. 1 und Abs. 3 erster Satz sinngemäß Anwendung.
@@ -494,15 +506,15 @@ Die Werbung darf darüber hinaus vom Österreichischen Rundfunk nur dann ausgest
 Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 wird das Wort „Dokumentarfilme“ durch das Wort „Dokumentationen“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40119458","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40229178","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Produktplatzierung**
 § 16. (1) Produktplatzierung (§ 1a Abs. 1 Z 10) ist vorbehaltlich der Regelungen der Abs. 2 und 3 unzulässig.
 (2) Nicht unter das Verbot des Abs. 1 fällt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise im Hinblick auf ihre Einbeziehung in eine Sendung. Diese Ausnahme gilt nicht für Nachrichtensendungen sowie Sendungen zur politischen Information.
-(3) Ausgenommen vom Verbot des Abs. 1 sind Kinofilme, Fernsehfilme und Fernsehserien sowie Sportsendungen und Sendungen der leichten Unterhaltung. Diese Ausnahme gilt nicht für Kindersendungen.
-(4) Unbeschadet der Regelungen des § 13 dürfen Sendungen jedenfalls auch keine Produktplatzierung zugunsten von Unternehmen enthalten, deren Haupttätigkeit die Herstellung oder der Verkauf von Zigaretten und anderen Tabakerzeugnissen ist. Produktplatzierung ist weiters in regional ausgestrahlten Fernsehsendungen unzulässig, ebenso kostenlose Bereitstellungen nach § 1a Z 10 letzter Satz.
+(3) Ausgenommen vom Verbot des Abs. 1 sind Kinofilme, Fernsehfilme und Fernsehserien sowie Sportsendungen und Sendungen der leichten Unterhaltung. Diese Ausnahme gilt nicht für Kindersendungen Verbrauchersendungen. Verbrauchersendungen sind Sendungen, in denen Zuschauern Ratschläge im Zusammenhang mit dem Kauf oder der Verwendung von Produkten oder der Inanspruchnahme von Dienstleistungen gegeben werden oder die Bewertungen für den Kauf von Produkten oder die Inanspruchnahme von Dienstleistungen beinhalten.
+(4) Unbeschadet der Regelungen des § 13 dürfen Sendungen jedenfalls auch keine Produktplatzierung zugunsten von Unternehmen enthalten, deren Haupttätigkeit die Herstellung oder der Verkauf von Tabakerzeugnissen sowie verwandten Erzeugnissen (§ 1 TNRSG) einschließlich der zum Konsum bestimmten Geräte ist. Produktplatzierung ist weiters in regional ausgestrahlten Fernsehsendungen unzulässig, ebenso kostenlose Bereitstellungen nach § 1a Z 10 letzter Satz.
 (5) Sendungen, die Produktplatzierungen enthalten, haben folgenden Anforderungen zu genügen:
-- 1. Ihr Inhalt oder ihr Programmplatz darf keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit beeinträchtigt wird.
+- 1. Ihr Inhalt oder ihre Platzierung darf keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit beeinträchtigt wird.
 - 2. Sie dürfen nicht unmittelbar zu Kauf, Miete oder Pacht von Waren oder Dienstleistungen auffordern, insbesondere nicht durch spezielle verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen.
 - 3. Sie dürfen das betreffende Produkt nicht zu stark herausstellen.
 - 4. Sie sind zu Sendungsbeginn und ende sowie im Falle von Unterbrechungen gemäß § 15 bei Fortsetzung einer Sendung nach einer Werbeunterbrechung eindeutig zu kennzeichnen, um jede Irreführung des Konsumenten zu verhindern.
@@ -559,7 +571,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (4) Sämtliche Mitglieder der Stiftungsorgane sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen im Rahmen ihrer Tätigkeit bekannt werdenden Umstände der Stiftung und der mit ihr verbundenen Unternehmen verpflichtet. Diese Geheimhaltungsverpflichtung besteht auch nach ihrem Ausscheiden als Mitglied eines Stiftungsorgans fort. Bei Ausscheiden sind alle schriftlichen Unterlagen, welche Angelegenheiten der Stiftung und der mit ihr verbundenen Unternehmen betreffen, an die Stiftung zurückzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40222608","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40222611","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Stiftungsrat**
 § 20. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
@@ -744,7 +756,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. Oktober 2023, G 215/202226,
 vgl. BGBl. I Nr. 116/2023)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40222609","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 29","id":"NOR40222612","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Funktionsdauer, Vorsitz und Beschlussfassung**
 § 29. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
@@ -1043,7 +1055,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
 (3) Regulierungsbehörde im Sinne dieses Bundesgesetzes ist, soweit nicht Abweichendes bestimmt wird, die KommAustria.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40164077","since":"2014-08-01","amended_by":"BGBl. I Nr. 55/2014"} -->
+<!-- {"label":"§ 36","id":"NOR40229187","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Rechtsaufsicht**
 § 36. (1) Die Regulierungsbehörde entscheidet neben den anderen in diesem Bundesgesetz und im KommAustria-Gesetz genannten Fällen – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes mit Ausnahme der Bestimmungen des 5a. Abschnittes oder über die Verletzung des Umfangs eines Angebotskonzepts einschließlich allfälliger nach § 6b Abs. 2 erteilten Auflagen
@@ -1055,7 +1067,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
   - a. des Bundes oder eines Landes;
   - b. des Publikumsrates;
   - c. von mindestens einem Drittel der Mitglieder des Stiftungsrates;
-  - d. des Vereins für Konsumenteninformation oder einer gesetzlichen Interessenvertretung, soweit in Fernsehprogrammen eine Verletzung der Bestimmungen der § 13 Abs. 1, 2, 3, 4 erster Satz, 5 und 6, § 14 Abs. 1, und 5 vorletzter und letzter Satz, oder der §§ 15, 16 und 17 Abs. 1 bis 3 behauptet wird;
+  - d. des Vereins für Konsumenteninformation oder einer gesetzlichen Interessenvertretung, soweit in einem audiovisuellen Mediendienst oder im Online-Angebot eine Verletzung der Bestimmungen der § 13 Abs. 1, 2, 3, 4 erster Satz, 5 und 6, § 14 Abs. 1, und 5 vorletzter und letzter Satz, oder der §§ 15, 16 und 17 Abs. 1 bis 3 behauptet wird;
   - e. soweit eine Verletzung der in lit. d genannten Bestimmungen in Fernsehprogrammen behauptet wird, auch einer der im Amtsblatt der Europäischen Gemeinschaften von der Europäischen Kommission gemäß Artikel 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11.6.1998 S. 51, zuletzt geändert durch die Richtlinie 2006/123/EG, ABl. Nr. L 376 vom 27.12.2006 S. 36, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union, sofern
     - 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
     - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung die Antragstellung rechtfertigt.
@@ -1076,12 +1088,12 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
 (4) Die Regulierungsbehörde kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Österreichischen Rundfunk oder einer Tochtergesellschaft auftragen, wann, in welcher Form und in welchem Programm oder in welchem Online-Angebot diese Veröffentlichung zu erfolgen hat.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40119477","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40229188","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Verwaltungsstrafen**
 § 38. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 58 000 Euro zu bestrafen, wer – soweit die nachfolgend genannten Bestimmungen auf seine Tätigkeit Anwendung finden – nach diesem Bundesgesetz ein Programm veranstaltet, einen Abrufdienst anbietet oder sonst ein Online-Angebot bereitstellt und dabei
-- 1. die Programmgrundsätze des § 10 Abs. 1, Abs. 2 oder Abs. 11 bis 13 verletzt;
-- 2. § 13 Abs. 4, § 13 Abs. 1 bis 6, § 14 Abs. 1, 3 bis 5 und 9 oder den §§ 15 bis 17 zuwiderhandelt;
+- 1. die Programmgrundsätze des § 10 Abs. 1 oder Abs. 2 verletzt;
+- 2. § 10a Abs. 1, 2, 3 erster Satz und Abs. 4, § 13 Abs. 1 bis 6, § 14 Abs. 1, 3 bis 5 und 9 oder den §§ 15 bis 17 zuwiderhandelt;
 - 3. entgegen § 4a kein Qualitätssicherungssystem betreibt, keine Programmstrukturanalyse oder kein Publikumsmonitoring durchführt oder § 4a Abs. 7 verletzt;
 - 4. entgegen § 7 keinen Bericht vorlegt;
 - 5. entgegen § 6 keine Auftragsvorprüfung durchführt;
@@ -1233,15 +1245,15 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (3) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2001 bei der Kommission zur Wahrung des Rundfunkgesetzes anhängige Verfahren sind von dieser nach den Bestimmungen des Rundfunkgesetzes, BGBl. Nr. 379/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2000 fortzuführen und zu erledigen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40119480","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40229189","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Umsetzungshinweis**
-§ 47. (1) Mit diesem Bundesgesetz wird die Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1 umgesetzt. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert (Notifikationsnummer 2010/136/A).
+§ 47. (1) Mit diesem Bundesgesetz wird die Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, S. 69, umgesetzt. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert (Notifikationsnummer 2010/136/A).
 (2) Mit diesem Bundesgesetz wird die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11.6.1998 S. 51, zuletzt geändert durch die Richtlinie 2006/123/EG, ABl. Nr. L 376 vom 27.12.2006 S. 36 umgesetzt.
 (3) Mit diesem Bundesgesetz wird die Richtlinie 80/723/EWG der Kommission über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen sowie über die finanzielle Transparenz innerhalb bestimmter Unternehmen, ABl. Nr. L 193 vom 29.7.2000 S. 75 in der Fassung der Richtlinie 2005/81/EG, ABl. Nr. L 312 vom 29.11.2005 S. 47 umgesetzt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40119481","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40229190","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Anwendung anderer Bundesgesetze**
 § 48. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -1250,6 +1262,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (4) Die Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, über die Konzernvertretung sind auf den Österreichischen Rundfunk anzuwenden.
 (5) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig. Der Zentralbetriebsrat des Österreichischen Rundfunks ist kollektivvertragsfähig.
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
+(7) § 54a und § 54b sind auf vom Österreichischen Rundfunk angebotene audiovisuelle Mediendienste anzuwenden. Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung des Österreichischen Rundfunks Inhalte in einem vom Österreichischen Rundfunk angebotenen audiovisuellem Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40229191","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
