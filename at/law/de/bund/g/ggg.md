@@ -199,7 +199,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (6) Für Klagen auf Aufhebung eines Schiedsspruchs (§ 611 ZPO, Artikel XXIII und XXV EGZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend. Für eine nur teilweise Anfechtung eines Schiedsspruchs durch Aufhebungsklage und für die Erhebung von Aufhebungsklagen durch beide Seiten ist § 18 Abs. 2 Z 3 entsprechend anzuwenden. Betrifft eine Aufhebungsklage nur die Entscheidung des Schiedsgerichts über seine Zuständigkeit (§ 611 Abs. 1 zweiter Satz ZPO), so hat abweichend von der Regel des ersten Satzes der Kläger den Wert des Streitgegenstandes in der Aufhebungsklage anzugeben; unterlässt er eine Bewertung, so gilt der Betrag von 4 000 Euro als Streitwert. Für eine Klage auf Feststellung des Bestehens eines Schiedsspruchs (§ 612 ZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend, für eine Klage auf Feststellung des Nichtbestehens eines Schiedsspruchs (§ 612 ZPO) der Wert des Streitgegenstandes, über den nach den Klagsbehauptungen kein Schiedsspruch ergangen ist.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40124861","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40229315","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Bewertung einzelner Streitigkeiten**
 § 16. (1) Die Bemessungsgrundlage beträgt:
@@ -208,6 +208,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
   - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
   - d) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
+  - e) Mandatsverfahren nach § 549 ZPO;
 - 2. 2 500 Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
 (2) Bei den in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
@@ -405,7 +406,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40215947","since":"2019-08-01","amended_by":"BGBl. I Nr. 81/2019"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40229316","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -819,7 +820,7 @@ Zu Z IV:
 | 6. Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), | 269 Euro |
 | 7. Anträge auf Feststellung der Rechtmäßigkeit gesonderter Wohnungnahme (§ 92 ABGB), | 82 Euro |
 | 8. Verfahren über die Annahme eines volljährigen Wahlkindes an Kindesstatt (§§ 191 ff ABGB); | 82 Euro |
-| c) | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
+| c) | 1. Verfahren über einen Auskunftsanspruch nach § 18 Abs. 4a ECG, | 82 Euro |
 | 2. Todeserklärung und Beweisführung des Todes, | 82 Euro |
 | 3. Kraftloserklärung von Urkunden, | 82 Euro |
 | 4. Verfahren vor dem Bezirksgericht nach § 37 MRG, | 82 Euro |
@@ -874,7 +875,7 @@ Zu Z IV:
 **V. Strafverfahren auf Grund von Privatanklagen**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 13 | Eingabengebühren und Fortsetzungsgebühren: |
-| a) | Anträge des Privatanklägers auf Einleitung oder Fortsetzung des Strafverfahrens | 269 Euro |
+| a) | Privatanklage und Anträge des Privatanklägers auf Erlassung vermögensrechtlicher Anordnungen nach § 445 StPO | 269 Euro |
 | b) | 1. Berufungen gegen Urteile der Gerichtshöfe, soweit sie nicht mit einer Nichtigkeitsbeschwerde verbunden sind, und Berufungen gegen Urteile der Bezirksgerichte | 540 Euro |
 | 2. Nichtigkeitsbeschwerden; | 808 Euro |
 | c) | sonstige Anträge nach dem Mediengesetz | 82 Euro |
