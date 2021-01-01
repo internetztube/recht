@@ -2777,16 +2777,6 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **Anpassung der Wahrungszulagen für das Jahr 2019**
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2019 um 2,33% und danach um einen Fixbetrag in der Höhe von 19,50 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
-## § 157o
-<!-- {"label":"§ 157o","id":"LBG40022979","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
-
-**IXa. HAUPTSTÜCK**
-**Fristenhemmung durch COVID-19**
-**§ 157o**
-**Fristenhemmung**
-(1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 16. März 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 30. April 2020 gehemmt.
-(2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
-
 ## § 157p
 <!-- {"label":"§ 157p","id":"LBG40023857","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
