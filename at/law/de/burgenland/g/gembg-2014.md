@@ -1895,6 +1895,62 @@ Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schr
 **Pflicht zur ärztlichen Untersuchung**
 Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgaben erforderlichen gesundheitlichen Eignung der Gemeindebediensteten, so haben sich diese auf Anordnung des Dienstgebers einer ärztlichen Untersuchung bei der oder dem vom Dienstgeber bestimmten Ärztin oder Arzt zu unterziehen und an dieser, sofern es ihnen zumutbar ist, mitzuwirken. Die Kosten der Untersuchung trägt der Dienstgeber. § 50 bleibt hievon unberührt.
 
+## § 133d
+<!-- {"label":"§ 133d","id":"LBG40025064","since":"2021-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+
+**§ 133d**
+**Begriffsbestimmung zeitliche Mehrdienstleistungen**
+(1) § 32 Z 2 lit. c ist mit der Maßgabe anzuwenden, dass an die Stelle des Kalendermonats das Kalendervierteljahr tritt.
+(2) § 33 Abs. 4 Z 2 ist mit der Maßgabe anzuwenden, dass an Stelle des Folgemonats das Folgekalendervierteljahr tritt.
+
+## § 133e
+<!-- {"label":"§ 133e","id":"LBG40025065","since":"2021-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+
+**§ 133e**
+**Zeitliche Mehrdienstleistung**
+(1) Die Gemeindebediensteten haben auf Anordnung über die im Dienstplan vorgeschriebenen Dienststunden, bei Gemeindebediensteten mit gleitender Arbeitszeit über die im fiktiven Normaldienstplan festgelegte Dienstzeit, hinaus Dienst zu versehen (zeitliche Mehrdienstleistung). Bei der Anordnung sind § 45 Abs. 3, § 27 Abs. 9a Bgld. MVKG und gleichartige bundesgesetzliche Vorschriften zu beachten. Den auf Anordnung erbrachten zeitlichen Mehrdienstleistungen sind Mehrdienstleistungen gleichzuhalten, wenn
+- 1. die Gemeindebediensteten eine oder einen zur Anordnung der zeitlichen Mehrdienstleistung Befugte oder Befugten nicht erreichen konnten,
+- 2. die zeitliche Mehrdienstleistung zur Abwehr eines Schadens unverzüglich notwendig war,
+- 3. die Notwendigkeit der zeitlichen Mehrdienstleistung nicht auf Umstände zurückgeht, die von den Gemeindebediensteten, die die Mehrdienstleistung erbracht haben, hätten vermieden werden können, und
+- 4. die Gemeindebediensteten diese Mehrdienstleistung spätestens innerhalb einer Woche nach der Erbringung schriftlich melden; sind die Gemeindebediensteten durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert, diese Frist einzuhalten, so verlängert sie sich um die Dauer der Verhinderung.
+(2) An Werktagen erbrachte zeitliche Mehrdienstleistungen mit Ausnahme der nach § 32 Z 2 lit. b sind nach Möglichkeit im Kalenderquartal, in dem sie erbracht wurden, im Verhältnis 1 : 1 in Freizeit auszugleichen. Der Freizeitausgleich ist mit den im Kalenderquartal zuerst angefallenen zeitlichen Mehrdienstleistungen zu beginnen und mit den zeitlich nachfolgenden fortzusetzen, wobei jeweils die in der Zeit von 19:00 Uhr bis 7:00 Uhr erbrachten Mehrdienstleistungen nach den übrigen auszugleichen sind. Mehrdienstleistungen an Sonn- und Feiertagen sind nicht durch Freizeit auszugleichen.
+(3) Zeitliche Mehrdienstleistungen an Werktagen, die bis zum Ende des Kalenderquartals nicht durch Freizeit ausgeglichen sind, gelten mit Ablauf des Kalenderquartals als Überstunden. Zeitliche Mehrdienstleistungen an Sonn- und Feiertagen gelten in jedem Fall als Überstunden und sind nach besoldungsrechtlichen Vorschriften abzugelten.
+(4) Werktagsüberstunden sind je nach Anordnung
+- 1. im Verhältnis 1 : 1,5 in Freizeit auszugleichen oder
+- 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
+- 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
+(5) Auf Werktagsüberstunden einer oder eines, aus welchem Rechtsgrund auch immer (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochenarbeitszeit), nicht im vollen Beschäftigungsausmaß beschäftigten Gemeindebediensteten ist Abs. 4 bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 33 Abs. 2 oder 7 im Kalenderquartalsdurchschnitt nicht anzuwenden. Solche zeitlichen Mehrdienstleistungen sind je nach Anordnung
+- 1. im Verhältnis 1 : 1,25 in Freizeit auszugleichen,
+- 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
+- 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
+(6) Folgende Zeiten gelten jedenfalls nicht als Überstunden:
+- 1. Zeiten der von Gemeindebediensteten angestrebten Einarbeitung von Arbeitszeiten (zB im Fall eines Diensttausches oder einer sonstigen angestrebten Verlegung der Zeit der Dienstleistung) und
+- 2. Zeitguthaben aus der gleitenden Arbeitszeit, soweit sie die im Gleitzeitdienstplan festgelegte Obergrenze für jeweils in das folgende Kalendervierteljahr übertragbare Zeitguthaben nicht übersteigen. Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Verhältnis 1 : 1 in Freizeit abzugelten.
+
+## § 133f
+<!-- {"label":"§ 133f","id":"LBG40025066","since":"2021-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+
+**§ 133f**
+**Bezüge ab 1. Jänner 2021**
+(1) Bei der Anwendung dieses Gesetzes sowie der aufgrund dieses Gesetzes erlassenen Verordnungen entsprechen
+- 1. das Entlohnungsschema I dem Entlohnungsschema Ia. Hierbei entsprechen
+der Entlohnungsgruppe gv1 = höherer Dienst die Entlohnungsgruppe bv1,
+der Entlohnungsgruppe gv2 = gehobener Dienst die Entlohnungsgruppe bv2,
+der Entlohnungsgruppe gv3 = Fachdienst die Entlohnungsgruppe bv3,
+der Entlohnungsgruppe gv4 = mittlerer Dienst die Entlohnungsgruppe bv4,
+der Entlohnungsgruppe gv5 = Hilfsdienst die Entlohnungsgruppe bv5.
+- 2. das Entlohnungsschema II dem Entlohnungsschema IIa. Hierbei entsprechen
+der Entlohnungsgruppe gh1 die Entlohnungsgruppe bh1,
+der Entlohnungsgruppe gh2 die Entlohnungsgruppe bh2,
+der Entlohnungsgruppe gh3 die Entlohnungsgruppe bh3,
+der Entlohnungsgruppe gh4 die Entlohnungsgruppe bh4,
+der Entlohnungsgruppe gh5 die Entlohnungsgruppe bh5.
+- 3. das Entlohnungsschema gb bzw. I L dem Entlohnungsschema kb. Hierbei entsprechen
+der Entlohnungsgruppe gb1 bzw. l2b1 die Entlohnungsgruppe kb1,
+der Entlohnungsgruppe gb2 bzw. l3 die Entlohnungsgruppe kb2,
+der Entlohnungsgruppe gb3 die Entlohnungsgruppe kb3.
+(2) § 32 Abs. 2 Gemeindebedienstetengesetz 1971 ist sinngemäß anzuwenden.
+
 ## § 133g
 <!-- {"label":"§ 133g","id":"LBG40023305","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
