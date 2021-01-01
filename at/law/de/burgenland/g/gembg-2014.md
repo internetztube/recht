@@ -61,9 +61,9 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 
 **§ 5**
 **Stellenausschreibung**
-(1) Jeder unbefristeten oder länger als sechs Monate befristeten Erstaufnahme von Gemeindebediensteten hat eine öffentliche Ausschreibung voranzugehen. In der Ausschreibung ist eine Bewerbungsfrist von mindestens zwei Wochen vorzusehen. Die Ausschreibung ist vom Beginn bis zum Ende der Bewerbungsfrist durch Anschlag an der Amtstafel der Gemeinde oder sonst in zweckentsprechender Weise kundzumachen.
+(1) Jeder unbefristeten oder länger als sieben Monate befristeten Erstaufnahme von Gemeindebediensteten hat eine öffentliche Ausschreibung voranzugehen. In der Ausschreibung ist eine Bewerbungsfrist von mindestens zwei Wochen vorzusehen. Die Ausschreibung ist vom Beginn bis zum Ende der Bewerbungsfrist durch Anschlag an der Amtstafel der Gemeinde oder sonst in zweckentsprechender Weise kundzumachen.
 (2) Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung der gesetzlichen Anstellungserfordernisse und der in der Stellenausschreibung darüber hinaus geforderten Kenntnisse und Fähigkeiten zu belegen.
-(3) Auch die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sechs Monate befristet aufgenommenen Gemeindebediensteten ist ausschreibungspflichtig.
+(3) Auch die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sieben Monate befristet aufgenommenen Gemeindebediensteten ist ausschreibungspflichtig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40019165","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
@@ -608,6 +608,25 @@ bis auf die Hälfte des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu v
 - 3. Tod
 der oder des nahen Angehörigen.
 
+## § 47a
+<!-- {"label":"§ 47a","id":"LBG40023298","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 47a**
+**Wiedereingliederungsteilzeit**
+(1) Die Gemeinde kann mit Gemeindebediensteten nach einer mindestens sechswöchigen ununterbrochenen Dienstverhinderung wegen Unfall oder Krankheit (Anlassfall) schriftlich eine Herabsetzung ihrer regelmäßigen Wochendienstzeit um mindestens ein Viertel und höchstens die Hälfte (Wiedereingliederungsteilzeit) für die Dauer von mindestens einem Monat bis zu sechs Monaten vereinbaren, wenn das Dienstverhältnis ununterbrochen drei Monate gedauert hat. Die Wiedereingliederungsteilzeit muss spätestens einen Monat nach dem Ende der Dienstverhinderung im Sinne des ersten Satzes angetreten werden.
+(2) Sofern weiterhin die arbeitsmedizinische Zweckmäßigkeit der Wiedereingliederungsteilzeit gegeben ist, kann einmalig eine Verlängerung der Wiedereingliederungsteilzeit für die Dauer von mindestens einem Monat bis zu drei Monaten schriftlich vereinbart werden.
+(3) Während der Wiedereingliederungsteilzeit darf die vereinbarte regelmäßige Wochendienstzeit zwölf Stunden nicht unterschreiten und das der oder dem Gemeindebediensteten im Kalendermonat gebührende Monatsentgelt muss über dem im § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes - ASVG, BGBl. Nr. 189/1955, genannten Betrag liegen.
+(4) Für den Abschluss einer Vereinbarung gemäß Abs. 1 müssen folgende Voraussetzungen vorliegen:
+- 1. eine Bestätigung über die Dienstfähigkeit der Gemeindebediensteten für die Zeit ab Beginn der Wiedereingliederungsteilzeit;
+- 2. Beratung der Gemeindebediensteten und der Gemeinde über die Gestaltung der Wiedereingliederungsteilzeit. Die Beratung erstreckt sich auch auf den zwischen der oder dem Gemeindebediensteten und der Gemeinde zu vereinbarenden Wiedereingliederungsplan. Die Beratung kann entfallen, wenn die Gemeindebediensteten, die Gemeinde und die Arbeitsmedizinerin oder der Arbeitsmediziner nachweislich der Wiedereingliederungsvereinbarung und dem Wiedereingliederungsplan zustimmen.
+Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungsteilzeit berücksichtigt werden. Der Erstellung des Wiedereingliederungsplans ist eine Arbeitsmedizinerin oder ein Arbeitsmediziner beizuziehen. Die Wiedereingliederungsteilzeit wird frühestens mit dem auf die Zustellung der Mitteilung über die Bewilligung des Wiedereingliederungsgeldes nach § 143d ASVG folgenden Tag wirksam. Die Gemeindebediensteten können eine vorzeitige Rückkehr zur ursprünglichen regelmäßigen Wochenarbeitszeit schriftlich verlangen, wenn die arbeitsmedizinische Zweckmäßigkeit der Wiedereingliederungsteilzeit nicht mehr gegeben ist. Die Rückkehr darf frühestens drei Wochen nach der schriftlichen Bekanntgabe des Beendigungswunsches der Wiedereingliederungsteilzeit an die Gemeinde erfolgen.
+(5) Die Vereinbarung nach Abs. 1 hat Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung zu enthalten, wobei die dienstlichen Interessen und die Interessen der Gemeindebediensteten zu berücksichtigen sind. In der Vereinbarung nach Abs. 1 kann die regelmäßige Wochenarbeitszeit für bestimmte Monate auch abweichend von der in Abs. 1 geregelten Bandbreite der Herabsetzung festgelegt werden. Bei der Festlegung dieser abweichenden Verteilung der Arbeitszeit darf das Stundenausmaß 30% der ursprünglichen regelmäßigen Wochenarbeitszeit nicht unterschreiten. Eine ungleichmäßige Verteilung der vereinbarten Dienstzeit innerhalb des Kalendermonats ist nur dann zulässig, wenn das vereinbarte Beschäftigungsausmaß im Durchschnitt eingehalten und in den einzelnen Wochen jeweils nicht um mehr als zehn Prozent unter- oder überschritten wird. Die Vereinbarung der Wiedereingliederungsteilzeit darf - abgesehen von der befristeten Änderung der Arbeitszeit - keine Auswirkungen auf die Aufgaben des Arbeitsplatzes der Gemeindebediensteten haben.
+(6) Während einer Wiedereingliederungsteilzeit darf die Gemeinde weder eine Dienstleistung über das vereinbarte herabgesetzte Beschäftigungsausmaß (Mehrdienstleistung) noch eine Änderung der vereinbarten Lage der Arbeitszeit anordnen. Ist im Monatsentgelt eine Abgeltung von zeitlichen Mehrleistungen enthalten, so ist das Monatsentgelt entsprechend zu kürzen.
+(7) Entfällt der Anspruch auf Auszahlung des Wiedereingliederungsgeldes, endet die Wiedereingliederungsteilzeit mit dem der Entziehung des Wiedereingliederungsgeldes folgenden Tag.
+(8) § 59 ist anzuwenden. Wird eine Vereinbarung im Sinne des Abs. 5 zweiter Satz getroffen, so ist der Monatsbezug entsprechend dem, bezogen auf die Gesamtdauer der Wiedereingliederungsteilzeit, durchschnittlich vereinbarten Beschäftigungsausmaß zu leisten. Allfällige Übergenüsse, die sich aus einer vorzeitigen Beendigung der Wiedereingliederungsteilzeit ergeben, sind nicht zurückzufordern.
+(9) Wird das Dienstverhältnis während der Wiedereingliederungsteilzeit beendet, so ist bei der Berechnung des Ersatzanspruches im Sinne des § 64 Abs. 3 das volle Monatsentgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne des Abs. 1 zugestanden wäre.
+(10) Für die Dauer eines in die Wiedereingliederungsteilzeit fallenden Beschäftigungsverbotes nach den §§ 4 und 7 Bgld. MVKG, einer Karenz nach dem Bgld. MVKG, eines Präsenzdienstes nach § 19 WG 2001, eines Ausbildungsdienstes nach § 37 Abs. 1 WG 2001 oder eines Zivildienstes nach § 6a ZDG ist die Vereinbarung über die Wiedereingliederungsteilzeit unwirksam.
+
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40016407","since":"2015-01-01"} -->
 
@@ -650,7 +669,7 @@ Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer i
 (2) Die Gemeindebediensteten dürfen keine Nebenbeschäftigung ausüben, die sie an der Erfüllung ihrer dienstlichen Aufgaben behindert, die Vermutung einer Befangenheit hervorruft oder sonstige wesentliche dienstliche Interessen gefährdet.
 (3) Die Gemeindebediensteten haben der Gemeinde jede erwerbsmäßige Nebenbeschäftigung und jede Änderung einer solchen unverzüglich zu melden. Eine Nebenbeschäftigung ist erwerbsmäßig, wenn sie die Schaffung von nennenswerten Einkünften in Geld- oder Güterform bezweckt.
 (4) Die Gemeindebediensteten,
-- 1. deren regelmäßige Wochendienstzeit nach § 44 herabgesetzt worden ist oder
+- 1. deren regelmäßige Wochendienstzeit nach §§ 44 oder 47a herabgesetzt worden ist oder
 - 2. die eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nehmen oder
 - 3. die sich in einem Karenzurlaub nach § 108 befinden
 dürfen eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit die Gemeinde dies genehmigt. Die Genehmigung ist in den Fällen des Abs. 2 sowie dann zu versagen, wenn die Ausübung dieser Nebenbeschäftigung dem Grund der nach Z 1 bis 3 getroffenen Maßnahme widerstreitet.
@@ -1847,6 +1866,173 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 **Zeugnis**
 Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schriftliches Zeugnis über die Dauer und die Art ihrer Dienstleistung auszustellen.
 
+## § 133b
+<!-- {"label":"§ 133b","id":"LBG40023300","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133b**
+**Feiertage und besondere dienstfreie Tage**
+(1) Feiertage im Sinne dieses Abschnittes sind der 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Karfreitag, Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 11. November (Fest des Landespatrons), 8. Dezember (Mariä Empfängnis), 24. Dezember (Heiliger Abend), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag) und 31. Dezember (Silvester).
+(2) Am 2. November (Allerseelen) kann den Gemeindebediensteten Freizeitausgleich gewährt werden, soweit öffentliche Interessen oder die Aufrechterhaltung des Dienstbetriebes nicht entgegenstehen.
+
+## § 133c
+<!-- {"label":"§ 133c","id":"LBG40023301","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133c**
+**Pflicht zur ärztlichen Untersuchung**
+Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgaben erforderlichen gesundheitlichen Eignung der Gemeindebediensteten, so haben sich diese auf Anordnung des Dienstgebers einer ärztlichen Untersuchung bei der oder dem vom Dienstgeber bestimmten Ärztin oder Arzt zu unterziehen und an dieser, sofern es ihnen zumutbar ist, mitzuwirken. Die Kosten der Untersuchung trägt der Dienstgeber. § 50 bleibt hievon unberührt.
+
+## § 133g
+<!-- {"label":"§ 133g","id":"LBG40023305","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133g**
+**Monatsentgelt des Entlohnungsschemas Ia**
+Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas Ia beträgt:
+| Entlohnungs- stufe | Entlohnungsgruppe |
+| bv1 | bv2 | bv3 | bv4 | bv5 |
+| 1 | 3.950,00 | 3.276,00 | 2.500,00 | 2.470,00 | 2.450,00 |
+| 2 | 4.048,30 | 3.374,00 | 2.511,40 | 2.470,00 | 2.450,00 |
+| 3 | 4.146,60 | 3.440,00 | 2.522,80 | 2.470,00 | 2.450,00 |
+| 4 | 4.244,90 | 3.505,00 | 2.534,20 | 2.470,00 | 2.450,00 |
+| 5 | 4.343,20 | 3.571,00 | 2.545,60 | 2.470,00 | 2.450,00 |
+| 6 | 4.441,50 | 3.636,00 | 2.557,00 | 2.470,00 | 2.450,00 |
+| 7 | 4.539,80 | 3.702,00 | 2.568,40 | 2.470,00 | 2.450,00 |
+| 8 | 4.638,10 | 3.767,00 | 2.579,80 | 2.470,00 | 2.450,00 |
+| 9 | 4.736,40 | 3.800,00 | 2.591,20 | 2.470,00 | 2.450,00 |
+| 10 | 4.834,70 | 3.800,00 | 2.602,60 | 2.470,00 | 2.450,00 |
+| 11 | 4.933,00 | 3.800,00 | 2.614,00 | 2.470,00 | 2.450,00 |
+| 12 | 5.031,30 | 3.800,00 | 2.625,40 | 2.470,00 | 2.450,00 |
+
+## § 133h
+<!-- {"label":"§ 133h","id":"LBG40023306","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133h**
+**Abzug von 5% während der Ausbildungsphase**
+In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 55 Abs. 2) in den ersten zwei Jahren der Ausbildungsphase in einem um 5% verminderten Ausmaß. Auf die Entlohnungsgruppen bv3 und bv4 ist § 60 Abs. 1 nicht anzuwenden.
+
+## § 133i
+<!-- {"label":"§ 133i","id":"LBG40023307","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133i**
+**Monatsentgelt des Entlohnungsschemas IIa**
+(1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas IIa beträgt:
+| Entlohnungs- stufe | Entlohnungsgruppe |
+| bh1 | bh2 | bh3 | bh4 | bh5 |
+| 1 | 2.563,00 | 2.477,00 | 2.450,00 | 2.450,00 | 2.450,00 |
+| 2 | 2.639,00 | 2.526,00 | 2.500,00 | 2.500,00 | 2.450,00 |
+| 3 | 2.691,00 | 2.576,00 | 2.550,00 | 2.550,00 | 2.450,00 |
+| 4 | 2.742,00 | 2.625,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 5 | 2.793,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 6 | 2.844,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 7 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 8 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 9 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 10 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 11 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 12 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+(2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas IIa vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas IIa versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als ein Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
+
+## § 133j
+<!-- {"label":"§ 133j","id":"LBG40023308","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133j**
+**Monatsentgelt des Entlohnungsschemas kb**
+(1) Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas kb beträgt:
+| Entlohnungs- stufe | Entlohnungsgruppe |
+| kb1 | kb2 | kb3 |
+| 1 | 2.835,00 | 2.590,00 | 2.470,00 |
+| 2 | 2.894,00 | 2.590,00 | 2.470,00 |
+| 3 | 2.950,00 | 2.605,00 | 2.470,00 |
+| 4 | 3.010,00 | 2.605,00 | 2.470,00 |
+| 5 | 3.066,00 | 2.605,00 | 2.470,00 |
+| 6 | 3.125,00 | 2.620,00 | 2.470,00 |
+| 7 | 3.182,00 | 2.620,00 | 2.470,00 |
+| 8 | 3.240,00 | 2.620,00 | 2.470,00 |
+| 9 | 3.297,00 | 2.635,00 | 2.470,00 |
+| 10 | 3.355,00 | 2.635,00 | 2.470,00 |
+| 11 | 3.414,00 | 2.635,00 | 2.470,00 |
+| 12 | 3.471,00 | 2.650,00 | 2.470,00 |
+(2) Die §§ 150e und 151o sind sinngemäß anzuwenden.
+
+## § 133k
+<!-- {"label":"§ 133k","id":"LBG40023309","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133k**
+**Bezugsfortzahlung bei Dienstverhinderung**
+(1) Sind die Gemeindebediensteten nach Antritt des Dienstes durch Unfall oder Krankheit an der Dienstleistung verhindert, ohne dass sie die Verhinderung vorsätzlich oder grob fahrlässig herbeigeführt haben, behalten sie den Anspruch auf den Monatsbezug bis zur Dauer von sechs Wochen. Der Anspruch auf den Monatsbezug erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis ein Jahr, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Die Gemeindebediensteten haben für weitere sechs Wochen, ab der Dauer des Dienstverhältnisses von einem Jahr für jeweils weitere acht Wochen Anspruch auf den halben Monatsbezug.
+(2) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die aus Gründen der Erhaltung, Besserung oder Wiederherstellung der Arbeitsfähigkeit von einem Träger der Sozialversicherung, dem Bundesamt für Soziales und Behindertenwesen, einer Landesregierung aufgrund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet wurden, sind unbeschadet allfälliger Zuzahlungen durch die Versicherte oder den Versicherten (Beschädigte oder Beschädigten) der Dienstverhinderung gemäß Abs. 1 gleichzuhalten.
+(3) Bei wiederholter Dienstverhinderung durch Unfall oder Krankheit innerhalb eines Jahres besteht ein Anspruch auf Fortzahlung des Monatsbezuges nur insoweit, als die Dauer des Anspruches gemäß Abs. 1 noch nicht erschöpft ist.
+(4) Werden die Gemeindebediensteten durch Dienstunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Dienstleistung verhindert, ohne dass sie die Verhinderung vorsätzlich oder grob fahrlässig herbeigeführt haben, besteht Anspruch auf Fortzahlung des Monatsbezuges ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Dieser Anspruch erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Dienstunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung innerhalb eines Jahres nur insoweit, als die Dauer des Anspruches nach dem ersten oder zweiten Satz noch nicht erschöpft ist.
+(5) Die in Abs. 1 vorgesehenen Ansprüche enden jedenfalls mit dem Ende des Dienstverhältnisses.
+(6) Bei einer Dienstverhinderung infolge eines Dienstunfalls können die Leistungen gemäß Abs. 1 über die in Abs. 4 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
+(7) Sind die Gemeindebediensteten nach Antritt des Dienstes durch andere wichtige, ihre Person betreffende Gründe ohne ihr Verschulden an der Dienstleistung verhindert, so gebührt der Monatsbezug für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
+(8) Weiblichen Gemeindebediensteten gebührt für die Zeit, während der sie nach § 4 Abs. 1 bis 3 und § 7 Abs. 1 Bgld. MVKG oder nach gleichartigen bundesgesetzlichen Regelungen nicht beschäftigt werden dürfen, keine Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
+(9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, dass vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat die Gemeindebediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses zu verständigen. Erfolgt die nachweisliche Verständigung später, endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern die Gemeindebediensteten bis dahin den Dienst nicht wieder angetreten haben und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine von den Gemeindebediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
+
+## § 133l
+<!-- {"label":"§ 133l","id":"LBG40023310","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133l**
+**Nebengebühreneinschränkung**
+(1) Auf Gemeindebedienstete, die in den Anwendungsbereich dieses Abschnittes fallen, sind § 81 (Mehrleistungszulage), § 83 (Erschwerniszulage), § 84 (Gefahrenzulage), § 85 (Aufwandsentschädigung) sowie § 86 (Fehlgeldentschädigung) nicht anzuwenden.
+(2) Bei Standesbeamtinnen und Standesbeamten ist § 85 im Zusammenhang mit der Gewährung einer Standesamtspauschale anzuwenden.
+
+## § 133m
+<!-- {"label":"§ 133m","id":"LBG40023311","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133m**
+**Begrenzung der Bereitschaftsentschädigung**
+Die Bereitschaftsentschädigung (§ 80) darf nur unter jenen Voraussetzungen und höchstens in jenem Ausmaß gewährt werden wie sie für Landesbedienstete, die in den Anwendungsbereich des LVBG 2013 fallen, mit vergleichbaren Aufgaben bzw Tätigkeiten, vorgesehen ist.
+
+## § 133n
+<!-- {"label":"§ 133n","id":"LBG40023312","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133n**
+**Überstundenvergütung**
+(1) Den Gemeindebediensteten gebührt für geleistete Werktagsüberstunden gemäß § 133e Abs. 3 eine Überstundenvergütung. Die Überstundenvergütung umfasst:
+- 1. im Fall der Abgeltung gemäß § 133e Abs. 4 Z 2 (besoldungsmäßige Abgeltung) die Grundvergütung und den Überstundenzuschlag sowie
+- 2. im Fall der Abgeltung gemäß § 133e Abs. 4 Z 3 (Ausgleich in Freizeit und besoldungsmäßige Abgeltung) den Überstundenzuschlag.
+(2) Die Grundvergütung für die Überstunde beträgt 1/173,2 des Monatsentgelts abzüglich der Kinderzulage der Gemeindebediensteten.
+(3) Der Überstundenzuschlag beträgt:
+- 1. 25% der Grundvergütung für Überstunden von nicht im vollen Beschäftigungsausmaß beschäftigten Gemeindebediensteten (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochendienstzeit) bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 33 Abs. 2 oder 7 im Durchschnitt des Kalenderquartals,
+- 2. im Übrigen 50% der Grundvergütung.
+(4) Abrechnungszeitraum für die Überstundenvergütung ist das Kalenderquartal. Die im Kalenderquartal geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt den Gemeindebediensteten der verhältnismäßige Teil der Überstundenvergütung.
+
+## § 133o
+<!-- {"label":"§ 133o","id":"LBG40023313","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133o**
+**Sonn- und Feiertagsvergütung**
+(1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt den Gemeindebediensteten für jede Stunde der Dienstleistung an einem Sonntag oder Feiertag an Stelle der Überstundenvergütung nach § 133n eine Sonn- und Feiertagsvergütung.
+(2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 133n Abs. 2 und einem Zuschlag. Der Zuschlag beträgt für jede Stunde 100% der Grundvergütung.
+(3) § 133n Abs. 4 ist mit der Abweichung anzuwenden, dass Abrechnungszeitraum der Kalendermonat ist.
+(4) Ist regelmäßig an Sonn- und Feiertagen Dienst zu leisten und werden die Gemeindebediensteten turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; werden die Gemeindebediensteten während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als jener gemäß Abs. 1.
+(5) § 78 Abs. 5 ist auf Gemeindebedienstete dieses Abschnittes nicht anzuwenden.
+
+## § 133p
+<!-- {"label":"§ 133p","id":"LBG40023314","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133p**
+**Kostenersatz**
+(1) Die Gemeindebediensteten haben Anspruch auf Ersatz des Mehraufwandes, der ihnen in Ausübung des Dienstes oder aus Anlass der Ausübung des Dienstes notwendigerweise entstanden ist. Eine Pauschalierung des Kostenersatzes ist nicht zulässig.
+(2) Der Ersatz des Mehraufwandes, der aus Anlass von Dienstverrichtungen außerhalb der Dienststelle, Dienstzuteilungen und Versetzungen entsteht, erfolgt - soweit es sich nicht um den Ersatz eines Schadens handelt - nach den Bestimmungen über die Reisegebühren.
+(3) Mehraufwendungen, die durch Verschmutzungen bei der Wahrnehmung der Aufgaben des Arbeitsplatzes entstehen, sind mit dem Entlohnungsschema bh abgegolten.
+
+## § 133q
+<!-- {"label":"§ 133q","id":"LBG40023315","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133q**
+**Erholungsurlaub**
+(1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 25 Arbeitstagen, dieses erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag liegt, auf 30 Arbeitstage.
+(2) In dem Kalenderjahr, in dem das Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
+(3) Die §§ 149 und 151h bleiben hiervon unberührt.
+
+## § 133r
+<!-- {"label":"§ 133r","id":"LBG40023316","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+
+**§ 133r**
+**Kündigung befristeter Dienstverhältnisse**
+§ 125 Abs. 1 Z 6 sowie § 127 Abs. 1 sind mit der Maßgabe anzuwenden, dass auch die Kündigung eines auf bestimmte Zeit eingegangenen Dienstverhältnisses zulässig ist.
+
 ## § 134
 <!-- {"label":"§ 134","id":"LBG40023294","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
@@ -1872,7 +2058,8 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
   - e) zum Abschluss von Sonderverträgen (§ 14),
   - f) zur Bestellung und Abberufung von Leiterinnen oder Leitern des Gemeindeamtes (§§ 18 und 20),
   - g) zur Zuerkennung und Bemessung von Belohnungen (§ 82) und von sonstigen in diesem Gesetz vorgesehenen Leistungen, auf die kein Rechtsanspruch besteht, sowie von freiwilligen Sozialleistungen,
-  - h) sowie zur Kündigung von Dienstverhältnissen gemäß § 127.
+  - h) zur Kündigung von Dienstverhältnissen gemäß § 127,
+  - i) sowie zum Beschluss der Anwendbarkeit des IVa. Hauptstücks (§ 133a Abs. 3).
 
 ## § 135
 <!-- {"label":"§ 135","id":"LBG40023295","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
@@ -1880,7 +2067,7 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
 **§ 135**
 **Zuständigkeit - Gemeindeverband, Verwaltungsgemeinschaft**
 (1) In Gemeindeverbänden sind die der Bürgermeisterin oder dem Bürgermeister zugeordneten Aufgaben von der Verbandsobfrau oder vom Verbandsobmann wahrzunehmen; an die Stelle des Gemeindevorstands tritt der Verbandsvorstand und an die Stelle des Gemeinderats die Verbandsversammlung. Wenn kein Verbandsvorstand besteht, ist die Verbandsobfrau oder der Verbandsobmann zuständig.
-(2) Von Abs. 2 abweichende gesetzliche Regelungen werden nicht berührt.
+(2) Von Abs. 1 abweichende gesetzliche Regelungen werden nicht berührt.
 (3) In Verwaltungsgemeinschaften nimmt die der Bürgermeisterin oder dem Bürgermeister sowie dem Gemeindevorstand obliegenden Aufgaben die oder der Vorsitzende des Verwaltungsausschusses und die dem Gemeinderat obliegenden Aufgaben der Verwaltungsausschuss wahr.
 
 ## § 136
@@ -2098,7 +2285,8 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 **Besondere Bestimmungen für Betreuungspersonen der Entlohnungsgruppen gb1 und gb2**
 **§ 150d**
 **Anwendungsbereich**
-Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. September 2016 ein Dienstverhältnis zu einer burgenländischen Gemeinde als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+(2) Auf die Dienstverhältnisse von Beschäftigten zu Gemeinden, die keinen Beschluss gemäß § 133a Abs. 3 getroffen haben, ist Abs. 1 in der bis zur Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 geltenden Fassung weiter anzuwenden.
 
 ## § 150e
 <!-- {"label":"§ 150e","id":"LBG40018087","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2283,7 +2471,8 @@ Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet si
 **Besondere Bestimmungen für pädagogische Fachkräfte der Entlohnungsgruppen gb1 und gb2**
 **§ 151n**
 **Anwendungsbereich**
-Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die ab dem 1. September 2016 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die zwischen dem 1. September 2016 und der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
+(2) Auf die Dienstverhältnisse von Beschäftigten zu Gemeinden, die keinen Beschluss gemäß § 133a Abs. 3 getroffen haben, ist Abs. 1 in der bis zur Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 geltenden Fassung weiter anzuwenden.
 
 ## § 151o
 <!-- {"label":"§ 151o","id":"LBG40019184","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
@@ -2536,23 +2725,23 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **§ 158**
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 73/2020,
+(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2020,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020,
 - 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
 - 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
 - 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2020,
 - 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 und der Kundmachung BGBl. I Nr. 161/2017,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020,
 - 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 15. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020,
 - 17. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019,
 - 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
 - 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2019,
@@ -2560,15 +2749,15 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 - 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020,
 - 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
 - 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
-- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
+- 24. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
 - 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
 - 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2019,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2019,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
 - 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
 - 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
-- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
+- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 und der Kundmachung BGBl. I Nr. 42/2020.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
