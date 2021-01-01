@@ -624,7 +624,7 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40225087","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
-**In- und Außer-Kraft-Treten**
+**In- und Außerkrafttreten**
 § 29. (1) § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) § 11a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 (3) §§ 16a bis 16e in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
