@@ -303,33 +303,34 @@ soweit dadurch der Schutz der Arbeitnehmer/innen berührt wird. Dabei bleiben di
 § 25a. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, so ist soweit dies möglich ist ein Eindringen in den Gefahrenraum der Gleise zu verhindern. Soweit dies möglich ist, ist das Eindringen in den Gefahrenraum durch technische Maßnahmen zu verhindern.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40060812","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40215606","since":"2021-01-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Sicherungsmaßnahmen**
-§ 26. (1) Bei der Festlegung der Sicherungsmaßnahmen für Bauarbeiten im Gefahrenraum von Gleisen müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder der Gefahrenraum der Gleise vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt wird.
-(2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Gefahrenraum von Gleisen in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen. Für Fahrten im Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
-(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch den Einsatz dauernd installierter technischer Einrichtungen vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen vorzusehen.
-(4) Sind Maßnahmen gemäß Abs. 2 und 3 nicht möglich, so ist durch mobile technische Einrichtungen vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen vorzusehen.
-(5) Sind Maßnahmen gemäß Abs. 2 bis 4 nicht möglich, so ist durch Sicherungsposten vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird.
-Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
-(6) Sind Maßnahmen gemäß Abs. 2 bis 5 nicht möglich, so darf die Fahrt eines Schienenfahrzeuges erst nach Räumung des Gefahrenraumes des Gleises zugelassen werden.
+§ 26. (1) Bei der Festlegung der Sicherungsmaßnahmen für Bauarbeiten im Gefahrenraum von Gleisen müssen Arbeitgeber/innen nach Maßgabe des Abs. 2 und des Abs. 3 sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder der Gefahrenraum der Gleise vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt wird. Für Fahrten im Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
+(2) Die Sicherungsmaßnahmen sind in folgender Rangordnung zu treffen:
+- 1. Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Gefahrenraum von Gleisen in diesem Bereich nicht zulässig. Durch technische Maßnahmen im Bereich der Baustelle ist vorzusorgen, dass die Gleise von Schienenfahrzeugen nicht befahren werden können.
+- 2. Sind Maßnahmen gemäß Z 1 nicht möglich, so ist durch technische Abhängigkeiten sicherzustellen, dass die Arbeitnehmer/innen auf der Baustelle vor Zulassung der Fahrt eines Schienenfahrzeuges verständigt werden und die Fahrt erst nach erfolgter technischer Zustimmung der Baustelle zugelassen wird.
+- 3. Sind Maßnahmen gemäß Z 1 und Z 2 nicht möglich, so ist durch betriebliche Abhängigkeiten mit technischer Unterstützung sicherzustellen, dass die Arbeitnehmer/innen auf der Baustelle vor Zulassung der Fahrt eines Schienenfahrzeuges verständigt werden und die Fahrt erst nach erfolgter betrieblicher Zustimmung der Baustelle zugelassen wird. Erforderlichenfalls sind zusätzlich organisatorische Maßnahmen, beispielsweise Sicherungsposten, oder betriebliche Maßnahmen, beispielsweise Langsamfahren, vorzusehen.
+(3) Die unter Abs. 2 angeführte Rangordnung wird für Bauarbeiten im Gefahrenraum von Gleisen, bei denen es nicht erforderlich ist, dass die Arbeitnehmer/innen auf der Baustelle vor Zulassung der Fahrt eines Schienenfahrzeuges verständigt werden und die Fahrt erst nach erfolgter Zustimmung der Baustelle zugelassen wird, durch die folgenden Sicherungsmaßen ergänzt:
+- 1. Sind Maßnahmen gemäß Abs. 2 Z 1 bis Z 3 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Annäherung eines Schienenfahrzeuges von den Arbeitnehmer/innen rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich organisatorische Maßnahmen, beispielsweise Sicherungsposten, oder betriebliche Maßnahmen, beispielsweise Langsamfahren, vorzusehen,.
+- 2. Sind Maßnahmen gemäß Abs. 2 Z 1 bis Z 3 und gemäß Abs. 3 Z 1 nicht möglich, so ist durch Sicherungsposten vorzusorgen, dass die Annäherung eines Schienenfahrzeuges von den Arbeitnehmer/innen rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen, beispielsweise Langsamfahren, vorzusehen.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40128655","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 26a","id":"NOR40215607","since":"2021-01-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Sicherungsmaßnahmen im Tunnel**
-§ 26a. (1) Bei der Festlegung von Sicherungsmaßnahmen für Bauarbeiten im Tunnel müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder die Gleise im Tunnel vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt sind.
-(2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Tunnel in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen. Für Fahrten in Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
-(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und bereitgestellte Fahrzeuge oder andere mobile Einrichtungen zum Schutz der Arbeitnehmer (z. B. mobile Instandhaltungseinheit) rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge so weit zu beschränken, dass Arbeitnehmer in den bereitgestellten Fahrzeugen oder anderen mobilen Einrichtungen zum Schutz der Arbeitnehmer nicht gefährdet werden können.
-(4) Sind Maßnahmen gemäß Abs. 2 und Abs. 3 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Rettungsnischen rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
-(5) Sind Maßnahmen gemäß Abs. 2 bis Abs. 4 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und rechtzeitig den Randweg (ebene Standfläche entlang der Tunnelwand) aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge zu beschränken
-- a) bei zweigleisigen Tunneln bei einer Sperre des Arbeitsgleises und einem Aufenthalt des Arbeitnehmers auf dem Randweg des Arbeitsgleises auf 40 km/h,
-- b) bei eingleisigen Tunneln und einem Abstand zwischen Gleisachse und Tunnelwand von mindestens 2,5 m auf 10 km/h.
+§ 26a. (1) Bei der Festlegung der Sicherungsmaßnahmen für Bauarbeiten im Tunnel müssen Arbeitgeber/innen sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder die Gleise im Tunnel vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt sind. Für Fahrten im Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
+(2) Für Bauarbeiten im Tunnel sind die Sicherungsmaßnahmen für Bauarbeiten im Gefahrenraum von Gleisen nach Maßgabe der Vorgaben des § 26 Abs. 2 Z 1 bis Z 3 sowie Abs. 3 Z 1 festzulegen.
+(3) Sofern Maßnahmen gemäß § 26 Abs. 2 Z 2 und Z 3 sowie Abs. 3 Z 1 vorgesehen werden ist sicherzustellen, dass Arbeitnehmer/innen bereitgestellte Fahrzeuge oder andere mobile Einrichtungen zum Schutz der Arbeitnehmer/innen, beispielsweise Mobile Instandhaltungseinheit, rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge so weit zu beschränken, dass Arbeitnehmer/innen in den bereitgestellten Fahrzeugen oder anderen mobilen Einrichtungen zum Schutz der Arbeitnehmer/innen nicht gefährdet werden können.
+(4) Sind Maßnahmen gemäß Abs. 3 nicht möglich, so ist sicherzustellen, dass Arbeitnehmer/innen Rettungsnischen rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
+(5) Sind Maßnahmen gemäß Abs. 3 und Abs. 4 nicht möglich, so ist sicherzustellen, dass die Arbeitnehmer/innen rechtzeitig den Randweg (ebene Standfläche entlang der Tunnelwand) aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge zu beschränken
+- 1. bei zweigleisigen Tunneln bei einer Sperre des Arbeitsgleises und einem Aufenthalt der Arbeitnehmer/innen auf dem Randweg des Arbeitsgleises auf 40 km/h
+- 2. bei eingleisigen Tunneln und einem Abstand zwischen Gleisachse und Tunnelwand von mindestens 2,5 m auf 10 km/h.
 (6) In eingleisigen Tunneln, in denen zwischen Gleisachse und Tunnelwand ein Abstand von mindestens 2,5 m nicht vorhanden ist, sind Maßnahmen gemäß Abs. 5 nicht zulässig.
 (7) Bei Arbeiten im Tunnel im Arbeitskorb im Bereich der Tunneldecke
-- a) ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Arbeiten rechtzeitig einstellen können und
-- b) ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 80 km/h zu beschränken.
-(8) In zweigleisigen Tunneln, in denen zwischen der Gleisachse des Betriebsgleises und der Tunnelwand neben dem Arbeitsgleis ein Abstand von mindestens 7,0 m vorhanden ist, ist abweichend von Abs. 5 lit. a und Abs. 7 lit. b die Geschwindigkeit für Schienenfahrzeuge auf höchstens 100 km/h zu beschränken.
+- 1. ist sicherzustellen, dass die Arbeitnehmer/innen die Arbeiten rechtzeitig einstellen können und
+- 2. ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 80 km/h zu beschränken.
+(8) In zweigleisigen Tunneln, in denen zwischen der Gleisachse des Betriebsgleises und der Tunnelwand neben dem Arbeitsgleis ein Abstand von mindestens 7,0 m vorhanden ist, ist abweichend von Abs. 5 Z 1 und Abs. 7 Z 2 die Geschwindigkeit für Schienenfahrzeuge auf höchstens 100 km/h zu beschränken.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR40091414","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
@@ -453,7 +454,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (4) Müssen Signale als Gefahrenstellen gekennzeichnet sein, so darf das Signalbild dadurch nicht verändert werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40128656","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40227374","since":"2021-01-01","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **6. Abschnitt**
 **Allgemeine Bestimmungen für Arbeitsmittel**
@@ -472,7 +473,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (5) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 4 nicht berührt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40128657","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 39","id":"NOR40227375","since":"2021-01-01","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **Wiederkehrende Prüfung**
 § 39. (1) Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen:
@@ -497,7 +498,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (3) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 und Abs. 2 nicht berührt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40128659","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40227376","since":"2021-01-01","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **Prüfung nach Aufstellung**
 § 41. (1) Für den Fall, dass die folgenden Arbeitsmittel ortsveränderlich eingesetzt werden, sind sie nach jeder Aufstellung an einem neuen Einsatzort vor ihrer Verwendung einer Prüfung zu unterziehen:
