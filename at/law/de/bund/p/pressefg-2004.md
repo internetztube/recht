@@ -66,7 +66,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 - 2. Diese sechs Mitglieder haben sich binnen zweier Wochen nach Konstituierung auf einen nicht aus ihrem Kreis stammenden Vorsitzenden zu einigen, widrigenfalls ist diese Person vom Präsidentenrat des Österreichischen Rechtsanwaltskammertages binnen weiterer zwei Wochen zu bestimmen. Bis zur Wahl bzw. Bestimmung wird der Vorsitz durch eines der vom Bundeskanzler bestellten Mitglieder geführt. Die Funktionsperiode des Vorsitzenden beträgt zwei Jahre. Scheidet der Vorsitzende vorzeitig aus, hat für den Rest der Funktionsperiode eine Neuwahl stattzufinden. Wiederwahl ist möglich.
 - 3. Der Vorsitzende und die anderen Presseförderungskommissionsmitglieder dürfen in keinem Arbeits- oder Gesellschaftsverhältnis zu einer Tages- oder Wochenzeitung oder zu einem sonstigen Ansuchenden um Presseförderung stehen.
 - 4. Die Presseförderungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder und der Vorsitzende anwesend sind. Sie fasst ihre Beschlüsse, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende ist stimmberechtigt.
-- 4a. Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Z 4a tritt mit Ablauf des 31.12.2020 außer Kraft)
 - 5. Die Presseförderungskommission hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 - 6. Die Presseförderungskommission kann zu ihren Beratungen Auskunftspersonen beiziehen.
 (4) Der Presseförderungskommission obliegt es,
