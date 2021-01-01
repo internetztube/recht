@@ -13,7 +13,7 @@ language_status: "official"
 # Bodenschätzungsgesetz 1970
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40072264","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40224273","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 1. (1) Die landwirtschaftlich nutzbaren Bodenflächen des Bundesgebietes sind zur Schaffung von Bewertungsgrundlagen insbesondere für steuerliche Zwecke einer Bodenschätzung zu unterziehen.
 (2) Die Bodenschätzung umfaßt:
@@ -41,7 +41,7 @@ language_status: "official"
 (4) Die Nachschätzung wirkt vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem erstmalig die Voraussetzungen für eine Nachschätzung im Sinne des Abs. 1 gegeben sind. Spätestens wirkt die Nachschätzung vom Beginn jenes Kalenderjahres, das dem Kalenderjahr nachfolgt, in welchem das zuständige Finanzamt von der Änderung der Ertragsfähigkeit Kenntnis erlangt hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40053617","since":"2004-05-01","amended_by":"BGBl. I Nr. 72/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40224274","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 4. (1) Der Bundesminister für Finanzen hat zu seiner Unterstützung und Beratung bei der Bodenschätzung einen Bundesschätzungsbeirat zu bilden.
 Dem Bundesschätzungsbeirat gehören an:
@@ -63,7 +63,7 @@ Diesen gehören an:
 (6) Der Bundesminister für Finanzen hat entsprechend den im Abs. 5 dargelegten Grundsätzen im Verordnungswege eine Geschäftsordnung für Bundesschätzungsbeirat, Landesschätzungsbeiräte und Schätzungsausschüsse zu erlassen und hiebei die Höhe der Entschädigung für den Aufwand, der dem in den Abs. 1 bis 3 jeweils unter Z 3 umschriebenen Personenkreis in Ausübung der Funktion notwendigerweise erwächst, festzusetzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40053618","since":"2004-05-01","amended_by":"BGBl. I Nr. 72/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40224275","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 5. (1) Als Vergleichsflächen der Bodenschätzung dienen die Musterstücke. Diese sind Bodenflächen, die zur Sicherung der Gleichmäßigkeit der Bodenschätzung und zur Schaffung feststehender Hauptstützpunkte vom Bundesministerium für Finanzen nach Beratung im Bundesschätzungsbeirat auszuwählen und zu schätzen sind (Bundesmusterstücke).
 (2) Die Musterstücke sind in allen Teilen des Bundesgebietes so auszuwählen, daß das einzelne Musterstück für seine Umgebung kennzeichnend ist, so daß die Gesamtheit der Musterstücke einen Querschnitt über die im Bundesgebiet hauptsächlich vorhandenen Bodenflächen hinsichtlich ihrer natürlichen Ertragsfähigkeit darstellt.
@@ -163,10 +163,10 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (2) Die Bodenklimazahl gibt das Verhältnis der natürlichen Ertragsfähigkeit der in Betracht gezogenen Flächen zu der ertragsfähigsten Bodenfläche des Bundesgebietes mit der Wertzahl 100 an.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40143638","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 16a","id":"NOR40217527","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 16a. (1) Das zuständige Finanzamt ist berechtigt, außerhalb eines Abgabenverfahrens Auszüge und Abschriften (Kopien) der Schätzungsbücher und Musterstücksbeschreibungen sowie auszugsweise Abschriften (Kopien) der Schätzungskarten und die zugrunde gelegten Daten hinsichtlich der natürlichen Ertragsbedingungen (§ 1 Abs. 2 Z 2), auch in automationsunterstützter Form, abzugeben, soweit eine Abgabe nicht nach Abs. 2 beantragt werden kann. Hinsichtlich der Abgabe von Auszügen und Abschriften (Kopien) sowie von Daten ist § 1 Abs. 2 des Auskunftspflichtgesetzes anzuwenden.
-(2) Die Vermessungsbehörden haben auf Antrag Auszüge und Abschriften (Kopien) von Daten gemäß § 15 Abs. 1 bis 3 auch in Verbindung mit Bestandteilen des Grenz- oder Grundsteuerkatasters nach den Vorschriften des Vermessungsgesetzes abzugeben. Sie haben weiters den Finanzämtern die erforderliche Unterstützung bei der Vollziehung der in Abs. 1 geregelten Tätigkeiten zu gewähren.
+§ 16a. (1) Das Finanzamt Österreich ist berechtigt, außerhalb eines Abgabenverfahrens Auszüge und Abschriften (Kopien) der Schätzungsbücher und Musterstücksbeschreibungen sowie auszugsweise Abschriften (Kopien) der Schätzungskarten und die zugrunde gelegten Daten hinsichtlich der natürlichen Ertragsbedingungen (§ 1 Abs. 2 Z 2), auch in automationsunterstützter Form, abzugeben, soweit eine Abgabe nicht nach Abs. 2 beantragt werden kann. Hinsichtlich der Abgabe von Auszügen und Abschriften (Kopien) sowie von Daten ist § 1 Abs. 2 des Auskunftspflichtgesetzes anzuwenden.
+(2) Die Vermessungsbehörden haben auf Antrag Auszüge und Abschriften (Kopien) von Daten gemäß § 15 Abs. 1 bis 3 auch in Verbindung mit Bestandteilen des Grenz- oder Grundsteuerkatasters nach den Vorschriften des Vermessungsgesetzes abzugeben. Sie haben weiters Abgabenbehörden des Bundes die erforderliche Unterstützung bei der Vollziehung der in Abs. 1 geregelten Tätigkeiten zu gewähren.
 (3) Die Abgabe von Auszügen, Abschriften (Kopien) und Daten gemäß Abs. 1 und 2 und des Zugriffs darauf sowie die Gestattung der Weiterverwendung hat gegen angemessene Vergütung zu erfolgen. Die Festlegung der Vergütung und die Regelung der Bedingungen für eine Weiterverwendung obliegt dem Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend. Soweit die Daten ausschließlich aus dem Bereich der Abgabenbehörden des Bundes stammen, ist das Einvernehmen nicht erforderlich.
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
