@@ -409,26 +409,26 @@ Für Bescheide gemäß § 44 Abs. 2 sind die Abgabenbehörden zuständig, denen 
 <!-- {"label":"§ 48","id":"NOR40230785","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **D. Verhältnis zum Ausland.**
-§ 48. (1) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat auf Antrag des Abgabepflichtigen für Zwecke der Festsetzung von Beschwerdezinsen (§ 205a) oder der Aussetzung der Einhebung (§ 212a)
+§ 48. (1) Das Finanzamt für Großbetriebe hat auf Antrag des Abgabepflichtigen für Zwecke der Festsetzung von Beschwerdezinsen (§ 205a) oder der Aussetzung der Einhebung (§ 212a)
 - 1. nach der Einbringung einer Streitbeilegungsbeschwerde gemäß § 8 des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019 oder
 - 2. nach der Einleitung eines Verständigungsverfahrens aufgrund einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich dieses im Zeitpunkt der Antragstellung auf einen bereits verwirklichten Sachverhalt bezieht,
 mit Bescheid die Art und die Höhe der Abgabe, die Gegenstand der Streitbeilegungsbeschwerde bzw. des Verständigungsverfahrens ist, den Zeitraum, für den die Abgabe erhoben werden soll bzw. entrichtet worden ist sowie den Zeitpunkt der Einbringung der Streitbeilegungsbeschwerde oder der Einleitung des Verständigungsverfahrens festzustellen.
-(2) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat, sofern ein Verwaltungsgericht noch nicht mit Erkenntnis über die Streitfrage oder über eine Maßnahme, die Gegenstand des relevanten Verständigungsverfahrens war, entschieden hat, von Amts wegen mit Bescheid festzustellen:
+(2) Das Finanzamt für Großbetriebe hat, sofern ein Verwaltungsgericht noch nicht mit Erkenntnis über die Streitfrage oder über eine Maßnahme, die Gegenstand des relevanten Verständigungsverfahrens war, entschieden hat, von Amts wegen mit Bescheid festzustellen:
 - 1. Die Einigung
   - a) in einem Verständigungsverfahren gemäß § 26 EU-BStbG oder
   - b) in einem Verständigungsverfahren nach einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich dieses auf einen im Zeitpunkt der Antragstellung bereits verwirklichten Sachverhalt bezieht;
 - 2. Die abschließende Entscheidung gemäß § 58 EU-BStbG oder
 - 3. das Ergebnis eines Schiedsverfahrens zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG.
-(3) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat von Amts wegen mit Bescheid das Datum festzustellen, an dem
+(3) Das Finanzamt für Großbetriebe hat von Amts wegen mit Bescheid das Datum festzustellen, an dem
 - 1. ein Verständigungsverfahren
   - a) nach dem EU-BStbG oder
   - b) nach einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich auf einen dieses im Zeitpunkt der Antragstellung bereits verwirklichten Sachverhalt bezieht;
 - 2. ein schiedsgerichtliches Verfahren nach dem EU-BStbG oder
 - 3. ein Schiedsverfahren zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG
 geendet hat, wenn ein Bescheid gemäß Abs. 1 zu diesem Zeitpunkt noch im Rechtsbestand und kein Bescheid gemäß Abs. 2 zu erlassen ist. Im Fall der Z 1 darf der Bescheid frühestens nach Ablauf von 50 Tagen ab dem Tag erlassen werden, der dem Tag folgt, an dem der betroffenen Person bzw. der Person, die ihren Fall unterbreitet hat, mitgeteilt worden ist, dass das Verständigungsverfahren ergebnislos geendet hat. Wurde innerhalb dieser Frist ein Antrag auf Einsetzung eines Schiedsgerichtes gestellt, darf der Bescheid frühestens zu jenem Zeitpunkt erlassen werden, in dem sicher ist, dass kein Schiedsgericht eingesetzt wird.
-(4) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat den Bescheid gemäß Abs. 2 von Amts wegen aufzuheben, wenn
+(4) Das Finanzamt für Großbetriebe hat den Bescheid gemäß Abs. 2 von Amts wegen aufzuheben, wenn
 - 1. ihm nach einem schiedsgerichtlichen Verfahren aufgrund des EU-BStbG von der zuständigen Behörde des anderen Mitgliedstaates mitgeteilt worden ist, dass ein zuständiges Gericht dieses Mitgliedstaates die mangelnde Unabhängigkeit einer am schiedsgerichtlichen Verfahren beteiligten unabhängigen Person oder der bzw. des Vorsitzenden erkannt hat (§ 61 Abs. 2 EU-BStbG) oder
-- 2. er innerhalb von sieben Jahren ab der Bekanntgabe (§ 97) des Bescheides davon Kenntnis erlangt, dass ein Staat,
+- 2. es innerhalb von sieben Jahren ab der Bekanntgabe (§ 97) des Bescheides davon Kenntnis erlangt, dass ein Staat,
   - a) mit dem ein Verständigungsverfahren geführt worden ist,
   - b) der Partei eines schiedsgerichtlichen Verfahrens nach dem EU-BStbG gewesen ist oder
   - c) der Partei eines Schiedsverfahrens zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG gewesen ist,
@@ -625,6 +625,16 @@ Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abs
 **Zuständigkeit**
 § 55. Die Zuständigkeit des Bundesministers für Finanzen als Abgabenbehörde ergibt sich aus dem jeweils durch Bundesgesetz, Staatsvertrag oder Verordnung für ihn festgelegten Aufgabenbereich.
 
+## § 56
+<!-- {"label":"§ 56","id":"NOR40230787","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+
+**3. Finanzämter**
+**Organisation**
+§ 56. (1) Der Wirkungsbereich der Finanzämter erstreckt sich auf das gesamte Bundesgebiet. Für jedes der beiden Finanzämter hat der Bundesminister für Finanzen mit Verordnung den Sitz festzulegen.
+(2) Die Leitung der Finanzämter erfolgt jeweils durch einen Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung. Davon ausgenommen ist die Erteilung fachlicher Weisungen in Angelegenheiten des § 61 Abs. 4 Z 7.
+(3) Dem Vorstand des Finanzamtes Österreich können für die organisatorische, personelle, wirtschaftliche und finanzielle Leitung Bereichsleiter und für die fachliche Leitung Fachbereichsleiter zur Seite gestellt werden.
+(4) Dem Vorstand des Finanzamtes für Großbetriebe können für die fachliche Leitung zwei Fachbereichsleiter zur Seite gestellt werden.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40217492","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
@@ -645,10 +655,77 @@ Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abs
 **Beschwerdeverfahren**
 § 59. Die Übertragung oder der Übergang der Zuständigkeit von einem Finanzamt auf ein anderes berührt nicht die Zuständigkeit des bisher zuständig gewesenen Finanzamtes im Beschwerdeverfahren betreffend der von diesem erlassenen Bescheide.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR40230788","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+
+**Zuständigkeit des Finanzamtes Österreich**
+§ 60. (1) Das Finanzamt Österreich ist zuständig für
+- 1. die Wahrnehmung einer Aufgabe, die einer Abgabenbehörde übertragen ist, wenn weder die Voraussetzungen für die Zuständigkeit des Bundesministers für Finanzen, noch für die Zuständigkeit des Finanzamtes für Großbetriebe noch jene für die Zuständigkeit des Zollamtes Österreich vorliegen,
+- 2. die Wahrnehmung einer Aufgabe, die einem Finanzamt übertragen ist, wenn die Voraussetzungen für die Zuständigkeit des Finanzamtes für Großbetriebe nicht vorliegen.
+(2) Das Finanzamt Österreich ist jedenfalls zuständig für
+- 1. die
+  - a) Prüfung der Vollständigkeit und Zulässigkeit,
+  - b) Weiterleitung und
+  - c) Zustellung von Erledigungen der Abgabenbehörden der anderen Mitgliedstaaten
+in Bezug auf Anträge auf Vorsteuererstattung für im Inland ansässige Unternehmer in Anwendung von Art. 18 der Richtlinie 2008/9/EG zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige, ABl. Nr. L 44 vom 20.02.2008 S. 23, zuletzt geändert durch die Richtlinie 2010/66/EU, ABl. Nr. L 275 vom 20.10.2010 S. 1;
+- 2. die Erhebung der Umsatzsteuer von Unternehmern, die ihr Unternehmen vom Ausland aus betreiben und im Inland weder eine Betriebsstätte haben noch Umsätze aus der Nutzung eines im Inland gelegenen Grundbesitzes erzielen;
+- 3. die Rückerstattung der Kühlgeräteentsorgungsbeiträge im Sinn des Bundesgesetzes über die Ermächtigung zur Übernahme der Rückerstattung der Kühlgeräteentsorgungsbeiträge, BGBl. I Nr. 63/2011;
+- 4. die Erhebung der Kraftfahrzeugsteuer bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Abs. 1 Z 3 des Kraftfahrzeugsteuergesetzes 1992 – KfzStG 1992, BGBl. Nr. 449);
+- 5. die Entgegennahme und Erledigung von
+  - a) Anzeigen gemäß § 120 Abs. 1 und
+  - b) Anträgen auf Erteilung einer Umsatzsteuer-Identifikationsnummer gemäß Art. 28 UStG 1994
+von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch keine Steuernummer bekanntgegeben worden ist;
+- 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40230789","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-(Anm.: § 61 Abs. 1 bis 6 treten mit 1.1.2021 in Kraft)
+**Zuständigkeit des Finanzamtes für Großbetriebe**
+§ 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
+- 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben;
+- 2. Körperschaften des öffentlichen Rechts, wenn die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben – in diesem Fall ist das Finanzamt für Großbetriebe auch für sämtliche Betriebe gewerblicher Art dieser Körperschaft des öffentlichen Rechts zuständig;
+- 3. Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG) angeführt werden;
+- 4. die Oesterreichische Nationalbank;
+- 5. alle Unternehmen, die der Aufsicht aufgrund eines der in § 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, genannten Bundesgesetze unterliegen;
+- 6. Privatstiftungen im Sinn des Privatstiftungsgesetzes – PSG, BGBl. Nr. 694/1993 und vergleichbare ausländische Einrichtungen;
+- 7. Stiftungen oder Fonds im Sinn des Bundes-Stiftungs- und Fondsgesetzes 2015, BGBl. I Nr. 160/2015, oder im Sinn einer diesem Bundesgesetz entsprechenden landesgesetzlichen Regelung einschließlich entsprechender Gebilde im Gründungsstadium;
+- 8. Bauvereinigungen, die nach dem Wohnungsgemeinnützigkeitsgesetz – WGG, BGBl. Nr. 139/1979, als gemeinnützig anerkannt sind;
+- 9. Abgabepflichtige, die Teil einer Unternehmensgruppe gemäß § 9 KStG 1988 sind – einschließlich der die finanzielle Verbindung vermittelnden Personengesellschaften, wenn der Gruppenträger oder zumindest ein Gruppenmitglied
+  - a) gemäß Z 1 bis 3 oder 5 bis 8 oder 10 in die Zuständigkeit des Finanzamtes für Großbetriebe fällt oder
+  - b) seinen Sitz nicht in Österreich hat;
+- 10. Abgabepflichtige, die Teil einer Organschaft im Sinn des § 2 Abs. 2 Z 2 UStG 1994 sind, wenn der Organträger oder zumindest ein Organ gemäß Z 1 bis 3 oder 5 bis 9 in die Zuständigkeit des Finanzamtes für Großbetriebe fällt;
+- 11. Abgabepflichtige, für die der Wechsel in die begleitende Kontrolle rechtskräftig festgestellt worden ist.
+(2) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen zuständig für die Erhebung sämtlicher bundesgesetzlich geregelter Abgaben. Ausgenommen davon sind
+- 1. die Abgaben, die durch das Zollamt Österreich zu erheben sind (§ 64),
+- 2. die Gebühren im Sinn des Gebührengesetzes 1957, BGBl. Nr. 267/1957,
+- 3. die Gebühren im Sinn des Konsulargebührengesetzes, BGBl. Nr. 100/1992,
+- 4. die Gerichts- und Justizverwaltungsgebühren im Sinn des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984,
+- 5. die Grunderwerbsteuer,
+- 6. die Abgabe von land- und forstwirtschaftlichen Betrieben,
+- 7. die Bodenwertabgabe,
+- 8. die Versicherungssteuer,
+- 9. die Feuerschutzsteuer,
+- 10. die Flugabgabe,
+- 11. der Finanzierungsbeitrag gemäß § 1 Abs. 4 des Glücksspielgesetzes – GSpG, BGBl. Nr. 620/1989,
+- 12. die Konzessionsabgabe gemäß § 17 GSpG,
+- 13. die Spielbankenabgabe gemäß § 28 und § 29 GSpG,
+- 14. die Glücksspielabgaben gemäß § 57 bis § 59 GSpG,
+- 15. die Gebühren gemäß § 59a GSpG.
+Nicht in die Zuständigkeit des Finanzamtes für Großbetriebe fallen jene Aufgaben, die gemäß § 60 Abs. 2 dem Finanzamt Österreich obliegen.
+(3) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen weiters zuständig für die Wahrnehmung der Angelegenheiten der Abzugsteuern einschließlich der Vorschreibung der Kapitalertragsteuer gemäß § 95 Abs. 4 EStG 1988.
+(4) Das Finanzamt für Großbetriebe ist jedenfalls zuständig für
+- 1. die auf Grund völkerrechtlicher Verträge vorgesehene Rückzahlung von Abgaben;
+- 2. die Rückzahlung oder Erstattung der Kapitalertragsteuer oder der Abzugsteuer gemäß § 99 EStG 1988 auf der Grundlage von § 94 Z 2 oder Z 10 EStG 1988, § 99a Abs. 8 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder mangels Erfüllung der Voraussetzungen des § 98 Abs. 1 EStG 1988;
+- 3. die Rückzahlung der Körperschaftsteuer an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, BGBl. Nr. 281/1990, wegen Vorliegens der Voraussetzungen für die Steuerbefreiung nach § 6 Abs. 1 KStG 1988;
+- 4. Angelegenheiten betreffend Mittelstandsfinanzierungsgesellschaften im Sinn des § 6b KStG 1988;
+- 5. Angelegenheiten betreffend die pauschale Erstattung von Einkommensteuer gemäß § 108 Abs. 5 EStG 1988, § 108a Abs. 4 und Abs. 5 letzter Satz EStG 1988 sowie § 108g Abs. 4 und Abs. 5 letzter Satz EStG 1988;
+- 6. Angelegenheiten betreffend das GSBG;
+- 7. die Führung eines von einem Abgabepflichtigen angeregten Verständigungsverfahrens und die Erledigung aller mit einem solchen Verständigungsverfahren oder einem Schiedsverfahren in Zusammenhang stehenden Aufgaben, soweit sich diese
+  - a) aus dem EUBStbG oder
+  - b) aus einer anderen Rechtsgrundlage als dem EUBStbG ergeben.
+Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines Schiedsgerichts, der Abschluss der Verträge mit den Schiedsrichtern, die Tragung der Kosten für das Schiedsverfahren sowie die Verständigung über allgemein gültige Geschäftsordnungen für Schiedsgerichte.
+(5) Für die Wahrnehmung der Zuständigkeit sind die Umsatzerlöse gemäß Abs. 1 Z 1 oder 2 in der Steuererklärung gemäß §§ 42, 43 EStG 1988 oder § 24 Abs. 3 Z 1 KStG 1988 bekannt zu geben.
+(6) Für die Wahrnehmung der Zuständigkeit gemäß Abs. 1 Z 5 hat die Finanzmarktaufsichtsbehörde dem Finanzamt für Großbetriebe Informationen über sämtliche im Sinne des § 2 FMABG vorliegenden Genehmigungen elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
 (7) Für die Wahrnehmung der Zuständigkeit gemäß Abs. 1 Z 8 hat ein Revisionsverband im Sinne des § 5 Abs. 1 WGG die Liste der ihm am 1. Oktober 2020 angehörenden Bauvereinigungen bis zum 30. Oktober 2020 sowie alle nach dem 1. Oktober 2020 erfolgenden Änderungen innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
 
 ## § 62
@@ -1435,7 +1512,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - a) zur Prüfung von Abgabenarten, die in einem früheren Prüfungsauftrag nicht enthalten waren;
 - b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
 - c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270).
-(3a) Für ein Veranlagungsjahr bzw. – bei nicht zu veranlagenden Abgaben – für ein Kalenderjahr, für das ein Bescheid gemäß § 153c gilt, darf ein Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
+(3a) Für ein Veranlagungsjahr bzw. – bei nicht zu veranlagenden Abgaben – für ein Kalenderjahr, für das ein Bescheid gemäß § 153d gilt, darf ein Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - 1. zur Prüfung von Abgabenarten, die nicht von einem Auftrag zur begleitenden Kontrolle (§ 153f Abs. 3) umfasst waren,
 - 2. aufgrund eines Amts- oder Rechtshilfeersuchens oder einer grenzüberschreitenden Zusammenarbeit nach dem Recht der Europäischen Union,
 - 3. im Zuge einer Gegenberichtigung anlässlich einer Verrechnungspreiskorrektur,
@@ -3351,14 +3428,24 @@ ist von der Vorschreibung abzusehen.
 ## § 323e
 <!-- {"label":"§ 323e","id":"NOR40230794","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-**Übergangsbestimmungen im Zusammenhang mit der Verschiebung der Finanz-Organisationsreform 2020**
-§ 323e. (1) Wird in einer Rechtsvorschrift des Bundes, eines Landes oder einer Gemeinde die Bezeichnung „Finanzamt Österreich“, „Finanzamt für Großbetriebe“, „Zollamt Österreich“ oder „Amt für Betrugsbekämpfung“ verwendet, ist darunter bis zum Ablauf des 31. Dezember 2020 jene Einrichtung zu verstehen, die aufgrund
-- – dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
-- – des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. I Nr. 9/2010, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
-- – der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. II Nr. 165/2010, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
-- – eines anderen durch das Bundesgesetz BGBl. I Nr. 104/2019 geänderten Bundesgesetzes in dessen Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019
-zuständig gewesen ist.
-(2) Anbringen, für deren Behandlung ein Finanzamt zuständig ist, können auch unter Verwendung der Bezeichnung „Finanzamt Österreich“ oder „Finanzamt für Großbetriebe“ wirksam eingebracht werden. Anbringen, für deren Behandlung ein Zollamt zuständig ist, können auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
+**COVID-19-Ratenzahlungsmodell**
+§ 323e. (1) Abweichend von § 212 Abs. 1 besteht nach Maßgabe der Abs. 2 bis 3 die Möglichkeit zur Entrichtung eines überwiegend COVID-19-bedingten Abgabenrückstandes (Abs. 2 Z 1) in angemessenen Raten in zwei Phasen über die Dauer von längstens sechsunddreißig Monaten. Die Zinsen betragen zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr. Die gleichzeitige Gewährung einer Zahlungserleichterung gemäß § 212 ist ausgeschlossen.
+(2) Für die Phase 1 des COVID-19-Ratenzahlungsmodells gilt Folgendes:
+- 1. Gegenstand des Antrags auf Ratenzahlung sind Abgabenschuldigkeiten, die überwiegend zwischen dem 15. März 2020 und dem 31. März 2021 fällig geworden sind einschließlich die der Höhe nach bescheidmäßig festgesetzten Vorauszahlungen an Einkommen- oder Körperschaftsteuer, hinsichtlich derer die Zahlungstermine in der Phase 1 gelegen sind.
+- 2. Der Antrag auf Ratenzahlung ist ab dem 4. März 2021 bis zum 31. März 2021 einzubringen.
+- 3. Der Ratenzahlungszeitraum endet am 30. Juni 2022.
+- 4. Innerhalb des Ratenzahlungszeitraumes kann der Abgabepflichtige einmal einen Antrag auf Neuverteilung der Ratenbeträge stellen.
+- 5. Die während des Ratenzahlungszeitraumes an eine Abgabenbehörde geleisteten Zahlungen können weder nach der Insolvenzordnung – IO, RGBl. Nr. 337/1914 noch nach der Anfechtungsordnung – AnfO, RGBl. Nr. 337/1914, angefochten werden.
+Abgesehen von den Voraussetzungen für die Gewährung der Ratenzahlung ist im übrigen § 212 BAO anzuwenden.
+(3) Für die Phase 2 des COVID-19-Ratenzahlungsmodells gilt Folgendes:
+- 1. Gegenstand des Antrags auf Ratenzahlung sind Abgabenschuldigkeiten, für die bereits die Phase 1 des COVID-19-Ratenzahlungsmodells gewährt worden ist, die aber in diesem Ratenzahlungszeitraum nicht vollständig entrichtet werden konnten, einschließlich die der Höhe nach bescheidmäßig festgesetzten Vorauszahlungen an Einkommen- oder Körperschaftsteuer, hinsichtlich derer die Zahlungstermine in der Phase 2 gelegen sind.
+- 2. In Phase 1 des COVID-19-Ratenzahlungsmodells wurden zumindest 40% des überwiegend COVID-19-bedingten Abgabenrückstandes (Abs. 2 Z 1) entrichtet und es ist kein Terminverlust (§ 230 Abs. 5) eingetreten.
+- 3. Der Antrag ist vor dem 31. Mai 2022 einzubringen.
+- 4. Der Ratenzahlungszeitraum beträgt längstens einundzwanzig Monate.
+- 5. Der Antragsteller hat glaubhaft zu machen, dass er den aus der Phase 1 verbliebenen Abgabenrückstand zusätzlich zu den laufend zu entrichtenden Abgaben innerhalb des beantragten Ratenzahlungszeitraumes der Phase 2 entrichten kann.
+- 6. Innerhalb des Ratenzahlungszeitraumes kann der Abgabepflichtige einmal einen Antrag auf Neuverteilung der Ratenbeträge stellen.
+Abgesehen von den Voraussetzungen für die Gewährung der Ratenzahlung ist im übrigen § 212 BAO anzuwenden.
+(4) Der Bundesminister für Finanzen kann mit Verordnung festlegen, in welcher Form die Glaubhaftmachung gemäß Abs. 3 Z 5 zu erbringen ist.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
