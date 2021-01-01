@@ -221,6 +221,7 @@ oder
 <!-- {"label":"§ 31","id":"NOR40230761","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Abschnitt J**
+**Inkrafttreten, Übergangs- und Schlussbestimmungen**
 **Schlussbestimmungen**
 § 31. (1) Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 (2) Die Verordnung BGBl. Nr. 1104/1994 idFd BGBl. II Nr. 392/2003 tritt gleichzeitig außer Kraft.
@@ -229,7 +230,7 @@ oder
 (5) Die §§ 1 bis 3, 3a, 3b, 15, 17, 19, 21 und 23 sowie der Titel zu Abschnitt B in der Fassung der Verordnung BGBl. II Nr. 144/2007 treten mit 1. Juli 2007 in Kraft. Die §§ 4 und 5 samt Überschriften werden mit Ablauf des 30. Juni 2007 aufgehoben.
 (6) Die Änderung des § 8 Z 1 Buchstabe d in der Fassung der Verordnung BGBl. II Nr. 368/2008 tritt mit 1. Dezember 2008 in Kraft.
 (7) Die Aufhebung des § 2 durch die Verordnung BGBl. II Nr. 448/2013 tritt mit 1. Jänner 2014 in Kraft.
-(Anm.: Abs. 8 tritt mit 1.1.2021 in Kraft)
+(8) Amtssiegel der in § 11 der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010 (AVOG 2010 – DV) in der Fassung bis 31. Dezember 2020 aufgelisteten Zollämter können von den Zollstellen des Zollamtes Österreich bis zum Ablauf des 31. Dezember 2021 weiterverwendet werden.
 (9) § 6, §13, § 15 Z 5, § 19, § 20, § 21, § 23, § 31 Abs. 8 und die Überschrift zu Abschnitt J, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft. § 17 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Anl. 1
