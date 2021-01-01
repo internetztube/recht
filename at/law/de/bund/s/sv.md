@@ -13,14 +13,14 @@ language_status: "official"
 # Suchtgiftverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40103140","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40231006","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) Suchtgifte im Sinne des § 2 Abs. 1 Suchtmittelgesetz sind die im Anhang I unter I.1. sowie die in den Anhängen II und III dieser Verordnung erfaßten Stoffe und Zubereitungen.
 (2) Die in den Anhängen IV und V dieser Verordnung unter IV.1. und V.1. erfaßten Stoffe und Zubereitungen sind im Sinne des § 2 Abs. 2 Suchtmittelgesetz den Suchtgiften gemäß Abs. 1 gleichgestellt.
 (3) Die in den Anhängen I, IV und V dieser Verordnung unter I.2., IV.2. und V.2. erfaßten Stoffe und Zubereitungen sind im Sinne des § 2 Abs. 3 Suchtmittelgesetz den Suchtgiften gemäß Abs. 1 gleichgestellt.
 (4) Als Suchtgifte unterliegen dem Suchtmittelgesetz und dieser Verordnung sämtliche in den Anhängen I bis V angeführten Stoffe und Zubereitungen.
-(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 480/2008)
+(5) Als Isomere eines Suchtgifts im Sinne dieser Verordnung gelten alle möglichen Stereoisomere sowie jene Positionsisomere (Stellungsisomere), die aufgrund ihrer Strukturähnlichkeit eine vergleichbare pharmakologische Wirkung wie das betreffende Suchtgift aufweisen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40113810","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
@@ -64,9 +64,9 @@ erteilt werden.
 § 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art oder Höchstmenge der Suchtgifte, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person des Verantwortlichen (§ 2 Abs. 4 Z 3), des Unternehmers, der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143089","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40231007","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
-§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen Suchtgift nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an die Sanitätseinrichtungen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die Einrichtungen und Behörden des Strafvollzuges sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§ 7 Abs. 2b), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
+§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen Suchtgift nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an das Bundesministerium für Landesverteidigung und die fachlich befassten Dienststellen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die Einrichtungen und Behörden des Strafvollzuges sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§ 7 Abs. 2b), an das Bundesministerium für Inneres und den ihm nachgeordneten Landespolizeidirektionen (§ 7 Abs. 2c), an die Gebietskörperschaften (§ 7 Abs. 2d), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von Suchtgift oder der unter Verwendung von Suchtgift hergestellten Erzeugnisse, sofern eine Rückgewinnung von Suchtgift durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
@@ -79,13 +79,15 @@ erteilt werden.
 (5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit Suchtgift zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40143090","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40231008","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
-§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für Schulungs- und Ausbildungszwecke benötigen oder ihnen Suchtgift in Vollziehung des Suchtmittelgesetzes zukommt.
-(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
-(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für die notärztliche Tätigkeit benötigen.
-(2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969) sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie dieses für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
-(3) Die Apotheken benötigen für die Verarbeitung von Suchtgift zu Arzneimitteln keine Bewilligung des Bundesministers für Gesundheit.
+§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für Schulungs- und Ausbildungszwecke benötigen oder ihnen Suchtgift in Vollziehung des Suchtmittelgesetzes zukommt.
+(2) Das Bundesministerium für Landesverteidigung und die fachlich befassten Dienststellen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
+(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für die notärztliche Tätigkeit benötigen.
+(2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969) sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
+(2c) Das Bundesministerium für Inneres und die ihm nachgeordneten Landespolizeidirektionen benötigen für den Erwerb, die Verarbeitung und den Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Personen benötigen.
+(2d) Die Gebietskörperschaften benötigen für den Erwerb, die Verarbeitung und den Besitz von Suchtgift insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie dieses für die Erfüllung der gesetzlich vorgesehenen Aufgaben der Tierseuchenbekämpfung benötigen.
+(3) Die Apotheken benötigen für die Verarbeitung von Suchtgift zu Arzneimitteln keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz.
 (4) Auf den Erwerb und Besitz von Suchtgift durch Ärzte, Zahnärzte, Tierärzte, Dentisten, Krankenanstalten, sonstige Einrichtungen, die über ein Arzneimitteldepot verfügen (§ 9 Abs. 1 Suchtmittelgesetz) sowie Personen, an die es von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden ist, ist § 2 Abs. 1 nicht anzuwenden.
 
 ## § 8
@@ -272,7 +274,7 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40223373","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40231021","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem dafür von der sozialen Krankenversicherung aufgelegten Formular für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
@@ -287,7 +289,7 @@ als Substitutions-Dauerverschreibung zu kennzeichnen ist. Die Ärztin/Der Arzt h
 als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (5) Wahlweise kann von Ärzten, die zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers oder einer Krankenfürsorgeanstalt berechtigt sind, für Einzelverschreibungen im Rahmen der Substitutionsbehandlung an Stelle des Formblattes für die Substitutionsverschreibung auch das Rezeptformular der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt verwendet werden. In diesem Fall hat die Verschreibung als Überschrift die Kennzeichnung „zur Substitutionsbehandlung“ zu enthalten; sie ist ferner durch Aufbringen der Suchtgiftvignette auf der Vorderseite des Formblattes als Suchtgiftverschreibung zu kennzeichnen.
 (6) Die Ärztin/Der Arzt hat auf der Substitutions-Einzelverschreibung (Abs. 4 und 5) eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Sie/Er darf pro Einzelverschreibung bei oraler Applikationsform höchstens den Bedarf für drei Tage, den die/der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Im Falle einer Depotformulierung darf sie/er nur das Substitutionsmittel mit der kürzesten Anwendungsdauer verordnen.
-(7) Eine Ablichtung der Substitutions-Einzelverschreibung ist von der Apotheke unmittelbar nach Abgabe des Substitutionsmittels, längstens am darauf folgenden Werktag, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden. Stellt der Amtsarzt fest, dass die Einzelverschreibung mit den Verschreibungsvorschriften des Abs. 6 nicht im Einklang steht, so hat er eine Ablichtung dieser Verschreibung dem Bundesministerium für Gesundheit zu übersenden.
+(7) Eine Ablichtung der Substitutions-Einzelverschreibung ist von der Apotheke unmittelbar nach Abgabe des Substitutionsmittels, längstens am darauf folgenden Werktag, der/dem nach dem Wohnsitz der Patientin/des Patienten zuständigen Amtsärztin/Amtsarzt zu übersenden. Stellt die Amtsärztin/der Amtsarzt fest, dass die Einzelverschreibung mit den Verschreibungsvorschriften des Abs. 6 nicht im Einklang steht, so hat sie/er Rücksprache mit der behandelnden Ärztin/dem behandelnden Arzt zu halten und die behandelnde Ärztin/den behandelnden Arzt auf die Einhaltung der Verschreibungsvorschriften des Abs. 6 hinzuweisen. Die Rücksprache ist zu dokumentieren.
 (8) Die Verordnung des Substitutionsmittels ist vom verschreibenden Arzt, die Vidierung der Substitutions-Dauerverschreibung vom Amtsarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben und den Abgabemodus zu enthalten. Bei Substitutions-Dauerverschreibungen ist ferner der Beginn und das Ende der Geltungsdauer zu dokumentieren, bei Substitutions-Einzelverschreibungen die die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung sowie die Anzahl der Tage, für die das Substitutionsmittel verordnet wurde. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 22
@@ -388,11 +390,11 @@ Soweit kein Substitutionsnachweis ausgestellt wird (§ 23d Abs. 3), ist dem Pati
 (2) Bei Umstellung des Patienten auf ein anderes Substitutionsmittel sowie bei Änderung der Dosis oder Signatur ist vom behandelnden Arzt, soweit dies möglich und tunlich ist, mit dem einstellenden Arzt bzw. dem Arzt, der bisher die Substitutionsbehandlung durchgeführt hat, Rücksprache zu halten.
 
 ## § 23g
-<!-- {"label":"§ 23g","id":"NOR40198769","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"§ 23g","id":"NOR40231010","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 § 23g. (1) Die Amtsärztin/Der Amtsarzt hat die substituierende Ärztin/den substituierenden Arzt bei der Durchführung der Behandlung durch Information über Hinweise auf selbst- und fremdgefährdenden Umgang mit Suchtmitteln (§ 8a Abs. 4 und 5 SMG) zu unterstützen. Die therapeutische Verantwortung verbleibt bei der behandelnden Ärztin/beim behandelnden Arzt.
 (1a) Die Amtsärztin/Der Amtsarzt hat vor Vidierung der Dauerverschreibung zu prüfen:
-- 1. die Qualifikation der Ärztin/des Arztes (Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006 in der geltenden Fassung),
+- 1. die Qualifikation der Ärztin/des Arztes (Weiterbildungsverordnung Opioid-Substitution, BGBl. II Nr. 449/2006 in der geltenden Fassung),
 - 2. die Plausibilität von im Einzelfall ungewöhnlich hohen Dosen (§ 23c),
 - 3. die Konformität angeordneter Mitgaben mit den Voraussetzungen gemäß § 23e Abs. 1 bis 5.
 (1b) Die Amtsärztin/Der Amtsarzt hat sich, wenn die Dauerverschreibung einen Vermerk aufweist, wonach aus ärztlicher Sicht die Stabilitätskriterien gemäß § 23e Abs. 4 Z 2 und 3 als erfüllt beurteilt worden sind, zu vergewissern, dass der Bezirksverwaltungsbehörde als Gesundheitsbehörde nicht Umstände zur Kenntnis gelangt sind, die Anlass geben, die Frage der Stabilität einer neuerlichen Prüfung und Beurteilung zu unterziehen. Dabei ist Bedacht zu nehmen hinsichtlich
@@ -424,9 +426,9 @@ Soweit kein Substitutionsnachweis ausgestellt wird (§ 23d Abs. 3), ist dem Pati
 § 23j. Ärzte haben für Meldungen und Mitteilungen gemäß § 8a Abs. 1 des Suchtmittelgesetzes das dafür vorgesehene Meldeblatt (Anhang VIII) zu verwenden.
 
 ## § 23k
-<!-- {"label":"§ 23k","id":"NOR40113824","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 23k","id":"NOR40231011","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
-§ 23k. Zur Beratung des Bundesministers für Gesundheit in Angelegenheiten der Substitutionsbehandlung und der Qualifikation der in diese Behandlung eingebundenen Ärzte und Amtsärzte ist im Bundesministerium für Gesundheit ein Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung einzurichten, dem die Drogen- oder Suchtkoordinatoren aller Bundesländer sowie je ein sachkundiger Vertreter, entsendet vom Amt der Landesregierung jedes Bundeslandes, von der Österreichischen Ärztekammer, von der Österreichischen Apothekerkammer, vom Hauptverband der österreichischen Sozialversicherungsträger, von den Medizinischen Universitäten, sowie je ein Vertreter der in die begleitende psychosoziale Betreuung eingebundenen sonstigen Berufsgruppen und Einrichtungen beizuziehen sind. Dem Ausschuss können weitere Personen, insbesondere Vertreter maßgeblicher Einrichtungen der Suchtforschung sowie sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten, beigezogen werden. Die Mitglieder üben ihre Tätigkeit im Rahmen des Ausschusses ehrenamtlich aus.
+§ 23k. Zur Beratung des Bundesministers für Gesundheit in Angelegenheiten der Substitutionsbehandlung und der Qualifikation der in diese Behandlung eingebundenen Ärzte und Amtsärzte ist im Bundesministerium für Gesundheit ein Ausschuss für Qualität und Sicherheit in der Substitutionsbehandlung einzurichten, dem die Drogen- oder Suchtkoordinatoren aller Bundesländer sowie je ein sachkundiger Vertreter, entsendet vom Amt der Landesregierung jedes Bundeslandes, von der Österreichischen Ärztekammer, von der Österreichischen Apothekerkammer, vom Dachverband der österreichischen Sozialversicherungsträger, von den Medizinischen Universitäten, sowie je ein Vertreter der in die begleitende psychosoziale Betreuung eingebundenen sonstigen Berufsgruppen und Einrichtungen beizuziehen sind. Dem Ausschuss können weitere Personen, insbesondere Vertreter maßgeblicher Einrichtungen der Suchtforschung sowie sonstige hinsichtlich der Sicherheit oder Qualität in der Substitutionsbehandlung sachkundige Experten, beigezogen werden. Die Mitglieder üben ihre Tätigkeit im Rahmen des Ausschusses ehrenamtlich aus.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40143099","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
@@ -601,7 +603,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40223377","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40231012","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -616,11 +618,11 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (11) Das vom Bundesministerium für Gesundheit gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 357/2012 aufgelegte Formblatt für die Substitutionsverschreibung behält auch nach Inkrafttreten dieser Verordnung bis zum Ablauf des 31. März 2015 seine Gültigkeit und kann bis zu diesem Zeitpunkt für Verschreibung gemäß § 21 verwendet werden.
 (12) Die Überschrift des § 23a, § 23a Abs. 1 und 3, § 23b, § 23c, § 23e Abs. 2 bis 4 und 6, § 23f Abs. 2, § 23g Abs. 1, 1a, 1b, 1c und 3 in der Fassung der Verordnung BGBl. II Nr. 292/2017 treten mit 01. Jänner 2018 in Kraft. § 23a Abs. 4 bis 6, § 23e Abs. 1 letzter Satz, § 23f Abs. 2 und 4, § 23g Abs. 3 sowie Anhang VI in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des 31. Dezember 2017 außer Kraft. § 8 Abs. 2a, § 23, § 23h Abs. 1, 2 und 3 sowie die Anhänge I, II und IV treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 in Kraft. § 23 Abs. 2 und § 23h Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 außer Kraft.
 (13) Die Anhänge I.1.b., I.2., IV.1., V.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 167/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 31. Dezember 2020 außer Kraft.
+(14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 30. Juni 2021 außer Kraft.
 (15) § 19 Abs. 1 Z 5, § 21 Abs. 6, § 23a Abs. 1, § 23d Abs. 1 Z 2, § 23e Abs. 2 und 5 sowie Abs. 6 Z 1 und die Anhänge I.1.b. und IV.1. treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 215/2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40223371","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40231013","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -673,6 +675,7 @@ Clonitazen
 Cocain
 Codein-N-oxid
 Codoxim
+Crotonylfentanyl
 Desomorphin
 Dextromoramid
 Diacetylmorphin, Heroin
@@ -764,6 +767,7 @@ Thiofentanyl
 Tilidin
 Trimeperidin
 U-47700
+Valerylfentanyl
 **I.1.c. Weiters:**
 die Isomere der unter I.1.b. angeführten Suchtgifte die Ester, Äther und Molekülverbindungen der unter I.1.b. angeführten Suchtgifte
 die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Salze der Isomere
@@ -823,22 +827,27 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40223372","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"Anl. 4","id":"NOR40231018","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 AB-CHMINACA
+AB-FUBINACA
 AB-PINACA
 ADB-FUBINACA
 AM-2201
 Amphetamin
+4-CMC, 4-Chloromethcathinon, Clephedron
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 Ethylon
 Ethylphenidat
+5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA
 5F-APINACA, 5F-AKB-48
 Fenetyllin
 4-Fluoroamphetamin, 4-FA
+4F-MDMB-BINACA
+5F-MDMB-PICA, 5F-MDMB-2201
 5F-MDMB-PINACA, 5F-ADB
 5F-PB-22
 FUB-AMB, MMB-FUBINACA, AMB-FUBINACA
@@ -857,11 +866,13 @@ Methoxetamin, MXE
 4-Methylethcathinon, 4-MEC
 Methylon, beta-keto-MDMA
 Methylphenidat
+N-Ethylhexedron
 N-Ethylnorpentylon, Ephylon
 Paramethyl-4-methylaminorex, 4,4‘-DMAR
 Pentedron
 Phencyclidin
 Phenmetrazin
+α-PHP
 α-Pyrrolidinovalerophenon, α-PVP
 Secobarbital
 UR-144
@@ -879,7 +890,7 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40215403","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
+<!-- {"label":"Anl. 5","id":"NOR40231019","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
 
 **Anhang V**
 **V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -893,6 +904,7 @@ DET
 DMA
 DMHP
 DMT
+DOC
 DOET
 Eticyclidin, PCE
 Etryptamin
