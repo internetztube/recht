@@ -26,7 +26,7 @@ hat grundsätzlich über eine Übermittlungsstelle zu erfolgen.
 - – die Bundesbesoldung sowie
 - – das Arbeitsmarktservice
 kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngemäß.
-(3) Die elektronische Übermittlung von Daten gemäß Absatz 1 hat an das Finanzamt oder den Krankenversicherungsträger der wirtschaftlich bedeutendsten Betriebsstätte (§ 81 EStG 1988) zu erfolgen. Die Bundesrechenzentrum GmbH ist dabei als Auftragsverarbeiter der Finanzämter und Krankenversicherungsträger tätig.
+(3) Die elektronische Übermittlung von Daten gemäß Absatz 1 hat an das für den zur Übermittlung Verpflichteten zuständige Finanzamt oder die Österreichische Gesundheitskasse zu erfolgen. Die Bundesrechenzentrum GmbH ist dabei als Auftragsverarbeiter der Finanzämter und der Österreichischen Gesundheitskasse tätig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40230714","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
