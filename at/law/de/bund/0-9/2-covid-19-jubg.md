@@ -44,12 +44,6 @@ language_status: "official"
 **Ausschluss von Konventionalstrafen**
 § 4. Soweit bei einem vor dem 1. April 2020 eingegangenen Vertragsverhältnis der Schuldner in Verzug gerät, weil er als Folge der COVID-19-Pandemie entweder in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist oder die Leistung wegen der Beschränkungen des Erwerbslebens nicht erbringen kann, ist er nicht verpflichtet, eine vereinbarte Konventionalstrafe im Sinn des § 1336 ABGB zu zahlen. Das gilt auch, wenn vereinbart wurde, dass die Konventionalstrafe unabhängig von einem Verschulden des Schuldners am Verzug zu entrichten ist.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40222509","since":"2020-04-01"} -->
-
-**Verlängerung von befristeten Wohnungsmietverträgen**
-§ 5. Ein dem Mietrechtsgesetz unterliegender, befristeter Wohnungsmietvertrag, der nach dem 30. März 2020 und vor dem 1. Juli 2020 abläuft, kann abweichend von § 29 MRG schriftlich bis zum Ablauf des 31. Dezember 2020 oder für einen kürzeren Zeitraum verlängert werden. Wird der Mietvertrag nach Ablauf dieses Verlängerungszeitraums weder vertraglich verlängert noch aufgelöst, so gilt § 29 Abs. 3 lit. b MRG.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40222510","since":"2020-04-05"} -->
 
@@ -73,12 +67,6 @@ language_status: "official"
 (5) Vor der Entscheidung nach Abs. 3 ist der Absonderungsgläubiger, Aussonderungsberechtigte oder Vertragspartner einzuvernehmen.
 (6) Ein Beschluss über die Verlängerung einer Frist ist in der Insolvenzdatei bekanntzumachen; er kann nicht angefochten werden.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40222512","since":"2020-04-05"} -->
-
-**Zustellungen in Insolvenzverfahren**
-§ 8. Solange die Fristen gemäß § 1 Abs. 1 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, unterbrochen sind, kann eine besondere Zustellung an Gläubiger unterbleiben; der wesentliche Inhalt des zuzustellenden Schriftstücks ist in der Insolvenzdatei bekanntzumachen; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen. § 75 Abs. 1 Z 1 IO ist nicht anzuwenden.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40229280","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
@@ -89,10 +77,10 @@ language_status: "official"
 (4) Während des in Abs. 1 genannten Zeitraums entfällt die an die Überschuldung anknüpfende Haftung gemäß § 84 Abs. 3 Z 6 AktG.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40222514","since":"2020-04-05"} -->
+<!-- {"label":"§ 10","id":"NOR40231657","since":"2021-01-01","amended_by":"BGBl. I Nr. 48/2021"} -->
 
 **Überbrückungskredite**
-§ 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID-19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
+§ 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40222515","since":"2020-04-05"} -->
@@ -111,14 +99,6 @@ language_status: "official"
 § 11a. (1) Die Zahlungsfristen nach § 141 Abs. 1 erster Satz und nach § 169 Abs. 1 Z 1 lit. a IO betragen jeweils drei Jahre.
 (2) Abs. 1 gilt für Anträge auf Abschluss eines Sanierungsplans, die bis 31. Dezember 2021 eingebracht werden.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40222516","since":"2020-04-05"} -->
-
-**IV. Hauptstück**
-**Grundbücherliche Rangordnung**
-**Verlängerung der Frist für die Ausnützung einer im Grundbuch angemerkten Rangordnung**
-§ 12. §§ 2 und 8 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, gelten auch für die Frist für ein Gesuch um Eintragung eines Rechtes oder einer Löschung, für die eine Rangordnung angemerkt worden ist (§§ 55 und 56 Abs. 1 GBG).
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40226682","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
 
@@ -127,26 +107,11 @@ language_status: "official"
 **Kredite nach dem Eigenkapitalersatz-Gesetz**
 § 13. Ein Kredit im Sinne des § 1 EKEG liegt nicht vor, wenn ein Geldkredit nach Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des 31. Jänner 2021 für nicht mehr als 120 Tage gewährt und zugezählt wird und für den die Gesellschaft weder ein Pfand noch eine vergleichbare Sicherheit aus ihrem Vermögen bestellt hat.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40222518","since":"2020-04-05"} -->
-
-**VI. Hauptstück**
-**Gebührenrecht**
-**Aussetzung von Gebührenerhöhungen**
-§ 14. Eine Erhöhung der in § 31a Gerichtsgebührengesetz (GGG), BGBl. Nr. 501/1984, genannten Gebühren und Beträge ist bis zum Ablauf des 31. Dezember 2020 auszusetzen. Erst wenn die von der Bundesanstalt Statistik Österreich veröffentlichte endgültige Indexzahl für den Monat Dezember 2020 oder für einen späteren Monat um mehr als 5 vH über der für März 2017 veröffentlichten Indexzahl liegt, hat eine Neufestsetzung um das Ausmaß der Steigerung stattzufinden, wobei die neuen Beträge ab dem der Veröffentlichung der endgültigen Indexzahl drittfolgenden Monatsersten gelten.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40222519","since":"2020-04-05"} -->
 
 **Gebührenfreiheit für bestimmte Unterhaltsvorschussentscheidungen**
 § 15. Abweichend von § 24 Unterhaltsvorschussgesetz 1985 (UVG), BGBl. Nr. 451/1985, ist für Entscheidungen über die Gewährung von Vorschüssen nach § 7 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, keine Pauschalgebühr zu entrichten. Soweit vor dem Inkrafttreten dieses Bundesgesetzes in einem Beschluss über die Bewilligung solcher Vorschüsse nach § 13 Abs. 1 Z 6 UVG bereits die Zahlungspflicht für eine Pauschalgebühr ausgesprochen wurde, tritt diese von Gesetzes wegen außer Kraft; bereits bezahlte Beträge sind insoweit zurückzuzahlen.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40222520","since":"2020-04-05"} -->
-
-**Gebührenfreiheit für bestimmte Pfandrechtseintragungen**
-§ 16. (1) Pfandrechtseintragungen zur Besicherung von Darlehen, die ausschließlich zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der COVID-19-Pandemie und den dadurch verursachten wirtschaftlichen Auswirkungen aufgenommen werden, sind von den Gerichtsgebühren befreit, sofern der Antrag, mit dem die Eintragung begehrt wird, noch vor dem 1. Juli 2020 bei Gericht eingelangt ist. Der Zusammenhang mit der COVID-19-Pandemie ist durch die Vorlage einer Besicherung der Austria Wirtschaftsservice GmbH (AWS) oder der Österreichischen Hotel- und Tourismusbank GmbH (ÖHT) oder auf sonst geeignete Weise zu bescheinigen.
-(2) Abs. 1 gilt auch für Pfandrechtseintragungen, die vor dem Inkrafttreten dieser Bestimmung beantragt wurden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40229281","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
