@@ -51,13 +51,15 @@ language_status: "official"
 (3) Das Bundesministerium für auswärtige Angelegenheiten leistet dem Zukunftsfonds technische und administrative Unterstützung und stellt das für die Durchführung der Aufgaben des Zukunftsfonds gemäß § 2 Z 1 erforderliche Personal zur Verfügung. Das Personal des Zukunftsfonds ist nach sachlichen und fachlichen Kriterien auszuwählen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40071127","since":"2005-12-20"} -->
+<!-- {"label":"§ 6","id":"NOR40197851","since":"2021-01-01","amended_by":"BGBl. I Nr. 141/2017"} -->
 
-§ 6. (1) Das Kuratorium ist das oberste Organ des Zukunftsfonds und besteht aus fünf Mitgliedern. Es setzt sich aus renommierten Persönlichkeiten zusammen, die über Erfahrungen im Aufgabenbereich des Zukunftsfonds gemäß dem I. Abschnitt verfügen.
+§ 6. (1) Das Kuratorium ist das oberste Organ des Zukunftsfonds und besteht aus sieben Mitgliedern. Es setzt sich aus renommierten Persönlichkeiten zusammen, die über Erfahrungen im Aufgabenbereich des Zukunftsfonds gemäß dem I. Abschnitt verfügen.
 (2) Als Mitglieder für die Dauer von jeweils fünf Jahren sind zu bestellen:
 - 1. zwei Mitglieder durch den Bundeskanzler,
-- 2. zwei Mitglieder durch die Bundesministerin für auswärtige Angelegenheiten.
-(3) Die nach Abs. 2 Z 1 und 2 bestellten Kuratoriumsmitglieder wählen mit Stimmenmehrheit als fünftes Mitglied einen Vorsitzenden aus einer Personenliste, die der Bundeskanzler erstellt.
+- 2. zwei Mitglieder durch die Bundesministerin für auswärtige Angelegenheiten,
+- 3. ein Mitglied durch den Bundesminister für Finanzen,
+- 4. ein Mitglied durch die Bundesministerin für Bildung.
+(3) Die nach Abs. 2 bestellten Kuratoriumsmitglieder wählen mit Stimmenmehrheit als siebentes Mitglied einen Vorsitzenden aus einer Personenliste, die der Bundeskanzler erstellt.
 (4) Die Mitglieder des Kuratoriums üben ihre Funktion ehrenamtlich aus, die zur Ausübung ihrer Funktion notwendigen Auslagen werden vom Zukunftsfonds ersetzt.
 (5) Die Wiederbestellung von Kuratoriumsmitgliedern nach Ablauf der Funktionsperiode ist zulässig. Bei Ausscheiden eines Kuratoriumsmitglieds vor Ablauf der Funktionsperiode wird dieses durch die Bestellung eines neuen Mitglieds für den Rest der Funktionsperiode unter sinngemäßer Anwendung der Abs. 1 bis 3 ersetzt.
 
@@ -163,7 +165,7 @@ language_status: "official"
 (2) § 3 Abs. 3 sowie das Zitat „§ 3 Abs. 3, § 4 Abs. 2“ in § 22 Z 1 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) treten mit 1. Jänner 2018 in Kraft. § 6 Abs. 1 bis 3 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) und § 22 Z 2a (Anm.: richtig wäre: § 22 Z 2a sowie das Zitat „und § 6 Abs. 2 Z 3“ in § 22 Z 1) treten mit 1. Jänner 2021 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40197854","since":"2018-01-01","amended_by":"BGBl. I Nr. 141/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40197855","since":"2021-01-01","amended_by":"BGBl. I Nr. 141/2017"} -->
 
 § 22. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 3 Abs. 3, § 4 Abs. 2 der Bundesminister für Finanzen,
