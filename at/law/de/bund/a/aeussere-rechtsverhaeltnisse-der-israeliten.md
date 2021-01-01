@@ -149,11 +149,17 @@ Ihre Termine richten sich nach dem jüdischen Kalender. Sie beginnen, wie auch d
 § 13. Die Religionsgesellschaft und die Kultusgemeinden haben Funktionsträger, einschließlich religiöser, die durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind oder durch ihr Verhalten die öffentliche Sicherheit, Ordnung, Gesundheit und Moral oder die Rechte und Freiheiten anderer nachhaltig gefährden, ihrer Funktionen zu entheben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40138611","since":"2012-05-24","amended_by":"BGBl. I Nr. 48/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40229430","since":"2021-01-01","amended_by":"BGBl. I Nr. 166/2020"} -->
 
 **Jährliche finanzielle Zuwendungen**
-§ 14. (1) Die Israelitische Religionsgesellschaft erhält fortlaufende jährliche Zuwendungen, die sich aus einem festen Betrag von jährlich 308.000,00 Euro und dem Ersatz der jeweiligen Bezüge von 23 Bediensteten der Kultusgemeinden zusammensetzen, wobei ein Durchschnittsbezug zugrunde gelegt wird. Als Durchschnittsbezug dieser Bediensteten wird der jeweilige Gehalt eines Bundesbeamten der Verwendungsgruppe A, Dienstklasse IV, Gehaltsstufe 4, zuzüglich Sonderzahlungen und Teuerungszuschläge angenommen.
+§ 14. (1) Die Republik Österreich erbringt der Israelitischen Religionsgesellschaft beginnend mit dem Jahr 2018 alljährlich folgende Leistungen:
+- a) einen Betrag von 369 600 Euro (Anm. 1),
+- b) den Gegenwert der jeweiligen Bezüge von 23 Bediensteten der Kultusgemeinden unter Zugrundelegung eines Durchschnittsbezuges; als solcher wird der jeweilige Gehalt eines Bundesbeamten der Verwendungsgruppe A, Dienstklasse IV, 4. Gehaltsstufe zuzüglich Sonderzahlungen und Teuerungszuschlägen angenommen.
 (2) Die fortlaufende jährliche Zuwendung ist alljährlich in vier gleichen Teilbeträgen bis längstens 31. Mai, 31. Juli, 30. September und 30. November flüssigzumachen.
+(3) Die Differenz der Zahlung der für die Jahre 2018 bis 2020 fälligen Teilbeträge zu den für diese Jahre bereits geleisteten Teilbeträgen ist innerhalb von zwei Monaten nach Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 166/2020, zu leisten.
+(4) Der Betrag gemäß Abs. 1 lit. a ist im Fall einer dauerhaften Geldwertminderung in der Höhe von 20 Prozent, falls erforderlich auch rückwirkend, anzupassen. Eine dauerhafte Wertminderung tritt im ersten von vier aufeinander folgenden Monaten ein, in denen jeweils eine Wertminderung von 20 Prozent überschritten worden ist. Zur Berechnung der Wertminderung ist der von der Statistik Austria verlautbarte Verbraucherindex von 1986 heranzuziehen. Die Anpassung ist vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der Israelitischen Religionsgesellschaft mit Verordnung kundzumachen.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 327/2023 ab 1.10.2022: 443 520 Euro)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40138612","since":"2012-05-24","amended_by":"BGBl. I Nr. 48/2012"} -->
