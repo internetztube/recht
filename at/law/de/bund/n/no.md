@@ -738,9 +738,9 @@ Kann eine Partei auch ein Handzeichen nicht beifügen, so muss das entgegenstehe
 (5) Der Notar hat die Parteien bei Errichtung des Notariatsakts auf das Nichtvorliegen einer ordnungsgemäßen Vollmacht hinzuweisen, sie über die damit verbundenen Rechtsfolgen zu belehren und dies im Akt ausdrücklich anzuführen.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR40221784","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 69b","id":"NOR40229274","since":"2021-01-01","amended_by":"BGBl. I Nr. 157/2020"} -->
 
-§ 69b. (1) Soweit dies gesetzlich vorgesehen ist, kann ein Notariatsakt nach Maßgabe der verfügbaren technischen Voraussetzungen auch elektronisch unter Nutzung einer elektronischen Kommunikationsmöglichkeit errichtet werden. Für die Errichtung gelten die Bestimmungen dieses Bundesgesetzes über die Aufnahme eines elektronisch errichteten Notariatsakts mit den sich aus Abs. 2 bis 4 ergebenden Abweichungen.
+§ 69b. (1) Ein Notariatsakt kann nach Maßgabe der verfügbaren technischen Voraussetzungen auch elektronisch unter Nutzung einer elektronischen Kommunikationsmöglichkeit errichtet werden. Für die Errichtung gelten die Bestimmungen dieses Bundesgesetzes über die Aufnahme eines elektronisch errichteten Notariatsakts mit den sich aus Abs. 2 bis 4 ergebenden Abweichungen.
 (2) Der Notar hat bei einer nicht physisch anwesenden Partei durch Sicherungsmaßnahmen dafür zu sorgen, dass die Feststellung und Prüfung der Identität der Partei unter Verwendung eines elektronischen Verfahrens auf sichere und zweifelsfreie Weise erfolgen, dies
 - 1. anhand eines amtlichen Lichtbildausweises (§ 36b Abs. 2 dritter Satz) im Rahmen eines videogestützten elektronischen Verfahrens oder
 - 2. durch ein gesetzlich vorgesehenes Verfahren, mit dem gesichert dieselbe Information wie mit der Vorlage eines amtlichen Lichtbildausweises zur Verfügung gestellt wird (elektronischer Ausweis).
@@ -834,7 +834,7 @@ die Fachprüfung für Übersetzer bestanden haben, sind auch berufen, die Richti
 (4) Die Eintragung in das Geschäftsregister und die Einlegung einer Urschrift in die Acten des Notars ist nicht erforderlich.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40221796","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 79","id":"NOR40229275","since":"2021-01-01","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **Beglaubigung von Unterschriften und Handzeichen sowie der Echtheit der Schrift**
 § 79. (1) Der Notar kann die Echtheit einer händischen Unterschrift (firmenmäßigen Zeichnung) oder eines Handzeichens auf einer Papierurkunde beziehungsweise die Echtheit einer elektronischen Signatur (firmenmäßigen Zeichnung) auf einer elektronisch errichteten Urkunde beurkunden, wenn die Partei
@@ -859,7 +859,7 @@ zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. I
 (6) Der Notar hat von dem Inhalte der Urkunde nur soweit Kenntnis zu nehmen, als dies für den Beurkundungsvermerk, für die Eintragung in das Beurkundungsregister und für die Vornahme der Beurteilung nach § 34 Abs. 1 notwendig ist. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Notar über die ihn nach § 34 treffenden Pflichten hinaus nicht verantwortlich.
 (7) Ist der Beteiligte blind oder des Lesens unkundig, so soll ihm vor der Beglaubigung der Unterschrift oder des Handzeichens die Urkunde vorgelesen werden.
 (8) Der Notar kann auch die Echtheit der Schrift der Partei beurkunden, wenn die Partei die Schrift vor dem Notar eigenhändig gesetzt oder als eigenhändig von ihr stammend anerkannt hat. Abs. 1 und 4 bis 7 gelten sinngemäß.
-(9) Abweichend von Abs. 1 Z 1 und 3 kann der Notar für den Fall, dass die Errichtung eines elektronischen Notariatsakts unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b) gesetzlich vorgesehen und im unmittelbaren Zusammenhang mit dem betreffenden Rechtsgeschäft auch die Beglaubigung der Echtheit einer händischen Unterschrift oder einer elektronischen Signatur erforderlich ist, unter sinngemäßer Anwendung des § 69b Abs. 2 und 3 auch die Echtheit der Unterschrift oder der elektronischen Signatur einer nicht physisch anwesenden Partei beurkunden. Der Notar muss dabei mit der Partei vor und während ihrer Unterschrifts- oder Signaturleistung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung ununterbrochen und solange verbunden sein, dass von ihm der Vorgang der Anbringung der händischen Unterschrift oder der elektronischen Signatur eindeutig und lückenlos mitverfolgt werden kann. Bei einer händischen Unterschrift hat die Partei dem elektronischen Abbild des von ihr unterfertigten Dokuments auch ihre elektronische Signatur beizufügen. Zusätzlich zu den sonstigen Voraussetzungen hat der Notar vor der Beglaubigung der Echtheit einer Unterschrift auch einen optischen Vergleich zwischen dem an ihn elektronisch übermittelten Dokument und der der Partei nach der Anbringung der Unterschrift vorliegenden Urkunde vorzunehmen. Der vom Notar anzubringende Beglaubigungsvermerk (Abs. 5) hat auch die Angabe zu enthalten, dass die Beglaubigung auf der Grundlage dieser Bestimmung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung zustande gekommen ist.
+(9) Abweichend von Abs. 1 Z 1 und 3 kann der Notar unter sinngemäßer Anwendung des § 69b Abs. 2 und 3 auch die Echtheit der Unterschrift oder der elektronischen Signatur einer nicht physisch anwesenden Partei beurkunden. Der Notar muss dabei mit der Partei vor und während ihrer Unterschrifts- oder Signaturleistung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung ununterbrochen und solange verbunden sein, dass von ihm der Vorgang der Anbringung der händischen Unterschrift oder der elektronischen Signatur eindeutig und lückenlos mitverfolgt werden kann. Bei einer händischen Unterschrift hat die Partei dem elektronischen Abbild des von ihr unterfertigten Dokuments auch ihre elektronische Signatur beizufügen. Zusätzlich zu den sonstigen Voraussetzungen hat der Notar vor der Beglaubigung der Echtheit einer Unterschrift auch einen optischen Vergleich zwischen dem an ihn elektronisch übermittelten Dokument und der der Partei nach der Anbringung der Unterschrift vorliegenden Urkunde vorzunehmen. Der vom Notar anzubringende Beglaubigungsvermerk (Abs. 5) hat auch die Angabe zu enthalten, dass die Beglaubigung auf der Grundlage dieser Bestimmung unter Nutzung einer elektronischen Kommunikationsmöglichkeit durch eine optische und akustische Zweiweg-Verbindung zustande gekommen ist.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40097906","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
@@ -1030,10 +1030,10 @@ zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. I
 (2) Auf Verlangen der Partei kann eine Beurkundung in Form eines Vermerkes (§ 76 Abs. 1 lit. a bis e, j und k) zusätzlich auch in einer fremden Sprache erfolgen, sofern der Notar oder sein Substitut die sprachliche Richtigkeit gewährleisten kann.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40222719","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 90a","id":"NOR40229276","since":"2021-01-01","amended_by":"BGBl. I Nr. 157/2020"} -->
 
-**Besondere Maßnahmen aufgrund von COVID-19**
-§ 90a. Bedarf ein Rechtsgeschäft, eine Erklärung oder eine rechtserhebliche Tatsache zur Wirksamkeit der Form eines Notariatsakts oder einer sonstigen öffentlichen oder öffentlich beglaubigten Urkunde, so können zur Verhinderung der Verbreitung von COVID-19 die für die Errichtung der Urkunde erforderlichen notariellen Amtshandlungen unter sinngemäßer Anwendung von § 69b Abs. 2 und 3 sowie § 79 Abs. 9 auch unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b) vorgenommen werden.
+**Nutzung einer elektronischen Kommunikationsmöglichkeit**
+§ 90a. Über die in § 79 Abs. 9 geregelten Fälle hinaus können die Notare auch die weiteren nach den Bestimmungen dieses Abschnitts zu besorgenden notariellen Amtshandlungen unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b) vornehmen, dies in sinngemäßer Anwendung von § 69b Abs. 2 und 3.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40097921","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
