@@ -476,6 +476,7 @@ Anm. 1: Z 34 der Novelle BGBl. II Nr. 630/2020 lautet: „§ 22 Abs. 1 lautet: �
 - 4. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1,
 - 5. die Richtlinie (EU) 2015/1513 zur Änderung der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 239 vom 15.09.2015 S. 1,
 - 6. die Richtlinie (EU) 2015/652 zur Festlegung von Berechnungsverfahren und Berichterstattungspflichten gemäß der Richtlinie 98/70 über die Qualität von Otto- und Dieselkraftstoffen, ABl. Nr. L 107 vom 25.04.2015 S. 26,
+- 7. die Richtlinie (EU) 2018/2001, Artikel 26, zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82,
 umgesetzt.
 
 ## § 25
@@ -682,42 +683,43 @@ Die Spezifikationen werden nach Vorliegen einer europäischen Standardisierung a
 <!-- {"label":"Anl. 8","id":"NOR40229798","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIII**
-**Kraftstoffspezifikationen für Superethanol E 85 gemäß ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 1. Mai 2014**
+**Kraftstoffspezifikationen für Superethanol E 85 gemäß ÖNORM EN 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 1. Dezember 2018**
 Tabelle 1 – Anforderungen für Superethanol E 85
 | Eigenschaft1 | Einheit | Grenzwerte | Grenzwerte |
 | min. | max. |
-| Dichte (bei 15°C) | kg/m3 | 760,0 | 800,0 |
+| Dichte (bei 15°C) | kg/m3 | 755,0 | 800,0 |
 | Oxidationsstabilität | min | 360 | – |
 | Abdampfrückstand (gewaschen) | mg/100ml | – | 5 |
-| Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse 1 |
+| Korrosionswirkung auf Kupfer (3h bei 50°C) | Klassifizierung | Klasse 1 | Klasse 1 |
 | Gesamtsäurezahl (angegeben als Essigsäure) | %(m/m) | – | 0,005 |
 | elektrische Leitfähigkeit | µS/cm | – | 1,5 |
 | Methanolgehalt | % (V/V) | – | 1,0 |
 | Höhere gesättigte Monoalkohole (C3-C5) | % (V/V) | – | 6,0 |
-| Ether (5 oder mehr C-Atome) | % (V/V) | – | 11,0 |
-| Wassergehalt | % (m/m) | - | 0,400 |
-| Anorganisches Chlor | mg/kg | – | 1,2 |
-| Kupferc | mg/kg | – | 0,10 |
-| Phosphorc | mg/l | – | 0,15 |
-| Schwefelc | mg/kg | – | 10,0 |
-| Sulfat | mg/kg | – | 4,0 |
+| Aussehen2 | klar und farblos |
+| Wassergehalt | % (m/m) | – | 0,400 |
+| Gehalt an anorganischem Chlorid | mg/kg | – | 1,2 |
+| Phosphorgehaltc | mg/l | – | 0,15 |
+| Schwefelgehaltc | mg/kg | – | 10,0 |
+| Sulfatgehalt | mg/kg | – | 2,6 |
 (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 630/2020)
 ________________________
-1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
+1 Die Prüfverfahren sind die in ÖNORM EN 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“, ausgegeben am 1. Dezember 2018 genannten Verfahren.
+2 Auf Umgebungstemperatur oder bei 15°C, je nachdem welcher Wert höher ist, und vor einer möglichen Einfärbung zu bestimmen.
 
 ## Anl. 8a
 <!-- {"label":"Anl. 8a","id":"NOR40229799","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIa**
-**Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016;**
+**Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 15. Oktober 2019**
 **Anforderungen für Paraffinische Dieselkraftstoffe**
-| Eigenschaft1 | Einheit | Grenzwerte Klasse A Min | Grenzwerte Klasse A Max | Grenzwerte Klasse B Min | Grenzwerte Klasse B Max |
+| Eigenschaft1 | Einheit | Grenzwerte Klasse A | Grenzwerte Klasse A | Grenzwerte Klasse B | Grenzwerte Klasse B |
+| Min | Max | Min | Max |
 | Cetanzahl | 70,0 | – | 51,0 | – |
 | Dichte bei 15°C | kg/m3 | 765,0 | 800,0 | 780,0 | 810,0 |
 | Flammpunkt | °C | über 55,0 | – | über 55,0 | – |
 | Viskosität bei 40°C | mm2/s | 2,000 | 4,500 | 2,000 | 4,500 |
 | Destillation |
-| %(V/V)aufgefangen bei 250° C | %(V/V) | 65 | 65 |
+| %(V/V)aufgefangen bei 250° C | %(V/V) | ≤65 | ≤65 |
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 | 360 |
 | Schmierfähigkeit, korrigierter „Durchmesser der Verschleißkalotte“ (en:wear scar diameter)(WSD1,4) bei 60°C | µm | – | 460 | – | 460 |
@@ -727,13 +729,13 @@ ________________________
 | Schwefelgehalt | mg/kg | – | 5,0 | – | 5,0 |
 | Koksrückstand (von 10% Destillationsrückstand) | %(m/m) | – | 0,30 | – | 0,30 |
 | Aschegehalt | %(m/m) | – | 0,010 | – | 0,010 |
-| Wassergehalt | mg/kg | – | 200 | – | 200 |
+| Wassergehalt | % (m/m) | – | 0,02 | – | 0,02 |
 | Gesamtverschmutzung | mg/kg | – | 24 | – | 24 |
 | Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse1 | Klasse 1 | Klasse 1 |
-| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,05 | 25 – |
+| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,04 | 25 – |
 ___________________________
-1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
-2 FAME muss die Anforderungen der EN 14214 erfüllen
+1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 15. Oktober 2019 genannten Verfahren
+2 FAME muss die Anforderungen der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 15. Juli 2019, erfüllen“.
 3 Der Gesamtaromatengehalt beinhaltet polycyclische aromatische Kohlenwasserstoffe. Entspricht das Produkt dem in der Tabelle angegebenen Grenzwert, entspricht es auch dem derzeit gesetzlich festgelegten Grenzwert für den Gehalt an polycyclischen aromatischen Kohlenwasserstoffen
 4 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
 (Anm.: Fußnote 5 aufgehoben durch BGBl. II Nr. 630/2020)
@@ -742,8 +744,8 @@ ___________________________
 <!-- {"label":"Anl. 8b","id":"NOR40229800","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIb**
-**Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 1. Jänner 2017**
-**Allgemein anwendbare Anforderungen für Dieselkraftstoff B10**
+**Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B 10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 15. Mai 2019**
+**Allgemein anwendbare Anforderungen für Dieselkraftstoff B 10**
 | Eigenschaft6 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 | Cetanzahl | 51,0 | – |
 | Cetanindex | 46,0 | – |
@@ -754,7 +756,7 @@ ___________________________
 | Flammpunkt | °C | 55,0 | – |
 | Koksrückstand (von 10% Destillationsrückstand) | %(m/m) | – | 0,30 |
 | Aschegehalt | %(m/m) | – | 0,010 |
-| Wassergehalt | mg/kg | – | 200 |
+| Wassergehalt | % (m/m) | – | 0,020 |
 | Gesamtverschmutzung | mg/kg | – | 24 |
 | Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse 1 |
 | Fettsäure-Metylester-Gehalt (FAME-Gehalt)8 | % (V/V) | – | 10,0 |
@@ -762,7 +764,7 @@ ___________________________
 | Schmierfähigkeit, korrigierter „Durchmesser der Verschleißkalotte“ (en:wear scar diameter)(WSD1,4) bei 60°C | µm | – | 460 |
 | Viskosität bei 40°C | mm2/s | 2,000 | 4,500 |
 | Destillation10 |
-| %(V/V)aufgefangen bei 250°C11 | %(V/V) | 65 |
+| %(V/V)aufgefangen bei 250°C11 | %(V/V) | ≤65 |
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 |
 __________________________
@@ -771,14 +773,14 @@ __________________________
 8 FAME muss die Anforderungen der EN 14214 erfüllen
 9 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
 10 Für die Berechnung des Cetanindex werden außerdem die Gewinnungspunkte für 10% (V/V), 50% (V/V) und 90% (V/V) benötigt
-11 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
+11 Die Destillationsgrenzen bei 250°C und 350°C gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
 ## Anl. 8c
 <!-- {"label":"Anl. 8c","id":"NOR40229801","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIc**
-**Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) ― Anforderungen und Prüfverfahren“ vom 1. März 2016**
-**Allgemein anwendbare Anforderungen für Kraftstoff mit hohemFAME-Gehalt (B20)**
+**Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) ― Anforderungen und Prüfverfahren“ vom 15. Mai 2019**
+**Allgemein anwendbare Anforderungen für Kraftstoff mit hohem FAME-Gehalt (B 20)**
 | Eigenschaft12 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 | Fettsäuremetylester-Gehalt (FAME)13 | % (V/V) | 14,0 | 20,0 |
 | Cetanzahl | 51,0 | – |
@@ -796,7 +798,7 @@ __________________________
 | % (V/V) aufgefangen bei 250°C | %(V/V) | ≤65 |
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 |
-**Allgemein anwendbare Anforderungen für Kraftstoff mit hohemFAME-Gehalt (B30)**
+**Allgemein anwendbare Anforderungen für Kraftstoff mit hohem FAME-Gehalt (B 30)**
 | Eigenschaft17 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 | Fettsäuremetylester-Gehalt (FAME)18 | % (V/V) | 24,0 | 30,0 |
 | Cetanzahl | 51,0 | – |
@@ -815,16 +817,16 @@ __________________________
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 | 95%(V/V)aufgefangen bei | °C | 360 |
 _________________________
-12 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) – Anforderungen und Prüfverfahren vom 1. März 2016 genannten Verfahren
-13 FAME muss die Anforderungen der EN 14214 erfüllen
-14 Für die Anwendung dieser Europäischen Norm sind polycyclische aromatische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
-15 Für Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
+12 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) – Anforderungen und Prüfverfahren“ vom 15. Mai 2019 genannten Verfahren
+13 FAME muss die Anforderungen der ÖNORM EN 14214 vom 15. Juli 2019 erfüllen
+(Anm.: Fußnote 14 aufgehoben durch BGBl. II Nr. 630/2020)
+15 Wenn die Probe nicht innerhalb von 30 min filtriert wird, muss das Ergebnis als Nichteinhaltung der Spezifikation angegeben werden
 16 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
-17 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) – Anforderungen und Prüfverfahren vom 1. März 2016 genannten Verfahren
-18 FAME muss die Anforderungen der EN 14214 erfüllen
-19 Für die Anwendung dieser Europäischen Norm sind polycyclische aromatische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
-20 Für Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
-21 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
+17 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) – Anforderungen und Prüfverfahren“ vom 15. Mai 2019 genannten Verfahren
+18 FAME muss die Anforderungen der ÖNORM EN 14214 vom 15. Juli 2019 erfüllen
+(Anm.: Fußnote 19 aufgehoben durch BGBl. II Nr. 630/2020)
+20 Wenn die Probe nicht innerhalb von 30 min filtriert wird, muss das Ergebnis als Nichteinhaltung der Spezifikation angegeben werden
+21 Die Destillationsgrenzen bei 250°C und 350°C gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40229791","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
