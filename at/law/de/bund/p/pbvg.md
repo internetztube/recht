@@ -240,10 +240,10 @@ beschäftigt sind.
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Mitglieder des Personalvertretungsorgans mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12111789","since":"1996-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40229120","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Aktives Wahlrecht**
-§ 25. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tag der Wahlausschreibung das 18. Lebensjahr vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind.
+§ 25. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tag der Wahlausschreibung das 16. Lebensjahr vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind.
 (2) Werden in einem Unternehmen mehrere Organe gemäß § 9 Abs. 1 Z 2 bis 4 gewählt, so ist für die Wahlberechtigung für die Wahl des Vertrauenspersonenausschusses (Personalausschusses, Zentralausschusses) erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung und am Tag der Wahl im jeweiligen Betrieb (Wirkungsbereich des Personalausschusses, Unternehmen) beschäftigt ist.
 
 ## § 26
@@ -855,7 +855,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40191747","since":"2017-03-30","amended_by":"BGBl. I Nr. 35/2017"} -->
+<!-- {"label":"§ 81","id":"NOR40229121","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Inkrafttreten**
 § 81. (1) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft.
@@ -872,6 +872,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (12) §§ 26 Abs. 1, 42 Abs. 1, 43 Abs. 4, 54 Abs. 4 und 57 Abs. 4 erster Satz sowie Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2010 treten mit 1. Jänner 2011 in Kraft.
 (13) Die §§ 30 und 41 Abs. 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft.
 (14) Die §§ 33 Abs. 1 erster Satz, 50 Abs. 2 erster Satz, 52 Abs. 5 erster Satz und 68 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2017 treten mit 1. Jänner 2017 in Kraft und gelten für Personalvertretungsorgane, deren Konstituierung nach dem 31. Dezember 2016 erfolgt.
+(15) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12112270","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
