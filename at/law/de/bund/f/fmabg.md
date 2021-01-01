@@ -408,7 +408,7 @@ berechtigt und verpflichtet.
 (2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40222247","since":"2020-04-05"} -->
+<!-- {"label":"§ 22","id":"NOR40222249","since":"2021-01-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Verfahrensbestimmungen**
 § 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 und Abs. 11 nichts anderes ergibt, anzuwenden. An die Stelle der Behörde in § 53 Abs. 1 erster Satz VStG und § 53a erster Satz VStG tritt die gemäß dem VVG zuständige Vollstreckungsbehörde.
@@ -432,11 +432,6 @@ berechtigt und verpflichtet.
 (10) Ein Erschwerungsgrund für die Zumessung der Strafe ist es, wenn mehrere Verwaltungsübertretungen derselben oder verschiedener Art begangen worden sind.
 (11) Für die Vollstreckung eines Bescheides nach den in § 2 genannten Bundesgesetzen tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro, sofern in diesen Gesetzen nichts anderes bestimmt ist.
 (12) Die FMA hat dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank Beobachtungen grundsätzlicher Art oder besonderer Bedeutung in ihren Aufsichtsbereichen mitzuteilen. Darüber hinaus hat sie der Oesterreichischen Nationalbank jene Bescheide zu übermitteln, deren Kenntnis zur Erfüllung der gesetzlichen Aufgaben der Oesterreichischen Nationalbank erforderlich ist.
-(13) Soweit in den in § 2 Abs. 1 bis 4 genannten Gesetzen oder in einer aufgrund der genannten Gesetze erlassenen Verordnung Fristen für
-- 1. Anzeige-, Melde-, Vorlage- und sonstige Einbringungspflichten,
-- 2. Veröffentlichungen oder
-- 3. sonstige Informationspflichten
-geregelt sind, können diese auf begründeten Antrag durch die FMA verlängert werden. Soweit es dem Antragsteller zumutbar ist, ist der Antrag im Wege des elektronischen Verkehrs zu stellen. Sofern dies im Interesse der Finanzmarktstabilität oder der Verwaltungsökonomie zweckmäßig ist, kann die FMA auch ohne Antrag durch Verordnung bestimmte Fristen verlängern und nähere Bestimmungen zur Antragstellung vorsehen. Soweit in Unionsrechtsakten, für die die FMA gemäß den in § 2 Abs. 1 bis 4 genannten Gesetzen die zuständige Behörde ist, Fristen im Sinne des ersten Satzes geregelt sind, kann die FMA diese Fristen unter denselben Bedingungen durch Verordnung verlängern.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40195831","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
