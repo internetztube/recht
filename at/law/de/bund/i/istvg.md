@@ -55,46 +55,45 @@ language_status: "official"
 (4) Ändert sich der Steuerbetrag für eine erbrachte Leistung nach erfolgter Antragstellung oder kommt hervor, dass auf andere Weise Umsatzsteuer zu Unrecht vergütet wurde, so ist der zu Unrecht vergütete Betrag zurückzuzahlen oder auf den Umsatzsteuerbetrag des Vergütungszeitraums anzurechnen, in dem die zuständige Behörde davon Kenntnis erhalten hat. Ein allenfalls verbleibender Restbetrag ist auf geltend gemachte Umsatzsteuerbeträge späterer Vergütungszeiträume anzurechnen. Die Rückzahlung oder Anrechnung hat zu unterbleiben, wenn seit Ablauf des Kalenderjahres, in dem die Umsatzsteuer zu Unrecht vergütet wurde, ein Zeitraum von mehr als zehn Jahren verstrichen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40043740","since":"2003-08-21"} -->
+<!-- {"label":"§ 6","id":"NOR40230808","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-§ 6. (1) Zuständige Behörde im Sinne dieses Bundesgesetzes ist der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter. Die Zuständigkeit erstreckt sich ungeachtet der Bestimmungen des Bundesministeriengesetzes auf alle Angelegenheiten der ausländischen Vertretungsbehörden in Österreich und ihrer Funktionäre zur Vergütung von Umsatzsteuer. Dabei ist die zuständige Behörde berechtigt, mit den Vergütungsberechtigten unmittelbar zu verkehren.
-(2) Bei Meinungsverschiedenheiten zwischen einem Vergütungsberechtigten und der zuständigen Behörde kann die Vermittlung des Bundesministeriums für auswärtige Angelegenheiten in Anspruch genommen werden.
+**Elektrizitäts- und Erdgasabgabe**
+§ 6. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe und der Erdgasabgabe.
+(2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe und der Erdgasabgabe:
+- 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 360 Euro pro Kalenderjahr nicht übersteigen.
+- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe oder der Erdgasabgabe beantragt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043741","since":"2002-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40230809","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-§ 7. Das Bundesministerium für auswärtige Angelegenheiten ist verpflichtet, der zuständigen Behörde die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten wird ermächtigt, die Übermittlung der Daten sowie Durchführungsbestimmungen mit Verordnung näher zu regeln.
+**Zuständige Behörde**
+§ 7. Zuständige Behörde im Sinne dieses Bundesgesetzes ist das Finanzamt für Großbetriebe. Die Zuständigkeit erstreckt sich ungeachtet der Bestimmungen des Bundesministeriengesetzes auf alle Angelegenheiten der ausländischen Vertretungsbehörden in Österreich und ihrer Funktionäre zur Vergütung von Umsatzsteuer. Dabei ist die zuständige Behörde berechtigt, mit den Vergütungsberechtigten unmittelbar zu verkehren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40043742","since":"2003-08-21"} -->
+<!-- {"label":"§ 8","id":"NOR40230810","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-§ 8. Die Umsatzsteuervergütung nach diesem Bundesgesetz ist eine Vergütung im Sinne des § 2 BAO.
+**Verarbeitung und Austausch von Daten und Informationen**
+§ 8. (1) Im Zusammenhang mit diesem Bundesgesetz sind der Bundesminister für europäische und internationale Angelegenheiten und die zuständige Behörde ermächtigt, Informationen und personenbezogene Daten im dafür erforderlichen Ausmaß zu verarbeiten und untereinander auszutauschen.
+(2) Der Bundesminister für europäische und internationale Angelegenheiten ist verpflichtet, der zuständigen Behörde die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40043743","since":"2003-08-21"} -->
+<!-- {"label":"§ 9","id":"NOR40230811","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-§ 9. (1) Verweisungen auf das Bundesgesetz vom 19. Mai 1976 über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder (BGBl. Nr. 257/1976, zuletzt geändert durch BGBl. I Nr. 59/2001) beziehen sich für Zeiträume ab dem 1. Jänner 2004 auf dieses Bundesgesetz.
-(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+**Verordnungsermächtigung**
+§ 9. Der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten wird ermächtigt, die Übermittlung der Daten sowie Durchführungsbestimmungen mit Verordnung näher zu regeln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40062062","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40230812","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-**Elektrizitätsabgabe**
-§ 10. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe.
-(2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe:
-- 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 180 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe beantragt.
-- 3. Der in Z 1 genannte Betrag verdoppelt sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Erdgasabgabe in Anspruch nehmen.
+**Anwendungsbereich der Bundesabgabenordnung**
+§ 10. Die Vergütung nach diesem Bundesgesetz ist eine Vergütung im Sinne des § 2 BAO.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40062063","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40230813","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
-**Erdgasabgabe**
-§ 11. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Erdgasabgabe.
-(2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Erdgasabgabe:
-- 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 180 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Erdgasabgabe beantragt.
-- 3. Der in Z 1 genannte Betrag verdoppelt sich bei Vergütungsberechtigten, die für das betreffende Kalenderjahr keine Vergütung von Elektrizitätsabgabe in Anspruch nehmen.
+**Verweisungen**
+§ 11. (1) Verweisungen auf das Bundesgesetz vom 19. Mai 1976 über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder (BGBl. Nr. 257/1976, zuletzt geändert durch BGBl. I Nr. 59/2001) beziehen sich für Zeiträume ab dem 1. Jänner 2004 auf dieses Bundesgesetz.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40043746","since":"2003-08-21"} -->
@@ -110,7 +109,7 @@ language_status: "official"
 (4) § 2 Abs. 4, § 3, § 10 Abs. 2 und § 11 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004, sind erstmalig auf Vergütungszeiträume ab dem 1. Jänner 2005 anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40043748","since":"2003-08-21"} -->
+<!-- {"label":"§ 14","id":"NOR40230816","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 14. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-(2) Mit der Vollziehung des § 1 Abs. 3 und des § 7 ist auch der Bundesminister für auswärtige Angelegenheiten, und mit der Vollziehung des § 2 Abs. 1 ist auch soweit es sich um zivilrechtliche Bestimmungen handelt der Bundesminister für Justiz betraut.
+(2) Mit der Vollziehung des § 1 Abs. 3, des § 8 und des § 9 ist auch der Bundesminister für europäische und internationale Angelegenheiten, und mit der Vollziehung des § 2 Abs. 1 ist auch – soweit es sich um zivilrechtliche Bestimmungen handelt – der Bundesminister für Justiz betraut.
