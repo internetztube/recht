@@ -31,7 +31,7 @@ language_status: "official"
 Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198618","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40228841","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -186,8 +186,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
   - 110.02 Zweite Verlängerung der Probezeit bis (TT.MM.JJJJ)
   - 110.03 Dritte Verlängerung der Probezeit bis (TT.MM.JJJJ)
 - 111 Berechtigung zum Lenken von Krafträdern gemäß § 2 Abs. 1 Z 5 lit. c FSG
-- 112 Berufskraftfahrer gemäß § 15 Abs. 1 Z 2 Betriebsordnung für den nichtlinienmäßigen Personenverkehr – BO 1994; BGBl. Nr. 951/1993 idF BGBl. Nr. 1028/1994.
-- 113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
+(Anm.: Z 112 und 113 aufgehoben durch BGBl. II Nr. 570/2020)
 - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
 - 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16 kW/kg mit einer Lenkberechtigung für die Klasse A2
 - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
@@ -220,7 +219,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 § 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40216788","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40228842","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klasse AM und D(DE) durch theoretische Unterweisung von mindestens einer Stunde und praktischen Übungen von mindestens vier Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln; die Gesamtdauer der Unterweisung in lebensrettenden Sofortmaßnahmen darf jedoch sechs Stunden nicht unterschreiten. Sie hat folgende Sachgebiete zu umfassen:
@@ -235,14 +234,15 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 2. eine nachvollziehbare Dokumentation, dass das Programm vollständig durchgearbeitet wurde und
 - 3. die positive Absolvierung eines Abschlusstests.
 (2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle, bei der die Unterweisung vorgenommen wurde, folgender Institutionen zu führen:
-- 1. des Österreichischen Roten Kreuzes,
-- 2. des Arbeiter-Samariter-Bundes Österreichs,
+- 1. des Roten Kreuzes,
+- 2. des Arbeiter-Samariter-Bundes,
 - 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
 - 4. einer Ärztekammer,
 - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
-- 6. der Johanniter-Unfall-Hilfe in Österreich,
+- 6. der Johanniter-Unfall-Hilfe,
 (Anm.: Z 7 aufgehoben durch Z 3, BGBl. II Nr. 227/2019)
 - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter – SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
+Es sind die Bescheinigungen von in EWR-Staaten niedergelassenen Einrichtungen der genannten Institutionen anzuerkennen, die am Ort ihrer Niederlassung jeweils befugt sind, Unterweisungen in lebensrettenden Sofortmaßnahmen bei einem Verkehrsunfall abzuhalten, wobei bei den in Z 1, 2, 3 und 6 genannten Institutionen die Befugnis zur Durchführung von Unterweisungen in lebensrettenden Sofortmaßnahmen bei einem Verkehrsunfall gemäß Abs. 1 vermutet wird. Bei den in Z 4, 5 und 8 genannten Fällen ist die Bescheinigung über die Absolvierung der Unterweisung in lebensrettenden Sofortmaßnahmen gemeinsam mit einem Nachweis der Befugnis zur Durchführung dieser Unterweisungen der jeweiligen Institution vorzulegen, widrigenfalls eine Anerkennung der Bestätigung zu versagen ist. Der Nachweis der Befugnis hat den Namen und die Kontaktdaten der Institution zu enthalten sowie die rechtliche Grundlage zu nennen, aufgrund der diese Institution tätig wird.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
 - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
 - 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
@@ -282,10 +282,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Über die praktische Ausbildung sind Aufzeichnungen unter sinngemäßer Anwendung des § 64b Abs. 8 bis 8b KDV 1967 zu führen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216790","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40228843","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
 
 **Berechtigung zum Lenken von Krafträdern mit einer Lenkberechtigung für die Klasse B**
-§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Unterrichtseinheiten praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Dabei können einige dieser Unterrichtseinheiten auch auf Krafträdern mit höheren technischen Werten absolviert werden, zumindest eine Unterrichtseinheit hat jedoch auf einem Kraftrad mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW zu erfolgen. Einem Bewerber um eine Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c FSG der im Rahmen einer Ausbildung zum Erwerb der Lenkberechtigung für die Klassen A2 oder A praktische Unterrichtseinheiten absolviert hat, sind diese Ausbildungsteile anzurechnen, wenn die letzte absolvierte Unterrichtseinheit nicht länger als 18 Monate zurückliegt. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden. Die gesamte Ausbildung in der Dauer von sechs Unterrichtseinheiten darf an einem Tag durchgeführt werden.
+§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Unterrichtseinheiten praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Dabei können einige dieser Unterrichtseinheiten auch auf Krafträdern mit höheren technischen Werten absolviert werden, zumindest eine Unterrichtseinheit hat jedoch auf einem Kraftrad mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW zu erfolgen. Einem Bewerber um eine Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c FSG der im Rahmen einer Ausbildung zum Erwerb der Lenkberechtigung für die Klassen A2 oder A praktische Unterrichtseinheiten absolviert hat, sind diese Ausbildungsteile anzurechnen, wenn die letzte absolvierte Unterrichtseinheit nicht länger als 18 Monate zurückliegt. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers für die Klasse A durchgeführt werden. Die gesamte Ausbildung in der Dauer von sechs Unterrichtseinheiten darf an einem Tag durchgeführt werden.
 (2) Die praktischen Fahrübungen müssen insbesondere folgende Übungen beinhalten:
 - 1. aus dem Stand mit dem Motorrad eine enge Rechtskurve fahren;
 - 2. einen etwa acht Schritte durchmessenden Kreis fahren, wobei richtige Blickführung und gleichmäßiges Gasgeben Voraussetzung sind;
@@ -329,11 +329,11 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40223503","since":"2020-07-01","amended_by":"BGBl. II Nr. 237/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40228844","since":"2021-01-01","amended_by":"BGBl. II Nr. 570/2020"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, Montenegro, San Marino, Schweiz, Serbien;
+- 1. für alle Klassen: Andorra, Gibraltar, Guernsey, Insel Man, Japan, Jersey, Monaco, Montenegro, San Marino, Schweiz, Serbien; Vereinigtes Königreich Großbritannien und Nordirland,
 - 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Neuseeland, Nordmazedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
