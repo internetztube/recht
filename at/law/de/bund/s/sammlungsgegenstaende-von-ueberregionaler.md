@@ -21,9 +21,9 @@ language_status: "official"
 - 3. Das Medieninteresse ist nicht bloß der betreffenden Region zuzuordnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190904","since":"2017-01-26"} -->
+<!-- {"label":"§ 2","id":"NOR40230680","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 2. Das Finanzamt Wien 1/23 hat zur sachverständigen Beurteilung des Vorliegens der Voraussetzungen gemäß § 1 die in Angelegenheiten der Bundesmuseen zuständige Bundesministerin oder den dafür zuständigen Bundesminister beizuziehen.
+§ 2. Das Finanzamt Österreich hat zur sachverständigen Beurteilung des Vorliegens der Voraussetzungen gemäß § 1 die in Angelegenheiten der Bundesmuseen zuständige Bundesministerin oder den dafür zuständigen Bundesminister beizuziehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40230681","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->

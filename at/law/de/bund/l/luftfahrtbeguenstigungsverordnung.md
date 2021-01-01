@@ -25,13 +25,13 @@ language_status: "official"
 - 6. „Betankungsschein“ (§ 2 Abs. 3) die Bewilligung zur steuerfreien Verwendung von Luftfahrtbetriebsstoffen nach § 12 Abs. 1 Z 1 MinStG für nach § 4 Abs. 1 Z 1 MinStG begünstigte Luftfahrzeuge.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40194486","since":"2017-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40228981","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Bewilligungsarten**
 § 2. (1) Die unversteuerte Abgabe von Luftfahrtbetriebsstoffen setzt einen Freischein Luftfahrt für das nach § 4 Abs. 1 Z 1 MinStG begünstigte Luftfahrtunternehmen samt gültigem Betankungsschein für das Luftfahrzeug voraus, in das die Luftfahrtbetriebsstoffe nach § 15 Abs. 3 MinStG abgegeben werden und von dem sie verwendet werden.
 (2)
 - 1. Globaler Freischein: Mit einem globalen Freischein wird einem Luftfahrtunternehmen mit Fluglinienverkehr die steuerfreie Verwendung von Luftfahrtbetriebsstoffen bewilligt. Dieser Freischein umfasst alle Luftfahrzeuge, die im Fluglinienverkehr vom Freischeininhaber eingesetzt werden. Der Einsatz im Fluglinienverkehr muss grundsätzlich auf sämtliche von ihm eingesetzten Luftfahrzeuge zutreffen.
-- 2. Eingeschränkter Freischein: Mit einem eingeschränkten Freischein wird einem Luftfahrtunternehmen die steuerfreie Verwendung von Luftfahrtbetriebsstoffen im Bedarfsflugverkehr bewilligt. Die Bewilligung umfasst nur jene Luftfahrzeuge, deren ausschließliche Nutzung in der gewerbsmäßigen Luftfahrt nachgewiesen oder glaubhaft gemacht werden kann. Das Zollamt kann in berücksichtigungswürdigen Einzelfällen Ausnahmen von der ausschließlichen gewerbsmäßigen Nutzung gewähren, wenn durch die Ausnahme Steuerbelange nicht beeinträchtigt werden, insbesondere die bestimmungsgemäße Verwendung der Luftfahrtbetriebsstoffe sichergestellt werden kann.
+- 2. Eingeschränkter Freischein: Mit einem eingeschränkten Freischein wird einem Luftfahrtunternehmen die steuerfreie Verwendung von Luftfahrtbetriebsstoffen im Bedarfsflugverkehr bewilligt. Die Bewilligung umfasst nur jene Luftfahrzeuge, deren ausschließliche Nutzung in der gewerbsmäßigen Luftfahrt nachgewiesen oder glaubhaft gemacht werden kann. Das Zollamt Österreich kann in berücksichtigungswürdigen Einzelfällen Ausnahmen von der ausschließlichen gewerbsmäßigen Nutzung gewähren, wenn durch die Ausnahme Steuerbelange nicht beeinträchtigt werden, insbesondere die bestimmungsgemäße Verwendung der Luftfahrtbetriebsstoffe sichergestellt werden kann.
 - 3. Einzelfreischein: Mit einem Einzelfreischein wird einem Luftfahrtunternehmen die steuerfreie Verwendung von Luftfahrtbetriebsstoffen für ein einzelnes Luftfahrzeug im Bedarfsflugverkehr einmalig bewilligt.
 (3) Mit einem Betankungsschein wird dem Inhaber eines Freischeines Luftfahrt nach Abs. 2 der unversteuerte Bezug von Luftfahrtbetriebsstoffen für das betreffende Luftfahrzeug sowie deren steuerfreie Verwendung bewilligt. Gilt ein Freischein Luftfahrt nach Abs. 2 Z 1 (globaler Freischein) und Z 3 (Einzelfreischein) als solcher auch als Betankungsschein, ist dies auf dem Freischein ersichtlich zu machen. Im Falle von Abs. 2 Z 2 (eingeschränkter Freischein) ist auf Grundlage des Freischeins Luftfahrt für jedes einzelne Luftfahrzeug der unversteuerte Bezug und die steuerfreie Verwendung durch einen gesonderten Betankungsschein zu bewilligen. Solche gesondert ausgestellten Betankungsscheine sind zu befristen (Höchstdauer drei Jahre). Auf Antrag des Freischeininhabers ist eine Verlängerung um jeweils bis zu drei Jahre möglich. § 14 MinStG ist auf derartige Verlängerungen sinngemäß anzuwenden.
 (4) Im Freischein Luftfahrt sind insbesondere anzugeben:
@@ -62,23 +62,23 @@ nachzuweisen.
 (6) Sind amtliche Vordrucke oder Muster vorgesehen, so sind diese zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194488","since":"2017-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR40228982","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Unversteuerte Abgabe von Luftfahrtbetriebsstoffen**
 § 4. (1) Im Zuge einer unversteuerten Abgabe von Luftfahrtbetriebsstoffen ist dem Steuer- oder Zolllagerinhaber das Vorhandensein eines gültigen Betankungsscheines nachzuweisen.
-(2) In den Fällen des § 2 Abs. 2 Z 3 ist der Betankungsschein dem Steuer- oder Zolllagerinhaber vorzulegen und von diesem einzuziehen, aufzubewahren und dem zuständigen Zollamt auf Verlangen vorzulegen.
+(2) In den Fällen des § 2 Abs. 2 Z 3 ist der Betankungsschein dem Steuer- oder Zolllagerinhaber vorzulegen und von diesem einzuziehen, aufzubewahren und dem Zollamt Österreich auf Verlangen vorzulegen.
 (3) In besonders berücksichtigungswürdigen Einzelfällen, in denen
 - 1. eine unmittelbare Abgabe des Luftfahrtbetriebsstoffs in das Luftfahrzeug nicht in Betracht kommt, weil das Luftfahrzeug für Flüge in Not- und Krisenfällen, insbesondere zu Rettungsflügen in Gebiete eingesetzt wird, die so weit von einem Steuer- oder Zolllager entfernt sind, dass es im Falle einer unmittelbaren Abgabe der Luftfahrtbetriebsstoffe aus dem Steuer- oder Zolllager zu unverhältnismäßigen Verzögerungen des Rettungseinsatzes käme, und
 - 2. der unversteuert abgegebene Luftfahrtbetriebsstoff nur als Luftfahrtbetriebsstoff einsetzbar ist, und
 - 3. die bestimmungsgemäße Verwendung insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann,
-kann das Zollamt auf Antrag des Verwenders im Zuge der Ausstellung des Betankungsscheines mit einem entsprechenden Vermerk von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen. Im Antrag hat der Verwender darzulegen, von welchen Standorten aus das Luftfahrzeug betankt werden soll.
+kann das Zollamt Österreich auf Antrag des Verwenders im Zuge der Ausstellung des Betankungsscheines mit einem entsprechenden Vermerk von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen. Im Antrag hat der Verwender darzulegen, von welchen Standorten aus das Luftfahrzeug betankt werden soll.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40194489","since":"2017-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40228983","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Vergütung**
 § 5. (1) Zur Geltendmachung einer Vergütung nach § 5 Abs. 3a MinStG hat der Verwender der Luftfahrtbetriebsstoffe das Vorliegen der in § 4 Abs. 1 Z 1 MinStG genannten Voraussetzungen sowie die bereits erfolgte Entrichtung der Mineralölsteuer für die Luftfahrtbetriebsstoffe nachzuweisen oder zumindest glaubhaft zu machen.
-(2) In besonders berücksichtigungswürdigen Einzelfällen, in denen eine unmittelbare Abgabe des Luftfahrtbetriebsstoffs in das Luftfahrzeug aus tatsächlichen und wirtschaftlichen Gründen nicht in Betracht kommt, die bestimmungsgemäße Verwendung aber insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann, kann das Zollamt auf Antrag des Verwenders von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen.
+(2) In besonders berücksichtigungswürdigen Einzelfällen, in denen eine unmittelbare Abgabe des Luftfahrtbetriebsstoffs in das Luftfahrzeug aus tatsächlichen und wirtschaftlichen Gründen nicht in Betracht kommt, die bestimmungsgemäße Verwendung aber insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann, kann das Zollamt Österreich auf Antrag des Verwenders von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40228984","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
