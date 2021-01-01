@@ -1047,6 +1047,25 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 - 5. 49,14% der Mittel gemäß Abs. 1 Z 2 bzw. Abs. 2 Z 2 nach Maßgabe des § 59c und nach Abzug der Mittel zur Förderung des Transplantationswesens, der Mittel für die Finanzierung von Projekten und Planungen, Mittel für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen von überregionaler Bedeutung, allfälliger Mittel für ELGA und allfälliger Mittel für Anstaltspflege im Ausland,
 - 6. 38,70% der Mittel gemäß Abs. 1 Z 2 bzw. Abs. 2 Z 2.
 
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40241869","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
+
+§ 57a. (1) Der Bund leistet aus dem COVID-19-Krisenbewältigungsfonds an die Länder Mittel
+- 1. zum Ausgleich für Mehrausgaben der Länder und
+- 2. für Mindereinnahmen im Bereich der Krankenanstalten,
+die in den Jahren 2020 und 2021 im Zusammenhang mit der COVID-19-Pandemie entstanden sind. Die Mittel betragen 750 Millionen Euro und sind den Ländern bis 31. März 2022 zu überweisen.
+(2) Die Mittel gemäß Abs. 1 werden länderweise wie folgt aufgeteilt (in Euro):
+| Burgenland | 17.702.536 |
+| Kärnten | 53.553.572 |
+| Niederösterreich | 107.107.144 |
+| Oberösterreich | 120.000.000 |
+| Salzburg | 55.403.604 |
+| Steiermark | 105.000.000 |
+| Tirol | 76.847.407 |
+| Vorarlberg | 31.158.442 |
+| Wien | 183.227.295 |
+(3) Die Länder übermitteln an den Bund bis zum 30. Juni 2023 eine Evaluierung der Finanzzuweisungen für den Bereich der Krankenanstalten.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40093970","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
 
@@ -1057,7 +1076,7 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 (5) Ab dem Jahr 2009 sind die Mittel gemäß § 57 Abs. 4 Z 2, 3, 5 und 6 in Vorschüssen zu erbringen. Die Höhe der Teilbeträge richtet sich nach der jeweils letzten Prognose über die Entwicklung der Einnahmen an den Abgaben mit einheitlichem Schlüssel; wenn die tatsächliche Entwicklung der Einnahmen eine deutliche Abweichung von dieser Prognose erwarten lässt, kann der letzte Teilbetrag entsprechend angepasst werden. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2008, BGBl. I Nr. 103/2007, oder der an die Stelle dieser Bestimmung tretenden Norm in der jeweils geltenden Fassung zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Bundesgesundheitsagentur sind auszugleichen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40190596","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 59","id":"NOR40241864","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 § 59. (1) Die Mittel gemäß § 57 Abs. 4 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Hundertsatzverhältnis aufzuteilen:
 | Burgenland | 2,572 |
@@ -1089,10 +1108,10 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
   - c) 3,63 Mio. Euro für den Landesgesundheitsfonds Tirol.
 - 2. Sodann sind
   - a) jährlich 3,4 Millionen Euro zur Förderung des Transplantationswesens,
-  - b) jährlich 5 Millionen Euro zur Finanzierung von Projekten und Planungen sowie zur Abgeltung von Leistungen, die von der Gesundheit Österreich GmbH für die Bundesgesundheitsagentur erbracht werden,
+  - b) jährlich in den Jahren 2017 bis 2021 5 Millionen Euro und ab dem Jahr 2022 7,5 Millionen Euro zur Finanzierung von Projekten und Planungen sowie zur Abgeltung von Leistungen, die von der Gesundheit Österreich GmbH für die Bundesgesundheitsagentur erbracht werden; ab dem Jahr 2022 im Bedarfsfall aufgrund eines Beschlusses der Bundes-Zielsteuerungskommission zusätzlich bis zu einer Million Euro für Maßnahmen im Zusammenhang mit der Umsetzung der Judikatur des VfGH zum übertragenen Wirkungsbereich der Ärztekammer,
   - c) jährlich 3,5 Millionen Euro zur Finanzierung weiterer Projekte und Planungen im Sinne der lit. a und für wesentliche Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen von überregionaler Bedeutung, deren Verwendung im Einvernehmen mit den Ländern und der Sozialversicherung festgelegt wird,
-  - d) jährlich 10 Millionen Euro zur Finanzierung von überregionalen Vorhaben gemäß § 59g und nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission und
-  - e) 13,667 Millionen Euro (für den Zeitraum 2017 bis 2020) zur Finanzierung von ELGA nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission
+  - d) jährlich 10 Millionen Euro und ab dem Jahr 2022 im Bedarfsfall aufgrund eines Beschlusses der Bundes-Zielsteuerungskommission von maximal 20 Millionen Euro zur Finanzierung von überregionalen Vorhaben gemäß § 59g und
+  - e) 23,917 Millionen Euro für den Zeitraum 2017 bis 2023 zur Finanzierung von ELGA nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission
 einzubehalten und gemäß den §§ 59d bis 59g bzw. entsprechend der Beschlüsse der Bundes-Zielsteuerungskommission zu verwenden.
 - 3. Von den nach den Abzügen gemäß Z 2 verbleibenden Mitteln sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 44 Abs. 2 der für die Jahre ab 2017 abgeschlossenen Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens zu verwenden.
 - 4. Die nach den Abzügen gemäß Z 2 und 3 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Statistik Österreich auf Grund der ordentlichen Volkszählung 2001 festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds nach Maßgabe des § 59c zu überweisen.
@@ -1163,20 +1182,21 @@ Z 1 und 2 genannten Maßnahmen einzusetzen.
 (5) Der jährlich erfolgte Mitteleinsatz ist in einer Jahresabrechnung zu dokumentieren und hinsichtlich der Effizienz zu evaluieren.
 
 ## § 59e
-<!-- {"label":"§ 59e","id":"NOR40190599","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 59e","id":"NOR40241865","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 § 59e. (1) Zur Finanzierung weiterer Projekte und Planungen und zur Förderung wesentlicher Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen mit überregionaler Bedeutung, insbesondere mit Bezug zu den Rahmen-Gesundheitszielen können von der Bundesgesundheitsagentur höchstens 3,5 Millionen Euro jährlich verwendet werden.
 (2) Die geförderten Maßnahmen haben sich an den von der Bundes-Zielsteuerungskommission beschlossenen Grundsätzen der Mittelvergabe und den Vergabe- und Qualitätskriterien der „Strategie zur Verwendung der Vorsorgemittel“ zu orientieren. Des Weiteren sind auch ergänzende von der Bundes-Zielsteuerungskommission beschlossene Richtlinien einzuhalten. Die Maßnahmen haben der Umsetzung der Rahmen-Gesundheitsziele zu dienen.
 (3) Die Verwendung der Mittel gemäß Abs. 1 wird in der Bundes-Zielsteuerungskommission festgelegt.
 (4) Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
+(5) Im Bereich Gesundheitsförderung werden „Frühe Hilfen“ als ein priorisierter Schwerpunkt zur Verbesserung und Ausweitung der Unterstützungsmaßnahmen für alle Schwangeren, ihre Kleinkinder und Familien mit herausfordernden und die gesundheitlichen und sozialen Chancen beeinträchtigenden Lebensbedingungen festgelegt. Zusätzlich zu den in Abs. 1 dafür vorgesehenen Mittel werden vom Bund insgesamt 15 Millionen Euro in den Jahren 2021 bis 2024 für die Förderung der Umsetzung des nationalen Roll-outs der „Frühen Hilfen“ im Rahmen des Aufbau- und Resilienzplans der Europäischen Union zur Verfügung gestellt.
 
 ## § 59f
-<!-- {"label":"§ 59f","id":"NOR40093976","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 59f","id":"NOR40241866","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
 
-§ 59f. Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 lit. b einzubehaltenden Mittel (max. 5 Mio. Euro) entscheidet die Bundesgesundheitsagentur.
+§ 59f. Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 lit. b einzubehaltenden Mittel entscheidet die Bundesgesundheitsagentur.
 
 ## § 59g
-<!-- {"label":"§ 59g","id":"NOR40190606","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 59g","id":"NOR40241867","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 § 59g. (1) Die Bundesgesundheitsagentur hat die Mittel gemäß § 59 Abs. 6 Z 2 lit. d zur Finanzierung von Vorhaben zum Aufbau von überregionalen Versorgungsangeboten für folgende Zwecke einzusetzen:
 - 1. Vorhaben zum Aufbau von neuen überregionalen Versorgungsangeboten, wie z. B.
@@ -1194,7 +1214,7 @@ Z 1 und 2 genannten Maßnahmen einzusetzen.
 - 3. Finanzierung des Länderanteils für Leistungen gemäß Abs. 1 Z 2 bis 4
 (3) Anträge zu den Vorhaben gemäß Abs. 1 Z 1 und 2 können von den Zielsteuerungspartnern in der Bundes-Zielsteuerungskommission eingebracht werden. Diese Anträge haben eine Beschreibung des konkreten Vorhabens und deren Finanzierungsbedarf gemäß Abs. 2 im Hinblick auf Anschubfinanzierung und Mehraufwand im Vergleich zur bisherigen Versorgungssituation zu beinhalten.
 (4) Durch die Bundes-Zielsteuerungskommission sind Grundsätze für die Verwendung und die Abrechnung dieser zweckgewidmeten Mittel zu beschließen. Unter der Voraussetzung, dass diese Vorhaben diesen Grundsätzen entsprechen, gibt die Bundes-Zielsteuerungskommission die entsprechenden Mittel für diese Vorhaben frei.
-(5) Sofern in einzelnen Jahren das Höchstausmaß von 10 Millionen Euro nicht ausgeschöpft wird, so kann dieser Differenzbetrag bis zu einem Betrag von insgesamt 20 Millionen Euro zweckgewidmet für Mittelverwendungen in den Folgejahren einer Rücklage zugeführt werden. Bis zum Ende der Laufzeit der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens nicht für konkrete Vorhaben gebundene und nicht verbrauchte Mittel fließen an die Landesgesundheitsfonds.
+(5) Sofern in einzelnen Jahren der Laufzeit dieser Vereinbarung das Höchstausmaß gemäß § 59 Abs. 6 Z 2 lit. d nicht ausgeschöpft wird, so kann dieser Differenzbetrag bis zu einem Betrag von insgesamt 20 Millionen Euro zweckgewidmet für Mittelverwendungen in den Folgejahren einer Rücklage zugeführt werden. Bis zum Ende der Laufzeit der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens nicht für konkrete Vorhaben gebundene und nicht verbrauchte Mittel fließen an die Landesgesundheitsfonds.
 
 ## § 59h
 <!-- {"label":"§ 59h","id":"NOR40190600","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
