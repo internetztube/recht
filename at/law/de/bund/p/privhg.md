@@ -1,0 +1,197 @@
+---
+title: "Privathochschulgesetz"
+short: "PrivHG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 77/2020"
+source_id: "20011248"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Privathochschulgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40225362","since":"2021-01-01"} -->
+
+**1. Abschnitt**
+**Regelungsgegenstand**
+§ 1. (1) Dieses Bundesgesetz regelt die Organisation von Privathochschulen.
+(2) Das Verfahren zur Akkreditierung als Privathochschule und von Studien an Privathochschulen erfolgt gemäß den Bestimmungen des Hochschul-Qualitätssicherungsgesetzes (HS-QSG), BGBl. I Nr. 74/2011.
+(3) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40225363","since":"2021-01-01"} -->
+
+**2. Abschnitt**
+**Privathochschulen**
+**Akkreditierungsvoraussetzungen**
+§ 2. (1) Für die Antragstellung zur Erlangung der Akkreditierung als Privathochschule und für die Dauer der Akkreditierung muss die Bildungseinrichtung folgende Voraussetzungen erfüllen:
+- 1. Sie muss eine juristische Person mit Sitz und wissenschaftlichem und/oder künstlerischem Lehr- und Forschungsbetrieb in Österreich sein;
+- 2. Sie muss einen Entwicklungsplan vorlegen, der unter Berücksichtigung der Zielsetzungen der Bildungseinrichtung, die Schwerpunkte und Maßnahmen in Lehre und Forschung sowie die strukturelle und inhaltliche Entwicklungsplanung, das Personal, die Gleichstellung der Geschlechter und den Aufbau eines Qualitätsmanagementsystems umfasst;
+- 3. Sie muss einen Satzungsentwurf gemäß § 5 Abs. 2 vorlegen;
+- 4. Sie muss jedenfalls zwei Studien in einer oder mehreren wissenschaftlichen oder künstlerischen Disziplinen, die zu einem akademischen Grad führen, welcher im internationalen Standard für mindestens dreijährige Vollzeitstudien verliehen wird, sowie mindestens zwei darauf aufbauende Studien anbieten. Bei der erstmaligen Antragstellung sind die Studienpläne für die geplanten Studien vorzulegen;
+- 5. Sie muss für Forschung bzw. Entwicklung und Erschließung der Künste und Lehre in den für die durchzuführenden Studien wesentlichen Fächern ein dem internationalen Standard entsprechendes, wissenschaftliches oder wissenschaftlich-künstlerisches ausgewiesenes Lehr- und Forschungspersonal verpflichten;
+- 6. Die für Forschung bzw. Entwicklung und Erschließung der Künste und die Studien erforderliche Personal-, Raum- und Sachausstattung muss ab Beginn des geplanten Betriebes vorhanden sein. Entsprechende Nachweise sind bei der erstmaligen Antragstellung vorzuweisen;
+- 7. Sie muss die Bedingungen der Prüfbereiche gemäß § 24 des HS-QSG erfüllen.
+(2) Die Privathochschule muss ihre Tätigkeiten an folgenden Grundsätzen orientieren:
+- 1. Freiheit der Wissenschaft und ihrer Lehre (Art. 17 des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger, RGBl. Nr. 142/1867);
+- 2. Freiheit des künstlerischen Schaffens, der Vermittlung von Kunst und ihrer Lehre (Art. 17a des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger);
+- 3. Verbindung von Forschung und Lehre;
+- 4. Vielfalt wissenschaftlicher und künstlerischer Theorien, Methoden und Lehrmeinungen.
+(3) Für die Akkreditierung von Studien an einer Privathochschule sind jedenfalls folgende Voraussetzungen zu erfüllen:
+- 1. Die Studienpläne müssen materiellen, fachlichen und formalen Anforderungen nach internationalen Standards entsprechen;
+- 2. Für die Durchführung des Studiengangs ist an allen Standorten ausreichend qualifiziertes Lehr- und Forschungspersonal vorhanden;
+- 3. Der Studiengang muss die Bedingungen der Prüfbereiche gemäß § 24 HS-QSG erfüllen;
+- 4. Sind die dem Abschluss des Studiums an einer Privathochschule zu erwerbenden Qualifikationen Voraussetzungen für den Zugang zu einem reglementierten Beruf, hat die Bildungseinrichtung im Rahmen des Akkreditierungsverfahrens den Nachweis der Anerkennung der Qualifikation für die Berufsübung zu erbringen.
+(4) Anträge auf Akkreditierung als Privathochschule sowie auf Akkreditierung von Studien einer Privathochschule sind an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
+(5) Juristische Personen mit Sitz in Österreich, die nach den Bestimmungen des HS-QSG akkreditiert sind, haben die Bezeichnung Privathochschule im Namenszug der Bildungseinrichtung anzuführen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40225364","since":"2021-01-01"} -->
+
+**Verlängerung der Akkreditierung**
+§ 3. (1) Die Verlängerung der Akkreditierung erfolgt gemäß § 2 Abs. 1 und 2 und den Prüfbereichen des § 24 HS-QSG. Dabei sind insbesondere folgenden Nachweise zu erbringen:
+- 1. Etablierung des Entwicklungsplans und der Organisationsstruktur und entsprechender Strukturen der Weiterentwicklung von Entwicklungsplan und Organisation;
+- 2. Umsetzung der Profilbildung und Ziele der Privathochschule;
+- 3. Etablierte Strukturen und Prozesse zur Qualitätssicherung akkreditierter Studiengänge und des Aufbaus eines Qualitätsmanagementsystems;
+- 4. Ausreichende Infrastruktur und Finanzierung der Privathochschule;
+- 5. Gleichstellung der Geschlechter insbesondere durch einen Gleichstellungsplan.
+(2) Der Antrag auf Verlängerung der Akkreditierung ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40225365","since":"2021-01-01"} -->
+
+**Akkreditierung als Privatuniversität**
+§ 4. (1) Im Zuge der Verlängerung der Akkreditierung kann die Privathochschule einen Antrag auf Akkreditierung als Privatuniversität stellen. Dieser Antrag muss die Akkreditierung zumindest eines Doktoratsstudiums umfassen. Es sind neben den Voraussetzungen des § 2 und 3 jedenfalls folgende Voraussetzungen zu erfüllen:
+- 1. Nachweis einer Mindestanzahl an hauptberuflichen und nach international kompetitiven Standards besetzten Professuren, welche die Kernkompetenzen der angebotenen Fachbereiche abdecken;
+- 2. Nachweis der Forschungsleistungen der Fachbereiche nach internationalen Standards und Kriterien;
+- 3. Nachweis der Maßnahmen zur Förderung des wissenschaftlichen und wissenschaftlich- künstlerischen Nachwuchses;
+- 4. Erfüllung der Voraussetzungen zur Akkreditierung eines Doktoratsstudiums.
+(2) Nur Privatuniversitäten sind berechtigt, Doktoratsstudien anzubieten.
+(3) Anträge auf Akkreditierung als Privatuniversität, von Studien einer Privatuniversität oder der Verlängerung der Akkreditierung als Privatuniversität sind an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
+(4) Liegen die Voraussetzungen zur Akkreditierung als Privatuniversität bereits zum Zeitpunkt des Antrags auf Akkreditierung als Privathochschule vor, kann abweichend von § 2 ein Antrag auf Akkreditierung als Privatuniversität gestellt werden.
+(5) Mit der Akkreditierung nach HS-QSG hat die Privathochschule die Bezeichnung Privatuniversität im Namenszug der Bildungseinrichtung zu führen.
+(6) Die Verlängerung der Akkreditierung als Privatuniversität erfolgt gemäß den Voraussetzungen des § 3 Abs. 1 und § 4 Abs. 1.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40225366","since":"2021-01-01"} -->
+
+**Organisation und Personal**
+§ 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat die Prinzipien der Hochschulautonomie zu achten und den internationalen hochschulischen Standards zu entsprechen. Die Satzung ist zu veröffentlichen.
+(2) In der Satzung sind insbesondere folgende Angelegenheiten zu regeln:
+- 1. Leitende Grundsätze und Aufgaben der Privathochschule;
+- 2. Organe der Privathochschule;
+- 3. Gleichstellung der Geschlechter insbesondere durch einen Gleichstellungsplan;
+- 4. Gewährleistung der Mitsprache der Studierenden in akademischen Angelegenheiten;
+- 5. Bestimmungen über die Studien;
+- 6. Richtlinien für akademische Ehrungen;
+- 7. Richtlinien für Berufungsverfahren an Privathochschulen oder Berufungs- und Habilitationsverfahren an Privatuniversitäten.
+(3) Die Privathochschule und die dort tätigen Personen sind berechtigt, sonstige Bezeichnungen und Titel des Universitätswesens zu verwenden, und zwar jeweils mit dem Zusatz „der Privathochschule“ oder „der Privatuniversität …“. Die Verwendung der Bezeichnungen und Titel gemäß UG ist nur zulässig, sofern den diesen Bestimmungen zugrundeliegenden Voraussetzungen und Verfahren sinngemäß entsprochen wird.
+(4) Die Lehrenden der Privathochschule sind hinsichtlich der Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes, BGBl. I Nr. 100/2005, und des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Lehrenden an öffentlichen österreichischen Universitäten gleichgestellt.
+(5) Die Privathochschulen haben die Gleichstellung der Geschlechter und die ausgeglichene Repräsentanz der Geschlechter in allen Positionen und Funktionen zu beachten. Privathochschulen in der Form juristischer Personen des privaten Rechts haben das Gleichbehandlungsgesetz (GlBG), BGBl. I Nr. 66/2004, zu beachten.
+(6) An jeder Privathochschule ist ein Betriebsrat nach den Bestimmungen des §§50 ff Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, zu wählen. Gemäß § 22a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, sind Behindertenvertrauenspersonen zu wählen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40225367","since":"2021-01-01"} -->
+
+**Verbot der Finanzierung durch den Bund**
+§ 6. (1) Einer Privathochschule dürfen keine nennenswerten, den Betrieb der Privathochschule sichernden geldwerten Leistungen des Bundes zuerkannt werden. Ausgenommen sind Gegenleistungen aus Verträgen über die Erbringung bestimmter Forschungsleistungen einer Privathochschule, die der Bund zur Ergänzung des Studienangebotes der öffentlichen Universitäten bei Bedarf mit einer Privathochschule abschließt, sowie geldwerte Leistungen des Bundes im Rahmen von öffentlich ausgeschriebenen Forschungs-, Technologie-, Entwicklungs- und Innovationsprogrammen. Die Beteiligungsmöglichkeit von Privathochschulen an Vergabeverfahren im Bereich von Lehrleistungen gemäß dem Bundesvergabegesetz 2018 und dem Bundesvergabegesetz Konzessionen 2018, BGBl. I Nr. 65/2018, sowie dem Bundesvergabegesetz Verteidigung und Sicherheit 2012, BGBl. I Nr. 10/2012, ist gegeben.
+(2) Privathochschulen gelten hinsichtlich der steuerlichen Behandlung von Zuwendungen an sie als Universitäten im Sinne des § 4a Abs. 3 Z 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40225368","since":"2021-01-01"} -->
+
+**Berichtswesen**
+§ 7. (1) Jede Privathochschule hat der Agentur für Qualitätssicherung und Akkreditierung Austria bis Ende März jeden Jahres einen Bericht über die Entwicklung im abgelaufenen Studienjahr vorzulegen. Der Jahresbericht dient der qualitativen und quantitativen Darstellung der Leistungen und Aktivitäten der Privathochschule. Dieser Bericht hat jedenfalls folgende Inhalte zu umfassen:
+- 1. Darstellung der allfälligen Weiterentwicklung der Zielsetzungen der Privathochschule;
+- 2. Qualitative Darstellung und Analyse der Entwicklungen in den Bereichen Studien und Lehre, Forschung bzw. Entwicklung und Erschließung der Künste, Internationalität, Kooperationen, inklusive der Darstellung von wesentlichen Änderungen gegenüber dem letzten Akkreditierungsantrag oder dem letzten Jahresbericht;
+- 3. Quantitative Darstellung und Analyse der Entwicklung der Studierenden, der Absolventinnen und Absolventen, des Personals sowie der Finanzierungsstrukturen der Privathochschule;
+- 4. Darstellung und Analyse der Maßnahmen zur Förderung des wissenschaftlichen und wissenschaftlich-künstlerischen Nachwuchses an Privatuniversitäten;
+- 5. Darstellung und Analyse von Maßnahmen der Gleichstellung der Geschlechter.
+(2) Die Agentur für Qualitätssicherung und Akkreditierung Austria ist ermächtigt, Vorgaben zur Struktur des Berichtes mittels Verordnung festzulegen. Die Berichte sind von den Privathochschulen und der Agentur für Qualitätssicherung und Akkreditierung Austria mit Ausnahme der Angabe von privaten Finanzierungsquellen sowie von Betriebs- und Geschäftsgeheimnissen auf deren Webseiten zu veröffentlichen.
+(3) Privathochschulen haben an statistischen Erhebungen zur Bereitstellung von Informationen über den Studienbetrieb gemäß den entsprechenden gesetzlichen Bestimmungen mitzuwirken und diese Informationen auch der Agentur für Qualitätssicherung und Akkreditierung Austria zur Verfügung zu stellen. Die Agentur für Qualitätssicherung und Akkreditierung Austria und die zuständige Bundesministerin oder der zuständige Bundesminister sowie von diesen beauftragte Auftragsverarbeiter sind berechtigt, zur Erfüllung ihrer Aufgaben personenbezogene Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO), von Studierenden und dem Personal der Privathochschulen zu verarbeiten.
+(4) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten von Privathochschulen zu informieren. Die Privathochschulen sind verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte zu erteilen, Unterlagen über bezeichnete Gegenstände vorzulegen, angeordnete Erhebungen anzustellen sowie Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(5) Wenn Gebietskörperschaften die Akkreditierung einer Privathochschule gemäß § 2 beabsichtigen oder einer solchen geldwerte Leistungen zukommen sollen, ist dies vor Einbringen des Antrags zur Akkreditierung der zuständigen Bundesministerin oder dem zuständigen Bundesminister bekannt zu geben.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40225369","since":"2021-01-01"} -->
+
+**3. Abschnitt Studien und Studierende**
+**Studien**
+§ 8. (1) Privathochschulen sind berechtigt, an die Absolventinnen und Absolventen der an ihr durchgeführten Studien akademische Grade, auch in gleichlautender Bezeichnung mit den im Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, geregelten akademischen Graden, zu verleihen. Die den akademischen Graden des UG gleichlautenden akademischen Grade haben die rechtliche Wirkung der akademischen Grade gemäß UG. Bietet die Privathochschule gleichlautende akademische Grade wie an Universitäten gemäß UG an, so müssen diese Studien mit den entsprechenden Studien an öffentlichen Universitäten in Bezug auf das Ergebnis der Gesamtausbildung gleichwertig sein.
+(2) Privathochschulen können als akademische Ehrungen die Bezeichnungen „Ehrensenatorin“ oder „Ehrensenator“ und „Ehrenbürgerin“ oder „Ehrenbürger“ verleihen sowie die Erneuerung verliehener akademischer Grade vornehmen. Privatuniversitäten können zudem den akademischen Ehrengrad „Doktorin oder Doktor honoris causa“ („Dr. h.c.“) aufgrund besonderer wissenschaftlicher oder wissenschaftlich-künstlerischer Leistungen verleihen. Nähere Bestimmungen sind in der Satzung festzulegen.
+(3) Studien dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
+(4) Privathochschulen sind berechtigt, Lehrgänge zur Weiterbildung einzurichten und Privatuniversitäten sind berechtigt, Universitätslehrgänge einzurichten. Diese können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außerhochschulischen Rechtsträgern durchgeführt werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40225370","since":"2021-01-01"} -->
+
+**Gemeinsame Studienprogramme**
+§ 9. Bei gemeinsamen Studienprogrammen haben die beteiligten Bildungseinrichtungen Vereinbarungen über die Durchführung, insbesondere über die Festlegung der Leistungen, die die betreffenden Studierenden an den beteiligten Bildungseinrichtungen zu erbringen haben, zu schließen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40225371","since":"2021-01-01"} -->
+
+**Gemeinsam eingerichtete Studien**
+§ 10. (1) Bei gemeinsam eingerichteten Studien haben die beteiligten österreichischen Bildungseinrichtungen eine Vereinbarung insbesondere über die Durchführung sowie die Arbeits- und die Ressourcenaufteilung zu schließen.
+(2) In dem von den zuständigen Organen der beteiligten Bildungseinrichtungen gleichlautend zu erlassenden Curriculum ist die Zuordnung der Fächer zu der jeweiligen Bildungseinrichtung ersichtlich zu machen.
+(3) In den von den Rektoraten der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen gleichlautend zu erlassenden Verordnungen bzw. von den zuständigen Organen von anerkannten privaten Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen und Privatuniversitäten zu veröffentlichenden gleichlautenden Vereinbarungen sind Regelungen betreffend die Zuständigkeiten zur Vollziehung der studienrechtlichen Bestimmungen festzulegen. Weiters ist festzulegen, welche studienrechtlichen Satzungsbestimmungen gemäß Abs. 6 jeweils zur Anwendung kommen.
+(4) Die Zulassung zu einem gemeinsam eingerichteten Studium darf nur an einer der beteiligten Bildungseinrichtungen nach Wahl der oder des Studierenden erfolgen. Die Rektorate der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen können durch gleichlautende Verordnungen bzw. die zuständigen Organe von anerkannten privaten Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen und Privatuniversitäten können durch zu veröffentlichende gleichlautende Vereinbarungen jene Bildungseinrichtung bestimmen, welche die Zulassung durchzuführen hat. Mit der Zulassung wird die oder der Studierende auch Angehörige oder Angehöriger aller am gemeinsam eingerichteten Studium beteiligten Bildungseinrichtungen.
+(5) Die zulassende Bildungseinrichtung hat die Zulassung und die Fortsetzungsmeldungen durchzuführen, die das Studium betreffenden Bestätigungen, Bescheinigungen und Nachweise sowie die abschließenden Zeugnisse auszustellen und den vorgesehenen akademischen Grad bzw. die vorgesehene akademische Bezeichnung zu verleihen sowie den Anhang zum Diplom auszustellen.
+(6) Im Falle der Beteiligung an einem gemeinsam eingerichteten Studium mit einer Universität oder Pädagogischen Hochschule finden die studienrechtlichen Bestimmungen des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2001, bzw. des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, Anwendung. Gegen Entscheidungen in studienrechtlichen Angelegenheiten ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
+(7) Studien zur Erlangung eines Lehramtes können nur als gemeinsam eingerichtete Studien im Sinne von § 54 Abs. 9 UG sowie § 38 Abs. 2c HG mit zumindest einer Universität und bzw. oder Pädagogischen Hochschule durchgeführt werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40225372","since":"2021-01-01"} -->
+
+**Studierende**
+§ 11. (1) Die Rechtsverhältnisse zwischen Studierenden und der Privathochschule sind privatrechtlicher Natur. Die Privathochschule hat aktuelle Muster der Ausbildungsverträge für die angebotenen Studien auf der Webseite der Privathochschule in leicht auffindbarer Form zu veröffentlichen.
+(2) Die Studierenden der Privathochschule sind hinsichtlich der Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes und des Ausländerbeschäftigungsgesetzes sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Studierenden an öffentlichen österreichischen Universitäten gleichgestellt.
+(3) Das Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, und die auf seiner Grundlage erlassenen Verordnungen, das Studentenheimgesetz, BGBl. Nr. 291/1986, das Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, hinsichtlich des Anspruches auf Familienbeihilfe, die sozialversicherungsrechtlichen Bestimmungen hinsichtlich der Mitversicherung von Kindern und Selbstversicherung in der Krankenversicherung sowie die steuerrechtlichen Bestimmungen sind auf die Studierenden an Privathochschulen anzuwenden.
+(4) Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades der Privathochschule, an welcher der akademische Grad verliehen wird, jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit bzw. der vergleichbaren wissenschaftlichen oder künstlerischen Arbeit oder der Dokumentation der künstlerischen Diplom- oder Masterarbeit zu übergeben. Die Privathochschule hat sicherzustellen, dass diese positiv beurteilten Arbeiten öffentlich zugänglich sind bzw. eine hinreichende Publizität gewährleistet ist, wobei die Kooperation mit einer Universitätsbibliothek möglich ist. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen oder künstlerischen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Positiv beurteilte Dissertationen sind überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen. Sofern vorhanden, kann die Übergabe auch in elektronischer Form erfolgen.
+(5) Anlässlich der Übergabe der positiv beurteilten Arbeiten gemäß Abs. 4 kann die Verfasserin oder der Verfasser verlangen, die Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung auszuschließen. Das Verlangen ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ zu berücksichtigen, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
+(6) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner Universität, Pädagogischen Hochschule, Fachhochschule, Privathochschule oder Privatuniversität zugelassen war, hat die Privathochschule anlässlich der erstmaligen Zulassung eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers zu treffen.
+(7) Auf die Aufbewahrung von privathochschulspezifischen Daten ist § 53 UG anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40225373","since":"2021-01-01"} -->
+
+**Studienrechtliche Mindestanforderungen**
+§ 12. (1) In den Bestimmungen über die Studien gemäß § 5 Abs. 2 Z 5 sind insbesondere folgende Angelegenheiten zu regeln:
+- 1. Zulassung zum Studium und Fortsetzung des Studiums;
+- 2. Unterbrechung des Studiums und Erlöschen der Zulassung zum Studium;
+- 3. Beurteilung von und Wiederholung von Prüfungen;
+- 4. Anerkennung von formalen, nicht-formalen und informellen Kompetenzen;
+- 5. Regelungen hinsichtlich der Abfassung von Bachelorarbeiten, Master- oder Diplomarbeiten sowie Dissertationen und Betreuung von wissenschaftlichen Arbeiten;
+- 6. Regelungen von Verfahren zur Behandlung von Beschwerden.
+(2) Die Satzungsteile gemäß Abs. 1 und die Studienpläne der Studien sind von der Privathochschule auf deren Webseite zu veröffentlichen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40225374","since":"2021-01-01"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Verweisungen**
+§ 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40225375","since":"2021-01-01"} -->
+
+**Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
+§ 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
+(2) Das Bundesgesetz über Privatuniversitäten (Privatuniversitätengesetz – PUG), BGBl. I Nr. 74/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 31/2018, tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(3) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei der Agentur für Qualitätssicherung und Akkreditierung Austria anhängige Verfahren nach dem PUG und HS-QSG sind nach dessen Regelungen abzuschließen.
+(4) Für den Übergang für die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach PUG und HS-QSG akkreditieren Privatuniversitäten gilt Folgendes:
+- 1. Die nach PUG und HS-QSG verliehenen Berechtigungen bleiben von den Regelungen dieses Bundesgesetzes bis zur nächsten Verlängerung der Akkreditierung unberührt.
+- 2. Wird ein Antrag auf Verlängerung der Akkreditierung bis 31. Dezember 2023 gestellt, so hat dieses Verfahren nach den Voraussetzungen des PUG zu erfolgen.
+- 3. Die Voraussetzungen gemäß § 2 Abs. 1 Z 4 sind mit der nächstfolgenden Verlängerung der Akkreditierung anzuwenden.
+- 3. Privatuniversitäten nach PUG dürfen die Bezeichnung „Privatuniversität“ auch ohne Akkreditierung eines Doktoratsstudiums bis längstens zur nächstfolgenden Verlängerung der Akkreditierung nach diesem Bundesgesetz führen. Werden zu diesem Zeitpunkt die Voraussetzungen zur Akkreditierung als Privatuniversität gemäß § 4 nicht erfüllt, dann ist der Betrieb als Privathochschule weiter zu führen sofern die gesetzlichen Bestimmungen erfüllt werden.
+(5) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 4 Abs. 4 und 11 Abs. 2 vorgesehenen Anwendung des Niederlassungs- und Aufenthaltsgesetzes die Bundesministerin oder der Bundesminister für Inneres;
+- 2. hinsichtlich der in § 11 Abs. 3 vorgesehenen Anwendung der sozialversicherungsrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern und Selbstversicherung in der Krankenversicherung die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
+- 3. hinsichtlich der in §§ 5 Abs. 4 und 11 Abs. 2 vorgesehenen Anwendung des Ausländerbeschäftigungsgesetzes und der in § 11 Abs. 3 vorgesehenen Anwendung des Familienlastenausgleichsgesetzes 1967 die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend;
+- 4. hinsichtlich der in § 11 Abs. 3 vorgesehenen Anwendung steuerrechtlicher Bestimmungen betreffend die Berücksichtigung von Kindern und der in § 6 Abs. 2 vorgesehenen steuerlichen Behandlung betreffend Zuwendungen an Privathochschulen und Privatuniversitäten die Bundesministerin oder der Bundesminister für Finanzen;
+- 5. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
+(6) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 10 mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen personenbezogenen Daten gemäß Art. 4 Nr. 1 DSGVO und sonstigen Informationen voraus.
