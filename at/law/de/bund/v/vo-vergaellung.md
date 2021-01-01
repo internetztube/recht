@@ -26,7 +26,7 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40228978","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 3. (1) Unbeschadet der in Abs. 2 getroffenen Regelung ist vor Durchführung der Vergällung die im Alkohol enthaltene Alkoholmenge durch das Zollamt (Alkoholfeststellung) oder durch den Inhaber des Betriebes, der berechtigt ist, die Vergällung selbst durchzuführen, festzustellen.
+§ 3. (1) Unbeschadet der in Abs. 2 getroffenen Regelung ist vor Durchführung der Vergällung die im Alkohol enthaltene Alkoholmenge durch das Zollamt Österreich (Alkoholfeststellung) oder durch den Inhaber des Betriebes, der berechtigt ist, die Vergällung selbst durchzuführen, festzustellen.
 (2) Die Feststellung der Alkoholmenge hat zu entfallen, für Alkohol
 - 1. im Kleinverkauf, wenn der Verkäufer einen Mindestalkoholgehalt garantiert (in diesem Fall gilt als Alkoholmenge 95 vH. der Raumlitermenge),
 - 2. der mit einem Begleitdokument geliefert wurde und der Empfänger die darin angegebene Alkoholmenge anerkennt.
