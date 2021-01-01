@@ -345,8 +345,9 @@ besondere Aufzeichnungspflichten.
 <!-- {"label":"§ 25","id":"NOR40224230","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Abgabenbehördliche Prüfungen**
-§ 25. (1) Die Zollbehörden können abgabenbehördliche Prüfungen (§§ 147 bis 151 der Bundesabgabenordnung) bei den in § 23 Abs. 1 genannten Personen und bei anderen Personen, bei welchen nach dem Gemeinschaftsrecht Prüfungen zulässig sind, auch dann durchführen, wenn diese Personen nicht abgabepflichtig sind.
-(2) Bei Prüfungen nach Abs. 1 kommen den Zollbehörden und deren Organen die in den Abgabenvorschriften enthaltenen Befugnisse zu abgabenbehördlichen Prüfungen sowie die in diesem Abschnitt geregelten besonderen Befugnisse zu.
+§ 25. (1) Das Zollamt Österreich kann abgabenbehördliche Prüfungen (§§ 147 bis 151 der Bundesabgabenordnung) bei den in § 23 Abs. 1 genannten Personen und bei anderen Personen, bei welchen nach dem Unionsrecht Prüfungen zulässig sind, auch dann durchführen, wenn diese Personen nicht abgabepflichtig sind.
+(2) Bei Prüfungen nach Abs. 1 kommen dem Zollamt Österreich und dessen Organen die in den Abgabenvorschriften enthaltenen Befugnisse zu abgabenbehördlichen Prüfungen sowie die in diesem Abschnitt geregelten besonderen Befugnisse zu.
+(3) Das Zollamt Österreich kann das für die Erhebung der Umsatzsteuer eines bestimmten Abgabepflichtigen zuständige Finanzamt ersuchen, bei diesem eine Prüfung der Zahlungsfähigkeit (§ 147 Abs. 2 BAO) vorzunehmen. Nach Beendigung der Außenprüfung ist dem Zollamt Österreich eine Abschrift des Prüfungsberichts zu übermitteln.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40218137","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -951,7 +952,7 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 **Unterabschnitt 1**
 **Ermittlungshilfe**
 **Anwendungsbereich**
-§ 109. (1) Die Zollbehörden sind befugt, in Vollziehung der ihnen übertragenen Aufgaben, insbesondere der Betrugsbekämpfung, ausländische Zollbehörden um Amtshilfe zu ersuchen und ihnen Amtshilfe zu gewähren
+§ 109. Das Zollamt Österreich ist befugt, in Vollziehung der ihm übertragenen Aufgaben, insbesondere der Betrugsbekämpfung, ausländische Zollbehörden um Amtshilfe zu ersuchen und ihnen Amtshilfe zu gewähren
 - 1. aufgrund unmittelbar anwendbarer Vorschriften der Union oder
 - 2. aufgrund völkerrechtlicher Verpflichtungen oder
 - 3. bei Gegenseitigkeit nach den Bestimmungen dieses Unterabschnittes.
@@ -964,11 +965,7 @@ Die Leistung von Amtshilfe kann nach den Bestimmungen des § 111 Abs. 4 auch ohn
 <!-- {"label":"§ 110","id":"NOR40224232","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Zuständigkeit**
-§ 110. Zuständige Behörde für die Leistung von Amtshilfe ist der Bundesminister für Finanzen. Darüber hinaus sind nachgeordnete Zollbehörden für die Leistung von Amtshilfe auf Ersuchen oder spontan zuständig
-- 1. gegenüber gleichrangigen Behörden von Nachbarstaaten mit aneinander angrenzenden örtlichen Zuständigkeitsbereichen,
-- 2. bei Gefahr im Verzug,
-- 3. auf Ermächtigung des Bundesministers für Finanzen in besonderen Einzelfällen.
-In den Fällen der Z 2 und 3 ist dem Bundesminister für Finanzen unverzüglich Mitteilung zu machen.
+§ 110. Das Zollamt Österreich ist die zuständige Behörde für die zwischenstaatliche Amtshilfe und die internationale Zusammenarbeit nach Unterabschnitt 1 und nach Unterabschnitt 2 (ausgenommen § 115a), außer das Unionsrecht oder das Völkerrecht benennt ausdrücklich den Bundesminister für Finanzen als zuständige Behörde.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40051438","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
