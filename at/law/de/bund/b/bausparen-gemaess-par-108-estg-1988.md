@@ -33,10 +33,10 @@ language_status: "official"
 - 5. Die Bausparkassen bewahren die elektronischen Anträge auf Erstattung der Prämie entsprechend den jeweiligen Standards der Datensicherheit und Datenintegrität auf, wobei § 131 und § 132 BAO sinngemäß anzuwenden sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40069298","since":"2005-09-10"} -->
+<!-- {"label":"§ 3","id":"NOR40230689","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **III. Erstattung der Bausparprämie**
-§ 3. Die Bausparkasse hat einmal jährlich auf Grund der vorgelegten Abgabenerklärungen bis zum 15. Jänner des Folgejahres den zu erstattenden Steuerbetrag beim Finanzamt Wien 1/23 anzufordern. Die Anforderung kann ein Mal korrigiert werden; diese Korrekturmeldung ist bis zum 30. Juni des Folgejahres zulässig.
+§ 3. Die Bausparkasse hat einmal jährlich auf Grund der vorgelegten Abgabenerklärungen bis zum 15. Jänner des Folgejahres den zu erstattenden Steuerbetrag beim Finanzamt für Großbetriebe anzufordern. Die Anforderung kann ein Mal korrigiert werden; diese Korrekturmeldung ist bis zum 30. Juni des Folgejahres zulässig.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40069299","since":"2005-09-10"} -->
@@ -44,9 +44,9 @@ language_status: "official"
 § 4. Beitragsnachzahlungen für Vorjahre sind nicht zulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40069300","since":"2005-09-10"} -->
+<!-- {"label":"§ 5","id":"NOR40230690","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 5. Die Bausparkasse hat im Zuge der Anforderung des zu erstattenden Steuerbetrages im Wege des Datenträgeraustausches oder der automationsunterstützten Datenübermittlung folgende Daten auf Grund der Abgabenerklärung dem Finanzamt Wien 1/23 zu übermitteln:
+§ 5. Die Bausparkasse hat im Zuge der Anforderung des zu erstattenden Steuerbetrages im Wege des Datenträgeraustausches oder der automationsunterstützten Datenübermittlung folgende Daten auf Grund der Abgabenerklärung dem Finanzamt für Großbetriebe zu übermitteln:
 - - Bezeichnung der Bausparkasse
 - - Nummer des Bausparvertrages
 - - Name des Abgabepflichtigen
@@ -68,9 +68,9 @@ language_status: "official"
 (2) Bei mehreren Abgabenerklärungen mit demselben Vertragsbeginn erfolgt zunächst keine Prämienerstattung. Die Prämienerstattung erfolgt erst, wenn sie im Rahmen der Korrekturmeldung (§ 3) für den Abgabepflichtigen nur ein Mal geltend gemacht wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40069302","since":"2005-09-10"} -->
+<!-- {"label":"§ 7","id":"NOR40230691","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 7. Werden angeforderte zu erstattende Steuerbeträge durch das Finanzamt Wien 1/23 gekürzt, hat eine Rückmeldung des Finanzamts Wien 1/23 an die Bausparkasse zu erfolgen.
+§ 7. Werden angeforderte zu erstattende Steuerbeträge durch das Finanzamt für Großbetriebe gekürzt, hat eine Rückmeldung des Finanzamts für Großbetriebe an die Bausparkasse zu erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40069303","since":"2005-09-10"} -->
@@ -89,10 +89,10 @@ language_status: "official"
 - 5. Die Bausparkassen bewahren die elektronischen Erklärungen zur widmungsgemäßen Verwendung entsprechend den jeweiligen Standards der Datensicherheit und Datenintegrität auf, wobei § 131 und § 132 BAO sinngemäß anzuwenden sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40069304","since":"2005-09-10"} -->
+<!-- {"label":"§ 9","id":"NOR40230692","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **V. Mitteilung der Höhe der zurückgezahlten Steuererstattung**
-§ 9. Die Bausparkasse hat in den Fällen des § 108 Abs. 7 Z 2 EStG 1988 ein Mal jährlich auf Grund der vorgelegten Erklärungen zur widmungsgemäßen Verwendung bis zum 30. April des Folgejahres die Höhe der zurückgezahlten Steuererstattung dem Finanzamt Wien 1/23 mitzuteilen.
+§ 9. Die Bausparkasse hat in den Fällen des § 108 Abs. 7 Z 2 EStG 1988 ein Mal jährlich auf Grund der vorgelegten Erklärungen zur widmungsgemäßen Verwendung bis zum 30. April des Folgejahres die Höhe der zurückgezahlten Steuererstattung dem Finanzamt für Großbetriebe mitzuteilen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40069305","since":"2005-09-10"} -->
