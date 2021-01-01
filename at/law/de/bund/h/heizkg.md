@@ -129,13 +129,13 @@ richten sich die Erhaltungspflichten betreffend die gemeinsame Wärmeversorgungs
 (2) Sieht der Wärmelieferungsvertrag in den Fällen der Versorgung nach § 4 Abs. 2 eine Trennung des Preises in einen verbrauchsabhängigen Anteil (Arbeitspreis) und einen verbrauchsunabhängigen Anteil (Grundpreis, Meßpreis) vor, so ist der verbrauchsabhängige Anteil (Arbeitspreis) zu mindestens 55 vH nach den Verbrauchsanteilen, ein allenfalls verbleibender Rest nach der beheizbaren Nutzfläche aufzuteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40222982","since":"2020-05-06","amended_by":"BGBl. I Nr. 35/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40223005","since":"2021-01-01","amended_by":"BGBl. I Nr. 35/2020"} -->
 
 **Ermittlung der Verbrauchsanteile**
 § 11. (1) Der Wärmeabgeber hat die Verbrauchsanteile auf der Grundlage des Ergebnisses der Erfassung (Messung) durch geeignete Vorrichtungen nach einem dem Stand der Technik entsprechenden Verfahren zu ermitteln.
 (2) Jeder Wärmeabnehmer hat die Erfassung (Messung) der Verbrauchsanteile sowie die Feststellung der beheizbaren Nutzfläche in seinem Nutzungsobjekt zu dulden.
 (3) Konnten trotz zumutbarer Bemühungen Verbrauchsanteile nicht erfaßt werden, so sind sie durch eine Hochrechnung zu ermitteln, sofern dies nach einem dem Stand der Technik entsprechenden Verfahren möglich ist. Die beheizbare Nutzfläche, für die auf diese Weise die Verbrauchsanteile ermittelt werden, darf 25 vH nicht übersteigen.
-(4) Der letzte Satz des Absatz 3 gilt nicht, soweit die Verbrauchsanteile als Folge der Covid-19-Pandemie auch im Wege einer Selbstablesung nicht erfasst werden konnten.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12078884","since":"1992-10-01"} -->
