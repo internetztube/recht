@@ -672,7 +672,7 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40218148","since":"2021-01-01"} -->
 
-§ 66. Unbeschadet des Art. 109 Abs. 2 des Zollkodex kann eine Zollschuld von einer dritten Person mit Bewilligung des Zollamtes übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, dass die Entscheidung dem Übernehmer bekannt gegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, dass eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
+§ 66. Unbeschadet des Art. 109 Abs. 2 des Zollkodex kann eine Zollschuld von einer dritten Person mit Bewilligung des Zollamtes Österreich übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, dass die Entscheidung dem Übernehmer bekannt gegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, dass eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40218149","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
