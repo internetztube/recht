@@ -45,7 +45,7 @@ language_status: "official"
 § 4. Ist der Empfänger eine im ausländischen Staat als steuerlich transparent behandelte Personengesellschaft, sind der Firmenname und die Anschrift der Gesellschaft anzugeben. Ansässigkeitsbescheinigungen unter Verwendung der Vordrucke ZS-QU1 oder ZS-QU2 sind für jene Gesellschafter erforderlich, deren Anteil an den abkommensrechtlich zu entlastenden Vergütungen 10.000 Euro im Kalenderjahr überschreiten. Für andere Gesellschafter muss der Vergütungsschuldner Namen und Anschriften in Evidenz nehmen, sofern nicht auf andere Weise die Entlastungsberechtigung auf Grund des Abkommens glaubhaft gemacht werden kann.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40074888","since":"2006-02-04","amended_by":"BGBl. II Nr. 44/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40230706","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 5. (1) Eine Entlastung an der Quelle ist in folgenden Fällen unzulässig:
 - 1. wenn den Dokumentationsanforderungen der §§ 2 bis 4 nicht ausreichend entsprochen wird,
@@ -56,7 +56,7 @@ language_status: "official"
 - 6. wenn der Einkünfteempfänger eine juristische Person ist, deren Ort der tatsächlichen Geschäftsleitung sich nicht im Gründungsstaat befindet,
 - 7. wenn Kapitalerträge im Zeitpunkt der Fälligkeit oder anlässlich der Veräußerung von Wertpapieren von Kreditinstituten in ihrer Funktion als Verwahrer oder Verwalter von Wertpapieren ausbezahlt werden.
 (2) Werden zur beschränkten Steuerpflicht zu erfassende Vergütungen im Sinn des § 99 Abs. 1 Z 1 EStG nicht an den Erbringer der dort genannten Tätigkeiten, sondern an Dritte gezahlt, kann der Steuerabzug auf den an den Erbringer der Tätigkeit weiter fließenden Teil der Vergütungen eingeschränkt werden; für diesen Teil ist eine Entlastung an der Quelle auf Grund von Doppelbesteuerungsabkommen unzulässig.
-(3) Das Finanzamt Bruck Eisenstadt Oberwart kann über Antrag eines abkommens-berechtigten Arbeitskräfteüberlassungsunternehmens bei Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung zeitlich befristet durch Bescheid eine Entlastung an der Quelle zulassen, wenn sichergestellt ist, dass keine Umgehungsgestaltung vorliegt und das ausländische Arbeitskräfteüberlassungsunternehmen oder der inländische Gestellungsnehmer (Beschäftiger) für die überlassenen Arbeitskräfte die Pflichten des Arbeitgebers im Sinne der §§ 76, 78, 79, 80, 82, 84 und 87 EStG 1988 wahrnimmt. Gestellungsnehmer können die Arbeitskräftegestellungsvergütungen von der Besteuerung für jene Zeiträume entlasten, für die ihnen eine Kopie des Bescheides vorliegt.
+(3) Das Finanzamt für Großbetriebe kann über Antrag eines abkommens-berechtigten Arbeitskräfteüberlassungsunternehmens bei Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung zeitlich befristet durch Bescheid eine Entlastung an der Quelle zulassen, wenn sichergestellt ist, dass keine Umgehungsgestaltung vorliegt und das ausländische Arbeitskräfteüberlassungsunternehmen oder der inländische Gestellungsnehmer (Beschäftiger) für die überlassenen Arbeitskräfte die Pflichten des Arbeitgebers im Sinne der §§ 76, 78, 79, 80, 82, 84 und 87 EStG 1988 wahrnimmt. Gestellungsnehmer können die Arbeitskräftegestellungsvergütungen von der Besteuerung für jene Zeiträume entlasten, für die ihnen eine Kopie des Bescheides vorliegt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40230707","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
