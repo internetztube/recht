@@ -13,12 +13,12 @@ language_status: "official"
 # Investitionsprämiengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40226711","since":"2020-10-01","amended_by":"BGBl. I Nr. 110/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40229040","since":"2021-01-01","amended_by":"BGBl. I Nr. 167/2020"} -->
 
 **Gegenstand der Förderung, Abwicklung**
 § 1. (1) Gegenstand des Förderungsprogrammes des Bundes ist die Schaffung eines Anreizes für Unternehmen, in und nach der COVID-19 Krise in das Anlagevermögen zu investieren. Die Förderung wird in Form eines Zuschusses gewährt.
 (2) Mit der Abwicklung des Förderprogramms nach diesem Bundesgesetz wird die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung im Namen und auf Rechnung des Bundes beauftragt.
-(3) Die liquiden Mittel werden der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auf Anforderung bedarfsgerecht zur Verfügung gestellt. Hiefür werden maximal zwei Milliarden Euro zur Verfügung gestellt.
+(3) Die liquiden Mittel werden der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auf Anforderung bedarfsgerecht zur Verfügung gestellt. Hiefür werden maximal drei Milliarden Euro zur Verfügung gestellt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40225228","since":"2020-07-25"} -->
@@ -59,10 +59,11 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung – unter Beachtung der datenschutzrechtlichen Regelungen – auf ihre Anfrage unter Verwendung einer elektronischen Schnittstelle soweit verfügbar Daten zu übermitteln, die für die Kontrolle des Zuschusses notwendig sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40226712","since":"2020-10-01","amended_by":"BGBl. I Nr. 110/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40229041","since":"2021-01-01","amended_by":"BGBl. I Nr. 167/2020"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
 (1a) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 110/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
+(1b) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 167/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
 (2) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hinsichtlich des § 3 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, betraut.
