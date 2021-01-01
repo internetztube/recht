@@ -20,10 +20,10 @@ language_status: "official"
 (3) Die Anmeldung zur automationsunterstützten Datenübermittlung hat nach § 18 § 3 FOnV 2006, jedoch ausschließlich persönlich, zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40220471","since":"2019-12-28","amended_by":"BGBl. II Nr. 438/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40230744","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 2. (1) Die Teilnehmer gemäß § 1 Abs. 2 haben folgende Daten zu übermitteln:
-- – die Finanzamts- und Steuernummern der Unternehmer, für die die jeweilige Gemeinde gemäß § 7 Kommunalsteuergesetz 1993 erhebungsberechtigt ist,
+- – die Steuernummern der Unternehmer, für die die jeweilige Gemeinde gemäß § 7 Kommunalsteuergesetz 1993 erhebungsberechtigt ist,
 - – die jährliche Bemessungsgrundlage gemäß § 5 Kommunalsteuergesetz 1993 in Euro,
 - – die Angabe, ob eine Nachschau im Sinne der landesrechtlichen Regelungen durchgeführt wurde,
 - – die Angabe, ob Vereinbarungen bzw. Kontrollmaterial vorliegen,
