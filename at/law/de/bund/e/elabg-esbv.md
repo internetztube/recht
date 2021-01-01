@@ -1,0 +1,85 @@
+---
+title: "Elektrizitätsabgabe-Eigenstrombefreiungsverordnung"
+short: "ElAbg-ESBV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 82/2021"
+source_id: "20011479"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Elektrizitätsabgabe-Eigenstrombefreiungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40231376","since":"2021-01-01"} -->
+
+**Allgemeines**
+§ 1. (1) Gegenstand dieser Verordnung ist die nähere Regelung der Inanspruchnahme der Befreiung von der Elektrizitätsabgabe nach § 2 Z 4 des Elektrizitätsabgabegesetzes für mittels Photovoltaik erzeugte elektrische Energie.
+(2) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40231377","since":"2021-01-01"} -->
+
+**Begünstigte Elektrizitätserzeuger**
+§ 2. (1) Die Befreiung können Einzelelektrizitätserzeuger, Erzeugergemeinschaften und ihre Mitglieder in Anspruch nehmen, die mittels einer Photovoltaikanlage selbst erzeugte elektrische Energie ohne Einspeisung in das öffentliche Netz jährlich bilanziell selbst verbrauchen. Bei Erneuerbare-Energie-Gemeinschaften gemäß Abs. 3 gilt jene Menge an eingespeister Elektrizität, die dem Verbrauch eines Mitglieds jährlich bilanziell zugeordnet werden kann, nicht als Einspeisung in das öffentliche Netz.
+(2) Einzelelektrizitätserzeuger im Sinne dieser Verordnung sind juristische oder natürliche Personen oder eingetragene Personengesellschaften, die Elektrizität mittels Photovoltaik selbst erzeugen.
+(3) Erzeugergemeinschaften sind
+- 1. Gemeinschaftliche Erzeugungsanlagen nach § 16a des Elektrizitätswirtschafts- und organisationsgesetzes 2010, BGBl. I Nr. 110 (ElWOG 2010) und
+- 2. „Erneuerbare-Energie-Gemeinschaften“ nach Art. 2 Z 16 der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
+(4) Die Befreiung können außerdem Eisenbahnunternehmen für mittels einer Photovoltaikanlage selbst erzeugte elektrische Energie in Anspruch nehmen, die in galvanisch oder transformatorisch verbundene Anlagen, die dem Eisenbahngesetz 1957, BGBl. Nr. 60, unterliegen, eingespeist und innerhalb einer solchen Anlage verbraucht wird.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40231378","since":"2021-01-01"} -->
+
+**Weitere Befreiungsvoraussetzungen**
+§ 3. (1) Soll die mittels der Photovoltaikanlage erzeugte elektrische Energie nicht nur gänzlich durch einen Einzelelektrizitätserzeuger selbst verbraucht werden, ist unbeschadet von Messeinrichtungen nach § 7 Abs. 1 Z 31 des ElWOG 2010 sicherzustellen, dass von der Befreiung nur die einem Mitglied einer Erzeugergemeinschaft jährlich bilanziell zuzuordnende Menge erfasst wird.
+(2) Die Aufnahme des Betriebs einer Photovoltaikanlage, für die eine Befreiung nach § 2 Z 4 des Elektrizitätsabgabegesetzes in Anspruch genommen werden soll, ist dem Finanzamt (§ 5 Abs. 5 des Elektrizitätsabgabegesetzes) binnen vier Wochen schriftlich oder auf elektronischem Weg anzuzeigen. Dies gilt auch in Fällen, in denen für eine bereits bestehende Anlage eine Steuerbefreiung in Anspruch genommen werden soll. Dabei beginnt die Anzeigefrist zu dem Zeitpunkt, ab dem die Steuerbefreiung gelten soll.
+(3) Erzeugergemeinschaften haben dem in Abs. 2 genannten Finanzamt zudem Folgendes bekanntzugeben:
+- 1. eine Ansprechperson;
+- 2. nähere Angaben über die Erfüllung der Aufzeichnungspflichten (§ 4 Abs. 1);
+- 3. Angaben zu den Mitgliedern (Name und Anschrift);
+- 4. Angaben zur geplanten Stromerzeugung und wie die voraussichtliche Zuordnung der eingespeisten Elektrizität zu den Mitgliedern sein wird sowie
+- 5. Angaben über die Entrichtung einer allfällig entstehenden Elektrizitätsabgabe.
+Erzeugergemeinschaften ohne eigene Rechtspersönlichkeit haben einen gemeinsamen Bevollmächtigten gegenüber der Abgabenbehörde als vertretungsbefugte Person namhaft zu machen (§ 81 der Bundesabgabenordnung, BGBl. Nr. 194/1961), der auch als Zustellungsbevollmächtigter für die Erzeugergemeinschaft und ihre Mitglieder in Sachen der Erzeugergemeinschaft gilt und für die Erzeugergemeinschaft die Jahresabgabenerklärung nach § 4 Abs. 2 abgibt.
+(4) Die Befreiung kann auch für elektrische Energie in Anspruch genommen werden,
+- 1. die vorerst gespeichert bzw. innerhalb einer Erzeugergemeinschaft gespeichert und erst später verbraucht wird oder
+- 2. die vorerst in das öffentliche Netz eingespeist und erst später, jedenfalls aber innerhalb desselben Kalenderjahres, durch den Einzelelektrizitätserzeuger oder ein Mitglied der Erzeugergemeinschaft wieder entnommen und verbraucht wird.
+(5) Die Befreiung gilt nicht für Mengen an elektrischer Energie, die von begünstigten Elektrizitätserzeugern an einem anderen Ort verbraucht werden oder nicht einem Mitglied einer Erneuerbare-Energie-Gemeinschaft zugeordnet werden können.
+(6) Unternehmen, die einer Rückforderungsanordnung aufgrund eines früheren förmlichen Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind, sowie Unternehmen in Schwierigkeiten nach Art. 2 Z 18 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.6.2014 S. 1, zuletzt geändert durch Verordnung (EU) Nr. 2020/972, ABl. Nr. L 215 vom 7.7. 2020 S. 3 (AGVO), können die Befreiung nicht in Anspruch nehmen.
+(7) Unternehmen haben in der Anzeige nach Abs. 2 das Nichtvorliegen der Ausschlussgründe nach Abs. 6 zu bestätigen und auf Anforderung des im Abs. 2 genannten Finanzamts nachzuweisen. Nachträgliche Änderungen sind dem Finanzamt unverzüglich bekannt zu geben. Unternehmen haben Unterlagen betreffend die Inanspruchnahme der Befreiung zehn Jahre aufzubewahren.
+(8) Sobald der Gesamtbetrag der von einem Unternehmen nach § 2 Z 4 des Elektrizitätsabgabegesetzes in Anspruch genommenen Steuervorteile den Höchstbetrag von 500 000 Euro erreicht, hat das Unternehmen das im Abs. 2 genannte Finanzamt davon zu verständigen. Der Bundesminister für Finanzen stellt eine Veröffentlichung derartiger Steuervergünstigungen nach Art. 9 der AGVO sowie die Berichterstattung an die Europäische Kommission nach Art. 11 der AGVO sicher.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40231379","since":"2021-01-01"} -->
+
+**Verfahren**
+§ 4. (1) Begünstigte Elektrizitätserzeuger haben Aufzeichnungen zu führen über
+- 1. die erzeugten Mengen an elektrischer Energie;
+- 2. den Selbstverbrauch, wobei im Falle von Erzeugergemeinschaften auch der Teilnehmer aufzuzeichnen ist, der die elektrische Energie verbraucht, sowie die von ihm verbrauchte Menge;
+- 3. die ins öffentliche Netz eingespeisten Mengen;
+- 4. nach § 3 Abs. 4 befreite Mengen.
+(2) Jahresabgabenerklärungen sind nach § 5 Abs. 4 des Elektrizitätsabgabegesetzes auch dann abzugeben, wenn für die gesamte erzeugte Menge an elektrischer Energie eine Befreiung in Anspruch genommen wird.
+(3) Eine Veranlagung nach § 5 Abs. 4 des Elektrizitätsabgabegesetzes unterbleibt, wenn die gesamte Abgabenschuld eines Jahres nicht höher als 50 Euro ist.
+(4) Auf Anforderung des in § 3 Abs. 2 genannten Finanzamts sind Angaben nach Abs. 1 durch Vorlage der Jahresabrechnung des betreffenden Netzbetreibers nachzuweisen. Soweit Steuerbelange dadurch nicht beeinträchtigt werden, kann das Finanzamt zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne dieser Angaben oder den Anschluss bestimmter Beilagen verzichten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40231380","since":"2021-01-01"} -->
+
+**Nachversteuerung bei Nichteinhaltung der Befreiungsvoraussetzungen**
+§ 5. Wird elektrische Energie, für die eine Befreiung nach § 2 Z 4 des Elektrizitätsabgabegesetzes in Anspruch genommen wurde, nicht vom begünstigten Elektrizitätserzeuger oder innerhalb einer Erzeugergemeinschaft selbst verbraucht, ist für die Mengen, die zu anderen Zwecken eingesetzt wurden, die Elektrizitätsabgabe zu entrichten (Nachversteuerung). § 5 des Elektrizitätsabgabegesetzes gilt sinngemäß. Abgabenschuldner ist bzw. sind der begünstigte Elektrizitätserzeuger, im Falle von Erzeugergemeinschaften ohne eigene Rechtspersönlichkeit die Mitglieder nach Maßgabe ihrer Anteile. Der Bevollmächtigte nach § 3 Abs. 3 hat in einem derartigen Fall das in § 3 Abs. 2 genannte Finanzamt bei der Nachversteuerung zu unterstützen und, soweit möglich, den von den einzelnen Mitgliedern zu entrichtenden Betrag gesammelt an das Finanzamt weiter zu leiten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40231381","since":"2021-01-01"} -->
+
+**Schlussbestimmungen**
+§ 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40231382","since":"2021-01-01"} -->
+
+§ 7. (1) Diese Verordnung tritt am 1. Jänner 2020 in Kraft.
+(2) Sie ist auf Vorgänge anzuwenden, auf die § 2 Z 4 des Elektrizitätsabgabegesetzes in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, anzuwenden ist.
+(3) Das in § 3 Abs. 2 genannte Finanzamt lässt für bereits bestehende Anlagen, für die ab 1. Jänner 2020 eine Steuerbefreiung in Anspruch genommen werden soll, bis zum 31. März 2021 eine nachträgliche Erfüllung von Verpflichtungen nach § 3 zu.
+(4) Unternehmen, die für Zeiträume vor dem 1. April 2020 die Befreiung in Anspruch nehmen wollen, haben zudem unverzüglich, spätestens bis zum 31. März 2021, dem in § 3 Abs. 2 genannten Finanzamt Angaben über die Erfüllung der Voraussetzungen der Verordnung (EU) Nr. 1407/2013 über die Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union auf De-minimis-Beihilfen, ABl. Nr. L 352 vom 24.12.2013 S. 1, zuletzt geändert durch Verordnung (EU) Nr. 2020/972, ABl. Nr. L 215 vom 7.7.2020 S. 3, zu machen, insbesondere über in den vergangenen drei Steuerjahren bereits in Anspruch genommene Förderungen, die dieser EU-Verordnung unterliegen. Sobald der Gesamtbetrag der einem Unternehmen gewährten Förderungen in einem Zeitraum von drei Steuerjahren den Höchstbetrag von 200 000 Euro erreicht oder eine der Voraussetzungen der genannten Verordnung nicht mehr erfüllt wird, kann dieses Unternehmen keine weitere Steuerbefreiung nach dieser Verordnung in Anspruch nehmen. Für bereits verbrauchte Elektrizitätsmengen, durch deren Befreiung der Höchstbetrag überschritten wird, gilt § 5.
