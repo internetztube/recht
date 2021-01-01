@@ -127,23 +127,15 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 - 3. Die gemäß Z 1 oder 2 angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40205273","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40224200","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Anzeige-, Aufzeichnungs- und Erklärungspflicht, Entrichtung der Steuer**
-§ 6. (1) Der Steuerschuldner hat dem Finanzamt (§ 7) die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
+§ 6. (1) Der Steuerschuldner hat dem Finanzamt die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
 (2) Aus im Inland vom Steuerschuldner fortlaufend zu führenden Aufzeichnungen muß sich für nach diesem Bundesgesetz steuerpflichtige Kraftfahrzeuge deren Art und Kennzeichen, die Dauer der Steuerpflicht und die Steuerbemessungsgrundlage ergeben.
 - (3) 1. Bei widerrechtlicher Verwendung (§ 1 Abs. 1 Z 3) hat der Steuerschuldner jeweils für einen Kalendermonat die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Wenn die Selbstberechnung unterlassen wird oder wenn sich die Selbstberechnung als nicht richtig erweist, hat das Finanzamt die Steuer festzusetzen. Der festgesetzte Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag. Eine Festsetzung kann nur so lange erfolgen, als nicht ein den Selbstberechnungszeitraum beinhaltender Jahresbescheid erlassen wurde.
-- 2. In allen anderen Fällen des § 1 Abs. 1 hat der Steuerschuldner jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag.
+- 2. In Fällen des § 1 Abs. 1 Z 1 hat der Steuerschuldner jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag.
 (4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben.
-(5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt, wenn ein Zollamt nicht vorhanden ist, innerhalb von 24 Stunden nach Grenzübertritt einem anderen Zollamt bekanntzugeben. Das Zollamt hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollbehörde oder der Abgabenbehörde sowie dem Austrittszollamt auf Verlangen zur Überprüfung auszuhändigen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40161360","since":"2014-03-01"} -->
-
-**Zuständigkeit zur Erhebung**
-§ 7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Wohnsitz- oder Betriebsfinanzamt des Steuerschuldners örtlich zuständig.
-(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Abs. 1 Z 3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt. Befindet sich dessen Sitz in Wien, so obliegt dem Finanzamt Wien 8/16/17 die Erhebung der Kraftfahrzeugsteuer; die Einhebung und zwangsweise Einbringung dieser Abgabe jedoch nur für seinen Amtsbereich.
-(3) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen ist das Zollamt zuständig, das als erstes befaßt wird oder als erstes einschreitet.
+(5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt Österreich bekanntzugeben. Das Zollamt Österreich hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen einer Abgabenbehörde auf Verlangen auszuhändigen. Beim Verlassen des Staatsgebietes hat das Zollamt Österreich, soweit erforderlich, die Steuer unter Anrechnung der beim Eintritt in das Staatsgebiet festgesetzten Steuer neu zu berechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12051647","since":"1992-07-31"} -->
