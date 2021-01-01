@@ -450,13 +450,13 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (3) Die Mitglieder der Post-Control-Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten nach den Bestimmungen der Reisegebührenvorschrift und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesministerin für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Post-Control-Kommission zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40222435","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 42","id":"NOR40222451","since":"2021-01-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Vorsitz, Geschäftsordnung der Post-Control-Kommission**
 § 42. (1) Das richterliche Mitglied führt den Vorsitz in der Post-Control-Kommission.
 (2) Die Post-Control-Kommission gibt sich eine Geschäftsordnung, in der eines ihrer Mitglieder mit der Führung der laufenden Geschäfte zu betrauen ist.
 (3) Für einen gültigen Beschluss der Post-Control-Kommission ist Einstimmigkeit notwendig. Stimmenthaltung ist unzulässig.
-(4) Beratung und Beschlussfassung im Umlaufweg oder mit Mitteln der Telekommunikation sind zulässig.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40112398","since":"2009-12-05"} -->
