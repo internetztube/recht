@@ -238,31 +238,31 @@ language_status: "official"
 (6) § 21 ist sinngemäß anzuwenden. Eine Abschrift des Mindestlohntarifes ist den örtlich zuständigen Landeshauptmännern (Abs. 3) zu übermitteln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12096994","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 26","id":"NOR40229427","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **4. HAUPTSTÜCK**
-**FESTSETZUNG DER LEHRLINGSENTSCHÄDIGUNG**
+**FESTSETZUNG DES LEHRLINGSEINKOMMENS**
 **Begriff und Voraussetzungen**
-§ 26. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft die Lehrlingsentschädigung festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.
-(2) Kollektivverträge im Sinne des § 18 Abs. 4 stehen der Festsetzung einer Lehrlingsentschädigung nicht entgegen.
-(3) Bei Festsetzung der Höhe der Lehrlingsentschädigung ist auf die für gleiche, verwandte oder ähnliche Lehrberufe geltenden Regelungen, sofern solche nicht bestehen, auf den Ortsgebrauch Bedacht zu nehmen.
+§ 26. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft das Lehrlingseinkommen festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.
+(2) Kollektivverträge im Sinne des § 18 Abs. 4 stehen der Festsetzung eines Lehrlingseinkommens nicht entgegen.
+(3) Bei Festsetzung der Höhe des Lehrlingseinkommens ist auf die für gleiche, verwandte oder ähnliche Lehrberufe geltenden Regelungen, sofern solche nicht bestehen, auf den Ortsgebrauch Bedacht zu nehmen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40108598","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40229112","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Verfahren**
-§ 27. (1) Das Verfahren zur Festsetzung einer Lehrlingsentschädigung wird auf Antrag eines gemäß § 26 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich einzubringen und hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Lehrlingsentschädigung zu enthalten. § 25 Abs. 4 ist sinngemäß anzuwenden.
-(2) Die Festsetzung der Lehrlingsentschädigung ist im Bundesgesetzblatt II kundzumachen. Die Festsetzung der Lehrlingsentschädigung ist einem Kataster einzuverleiben.
-(3) Abs. 1 und 2 sind auf das Verfahren wegen Abänderung oder Aufhebung der festgesetzten Lehrlingsentschädigung sinngemäß anzuwenden.
+§ 27. (1) Das Verfahren zur Festsetzung eines Lehrlingseinkommens wird auf Antrag eines gemäß § 26 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich einzubringen und hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe des festzusetzenden Lehrlingseinkommens zu enthalten. § 25 Abs. 4 ist sinngemäß anzuwenden.
+(2) Die Festsetzung des Lehrlingseinkommens ist im Bundesgesetzblatt II kundzumachen. Die Festsetzung des Lehrlingseinkommens ist einem Kataster einzuverleiben.
+(3) Abs. 1 und 2 sind auf das Verfahren wegen Abänderung oder Aufhebung des festgesetzten Lehrlingseinkommens sinngemäß anzuwenden.
 (4) § 21 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12096996","since":"1974-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40229113","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Rechtswirkungen**
-§ 28. (1) Die gehörig kundgemachte Lehrlingsentschädigung ist innerhalb ihres räumlichen, fachlichen und persönlichen Geltungsbereiches unmittelbar rechtsverbindlich.
-(2) Die festgesetzte Lehrlingsentschädigung kann durch Betriebs- oder Einzelvereinbarung weder aufgehoben noch beschränkt werden. Sondervereinbarungen über die Lehrlingsentschädigung sind nur gültig, soweit sie für den Lehrling günstiger sind.
-(3) Kollektivverträge setzen für ihren Geltungsbereich eine festgesetzte Lehrlingsentschädigung außer Kraft; Satzungen nur dann, wenn sie die Lehrlingsentschädigung regeln.
+§ 28. (1) Das gehörig kundgemachte Lehrlingseinkommen ist innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches unmittelbar rechtsverbindlich.
+(2) Das festgesetzte Lehrlingseinkommen kann durch Betriebs- oder Einzelvereinbarung weder aufgehoben noch beschränkt werden. Sondervereinbarungen über das Lehrlingseinkommen sind nur gültig, soweit sie für den Lehrling günstiger sind.
+(3) Kollektivverträge setzen für ihren Geltungsbereich ein festgesetztes Lehrlingseinkommen außer Kraft; Satzungen nur dann, wenn sie das Lehrlingseinkommen regeln.
 Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 Abs. 4. § 24 Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 29
@@ -474,10 +474,10 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 48. Die Betriebs-(Gruppen-, Betriebshaupt)versammlungen sind nicht öffentlich. Jede zuständige freiwillige Berufsvereinigung und die zuständige gesetzliche Interessenvertretung der Arbeitnehmer sind berechtigt, zu allen Betriebsversammlungen Vertreter zu entsenden. Der Betriebsinhaber oder sein Vertretern im Betrieb kann auf Einladung der Einberufer an der Betriebsversammlung teilnehmen. Der Zeitpunkt und die Tagesordnung sind rechtzeitig schriftlich mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40123088","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40229114","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Stimmberechtigung und Beschlußfassung**
-§ 49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist.
+§ 49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 16. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist.
 (2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§ 42 Abs. 1 Z 4) oder eines Betriebsratsmitgliedes (§ 42 Abs. 2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 und über Enthebungen haben geheim zu erfolgen.
 (3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§ 40 Abs. 3 und 42 Abs. 1 Z 3, 4 und 8. Wurde eine Betriebsversammlung gemäß § 45 Abs. 2 Z 2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist. Die Enthebung des Wahlvorstandes gemäß § 42 Abs. 1 Z 5 kann nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
 
@@ -500,10 +500,10 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Betriebsratsmitglieder mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40123090","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 52","id":"NOR40229115","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Aktives Wahlrecht**
-§ 52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind.
+§ 52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 16. Lebensjahr vollendet haben und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind.
 (2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§ 41 Abs. 2 bis 4) erforderlich.
 
 ## § 53
@@ -1754,10 +1754,10 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (5) Hinsichtlich der Geltendmachung, der Bestimmung und Zahlung der Gebühr nach dem Gebührenanspruchsgesetz finden die Bestimmungen des Gebührenanspruchsgesetzes sinngemäß mit der Maßgabe Anwendung, daß der Vorsitzende des Bundeseinigungsamtes, bezüglich der Schlichtungsstellen der Präsident des Gerichtshofes, einen geeigneten Bediensteten dieses Amtes mit der Bestimmung der Gebühr beauftragt und daß gegen die Bestimmung der Gebühr die Beschwerde an den Vorsitzenden des Bundeseinigungsamtes (Präsidenten des Gerichtshofes) zulässig ist. Handelt es sich um eine Beschwerde des Vorsitzenden des Bundeseinigungsamtes, so entscheidet hierüber der Stellvertreter des Vorsitzenden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12097133","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 149","id":"NOR40229116","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Einsichtnahme**
-§ 149. Die vom Bundeseinigungsamt beschlossenen Mindestlohntarife, Satzungen und Lehrlingsentschädigungen und die beim Bundesministerium für soziale Verwaltung hinterlegten Kollektivverträge können während der Amtsstunden von jedermann eingesehen werden.
+§ 149. Die vom Bundeseinigungsamt beschlossenen Mindestlohntarife, Satzungen und Lehrlingseinkommen und die beim Bundesministerium für soziale Verwaltung hinterlegten Kollektivverträge können während der Amtsstunden von jedermann eingesehen werden.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12097134","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1793,15 +1793,15 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 § 155. Das Bundeseinigungsamt kann zur Beilegung von Streitigkeiten gemäß § 154 einen Schiedsspruch nur fällen, wenn die Streitteile vorher eine schriftliche Erklärung abgeben, daß sie sich dem Schiedsspruch unterwerfen. Schiedssprüche gelten als Kollektivverträge.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40149313","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 158","id":"NOR40229117","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Sonstige Zuständigkeiten des Bundeseinigungsamtes**
 § 158. (1) Das Bundeseinigungsamt ist weiters berufen
 - 1. zur Entscheidung über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit gemäß § 5;
 - 2. auf Ersuchen eines Gerichts oder einer Verwaltungsbehörde ein Gutachten über die Auslegung eines Kollektivvertrages abzugeben;
 - 3. nach Maßgabe der Bestimmungen des 2. und 3. Hauptstückes des I. Teiles dieses Bundesgesetzes Kollektivverträge zur Satzung zu erklären und Mindestlohntarife festzusetzen sowie dieselben abzuändern oder aufzuheben;
-- 4. zur Festsetzung, Abänderung und Aufhebung von Lehrlingsentschädigungen nach Maßgabe der Bestimmungen des 4. Hauptstückes des I. Teiles dieses Bundesgesetzes;
-- 5. einen Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingsentschädigungen zu führen.
+- 4. zur Festsetzung, Abänderung und Aufhebung von Lehrlingseinkommen nach Maßgabe der Bestimmungen des 4. Hauptstückes des I. Teiles dieses Bundesgesetzes;
+- 5. einen Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingseinkommen zu führen.
 (2) Gegen einen Bescheid des Bundeseinigungsamtes kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 159
@@ -1863,10 +1863,10 @@ in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksa
 (2) Für nicht land- und forstwirtschaftliche Betriebe, die von einer Gemeinde unmittelbar geführt werden (Regiebetriebe), bleibt das Betriebsrätegesetz, BGBl. Nr. 97/1947, bis zum 30. Juni 1976 in Kraft. Bis zu diesem Zeitpunkt sind die Bestimmungen des II. Teiles auf solche Betriebe nicht anzuwenden.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12097149","since":"1974-07-01"} -->
+<!-- {"label":"§ 164","id":"NOR40229118","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **Weitergelten sonstiger Vorschriften**
-§ 164. (1) Der Bestand und die Wirksamkeit der im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Kollektivverträge, Satzungen, Mindestlohntarife und Lehrlingsentschädigungen werden durch das Inkrafttreten dieses Bundesgesetzes nicht berührt.
+§ 164. (1) Der Bestand und die Wirksamkeit der im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Kollektivverträge, Satzungen, Mindestlohntarife und Lehrlingseinkommen werden durch das Inkrafttreten dieses Bundesgesetzes nicht berührt.
 (2) Die innerhalb des Geltungsbereiches des II. Teiles dieses Bundesgesetzes im Zeitpunkt seines Inkrafttretens geltenden Arbeitsordnungen und Betriebsvereinbarungen bleiben in ihrem gesamten Regelungsumfang mit den bisherigen Rechtswirkungen so lange und insoweit aufrecht, als sie nicht durch Betriebsvereinbarungen im Sinne des 5. Hauptstückes des I. Teiles dieses Bundesgesetzes ersetzt oder aufgehoben werden. Dies gilt sinngemäß auch für Dienstordnungen nach § 200 Allgemeines Berggesetz, RGBl. Nr. 146/1854. Sofern zwischen Betriebsrat und Betriebsinhaber eine Einigung über die Aufhebung einer Arbeitsordnung (Dienstordnung) nicht zustande kommt, kann diese über Antrag des Betriebsinhabers oder des Betriebsrates von der Schlichtungsstelle aufgehoben werden. § 146 Abs. 2 ist sinngemäß anzuwenden.
 (3) Die auf Grund des § 45 des Kollektivvertragsgesetzes in Geltung stehenden Tarifordnungen werden durch das Inkrafttreten dieses Bundesgesetzes in ihrer Rechtswirksamkeit nicht berührt.
 
@@ -2842,7 +2842,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40222273","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 264","id":"NOR40229119","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2893,6 +2893,7 @@ zu erfolgen hat.
 (32) §§ 110 Abs. 1, 2a bis 2d, 6 und 6b sowie § 247 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 treten mit 1. Jänner 2018 in Kraft und gelten für die Entsendungen von Arbeitnehmervertretern durch Organe der Arbeitnehmerschaft, deren Wahl nach dem 31. Dezember 2017 erfolgt.
 (33) § 170 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 (34) § 170 Abs. 1 und § 264 Abs. 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 31. Oktober 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 1 festgesetzten Endtermin 31. Oktober 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+(35) §§ 26 Abs. 1 bis 3, 27 Abs. 1 bis 3, 28 Abs. 1 bis 3, 49 Abs. 1, § 52 Abs. 1, 149, 158 Abs. 1 Z 4 und 5 sowie 164 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2020 treten mit 1. Jänner 2021 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
