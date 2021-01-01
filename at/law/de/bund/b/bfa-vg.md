@@ -120,11 +120,11 @@ den österreichischen Vertretungsbehörden.
 (6) Ein unmündiger Minderjähriger, dessen Interessen von seinem gesetzlichen Vertreter nicht wahrgenommen werden können, ist berechtigt einen Antrag auf internationalen Schutz zu stellen sowie Verfahrenshandlungen gemäß dem 8. Hauptstück des FPG zu seinem Vorteil zu setzen. Abweichend von § 17 Abs. 2 AsylG 2005 gilt der Antrag auf internationalen Schutz solcher Fremder als eingebracht, wenn die Antragstellung im Beisein des Rechtsberaters (§ 49) in der Erstaufnahmestelle (§ 4 BFA-Einrichtungsgesetz (BFA-G), BGBl. I Nr. 87/2012) , Regionaldirektion oder Außenstelle (§ 2 Abs. 2 BFAG) bestätigt wird. Bei einem unmündigen Minderjährigen, dessen Interessen von seinen gesetzlichen Vertretern nicht wahrgenommen werden können, ist der Rechtsberater ab Ankunft in der Erstaufnahmestelle, Regionaldirektion oder Außenstelle gesetzlicher Vertreter. Solche Fremde dürfen nur im Beisein des Rechtsberaters befragt (§ 19 Abs. 1 AsylG 2005) werden. Im Übrigen gelten die Abs. 3 und 5.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40205471","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40214616","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Zustellungen**
 § 11. (1) Die Erstaufnahmestelle, in der sich der Asylwerber befindet oder die Unterkunft oder die Betreuungseinrichtung des Bundes, in der der Asylwerber oder Fremde versorgt wird, sind Abgabestelle für eine persönliche Zustellung nach dem Bundesgesetz über die Zustellung behördlicher Dokumente – ZustG, BGBl. Nr. 200/1982. Eine Kontaktstelle gemäß § 19a Abs. 2 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, ist in Verfahren vor dem Bundesamt keine Abgabestelle im Sinne des ZustG.
-(2) Ladungen im Zulassungsverfahren sind nur dem Asylwerber persönlich und – soweit eine Vertretung nach § 10 vorliegt oder es sich um Verfahrenshandlungen handelt, bei denen der Rechtsberater (§ 49) anwesend sein muss – einem Rechtsberater (§ 49) zuzustellen. Hat der Asylwerber auch einen gewillkürten Vertreter, ist dieser vom Rechtsberater (§ 49) über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Asylwerber dies wünscht.
+(2) Ladungen im Zulassungsverfahren sind nur dem Asylwerber persönlich und – soweit eine Vertretung nach § 10 vorliegt oder der Asylwerber zu dem Rechtsberater (§ 49) verwiesen wurde (§ 29 Abs. 4 AsylG 2005) – einem Rechtsberater (§ 49) zuzustellen. Hat der Asylwerber auch einen gewillkürten Vertreter, ist dieser vom Rechtsberater (§ 49) über Ladungen und den Stand des Verfahrens schnellstmöglich zu verständigen, wenn der Asylwerber dies wünscht.
 (3) Zustellungen an Fremde können, soweit sie nicht durch eigene Organe des Bundesamtes oder des Bundesverwaltungsgerichtes vorgenommen werden, durch Organe des öffentlichen Sicherheitsdienstes oder durch Organe der Betreuungseinrichtungen des Bundes (§ 1 Z 7 GVG-B) erfolgen. Eine allenfalls notwendige Hinterlegung hat diesfalls bei der nächsten Dienststelle der Landespolizeidirektion oder bei der Betreuungseinrichtung des Bundes zu erfolgen. § 17 Abs. 3 Satz 1 bis 3 ZustG gilt sinngemäß.
 (Anm.: Abs. 4 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 145/2017)
 (5) Ergeht eine Zustellung auf Grund der Angaben des Fremden zu seinem Alter an einen Rechtsberater (§ 49) oder Kinder- und Jugendhilfeträger (§ 10) als gesetzlichen Vertreter, so ist diese auch wirksam bewirkt, wenn der Fremde zum Zeitpunkt der Zustellung volljährig ist.
@@ -227,7 +227,7 @@ Hat das Bundesamt die aufschiebende Wirkung nicht aberkannt, so ist Abs. 2 auf d
 (7) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind in den Fällen der Abs. 1 bis 6 nicht anwendbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40148945","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40227016","since":"2021-01-01","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Sichere Herkunftsstaaten**
 § 19. (1) Sichere Herkunftsstaaten sind die Mitgliedstaaten (§ 2 Abs. 1 Z 18 AsylG 2005).
@@ -402,13 +402,14 @@ notwendig und verhältnismäßig ist.
 (5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40205475","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40214617","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Zentrale Verfahrensdatei**
 § 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, einschließlich der für die Erlassung eines Bescheides gemäß § 2 Abs. 1c oder 1e GVGB 2005 erforderlichen Angaben, zu verarbeiten (Zentrale Verfahrensdatei).
 (2) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
 (3) Das Bundesamt ist ermächtigt, von den Behörden nach dem NAG sowie von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung seiner Aufgaben unbedingt erforderlich ist.
 (4) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
+(4a) Die Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung (§ 1 Abs. 1 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019) ist ermächtigt, personenbezogene Daten gemäß Abs. 1 in die Zentrale Verfahrensdatei einzutragen und wird insoweit als Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO tätig. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen, und ist bei der Vornahme solcher Eintragungen an die Weisungen des Bundesamtes als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 iVm Art. 26 Abs. 1 DSGVO) gebunden.
 (5) Für in der Zentralen Verfahrensdatei verarbeitete personenbezogene Daten gilt § 23 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
@@ -670,65 +671,18 @@ Abgenommene Karten sind dem Bundesamt vorzulegen.
 § 47. (1) Zur Durchsetzung der Befugnisse nach diesem Hauptstück sind die Organe des öffentlichen Sicherheitsdienstes zur Ausübung von unmittelbarer Zwangsgewalt ermächtigt; die Organe des öffentlichen Sicherheitsdienstes haben den Betroffenen die Ausübung unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Sie haben deren Ausübung zu beenden, sobald der angestrebte Erfolg erreicht wurde, sich zeigt, dass er auf diesem Wege nicht erreicht werden kann oder der angestrebte Erfolg außer Verhältnis zu dem für die Durchsetzung erforderlichen Eingriff steht. Eine Gefährdung des Lebens oder eine nachhaltige Gefährdung der Gesundheit ist jedenfalls unzulässig.
 (2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 sowie 42 Abs. 1 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 5 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR40141962","since":"2014-01-01"} -->
+## § 49
+<!-- {"label":"§ 49","id":"NOR40214619","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **2. Hauptstück**
 **Rechtsberatung**
-**Anforderungsprofil für Rechtsberater und juristische Personen**
-§ 48. (1) Rechtsberater haben nachzuweisen:
-- 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
-- 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechtes oder
-- 3. eine mindestens fünfjährige durchgehende Tätigkeit im Bereich des Fremdenrechtes.
-(2) Rechtsberater sind unabhängig und haben ihre Aufgaben weisungsfrei wahrzunehmen. Sie haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und sind in Wahrnehmung ihrer Aufgaben zur Amtsverschwiegenheit verpflichtet.
-(3) Ein Rechtsberater hat während der Dauer seines Vertragsverhältnisses Gewähr für seine Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
-- 1. die gewissenhafte Wahrnehmung seiner Aufgaben hintanzuhalten,
-- 2. den Eindruck einer seinen Aufgaben widersprechenden Wahrnehmung seiner Pflichten zu erwecken oder
-- 3. die Amtsverschwiegenheit zu gefährden.
-(4) Die Auswahl der Rechtsberater gemäß §§ 49 bis 51 obliegt dem Bundesminister für Inneres, die Auswahl der Rechtsberater gemäß § 52 obliegt dem Bundeskanzler.
-(5) Die Dauer des jeweiligen Rechtsberatungsverhältnisses richtet sich nach dem mit dem Bundesminister für Inneres oder dem Bundeskanzler abzuschließenden Vertrag. Eine Wiederbestellung als Rechtsberater begründet kein unbefristetes Vertragsverhältnis. Begeht ein Rechtsberater wiederholt und beharrlich Verletzungen seiner Pflichten, kann sein Vertrag mit sofortiger Wirkung gekündigt werden.
-(6) Der Bundesminister für Inneres und der Bundeskanzler können auch jeweils juristische Personen mit der Besorgung der Rechtsberatung gemäß §§ 49 bis 52 betrauen.
-(7) Die Betrauung ist nur zulässig, wenn die juristische Person insbesondere
-- 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
-- 2. auf eine ausreichende Anzahl an Dolmetschern zur Unterstützung der Rechtsberatung zugreifen kann,
-- 3. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet,
-- 4. über die notwendigen Geld- und Sachmittel verfügt, die eine flächendeckende Rechtsberatung und Dolmetschleistung im Bundesgebiet sicherstellen und
-- 5. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
-Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen für eine ordnungsgemäße Erfüllung ihrer Aufgaben Gewähr bieten, insbesondere auf Grund ihrer entsprechenden Tätigkeitsfelder sowie ihrer finanziellen und wirtschaftlichen Leistungsfähigkeit.
-(8) Die juristische Person hat nur solche Rechtsberater zu beschäftigen, die die Voraussetzungen gemäß Abs. 1, 2 und 3 erfüllen und ist ihre Anstellung unverzüglich an die, die juristische Person betrauende Stelle zu melden.
-(9) Der Bundesminister für Inneres und der Bundeskanzler können die Betrauung einzelner juristischer Personen mit sofortiger Wirkung aufheben und die damit erteilten Befugnisse widerrufen, wenn die juristische Person eine Voraussetzung gemäß Abs. 7 nicht mehr erfüllt oder ein von ihr mit der Durchführung der Rechtsberatung oder beratenden Unterstützung Beauftragter wiederholte und beharrliche Pflichtverletzungen begeht. In diesen Fällen stehen der juristischen Person keinerlei Ansprüche gegen den Bund zu, die über die Entschädigung für abgeschlossene Beratungen hinausgehen.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40222985","since":"2020-05-06","amended_by":"BGBl. I Nr. 29/2020"} -->
-
-**Rechtsberatung im Zulassungsverfahren vor dem Bundesamt**
-§ 49. (1) Im Zulassungsverfahren ist einem Asylwerber kostenlos ein Rechtsberater amtswegig zur Seite zu stellen.
-(2) Rechtsberater haben Asylwerber vor jeder einer Mitteilung nach § 29 Abs. 3 Z 3 bis 6 AsylG 2005 folgenden Einvernahme im Zulassungsverfahren über ihr Asylverfahren und ihre Aussichten auf Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten zu beraten; ihnen sind zu diesem Zweck bei Bedarf vom Bundesamt Dolmetscher beizugeben und das bisherige Ermittlungsergebnis im gesamten Umfang zur Verfügung zu stellen. Rechtsberater sind verpflichtet, an allen Einvernahmen zur Wahrung des Parteiengehörs im Zulassungsverfahren teilzunehmen.
-(3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung und bei jeder Einvernahme teilzunehmen.
-(4) Das Bundesamt legt für jede Erstaufnahmestelle die Zuständigkeit der Rechtsberater je nach Einbringung des Antrages fest. Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann das Bundesamt darüber hinaus für Regionaldirektionen und Außenstellen eine Zuständigkeit der Rechtsberater je nach Einbringung des Antrages festlegen. Die Übertragung der Aufgaben an einen anderen Rechtsberater kann im Einzelfall und nur mit Zustimmung dieses Beraters erfolgen. Ist eine juristische Person mit der Besorgung der Rechtsberatung im Zulassungsverfahren betraut, haben das Bundesverwaltungsgericht in den Fällen des § 10 Abs. 3, 5 und 6 und das Bundesamt, auch wenn dem Rechtsberater zuzustellen ist, lediglich der juristischen Person zuzustellen.
-(5) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung im Zulassungsverfahren betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
-
-## § 50
-<!-- {"label":"§ 50","id":"NOR40141964","since":"2014-01-01"} -->
-
-**Beratende Unterstützung für Asylwerber im zugelassenen Verfahren vor dem Bundesamt**
-§ 50. (1) Im zugelassenen Verfahren vor dem Bundesamt kann eine beratende Unterstützung eingerichtet werden. Die dort tätigen Rechtsberater unterstützen und beraten kostenlos Asylwerber im zugelassenen Verfahren nach Maßgabe der faktischen Möglichkeiten, sowie bei der Beischaffung eines Dolmetschers und gegebenenfalls bei der Leistung von Rückkehrberatung. Auf eine beratende Unterstützung besteht kein Rechtsanspruch.
-(2) Die Auswahl und Bestellung der Rechtsberater für die jeweilige Regionaldirektion obliegt dem Bundesminister für Inneres; in der Bestellung ist auch die Anzahl der zu leistenden Beratungsstunden zu bestimmen.
-(3) Die Rechtsberatung hat nach Maßgabe der faktischen Möglichkeiten und nur in den Amtsstunden des Bundesamtes zu erfolgen.
-(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der beratenden Unterstützung im zugelassenen Verfahren vor dem Bundesamt betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die beratende Unterstützung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
-(5) Die Rechtsberater haben monatlich dem Direktor des Bundesamtes über die Art und Dauer der durchgeführten Beratungen zu berichten.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR40141965","since":"2014-01-01"} -->
-
-**Sonstige Rechtsberatung**
-§ 51. (1) Wird ein Fremder auf Grund eines Festnahmeauftrages gemäß §§ 34 Abs. 3 Z 1 iVm 40 Abs. 1 Z 1 festgenommen, ist diesem kostenlos ein Rechtsberater amtswegig vor der Behörde zur Seite zu stellen.
-(2) Rechtsberater haben den festgenommenen Fremden zu beraten sowie bei der Beischaffung eines Dolmetschers zu unterstützen. Rechtsberater sind berechtigt und auf Verlangen des Fremden verpflichtet, an allen Verfahrenshandlungen, die der Wahrung des Parteiengehörs dienen, teilzunehmen und haben an der Führung des Verfahrens so mitzuwirken, dass es zu keiner unnötigen Verzögerung kommt. § 7 AVG gilt.
-(3) Wird der Fremde in Straf- oder Untersuchungshaft angehalten, so hat die Rechtsberatung am Aufenthaltsort des Fremden stattzufinden.
-(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Fremden. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+**Rechtsberatung vor dem Bundesamt**
+§ 49. (1) Fremden kann in offenen Verfahren im Zuständigkeitsbereich des Bundesamtes (§ 3 Abs. 2) eine kostenlose Rechtsberatung nach Maßgabe der faktischen Möglichkeiten gewährt werden. Die Rechtsberatung von Asylwerbern umfasst die Unterstützung bei der Beischaffung eines Dolmetschers und die Beratung über ihr Asylverfahren und ihre Aussichten auf Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten. Auf eine Rechtsberatung besteht, ausgenommen in den Fällen des § 10 Abs. 3, 5 und 6 sowie des § 29 Abs. 4 AsylG 2005, kein Rechtsanspruch. Erfolgt keine Rechtsberatung, so sind dem Fremden auf sein Verlangen rechts- und verfahrenstechnische Auskünfte kostenlos zu erteilen.
+(2) Die Rechtsberatung und, soweit eine solche nicht gewährt wird, die Erteilung rechts- und verfahrenstechnischer Auskünfte, haben nur in den Amtsstunden des Bundesamtes zu erfolgen.
+(3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung und jeder Einvernahme teilzunehmen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40180812","since":"2016-10-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 52","id":"NOR40214620","since":"2021-01-01"} -->
 
 **Rechtsberatung vor dem Bundesverwaltungsgericht**
 § 52. (1) Das Bundesamt hat den Fremden oder Asylwerber bei Erlassung einer Entscheidung, ausgenommen Entscheidungen nach § 53 BFA-VG und §§ 76 bis 78 AVG, oder einer Aktenvorlage gemäß § 16 Abs. 2 VwGVG mittels Verfahrensanordnung darüber zu informieren, dass ihm kostenlos ein Rechtsberater amtswegig zur Seite gestellt wird. Zugleich hat das Bundesamt den bestellten Rechtsberater oder die betraute juristische Person davon in Kenntnis zu setzen.
@@ -736,7 +690,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (3) Der Bundeskanzler verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung vor dem Bundesverwaltungsgericht betraut, verordnet der Bundeskanzler die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Fremden oder Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40198463","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 52a","id":"NOR40227017","since":"2021-01-01","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Rückkehrberatung und Rückkehrhilfe**
 § 52a. (1) Einem Fremden kann in jedem Stadium seines Verfahrens Rückkehrberatung gewährt werden. Die Rückkehrberatung umfasst die Abklärung der Perspektiven während und nach Abschluss des Verfahrens. Die Rückkehrhilfe umfasst jedenfalls die notwendigen Kosten der Rückreise (§ 12 Abs. 2 GVG-B 2005).
@@ -803,7 +757,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 - 4. im Übrigen der Bundesminister für Inneres.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40198517","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40214623","since":"2021-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Fremdenpolizeibehörden nach dem FPG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 bleiben für Daten, die in ihrem Auftrag im Zentralen Fremdenregisters gemäß § 101 FPG in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 verarbeitet werden, auch ab 1. Jänner 2014 Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 (DSG 2000), mit der Maßgabe, dass das dem jeweiligen Datum zugrundeliegende Verfahren vor dem 1. Jänner 2014 rechtskräftig abgeschlossen ist. Ist ab dem 1. Jänner 2014 eine Änderung Berichtigung oder Löschung dieser Daten von Amts wegen oder auf Antrag vorzunehmen, so trifft diese Verpflichtung die Behörden nach diesem Bundesgesetz und dem FPG in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 als neue Auftraggeber gemäß § 4 Z 4 DSG 2000. Die Frist gemäß § 27 Abs. 4 DSG 2000 beginnt mit Eingang des Antrages bei der nunmehr zuständigen Behörde.
@@ -811,3 +765,4 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (3) Das Bundesverwaltungsgericht übernimmt als Rechtsnachfolger die Funktion als Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 für alle registrierten und nicht meldepflichtigen Datenanwendungen des Asylgerichtshofes im Bereich des AsylG 2005 und des FPG. Alle registrierten Datenanwendungen werden unter der Registernummer des Asylgerichtshofes weitergeführt. Neumeldungen der bereits registrierten Datenanwendungen des Rechtsvorgängers an die Datenschutzbehörde sind nicht erforderlich. Die sich aus der Rechtsnachfolge ergebenden notwendigen Berichtigungen im Datenverarbeitungsregister sind von der Datenschutzbehörde vorzunehmen.
 (4) Ab dem 20. Juli 2015 vom Bundesamt erlassene Bescheide und ab dem 20. Juli 2015 vom Bundesverwaltungsgericht ausgefertigte Erkenntnisse oder Beschlüsse sind gemäß § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015 vom Bundesamt zu vollstrecken. Die Vollstreckung der vor dem 20. Juli 2015 erlassenen Bescheide und ausgefertigten Erkenntnisse oder Beschlüsse richtet sich nach der Rechtslage vor Inkrafttreten des Bundesgesetzes BGBl I Nr. 70/2015.
 (5) § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 gilt für Beschwerdeverfahren, die mit Ablauf des 31. Mai 2018 bereits anhängig waren, auch nach dem 31. Mai 2018 weiter.
+(6) Rechtsberatung sowie Rückkehrberatung und Rückkehrhilfe, die nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 53/2019 gewährt wurden, gelten als Rechtsberatung sowie Rückkehrberatung und Rückkehrhilfe nach diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019.
