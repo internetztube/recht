@@ -13,9 +13,9 @@ language_status: "official"
 # Internationale Steuervergütung-Datenübermittlungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40048583","since":"2002-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40230988","since":"2021-01-01","amended_by":"BGBl. II Nr. 7/2021"} -->
 
-§ 1. Die gemäß § 7 IStVG angeordnete Übermittlung der für die Vollziehung des IStVG erforderlichen Daten vom Bundesministerium für auswärtige Angelegenheiten an das Bundesministerium für Finanzen erfolgt bis zum 15. Tag nach Ablauf jedes Kalendervierteljahres. Die zu übermittelnden Daten haben dem Stand zum Ende des Kalendermonats zu entsprechen.
+§ 1. Die gemäß § 8 Abs. 2 IStVG, BGBl. I Nr. 613/2003, in der Fassung BGBl. I Nr. 3/2021 angeordnete Übermittlung der für die Vollziehung des IStVG erforderlichen Daten vom Bundesministerium für europäische und internationale Angelegenheiten an das Finanzamt für Großbetriebe erfolgt bis zum 15. Tag nach Ablauf jedes Kalendervierteljahres. Die zu übermittelnden Daten haben dem Stand zum Ende des Kalendermonats zu entsprechen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40048584","since":"2002-07-01"} -->
