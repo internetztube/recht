@@ -26,7 +26,7 @@ language_status: "official"
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40231990","since":"2020-12-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+<!-- {"label":"§ 1a","id":"NOR40233119","since":"2021-01-01","amended_by":"BGBl. I Nr. 80/2021"} -->
 
 **Sonderbestimmungen für bevölkerungsweite Testungen**
 § 1a. Für die Abwicklung von bevölkerungsweiten Testungen im Rahmen von Screeningprogrammen nach § 5a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950 in der jeweils geltenden Fassung, und deren Kostentragung gilt Folgendes:
@@ -34,9 +34,16 @@ language_status: "official"
 - 2. Der Bund ersetzt den Gemeinden zusätzlich zum Kostenersatz gemäß Z 1 den Aufwand für zusätzliche Überstunden von Gemeindebediensteten und von Bediensteten in von ihnen ausgegliederten Rechtsträgern, die durch die Abwicklung von bevölkerungsweiten Testungen anfallen.
 - 3. Die Kostentragung des Bundes umfasst nicht den Aufwand für räumliche Infrastruktur, die von den Ländern oder Gemeinden zur Durchführung von bevölkerungsweiten Testungen von Rechtsträgern in deren jeweiligem Eigentum angemietet werden; bei einer teilweisen Beteiligung des Landes bzw. der Gemeinde wird der Kostenersatz aliquot gekürzt.
 - 4. Kostenersätze an Gemeinden werden im Wege der Länder beim Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege der Länder ausbezahlt.
-- 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20,- Euro je Stunde für medizinisch geschultes Personal und von bis zu 10,- Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 537,78 € (Anm. 1) im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieher/innen dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
-(___________________________
-Anm. 1: Z 5 ist für Testungen in Epidemiegebieten (§ 24 des Epidemiegesetzes 1950) ab dem Kalendermonat März 2021 so anzuwenden, dass anstelle des Betrages von 537,78 € der Betrag von 1 000,48 € tritt (vgl. § 4 Abs. 5))
+- 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20,- Euro je Stunde für medizinisch geschultes Personal und von bis zu 10,- Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 € im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieher/innen dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40233116","since":"2021-01-01","amended_by":"BGBl. I Nr. 80/2021"} -->
+
+**Sonderbestimmungen für Impfstellen für bevölkerungsweite Impfaktionen gegen COVID19**
+§ 1b. (1) Der Bund ersetzt den Ländern die zusätzlich entstandenen Aufwendungen für Impfstellen im Zusammenhang mit der unentgeltlichen Verabreichung von Impfungen gegen COVID19. Diese Impfstellen müssen vom Land selbst, in dessen Auftrag oder mit dessen vorherigen Zustimmung eingerichtet werden. Auch wenn eine derartige Impfstelle von einer Gemeinde im Auftrag des Landes oder mit vorheriger Zustimmung des Landes eingerichtet wird, muss der Kostenersatz im Wege des Landes beim Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege des Landes ausbezahlt werden.
+(2) Keinesfalls als Impfstellen im Sinn des Abs. 1 gelten im niedergelassenen Bereich tätige Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie selbständige Ambulatorien, soweit für die dort vorgenommenen Impfungen gegen COVID19 nach sozialversicherungsrechtlichen Bestimmungen ein Anspruch auf ein Honorar gegenüber den Krankenversicherungsträgern geltend gemacht werden kann.
+(3) Der Kostenersatz gemäß Abs. 1 erfolgt unter Anwendung der Bestimmungen des § 1a Z 2 bis 4 auf Impfstellen, umfasst auch die Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, und ist bis 31. Dezember 2021 befristet. In den Richtlinien gemäß § 2 können auch Obergrenzen für die Stundensätze für das herangezogene ärztliche, medizinische und nichtmedizinische Personal vorgesehen werden.
+(4) § 1a Z 5 ist auch auf Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40224423","since":"2020-07-08"} -->
