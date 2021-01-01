@@ -759,18 +759,18 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.568,00 | 2.713,50 | 2.206,00 | 2.063,40 | 1.995,00 |
-| 2 | 3.749,30 | 2.833,90 | 2.262,90 | 2.097,80 | 2.022,90 |
-| 3 | 3.930,70 | 2.954,30 | 2.320,90 | 2.132,30 | 2.050,80 |
-| 4 | 4.111,80 | 3.074,70 | 2.378,90 | 2.166,70 | 2.078,50 |
-| 5 | 4.293,30 | 3.195,20 | 2.437,20 | 2.200,90 | 2.106,40 |
-| 6 | 4.474,50 | 3.315,70 | 2.495,50 | 2.235,30 | 2.134,20 |
-| 7 | 4.656,00 | 3.436,00 | 2.553,60 | 2.269,80 | 2.162,00 |
-| 8 | 4.837,10 | 3.556,50 | 2.611,80 | 2.304,70 | 2.190,00 |
-| 9 | 5.018,30 | 3.676,80 | 2.670,00 | 2.340,10 | 2.217,70 |
-| 10 | 5.199,70 | 3.797,30 | 2.728,00 | 2.375,10 | 2.245,50 |
-| 11 | 5.267,80 | 3.917,60 | 2.786,30 | 2.410,10 | 2.273,40 |
-| 12 | - | 3.993,00 | 2.829,90 | 2.436,70 | 2.294,80 |
+| 1 | 3.619,70 | 2.752,80 | 2.238,00 | 2.093,30 | 2.023,90 |
+| 2 | 3.803,70 | 2.875,00 | 2.295,70 | 2.128,20 | 2.052,20 |
+| 3 | 3.987,70 | 2.997,10 | 2.354,60 | 2.163,20 | 2.080,50 |
+| 4 | 4.171,40 | 3.119,30 | 2.413,40 | 2.198,10 | 2.108,60 |
+| 5 | 4.355,60 | 3.241,50 | 2.472,50 | 2.232,80 | 2.136,90 |
+| 6 | 4.539,40 | 3.363,80 | 2.531,70 | 2.267,70 | 2.165,10 |
+| 7 | 4.723,50 | 3.485,80 | 2.590,60 | 2.302,70 | 2.193,30 |
+| 8 | 4.907,20 | 3.608,10 | 2.649,70 | 2.338,10 | 2.221,80 |
+| 9 | 5.091,10 | 3.730,10 | 2.708,70 | 2.374,00 | 2.249,90 |
+| 10 | 5.275,10 | 3.852,40 | 2.767,60 | 2.409,50 | 2.278,10 |
+| 11 | 5.344,20 | 3.974,40 | 2.826,70 | 2.445,00 | 2.306,40 |
+| 12 | 4.050,90 | 2.870,90 | 2.472,00 | 2.328,10 |
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40023842","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
@@ -780,18 +780,18 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 2.158,20 | 2.070,60 | 2.033,50 | 1.995,00 | 1.954,10 |
-| 2 | 2.209,10 | 2.112,80 | 2.069,00 | 2.022,90 | 1.969,70 |
-| 3 | 2.260,00 | 2.155,10 | 2.105,30 | 2.050,80 | 1.985,00 |
-| 4 | 2.312,00 | 2.197,40 | 2.141,30 | 2.078,50 | 2.000,60 |
-| 5 | 2.364,10 | 2.239,70 | 2.177,10 | 2.106,40 | 2.015,80 |
-| 6 | 2.416,30 | 2.282,00 | 2.213,00 | 2.134,20 | 2.031,30 |
-| 7 | 2.468,50 | 2.325,30 | 2.249,00 | 2.162,00 | 2.046,60 |
-| 8 | 2.520,70 | 2.368,40 | 2.285,30 | 2.190,00 | 2.062,10 |
-| 9 | 2.572,80 | 2.411,70 | 2.322,00 | 2.217,70 | 2.077,50 |
-| 10 | 2.624,90 | 2.454,90 | 2.358,80 | 2.245,50 | 2.093,00 |
-| 11 | 2.677,00 | 2.498,10 | 2.395,50 | 2.273,40 | 2.108,40 |
-| 12 | 2.716,20 | 2.530,40 | 2.422,90 | 2.294,80 | 2.119,90 |
+| 1 | 2.189,50 | 2.100,60 | 2.063,00 | 2.023,90 | 1.982,40 |
+| 2 | 2.241,10 | 2.143,40 | 2.099,00 | 2.052,20 | 1.998,30 |
+| 3 | 2.292,80 | 2.186,30 | 2.135,80 | 2.080,50 | 2.013,80 |
+| 4 | 2.345,50 | 2.229,30 | 2.172,30 | 2.108,60 | 2.029,60 |
+| 5 | 2.398,40 | 2.272,20 | 2.208,70 | 2.136,90 | 2.045,00 |
+| 6 | 2.451,30 | 2.315,10 | 2.245,10 | 2.165,10 | 2.060,80 |
+| 7 | 2.504,30 | 2.359,00 | 2.281,60 | 2.193,30 | 2.076,30 |
+| 8 | 2.557,30 | 2.402,70 | 2.318,40 | 2.221,80 | 2.092,00 |
+| 9 | 2.610,10 | 2.446,70 | 2.355,70 | 2.249,90 | 2.107,60 |
+| 10 | 2.663,00 | 2.490,50 | 2.393,00 | 2.278,10 | 2.123,30 |
+| 11 | 2.715,80 | 2.534,30 | 2.430,20 | 2.306,40 | 2.139,00 |
+| 12 | 2.755,60 | 2.567,10 | 2.458,00 | 2.328,10 | 2.150,60 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -835,10 +835,10 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 505,70 |
-| 2 | von 2001 bis 3500 Einwohner | 617,90 |
-| 3 | von 3501 bis 5000 Einwohner | 730,20 |
-| 4 | über 5000 Einwohner | 842,50 |
+| 1 | bis 2000 Einwohner | 513,00 |
+| 2 | von 2001 bis 3500 Einwohner | 626,90 |
+| 3 | von 3501 bis 5000 Einwohner | 740,80 |
+| 4 | über 5000 Einwohner | 854,70 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
@@ -851,7 +851,7 @@ gelten;
 (4) Leiterinnen und Leitern von Gemeindeämtern gebührt die Funktionszulage
 - 1. in einem um 50% der Differenz zwischen der Funktionszulage ihrer Funktionszulagengruppe nach Abs. 1 und der Funktionszulage der nächsthöheren Funktionszulagengruppe nach Abs. 1 erhöhten Ausmaß, wenn die Gemeinde aus zwei bis vier Ortsteilen besteht,
 - 2. in einem um 100% der Differenz zwischen der Funktionszulage ihrer Funktionszulagengruppe nach Abs. 1 und der Funktionszulage der nächsthöheren Funktionszulagengruppe nach Abs. 1 erhöhten Ausmaß, wenn die Gemeinde aus mehr als vier Ortsteilen besteht.
-(5) Die Funktionszulage für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 6 beträgt 25%, für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 7 30% der Zulage gemäß Abs. 1 bis 4.
+(5) Die Funktionszulage für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 6 beträgt 25%, für Stellvertreterinnen und Stellvertreter gemäß § 18 Abs. 7 30% der Zulage gemäß Abs. 1 bis 4. Wird die Stellvertretung gemäß § 18 Abs. 7 für eine Dauer von länger als drei Monaten ausgeübt, gebührt auf die gesamte Dauer (rückwirkend) dieser Verwendung die Funktionszulage gemäß Abs. 1 bis 4 in Höhe von 100%.
 (6) Eine Funktionszulage gebührt für die Dauer der Ausübung der jeweiligen Funktion auch den Gemeindebediensteten, die nicht unter die Abs. 1 bis 5 fallen, wenn sie ein besonderes Maß an Verantwortung für die Führung der Geschäfte der Allgemeinen Verwaltung zu tragen haben, wenn diese Verantwortung über dem Ausmaß an Verantwortung liegt, das Gemeindebedienstete in gleicher entgeltrechtlicher Stellung zu tragen haben. Eine Funktionszulage gebührt nicht, wenn die Verantwortung bereits mit dem Monatsentgelt abgegolten wird.
 (7) Die Funktionszulage gemäß Abs. 6 ist in einem Prozentsatz der Zulage gemäß Abs. 1 bis 4 zu bemessen. Sie darf 50% dieser Zulage nicht übersteigen. Innerhalb dieser Grenze ist die Funktionszulage nach dem Grad der höheren Verantwortung zu bemessen.
 (8) Die Abberufung von der einen Anspruch auf Funktionszulage begründenden Funktion bedarf nicht der Zustimmung der Gemeindebediensteten. § 20 Abs. 1 wird hiedurch nicht berührt.
@@ -1189,7 +1189,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (1) Gemeindebediensteten gebührt ein Fahrtkostenzuschuss, wenn
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,39 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,41 Euro (Wert 2021) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
@@ -1866,6 +1866,20 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 **Zeugnis**
 Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schriftliches Zeugnis über die Dauer und die Art ihrer Dienstleistung auszustellen.
 
+## § 133a
+<!-- {"label":"§ 133a","id":"LBG40023850","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+
+**IVa. HAUPTSTÜCK**
+**Dienst- und Besoldungsrecht ab 1. Jänner 2021**
+**§ 133a**
+**Anwendungsbereich**
+(1) Dieses Hauptstück ist auf Personen anzuwenden,
+- 1. deren privatrechtliches Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband, einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut (Gemeindebedienstete) ab der Wirksamkeit eines Beschlusses gemäß Abs. 3 begründet worden ist oder
+- 2. deren privatrechtliches Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband, einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut vor der Wirksamkeit eines Beschlusses gemäß Abs. 3 begründet worden ist und die eine Erklärung gemäß § 157p (Option durch Erklärung) abgeben.
+(2) Auf Gemeindebedienstete im Sinne des Abs. 1 sind die Bestimmungen dieses Gesetzes anzuwenden, soweit das IVa. Hauptstück nichts anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen, die sich ausdrücklich auf Gemeindebedienstete anderer Entlohnungsschemata beziehen. Auf Gemeindebedienstete deren Dienstverhältnis zwischen der Wirksamkeit eines rückwirkenden Beschlusses gemäß Abs. 3 und der tatsächlichen Beschlussfassung begründet worden ist, ist dieses Hauptstück nur dann anzuwenden, wenn sie eine Erklärung gemäß § 157p (Option durch Erklärung) abgeben.
+(3) Voraussetzung für die Anwendbarkeit dieses Hauptstücks ist der Beschluss des jeweils zuständigen Organs gemäß §§ 134, 135 und 140, dieses Hauptstück auf die Dienstverhältnisse der eigenen Gemeindebediensteten anzuwenden. Dieser Beschluss ist für die Gemeinde bindend und kann auch bis zum 1.1.2021 rückwirkend getroffen werden. Vor der Beschlussfassung sind die Grundlagen der Auswirkungen des Beschlusses zu erheben und der Entscheidung zugrunde zu legen.
+(4) Dieses Hauptstück ist auf jene Betreuungspersonen und pädagogische Fachkräfte nicht anzuwenden, die in den Anwendungsbereich der §§ 150b, 151l bzw. 150d und 151n fallen, ausgenommen im Falle einer Optionserklärung gemäß § 157p. Abs. 2 und 3 gelten sinngemäß.
+
 ## § 133b
 <!-- {"label":"§ 133b","id":"LBG40023300","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
@@ -2257,25 +2271,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 2.035,80 | 1.835,30 |
-| 2 | 2.071,10 | 1.863,70 |
-| 3 | 2.107,30 | 1.892,00 |
-| 4 | 2.145,50 | 1.920,50 |
-| 5 | 2.230,10 | 1.956,70 |
-| 6 | 2.332,60 | 2.013,10 |
-| 7 | 2.436,70 | 2.084,20 |
-| 8 | 2.539,80 | 2.159,10 |
-| 9 | 2.643,30 | 2.236,20 |
-| 10 | 2.746,70 | 2.315,60 |
-| 11 | 2.879,90 | 2.395,30 |
-| 12 | 3.023,10 | 2.475,10 |
-| 13 | 3.166,00 | 2.555,90 |
-| 14 | 3.308,40 | 2.651,40 |
-| 15 | 3.438,90 | 2.762,20 |
-| 16 | 3.569,30 | 2.872,50 |
-| 17 | 3.709,30 | 2.982,50 |
-| 18 | 3.841,90 | 3.092,70 |
-| 19 | 3.874,40 | 3.147,80 |
+| 1 | 2.065,30 | 1.861,90 |
+| 2 | 2.101,10 | 1.890,70 |
+| 3 | 2.137,90 | 1.919,40 |
+| 4 | 2.176,60 | 1.948,30 |
+| 5 | 2.262,40 | 1.985,10 |
+| 6 | 2.366,40 | 2.042,30 |
+| 7 | 2.472,00 | 2.114,40 |
+| 8 | 2.576,60 | 2.190,40 |
+| 9 | 2.681,60 | 2.268,60 |
+| 10 | 2.786,50 | 2.349,20 |
+| 11 | 2.921,70 | 2.430,00 |
+| 12 | 3.066,90 | 2.511,00 |
+| 13 | 3.211,90 | 2.593,00 |
+| 14 | 3.356,40 | 2.689,80 |
+| 15 | 3.488,80 | 2.802,30 |
+| 16 | 3.621,10 | 2.914,20 |
+| 17 | 3.763,10 | 3.025,70 |
+| 18 | 3.897,60 | 3.137,50 |
+| 19 | 3.930,60 | 3.193,40 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2304,18 +2318,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.551,90 | 2.291,90 |
-| 2 | 2.665,00 | 2.352,50 |
-| 3 | 2.778,20 | 2.413,00 |
-| 4 | 2.891,30 | 2.473,30 |
-| 5 | 3.004,80 | 2.533,90 |
-| 6 | 3.117,90 | 2.594,50 |
-| 7 | 3.231,10 | 2.654,90 |
-| 8 | 3.344,10 | 2.715,50 |
-| 9 | 3.457,40 | 2.775,90 |
-| 10 | 3.570,70 | 2.836,40 |
-| 11 | 3.683,80 | 2.896,90 |
-| 12 | 3.754,60 | 2.942,20 |
+| 1 | 2.588,90 | 2.325,10 |
+| 2 | 2.703,60 | 2.386,60 |
+| 3 | 2.818,50 | 2.448,00 |
+| 4 | 2.933,20 | 2.509,20 |
+| 5 | 3.048,40 | 2.570,60 |
+| 6 | 3.163,10 | 2.632,10 |
+| 7 | 3.278,00 | 2.693,40 |
+| 8 | 3.392,60 | 2.754,90 |
+| 9 | 3.507,50 | 2.816,20 |
+| 10 | 3.622,50 | 2.877,50 |
+| 11 | 3.737,20 | 2.938,90 |
+| 12 | 3.809,00 | 2.984,90 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2346,18 +2360,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 2.063,40 |
-| 2 | 2.097,80 |
-| 3 | 2.132,30 |
-| 4 | 2.166,70 |
-| 5 | 2.200,90 |
-| 6 | 2.235,30 |
-| 7 | 2.269,80 |
-| 8 | 2.304,70 |
-| 9 | 2.340,10 |
-| 10 | 2.375,10 |
-| 11 | 2.410,10 |
-| 12 | 2.436,70 |
+| 1 | 2.093,30 |
+| 2 | 2.128,20 |
+| 3 | 2.163,20 |
+| 4 | 2.198,10 |
+| 5 | 2.232,80 |
+| 6 | 2.267,70 |
+| 7 | 2.302,70 |
+| 8 | 2.338,10 |
+| 9 | 2.374,00 |
+| 10 | 2.409,50 |
+| 11 | 2.445,00 |
+| 12 | 2.472,00 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2383,16 +2397,16 @@ getrennt festzulegen.
 
 **§ 151e**
 **Dienstzulagen**
-(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 87,00 Euro.
+(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 88,30 Euro.
 (2) Bis zur Erbringung des Nachweises der ausreichenden Kenntnisse der betreffenden Volksgruppensprache (§ 1 Abs. 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen)) gebührt die Dienstzulage nach Abs. 1 in der Höhe von 50%.
 (3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 oder gb1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
-- 1. bei mehr als drei Gruppen 269,90 Euro,
-- 2. bei drei Gruppen 200,60 Euro,
-- 3. bei zwei Gruppen 135,50 Euro,
-- 4. bei einer Gruppe 87,70 Euro.
+- 1. bei mehr als drei Gruppen 273,80 Euro,
+- 2. bei drei Gruppen 203,50 Euro,
+- 3. bei zwei Gruppen 137,50 Euro,
+- 4. bei einer Gruppe 89,00 Euro.
 (4) Leitet die pädagogische Fachkraft mehrere Kinderbetreuungseinrichtungen (§ 18 Abs. 2 letzter Satz Bgld. KBBG 2009), so gebührt nur eine Dienstzulage, deren Höhe sich nach der Anzahl der Gruppen in allen geleiteten Kinderbetreuungseinrichtungen richtet.
 (5) Wenn eine pädagogische Fachkraft die Leiterin oder den Leiter der Kinderbetreuungseinrichtung durch mindestens 12 Kalendertage vertritt, so gebührt der Vertreterin oder dem Vertreter eine Dienstzulage (Vertretungszulage) von 1/30 der Leitungszulage pro Tag für die Dauer der tatsächlichen Vertretung.
-(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 222,00 Euro.
+(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 225,20 Euro.
 
 ## § 151f
 <!-- {"label":"§ 151f","id":"LBG40017482","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2667,8 +2681,8 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 <!-- {"label":"§ 157i","id":"LBG40023860","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 157i**
-**Anpassung der Wahrungszulagen für das Jahr 2016**
-Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder Abs. 8 erhöhen sich bei übergeleiteten Gemeindebediensteten.
+**Anpassung der Wahrungszulagen für das Jahr 2021**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2021 um 1,45% und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157j
 <!-- {"label":"§ 157j","id":"LBG40018501","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
@@ -2715,6 +2729,42 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **§ 157o**
 **Fristenhemmung**
 (1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 16. März 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 30. April 2020 gehemmt.
+(2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
+
+## § 157p
+<!-- {"label":"§ 157p","id":"LBG40023857","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+
+**§ 157p**
+**Besoldungsreform 2021 - Option durch Erklärung**
+(1) Gemeindebedienstete, mit Ausnahme der in § 1 Abs. 2 angeführten Personen, die zum Zeitpunkt der Beschlussfassung gemäß § 133a Abs. 3 in einem ungekündigten privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband, einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen und
+- 1. auf die das Bgld. Gemeindebedienstetengesetz 2014 oder
+- 2. der II. Teil des Gemeindebedienstetengesetzes 1971 oder
+- 3. § 39 des Gemeindebedienstetengesetzes 1971,
+anzuwenden ist, sowie Betreuungspersonen und pädagogische Fachkräfte, die in den Anwendungsbereich des § 133a Abs. 4 fallen, können, sobald der Dienstgeber einen Beschluss gemäß § 133a Abs. 3 gefasst hat, gegenüber diesem schriftlich erklären, dass auf ihr Dienstverhältnis das IVa. Hauptstück des Bgld. Gemeindebedienstetengesetzes 2014 Anwendung finden soll.
+(2) Die Erklärung kann bis sechs Monate ab Beschlussfassung gemäß § 133a Abs. 3 abgegeben werden; sie kann nicht widerrufen werden und ist nur einmal zulässig. Die Beifügung einer Bedingung führt zur Unwirksamkeit der Erklärung. Die Erklärung wird - je nach Entscheidung der Gemeindebediensteten - entweder mit dem auf die Abgabe der Erklärung folgenden Monatsersten, frühestens jedoch mit der Wirksamkeit des Beschlusses, oder rückwirkend mit der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 wirksam.
+(2a) Abweichend von Abs. 2 erster Satz können Gemeindebedienstete, deren Dienstverhältnis nach Beschlussfassung gemäß § 133a Abs. 3, aber vor Wirksamkeitsbeginn des Beschlusses gemäß § 133a Abs. 3 begründet wurde, binnen einer Frist von sechs Monaten ab Beginn des Dienstverhältnisses zur Gemeinde eine Erklärung gemäß § 157p abgeben.
+(3) Mit der Wirksamkeit der Erklärung ist das IVa. Hauptstück anzuwenden. Die Ausübung des Optionsrechts bewirkt keine Beendigung des bisherigen und keine Begründung eines neuen Dienstverhältnisses, sondern lediglich eine inhaltliche Änderung des bestehenden Dienstverhältnisses. Den optierenden Gemeindebediensteten ist ein schriftlicher Nachtrag zum geltenden Dienstvertrag auszufolgen.
+(4) Ergibt sich aufgrund der Bestimmungen des IVa. Hauptstückes eine Änderung der dienst- und besoldungsrechtlichen Stellung der optierenden Gemeindebediensteten, dann ist diese von Amts wegen durchzuführen.
+(5) Im Fall einer Option richtet sich die Einstufung und die nächste Vorrückung nach dem Besoldungsdienstalter. Sofern die Überleitung aufgrund der Besoldungsreform 2015 noch nicht abgeschlossen ist, sind die §§ 157a, 157b und 157g Abs. 4 dieses Gesetzes sowie §§ 121a und 121b LVBG 2013 mit der Maßgabe anzuwenden, dass
+- 1. sich das Besoldungsdienstalter mit der Vorrückung in die Überleitungsstufe bei Option aus der Entlohnungsgruppe
+  - a) a und gv1 um ein Jahr und sechs Monate,
+  - b) b, l2b1 und gb1 um sechs Monate,
+  - c) c, d, e, p1 bis p5, l3 und gb2 um ein Jahr,
+  - d) gv2 um zwei Jahre und sechs Monate sowie
+  - e) gv3 bis gv5, gh1 bis gh5 um drei Jahre
+verbessert und
+- 2. ab dem Wirksamwerden der Optionserklärung keine Wahrungszulagen gebühren.
+(6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 sinngemäß auf die Optanten Anwendung.
+(7) Die Bestimmungen des IVa. Hauptstückes betreffend den Erholungsurlaub gelten ab dem der Wirksamkeit der Erklärung gemäß Abs. 2 folgenden 1. Jänner.
+
+## § 157q
+<!-- {"label":"§ 157q","id":"LBG40023861","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+
+**IXa. HAUPTSTÜCK**
+**Fristenhemmung durch COVID-19**
+**§ 157q**
+**Fristenhemmung**
+(1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 17. November 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 31. Jänner 2021 gehemmt.
 (2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
 
 ## § 158
@@ -2859,7 +2909,11 @@ zum Gegenstand haben.
 - 1. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157o mit 1. Jänner 2020,
 - 2. § 1 Abs. 1, § 158 Abs. 2 und § 160 Abs. 1 Z 17 mit dem der Kundmachung folgenden Tag.
 (18) § 29a und das IXa. Hauptstück in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft. § 29a Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit Ablauf des 30. September 2021 außer Kraft. Das IXa. Hauptstück in der Fassung des Gesetzes LGBl. Nr. 83/2020 sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft. § 33 Abs. 4a und § 95 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Mai 2021 in Kraft und mit Ablauf des 30. September 2021 außer Kraft.
-(18) Das Inhaltsverzeichnis, § 5 Abs. 1 und 3, §§ 47a, 51 Abs. 4 Z 1, das IVa. Hauptstück, §§ 150d, 151n und 157p, § 158 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 92/2020 treten mit 1. Jänner 2021 in Kraft.
+(19) Das Inhaltsverzeichnis, § 5 Abs. 1 und 3, §§ 47a, 51 Abs. 4 Z 1, das IVa. Hauptstück, §§ 150d, 151n und 157p, § 158 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 92/2020 treten mit 1. Jänner 2021 in Kraft.
+(20) In der Fassung des Gesetzes LGBl. Nr. 55/2021 treten in Kraft:
+- 1. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 133a Abs. 3, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6, § 157i, § 157p Abs. 2 und 2a sowie § 157q mit 1. Jänner 2021,
+- 2. § 107 Abs. 2 in der Fassung der Z 9 mit 1. Jänner 2019,
+- 3. § 62 Abs. 5, § 107 Abs. 1, 2 und 3 in der Fassung der Z 8, § 113 Abs. 4 Z 2, § 116 Abs. 6 Z 1, § 126 Abs. 6, § 127 Abs. 6 sowie § 158 Abs. 2 mit dem der Kundmachung folgenden Tag.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
