@@ -76,7 +76,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40022270","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 7","id":"LBG40023120","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 7**
 **Vollversammlung**
@@ -375,7 +375,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40022955","since":"2020-01-01","amended_by":"LGBl. Nr. 64/2020"} -->
+<!-- {"label":"§ 24","id":"LBG40023819","since":"2021-01-01","amended_by":"LGBl. Nr. 56/2021"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -387,20 +387,20 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (4) Das Gehalt der Mitglieder des Landesverwaltungsgerichtes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Verwendungsgruppe R |
 | Euro |
-| 1 | 4.635,10 |
-| 2 | 4.635,10 |
-| 3 | 4.970,20 |
-| 4 | 5.506,50 |
-| 5 | 6.143,40 |
-| 6 | 6.706,20 |
-| 7 | 7.121,50 |
-| 8 | 7.463,60 |
-| 9 | 7.584,20 |
+| 1 | 4.702,31 |
+| 2 | 4.702,31 |
+| 3 | 5.042,27 |
+| 4 | 5.586,34 |
+| 5 | 6.232,48 |
+| 6 | 6.803,44 |
+| 7 | 7.224,76 |
+| 8 | 7.571,82 |
+| 9 | 7.694,17 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
-(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 607,10 Euro.
-(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 183,20 Euro.
-(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 41,60 Euro.
+(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 644,90 Euro.
+(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 200,40 Euro.
+(9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 42,20 Euro.
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
 (12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A.
