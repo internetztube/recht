@@ -13,13 +13,14 @@ language_status: "official"
 # Bundesabgabenordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115705","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40217471","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich des Gesetzes**
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und der Gemeinden) sowie der auf Grund unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu erhebenden öffentlichen Abgaben, in Angelegenheiten der Eingangs- und Ausgangsabgaben jedoch nur insoweit, als in den zollrechtlichen Vorschriften nicht anderes bestimmt ist, soweit diese Abgaben durch Abgabenbehörden des Bundes, der Länder oder der Gemeinden zu erheben sind.
 (2) Die Bestimmungen dieses Bundesgesetzes gelten überdies in Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes zu erheben sind.
+(3) Unter Erhebung im Sinn dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften dienenden abgabenbehördlichen Maßnahmen zu verstehen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40218794","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
@@ -405,7 +406,7 @@ Für Bescheide gemäß § 44 Abs. 2 sind die Abgabenbehörden zuständig, denen 
 § 47. Die Betätigung einer Körperschaft für Zwecke der Verwaltung ihres Vermögens (§ 32) steht der Gewährung von Begünstigungen auf abgabenrechtlichem Gebiet (§ 34) nicht entgegen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40215992","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 48","id":"NOR40230785","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **D. Verhältnis zum Ausland.**
 § 48. (1) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat auf Antrag des Abgabepflichtigen für Zwecke der Festsetzung von Beschwerdezinsen (§ 205a) oder der Aussetzung der Einhebung (§ 212a)
@@ -541,7 +542,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 § 48i. Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, zumindest drei Jahre lang aufzubewahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40104634","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40224283","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **2. ABSCHNITT.**
 **Abgabenbehörden und Parteien.**
@@ -551,33 +552,65 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (2) Unter Erhebung im Sinn dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften dienenden abgabenbehördlichen Maßnahmen zu verstehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40115707","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40217473","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 50. Die Abgabenbehörden haben ihre sachliche und örtliche Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, zu deren Behandlung sie nicht zuständig sind, so haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
+**Abgabenbehörden der Länder und Gemeinden**
+§ 50. Abgabenbehörden der Länder und Gemeinden sind die mit der Erhebung der in § 1 bezeichneten öffentlichen Abgaben und Beiträge betrauten Behörden der Länder und Gemeinden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40217487","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Zuständigkeit**
+§ 51. Die Zuständigkeit einer Abgabenbehörde des Bundes oder einer Abgabenbehörde der Länder und Gemeinden ergibt sich aus dem jeweils durch Bundes- oder Landesgesetz, Staatsvertrag oder Verordnung für sie festgelegten Aufgabenbereich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40145050","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40217474","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-**2. Zuständigkeit der Abgabenbehörden des Bundes**
-§ 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 maßgeblich.
+**Zuständigkeitsstreit**
+§ 52. (1) Über einen Zuständigkeitsstreit zwischen Abgabenbehörden des Bundes entscheidet der Bundesminister für Finanzen.
+(2) Bei Gefahr im Verzug hat jede Abgabenbehörde des Bundes in ihrem Amtsbereich die notwendigen Amtshandlungen unter gleichzeitiger Verständigung der anderen Behörde vorzunehmen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40217488","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Vorgehen bei Unzuständigkeit**
+§ 53. Die Abgabenbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, für deren Behandlung sie nicht zuständig sind, haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu verweisen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40217490","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**2. Bundesminister für Finanzen**
+**Zuständigkeit**
+§ 55. Die Zuständigkeit des Bundesministers für Finanzen als Abgabenbehörde ergibt sich aus dem jeweils durch Bundesgesetz, Staatsvertrag oder Verordnung für ihn festgelegten Aufgabenbereich.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40217492","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Übertragung der Zuständigkeit**
+§ 57. (1) Ein Finanzamt kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, die Erhebung einer Abgabe auf das andere Finanzamt mit Bescheid befristet oder unbefristet übertragen, sofern nicht überwiegende Interessen der Partei entgegenstehen.
+(2) Die Übertragung der Zuständigkeit auf das andere Finanzamt kann auch auf Antrag des Abgabepflichtigen erfolgen, wenn wahrscheinlich ist, dass das andere Finanzamt zu einem späteren Zeitpunkt zuständig werden wird.
+(3) Bei der Übertragung der Zuständigkeit geht die Zuständigkeit im Zeitpunkt der Bekanntgabe des Bescheides auf das andere Finanzamt über. § 58 ist nicht anzuwenden.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40217493","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Übergang der Zuständigkeit**
+§ 58. Die Zuständigkeit des einen Finanzamtes endet in dem Zeitpunkt, in dem das andere Finanzamt von den seine Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige zu verständigen. Solange er nicht verständigt worden ist, kann er Anbringen an jedes Finanzamt richten.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40217494","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Beschwerdeverfahren**
+§ 59. Die Übertragung oder der Übergang der Zuständigkeit von einem Finanzamt auf ein anderes berührt nicht die Zuständigkeit des bisher zuständig gewesenen Finanzamtes im Beschwerdeverfahren betreffend der von diesem erlassenen Bescheide.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40224281","since":"2020-10-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 61","id":"NOR40230789","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 (Anm.: § 61 Abs. 1 bis 6 treten mit 1.1.2021 in Kraft)
 (7) Für die Wahrnehmung der Zuständigkeit gemäß Abs. 1 Z 8 hat ein Revisionsverband im Sinne des § 5 Abs. 1 WGG die Liste der ihm am 1. Oktober 2020 angehörenden Bauvereinigungen bis zum 30. Oktober 2020 sowie alle nach dem 1. Oktober 2020 erfolgenden Änderungen innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
 
-## § 70
-<!-- {"label":"§ 70","id":"NOR40115709","since":"2010-01-14"} -->
-
-**3. Subsidiarzuständigkeit**
-§ 70. Soweit über die örtliche Zuständigkeit der Abgabenbehörden nicht anderes bestimmt wird, richtet sich diese
-- 1. in Sachen, die sich auf ein unbewegliches Gut beziehen: nach der Lage des Gutes;
-- 2. in Sachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: nach dem Ort, von dem aus das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, worden ist oder werden soll;
-- 3. in sonstigen Sachen: zunächst nach dem Wohnsitz (Sitz) des Abgabepflichtigen, dann nach seinem Aufenthalt, schließlich nach seinem letzten Wohnsitz (Sitz) im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten.
-
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40205329","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 76","id":"NOR40224289","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **4. Befangenheit von Organen der Abgabenbehörden.**
 § 76. (1) Organe der Abgabenbehörden und der Verwaltungsgerichte haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
@@ -786,9 +819,9 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 94. Verfügungen, die nur das Verfahren betreffen, können schriftlich oder mündlich erlassen werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12043868","since":"1962-01-01"} -->
+<!-- {"label":"§ 95","id":"NOR40217476","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 95. Sonstige Erledigungen einer Abgabenbehörde können mündlich ergehen, soweit nicht die Partei eine schriftliche Erledigung verlangt. Der Inhalt mündlicher Erledigungen mit Ausnahme solcher der Zollämter im Reiseverkehr und kleinen Grenzverkehr ist in Aktenvermerken festzuhalten.
+§ 95. Sonstige Erledigungen einer Abgabenbehörde können mündlich ergehen, soweit nicht die Partei eine schriftliche Erledigung verlangt. Der Inhalt mündlicher Erledigungen – mit Ausnahme solcher des Zollamtes Österreich im Reiseverkehr und kleinen Grenzverkehr – ist in Aktenvermerken festzuhalten.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40218802","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
@@ -1029,9 +1062,9 @@ Die Abgabepflichtigen haben der Abgabenbehörde alle Umstände anzuzeigen, die i
 § 121. Die Anzeigen gemäß den §§ 120 und 120a sind binnen einem Monat, gerechnet vom Eintritt des anmeldungspflichtigen Ereignisses, zu erstatten.
 
 ## § 121a
-<!-- {"label":"§ 121a","id":"NOR40115713","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 121a","id":"NOR40217477","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 121a. (1) Schenkungen unter Lebenden (§ 3 Erbschafts- und Schenkungssteuergesetz 1955) sowie Zweckzuwendungen unter Lebenden (§ 4 Z 2 Erbschafts- und Schenkungssteuergesetz 1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt (Abs. 7) anzuzeigen,
+§ 121a. (1) Schenkungen unter Lebenden (§ 3 Erbschafts- und Schenkungssteuergesetz 1955) sowie Zweckzuwendungen unter Lebenden (§ 4 Z 2 Erbschafts- und Schenkungssteuergesetz 1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt Österreich anzuzeigen,
 - 1. wenn
   - a) Bargeld, Kapitalforderungen, Anteile an Kapitalgesellschaften und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, Beteiligungen als stiller Gesellschafter, oder
   - b) Betriebe (Teilbetriebe), die der Erzielung von Einkünften gemäß § 2 Abs. 3 Z 1 bis 3 EStG 1988 dienen, oder
@@ -1048,7 +1081,7 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 (4) Die Anzeige hat binnen dreier Monate ab Erwerb zu erfolgen. Wird die Anzeigepflicht durch Zusammenrechnung mehrerer Erwerbe ausgelöst, ist der Erwerb für die Anzeigefrist maßgeblich, mit dem die Betragsgrenze der lit. a oder b erstmals überschritten wird.
 (5) Anzeigen sind auf elektronischem Weg zu übermitteln, es sei denn, dass die elektronische Übermittlung nicht zumutbar ist.
 (6) Der Bundesminister für Finanzen kann durch Verordnung Form und Inhalt der Anzeige sowie deren elektronische Übermittlung näher regeln.
-(7) Die Anzeige ist an ein Finanzamt mit allgemeinem Aufgabenkreis zu übermitteln.
+(Anm.: Abs. 7 aufgehoben durch Art. 5 Z 6 lit. b, BGBl. I Nr. 104/2019)
 (8) Wird im Zuge von Abgabeverfahren eine Schenkung behauptet, die entgegen Abs. 1 bis 7 nicht angezeigt wurde, so trägt der Abgabepflichtige die Beweislast für das Vorliegen der Schenkung.
 (9) Verweise auf das Erbschafts- und Schenkungssteuergesetz 1955 beziehen sich auf die Fassung dieses Bundesgesetzes vor dem Bundesgesetz BGBl. I Nr. 85/2008.
 
@@ -1291,6 +1324,20 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 
 § 146. Die mit der Vornahme einer Nachschau beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen daß sie zur Vornahme einer Nachschau berechtigt sind. Über das Ergebnis dieser Nachschau ist, soweit erforderlich eine Niederschrift aufzunehmen. Eine Abschrift hievon ist der Partei auszufolgen.
 
+## § 146a
+<!-- {"label":"§ 146a","id":"NOR40217499","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**1a. besondere Befugnisse**
+**Betretungsrecht**
+§ 146a. Die Organe der Abgabenbehörden der Bundes sind für Zwecke der Abgabenerhebung und zur Wahrnehmung anderer durch unmittelbar anwendbares Recht der Europäischen Union oder Bundesgesetz übertragener Aufgaben berechtigt, Grundstücke und Baulichkeiten, Betriebsstätten, Betriebsräume und Arbeitsstätten zu betreten und Wege zu befahren, auch wenn dies sonst der Allgemeinheit untersagt ist, wenn Grund zur Annahme besteht, dass dort Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften begangen werden.
+
+## § 146b
+<!-- {"label":"§ 146b","id":"NOR40217500","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Identitätsfeststellungsrecht**
+§ 146b. (1) Die Organe der Abgabenbehörden des Bundes sind im Rahmen ihrer Aufsichts- und Kontrolltätigkeit befugt, die Identität von Personen festzustellen, bei denen Grund zur Annahme besteht, dass sie Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften begehen, sowie Fahrzeuge und sonstige Beförderungsmittel anzuhalten und diese einschließlich der mitgeführten Güter zu überprüfen und berechtigt, von jedermann Auskunft über alle für die Erfüllung der übertragenen Aufgaben maßgebenden Tatsachen zu verlangen.
+(2) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlass gebotenen Verlässlichkeit zu erfolgen. Menschen, deren Identität festgestellt werden soll, sind hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
+
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40047410","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
@@ -1299,7 +1346,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40205337","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 148","id":"NOR40230790","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
 (2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
@@ -1340,14 +1387,14 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 153. In Abgabenvorschriften geregelte Befugnisse zu besonderen Prüfungsmaßnahmen bleiben unberührt.
 
 ## § 153a
-<!-- {"label":"§ 153a","id":"NOR40205338","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153a","id":"NOR40217478","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **2a. Begleitende Kontrolle**
 **Merkmale der begleitenden Kontrolle**
-§ 153a. Anstelle einer Außenprüfung gemäß § 147 Abs. 1 ist auf Antrag eine begleitende Kontrolle durchzuführen. Die begleitende Kontrolle kann einen einzelnen Unternehmer oder einen Kontrollverbund umfassen. Während der begleitenden Kontrolle besteht eine erhöhte Offenlegungspflicht nach Maßgabe des § 153f Abs. 1 und ein laufender Kontakt zwischen den Unternehmern und den Organen des Finanzamtes nach Maßgabe des § 153f Abs. 4. Das für die begleitende Kontrolle zuständige Finanzamt hat dem einzelnen Unternehmer oder den Unternehmern des Kontrollverbunds Auskünfte über bereits verwirklichte oder noch nicht verwirklichte Sachverhalte zu erteilen.
+§ 153a. Anstelle einer Außenprüfung gemäß § 147 Abs. 1 ist auf Antrag eine begleitende Kontrolle durchzuführen. Die begleitende Kontrolle kann einen einzelnen Unternehmer oder einen Kontrollverbund umfassen. Während der begleitenden Kontrolle besteht eine erhöhte Offenlegungspflicht nach Maßgabe des § 153f Abs. 1 und ein laufender Kontakt zwischen den Unternehmern und den Organen des Finanzamtes für Großbetriebe nach Maßgabe des § 153f Abs. 4. Das Finanzamt für Großbetriebe hat dem einzelnen Unternehmer oder den Unternehmern des Kontrollverbunds Auskünfte über bereits verwirklichte oder noch nicht verwirklichte Sachverhalte zu erteilen.
 
 ## § 153b
-<!-- {"label":"§ 153b","id":"NOR40218896","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 153b","id":"NOR40217479","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Antrag auf begleitende Kontrolle**
 § 153b. (1) Einen Antrag auf begleitende Kontrolle kann stellen
@@ -1355,7 +1402,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - 2. eine Privatstiftung, die alleine oder gemeinsam mit anderen Privatstiftungen mit mehr als 50% des Kapitals und der Stimmrechte an Unternehmern gemäß Z 1 unmittelbar beteiligt ist.
 Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inland liegt oder eine inländische Betriebsstätte besteht.
 (2) Der Antrag kann für den Antragsteller und für einige oder alle der mit diesem im Sinne des Abs. 5 verbundenen Unternehmer mit Geschäftsleitung, Sitz oder Betriebsstätte im Inland gestellt werden (Kontrollverbund). Ist einer der Unternehmer des Kontrollverbunds Gruppenträger oder Mitglied einer Unternehmensgruppe im Sinne des § 9 KStG 1988, muss der Antrag alle inländischen Mitglieder und den Gruppenträger der Unternehmensgruppe umfassen.
-(3) Der Antrag ist vom obersten Unternehmer der Beteiligungskette bzw. vom Einfluss ausübenden Unternehmer oder von der Privatstiftung gemäß § 22 Abs. 1 Z 2 PSG im Verfahren FinanzOnline zu stellen. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten Unternehmer im Verfahren FinanzOnline zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung.
+(3) Der Antrag ist vom obersten Unternehmer der Beteiligungskette bzw. vom Einfluss ausübenden Unternehmer oder von der Privatstiftung gemäß § 22 Abs. 1 Z 2 PSG im Verfahren FinanzOnline beim Finanzamt für Großbetriebe zu stellen. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten Unternehmer im Verfahren FinanzOnline zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung.
 (4) Der Antrag kann unter folgenden Voraussetzungen gestellt werden:
 - 1. Jeder im Antrag angeführte Unternehmer ist nach dem UGB oder anderen gesetzlichen Vorschriften zur Führung von Büchern verpflichtet oder führt freiwillig Bücher und hat im Inland seine Geschäftsleitung, seinen Sitz, seinen Wohnsitz oder eine Betriebsstätte.
 - 2. Über keinen im Antrag angeführten Unternehmer ist in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden.
@@ -1369,14 +1416,12 @@ Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inl
 (7) Der Bundesminister für Finanzen wird ermächtigt, die Systematik, nach der bei der Erstellung des Gutachtens des Wirtschaftsprüfers oder Steuerberaters über das Steuerkontrollsystem vorzugehen ist und den Aufbau und die erforderlichen Mindestinhalte des Gutachtens des Wirtschaftsprüfers oder Steuerberaters (Abs. 4 Z 4) mit Verordnung festzulegen. Das Gutachten des Wirtschaftsprüfers oder Steuerberaters ist spätestens nach einem Zeitraum von drei Jahren zu erneuern, hat mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehen zu sein und ist im Verfahren FinanzOnline zu übermitteln. Die erstmalige Übermittlung hat gleichzeitig mit der Antragstellung zu erfolgen.
 
 ## § 153c
-<!-- {"label":"§ 153c","id":"NOR40205340","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153c","id":"NOR40217480","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Prüfung des Antrags auf begleitende Kontrolle**
-§ 153c. (1) Das für den Antragsteller zuständige Finanzamt hat das Vorliegen der Voraussetzungen des § 153b (ausgenommen § 153b Abs. 4 Z 1 und 2) zu prüfen. Sind diese Voraussetzungen erfüllt, ist der Antrag unverzüglich an alle Finanzämter weiterzuleiten, die für die Erhebung der Einkommensteuer oder der Körperschaftsteuer oder die Feststellung von Einkünften (§ 188) eines Unternehmers des Kontrollverbunds zuständig sind. Ist eine dieser Voraussetzungen nicht erfüllt, hat das Finanzamt mit Bescheid den Antrag abzuweisen.
-(2) Das für die Erhebung der Einkommensteuer oder der Körperschaftsteuer oder die Feststellung von Einkünften (§ 188) eines Unternehmers des Kontrollverbunds jeweils zuständige Finanzamt hat das Vorliegen der Voraussetzungen des § 153b Abs. 4 Z 1 und 2 zu prüfen. Ist eine dieser Voraussetzungen nicht erfüllt, hat das Finanzamt das Nichtvorliegen der Voraussetzung bzw. der Voraussetzungen mit Bescheid festzustellen.
-(3) Liegen die Voraussetzungen des Abs. 2 vor, ist eine Außenprüfung (§ 147) des Unternehmers betreffend die in § 153e Abs. 1 aufgezählten Abgabenarten durchzuführen, wenn für die letzten fünf Jahre vor der Antragstellung nicht bereits eine Außenprüfung stattgefunden hat.
-(4) Bei Erfüllung der Voraussetzungen des Abs. 2 hat das Finanzamt nach Abschluss der Außenprüfung (Abs. 3) das Vorliegen der Voraussetzungen für die begleitende Kontrolle mit Bescheid festzustellen, wenn sich der Unternehmer als steuerlich zuverlässig erwiesen hat, andernfalls hat das Finanzamt das Nichtvorliegen der Voraussetzung bzw. der Voraussetzungen mit Bescheid festzustellen. Bei der Prüfung der steuerlichen Zuverlässigkeit sind insbesondere zu berücksichtigen:
-- 1. das Verhalten während der Außenprüfung gemäß Abs. 3 und die Feststellungen dieser Außenprüfung;
+§ 153c. (1) Das Finanzamt für Großbetriebe hat das Vorliegen der Voraussetzungen des § 153b bei dem in Antrag angeführten Unternehmer bzw. bei den im Antrag angeführten Unternehmern zu prüfen. Liegen diese Voraussetzungen vor, ist eine Außenprüfung (§ 147) des Unternehmers bzw. der Unternehmer betreffend die von § 153e Abs. 1 umfassten Abgabenarten durchzuführen, wenn für die letzten fünf Jahre vor der Antragstellung nicht bereits eine Außenprüfung stattgefunden hat. Ist das Finanzamt Österreich für einen im Antrag angeführten Unternehmer zuständig, kann ein Organ des Finanzamtes für Großbetriebe die Außenprüfung im Auftrag des Finanzamtes Österreich durchführen.
+(2) Nach Abschluss der Außenprüfung bzw. der Außenprüfungen hat das Finanzamt für Großbetriebe zu beurteilen, ob sich der im Antrag angeführte Unternehmer bzw. die im Antrag angeführten Unternehmer als steuerlich zuverlässig erwiesen haben. Bei der Beurteilung der steuerlichen Zuverlässigkeit sind insbesondere zu berücksichtigen:
+- 1. das Verhalten während der Außenprüfung gemäß Abs. 1 und die Feststellungen dieser Außenprüfung;
 - 2. die Feststellungen der in den letzten fünf Jahren vor der Antragstellung durchgeführten Außenprüfungen;
 - 3. das steuerliche Verhalten in den letzten fünf Jahren vor Antragstellung, insbesondere:
   - a) die bisherige Befolgung der Offenlegungs-, Wahrheits- und Anzeigepflichten,
@@ -1387,59 +1432,45 @@ Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inl
   - f) anhängige und noch nicht rechtskräftig abgeschlossene Finanzstrafverfahren,
   - g) eine Mitteilung eines Verdachts auf Vorliegen eines Scheinunternehmens gemäß § 8 des Sozialbetrugsbekämpfungsgesetzes, BGBl. I Nr. 113/2015,
   - h) eine deutliche Verbesserung der Selbstkontrolle aus Anlass einer strafrechtlichen Verfolgung.
-Der Bescheid tritt mit der Rechtskraft des Bescheides gemäß § 153d Abs. 1 außer Kraft.
 
 ## § 153d
-<!-- {"label":"§ 153d","id":"NOR40205341","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153d","id":"NOR40217481","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Wechsel in die begleitende Kontrolle**
-§ 153d. (1) Das für die begleitende Kontrolle zuständige Finanzamt hat unverzüglich nach dem Eintritt der Rechtskraft aller Bescheide gemäß § 153c Abs. 4 den Wechsel jener Unternehmer des Kontrollverbunds, für die das Vorliegen der Voraussetzungen für die begleitende Kontrolle rechtskräftig festgestellt worden ist, in die begleitende Kontrolle zu verfügen. Dieser Bescheid hat den Zeitpunkt zu enthalten, ab dem eine begleitende Kontrolle stattfindet: Das ist bei zu veranlagenden Abgaben der Beginn des der Bescheiderlassung folgenden Veranlagungsjahres, bei allen anderen Abgaben der Beginn des der Bescheiderlassung folgenden Kalenderjahres.
+§ 153d. (1) Nach Abschluss der Prüfung des Antrags auf begleitende Kontrolle für den Antragsteller und alle im Antrag angeführten Unternehmer hat das Finanzamt für Großbetriebe mit Bescheid den Wechsel in die begleitende Kontrolle für den Antragsteller und jene Unternehmer zu verfügen, die sich als steuerlich zuverlässig erwiesen haben und auch alle übrigen Voraussetzungen erfüllen. Für die übrigen im Antrag angeführten Unternehmer ist der Antrag mit Bescheid abzuweisen. Dieser Bescheid hat den Zeitpunkt zu enthalten, ab dem eine begleitende Kontrolle stattfindet: Das ist bei zu veranlagenden Abgaben der Beginn des der Bescheiderlassung folgenden Veranlagungsjahres, bei allen anderen Abgaben der Beginn des der Bescheiderlassung folgenden Kalenderjahres.
 (2) Der Bescheid ist gegenüber allen Unternehmern des Kontrollverbundes zu erlassen. Mit der Zustellung des Bescheides an den Antragsteller gilt die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 (3) Soll nach Rechtskraft des Bescheides gemäß Abs. 1 ein weiterer Unternehmer in die begleitende Kontrolle einbezogen werden, hat der ursprüngliche Antragsteller einen Ergänzungsantrag zu stellen. Dabei gelten die §§ 153b, 153c sowie Abs. 1 und 2 sinngemäß.
 
 ## § 153e
-<!-- {"label":"§ 153e","id":"NOR40205342","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153e","id":"NOR40217482","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Umfang der begleitenden Kontrolle**
-§ 153e. (1) Die begleitende Kontrolle umfasst folgende Abgabenarten:
-- 1. die Einkommensteuer, ausgenommen jene Bereiche, die von der Lohnsteuerprüfung gemäß § 86 EStG 1988 erfasst sind,
-- 2. die Körperschaftsteuer,
-- 3. die Umsatzsteuer,
-- 4. die Kraftfahrzeugsteuer,
-- 5. die Elektrizitätsabgabe,
-- 6. die Erdgasabgabe,
-- 7. die Kohleabgabe,
-- 8. die Energieabgabenvergütung,
-- 9. die Normverbrauchsabgabe,
-- 10. die Werbeabgabe,
-- 11. die Kammerumlage gemäß § 122 Abs. 1 und 2 des Bundesgesetzes über die Kammern der gewerblichen Wirtschaft, BGBl. I Nr. 103/1998 und
-- 12. die Stabilitätsabgabe sowie
-- 13. die Forschungsprämien gemäß § 108c EStG 1988.
-(2) Im Rahmen der begleitenden Kontrolle kann das Finanzamt jederzeit die von der begleitenden Kontrolle umfassten Abgabenarten hinsichtlich der tatsächlichen und rechtlichen Verhältnisse prüfen, die für ihre Erhebung bedeutsam sind.
+§ 153e. (1) Die begleitende Kontrolle umfasst alle in die Zuständigkeit des Finanzamtes für Großbetriebe fallenden abgabenrechtlichen Pflichten der Unternehmer, ausgenommen jene, die von der Lohnsteuerprüfung gemäß § 86 EStG 1988 umfasst sind.
+(2) Im Rahmen der begleitenden Kontrolle kann das Finanzamt für Großbetriebe jederzeit die von der begleitenden Kontrolle umfassten Abgabenarten hinsichtlich der tatsächlichen und rechtlichen Verhältnisse prüfen, die für ihre Erhebung bedeutsam sind.
 
 ## § 153f
-<!-- {"label":"§ 153f","id":"NOR40205343","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153f","id":"NOR40217483","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Rechte und Pflichten während der begleitenden Kontrolle**
-§ 153f. (1) Ab der Rechtskraft des Bescheides gemäß § 153d Abs. 1 haben die Unternehmer des Kontrollverbunds unbeschadet anderer abgabenrechtlicher Offenlegungspflichten jene Umstände unaufgefordert vor Abgabe der Abgabenerklärungen offenzulegen, hinsichtlich derer ein ernsthaftes Risiko einer abweichenden Beurteilung durch das Finanzamt besteht, wenn sie nicht unwesentliche Auswirkungen auf das steuerliche Ergebnis haben können.
+§ 153f. (1) Ab der Rechtskraft des Bescheides gemäß § 153d Abs. 1 haben die Unternehmer des Kontrollverbunds unbeschadet anderer abgabenrechtlicher Offenlegungspflichten jene Umstände unaufgefordert vor Abgabe der Abgabenerklärungen offenzulegen, hinsichtlich derer ein ernsthaftes Risiko einer abweichenden Beurteilung durch das Finanzamt für Großbetriebe besteht, wenn sie nicht unwesentliche Auswirkungen auf das steuerliche Ergebnis haben können.
 (2) Ab der Rechtskraft des Bescheides gemäß § 153d Abs. 1 darf eine Außenprüfung gemäß § 147 Abs. 1 ausschließlich nach Maßgabe des § 148 Abs. 3a erfolgen.
-(3) Das Finanzamt hat einheitlich für alle Unternehmer des Kontrollverbunds die mit der Vornahme der begleitenden Kontrolle beauftragten Organe und die den Gegenstand der begleitenden Kontrolle bildenden Abgabenarten (Auftrag zur begleitenden Kontrolle) elektronisch im Verfahren FinanzOnline bekannt zu geben. Der Antragsteller hat den Auftrag zur begleitenden Kontrolle im Namen aller Unternehmer des Kontrollverbunds im Verfahren FinanzOnline zu bestätigen. Gegen den Auftrag zur begleitenden Kontrolle ist ein abgesondertes Rechtsmittel nicht zulässig.
-(4) Während der begleitenden Kontrolle haben zumindest vier Mal pro Kalenderjahr Besprechungen zwischen Vertretern der Unternehmer des Kontrollverbunds sowie Organen des zuständigen Finanzamtes stattzufinden. Über diese Besprechungen sind Niederschriften gemäß § 87 zu erstellen.
-(5) Der Antragsteller hat dafür zu sorgen, dass rechtzeitig vor Ablauf der Frist gemäß § 153b Abs. 7 oder im Fall von wesentlichen Veränderungen des Steuerkontrollsystems das Gutachten des Wirtschaftsprüfers oder Steuerberaters über die Einrichtung erneuert wird und die bzw. das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehene Gutachten im Verfahren FinanzOnline zu übermitteln. Das neue Gutachten und alle weiteren müssen Aussagen über die Wirksamkeit des Steuerkontrollsystems enthalten. Das Finanzamt hat das Vorliegen und die Plausibilität des Gutachtens regelmäßig zu überprüfen.
+(3) Das Finanzamt für Großbetriebe hat einheitlich für alle Unternehmer des Kontrollverbunds die mit der Vornahme der begleitenden Kontrolle beauftragten Organe und die den Gegenstand der begleitenden Kontrolle bildenden Abgabenarten (Auftrag zur begleitenden Kontrolle) elektronisch im Verfahren FinanzOnline bekannt zu geben. Der Antragsteller hat den Auftrag zur begleitenden Kontrolle im Namen aller Unternehmer des Kontrollverbunds im Verfahren FinanzOnline zu bestätigen. Gegen den Auftrag zur begleitenden Kontrolle ist ein abgesondertes Rechtsmittel nicht zulässig.
+(4) Während der begleitenden Kontrolle haben zumindest vier Mal pro Kalenderjahr Besprechungen zwischen Vertretern der Unternehmer des Kontrollverbunds sowie Organen des Finanzamtes für Großbetriebe stattzufinden. Über diese Besprechungen sind Niederschriften gemäß § 87 zu erstellen.
+(5) Der Antragsteller hat dafür zu sorgen, dass rechtzeitig vor Ablauf der Frist gemäß § 153b Abs. 7 oder im Fall von wesentlichen Veränderungen des Steuerkontrollsystems das Gutachten des Wirtschaftsprüfers oder Steuerberaters über die Einrichtung erneuert wird und die bzw. das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehene Gutachten im Verfahren FinanzOnline zu übermitteln. Das neue Gutachten und alle weiteren müssen Aussagen über die Wirksamkeit des Steuerkontrollsystems enthalten. Das Finanzamt für Großbetriebe hat das Vorliegen und die Plausibilität des Gutachtens regelmäßig zu überprüfen.
 
 ## § 153g
-<!-- {"label":"§ 153g","id":"NOR40205344","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153g","id":"NOR40217484","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Beendigung der begleitenden Kontrolle**
-§ 153g. (1) Stellen sämtliche Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt einen Bescheid zu erlassen, der die Geltungsdauer des Bescheides gemäß § 153d Abs. 1
+§ 153g. (1) Stellen sämtliche Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt für Großbetriebe einen Bescheid zu erlassen, der die Geltungsdauer des Bescheides gemäß § 153d Abs. 1
 - 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
 - 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
 beendet.
-(2) Stellt ein einzelner Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt den Bescheid gemäß § 153d Abs. 1 insoweit abzuändern, als die begleitende Kontrolle für den antragstellenden Unternehmer
+(2) Stellt ein einzelner Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt für Großbetriebe den Bescheid gemäß § 153d Abs. 1 insoweit abzuändern, als die begleitende Kontrolle für den antragstellenden Unternehmer
 - 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
 - 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
 geendet hat.
-(3) Wenn eines der Erfordernisse des § 153b oder § 153c nicht mehr erfüllt wird oder wenn ein Unternehmer des Kontrollverbundes gegen die Pflichten des § 153f verstoßen hat oder wenn das Gutachten gemäß § 153b Abs. 4 Z 4 nicht (mehr) plausibel ist, kann das Finanzamt den Bescheid gemäß § 153d Abs. 1 insoweit abändern, als die begleitende Kontrolle für den betroffenen Unternehmer
+(3) Wenn eines der Erfordernisse des § 153b oder § 153c nicht mehr erfüllt wird oder wenn ein Unternehmer des Kontrollverbundes gegen die Pflichten des § 153f verstoßen hat oder wenn das Gutachten gemäß § 153b Abs. 4 Z 4 nicht (mehr) plausibel ist, kann das Finanzamt für Großbetriebe den Bescheid gemäß § 153d Abs. 1 insoweit abändern, als die begleitende Kontrolle für den betroffenen Unternehmer
 - 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
 - 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
 geendet hat.
@@ -2046,7 +2077,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (9) Unbeschadet der Vorschriften in den Abs. 1 bis 8 kann eine Aufrechnung (§ 1438 ff ABGB) von Forderungen der Abgabenbehörden mit Gegenforderungen des Schuldners mit Bescheid verfügt werden.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40115719","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 215","id":"NOR40224290","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 215. (1) Ein sich aus der Gebarung (§ 213) unter Außerachtlassung von Abgaben, deren Einhebung ausgesetzt ist, ergebendes Guthaben eines Abgabepflichtigen ist zur Tilgung fälliger Abgabenschuldigkeiten zu verwenden, die dieser Abgabepflichtige bei derselben Abgabenbehörde hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
 (2) Das nach einer gemäß Abs. 1 erfolgten Tilgung von Schuldigkeiten bei einer Abgabenbehörde des Bundes verbleibende Guthaben ist zur Tilgung der dieser Behörde bekannten fälligen Abgabenschuldigkeiten zu verwenden, die der Abgabepflichtige bei einer anderen Abgabenbehörde des Bundes hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
@@ -2262,7 +2293,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen würde.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40124286","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 240","id":"NOR40217485","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -2270,7 +2301,7 @@ wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen
 - a) eine Rückzahlung oder ein Ausgleich gemäß Abs. 1 erfolgt ist,
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
 - c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
-Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt. Betrifft der Antrag im Einkommensteuerrecht geregelte Abzugsteuern, so ist das Finanzamt für das Verfahren über die Rückzahlung örtlich zuständig, dem die Erhebung der Einkommensteuer oder Körperschaftsteuer des Antragstellers obliegt.
+Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt.
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 240a
@@ -2835,7 +2866,7 @@ zugestellt wurde, von neuem zu laufen.
 (4) Die Entscheidung über Änderungen und Zurücknahmen nach Abs. 1 und 2 steht der Abgabenbehörde zu, die für die Erlassung des zu ändernden bzw. zurückzunehmenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40215999","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 295","id":"NOR40220074","since":"2021-01-01","amended_by":"BGBl. I Nr. 2/2020"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
@@ -3237,7 +3268,7 @@ ist von der Vorschreibung abzusehen.
 § 323d. Für Landes- und Gemeindeabgaben gilt Folgendes: Hört infolge des Auftretens und der Verbreitung von COVID-19 die Tätigkeit einer Behörde auf, hat die sachlich in Betracht kommende Oberbehörde auf Antrag eines Beteiligten eine andere sachlich zuständige Behörde desselben Landes zur Entscheidung der Sache zu bestimmen, wenn während der Unterbrechung gemäß § 323c Verfahrenshandlungen vorzunehmen sind, die zur Abwehr eines erheblichen und unwiederbringlichen Schadens eines Beteiligten dringend geboten sind.
 
 ## § 323e
-<!-- {"label":"§ 323e","id":"NOR40222345","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 323e","id":"NOR40230794","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Übergangsbestimmungen im Zusammenhang mit der Verschiebung der Finanz-Organisationsreform 2020**
 § 323e. (1) Wird in einer Rechtsvorschrift des Bundes, eines Landes oder einer Gemeinde die Bezeichnung „Finanzamt Österreich“, „Finanzamt für Großbetriebe“, „Zollamt Österreich“ oder „Amt für Betrugsbekämpfung“ verwendet, ist darunter bis zum Ablauf des 31. Dezember 2020 jene Einrichtung zu verstehen, die aufgrund

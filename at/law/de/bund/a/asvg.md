@@ -1314,7 +1314,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40223702","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 49","id":"NOR40232067","since":"2021-01-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1492,7 +1492,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40211043","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 53a","id":"NOR40211042","since":"2021-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
 § 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,2% der allgemeinen Beitragsgrundlage zu leisten.
@@ -1593,7 +1593,7 @@ für 2026: 7,68 €)
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40211782","since":"2019-01-01","amended_by":"BGBl. I Nr. 8/2019"} -->
+<!-- {"label":"§ 58","id":"NOR40211781","since":"2021-01-01","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
@@ -1700,7 +1700,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40211045","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 67a","id":"NOR40218979","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -1711,7 +1711,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 Als Leistungszeitpunkt nach Z 1 gilt der Kalendertag, an dem die entscheidende Rechtshandlung zur Erfüllung der Werklohnschuld gesetzt wurde; den Zeitpunkt der entscheidenden Rechtshandlung hat das Auftrag gebende Unternehmen nachzuweisen. Abweichend davon ist der dem Leistungszeitpunkt vorangehende Kalendertag maßgeblich, wenn an diesem die elektronische Einsichtnahme in die HFU-Gesamtliste erfolgte und die tagesgleiche Erteilung des Auftrages zur Zahlung des Werklohnes unmöglich oder unzumutbar war.
 (4) Die Überweisung nach Abs. 3 Z 2 wirkt gegenüber dem beauftragten Unternehmen schuldbefreiend; sie gilt als Drittleistung und unterliegt nicht dem Zweiten Abschnitt des Ersten Hauptstückes des Ersten Teiles der Insolvenzordnung. Der Überweisungsdatensatz bzw. die elektronische Überweisung ist mit dem Vermerk „AGH“ zu versehen und hat folgende Daten zu enthalten:
 - 1. die DienstgeberInnennummer, wenn nicht vorhanden den Firmennamen und die Adresse des Auftrag gebenden Unternehmens,
-  - 2. a) die Umsatzsteuer-Identifikationsnummer, wenn nicht vorhanden die Finanzamts- und Steuernummer sowie
+  - 2. a) die Umsatzsteuer-Identifikationsnummer, wenn nicht vorhanden die Steuernummer sowie
   - b) die DienstgeberInnennummer, in Ermangelung einer solchen bei Personen nach § 67e die Versicherungsnummer mit dem Zusatz „v“, in sonstigen Fällen den Firmennamen
 des beauftragten Unternehmens und
 - 3. das Datum und die Nummer der Rechnung über den Werklohn.
@@ -2663,7 +2663,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 (4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Dachverbandes ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40174076","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 111","id":"NOR40223710","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **ABSCHNITT VIII.**
 **Strafbestimmungen.**
@@ -2684,10 +2684,10 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (5) Die Verwaltungsübertretung gilt als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Sitz des Betriebes des Dienstgebers liegt.
 
 ## § 111a
-<!-- {"label":"§ 111a","id":"NOR40174078","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 111a","id":"NOR40218980","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Parteistellung im Verwaltungsstrafverfahren**
-§ 111a. (1) Die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
+§ 111a. (1) Die Abgabenbehörden des Bundes oder das Amt für Betrugsbekämpfung, deren Organe Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
 (2) In den Verwaltungsstrafverfahren nach den §§ 111, 112 und 112a hat der Versicherungsträger, der die Ordnungswidrigkeit bei der Bezirksverwaltungsbehörde angezeigt hat, Parteistellung und ist berechtigt, gegen Entscheidungen Beschwerde beim Verwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 112
@@ -6703,11 +6703,11 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (3) Sachverhalte, die ein Naheverhältnis zur Sozial- oder Privatversicherung oder zu Pharmaunternehmen begründen könnten, sind vor der Bestellung sowie nach ihrem Eintreten gegenüber dem Bundesverwaltungsgericht und dem Bundesminister für Gesundheit offen zu legen. Mitglieder der Heilmittel-Evaluierungs-Kommission nach § 351g Abs. 3 und Arbeitnehmer/Arbeitnehmerinnen des Dachverbandes sind als Laienrichter/Laienrichterinnen (Stellvertreter/Stellvertreterinnen) ausgeschlossen.
 
 ## § 351j
-<!-- {"label":"§ 351j","id":"NOR40211132","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 351j","id":"NOR40218981","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Kostentragung im Verfahren vor dem Bundesverwaltungsgericht**
 § 351j. (1) Die Kosten des Verfahrens vor dem Bundesverwaltungsgericht werden durch einen pauschalierten Kostenersatz in der Höhe von 2 620 Euro abgegolten. Den Kostenersatz hat diejenige Partei des Beschwerdeverfahrens zu tragen, die im Beschwerdeverfahren unterlegen ist. Im Falle eines teilweisen Unterliegens ist der Kostenersatz von beiden Parteien zur Hälfte zu tragen. In Verfahren bei Verletzung der Entscheidungspflicht durch den Dachverband hat den Kostenersatz jedenfalls der Dachverband zu tragen, wenn nicht die Beschwerde mangels Säumigkeit zurückgewiesen wird.
-(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, den Kostenersatz durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden. Für die Erhebung des festgestellten Kostenersatzes ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig.
+(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, den Kostenersatz durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2013 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2013 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro kaufmännisch auf- oder abzurunden. Für die Erhebung des festgestellten Kostenersatzes ist das Finanzamt Österreich zuständig.
 
 ## § 352
 <!-- {"label":"§ 352","id":"NOR12093901","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -6782,7 +6782,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist Beschwerde an das Bundesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zulässig.
 
 ## § 360
-<!-- {"label":"§ 360","id":"NOR40211135","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 360","id":"NOR40218982","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Rechts- und Verwaltungshilfe.**
 § 360. (1) Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Versicherungsträger und des Dachverbandes im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise haben die Versicherungsträger (der Dachverband) den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
@@ -6795,7 +6795,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 - 3. Eheschließungen oder Begründungen von eingetragenen Partnerschaften und Vermerke über Auflösungen von Ehen oder eingetragenen Partnerschaften,
 - 4. Todesfälle.
 (6) Die Sozialversicherungsträger und der Dachverband haben zur Sicherung der Unverwechselbarkeit und Richtigkeit der von ihnen verarbeiteten personenbezogenen Daten sowie zur Durchführung ihrer Verfahren das Recht, das Verfahren der Meldebehörden nach § 14 Abs. 2 des Meldegesetzes 1991 in Anspruch zu nehmen. Sie sind verpflichtet, bei Änderungen (Feststellung, Richtigstellung usw.) von Familiennamen, Vornamen, Geschlechtsangabe, Staatsbürgerschaft und Geburtsdaten sowie der ZMR-Zahl (§ 16 Meldegesetz 1991) mit dem Zentralen Melderegister beim Bundesminister für Inneres zum Zwecke der Führung der Gleichsetzungstabelle (§ 16b Meldegesetz 1991 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001) zusammenzuarbeiten und dort geänderte personenbezogene Daten zu verarbeiten, soweit dies zur eindeutigen Identifizierung einer Person notwendig ist. Leistungsansprüche, Anwartschaften oder deren Veränderungen können aus solchen Änderungen nicht abgeleitet werden. Abfragen der Sozialversicherungsträger und des Dachverbandes aus dem Zentralen Melderegister sind auch nach dem Auswahlkriterium der Anschrift (Wohnadresse) zulässig, und zwar zur Überprüfung von Angaben über das Vorliegen eines gemeinsamen Haushaltes, soweit dies für die Feststellung eines Leistungsanspruches notwendig ist. Die Ergebnisse solcher Abfragen stellen lediglich einen Anhaltspunkt bei der Ermittlung des Tatbestandes des gemeinsamen Haushaltes dar.
-(7) Die Abgabenbehörden und ihre Organe nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes – AVOG, BGBl. Nr. 18/1975, haben in ihrem Wirkungsbereich an der Vollziehung der sozialversicherungsrechtlichen Bestimmungen mitzuwirken. Soweit Organe der Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG Maßnahmen im Sinne des ersten Satzes setzen, ist ihr Handeln dem zuständigen Krankenversicherungsträger zuzurechnen.
+(7) Die Abgabenbehörden und ihre Organe haben in ihrem Wirkungsbereich an der Vollziehung der sozialversicherungsrechtlichen Bestimmungen mitzuwirken. Soweit Organe der Abgabenbehörden Maßnahmen im Sinne des ersten Satzes setzen, ist ihr Handeln dem zuständigen Krankenversicherungsträger zuzurechnen.
 
 ## § 360a
 <!-- {"label":"§ 360a","id":"NOR40211136","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7017,7 +7017,7 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 (2) Erfolgt eine Verständigung nach Abs. 1, so sind die weiteren Ermittlungen vom Krankenversicherungsträger und von der Sozialversicherungsanstalt der Selbständigen im Rahmen ihres jeweiligen Wirkungsbereiches durchzuführen.
 
 ## § 412c
-<!-- {"label":"§ 412c","id":"NOR40211140","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 412c","id":"NOR40218983","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Bindungswirkung, Bescheidzustellung**
 § 412c. (1) Wird nach Abschluss der Prüfungen nach § 412b das Vorliegen einer Pflichtversicherung
@@ -7026,7 +7026,7 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt der Selbständigen und das Finanzamt bei einer späteren Prüfung an diese Beurteilung gebunden (Bindungswirkung).
 (2) Wird nach Abschluss der Prüfungen nach § 412b vom Krankenversicherungsträger das Vorliegen einer Pflichtversicherung nach diesem Bundesgesetz bejaht, während die Sozialversicherungsanstalt der Selbständigen vom Vorliegen einer Pflichtversicherung nach dem GSVG bzw. BSVG ausgeht, so hat der Krankenversicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen. Die Behörden sind an diese Beurteilung gebunden (Bindungswirkung), wenn der Bescheid des Krankenversicherungsträgers rechtskräftig wurde.
 (3) Im Bescheid hat sich der Krankenversicherungsträger im Rahmen der rechtlichen Beurteilung mit dem abweichenden Vorbringen der Sozialversicherungsanstalt der Selbständigen auseinander zu setzen.
-(4) Bescheide des Krankenversicherungsträgers sind neben der versicherten Person und ihrem Dienstgeber auch der Sozialversicherungsanstalt der Selbständigen sowie dem sachlich und örtlich zuständigen Finanzamt zuzustellen.
+(4) Bescheide des Krankenversicherungsträgers sind neben der versicherten Person und ihrem Dienstgeber auch der Sozialversicherungsanstalt der Selbständigen sowie dem zuständigen Finanzamt zuzustellen.
 (5) Die Bindungswirkung nach den Abs. 1 und 2 gilt nicht, wenn eine Änderung des für die Beurteilung der Pflichtversicherung maßgeblichen Sachverhaltes eingetreten ist.
 
 ## § 412d
@@ -11603,7 +11603,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (7) Die Österreichische Gesundheitskasse und die jeweilige Stiftung sind berechtigt und verpflichtet, im Wege einer Kooperationsvereinbarung das Service für die Begünstigten der Stiftung sowie die Versicherten der Österreichischen Gesundheitskasse kostengünstig und versichertenfreundlich sicherzustellen.
 
 ## § 733
-<!-- {"label":"§ 733","id":"NOR40225990","since":"2020-06-01","amended_by":"BGBl. I Nr. 100/2020"} -->
+<!-- {"label":"§ 733","id":"NOR40229991","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Beitragsrechtliche Erleichterungen für Dienstgeber/innen auf Grund der Coronavirus-Pandemie**
 § 733. (1) Für die mit Betretungsverbot belegten Unternehmungen nach der Verordnung BGBl. II Nr. 96/2020 in der jeweils geltenden Fassung und für die nach § 20 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in Verbindung mit der Verordnung BGBl. II Nr. 74/2020 von Betriebsbeschränkungen oder Schließungen betroffenen Unternehmen sind die Beiträge für die Beitragszeiträume Februar, März und April 2020 verzugszinsenfrei zu stunden.
@@ -11624,13 +11624,13 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (14) Die Abs. 7 bis 13 sind auch auf den von § 30a B-KUVG erfassten Personenkreis anzuwenden.
 
 ## § 734
-<!-- {"label":"§ 734","id":"NOR40222433","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 734","id":"NOR40229983","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Schlussbestimmungen zu Art. 45 des Bundesgesetzes BGBl. I Nr. 23/2020**
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
-<!-- {"label":"§ 735","id":"NOR40223704","since":"2020-06-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 735","id":"NOR40229984","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **COVID-19-Risiko-Attest**
 § 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
@@ -11653,7 +11653,7 @@ gemäß BGBl. II Nr. 375/2020 bis zum Ablauf des 31.12.2020
 gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021)
 
 ## § 736
-<!-- {"label":"§ 736","id":"NOR40223070","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+<!-- {"label":"§ 736","id":"NOR40231076","since":"2021-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 736. (1) § 733 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020 tritt rückwirkend mit Ablauf des 22. März 2020 außer Kraft.
@@ -11749,7 +11749,7 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 743. Die §§ 741 samt Überschrift sowie 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 744
-<!-- {"label":"§ 744","id":"NOR40227890","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 744","id":"NOR40229986","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Pensionsanpassung 2021**
 § 744. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2021 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
