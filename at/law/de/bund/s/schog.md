@@ -1115,7 +1115,7 @@ Bundes-Bildungsanstalt für Sozialpädagogik.
 § 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 128c
-<!-- {"label":"§ 128c","id":"NOR40163196","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 128c","id":"NOR40230600","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Teilrechtsfähigkeit**
 § 128c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
@@ -1132,7 +1132,7 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 - 3. Durchführung von sonstigen nicht unter Z 2 fallenden Veranstaltungen, die mit der Aufgabe der betreffenden Schule vereinbar sind, bzw. auch deren Organisation und Abwicklung für Dritte,
 - 4. Abschluß von Verträgen über die Durchführung von Arbeiten, die mit der Aufgabe der betreffenden Schule vereinbar sind, und
 - 5. Verwendung des durch Rechtsgeschäfte gemäß Z 1 und 4 oder aus Veranstaltungen gemäß Z 2 und 3 erworbenen Vermögens und erworbener Rechte für die Erfüllung der Aufgaben der betreffenden Schule oder für Zwecke gemäß Z 2 bis 4.
-Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörde, wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 400 000 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörde, gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
 (8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den für Unternehmer geltenden Grundsätzen zu gebaren; die Bestimmungen des Dritten Buches des Unternehmensgesetzbuches, dRGBl. S 219/1897, in der geltenden Fassung, betreffend die für Unternehmer geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Der zuständigen Schulbehörde ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
@@ -1141,10 +1141,30 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
 
 ## § 128d
-<!-- {"label":"§ 128d","id":"NOR40225177","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 128d","id":"NOR40230603","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
+
+**Teilrechtsfähigkeit im Rahmen von Förderprogrammen der Europäischen Union**
+§ 128d. (1) Öffentlichen Schulen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, im eigenen Namen am Förderprogramm gemäß der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013, und an daran anschließenden Folgeprogrammen teilzunehmen, und zwar durch
+- 1. Antragstellung im Rahmen von Ausschreibungen,
+- 2. Abschluss von Finanzvereinbarungen mit der nationalen Erasmus+-Agentur und mit der für Erasmus+ zuständigen Exekutivagentur der Europäischen Kommission,
+- 3. eigenständige Wahrnehmung der sich aus der Verordnung (EU) Nr. 1288/2013 und daran anschließenden Folgeprogrammen sowie den Finanzvereinbarungen gemäß Z 2 für teilnehmende Einrichtungen ergebenden Rechte und Pflichten,
+- 4. Annahme von Förderungen und Weiterleitung dieser Förderungen oder von Teilen dieser an Begünstigte oder andere teilnehmende Einrichtungen sowie eigenständige Verfügung über diese Förderungen im Rahmen der Vorgaben der Verordnung (EU) Nr. 1288/2013 und daran anschließender Folgeprogramme und
+- 5. Abschluss von Rechtsgeschäften zur Erfüllung der unter Z 1 bis 4 genannten Aufgaben.
+Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der österreichischen Schule gemäß § 2 sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden.
+(2) Im Rahmen dieser Teilrechtsfähigkeit wird die Schule durch die Schulleiterin oder den Schulleiter vertreten. Diese oder dieser kann sich von einer von ihr oder ihm zu bestimmenden geeigneten Lehrerin oder einem geeigneten Lehrer vertreten lassen.
+(3) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
+(4) Soweit die Schule gemäß Abs. 1 im Rahmen der Teilrechtsfähigkeit tätig wird, hat sie die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie die Grundsätze des ordentlichen Unternehmers zu beachten. Die Schulleiterin oder der Schulleiter hat dafür zu sorgen, dass alle verrechnungsrelevanten Unterlagen mit einer fortlaufenden Belegnummer versehen, geordnet abgelegt werden und zehn Jahre nach Abschluss der entsprechenden Tätigkeit aufbewahrt werden.
+(5) Die Tätigkeiten im Rahmen der Teilrechtsfähigkeit unterliegen der Aufsicht der zuständigen Schulbehörde sowie der Kontrolle des Rechnungshofes. Die zuständige Schulbehörde kann die widmungsgemäße Verwendung der Geldmittel sowie die Kontoführung jederzeit prüfen. Die Schulleiterin oder der Schulleiter hat der zuständigen Schulbehörde auf Verlangen jederzeit alle verrechnungsrelevanten Unterlagen und Kontoauszüge vorzulegen und die erforderlichen Auskünfte zu erteilen.
+(6) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
+(7) Bei Auflassung der Schule ist allenfalls vorhandenes Vermögen, insoweit dies die Verordnung (EU) Nr. 1288/2013 und daran anschließende Folgeprogramme vorsieht, an die nationale Erasmus+Agentur oder die für Erasmus+ zuständige Exekutivagentur der Europäischen Kommission zurückzuführen; ist dies nicht vorgesehen, geht das Vermögen auf den Bund über. Dieser hat als Träger von Privatrechten die Geldmittel ihrer Bestimmung zuzuführen und Verpflichtungen aus noch offenen Verbindlichkeiten bis zur Höhe des übernommenen Vermögens zu erfüllen.
+(8) Für Tätigkeiten gemäß Abs. 1 können sich Schulen zu einem Konsortium zusammenschließen. Die Schulleitung einer der beteiligten Schulen, die einvernehmlich festzulegen ist, vertritt das Konsortium nach außen. Abweichend davon kann ein Konsortium auch von einem Mitarbeiter oder einer Mitarbeiterin der örtlich zuständigen Bildungsdirektion vertreten werden.
+(9) Die genehmigten und durchgeführten Erasmus+Aktivitäten müssen auf der Webseite veröffentlicht werden.
+
+## § 128e
+<!-- {"label":"§ 128e","id":"NOR40230601","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **„Bildungsanstalt für Leistungssport“ und „Bildungsanstalt für darstellende Kunst“**
-§ 128d. (1) Eine Schule gemäß § 3 Abs. 4 Z 6 und 7 kann ganz oder teilweise als Bildungsanstalt für Leistungssport, im Fall der Z 2 lit. b als Bildungsanstalt für darstellende Kunst (im Folgenden Bildungsanstalt) geführt werden, wenn
+§ 128e. (1) Eine Schule gemäß § 3 Abs. 4 Z 6 und 7 kann ganz oder teilweise als Bildungsanstalt für Leistungssport, im Fall der Z 2 lit. b als Bildungsanstalt für darstellende Kunst (im Folgenden Bildungsanstalt) geführt werden, wenn
 - 1. ein Statut der Bildungsanstalt,
 - 2. ein Kooperationsvertrag mit zumindest
   - a) einer Organisation des Nachwuchsleistungssportes im Sinne des § 5 Abs. 3 Z 4 des Bundes-Sportförderungsgesetzes BSFG 2017, BGBl. I Nr. 100/2017, oder
