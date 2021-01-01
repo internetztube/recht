@@ -122,9 +122,12 @@ Dies gilt auch für Sonderzahlungen.
 <!-- {"label":"§ 10","id":"NOR40227885","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Geschäftsbereiche**
-§ 10. (1) Der Geschäftsführung obliegt es, im Einvernehmen mit dem Aufsichtsrat Geschäftsbereiche (Bereiche) und Beiräte einzurichten. Die Erlassung der Geschäftsordnung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
+§ 10. (1) Die Geschäftsführung kann im Einvernehmen mit dem Aufsichtsrat Geschäftsbereiche (Bereiche) und Beiräte einrichten. Die Erlassung der Geschäftsordnung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
 (2) Je Bereich ist für die operativen Mittel ein eigener Rechnungskreis einzurichten. Im Berichtswesen der Gesellschaft sind je Geschäftsbereich die Leistungen für den Bund und andere Auftraggeber in jeweils getrennten Rechnungskreisen darzustellen.
-(3) Die Beiräte dienen der Beratung der Gesellschaft und der Geschäftsordnung folgend der fachlichen Entscheidung von Einzelprojekten (insbesondere gemäß § 3 Abs. 2 Z 1). Die Ausgestaltung der Beiräte wird durch interne Organisationsrichtlinien festgelegt.
+(3) Die Beiräte dienen
+- 1. der Beratung der Gesellschaft und/oder
+- 2. der fachlichen Empfehlung über die Vergabe von Mitteln gemäß § 3 Abs. 2 Z 1 bis 3.
+(3a) Die Ausgestaltung der Beiräte gemäß Abs. 3 Z 1 erfolgt durch interne Organisationsrichtlinien. Sofern Beiräte auch oder ausschließlich gemäß Abs. 3 Z 2 tätig werden, erfolgt die Ausgestaltung durch förderungsrechtliche Grundlagen.
 (4) Sämtliche Arbeitsstätten der Gesellschaft bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG.
 
 ## § 11
@@ -155,9 +158,10 @@ Dies gilt auch für Sonderzahlungen.
 
 **Abgaben und Gebührenbefreiung**
 § 14. (1) Die Verwendung des Vermögens der in § 2 Abs. 2 bis 4 genannten Körperschaften gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 des Bundesgesetzes betreffend allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes verwalteten Abgaben (Bundesabgabenordnung – BAO), BGBl. Nr. 194/1961.
-(2) Die zur Durchführung der Aufgaben gem. §§ 3 und 4 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit.
-(3) Unentgeltliche Zuwendungen an die Gesellschaft sind von der Erbschafts- und Schenkungssteuer befreit. Die Übertragung des Vermögens gemäß § 2 und Leistungen des Bundes zur Durchführung der in § 3 genannten Aufgaben der Gesellschaft sind von der Gesellschaftssteuer befreit.
+(2) Die zur Erfüllung der Aufgaben gem. §§ 3 und 4 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit.
+(3) Unentgeltliche Zuwendungen an die Gesellschaft sind von der Erbschafts- und Schenkungssteuer befreit. Die Übertragung des Vermögens gemäß § 2 und Leistungen des Bundes zur Erfüllung der in § 3 genannten Aufgaben der Gesellschaft sind von der Gesellschaftssteuer befreit.
 (4) Zuführungen zu den gemäß § 11 Abs. 3 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
+(Anm.: Abs. 5 aufgehoben durch Art. 36 Z 2, BGBl. I Nr. 135/2020)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40053638","since":"2004-09-01"} -->
