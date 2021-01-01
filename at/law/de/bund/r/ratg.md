@@ -70,7 +70,7 @@ language_status: "official"
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40221900","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40229302","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 - 1. in Streitigkeiten über Besitzstörungsklagen mit 800 Euro;
@@ -81,16 +81,16 @@ language_status: "official"
 - 3. in Verfahren außer Streitsachen nach § 37 Abs. 1 MRG, § 52 Abs. 1 WEG 2002, § 22 Abs. 1 WGG, § 25 HeizKG und dem Kleingartengesetz
   - a) bei objektbezogenen Ansprüchen
     - aa) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei Garagen mit mehr als zwei Parkplätzen, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 000 Euro,
-    - ansonsten höchstens mit 6 000 Euro,
+ansonsten höchstens mit 6 000 Euro,
     - bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro, ansonsten höchstens mit 4 500 Euro,
     - cc) bei anderen Objekten, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 000 Euro,
-    - ansonsten höchstens mit 3 000 Euro,
+ansonsten höchstens mit 3 000 Euro,
   - b) bei liegenschaftsbezogenen Ansprüchen
     - aa) bei Liegenschaften mit mehr als fünfzig Mietgegenständen beziehungsweise wohnungseigentumstauglichen Objekten (§ 2 Abs. 2 WEG 2002),
-    - wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 4 000 Euro,
-    - ansonsten höchstens mit 12 000 Euro,
+wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 4 000 Euro,
+ansonsten höchstens mit 12 000 Euro,
     - bb) bei anderen Liegenschaften, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 500 Euro,
-    - ansonsten höchstens mit 7 500 Euro,
+ansonsten höchstens mit 7 500 Euro,
   - 4. a) in Ehesachen mit 6 000 Euro,
   - b) in Streitigkeiten über die eheliche Abstammung und in Streitigkeiten über die Vaterschaft zu einem unehelichen Kind mit 2 400 Euro;
 der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensrechtlichen Ansprüche ist hinzuzurechnen;
@@ -100,9 +100,10 @@ der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensre
   - c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
   - d) bei anderen Gesellschaften und bei Genossenschaften mit 15 000 Euro;
 bei Anträgen auf Eintragung einer Gesellschaft mit beschränkter Haftung auf der Grundlage einer die Voraussetzungen des § 5 Abs. 8 dritter Satz NTG erfüllenden Erklärung ist der Gegenstand mit 1 000 Euro zu bewerten.
-- 6. in Streitigkeiten über Klagen nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
+- 6. in Streitigkeiten über Klagen nach § 20 und nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
   - a) wenn die Behauptung in einem Medium (§ 1 Z 1 Mediengesetz) verbreitet wurde, höchstens mit 21 000 Euro,
   - b) ansonsten höchstens mit 11 000 Euro;
+bei Klagen auf Unterlassung nach § 549 ZPO ist der Gegenstand mit 5 000 Euro zu bewerten;
 - 6a. in Arbeitsrechtssachen nach § 54 Abs. 1 ASGG höchstens mit 24 000 Euro;
 - 6b. in Streitigkeiten nach § 502 Abs. 5 Z 3 ZPO mindestens mit 4.500 Euro;
 - 7. in Strafsachen über eine Privatanklage
@@ -360,7 +361,7 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40221904","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40229304","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -422,8 +423,6 @@ um 2,70 Euro (Anm. 1) mehr,
 überdies vom Mehrbetrag
 über 363 360 Euro 0,05 vT,
 jedoch nie mehr als 208,20 Euro. (Anm. 13)
-Anmerkung zu Tarifpost 1:
-In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 (___________
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 Anm. 1: 3,50 Euro
@@ -439,12 +438,14 @@ Anm. 10: 17,90 Euro
 Anm. 11: 22,10 Euro
 Anm. 12: 29,20 Euro
 Anm. 13: 260,10 Euro)
+Anmerkung zu Tarifpost 1:
+In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 **Tarifpost 2**
 I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
 (Anm.: lit. a aufgehoben durch BGBl. Nr. 135/1983)
-  - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Mandatsklagen, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
-  - c) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze nicht unter Tarifpost 1 fallen und sich auf die bloße Bestreitung der Angaben in der Klage und auf den Antrag auf Abweisung der Klage oder auf Aufhebung des Zahlungsauftrages beschränken; ferner Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, sofern sie sich auf Klagen nach lit. b beziehen, nicht unter Tarifpost 1 fallen und eine kurze Darstellung der Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, möglich ist.
+  - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Klagen und Anträge nach § 549 ZPO, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
+  - c) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, soweit diese Schriftsätze nicht unter Tarifpost 1 fallen und sich auf die bloße Bestreitung der Angaben in der Klage und auf den Antrag auf Abweisung der Klage oder auf Aufhebung des Zahlungs- oder Unterlassungsauftrages beschränken; ferner Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, sofern sie sich auf Klagen nach lit. b beziehen, nicht unter Tarifpost 1 fallen und eine kurze Darstellung der Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, möglich ist.
   - d) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, wenn sich diese Schriftsätze auf die Anführung oder Bestreitung der Kündigungsgründe beschränken und keine Sachverhaltsdarstellung enthalten;
   - e) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 2. im Exekutionsverfahren:
@@ -457,7 +458,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 4. im Insolvenzverfahren:
-für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 17,60 Euro, (Anm. 2)
@@ -525,7 +526,7 @@ Anm. 15: 7,60 Euro)
 I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
   - a) Klagen, soweit sie nicht unter Tarifpost 2 fallen;
-  - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
+  - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
   - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
   - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
   - e) Anträge auf Sicherung von Beweisen;
@@ -617,7 +618,7 @@ um 29,10 Euro (Anm. 1) mehr,
 jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgesetzten Entlohnung;
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
-für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
+für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 (___________
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
@@ -655,7 +656,7 @@ für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
 um 34,90 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
-über dies vom Mehrbetrag
+überdies vom Mehrbetrag
 über 36 340 Euro 1,5 vT,
 über 363 360 Euro
 überdies vom Mehrbetrag
@@ -695,7 +696,7 @@ I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträg
 - 1. für Anklagen
   - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen 123,10 Euro; (Anm. 1)
   - b) wegen sonstiger Vergehen 205,20 Euro; (Anm. 2)
-- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2 und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro; (Anm. 2)
+- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2, 33a und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro; (Anm. 2)
 - 3. für Beweisanträge und für alle anderen Eingaben, soweit sie nicht unter Z 4 dieser Tarifpost oder unter Tarifpost 1 fallen:
 die für Anklagen (Anträge nach Z 2) festgesetzte Entlohnung, soweit es sich aber um kurze und einfache oder um Folgeanträge nach § 20 Mediengesetz handelt, die Hälfte;
   - 4. a) für schriftliche Rechtsmittelanmeldungen:
@@ -775,7 +776,7 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
 über 20 670 Euro bis einschließlich 21 800 Euro
-um 7,30 Euro (Anm. 6 )mehr,
+um 7,30 Euro (Anm. 6) mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7) mehr,
 jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
