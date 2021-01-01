@@ -164,12 +164,12 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 (2) Über Sonderausgaben, allfällige steuerfreie Bezüge, Beträge gemäß § 9 Z 2 sowie ausländische Einkünfte ist eine Erklärung abzugeben. Es können, insbesondere bei ausländischen Einkünften, auch andere Nachweise über das Einkommen oder Teile desselben gefordert werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40013581","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40229035","since":"2021-01-01","amended_by":"BGBl. I Nr. 15/2021"} -->
 
 **Sonderfälle der Einkommensbewertung**
 § 12. (1) Das im Kalenderjahr der Antragstellung zu erwartende Jahreseinkommen ist für die Beurteilung der sozialen Bedürftigkeit zu schätzen, wenn es voraussichtlich eine mindestens ein Jahr dauernde Verminderung um mindestens 10 Prozent gegenüber dem gemäß § 11 zu berücksichtigenden Einkommen erfährt. Eine Schätzung ist nicht zulässig bei Einkommensschwankungen infolge von Zahlungen gemäß den §§ 67 und 68 EStG 1988 oder bei saisonal bedingten Einkommensschwankungen.
 (2) Bei Ableben eines Elternteils, dessen Einkommen zur Beurteilung der sozialen Bedürftigkeit heranzuziehen gewesen wäre, ist das zu erwartende Einkommen aller für die Beurteilung maßgeblichen Personen zu schätzen. Diese Schätzung hat die infolge des Todesfalles anfallenden, regelmäßig wiederkehrenden Einkünfte zum Zeitpunkt der Antragstellung, umgerechnet auf ein Kalenderjahr, heranzuziehen.
-(3) Das Einkommen des Studierenden ist nur insoweit für die Beurteilung der sozialen Bedürftigkeit heranzuziehen, als es in Zeiträumen bezogen wird, für die auch Studienbeihilfe zuerkannt wird. Der Studierende hat anlässlich der Antragstellung eine Erklärung über sein Einkommen in den Zeiträumen abzugeben, für die er Studienbeihilfe beantragt.
+(3) Das Einkommen des Studierenden ist nur insoweit für die Beurteilung der sozialen Bedürftigkeit heranzuziehen, als es in Zeiträumen bezogen wird, für die auch Studienbeihilfe zuerkannt wird.
 (4) Das Jahreseinkommen des letztvergangenen Kalenderjahres ist auf Antrag des Studierenden heranzuziehen, wenn er dieses Einkommen vollständig durch Einkommensnachweise im Sinne des § 11 Abs. 1 nachweisen kann.
 
 ## § 13
@@ -359,7 +359,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 § 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40193592","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40229036","since":"2021-01-01","amended_by":"BGBl. I Nr. 15/2021"} -->
 
 **6. Abschnitt**
 **Berechnung der Studienbeihilfe**
@@ -368,7 +368,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (2) Die Studienbeihilfe ist zu berechnen, indem die jährlich jeweils mögliche Höchststudienbeihilfe vermindert wird um
 - 1. die zumutbare Unterhaltsleistung der Eltern (§ 31 Abs. 1) oder den geringeren Unterhaltsbetrag (§ 31 Abs. 2),
 - 2. die zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners (§ 31 Abs. 3),
-- 3. die zumutbare Eigenleistung des Studierenden (§ 31 Abs. 4),
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 15/2021)
 - 4. den Jahresbetrag der Familienbeihilfe gemäß § 8 Abs. 2 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2013, der für den Studierenden unter Berücksichtigung seines Alters zustünde; der Jahresbetrag der Familienbeihilfe ist nicht abzuziehen, wenn der Studierende nachweist, dass trotz eines entsprechenden Antrages für ihn gemäß § 5 Abs. 2 des Familienlastenausgleichsgesetzes 1967 keine Familienbeihilfe zusteht,
 - 5. den Jahresbetrag des Kinderabsetzbetrages gemäß § 33 Abs. 3 EStG 1988, der für den Studierenden zusteht, und
 - 6. Förderungen, die zum Zwecke der Ausbildung für den Zeitraum der Zuerkennung gewährt wurden und auf die ein Rechtsanspruch besteht. Zum Nachweis kann die Studienbeihilfenbehörde die Vorlage einer Entscheidung der zuerkennenden Stelle über das Ansuchen auf Förderung verlangen, sofern dies nicht mit einem unvertretbaren Aufwand für den Studierenden verbunden ist.
@@ -379,7 +379,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40193593","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40229037","since":"2021-01-01","amended_by":"BGBl. I Nr. 15/2021"} -->
 
 **Zumutbare Unterhalts- und Eigenleistungen**
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
@@ -391,7 +391,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
 (2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs. 1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§ 291c der Exekutionsordnung, RGBl. Nr. 79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§ 372 der Exekutionsordnung), nicht erhalten hat.
 (3) Die zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners beträgt 30% des 8 400 Euro übersteigenden Betrages seiner Bemessungsgrundlage.
-(4) Die zumutbare Eigenleistung für Studierende umfasst den 10 000 Euro übersteigenden Betrag ihrer Bemessungsgrundlage; diese Grenze verringert sich aliquot, wenn nicht während des gesamten Jahres Studienbeihilfe bezogen wird. Bei der Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
+(4) Die zumutbare Eigenleistung für Studierende umfasst den 15 000 Euro übersteigenden Betrag ihrer Bemessungsgrundlage; diese Grenze verringert sich aliquot, wenn nicht während des gesamten Jahres Studienbeihilfe bezogen wird. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung (§ 49 Abs. 3) durchzuführen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40193594","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
@@ -969,7 +969,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40224592","since":"2020-07-25","amended_by":"BGBl. I Nr. 78/2020"} -->
+<!-- {"label":"§ 75","id":"NOR40229038","since":"2021-01-01","amended_by":"BGBl. I Nr. 15/2021"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1015,6 +1015,8 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (38) Studierende, denen eine Studienbeihilfe für das Sommersemester 2017 und das Wintersemester 2017/18 bewilligt wurde, erhalten ab 1. September 2017 eine Studienbeihilfe in der nach den §§ 26 bis 32 in der Fassung BGBl. I Nr. 77/2017 zu berechnenden Höhe, ohne dass es einen eigenen Antrags bedarf.
 (39) Im Studienjahr 2017/18 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2017 geltenden Fassung.
 (40) Auf Staatsangehörige des Vereinigten Königreichs Großbritannien und Nordirland, die einen Anspruch auf Gleichbehandlung gemäß Art. 23 Abs. 1 oder Art. 127 Abs. 1 und 6 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft, ABl. L Nr. 29 vom 31.01.2020, S. 7, haben, ist § 4 Abs. 1a anzuwenden.
+(41) Der in § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2021 festgelegte Betrag ist für Einkommen ab dem Kalenderjahr 2020 zu berücksichtigen.
+(42) Wurde aufgrund einer zumutbaren Eigenleistung die errechnete Studienbeihilfe für die Studienjahre 2019/20 und 2020/21 gekürzt, ist nach der abschließenden Berechnung gemäß § 49 Abs. 3 der Differenzbetrag der ausbezahlten Studienbeihilfe zu einer sich nunmehr ergebenden höheren Studienbeihilfe von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40202542","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
