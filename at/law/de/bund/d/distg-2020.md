@@ -51,13 +51,13 @@ Der Ermittlung des Orts der Erbringung einer Onlinewerbeleistung anhand der IP-A
 (3) Ändert sich nachträglich das Entgelt für die Durchführung eines Auftrages, so ist in dem Besteuerungszeitraum, in dem die Änderung eintritt, eine Berichtigung durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218644","since":"2019-10-23"} -->
+<!-- {"label":"§ 5","id":"NOR40224234","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Erhebung der Steuer**
 § 5. (1) Der Steuerschuldner hat die Steuer selbst zu berechnen und bis zum 15. des zweitfolgenden Monats nach Entstehen des Steueranspruches zu entrichten.
 (2) Eine gemäß § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, festgesetzte Steuer hat die in Abs. 1 genannte Fälligkeit.
 (3) Drei Monate nach Ablauf des Wirtschaftsjahres hat der Steuerschuldner eine Jahressteuererklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Arten der Onlinewerbeleistungen und die darauf entfallenden Entgelte aufzunehmen, darüber hinaus die weltweit erzielten Umsätze nach § 2 Abs. 1 Z 2 lit. a.
-(4) Die Erhebung der Digitalsteuer obliegt dem für die Erhebung der Umsatzsteuer des Steuerschuldners zuständigen Finanzamt.
+(4) Die Erhebung der Digitalsteuer obliegt dem Finanzamt für Großbetriebe.
 (5) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung zur Verfahrensvereinfachung oder Berücksichtigung von Erfordernissen der Besonderheiten von Onlinewerbeleistungen nähere Regelungen zu treffen. Dies gilt insbesondere für jene Fälle, in denen Steuerschuldner Unternehmen sind, die weder Sitz, Geschäftsleitung noch eine Betriebsstätte im Inland haben.
 
 ## § 6
