@@ -1165,12 +1165,6 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 3. § 10 und § 47 BMSVG sind nicht anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
-## § 35a
-<!-- {"label":"§ 35a","id":"NOR40222661","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
-
-**Begleitmaßnahmen zu COVID-19**
-§ 35a. § 18b Abs. 2 erster Satz des Arbeitsvertragsrechts-Anpassungsgesetzes – AVRAG, BGBl. Nr. 459/1993, in der Fassung des 2. COVID-19-Gesetzes, BGBl. I Nr. 16/2020, ist auf Dienstverhältnisse nach diesem Bundesgesetz anwendbar.
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40230178","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
