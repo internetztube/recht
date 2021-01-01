@@ -26,17 +26,18 @@ language_status: "official"
 (3) Auf die Tätigkeit des Österreichischen Rundfunks und seiner Tochtergesellschaften als Fernsehveranstalter (Abs. 1 Z 1) oder Mediendiensteanbieter (Abs. 1 Z 2) findet ausschließlich das ORF-Gesetz, BGBl. Nr. 379/1984, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172764","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40229196","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Gesetzes ist:
-- 1. API (Application Programme Interface Schnittstelle für Anwendungsprogramme): die Software-Schnittstelle zwischen Anwendungen, die von Sendeanstalten oder Diensteanbietern zur Verfügung gestellt wird und den Anschlüssen in den erweiterten digitalen Fernsehgeräten für digitale Rundfunkdienste;
+- 1. API (Application Programme Interface – Schnittstelle für Anwendungsprogramme): die Software-Schnittstelle zwischen Anwendungen, die von Sendeanstalten oder Diensteanbietern zur Verfügung gestellt wird und den Anschlüssen in den erweiterten digitalen Fernsehgeräten für digitale Rundfunkdienste;
 - 2. audiovisuelle kommerzielle Kommunikation: Bilder mit oder ohne Ton, die
   - a) der unmittelbaren oder mittelbaren Förderung des Absatzes von Waren und Dienstleistungen oder des Erscheinungsbilds natürlicher oder juristischer Personen, die einer wirtschaftlichen Tätigkeit nachgehen, oder
   - b) der Unterstützung einer Sache oder einer Idee
-dienen. Diese Bilder sind einer Sendung gegen Entgelt oder eine ähnliche Gegenleistung oder im Fall der lit. a als Eigenwerbung beigefügt oder darin enthalten. Zur audiovisuellen kommerziellen Kommunikation zählen jedenfalls Produktplatzierung, die Darstellung von Produktionshilfen von unbedeutendem Wert, Sponsorhinweise und auch Werbung gemäß Z 40;
-- 3. audiovisueller Mediendienst: eine Dienstleistung im Sinne der Art. 56 und 57 AEUV unter der redaktionellen Verantwortung eines Mediendiensteanbieters, deren Hauptzweck die Bereitstellung von Sendungen zur Information, Unterhaltung oder Bildung der allgemeinen Öffentlichkeit über elektronische Kommunikationsnetze (§ 3 Z 11 TKG 2003) ist. Darunter fallen Fernsehprogramme und audiovisuelle Mediendienste auf Abruf;
+dienen. Diese Bilder sind einer Sendung oder im Fall der lit. a auch einem nutzergenerierten Video gegen Entgelt oder eine ähnliche Gegenleistung oder im Fall der lit. a als Eigenwerbung beigefügt oder darin enthalten. Zur audiovisuellen kommerziellen Kommunikation zählen jedenfalls Produktplatzierung, die Darstellung von Produktionshilfen von unbedeutendem Wert, Sponsorhinweise und auch Werbung gemäß Z 40;
+- 3. audiovisueller Mediendienst: eine Dienstleistung im Sinne der Art. 56 und 57 des Vertrags über die Arbeitsweise der Europäischen Union, bei der der Hauptzweck oder ein trennbarer Teil der Dienstleistung darin besteht, unter der redaktionellen Verantwortung eines Mediendiensteanbieters der Allgemeinheit Sendungen zur Information, Unterhaltung oder Bildung über elektronische Kommunikationsnetze (Art. 2 Z 1 der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation, ABl. Nr. L 321 vom 17.12.2018, S. 36) bereitzustellen; darunter fallen Fernsehprogramme und audiovisuelle Mediendienste auf Abruf;
 - 4. audiovisueller Mediendienst auf Abruf: ein audiovisueller Mediendienst, der von einem Mediendiensteanbieter für den Empfang zu dem vom Nutzer gewählten Zeitpunkt und auf dessen individuellen Abruf hin aus einem vom Mediendiensteanbieter festgelegten Programmkatalog bereitgestellt wird (Abrufdienst);
+- 4a. barrierefreie Information: eine Information, die Menschen mit Seh- und/oder Hör-Beeinträchtigungen einfach zugänglich ist sowie relevante Inhalte verständlich und leicht zugänglich vermittelt;
 - 5. Basispaket: jene Rundfunkprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden und unter Aufwendungen für ein Zugangsberechtigungssystem, jedoch unabhängig davon, mit welchem Programmaggregator eine diesbezügliche Vereinbarung besteht, empfangen werden können;
 - 6. Betreiber: ein Unternehmen, das ein öffentliches Kommunikationsnetz oder eine zugehörige Einrichtung zur Übertragung von Rundfunk oder Zusatzdiensten bereitstellt oder zur Bereitstellung hievon befugt ist;
 - 7. bundesweite Zulassung (bundesweites Versorgungsgebiet): die Zulassung zur Ausstrahlung von analogem terrestrischem Fernsehen für ein Versorgungsgebiet, das unter Nutzung von analogen Übertragungskapazitäten und unter Einrechnung der Verbreitung über Kabelnetze mindestens 70 vH der österreichischen Bevölkerung umfasst;
@@ -67,17 +68,27 @@ Die Anwendung von lit. b und c setzt voraus, dass in dem betreffenden Drittstaat
 - 24. Multiplex: eine technische Einrichtung zur Umwandlung von analogen in digitale Signale und/oder zur Bündelung derselben in einen digitalen Datenstrom;
 - 25. Multiplex-Betreiber: wer die technische Infrastruktur zur Verbreitung und Bündelung der in einem digitalen Datenstrom zusammengefassten digitalen Programme und Zusatzdienste zur Verfügung stellt;
 - 26. Multiplex-Plattform: die technische Infrastruktur zur Bündelung und Verbreitung der in einen digitalen Datenstrom zusammengefassten digitalen Programme und Zusatzdienste;
-- 27. Produktplatzierung: jede Form audiovisueller kommerzieller Kommunikation, die darin besteht, gegen Entgelt oder eine ähnliche Gegenleistung ein Produkt, eine Dienstleistung oder eine entsprechende Marke einzubeziehen bzw. darauf Bezug zu nehmen, so dass diese innerhalb einer Sendung erscheinen. Nicht als Produktplatzierung gilt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise im Hinblick auf ihre Einbeziehung in eine Sendung, sofern diese von unbedeutendem Wert sind;
+- 26a. Mutterunternehmen: ein Unternehmen, das ein oder mehrere Tochterunternehmen im Sinne von § 244 UGB, dRGBl. S 219/1897, kontrolliert;
+- 26b. nutzergeneriertes Video: eine Abfolge von Bewegtbildern mit oder ohne Ton, die unabhängig von ihrer Länge einen Einzelbestandteil darstellt und von einem Nutzer erstellt und von diesem oder einem anderen Nutzer auf eine Video-Sharing-Plattform hochgeladen wird;
+- 27. Produktplatzierung: jede Form audiovisueller kommerzieller Kommunikation, die darin besteht, gegen Entgelt oder eine ähnliche Gegenleistung ein Produkt, eine Dienstleistung oder eine entsprechende Marke einzubeziehen bzw. darauf Bezug zu nehmen, so dass diese innerhalb einer Sendung oder eines nutzergenerierten Videos erscheinen. Nicht als Produktplatzierung gilt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise im Hinblick auf ihre Einbeziehung, sofern diese von unbedeutendem Wert sind;
 - 28. Programmaggregator: wer Rundfunkprogramme und Zusatzdienste zur Verbreitung oder Weiterverbreitung über Satellit oder auf drahtlosem terrestrischem Wege zu einem Programmpaket zusammenfasst und dieses an Endkunden vertreibt;
+- 28a. redaktionelle Entscheidung: eine Entscheidung, die regelmäßig im Zuge der Ausübung redaktioneller Verantwortung getroffen wird und in Zusammenhang mit dem Tagesgeschäft eines audiovisuellen Mediendienstes steht;
+- 28b. redaktionelle Verantwortung: die Ausübung einer wirksamen Kontrolle sowohl hinsichtlich der Zusammenstellung der Sendungen als auch hinsichtlich ihrer Bereitstellung entweder anhand eines chronologischen Sendeplans eines Fernsehprogrammes oder mittels eines Katalogs eines audiovisuellen Mediendienstes auf Abruf;
 - 29. Schleichwerbung: die Erwähnung oder Darstellung von Waren, Dienstleistungen, Namen, Marke oder Tätigkeiten eines Herstellers von Waren oder eines Erbringers von Dienstleistungen in Sendungen, wenn sie vom Mediendiensteanbieter absichtlich zu Werbezwecken vorgesehen ist und die Allgemeinheit über ihren eigentlichen Zweck irreführen kann. Eine Erwähnung oder Darstellung gilt insbesondere dann als beabsichtigt, wenn sie gegen Entgelt oder eine ähnliche Gegenleistung erfolgt;
-- 30. Sendung: ein einzelner, in sich geschlossener Teil eine Fernsehprogramms oder eines audiovisuellen Mediendienstes auf Abruf, der aus einer Abfolge von bewegten Bildern mit oder ohne Ton besteht und Bestandteil eines von einem Mediendiensteanbieter erstellten Sendeplans oder Katalogs ist;
+- 30. Sendung: ein einzelner, in sich geschlossener Teil eines audiovisuellen Mediendienstes, der unabhängig von seiner Länge aus einer Abfolge von Bewegtbildern mit oder ohne Ton besteht und Bestandteil eines von einem Mediendiensteanbieter erstellten Sendeplans oder Katalogs ist; der Begriff schließt insbesondere Spielfilme, Videoclips, Sportberichte, Sitcoms, Dokumentationen, Nachrichten-, Kunst- und Kultursendungen, Kindersendungen und Originalproduktionen ein;
+- 30a. Sendergruppe: eine Gruppe von zwei oder mehr miteinander im Sinne des § 11 Abs. 5 verbundenen Fernsehveranstaltern;
 - 31. Spartenprogramm: ein Rundfunkprogramm mit im Wesentlichen gleichartigen Inhalten;
-- 32. Sponsoring: jeder Beitrag von nicht im Bereich des Anbietens von audiovisuellen Mediendiensten oder in der Produktion von audiovisuellen Werken tätigen öffentlichen oder privaten Unternehmen oder natürlichen Personen zur Finanzierung von audiovisuellen Mediendiensten oder Sendungen mit dem Ziel, ihren Namen, ihre Marke, ihr Erscheinungsbild, ihre Tätigkeiten oder ihre Leistungen zu fördern;
+- 32. Sponsoring: jeder Beitrag von nicht im Bereich des Anbietens von audiovisuellen Mediendiensten oder von Video-Sharing-Plattformen oder in der Produktion von audiovisuellen Werken tätigen öffentlichen oder privaten Unternehmen oder natürlichen Personen zur Finanzierung von audiovisuellen Mediendiensten, Video-Sharing-Plattformen, nutzergenerierten Videos oder Sendungen mit dem Ziel, ihren Namen, ihre Marke, ihr Erscheinungsbild, ihre Tätigkeiten oder ihre Leistungen zu fördern;
 - 33. Teleshopping: Sendungen direkter Angebote an die Öffentlichkeit für den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, gegen Entgelt;
 - 34. Teletext: Darbietungen zur Information mittels schriftlicher und grafischer Zeichen und Symbole sowie mittels Standbildern, die als Service für die Empfänger auf einem eigenen Kanal oder in der Austastlücke eines Fernsehsignals angeboten werden;
+- 34a. Tochterunternehmen: ein von einem Mutterunternehmen im Sinne von § 244 UGB kontrolliertes Unternehmen, einschließlich jedes mittelbar kontrollierten Tochterunternehmens eines Mutterunternehmens;
 - 35. Übertragungskapazität: die technischen Parameter, wie Sendestandort, Frequenz, Sendestärke und Antennencharakteristik für die analoge terrestrische Ausstrahlung von Fernsehprogrammen oder im Falle der Satellitenübertragung, die technischen Parameter des Satelliten und der Erd-Satelliten-Sendestationen oder im Falle der digitalen terrestrischen Ausstrahlung von Fernsehprogrammen und Zusatzdiensten, die technischen Parameter der digitalen Verbreitung durch den Multiplex-Betreiber, wie Sendestandorte, Frequenzen, Sendestärke, Datenraten und Datenvolumen;
+- 35a. Unternehmensgruppe: ein Mutterunternehmen eines Video-Sharing-Plattform-Anbieters mit allen seinen Tochterunternehmen und allen anderen mit ihnen wirtschaftlich und rechtlich verbundenen Unternehmen;
+- 35b. Verbrauchersendung: eine Sendung, in der Zuschauern Ratschläge im Zusammenhang mit dem Kauf oder der Verwendung von Produkten oder der Inanspruchnahme von Dienstleistungen gegeben werden oder die Bewertungen für den Kauf von Produkten oder die Inanspruchnahme von Dienstleistungen beinhalten;
 - 36. Verbreitung: die auf drahtlosem terrestrischem Weg oder über Satellit oder in Kabel- und sonstigen elektronischen Kommunikationsnetzen übertragene Darbietung von Programmen oder Zusatzdiensten, die an die Allgemeinheit gerichtet sind;
 - 37. Versorgungsgebiet: der in der Zulassung durch Angabe der Übertragungskapazität sowie der zu versorgenden Gebiete umschriebene geografische Raum;
+- 37a. Video-Sharing-Plattform-Anbieter (Plattform-Anbieter): die natürliche oder juristische Person, die einen Video-Sharing-Plattform-Dienst betreibt;
+- 37b. Video-Sharing-Plattform-Dienst (Video-Sharing-Plattform): eine Dienstleistung im Sinne der Artikel 56 und 57 des Vertrags über die Arbeitsweise der Europäischen Union, bei der der Hauptzweck oder ein trennbarer Teil der Dienstleistung oder eine wesentliche Funktion der Dienstleistung darin besteht, Sendungen (Z 30) oder nutzergenerierte Videos (Z 26b), für die der Plattform-Anbieter keine redaktionelle Verantwortung trägt, der Allgemeinheit über elektronische Kommunikationsnetze im Sinne von Art. 2 Z 1 der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation, ABl. Nr. L 321 vom 17.12.2018, S. 36, zur Information, Unterhaltung oder Bildung bereitzustellen, und deren Organisation – einschließlich automatischer Mittel oder Algorithmen, insbesondere durch Anzeigen, Markieren und Anordnen – vom Plattform-Anbieter bestimmt wird;
 - 38. Vollprogramm: ein Rundfunkprogramm mit vielfältigen Inhalten, in welchem insbesondere Information, Bildung und Unterhaltung einen wesentlichen Teil des Gesamtprogramms bilden;
 - 39. Weiterverbreitung: der Empfang und die gleichzeitige, vollständige und unveränderte Übertragung von für die Allgemeinheit empfangbaren Fernsehprogrammen auf drahtlosem terrestrischem Weg oder in Kabel- und sonstigen elektronischen Kommunikationsnetzen oder über Satellit. Als Weiterverbreitung gilt auch die Übertragung eines Rahmenprogramms, sofern die Dauer der darin eingefügten Fensterprogramme den Zeitraum von insgesamt 120 Minuten täglich nicht überschreitet oder die Einfügung regionaler Sendungen des Österreichischen Rundfunks (§ 3 Abs. 2 ORF-G) in bundesweit ausgestrahlte Programme des Österreichischen Rundfunks durch einen Kabelnetzbetreiber;
 - 40. Werbung: jede Äußerung bei der Ausübung eines Handels, Gewerbes, Handwerks oder freien Berufs, die in Fernsehprogrammen vom Anbieter (Fernsehwerbung) oder als Bestandteil eines audiovisuellen Mediendienstes auf Abruf vom Anbieter entweder gegen Entgelt oder eine ähnliche Gegenleistung oder als Eigenwerbung gesendet oder bereitgestellt wird, mit dem Ziel, den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, gegen Entgelt zu fördern. Werbung umfasst weiters jede Äußerung zur Unterstützung einer Sache oder Idee, die gegen Entgelt oder eine ähnliche Gegenleistung verbreitet wird (ideelle Werbung);
@@ -86,31 +97,45 @@ Die Anwendung von lit. b und c setzt voraus, dass in dem betreffenden Drittstaat
 - 43. Zulassung: die rundfunk- und fernmelderechtliche Bewilligung zur Ausstrahlung eines Rundfunkprogramms in einem Versorgungsgebiet mit Hilfe der zugeordneten Übertragungskapazitäten;
 - 44. Zusatzdienst: ein über eine Multiplex-Plattform zusätzlich zum digitalen Programm verbreiteter Dienst.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40229222","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Begriffseingrenzung**
+§ 2a. (1) Nicht als Abrufdienst im Sinne von § 2 Z 4 zu qualifizieren ist insbesondere die Bereitstellung audiovisueller Inhalte, auch wenn diese in einem trennbaren Teil des vom Bereitsteller inhaltlich gestalteten Angebots ausgewiesen sind, durch
+- 1. Schulen, Universitäten und andere Forschungs- und Bildungseinrichtungen zum Zweck des Unterrichts, der Lehre, der Aufbereitung wissenschaftlicher Arbeiten oder der Fort- und Weiterbildung einschließlich der Bereitstellung aus einem Archiv;
+- 2. Museen, Theater und andere Kunst- oder Kultureinrichtungen zum Zweck der Darstellung ihres kulturellen Angebots einschließlich der Bereitstellung aus einem Archiv; gleiches gilt für die ausschnitthafte Darstellung des kreativen Schaffens von im Bereich der Kunst und Kultur tätigen juristischen und natürlichen Personen;
+- 3. Körperschaften öffentlichen Rechts zu Informationszwecken und zur Darstellung ihres Aufgabengebiet im Rahmen der Hoheits- und Privatwirtschaftsverwaltung sowie politische Parteien zur Beschreibung ihres Tätigkeitsfelds;
+- 4. Unternehmen zur Präsentation der von ihnen hergestellten oder vertriebenen Waren oder der von ihnen angebotenen Dienstleistungen;
+- 5. Vereine zur Eigenwerbung und zur ergänzenden Veranschaulichung der Tätigkeiten und Aktivitäten im Rahmen ihres Vereinszwecks oder
+- 6. natürliche Personen zur Darstellung des persönlichen Lebensbereichs, wie insbesondere im Zusammenhang mit ihrer Freizeitgestaltung oder ihren Hobbies, ohne einen darüber hinausgehenden Informationsgehalt, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen.
+(2) Die in Abs. 1 genannten Angebote stellen nur dann keinen Abrufdienst im Sinne dieses Bundesgesetzes dar, wenn die Bereitstellung der audiovisuellen Inhalte weder eigenständig noch durch Beifügung oder Einblendung audiovisueller kommerzieller Kommunikation vermarktet oder verwertet wird und auch nicht durch regelmäßige sonstige Zuwendungen finanziell unterstützt wird.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119525","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40229197","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **2. Abschnitt**
 **Niederlassungsprinzip**
 § 3. (1) Einer Zulassung nach diesem Bundesgesetz durch die Regulierungsbehörde bedarf, wer terrestrisches und mobiles terrestrisches Fernsehen oder Satellitenfernsehen veranstaltet und in Österreich niedergelassen ist. Sonstige in Österreich niedergelassene Mediendiensteanbieter haben ihre Dienste der Regulierungsbehörde anzuzeigen (§ 9).
 (2) Ein Mediendiensteanbieter gilt dann als in Österreich niedergelassen, wenn er seine Hauptverwaltung in Österreich hat und die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in Österreich getroffen werden.
-(3) Ein Mediendiensteanbieter gilt auch dann als in Österreich niedergelassen, wenn er seine Hauptverwaltung in Österreich hat, die redaktionellen Entscheidungen über den audiovisuellen Mediendienst jedoch in einer anderen Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum getroffen werden, und ein wesentlicher Teil des mit der Bereitstellung des audiovisuellen Mediendienstes betrauten Personals entweder in Österreich oder zum Teil in Österreich und zum Teil in dieser anderen Vertragspartei tätig ist.
+(3) Ein Mediendiensteanbieter gilt auch dann als in Österreich niedergelassen, wenn er seine Hauptverwaltung in Österreich hat, die redaktionellen Entscheidungen über den audiovisuellen Mediendienst jedoch in einer anderen Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum getroffen werden, und ein wesentlicher Teil des mit der Durchführung der sendungsbezogenen Tätigkeiten des audiovisuellen Mediendienstes betrauten Personals entweder in Österreich oder zum Teil in Österreich und zum Teil in dieser anderen Vertragspartei tätig ist.
 (4) Ein Mediendiensteanbieter gilt weiters dann als in Österreich niedergelassen, wenn dieser sowohl
 - 1. seine Hauptverwaltung in Österreich hat,
 - 2. die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in einer anderen Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum getroffen werden,
-- 3. der wesentliche Teil des erforderlichen mit der Bereitstellung des audiovisuellen Mediendienstes betrauten Personals weder in Österreich noch in der genannten anderen Vertragspartei tätig ist,
+- 3. der wesentliche Teil des mit der Durchführung der sendungsbezogenen Tätigkeiten des audiovisuellen Mediendienstes betrauten Personals weder in Österreich noch in der genannten anderen Vertragspartei tätig ist,
 - 4. der Mediendiensteanbieter seine Tätigkeit erstmals in Österreich aufgenommen hat, und
 - 5. der Mediendiensteanbieter auch eine dauerhafte und tatsächliche Verbindung mit der Wirtschaft in Österreich aufweisen kann. Als Nachweis einer solchen Verbindung dienen insbesondere das Vorliegen regelmäßiger Werbeaufträge in Österreich ansässiger Unternehmen oder für in Österreich hergestellte Produkte oder die Vermarktung der Programme in Österreich.
 (5) Ein Mediendiensteanbieter gilt weiters dann als in Österreich niedergelassen, wenn dieser
 - 1. seine Hauptverwaltung in einer anderen Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum hat,
 - 2. die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in Österreich getroffen werden, und
-- 3. ein wesentlicher Teil des mit der Bereitstellung des audiovisuellen Mediendienstes betrauten Personals in Österreich tätig ist.
-(6) Außer in den Fällen der Abs. 2 bis 5 gilt ein Mediendiensteanbieter dann als in Österreich niedergelassen, wenn ein wesentlicher Teil des mit der Bereitstellung des audiovisuellen Mediendienstes betrauten Personals in Österreich tätig ist und der Mediendiensteanbieter entweder
+- 3. ein wesentlicher Teil des mit der Durchführung der sendungsbezogenen Tätigkeiten des audiovisuellen Mediendienstes betrauten Personals in Österreich tätig ist.
+(6) Außer in den Fällen der Abs. 2 bis 5 gilt ein Mediendiensteanbieter dann als in Österreich niedergelassen, wenn ein wesentlicher Teil des mit der Durchführung der sendungsbezogenen Tätigkeiten des audiovisuellen Mediendienstes betrauten Personals in Österreich tätig ist und der Mediendiensteanbieter entweder
 - 1. seine Hauptverwaltung in Österreich hat, die redaktionellen Entscheidungen über den audiovisuellen Mediendienst jedoch in einem Staat, der nicht Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum ist, getroffen werden, oder
 - 2. seine Hauptverwaltung in einem Staat hat, der nicht Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum ist, die Entscheidungen über den audiovisuellen Mediendienst jedoch in Österreich getroffen werden.
 (7) Ein Mediendiensteanbieter, auf den die Abs. 2 bis 6 nicht anwendbar sind und über den auch keine andere Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraum die Rechtshoheit nach Art. 2 Abs. 3 der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1 ausübt, unterliegt dann diesem Bundesgesetz, wenn er
 - 1. rechtmäßig eine durch das internationale Fernmelderecht Österreich zugeordnete Übertragungskapazität eines Satelliten nutzt oder
 - 2. die Signale von einer Erd-Satelliten-Sendestation in Österreich ausgestrahlt werden.
 Liegt auch keines dieser beiden Kriterien vor, unterliegt der Mediendiensteanbieter dann diesem Bundesgesetz, wenn er in Österreich gemäß den Artikeln 49 bis 55 des Vertrags über die Arbeitsweise der Europäischen Union, ABl. Nr. C 115 vom 9.5.2008 S. 47, niedergelassen ist.
+(8) Die Regulierungsbehörde hat zum Zweck der Feststellung der Rechtshoheit in der Zusammenarbeit mit ausländischen Regulierungsbehörden und der Europäischen Kommission gemäß Art. 2 Abs. 5b der Richtlinie (EU) 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, ein Verzeichnis der in Österreich niedergelassenen Mediendiensteanbieter zu führen und geeignet zu veröffentlichen. In dem Verzeichnis ist anzugeben, auf welchem der vorstehenden Absätze die Niederlassung in Österreich beruht und sich damit die Zuständigkeit der Regulierungsbehörde ergibt. Das jedenfalls jährlich zu aktualisierende Verzeichnis hat deklarative Wirkung. Gelangt die Regulierungsbehörde bei Erfüllung ihrer Aufgaben zur Auffassung, dass die im Verzeichnis enthaltenen Angaben nicht mehr den Tatsachen entsprechen, hat sie die entsprechende Richtigstellung vorzunehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40150472","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
@@ -165,27 +190,27 @@ Liegt auch keines dieser beiden Kriterien vor, unterliegt der Mediendiensteanbie
 (3) Die Änderungen sind von der Regulierungsbehörde zu genehmigen, wenn die Einhaltung der Bestimmungen des 3., 7. und 9. Abschnittes dieses Bundesgesetzes oder von Auflagen eines Multiplex-Zulassungsbescheides gewährleistet ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40150475","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40229198","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Anzeigepflichtige Dienste**
-§ 9. (1) Fernsehveranstalter, soweit sie nicht einer Zulassungspflicht nach § 3 Abs. 1 unterliegen, sowie Anbieter von Mediendiensten auf Abruf, haben ihre Tätigkeit spätestens zwei Wochen vor Aufnahme der Regulierungsbehörde anzuzeigen.
-(2) Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten des Mediendiensteanbieters Nachweise über die Erfüllung der Anforderungen der §§ 10 und 11 zu enthalten. Darüber hinaus hat die Anzeige zu enthalten:
+§ 9. (1) Fernsehveranstalter, soweit sie nicht einer Zulassungspflicht nach § 3 Abs. 1 unterliegen, haben ihre Tätigkeit spätestens zwei Wochen vor Aufnahme der Regulierungsbehörde anzuzeigen, Anbieter von Abrufdiensten spätestens zwei Monate nach Aufnahme der Tätigkeit.
+(2) Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten des Mediendiensteanbieters Nachweise über die Erfüllung der Anforderungen der §§ 10 und 11 zu enthalten. Weiters sind Nachweise über die für die Bestimmung der Rechtshoheit relevanten Tatsachen (Niederlassung) vorzulegen. Darüber hinaus hat die Anzeige zu enthalten:
 - 1. im Falle eines Fernsehprogramms Angaben über die Programmgattung, das Programmschema, den Anteil der Eigenproduktionen und darüber, ob es sich um ein Voll-, Sparten-, Fenster- oder Rahmenprogramm handelt sowie überdies die maximale Programmdauer, bei Fensterprogrammen deren Anzahl und zeitlicher Umfang;
 - 2. im Falle eines audiovisuellen Mediendienstes auf Abruf Angaben über den Programmkatalog, insbesondere den Umfang und die angebotenen Sparten und Sendungen;
 - 3. Angaben über den Verbreitungsweg und die Verfügbarkeit (Versorgungsgrad) des audiovisuellen Mediendienstes.
 (3) Betreiber eines elektronischen Kommunikationsnetzes haben der Regulierungsbehörde auf Verlangen die von ihnen verbreiteten oder weiterverbreiteten Fernsehprogramme (§ 3 Abs. 1) sowie die für diese verantwortlichen Mediendiensteanbieter mitzuteilen. Betreiber eines elektronischen Kommunikationsdienstes haben der Regulierungsbehörde weiters auf Verlangen mitzuteilen, ob ein bestimmter audiovisueller Mediendienst von ihnen übertragen wird.
-(4) Die Mediendiensteanbieter haben die in Abs. 2 genannten Daten jährlich zu aktualisieren und bis 31. Dezember eines jeden Jahres der Regulierungsbehörde zu übermitteln. Die Regulierungsbehörde hat ein aktuelles Verzeichnis der Mediendiensteanbieter zu führen und geeignet zu veröffentlichen.
+(4) Die Mediendiensteanbieter haben die in Abs. 2 genannten Daten jährlich zu aktualisieren und bis 31. Dezember eines jeden Jahres der Regulierungsbehörde zu übermitteln.
 (5) Die Tätigkeit als Programmaggregator ist der Regulierungsbehörde spätestens zwei Wochen vor Beginn der Verbreitung oder Weiterverbreitung anzuzeigen. Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten Angaben über die zu einem Programmpaket zusammengefassten Programme und Zusatzdienste zu enthalten sowie über die für diese verantwortlichen Rundfunkveranstalter. Abs. 4 gilt auch für Programmaggregatoren.
 (6) Für den Fall, dass ein Mediendiensteanbieter nach Maßgabe des § 3 zum Zeitpunkt der Anzeige nicht in Österreich niedergelassen ist, hat die Regulierungsbehörde die Anzeige nach Durchführung einer öffentlichen mündlichen Verhandlung mit Bescheid zurückzuweisen. Wenn der Mediendiensteanbieter zu einem späteren Zeitpunkt nach Maßgabe des § 3 nicht mehr in Österreich niedergelassen ist, hat die Regulierungsbehörde dies nach Durchführung einer öffentlichen mündlichen Verhandlung mit Bescheid festzustellen.
 (7) Stellt die Regulierungsbehörde aufgrund der Anzeige fest, dass
 - 1. der angezeigte Mediendienst nicht unter § 2 Z 3 fällt und daher nicht dem Anwendungsbereich dieses Bundesgesetzes unterliegt, oder
-- 2. der Mediendiensteanbieter die Voraussetzungen der §§ 11 oder 12 nicht erfüllt, oder
-- 3. ein angezeigter Mediendienst offenkundig gegen § 30 Abs. 1 und 2, § 39 oder § 42 Abs. 1 verstoßen würde,
+- 2. der Mediendiensteanbieter die Voraussetzungen der §§ 10 und 11 nicht erfüllt, oder
+- 3. ein angezeigter Mediendienst offenkundig gegen § 30 Abs. 1 und 2, § 39 Abs. 1 oder Abs. 2 dritter Satz verstoßen würde,
 hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen der Z 2 und 3 hat sie die Aufnahme der Tätigkeit nach Durchführung einer öffentlichen mündlichen Verhandlung mit Bescheid zu untersagen. Kann dieses Verfahren nicht rechtzeitig vor Aufnahme der Tätigkeit abgeschlossen werden, ist ein Verfahren zur Untersagung nach § 63 einzuleiten.
 (8) Die Regulierungsbehörde hat auf Antrag festzustellen, ob ein angezeigter Mediendienst unter § 2 Z 3 fällt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172765","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40229199","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **4. Abschnitt**
 **Zulassungsvoraussetzungen**
@@ -207,15 +232,15 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
 (4) Ist der Mediendiensteanbieter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49 vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten haben.
 (5) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
 (6) Aktien des Mediendiensteanbieters eines zulassungspflichtigen Mediendienstes (§ 3) und seiner Gesellschafter haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 11 Abs. 5 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
-(7) Der Mediendiensteanbieter hat die zum Zeitpunkt der Antragstellung um eine Zulassung oder einer Anzeige bestehenden Eigentumsverhältnisse oder Mitgliederverhältnisse zusammen mit dem Antrag oder der Anzeige der Regulierungsbehörde mitzuteilen. Stehen Anteile des Mediendiensteanbieters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungsverpflichtungen unberührt. Änderungen der Eigentums- oder Mitgliederverhältnisse gegenüber dem Zeitpunkt der Zulassung sind vom Fernsehveranstalter binnen zwei Wochen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen; für anzeigepflichtige Mediendienste gilt § 9 Abs. 4.
+(7) Der Mediendiensteanbieter hat der Regulierungsbehörde die zum Zeitpunkt der Antragstellung für eine Zulassung oder einer Anzeige bestehenden Eigentums- oder Mitgliederverhältnisse gemeinsam mit dem Antrag oder der Anzeige mitzuteilen. Stehen Anteile am Mediendiensteanbieter im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offenzulegen. Der Mediendiensteanbieter hat der Regulierungsbehörde jedenfalls jährlich bis zum 31. Dezember jedes Jahres die hinsichtlich der direkten und indirekten Eigentumsverhältnisse, Adresse und Vertretungsbefugnis aktualisierten Daten zu übermitteln. Änderungen der Eigentums- oder Mitgliederverhältnisse gegenüber dem Zeitpunkt der Zulassung oder der Anzeige sind der Regulierungsbehörde, vorausgesetzt die Änderung könnte zu einer geänderten Beurteilung der Übereinstimmung mit den Anforderungen nach § 10 oder § 11 oder für die Beurteilung der Feststellung über die Niederlassung nach § 3 führen, vom Mediendiensteanbieter binnen vier Wochen ab Rechtswirksamkeit der Änderung zu melden; hat der Mediendiensteanbieter Zweifel, ob die im vorstehenden Satz genannte Voraussetzung vorliegt und Grund zur Annahme, dass eine Aktualisierung erst zum Ende des Jahres daher allenfalls verspätet sein könnte, so kann er bis spätestens vier Wochen nach Rechtswirksamkeit der Änderung von der Regulierungsbehörde eine Feststellung darüber verlangen, ob eine derartige wesentliche Änderung vorliegt.
 (8) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Fernsehveranstalter bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen des § 4 Abs. 3, §§ 10 und 11 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Fernsehveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40150476","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40229200","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Beteiligungen von Medieninhabern**
 § 11. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen für digitales terrestrisches Fernsehen sein, solange sich nicht mehr als drei von den Zulassungen erfasste Versorgungsgebiete überschneiden.
-(2) Ein Medieninhaber ist vom Anbieten von Fernsehprogrammen im Sinne des Bundesverfassungsgesetz über die Sicherung der Unabhängigkeit des Rundfunks, BGBl. Nr. 396/1974, nach diesem Bundesgesetz ausgeschlossen, wenn er in einem der angeführten Märkte die nachstehenden Reichweiten oder Versorgungsgrade überschreitet:
+(2) Ein Medieninhaber ist vom Anbieten von Fernsehprogrammen im Sinne des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks, BGBl. Nr. 396/1974, nach diesem Bundesgesetz ausgeschlossen, wenn er in einem der angeführten Märkte die nachstehenden Reichweiten oder Versorgungsgrade überschreitet:
 - 1. terrestrischer Hörfunk (mehr als 30 vH bundesweite Reichweite),
 - 2. Tagespresse (mehr als 30 vH der bundesweiten Reichweite der Tagespresse),
 - 3. Wochenpresse (mehr als 30 vH der bundesweiten Reichweite der Wochenpresse),
@@ -231,9 +256,7 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
 - 2. bei welchen eine der in Z 1 genannten Personen oder Personengesellschaften mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügt;
 - 3. bei welchen ein Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
 Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von mehr als 25 vH gleichgestellt, wenn eine oder mehrere mittelbare Beteiligungen bestehen und die Beteiligung auf jeder Stufe mehr als 25 vH erreicht. Beteiligungen von Medieninhabern oder von mit diesen gemäß diesem Absatz verbundenen Personen auf derselben Stufe sind für die Ermittlung der 25 vH Grenze zusammenzurechnen.
-(6) Die Erhebung der Reichweiten und Versorgungsgrade gemäß Abs. 2 und 3 erfolgt durch die Regulierungsbehörde oder von ihr beauftragte Dritte nach anerkannten wissenschaftlichen Methoden und Analysen. Die Erhebungsergebnisse sind bis zum 31. März eines jeden Jahres in geeigneter Weise bekannt zu machen. Für den Fall, dass die Richtigkeit der erhobenen Reichweiten bestritten wird, hat die Regulierungsbehörde auf Antrag des betroffenen Medieninhabers einen Feststellungsbescheid zu erlassen. Die Reichweiten und Versorgungsgrade sind jedenfalls vor Ausschreibung einer Zulassung nach diesem Bundesgesetz zu erheben und zu veröffentlichen.
-(7) Die Vorschriften des Kartellgesetzes 2005, BGBl. I Nr. 61/2005, bleiben unberührt.
-(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 50/2010)
+(6) Die Vorschriften des Kartellgesetzes 2005, BGBl. I Nr. 61/2005, bleiben unberührt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40119532","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -456,12 +479,31 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 - 3. die zuständige Regulierungsbehörde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119544","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40229201","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Allgemeine Anforderungen an audiovisuelle Mediendienste**
 § 30. (1) Audiovisuelle Mediendienste müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten.
-(2) Audiovisuelle Mediendienste dürfen nicht zu Hass auf Grund von Rasse, Geschlecht, Religion, Behinderung und Nationalität aufreizen.
-(3) Audiovisuelle Mediendienste sollen schrittweise für hör- und sehbehinderte Personen barrierefrei zugänglich gemacht werden.
+(2) Inhalte in audiovisuellen Mediendiensten dürfen
+- 1. nicht zu Hass oder Gewalt gegen eine Gruppe von Personen oder gegen ein Mitglied einer Gruppe auf Grund des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Orientierung aufstacheln;
+- 2. keine Aufforderung zu terroristischen Straftaten oder Gutheißung terroristischer Straftaten (§ 282a StGB) enthalten.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 24, BGBl. I Nr. 150/2020)
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40229223","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Aufrufe in Krisen- und Katastrophenfällen**
+§ 30a. (1) Den Bundes- und Landesbehörden und den Behörden der im Versorgungsgebiet eines Mediendiensteanbieters gelegenen Gemeinden ist für Aufrufe in Krisen- und Katastrophenfällen und für andere wichtige Meldungen an die Allgemeinheit sowie Privaten ist für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Möglichkeit zur Bekanntmachung kostenlos einzuräumen. Diese Informationen sind jedenfalls so bereitzustellen, dass sie barrierefrei zugänglich sind.
+(2) Im Falle derartiger Aufrufe und Meldungen hat die betreffende Behörde oder Privatperson allfällige für die Herstellung der Barrierefreiheit der Informationen dem Mediendiensteanbieter zusätzlich entstehende Kosten zu ersetzen.
+
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR40229224","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Barrierefreiheit**
+§ 30b. (1) Mediendiensteanbieter haben dafür zu sorgen, dass jährlich nach Maßgabe der wirtschaftlichen Leistungsfähigkeit unter Berücksichtigung von Förderungen aus öffentlichen Mitteln für derartige Maßnahmen in allen ihren Programmen und Katalogen der Anteil der barrierefrei zugänglichen Sendungen gegenüber dem Stand vom 31. Dezember 2020 jeweils kontinuierlich und stufenweise erhöht wird. Hierbei können im Hinblick auf Live-Inhalte wegen des bei diesen Inhalten erhöhten Aufwands zur Herstellung der Barrierefreiheit sachlich gerechtfertigte Ausnahmen gemacht werden. Von der Verpflichtung nach dem ersten Satz sind Mediendiensteanbieter, so lange befreit als ihr mit dem audiovisuellen Mediendienst im vorangegangenen Jahr erzielter Umsatz nicht mehr als 500 000 Euro erreicht hat. Ferner sind Mediendiensteanbieter von nur lokal oder regional ausgerichteten Fernsehprogrammen hinsichtlich der von ihnen angebotenen audiovisuellen Mediendienste von der Verpflichtung ausgenommen.
+(2) Zur Konkretisierung der für die kontinuierliche und stufenweise Erhöhung des Anteils in Angriff genommenen Maßnahmen hat ein Mediendiensteanbieter nach Anhörung einer für den Bereich der Menschen mit Seh- und/oder Hör-Beeinträchtigungen sowie einer für den Bereich der Menschen mit intellektuellen Beeinträchtigungen repräsentativen Organisation insbesondere zur Nutzerfreundlichkeit der Barrierefreiheitsmaßnahmen einen Aktionsplan einschließlich eines konkreten dreijährigen Zeitplans zur jährlichen Steigerung des Anteils barrierefrei zugänglicher Sendungen mit Ausnahme von Livesendungen, getrennt nach den Kategorien Information, Unterhaltung, Bildung, Kunst und Kultur sowie Sport, zu erstellen. Die Regulierungsbehörde hat Richtlinien zur Sicherstellung der Vergleichbarkeit der Daten und zur Standardisierung der Form und des Inhalts derartiger Aktionspläne zu erlassen. Der Mediendiensteanbieter hat den Aktionsplan der Regulierungsbehörde zu übermitteln sowie leicht, unmittelbar und ständig zugänglich zu veröffentlichen.
+(3) Mediendiensteanbieter haben der Regulierungsbehörde in von der Regulierungsbehörde mittels der in Abs. 2 genannten Richtlinien standardisierter Form zu den im Aktionsplan festgelegten Maßnahmen jährlich bis zum 31. März des dem Berichtszeitraum folgenden Jahres über die Umsetzung ihres Aktionsplans und die Erhöhung der Anteile in den einzelnen Kategorien zu berichten. Der Bericht ist in gleicher Weise wie der Aktionsplan zu veröffentlichen. Für den Fall der Nichterfüllung der im Aktionsplan ausgewiesenen Maßnahmen und Steigerungen bei den Anteilen ist zu begründen, warum die Vorhaben nicht verwirklicht werden konnten und welche Schritte in Aussicht genommen sind, um die an sich geplante Steigerung bis zum Ende des Folgejahres einzuholen und gleichzeitig die für dieses Folgejahr veranschlagte Steigerung zu erreichen. Im Fall der Nichterfüllung kann die Regulierungsbehörde ein Rechtsaufsichtsverfahren von Amts wegen oder aufgrund einer Beschwerde einleiten; zudem hat die Regulierungsbehörde ihrem Tätigkeitsbericht eine Stellungnahme zur Nichterfüllung anzuschließen.
+(4) Die Regulierungsbehörde hat in ihrem Tätigkeitsbericht (§ 19 KOG) für die einzelnen Mediendiensteanbieter den Stand und die Entwicklung hinsichtlich der in Abs. 1 beschriebenen Verpflichtung mit einer vergleichsweisen Darstellung der beabsichtigten Zielwerte und der tatsächlich erreichten Werte darzustellen. Sie kann diesem Bericht unterstützt von der RTR-GmbH als Servicestelle nach § 20b KOG eine Stellungnahme über die weitere Verbesserung der barrierefreien Zugänglichkeit anschließen.
+(5) Die Regulierungsbehörde hat mit Unterstützung der RTRGmbH erstmals zum 30. November 2022 und danach alle drei Jahre eine Evaluierung der ergriffenen Maßnahmen verbunden mit einer Bestandsaufnahme zur Kontinuität und zu den Schritten der Entwicklung des barrierefreien Zugangs zu audiovisuellen Mediendiensten für die Berichterstattung an die Europäische Kommission zu erstellen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40172768","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
@@ -485,43 +527,44 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (2) Audiovisuelle kommerzielle Kommunikation darf nicht die redaktionelle Unabhängigkeit des Mediendiensteanbieters beeinträchtigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40119547","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40229202","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Audiovisuelle kommerzielle Kommunikation für Tabakerzeugnisse**
-§ 33. Jede Form der audiovisuellen kommerziellen Kommunikation für Zigaretten oder andere Tabakerzeugnisse ist verboten.
+§ 33. Jede Form der audiovisuellen kommerziellen Kommunikation für Tabakerzeugnisse sowie verwandte Erzeugnisse (§ 1 TNRSG, BGBl. Nr. 431/1995) einschließlich der zum Konsum bestimmten Geräte ist verboten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40136883","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40229203","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Audiovisuelle kommerzielle Kommunikation für Arzneimittel, Medizinprodukte und therapeutische Behandlungen**
-§ 34. (1) Jede Form der audiovisuellen kommerzielle Kommunikation für Arzneimittel oder therapeutische Behandlungen, die nur auf Verschreibung erhältlich sind, sowie für Medizinprodukte, die einer Verschreibungspflicht gemäß einer Verordnung nach § 100 des Medizinproduktegesetzes, BGBl. Nr. 657/1996, unterliegen, ist untersagt.
-(2) Audiovisuelle kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und therapeutischen Behandlungen muss leicht als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
+§ 34. (1) Jede Form der audiovisuellen kommerziellen Kommunikation für Arzneimittel oder therapeutische Behandlungen, die nur auf Verschreibung erhältlich sind, sowie für Medizinprodukte, die einer Verschreibungspflicht gemäß einer Verordnung nach § 100 des Medizinproduktegesetzes, BGBl. Nr. 657/1996, unterliegen, ist untersagt.
+(2) Audiovisuelle kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und therapeutischen Behandlungen muss leicht als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden; ebenso darf audiovisuelle kommerzielle Kommunikation für Arzneimittel oder therapeutische Behandlungen Tieren nicht schaden.
 (3) Teleshopping für Arzneimittel und therapeutische Behandlungen ist untersagt.
 (4) Die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, und des Medizinproduktegesetzes, BGBl. Nr. 657/1996, sowie die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen enthaltenen Werbebeschränkungen bleiben unberührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40119549","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40229204","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Audiovisuelle kommerzielle Kommunikation für alkoholische Getränke**
-§ 35. Audiovisuelle kommerzielle Kommunikation für alkoholische Getränke muss folgenden Kriterien entsprechen:
+§ 35. (1) Audiovisuelle kommerzielle Kommunikation für alkoholische Getränke muss folgenden Kriterien entsprechen:
 - 1. Sie darf nicht speziell an Minderjährige gerichtet sein und insbesondere nicht Minderjährige beim Alkoholgenuss darstellen.
 - 2. Es darf keinerlei Verbindung zwischen einer Verbesserung der physischen Leistung mit Alkoholgenuss oder dem Führen von Kraftfahrzeugen und Alkoholgenuss hergestellt werden.
 - 3. Es darf nicht der Eindruck erweckt werden, Alkoholgenuss fördere sozialen oder sexuellen Erfolg.
 - 4. Sie darf nicht eine therapeutische, stimulierende, beruhigende oder konfliktlösende Wirkung von Alkohol suggerieren.
 - 5. Unmäßigkeit im Genuss alkoholischer Getränke darf nicht gefördert oder Enthaltsamkeit oder Mäßigung nicht negativ dargestellt werden.
 - 6. Die Höhe des Alkoholgehalts von Getränken darf nicht als positive Eigenschaft hervorgehoben werden.
+(2) Jeder Mediendiensteanbieter hat Richtlinien über auf alkoholische Getränke bezogene audiovisuelle kommerzielle Kommunikation zu erstellen und zu beachten. Die Richtlinien haben Bestimmungen zu enthalten, welche Formen und Inhalte audiovisueller kommerzieller Kommunikation unangebracht sind und zielen darauf ab, die Einwirkung audiovisueller Kommunikation auf Minderjährige wirkungsvoll zu verringern. Die Richtlinien sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen. Für die Beurteilung, was unangebracht ist, sind die Erkenntnisse und Empfehlungen einer anerkannten Einrichtung der Selbstkontrolle bei der kommerziellen Kommunikation (§ 33 Abs. 3b KOG) heranzuziehen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40119576","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40229205","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Audiovisuelle kommerzielle Kommunikation und Schutz von Minderjährigen**
-§ 36. (1) Audiovisuelle kommerzielle Kommunikation darf Minderjährigen weder körperlichen noch seelischen Schaden zufügen.
+§ 36. (1) Audiovisuelle kommerzielle Kommunikation darf nicht zur körperlichen, geistigen oder sittlichen Beeinträchtigung Minderjähriger führen.
 (2) Audiovisuelle kommerzielle Kommunikation unterliegt daher folgenden Kriterien zum Schutz Minderjähriger:
 - 1. Sie darf keine direkten Aufforderungen zu Kauf oder Miete von Waren oder Dienstleistungen an Minderjährige richten, die deren Unerfahrenheit und Leichtgläubigkeit ausnutzen.
-- 2. Sie darf Minderjährige nicht unmittelbar dazu auffordern, ihre Eltern oder Dritte zum Kauf der beworbenen Ware oder Dienstleistung zu bewegen.
+- 2. Sie darf Minderjährige nicht unmittelbar dazu anregen, ihre Eltern oder Dritte zum Kauf der beworbenen Ware oder Dienstleistung zu bewegen.
 - 3. Sie darf nicht das besondere Vertrauen ausnutzen, das Minderjährige zu Eltern, Lehrern oder anderen Vertrauenspersonen haben.
 - 4. Sie darf Minderjährige nicht ohne berechtigten Grund in gefährlichen Situationen zeigen.
-(3) Jeder Mediendiensteanbieter hat für audiovisuelle kommerzielle Kommunikation bei und in Kindersendungen betreffend Lebensmittel und Getränke, die Nährstoffe oder Substanzen mit ernährungsbezogener oder physiologischer Wirkung wie insbesondere Fett, Transfettsäuren, Salz/Natrium und Zucker enthalten, deren übermäßige Aufnahme im Rahmen der Gesamternährung nicht empfohlen wird, Richtlinien zu erlassen und diese leicht, unmittelbar und ständig zugänglich zu veröffentlichen.
+(3) Jeder Mediendiensteanbieter, dessen Angebot auch Kindersendungen umfasst, hat in Bezug auf audiovisuelle kommerzielle Kommunikation für Lebensmittel und Getränke, die Nährstoffe oder Substanzen mit ernährungsbezogener oder physiologischer Wirkung wie insbesondere Fett, Transfettsäuren, Salz/Natrium und Zucker enthalten, deren übermäßige Aufnahme im Rahmen der Gesamternährung nicht empfohlen wird, Richtlinien zu erstellen und zu beachten. Die Richtlinien haben Bestimmungen zu enthalten, welche Formen der audiovisuellen kommerziellen Kommunikation vor, nach und in Kindersendungen unangebracht sind und dass positive Eigenschaften der betreffenden Lebensmittel und Getränke nicht hervorgehoben werden dürfen. Sie sind leicht, unmittelbar und ständig zugänglich zu veröffentlichen. Für die Beurteilung, was unangebracht ist, sind die Erkenntnisse und Empfehlungen einer anerkannten Einrichtung der Selbstkontrolle bei der kommerziellen Kommunikation (§ 33 Abs. 3b KOG) heranzuziehen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40119551","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -536,35 +579,46 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (4) Nachrichtensendungen und Sendungen zur politischen Information dürfen nicht gesponsert werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40136884","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40229206","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Produktplatzierung**
-§ 38. (1) Produktplatzierung ist vorbehaltlich der Regelungen der Abs. 2 und 3 unzulässig.
-(2) Nicht unter das Verbot des Abs. 1 fällt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise im Hinblick auf ihre Einbeziehung in eine Sendung.
-(3) Ausgenommen vom Verbot des Abs. 1 sind Kinofilme, Fernsehfilme und Fernsehserien sowie Sportsendungen und Sendungen der leichten Unterhaltung. Diese Ausnahme gilt nicht für Kindersendungen.
-(4) Sendungen, die Produktplatzierungen enthalten, müssen folgenden Anforderungen genügen:
-- 1. Ihr Inhalt und bei Fernsehprogrammen ihr Programmplatz dürfen keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit des Mediendiensteanbieters beeinträchtigt wird.
+§ 38. (1) Produktplatzierung ist mit Ausnahme von Nachrichtensendungen, Sendungen zur politischen Information, Verbrauchersendungen, Sendungen religiösen Inhalts sowie Kindersendungen unter Einhaltung der nachfolgenden Bestimmungen gestattet.
+(2) Sendungen, die Produktplatzierungen enthalten, müssen folgenden Anforderungen genügen:
+- 1. Ihr Inhalt und bei Fernsehprogrammen ihr Programmplatz, bei Abrufdiensten auch ihre Platzierung im Katalog, dürfen keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit des Mediendiensteanbieters beeinträchtigt wird.
 - 2. Sie dürfen nicht unmittelbar zu Kauf, Miete oder Pacht von Waren oder Dienstleistungen auffordern, insbesondere nicht durch spezielle verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen.
 - 3. Sie dürfen das betreffende Produkt nicht zu stark herausstellen.
-- 4. Sie sind zu Sendungsbeginn und ende sowie bei Fortsetzung einer Sendung nach einer Werbeunterbrechung eindeutig durch einen Hinweis zu kennzeichnen, um jede Irreführung des Zuschauers zu verhindern.
-(5) Unbeschadet der Regelung des § 33 dürfen Sendungen jedenfalls auch keine Produktplatzierungen zu Gunsten von Unternehmen enthalten, deren Haupttätigkeit die Herstellung oder der Verkauf von Zigaretten und anderen Tabakerzeugnissen ist.
-(6) Abs. 4 Z 4 kommt nicht zur Anwendung, sofern die betreffende Sendung nicht vom Mediendiensteanbieter selbst oder von einem mit dem Mediendiensteanbieter verbundenen Unternehmen produziert oder in Auftrag gegeben wurde und der Mediendiensteanbieter keine Kenntnis vom Vorliegen einer Produktplatzierung hatte.
+- 4. Sie sind zu Sendungsbeginn und ende sowie bei Fortsetzung einer Sendung nach einer Werbeunterbrechung eindeutig durch einen Hinweis über das Vorhandensein einer Produktplatzierung zu kennzeichnen, um jede Irreführung des Zuschauers zu verhindern.
+(3) Unbeschadet der Regelung des § 33 dürfen Sendungen jedenfalls auch keine Produktplatzierungen zu Gunsten von Unternehmen enthalten, deren Haupttätigkeit in der Herstellung oder dem Verkauf von Tabakerzeugnissen sowie verwandten Erzeugnissen (§ 1 TNRSG) einschließlich der zum Konsum bestimmten Geräte liegt.
+(4) Abs. 2 Z 4 kommt nicht zur Anwendung, sofern die betreffende Sendung nicht vom Mediendiensteanbieter selbst oder von einem mit dem Mediendiensteanbieter verbundenen Unternehmen produziert oder in Auftrag gegeben wurde und der Mediendiensteanbieter keine Kenntnis vom Vorliegen einer Produktplatzierung hatte.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40119553","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40229207","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**8. Abschnitt**
-**Besondere Anforderungen an audiovisuelle Mediendienste auf Abruf**
-**Schutz von Minderjährigen**
-§ 39. (1) Bei audiovisuellen Mediendiensten, deren Inhalte die körperliche, geistige oder sittliche Entwicklung von Minderjährigen ernsthaft beeinträchtigen können, ist vom Mediendiensteanbieter durch geeignete Maßnahmen der Zugangskontrolle sicherzustellen, dass diese von Minderjährigen üblicherweise nicht wahrgenommen werden können.
-(2) Sonstige gesetzliche Verbote bleiben unberührt.
+**Schutz Minderjähriger**
+§ 39. (1) Inhalte in audiovisuellen Mediendiensten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, dürfen vom Mediendiensteanbieter nur so bereitgestellt werden, dass sie von Minderjährigen üblicherweise nicht wahrgenommen werden können.
+(2) Im Fall von Fernsehprogrammen ist dafür jedenfalls durch die Wahl der Sendezeit zu sorgen. Die unverschlüsselte Ausstrahlung von Sendungen im Sinne des Abs. 1 im Fernsehen ist durch akustische Zeichen anzukündigen oder durch optische Mittel während der gesamten Sendung kenntlich zu machen. Fernsehprogramme dürfen keine Sendungen enthalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen ernsthaft beeinträchtigen können, insbesondere solche, die Pornografie oder grundlose Gewalttätigkeiten enthalten.
+(3) Im Übrigen dürfen die schädlichsten Inhalte, wie insbesondere solche, die sich überwiegend auf die unreflektierte Darstellung sexueller Handlungen beschränken, oder die Sendungsteile beinhalten, die auf die Darstellung derartiger Inhalte reduziert sind, nur bereitgestellt werden, wenn durch Maßnahmen wie insbesondere Altersverifikationssysteme oder vergleichbare Maßnahmen der Zugangskontrolle sichergestellt ist, dass Minderjährige diese Inhalte üblicherweise nicht verfolgen können.
+(4) Die Mediendiensteanbieter haben unter Berücksichtigung vorhandener Verhaltensrichtlinien einer Einrichtung der Selbstkontrolle zum Schutz Minderjähriger Richtlinien zu erstellen und zu beachten, wie sie den Zuschauern ausreichende Informationen zur Beurteilung der potenziellen Schädlichkeit von Inhalten für Minderjährige zur Verfügung stellen, indem sie die Art der in Abs. 1 aufgezählten Inhalte durch für den Nutzer leicht verständliche Hinweise beschreiben.
+Die Mediendiensteanbieter haben zur Sicherstellung bundesweit einheitlicher Verhaltensrichtlinien die Initiativen zur Einrichtung und Effizienz der Selbstkontrolle (§ 32a KOG) zu unterstützen und dazu beizutragen.
+(5) Der Regulierungsbehörde ist von einer Einrichtung der Selbstkontrolle zum Schutz Minderjähriger (§ 32a in Verbindung mit § 32b KOG) über den Stand der Umsetzung der Verpflichtung zur Bereitstellung von Informationen mittels Hinweisen (Abs. 4) durch die Mediendiensteanbieter zu berichten (§ 32a Abs. 2 Z 5 KOG). Die Regulierungsbehörde hat in ihrem Tätigkeitsbericht (§ 19 KOG) den Umsetzungsstand hinsichtlich der in Abs. 4 beschriebenen Verpflichtung darzustellen. Sie kann diesem Bericht eine für die Verbesserung der Wirksamkeit der Bereitstellung von Information erstellte Evaluierung anschließen.
+(6) Stellt die Regulierungsbehörde fest, dass im Wege der Selbstkontrolle (§ 32a KOG) innerhalb von sechs Monaten ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 150/2020 keine Einrichtung der Selbstkontrolle zum Schutz Minderjähriger im Sinne von § 32a in Verbindung mit § 32b KOG gegründet wurde und innerhalb einer weiteren Frist von zwei Monaten auch keine Verhaltensrichtlinien zustande gekommen sind, die von einem repräsentativen Teil der Mediendiensteanbieter einschließlich des Österreichischen Rundfunks herangezogen werden, so hat sie innerhalb von sechs Monaten gerechnet ab der Feststellung der Regulierungsbehörde durch Verordnung festzulegen, in welcher Art und Weise alle Mediendiensteanbieter den Zuschauern ausreichende Informationen zur Beurteilung der potenziellen Schädlichkeit von Inhalten für Minderjährige zur Verfügung zu stellen haben, indem die Art der in Abs. 1 aufgezählten Inhalte durch für den Nutzer leicht verständliche Hinweise beschrieben wird.
+(7) Vor Erlassung der Verordnung nach Abs. 6 ist den einschlägigen Interessenverbänden im Bereich der audiovisuellen Mediendienste und des Jugendschutzes sowie dem Bundesministerium für Bildung, Wissenschaft und Forschung, dem Bundesministerium für Arbeit, Familie und Jugend, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und dem Bundesministerium für Justiz Gelegenheit zur Stellungnahme zu geben. Die so befassten Stellen haben der Regulierungsbehörde Vorschläge über die Ausgestaltung der Kennzeichnung zu unterbreiten. Die Regulierungsbehörde hat regelmäßig, zumindest im Abstand von zwei Jahren zu prüfen, ob weiterhin Bedarf für eine Regelung im Weg der Verordnung besteht. Gelangt sie nach Anhörung der vorstehend genannten Bundesministerien zum Ergebnis, dass im Wege einer den Vorgaben in § 32a KOG entsprechenden Selbstkontrolle ausreichende und effiziente Vorkehrungen getroffen sind, so hat sie die Verordnung aufzuheben.
+(8) Die Anforderungen nach Abs. 1 gelten nicht für Nachrichten und Sendungen zur politischen Information. Sonstige gesetzliche Verbote bleiben unberührt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40119554","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40229208","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**Förderung europäischer Werke**
-§ 40. (1) Mediendiensteanbieter von audiovisuellen Mediendiensten auf Abruf haben in der Präsentation ihrer Programmkatalogen europäische Werke dadurch zu fördern, dass diese angemessen herausgestellt oder gekennzeichnet werden.
-(2) Mediendiensteanbieter haben der Regulierungsbehörde auf deren Aufforderung eine Aufstellung der nach Abs. 1 getroffenen Maßnahmen zu übermitteln. Die Regulierungsbehörde hat die erhobenen Daten dem Bundeskanzler zusammengefasst zu übermitteln.
+**8. Abschnitt**
+**Europäische Werke in Abrufdiensten**
+**Mindestanteil und Kennzeichnung**
+§ 40. (1) Mediendiensteanbieter audiovisueller Mediendienste auf Abruf haben dafür zu sorgen, dass
+- 1. im Durchschnitt eines Kalenderjahres berechnet zumindest 30% der Titel im jeweiligen Katalog europäische Werke sind und
+- 2. in der Präsentation ihrer Sendungskataloge diese europäischen Werke gegenüber anderen Werken angemessen durch eine eindeutige Kennzeichnung hervorgehoben werden.
+(2) Die Regulierungsbehörde hat unter Zugrundelegung der gemäß Art. 13 Abs. 7 der Richtlinie über Audiovisuelle Mediendienste 2010/13/EU, ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, von der Europäischen Kommission erlassenen Leitlinien durch Verordnung näher zu bestimmen,
+- 1. wie die Ermittlung des auf die Anzahl der Titel bezogenen Mindestanteils insbesondere auch im Fall von Serien und deren Staffeln sowie im Fall von finanziell aufwändigeren Produktionen zu erfolgen hat sowie welche Daten zu übermitteln sind und
+- 2. welche Umsätze, Beschäftigtenzahl und Zuschauerzahlen als gering anzusehen sind, sodass Mediendiensteanbieter eines Abrufdienstes, die mit ihren Diensten diese Kennzahlen nicht erreichen, von den Verpflichtungen nach Abs.1 entbunden sind.
+(3) Von der Anforderung nach Abs. 1 Z 1 können Abrufdienste ausgenommen werden, soweit die Erfüllung der Anforderung wegen der Art oder des Themas des Abrufdienstes undurchführbar oder ungerechtfertigt wäre. Die nach Abs. 2 zu erlassende Verordnung hat diesfalls näher auszuführen, in welchen Fällen die Anforderung als undurchführbar oder nicht rechtfertigbar zu qualifizieren ist.
+(4) Mediendiensteanbieter eines Abrufdienstes haben der Regulierungsbehörde für jedes Kalenderjahr bis zum 31. März des Folgejahres die Aufstellung der Daten über die Erreichung des Mindestanteils und eine beschreibende Darstellung der nach Abs. 1 Z 2 getroffenen Maßnahmen zur Kennzeichnung zu übermitteln. Die Regulierungsbehörde hat die so erhobenen Daten dem Bundeskanzler bis spätestens 30. Juni eines jeden Jahres für die Berichterstattung an die Europäische Kommission zu übermitteln.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40119555","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -578,11 +632,11 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (4) Bei Programmen mit überwiegend lokalem Bezug soll ein angemessener Anteil der Sendungen redaktionell vom Rundfunkveranstalter selbst gestaltet sein.
 (5) Berichterstattung und Informationssendungen haben in allen Fernsehprogrammen den anerkannten journalistischen Grundsätzen zu entsprechen. Nachrichten sind vor ihrer Verbreitung mit der nach den Umständen gebotenen Sorgfalt auf Wahrheit und Herkunft zu prüfen.
 
-## § 42a
-<!-- {"label":"§ 42a","id":"NOR40119577","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+## § 42
+<!-- {"label":"§ 42","id":"NOR40229209","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Audiovisuelle kommerzielle Kommunikation für Spirituosen**
-§ 42a. Jede Form der audiovisuellen kommerziellen Kommunikation für Spirituosen ist untersagt.
+§ 42. Jede Form der audiovisuellen kommerziellen Kommunikation für Spirituosen ist untersagt.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40172769","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
@@ -593,27 +647,32 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (3) Dauerwerbesendungen sind zusätzlich zu den Anforderungen nach den vorstehenden Absätzen während ihrer gesamten Dauer mit dem eindeutig erkennbaren Schriftzug „Dauerwerbesendung“ zu kennzeichnen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40119550","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40229210","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Unterbrechung von Sendungen**
 § 44. (1) Fernsehwerbung und Teleshopping sind grundsätzlich in Blöcken zwischen einzelnen Fernsehsendungen auszustrahlen. Einzeln gesendete Werbespots und Teleshopping-Spots müssen, außer bei der Übertragung von Sportveranstaltungen, die Ausnahme bilden.
 (2) Unter den in den Abs. 3 und 4 genannten Einschränkungen können Fernsehwerbung und Teleshopping auch in die laufenden Sendungen eingespielt werden, sofern sie den Zusammenhang der Sendungen nicht beeinträchtigen, wobei die natürlichen Sendungsunterbrechungen und die Art und Dauer der Sendung zu berücksichtigen sind. Gegen die Rechte von Rechteinhabern darf dabei nicht verstoßen werden.
-(3) Die Übertragung von Fernsehfilmen (mit Ausnahme von Serien, Reihen und Dokumentarfilmen), Kinospielfilmen und Nachrichtensendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten einmal für Fernsehwerbung und Teleshopping unterbrochen werden. Die Übertragung von Kindersendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten höchstens einmal unterbrochen werden, jedoch nur wenn die Gesamtdauer der Sendung nach dem Sendeplan mehr als 30 Minuten beträgt.
-(4) Die Übertragung von Gottesdiensten darf nicht durch Fernsehwerbung oder Teleshopping unterbrochen werden.
+(3) Die Übertragung von Fernsehfilmen (mit Ausnahme von Serien, Reihen und Dokumentarfilmen (Anm. 1)), Kinospielfilmen und Nachrichtensendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten einmal für Fernsehwerbung und Teleshopping unterbrochen werden. Die Übertragung von Kindersendungen darf für jeden programmierten Zeitraum von mindestens 30 Minuten höchstens einmal unterbrochen werden, jedoch nur wenn die Gesamtdauer der Sendung nach dem Sendeplan mehr als 30 Minuten beträgt.
+(4) Die Übertragung von Gottesdiensten darf nicht durch Fernsehwerbung oder Teleshopping unterbrochen werden. Teleshopping während einer Kindersendung ist untersagt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 50/2010)
+(_____________________
+Anm. 1: Art. 1 Z 43 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 44 wird in Abs. 3 das Wort „Dokumentarfilme“ durch „Dokumentationen“ ersetzt …“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40172770","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40229211","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Werbe- und Teleshoppingdauer**
-§ 45. (1) Die Dauer von Werbespots und Teleshopping-Spots – das sind Erscheinungsformen audiovisueller kommerzieller Kommunikation gemäß § 2 Z 40 erster Satz und § 2 Z 33 mit einer Dauer von bis zu zwölf Minuten – darf innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, insgesamt 20 vH nicht überschreiten.
-(2) Nicht in die höchstzulässige Dauer einzurechnen sind
-- 1. Hinweise des Rundfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind;
-- 2. Beiträge im Dienst der Öffentlichkeit;
-- 3. Kostenlose Spendenaufrufe zu wohltätigen Zwecken;
-- 4. ungestaltete An- und Absagen von Patronanzsendungen;
+§ 45. (1) Die Dauer von Werbespots und TeleshoppingSpots – das sind Erscheinungsformen audiovisueller kommerzieller Kommunikation gemäß § 2 Z 40 erster Satz und § 2 Z 33 mit einer Dauer von bis zu zwölf Minuten – darf innerhalb eines Einstundenzeitraumes, gerechnet ab der letzten vollen Stunde, insgesamt 20 vH nicht überschreiten.
+(2) Nicht in die höchstzulässige Dauer einzurechnen ist die Dauer von
+- 1. Hinweisen eines Fernsehveranstalters auf
+  - a) eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, und
+  - b) Sendungen und audiovisuelle Mediendienste anderer Teile derselben Sendergruppe;
+- 2. Beiträgen im Dienst der Öffentlichkeit;
+- 3. kostenlosen Spendenaufrufen zu wohltätigen Zwecken;
+- 4. ungestalteten An- und Absagen von gesponserten Sendungen;
 - 5. Produktplatzierungen;
-- 6. Sendezeiten für ideelle Werbung.
+- 6. neutralen Einzelbildern zwischen redaktionellem Inhalt und Fernseh- oder Teleshoppingspots sowie zwischen einzelnen derartigen Spots;
+- 7. Sendezeiten für ideelle Werbung.
 (3) Ein Teleshopping-Fenster muss mindestens 15 Minuten ohne Unterbrechung dauern. Es muss optisch und akustisch klar als solches gekennzeichnet sein.
 (4) Zusätzlich zur Zeitdauer nach Abs. 1 darf in einem Fernsehprogramm, solange dieses weder unmittelbar noch mittelbar in einem anderen Mitgliedstaat der Europäischen Union öffentlich empfangen werden kann, die für Werbespots eingeräumte Sendezeit innerhalb eines Einstundenzeitraums, gerechnet ab der letzten vollen Stunde, höchstens 20 vH betragen.
 
@@ -624,19 +683,12 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 46. Die Bestimmungen zur Unterbrechung von Sendungen und zur Werbe- und Teleshoppingdauer gelten nicht für Programme, die ausschließlich Teleshopping und Werbung ausstrahlen, und für Eigenwerbeprogramme, die ausschließlich Eigenwerbung ausstrahlen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40054525","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 47","id":"NOR40229212","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**Auskunfts-, Aufzeichnungspflichten**
-§ 47. (1) Die Rundfunkveranstalter haben auf ihre Kosten von allen ihren Sendungen Aufzeichnungen herzustellen und mindestens zehn Wochen lang aufzubewahren. Über Verlangen haben sie der Regulierungsbehörde die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies haben sie jedermann, der ein rechtliches Interesse daran darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. Ist wegen einer Sendung ein Verfahren vor der Regulierungsbehörde anhängig, so besteht die Aufbewahrungspflicht bezüglich dieser Sendung bis zum Abschluss des Verfahrens.
-(2) Jeder Rundfunkveranstalter hat bei Fernsehprogrammen am Anfang und am Ende seiner Sendezeit sowie in regelmäßigen Abständen während des Programms Namen und Anschrift des Rundfunkveranstalters und die Namen der verantwortlichen Redakteure zu benennen.
-(3) Der Teletext hat stets eine Impressumseite zu enthalten, auf der Name und Anschrift des Rundfunkveranstalters anzuführen sind. Werden Teletextseiten auf Abruf angeboten, so muss jeweils im Inhaltsverzeichnis die Seitennummer des Impressums angeführt sein.
-(4) Die Aufnahme des Sendebetriebs und die Inbetriebnahme einzelner Sendestandorte ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
-
-## § 48
-<!-- {"label":"§ 48","id":"NOR40019522","since":"2001-08-01"} -->
-
-**Aufrufe in Krisen- und Katastrophenfällen**
-§ 48. Den Bundes- und Landesbehörden und den Behörden der im jeweiligen Versorgungsgebiet gelegenen Gemeinden ist für Aufrufe in Krisen- und Katastrophenfällen und für andere wichtige Meldungen an die Allgemeinheit sowie Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
+**Bekanntgabepflichten**
+§ 47. (1) Fernsehveranstalter haben am Anfang und am Ende ihrer Fernsehprogramme sowie in regelmäßigen Abständen während des Programms eindeutig auf den Namen des Veranstalters und die Namen der verantwortlichen Redakteure hinzuweisen.
+(2) Der Teletext hat stets eine Impressumseite zu enthalten, auf der Name und Anschrift des Rundfunkveranstalters anzuführen sind. Werden Teletextseiten auf Abruf angeboten, so muss jeweils im Inhaltsverzeichnis die Seitennummer des Impressums angeführt sein.
+(3) Die Aufnahme des Sendebetriebs und die Inbetriebnahme einzelner Sendestandorte ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40119560","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -673,10 +725,10 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 51. Fernsehveranstalter haben im Rahmen des praktisch Durchführbaren und mit angemessenen Mitteln dafür Sorge zu tragen, dass mindestens 10 vH der Sendezeit ihrer Fernsehprogramme, die nicht aus Nachrichten, Sportberichten, Spielshows oder Werbe- und Teletext besteht oder alternativ mindestens 10 vH ihrer Haushaltsmittel für die Programmgestaltung der Sendung europäischer Werke von Herstellern vorbehalten bleibt, die von Fernsehveranstaltern unabhängig sind. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden. Dazu muss ein angemessener Anteil neueren Werken vorbehalten bleiben, das sind Werke, die innerhalb eines Zeitraums von fünf Jahren nach ihrer Herstellung ausgestrahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40119563","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 52","id":"NOR40229213","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Berichtspflicht**
-§ 52. Fernsehveranstalter haben bis zum 30. Mai eines jeden Jahres der Regulierungsbehörde über die Durchführung der §§ 50 und 51 schriftlich zu berichten. Die Regulierungsbehörde hat der Bundesregierung bis zum 30. Juni eines jeden Jahres einen zusammenfassenden Bericht zu übermitteln.
+§ 52. Fernsehveranstalter haben bis zum 31. März eines jeden Jahres der Regulierungsbehörde über die Durchführung der §§ 50 und 51 schriftlich in Form einer Darstellung der Daten und Prozentsätze pro Programm samt einer Begründung für den Fall der Unterschreitung der Quoten zu berichten. Die Regulierungsbehörde hat der Bundesregierung bis zum 30. Juni eines jeden Jahres einen zusammenfassenden Bericht zu übermitteln.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40119564","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -692,21 +744,164 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 **Anwendung auf Teletext**
 § 54. Auf die Veranstaltung von Teletext finden die §§ 29 bis 37 sowie die § 41 Abs. 1 und §§ 42 bis 43 sinngemäß Anwendung.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40229225","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**9a. Abschnitt**
+**Zustimmungslose Änderungen an audiovisuellen Inhalten**
+**Überblendung von Sendungen**
+§ 54a. (1) Ein audiovisueller Mediendienst darf nicht ohne die ausdrückliche Zustimmung des Mediendiensteanbieters zu kommerziellen Zwecken vollständig oder auch nur teilweise inhaltlich oder technisch verändert oder überblendet werden. Als Veränderung oder Überblendung gelten
+- 1. die Unterbrechung oder Überblendung von Sendungen durch audiovisuelle kommerzielle Kommunikation (§ 2 Z 2) oder
+- 2. soweit nicht schon nach Z 1 erfasst, die Einfügung kommerzieller Kommunikation im Sinne von § 3 Z 6 des E-Commerce-Gesetzes (ECG), BGBl. I Nr. 152/2001, oder
+- 3. das vollständige oder teilweise Ersetzen von Inhalten eines audiovisuellen Mediendienstes durch andere Inhalte.
+(2) Überblendungen oder Veränderungen,
+- 1. die vom Seher oder Nutzer eines audiovisuellen Mediendienstes zum eigenen Gebrauch veranlasst werden, wie etwa Überblendungen oder Veränderungen
+  - a) zur gleichzeitig mit dem Konsum einer Sendung erfolgenden Nutzung eines Dienstes zur individuellen Kommunikation,
+  - b) zur Untertitelung oder für vergleichbare Mittel zur Herstellung der Barrierefreiheit oder
+  - c) durch Steuerungselemente, wie etwa Lautstärkeregler, Suchfunktionen, Navigationsmenüs oder Senderübersichten, die für die Bedienung des Wiedergabegeräts oder das Anwählen des Dienstes erforderlich sind,
+- 2. durch audiovisuelle kommerzielle Kommunikation, zu denen der Seher oder Nutzer im Einzelfall gesondert seine Einwilligung erteilt, sowie
+- 3. die von Dritten ausnahmsweise veranlasst werden, um aktuelle Warnhinweise oder andere Informationen von öffentlichem Interesse (§ 30a) zu verbreiten,
+bedürfen nicht der Zustimmung des Mediendiensteanbieters.
+(3) Als im Sinne von Abs. 1 zustimmungspflichtige Änderungen gelten nicht
+- 1. die aus den bei der Übertragung eines audiovisuellen Mediendienstes eingesetzten Datenkomprimierungsverfahren zur Reduktion der Größe einer Datei resultierenden technischen Änderungen und
+- 2. der Einsatz sonstiger technischer Verfahren zur Anpassung der Form eines audiovisuellen Mediendienstes an den Verbreitungsweg insbesondere bei der Bildauflösung oder der Codierung,
+solange nur die technische Darstellungsweise, keinesfalls aber der verbreitete Inhalt verändert wird.
+
+## § 54b
+<!-- {"label":"§ 54b","id":"NOR40229226","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Herausgabe des erlangten wirtschaftlichen Vorteils**
+§ 54b. (1) Stellt die Regulierungsbehörde aufgrund einer Beschwerde eines Mediendiensteanbieters, dessen Zustimmung einzuholen gewesen wäre, fest, dass ein Verstoß gegen § 54a vorliegt, so hat sie auf Antrag des betreffenden Mediendiensteanbieters gleichzeitig festzustellen, inwieweit ein Dritter durch den Verstoß einen wirtschaftlichen Vorteil erlangt hat. Die Behörde hat ferner einen Betrag in der Höhe des erlangten wirtschaftlichen Vorteils festzusetzen und für abgeschöpft zu erklären. Der abgeschöpfte Betrag fließt dem betroffenen Mediendiensteanbieter zu.
+(2) Die Person, der im betreffenden Verfahren nach Abs. 1 ein Verstoß gegen § 54a angelastet wird, hat der Regulierungsbehörde auf Anfrage alle Informationen zur Verfügung zu stellen, ihr alle Auskünfte zu erteilen und ihr Einsicht in alle Aufzeichnungen und Bücher zu gewähren, soweit dies erforderlich ist, um für den Fall der Feststellung eines Verstoßes gleichzeitig auch den wirtschaftlichen Vorteil feststellen zu können. Soweit die Regulierungsbehörde den Abschöpfungsbetrag aus Informationen, Auskünften, Aufzeichnungen oder Büchern nicht ermitteln oder berechnen kann, ihr keine Informationen zur Verfügung gestellt, keine Auskünfte erteilt oder keine Einsicht in Aufzeichnungen und Bücher gewährt wird, hat sie ihn zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+
+## § 54c
+<!-- {"label":"§ 54c","id":"NOR40229227","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**9b. Abschnitt**
+**Video-Sharing-Plattform-Anbieter**
+**Niederlassung, Verzeichnis**
+§ 54c. (1) Die Bestimmungen dieses Abschnitts gelten für Video-Sharing-Plattformen von im Inland im Sinne von § 3 Z 3 ECG niedergelassenen Plattform-Anbietern.
+(2) Für die Zwecke der Anwendung dieses Abschnitts gilt ein Plattform-Anbieter, abgesehen von Fällen nach Abs. 1, auch dann als im Inland niedergelassen, wenn er zwar nicht selbst im Inland und auch nicht in einem anderen Mitgliedstaat der Europäischen Union niedergelassen ist, allerdings
+- 1. sein Mutterunternehmen im Inland niedergelassen ist oder
+- 2. sein Mutterunternehmen zwar weder im Inland noch sonst in einem Mitgliedstaat der Europäischen Union niedergelassenen ist, aber ein anderes Tochterunternehmen im Inland niedergelassen ist oder
+- 3. weder das Mutternehmen noch ein Tochterunternehmen in einem Mitgliedstaat der Europäischen Union niedergelassenen ist, aber ein anderes Unternehmen aus der Unternehmensgruppe des Video-Sharing-Plattform-Anbieters im Inland niedergelassen ist.
+(3) Hat der Plattform-Anbieter zwei oder mehr Tochterunternehmen, von denen eines im Inland und die anderen in anderen Mitgliedstaaten der Europäischen Union niedergelassen sind, so gilt er dann als im Inland niedergelassen, wenn das im Inland niedergelassene Tochterunternehmen seine Geschäftstätigkeit noch vor den anderen Tochterunternehmen aufgenommen hat, vorausgesetzt, dass es weiterhin über eine stabile und effektive Verbindung mit der Wirtschaft im Inland verfügt. Existieren mehrere Unternehmen der Unternehmensgruppe und sind diese jeweils in unterschiedlichen Mitgliedstaaten und im Inland niedergelassen, so gilt der Plattform-Anbieter dann als im Inland niedergelassen, wenn das im Inland niedergelassene Unternehmen seine Geschäftstätigkeit noch vor allen anderen dieser Unternehmen aufgenommen hat, vorausgesetzt, dass es über eine stabile und effektive Verbindung mit der Wirtschaft im Inland verfügt.
+(4) Von Abs. 1 bis 3 erfasste Plattform-Anbieter haben ihre Tätigkeit spätestens zwei Monate nach Aufnahme der Regulierungsbehörde anzuzeigen. Die Anzeige hat neben Namen, Adresse und allfälligen Vertretern und Zustellungsbevollmächtigten auch Nachweise über die für die Bestimmung der Rechtshoheit relevanten Tatsachen (Niederlassung) vorzulegen. Die Plattform-Anbieter haben die genannten Daten jährlich zu aktualisieren und bis 31. Dezember eines jeden Jahres der Regulierungsbehörde zu übermitteln.
+(5) Die Regulierungsbehörde hat zum Zweck der Feststellung der Rechtshoheit in der Zusammenarbeit mit ausländischen Regulierungsbehörden und der Europäischen Kommission gemäß Art. 28a Abs. 6 der Richtlinie (EU) 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, ein Verzeichnis der im Inland niedergelassenen oder als niedergelassen geltenden Plattform-Anbieter zu führen und geeignet zu veröffentlichen. In dem Verzeichnis ist anzugeben, auf welchem der vorstehenden Absätze die Niederlassung in Österreich beruht und sich damit die Zuständigkeit der Regulierungsbehörde ergibt. Das jedenfalls jährlich zu aktualisierende Verzeichnis hat deklarative Wirkung. Gelangt die Regulierungsbehörde bei Erfüllung ihrer Aufgaben zur Auffassung, dass die im Verzeichnis enthaltenen Angaben nicht mehr den Tatsachen entsprechen, hat sie die entsprechende Richtigstellung vorzunehmen.
+
+## § 54d
+<!-- {"label":"§ 54d","id":"NOR40229228","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Verbotene und schädliche Inhalte**
+§ 54d. (1) Verbotene Inhalte im Sinne dieses Abschnitts sind solche, deren an die Öffentlichkeit gerichtete Bereitstellung auf einer Video-Sharing-Plattform
+- 1. einen der folgenden objektiven Tatbestände erfüllt: Pornografische Darstellungen Minderjähriger (§ 207a StGB), Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a StGB), Verhetzung (§ 283 StGB) oder
+- 2. soweit sie nicht schon unter § 283 StGB fällt, sonst eine Aufstachelung zu Gewalt oder Hass gegen eine Gruppe oder gegen ein Mitglied einer solchen Gruppe wegen des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Orientierung darstellt.
+(2) Schädliche Inhalte sind solche, die die körperliche, geistige oder sittliche Entwicklung Minderjähriger beeinträchtigen können.
+
+## § 54e
+<!-- {"label":"§ 54e","id":"NOR40229229","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Geeignete Maßnahmen**
+§ 54e. (1) Plattform-Anbieter haben
+- 1. ein System zu betreiben, durch das Nutzer mittels leicht auffindbarer, ständig verfügbarer und einfach handhabbarer Funktionen auf der Video-Sharing-Plattform
+  - a) dort verfügbare Inhalte für Dritte einsehbar bewerten können,
+  - b) Inhalte mitsamt den für eine Beurteilung erforderlichen Angaben dem Plattform-Anbieter melden können und
+  - c) den Nutzern erklärt wird, wie mit ihrer Meldung (lit. b) verfahren wird und was das Ergebnis des betreffenden Verfahrens war;
+- 2. dafür zu sorgen, dass gemeldete Inhalte unverzüglich entfernt werden oder der Zugang dazu gesperrt wird, wenn sich für sie aufgrund einer zumutbaren Beurteilung ohne weitere Nachforschungen ein klarer begründeter Verdacht ergibt, dass die gemeldeten Inhalte einen in § 54d Abs. 1 genannten Tatbestand erfüllen;
+- 3. zu gewährleisten, dass
+  - a) der Nutzer, der die Meldung erstattet hat und – soweit sich dieser ohne unverhältnismäßig großen Aufwand feststellen lässt – jener Nutzer, der den betreffenden Inhalt zum Austausch hochgeladen hat, ohne unnötigen Aufschub über die wesentlichen Entscheidungsgründe zur Erledigung der betreffenden Meldung einschließlich des allfälligen Zeitpunkts einer Entfernung oder Sperre in Kenntnis gesetzt werden und
+  - b) die in lit. a genannten Nutzer über die Möglichkeit der Teilnahme an einem Schlichtungsverfahren (§ 54f) informiert werden.
+(2) Zur Erhöhung der Wirksamkeit der in Abs. 1 angeführten technischen und organisatorischen Maßnahmen hat der Plattform-Anbieter zu sorgen für
+- 1. die Erstellung und Veröffentlichung von einfach verständlichen, leicht auffindbaren Allgemeinen Geschäftsbedingungen, in welchen auch die angebotenen Dienste beschrieben werden, mit verständlichen Erläuterungen über die für von Nutzern bereitgestellte Inhalte anwendbaren Bestimmungen;
+- 2. die Anzeige dieser Allgemeinen Geschäftsbedingungen an die Regulierungsbehörde, die diese AGB veröffentlicht;
+- 3. im Falle einer Meldung den davon betroffenen Inhalt, den Zeitpunkt seiner Erstellung sowie die zur Identifikation des Urhebers erforderlichen Daten zu Beweiszwecken, einschließlich zu Zwecken der Strafverfolgung, zu sichern und für die Dauer von längstens zehn Wochen zu speichern; diese Frist darf im Falle eines ausdrücklichen Ersuchens einer Strafverfolgungsbehörde im Einzelfall überschritten werden, wenn anderenfalls die Beweissicherung vereitelt wäre..
+(3) Der Plattform-Anbieter hat darüber hinaus dafür zu sorgen, dass
+- 1. insbesondere durch leicht verständliche schrittweise Erklärungen oder Warnhinweise für die Nutzer beim Hochladen von Inhalten die Allgemeinheit unabhängig vom in Abs. 1 dargestellten Meldeverfahren ein umfassender Schutz vor Inhalten gemäß § 54d Abs. 1 gewährleistet wird;
+- 2. in § 54d Abs. 2 beschriebene audiovisuelle Inhalte, etwa im Wege von Systemen elterlicher Kontrolle, ausschließlich so bereitgestellt werden, dass diese üblicherweise nicht von Minderjährigen verfolgt werden können und solche Inhalte mittels einer leicht handhabbaren und leicht verständlichen Funktion von den Nutzern bewertet werden können, wobei jedenfalls Inhalte mit grundloser Gewalt und Inhalte, die sich überwiegend auf die unreflektierte Darstellung sexueller Handlungen (§ 39 Abs. 3) beschränken, einer wirksamen Zugangskontrolle im Wege einer Altersverifikation unterliegen müssen;
+- 3. er zur Sensibilisierung der Nutzer auf seiner Website ständig leicht und unmittelbar auffindbar entweder eigene Angebote zur Erhöhung der Medienkompetenz bereitstellt oder zumindest durch eine auf der Einstiegsseite der Website deutlich sichtbare Kennzeichnung und Gestaltung auf das von der RTRGmbH (§ 20a KOG) bereitgestellte Informationsangebot und ergänzend auf entsprechende Angebote Dritter hinweist;
+- 4. ein transparentes und leicht zu handhabendes Verfahren bereitstellt, mit dem Nutzer sich über die unzulängliche Umsetzung der Verpflichtungen nach Abs. 1 oder Abs. 3 Z 2 beim Plattform-Anbieter beschweren können.
+(4) Bei in Sendungen oder nutzergenerierten Videos enthaltener oder diesen beigefügter audiovisueller kommerzieller Kommunikation (§ 2 Z 2 Satz 1 lit. a und Satz 2 und 3) hat der Plattform-Anbieter sicherzustellen, dass
+- 1. jedenfalls den in §§ 31, 33 bis § 35 Abs. 1 und § 36 Abs. 1 und 2 geregelten Anforderungen entsprochen wird, wenn diese vom Plattform-Anbieter selbst vermarktet, verkauft oder zusammengestellt wurde;
+- 2. mittels der nach Abs. 2 Z 1 erforderlichen AGB, soweit möglich, auch die Nutzer der Plattform dazu verhalten werden, bei den von ihnen auf die Video-Sharing-Plattform hochgeladenen Inhalten die §§ 31, 33 bis § 35 Abs. 1 und § 36 Abs. 1 und 2 einzuhalten;
+- 3. für den Nutzer, der einen Inhalt hochlädt, eine Funktion vorhanden ist, mit der er erklären kann, ob der Inhalt nach dem ihm zumutbaren Kenntnisstand derartige Kommunikation enthält;
+- 4. bei Inhalten, die solche Kommunikation enthalten, eindeutig erkennbar darauf hingewiesen wird, vorausgesetzt der Plattform-Anbieter hat wegen einer Erklärung nach Z 3 oder aus anderem Grund davon Kenntnis.
+(5) Die Regulierungsbehörde kann durch Verordnung festlegen, welche Plattformen
+- 1. wegen geringer Umsätze und Nutzerzahlen oder
+- 2. wegen deren inhaltlicher Art und Ausrichtung
+von den Verpflichtungen nach Abs. 1 Z 1 lit. a und c, Abs. 3 Z 1, 3 und 4 und Abs. 4 Z 3 und Z 4 oder auch Abs. 4 Z 1 und 2 ausgenommen sind, weil die Auferlegung dieser Maßnahmen nicht gerechtfertigt oder unverhältnismäßig wäre.
+
+## § 54f
+<!-- {"label":"§ 54f","id":"NOR40229230","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Schlichtung**
+§ 54f. (1) Ein Nutzer kann einen Beschwerdefall über
+- 1. die mangelnde Funktionsfähigkeit
+  - a) des eingerichteten Melde- und Bewertungssystems nach § 54e Abs. 1 Z 1 bis 3,
+  - b) des eingesetzten Systems elterlicher Kontrolle oder der Altersverifikation nach § 54e Abs. 3 Z 2,
+  - c) der Werkzeuge zur Kennzeichnung audiovisueller kommerzieller Kommunikation nach § 54e Abs. 4 Z 3 und
+  - d) des Beschwerdesystems nach § 54e Abs. 3 Z 4 und
+- 2. die mangelnde Übereinstimmung der gemäß § 54e Abs. 2 Z 1 in Verbindung mit Abs. 4 Z 2 erstellten AGB mit den Anforderungen nach diesem Abschnitt
+der Schlichtungsstelle zur Beurteilung vorlegen.
+In den in Z 1 und Z 2 genannten Fällen ist für die Anrufung der Schlichtungsstelle Voraussetzung, dass sich der Nutzer zuvor (§ 54e Abs. 3 Z 4) an den Plattform-Anbieter gewandt hat und die Streitteile keine Beilegung der Streitigkeit erreichen konnten. Die Schlichtungsstelle hat eine einvernehmliche Lösung durch Erarbeitung eines Lösungsvorschlags herbeizuführen oder dem Nutzer ihre Ansicht zum herangetragenen Fall mitzuteilen.
+(2) Die Schlichtungsstelle hat nach Anhörung der Regulierungsbehörde Richtlinien für die Durchführung dieses Schlichtungsverfahrens festzulegen, wobei insbesondere der jeweiligen Sachlage angepasste Fristen für die Beendigung des Verfahrens zu bestimmen sind. Die Richtlinien haben sich an den Grundsätzen des § 6 Abs. 2 und Abs. 6 Z 1, § 7 Abs. 1, § 8 Abs. 1 Z 1 und 2 und Abs. 2 des Alternative Streitbeilegung-Gesetzes (AStG), BGBl. I Nr. 105/2015, zu orientieren und sind in geeigneter Form zu veröffentlichen.
+(3) Die Schlichtungsstelle hat über die anhängig gemachten Fälle jährlich einen Bericht zu erstellen, der im Rahmen des Tätigkeitsberichts nach § 19 Abs. 2 KOG zu veröffentlichen ist. Darüber hinaus hat die Schlichtungsstelle der Regulierungsbehörde monatlich eine Zusammenfassung über Anzahl, Art und Inhalt der von ihr erledigten und der neuen Beschwerdefälle zu übermitteln und darin auf Auffälligkeiten hinzuweisen.
+
+## § 54g
+<!-- {"label":"§ 54g","id":"NOR40229231","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Überprüfung ergriffener Maßnahmen**
+§ 54g. (1) Die Regulierungsbehörde hat bei
+- 1. wiederholten Beschwerden (§ 54f) über die von einem Plattform-Anbieter ergriffenen Maßnahmen oder
+- 2. Fehlen
+  - a) eines Melde- und Bewertungssystems (§ 54e Abs. 1 Z 1) oder eines Beschwerdesystems (§ 54e Abs. 3 Z 4),
+  - b) von AGB (§ 54e Abs. 2 Z 1),
+  - c) von Informationsangeboten zur Medienkompetenz (§ 54e Abs. 3 Z 3) oder
+- 3. mangelnder Übereinstimmung mit den Anforderungen an audiovisuelle kommerzielle Kommunikation und der Kennzeichnung solcher Kommunikation (§ 54e Abs. 4 Z 1 bis 4) oder
+- 4. von ihr vermuteten schwerwiegenden Rechtsverletzungen wie insbesondere
+  - a) der Verfügbarkeit verbotener Inhalte (§ 54d Abs. 1 in Verbindung mit § 54e Abs. 1 Z 2) auf der Video-Sharing-Plattform oder des Fehlens einer dem Schutz vor solchen Inhalten dienenden Funktion (§ 54e Abs. 3 Z 1) oder
+  - b) mangelnder Wirksamkeit der Zugangskontrolle durch Altersverifikation (§ 54e Abs. 3 Z 2)
+von Amts wegen ein Verfahren zur Überprüfung der Angemessenheit der vom Plattform-Anbieter getroffenen Maßnahmen zur Erfüllung der in § 54e normierten Anforderungen einzuleiten.
+(2) Gelangt die Regulierungsbehörde aufgrund der Häufigkeit und Art der Beschwerden zur Ansicht, dass die vom Plattform-Anbieter ergriffenen Maßnahmen mangelhaft sind, oder stellt sie fest, dass ein Verstoß im Sinne von Abs. 1 Z 2 oder 3 vorliegt, oder kommt sie zur Auffassung, dass eine schwerwiegende Rechtsverletzung vorliegt, so hat die Regulierungsbehörde
+- 1. außer in den Fällen der Z 2 dem Plattform-Anbieter mit Bescheid aufzutragen, den rechtmäßigen Zustand herzustellen und geeignete Vorkehrungen zu treffen, um künftige Rechtsverletzungen zu vermeiden; der Plattform-Anbieter hat diesem Bescheid binnen der von der Regulierungsbehörde festgesetzten, längstens vierwöchigen Frist zu entsprechen und darüber der Regulierungsbehörde zu berichten;
+- 2. in den Fällen, in denen gegen einen Plattform-Anbieter bereits mehr als einmal ein Bescheid gemäß Z 1 ergangen ist, oder wenn der Plattform-Anbieter einem Bescheid gemäß Z 1 nicht entspricht, in einem Verfahren nach § 54h eine Geldstrafe zu verhängen.
+(3) Bei ihrer Beurteilung der Angemessenheit und beim Auftrag zu geeigneten Vorkehrungen hat die Behörde zu berücksichtigen, dass die dem Plattform-Anbieter nach diesem Abschnitt abverlangten Maßnahmen nicht in einer allgemeinen Vorabkontrolle der Inhalte resultieren dürfen. Die Maßnahmen wie auch die aufgetragenen Vorkehrungen müssen für die Erreichung der beabsichtigten Ziele – wie insbesondere der Effizienzsteigerung der Schutzmechanismen für die Nutzer, der Einhaltung von Mindeststandards der audiovisuellen kommerziellen Kommunikation, des Schutzes der Allgemeinheit vor verbotenen und schädlichen Inhalten und der Wahrung der Interessen der von solchen Inhalten individuell betroffenen Personen – unter Berücksichtigung der rechtlichen Interessen der Plattform-Anbieter geeignet und verhältnismäßig sein.
+
+## § 54h
+<!-- {"label":"§ 54h","id":"NOR40229232","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Geldstrafen**
+§ 54h. (1) Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe in der Höhe von bis zu 150 000 Euro zu bestrafen, wer
+- 1. entgegen § 54e Abs. 1 Z 1 kein oder kein funktionsfähiges Melde- oder Bewertungssystem bereitstellt;
+- 2. entgegen § 54e Abs. 1 Z 2 oder § 54e Abs. 3 Z 1 keine Maßnahmen ergriffen hat, um die Allgemeinheit vor verbotenen Inhalten auf seiner Plattform zu schützen;
+- 3. entgegen § 54e Abs. 3 Z 2 keine Maßnahmen ergriffen hat, um dafür zu sorgen, dass schädliche Inhalte üblicherweise nicht von Minderjährigen verfolgt werden können oder im Fall von Inhalten nach § 39 Abs. 3 diese nur im Wege einer wirksamen Zugangskontrolle verfügbar sind;
+- 4. entgegen § 54e Abs. 4 Z 1 bis 4 nicht dafür vorgesorgt hat, dass den die audiovisuelle kommerzielle Kommunikation betreffenden Anforderungen entsprochen wird.
+(2) Bei der Bemessung der Höhe einer Geldstrafe sind insbesondere folgende Umstände zu berücksichtigen:
+- 1. die Schwere und die Dauer des Verstoßes;
+- 2. die Finanzkraft des Plattform-Anbieters, wie sie sich beispielweise aus seinem Gesamtumsatz ablesen lässt;
+- 3. die Höhe der erzielten Gewinne;
+- 4. frühere Verstöße des Plattform-Anbieters.
+(3) Die nach dieser Bestimmung verhängten Geldstrafen fließen dem Bund zu. Rechtskräftige Bescheide sind Exekutionstitel.
+
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40119566","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40229214","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **10. Abschnitt**
 **Rechtsaufsicht**
-**Aussetzung der Weiterverbreitung**
-§ 56. (1) Die Regulierungsbehörde hat die Weiterverbreitung eines Fernsehprogramms aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum bis zu einer Dauer von sechs Monaten durch Verordnung vorläufig zu untersagen, wenn
-- 1. Sendungen in diesem Programm in offensichtlichem, ernstem und schwerwiegendem Widerspruch zu den Anforderungen des § 30 Abs. 2 oder § 42 Abs. 1 und 2 stehen;
-- 2. der Tatbestand der Z 1 bereits mindestens zweimal während der vorangegangenen zwölf Monate verwirklicht wurde;
-- 3. die Regulierungsbehörde dem Rundfunkveranstalter, dem Inhaber des Kabelnetzes oder Satelliten, dem Betreiber des elektronischen Kommunikationsdienstes, dem Multiplex-Betreiber oder dem Programmaggregator im Falle der Verbreitung des Programms im Rahmen seines Programmpakets und der Kommission der Europäischen Union schriftlich die Annahme der Verwirklichung der Tatbestände der Z 1 und 2 sowie die Absicht der vorläufigen Untersagung im Falle der Wiederholung des Tatbestandes nach Z 1 mitgeteilt hat und
-- 4. die Konsultationen mit dem Staat, in dem das Programm verbreitet wird, und der Kommission der Europäischen Union innerhalb von 15 Tagen ab der in Z 3 genannten Mitteilung zu keiner gütlichen Regelung geführt haben und der Tatbestand nach Z 1 erneut verwirklicht wird.
-(2) Von der Mitteilung an die Kommission der Europäischen Union gemäß Abs. 1 Z 3 ist die Bundesregierung zu informieren.
-(3) Die Verordnung ist aufzuheben, wenn die Kommission der Europäischen Union entscheidet, dass die Maßnahmen mit dem Gemeinschaftsrecht unvereinbar sind.
-(4) Hinsichtlich audiovisueller Mediendienste auf Abruf aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum bleiben die Regelungen der §§ 22 und 23 des E-Commerce-Gesetzes (ECG), BGBl. I Nr. 152/2001, unberührt. Verwaltungsbehörde im Sinne dieser Bestimmungen ist die Regulierungsbehörde, die in Ausübung der diesbezüglichen Befugnisse eine Verordnung zu erlassen hat, mit der der Zugang bis zu einer Dauer von sechs Monaten vorläufig untersagt wird.
-(5) Für audiovisuelle Mediendienste aus dem sonstigen Ausland gelten, soweit nicht § 57 zur Anwendung kommt, die Bestimmungen des Abs. 4 und die Regelungen des § 22 ECG sinngemäß.
+**Offensichtliche, ernste und schwerwiegende Verstöße**
+§ 56. (1) Die Regulierungsbehörde hat die Weiterverbreitung eines audiovisuellen Mediendienstes aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder den Zugang zu diesem bis zu einer Dauer von sechs Monaten durch Verordnung vorläufig zu untersagen, wenn
+- 1. der Mediendienst in offensichtlicher, ernster und schwerwiegender Weise gegen § 30 Abs. 2 Z 1 oder § 39 Abs. 1 und 3 verstößt oder eine Beeinträchtigung oder eine ernsthafte und schwerwiegende Gefahr einer Beeinträchtigung für die öffentliche Gesundheit darstellt,
+- 2. einer oder mehrere der in Z 1 angeführten Tatbestände bereits mindestens zweimal während der vorangegangenen zwölf Monate verwirklicht wurden,
+- 3. sie dem Mediendiensteanbieter, der Regulierungsbehörde des Mitgliedstaates, dessen Rechtshoheit dieser unterworfen ist, der für die Verbreitungsplattform verantwortlichen Person (Inhaber des Kabelnetzes oder Satelliten, Betreiber des elektronischen Kommunikationsdienstes, dem Multiplex-Betreiber oder Programmaggregator im Falle der Verbreitung des Programms im Rahmen seines Programmpakets) und der Europäischen Kommission (Kommission) schriftlich mitgeteilt hat, dass sie von der Verwirklichung der Tatbestände der Z 1 und 2 ausgeht und sie bei erneutem Auftreten beabsichtigt, die vorläufige Untersagung zu verordnen,
+- 4. dem Mediendiensteanbieter rechtliches Gehör und hierbei insbesondere die Möglichkeit einer Stellungnahme zu den ihm zur Last gelegten Verstößen eingeräumt wurde und
+- 5. die Konsultationen mit dem Staat, dessen Rechtshoheit der betreffende Mediendiensteanbieter unterworfen ist, und der Kommission innerhalb eines Monats nach Eingang der in Z 3 genannten Mitteilung bei der Kommission zu keiner gütlichen Regelung geführt haben und der Tatbestand nach Z 1 erneut verwirklicht wird.
+Von der Mitteilung an die Kommission gemäß Abs. 1 Z 3 ist der Bundeskanzler zu informieren. Die Verordnung ist von der Regulierungsbehörde unverzüglich aufzuheben, wenn die Kommission entscheidet, dass die Maßnahmen mit dem Unionsrecht unvereinbar sind, und dazu auffordert, die Maßnahme unverzüglich zu beenden.
+(2) Für den Fall, dass ein audiovisueller Mediendienst aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum in offensichtlicher, ernster und schwerwiegender Weise gegen § 30 Abs. 2 Z 2 verstößt oder eine Beeinträchtigung oder eine ernsthafte und schwerwiegende Gefahr einer Beeinträchtigung für die öffentliche Sicherheit einschließlich der Wahrung innerstaatlicher Sicherheits- und Verteidigungsinteressen darstellt, kann die Weiterverbreitung durch Verordnung untersagt werden. Abs. 1 ist mit der Maßgabe anzuwenden, dass
+- 1. es ausreicht, wenn in den vorangegangenen zwölf Monaten bereits einmal ein wie im vorstehenden Satz beschriebener Tatbestand verwirklicht wurde und
+- 2. das Erfordernis der Konsultation (Abs. 1 Z 5) entfällt.
+(3) In besonders dringenden Fällen kann bereits beim ersten Verstoß eines Mediendiensteanbieters eine Verordnung spätestens innerhalb eines Monats nach diesem Verstoß erlassen werden, vorausgesetzt, dass
+- 1. dem in Abs. 1 Z 4 geregelten Erfordernis entsprochen wurde und
+- 2. die getroffene Maßnahme abweichend von Abs. 1 Z 3 und Z 5 unter Angabe der konkreten Gründe, warum ein besonders dringender Fall vorliegt, unverzüglich der Regulierungsbehörde des die Rechtshoheit ausübenden Mitgliedstaates und der Kommission mitgeteilt wird.
+(4) Für audiovisuelle Mediendienste auf Abruf aus dem sonstigen Ausland gelten die Regelungen der §§ 22 und 23 ECG. Verwaltungsbehörde im Sinne dieser Bestimmungen ist die Regulierungsbehörde, die in Ausübung der diesbezüglichen Befugnisse eine Verordnung zu erlassen hat, mit der der Zugang bis zu einer Dauer von sechs Monaten vorläufig untersagt wird.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40019531","since":"2001-08-01"} -->
@@ -731,21 +926,29 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 59. Verordnungen gemäß §§ 56 und 57 sind im „Amtsblatt zur Wiener Zeitung“ und auf der Website der Regulierungsbehörde kundzumachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40119568","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40229215","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**Rechtsaufsicht**
-§ 60. Die Rechtsaufsicht über die Mediendiensteanbieter und Multiplex-Betreiber gemäß diesem Bundesgesetz obliegt der Regulierungsbehörde.
+**Umgehung strengerer Vorschriften**
+§ 60. (1) Gelangt die Regulierungsbehörde zum Schluss, dass ein Mediendiensteanbieter, dessen audiovisueller Mediendienst ganz oder vorwiegend auf das österreichische Publikum ausgerichtet ist, sich in einem anderen Mitgliedstaat niedergelassen hat, um im öffentlichen Interesse liegende, gegenüber den Regelungen der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, ausführlichere oder strengere Bestimmungen dieses Bundesgesetzes zu umgehen, kann sie die zuständige Regulierungsbehörde des anderen Mitgliedstaates kontaktieren, um darum zu ersuchen, sich der festgestellten Schwierigkeiten anzunehmen, und hat diesfalls gemeinsam ernsthaft und zügig zu einer beiderseits zufriedenstellenden Lösung zusammenzuarbeiten. Die Regulierungsbehörde kann dazu auch das die österreichische Vertretung in den Kontaktausschuss nach Art. 29 der zitierten Richtlinie entsendende Bundeskanzleramt kontaktieren und um Prüfung des Falles im Kontaktausschuss ersuchen.
+(2) Die Regulierungsbörde kann gegen den betreffenden Mediendiensteanbieter angemessene Maßnahmen ergreifen, wenn sie
+- 1. zu dem Schluss gelangt, dass die nach Abs. 1 unternommenen Schritte keine zufriedenstellenden Ergebnisse erbracht haben,
+- 2. es anhand von Belegen oder Indizien als hinreichend glaubhaft gemacht ansieht (der Nachweis der Umgehungsabsicht ist nicht erforderlich), dass der betreffende Mediendiensteanbieter sich in dem anderen Mitgliedstaat niedergelassen hat, um strengere oder ausführlichere Bestimmungen dieses Bundesgesetzes zu umgehen,
+- 3. der Kommission und dem anderen Mitgliedstaat und dessen Regulierungsbehörde die Absicht mitgeteilt hat, derartige Maßnahmen zu ergreifen, und die Gründe dargelegt, auf die sich ihre Beurteilung stützt,
+- 4. dem betreffenden Mediendiensteanbieters rechtliches Gehör gewährt und insbesondere Gelegenheit gegeben hat, sich zu der behaupteten Umgehung und zu den beabsichtigten Maßnahmen zu äußern,
+- 5. die Kommission entschieden hat, dass die Maßnahmen mit dem Unionsrecht vereinbar sind und dass die Beurteilung der Regulierungsbehörde zutreffend begründet sind.
+Die Maßnahmen müssen objektiv notwendig sein, auf nichtdiskriminierende Weise angewandt werden sowie in Bezug auf die damit verfolgten Ziele verhältnismäßig sein.
+(3) Entscheidet die Kommission, dass die Maßnahmen nicht mit Unionsrecht vereinbar sind, und hat sie dazu aufgefordert, die beabsichtigten Maßnahmen nicht zu ergreifen, so hat die Regulierungsbehörde von diesen Maßnahmen Abstand zu nehmen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40119569","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40229216","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Beschwerden**
 § 61. (1) Die Regulierungsbehörde entscheidet über Verletzungen von Bestimmungen dieses Bundesgesetzes von Amts wegen oder auf Grund von Beschwerden
 - 1. einer Person, die durch diese Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
 - 2. einer Person, die an ihrem Wohnsitz das beschwerdegegenständliche Fernsehprogramm empfangen kann oder Zugang zum beschwerdegegenständlichen audiovisuellen Mediendienst auf Abruf hat, sofern eine solche Beschwerde von mindestens 120 derartigen Personen unterstützt wird. Die Unterstützung ist durch eine Unterschriftenliste nachzuweisen, aus der die Identität der Person, die die Beschwerde unterstützt, festgestellt werden kann;
 - 3. eines Unternehmens, dessen rechtliche oder wirtschaftliche Interessen durch die behauptete Verletzung berührt werden;
-- 4. einer gesetzlichen Interessenvertretung, die zum Schutz von Verbraucherinteressen ein berechtigtes Interesse an der Einhaltung der Bestimmungen der §§ 31 bis 38 und §§ 42a bis 46 in Bezug auf die audiovisuelle kommerzielle Kommunikation in Fernsehprogrammen hat;
-- 5. des Vereins für Konsumenteninformation hinsichtlich der Einhaltung der Bestimmungen der §§ 31 bis 38 und §§ 42a bis 46 in Bezug auf die audiovisuelle kommerzielle Kommunikation in Fernsehprogrammen;
+- 4. einer gesetzlichen Interessenvertretung, die zum Schutz von Verbraucherinteressen ein berechtigtes Interesse an der Einhaltung der Bestimmungen der §§ 31 bis 34, § 35 Abs. 1, 36 Abs. 1 und 2 sowie §§ 37 und 38 und §§ 42 bis 46 in Bezug auf die audiovisuelle kommerzielle Kommunikation in audiovisuellen Mediendiensten hat;
+- 5. des Vereins für Konsumenteninformation hinsichtlich der Einhaltung der Bestimmungen der §§ 31 bis 34, § 35 Abs. 1, 36 Abs. 1 und 2 sowie §§ 37 und 38 und §§ 42 bis 46 in Bezug auf die audiovisuelle kommerzielle Kommunikation in audiovisuellen Mediendiensten;
 - 6. einer der im Amtsblatt der Europäischen Union von der Europäischen Kommission gemäß Artikel 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11.6.1998 S. 51, zuletzt geändert durch die Richtlinie 2006/123/EG, ABl. Nr. L 376 vom 27.12.2006 S. 36, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union, soweit eine Verletzung der Bestimmungen der §§ 31 bis 38 und §§ 42a bis 46 hinsichtlich der audiovisuellen kommerziellen Kommunikation in Fernsehprogrammen behauptet wird, sofern
   - a) die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
   - b) der in der Veröffentlichung angegebene Zweck der Einrichtung die Antragstellung rechtfertigt.
@@ -759,6 +962,12 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (2) Die Regulierungsbehörde hat über Beschwerden ohne unnötigen Aufschub, spätestens aber innerhalb von sechs Monaten, gerechnet vom Zeitpunkt des Einlangens der Beschwerde, zu entscheiden. Bei Beschwerden an die Regulierungsbehörde sind die Tage des Postenlaufs nicht einzurechnen.
 (3) Die Regulierungsbehörde kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Mediendiensteanbieter auftragen, wann, in welcher Form und in welchem Programm oder Mediendienst diese Veröffentlichung zu erfolgen hat.
 (4) Die Regulierungsbehörde hat in ihren Bescheid im Falle der Feststellung einer Rechtsverletzung einen Ausspruch aufzunehmen, ob es sich um eine schwerwiegende Verletzung einer Bestimmung dieses Bundesgesetzes handelt.
+
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR40229233","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+
+**Ausschluss eines Rechtsaufsichtsverfahrens**
+§ 62a. Die Unterlassung der Unterstützung einer Einrichtung der Selbstkontrolle zum Schutz Minderjähriger oder einer Einrichtung der Selbstkontrolle bei der kommerziellen Kommunikation stellt keine von Amts wegen zu verfolgende Rechtsverletzung dar, insoweit der betreffende Mediendiensteanbieter eigene Richtlinien im Sinne von § 35 Abs. 2, § 36 Abs. 3 und § 39 Abs. 4 erstellt hat und der Regulierungsbehörde jährlich bis 31. März des Folgejahres über die Wirksamkeit der Regelungen der Verhaltensrichtlinien berichtet. Die Möglichkeit von Beschwerden nach § 61 Abs. 1 Z 1 bis 3 bleibt unberührt.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40119571","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -776,56 +985,66 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (5) Die Regulierungsbehörde hat einen audiovisuellen Mediendienst gemäß § 9 Abs. 1 jedenfalls bis zu einer Dauer von fünf Jahren zu untersagen, wenn bei der Anzeige bewusst unrichtige Angaben gemacht wurden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40172771","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 64","id":"NOR40229217","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Verwaltungsstrafbestimmungen**
-§ 64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 4 000 Euro zu bestrafen, wer
-- 1. der Anzeigepflicht nach § 5 Abs. 9,
-- 2. einer Anzeigepflicht nach § 9,
-- 3. der Anzeigepflicht nach § 10 Abs. 7 oder 8,
-- 4. der Anzeigepflicht nach § 25 Abs. 6 oder 7 oder § 25a Abs. 10 oder 11,
-- 5. der Anzeigepflicht nach § 28 Abs. 1 oder 3,
-- 6. einem Verbreitungsauftrag gemäß § 20 Abs. 5,
-- 7. der Verpflichtung gemäß § 20 Abs. 1,
-- 8. der Verpflichtung nach § 29 Abs. 1 oder
-- 9. der Verpflichtung gemäß § 52 oder § 40 Abs. 2
+§ 64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 6 000 Euro zu bestrafen, wer
+- 1. der Pflicht zur Anzeige der Aufnahme der Programmverbreitung nach § 5 Abs. 9,
+- 2. der Pflicht zur Anzeige der Aufnahme oder Änderung eines Dienstes nach § 9, § 28 Abs. 1 oder 3, § 47 Abs. 4 oder § 54c Abs. 4,
+- 3. der Pflicht zur Anzeige von Änderungen in den Eigentumsverhältnissen nach § 10 Abs. 7 oder 8, § 25 Abs. 7 oder § 25a Abs. 11,
+- 4. der Verbreitungsverpflichtung gemäß § 20 Abs. 1 oder einem Verbreitungsauftrag gemäß § 20 Abs. 5,
+- 5. der Pflicht zur Anzeige von Änderungen bei der Programmbelegung oder der Datenrate nach § 25 Abs. 6 oder § 25a Abs. 10 oder
+- 6. der Aufzeichnungspflicht nach § 29 Abs. 1 oder der Informationspflicht nach § 29 Abs. 2
 nicht nachkommt.
-(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 8 000 Euro zu bestrafen, wer die Anforderungen des § 30 Abs. 1 und 2, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38, § 39, § 42, § 42a, § 43, § 44, § 45 oder § 46 verletzt.
+(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
+- 1. die allgemeinen inhaltlichen Anforderungen nach § 30 Abs. 1 oder 2 nicht erfüllt,
+- 2. keinen Aktionsplan nach § 30b Abs. 2 erstellt oder diesen nicht der Regulierungsbehörde übermittelt oder nicht veröffentlicht,
+- 3. die allgemeinen Anforderungen an audiovisuelle kommerzielle Kommunikation nach § 31 Abs. 1 und 3, § 34 Abs. 2, § 35 Abs. 1 oder § 36 Abs. 1 oder Abs. 2 nicht erfüllt,
+- 4. den die audiovisuelle kommerzielle Kommunikation betreffenden Verboten in § 32 Abs. 2, § 33, § 34 Abs. 1 und 3 oder § 42 zuwiderhandelt,
+- 5. einem der das Sponsoring betreffenden Gebote oder Verbote in § 37 zuwiderhandelt,
+- 6. einem der die Produktplatzierung betreffenden Gebote oder Verbote in § 38 zuwiderhandelt,
+- 7. einer der Anforderungen an den Schutz Minderjähriger vor schädlichen Inhalten nach § 39 Abs. 1 bis 3 oder der Verpflichtung zur Erstellung von Verhaltensrichtlinien nach § 39 Abs. 4 erster Satz nicht entspricht,
+- 8. der Berichtspflicht gemäß § 40 Abs. 4 oder § 52 nicht nachkommt oder
+- 9. den die Fernsehwerbung und das Teleshopping betreffenden Anforderungen in den §§ 43 bis 46 nicht entspricht.
 (3) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 40 000 Euro zu bestrafen, wer
 - 1. Fernsehen ohne Zulassung veranstaltet, soweit dafür eine Zulassung nach diesem Bundesgesetz erforderlich ist,
 - 2. eine Programmänderung im Sinne des § 6 Abs. 1 oder eine Änderung der Verbreitung oder Weiterverbreitung nach § 6 Abs. 2 ohne Genehmigung der Regulierungsbehörde vornimmt,
 - 3. einen anzeigepflichtigen audiovisuellen Mediendienst (§ 9 Abs. 1) entgegen § 9 Abs. 7 oder § 63 Abs. 4 Z 2 oder Abs. 5 anbietet,
-- 4. entgegen einer gemäß § 56 oder § 57 erlassenen Verordnung Fernsehprogramme weiter verbreitet, oder
-- 5. als Betreiber eines Kommunikationsdienstes entgegen einer gemäß § 56 erlassenen Verordnung einen audiovisuellen Mediendienst auf Abruf überträgt.
-(4) Eine Verwaltungsübertretung gemäß Abs. 1 bis 3 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
-(5) Verwaltungsstrafen gemäß Abs. 1 bis 3 sind durch die Regulierungsbehörde zu verhängen. Die Strafgelder fließen dem Bund zu.
+- 4. entgegen einer gemäß § 56 oder § 57 erlassenen Verordnung audiovisuelle Mediendienste weiter verbreitet oder
+- 5. als Betreiber eines Kommunikationsdienstes entgegen einer gemäß § 56 erlassenen Verordnung einen audiovisuellen Mediendienst überträgt.
+(4) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung eines Mediendiensteanbieters Inhalte in einem von diesem angebotenen audiovisuellen Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
+(5) Verwaltungsstrafen gemäß Abs. 1 bis 4 sind durch die Regulierungsbehörde zu verhängen. Die Strafgelder fließen dem Bund zu.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40019539","since":"2001-08-01"} -->
+<!-- {"label":"§ 65","id":"NOR40229218","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**Anwendung des AVG und des VStG**
-§ 65. Auf das Verfahren der Regulierungsbehörde ist soweit in diesem Bundesgesetz nicht anderes bestimmt ist das Allgemeine Verwaltungsverfahrensgesetz 1991, in Verfahren über Verwaltungsübertretungen das Verwaltungsstrafgesetz anzuwenden.
+**Reichweiten- und Marktanteilserhebung**
+§ 65. (1) Die für die Vollziehung von Bestimmungen dieses Bundesgesetzes im Rahmen der Rechtsaufsicht erforderliche Erhebung von Reichweiten (Marktanteilen), Versorgungsgraden und Nutzer- und Zuschauerzahlen erfolgt durch die RTRGmbH, Fachbereich Medien, im Auftrag der und für die Regulierungsbehörde nach anerkannten wissenschaftlichen Methoden und Analysen auf Basis einer laufenden Beobachtung. Die Erhebungsergebnisse sind in Form eines Berichts über den Markt bis zum 31. Mai eines jeden Jahres in geeigneter Weise bekannt zu machen, jedenfalls aber auf der Website der Regulierungsbehörde sowie im Tätigkeitsbericht (§ 19) auszuweisen.
+(2) Für den Fall, dass die Richtigkeit der über ihn erhobenen Daten bestritten wird, hat die Regulierungsbehörde auf Antrag des betroffenen Mediendiensteanbieters oder Video-Sharing-Plattform-Anbieters einen Feststellungsbescheid zu erlassen.
+(3) Der österreichischen Rechtshoheit unterliegende Mediendiensteanbieter und Video-Sharing-Plattform-Anbieter sind verpflichtet, der Regulierungsbehörde auf schriftliches Verlangen die Auskünfte über Reichweiten (Marktanteile), Versorgungsgrad und Nutzer- oder Zuschauerzahlen zu erteilen, die für die Erstellung des Marktberichtes erforderlich sind. Kommt ein Mediendiensteanbieter oder Video-Sharing-Plattform-Anbieter seiner Auskunftsverpflichtung nicht oder nicht ordnungsgemäß nach, hat die Regulierungsbehörde die Erteilung der Auskunft mit Bescheid vorzuschreiben.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40019540","since":"2001-08-01"} -->
+<!-- {"label":"§ 66","id":"NOR40229219","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Regulierungsbehörde**
-§ 66. Regulierungsbehörde im Sinne dieses Bundesgesetzes ist die gemäß § 1 KOG, BGBl. I Nr. 32/2001, eingerichtete Kommunikationsbehörde Austria (KommAustria).
+§ 66. (1) Regulierungsbehörde im Sinne dieses Bundesgesetzes ist die gemäß § 1 des KommAustria-Gesetzes (KOG), BGBl. I Nr. 32/2001, eingerichtete Kommunikationsbehörde Austria (KommAustria).
+(2) Die administrative Unterstützung der Regulierungsbehörde einerseits und die Aufgabe der Schlichtungsstelle gemäß § 54f andererseits obliegen der RTRGmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Medien.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40119573","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 67","id":"NOR40229220","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 67. (1) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, das Kartellgesetz 2005, BGBl. I Nr. 61/2005, das E-Commerce-Gesetz, BGBl. I Nr. 152/2001 und das Pornographiegesetz, BGBl. Nr. 97/1950, unberührt.
 (2) Auf das Anbieten audiovisueller Mediendienste gemäß diesem Bundesgesetz findet die Gewerbeordnung 1994, BGBl. Nr. 194/1994, keine Anwendung.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männliche Form angeführt ist, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-(5) Mit diesem Bundesgesetz werden die Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11.6.1998 S. 51, zuletzt geändert durch die Richtlinie 2006/123/EG, ABl. Nr. L 376 vom 27.12.2006 S. 36, die Richtlinie 2002/19/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über den Zugang zu elektronischen Kommunikationsnetzen und zugehörigen Einrichtungen sowie deren Zusammenschaltung (Zugangsrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 7, die Richtlinie 2002/20/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über die Genehmigung elektronischer Kommunikationsnetze und dienste (Genehmigungsrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 21, die Richtlinie 2002/21/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über einen gemeinsamen Rechtsrahmen für elektronische Kommunikationsnetze und dienste (Rahmenrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 33 sowie die Richtlinie 2002/22/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über den Universaldienst und Nutzerrechte bei elektronischen Kommunikationsnetzen und diensten (Universaldienstrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 51, umgesetzt. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert (Notifikationsnummer 2010/136/A).
+(5) Mit diesem Bundesgesetz werden die Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010, S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018, S. 69, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11.6.1998 S. 51, zuletzt geändert durch die Richtlinie 2006/123/EG, ABl. Nr. L 376 vom 27.12.2006 S. 36, die Richtlinie 2002/19/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über den Zugang zu elektronischen Kommunikationsnetzen und zugehörigen Einrichtungen sowie deren Zusammenschaltung (Zugangsrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 7, die Richtlinie 2002/20/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über die Genehmigung elektronischer Kommunikationsnetze und dienste (Genehmigungsrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 21, die Richtlinie 2002/21/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über einen gemeinsamen Rechtsrahmen für elektronische Kommunikationsnetze und dienste (Rahmenrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 33 sowie die Richtlinie 2002/22/EG des Europäischen Parlaments und des Rates vom 7. März 2002 über den Universaldienst und Nutzerrechte bei elektronischen Kommunikationsnetzen und diensten (Universaldienstrichtlinie), ABl. Nr. L 108 vom 24. April 2002, S 51, umgesetzt. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert (Notifikationsnummer 2010/136/A).
 (6) Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß § 9 des Bundesgesetzes, mit dem Bestimmungen über den Kabel- und Satellitenrundfunk erlassen werden, BGBl. I Nr. 42/1997 in der Fassung BGBl. I Nr. 32/2001, bleiben hinsichtlich der Dauer der Zulassung unberührt.
 (7) In von der KommAustria und vom Bundeskommunikationssenat zu führenden Verfahren, in denen vor dem 1. Juli 2006 gegen eine Entscheidung der KommAustria nach § 7 ORF-G, nach den §§ 11, 12, 15, 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den §§ 13, 14, 15, 19, 20, 25 Abs. 5 und 6, §§ 26, 27, 27a und 27b PrTV-G sowie nach § 120 TKG 2003 Berufung erhoben wurde, hat diese Berufung abweichend von § 64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigungen für den Berufungswerber ein unverhältnismäßiger Nachteil verbunden wäre.
 (8) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bestehende Zulassungen für analoges terrestrisches Fernsehen bleiben für die Dauer der Zulassung unberührt und sind die Bestimmungen des 3. und 5. Abschnittes dieses Bundesgesetzes in der Fassung BGBl. I Nr. 7/2009 weiterhin auf diese anzuwenden. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bestehende Zulassungen für Satellitenhörfunk oder für digitale Hörfunkprogramme, die nach diesem Bundesgesetz in der Fassung BGBl. I Nr. 7/2009 erteilt wurden, gelten für die verbleibende Zulassungsdauer als gemäß § 3 PrR-G in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 erteilt. Nach § 9 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 7/2009 angezeigte Kabelhörfunkveranstaltungen gelten als gemäß § 6a PrR-G in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 angezeigt. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bestehende Zulassungen digitaler Fernsehprogramme gelten als gemäß §§ 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 erteilt.
 (9) Anzeigen nach § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 sind für zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bereits bestehende Dienste innerhalb von drei Monaten zu erstatten.
 (10) Die Bestimmungen des § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 gelten nicht für Sendungen, die vor dem 19. Dezember 2009 produziert wurden.
+(11) Die zum Zeitpunkt des Inkrafttretens des 9b. Abschnitts tätigen Anbieter müssen, soweit sie nicht gemäß § 54c Abs. 2 und 3 gänzlich oder gemäß § 54e Abs. 5 teilweise vom Anwendungsbereich ausgenommen sind, die in § 54e umschriebenen Maßnahmen bis zum 31. März 2021, später hinzutretende Anbieter, soweit sie nicht gemäß § 54c Abs. 2 und 3 gänzlich oder gemäß § 54e Abs. 5 teilweise vom Anwendungsbereich ausgenommen sind, innerhalb von drei Monaten ab der Aufnahme der Tätigkeit umgesetzt haben.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40019542","since":"2001-08-01"} -->
