@@ -544,12 +544,21 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40224283","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
-**2. ABSCHNITT.**
-**Abgabenbehörden und Parteien.**
-**A. Abgabenbehörden.**
-**1. Allgemeine Bestimmungen.**
-§ 49. (1) Abgabenbehörden sind die mit der Erhebung der im § 1 bezeichneten öffentlichen Abgaben und Beiträge betrauten Behörden der Abgabenverwaltung des Bundes (§ 52), der Länder und Gemeinden.
-(2) Unter Erhebung im Sinn dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften dienenden abgabenbehördlichen Maßnahmen zu verstehen.
+**2. Abschnitt**
+**Abgabenbehörden und Parteien**
+**A. Abgabenbehörden**
+**1. Allgemeine Bestimmungen**
+**Bundesfinanzverwaltung**
+§ 49. Die Bundesfinanzverwaltung besteht aus
+- 1. den Abgabenbehörden des Bundes, nämlich:
+  - a) dem Bundesminister für Finanzen,
+  - b) den Finanzämtern, und zwar
+    - – dem Finanzamt Österreich und
+    - – dem Finanzamt für Großbetriebe und
+  - c) dem Zollamt Österreich;
+- 2. dem Amt für Betrugsbekämpfung,
+- 3. den Zentralen Services und
+- 4. dem Prüfdienst für Lohnabgaben und Beiträge.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40217473","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -575,6 +584,39 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 
 **Vorgehen bei Unzuständigkeit**
 § 53. Die Abgabenbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, für deren Behandlung sie nicht zuständig sind, haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu verweisen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40224285","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**Befugnisse der Abgabenbehörden des Bundes**
+§ 54. (1) Organe jeder Abgabenbehörde des Bundes können zur Gewinnung von für die Erhebung von Abgaben maßgebenden Daten
+- 1. allgemeine Aufsichtsmaßnahmen (§ 143 und § 144),
+- 2. Ersuchen um Beistand (§§ 158 bis 160) sowie
+- 3. die notwendigen Aufsichts-, Kontroll- und Beweissicherungsmaßnahmen gemäß § 146a und § 146b
+vornehmen.
+(2) Bei Gefahr im Verzug können Organe jeder Abgabenbehörde des Bundes auch
+- 1. Sicherstellungsaufträge (§ 232) erlassen sowie
+- 2. Vollstreckungshandlungen (§§ 31, 65 ff und 75 der Abgabenexekutionsordnung – AbgEO, BGBl. Nr. 104/1949) und
+- 3. Sicherungsmaßnahmen (§ 78 AbgEO)
+vornehmen.
+(3) Bei der Durchführung von Amtshandlungen im Sinn des Abs. 1 oder 2 werden die Organe als Organe der jeweils zuständigen Einrichtung der Bundesfinanzverwaltung tätig.
+(4) Sonstige Befugnisse, die sich aus anderen rechtlichen Bestimmungen ergeben, bleiben unberührt.
+
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40224292","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**Unterstützungsleistungen innerhalb der Bundesfinanzverwaltung**
+§ 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
+- 1. Wenn das Anbringen innerhalb offener Frist beim Finanzamt Österreich eingebracht und an die zuständige Einrichtung der Bundesfinanzverwaltung gerichtet ist, gilt es als bei der zuständigen Einrichtung der Bundesfinanzverwaltung als innerhalb offener Frist eingebracht.
+- 2. Das Finanzamt Österreich hat Anbringen ohne unnötigen Aufschub zu digitalisieren und der zuständigen Einrichtung zur Verfügung zu stellen. Das gilt auch, wenn das Anbringen beim Finanzamt für Großbetriebe oder beim Amt für Betrugsbekämpfung eingebracht worden ist.
+- 3. Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch das Finanzamt Österreich ist zulässig, soweit sie für Zwecke der Digitalisierung und Zur-Verfügung-Stellung von Anbringen erforderlich ist.
+(2) Die mit der Entgegennahme von Barzahlungen (§ 211 Abs. 1 Z 5) betrauten Organe des Finanzamtes Österreich oder des Amts für Betrugsbekämpfung haben die damit verbundenen Tätigkeiten auch für jede andere Einrichtung der Bundesfinanzverwaltung, außer für das Zollamt Österreich, auszuüben.
+(3) Ist das Finanzamt Österreich für die Erhebung der Umsatzsteuer eines Abgabepflichtigen, der eine Beihilfe nach dem Gesundheits- und Sozialbereich-Beihilfengesetz – GSBG, BGBl. Nr. 746/1996, geltend gemacht hat, zuständig, gilt Folgendes:
+- 1. Das Finanzamt Österreich hat das Finanzamt für Großbetriebe rechtzeitig vor der Durchführung einer Außenprüfung oder einer die Umsatzsteuer betreffende Nachschau zu informieren.
+- 2. Organe des Finanzamtes Österreich haben im Auftrag des Finanzamtes für Großbetriebe eine Außenprüfung oder eine Nachschau betreffend die Beihilfe nach dem GSBG durchzuführen.
+Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abschrift des Prüfungsberichts, nach Beendigung der Nachschau eine Abschrift der Niederschrift zu übermitteln.
+(4) An der Erledigung eines Antrags auf einen Auskunftsbescheid (§ 118) dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
+(5) An einem Verständigungs- oder Schiedsverfahren aufgrund eines Abkommens oder Übereinkommens (§ 3 Abs. 1 Z 1 EU-BStbG) einschließlich Verfahren auf die das EU-BStbG anzuwenden ist, dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40217490","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -609,10 +651,49 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (Anm.: § 61 Abs. 1 bis 6 treten mit 1.1.2021 in Kraft)
 (7) Für die Wahrnehmung der Zuständigkeit gemäß Abs. 1 Z 8 hat ein Revisionsverband im Sinne des § 5 Abs. 1 WGG die Liste der ihm am 1. Oktober 2020 angehörenden Bauvereinigungen bis zum 30. Oktober 2020 sowie alle nach dem 1. Oktober 2020 erfolgenden Änderungen innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR40224287","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**4. Zollamt Österreich**
+**Organisation**
+§ 62. (1) Der Wirkungsbereich des Zollamtes Österreich erstreckt sich auf das gesamte Bundesgebiet. Der Bundesminister für Finanzen hat mit Verordnung den Sitz des Zollamtes Österreich festzulegen.
+(2) Die Leitung des Zollamtes Österreich erfolgt durch den Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung.
+(3) Dem Vorstand können für die organisatorische, personelle, wirtschaftliche und finanzielle Leitung Bereichsleiter und für die fachliche Leitung Fachbereichsleiter zur Seite gestellt werden.
+(4) Der Vorstand des Zollamtes Österreich kann Zollstellen einrichten. Die Einrichtung oder Schließung einer Zollstelle sowie ihr örtlicher und sachlicher Wirkungsbereich sind kundzumachen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR40224288","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**Zuständigkeit**
+§ 63. (1) Das Zollamt Österreich ist – unbeschadet der Zuständigkeit anderer Behörden und der dem Zollamt Österreich durch sonstige Rechtsvorschriften übertragenen Aufgaben – zuständig für:
+- 1. die Vollziehung des Zollrechts (§§ 1 und 2 des Zollrechts-Durchführungsgesetzes – ZollR-DG, BGBl. Nr. 659/1994),
+- 2. die Vollziehung der Gemeinsamen Marktordnungsorganisation, soweit nicht eine andere Behörde zuständig ist,
+- 3. die Erhebung der Verbrauchsteuern,
+- 4. die Erhebung der Einfuhrumsatzsteuer nach Maßgabe des § 26 Abs. 3 UStG 1994,
+- 5. die Vollziehung der Verordnung (EU) Nr. 1672/2018 über die Überwachung von Barmitteln, die in die Union oder aus der Union verbracht werden, ABl. Nr. L 284 vom 12.11.2018 S. 6,
+- 6. die Erhebung der Kraftfahrzeugsteuer im grenzüberschreitenden Verkehr für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug (§ 1 Abs. 1 Z 2 des Kraftfahrzeugsteuergesetzes 1992 – KfzStG 1992, BGBl. Nr. 449/1992),
+- 7. die Vollziehung des § 2a und des § 7 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz – TNRSG, BGBl. Nr. 431/1995, soweit nicht der Bundesminister für Finanzen zuständig ist,
+- 8. die Vollziehung des Tabakmonopolgesetzes 1996 – TabMG 1996, BGBl. Nr. 830/1995, soweit nicht der Bundesminister für Finanzen zuständig ist,
+- 9. die Erhebung des Altlastenbeitrages im Sinn des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989.
+(2) Die Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) fallen nicht in den Zuständigkeitsbereich des Zollamtes Österreich. Das gilt nicht für die Erhebung des Altlastenbeitrages.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40224293","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**5. Zentrale Services**
+**Organisation und Aufgaben**
+§ 64. (1) Der Wirkungsbereich der Zentralen Services erstreckt sich auf das gesamte Bundesgebiet. Der Bundesminister für Finanzen hat mit Verordnung den Sitz der Zentralen Services festzulegen.
+(2) Den Zentralen Services obliegt für die Bundesfinanzverwaltung insbesondere
+- 1. die Sicherstellung einer einheitlichen Rechtsauslegung und Vollziehung,
+- 2. die Prüfung der Abgabenbehörden des Bundes und des Amtes für Betrugsbekämpfung gemäß § 115 des Bundeshaushaltsgesetzes 2013 – BHG 2013, BGBl. I Nr. 139/2009, in Verbindung mit § 129 Abs. 2 der Bundeshaushaltsverordnung 2013 – BHV 2013, BGBl. II Nr. 266/2010,
+- 3. die Entwicklung, der Aufbau und die Optimierung von EDV-technischen Lösungen für die Budgetgebarung im Umfang der Aufgaben eines haushaltsleitenden Organes (§ 6 Abs. 2 BHG 2013) für das gesamte Finanzressort,
+- 4. die Aus- und Weiterbildung der Bediensteten und
+- 5. die Unterstützung im Bereich der Datenverarbeitung.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40224289","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
-**4. Befangenheit von Organen der Abgabenbehörden.**
+**6. Befangenheit von Organen der Abgabenbehörden**
 § 76. (1) Organe der Abgabenbehörden und der Verwaltungsgerichte haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
 - a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§ 25), oder um jene einer Person unter ihrer gesetzlichen Vertretung handelt;
 - b) wenn sie als Vertreter einer Partei (§ 78) noch bestellt sind oder bestellt waren;
@@ -2080,7 +2161,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 <!-- {"label":"§ 215","id":"NOR40224290","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 215. (1) Ein sich aus der Gebarung (§ 213) unter Außerachtlassung von Abgaben, deren Einhebung ausgesetzt ist, ergebendes Guthaben eines Abgabepflichtigen ist zur Tilgung fälliger Abgabenschuldigkeiten zu verwenden, die dieser Abgabepflichtige bei derselben Abgabenbehörde hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
-(2) Das nach einer gemäß Abs. 1 erfolgten Tilgung von Schuldigkeiten bei einer Abgabenbehörde des Bundes verbleibende Guthaben ist zur Tilgung der dieser Behörde bekannten fälligen Abgabenschuldigkeiten zu verwenden, die der Abgabepflichtige bei einer anderen Abgabenbehörde des Bundes hat; dies gilt nicht, soweit die Einhebung der fälligen Schuldigkeiten ausgesetzt ist.
+(2) Verbleibt nach der in Abs. 1 vorgesehenen Tilgung von Schuldigkeiten bei einer Abgabenbehörde des Bundes ein Guthaben, ist dieses zunächst zur Tilgung dieser Behörde bekannter und fälliger Abgabenschuldigkeiten des Abgabepflichtigen bei einer anderen Abgabenbehörde des Bundes zu verwenden, soweit deren Einhebung nicht ausgesetzt ist. In weiterer Folge ist ein solches Guthaben zur Tilgung dieser Behörde bekannter fälliger Geldstrafen, Wertersätze sowie im Finanzstrafverfahren angefallener sonstiger Geldansprüche bei einer Finanzstrafbehörde zu verwenden. Die für Zwecke dieser Tilgung erforderliche Verarbeitung von personenbezogenen Daten, wie insbesondere der automationsunterstützte Datenaustausch zwischen den beteiligten Behörden, ist zulässig.
 (3) Ist der Abgabepflichtige nach bürgerlichem Recht nicht rechtsfähig, so ist ein nach Anwendung der Abs. 1 und 2 noch verbleibendes Guthaben unter sinngemäßer Anwendung dieser Bestimmungen zugunsten derjenigen zu verwenden, die nach den Vorschriften des bürgerlichen Rechtes im eigenen Namen über das Guthaben zu verfügen berechtigt sind.
 (4) Soweit Guthaben nicht gemäß Abs. 1 bis 3 zu verwenden sind, sind sie nach Maßgabe der Bestimmungen des § 239 zurückzuzahlen oder unter sinngemäßer Anwendung dieser Bestimmungen über Antrag des zur Verfügung über das Guthaben Berechtigten zugunsten eines anderen Abgabepflichtigen umzubuchen oder zu überrechnen.
 
