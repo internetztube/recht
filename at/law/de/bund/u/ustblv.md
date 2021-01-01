@@ -13,13 +13,12 @@ language_status: "official"
 # Umsatzsteuer-Bildungsleistungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40206430","since":"2019-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40229624","since":"2021-01-01","amended_by":"BGBl. II Nr. 614/2020"} -->
 
 § 1. Eine vergleichbare Zielsetzung liegt vor, bei:
 - 1. Privatschulen im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, oder des land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975;
-- 2. Privatuniversitäten im Sinne des Privatuniversitätengesetzes (PUG), BGBl. I Nr. 74/2011, sowie Privatuniversitäten, die unter den Voraussetzungen des § 2 Universitäts-Akkreditierungsgesetzes, BGBl. I Nr. 168/1999, akkreditiert wurden;
-- 3. Fachhochschulen und Einrichtungen zur Durchführung von Fachhochschul-Studiengängen im Sinne des Fachhochschul-Studiengesetzes (FHStG), BGBl. Nr. 340/1993;
-- 4. privaten Pädagogischen Hochschulen im Sinne des § 4 Hochschulgesetzes 2005, BGBl. I Nr. 30/2006 sowie öffentlichen Pädagogischen Hochschulen im Rahmen der eigenen Rechtspersönlichkeit gemäß § 3 Hochschulgesetz 2005, BGBl. I Nr. 30/2006;
+- 2. Privathochschulen und Privatuniversitäten nach dem Privathochschulgesetz (PrivHG), BGBl. I Nr. 77/2020, sowie Privatuniversitäten, die unter den Voraussetzungen des Privatuniversitätengesetzes (PUG), BGBl. I Nr. 74/2011 oder des § 2 des Universitäts-Akkreditierungsgesetzes (UniAkkG), BGBl. I Nr. 168/1999, akkreditiert wurden;
+- 3. Fachhochschulen nach dem Fachhochschulgesetz (FHG), BGBl. Nr. 340/1993; 4. privaten Pädagogischen Hochschulen im Sinne des § 4 Hochschulgesetzes 2005, BGBl. I Nr. 30/2006 sowie öffentlichen Pädagogischen Hochschulen im Rahmen der eigenen Rechtspersönlichkeit gemäß § 3 Hochschulgesetz 2005, BGBl. I Nr. 30/2006;
 - 5. anderen berufsbezogenen Ausbildungseinrichtungen privaten Rechts, die aufgrund einer speziellen gesetzlichen Ermächtigung als solche anerkannt sind;
 - 6. post-sekundären Bildungseinrichtungen, die im Rahmen einer Kooperation mit einer Universität oder Fachhochschule berufsbezogene post-graduale Aus- und Weiterbildungen durchführen;
 - 7. einer aufrechten Zertifizierung als Erwachsenenbildungseinrichtung im Sinne der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Anerkennung des Qualitätsrahmens für die Erwachsenenbildung Ö-Cert, BGBl. II Nr. 269/2012;
