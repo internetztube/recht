@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an land- und forstwirtschaftlichen Fach- und Berufsschulen anzuwenden, sofern diese Schulen nicht vom Bund erhalten werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229582","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40229595","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40229583","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40229596","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -97,7 +97,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 (11) Auf Landesvertragslehrpersonen für allgemein bildende Unterrichtsgegenstände, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel II Z 1.3 der Anlage zum LLDG 1985 erfüllen, und das Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, erfolgreich absolviert haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40220131","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40229597","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Mentorinnen und Mentoren**
 § 6. (1) Voraussetzung für die Bestellung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, und im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ im Umfang von mindestens 60 ECTS.
@@ -123,7 +123,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40171980","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40229598","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -248,7 +248,7 @@ an Dienstleistung entfallen.
 (4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 12 und gegebenenfalls § 20 Abs. 6 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie die §§ 43 und 58 LLDG 1985 sowie § 114 Abs. 2 Z 8 LLDG 1985 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 27 Abs. 1a mit der Schulleitung betraut, sind auf sie bezüglich der Besetzung von Planstellen§ 27 Abs. 2 lit. k sowie bezüglich der Lehrverpflichtung §§ 43 und 58 LLDG 1985 anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40159395","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40229599","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Bestellung der Schulleitung**
 § 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter bestellt, sind auf sie anstelle der §§ 26 und 26a LLDG 1985 die nachstehenden Absätze anzuwenden.
@@ -268,7 +268,7 @@ an Dienstleistung entfallen.
 (5) Die Landesvertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40159397","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40229600","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Abteilungsvorstehung**
 § 17. (1) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung an land- und forstwirtschaftlichen Fachschulen ausgewählt und bestellt, sind auf sie die Abs. 2 und 3 und § 22 anzuwenden.
@@ -288,14 +288,14 @@ an Dienstleistung entfallen.
 (4) Die Landesvertragslehrperson im Sinne des Abs. 1 führt die Verwendungsbezeichnung Abteilungsvorständin oder Abteilungsvorstand.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40159399","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 18a","id":"NOR40229601","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Mit der Leitung teilbetraute Landesvertragslehrperson**
 § 18a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung oder Fachvorstehung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40220142","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40229602","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -321,7 +321,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40220133","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40229586","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 20. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -331,38 +331,39 @@ an Dienstleistung entfallen.
 (2) Die mit der Funktion Bildungsberatung beauftragte Landesvertragslehrperson hat über Bildungswege und Weiterbildungsmöglichkeiten zu informieren und bei Lern- und Verhaltensschwierigkeiten zu beraten und Hilfe zu vermitteln.
 (3) Eine Betrauung mit der Funktion Sonder- und Heilpädagogik liegt vor, wenn die Landesvertragslehrperson zu Unterrichtstätigkeiten in Bezug auf Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf oder von körper- und sinnesbehinderten Schülerinnen und Schülern herangezogen wird.
 (4) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
-- 1. einer Landesvertragslehrperson in der Induktionsphase 103,6 €,
-- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 137,9 € und
-- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 172,2 €.
-(5) Die Dienstzulage gemäß Abs. 1 Z 2 und 3 beträgt jeweils 172,2 €.
-(6) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 344,4 €, ab einer Funktionsdauer von fünf Jahren 516,7 €.
+- 1. einer Landesvertragslehrperson in der Induktionsphase 105,1 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 139,9 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 174,7 €.
+(5) Die Dienstzulage gemäß Abs. 1 Z 2 und 3 beträgt jeweils 174,7 €.
+(6) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 349,4 €, ab einer Funktionsdauer von fünf Jahren 524,2 €.
 (7) Landesvertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
-- 1. im Fall des § 8 Abs. 17a Z 1: 459,2 €,
-- 2. im Fall des § 8 Abs. 17a Z 2: 687,8 €,
-- 3. im Fall des § 8 Abs. 17a Z 3: 825,8 €.
+- 1. im Fall des § 8 Abs. 17a Z 1: 465,9 €,
+- 2. im Fall des § 8 Abs. 17a Z 2: 697,8 €,
+- 3. im Fall des § 8 Abs. 17a Z 3: 837,8 €.
 (8) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 und 2 und gemäß Abs. 6 und Abs. 7 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40220134","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40229587","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für Schulleitung.**
 § 21. (1) Landesvertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die KompleXität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
 (2) Die Dienstzulage beträgt
-| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
+| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur |
+| Kategorie |
 | A | B | C | D |
 | Euro |
-| bis zu 5 Jahre | 687,8 | 1 204,4 | 1 432,8 | 1 662,4 |
-| mehr als 5 Jahre | 802,6 | 1 432,8 | 1 662,4 | 1 892,1 |
+| bis zu 5 Jahre | 697,8 | 1 221,9 | 1 453,6 | 1 686,5 |
+| mehr als 5 Jahre | 814,2 | 1 453,6 | 1 686,5 | 1 919,5 |
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40220135","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40229588","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für die Abteilungsvorstehung**
 § 22. (1) Landesvertragslehrpersonen, die in die Funktion Abteilungsvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt
-- 1. wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt, 802,6 €,
-- 2. wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt, 974,7 €.
+- 1. wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt, 814,2 €,
+- 2. wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt, 988,8 €.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40159404","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -371,7 +372,7 @@ an Dienstleistung entfallen.
 § 22a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 18a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 20 Abs. 6 oder § 21 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40220136","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 23","id":"NOR40229603","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Fächervergütung**
 § 23. (1) Landesvertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -384,23 +385,23 @@ an Dienstleistung entfallen.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40220137","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40229590","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 24. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 19; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 38,7 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
+(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 39,3 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
 (5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
 - 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 19.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40220138","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40229591","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
-§ 25. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 41,9 € pro Tag.
-(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 206,4 €.
+§ 25. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 42,5 € pro Tag.
+(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 209,4 €.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40159408","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -414,7 +415,7 @@ an Dienstleistung entfallen.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40229592","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40229604","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -476,7 +477,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40229593","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40229605","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
