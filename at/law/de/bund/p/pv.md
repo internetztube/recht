@@ -60,9 +60,9 @@ erteilt werden.
 § 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person des Verantwortlichen (§ 2 Abs. 4 Z 3), des Unternehmers, der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143145","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40230990","since":"2021-01-01","amended_by":"BGBl. II Nr. 8/2021"} -->
 
-§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an die Sanitätseinrichtungen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die Einrichtungen und Behörden des Strafvollzuges sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§ 7 Abs. 2b), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
+§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an das Bundesministerium für Landesverteidigung und die fachlich befassten Dienststellen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die Einrichtungen und Behörden des Strafvollzuges sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§ 7 Abs. 2b), an das Bundesministerium für Inneres und den ihm nachgeordneten Landespolizeidirektionen (§ 7 Abs. 2c), an die Gebietskörperschaften (§ 7 Abs. 2d), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von psychotropen Stoffen oder der unter Verwendung eines psychotropen Stoffes hergestellten Erzeugnisse, sofern eine Rückgewinnung von psychotropen Stoffen durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
@@ -75,14 +75,18 @@ erteilt werden.
 (5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40143146","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40230991","since":"2021-01-01","amended_by":"BGBl. II Nr. 8/2021"} -->
 
-§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesminister für Gesundheit, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
-(2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
-(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die notärztliche Tätigkeit benötigen.
-(2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969), sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
-(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesminister für Gesundheit.
+§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesminister für Gesundheit (Anm. 1), als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
+(2) Das Bundesministerium für Landesverteidigung und die fachlich befassten Dienststellen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
+(2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die notärztliche Tätigkeit benötigen.
+(2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969), sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
+(2c) Das Bundesministerium für Inneres und die ihm nachgeordneten Landespolizeidirektionen benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Personen benötigen.
+(2d) Die Gebietskörperschaften benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die Erfüllung der gesetzlich vorgesehenen Aufgaben der Tierseuchenbekämpfung benötigen.
+(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesminister für Gesundheit (Anm. 1).
 (4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist § 2 Abs. 1 nicht anzuwenden.
+(___________________
+Anm. 1: Z 2 der Novelle BGBl. II Nr. 8/2021 lautet: „In § 7 Abs. 1, 2, 2a, 2b und 3 wird jeweils die Wortfolge „Bundesministers für Gesundheit“ durch die Wortfolge „Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz“ ersetzt.“. In Abs. 1 und 3 konnte diese Anordnung nicht durchgeführt werden.)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40113840","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
@@ -275,7 +279,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 291/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 11 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 291/2017 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40198759","since":"2017-10-31","amended_by":"BGBl. II Nr. 291/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40230993","since":"2021-01-01","amended_by":"BGBl. II Nr. 8/2021"} -->
 
 **Anlage 1**
 **1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):**
@@ -312,8 +316,10 @@ Ethchlorvynol
 Ethinamat
 Ethylloflazepate
 Etilamfetamin
+Etizolam
 Fencamfamin
 Fenproporex
+Flualprazolam
 Fludiazepam
 Flurazepam
 Halazepam
@@ -342,7 +348,7 @@ Phendimetrazin
 Phenobarbital
 Phentermin
 Pinazepam
-Pipradol
+Pipradrol
 Prazepam
 Pyrovaleron
 Secbutabarbital
