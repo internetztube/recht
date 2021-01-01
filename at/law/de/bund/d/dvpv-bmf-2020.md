@@ -12,6 +12,19 @@ language_status: "official"
 
 # Dienstrechtsverfahrens- und Personalstellenverordnung – BMF 2020
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40226120","since":"2021-01-01","amended_by":"BGBl. II Nr. 369/2020"} -->
+
+§ 1. Nachgeordnete Dienststellen gemäß § 2 Abs. 3 des Dienstrechtsverfahrensgesetzes 1984 (nachgeordnete Dienstbehörden) und gemäß § 2e Abs. 1a des Vertragsbedienstetengesetzes 1948 (nachgeordnete Personalstellen) sind:
+- 1. das Finanzamt Österreich;
+- 2. das Zollamt Österreich;
+- 3. das Amt für Betrugsbekämpfung;
+- 4. das Finanzamt für Großbetriebe;
+- 5. der Prüfdienst für Lohnabgaben und Beiträge;
+- 6. die Zentralen Services;
+- 7. das Amt der Münze Österreich;
+- 8. das Österreichische Postsparkassenamt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40223573","since":"2021-01-01","amended_by":"BGBl. II Nr. 250/2020"} -->
 
