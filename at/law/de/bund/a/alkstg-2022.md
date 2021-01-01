@@ -1318,6 +1318,24 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 
 § 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist auch auf § 84 in der Fassung des Finanz-Organisationsreformgesetzes BGBl. I Nr. 104/2019 anwendbar.
 
+## § 116l
+<!-- {"label":"§ 116l","id":"NOR40230926","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+
+**Zusätzliche befristete Sonderregelungen für die Desinfektionsmittelherstellung durch Verwendungsbetriebe**
+§ 116l. (1) Die Steuer wird auf Antrag vergütet, wenn ein Erzeugnis für die Herstellung von Desinfektionsmitteln in einen Verwendungsbetrieb (§ 11) aufgenommen wurde und dem Zollamt Österreich nachgewiesen wird, dass
+- 1. für dieses Erzeugnis im Steuergebiet die Steuer nach dem Regelsatz entrichtet wurde und
+- 2. das Erzeugnis im Steuergebiet für die begünstigten Zwecke eingesetzt wurde.
+(2) Desinfektionsmittel im Sinne dieses Bundesgesetzes sind
+- 1. Biozidprodukte im Sinne der Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. Nr. L 167 vom 27.06.2012, S. 1, oder
+- 2. vergleichbare Desinfektionsmittel
+zur hygienischen Händedesinfektion und Flächendesinfektion, ausgenommen reine Alkohol-Wasser-Mischungen.
+(3) Vergütungsberechtigt ist der Inhaber des Verwendungsbetriebs. Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Erzeugnisses in den Betrieb folgenden Kalenderjahres zu stellen. Die Regelungen des § 6 Abs. 2 und 3 und des § 7 Abs. 2 gelten sinngemäß. Soweit Steuerbelange dadurch nicht beeinträchtigt werden, kann das Zollamt auf Antrag zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne dieser Angaben oder den Anschluss bestimmter Beilagen verzichten.
+
+## § 116m
+<!-- {"label":"§ 116m","id":"NOR40230927","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+
+§ 116m. Ergänzend zu den Bestimmungen des § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 ist Alkohol, der bei der Herstellung von Desinfektionsmitteln nach § 116l Abs. 2 verwendet wird, mit seiner Verarbeitung zu einem solchen Desinfektionsmittel als hinreichend vergällt anzusehen. Entsprechende Vergällungen dürfen auch ohne Bewilligung des Zollamtes selbst durchgeführt werden.
+
 ## § 116n
 <!-- {"label":"§ 116n","id":"NOR40222299","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
