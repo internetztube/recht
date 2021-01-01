@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Spezifikationen und Prüfverfahren für Otto- und Dieselkraftstoffe werden gemäß den Anhängen I bis IV der Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 93/12/EWG, ABl. Nr. L 350 vom 28.12.1998, S. 58, zuletzt geändert durch die Richtlinie (EU) 2015/1513 ABl. Nr. L 239 vom 15.09.2015 S. 1, festgelegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40201641","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40229770","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
@@ -32,7 +32,7 @@ language_status: "official"
   - d) deren Rohstoffquelle durch Bergbau oder thermisch unterstützte Schwerkraftdrainage erschlossen wird, wobei die Wärmeenergie hauptsächlich aus anderen Quellen als der Rohstoffquelle selbst gewonnen wird;
 - 3. „Ölschiefer“ ist jede Quelle für Raffinerierohstoffe innerhalb einer Felsformation, die festes Kerogen enthält und die unter die Definition für ölhaltigen Schiefer des KN-Codes 2714 gemäß der Verordnung (EWG) Nr. 2658/87 fällt. Die Rohstoffquelle wird durch Bergbau oder thermisch unterstützte Schwerkraftdrainage erschlossen;
 - 4. „Ottokraftstoff“ ist jedes flüchtige Mineralöl, das zum Betrieb von Fahrzeugverbrennungsmotoren mit Fremdzündung bestimmt ist und unter die KN-Codes 2710 12 41, 2710 12 45, 2710 12 49, 2710 12 51 und 2710 12 59 fällt;
-- 5. „Dieselkraftstoffe“ sind Gasöle, die zum Betrieb von Fahrzeugverbrennungsmotoren mit Selbstzündung bestimmt sind und unter den KN-Code 2710 19 43 fallen und zum Antrieb von Kraftfahrzeugen im Sinn des Kraftfahrgesetzes 1967 verwendet werden;
+- 5. „Dieselkraftstoffe“ sind Gasöle, die zum Betrieb von Fahrzeugverbrennungsmotoren mit Selbstzündung bestimmt sind und unter den KN-Code 2710 19 43 oder KN-Code 2710 20 11 fallen und zum Antrieb von Kraftfahrzeugen im Sinn des Kraftfahrgesetzes 1967 verwendet werden;
 - 6. „Flüssiggas“ (LPG, Liquefied Petroleum Gas) ist ein mineralölstämmiges Gas, das bei Raumtemperatur bei geringem Druck in flüssiger Form gelagert und gehandhabt werden kann, als Kraftstoff zum Betrieb von Fahrzeugverbrennungsmotoren mit Fremdzündung oder Selbstzündung bestimmt ist und unter die Unterpositionen 2711 12 oder 2711 13 der Kombinierten Nomenklatur fällt.
 - 7. „Erdgas“ ist ein Gasgemisch, das zum überwiegenden Teil aus Methan besteht, als Kraftstoff zum Betrieb von Fahrzeugverbrennungsmotoren mit Fremdzündung oder Kompressionszündung entweder in verdichteter Form (CNG, Compressed Natural Gas) eingesetzt wird und unter die Unterposition 2711 21 00 der Kombinierten Nomenklatur fällt oder bei geringem Druck, tiefkalt, in verflüssigter Form (LNG Liquified Natural Gas) eingesetzt wird;
 - 8. „Energie aus erneuerbaren Quellen“ ist Energie aus erneuerbaren, nichtfossilen Energiequellen, das heißt Wind, Sonne, aerothermische, geothermische, hydrothermische Energie, Meeresenergie, Wasserkraft, Biomasse, Deponiegas, Klärgas und Biogas;
@@ -69,9 +69,8 @@ language_status: "official"
 - 25. „Tatsächlicher Wert“ ist die Einsparung an Treibhausgasemissionen bei einigen oder allen Schritten eines speziellen Biokraftstoff-Herstellungsverfahrens, berechnet gemäß der im Anhang X Teil C dargestellten Methode;
 - 26. „Typischer Wert“ ist der Schätzwert der repräsentativen Einsparung an Treibhausgasemissionen bei einem bestimmten Biokraftstoff-Herstellungsweg;
 - 27. „Standardwert“ ist der von einem typischen Wert durch Anwendung vorab festgelegter Faktoren abgeleitete Wert, der unter den in § 19 festgelegten Bedingungen anstelle eines tatsächlichen Werts verwendet werden kann;
-- 28. „Ursprung eines fossilen Kraftstoffs“ ist der in Anhang XIV aufgeführte Handelsname des Rohstoffs;
-- 29. „Ursprung eines Biokraftstoffs“ bezeichnet den Herstellungsweg des Biokraftstoffs gemäß Anhang X;
-- 30. „Erwerbsort eines fossilen Kraftstoffs“ bezeichnet das Land und den Namen der Verarbeitungsanlage, in der der Kraftstoff oder Energieträger der letzten wesentlichen Be- oder Verarbeitung unterzogen wurde, die gemäß der Delegierten Verordnung (EU) 2015/2446 zur Ergänzung der Verordnung (EU) Nr. 952/2013 mit Einzelheiten zur Präszisierung von Bestimmungen des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2016/651 zur Berichtigung der Delegierten Verordnung (EU) 2015/2446 zur Ergänzung der Verordnung (EU) Nr. 952/2013 mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union, ABl. Nr. L 111 vom 27.04.2016 S. 1 und der Durchführungsverordnung (EU) 2015/2447 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 558, zuletzt geändert durch die Durchführungsverordnung (EU) 2017/989 zur Berichtigung und Änderung der Durchführungsverordnung (EU) 2015/2447, ABl. Nr. L 149 vom 13.06.2017 S.19, den Ursprung des Kraftstoffs oder Energieträgers begründet;
+- 28. CDM-Register ist das Clean Developement Mechanism Register gemäß Artikel 12 des Kyoto-Protokolls, BGBl. III Nr. 89/2005, und dient der Erzeugung von Zertifikaten aus Klimaschutzprojekten des Clean Developement Mechanism (CDM);
+(Anm.: Z 29 und 30 aufgehoben durch BGBl. II 630/2020)
 - 31. „Betriebszustand“ ist ein von den Betrieben im Rahmen der Registrierung eingebrachter definierter Satz an Variablen für einen Produktionsprozess von Biokraftstoffen, der insbesondere auch die Art der Energieversorgung der Produktionsanlage, den eingesetzten Rohstoff sowie anlagen- und prozessspezifische Parameter wie Energieverbrauch und Energie- und Stoffströme umfasst. Ein Betrieb kann im Rahmen der Registrierung mehrere Betriebszustände definieren;
 - 32. „Anbieterin oder Anbieter“ ist, wer Kraftstoff oder Energie an eine Verbraucherin oder einen Verbraucher abgibt;
 - 33. „Stromanbieter“ sind Unternehmen, die elektrischen Strom an Letztverbraucher abgeben;
@@ -80,22 +79,22 @@ language_status: "official"
 - 36. „Kombinierte Nomenklatur“ (KN) ist die Warennomenklatur gemäß der Verordnung (EWG) Nr. 2658/87, in der Fassung der Verordnung (EG) Nr. 2031/2001 zur Änderung des Anhangs I der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 279 vom 23.10.2001 S. 1, Unterpositionen der Kombinierten Nomenklatur sind die gemeinschaftlichen Unterteilungen der Positionen dieser Nomenklatur.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201642","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40229771","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Kraftstoffspezifikationen**
 § 3. (1) Die im Großhandel oder Kleinverkauf feilgebotenen Kraftstoffe haben folgenden Spezifikationen zu entsprechen:
 - 1. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 5% v/v den Spezifikationen gemäß Anhang I sowie ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“ vom 15. Juli 2017;
 - 2. Ottokraftstoffe mit einem Bioethanolgehalt von maximal 10 % v/v den Spezifikationen gemäß Anhang II sowie ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“ vom 15. Juli 2017;
-- 3. Dieselkraftstoffe den Spezifikationen gemäß Anhang III sowie ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 15. Juli 2017;
-- 4. Flüssiggas den Spezifikationen gemäß Anhang IV sowie ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012;
+- 3. Dieselkraftstoffe den Spezifikationen gemäß Anhang III sowie ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. August 2019;
+- 4. Flüssiggas den Spezifikationen gemäß Anhang IV sowie ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019;
 - 5. Erdgas und Biomethan (CNG und LNG) und Mischprodukte aus Erdgas und Biomethan den Spezifikationen gemäß Anhang V;
-- 6. Fettsäuremethylester den Spezifikationen gemäß Anhang VI sowie ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014;
+- 6. Fettsäuremethylester den Spezifikationen gemäß Anhang VI sowie ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 15. Juli 2019;
 - 7. Reines Pflanzenöl den Spezifikationen gemäß Anhang VII;
-- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 1. Mai 2014;
+- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ÖNORM EN 15293 „Kraftstoffe – Ethanolkraftstoff (E 85) – Anforderungen und Prüfverfahren“ vom 1. Dezember 2018;
 - 9. Die Reinheit des an Wasserstofftankstellen angebotenen Wasserstoffs muss den technischen Spezifikationen der Norm ISO 14687-2, Hydrogen fuel – Product specification – Part 2: Proton exchange membrane (PEM) fuel cell applications for road vehicles (Wasserstoff als Kraftstoff – Produktfestlegung – Teil 2: Protonenaustauschmembran (PEM) Brennstoffzellenanwendungen für Straßenfahrzeuge), ausgegeben am 1. Dezember 2012, entsprechen. Das gilt für alle Wasserstofftankstellen, die ab dem 18. November 2017 errichtet oder erneuert werden. Die Norm ISO 14687-2 ist beim Austrian Standards Institute, Heinestraße 38, A-1021 Wien, Telefon: (01) 213 00-0, www.austrian-standards.at, zu beziehen;
-- 10. Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß Anhang VIIIa sowie ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016;
-- 11. B10 Dieselkraftstoff gemäß Anhang VIIIb sowie ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Jänner 2017;
-- 12. Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) gemäß Anhang VIIIc sowie ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) ― Anforderungen und Prüfverfahren“ vom 1. März 2016.
+- 10. Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß Anhang VIIIa sowie ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 15. Oktober 2019;
+- 11. B 10 Dieselkraftstoff gemäß Anhang VIIIb sowie ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 15. Mai 2019;
+- 12. Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) gemäß Anhang VIIIc sowie ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) – Anforderungen und Prüfverfahren“ vom 15. Mai 2019.
 (2) An allen Tankstellen, Versorgungsanlagen und Tankautomaten an denen Ottokraftstoffe gemäß Abs. 1 Z 2 in Verkehr gebracht werden, haben die Anbieter jedenfalls bis zum 31. Dezember 2020 sicherzustellen, dass zumindest eine Sorte Ottokraftstoff gemäß Abs. 1 Z 1 mit einem maximalen Sauerstoffgehalt von 2,7% m/m und einem maximalen Bioethanolgehalt von 5% v/v angeboten wird.
 - 1. Für Abgabestellen, an denen im Durchschnitt der zwei jeweils vorangegangenen Kalenderjahre weniger als 500 Kubikmeter Ottokraftstoffe in Verkehr gebracht wurden, endet diese Verpflichtung mit 31. Dezember 2015.
 - 2. Wird die Ausnahmebestimmung gemäß Z 1 in Anspruch genommen, so sind die Voraussetzungen dafür zu dokumentieren und durch geeignete Belege gegenüber der zuständigen Behörde auf Verlangen nachzuweisen.
@@ -116,16 +115,16 @@ language_status: "official"
 § 5. Ab 1. Jänner 2009 beträgt das Substitutionsziel, bezogen auf den Energiegehalt, 5,75%, gemessen am gesamten erstmals im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder in das Bundesgebiet verbrachten oder verwendeten fossilen Otto- und Dieselkraftstoff. Zur Erreichung des Gesamtziels ist von der Substitutionsverpflichteten oder vom Substitutionsverpflichteten, bezogen auf den Energiegehalt, zumindest ein Anteil von 3,4% Biokraftstoff oder anderer erneuerbarer Kraftstoffe, gemessen am gesamten von der Substitutionsverpflichteten oder vom Substitutionsverpflichteten im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten fossilen Ottokraftstoff pro Jahr, und ein Anteil von zumindest 6,3% Biokraftstoff oder anderer erneuerbarer Kraftstoffe, gemessen am gesamten von der Substitutionsverpflichteten oder vom Substitutionsverpflichteten im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten fossilen Dieselkraftstoff pro Jahr, im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr zu bringen oder zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201644","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40229772","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Einsatz von fortschrittlichen erneuerbaren Kraftstoffen**
 § 6. (1) Ab dem 1. Jänner 2020 haben die Substitutionsverpflichteten zumindest 0,5% der Energiemenge des gesamten von der Substitutionsverpflichteten oder vom Substitutionsverpflichteten im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten fossilen Kraftstoffs pro Jahr durch Kraftstoffe aus Rohstoffen gemäß Anhang XIII Teil A zu substituieren.
-(2) Die Verpflichtung nach Abs. 1 kann auf Antrag der Substitutionsverpflichteten oder des Substitutionsverpflichteten durch einen ausreichend nachvollziehbaren und objektiven Nachweis für die Dauer eines Kalenderjahres durch die Bundesministerin für Nachhaltigkeit und Tourismus reduziert werden. Der Antrag ist jeweils bis spätestens 30. Oktober des dem Verpflichtungsjahr vorangehenden Kalenderjahres schriftlich einzubringen und in elektronischer Form an die Umweltbundesamt GmbH zu übermitteln. Für Substitutionsverpflichtete, die zur Erreichung des in Abs. 1 genannten Ziels in Bezug auf die im Jahr 2019 im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten fossilen Kraftstoffs, weniger als 10.000 GJ benötigen, genügt ein vereinfachter Antrag. Die Umweltbundesamt GmbH hat die entsprechenden Muster der zu verwendenden Anträge zu veröffentlichen.
+(2) Die Verpflichtung nach Abs. 1 kann auf Antrag der Substitutionsverpflichteten oder des Substitutionsverpflichteten durch einen ausreichend nachvollziehbaren und objektiven Nachweis für die Dauer eines Kalenderjahres durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie reduziert werden. Der Antrag ist jeweils bis spätestens 30. Oktober des dem Verpflichtungsjahr vorangehenden Kalenderjahres schriftlich einzubringen und in elektronischer Form an die Umweltbundesamt GmbH zu übermitteln. Für Substitutionsverpflichtete, die zur Erreichung des in Abs. 1 genannten Ziels in Bezug auf die im Jahr 2019 im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten fossilen Kraftstoffs, weniger als 10.000 GJ benötigen, genügt ein vereinfachter Antrag. Die Umweltbundesamt GmbH hat die entsprechenden Muster der zu verwendenden Anträge zu veröffentlichen.
 (3) Der Nachweis kann auf Basis einer oder mehrerer der folgenden Gründe geführt werden:
 - 1. das begrenzte Potenzial für die nachhaltige Erzeugung von fortschrittlichen Kraftstoffen,
 - 2. die begrenzte Verfügbarkeit dieser fortschrittlichen Kraftstoffe zu kosteneffizienten Preisen auf dem Markt oder
 - 3. die spezifischen technischen oder klimatischen Gegebenheiten des nationalen Marktes für im Verkehrssektor eingesetzte Kraftstoffe wie die Zusammensetzung und der Zustand der Kraftfahrzeugflotte.
-(4) Die Bundesministerin für Nachhaltigkeit und Tourismus kann nach positiver Prüfung des Antrags durch die Umweltbundesamt GmbH die schriftliche Zustimmung zur Reduktion der Verpflichtung gemäß Abs. 1 erteilen. Werden die Voraussetzungen für die Reduktion der Verpflichtung gemäß Abs. 3 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Nachhaltigkeit und Tourismus abzulehnen.
+(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann nach positiver Prüfung des Antrags durch die Umweltbundesamt GmbH die schriftliche Zustimmung zur Reduktion der Verpflichtung gemäß Abs. 1 erteilen. Werden die Voraussetzungen für die Reduktion der Verpflichtung gemäß Abs. 3 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie abzulehnen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40201672","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
@@ -138,15 +137,15 @@ language_status: "official"
 (5) Die Erhältlichkeit von Additiven (Bleiersatz-Additive) für Ottokraftstoffe zur Verwendung gemäß § 3 Abs. 4 und eine entsprechende Kennzeichnung sind sicherzustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40201645","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40229773","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Minderung der Treibhausgasemissionen**
-§ 7. (1) Die Meldeverpflichteten haben die Lebenszyklustreibhausgasemissionen pro Energieeinheit ihrer erstmals im Verpflichtungsjahr im Bundesgebiet in den verbrauchsteuerrechtlich freien Verkehr gebrachten oder in das Bundesgebiet verbrachten oder verwendeten Kraftstoffe oder des Energieträgers für den Einsatz im Verkehrsbereich gegenüber dem Kraftstoffbasiswert von 94,1 CO2-Äquivalent in g/MJ, stufenweise um 6,0% bis zum 31. Dezember 2020 zu senken.
+§ 7. (1) Die Meldeverpflichteten haben die Lebenszyklustreibhausgasemissionen pro Energieeinheit ihrer erstmals im Verpflichtungsjahr im Bundesgebiet in den verbrauchsteuerrechtlich freien Verkehr gebrachten oder in das Bundesgebiet verbrachten oder verwendeten Kraftstoffe oder des Energieträgers für den Einsatz im Verkehrsbereich gegenüber dem Kraftstoffbasiswert von 94,1 CO2-Äquivalent in g/MJ stufenweise um 6,0% zu senken.
 (2) Die Berechnung der Treibhausgasintensität einer Meldeverpflichteten oder eines Meldeverpflichteten nach Abs. 1 hat gemäß § 19a zu erfolgen.
 (3) Die Minderungsverpflichtung gemäß Abs. 1 kann auch durch eine Gruppe von Meldeverpflichteten, welche zu diesem Zweck einen schriftlichen Vertrag abzuschließen haben, erfüllt werden. In diesem Falle gelten die der Gruppe angehörenden Meldeverpflichteten im Rahmen des Ausmaßes der im Vertrag genannten Kraftstoffmenge für die Zwecke des Abs. 1 als ein einzelner Verpflichteter.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40201673","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 7a","id":"NOR40229774","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Übertragung der Erfüllung von Verpflichtungen auf Dritte**
 § 7a. (1) Die Erfüllung der Verpflichtungen nach §§ 5, 6 und 7 kann ganz oder teilweise per Vertrag auf Dritte übertragen werden, wobei die Ziele gemäß § 5 vorwiegend durch den Substitutionspflichteten oder die Substitutionsverpflichtete selbst zu erfüllen sind. Die durch Dritte zu diesem Zweck eingesetzten erneuerbaren Kraftstoffe müssen dabei im Verpflichtungsjahr im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebracht werden und den Bestimmungen der §§ 8, 9, 12 und 13 entsprechen.
@@ -156,21 +155,24 @@ language_status: "official"
 (5) Dritte können die Erfüllung von Verpflichtungen übernehmen, wenn sie
 - 1. selbst keinen Verpflichtungen gemäß § 5, 6 und 7 unterliegen oder
 - 2. Verpflichtungen gemäß § 5 und/oder 6 und/oder 7 unterliegen und eine Bestätigung der Umweltbundesamt GmbH in Bezug auf die Erfüllung ihrer Berichtspflicht gemäß § 20 in elNa vorliegt, dass ihre Verpflichtung, für das Verpflichtungsjahr bereits erfüllt wurde.
-(6) Sofern eine Bestätigung der Umweltbundesamt GmbH bezüglich der Höhe der übertragbaren Mengen an Biokraftstoffen und/oder Mengen an verminderten Treibhausgasemissionen vorliegt, können diese Mengen in elNa bis zum 30. Juni des Berichtsjahres auf Dritte übertragen werden.
-(7) Für die Übertragung der Erfüllung von Verpflichtungen auf Dritte ist ein Antrag in elNa zu stellen, wobei das zu verwendende Muster von der Umweltbundesamt GmbH zu veröffentlichen ist. Werden die Voraussetzungen für die Verpflichtungsübertragung auf Dritte gemäß Abs. 5 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Nachhhaltigkeit und Tourismus abzulehnen.
+(6) Sofern eine Bestätigung der Umweltbundesamt GmbH bezüglich der Höhe der übertragbaren Mengen an Biokraftstoffen und/oder Mengen an verminderten Treibhausgasemissionen vorliegt, können diese Mengen in elNa im Falle von Biokraftstoffen bis zum 30. Juni und im Fall von verminderten Treibhausgasemissionen bis zum 30. November des dem Berichtsjahr folgenden Jahres auf Dritte übertragen werden.
+(7) Für die Übertragung der Erfüllung von Verpflichtungen auf Dritte ist ein Antrag in elNa zu stellen, wobei das zu verwendende Muster von der Umweltbundesamt GmbH zu veröffentlichen ist. Werden die Voraussetzungen für die Verpflichtungsübertragung auf Dritte gemäß Abs. 5 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie abzulehnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40201646","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40229775","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anrechenbarkeit von Biokraftstoffen und anderen erneuerbaren Kraftstoffen**
 § 8. (1) Biokraftstoffe, unabhängig davon, ob die Ausgangsstoffe innerhalb oder außerhalb der Europäischen Union erzeugt wurden, werden auf die Erfüllung von Verpflichtungen gemäß §§ 5, 6 und 7 angerechnet, wenn die Anforderungen gemäß § 12 zum Zeitpunkt des Inverkehrbringens durch die Substitutionsverpflichtete oder den Substitutionsverpflichteten erfüllt worden sind und diesbezüglich ein Nachhaltigkeitsnachweis gemäß § 13 oder § 17 vorliegt.
 (2) Für Biokraftstoffe, hergestellt aus Abfällen, Reststoffen aus land- oder forstwirtschaftlicher Produktion einschließlich der Fischerei oder von Aquakulturen, aus Reststoffen aus der Verarbeitung, aus zellulosehaltigem Non-Food-Material oder lignozellulosehaltigem Material, gilt Folgendes:
 - 1. Biokraftstoffe aus Reststoffen können als solche angerechnet werden, sofern die gemäß § 2 Z 23 und 24 definierten Bedingungen erfüllt sind.
 - 2. Biokraftstoffe aus Abfällen können auf die Verpflichtungen angerechnet werden, sofern die gemäß § 2 Z 22 definierten Bedingungen erfüllt sind und sie den Bestimmungen bezüglich Abfallhierarchie und ihrer Bestimmungen zum Lebenszykluskonzept hinsichtlich der allgemeinen Auswirkungen der Erzeugung und Bewirtschaftung der verschiedenen Abfallströme gemäß Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 70/2017, entsprechen.
-(3) Zur Anrechnung von Biokraftstoffen gemäß Abs. 2 sowie Kraftstoffen aus Rohstoffen gemäß Anhang XIII Teil A auf die Verpflichtungen nach §§ 5, 6 und 7 bedarf es für jeden spezifischen Ausgangsstoff oder im Fall von Kraftstoffen gemäß § 2 Z 14, für jeden dieser Kraftstoffe eines entsprechenden Nachweises über die Beschaffenheit, über die Herkunft, über die Verarbeitung des Ausgangsstoffs und über den Herstellungsweg des Kraftstoffs, der mittels Antrag an die Umweltbundesamt GmbH zu übermitteln ist. Nach positiver Prüfung des Nachweises können derartige Kraftstoffe auf die entsprechenden Ziele angerechnet werden. Die Anrechenbarkeit kann eine zeitliche, regionale und mengenmäßige Beschränkung für den jeweiligen Ausgangsstoff oder Kraftstoff enthalten. Die Umweltbundesamt GmbH hat das zu verwendende Muster für einen derartigen Antrag zu veröffentlichen. Werden die Voraussetzungen für die Anrechenbarkeit von Biokraftstoffen und anderen erneuerbaren Kraftstoffen gemäß Abs. 1 bis 3 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Nachhaltigkeit und Tourismus abzulehnen.
-(4) Der Beitrag von Biokraftstoffen, die aus Getreide und sonstigen Kulturpflanzen mit hohem Stärkegehalt, Zuckerpflanzen, Ölpflanzen und aus als Hauptkulturen vorrangig für die Energiegewinnung auf landwirtschaftlichen Flächen angebauten Pflanzen hergestellt werden, wird 2020 gemäß § 7 der gegenständlichen Verordnung mit maximal 7% des Endenergieverbrauchs im Verkehrssektor berücksichtigt. Das gilt nicht für Biokraftstoffe, die aus den in Anhang XIII aufgeführten Rohstoffen hergestellt werden.
-(5) Biokraftstoffe, die in der Luftfahrt eingesetzt werden und die Bedingungen gemäß Abs. 1 erfüllen, können auf die Verpflichtungen nach § 7 entsprechend den Bedingungen in § 7a angerechnet werden.
-(6) Energieerzeugnisse mit einem Bioethanolanteil von weniger als 65% v/v, denen Bioethanol enthaltende Waren der Unterposition 3824 90 97 der Kombinierten Nomenklatur zugesetzt werden, dürfen nicht auf die Erfüllung der Verpflichtungen nach §§ 5, 6 und 7 angerechnet werden.
+(3) Zur Anrechnung von Biokraftstoffen gemäß Abs. 2 sowie Kraftstoffen aus Rohstoffen gemäß Anhang XIII Teil A auf die Verpflichtungen nach §§ 5, 6 und 7 bedarf es für jeden spezifischen Ausgangsstoff oder im Fall von Kraftstoffen gemäß § 2 Z 14, für jeden dieser Kraftstoffe eines entsprechenden Nachweises über die Beschaffenheit, über die Herkunft, über die Verarbeitung des Ausgangsstoffs und über den Herstellungsweg des Kraftstoffs, der mittels Antrag an die Umweltbundesamt GmbH zu übermitteln ist. Nach positiver Prüfung des Nachweises können derartige Kraftstoffe auf die entsprechenden Ziele angerechnet werden. Die Anrechenbarkeit kann eine zeitliche, regionale und mengenmäßige Beschränkung für den jeweiligen Ausgangsstoff oder Kraftstoff enthalten. Die Umweltbundesamt GmbH hat das zu verwendende Muster für einen derartigen Antrag zu veröffentlichen. Werden die Voraussetzungen für die Anrechenbarkeit von Biokraftstoffen und anderen erneuerbaren Kraftstoffen gemäß Abs. 1 bis 3 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie abzulehnen.
+(4) Der Beitrag von Biokraftstoffen, die aus Getreide und sonstigen Kulturpflanzen mit hohem Stärkegehalt, Zuckerpflanzen, Ölpflanzen und aus als Hauptkulturen vorrangig für die Energiegewinnung auf landwirtschaftlichen Flächen angebauten Pflanzen hergestellt werden, wird gemäß § 7 mit maximal 7% des Endenergieverbrauchs im Verkehrssektor berücksichtigt. Das gilt nicht für Biokraftstoffe, die aus den in Anhang XIII aufgeführten Rohstoffen hergestellt werden.
+(5) Für Biokraftstoffe, hergestellt aus Rohstoffen, die ein hohes Risiko indirekter Landnutzungsänderung aufweisen und die gemäß Artikel 3 der delegierten Verordnung (EU) 2019/807 zur Ergänzung der Richtlinie (EU) 2018/2001 im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 133 vom 21.05.2019, S. 1, als derartige Rohstoffe eingestuft werden, gilt:
+- 1. Ab dem 1. Jänner 2021 ist die maximal anrechenbare Menge für die Erfüllung von Verpflichtungen gemäß §§ 5, 6 und 7 eines Meldeverpflichteten auf jene Mengen beschränkt, die vom jeweiligen Meldeverpflichteten im Vergleichszeitraum 2019 in Österreich zum Zweck der Anrechnung auf die Erfüllung von Verpflichtungen gemäß §§ 5, 6 und 7 in den steuerrechtlich freien Verkehr gebracht wurden.
+- 2. Ab dem 1. Juli 2021 kann kein Beitrag derartiger Biokraftstoffe mehr auf die Erfüllung von Verpflichtungen gemäß §§ 5, 6 und 7 angerechnet werden.
+(6) Biokraftstoffe, die in der Luftfahrt eingesetzt werden und die Bedingungen gemäß Abs. 1 erfüllen, können auf die Verpflichtungen nach § 7 entsprechend den Bedingungen in § 7a angerechnet werden.
+(7) Energieerzeugnisse mit einem Bioethanolanteil von weniger als 65 % v/v, denen Bioethanol enthaltende Waren der Unterposition 3824 90 97 der Kombinierten Nomenklatur zugesetzt werden, dürfen nicht auf die Erfüllung der Verpflichtungen nach §§ 5, 6 und 7 angerechnet werden.“
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40201647","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
@@ -192,7 +194,7 @@ language_status: "official"
 - 6. im Fall der Verwendung von Standardwerten eine eindeutige Beschreibung des verwendeten Ausgangsstoffs.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40201649","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40229776","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anrechenbarkeit des Beitrags von Elektrizität aus erneuerbaren Energiequellen**
 § 11. (1) Elektrischer Strom aus erneuerbarer Energie, der durch Letztverbraucherinnen oder Letztverbraucher nachweislich im Verpflichtungsjahr als Antrieb für elektrisch betriebene Kraftfahrzeuge im Bundesgebiet eingesetzt wird und von gemäß § 14 Abs. 6a registrierten Stromanbietern stammt, kann auf die Verpflichtungen nach §§ 5 und/oder 7 angerechnet werden.
@@ -205,7 +207,7 @@ language_status: "official"
   - a) die Anzahl der von seinen Stromkundinnen oder Stromkunden nachweislich betriebenen Kraftfahrzeugen mit reinem Elektroantrieb sowie
   - b) die nach Anhang Xa Teil C abgeschätzte Strommenge zu übermitteln.
 Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeuge ist der jährlich durch die Umweltbundesamt GmbH veröffentlichte Wert heranzuziehen.
-(4) Die Umweltbundesamt GmbH stellt nach positiver Prüfung der übermittelten Unterlagen für die nachvollziehbar abgegebene Menge an aus erneuerbarer Energie erzeugtem elektrischen Strom und die damit verbundenen Lebenszyklustreibhausgasemissionen eine Bescheinigung aus, die in Summe oder in Teilen von nach §§ 5 und 7 Verpflichteten auf die entsprechenden Ziele angerechnet werden kann. Werden die Voraussetzungen für die Anrechenbarkeit von elektrischem Strom nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Nachhaltigkeit und Tourismus abzulehnen.
+(4) Die Umweltbundesamt GmbH stellt nach positiver Prüfung der übermittelten Unterlagen für die nachvollziehbar abgegebene Menge an aus erneuerbarer Energie erzeugtem elektrischen Strom und die damit verbundenen Lebenszyklustreibhausgasemissionen eine Bescheinigung aus, die in Summe oder in Teilen von nach §§ 5 und 7 Verpflichteten auf die entsprechenden Ziele angerechnet werden kann. Werden die Voraussetzungen für die Anrechenbarkeit von elektrischem Strom nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie abzulehnen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40201650","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
@@ -286,10 +288,10 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 (4) Die Umweltbundesamt GmbH hat die in Österreich anerkannten Nachhaltigkeitsnachweise zu veröffentlichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40201654","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40229777","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Überprüfung und Kontrolle**
-§ 18. (1) Die Bundesministerin für Nachhaltigkeit und Tourismus ist berechtigt, die Einhaltung der Bestimmungen dieser Verordnung zu kontrollieren. Die Bundesministerin für Nachhaltigkeit und Tourismus kann sich dabei unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Umweltbundesamt GmbH bedienen, die im Rahmen ihrer gemäß § 6 des Umweltkontrollgesetzes (UKG), BGBl. I Nr. 152/1998, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 40/2014, übertragenen Aufgaben tätig wird. In diesem Fall ist das Ergebnis der Prüfung in Form eines Kurzberichts an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Die Weisungsbefugnis des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bleibt unberührt.
+§ 18. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist berechtigt, die Einhaltung der Bestimmungen dieser Verordnung zu kontrollieren. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann sich dabei unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Umweltbundesamt GmbH bedienen, die im Rahmen ihrer gemäß § 6 des Umweltkontrollgesetzes, BGBl. I Nr. 152/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014, übertragenen Aufgaben tätig wird. In diesem Fall ist das Ergebnis der Prüfung in Form eines Kurzberichts an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu übermitteln. Die Weisungsbefugnis der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bleibt unberührt.
 (2) Kontrollen hinsichtlich der Einhaltung der Bestimmungen gemäß § 3 sind gemäß Art. 8 der Richtlinie 98/70/EG, zuletzt geändert durch die Richtlinie (EU) 2015/1513, stichprobenartig durchzuführen.
 (3) Für die folgenden risikobasierten und stichprobenartig durchgeführten spezifischen Kontrollen gilt Folgendes:
 - 1. Kontrollen hinsichtlich der Einhaltung der Bestimmungen gemäß §§ 5 6, und 7 und 7a sind insbesondere auf Basis der Berichte gemäß § 20 durchzuführen. Kontrollen hinsichtlich der Einhaltung der Verpflichtungen, die Substitutions- und Meldeverpflichtete treffen, können auch in deren Betrieben vor Ort durchgeführt werden. Im Rahmen der vor Ort Kontrollen sind auf Verlangen die entsprechenden Verträge gemäß §§7, 7a und 11 vorzulegen
@@ -335,37 +337,35 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
   - e) Bei der Berechnung der Treibhausgasintensität gemeinsam verarbeiteter Kraftstoffe nicht-biogenen Ursprungs und von Biokraftstoffen gilt, dass die Treibhausgasintensität von Biokraftstoffen, die zusammen mit fossilen Kraftstoffen verarbeitet werden, den Zustand des Biokraftstoffs nach der Verarbeitung wieder gibt.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40201675","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 19b","id":"NOR40229778","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Upstream Emissions-Reduktionen**
-§ 19b. (1) Upstream Emissions-Reduktionen aus Projekten gemäß § 2 Z 20, die in einem beliebigen Land bei Förderstellen von fossilen Rohstoffen bzw. im Upstream Bereich generiert wurden, können von einem nach § 7 Verpflichteten auf die Treibhausgasintensität eines beliebigen Kraftstoffes angerechnet werden. Die Anrechnung von Upstream Emissions-Reduktionen für das Verpflichtungsjahr 2020 auf die Ziele gemäß § 7 kann erfolgen, wenn
-- 1. die Upstream Emissions-Reduktionen nur auf den die Upstream-Emissionen betreffenden Teil der durchschnittlichen Standardwerte für Ottokraftstoff, Diesel, komprimiertes Erdgas (CNG, LNG) oder Flüssiggas (LPG) angewendet werden. Die Obergrenzen für die Anrechnung sind gemäß Anhang X Teil E zu berechnen und einzuhalten;
-- 2. sie mit Projekten in Verbindung stehen, aus denen die ersten Emissions-Reduktionen nachweislich nach dem 1. Januar 2011 generiert wurden und nachweislich im Jahr 2020 erbracht wurden.
+§ 19b. (1) Upstream Emissions-Reduktionen aus Projekten gemäß § 2 Z 20, die in einem beliebigen Land bei Förderstellen von fossilen Rohstoffen bzw. im Upstream Bereich generiert wurden, können von einem nach § 7 Verpflichteten auf die Treibhausgasintensität eines beliebigen Kraftstoffes angerechnet werden. Die Anrechnung von Upstream Emissions-Reduktionen auf die Ziele gemäß § 7 kann erfolgen, wenn
+- 1. die Upstream Emissions-Reduktionen nur auf den die Upstream-Emissionen betreffenden Teil der durchschnittlichen Standardwerte für Ottokraftstoff, Diesel, komprimiertes Erdgas (CNG, LNG) oder Flüssiggas (LPG) angewendet werden. Die Obergrenzen für die Anrechnung sind gemäß Anhang Xa Teil E zu berechnen und einzuhalten;
+- 2. sie mit Projekten in Verbindung stehen, aus denen die ersten Emissions-Reduktionen nachweislich nach dem 1. Januar 2011 generiert wurden und nachweislich im jeweiligen Verpflichtungsjahr erbracht wurden.
 - 3.
   - a) ein in Österreich positiv beurteilter Projektantrag entsprechend Abs. 2 vorliegt, die Abschätzung und Validierung der Upstream Emissions-Reduktionen im Rahmen dieses Projekts gemäß Abs. 3 durchgeführt wurden und ein positiv beurteilter Anrechnungsantrag gemäß Abs. 5 vorliegt oder
-  - b) ein Nachweis für Reduktionen aus Upstream Emissionen für das Jahr 2020 aus Systemen anderer Mitgliedstaaten der Europäischen Union vorliegt. Dieser Nachweis ist nach Prüfung durch die Umweltbundesamt GmbH von dieser anzuerkennen, wenn dieser Nachweis durch die von der Behörde benannten Stelle, die in diesem Mitgliedstaat für die Nachweisführung zuständig ist, anerkannt ist oder
-  - c) wenn Upstream Emissions-Reduktionen aus Projekten stammen, deren zertifizierte Emissionsreduktionen in einem Register entsprechend § 43 des Emissionszertifikategesetzes 2011 – EZG 2011, BGBl. I Nr. 118/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 128/2015, registriert sind;
+  - b) ein Nachweis für Reduktionen aus Upstream Emissionen für das jeweilige Verpflichtungsjahr aus Systemen anderer Mitgliedstaaten der Europäischen Union vorliegt. Dieser Nachweis ist nach Prüfung durch die Umweltbundesamt GmbH von dieser anzuerkennen, wenn dieser Nachweis durch die von der Behörde benannten Stelle, die in diesem Mitgliedstaat für die Nachweisführung zuständig ist, anerkannt ist oder“
+  - „c) wenn Upstream Emissions-Reduktionen aus Projekten stammen, deren zertifizierte Emissionsreduktionen in einem Register entsprechend § 43 des Emissionszertifikategesetzes 2011 – EZG 2011, BGBl. I Nr. 118/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2015, registriert sind; oder gemäß § 47 Umweltförderungsgesetz – UFG, BGBl. I Nr. 185/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2020, registriert sind oder deren Löschung im CDM-Register in Form einer vom CDM-Register ausgestellten Löschungsurkunde nachgewiesen wurde. Die Löschungsurkunde muss zumindest folgende Informationen enthalten:
+    - –aa) Name der betroffenen Minderungsverpflichteten oder des betroffenen Minderungsverpflichteten gemäß § 2 Z 34 iVm § 7
+    - bb) Angabe, dass der Grund für die Löschung die Erzeugung von Upstream Emissions-Reduktionen in Österreich ist;
 - 4. im Land, in dem die entsprechenden Projekte zur Reduktion von Upstream Emissionen durchgeführt werden, diese nicht in Folge von rechtlich bindenden Vorschriften des jeweiligen Landes durchgeführt werden oder wenn Vorschriften, die die Umsetzung betreffen, im betreffenden Land nicht durchgesetzt werden können;
 - 5. für die Anrechnung von Upstream Emissions-Reduktionen ein Anrechnungsantrag gemäß Abs. 5 an die Umweltbundesamt GmbH gerichtet wurde.
 - 6. Die Umweltbundesamt GmbH hat eine Liste der in Österreich anerkannten Systeme und Nachweise für Reduktionen aus Upstream Emissionen aus anderen Mitgliedstaaten zu veröffentlichen.
 (2) Der Antrag für ein in Österreich anzuerkennendes Projekt zur Reduktion von Upstream Emissionen muss den folgenden Bedingungen entsprechen:
-- 1. Der Antrag ist ab 1. Jänner 2019 bis spätestens 1. April 2021 in elektronischer Form an die Umweltbundesamt GmbH zu richten, die zu verwendenden Muster sind von der Umweltbundesamt GmbH zu veröffentlichen.
+- 1. Der Antrag ist ab 1. Jänner 2019 und danach jeweils bis spätestens 1. April des dem Verpflichtungsjahres folgenden Jahres in elektronischer Form an die Umweltbundesamt GmbH zu richten, die zu verwendenden Muster sind von der Umweltbundesamt GmbH zu veröffentlichen.
 - 2. Der Antrag hat folgende Angaben zu enthalten:
   - a) Namen und die Anschrift des Projektträgers;
   - b) Namen und die Anschrift der vom Projektträger beauftragten Validierungsstelle und die Kopie der entsprechende Akkreditierungsurkunde gemäß Abs. 3 Z 4;
   - c) Optional Namen und die Anschrift der vom Projektträger beauftragten Verifizierungsstelle und die Kopie der entsprechende Akkreditierungsurkunde gemäß Abs. 3 Z 4;
   - d) das Startdatum des Projekts, jenes Datum, an dem die ersten Reduktionen von Emissionen aus dem Projekt generiert wurden;
   - e) die geschätzten erwarteten jährlichen Upstream- Emissionsreduktionen in gCO2-Äq;
-  - f) den Zeitraum im Jahr 2020, in dem die angegebenen Reduktionen erzielt werden;
+  - f) den Zeitraum im Verpflichtungsjahr, in dem die angegebenen Reduktionen erzielt werden;
   - g) das Datum, ab dem die ersten Reduktionen von Emissionen aus dem Projekt erreicht werden sollen;
   - h) den der Emissionsquelle am nächsten gelegene Projektort unter Angabe der Koordinaten in Längen- und Breitengraden bis zur vierten Dezimalstelle. Im Falle von Projekten mit räumlich verteilten Standorten der Emissionsreduktionen ist der geographische Mittelpunkt des Projekts zu wählen;
   - i) die jährlichen Baseline-Emissionen vor der Installation von Reduzierungsmaßnahmen und die jährlichen Emissionen nach der Umsetzung der Reduzierungsmaßnahmen in CO2-Äquivalent in g/MJ des produzierten Rohstoffs, sowie eine Beschreibung, wie die Baseline-Emissionen geschätzt wurden;
   - j) die verwendeten Berechnungsverfahren gemäß Abs. 3;
-  - k) bei Projekten in Zusammenhang mit der Erdölförderung:
-    - aa) das Gas-Öl-Verhältnis (GOR) im Durchschnitt vergangener Jahre, insbesondere als Durchschnittswert des Jahres vor dem Startdatum des Projekts und im Berichtsjahr;
-    - bb) den Lagerstättendruck;
-    - cc) die Tiefe;
-    - dd) sowie die Rohölproduktionsrate je Ölquelle;
+(Anm.: lit. k aufgehoben durch BGBl. II Nr. 630/2020)
   - l) eine Projektdokumentation, die eine technische Beschreibung der Projekttätigkeit, des Projektziels, der Systemgrenzen und der Berechnungsverfahren gemäß Abs. 3 umfasst;
   - m) Die Dokumentation aller relevanten Quellen, Senken und Reservoire für Treibhausgasemissionen, die mit dem Projekt in Zusammenhang stehen;
   - n) Die Dokumentation darüber, dass durch die Durchführung des Projekts zusätzliche Einsparungen von Upstream Emissionen möglich sind, die im Vergleich zum wahrscheinlichsten Referenzfall ohne die Durchführung eines derartigen Projektes nicht generiert werden könnten;
@@ -374,7 +374,7 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
   - q) Ein Nachweis, dass in den Ländern, in denen die Projekte zur Reduktion von Upstream Emissionen durchgeführt werden, diese nicht in Folge von rechtlich bindenden Vorschriften des jeweiligen Landes durchgeführt werden, oder wenn Vorschriften, die die Umsetzung betreffen, im betreffenden Land nicht durchgesetzt werden können;
   - r) Einen Validierungsbericht gemäß Abs. 3 Z 4, der eine zusätzliche Emissionsminderung durch die Projekttätigkeit erwarten lässt;
   - s) Optional einen oder mehrere Verifizierungsberichte gemäß Abs. 3 Z 4.
-- 3. Die Bundesministerin für Nachhaltigkeit und Tourismus erteilt nach positiver Prüfung des Antrags durch die Umweltbundesamt GmbH eine schriftliche Zustimmung über die grundsätzliche Anerkennung des beantragten Projekts hinsichtlich der Anrechenbarkeit von Upstream Emissions-Reduktionen auf die Verpflichtungen gemäß § 7 und teilt dabei eine eindeutige nicht wiederverwendbare Nummer für das Projekt mit, mit der das Projekt, das Berechnungsverfahren und die geltend gemachten Treibhausgasreduktionen eindeutig identifiziert werden können. Werden die Voraussetzungen für die grundsätzliche Anerkennung des Projekts gemäß Abs. 1 bis 2 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid abzulehnen.
+- 3. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie erteilt nach positiver Prüfung des Antrags durch die Umweltbundesamt GmbH eine schriftliche Zustimmung über die grundsätzliche Anerkennung des beantragten Projekts hinsichtlich der Anrechenbarkeit von Upstream Emissions-Reduktionen auf die Verpflichtungen gemäß § 7 und teilt dabei eine eindeutige nicht wiederverwendbare Nummer für das Projekt mit, mit der das Projekt, das Berechnungsverfahren und die geltend gemachten Treibhausgasreduktionen eindeutig identifiziert werden können. Werden die Voraussetzungen für die grundsätzliche Anerkennung des Projekts gemäß Abs. 1 bis 2 nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid abzulehnen.
 (3) Upstream Emissions-Reduktionen (UER) im Rahmen eines Projekts, das in Österreich entsprechend eines Antrags gemäß Abs. 2 anerkannt werden soll, müssen nach den folgenden Bestimmungen abgeschätzt, validiert und verifiziert werden:
 - 1. Upstream Emissions-Reduktionen haben nach Grundsätzen und Normen geschätzt zu werden, die in ÖNORM EN ISO 14064, „Treibhausgase“, ÖNORM EN ISO 14065 „Treibhausgase – Anforderungen an Validierungs- und Verifizierungsstellen für Treibhausgase zur Anwendung bei der Akkreditierung oder anderen Formen der Anerkennung“, ausgegeben am 15. Juli 2013 und ISO 14066, „Greenhouse gases — Competence requirements for greenhouse gas validation teams and verification teams“, ausgegeben am 15. April 2011, festgelegt sind.
 - 2. Die Berechnung der Emissionen hat gemäß dem Prinzip der Konservativität zu erfolgen und alle relevanten Quellen, Senken und Reservoire für Treibhausgasemissionen zu berücksichtigen. Die Prüfung der Zusätzlichkeit der Einsparungen von Upstream Emissionen hat gemäß der ÖNORM EN ISO 14064 zu erfolgen.
@@ -384,31 +384,29 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 (4) Die Anrechnung von zertifizierten Emissionsreduktionen gemäß Abs. 1 Z 3c als Upstream Emissions-Reduktionen ist möglich, sofern eine Bestätigung der Umweltbundesamt GmbH vorliegt, dass
 - 1. die zertifizierten Emissionsreduktionen aus Projekten oder Projektteilen im Sinn des § 2 Z 20 stammen und der als Nachweis notwendige Monitoring-Report sich auf das Jahr 2020 bezieht;
 - 2. die erforderlichen Daten an die Umweltbundesamt GmbH übermittelt wurden, die eine eindeutige Identifikation des Projekts und der daraus resultierenden Emissionsreduktionen im Sinn des § 2 Z 20 ermöglichen;
-- 3. die zertifizierten Emissionsreduktionen im Register entsprechend § 43 EZG 2011 durch die Umweltbundesamt GmbH gelöscht wurden;
+- 3. die zertifizierten Emissionsreduktionen in den Registern gemäß § 43 EZG 2011 oder § 47 UFG durch die Umweltbundesamt GmbH gelöscht wurden oder die im CDM-Register gelöschten zertifizierten Emissions-Reduktionen (CER) in Form einer vom CDM-Register ausgestellten Löschungsurkunde nachgewiesen wurden. Die Löschungsurkunde muss zumindest folgende Informationen enthalten:
+  - a) Name der betroffenen Minderungsverpflichteten oder des betroffenen Minderungsverpflichteten gemäß § 2 Z 34 iVm § 7
+  - b) Angabe, dass der Grund für die Löschung die Erzeugung von Upstream Emissions-Reduktionen in Österreich ist;
 - 4. die zertifizierten Emissionsreduktionen aus Projekttätigkeiten nicht durch eine Maßnahme nach Artikel 11a Abs. 9 der Richtlinie 2003/87/EG von der Anrechnung auf einen europäischen Emissionshandel ausgeschlossen sind.
-(5) Ein Antrag hinsichtlich der Anrechnung von Upstream Emissions-Reduktionen auf das Ziel gemäß §7 muss unter Einhaltung der folgenden Bedingungen durch einen Verpflichteten bzw. durch eine Gruppe von Verpflichteten gemäß § 7 oder im Falle der Übertragung der Erfüllung von Verpflichtungen des § 7 auf Dritte gemäß § 7a durch Dritte gestellt werden. Die zu verwendenden Muster sind von der Umweltbundesamt GmbH zu veröffentlichen. Der Antrag ist ab 1. Jänner 2020 bis spätestens 1. August 2021 in elektronischer Form an die Umweltbundesamt GmbH zu richten und hat folgende Angaben zu enthalten:
+(5) Ein Antrag hinsichtlich der Anrechnung von Upstream Emissions-Reduktionen auf das Ziel gemäß § 7 muss unter Einhaltung der folgenden Bedingungen durch einen Verpflichteten bzw. durch eine Gruppe von Verpflichteten gemäß § 7 oder im Falle der Übertragung der Erfüllung von Verpflichtungen des § 7 auf Dritte gemäß § 7a durch Dritte gestellt werden. Die zu verwendenden Muster sind von der Umweltbundesamt GmbH zu veröffentlichen. Der Antrag ist ab 1. Jänner 2020 bis spätestens 15. Oktober des dem Verpflichtungsjahr folgenden Jahres in elektronischer Form an die Umweltbundesamt GmbH zu richten und hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Antragstellers;
-- 2. Namen und die Anschrift der vom Projektträger beauftragten Verifizierungsstelle und die Kopie der entsprechende Akkreditierungsurkunde gemäß § 19b Abs. 3 Z 4;
+- 2. Name und Anschrift der vom Projektträger beauftragten Verifizierungsstelle und die Kopie der entsprechenden Akkreditierungsurkunde gemäß § 19b Abs. 3 Z 4;
 - 3. die Menge der Upstream Emissions- Reduktionen, die auf die Ziele gemäß § 7 angerechnet werden sollen;
 - 4. im Falle eines in Österreich anerkannten Projekts zur Reduktion der Upstream Emissionen die Projektnummer des zugrunde liegenden Projekts gemäß Abs. 2 Z 3 und die entsprechenden Verifizierungsberichte;
 - 5. im Falle eines Nachweises gemäß Abs. 1 Z 3b und c die entsprechenden Unterlagen, die eine nachvollziehbare überprüfbare Dokumentation der Nachweise ermöglichen;
-- 6. eine Erklärung des Antragstellers, dass die anrechenbaren Upstream Emissions-Reduktion nicht bereits in einem anderen Mitgliedstaat der Europäischen Union geltend gemacht wurde oder eine Geltendmachung beabsichtigt wird;
-(6) Die Anträge sind durch die Umweltbundesamt GmbH zu prüfen, wobei im Falle von Unklarheiten und unzureichenden Angaben entsprechende Nachforderungen an die Antragsteller durch die Umweltbundesamt GmbH gestellt werden können. Im Falle eines positiv beurteilten Antrages hat die Umweltbundesamt GmbH die entsprechenden Upstream Emissions-Reduktionen auf die Ziele nach § 7 anzurechnen, den mit einer eindeutigen Nummer versehenen Antrag zu veröffentlichen und die zur Identifikation der angerechneten Upstream Emissions-Reduktionen notwendigen Daten unverzüglich an die für die Anrechnung von Upstream Emissions-Reduktionen zuständige Behörde der anderen Mitgliedstaaten zu senden. Werden die Voraussetzungen für den Antrag nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Nachhaltigkeit und Tourismus abzulehnen.
+- 6. eine Erklärung des Antragstellers, dass die anrechenbaren Upstream Emissions-Reduktionen nicht bereits in einem anderen Mitgliedstaat der Europäischen Union geltend gemacht wurde oder eine Geltendmachung beabsichtigt wird.“
+(6) Die Anträge sind durch die Umweltbundesamt GmbH zu prüfen, wobei im Falle von Unklarheiten und unzureichenden Angaben entsprechende Nachforderungen an die Antragsteller durch die Umweltbundesamt GmbH gestellt werden können. Im Falle eines positiv beurteilten Antrages hat die Umweltbundesamt GmbH die entsprechenden Upstream Emissions-Reduktionen auf die Ziele nach § 7 anzurechnen, den mit einer eindeutigen Nummer versehenen Antrag zu veröffentlichen und die zur Identifikation der angerechneten Upstream Emissions-Reduktionen notwendigen Daten unverzüglich an die für die Anrechnung von Upstream Emissions-Reduktionen zuständige Behörde der anderen Mitgliedstaaten zu senden. Werden die Voraussetzungen für den Antrag nach Prüfung durch die Umweltbundesamt GmbH nicht erfüllt, ist der Antrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie abzulehnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40201656","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40229779","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Berichtspflicht**
 § 20. (1) Berichtspflichtiger ist
 - 1. der Meldepflichtige,
 - 2. der Betrieb, der im laufenden Kalenderjahr Nachhaltigkeitsnachweise ausgestellt oder weitergegeben hat.
-(2) Berichtspflichtige gemäß Abs. 1 Z 1 haben der Bundesministerin für Nachhaltigkeit und Tourismus jährlich einen Bericht vorzulegen, der insbesondere folgende Angaben zu enthalten hat:
-- 1. einen Nachweis über die von ihm erstmals im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten, verwendeten oder gehandelten Mengen aller flüssigen und gasförmigen fossilen Kraftstoffe und Energieträger für den Einsatz im Verkehrsbereich unter Angabe des Ursprungs und des Erwerbsorts gemäß § 2 Z 28 und 30;
-  - a) Der Ursprung gemäß § 2 Z 28 ist zumindest in folgenden Fällen zu melden:
-    - aa) wenn der Meldeverpflichtete eine Person oder Gesellschaft ist, die gemäß Artikel 1 der Verordnung 2964/95/EG zur Schaffung eines Registrierungssystems für Rohöleinfuhren und –lieferungen in der Gemeinschaft, ABl. Nr. L 310 vom 22.12.1995 S. 5, eine Einfuhr von Rohöl aus Drittländern vornimmt oder eine Rohöllieferung aus einem anderen Mitgliedstaat erhält;
-    - bb) wenn der Meldeverpflichtete mit anderen Anbietern von Kraftstoffen eine Vereinbarung über die Weitergabe von Informationen betreffend des Ursprungs der Kraftstoffe geschlossen hat. In allen anderen Fällen bezieht sich die Meldung des Ursprungs darauf, ob der Ursprung des Kraftstoffs in der EU oder nicht in der EU liegt.
-  - b) Bei Meldeverpflichteten, die KMU sind, bezeichnen die Begriffe Ursprung und Erwerbsort entweder die EU oder ein Drittland, unabhängig davon, ob sie Rohöl importieren oder Erdöl und/oder Öl aus bituminösen Mineralien liefern.
-  - c) Ist der Handelsname des verwendeten Rohstoffs nicht in der Liste in Anhang XIV enthalten, so sind bei der Berichtslegung der Handelsnamen und die entsprechenden Daten der Liste im Anhang XIV nach Möglichkeit zu ergänzen.
+(2) Berichtspflichtige gemäß Abs. 1 Z 1 haben der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich einen Bericht vorzulegen, der insbesondere folgende Angaben zu enthalten hat:
+- 1. einen Nachweis über die von ihm erstmals im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten, verwendeten oder gehandelten Mengen aller flüssigen und gasförmigen fossilen Kraftstoffe und Energieträger für den Einsatz im Verkehrsbereich unter Angabe des Ursprungs und des Erwerbsorts;
+(Anm.: lit. a bis c aufgehoben durch BGBl. II Nr. 630/2020)
 - 2. einen Nachweis über die von ihm erstmals im Bundesgebiet in den verbrauchsteuerrechtlichen freien Verkehr gebrachten oder verwendeten Mengen aller flüssigen und gasförmigen Biokraftstoffe unter Angabe des Ursprungs und des Erwerbsorts, untergliedert nach:
   - a) den Mengen, welche den Anforderungen gemäß § 12 genügen sowie den Mengen, welche den Anforderungen gemäß § 12 nicht genügen
   - b) den Mengen, die aus den Ausgangsstoffen in Anhang XII Teil B und Anhang XIII angeführten Rohstoffen hergestellt wurden. Werden unterschiedliche Rohstoffe verwendet, so geben die Meldepflichtigen die Menge des Endprodukts für jeden Einsatzstoff an, die im Berichtsjahr in den entsprechenden Verarbeitungsanlagen produziert wurde.
@@ -424,12 +422,12 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
   - e) die jährlichen Baseline-Emissionen vor der Installation von Reduzierungsmaßnahmen und die jährlichen Emissionen nach der Umsetzung der Reduzierungsmaßnahmen in CO2-Äquivalent in g/MJ des produzierten Rohstoffs;
   - f) die nicht wiederverwendbare Nummer des Zertifikats, mit der das System und die geltend gemachten Treibhausgasreduktionen eindeutig identifiziert werden;
   - g) die nicht wiederverwendbare Nummer, mit der das Berechnungsverfahren und das entsprechende System eindeutig identifiziert werden;
-  - h) bei Projekten in Zusammenhang mit der Erdölförderung das Gas-Öl-Verhältnis (GOR) im Durchschnitt vergangener Jahre und im Berichtsjahr, den Lagerstättendruck, die Tiefe sowie die Rohölproduktionsrate je Ölquelle.
+(Anm.: lit. h aufgehoben durch BGBl. II Nr. 630/2020)
 (3) Wird die Erfüllung einer Verpflichtung gemäß § 7a auf Dritte übertragen, so haben
 - 1. die Dritten auf Grund ihrer vertraglichen Verpflichtung die erforderlichen Nachweise gemäß Abs. 2 zu den von ihnen in Verkehr gebrachte Menge der unterschiedlichen Kraftstoffe und Energieträger zu übermitteln;
 - 2. die Verpflichteten Angaben über die vertraglich übernommene Erfüllung der Verpflichtungen durch Dritte mitzuteilen;
-(4) Die jeweiligen Nachweise gemäß Abs. 2 haben für den Zeitraum eines Kalenderjahres beginnend mit 1. Jänner 2013 spätestens am 1. Mai des darauf folgenden Jahres bei der Bundesministerin für Nachhaltigkeit und Tourismus in elektronischer Form einzulangen.
-(5) Berichtspflichtige gemäß Abs. 1 haben der Bundesministerin für Nachhaltigkeit und Tourismus für den Zeitraum eines Quartals spätestens am Monatsletzten des darauf folgenden Monats eine tabellarische Auflistung der einzelnen ausgestellten, in Verkehr gebrachten oder gehandelten Nachhaltigkeitsnachweise und der darin enthaltenen Daten in elNa zu übermitteln.
+(4) Die jeweiligen Nachweise gemäß Abs. 2 mit Ausnahme der Nachweise betreffend die Zielerreichung gemäß § 7 haben für den Zeitraum eines Kalenderjahres beginnend mit 1. Jänner 2013 spätestens am 1. Mai des darauf folgenden Jahres bei der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in elektronischer Form einzulangen. Die jeweiligen Nachweise gemäß Abs. 2 betreffend die Zielerreichung gemäß § 7 haben bis spätestens 15. November des dem Zieljahr folgenden Jahres bei der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in elektronischer Form einzulangen.
+(5) Berichtspflichtige gemäß Abs. 1 haben der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für den Zeitraum eines Quartals spätestens am Monatsletzten des darauf folgenden Monats eine tabellarische Auflistung der einzelnen ausgestellten, in Verkehr gebrachten oder gehandelten Nachhaltigkeitsnachweise und der darin enthaltenen Daten in elNa zu übermitteln.
 (6) Die Daten für alle Berichtspflichten sind in elNa oder durch von der Umweltbundesamt GmbH veröffentlichte Muster in elektronischer Form an die Umweltbundesamt GmbH zu übermitteln.
 
 ## § 21
@@ -446,14 +444,16 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 - 7. Prüfung des Antrags auf Reduktion der Verpflichtung nach § 6.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40201658","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40229780","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Ausgleichsbetrag**
-§ 22. (1) Kommt ein Verpflichteter seinen Verpflichtungen nach §§ 5, 6 oder 7 nicht nach, wird für die nach dem Energiegehalt berechnete Fehlmenge ein Ausgleichsbetrag per Bescheid durch die Bundesministerin für Nachhaltigkeit und Tourismus festgesetzt.
-- 1. In den Fällen der Nichterreichung des Ziels gemäß §§ 5 und 6 beträgt die Höhe des Ausgleichsbetrages für den nach § 5 zu substituierenden Anteil von fossilem Ottokraftstoff 43 Euro pro Gigajoule und für den zu substituierenden Anteil von fossilem Dieselkraftstoff 19 Euro pro Gigajoule.
-- 2. In den Fällen der Nichterreichung des Ziels gemäß § 7 beträgt die Höhe des Ausgleichsbetrages 15 Euro pro Tonne CO2 Äquivalent. Der Ausgleichsbetrag wird unter der Annahme berechnet, dass die Treibhausgasminderung der Fehlmenge pro Energieeinheit so hoch gewesen wäre wie die durchschnittliche Treibhausgasminderung pro Energieeinheit aller Biokraftstoffe, die im Vorvorjahr in Österreich zur Erfüllung der Verpflichtungen nach § 5 zum Tragen gekommen sind.
+§ 22. (1) Kommt ein Verpflichteter seinen Verpflichtungen nach §§ 5, 6 oder 7 nicht nach, wird für die nach dem Energiegehalt und/oder der Treibhausgasintensität der Kraftstoffe oder Energieträger berechnete Fehlmenge ein Ausgleichsbetrag per Bescheid durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festgesetzt.(Anm. 1)
 (2) Soweit im Falle der Verpflichtungen gemäß §§ 5, 6 und 7 Dritte ihre vertraglich übernomme Erfüllung von Verpflichtungen nicht leisten, wird der Ausgleichsbetrag gegenüber dem Verpflichteten mit Bescheid festgelegt.
-(3) Soweit der Verpflichtete die nach § 7a erforderlichen Angaben nicht oder nicht ordnungsgemäß mitgeteilt hat, wird entsprechend der vom Verpflichteten im vorangegangenen Kalenderjahr in Verkehr gebrachten Mengen an Kraftstoffen die für die Zielsetzungen im Verpflichtungsjahr ausschlaggebende Menge geschätzt und als Basis für die Berechnung der Höhe ders Ausgleichsbetrages per Bescheid festgelegt. Die Schätzung unterbleibt, soweit der Verpflichtete im Rahmen der Anhörung zum Festsetzungsbescheid die Mitteilung nachholt.
+(3) Soweit der Verpflichtete oder die Verpflichtete die nach § 20 erforderlichen Angaben nicht oder nicht ordnungsgemäß mitgeteilt hat, wird entsprechend der vom Verpflichteten oder der Verpflichteten im vorangegangenen Kalenderjahr in Verkehr gebrachten Mengen an Kraftstoffen die für die Zielsetzungen im Verpflichtungsjahr ausschlaggebende Menge geschätzt und als Basis für die Berechnung der Höhe des Ausgleichsbetrages per Bescheid festgelegt. Die Schätzung unterbleibt, soweit der Verpflichtete im Rahmen der Anhörung zum Festsetzungsbescheid die Mitteilung nachholt.
+(________________________
+Anm. 1: Z 34 der Novelle BGBl. II Nr. 630/2020 lautet: „§ 22 Abs. 1 lautet: …“. Laut zuständigem Bundesministerium hätten die Ziffern 1 und 2 nicht entfallen sollen, diese lauten:
+„1. In den Fällen der Nichterreichung des Ziels gemäß §§ 5 und 6 beträgt die Höhe des Ausgleichsbetrages für den nach § 5 zu substituierenden Anteil von fossilem Ottokraftstoff 43 Euro pro Gigajoule und für den zu substituierenden Anteil von fossilem Dieselkraftstoff 19 Euro pro Gigajoule.
+2. In den Fällen der Nichterreichung des Ziels gemäß § 7 beträgt die Höhe des Ausgleichsbetrages 15 Euro pro Tonne CO2 Äquivalent. Der Ausgleichsbetrag wird unter der Annahme berechnet, dass die Treibhausgasminderung der Fehlmenge pro Energieeinheit so hoch gewesen wäre wie die durchschnittliche Treibhausgasminderung pro Energieeinheit aller Biokraftstoffe, die im Vorvorjahr in Österreich zur Erfüllung der Verpflichtungen nach § 5 zum Tragen gekommen sind.“)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40229781","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
@@ -466,7 +466,7 @@ Für die Abschätzung der jährlichen zurückgelegten Strecke der Elektrofahrzeu
 (5) § 2 Z 5 und 28, § 3 Abs. 1 Z 3, 4, 6, 8, 10 bis12, § 6 Abs. 2 und 4, § 7Abs. 1, § 7a Abs. 6 und 7, § 8 Abs. 3 bis 7, § 11 Abs. 4, § 18 Abs. 1, § 19b Abs. 1 Einleitungsteil und Z 1 und 2, Z 3 lit. b) und lit. c), Abs. 2 Z 1, Abs. 2 Z 2 lit. f, Abs. 2 Z 3, Abs. 4 Z 3, Abs. 5 und 6, § 20 Abs. 2 Einleitungsteil, Abs. 2 Z 1, Abs. 4 und 5, § 22 Abs. 1 und 3, und § 24 Z 7 Anhang II Abs. 3, Anhang III Abs. 1 bis 3, Anhang IV samt Überschrift, Tabelle und Abs. 1, Anhang VI inkl. Überschrift, Tabelle, Abs. 1 lit. a bis c (Anm.: offensichtlich Z 1 bis 3 gemeint), Anhang VIII inkl. Überschrift und Tabelle und Fußnoten 1-2, Anhang VIIIa inkl. Überschrift, Tabelle, Fussnote 1 bis 2, Anhang VIIIb inkl. Überschrift, Tabelle, Fußnote 11, Anhang VIIIc inkl. Überschriften und Unterüberschriften, Fußnote 12 bis 21, Anhang IX Tabelle, Anhang X, C. Methodologie Z 1 und Z 14 jeweils in der Fassung der Verordnung BGBl. II Nr. 630/2020 treten mit 1. Jänner 2021 in Kraft; zugleich treten § 2 Z 29 und 30, § 19b Abs. 2 Z 2 lit.k, § 20 Abs. 2 Z 1 lit. a bis c und Z 7 lit. h und Anhang XIV außer Kraft
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40229807","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40229782","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Umsetzung von Unionsrecht**
 § 24. Mit dieser Verordnung werden
@@ -522,7 +522,7 @@ umgesetzt.
 (5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, angegeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40201662","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40229783","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang II**
 **Umweltbezogene Spezifikationen für handelsübliche Kraftstoffe zur Verwendung in Fahrzeugen mit Fremdzündungsmotor**
@@ -552,12 +552,12 @@ Typ: Ottokraftstoff
 | Bleigehalt | g/l | – | 0,005 |
 (1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, genannten Verfahren. Es können gegebenenfalls die Analysemethoden verwenden, die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, ersetzenden Normen genannt sind, wenn diese nachweislich mindestens den gleichen Genauigkeitsgrad wie die ersetzten Analysemethoden aufweisen.
 (2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4249 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R= Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ÖNORM EN ISO 4259 vom 1. April 2007 beschriebenen Kriterien ausgewertet.
-(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, in Verkehr gebracht werden.
+(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. September 2020, in Verkehr gebracht werden.
 (4) Die Sommerperiode beginnt spätestens am 1. Mai und endet nicht vor dem 30. September.
 (5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. Juli 2017, angegeben.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40201663","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40229784","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang III**
 **Umweltbezogene Spezifikationen für handelsübliche Kraftstoffe zur Verwendung in Fahrzeugen mit Kompressionszündungsmotor**
@@ -571,21 +571,23 @@ Typ: Ottokraftstoff
 | Polyzyklische aromatische Kohlenwasserstoffe | % m/m | – | 8,0 |
 | Schwefelgehalt | mg/kg | – | 10,0 |
 | FAME-Gehalt – EN 14078 | % v/v | – | 7,0 (3) |
-(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 15. Juli 2017 genannten Verfahren.
-(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
-(3) FAME erfüllt die Anforderungen der ÖNORM 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014.
+(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. August 2019 genannten Verfahren.“
+(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Präzision von Messverfahren und Ergebnissen, Teil 1: Bestimmung der Präzisionsdaten von Prüfverfahren vom 1. April 2020 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
+(3) FAME erfüllt die Anforderungen der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ vom 15. Juli 2019.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40201664","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40229785","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang IV**
-**Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012**
+**Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019**
 | Eigenschaft 1 | Einheit | Grenzwerte |
 | Minimum | Maximum |
 | Klopffestigkeit, MOZ (MOZ: Motor-Octanzahl) | 89,0 |
-| Gesamtgehalt an Dienen (einschließlich 1,3-Butadien) | Mol % | 0,5 |
-| Schwefelwasserstoff | Nicht nachweisbar |
-| Gesamtschwefelgehalt (nach Odorierung) | mg/kg | 50 |
+| Gesamtgehalt an Dienen | % (m/m) | 0,5 |
+| 1,3-Butadien | % (m/m) | 0,10 |
+| Propangehalt bis 30. April 2022 ab 01. Mai 2022 | % (m/m) | 20 30 |
+| Schwefelwasserstoff | % (m/m) | Nicht nachweisbar |
+| Gesamtschwefelgehalt (nach Odorierung) | mg/kg | 30 |
 | Korrosionswirkung auf Kupfer (1 h bei 40°C) | Korrosionsgrad | Klasse 1 |
 | Abdampfrückstand | mg/kg | 60 |
 | Dampfdruck, Manometerdampfdruck, bei 40°C | kPa | 1 550 |
@@ -596,8 +598,8 @@ Typ: Ottokraftstoff
 | – für Klasse D | +10 |
 | – für Klasse E | +20 |
 | Wassergehalt | Bestanden |
-| Geruch | Unangenehm und spezifisch bei 20% UEG |
-(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012, genannten Verfahren.
+| Geruch | Unangenehm und spezifisch bei 20% der unteren Entflammbarkeitsgrenze |
+(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019, genannten Verfahren.
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40201665","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
@@ -613,10 +615,10 @@ Typ: Ottokraftstoff
 (2) Bei 1,01325 bar und 0°C.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40201666","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 6","id":"NOR40229786","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VI**
-**Spezifikation für Fettsäuremethylester gemäß der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ vom 1. April 2014**
+**Spezifikation für Fettsäuremethylester gemäß der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ vom 15. Juli 2019**
 | Eigenschaft1 | Einheit | Grenzwerte |
 | min. | max. |
 | Fettsäure-Methyl-Ester-Gehalt | % (m/m) | 96,5 | – |
@@ -636,18 +638,17 @@ Typ: Ottokraftstoff
 | Triglycerid-Gehalt | % (m/m) | – | 0,20 |
 | Gehalt an freiem Glycerin | % (m/m) | – | 0,02 |
 | Gehalt an Gesamt-Glycerin | % (m/m) | – | 0,25 |
-| Wassergehalt | mg/kg | – | 500 |
-| Gesamtverschmutzungd | mg/kg | – | 24 |
+| Wassergehalt | % (m/m) | – | 0,05 |
+| Gesamtverschmutzungc | mg/kg | – | 24 |
 | Asche-Gehalt (Sulfat-Asche) | % (m/m) | – | 0,02 |
 | Schwefel-Gehalt | mg/kg | – | 10,0 |
 | Gehalt an Alkali-Metallen (Na+K) | mg/kg | – | 5,0 |
 | Gehalt an Erdalkali-Metallen (Ca+Mg) | mg/kg | – | 5,0 |
 | Phosphor-Gehalt | mg/kg | - | 4,0 |
-(1) Die Prüfverfahren sind die in ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 1. April 2014 genannten Verfahren.
-- a) Die Dichte kann im Temperaturbereich von 20 °C bis 60 °C gemessen werden. Dabei ist eine Temperaturkorrektur mit der in Anhang C der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 1. April 2014, angegebenen Gleichung durchzuführen.
-- b) Falls der CFPP 20°C oder weniger beträgt, muss die Viskosität bei 20°C gemessen werden und darf nicht 48 mm2/s überschreiten. In diesem Fall ist ÖNORM EN ISO 3104 „Mineralölerzeugnisse – Durchsichtige und undurchsichtige Flüssigkeiten – Bestimmung der kinematischen Viskosität und Berechnung der dynamischen Viskosität“ vom 1. Mai 1997 wegen des nicht-Newton’schen Verhaltens in einem zwei-Phasen-System nur ohne die zugehörigen Präzisionswerte anwendbar.
-- c) Siehe auch 5.5.3. der ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 1. April 2014.
-- d) Zur Bestimmung der Gesamtverschmutzung ist die ÖNORM EN 12662 „Flüssige Mineralölerzeugnisse – Bestimmung der Verschmutzung in Mitteldestillaten“ausgegeben am 1. August 2008 heranzuziehen.
+(1) Die Prüfverfahren sind die in ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 15. Juli 2019, genannten Verfahren.
+- 1. Die Dichte kann im Temperaturbereich von 20°C bis 60°C gemessen werden. Dabei ist eine Temperaturkorrektur mit der in Anhang C der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 15. Juli 2019, angegebenen Gleichung durchzuführen.
+- 2. Falls der CFPP 20°C oder weniger beträgt, muss die Viskosität bei 20°C gemessen werden und darf nicht 48 mm2/s überschreiten. In diesem Fall ist ÖNORM EN ISO 3104 „Mineralölerzeugnisse – Durchsichtige und undurchsichtige Flüssigkeiten – Bestimmung der kinematischen Viskosität und Berechnung der dynamischen Viskosität“ vom 1. September 1999 wegen des nicht-Newton’schen Verhaltens in einem zwei-Phasen-System nur ohne die zugehörigen Präzisionswerte anwendbar.
+- 3. Zur Bestimmung der Gesamtverschmutzung ist die ÖNORM EN 12662 „Flüssige Mineralölerzeugnisse – Bestimmung der Verschmutzung in Mitteldestillaten“ ausgegeben am 1. August 2008 heranzuziehen.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40201667","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
@@ -678,7 +679,7 @@ Typ: Ottokraftstoff
 Die Spezifikationen werden nach Vorliegen einer europäischen Standardisierung angepasst bzw. ergänzt.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40229787","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
+<!-- {"label":"Anl. 8","id":"NOR40229798","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIII**
 **Kraftstoffspezifikationen für Superethanol E 85 gemäß ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ vom 1. Mai 2014**
@@ -705,7 +706,7 @@ ________________________
 1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR40229788","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
+<!-- {"label":"Anl. 8a","id":"NOR40229799","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIa**
 **Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016;**
@@ -738,7 +739,7 @@ ___________________________
 (Anm.: Fußnote 5 aufgehoben durch BGBl. II Nr. 630/2020)
 
 ## Anl. 8b
-<!-- {"label":"Anl. 8b","id":"NOR40229789","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
+<!-- {"label":"Anl. 8b","id":"NOR40229800","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIb**
 **Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 1. Jänner 2017**
@@ -773,7 +774,7 @@ __________________________
 11 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
 ## Anl. 8c
-<!-- {"label":"Anl. 8c","id":"NOR40229790","since":"2020-12-31","amended_by":"BGBl. II Nr. 630/2020"} -->
+<!-- {"label":"Anl. 8c","id":"NOR40229801","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang VIIIc**
 **Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) ― Anforderungen und Prüfverfahren“ vom 1. März 2016**
@@ -826,7 +827,7 @@ _________________________
 21 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40201669","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 9","id":"NOR40229791","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang IX**
 **Energiegehalt von Kraftstoffen gemäß der Richtlinie 2009/28/EG**
@@ -835,7 +836,7 @@ _________________________
 | Bioethanol (aus Biomasse hergestelltes Ethanol) | 27 | 21 | 0,778 | kg/l |
 | Bio-ETBE (auf der Grundlage von Bioethanol hergestellter Ethyl-Tertiär-Butylether) | 36 (davon 37% aus erneuerbaren Quellen) | 27 (davon 37% aus erneuerbaren Quellen) | 0,750 | kg/l |
 | Biomethanol (aus Biomasse hergestelltes Methanol zur Verwendung als Biokraftstoff) | 20 | 16 | 0,800 | kg/l |
-| Bio-MTBE (auf der Grundlage von Bioethanol hergestellter Methyl-Tertiär-Butylether) | 35 (davon 22% aus erneuerbaren Quellen) | 26 (davon 22% aus erneuerbaren Quellen) | 0,743 | kg/l |
+| Bio-MTBE (auf der Grundlage von Biomethanol hergestellter Methyl-Tertiär-Butylether) | 35 (davon 22% aus erneuerbaren Quellen) | 26 (davon 22% aus erneuerbaren Quellen) | 0,743 | kg/l |
 | Bio-DME (aus Biomasse hergestellter Dimethylether zur Verwendung als Biokraftstoff) | 28 | 19 | 0,679 | kg/l |
 | Bio-TAEE (auf der Grundlage von Bioethanol hergestellter Tertiär-Amyl-Ethyl-Ether) | 38 (davon 29% aus erneuerbaren Quellen) | 29 (davon 29% aus erneuerbaren Quellen) | 0,763 | kg/l |
 | Biobutanol (aus Biomasse hergestelltes Butanol zur Verwendung als Biokraftstoff) | 33 | 27 | 0,818 | kg/l |
@@ -847,11 +848,11 @@ _________________________
 | Ottokraftstoff | 43 | 32 | 0,744 | kg/l |
 | Dieselkraftstoff | 43 | 36 | 0,837 | kg/l |
 | CNG(a) (Erdgas, Biomethan) | 49,2 | – | 0,728 | kg/m3 |
-| LNG (Erdgas; Biomethan) | 22 | – | 0,430 | kg/l |
+| LNG (Erdgas; Biomethan) | – | 22 | 0,430 | kg/l |
 (a) Einheit „kg/m3“: bei Normbedingungen p=1,013 bar; T= 273,15 K
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40201670","since":"2018-05-01","amended_by":"BGBl. II Nr. 86/2018"} -->
+<!-- {"label":"Anl. 10","id":"NOR40229792","since":"2021-01-01","amended_by":"BGBl. II Nr. 630/2020"} -->
 
 **Anhang X**
 Regeln für die Berechnung des Beitrags von Biokraftstoffen und des entsprechenden Vergleichswerts für fossile Brennstoffe zum Treibhauseffekt
@@ -1238,630 +1239,3 @@ Fortschrittliche Biokraftstoffe gemäß Anhang IX Teil A der Richtlinie (EU) 201
 Rohstoffe für Biokraftstoffe gemäß Anhang IX Teil B der Richtlinie (EU) 2015/1513
   - a) gebrauchtes Speiseöl;
   - b) tierische Fette, derKategorien 1 und 2 der Verordnung 1069/2009/EG.
-
-## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40201683","since":"2018-05-01"} -->
-
-**Anhang XIV**
-Handelsnahme des Rohstoffs
-| Land | Handelsname des Rohstoffs | API | Schwefel (% Massenanteil) |
-| Abu Dhabi | Al Bunduq | 38,5 | 1,1 |
-| Abu Dhabi | Mubarraz | 38,1 | 0,9 |
-| Abu Dhabi | Murban | 40,5 | 0,8 |
-| Abu Dhabi | Zakum (Lower Zakum/Abu Dhabi Marine) | 40,6 | 1 |
-| Abu Dhabi | Umm Shaif (Abu Dhabi Marine) | 37,4 | 1,5 |
-| Abu Dhabi | Arzanah | 44 | 0 |
-| Abu Dhabi | Abu Al Bu Khoosh | 31,6 | 2 |
-| Abu Dhabi | Murban Bottoms | 21,4 | NICHT VERFÜGBAR (N.V.) |
-| Abu Dhabi | Top Murban | 21 | N.V. |
-| Abu Dhabi | Upper Zakum | 34,4 | 1,7 |
-| Algerien | Arzew | 44,3 | 0,1 |
-| Algerien | Hassi Messaoud | 42,8 | 0,2 |
-| Algerien | Zarzaitine | 43 | 0,1 |
-| Algerien | Algerian | 44 | 0,1 |
-| Algerien | Skikda | 44,3 | 0,1 |
-| Algerien | Saharan Blend | 45,5 | 0,1 |
-| Algerien | Hassi Ramal | 60 | 0,1 |
-| Algerien | Algerian Condensate | 64,5 | N.V. |
-| Algerien | Algerian Mix | 45,6 | 0,2 |
-| Algerien | Algerian Condensate (Arzew) | 65,8 | 0 |
-| Algerien | Algerian Condensate (Bejaia) | 65,0 | 0 |
-| Algerien | Top Algerian | 24,6 | N.V. |
-| Angola | Cabinda | 31,7 | 0,2 |
-| Angola | Takula | 33,7 | 0,1 |
-| Angola | Soyo Blend | 33,7 | 0,2 |
-| Angola | Mandji | 29,5 | 1,3 |
-| Angola | Malongo (West) | 26 | N.V. |
-| Angola | Cavala-1 | 42,3 | N.V. |
-| Angola | Sulele (South-1) | 38,7 | N.V. |
-| Angola | Palanca | 40 | 0,14 |
-| Angola | Malongo (North) | 30 | N.V. |
-| Angola | Malongo (South) | 25 | N.V. |
-| Angola | Nemba | 38,5 | 0 |
-| Angola | Girassol | 31,3 | N.V. |
-| Angola | Kuito | 20 | N.V. |
-| Angola | Hungo | 28,8 | N.V. |
-| Angola | Kissinje | 30,5 | 0,37 |
-| Angola | Dalia | 23,6 | 1,48 |
-| Angola | Gimboa | 23,7 | 0,65 |
-| Angola | Mondo | 28,8 | 0,44 |
-| Angola | Plutonio | 33,2 | 0,036 |
-| Angola | Saxi Batuque Blend | 33,2 | 0,36 |
-| Angola | Xikomba | 34,4 | 0,41 |
-| Argentinien | Tierra del Fuego | 42,4 | N.V. |
-| Argentinien | Santa Cruz | 26,9 | N.V. |
-| Argentinien | Escalante | 24 | 0,2 |
-| Argentinien | Canadon Seco | 27 | 0,2 |
-| Argentinien | Hidra | 51,7 | 0,05 |
-| Argentinien | Medanito | 34,93 | 0,48 |
-| Armenien | Armenian Miscellaneous | N.V. | N.V. |
-| Australien | Jabiru | 42,3 | 0,03 |
-| Australien | Kooroopa (Jurassic) | 42 | N.V. |
-| Australien | Talgeberry (Jurassic) | 43 | N.V. |
-| Australien | Talgeberry (Up Cretaceous) | 51 | N.V. |
-| Australien | Woodside Condensate | 51,8 | N.V. |
-| Australien | Saladin-3 (Top Barrow) | 49 | N.V. |
-| Australien | Harriet | 38 | N.V. |
-| Australien | Skua-3 (Challis Field) | 43 | N.V. |
-| Australien | Barrow Island | 36,8 | 0,1 |
-| Australien | Northwest Shelf Condensate | 53,1 | 0 |
-| Australien | Jackson Blend | 41,9 | 0 |
-| Australien | Cooper Basin | 45,2 | 0,02 |
-| Australien | Griffin | 55 | 0,03 |
-| Australien | Buffalo Crude | 53 | N.V. |
-| Australien | Cossack | 48,2 | 0,04 |
-| Australien | Elang | 56,2 | N.V. |
-| Australien | Enfield | 21,7 | 0,13 |
-| Australien | Gippsland (Bass Strait) | 45,4 | 0,1 |
-| Aserbaidschan | Azeri Light | 34,8 | 0,15 |
-| Bahrain | Bahrain Miscellaneous | N.V. | N.V. |
-| Belarus | Belarus Miscellaneous | N.V. | N.V. |
-| Benin | Seme | 22,6 | 0,5 |
-| Benin | Benin Miscellaneous | N.V. | N.V. |
-| Belize | Belize Light Crude | 40 | N.V. |
-| Belize | Belize Miscellaneous | N.V. | N.V. |
-| Bolivien | Bolivian Condensate | 58,8 | 0,1 |
-| Brasilien | Garoupa | 30,5 | 0,1 |
-| Brasilien | Sergipano | 25,1 | 0,4 |
-| Brasilien | Campos Basin | 20 | N.V. |
-| Brasilien | Urucu (Upper Amazon) | 42 | N.V. |
-| Brasilien | Marlim | 20 | N.V. |
-| Brasilien | Brazil Polvo | 19,6 | 1,14 |
-| Brasilien | Roncador | 28,3 | 0,58 |
-| Brasilien | Roncador Heavy | 18 | N.V. |
-| Brasilien | Albacora East | 19,8 | 0,52 |
-| Brunei | Seria Light | 36,2 | 0,1 |
-| Brunei | Champion | 24,4 | 0,1 |
-| Brunei | Champion Condensate | 65 | 0,1 |
-| Brunei | Brunei LS Blend | 32 | 0,1 |
-| Brunei | Brunei Condensate | 65 | N.V. |
-| Brunei | Champion Export | 23,9 | 0,12 |
-| Kamerun | Kole Marine Blend | 34,9 | 0,3 |
-| Kamerun | Lokele | 21,5 | 0,5 |
-| Kamerun | Moudi Light | 40 | N.V. |
-| Kamerun | Moudi Heavy | 21,3 | N.V. |
-| Kamerun | Ebome | 32,1 | 0,35 |
-| Kamerun | Cameroon Miscellaneous | N.V. | N.V. |
-| Kanada | Peace River Light | 41 | N.V. |
-| Kanada | Peace River Medium | 33 | N.V. |
-| Kanada | Peace River Heavy | 23 | N.V. |
-| Kanada | Manyberries | 36,5 | N.V. |
-| Kanada | Rainbow Light and Medium | 40,7 | N.V. |
-| Kanada | Pembina | 33 | N.V. |
-| Kanada | Bells Hill Lake | 32 | N.V. |
-| Kanada | Fosterton Condensate | 63 | N.V. |
-| Kanada | Rangeland Condensate | 67,3 | N.V. |
-| Kanada | Redwater | 35 | N.V. |
-| Kanada | Lloydminster | 20,7 | 2,8 |
-| Kanada | Wainwright-Kinsella | 23,1 | 2,3 |
-| Kanada | Bow River Heavy | 26,7 | 2,4 |
-| Kanada | Fosterton | 21,4 | 3 |
-| Kanada | Smiley-Coleville | 22,5 | 2,2 |
-| Kanada | Midale | 29 | 2,4 |
-| Kanada | Milk River Pipeline | 36 | 1,4 |
-| Kanada | Ipl-Mix Sweet | 40 | 0,2 |
-| Kanada | Ipl-Mix Sour | 38 | 0,5 |
-| Kanada | Ipl Condensate | 55 | 0,3 |
-| Kanada | Aurora Light | 39,5 | 0,4 |
-| Kanada | Aurora Condensate | 65 | 0,3 |
-| Kanada | Reagan Field | 35 | 0,2 |
-| Kanada | Synthetic Canada | 30,3 | 1,7 |
-| Kanada | Cold Lake | 13,2 | 4,1 |
-| Kanada | Cold Lake Blend | 26,9 | 3 |
-| Kanada | Canadian Federated | 39,4 | 0,3 |
-| Kanada | Chauvin | 22 | 2,7 |
-| Kanada | Gcos | 23 | N.V. |
-| Kanada | Gulf Alberta L M | 35,1 | 1 |
-| Kanada | Light Sour Blend | 35 | 1,2 |
-| Kanada | Lloyd Blend | 22 | 2,8 |
-| Kanada | Peace River Condensate | 54,9 | N.V. |
-| Kanada | Sarnium Condensate | 57,7 | N.V. |
-| Kanada | Saskatchewan Light | 32,9 | N.V. |
-| Kanada | Sweet Mixed Blend | 38 | 0,5 |
-| Kanada | Syncrude | 32 | 0,1 |
-| Kanada | Rangeland — South L M | 39,5 | 0,5 |
-| Kanada | Northblend Nevis | 34 | N.V. |
-| Kanada | Canadian Common Condensate | 55 | N.V. |
-| Kanada | Canadian Common | 39 | 0,3 |
-| Kanada | Waterton Condensate | 65,1 | N.V. |
-| Kanada | Panuke Condensate | 56 | N.V. |
-| Kanada | Federated Light and Medium | 39,7 | 2 |
-| Kanada | Wabasca | 23 | N.V. |
-| Kanada | Hibernia | 37,3 | 0,37 |
-| Kanada | BC Light | 40 | N.V. |
-| Kanada | Boundary | 39 | N.V. |
-| Kanada | Albian Heavy | 21 | N.V. |
-| Kanada | Koch Alberta | 34 | N.V. |
-| Kanada | Terra Nova | 32,3 | N.V. |
-| Kanada | Echo Blend | 20,6 | 3,15 |
-| Kanada | Western Canadian Blend | 19,8 | 3 |
-| Kanada | Western Canadian Select | 20,5 | 3,33 |
-| Kanada | White Rose | 31,0 | 0,31 |
-| Kanada | Access | 22 | N.V. |
-| Kanada | Premium Albian Synthetic Heavy | 20,9 | N.V. |
-| Kanada | Albian Residuum Blend (ARB) | 20,03 | 2,62 |
-| Kanada | Christina Lake | 20,5 | 3 |
-| Kanada | CNRL | 34 | N.V. |
-| Kanada | Husky Synthetic Blend | 31,91 | 0,11 |
-| Kanada | Premium Albian Synthetic (PAS) | 35,5 | 0,04 |
-| Kanada | Seal Heavy (SH) | 19,89 | 4,54 |
-| Kanada | Suncor Synthetic A (OSA) | 33,61 | 0,178 |
-| Kanada | Suncor Synthetic H (OSH) | 19,53 | 3,079 |
-| Kanada | Peace Sour | 33 | N.V. |
-| Kanada | Western Canadian Resid | 20,7 | N.V. |
-| Kanada | Christina Dilbit Blend | 21,0 | N.V. |
-| Kanada | Christina Lake Dilbit | 38,08 | 3,80 |
-| Tschad | Doba Blend (Early Production) | 24,8 | 0,14 |
-| Tschad | Doba Blend (Later Production) | 20,8 | 0,17 |
-| Chile | Chile Miscellaneous | N.V. | N.V. |
-| China | Taching (Daqing) | 33 | 0,1 |
-| China | Shengli | 24,2 | 1 |
-| China | Beibu | N.V. | N.V. |
-| China | Chengbei | 17 | N.V. |
-| China | Lufeng | 34,4 | N.V. |
-| China | Xijiang | 28 | N.V. |
-| China | Wei Zhou | 39,9 | N.V. |
-| China | Liu Hua | 21 | N.V. |
-| China | Boz Hong | 17 | 0,282 |
-| China | Peng Lai | 21,8 | 0,29 |
-| China | Xi Xiang | 32,18 | 0,09 |
-| Kolumbien | Onto | 35,3 | 0,5 |
-| Kolumbien | Putamayo | 35 | 0,5 |
-| Kolumbien | Rio Zulia | 40,4 | 0,3 |
-| Kolumbien | Orito | 34,9 | 0,5 |
-| Kolumbien | Cano-Limon | 30,8 | 0,5 |
-| Kolumbien | Lasmo | 30 | N.V. |
-| Kolumbien | Cano Duya-1 | 28 | N.V. |
-| Kolumbien | Corocora-1 | 31,6 | N.V. |
-| Kolumbien | Suria Sur-1 | 32 | N.V. |
-| Kolumbien | Tunane-1 | 29 | N.V. |
-| Kolumbien | Casanare | 23 | N.V. |
-| Kolumbien | Cusiana | 44,4 | 0,2 |
-| Kolumbien | Vasconia | 27,3 | 0,6 |
-| Kolumbien | Castilla Blend | 20,8 | 1,72 |
-| Kolumbien | Cupiaga | 43,11 | 0,082 |
-| Kolumbien | South Blend | 28,6 | 0,72 |
-| Kongo (Brazzaville) | Emeraude | 23,6 | 0,5 |
-| Kongo (Brazzaville) | Djeno Blend | 26,9 | 0,3 |
-| Kongo (Brazzaville) | Viodo Marina-1 | 26,5 | N.V. |
-| Kongo (Brazzaville) | Nkossa | 47 | 0,03 |
-| Kongo (Kinshasa) | Muanda | 34 | 0,1 |
-| Kongo (Kinshasa) | Congo/Zaire | 31,7 | 0,1 |
-| Kongo (Kinshasa) | Coco | 30,4 | 0,15 |
-| Côte d'Ivoire | Espoir | 31,4 | 0,3 |
-| Côte d'Ivoire | Lion Cote | 41,1 | 0,101 |
-| Dänemark | Dan | 30,4 | 0,3 |
-| Dänemark | Gorm | 33,9 | 0,2 |
-| Dänemark | Danish North Sea | 34,5 | 0,26 |
-| Dubai | Dubai (Fateh) | 31,1 | 2 |
-| Dubai | Margham Light | 50,3 | 0 |
-| Ecuador | Oriente | 29,2 | 1 |
-| Ecuador | Quito | 29,5 | 0,7 |
-| Ecuador | Santa Elena | 35 | 0,1 |
-| Ecuador | Limoncoha-1 | 28 | N.V. |
-| Ecuador | Frontera-1 | 30,7 | N.V. |
-| Ecuador | Bogi-1 | 21,2 | N.V. |
-| Ecuador | Napo | 19 | 2 |
-| Ecuador | Napo Light | 19,3 | N.V. |
-| Ägypten | Belayim | 27,5 | 2,2 |
-| Ägypten | El Morgan | 29,4 | 1,7 |
-| Ägypten | Rhas Gharib | 24,3 | 3,3 |
-| Ägypten | Gulf of Suez Mix | 31,9 | 1,5 |
-| Ägypten | Geysum | 19,5 | N.V. |
-| Ägypten | East Gharib (J-1) | 37,9 | N.V. |
-| Ägypten | Mango-1 | 35,1 | N.V. |
-| Ägypten | Rhas Budran | 25 | N.V. |
-| Ägypten | Zeit Bay | 34,1 | 0,1 |
-| Ägypten | East Zeit Mix | 39 | 0,87 |
-| Äquatorialguinea | Zafiro | 30,3 | N.V. |
-| Äquatorialguinea | Alba Condensate | 55 | N.V. |
-| Äquatorialguinea | Ceiba | 30,1 | 0,42 |
-| Gabun | Gamba | 31,8 | 0,1 |
-| Gabun | Mandji | 30,5 | 1,1 |
-| Gabun | Lucina Marine | 39,5 | 0,1 |
-| Gabun | Oguendjo | 35 | N.V. |
-| Gabun | Rabi-Kouanga | 34 | 0,6 |
-| Gabun | T'Catamba | 44,3 | 0,21 |
-| Gabun | Rabi | 33,4 | 0,06 |
-| Gabun | Rabi Blend | 34 | N.V. |
-| Gabun | Rabi Light | 37,7 | 0,15 |
-| Gabun | Etame Marin | 36 | N.V. |
-| Gabun | Olende | 17,6 | 1,54 |
-| Gabun | Gabonian Miscellaneous | N.V. | N.V. |
-| Georgien | Georgian Miscellaneous | N.V. | N.V. |
-| Ghana | Bonsu | 32 | 0,1 |
-| Ghana | Salt Pond | 37,4 | 0,1 |
-| Guatemala | Coban | 27,7 | N.V. |
-| Guatemala | Rubelsanto | 27 | N.V. |
-| Indien | Bombay High | 39,4 | 0,2 |
-| Indonesien | Minas (Sumatron Light) | 34,5 | 0,1 |
-| Indonesien | Ardjuna | 35,2 | 0,1 |
-| Indonesien | Attaka | 42,3 | 0,1 |
-| Indonesien | Suri | 18,4 | 0,2 |
-| Indonesien | Sanga Sanga | 25,7 | 0,2 |
-| Indonesien | Sepinggan | 37,9 | 0,9 |
-| Indonesien | Walio | 34,1 | 0,7 |
-| Indonesien | Arimbi | 31,8 | 0,2 |
-| Indonesien | Poleng | 43,2 | 0,2 |
-| Indonesien | Handil | 32,8 | 0,1 |
-| Indonesien | Jatibarang | 29 | 0,1 |
-| Indonesien | Cinta | 33,4 | 0,1 |
-| Indonesien | Bekapai | 40 | 0,1 |
-| Indonesien | Katapa | 52 | 0,1 |
-| Indonesien | Salawati | 38 | 0,5 |
-| Indonesien | Duri (Sumatran Heavy) | 21,1 | 0,2 |
-| Indonesien | Sembakung | 37,5 | 0,1 |
-| Indonesien | Badak | 41,3 | 0,1 |
-| Indonesien | Arun Condensate | 54,5 | N.V. |
-| Indonesien | Udang | 38 | 0,1 |
-| Indonesien | Klamono | 18,7 | 1 |
-| Indonesien | Bunya | 31,7 | 0,1 |
-| Indonesien | Pamusian | 18,1 | 0,2 |
-| Indonesien | Kerindigan | 21,6 | 0,3 |
-| Indonesien | Melahin | 24,7 | 0,3 |
-| Indonesien | Bunyu | 31,7 | 0,1 |
-| Indonesien | Camar | 36,3 | N.V. |
-| Indonesien | Cinta Heavy | 27 | N.V. |
-| Indonesien | Lalang | 40,4 | N.V. |
-| Indonesien | Kakap | 46,6 | N.V. |
-| Indonesien | Sisi-1 | 40 | N.V. |
-| Indonesien | Giti-1 | 33,6 | N.V. |
-| Indonesien | Ayu-1 | 34,3 | N.V. |
-| Indonesien | Bima | 22,5 | N.V. |
-| Indonesien | Padang Isle | 34,7 | N.V. |
-| Indonesien | Intan | 32,8 | N.V. |
-| Indonesien | Sepinggan — Yakin Mixed | 31,7 | 0,1 |
-| Indonesien | Widuri | 32 | 0,1 |
-| Indonesien | Belida | 45,9 | 0 |
-| Indonesien | Senipah | 51,9 | 0,03 |
-| Iran | Iranian Light | 33,8 | 1,4 |
-| Iran | Iranian Heavy | 31 | 1,7 |
-| Iran | Soroosh (Cyrus) | 18,1 | 3,3 |
-| Iran | Dorrood (Darius) | 33,6 | 2,4 |
-| Iran | Rostam | 35,9 | 1,55 |
-| Iran | Salmon (Sassan) | 33,9 | 1,9 |
-| Iran | Foroozan (Fereidoon) | 31,3 | 2,5 |
-| Iran | Aboozar (Ardeshir) | 26,9 | 2,5 |
-| Iran | Sirri | 30,9 | 2,3 |
-| Iran | Bahrgansar/Nowruz (SIRIP Blend) | 27,1 | 2,5 |
-| Iran | Bahr/Nowruz | 25,0 | 2,5 |
-| Iran | Iranian Miscellaneous | N.V. | N.V. |
-| Irak | Basrah Light (Pers. Gulf) | 33,7 | 2 |
-| Irak | Kirkuk (Pers. Gulf) | 35,1 | 1,9 |
-| Irak | Mishrif (Pers. Gulf) | 28 | N.V. |
-| Irak | Bai Hasson (Pers. Gulf) | 34,1 | 2,4 |
-| Irak | Basrah Medium (Pers. Gulf) | 31,1 | 2,6 |
-| Irak | Basrah Heavy (Pers. Gulf) | 24,7 | 3,5 |
-| Irak | Kirkuk Blend (Pers. Gulf) | 35,1 | 2 |
-| Irak | N. Rumalia (Pers. Gulf) | 34,3 | 2 |
-| Irak | Ras el Behar | 33 | N.V. |
-| Irak | Basrah Light (Red Sea) | 33,7 | 2 |
-| Irak | Kirkuk (Red Sea) | 36,1 | 1,9 |
-| Irak | Mishrif (Red Sea) | 28 | N.V. |
-| Irak | Bai Hasson (Red Sea) | 34,1 | 2,4 |
-| Irak | Basrah Medium (Red Sea) | 31,1 | 2,6 |
-| Irak | Basrah Heavy (Red Sea) | 24,7 | 3,5 |
-| Irak | Kirkuk Blend (Red Sea) | 34 | 1,9 |
-| Irak | N. Rumalia (Red Sea) | 34,3 | 2 |
-| Irak | Ratawi | 23,5 | 4,1 |
-| Irak | Basrah Light (Turkey) | 33,7 | 2 |
-| Irak | Kirkuk (Turkey) | 36,1 | 1,9 |
-| Irak | Mishrif (Turkey) | 28 | N.V. |
-| Irak | Bai Hasson (Turkey) | 34,1 | 2,4 |
-| Irak | Basrah Medium (Turkey) | 31,1 | 2,6 |
-| Irak | Basrah Heavy (Turkey) | 24,7 | 3,5 |
-| Irak | Kirkuk Blend (Turkey) | 34 | 1,9 |
-| Irak | N. Rumalia (Turkey) | 34,3 | 2 |
-| Irak | FAO Blend | 27,7 | 3,6 |
-| Kasachstan | Kumkol | 42,5 | 0,07 |
-| Kasachstan | CPC Blend | 44,2 | 0,54 |
-| Kuwait | Mina al Ahmadi (Kuwait Export) | 31,4 | 2,5 |
-| Kuwait | Magwa (Lower Jurassic) | 38 | N.V. |
-| Kuwait | Burgan (Wafra) | 23,3 | 3,4 |
-| Libyen | Bu Attifel | 43,6 | 0 |
-| Libyen | Amna (high pour) | 36,1 | 0,2 |
-| Libyen | Brega | 40,4 | 0,2 |
-| Libyen | Sirtica | 43,3 | 0,43 |
-| Libyen | Zueitina | 41,3 | 0,3 |
-| Libyen | Bunker Hunt | 37,6 | 0,2 |
-| Libyen | El Hofra | 42,3 | 0,3 |
-| Libyen | Dahra | 41 | 0,4 |
-| Libyen | Sarir | 38,3 | 0,2 |
-| Libyen | Zueitina Condensate | 65 | 0,1 |
-| Libyen | El Sharara | 42,1 | 0,07 |
-| Malaysia | Miri Light | 36,3 | 0,1 |
-| Malaysia | Tembungo | 37,5 | N.V. |
-| Malaysia | Labuan Blend | 33,2 | 0,1 |
-| Malaysia | Tapis | 44,3 | 0,1 |
-| Malaysia | Tembungo | 37,4 | 0 |
-| Malaysia | Bintulu | 26,5 | 0,1 |
-| Malaysia | Bekok | 49 | N.V. |
-| Malaysia | Pulai | 42,6 | N.V. |
-| Malaysia | Dulang | 39 | 0,037 |
-| Mauretanien | Chinguetti | 28,2 | 0,51 |
-| Mexiko | Isthmus | 32,8 | 1,5 |
-| Mexiko | Maya | 22 | 3,3 |
-| Mexiko | Olmeca | 39 | N.V. |
-| Mexiko | Altamira | 16 | N.V. |
-| Mexiko | Topped Isthmus | 26,1 | 1,72 |
-| Niederlande | Alba | 19,59 | N.V. |
-| Neutrale Zone | Eocene (Wafra) | 18,6 | 4,6 |
-| Neutrale Zone | Hout | 32,8 | 1,9 |
-| Neutrale Zone | Khafji | 28,5 | 2,9 |
-| Neutrale Zone | Burgan (Wafra) | 23,3 | 3,4 |
-| Neutrale Zone | Ratawi | 23,5 | 4,1 |
-| Neutrale Zone | Neutral Zone Mix | 23,1 | N.V. |
-| Neutrale Zone | Khafji Blend | 23,4 | 3,8 |
-| Nigeria | Forcados Blend | 29,7 | 0,3 |
-| Nigeria | Escravos | 36,2 | 0,1 |
-| Nigeria | Brass River | 40,9 | 0,1 |
-| Nigeria | Qua Iboe | 35,8 | 0,1 |
-| Nigeria | Bonny Medium | 25,2 | 0,2 |
-| Nigeria | Pennington | 36,6 | 0,1 |
-| Nigeria | Bomu | 33 | 0,2 |
-| Nigeria | Bonny Light | 36,7 | 0,1 |
-| Nigeria | Brass Blend | 40,9 | 0,1 |
-| Nigeria | Gilli Gilli | 47,3 | N.V. |
-| Nigeria | Adanga | 35,1 | N.V. |
-| Nigeria | Iyak-3 | 36 | N.V. |
-| Nigeria | Antan | 35,2 | N.V. |
-| Nigeria | OSO | 47 | 0,06 |
-| Nigeria | Ukpokiti | 42,3 | 0,01 |
-| Nigeria | Yoho | 39,6 | N.V. |
-| Nigeria | Okwori | 36,9 | N.V. |
-| Nigeria | Bonga | 28,1 | N.V. |
-| Nigeria | ERHA | 31,7 | 0,21 |
-| Nigeria | Amenam Blend | 39 | 0,09 |
-| Nigeria | Akpo | 45,17 | 0,06 |
-| Nigeria | EA | 38 | N.V. |
-| Nigeria | Agbami | 47,2 | 0,044 |
-| Norwegen | Ekofisk | 43,4 | 0,2 |
-| Norwegen | Tor | 42 | 0,1 |
-| Norwegen | Statfjord | 38,4 | 0,3 |
-| Norwegen | Heidrun | 29 | N.V. |
-| Norwegen | Norwegian Forties | 37,1 | N.V. |
-| Norwegen | Gullfaks | 28,6 | 0,4 |
-| Norwegen | Oseberg | 32,5 | 0,2 |
-| Norwegen | Norne | 33,1 | 0,19 |
-| Norwegen | Troll | 28,3 | 0,31 |
-| Norwegen | Draugen | 39,6 | N.V. |
-| Norwegen | Sleipner Condensate | 62 | 0,02 |
-| Oman | Oman Export | 36,3 | 0,8 |
-| Papua-Neuguinea | Kutubu | 44 | 0,04 |
-| Peru | Loreto | 34 | 0,3 |
-| Peru | Talara | 32,7 | 0,1 |
-| Peru | High Cold Test | 37,5 | N.V. |
-| Peru | Bayovar | 22,6 | N.V. |
-| Peru | Low Cold Test | 34,3 | N.V. |
-| Peru | Carmen Central-5 | 20,7 | N.V. |
-| Peru | Shiviyacu-23 | 20,8 | N.V. |
-| Peru | Mayna | 25,7 | N.V. |
-| Philippinen | Nido | 26,5 | N.V. |
-| Philippinen | Philippines Miscellaneous | N.V. | N.V. |
-| Katar | Dukhan | 41,7 | 1,3 |
-| Katar | Qatar Marine | 35,3 | 1,6 |
-| Katar | Qatar Land | 41,4 | N.V. |
-| Ras al Chaima | Rak Condensate | 54,1 | N.V. |
-| Ras al Chaima | Ras Al Khaimah Miscellaneous | N.V. | N.V. |
-| Russland | Urals | 31 | 2 |
-| Russland | Russian Export Blend | 32,5 | 1,4 |
-| Russland | M100 | 17,6 | 2,02 |
-| Russland | M100 Heavy | 16,67 | 2,09 |
-| Russland | Siberian Light | 37,8 | 0,4 |
-| Russland | E4 (Gravenshon) | 19,84 | 1,95 |
-| Russland | E4 Heavy | 18 | 2,35 |
-| Russland | Purovsky Condensate | 64,1 | 0,01 |
-| Russland | Sokol | 39,7 | 0,18 |
-| Saudi-Arabien | Light (Pers. Gulf) | 33,4 | 1,8 |
-| Saudi-Arabien | Heavy (Pers. Gulf) (Safaniya) | 27,9 | 2,8 |
-| Saudi-Arabien | Medium (Pers. Gulf) (Khursaniyah) | 30,8 | 2,4 |
-| Saudi-Arabien | Extra Light (Pers. Gulf) (Berri) | 37,8 | 1,1 |
-| Saudi-Arabien | Light (Yanbu) | 33,4 | 1,2 |
-| Saudi-Arabien | Heavy (Yanbu) | 27,9 | 2,8 |
-| Saudi-Arabien | Medium (Yanbu) | 30,8 | 2,4 |
-| Saudi-Arabien | Berri (Yanbu) | 37,8 | 1,1 |
-| Saudi-Arabien | Medium (Zuluf/Marjan) | 31,1 | 2,5 |
-| Schardscha | Mubarek Schardscha | 37 | 0,6 |
-| Schardscha | Sharjah Condensate | 49,7 | 0,1 |
-| Singapur | Rantau | 50,5 | 0,1 |
-| Spanien | Amposta Marina North | 37 | N.V. |
-| Spanien | Casablanca | 34 | N.V. |
-| Spanien | El Dorado | 26,6 | N.V. |
-| Syrien | Syrian Straight | 15 | N.V. |
-| Syrien | Thayyem | 35 | N.V. |
-| Syrien | Omar Blend | 38 | N.V. |
-| Syrien | Omar | 36,5 | 0,1 |
-| Syrien | Syrian Light | 36 | 0,6 |
-| Syrien | Souedie | 24,9 | 3,8 |
-| Thailand | Erawan Condensate | 54,1 | N.V. |
-| Thailand | Sirikit | 41 | N.V. |
-| Thailand | Nang Nuan | 30 | N.V. |
-| Thailand | Bualuang | 27 | N.V. |
-| Thailand | Benchamas | 42,4 | 0,12 |
-| Trinidad und Tobago | Galeota Mix | 32,8 | 0,3 |
-| Trinidad und Tobago | Trintopec | 24,8 | N.V. |
-| Trinidad und Tobago | Land/Trinmar | 23,4 | 1,2 |
-| Trinidad und Tobago | Calypso Miscellaneous | 30,84 | 0,59 |
-| Tunesien | Zarzaitine | 41,9 | 0,1 |
-| Tunesien | Ashtart | 29 | 1 |
-| Tunesien | El Borma | 43,3 | 0,1 |
-| Tunesien | Ezzaouia-2 | 41,5 | N.V. |
-| Türkei | Turkish Miscellaneous | N.V. | N.V. |
-| Ukraine | Ukraine Miscellaneous | N.V. | N.V. |
-| Vereinigtes Königreich | Auk | 37,2 | 0,5 |
-| Vereinigtes Königreich | Beatrice | 38,7 | 0,05 |
-| Vereinigtes Königreich | Brae | 33,6 | 0,7 |
-| Vereinigtes Königreich | Buchan | 33,7 | 0,8 |
-| Vereinigtes Königreich | Claymore | 30,5 | 1,6 |
-| Vereinigtes Königreich | S.V. (Brent) | 36,7 | 0,3 |
-| Vereinigtes Königreich | Tartan | 41,7 | 0,6 |
-| Vereinigtes Königreich | Tern | 35 | 0,7 |
-| Vereinigtes Königreich | Magnus | 39,3 | 0,3 |
-| Vereinigtes Königreich | Dunlin | 34,9 | 0,4 |
-| Vereinigtes Königreich | Fulmar | 40 | 0,3 |
-| Vereinigtes Königreich | Hutton | 30,5 | 0,7 |
-| Vereinigtes Königreich | N.W. Hutton | 36,2 | 0,3 |
-| Vereinigtes Königreich | Maureen | 35,5 | 0,6 |
-| Vereinigtes Königreich | Murchison | 38,8 | 0,3 |
-| Vereinigtes Königreich | Ninian Blend | 35,6 | 0,4 |
-| Vereinigtes Königreich | Montrose | 40,1 | 0,2 |
-| Vereinigtes Königreich | Beryl | 36,5 | 0,4 |
-| Vereinigtes Königreich | Piper | 35,6 | 0,9 |
-| Vereinigtes Königreich | Forties | 36,6 | 0,3 |
-| Vereinigtes Königreich | Brent Blend | 38 | 0,4 |
-| Vereinigtes Königreich | Flotta | 35,7 | 1,1 |
-| Vereinigtes Königreich | Thistle | 37 | 0,3 |
-| Vereinigtes Königreich | S.V. (Ninian) | 38 | 0,3 |
-| Vereinigtes Königreich | Argyle | 38,6 | 0,2 |
-| Vereinigtes Königreich | Heather | 33,8 | 0,7 |
-| Vereinigtes Königreich | South Birch | 38,6 | N.V. |
-| Vereinigtes Königreich | Wytch Farm | 41,5 | N.V. |
-| Vereinigtes Königreich | Cormorant North | 34,9 | 0,7 |
-| Vereinigtes Königreich | Cormorant South (Cormorant „A“) | 35,7 | 0,6 |
-| Vereinigtes Königreich | Alba | 19,2 | N.V. |
-| Vereinigtes Königreich | Foinhaven | 26,3 | 0,38 |
-| Vereinigtes Königreich | Schiehallion | 25,8 | N.V. |
-| Vereinigtes Königreich | Captain | 19,1 | 0,7 |
-| Vereinigtes Königreich | Harding | 20,7 | 0,59 |
-| US Alaska | ANS | N.V. | N.V. |
-| US Colorado | Niobrara | N.V. | N.V. |
-| US New Mexico | Four Corners | N.V. | N.V. |
-| US North Dakota | Bakken | N.V. | N.V. |
-| US North Dakota | North Dakota Sweet | N.V. | N.V. |
-| US Texas | WTI | N.V. | N.V. |
-| US Texas | Eagle Ford | N.V. | N.V. |
-| US Utah | Covenant | N.V. | N.V. |
-| US Federal OCS | Beta | N.V. | N.V. |
-| US Federal OCS | Carpinteria | N.V. | N.V. |
-| US Federal OCS | Dos Cuadras | N.V. | N.V. |
-| US Federal OCS | Hondo | N.V. | N.V. |
-| US Federal OCS | Hueneme | N.V. | N.V. |
-| US Federal OCS | Pescado | N.V. | N.V. |
-| US Federal OCS | Point Arguello | N.V. | N.V. |
-| US Federal OCS | Point Pedernales | N.V. | N.V. |
-| US Federal OCS | Sacate | N.V. | N.V. |
-| US Federal OCS | Santa Clara | N.V. | N.V. |
-| US Federal OCS | Sockeye | N.V. | N.V. |
-| Usbekistan | Uzbekistan Miscellaneous | N.V. | N.V. |
-| Venezuela | Jobo (Monagas) | 12,6 | 2 |
-| Venezuela | Lama Lamar | 36,7 | 1 |
-| Venezuela | Mariago | 27 | 1,5 |
-| Venezuela | Ruiz | 32,4 | 1,3 |
-| Venezuela | Tucipido | 36 | 0,3 |
-| Venezuela | Venez Lot 17 | 36,3 | 0,9 |
-| Venezuela | Mara 16/18 | 16,5 | 3,5 |
-| Venezuela | Tia Juana Light | 32,1 | 1,1 |
-| Venezuela | Tia Juana Med 26 | 24,8 | 1,6 |
-| Venezuela | Officina | 35,1 | 0,7 |
-| Venezuela | Bachaquero | 16,8 | 2,4 |
-| Venezuela | Cento Lago | 36,9 | 1,1 |
-| Venezuela | Lagunillas | 17,8 | 2,2 |
-| Venezuela | La Rosa Medium | 25,3 | 1,7 |
-| Venezuela | San Joaquin | 42 | 0,2 |
-| Venezuela | Lagotreco | 29,5 | 1,3 |
-| Venezuela | Lagocinco | 36 | 1,1 |
-| Venezuela | Boscan | 10,1 | 5,5 |
-| Venezuela | Leona | 24,1 | 1,5 |
-| Venezuela | Barinas | 26,2 | 1,8 |
-| Venezuela | Sylvestre | 28,4 | 1 |
-| Venezuela | Mesa | 29,2 | 1,2 |
-| Venezuela | Ceuta | 31,8 | 1,2 |
-| Venezuela | Lago Medio | 31,5 | 1,2 |
-| Venezuela | Tigre | 24,5 | N.V. |
-| Venezuela | Anaco Wax | 41,5 | 0,2 |
-| Venezuela | Santa Rosa | 49 | 0,1 |
-| Venezuela | Bombai | 19,6 | 1,6 |
-| Venezuela | Aguasay | 41,1 | 0,3 |
-| Venezuela | Anaco | 43,4 | 0,1 |
-| Venezuela | BCF-Bach/Lag17 | 16,8 | 2,4 |
-| Venezuela | BCF-Bach/Lag21 | 20,4 | 2,1 |
-| Venezuela | BCF-21,9 | 21,9 | N.V. |
-| Venezuela | BCF-24 | 23,5 | 1,9 |
-| Venezuela | BCF-31 | 31 | 1,2 |
-| Venezuela | BCF Blend | 34 | 1 |
-| Venezuela | Bolival Coast | 23,5 | 1,8 |
-| Venezuela | Ceuta/Bach 18 | 18,5 | 2,3 |
-| Venezuela | Corridor Block | 26,9 | 1,6 |
-| Venezuela | Cretaceous | 42 | 0,4 |
-| Venezuela | Guanipa | 30 | 0,7 |
-| Venezuela | Lago Mix Med. | 23,4 | 1,9 |
-| Venezuela | Larosa/Lagun | 23,8 | 1,8 |
-| Venezuela | Menemoto | 19,3 | 2,2 |
-| Venezuela | Cabimas | 20,8 | 1,8 |
-| Venezuela | BCF-23 | 23 | 1,9 |
-| Venezuela | Oficina/Mesa | 32,2 | 0,9 |
-| Venezuela | Pilon | 13,8 | 2 |
-| Venezuela | Recon (Venez) | 34 | N.V. |
-| Venezuela | 102 Tj (25) | 25 | 1,6 |
-| Venezuela | Tjl Cretaceous | 39 | 0,6 |
-| Venezuela | Tia Juana Pesado (Heavy) | 12,1 | 2,7 |
-| Venezuela | Mesa-Recon | 28,4 | 1,3 |
-| Venezuela | Oritupano | 19 | 2 |
-| Venezuela | Hombre Pintado | 29,7 | 0,3 |
-| Venezuela | Merey | 17,4 | 2,2 |
-| Venezuela | Lago Light | 41,2 | 0,4 |
-| Venezuela | Laguna | 11,2 | 0,3 |
-| Venezuela | Bach/Ceuta Mix | 24 | 1,2 |
-| Venezuela | Bachaquero 13 | 13 | 2,7 |
-| Venezuela | Ceuta — 28 | 28 | 1,6 |
-| Venezuela | Temblador | 23,1 | 0,8 |
-| Venezuela | Lagomar | 32 | 1,2 |
-| Venezuela | Taparito | 17 | N.V. |
-| Venezuela | BCF-Heavy | 16,7 | N.V. |
-| Venezuela | BCF-Medium | 22 | N.V. |
-| Venezuela | Caripito Blend | 17,8 | N.V. |
-| Venezuela | Laguna/Ceuta Mix | 18,1 | N.V. |
-| Venezuela | Morichal | 10,6 | N.V. |
-| Venezuela | Pedenales | 20,1 | N.V. |
-| Venezuela | Quiriquire | 16,3 | N.V. |
-| Venezuela | Tucupita | 17 | N.V. |
-| Venezuela | Furrial-2 (E. Venezuela) | 27 | N.V. |
-| Venezuela | Curazao Blend | 18 | N.V. |
-| Venezuela | Santa Barbara | 36,5 | N.V. |
-| Venezuela | Cerro Negro | 15 | N.V. |
-| Venezuela | BCF22 | 21,1 | 2,11 |
-| Venezuela | Hamaca | 26 | 1,55 |
-| Venezuela | Zuata 10 | 15 | N.V. |
-| Venezuela | Zuata 20 | 25 | N.V. |
-| Venezuela | Zuata 30 | 35 | N.V. |
-| Venezuela | Monogas | 15,9 | 3,3 |
-| Venezuela | Corocoro | 24 | N.V. |
-| Venezuela | Petrozuata | 19,5 | 2,69 |
-| Venezuela | Morichal 16 | 16 | N.V. |
-| Venezuela | Guafita | 28,6 | 0,73 |
-| Vietnam | Bach Ho (White Tiger) | 38,6 | 0 |
-| Vietnam | Dai Hung (Big Bear) | 36,9 | 0,1 |
-| Vietnam | Rang Dong | 37,7 | 0,5 |
-| Vietnam | Ruby | 35,6 | 0,08 |
-| Vietnam | Su Tu Den (Black Lion) | 36,8 | 0,05 |
-| Jemen | North Yemeni Blend | 40,5 | N.V. |
-| Jemen | Alif | 40,4 | 0,1 |
-| Jemen | Maarib Lt. | 49 | 0,2 |
-| Jemen | Masila Blend | 30-31 | 0,6 |
-| Jemen | Shabwa Blend | 34,6 | 0,6 |
-| Andere | Ölschiefer | N.V. | N.V. |
-| Andere | Schieferöl | N.V. | N.V. |
-| Andere | Erdgas: aus der Quelle | N.V. | N.V. |
-| Andere | Erdgas: aus LNG | N.V. | N.V. |
-| Andere | Schiefergas: aus der Quelle | N.V. | N.V. |
-| Andere | Kohle | N.V. | N.V. |
