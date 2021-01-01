@@ -506,7 +506,7 @@ Das Prüfergebnis ist in einem Anlagendatenblatt und je nach Art der Feuerungsan
 (5) Die Bestimmungen des § 25 Abs. 5 bis 8 sind sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40022285","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 27","id":"LBG40023129","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 27**
 **Einfache Überprüfung**
@@ -523,7 +523,7 @@ Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor od
 (4) § 25 Abs. 5 bis 8 gelten sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40022286","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 28","id":"LBG40022291","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 28**
 **Umfassende Überprüfung**
@@ -626,7 +626,7 @@ einzurichten.
 (6) Der unabhängigen Kontrollstelle ist zur Wahrnehmung der ihr übertragenen Aufgaben ein darauf beschränkter Online-Zugriff auf die Anlagendatenbank (§ 48) einzuräumen. Die Verarbeitung der Daten darf nur unter Einhaltung der datenschutzrechtlichen Bestimmungen erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40022287","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 35","id":"LBG40022292","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **6. Abschnitt**
 **Überprüfung von Klimaanlagen**
@@ -973,7 +973,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 12. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40022288","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 54","id":"LBG40022893","since":"2021-01-01","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 54**
 **Übergangsbestimmungen**
@@ -985,7 +985,6 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (6) Bis zur Festlegung von Entgelten für die Tätigkeit der Überwachungsstelle für Heizungsanlagen gemäß § 34 durch Verordnung gemäß § 4 Abs. 2 gelten die Entgelte gemäß § 38 Abs. 2 LHG-VO 2000 für die Einsichtnahme in die Prüfbücher von Heizungsanlagen.
 (7) Bis zur Festlegung von Entgelten für die erstmalige und wiederkehrende Überprüfung von Klimaanlagen und für Überprüfungen von Dimensionierungen von Klimaanlagen gemäß § 36 durch Verordnung gemäß § 4 Abs. 2 gilt § 38 Abs. 1 LHG-VO 2000. Es dürfen 18,20 Euro pro angefangener halben Stunde verrechnet werden. Das Entgelt ist nach Feststellung der Gesamtdauer aller durchgeführten Überprüfungen (zB wiederkehrende Überprüfung und Prüfung der Dimensionierung) zu berechnen.
 (8) Das Inverkehrbringen und die Inbetriebnahme von Festbrennstoff-Einzelraumheizgeräten/Festbrennstoffkesseln ist zulässig, wenn die bis 1. Jänner 2020 in Bezug auf Festbrennstoffkessel geltenden nationalen Vorschriften hinsichtlich des Raumheizungs-Jahresnutzungsgrades sowie der Emissionen von Staub, gasförmigen organischen Verbindungen, Kohlenmonoxid und Stickoxiden eingehalten werden. Nach diesen Übergangsfristen und in Bezug auf alle anderen Produkte im Geltungsbereich der Verordnung (EU) Nr. 813/2013 darf das Inverkehrbringen und/oder die Inbetriebnahme der einschlägigen Produkte gemäß der Bestimmung des Artikel 6 der Richtlinie 2009/125/EG nicht untersagt, beschränkt oder behindert werden.
-(9) Die Zeit vom 16. März 2020 bis zum Ablauf des 30. April 2020 wird in die Zeit der Fristen nach § 23 Abs. 2, § 25 Abs. 1, § 32 Abs. 1, § 35 Abs. 1 zweiter Satz, § 36 Abs. 1 oder § 45 Abs. 1 für die Abgabe von Meldungen, die Durchführung von Überprüfungen, die Sanierung von Mängeln oder die Registrierung von mittelgroßen Feuerungsanlagen nicht eingerechnet.
 
 ## § 55
 <!-- {"label":"§ 55","id":"LBG40023130","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
