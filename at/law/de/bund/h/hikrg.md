@@ -62,7 +62,7 @@ language_status: "official"
 § 4. Wenn dieses Bundesgesetz Informationen für Verbraucher vorsieht, sind diese Informationen unentgeltlich zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40176275","since":"2016-03-21"} -->
+<!-- {"label":"§ 5","id":"NOR40229715","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **2. Abschnitt**
 **Hypothekar- und Immobilienkreditverträge**
@@ -73,7 +73,7 @@ language_status: "official"
 (2) Dieser Abschnitt gilt nicht für Kreditverträge,
 - 1. die zwischen Arbeitgebern und Arbeitnehmern als Nebenleistung aus dem Arbeitsverhältnis zu einem effektiven Jahreszins unter dem marktüblichen Zins geschlossen werden,
 - 2. die in Gestalt eines vor einem Gericht oder einer sonstigen staatlichen Einrichtung geschlossenen Vergleichs oder als dessen Ergebnis geschlossen werden,
-- 3. die von einem Land, einem von einem Land eingerichteten Fonds oder einer von einem Land beauftragten juristischen Person nach den gesetzlichen Vorschriften über die Wohnbauförderung geschlossen werden,
+- 3. die mit einem begrenzten Kundenkreis im Rahmen gesetzlicher Bestimmungen im Gemeinwohlinteresse geschlossen werden, sei es zinslos oder zu einem niedrigeren als dem marktüblichen Zinssatz oder zu anderen, für den Verbraucher günstigeren als den marktüblichen Bedingungen und zu Zinssätzen, die nicht über den marktüblichen Zinssätzen liegen,
 - 4. die Immobilienverzehrkredite sind.
 
 ## § 6
@@ -140,7 +140,7 @@ language_status: "official"
 (11) Wird ein Kreditvertrag in Form einer Überziehungsmöglichkeit gewährt, bei der der Kredit binnen eines Monats zurückzuzahlen ist, so gelten die in Abs. 1 bis 9 vorgesehenen Informationspflichten auch dann als erfüllt, wenn die Informationspflichten des § 19 Abs. 1, 2, 3 und 5 VKrG eingehalten werden. Soweit in § 12 und in § 13 auf das ESIS-Merkblatt Bezug genommen wird, ist bei solchen Kreditverträgen die Einhaltung der in § 19 Abs. 1 VKrG vorgesehenen Informationspflichten ausreichend.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40176279","since":"2016-03-21"} -->
+<!-- {"label":"§ 9","id":"NOR40229716","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **Prüfung der Kreditwürdigkeit des Verbrauchers**
 § 9. (1) Vor Abschluss eines Kreditvertrags hat der Kreditgeber eine eingehende Prüfung der Kreditwürdigkeit des Verbrauchers vorzunehmen. Bei der Kreditwürdigkeitsprüfung sind die Faktoren, die für die Prüfung der Aussichten relevant sind, dass der Verbraucher seinen Verpflichtungen aus dem Kreditvertrag nachkommt, in angemessener Form zu berücksichtigen.
@@ -151,25 +151,25 @@ language_status: "official"
 (6) Vor einer deutlichen Erhöhung des Gesamtkreditbetrags nach dem Abschluss des Kreditvertrags hat der Kreditgeber die Kreditwürdigkeit des Verbrauchers auf der Grundlage von aktualisierten Angaben erneut zu prüfen, es sei denn, ein derartiger zusätzlicher Kredit war bereits im Rahmen der ursprünglichen Kreditwürdigkeitsprüfung vorgesehen und enthalten.
 (7) Wird ein Kreditantrag abgelehnt, so hat der Kreditgeber den Verbraucher unverzüglich über die Ablehnung zu unterrichten und gegebenenfalls darüber, dass die Entscheidung auf einer automatisierten Verarbeitung von Daten beruht. Beruht die Ablehnung auf dem Ergebnis einer Datenbankabfrage, so hat der Kreditgeber den Verbraucher über das Ergebnis dieser Abfrage und über die Einzelheiten der betreffenden Datenbank zu unterrichten.
 (8) Ein von einem Kreditgeber mit einem Verbraucher abgeschlossener Kreditvertrag kann vom Kreditgeber nicht nachträglich mit der Begründung aufgehoben, beendet oder zum Nachteil des Verbrauchers geändert werden, dass die Prüfung der Kreditwürdigkeit nicht ordnungsgemäß durchgeführt wurde oder die vor Abschluss des Kreditvertrags vom Verbraucher erhaltenen Angaben unvollständig waren, es sei denn, der Verbraucher hat Informationen im Sinn des Abs. 2 wissentlich vorenthalten oder gefälscht.
-(9) Die Bestimmungen des Datenschutzgesetzes 2000 bleiben unberührt.
+(9) Die Bestimmungen der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.5.2018 S. 2, bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40176280","since":"2016-03-21"} -->
+<!-- {"label":"§ 10","id":"NOR40229717","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **Vorvertragliche Informationen zur Kreditwürdigkeitsprüfung**
 § 10. (1) Der Kreditgeber hat in der vorvertraglichen Phase klare und einfache Angaben dazu zu machen, welche erforderlichen Informationen und unabhängig nachprüfbaren Nachweise der Verbraucher für die Kreditwürdigkeitsprüfung beizubringen hat, und den Zeitrahmen anzugeben, innerhalb dessen der Verbraucher die Informationen zu liefern hat. Dieses Auskunftsersuchen muss verhältnismäßig und auf diejenigen Auskünfte beschränkt sein, die erforderlich sind, um eine ordnungsgemäße Kreditwürdigkeitsprüfung durchzuführen. Der Kreditgeber kann um Klärung der als Antwort auf dieses Auskunftsersuchen erhaltenen Informationen nachsuchen, wo dies erforderlich ist, um eine Kreditwürdigkeitsprüfung zu ermöglichen.
 (2) Der Kreditgeber oder der Kreditvermittler hat den Verbraucher darüber zu informieren, dass der Verbraucher auf Auskunftsersuchen nach Abs. 1 korrekte Angaben vorlegen muss und dass diese Angaben so vollständig sein müssen, wie dies für eine ordnungsgemäße Kreditwürdigkeitsprüfung erforderlich ist.
 (3) Der Kreditgeber oder der Kreditvermittler hat den Verbraucher zu warnen, dass der Kredit nicht gewährt werden kann, wenn der Kreditgeber nicht imstande ist, eine Kreditwürdigkeitsprüfung vorzunehmen, weil sich der Verbraucher weigert, die für die Prüfung seiner Kreditwürdigkeit erforderlichen Informationen oder Nachweise vorzulegen. Die Warnung kann in standardisierter Form erfolgen.
-(4) Wenn eine Datenbankabfrage vorgenommen wird, hat der Kreditgeber den Verbraucher im Einklang mit Artikel 10 der Richtlinie 95/46/EG vorab darüber zu informieren.
-(5) Die Bestimmungen des Datenschutzgesetzes 2000 bleiben unberührt.
+(4) Wenn eine Datenbankabfrage vorgenommen wird, hat der Kreditgeber den Verbraucher im Einklang mit Artikel 13 der Datenschutz-Grundverordnung darüber zu informieren.
+(5) Die Bestimmungen der Datenschutz-Grundverordnung bleiben unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40176281","since":"2016-03-21"} -->
+<!-- {"label":"§ 11","id":"NOR40229718","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **Zugang zu Datenbanken**
 § 11. (1) Kreditgebern aus anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ist ohne Diskriminierung der Zugang zu Datenbanken zu gewähren, die zur Bewertung der Kreditwürdigkeit des Verbrauchers verwendet werden und mit deren Verwendung ausschließlich überwacht werden soll, inwieweit Verbraucher während der Laufzeit eines Kreditvertrags ihre Kreditverpflichtungen erfüllen.
 (2) Abs. 1 gilt sowohl für von privaten Kreditbüros und Kreditauskunfteien betriebene Datenbanken als auch für öffentliche Register.
-(3) § 28 Abs. 2 DSG 2000 ist auf bei der Datenschutzbehörde registrierte Informationsverbundsysteme kreditgebender Institutionen zur Bonitätsbeurteilung, bei denen die Verwendung auf § 8 Abs. 1 Z 2 oder Z 4 DSG 2000 beruht, ungeachtet des Zeitpunkts des Abschlusses der darin erfassten Verträge nicht anzuwenden. Im Übrigen bleiben die Bestimmungen des Datenschutzgesetzes 2000 unberührt.
+(3) Die Bestimmungen der Datenschutz-Grundverordnung bleiben unberührt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40176282","since":"2016-03-21"} -->
@@ -252,10 +252,10 @@ Die in Z 1 und 2 genannten Informationen können dem Verbraucher in Form von zus
 § 19. Der Verbraucher kann einen auf unbestimmte Zeit geschlossenen Kreditvertrag jederzeit kündigen. Für die Kündigung dürfen ihm keine Kosten verrechnet werden. Eine Kündigungsfrist ist abweichend von § 986 Abs. 2 ABGB nur dann einzuhalten, wenn sie im Vertrag vereinbart wurde und einen Monat nicht übersteigt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40176290","since":"2016-03-21"} -->
+<!-- {"label":"§ 20","id":"NOR40229719","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **Vorzeitige Rückzahlung**
-§ 20. (1) Der Kreditnehmer hat das jederzeit ausübbare Recht, den Kreditbetrag vor Ablauf der bedungenen Zeit zum Teil oder zur Gänze zurückzuzahlen. Die vorzeitige Rückzahlung des gesamten Kreditbetrags samt Zinsen gilt als Kündigung des Kreditvertrags. Die vom Kreditnehmer zu zahlenden Zinsen verringern sich bei vorzeitiger Kreditrückzahlung entsprechend dem dadurch verminderten Außenstand und gegebenenfalls entsprechend der dadurch verkürzten Vertragsdauer; laufzeitabhängige Kosten verringern sich verhältnismäßig.
+§ 20. (1) Der Kreditnehmer hat das jederzeit ausübbare Recht, den Kreditbetrag vor Ablauf der bedungenen Zeit zum Teil oder zur Gänze zurückzuzahlen. Die vorzeitige Rückzahlung des gesamten Kreditbetrags samt Zinsen gilt als Kündigung des Kreditvertrags. Die vom Kreditnehmer zu zahlenden Zinsen verringern sich bei vorzeitiger Kreditrückzahlung entsprechend dem dadurch verminderten Außenstand und gegebenenfalls entsprechend der dadurch verkürzten Vertragsdauer; die Kosten verringern sich verhältnismäßig.
 (2) Der Kreditgeber kann vom Kreditnehmer eine angemessene und objektiv gerechtfertigte Entschädigung für den ihm aus der vorzeitigen Rückzahlung voraussichtlich unmittelbar entstehenden Vermögensnachteil verlangen. Dies gilt nicht, wenn
 - 1. die vorzeitige Rückzahlung mit einer Versicherungsleistung aus einem Versicherungsvertrag getätigt wird, der vereinbarungsgemäß die Rückzahlung des Kredits gewährleisten soll,
 - 2. die Rückzahlung in einen Zeitraum fällt, für den kein fester Sollzinssatz vereinbart wurde,
@@ -328,12 +328,12 @@ betragen.
 - 2. die für den Erwerb oder die Erhaltung von Eigentumsrechten an einer unbeweglichen Sache oder einem bestehenden oder geplanten Superädifikat bestimmt ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40176297","since":"2016-03-21"} -->
+<!-- {"label":"§ 27","id":"NOR40229720","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
 
 **4. Abschnitt**
-**Wohnbauförderung**
+**Kreditierungen im Gemeinwohlinteresse**
 **Vorvertragliche Informationen und Werbung**
-§ 27. Werden in § 5 Abs. 1 genannte Verbraucherkreditverträge oder in § 26 genannte Finanzierungshilfen von einem Land, einem von einem Land eingerichteten Fonds oder einer von einem Land beauftragten juristischen Person nach den gesetzlichen Vorschriften über die Wohnbauförderung geschlossen oder gewährt, so gilt Folgendes:
+§ 27. Werden in § 5 Abs. 1 genannte Verbraucherkreditverträge oder in § 26 genannte Finanzierungshilfen im Rahmen gesetzlicher Bestimmungen im Gemeinwohlinteresse mit einem begrenzten Kundenkreis geschlossen oder diesem gewährt, sei es zinslos oder zu einem niedrigeren als dem marktüblichen Zinssatz oder zu anderen, für den Verbraucher günstigeren als den marktüblichen Bedingungen und zu Zinssätzen, die nicht über den marktüblichen Zinssätzen liegen, so gilt Folgendes:
 - 1. Der Kreditgeber hat den Verbraucher in der vorvertraglichen Phase rechtzeitig auf Papier oder einem anderen dauerhaften Datenträger über die Hauptmerkmale, Risiken und Kosten solcher Kreditverträge oder Finanzierungshilfen zu informieren.
 - 2. Die Werbung für solche Kreditverträge und Finanzierungshilfen hat den Kriterien der Redlichkeit und Eindeutigkeit zu genügen und darf nicht irreführend sein.
 
