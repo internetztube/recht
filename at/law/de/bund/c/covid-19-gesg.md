@@ -19,15 +19,15 @@ language_status: "official"
 (2) Die Bundesministerin für Justiz wird ermächtigt, durch Verordnung nähere Regelungen betreffend die Durchführung der in Abs. 1 genannten Versammlungen und Beschlussfassungen zu treffen, die im Rahmen der jeweils eingesetzten Kommunikationswege eine möglichst hohe Qualität der Rechtssicherheit bei der Willensbildung gewährleisten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229617","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40229618","since":"2021-01-01","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 § 2. (1) Abweichend von § 104 Abs. 1 AktG muss die ordentliche Hauptversammlung einer Aktiengesellschaft innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Gesellschaft stattfinden.
 (2) Abweichend von § 27a GenG muss die Generalversammlung einer Genossenschaft zur Beschlussfassung über die dort genannten Gegenstände innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Genossenschaft stattfinden.
 (3) Abweichend von § 35 Abs. 1 Z 1 GmbHG muss in einer Gesellschaft mit beschränkter Haftung die Beschlussfassung über die dort genannten Gegenstände innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Gesellschaft stattfinden.
 (3a) Abweichend von § 5 Abs. 2 erster Satz VerG kann eine Versammlung bis zum Jahresende 2021 verschoben werden. Eine davor ablaufende Funktionsperiode eines Vereinsorgans verlängert sich bis zu dieser Versammlung, sofern nicht früher dessen Abberufung oder eine Neubestellung erfolgt.
-(3b) Abweichend von § 62 Abs. 2 Z 1 SE-Gesetz tritt an die Stelle der Frist von sechs Monaten eine Frist von zwölf Monaten, sofern die Hauptversammlung bis zum 31. Dezember 2020 stattfindet.
-(4) Soweit in Gesellschaftsverträgen (Satzungen, Statuten, Stiftungsurkunden) der in § 1 Abs. 1 genannten Rechtsformen Fristen oder Termine für bestimmte Versammlungen festgelegt sind, können diese auch zu einem späteren Zeitpunkt im Jahr 2020 stattfinden.
-(5) Wenn aufgrund von COVID-19 die Durchführung von Aufsichtsratssitzungen bis zum 30. April 2020 nicht möglich ist, stellt dies keine Verletzung von § 94 Abs. 3 AktG, § 30i Abs. 3 GmbHG oder § 24d Abs. 3 GenG dar.
+(Anm.: Abs. 3b mit Ablauf des 31.12.2020 außer Kraft getreten)
+(4) Soweit in Gesellschaftsverträgen (Satzungen, Statuten, Stiftungsurkunden) der in § 1 Abs. 1 genannten Rechtsformen Fristen oder Termine für bestimmte Versammlungen festgelegt sind, können diese auch zu einem späteren Zeitpunkt im Jahr 2021 stattfinden.
+(Anm.: Abs. 5 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40221472","since":"2020-03-22"} -->
