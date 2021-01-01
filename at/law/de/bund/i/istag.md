@@ -36,17 +36,49 @@ language_status: "official"
 - 8. Intensive Kooperation mit in- und ausländischen universitären und außeruniversitären Wissenschafts- und Forschungseinrichtungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40077629","since":"2006-05-20"} -->
+<!-- {"label":"§ 3","id":"NOR40225124","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Finanzierung**
-§ 3. (1) Nach der Vereinbarung zwischen dem Bund und dem Land Niederösterreich über die Errichtung und den Betrieb des Institute of Science and Technology Austria samt Anhang ist der Bund gemeinsam mit dem Land Niederösterreich Erhalter des Institute of Science and Technology Austria.
-(2) Der Aufwand für die Errichtung und den Betrieb des Institute of Science and Technology Austria gemäß dem jeweiligen Jahresvoranschlag ist insbesondere aus folgenden Finanzierungsquellen abzudecken:
-- 1. Teilfinanzierung durch den Bund, mindestens in der Höhe der Teilfinanzierung durch das Land Niederösterreich gemäß Art. 15a B-VG-Vereinbarung,
+§ 3. (1) Nach der Vereinbarung zwischen dem Bund und dem Land Niederösterreich über die Errichtung und den Betrieb des Institute of Science and Technology – Austria samt Anhang ist der Bund gemeinsam mit dem Land Niederösterreich Erhalter des Institute of Science and Technology – Austria.
+(2) Der Aufwand für die Errichtung und den Betrieb des Institute of Science and Technology – Austria gemäß dem jeweiligen Jahresvoranschlag ist insbesondere aus folgenden Finanzierungsquellen abzudecken:
+- 1. Teilfinanzierung durch den Bund, mindestens in der Höhe der Teilfinanzierung durch das Land Niederösterreich gemäß Art. 15a B-VG-Vereinbarung, aus Mitteln, die ihm der Bund aufgrund des Forschungsfinanzierungsgesetzes (FoFinaG), BGBl. I Nr. 75/2020, des jeweiligen Bundesfinanzrahmengesetzes, des jährlichen Bundesfinanzgesetzes sowie einer Leistungsvereinbarung nach den Bestimmungen des Forschungsfinanzierungsgesetzes bereitstellt,
 - 2. Teilfinanzierung durch das Bundesland Niederösterreich gemäß Art. 15a B-VG-Vereinbarung,
 - 3. Teilfinanzierung durch Dritte,
 - 4. Teilfinanzierung durch eigene Einnahmen.
 Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a B-VG-Vereinbarung geregelt.
-(3) Das Institute of Science and Technology Austria ist berechtigt, zur Finanzierung der Lehrleistung der PhD-Programme ein entsprechendes Entgelt einzuheben. Die Einhebung des Entgelts entfällt, wenn ein Anspruch auf Studienzuschuss nach dem Studienförderungsgesetz 1992 besteht.
+(2a) Auf den Abschluss der Leistungsvereinbarung gemäß Abs. 2 Z 1 sind § 13 Abs. 1, 3 und 8 bis 10 sowie § 13a Abs. 1, Abs. 2 vorletzter und letzter Satz, Abs. 3 dritter und vierter Satz sowie Abs. 4 bis 7 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120/2002, mit den folgenden Maßgaben anzuwenden:
+- 1. Das Institute of Science and Technology – Austria tritt an die Stelle der Universitäten. Die jeweils andere Partei ist von der Anrufung umgehend zu verständigen.
+- 2. Anstelle der Schlichtungskommission gemäß § 13a UG entscheidet eine Schlichtungskommission, für die Folgendes gilt:
+  - a) die oder der Vorsitzende ist von
+    - aa) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung sowie
+    - bb) der Präsidentin oder dem Präsidenten des Institute of Science and Technology – Austria
+einvernehmlich zu bestellen;
+  - b) je zwei Mitglieder sind von
+    - aa) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung sowie
+    - bb) der Präsidentin oder dem Präsidenten des Institute of Science and Technology – Austria
+zu bestellen;
+  - c) kommt binnen zwei Wochen nach der Verständigung gemäß Z 1 eine Einigung über den Vorsitz nicht zustande, so haben die gemäß lit. b bestellten Mitglieder einvernehmlich eine Vorsitzende oder einen Vorsitzenden zu bestimmen;
+  - d) kommt auch im Fall der lit. c keine Einigung zustande, so haben
+    - aa) die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung sowie
+    - bb) die Präsidentin oder der Präsident des Institute of Science and Technology – Austria
+je eine Person zu nominieren, wobei das Los über den Vorsitz entscheidet;
+  - e) sämtliche Mitglieder müssen eine entsprechende Tätigkeit in der Forschung oder im Forschungsmanagement aufweisen, die zur sachkundigen Beurteilung von Fragen der Steuerung und Finanzierung von außeruniversitären, international ausgerichteten Grundlagenforschungseinrichtungen qualifiziert sein müssen;
+  - f) die Mitglieder dürfen weder Mitarbeiterinnen oder Mitarbeiter des Bundesministeriums für Bildung, Wissenschaft und Forschung noch Mitarbeiterinnen oder Mitarbeiter des Institute of Science and Technology – Austria sein.
+- 3. Wenn die Leistungen der jeweiligen Parteien nicht der Leistungsvereinbarung entsprechen und keine abweichende Regelung in der Leistungsvereinbarung getroffen ist, hat die Schlichtungskommission
+  - a) im budgetären Rahmen der Leistungsvereinbarung und
+  - b) im Zweifel zugunsten einer bestmöglichen Aufgabenerfüllung durch das Institute of Science an Technology – Austria
+über geeignete Konsequenzen und Korrekturmaßnahmen bescheidmäßig zu entscheiden. Diese Entscheidung hat binnen vier Wochen ab Beschlussfähigkeit der Schlichtungskommission auf Basis der Analyse und Begründung der an sie herangetragenen Fragestellungen zu erfolgen. Die Parteien haben die Entscheidungen umzusetzen.
+(3) Das Institute of Science and Technology – Austria ist berechtigt, zur Finanzierung der Lehrleistung der PhD-Programme ein entsprechendes Entgelt einzuheben. Die Einhebung des Entgelts entfällt, wenn ein Anspruch auf Studienzuschuss nach dem Studienförderungsgesetz 1992 besteht.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40225130","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+
+**Leistungsvereinbarungen**
+§ 3a. (1) Leistungsvereinbarungen mit dem Institute of Science and Technology – Austria sind öffentlich-rechtliche Verträge.
+(2) § 6 und § 8 Abs. 2 FoFinaG sind mit der Maßgabe anzuwenden, dass sich Leistungsvereinbarungen mit dem Institute of Science and Technology – Austria auf die in § 2 normierten Aufgaben und Ziele zu beschränken haben.
+(3) Das Institute of Science and Technology – Austria hat
+- 1. die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung bei der Ausarbeitung von Entwürfen für einen FTI-Pakt gemäß § 2 FoFinaG zu unterstützen;
+- 2. bis zum 31. März des letzten Jahres der laufenden Leistungs- und Finanzierungsperiode (§ 5 Abs. 4 FoFinaG) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung einen Vorschlag für eine Leistungsvereinbarung zur Verhandlung vorzulegen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40077630","since":"2006-05-20"} -->
@@ -60,14 +92,14 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 (6) Die Gebarung des Institute of Science and Technology Austria unterliegt der Prüfung durch den Rechnungshof.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40077631","since":"2006-05-20"} -->
+<!-- {"label":"§ 5","id":"NOR40225125","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Qualitätssicherung**
-§ 5. (1) Das Institute of Science and Technology Austria hat Qualitätssicherungsverfahren einzurichten, die sich nach den international geltenden Standards für Spitzenforschungseinrichtungen orientieren.
-(2) Die Tätigkeiten des Institute of Science and Technology Austria sind im Abstand von vier Jahren zu evaluieren. Die Evaluierungsberichte sind dem Nationalrat im Wege der Bundesregierung vorzulegen.
+§ 5. (1) Das Institute of Science and Technology – Austria hat Qualitätssicherungsverfahren einzurichten, die sich nach den international geltenden Standards für Spitzenforschungseinrichtungen orientieren.
+(2) Die Tätigkeiten des Institute of Science and Technology – Austria sind im Abstand von sieben Jahren zu evaluieren. Die Evaluierungsberichte sind dem Nationalrat im Wege der Bundesregierung vorzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40077632","since":"2006-05-20"} -->
+<!-- {"label":"§ 6","id":"NOR40225126","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Kuratorium (board of trustees)**
 § 6. (1) Das Kuratorium hat folgende Aufgaben:
@@ -78,7 +110,7 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 - 5. Genehmigung der Verfahren zur Berufung und Beförderung des akademischen Personals auf Vorschlag der Präsidentin oder des Präsidenten,
 - 6. Genehmigung des jährlichen Budgets unter Zugrundelegung des Jahresvoranschlages, der Vorschau für die zwei darauf folgenden Jahre, des jährlichen Leistungsberichtes und des jährlichen Rechnungsabschlusses,
 - 7. Genehmigung von Musterarbeitsverträgen für die jeweiligen Personalgruppen (wissenschaftliches Personal, nicht wissenschaftliches Personal, Verwaltungspersonal, etc.),
-- 8. Genehmigung der Vollmachtserteilung durch die Präsidentin oder den Präsidenten an Personen, die ermächtigt sind, Rechtsgeschäfte im Namen des Institute of Science and Technology – Austria abschließen zu dürfen.
+- 8. Genehmigung der Erteilung von Generalvollmachten durch die Präsidentin oder den Präsidenten an Personen, die ermächtigt sind, Rechtsgeschäfte im Namen des Institute of Science and Technology – Austria abschließen zu dürfen.
 (2) Überdies kann das Kuratorium folgende Aufgaben wahrnehmen:
 - 1. Festlegung einer Zusatzbezeichnung für das Institute of Science and Technology – Austria, die auf Schwerpunktsetzung und Profilbildung hinweist und in der Außendarstellung verwendet werden kann,
 - 2. Festlegung einer Geschäftsordnung für das Kuratorium, in welcher sich dieses weitere Angelegenheiten zur Genehmigung vorbehalten kann,
@@ -111,11 +143,11 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 (3) Die Verwaltungsdirektorin oder der Verwaltungsdirektor wird vom Kuratorium auf Vorschlag der Präsidentin oder des Präsidenten bestellt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40077635","since":"2006-05-20"} -->
+<!-- {"label":"§ 9","id":"NOR40225127","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Wissenschaftlicher Rat (scientific board)**
 § 9. (1) Der wissenschaftliche Rat hat Vorschläge zur wissenschaftlichen Ausrichtung und zur Sicherung der hohen wissenschaftlichen Leistungsfähigkeit zu erstellen.
-(2) Der wissenschaftliche Rat besteht aus zehn international höchst anerkannten Forscherpersönlichkeiten.
+(2) Der wissenschaftliche Rat besteht aus mindestens zehn international höchst anerkannten Forscherpersönlichkeiten.
 (3) Die Mitglieder des wissenschaftlichen Rates werden vom Kuratorium über Vorschlag der Präsidentin oder des Präsidenten für eine Funktionsperiode von sechs Jahren bestellt. Wiederbestellungen sind zulässig.
 (4) Dem wissenschaftlichen Rat gehört ein nicht stimmberechtigtes Mitglied an, das auf Grund ihrer oder seiner hervorragenden Managementerfahrung einen wesentlichen Beitrag zur Erreichung der Ziele des Institute of Science and Technology Austria leisten kann. Dieses Mitglied wird vom Kuratorium vorgeschlagen und von der Präsidentin oder dem Präsidenten bestellt.
 
@@ -128,14 +160,14 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 (3) Im Anwendungsbereich dieses Bundesgesetzes erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter des Institute of Science and Technology – Austria.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40077637","since":"2006-05-20"} -->
+<!-- {"label":"§ 11","id":"NOR40225128","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **PhD-Programme**
-§ 11. (1) Das Institute of Science and Technology Austria ist berechtigt, PhD-Programme einzurichten. Die Einrichtung von gemeinsamen PhD-Programmen mit anderen in- und ausländischen wissenschaftlichen Einrichtungen ist zulässig. Die Ausbildungsdauer beträgt mindestens drei Jahre.
-(2) Vor der Einrichtung eines PhD-Programms sind der wissenschaftliche Rat und die Universitäten gemäß Universitätsgesetz 2002 anzuhören.
-(3) Die Aufnahme in PhD-Programme erfolgt nach einem Aufnahmeverfahren, welches vom wissenschaftlichen Rat vorzuschlagen und von der Präsidentin oder vom Präsidenten festzulegen ist.
-(4) Die Teilnehmerinnen oder Teilnehmer stehen in einem vertraglichen Verhältnis zum Institute of Science and Technology Austria.
-(5) Die Präsidentin oder der Präsident hat den Absolventinnen und Absolventen nach positiver Durchführung eines PhD-Programms den akademischen Grad „Doctor of Philosophy“, abgekürzt „PhD“ zu verleihen.
+(Anm.: § 11.) (1) Das Institute of Science and Technology – Austria ist berechtigt, PhD-Programme einzurichten. Die Einrichtung von gemeinsamen PhD-Programmen mit anderen in- und ausländischen wissenschaftlichen Einrichtungen ist zulässig. Die Ausbildungsdauer beträgt mindestens drei Jahre. Die PhD-Programme können auch als kombinierte Master-PhD-Programme angeboten werden. Für diese beträgt die Ausbildungsdauer mindestens fünf Jahre.
+(2) Vor der Einrichtung eines PhD-/kombinierten Master-PhD-Programms sind der wissenschaftliche Rat und die Universitäten gemäß Universitätsgesetz 2002 anzuhören.
+(3) Die Aufnahme in PhD-/kombinierte Master-PhD-Programme erfolgt nach einem Aufnahmeverfahren, welches vom wissenschaftlichen Rat vorzuschlagen und von der Präsidentin oder vom Präsidenten festzulegen ist.
+(4) Die Teilnehmerinnen oder Teilnehmer stehen in einem vertraglichen Verhältnis zum Institute of Science and Technology – Austria.
+(5) Die Präsidentin oder der Präsident hat den Absolventinnen und Absolventen nach positiver Durchführung eines PhD-Programms den akademischen Grad „Doctor of Philosophy“, abgekürzt „PhD“, nach positiver Durchführung des dafür vorgesehenen Teils eines kombinierten Master-PhD-Programms den akademischen Grad „Master of Science“, abgekürzt „MS“ zu verleihen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40077638","since":"2006-05-20"} -->
