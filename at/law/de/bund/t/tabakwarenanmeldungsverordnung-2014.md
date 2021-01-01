@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Zigaretten aus den in § 29a Tabaksteuergesetz 1995 genannten Mitgliedstaaten, die nicht tabaksteuerfrei sind, hat der Steuerschuldner unter Bekanntgabe der Menge, der Sortenbezeichnung sowie sonstiger für die Abgabenerhebung erforderlicher Angaben mündlich anzumelden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40161517","since":"2014-03-14"} -->
+<!-- {"label":"§ 2","id":"NOR40228985","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 2. Der Reisende ist verpflichtet, sich für die Abgabe der Steueranmeldung unverzüglich nach der Einreise zu dem nach § 29a Abs. 2 Tabaksteuergesetz 1995 zuständigen Zollamt zu begeben. Die Tabaksteuer ist durch das zuständige Zollamt unverzüglich bescheidmäßig festzusetzen und ist unverzüglich zu entrichten.
+§ 2. Der Reisende ist verpflichtet, sich für die Abgabe der Steueranmeldung unverzüglich nach der Einreise zu einer Zollstelle des Zollamtes Österreich zu begeben. Die Tabaksteuer ist durch das Zollamt Österreich unverzüglich bescheidmäßig festzusetzen und ist unverzüglich zu entrichten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40228986","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
