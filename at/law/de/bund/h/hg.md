@@ -44,7 +44,7 @@ Die Bestimmungen des Bundesgesetzes über die Akkreditierung von Privatuniversit
 (2) Die öffentlichen Pädagogischen Hochschulen sind anerkannte postsekundäre Bildungseinrichtungen im Sinne des § 35 Z 1.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196545","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40230667","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Rechtspersönlichkeit**
 § 3. (1) Der öffentlichen Pädagogischen Hochschule kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist, im eigenen Namen und für eigene Rechnung rechtsgeschäftlich an der Erfüllung der Aufgaben der Pädagogischen Hochschule insbesondere im Bereich der über den öffentlich-rechtlichen Bildungsauftrag hinausgehenden Lehr- und Forschungstätigkeit sowie der Erwachsenenbildung mitzuwirken, und zwar durch:
@@ -112,7 +112,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 (4) Im Übrigen sind auf das Anerkennungsverfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40196549","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40230668","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Rechtswirkungen der Anerkennung**
 § 7. (1) Anerkannte Bildungseinrichtungen sind zur Führung der Bezeichnung „Private Pädagogische Hochschule“ berechtigt. Anerkannte Studienangebote sind als „Private Hochschullehrgänge“ zu bezeichnen.
@@ -258,7 +258,7 @@ bestellt werden.
 (6) Das zuständige Regierungsmitglied kann einen Vizerektor oder eine Vizerektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Vizerektor oder die Vizerektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner oder ihrer Funktion abberufen. Dem Rektor oder der Rektorin, dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40196557","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40224752","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Rektorat**
 § 15. (1) Das Rektorat besteht aus dem Rektor oder der Rektorin und den ein oder zwei als Vizerektor oder Vizerektorin bestellten Personen.
@@ -268,12 +268,13 @@ bestellt werden.
 - 2. Erstellung der Satzung,
 - 3. Erstellung des Entwurfes eines Organisationsplanes der Pädagogischen Hochschule zur Vorlage an den Hochschulrat zur Beschlussfassung,
 - 4. Ausschreibung von Planstellen für Lehrpersonal gemäß § 18 Abs. 1 Z 1, Durchführung des Auswahlverfahrens, Bewertung der Ergebnisse und Vorlage eines begründeten Besetzungsantrages an das zuständige Regierungsmitglied,
-- 5. Antragstellung betreffend Zuweisung und Mitverwendung von Lehrenden gemäß § 18 Abs. 1 Z 2 und 3 an die zuständige Dienstbehörde oder Personalstelle,
+- 4a. Ausschreibung von Planstellen für Lehrpersonen an eingegliederten Praxisschulen sowie für die Funktion der Schulleitung an eingegliederten Praxisschulen gemäß § 22 Abs. 3 sowie Durchführung des Bewerbungsverfahrens gemäß den dienstrechtlichen Bestimmungen,
+- 5. Antragstellung betreffend Zuweisung und Mitverwendung von Lehrenden gemäß § 18 Abs. 1 Z 2 und 3 sowie von Bundeslehrpersonal, Bundesvertragslehrpersonal, Landeslehrpersonal oder Landesvertragslehrpersonal, land- und forstwirtschaftliches Landeslehr- oder land- und forstwirtschaftliches Landesvertragslehrpersonal, das vorübergehend zur Dienstleistung an eine eingegliederte Praxisschule gemäß § 22 zugewiesen oder an einer eingegliederten Praxisschule mitverwendet werden soll, an die zuständige Dienstbehörde oder Personalstelle,
 - 6. Bestellung von Lehrenden gemäß § 18 Abs. 1 Z 4,
 - 7. Ausschreibung von Planstellen für das Verwaltungspersonal (§ 20 Abs. 3),
 - 8. Zulassung der Studierenden,
 - 9. Einhebung der Studienbeiträge in der gesetzlich festgelegten Höhe,
-- 10. Veranlassung von Evaluierungen und Veröffentlichung von Evaluierungsergebnissen,
+- 10. Veranlassung von Evaluierungen und Veröffentlichung von Evaluierungsergebnissen (§ 33),
 - 11. Stellungnahme zu den Entwürfen von Curricula und Genehmigung der Curricula,
 - 12. Erstellung eines Entwurfs eines Ziel- und Leistungsplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
 - 13. Erstellung eines Entwurfs eines jährlichen Ressourcenplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
@@ -299,7 +300,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40202605","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40224753","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Hochschulkollegium**
 § 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
@@ -307,9 +308,9 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 - 2. Stellungnahme im Rahmen des Auswahlverfahrens zur Bestellung des Rektors oder der Rektorin und des Vizerektors oder der Vizerektorin,
 - 3. Stellungnahme bei der Abberufung des Rektors oder der Rektorin oder des Vizerektors oder der Vizerektorin,
 - 4. Erlassung des Curriculums sowie der Prüfungsordnung,
-- 5. Beratung in pädagogischen Fragen und über Maßnahmen der Qualitätssicherung,
+- 5. Beratung in pädagogischen Fragen,
 - 6. Stellungnahme zu Beschwerden und Beschwerdevorentscheidungen gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, bei Beschwerden in Studienangelegenheiten, welche im Fall der Vorlage an das Verwaltungsgericht der Beschwerde anzuschließen ist,
-- 7. Erstellung von Maßnahmen der Evaluation und der Qualitätssicherung der Studienangebote,
+(Anm.: Z 7 aufgehoben durch Z 25, BGBl. I Nr. 101/2020
 - 8. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen und
 - 9. Genehmigung der Geschäftsordnung des Hochschulkollegiums.
 (2) Das Hochschulkollegium besteht aus elf Mitgliedern, und zwar aus
@@ -329,7 +330,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (10) Das Hochschulschulkollegium hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung, die Richtlinien für die Kommissionen und die Wahl des bzw. der Vorsitzenden sowie dessen bzw. deren Vertretung festzulegen hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40196560","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40224754","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Lehrpersonal**
 § 18. (1) Die Lehre an Pädagogischen Hochschulen erfolgt durch
@@ -339,8 +340,9 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 - 4. Lehrbeauftragte.
 (1a) Die Mitarbeiterinnen und Mitarbeiter im Forschungs- und Lehrbetrieb gemäß Abs. 1 müssen eine für die vorgesehene Verwendung in Betracht kommende angemessene Qualifikation aufweisen. Sie haben in ihrem Fach an der Erfüllung der Aufgaben der Pädagogischen Hochschule in der Forschung und in der Lehre mitzuarbeiten. Die Pädagogische Hochschule hat die berufliche Weiterbildung der Mitarbeiterinnen und Mitarbeiter zu fördern.
 (2) Planstellen für Hochschullehr- und Vertragshochschullehrpersonen sind durch das Rektorat auszuschreiben. Das Rektorat hat ein Auswahlverfahren durchzuführen, die Ergebnisse zu bewerten und dem zuständigen Regierungsmitglied einen begründeten Besetzungsantrag vorzulegen. Die Besetzung erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen.
+(2a) Das Ausschreibungs- und Auswahlverfahren gemäß Abs. 2 hat zu entfallen, wenn die Planstelle mit einer Hochschullehrperson oder einer Vertragshochschullehrperson besetzt werden soll, die die Ernennungserfordernisse erfüllt, und diese die bisherige Verwendung auf Grund eines gleichartigen Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 2 erlangt hat.
 (3) Die Zuweisung zur vorübergehenden Dienstleistung oder zur Mitverwendung erfolgt durch die zuständige Dienstbehörde oder Personalstelle auf Antrag des Rektorats.
-(4) Die Bestellung von Lehrbeauftragten erfolgt durch das Rektorat. Durch die Erteilung eines Lehrauftrages wird kein Dienstverhältnis begründet. Das Lehrbeauftragtengesetz, BGBl. Nr. 656/1987, findet Anwendung.
+(4) Die Bestellung von Lehrbeauftragten erfolgt durch das Rektorat. Durch die Erteilung eines Lehrauftrages wird kein Dienstverhältnis begründet. Das Lehrbeauftragtengesetz, BGBl. Nr. 656/1987, findet Anwendung. Die Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, ist für Lehrbeauftragte anzuwenden.
 (5) Dem Lehrpersonal gemäß Abs. 1 Z 1 bis 3 obliegt neben den unmittelbar mit der Lehre in der Aus-, Fort- und Weiterbildung verbundenen Pflichten die Mitwirkung an den weiteren Aufgaben der Pädagogischen Hochschule. Es hat überdies seine Lehre mit berufsfeldbezogener Forschung und Entwicklung zu verbinden.
 
 ## § 19
@@ -362,10 +364,10 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (2) Die Besetzung der Arbeitsplätze für den Rektoratsdirektor oder für die Rektoratsdirektorin und das sonstige Verwaltungspersonal erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen, wobei hinsichtlich des Rektoratsdirektors oder der Rektoratsdirektorin dem Rektor oder der Rektorin ein Anhörungsrecht zukommt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40196562","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40224755","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ausschreibung**
-§ 20. (1) Die Funktionen des Rektors oder der Rektorin (§ 13) und der Vizerektoren oder der Vizerektorinnen (§ 14) sowie die Planstellen für Hochschullehr- und Vertragshochschullehrpersonen (§ 18) sind im Amtsblatt zur Wiener Zeitung auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
+§ 20. (1) Die Funktionen der Rektorin oder des Rektors (§ 13) sowie die Planstellen für Hochschullehr- und Vertragshochschullehrpersonen (§ 18) sind auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
 (2) Die Ausschreibung hat jedenfalls zu enthalten:
 - 1. die dienstrechtlichen Erfordernisse,
 - 2. die besonderen Kenntnisse und Fähigkeiten, die für die Erfüllung der mit der Funktion, der Planstelle oder des Arbeitsplatzes verbundenen Anforderungen erwartet werden,
@@ -396,13 +398,14 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (10) Dem Hochschulrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises für Gleichbehandlungsfragen zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40075793","since":"2007-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40224756","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **5. Abschnitt**
 **Praxisschulen**
 **Organisatorische Stellung von Praxisschulen**
 § 22. (1) In Pädagogische Hochschulen eingegliederte Praxisschulen sind Schulen im Sinne des Art. 14 Abs. 5 lit. a des Bundes-Verfassungsgesetzes, BGBl. Nr. 1/1930.
 (2) Sofern mit Zustimmung des Schulerhalters andere als in Abs. 1 genannte Schulen als Praxisschulen herangezogen werden, bleibt deren organisatorische Stellung unberührt.
+(3) Planstellen für Lehrpersonen an eingegliederten Praxisschulen gemäß Abs. 1 sowie die Funktion der Schulleitung an eingegliederten Praxisschulen gemäß Abs. 1 sind durch das Rektorat auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen. Die Besetzung erfolgt gemäß den dienstrechtlichen Bestimmungen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40075794","since":"2007-10-01"} -->
@@ -441,7 +444,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) Ist der Hochschulrat im Sinne des Abs. 2 oder in einer Angelegenheit des § 12 säumig, hat das zuständige Regierungsmitglied die Ersatzvornahme vorzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40196567","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40224757","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **7. Abschnitt**
 **Innerer Aufbau der Pädagogischen Hochschule**
@@ -454,17 +457,18 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 - 4. Zusammensetzung des Arbeitskreises für Gleichbehandlungsfragen,
 - 5. Frauenförderungsplan und Gleichstellungsplan,
 - 6. Richtlinien für akademische Ehrungen,
-- 7. Art und Ausmaß der Einbindung der Absolventinnen und Absolventen der Pädagogischen Hochschule.
+- 7. Art und Ausmaß der Einbindung der Absolventinnen und Absolventen der Pädagogischen Hochschule,
+- 8. generelle Richtlinien für die Durchführung, Veröffentlichung und Umsetzung von Evaluierungen.
 (3) In die Satzung können Bestimmungen betreffend Maßnahmen bei Plagiaten oder anderem Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von schriftlichen Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Arbeiten aufgenommen werden. Darüber hinaus kann das Rektorat über einen allfälligen Ausschluss vom Studium in der Dauer von höchstens zwei Semestern bei schwerwiegendem und vorsätzlichem Plagiieren oder schwerwiegendem und vorsätzlichem anderen Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von Abschlussarbeiten (Bachelorarbeiten sowie wissenschaftliche und künstlerische Arbeiten) mit Bescheid entscheiden.
 (4) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40196568","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40224759","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ziel- und Leistungsplan**
 § 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Entwurf des Ziel- und Leistungsplanes für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Lehramtsstudien in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
 (2) Inhalt des Ziel- und Leistungsplans sind insbesondere:
-- 1. strategische Ziele, Schwerpunkte, Profilbildung,
+- 1. strategische Ziele, Schwerpunkte, Profilbildung, Stand und Entwicklung des Qualitätsmanagementsystems,
 - 2. die zur Erreichung der Ziele und Schwerpunkte notwendigen Maßnahmen sowie zu erbringenden Leistungen in qualitativer und quantitativer Hinsicht.
 (3) Der Hochschulrat hat den Entwurf des Ziel- und Leistungsplanes innerhalb von vier Wochen zu beschließen und die Vorlage an das zuständige Regierungsmitglied zu veranlassen.
 
@@ -506,19 +510,21 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 10. Art der Verwendung der Studienbeiträge sowie des Studienbeitragsersatzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40202608","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40224761","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
-**Evaluierung und Qualitätsentwicklung**
-§ 33. (1) Die Pädagogischen Hochschulen haben zur Qualitäts- und Leistungssicherung ein eigenes Qualitätsmanagementsystem aufzubauen und regelmäßig interne Evaluierungen vorzunehmen.
-(2) Gegenstand der Evaluierung sind die Aufgaben und Tätigkeiten sowie das gesamte Leistungsspektrum der Pädagogischen Hochschule.
-(3) Bei externen Evaluierungen haben die betreffenden Pädagogischen Hochschulen und ihre Organe die für die Evaluierungen erforderlichen Daten und Informationen (personenbezogene Daten gemäß Art. 4 Z 1 DSGVO und sonstige Informationen) zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
+**Evaluierung und Qualitätssicherung**
+§ 33. (1) Die Pädagogischen Hochschulen haben zur Qualitäts- und Leistungssicherung ein eigenes Qualitätsmanagementsystem aufzubauen, das die Aufgaben und das gesamte Leistungsspektrum der Pädagogischen Hochschule umfasst. Das Qualitätsmanagementsystem sieht regelmäßige Evaluierungen des Leistungsspektrums, insbesondere hinsichtlich der Aus-, Fort- und Weiterbildung durch die Studierenden, hinsichtlich der Leistungen des Lehrpersonals in der Aus-, Fort- und Weiterbildung und in der wissenschaftlich-berufsfeldbezogenen Forschung sowie hinsichtlich der Schulentwicklungsberatung, gemäß den in der Satzung zu erlassenden Bestimmungen vor.
+(2) Die Ergebnisse aller Evaluierungen sind den Entscheidungen der Organe der Pädagogischen Hochschule zugrunde zu legen.
+(3) Die Rektorin oder der Rektor oder die zuständige Bundesministerin oder der zuständige Bundesminister kann bedarfsspezifische externe Evaluierungen an den Pädagogischen Hochschulen veranlassen. Der Aufwand für von der zuständigen Bundesministerin oder dem zuständigen Bundesminister veranlasste Evaluierungen ist vom Bund zu tragen.
+(4) Bei externen Evaluierungen haben die betreffenden Pädagogischen Hochschulen und ihre Organe die für die Evaluierungen erforderlichen Daten und Informationen (personenbezogene Daten gemäß Art. 4 Z 1 DSGVO und sonstige Informationen) zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
+(5) Das Qualitätsmanagementsystem der Pädagogischen Hochschule ist in regelmäßigen Abständen einem Qualitätssicherungsverfahren gemäß Hochschul-Qualitätssicherungsgesetz – HS-QSG, BGBl. I Nr. 74/2011, zu unterziehen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40075805","since":"2007-10-01"} -->
+<!-- {"label":"§ 34","id":"NOR40224762","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Internes Rechnungswesen**
 § 34. (1) An jeder Pädagogischen Hochschule ist unter der Verantwortung und Leitung des Rektorats eine Kosten- und Leistungsrechnung einzurichten.
-(2) Das zuständige Regierungsmitglied hat durch Verordnung nähere Bestimmungen zu den §§ 30 bis 34 festzulegen.
+(2) Das zuständige Regierungsmitglied hat durch Verordnung nähere Bestimmungen zu den §§ 30 bis 32 sowie § 34 festzulegen.
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
@@ -781,12 +787,6 @@ einzurichten.
 (6) Die Ausstellung von Zeugnissen mittels automationsunterstützter Datenverarbeitung ist zulässig. Wenn keine eigenhändige Fertigung erfolgt, ist eine Beglaubigung nur bei studienabschließenden Zeugnissen erforderlich.
 (7) Die Pädagogische Hochschule hat einer oder einem ausländischen Studierenden ab dem zweiten Studienjahr auf Antrag der oder des Studierenden einen Studienerfolgsnachweis auszustellen, sofern sie oder er im vorausgegangenen Studienjahr positiv beurteilte Prüfungen im Umfang von mindestens 16 ECTS-Anrechnungspunkten oder 8 Semesterwochenstunden abgelegt hat.
 (8) Erfolgreich absolvierte Studien gemäß § 42 Abs. 11 sind im studienabschließenden Zeugnis durch einen Hinweis auf die mit Bescheid modifizierten Anforderungen zu kennzeichnen.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR40196584","since":"2017-10-01"} -->
-
-**Qualitätssicherung**
-§ 47. Das Hochschulkollegium hat zur Sicherung der Qualität der Studien Maßnahmen zur regelmäßigen Überprüfung von Studienveranstaltungen einschließlich der Durchführung von Prüfungen zu treffen und diese dem Rektorat, dem Hochschulrat sowie dem zuständigen Regierungsmitglied zur Kenntnis zu bringen. Die Ergebnisse sind zur Qualitätsentwicklung der Pädagogischen Hochschule sowie für die Fortbildung des Lehrpersonals heranzuziehen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40196585","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
