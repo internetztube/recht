@@ -285,10 +285,16 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 18. Den Bundes- und Landesbehörden und den Behörden der im jeweiligen Versorgungsgebiet gelegenen Gemeinden ist für Aufrufe in Krisen- und Katastrophenfällen und für andere wichtige Meldungen an die Allgemeinheit sowie Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40172746","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40229193","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Werbung, Sponsoring**
-§ 19. (1) Werbung (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von gesponserten Sendungen) darf im Jahresdurchschnitt die tägliche Dauer von insgesamt 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Nicht in die höchstzulässige Dauer einzurechnen sind Hinweise des Hörfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind, sowie Beiträge im Dienst der Öffentlichkeit, kostenlose Spendenaufrufe zu wohltätigen Zwecken und ungestaltete An- und Absagen von gesponserten Sendungen.
+§ 19. (1) Werbung (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von gesponserten Sendungen) darf im Jahresdurchschnitt die tägliche Dauer von insgesamt 172 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind.
+(1a) Nicht in die höchstzulässige Dauer nach Abs. 1 einzurechnen ist die Dauer von
+- 1. Hinweisen des Hörfunkveranstalters auf eigene Sendungen und auf Begleitmaterialien, die direkt von diesen Sendungen abgeleitet sind,
+- 2. Beiträgen im Dienst der Öffentlichkeit,
+- 3. kostenlosen Spendenaufrufen zu wohltätigen Zwecken,
+- 4. ungestalteten An- und Absagen von gesponserten Sendungen und
+- 5. neutralen Trennelementen zwischen redaktionellem Inhalt und Spots sowie zwischen einzelnen derartigen Spots.
 (2) Werbung für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbung sind unzulässig.
 (3) Werbung muss leicht als solche erkennbar und durch akustische Mittel eindeutig von anderen Programmteilen getrennt sein.
 (4) a) Werbung darf nicht irreführen und den Interessen der Verbraucher nicht schaden.
@@ -319,13 +325,13 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 21. Die Hörfunkveranstalter haben die Unabhängigkeit der redaktionellen Mitarbeiter zu gewährleisten. Sofern im Betrieb des Hörfunkveranstalters dauernd mindestens fünf redaktionelle Mitarbeiter beschäftigt werden, ist insbesondere innerhalb eines Jahres nach Zulassung des Hörfunkveranstalters ein Redaktionsstatut nach den in § 5 des Mediengesetzes geregelten Grundsätzen zu vereinbaren und dieses zu veröffentlichen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40172738","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40229194","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Sonstige Pflichten des Hörfunkveranstalters**
 § 22. (1) Die Hörfunkveranstalter haben auf ihre Kosten von allen ihren Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen lang aufzubewahren. Über Verlangen haben sie der Regulierungsbehörde die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies haben sie jedermann, der ein rechtliches Interesse daran darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
 (2) Ist wegen einer Sendung ein Verfahren vor der Regulierungsbehörde anhängig, so besteht die Aufbewahrungspflicht bezüglich dieser Sendung bis zum Abschluss des Verfahrens.
 (3) Die Aufnahme des Sendebetriebs und die Inbetriebnahme einzelner Sendestandorte ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
-(4) Treten Änderungen in den Eigentums- oder Mitgliederverhältnissen nach Erteilung der Zulassung ein, so hat der Veranstalter diese unverzüglich, spätestens aber 14 Tage nach Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen. Stehen Anteile des Veranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch Änderungen bei deren Eigentums- oder Mitgliederverhältnissen anzuzeigen.
+(4) Änderungen der direkten oder indirekten Eigentums- oder Mitgliederverhältnisse gegenüber dem Zeitpunkt der Zulassung sind der Regulierungsbehörde, vorausgesetzt die Änderung könnte zu einer geänderten Beurteilung der Übereinstimmung mit den Anforderungen nach den §§ 7 bis 9 führen, vom Hörfunkveranstalter binnen vier Wochen ab Rechtswirksamkeit der Änderung zu melden; in allen anderen Fällen von Änderungen genügt eine Aktualisierung der diesbezüglichen Daten bis 31. Dezember jedes Jahres. Hat der Hörfunkveranstalter Zweifel, ob die im ersten Satz genannte Voraussetzung vorliegt, und Grund zur Annahme, dass eine Aktualisierung zum Ende des Jahres daher allenfalls verspätet sein könnte, so kann er bis spätestens vier Wochen nach Rechtswirksamkeit der Änderung von der Regulierungsbehörde eine Feststellung darüber verlangen, ob eine derartige wesentliche Änderung vorliegt.
 (5) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Hörfunkveranstalter bestehen, an Dritte übertragen, hat der Hörfunkveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen den Bestimmungen des § 5 Abs. 3 sowie der §§ 7 bis 9 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Hörfunkveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 23
