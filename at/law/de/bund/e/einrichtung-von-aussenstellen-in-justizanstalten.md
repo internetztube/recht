@@ -22,6 +22,11 @@ language_status: "official"
 
 § 2. In der Justizanstalt Schwarzau ist eine Außenstelle der Justizanstalt Wien-Josefstadt eingerichtet.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40230164","since":"2021-01-01","amended_by":"BGBl. II Nr. 607/2020"} -->
+
+§ 3. In der Justizanstalt Wien-Josefstadt ist eine Außenstelle der Justizanstalt Göllersdorf eingerichtet.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40230165","since":"2020-12-24","amended_by":"BGBl. II Nr. 607/2020"} -->
 
