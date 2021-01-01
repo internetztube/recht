@@ -124,7 +124,7 @@ language_status: "official"
 
 **Vollversammlung**
 § 9. (1) Die Vollversammlung besteht aus allen Mitgliedern. Die Vollversammlung ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig und entscheidet mit einfacher Mehrheit der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.(Anm. 1)
-(1a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Abs. 1a mit Ablauf des 31.12.2020 außer Kraft getreten)
 (2) Die konstituierende Sitzung und alle weiteren Sitzungen werden vom Vorsitzenden einberufen.
 (3) Die Vollversammlung hat folgende Aufgaben:
 - 1. Erlassung und Änderung der Geschäftsordnung und der Geschäftsverteilung;
@@ -144,7 +144,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Führung der laufenden Geschäfte der Senate besorgt der jeweilige Senatsvorsitzende. Als laufende Geschäfte gelten nach Maßgabe der Geschäftsordnung insbesondere jene Erledigungen, die der Vorbereitung einer Entscheidung oder Stellungnahme der KommAustria in den einen Senat betreffenden Angelegenheiten dienen, die Einholung von für die Beschlussfassung erforderlichen Auskünften und Informationen, die Durchführung des notwendigen Schriftverkehrs mit Antragstellern, sonstigen Personen und Einrichtungen und die Erlassung von verfahrensleitenden Verfügungen, soweit sie nicht verfahrensbeendend wirken. Der Senatsvorsitzende leitet mündliche Verhandlungen, handhabt die Sitzungspolizei, verkündet gegebenenfalls den Bescheid und unterfertigt das Verhandlungsprotokoll sowie die Urschrift des Bescheides. Er entscheidet über die Gebühren für Zeugen und Beteiligte sowie über die Festsetzung von Gebühren für nichtamtliche Sachverständige und nichtamtliche Dolmetscher. Der Senatsvorsitzende entscheidet auch über Anträge auf Zuerkennung der aufschiebenden Wirkung, die im Zusammenhang mit Anträgen auf Wiedereinsetzung in den vorigen Stand gestellt werden.
 (4) Die Senatsvorsitzenden können nach Maßgabe der Geschäftsordnung die Führung der laufenden Geschäfte auch anderen Mitgliedern übertragen, soweit sie Angelegenheiten betreffen, in denen diese Mitglieder mit der Erarbeitung von Erledigungsentwürfen betraut sind (Berichterstatter).
 (5) Die Senate entscheiden bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig.
-(5a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40119418","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -383,7 +383,7 @@ Anm. 1: Die Novellierungsanweisung in Art. 2 Z 13, BGBl. I Nr. 150/2020 lautet: 
 **3. Abschnitt**
 **Förderungen und Selbstkontrolle**
 **Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
-§ 21. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
+§ 21. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe der folgenden Bestimmungen zu verwalten.
 (2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 22 bis 25 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 
 ## § 22
@@ -474,7 +474,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die vom Bundeskanzler für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Filmwesen zu sein und über mehrjährige einschlägige Praxis zu verfügen. Sie sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind aus den unter dem Titel Fernsehfonds Austria zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte einen Vorsitzenden zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
-(5a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
 - 2. durch Tod,
@@ -535,7 +535,7 @@ ist nicht zulässig.
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die von der Bundesregierung für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Rundfunkbereich zu sein und über mehrjährige einschlägige Praxis zu verfügen. Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind je zur Hälfte aus den für die beiden Fonds nach § 29 und § 30 zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte eine/n Vorsitzende/n zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
-(5a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
 - 2. durch Tod,
@@ -737,7 +737,7 @@ enthalten.
 <!-- {"label":"§ 41","id":"NOR40231260","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Durchsetzung von Verpflichtungen**
-§ 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
+§ 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter, Video-Sharing- Plattform-Anbieter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40229166","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
