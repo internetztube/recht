@@ -309,23 +309,14 @@ der oder des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei W
 (3) Die einvernehmliche Lösung des Dienstverhältnisses wird durch vorstehende Bestimmungen nicht berührt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12099438","since":"1980-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40205860","since":"2021-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-**Kündigungsfristen**
-§ 25. (1) Dienstverhältnisse, die auf unbestimmte Zeit eingegangen sind, können beiderseits vierzehntägig zum Monatsende gekündigt werden.
-(2) Hat ein auf unbestimmte Zeit eingegangenes Dienstverhältnis bereits ein Jahr gedauert, so erhöht sich die Kündigungsfrist auf einen Monat. Nach Ablauf von fünf Jahren erhöht sich die Kündigungsfrist auf zwei Monate, nach 15 Jahren auf drei Monate.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12099439","since":"1980-07-01"} -->
-
-**Kündigungsbeschränkungen für den Dienstgeber**
-§ 26. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, ununterbrochen vom Beginn der Anbauzeit (im Forstbetrieb: der Schlägerungsarbeiten) bis zum Abschluß der Erntearbeit (im Forstbetrieb: der Bringungsarbeiten) gedauert, so darf es, ausgenommen aus wichtigen Gründen, die eine vorzeitige Auflösung des Dienstverhältnisses von seiten des Dienstgebers rechtfertigen (§ 31), vom Dienstgeber erst zum Ende des Kalenderjahres (im Forstbetrieb: zum Beginn der neuen Schlägerungsperiode) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12099440","since":"1980-07-01"} -->
-
-**Kündigungsbeschränkungen für den Dienstnehmer**
-§ 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
+**Kündigung**
+§ 25. (1) Ist das Dienstverhältnis auf unbestimmte Zeit eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach den folgenden Absätzen gelöst werden.
+(2) Mangels einer für die Dienstnehmerin oder den Dienstnehmer günstigeren Vereinbarung kann der Dienstgeber das Dienstverhältnis mit Ablauf eines jeden Kalendervierteljahres durch vorgängige Kündigung lösen. Die Kündigungsfrist beträgt sechs Wochen und erhöht sich nach dem vollendeten zweiten Dienstjahr auf zwei Monate, nach dem vollendeten fünften Dienstjahr auf drei, nach dem vollendeten fünfzehnten Dienstjahr auf vier und nach dem vollendeten fünfundzwanzigsten Dienstjahr auf fünf Monate. Durch Kollektivvertrag können für Branchen, in denen Saisonbetriebe im Sinne des § 53 Abs. 6 ArbVG überwiegen, abweichende Regelungen festgelegt werden.
+(3) Die Kündigungsfrist kann durch Vereinbarung nicht unter die im Abs. 2 bestimmte Dauer herabgesetzt werden; jedoch kann vereinbart werden, dass die Kündigungsfrist am Fünfzehnten oder am Letzten des Kalendermonats endet.
+(4) Mangels einer für sie oder ihn günstigeren Vereinbarung kann die Dienstnehmerin oder der Dienstnehmer das Dienstverhältnis mit dem letzten Tage eines Kalendermonats unter Einhaltung einer einmonatigen Kündigungsfrist lösen. Diese Kündigungsfrist kann durch Vereinbarung auf bis zu sechs Monate ausgedehnt werden. Die vom Dienstgeber einzuhaltende Frist darf jedoch nicht kürzer sein als die mit der Dienstnehmerin oder dem Dienstnehmer vereinbarte Kündigungsfrist. Durch Kollektivvertrag können für Branchen, in denen Saisonbetriebe im Sinne des § 53 Abs. 6 ArbVG, überwiegen, abweichende Regelungen festgelegt werden.
+(5) Ist das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes vereinbart, so kann es während des ersten Monats von beiden Teilen jederzeit unter Einhaltung einer einwöchigen Kündigungsfrist gelöst werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40230364","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
