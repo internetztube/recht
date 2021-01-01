@@ -38,7 +38,10 @@ language_status: "official"
 - 9. Wahrnehmung der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften sowie Führen von Verwaltungsstrafverfahren nach Maßgabe des ORF-Gesetzes,
 - 10. Wahrnehmung der Aufgaben nach dem FERG, BGBl. I Nr. 85/2001,
 - 11. Verwaltungsstrafverfahren nach dem ZuKG, BGBl. I Nr. 60/2000,
-- 12. Wahrnehmung der Aufgaben nach dem MedKF-TG, BGBl. I Nr. 125/2011.
+- 12. Wahrnehmung der Aufgaben nach dem MedKF-TG, BGBl. I Nr. 125/2011,
+- 13. Wahrnehmung der Aufgaben nach dem 9a. Abschnitt des AMDG,
+- 14. Wahrnehmung der Aufgaben nach dem 9b. Abschnitt des AMDG,
+- 15. Wahrnehmung der Aufgaben nach dem Kommunikationsplattformen-Gesetz (KoPl-G), BGBl. I Nr. 151/2020.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
 - 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
 - 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
@@ -52,7 +55,8 @@ language_status: "official"
 - 6. die Bereitstellung von Fachwissen im Bereich der Konvergenz von audiovisuellen Medien und Telekommunikation sowie die Förderung der Entwicklung der Märkte in den Branchen audiovisuelle Medien und Telekommunikation;
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau;
 - 8. die Förderung der Wirksamkeit der Instrumente der Selbstkontrolle;
-- 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten.
+- 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten;
+- 10. Sicherstellung effektiver und transparenter Maßnahmen der Diensteanbieter von Kommunikationsplattformen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40150507","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
@@ -186,11 +190,20 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (4) Folgende Angelegenheiten sind jedenfalls durch Einzelmitglieder zu erledigen:
 - 1. bei elektronischen Audiomedien und elektronischen audiovisuelle Medien:
   - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt, sowie Ausschreibungen von Amts wegen;
-  - b) Rechtsaufsicht hinsichtlich der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 38 und 42a bis 45 AMDG, §§ 19 und 20 PrRG sowie 3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G);
+  - a1) Verfahren zu Änderungen von Eigentums- oder Mitgliederverhältnissen gemäß § 10 Abs. 7 und 8, § 25 Abs. 7 und § 25a Abs. 11 AMDG sowie nach § 15b Abs. 5 und 6 und § 22 Abs. 4 und 5 PrRG;
+  - b) Rechtsaufsicht hinsichtlich der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 35 Abs. 1, § 36 Abs. 1 und 2, §§ 37 und 38 und 42 bis 45 AMDG, §§ 19 und 20 PrRG sowie 3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G);
   - c) Angelegenheiten der anzeigepflichtigen Dienste außerhalb der Rechtsaufsicht;
   - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, soweit es sich um Einparteienverfahren handelt;
   - e) Bewilligung von Versuchsbetrieben, Ereignis- und Ausbildungsrundfunk;
-  - f) Festsetzung der Finanzierungsbeiträge durch Bescheid.
+  - f) Festsetzung der Finanzierungsbeiträge durch Bescheid;
+  - g) Erstellung und Aktualisierung der Verzeichnisse gemäß § 3 Abs. 8 und § 54c Abs. 5 AMDG;
+  - h) Aufgaben im Zusammenhang mit Fragen der Barrierefreiheit gemäß § 30b AMDG (einschließlich der Erstellung der Stellungnahme nach Abs. 4) und § 5 Abs. 2 und 2b ORFG;
+  - i) Beurteilung der Zielerreichung durch Einrichtungen der Selbstkontrolle gemäß § 33 Abs. 3c KOG;
+  - j) Aufgaben im Zusammenhang mit der Ermittlung, Erfassung und Überprüfung des Anteils an europäischen Werken nach dem 8. Abschnitt und den §§ 50 bis 53 AMDG;
+  - k) Aufgaben nach dem 9a. Abschnitt des AMDG einschließlich der Anwendung gemäß § 48 Abs. 7 ORFG;
+  - l) Aufgaben der Regulierungsbehörde nach dem 9b. Abschnitt des AMDG;
+  - m) Erlassung von Bescheiden nach § 65 AMDG;
+  - n) Aufgaben der Aufsichtsbehörde nach dem KoPl-G.
 - 2. Medienförderung:
   - a) Vertriebsförderung (Abschnitt II PresseFG 2004);
   - b) Regionalförderung (Abschnitt III PresseFG 2004);
@@ -256,7 +269,8 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und 
 (6a) Die RTRGmbH hat ferner unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Aufgaben eigenständig wahrzunehmen:
 - 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
 - 2. Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste;
-- 3. Schlichtungsstelle nach dem 9b. Abschnitt des AMDG.
+- 3. Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
+- 4. Beschwerdestelle nach dem KoPl-G.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
 ## § 17a
@@ -309,13 +323,18 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (3) Der Bericht hat jeweils einen Abschnitt zu enthalten:
 - 1. über die Tätigkeit der KommAustria;
 - 2. über die Tätigkeit der Telekom-Control-Kommission;
-- 3. über die Aufgaben und Tätigkeiten, die Personalentwicklung und die aufgewendeten Finanzmittel der RTR-GmbH, getrennt nach Fachbereichen;
+- 3. über die Aufgaben und Tätigkeiten, die Personalentwicklung und die aufgewendeten Finanzmittel der RTR-GmbH (einschließlich des Haushaltsplans in Angelegenheiten der KommAustria), getrennt nach Fachbereichen;
 - 4. zur Erfüllung der Berichtspflicht nach § 34 Abs. 2 TKG 2003;
 - 5. über die Vergabe der Mittel einschließlich eines Rechnungsabschlusses
   - a. aus dem Digitalisierungsfonds;
   - b. aus dem Fernsehfonds Austria;
   - c. aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
   - d. aus dem Fonds zur Förderung des privaten Rundfunks;
+- 5a. über die Tätigkeit als
+  - a) Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz (§ 20a);
+  - b) Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste (§ 20b);
+  - c) Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
+  - d) Beschwerdestelle nach dem KoPl-G;
 - 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G);
 - 7. über die Vollziehung des MedKFTG.
 (4) Der Bericht ist dem Bundeskanzler und dem Bundesminister für Verkehr, Innovation und Technologie jährlich bis zum 30. Juni zu übermitteln. Der Bericht ist vom Bundeskanzler, hinsichtlich jener Angelegenheiten, die in die Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie fallen, im Einvernehmen mit diesem, dem Nationalrat vorzulegen. Im Anschluss ist der Bericht durch die RTR-GmbH in geeigneter Weise zu veröffentlichen.
