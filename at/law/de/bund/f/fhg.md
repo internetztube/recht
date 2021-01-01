@@ -13,45 +13,59 @@ language_status: "official"
 # Fachhochschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202195","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40225378","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
 **Anwendungsbereich**
-§ 1. (1) Dieses Bundesgesetz regelt die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung sowie die Verleihung der Bezeichnung „Fachhochschule“.
+§ 1. (1) Dieses Bundesgesetz regelt die Einrichtung von Fachhochschulen sowie die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung.
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40201685","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40225379","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Erhalter**
-§ 2. (1) Erhalter von Fachhochschul-Studiengängen können der Bund und andere juristische Personen des öffentlichen Rechts sein. Juristische Personen des privaten Rechts können Erhalter von Fachhochschul-Studiengängen sein, soweit deren Unternehmensgegenstand überwiegend die Errichtung, Erhaltung und der Betrieb von Fachhochschul-Studiengängen ist.
+§ 2. (1) Erhalter von Fachhochschulen können der Bund und andere juristische Personen des öffentlichen Rechts sein. Juristische Personen des privaten Rechts können Erhalter von Fachhochschulen sein, soweit deren Unternehmensgegenstand überwiegend die Errichtung, Erhaltung und der Betrieb einer Fachhochschule mit Fachhochschul-Studiengängen ist.
 (2) Die Erhalter sind berechtigt, von ordentlichen Studierenden einen Studienbeitrag in Höhe von höchstens 363,36 Euro je Semester einzuheben. Von Studierenden aus Drittstaaten, die nicht unter die Personengruppen gemäß der Personengruppenverordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen, dürfen höchstens kostendeckende Beiträge eingehoben werden. Die betragliche Einschränkung des ersten Satzes gilt nicht für Bildungsaktivitäten von Erhaltern, die ausschließlich in Drittstaaten angeboten und durchgeführt werden.
+(2a) Die Erhalter können Fachhochschul-Studiengänge gemäß den Bestimmungen dieses Bundesgesetzes und des Hochschul-Qualitätssicherungsgesetzes (HS-QSG), BGBl. I Nr. 74/2011, einrichten, in denen eine Anzahl von Studienplätzen unter Berücksichtigung der tatsächlichen Kosten von außerhochschulischen privaten Rechtsträgern finanziert werden und an denen die Teilnahme auf eine vorab definierte Zielgruppe von Studierenden und Anzahl an Studienplätzen beschränkt werden kann.
 (3) Die Erhalter haben zur Leistungs- und Qualitätssicherung ein eigenes Qualitätsmanagementsystem aufzubauen.
 (4) Die Einhebung von pauschalierten Kostenbeiträgen für Materialien, Sachmittel und sonstige Serviceleistungen, die den laufenden, regulären Betrieb eines Studienganges betreffen, ist unzulässig. Darüber hinaus gehende, tatsächlich anfallende Kosten sind individuell zwischen Erhalter und Studierenden zu verrechnen.
-(5) Die Erhalter haben die Gleichstellung von Frauen und Männern sowie die Frauenförderung zu beachten. Bei der Zusammensetzung der Gremien ist ein ausgewogenes Verhältnis von Frauen und Männern anzustreben. Erhalter in der Form juristischer Personen des privaten Rechts haben das Bundesgesetz über die Gleichbehandlung (Gleichbehandlungsgesetz – GlBG), BGBl. I Nr. 66/2004, zu beachten.
+(5) Die Erhalter haben die Gleichstellung der Geschlechter und die ausgeglichene Repräsentanz der Geschlechter in allen Positionen und Funktionen zu beachten. Erhalter in der Form juristischer Personen des privaten Rechts haben das Bundesgesetz über die Gleichbehandlung (Gleichbehandlungsgesetz – GlBG), BGBl. I Nr. 66/2004, zu beachten.
+(6) Der Erhalter hat aktuelle Muster der Ausbildungsverträge und die Studienpläne für die angebotenen Fachhochschul-Studiengänge auf der Website der Fachhochschule in leicht auffindbarer Form zu veröffentlichen.
+(7) Fachhochschulen gelten hinsichtlich der steuerlichen Behandlung von Zuwendungen an sie als Universitäten im Sinne des § 4a Abs. 3 Z 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40225398","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+
+**Fachhochschul-Entwicklungs- und Finanzierungsplan**
+§ 2a. (1) Der Fachhochschul-Entwicklungs- und Finanzierungsplan (FH-EF-Plan) ist das strategische Planungsinstrument des Bundes für die Entwicklung des Fachhochschulsektors und die Finanzierung von Fachhochschul-Studiengängen. Er hat insbesondere zu umfassen:
+- 1. die von den Fachhochschulen entsprechend den Zielen und leitenden Grundsätzen gemäß § 3 zu erbringenden Leistungen;
+- 2. die Grundsätze für neue Fachhochschul-Studiengänge und Änderung bestehender Fachhochschul-Studiengänge zur Weiterentwicklung des hochschulischen Portfolios und der Hochschulstruktur;
+- 3. die vorgesehenen finanziellen Mittel des Bundes.
+(2) Der Fachhochschul-Entwicklungs- und Finanzierungsplan hat einen Planungszeitraum von zumindest drei Jahren zu umfassen.
+(3) Mit jenen Erhaltern von Fachhochschul-Studiengängen, die Bundesmittel gemäß Abs. 1 Z 3 erhalten, sind Finanzierungsvereinbarungen abzuschließen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196351","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40225380","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
-**Ziele und leitende Grundsätze von Fachhochschul-Studiengängen**
-§ 3. (1) Fachhochschulen und Einrichtungen zur Durchführung von Fachhochschul-Studiengängen haben die Aufgabe, Studiengänge auf Hochschulniveau anzubieten, die einer wissenschaftlich fundierten Berufsausbildung dienen. Die wesentlichen Ziele sind:
+**Ziele und leitende Grundsätze**
+§ 3. (1) Fachhochschulen haben die Aufgabe, Studiengänge auf Hochschulniveau anzubieten, die einer wissenschaftlich fundierten Berufsausbildung dienen. Die wesentlichen Ziele sind:
 - 1. die Gewährleistung einer praxisbezogenen Ausbildung auf Hochschulniveau;
 - 2. die Vermittlung der Fähigkeit, die Aufgaben des jeweiligen Berufsfeldes dem Stand der Wissenschaft und den aktuellen und zukünftigen Anforderungen der Praxis zu lösen;
 - 3. die Förderung der Durchlässigkeit des Bildungssystems und der beruflichen Flexibilität der Absolventinnen und Absolventen.
 (2) Grundsätze für die Gestaltung von Fachhochschul-Studiengängen sind:
-- 1. Fachhochschul-Studiengänge haben die Vielfalt wissenschaftlicher Lehrmeinungen und wissenschaftlicher Methoden zu beachten; das Prinzip der Freiheit der Lehre bezieht sich auf die Durchführung von Lehrveranstaltungen im Rahmen der zu erfüllenden Lehraufgaben und deren inhaltliche und methodische Gestaltung unter Berücksichtigung der Absätze 1 und 2.
-- 2. Der Arbeitsaufwand für Fachhochschul-Bachelorstudiengänge hat 180 ECTS-Anrechnungspunkte und für Fachhochschul-Masterstudiengänge 60, 90 oder 120 ECTS-Anrechnungspunkte zu betragen. Für die Berechnung der ECTS-Anrechnungspunkte gilt § 51 Abs. 2 Z 26 Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, sinngemäß. Für berufsbegleitende Fachhochschul-Bachelorstudiengänge kann die Zuteilung der ECTS-Anrechnungspunkte auf das Studienjahr auch unterschritten werden. Wird der Zugang zu einem Fachhochschul-Studiengang gemäß § 4 Abs. 4 vierter Satz beschränkt, so kann die Anzahl der Anrechnungspunkte um bis zu 60 ECTS-Anrechnungspunkte reduziert werden.
-- 2a. Fachhochschul-Bachelorstudiengänge dürfen nur in Verbindung mit Fachhochschul-Masterstudiengängen oder Fachhochschul-Diplomstudiengängen desselben Erhalters eingerichtet werden.
-- 3. Im Rahmen von Fachhochschul-Bachelorstudiengängen und Fachhochschul-Diplomstudiengängen ist den Studierenden ein Berufspraktikum vorzuschreiben, das einen ausbildungsrelevanten Teil des Studiums darstellt. Die Studienzeit wird um die Dauer des Berufspraktikums nicht verlängert.
+- 1. Fachhochschul-Studiengänge haben die Vielfalt wissenschaftlicher Lehrmeinungen und wissenschaftlicher und/oder wissenschaftlich-künstlerischer Methoden zu beachten; das Prinzip der Freiheit der Lehre bezieht sich auf die Durchführung von Lehrveranstaltungen im Rahmen der zu erfüllenden Lehraufgaben und deren inhaltliche und methodische Gestaltung unter Berücksichtigung der Absätze 1 und 2.
+- 2. Der Arbeitsaufwand für Fachhochschul-Bachelorstudiengänge hat 180 ECTS-Anrechnungspunkte und für Fachhochschul-Masterstudiengänge 60, 90 oder 120 ECTS-Anrechnungspunkte zu betragen. Für die Berechnung der ECTS-Anrechnungspunkte gilt § 54 Abs. 2 zweiter Satz Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, sinngemäß. Für berufsbegleitende Fachhochschul-Bachelorstudiengänge kann die Zuteilung der ECTS-Anrechnungspunkte auf das Studienjahr auch unterschritten werden. Wird der Zugang zu einem Fachhochschul-Studiengang gemäß § 4 Abs. 4 vierter Satz beschränkt, so kann die Anzahl der Anrechnungspunkte um bis zu 60 ECTS-Anrechnungspunkte reduziert werden.
+- 2a. Fachhochschul-Bachelorstudiengänge dürfen nur in Verbindung mit Fachhochschul-Masterstudiengängen derselben Fachhochschule eingerichtet werden.
+- 3. Im Rahmen von Fachhochschul-Bachelorstudiengängen ist den Studierenden ein Berufspraktikum vorzuschreiben, das einen ausbildungsrelevanten Teil des Studiums darstellt. Die Studienzeit wird um die Dauer des Berufspraktikums nicht verlängert.
 - 4. Ein Fachhochschulstudium ist so zu gestalten, dass es in der festgelegten Studienzeit abgeschlossen werden kann. Dabei ist zu berücksichtigen, dass die Jahresarbeitsleistung einer oder eines Studierenden 1 500 Stunden nicht überschreiten darf.
 - 5. Die Art und der Umfang der einzelnen Lehrveranstaltungen und Prüfungen sind im Studienplan und in der Prüfungsordnung festzulegen.
-- 6. Die einen Fachhochschul-Masterstudiengang oder einen Fachhochschul-Diplomstudiengang abschließende Prüfung ist eine Gesamtprüfung, die sich aus der Abfassung einer Master- oder Diplomarbeit und einer kommissionellen Prüfung zusammensetzt. In Fachhochschul-Bachelorstudiengängen sind im Rahmen von Lehrveranstaltungen eine Bachelorarbeit oder mehrere Bachelorarbeiten abzufassen. Nähere Bestimmungen über die eigenständig anzufertigenden Bachelorarbeiten sind im jeweiligen Curriculum festzulegen; die abschließende Bachelorprüfung besteht aus einer kommissionellen Prüfung.
-- 7. Die besuchten Lehrveranstaltungen und abgelegten Prüfungen sind dem Studierenden jährlich, jedenfalls bei seinem Ausscheiden aus dem Fachhochschul-Studiengang, schriftlich zu bestätigen.
-- 8. Die Lehrveranstaltungen sind ihrer Aufgabenstellung und dem Ausbildungsstand der Studierenden entsprechend didaktisch zu gestalten.
+- 6. Der Studienabschluss in einem Fachhochschul-Masterstudiengang setzt eine positiv beurteilte Masterarbeit und eine abschließende Gesamtprüfung voraus. In Fachhochschul-Bachelorstudiengängen sind im Rahmen von Lehrveranstaltungen eine Bachelorarbeit oder mehrere Bachelorarbeiten abzufassen. Nähere Bestimmungen über die eigenständig anzufertigenden Bachelorarbeiten sind im jeweiligen Curriculum festzulegen; die abschließende Bachelorprüfung besteht aus einer Gesamtprüfung.
+- 7. Die besuchten Lehrveranstaltungen und abgelegten Prüfungen sind den Studierenden jährlich, jedenfalls bei Ausscheiden aus dem Fachhochschul-Studiengang, schriftlich zu bestätigen.
+- 8. Die Lehrveranstaltungen sind ihrer Aufgabenstellung und dem curricular verankerten Qualifikationsprofil entsprechend didaktisch zu gestalten.
 - 9. Die Lehrveranstaltungen sind einer Bewertung durch die Studierenden zu unterziehen; die Bewertungsergebnisse dienen der Qualitätssicherung und sind für die pädagogisch-didaktische Weiterbildung der Lehrenden heranzuziehen.
-- 10. Fachhochschul-Studiengänge dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Universitäten, Pädagogischen Hochschulen, Erhaltern von Fachhochschul-Studiengängen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Erhaltern von Fachhochschul-Studiengängen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
-- 11. Erhalter von Fachhochschul-Studiengängen sind berechtigt, Lehrgänge zur Weiterbildung einzurichten. Diese können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außerhochschulischen Rechtsträgern durchgeführt werden.
+- 10. Fachhochschul-Studiengänge dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
+- 11. Fachhochschulen sind berechtigt, Lehrgänge zur Weiterbildung einzurichten. Diese können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außerhochschulischen Rechtsträgern durchgeführt werden.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40196356","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -60,37 +74,37 @@ language_status: "official"
 § 3a. Bei gemeinsamen Studienprogrammen haben die beteiligten Bildungseinrichtungen Vereinbarungen über die Durchführung, insbesondere über die Festlegung der Leistungen, die die betreffenden Studierenden an den beteiligten Bildungseinrichtungen zu erbringen haben, zu schließen.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40196357","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 3b","id":"NOR40225381","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Gemeinsam eingerichtete Studien**
 § 3b. (1) Bei gemeinsam eingerichteten Studien haben die beteiligten österreichischen Bildungseinrichtungen eine Vereinbarung insbesondere über die Durchführung sowie die Arbeits- und die Ressourcenaufteilung zu schließen.
 (2) In dem von den zuständigen Organen der beteiligten Bildungseinrichtungen gleichlautend zu erlassenden Curriculum ist die Zuordnung der Fächer zu der jeweiligen Bildungseinrichtung ersichtlich zu machen.
-(3) In den von den Rektoraten der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen gleichlautend zu erlassenden Verordnungen bzw. von den zuständigen Organen von anerkannten privaten Pädagogischen Hochschulen, Einrichtungen zur Durchführung von Fachhochschul-Studiengängen und Privatuniversitäten zu veröffentlichenden gleichlautenden Vereinbarungen sind Regelungen betreffend die Zuständigkeiten zur Vollziehung der studienrechtlichen Bestimmungen festzulegen. Weiters ist festzulegen, welche studienrechtlichen Satzungsbestimmungen gemäß Abs. 6 jeweils zur Anwendung kommen.
-(4) Die Zulassung zu einem gemeinsam eingerichteten Studium darf nur an einer der beteiligten Bildungseinrichtungen nach Wahl der oder des Studierenden erfolgen. Die Rektorate der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen können durch gleichlautend zu erlassende Verordnungen bzw. die zuständigen Organe von anerkannten privaten Pädagogischen Hochschulen, Einrichtungen zur Durchführung von Fachhochschul-Studiengängen und Privatuniversitäten können durch zu veröffentlichende gleichlautende Vereinbarungen jene Bildungseinrichtung bestimmen, welche die Zulassung durchzuführen hat. Mit der Zulassung wird die oder der Studierende auch Angehörige oder Angehöriger aller am gemeinsam eingerichteten Studium beteiligten Bildungseinrichtungen.
+(3) In den von den Rektoraten der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen gleichlautend zu erlassenden Verordnungen bzw. von den zuständigen Organen von anerkannten privaten Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen und Privatuniversitäten zu veröffentlichenden gleichlautenden Vereinbarungen sind Regelungen betreffend die Zuständigkeiten zur Vollziehung der studienrechtlichen Bestimmungen festzulegen. Weiters ist festzulegen, welche studienrechtlichen Satzungsbestimmungen gemäß Abs. 6 jeweils zur Anwendung kommen.
+(4) Die Zulassung zu einem gemeinsam eingerichteten Studium darf nur an einer der beteiligten Bildungseinrichtungen nach Wahl der oder des Studierenden erfolgen. Die Rektorate der beteiligten Universitäten und öffentlichen Pädagogischen Hochschulen können durch gleichlautend zu erlassende Verordnungen bzw. die zuständigen Organe von anerkannten privaten Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen und Privatuniversitäten können durch zu veröffentlichende gleichlautende Vereinbarungen jene Bildungseinrichtung bestimmen, welche die Zulassung durchzuführen hat. Mit der Zulassung wird die oder der Studierende auch Angehörige oder Angehöriger aller am gemeinsam eingerichteten Studium beteiligten Bildungseinrichtungen.
 (5) Die zulassende Bildungseinrichtung hat die Zulassung und die Fortsetzungsmeldungen durchzuführen, die das Studium betreffenden Bestätigungen, Bescheinigungen und Nachweise sowie die abschließenden Zeugnisse auszustellen und den vorgesehenen akademischen Grad bzw. die vorgesehene akademische Bezeichnung zu verleihen sowie den Anhang zum Diplom auszustellen.
 (6) Im Falle der Beteiligung an einem gemeinsam eingerichteten Studium mit einer Universität oder Pädagogischen Hochschule finden die studienrechtlichen Bestimmungen des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2001, bzw. des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, Anwendung. Gegen Entscheidungen in studienrechtlichen Angelegenheiten ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
 (7) Studien zur Erlangung eines Lehramtes können nur als gemeinsam eingerichtete Studien im Sinne von § 54 Abs. 9 UG sowie § 38 Abs. 2c HG mit zumindest einer Universität und bzw. oder Pädagogischen Hochschule durchgeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40201686","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40225382","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Studierende**
-§ 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen, ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Klasse und des Bekenntnisses allgemein zugänglich.
+§ 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen ohne Unterschied des Geschlechts, der sozialen Herkunft, der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters, der sexuellen Orientierung und der Staatsbürgerschaft allgemein zugänglich.
 (2) Ordentliche Studierende sind die Studierenden, die zu den ordentlichen Studien zugelassen sind. Außerordentliche Studierende sind die Studierenden, die zu den außerordentlichen Studien zugelassen sind.
-(3) Ordentliche Studien sind Fachhochschul-Bachelorstudiengänge, Fachhochschul-Masterstudiengänge und Fachhochschul-Diplomstudiengänge. Außerordentliche Studien sind Lehrgänge zur Weiterbildung gemäß § 9 sowie der Besuch einzelner Lehrveranstaltungen.
+(3) Ordentliche Studien sind Fachhochschul-Bachelorstudiengänge und Fachhochschul-Masterstudiengänge. Außerordentliche Studien sind Lehrgänge zur Weiterbildung gemäß § 9 sowie der Besuch einzelner Lehrveranstaltungen.
 (4) Fachliche Zugangsvoraussetzung zu einem Fachhochschul-Bachelorstudiengang ist die allgemeine Universitätsreife oder eine einschlägige berufliche Qualifikation; fachliche Zugangsvoraussetzung zu einem Fachhochschul-Masterstudiengang ist ein abgeschlossener facheinschlägiger Fachhochschul-Bachelorstudiengang oder der Abschluss eines gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung. Dies ist eine Bildungseinrichtung, die Studien im Ausmaß von mindestens sechs Semestern durchführt, bei denen die Zulassung die allgemeine Universitätsreife im Sinne dieses Bundesgesetzes voraussetzt, und die auf Grund der Rechtsvorschriften des Staates, in dem sie ihren Sitz hat, als postsekundäre Bildungseinrichtung anerkannt ist. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist die Studiengangsleitung berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Masterstudiums abzulegen sind. Baut das wissenschaftliche und didaktische Konzept eines Fachhochschul-Studienganges auf Berufserfahrung auf, darf der Zugang zu diesem Fachhochschul-Studiengang auf eine entsprechende Zielgruppe beschränkt werden. Wird für einen Studiengang die Beherrschung einer bestimmten Sprache gefordert, so haben die Studierenden die Kenntnis dieser Sprache nachzuweisen.
 (5) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. österreichisches Reifezeugnis einschließlich eines Zeugnisses über die Berufsreifeprüfung,
 - 2. anderes österreichisches Zeugnis über die Zuerkennung der Studienberechtigung für eine bestimme Studienrichtungsgruppe an einer Universität, Pädagogischen Hochschule oder Fachhochschule,
 - 3. ausländisches Zeugnis, das einem dieser österreichischen Zeugnisse auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifizierung oder auf Grund der Entscheidung der Studiengangsleitung des inländischen Fachhochschul-Studienganges im Einzelfall gleichwertig ist,
 - 4. Urkunde über den Abschluß eines mindestens dreijährigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung.
-(5a) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zulassungsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann der Erhalter die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch vom Erhalter bestellte Sachverständige vornehmen lassen. Dafür kann vom Erhalter eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser zu einem Studium zugelassen worden ist.
+(5a) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zugangsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann der Erhalter der Fachhochschule die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch von der Fachhochschule bestellte Sachverständige vornehmen lassen. Dafür kann vom Erhalter der Fachhochschule eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser die Zugangsvoraussetzungen erfüllt.
 (6) Ist die Gleichwertigkeit ausländischer Zeugnisse im Hinblick auf die Inhalte und die Anforderungen einer österreichischen Reifeprüfung nicht gegeben, so hat die Studiengangsleitung die Ergänzungsprüfungen vorzuschreiben, die für die Herstellung der Gleichwertigkeit mit einer inländischen Reifeprüfung erforderlich und vor der Zulassung abzulegen sind.
 (7) Wenn es das Ausbildungsziel des betreffenden Studienganges erfordert, haben Studienanfängerinnen und Studienanfänger mit einer einschlägigen beruflichen Qualifikation Zusatzprüfungen nachzuweisen. Die Benennung der einschlägigen beruflichen Qualifikationen und die Zusatzprüfungen werden im Rahmen der Akkreditierung auf Antrag des Erhalters für den beantragten Studiengang oder im Einzelfall, für nicht im Akkreditierungsbescheid geregelte Qualifikationen, von der Studiengangsleitung festgelegt.
-(8) Studienanfängerinnen und Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
+(8) Studienanfängerinnen und Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines berufsbegleitend organisierten Studiums kann eine angemessene Verlängerung dieser Frist bis längstens Ende des dritten Semesters vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
 (9) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen hat die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung festzulegen, in welcher Form der Anhang zum Diplom („Diploma Supplement“) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, auszustellen ist.
 (10) Ordentliche und außerordentliche Studierende gehören der Österreichischen Hochschülerinnen- und Hochschülerschaft gemäß dem Hochschülerinnen- und Hochschülerschaftsgesetz 2014 – HSG 2014, BGBl. I Nr. 45/2014, an.
-(11) Die Einrichtung zur Durchführung von Fachhochschul-Studiengängen hat anlässlich der erstmaligen Zulassung einer Studienwerberin oder eines Studienwerbers, die oder der noch an keiner Universität, Pädagogischen Hochschule, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
+(11) Die Fachhochschule hat anlässlich der erstmaligen Zulassung einer Studienwerberin oder eines Studienwerbers, die oder der noch an keiner Universität, Pädagogischen Hochschule, Fachhochschule, Privathochschule oder Privatuniversität zugelassen war, eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 11 siehe Anlage 1)
 
 ## § 5
@@ -123,130 +137,154 @@ language_status: "official"
 (16) Die Festlegung der Anzahl der Prüfungen nach Abs. 5 Z 2 und 3 und die Festlegung der Pflichtfächer gemäß Abs. 5 Z 2 für die jeweilige Studienrichtungsgruppe erfolgen in der Satzung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40129967","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40225383","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Akademische Grade**
-§ 6. (1) Nach Abschluss der für den Fachhochschul-Studiengang vorgeschriebenen Studien und Prüfungen wird durch das Kollegium ein akademischer Grad verliehen.
-(2) Die akademischen Grade haben für Fachhochschul-Bachelorstudiengänge „Bachelor …“, für Fachhochschul-Masterstudiengänge „Master …“ oder „Diplom-Ingenieurin/Diplom-Ingenieur …“, jeweils mit einem die Fächergruppen kennzeichnenden Zusatz zu lauten. Für Fachhochschul-Diplomstudiengänge haben die akademischen Grade „Magistra/Magister …“ oder „Diplom-Ingenieurin/Diplom-Ingenieur …“, jeweils mit einem die Fächergruppen kennzeichnenden Zusatz und der Beisetzung „(FH)“ zu lauten. Hat ein akademischer Grad die Beisetzung „(FH)“, ist die Führung dieses akademischen Grades ohne den Zusatz „(FH)“ unzulässig. Die zulässigen akademischen Grade, die Zusatzbezeichnungen sowie die Abkürzung der akademischen Grade werden von der Agentur für Qualitätssicherung und Akkreditierung Austria festgesetzt; dieser Beschluss bedarf der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Für den einzelnen Fachhochschul-Studiengang ist der jeweilige akademische Grad samt Zusatzbezeichnung von der Agentur für Qualitätssicherung und Akkreditierung Austria im Akkreditierungsbescheid festzusetzen.
-(3) Zur Unterstützung der internationalen Mobilität der Studierenden ist der Verleihungsurkunde eine englischsprachige Übersetzung anzuschließen, wobei die Benennung des Erhalters und des ausstellenden Organs sowie der akademische Grad selbst samt Zusatzbezeichnung nicht zu übersetzen sind.
+§ 6. (1) Nach Abschluss der für den Fachhochschul-Studiengang vorgeschriebenen Studien und Prüfungen wird durch die Leitung des Kollegiums ein akademischer Grad verliehen.
+(2) Die akademischen Grade haben für Fachhochschul-Bachelorstudiengänge „Bachelor …“, für Fachhochschul-Masterstudiengänge „Master …“ oder „Diplom-Ingenieurin/Diplom-Ingenieur …“, jeweils mit einem die Fächergruppen kennzeichnenden Zusatz zu lauten. Hat ein akademischer Grad die Beisetzung „(FH)“, ist die Führung dieses akademischen Grades ohne den Zusatz „(FH)“ unzulässig. Die zulässigen akademischen Grade, die Zusatzbezeichnungen sowie die Abkürzung der akademischen Grade werden von der Agentur für Qualitätssicherung und Akkreditierung Austria festgesetzt; dieser Beschluss bedarf der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Für den einzelnen Fachhochschul-Studiengang ist der jeweilige akademische Grad samt Zusatzbezeichnung von der Agentur für Qualitätssicherung und Akkreditierung Austria im Akkreditierungsbescheid festzusetzen.
+(3) Zur Unterstützung der internationalen Mobilität der Studierenden ist der Verleihungsurkunde eine englischsprachige Übersetzung anzuschließen, wobei die Benennung der Fachhochschule und des ausstellenden Organs sowie der akademische Grad selbst samt Zusatzbezeichnung nicht zu übersetzen sind.
 (4) Der erfolgreiche Abschluss eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges berechtigt zu einem facheinschlägigen Doktoratsstudium an einer Universität, das im Falle einer im Vergleich mit den facheinschlägigen Master- oder Diplomstudien an den Universitäten kürzeren Regelstudiendauer des Fachhochschul-Masterstudienganges oder des Fachhochschul-Diplomstudienganges um den Differenzzeitraum verlängert wird.
 (5) Für die jeweils in Betracht kommenden Doktoratsstudien hat die zuständige Bundesministerin oder der zuständige Bundesminister eine entsprechende Verordnung zu erlassen. Der im Falle einer Verlängerung gemäß Abs. 4 festzulegende Gesamtumfang der Grundlagenfächer, der fachspezifischen Ergänzungsfächer und der Vertiefungsfächer hat sich an den fachspezifischen Anforderungen der Dissertation zu orientieren.
-(6) Über einen Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades entscheidet das Kollegium der Einrichtung, an die der Antrag gestellt wird und die den entsprechenden Studiengang durchführt. Das Kollegium hat zu prüfen, ob das ausländische Studium der Antragstellerin oder des Antragstellers hinsichtlich der Anforderungen, des Gesamtumfanges sowie der Studieninhalte so aufgebaut ist, dass es mit dem im Antrag genannten inländischen Fachhochschul-Studiengang als gleichwertig anzusehen ist. Sofern die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, haben die antragstellenden Personen das Recht, diese vom Kollegium bekanntgegebenen Lehrveranstaltungen und Prüfungen als außerordentliche Studierende zu absolvieren.
+(6) Über einen Antrag auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen Grades entscheidet die Leitung des Kollegiums der Einrichtung, an die der Antrag gestellt wird und die den entsprechenden Studiengang durchführt. Es ist zu prüfen, ob das ausländische Studium der Antragstellerin oder des Antragstellers hinsichtlich der Anforderungen, des Gesamtumfanges sowie der Studieninhalte so aufgebaut ist, dass es mit dem im Antrag genannten inländischen Fachhochschul-Studiengang als gleichwertig anzusehen ist. Sofern die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, haben die antragstellenden Personen das Recht, diese von der Leitung des Kollegiums bekanntgegebenen Lehrveranstaltungen und Prüfungen als außerordentliche Studierende zu absolvieren.
 (7) Die Antragstellung auf Nostrifizierung eines an einer ausländischen Fachhochschule erworbenen akademischen Grades setzt den Nachweis voraus, dass die Nostrifizierung zwingend für die Berufsausübung oder für die Fortsetzung der Ausbildung der Antragstellerin oder des Antragstellers in Österreich erforderlich ist. Es ist unzulässig, denselben Nostrifizierungsantrag gleichzeitig oder nach der Zurückziehung bei anderen Kollegien einzubringen.
+(8) Die Erhalter sind berechtigt, für die Nostrifizierung eines ausländischen Studienabschlusses eine Taxe von 150 Euro einzuheben. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40129968","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40225384","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Lehr- und Forschungspersonal**
 § 7. (1) Das Lehr- und Forschungspersonal an Fachhochschulen und an Fachhochschul-Studiengängen besteht aus hauptberuflich und aus nebenberuflich tätigen Personen.
 (2) Nebenberuflich tätige Personen sind Personen, die
 - 1. ausschließlich in der Lehre tätig sind und
 - 2. nicht mehr als sechs Semesterwochenstunden lehren und
-- 3. nachweislich einer anderen voll sozialversicherungspflichtigen Erwerbstätigkeit nachgehen.
-(3) Nebenberufliches Lehrpersonal gemäß Abs. 2 kann sich von anderen geeigneten Personen vertreten lassen.
+- 3. bei Erteilung des Lehrauftrages für das Semester nachweislich einer anderen voll sozialversicherungspflichtigen Erwerbstätigkeit nachgehen oder im Ruhestand sind.
+(3) Nebenberufliches Lehrpersonal gemäß Abs. 2 kann sich von anderen Personen vertreten lassen, sofern diese über gleichzuhaltende Qualifikationen verfügen.
 (4) § 98 ArbVG (personelles Informationsrecht) gilt auch für die Gruppe der nebenberuflich tätigen Personen, selbst wenn ein freies Dienstverhältnis oder eine selbständige Tätigkeit vorliegt.
+(5) Die Lehrenden der Fachhochschule sind hinsichtlich der Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes, BGBl. I Nr. 100/2005, und des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Lehrenden an öffentlichen österreichischen Universitäten gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40201687","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40225385","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **2. Abschnitt**
 **Akkreditierungsvoraussetzungen und organisatorische Angelegenheiten**
 **Akkreditierungsvoraussetzungen**
-§ 8. (1) Ein Antrag auf Akkreditierung als Fachhochschuleinrichtung und eines Studienganges als Fachhochschul-Studiengang ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
-(2) Zur Erlangung der Akkreditierung als Fachhochschuleinrichtung sowie für die Dauer der Akkreditierung muss der Erhalter folgende Voraussetzungen erfüllen:
-- 1. Vorlage eines Entwicklungsplans, der jedenfalls das Entwicklungskonzept für den Aufbau der betreffenden Bildungseinrichtung zu einer Fachhochschuleinrichtung unter Berücksichtigung der Zielsetzungen der Einrichtung, der Schwerpunkte und Maßnahmen in Lehre und Forschung sowie die strukturelle und inhaltliche Entwicklungsplanung, die Gleichstellung von Frauen und Männern und Frauenförderung und den Aufbau eines Leistungs- und Qualitätsmanagementsystems umfasst;
+§ 8. (1) Ein Antrag auf Akkreditierung als Fachhochschule und eines Studienganges als Fachhochschul-Studiengang ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
+(2) Zur Erlangung der Akkreditierung als Fachhochschule sowie für die Dauer der Akkreditierung muss der Erhalter folgende Voraussetzungen erfüllen:
+- 1. Vorlage eines Entwicklungsplans, der jedenfalls das Entwicklungskonzept für den Aufbau der betreffenden Bildungseinrichtung zu einer Fachhochschule unter Berücksichtigung der Zielsetzungen der Einrichtung, der Schwerpunkte und Maßnahmen in Lehre und Forschung sowie die strukturelle und inhaltliche Entwicklungsplanung, die Personalplanung, die Gleichstellung der Geschlechter und den Aufbau eines Leistungs- und Qualitätsmanagementsystems umfasst;
 - 2. Vorlage eines Satzungsentwurfes gemäß § 10 Abs. 3 Z 10;
-- 3. Erfüllung der Prüfbereiche gemäß § 23 Hochschul-Qualitätssicherungsgesetz (HS-QSG), BGBl. I Nr. 74/2011.
+- 3. Anbieten von jedenfalls zwei Fachhochschul-Bachelorstudiengängen und zwei darauf aufbauenden Fachhochschul-Masterstudiengänge;
+- 4. Erfüllung der Prüfbereiche gemäß § 23 HS-QSG.
 (3) Eine Akkreditierung als Fachhochschul-Studiengang setzt voraus, daß
 - 1. den Zielen und den leitenden Grundsätzen für die Gestaltung von Fachhochschul-Studiengängen (§ 3) entsprochen wird;
 - 2. der Studienplan und die Prüfungsordnung fachlichen und beruflichen Erfordernissen entsprechen; im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. 2. 2000) sind den einzelnen Studienleistungen ECTS-Anrechnungspunkte zuzuteilen. Mit diesen Anrechnungspunkten ist der Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums („work load“) der Studierenden bezogen auf den gesamten Studiengang zu bestimmen, wobei dem Arbeitspensum eines Studienjahres 60 Anrechnungspunkte und dem Arbeitspensum eines Semesters 30 Anrechnungspunkte zugeteilt werden;
-- 3. der Unterricht durch ein wissenschaftlich, berufspraktisch und pädagogisch-didaktisch qualifiziertes Lehr- und Forschungspersonal abgehalten wird;
+- 3. der Unterricht an allen Standorten der Durchführung des Fachhochschul-Studienganges durch ein wissenschaftlich, berufspraktisch und pädagogisch-didaktisch qualifiziertes Lehr- und Forschungspersonal abgehalten wird;
 - 4. die zur Erreichung der Ziele und zur Sicherung der Grundsätze erforderlichen anwendungsbezogenen Forschungs- und Entwicklungsarbeiten durch Mitglieder des Lehr- und Forschungspersonals durchgeführt werden;
 - 5. der mit der Entwicklung des beantragten Studienganges betraute Personenkreis und das den Studiengang durchführende Lehr- und Forschungspersonal eine den Hochschulen entsprechende Autonomie besitzen sowie eine entsprechende Mitbestimmung der Studierenden gewährleistet ist;
 - 6. eine Anerkennung nachgewiesener Kenntnisse im Sinne der berufsorientierten Ausbildung des jeweiligen Studienganges vorgesehen ist und dadurch eine Verkürzung der Studienzeit erreicht werden kann;
 - 7. jene in Frage kommenden Studienberechtigungsprüfungen gemäß § 64a UG sowie jene facheinschlägigen beruflichen Qualifikationen samt allfälligen Zusatzprüfungen, die als Zugangsvoraussetzung für den beantragten Studiengang geeignet sind, angegeben sind. Dabei ist auf jene Kenntnisse abzustellen, die für die Erreichung des Ausbildungszieles des beantragten Studienganges, auch bei Berücksichtigung der Förderung der Durchlässigkeit des Bildungssystems, unabdingbar sind;
-- 8. eine wissenschaftliche Evaluierung des Fachhochschul-Studienganges gewährleistet ist;
+(Anm.: Z 8 aufgehoben durch Art. 3 Z 41, BGBl. I Nr. 77/2020)
 - 9. eine Bedarf- und Akzeptanzerhebung für den Fachhochschul-Studiengang beigebracht wird;
 - 10. die erforderliche Personal-, Raum- und Sachausstattung für die Dauer der Genehmigung des Fachhochschul-Studienganges vorhanden ist;
 - 11. eine Kalkulation mit Ausweis der Kosten pro Studienplatz und ein Finanzierungsplan für die Dauer der Genehmigung des Fachhochschul-Studienganges vorgelegt werden;
-- 12. die Bedingungen der Prüfbereiche gemäß § 23 HS-QSG erfüllt werden.
-(4) Der mit der Entwicklung des beantragten Studienganges vom Erhalter betraute Personenkreis muß mindestens vier Personen umfassen. Von diesen müssen zwei wissenschaftlich durch Habilitation oder durch eine dieser gleichwertige Qualifikation ausgewiesen sein, und zwei über den Nachweis einer Tätigkeit in einem für den beantragten Fachhochschul-Studiengang relevanten Berufsfeld verfügen. Die für die Entwicklung des beantragten Fachhochschul-Studienganges verantwortlichen Personen sind im Antrag zu nennen; eine Person ist vom Erhalter zu beauftragen, der Agentur für Qualitätssicherung und Akkreditierung Austria für die erforderlichen Auskünfte zur Verfügung zu stehen. Im Falle der Akkreditierung haben mindestens vier Personen des mit der Entwicklung betrauten Personenkreises im Studiengang haupt- oder nebenberuflich zu lehren. Von diesen müssen zwei wissenschaftlich durch Habilitation oder durch eine dieser gleichwertige Qualifikation ausgewiesen sein und zwei über den Nachweis einer Tätigkeit in einem für den Studiengang relevanten Berufsfeld verfügen. Scheidet eine dieser Personen während des Akkreditierungszeitraumes aus dem Lehr- und Forschungspersonal aus, ist diese durch eine gleichqualifizierte Person zu ersetzen.
-(5) Ein Antrag auf Akkreditierung eines Fachhochschul-Studienganges hat neben dem Nachweis der in Abs. 2 bis 4 genannten Voraussetzungen zu enthalten:
-- 1. Name des Erhalters; ist der Erhalter eine juristische Person des privaten Rechts, so ist ein Auszug aus dem Firmenbuch bzw. Vereinsregister beizubringen;
-- 2. Benennung der Studiengangsleitung, der im Einzelfall über Anliegen von Studienwerberinnen und Studienwerbern und Studierenden entscheidet;
+- 12. ein Verfahren zur Aufnahme von Studierenden bei Studiengängen gemäß § 2 Abs. 2a vorgelegt wird;
+- 13. die Bedingungen der Prüfbereiche gemäß § 23 HS-QSG erfüllt werden.
+(4) Der mit der Entwicklung des beantragten Studienganges von der Fachhochschule betraute Personenkreis muß mindestens vier Personen umfassen. Von diesen müssen zwei wissenschaftlich durch Habilitation oder durch eine dieser gleichwertige Qualifikation ausgewiesen sein, und zwei über den Nachweis einer Tätigkeit in einem für den beantragten Fachhochschul-Studiengang relevanten Berufsfeld verfügen. Die für die Entwicklung des beantragten Fachhochschul-Studienganges verantwortlichen Personen sind im Antrag zu nennen; eine Person ist von der Fachhochschule zu beauftragen, der Agentur für Qualitätssicherung und Akkreditierung Austria für die erforderlichen Auskünfte zur Verfügung zu stehen. Im Falle der Akkreditierung haben mindestens vier Personen des mit der Entwicklung betrauten Personenkreises im Studiengang haupt- oder nebenberuflich zu lehren. Von diesen müssen zwei wissenschaftlich durch Habilitation oder durch eine dieser gleichwertige Qualifikation ausgewiesen sein und zwei über den Nachweis einer Tätigkeit in einem für den Studiengang relevanten Berufsfeld verfügen. Scheidet eine dieser Personen aus dem Lehr- und Forschungspersonal aus, ist diese durch eine gleichqualifizierte Person zu ersetzen.
+(5) Sind die mit dem Abschluss des Fachhochschul-Studienganges zu erwerbenden Qualifikationen Voraussetzungen für den Zugang zu einem reglementierten Beruf, hat die Fachhochschule im Rahmen des Akkreditierungsverfahrens den Nachweis der Anerkennung der Qualifikationen für die Berufsausübung zu erbringen.
+(6) Ein Antrag auf Akkreditierung eines Fachhochschul-Studienganges hat neben dem Nachweis der in Abs. 2 bis 4 genannten Voraussetzungen zu enthalten:
+- 1. Name des Erhalters und Bezeichnung der Fachhochschule; ist der Erhalter eine juristische Person des privaten Rechts, so ist ein Auszug aus dem Firmenbuch bzw. Vereinsregister beizubringen;
+- 2. Benennung der Studiengangsleitung, die im Einzelfall über Anliegen von Studienwerberinnen und Studienwerbern und Studierenden entscheidet;
 - 3. Vorlage eines Studienplanes und einer Prüfungsordnung einschließlich eines Vorschlages für die zeitliche Gliederung des Studienganges unter Berücksichtigung des Studienförderungsgesetzes 1992, BGBl. Nr. 305;
 - 4. Vorlage einer Aufnahmeordnung, in der die Zahl der Studienplätze und die Kriterien für die Auswahl von Studienwerberinnen und Studienwerbern für den Fall angegeben ist, daß die Zahl der Bewerbungen die Zahl der Studienplätze übersteigt.
+(7) Erhalter von Fachhochschulen, die nach den Bestimmungen des HS-QSG akkreditiert sind, haben das Recht, die Bezeichnung „Fachhochschule“ im Namenszug der Bildungseinrichtung zu führen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40225399","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+
+**Verlängerung der Akkreditierung der Fachhochschule**
+§ 8a. (1) Die Verlängerung der Akkreditierung der Fachhochschule erfolgt gemäß § 8 Abs. 2 und den Prüfbereichen des § 23 HS-QSG. Dabei sind insbesondere folgende Nachweise zu erbringen:
+- 1. Etablierung des Entwicklungsplans und der Organisationsstruktur und entsprechender Strukturen der Weiterentwicklung des Entwicklungsplans und der Organisation der Fachhochschule;
+- 2. Umsetzung der Profilbildung und der Ziele an der Fachhochschule;
+- 3. Aufbau eines Leistungs- und Qualitätsmanagementsystems, das jedenfalls Lehre und Studium, Angewandte Forschung und Entwicklung, Personal und Dienstleistungen umfasst;
+- 4. ausreichende Infrastruktur und Finanzierung der Fachhochschule;
+- 5. Gleichstellung der Geschlechter insbesondere durch einen Gleichstellungsplan.
+(2) Der Antrag auf Verlängerung der Akkreditierung ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40129970","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40225386","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Lehrgänge zur Weiterbildung**
-§ 9. (1) Die Erhalter sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Fachhochschul-Studiengänge auch Lehrgänge zur Weiterbildung anzubieten. Diese Lehrgänge zur Weiterbildung sind in einer angemessenen Form in die hochschulinterne Qualitätssicherung und -entwicklung einzubinden.
+§ 9. (1) Fachhochschulen sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Fachhochschul-Studiengänge auch Lehrgänge zur Weiterbildung anzubieten. Diese Lehrgänge zur Weiterbildung sind in einer angemessenen Form in die hochschulinterne Qualitätssicherung und entwicklung einzubinden.
 (2) Im Studienplan eines Lehrganges zur Weiterbildung dürfen im jeweiligen Fach international gebräuchliche Mastergrade festgelegt werden, die den Absolventinnen und Absolventen jener Lehrgänge zur Weiterbildung zu verleihen sind, deren Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen entsprechender ausländischer Masterstudien vergleichbar sind. Die Qualität der Lehre ist durch ein wissenschaftlich und didaktisch entsprechend qualifiziertes Lehrpersonal sicher zu stellen.
 (3) Wenn Abs. 2 nicht zur Anwendung kommt, darf die Bezeichnung „Akademische ...“ bzw. „Akademischer ...“ mit einem die Inhalte des jeweiligen Lehrganges zur Weiterbildung charakterisierenden Zusatz festgelegt werden, die den Absolventinnen und Absolventen jener Lehrgänge zur Weiterbildung zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
 (4) Für den Besuch von Lehrgängen zur Weiterbildung haben die außerordentlichen Studierenden einen Lehrgangsbeitrag zu entrichten. Er ist unter der Berücksichtigung der tatsächlichen Kosten des Lehrganges zur Weiterbildung festzusetzen.
-(5) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung des Erhalters und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
+(5) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung der Fachhochschule und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40187175","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40225387","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Kollegium, Studiengangsleitung**
-§ 10. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist bei jedem Erhalter von Fachhochschul-Studiengängen ein Kollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
-(2) Dem Kollegium gehören neben der Leiterin oder dem Leiter des Kollegiums und ihrer oder seiner Stellvertretung sechs Leiterinnen oder Leiter der jeweils eingerichteten Fachhochschul-Studiengänge, sechs Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals sowie vier Vertreterinnen oder Vertreter der Studierenden der Fachhochschul-Studiengänge an. Diese Vertretungen im Kollegium werden, mit Ausnahme der Vertreterinnen und Vertreter der Studierenden, von den jeweiligen Personengruppen gewählt. Die Vertreterinnen und Vertreter der Studierenden sind gemäß § 32 Abs. 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, zu entsenden. Sollten weniger als sechs Leiterinnen oder Leiter von Fachhochschul-Studiengängen zur Verfügung stehen, ist deren Anzahl aus dem Kreis der Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals zu ergänzen. Bei der Erstellung der Wahlvorschläge für die zu wählenden Vertreterinnen oder Vertreter sind pro Gruppe nach Möglichkeit mindestens 45 vH Frauen aufzunehmen.
+§ 10. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist an jeder Fachhochschule ein Kollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
+(2) Dem Kollegium gehören neben der Leiterin oder dem Leiter des Kollegiums und ihrer oder seiner Stellvertretung sechs Leiterinnen oder Leiter der jeweils eingerichteten Fachhochschul-Studiengänge, sechs Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals sowie vier Vertreterinnen oder Vertreter der Studierenden der Fachhochschul-Studiengänge an. Diese Vertretungen im Kollegium werden, mit Ausnahme der Vertreterinnen und Vertreter der Studierenden, von den jeweiligen Personengruppen gewählt. Die Vertreterinnen und Vertreter der Studierenden sind gemäß § 32 Abs. 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, zu entsenden. Sollten weniger als sechs Leiterinnen oder Leiter von Fachhochschul-Studiengängen zur Verfügung stehen, ist deren Anzahl aus dem Kreis der Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals zu ergänzen. Bei der Erstellung der Wahlvorschläge für die zu wählenden Vertreterinnen oder Vertreter ist pro Gruppe nach Möglichkeit auf eine gendergerechte ausgeglichene Repräsentanz zu achten.
 (3) Die Aufgaben des Kollegiums sind:
-- 1. Wahl der Leitung sowie der Stellvertretung auf Grund eines Dreiervorschlages des Erhalters. Mit Zustimmung des Kollegiums kann dieser Vorschlag auf zwei Personen reduziert werden;
+- 1. Wahl der Leitung sowie der Stellvertretung auf Grund eines Dreiervorschlages des Erhalters. Mit Zustimmung des Kollegiums kann dieser Vorschlag auf zwei Personen reduziert werden. Die vorgeschlagenen Personen müssen hauptberuflich tätig sein. Gibt die amtierende Kollegiumsleitung und/oder deren Stellvertretung ihr Interesse bekannt, die Funktion für eine weitere Funktionsperiode auszuüben, kann eine Bestellung ohne Wahl erfolgen, wenn das Kollegium mit Zweidrittelmehrheit und der Erhalter zustimmen. Wiederholte Wiederbestellungen sind zulässig. Die Leitung des Kollegiums hat die Bezeichnung „Akademische Leiterin“ oder „Akademischer Leiter“ oder die Bezeichnung „Vorsitzende“ oder „Vorsitzender“ zu führen.
 - 2. Antrag an den Erhalter auf Abberufung der Leitung oder der Stellvertretung oder Stellungnahme zu einer diesbezüglichen Absicht des Erhalters für den Fall, dass diese Organe ihre Aufgaben gröblich verletzt oder vernachlässigt haben oder nicht mehr in der Lage sind, ihre Aufgaben zu erfüllen;
 - 3. Änderungen betreffend akkreditierte Studiengänge im Einvernehmen mit dem Erhalter;
 - 4. Einrichtung und Auflassung von Studiengängen und Lehrgängen zur Weiterbildung im Einvernehmen mit dem Erhalter;
 - 5. Antragstellung zum Budget (Investitions-, Sach- und Personalaufwand) an den Erhalter;
-- 6. Vorschläge für die Einstellung und Abberufung von Lehr- und Forschungspersonal an den Erhalter;
+- 6. strategische Weiterentwicklung von Lehre, angewandter Forschung und Internationalisierung zur Sicherstellung kompetenz- und zukunftsorientierter Studien auf Hochschulniveau im Einvernehmen mit dem Erhalter;
 - 7. Inhaltliche Koordination des gesamten Lehrbetriebes;
-- 8. Evaluierung des gesamten Lehrbetriebes samt Prüfungsordnung und Studienpläne;
-- 9. Verleihung akademischer Grade und deren Widerruf, Nostrifizierung ausländischer akademischer Grade sowie im Einvernehmen mit dem Erhalter Verleihung von im Universitätswesen üblichen akademischen Ehrungen;
-- 10. Erlassung einer Geschäftsordnung und einer Satzung im Einvernehmen mit dem Erhalter. In der Satzung sind jedenfalls die Studien- und Prüfungsordnungen, die Wahlordnung für das Kollegium, die Einrichtung allfälliger Arbeitsausschüsse und deren Statuten, Maßnahmen zur Gleichstellung von Frauen und Männern, Bestimmungen über Frauenförderung sowie Richtlinien für die sinngemäße Verwendung von Bezeichnungen des Universitätswesens und über Verleihung von akademischen Ehrungen aufzunehmen. Die Satzung ist in geeigneter Form zu veröffentlichen;
+- 8. Sicherung der Qualität der Lehre und Forschung sowie Evaluierung des gesamten Lehrbetriebes samt Prüfungsordnung und Studienpläne;
+- 9. Verleihung von im Universitätswesen üblichen akademischen Ehrungen im Einvernehmen mit dem Erhalter;
+- 10. Erlassung einer Geschäftsordnung und einer Satzung im Einvernehmen mit dem Erhalter. In der Satzung sind jedenfalls die Studien- und Prüfungsordnungen, die Wahlordnung für das Kollegium, die Einrichtung allfälliger Arbeitsausschüsse und deren Statuten, Bestimmungen über Präsenzquoren des Kollegiums, Gleichstellungsplan, Bestimmungen über die Einrichtung und Auflassung von Studiengängen und Lehrgängen zur Weiterbildung sowie Richtlinien für die sinngemäße Verwendung von Bezeichnungen des Universitätswesens und über Verleihung von akademischen Ehrungen aufzunehmen. Die Satzung ist in geeigneter Form zu veröffentlichen;
 - 11. Entscheidung über Beschwerden gegenüber Entscheidungen der Studiengangsleitung.
 (4) Der Leitung des Kollegiums obliegt:
-- 1. sofern es hauptberuflich tätige Personen sind, die Erteilung von Anweisungen an Mitglieder des Lehr- und Forschungspersonals zu Art und Umfang der Ausübung ihrer Lehrverpflichtung, soweit dies zur ordnungsgemäßen Aufrechterhaltung des Studienbetriebes nach Maßgabe der Studienpläne erforderlich ist;
+- 1. sofern es hauptberuflich tätige Personen sind, die Beauftragung und Erteilung von Anweisungen an Mitglieder des Lehr- und Forschungspersonals, um eine ordnungsgemäße Durchführung des Lehrbetriebes sowie eine qualitätsvolle praxisorientierte Ausbildung auf Hochschulniveau sicherzustellen, sowie im Rahmen der Qualitätssicherung die Beauftragung und die Erteilung von fachlichen Anweisungen an Studiengangsleitungen und an Leitungen von akademischen Organisationseinheiten.
 - 2. die Erteilung von Lehraufträgen auf Grund von Vorschlägen oder nach Anhörung des Kollegiums;
-- 3. die Vertretung des Kollegiums nach außen sowie die Vollziehung der Beschlüsse des Kollegiums.
+- 3. die Vertretung des Kollegiums nach außen sowie die Vollziehung der Beschlüsse des Kollegiums;
+- 4. Verleihung akademischer Grade und deren Widerruf sowie Nostrifizierung ausländischer akademischer Grade.
+- 5. Vorschläge für die Leitungen von akademischen Organisationseinheiten und von Lehr- und Forschungspersonal an den Erhalter;
+- 6. Beauftragung und Mitwirkung an der Durchführung externer Qualitätssicherungsverfahren im Einvernehmen mit dem Erhalter.
 (5) Der Studiengangsleitung obliegt:
 - 1. die Zulassung zu Prüfungen, Zuteilung von Prüferinnen und Prüfern, Festsetzung von Prüfungsterminen;
 - 2. die Anerkennung von Studien und Prüfungen im Einzelfall;
 - 3. die Aberkennung von Prüfungen;
 - 4. die Entscheidungen in studienrechtlichen Angelegenheiten gemäß §§ 11 bis 21;
 - 5. die Entscheidungen gemäß § 4 Abs. 4, 5 Z 3, Abs. 6 und 7.
-(6) Gegen Entscheidungen des Kollegiums gemäß Abs. 3 Z 9 ist eine Beschwerde an das Bundesverwaltungsgericht zulässig. Gegen Entscheidungen der Studiengangsleitung haben Studierende sowie Aufnahmewerberinnen und Aufnahmewerber die Möglichkeit einer Beschwerde an das Kollegium.
-(7) Der Erhalter hat dafür zu sorgen, dass das Lehr- und Forschungspersonal an anwendungsbezogenen Forschungs- und Entwicklungsarbeiten teilnimmt. Dies kann an der eigenen Einrichtung oder durch Kooperation mit anderen Forschungs- und Entwicklungseinrichtungen geschehen.
-(8) Der Erhalter kann gemäß den Richtlinien des Kollegiums den bei ihm tätigen Personen die sinngemäße Verwendung von Bezeichnungen des Universitätswesens gestatten, die im UG festgelegt sind. Die Verwendung dieser Bezeichnungen ist jeweils nur mit dem Zusatz „FH“, „(FH)“ oder „Fachhochschul-...“ zulässig.
+(6) Gegen Entscheidungen der Kollegiumsleitung gemäß Abs. 4 Z 4 ist eine Beschwerde an das Bundesverwaltungsgericht zulässig. Gegen Entscheidungen der Studiengangsleitung haben Studierende sowie Aufnahmewerberinnen und Aufnahmewerber die Möglichkeit einer Beschwerde an das Kollegium.
+(7) Der Erhalter hat in Abstimmung mit der Kollegiumsleitung dafür zu sorgen, dass das Lehr- und Forschungspersonal an anwendungsbezogenen Forschungs- und Entwicklungsarbeiten teilnimmt. Dies kann an der eigenen Einrichtung oder durch Kooperation mit anderen Forschungs- und Entwicklungseinrichtungen geschehen.
+(8) Der Erhalter kann gemäß den in der Satzung festgelegten Richtlinien im Einvernehmen mit dem Kollegium den an der Fachhochschule tätigen Personen die sinngemäße Verwendung von Bezeichnungen des Universitätswesens gestatten, die im UG festgelegt sind. Die Verwendung dieser Bezeichnungen ist jeweils nur mit dem Zusatz „FH“, „(FH)“ oder „Fachhochschul-...“ zulässig.
 (9) Fachhochschul-Studiengänge und Fachhochschulen haben das Recht zur Führung des Bundeswappens.
-(10) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten von Fachhochschul-Studiengängen zu informieren. Der Erhalter und das Kollegium sind verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte zu erteilen, Unterlagen über bezeichnete Gegenstände vorzulegen, angeordnete Erhebungen anzustellen sowie Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(10) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten der Fachhochschule zu informieren. Der Erhalter und das Kollegium sind verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte zu erteilen, Unterlagen über bezeichnete Gegenstände vorzulegen, angeordnete Erhebungen anzustellen sowie Überprüfungen an Ort und Stelle vornehmen zu lassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40129975","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40225388","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **3. Abschnitt**
 **Studienrechtliche Bestimmungen**
 **Aufnahmeverfahren**
-§ 11. (1) Ein Aufnahmeverfahren ist jedenfalls durchzuführen, wenn die Zahl der Bewerberinnen und Bewerber für einen Studiengang die Zahl der vorhandenen Plätze übersteigt. Für das Aufnahmeverfahren sind den Ausbildungserfordernissen des jeweiligen Studienganges entsprechende leistungsbezogene Kriterien festzulegen. Nach Maßgabe organisatorischer Möglichkeiten sind mit allen Bewerberinnen und Bewerbern Aufnahmegespräche vorzusehen und bei der Reihung zu berücksichtigen. Bei Bachelor- und Diplomstudiengängen hat eine Einteilung der Bewerbungsgruppen mit unterschiedlicher Vorbildung zu erfolgen, wobei zumindest eine Gruppe von Bewerberinnen und Bewerbern mit einschlägiger beruflicher Qualifikation zu bilden ist. Es ist vorzusehen, dass die Bewerbungsgruppen aliquot auf die Zahl der Aufnahmeplätze aufgeteilt werden. Die zur Reihungsliste führenden Bewertungen der Bewerberinnen und Bewerber sind überprüfbar und nachvollziehbar zu dokumentieren.
+§ 11. (1) Ein Aufnahmeverfahren ist jedenfalls durchzuführen, wenn die Zahl der Bewerberinnen und Bewerber für einen Studiengang die Zahl der vorhandenen Plätze übersteigt. Für das Aufnahmeverfahren sind den Ausbildungserfordernissen des jeweiligen Studienganges entsprechende leistungsbezogene Kriterien festzulegen. Nach Maßgabe organisatorischer Möglichkeiten sind mit allen Bewerberinnen und Bewerbern Aufnahmegespräche vorzusehen und bei der Reihung zu berücksichtigen. Bei Bachelorstudiengängen hat eine Einteilung der Bewerbungsgruppen mit unterschiedlicher Vorbildung zu erfolgen, wobei zumindest eine Gruppe von Bewerberinnen und Bewerbern mit einschlägiger beruflicher Qualifikation zu bilden ist. Es ist vorzusehen, dass die Bewerbungsgruppen aliquot auf die Zahl der Aufnahmeplätze aufgeteilt werden. Die zur Reihungsliste führenden Bewertungen der Bewerberinnen und Bewerber sind überprüfbar und nachvollziehbar zu dokumentieren.
 (2) Für die Durchführung des Aufnahmeverfahrens sind von den Bewerberinnen und Bewerbern keine Gebühren zu entrichten.
+(3) Der Bewerberin oder den Bewerbern ist Einsicht in die Beurteilungs- und Auswertungsunterlagen zu gewähren, wenn sie oder er dies innerhalb von drei Monaten ab Bekanntgabe des Ergebnisses verlangen. Vom Recht auf Einsichtnahme sind Fragen betreffend die persönliche Eignung ausgenommen.
+(4) Aufnahmeverfahren für Fachhochschul-Studiengängen sind unbeschränkt wiederholbar.
+(5) Die in Abs. 1 vorgesehenen Bestimmungen für das Aufnahmeverfahren sind für Fachhochschul-Studiengänge gemäß § 2 Abs. 2a anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40129976","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40225389","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Anerkennung nachgewiesener Kenntnisse**
-§ 12. (1) Bezüglich der Anerkennung nachgewiesener Kenntnisse gilt das Prinzip der lehrveranstaltungsbezogenen Anerkennung. Die Gleichwertigkeit der erworbenen Kenntnisse mit dem Anforderungsprofil hinsichtlich Inhalt und Umfang der zu erlassenden Lehrveranstaltungen ist auf Antrag der oder des Studierenden festzustellen. Bei Feststellung der Gleichwertigkeit sind positiv absolvierte Prüfungen anzuerkennen. Eine Wissensüberprüfung ist in diesen Fällen nicht vorzusehen.
-(2) Besondere Kenntnisse oder Erfahrungen aus der beruflichen Praxis sind in Bezug auf die Anerkennung von Lehrveranstaltungen oder des Berufspraktikums zu berücksichtigen; das gilt insbesondere für berufsbegleitend organisierte Studiengänge und Studiengangsteile.
+§ 12. (1) Bezüglich der Anerkennung nachgewiesener Kenntnisse gilt das Prinzip der lehrveranstaltungsbezogenen Anerkennung oder der modulbezogenen Anerkennung. Die Gleichwertigkeit der erworbenen Kenntnisse mit dem Anforderungsprofil hinsichtlich Inhalt und Umfang der zu erlassenden Lehrveranstaltungen oder den zu erlassenden Modulen ist auf Antrag der oder des Studierenden festzustellen. Bei Feststellung der Gleichwertigkeit sind positiv absolvierte Prüfungen anzuerkennen. Eine Wissensüberprüfung ist in diesen Fällen nicht vorzusehen.
+(2) Besondere Kenntnisse oder Erfahrungen aus der beruflichen Praxis sind in Bezug auf die Anerkennung von Lehrveranstaltungen, Modulen oder des Berufspraktikums zu berücksichtigen; das gilt insbesondere für berufsbegleitend organisierte Studiengänge und Studiengangsteile.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40201688","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40225390","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Allgemeine Prüfungsmodalitäten**
 § 13. (1) Die Prüfungen haben zeitnah zu den Lehrveranstaltungen stattzufinden, in denen die prüfungsrelevanten Inhalte vermittelt werden.
 (2) Studierende haben das Recht auf eine abweichende Prüfungsmethode, wenn eine Behinderung nachgewiesen wird, die die Ablegung der Prüfung in der vorgeschriebenen Methode unmöglich macht und der Inhalt und die Anforderungen der Prüfung durch eine abweichende Methode nicht beeinträchtigt werden.
 (3) Es ist eine ausreichende Zahl von Terminen für Prüfungen und Wiederholungen von Prüfungen je Semester und Studienjahr vorzusehen, so dass die Fortsetzung des Studiums ohne Semesterverlust möglich ist. Der konkrete Zeitrahmen für Wiederholungen von Prüfungen hat sich an Umfang und Schwierigkeit der Prüfung zu orientieren. Die Prüfungstermine sind rechtzeitig kundzumachen. Prüfungstermine sind jedenfalls für das Ende und für den Anfang jeden Semesters anzusetzen.
-(4) Die konkreten Prüfungsmodalitäten (Inhalte, Methoden, Beurteilungskriterien und Beurteilungsmaßstäbe) und Wiederholungsmöglichkeiten je Lehrveranstaltung sind den Studierenden in geeigneter Weise zu Beginn jeder Lehrveranstaltung bekannt zu geben. Prüfungen können auch modulbezogen stattfinden.
+(4) Die konkreten Prüfungsmodalitäten (Inhalte, Methoden, Beurteilungskriterien und Beurteilungsmaßstäbe) und Wiederholungsmöglichkeiten je Lehrveranstaltung sind den Studierenden in geeigneter Weise spätestens zu Beginn jeder Lehrveranstaltung bekannt zu geben. Prüfungen können auch modulbezogen stattfinden.
 (5) Das nicht ausreichend begründete Nicht-Antreten zu einem Prüfungstermin bei Lehrveranstaltungen mit abschließendem Charakter führt zum Verlust einer Prüfungsantrittsmöglichkeit.
-(6) Den Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn die Studierenden dies binnen sechs Monaten ab Bekanntgabe der Beurteilung verlangen. Die Studierenden sind berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
+(6) Den Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn die Studierenden dies binnen sechs Monaten ab Bekanntgabe der Beurteilung verlangen. Die Studierenden sind berechtigt, von diesen Unterlagen Fotokopien anzufertigen. Vom Recht auf Vervielfältigung ausgenommen sind geschlossene Fragen, insbesondere Multiple Choice-Fragen, inklusive der jeweiligen Antwortmöglichkeiten.
 (7) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (8) Auf die Aufbewahrung von fachhochschulspezifischen Daten ist § 53 UG sinngemäß anzuwenden.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 8 siehe Anlage 2)
@@ -266,15 +304,15 @@ language_status: "official"
 (3) Bei mündlichen kommissionellen Prüfungen haben dem Prüfungssenat wenigstens drei Personen anzugehören. Bei einer geraden Anzahl der Senatsmitglieder ist der oder dem Vorsitzenden des Prüfungssenates ein Dirimierungsrecht einzuräumen. Jedes Mitglied des Prüfungssenates hat während der gesamten Prüfungszeit anwesend zu sein; dieser Verpflichtung kann allenfalls auch durch den Einsatz von elektronischen Medien nachgekommen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40129980","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40225391","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
-**Abschließende Prüfungen in Fachhochschul-Bachelor-, Fachhochschul –Master- und Fachhochschul-Diplomstudiengängen**
-§ 16. (1) Die einen Fachhochschul-Bachelorstudiengang abschließende kommissionelle Prüfung gemäß § 3 Abs. 2 Z 6 ist vor einem facheinschlägigen Prüfungssenat abzulegen. Diese kommissionelle Prüfung setzt sich aus den Prüfungsteilen
+**Abschließende Prüfungen in Fachhochschul-Bachelor- und Fachhochschul- Masterstudiengängen**
+§ 16. (1) Die einen Fachhochschul-Bachelorstudiengang abschließende Gesamtprüfung gemäß § 3 Abs. 2 Z 6 ist als kommissionelle Prüfung vor einem facheinschlägigen Prüfungssenat abzulegen. Die Prüfung setzt sich aus den Prüfungsteilen
 - 1. Prüfungsgespräch über die durchgeführten Bachelorarbeiten sowie
 - 2. deren Querverbindungen zu relevanten Fächern des Studienplans
 zusammen.
-(2) Die einen Fachhochschul-Master- oder einen Fachhochschul-Diplomstudiengang abschließende kommissionelle Prüfung gemäß § 3 Abs. 2 Z 6 ist vor einem facheinschlägigen Prüfungssenat abzulegen. Diese kommissionelle Prüfung setzt sich aus den Prüfungsteilen
-- 1. Präsentation der Diplom- oder Masterarbeit,
+(2) Die einen Fachhochschul-Masterstudiengang abschließende Gesamtprüfung gemäß § 3 Abs. 2 Z 6 ist als kommissionelle Prüfung vor einem facheinschlägigen Prüfungssenat abzulegen. Die Prüfung setzt sich aus den Prüfungsteilen
+- 1. Präsentation der Masterarbeit,
 - 2. einem Prüfungsgespräch, das auf die Querverbindungen des Themas der Diplom- oder Masterarbeit zu den relevanten Fächern des Studienplans eingeht, sowie
 - 3. einem Prüfungsgespräch über sonstige studienplanrelevante Inhalte
 zusammen.
@@ -283,11 +321,11 @@ zusammen.
 (5) Die Prüfungskommission besteht aus dem Kreis aller für die kommissionellen Prüfungen in Frage kommenden Personen. Der Prüfungssenat setzt sich aus den Prüferinnen und Prüfern je Kandidatin oder Kandidat zusammen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40129981","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40225392","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Beurteilung von Leistungen**
 § 17. (1) Die Beurteilung der Prüfungen und eigenständigen schriftlichen Arbeiten hat nach dem österreichischen Notensystem 1 bis 5 zu erfolgen. Wenn diese Form der Beurteilung unmöglich oder unzweckmäßig ist, hat die positive Beurteilung „mit Erfolg teilgenommen“ oder „anerkannt“ zu lauten. Im negativen Fall gelten die Regelungen für die Wiederholung von Leistungsnachweisen für Lehrveranstaltungen mit immanentem Prüfungscharakter.
-(2) Die Beurteilung der den Fachhochschul-Bachelorstudiengang abschließenden kommissionellen Prüfung sowie der den Fachhochschul-Diplom- und Fachhochschul-Masterstudiengang abschließenden kommissionellen Gesamtprüfung hat nach der folgenden Leistungsbeurteilung zu erfolgen:
+(2) Die Beurteilung der den Fachhochschul-Bachelorstudiengang abschließende Gesamtprüfung sowie der den Fachhochschul-Masterstudiengang abschließende Gesamtprüfung hat nach der folgenden Leistungsbeurteilung zu erfolgen:
 Bestanden: für die positiv bestandene Prüfung;
 Mit gutem Erfolg bestanden: für eine deutlich über dem Durchschnitt liegende Prüfungsleistung;
 Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
@@ -295,22 +333,22 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 (4) Die Zeugnisse sind unverzüglich, längstens jedoch innerhalb von vier Wochen nach Erbringung der zu beurteilenden Leistung, Sammelzeugnisse sind binnen vier Wochen nach Ablauf des Semesters auszustellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40129982","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40225393","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Wiederholung von Prüfungen**
 § 18. (1) Eine nicht bestandene abschließende Prüfung einer Lehrveranstaltung kann zweimal wiederholt werden, wobei die zweite Wiederholung als kommissionelle Prüfung durchzuführen ist, die mündlich oder schriftlich durchgeführt werden kann. In der Satzung können zusätzliche Wiederholungsmöglichkeiten vorgesehen werden.
-(2) Ergibt die Summe der Leistungsbeurteilungen im Rahmen von Lehrveranstaltungen mit immanentem Prüfungscharakter eine negative Beurteilung, so ist den Studierenden eine angemessene Nachfrist zur Erbringung der geforderten Leistungsnachweise (1. Wiederholung) einzuräumen. Eine erneute negative Beurteilung dieser Leistungen bewirkt automatisch eine kommissionelle Prüfung (2. Wiederholung).
-(3) Nicht bestandene kommissionelle Bachelorprüfungen sowie nicht bestandene kommissionelle Gesamtprüfungen in Fachhochschul-Master- oder Diplomstudiengängen können zweimal wiederholt werden. In der Satzung können zusätzliche Wiederholungsmöglichkeiten vorgesehen werden.
-(4) Die einmalige Wiederholung eines Studienjahres in Folge einer negativ beurteilten kommissionellen Prüfung ist möglich. Eine Wiederholung ist bei der Studiengangsleitung zu beantragen. Nicht bestandene Prüfungen und die entsprechenden Lehrveranstaltungen sind im Zuge der Wiederholung des Studienjahres jedenfalls, bestandene Prüfungen und die entsprechenden Lehrveranstaltungen nur, sofern es der Zweck des Studiums erforderlich macht, zu wiederholen oder erneut zu besuchen.
+(2) Ergibt die Summe der Leistungsbeurteilungen im Rahmen von Lehrveranstaltungen mit immanentem Prüfungscharakter eine negative Beurteilung, so ist den Studierenden eine angemessene Nachfrist zur Erbringung der geforderten Leistungsnachweise (1. Wiederholung) einzuräumen. Eine erneute negative Beurteilung dieser Leistungen bewirkt eine Erbringung der geforderten Leistungsnachweise im Rahmen einer kommissionellen Prüfung (2. Wiederholung).
+(3) Nicht bestandene abschließende Gesamtprüfungen gemäß § 16 Abs. 1 und 2 können zweimal wiederholt werden. In der Satzung können zusätzliche Wiederholungsmöglichkeiten vorgesehen werden.
+(4) Studierenden steht einmalig das Recht auf Wiederholdung eines Studienjahres in Folge einer negativ beurteilten kommissionellen Prüfung zu. Die Wiederholung ist bei der Studiengangsleitung binnen eines Monats ab Mitteilung des Prüfungsergebnisses bekannt zu geben. Die Studiengangsleitung hat Prüfungen und Lehrveranstaltungen für die Wiederholung des Studienjahres festzulegen, wobei nicht bestandene Prüfungen und Lehrveranstaltungen jedenfalls, bestandene Prüfungen und Lehrveranstaltungen nur, sofern es der Zweck des Studiums erforderlich macht, zu wiederholen oder erneut zu besuchen sind.
 (5) Für Studierende, die wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung vom Studiengang ausgeschlossen wurden, ist eine neuerliche Aufnahme in den selben Studiengang nicht möglich.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40129983","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40225394","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
-**Bachelorarbeiten, Diplom- und Masterarbeiten**
+**Bachelorarbeiten und Masterarbeiten**
 § 19. (1) Die gemeinsame Bearbeitung eines Themas durch mehrere Studierende ist zulässig, wenn die Leistungen der einzelnen Studierenden gesondert beurteilbar bleiben.
-(2) Die Approbation der Diplom- oder Masterarbeit ist Voraussetzung für die Zulassung zur kommissionellen Prüfung. Eine nicht approbierte Diplom- oder Masterarbeit ist zur Korrektur und Wiedervorlage innerhalb einer festzusetzenden Frist zurückzuweisen.
-(3) Die positiv beurteilte Master- oder Diplomarbeit ist durch Übergabe an die Bibliothek des Erhalters von Fachhochschul-Studiengängen zu veröffentlichen. Anlässlich der Ablieferung der Master- oder Diplomarbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach Ablieferung zu beantragen. Dem Antrag ist stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
+(2) Die Approbation der Masterarbeit ist Voraussetzung für die Zulassung zur kommissionellen Prüfung. Eine nicht approbierte Masterarbeit ist zur Korrektur und Wiedervorlage innerhalb einer festzusetzenden Frist zurückzuweisen.
+(3) Die positiv beurteilte Masterarbeit ist durch Übergabe an die Bibliothek der Fachhochschule zu veröffentlichen. Anlässlich der Ablieferung der Master- oder Diplomarbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach Ablieferung zu beantragen. Dem Antrag ist stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40129984","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
@@ -324,29 +362,18 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 **Rechtsschutz**
 § 21. Gegen die Beurteilung einer Prüfung kann nicht berufen werden. Wenn die Durchführung einer negativ beurteilten Prüfung einen Mangel aufweist, kann von der oder dem Studierenden innerhalb von zwei Wochen eine Beschwerde bei der Studiengangsleitung eingebracht werden, welche die Prüfung aufheben kann. Wurde diese Prüfung von der Studiengangsleitung durchgeführt, so ist die Beschwerde beim Kollegium einzubringen. Bis zur Entscheidung über die Beschwerde können von den Studierenden Lehrveranstaltungen weiterhin besucht werden. Der Antritt zu der Prüfung, die aufgehoben wurde, ist auf die zulässige Zahl der Prüfungsantritte nicht anzurechnen.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR40129986","since":"2012-03-01"} -->
-
-**Bezeichnung „Fachhochschule“**
-§ 22. (1) Einrichtungen zur Durchführung von Fachhochschul-Studiengängen hat die Agentur für Qualitätssicherung und Akkreditierung Austria auf Antrag des Erhalters bei Erfüllung der Voraussetzungen des Abs. 2 mit Bescheid die Bezeichnung „Fachhochschule“ zu verleihen.
-(2) Die Verleihung der Bezeichnung „Fachhochschule“ setzt voraus, dass
-- 1. mindestens zwei Studiengänge der beantragten Einrichtung als Fachhochschul-Bachelorstudiengang mit darauf aufbauendem Fachhochschul-Masterstudiengang oder als Fachhochschul-Diplomstudiengang akkreditiert sind;
-- 2. ein Plan für den Ausbau der betreffenden Einrichtung vorliegt, aus dem die Erreichung einer Mindestzahl von 1.000 Studierenden innerhalb von sechs Jahren glaubhaft gemacht wird.
-(3) Aus einer Verleihung gemäß Abs. 1 entstehen keine finanziellen Rechtsansprüche an den Bund.
-(4) Eine Verleihung gemäß Abs. 1 ist zu widerrufen, wenn eine der im Abs. 2 genannten Voraussetzungen nicht mehr vorliegt.
-(5) An Fachhochschulen eingerichtete Kollegien führen die Bezeichnung „Fachhochschulkollegium“.
-
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40202196","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40225395","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Berichtswesen**
-§ 23. (1) Zur Erfüllung ihrer Aufgaben ist die Agentur für Qualitätssicherung und Akkreditierung Austria ermächtigt, den Erhaltern von Fachhochschul-Studiengängen Vorgaben zur Bereitstellung von Informationen über die laufende Entwicklung zu machen.
-(2) Die Erhalter haben der Agentur für Qualitätssicherung und Akkreditierung Austria jährlich bis Ende Mai einen Bericht über die Entwicklung im abgelaufenen Berichtsjahr vorzulegen, der jedenfalls folgende Inhalte umfasst:
-- 1. Informationen zu Entwicklungen in den im HS-QSG definierten Prüfbereichen;
-- 2. Darstellung von Änderungen gegenüber dem letzten Bericht oder dem letzten Akkreditierungsantrag.
-(3) Die Agentur für Qualitätssicherung und Akkreditierung Austria ist ermächtigt, Vorgaben zur Struktur des Berichtes mittels Verordnung festzulegen. Die Berichte sind von den Erhaltern mit Ausnahme der Angabe von Finanzierungsquellen sowie von Betriebs- und Geschäftsgeheimnissen entsprechend zu veröffentlichen.
+§ 23. (1) Zur Erfüllung ihrer Aufgaben ist die Agentur für Qualitätssicherung und Akkreditierung Austria ermächtigt, den Fachhochschulen Vorgaben zur Bereitstellung von Informationen über die laufende Entwicklung zu machen.
+(2) Die Fachhochschulen haben der Agentur für Qualitätssicherung und Akkreditierung Austria bis Ende März jeden Jahres einen Bericht über die Entwicklung im abgelaufenen Studienjahr vorzulegen. Der Jahresbericht dient der qualitativen Darstellung der Leistungen und Aktivitäten der Fachhochschulen. Dieser Bericht hat jedenfalls folgende Inhalte zu umfassen:
+- 1. Darstellung der allfälligen Weiterentwicklung der Zielsetzungen der Fachhochschule;
+- 2. Qualitative Darstellung und Analyse der Entwicklungen in den Bereichen Studien und Lehre, Angewandte Forschung und Entwicklung, Personal, Internationalität, Kooperationen, inklusive der Darstellung von wesentlichen Änderungen gegenüber dem letzten Akkreditierungsantrag oder dem letzten Jahresbericht;
+- 3. Darstellung und Analyse von Maßnahmen der Gleichstellung der Geschlechter.
+(3) Die Agentur für Qualitätssicherung und Akkreditierung Austria ist ermächtigt, Vorgaben zur Struktur des Berichtes mittels Verordnung festzulegen. Die Berichte sind von den Erhaltern mit Ausnahme der Angabe von privaten Finanzierungsquellen sowie von Betriebs- und Geschäftsgeheimnissen entsprechend zu veröffentlichen.
 (4) Die Erhalter haben an statistischen Erhebungen zur Bereitstellung von Informationen über den Studienbetrieb gemäß den entsprechenden gesetzlichen Bestimmungen mitzuwirken und diese Informationen auch der Agentur für Qualitätssicherung und Akkreditierung Austria zu Verfügung zu stellen. Zur Gewährleistung der Berechnung der Fördersummen hat die Agentur für Qualitätssicherung und Akkreditierung Austria darüber hinaus mittels Verordnung in folgenden Bereichen Richtlinien für die Bereitstellung von personenbezogenen Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) und sonstigen Informationen festzulegen:
 - 1. Meldeverpflichtungen betreffend Bewerberinnen und Bewerber für Fachhochschul-Studienplätze;
 - 2. Personenkennzeichnungssystem und Meldeverpflichtungen über Studierende;
@@ -382,7 +409,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40201691","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40225396","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -395,9 +422,10 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (8) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (9) Die Änderungen des Inhaltsverzeichnisses, § 2 Abs. 2, § 3 Abs. 2 Z 6, 10 und 11, § 3a, § 3b, § 4 Abs. 5 Z 2, § 4 Abs. 5a, § 5 und § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 (10) § 1, § 4 Abs. 11, § 13 Abs. 8, § 23 Abs. 4 und 5, § 23a samt Überschrift sowie § 27 Abs. 15 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(11) Der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, § 2 Abs. 1, § 2 Abs. 2a, § 2 Abs. 5 bis 7, § 2a samt Überschrift, § 3 samt Überschrift, § 3b Abs. 3 und 4, § 4, § 6, § 7, § 8, § 8a samt Überschrift, § 9 Abs. 1 und 5, § 10, § 11, § 12, § 13 Abs. 4 und 6, § 16 samt Überschrift, § 17 Abs. 2, § 18 Abs. 2 bis 4, § 19 samt Überschrift, § 22, § 23 Abs. 1 bis 3, § 26 Abs. 11 sowie § 27 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40201692","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40225397","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Die vor dem 1. Mai 2002 gemäß § 13 anerkannten Fachhochschul-Studiengänge sind Fachhochschul-Diplomstudiengänge gemäß § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2002.
@@ -415,6 +443,8 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (13) Die Wahlen der Jahrgangs- und Studiengangsvertretungen sind gemäß den Bestimmungen des § 5 bis spätestens 31. Dezember 2014 letztmalig durchzuführen, wobei die Funktionsperiode der Fachhochschul-Studienvertretungen, der Studiengangsvertretungen und der Jahrgangsvertretungen mit 30. Juni 2015 endet.
 (14) Die gemäß § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014 gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge üben ihre Funktion im Kollegium weiterhin bis 30. Juni 2017 aus. Wurde bis zu diesem Zeitpunkt keine Entsendung gemäß § 32 HSG 2014 vorgenommen, üben die gemäß § 10 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge ihre Funktion im Kollegium bis zur Vornahme einer Entsendung gemäß § 32 HSG 2014 weiterhin aus.
 (15) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 3b mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen personenbezogenen Daten gemäß Art. 4 Nr. 1 DSGVO und sonstigen Informationen voraus.
+(16) § 8 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 ist auf jene Fachhochschulen anwendbar, die nach dem 1. Jänner 2021 eine Akkreditierung als Fachhochschule erhalten.
+(17) Studierende in Fachhochschul-Diplomstudiengängen haben den Fachhochschul-Diplomstudiengang bis 31. Dezember 2021 abzuschließen. Für diese Studierenden sind die Bestimmungen des FHStG in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40213480","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
