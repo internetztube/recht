@@ -75,14 +75,14 @@ language_status: "official"
 § 5. Die Finanzprokuratur ist in Erfüllung ihrer gesetzlichen Aufgaben zur Wahrung der Interessen des Staates in rechtlichen Belangen berufen. Sie ist dabei zur umfassenden Interessenwahrung verpflichtet und hat mit der erforderlichen Sorgfalt und Umsicht vorzugehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40100751","since":"2009-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40224262","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Vollmacht und Substitution**
 § 6. (1) Im Außenverhältnis ist die Einschreitungsbefugnis der Finanzprokuratur unbeschränkt.
 (2) Die Berufung der Finanzprokuratur auf ihre Bevollmächtigung ersetzt in allen Verfahren vor Gerichten oder Verwaltungsbehörden deren urkundlichen Nachweis.
 (3) Jeder mit einer Amtslegitimation versehene Bedienstete der Finanzprokuratur ist zum Einschreiten für diese ermächtigt, und zwar auch dann, wenn nach den jeweiligen Verfahrensvorschriften die Vertretung durch einen Rechtsanwalt geboten ist.
 (4) Sofern ein Mandant nicht ausdrücklich einer Substitution widerspricht, kann die Finanzprokuratur mit ihrer Vertretung auch einen Rechtsanwalt und in den Fällen, in denen sich Parteien sonst nicht durch einen Rechtsanwalt vertreten lassen müssen (insb. § 27 Zivilprozessordnung [ZPO], RGBl. Nr. 113/1895; § 10 Allgemeines Verwaltungsverfahrensgesetz 1991 [AVG], BGBl. Nr. 51), auch einen Bediensteten einer anderen öffentlichen Dienststelle betrauen. Die Betrauung durch die Finanzprokuratur ist durch Vorlage einer Legitimation nachzuweisen.
-(5) Soweit keine Anwaltspflicht besteht, sind die Finanz- und Zollämter ermächtigt, zur Sicherung und Einbringung von Steuern, Gebühren, Zöllen und sonstigen öffentlichen Abgaben in Vertretung der Finanzprokuratur bei den Gerichten einzuschreiten. Ungeachtet dessen kann die Finanzprokuratur die Vertretung jederzeit für sich in Anspruch nehmen.
+(5) Soweit keine Anwaltspflicht besteht, sind die die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung ermächtigt, zur Sicherung und Einbringung von Steuern, Gebühren, Zöllen und sonstigen öffentlichen Abgaben in Vertretung der Finanzprokuratur bei den Gerichten einzuschreiten. Ungeachtet dessen kann die Finanzprokuratur die Vertretung jederzeit für sich in Anspruch nehmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40100752","since":"2009-01-01"} -->
