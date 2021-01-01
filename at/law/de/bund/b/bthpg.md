@@ -111,12 +111,12 @@ language_status: "official"
 § 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40185820","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 2e","id":"NOR40229507","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Versetzung in den dauernden Ruhestand bei Vorliegen von Schwerarbeitszeiten**
 § 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 (pensionswirksame Zeit) von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit Ablauf des Monats in Anspruch genommen werden, in dem das 60. Lebensjahr vollendet wird. Bundestheaterbediensteten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit vorliegt.
-(3) Der Bundestheaterbedienstete des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
+(3) Der Bundestheaterbedienstete des Dienststandes, der sein 50. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
 (4) Der Antrag kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden. Die oder der Bundestheaterbedienstete kann ihn bis spätestens einen Monat vor seinem Wirksamwerden widerrufen.
 
 ## § 2f
