@@ -37,11 +37,6 @@ language_status: "official"
 
 § 5. Anlage D enthält den Schriftzug „POLIZEI“.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40186026","since":"2016-08-01"} -->
-
-§ 6. Anlage E enthält die Distinktionen des Wachkörpers Bundespolizei und des rechtskundigen Dienstes der Sicherheitsbehörden.
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40217188","since":"2019-08-28","amended_by":"BGBl. II Nr. 254/2019"} -->
 
@@ -76,10 +71,3 @@ language_status: "official"
 **Anlage D**
 **Schriftzug „POLIZEI“**
 (Anm.: Anlage D ist als PDF dokumentiert).
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40186032","since":"2016-08-01"} -->
-
-**Anlage E**
-**Distinktionen des Wachkörpers Bundespolizei und des rechtskundigen Dienstes bei den Sicherheitsbehörden**
-(Anm.: Anlage E ist als PDF dokumentiert).
