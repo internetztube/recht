@@ -24,7 +24,7 @@ language_status: "official"
 (2) Für Vergällungen gemäß § 17 Abs. 5 und 6 des Alkoholsteuergesetzes sind Vergällungsmittel, die den Voraussetzungen des § 6 entsprechen, einzusetzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40228975","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40228978","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 3. (1) Unbeschadet der in Abs. 2 getroffenen Regelung ist vor Durchführung der Vergällung die im Alkohol enthaltene Alkoholmenge durch das Zollamt (Alkoholfeststellung) oder durch den Inhaber des Betriebes, der berechtigt ist, die Vergällung selbst durchzuführen, festzustellen.
 (2) Die Feststellung der Alkoholmenge hat zu entfallen, für Alkohol
@@ -103,17 +103,17 @@ Verhalten gegen Eisenchlorid: Werden einige Tropfen Karbolsäure in Wasser gelö
 Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speiseessig entsprechender Konzentration an wasserfreier Essigsäure.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40200506","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40228976","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Durchführung der Vergällung**
 § 7. (1) Die Durchführung der Vergällung ist ausschließlich in Verwendungsbetrieben, Steuerlagern oder Betrieben von registrierten Empfängern zulässig.
 (2) Gefäße oder Behälter, in denen Alkohol vergällt wird, müssen so beschaffen sein, daß
 - 1. aus ihnen kein Alkohol unerlaubt entnommen werden kann,
 - 2. ein vollständiges Vermischen des Vergällungsmittels mit dem Alkohol, allenfalls unter Einsatz von einfachen Vorrichtungen, möglich ist und
-- 3. das Zollamt, allenfalls nach Entfernen von angebrachten Sicherungen, Proben entnehmen kann.
+- 3. das Zollamt Österreich, allenfalls nach Entfernen von angebrachten Sicherungen, Proben entnehmen kann.
 (3) In Gefäßen oder Behältern, die für unvergällten Alkohol bestimmt sind, darf keine Vergällung vorgenommen werden
 (4) Nach Feststellung der Alkoholmenge sind für alle Gefäße und Behälter die zuzusetzenden Vergällungsmittelmengen zu ermitteln. Feste oder zähflüssige Vergällungsmittel sind vor dem Zusetzen mit kleinen Mengen des zu vergällenden Alkohols aufzulösen.
-(5) Das Zollamt kann in begründeten Einzelfällen die Durchführung von Vergällungen in anderer Weise mit Bescheid zulassen, wenn dies auf Grund der Art und Beschaffenheit des eingesetzten Vergällungsmittels oder der aus vergälltem Alkohol herzustellenden Ware erforderlich ist.
+(5) Das Zollamt Österreich kann in begründeten Einzelfällen die Durchführung von Vergällungen in anderer Weise mit Bescheid zulassen, wenn dies auf Grund der Art und Beschaffenheit des eingesetzten Vergällungsmittels oder der aus vergälltem Alkohol herzustellenden Ware erforderlich ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054341","since":"1995-01-01"} -->
