@@ -259,7 +259,7 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 (4) Im Fall eines eingehenden Ersuchens hat anstelle des Bescheides gemäß § 89 Abs. 1 FinStrG eine Mitteilung zu ergehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40167182","since":"2014-12-30"} -->
+<!-- {"label":"§ 9","id":"NOR40217834","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **4. Abschnitt**
 **Vollstreckung finanzstrafrechtlicher Entscheidungen**
@@ -268,8 +268,8 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 **Anzuwendendes Verfahrensrecht und Zuständigkeit**
 § 9. (1) Soweit sich aus den Bestimmungen dieses Unterabschnitts nicht anderes ergibt, ist auf das Verfahren zur Vollstreckung von Entscheidungen anderer Mitgliedstaaten in Österreich das FinStrG anzuwenden.
 (2) Zur Entgegennahme von Vollstreckungsersuchen ist die zentrale Behörde berufen.
-(3) Die Durchführung der Vollstreckung obliegt für Strafentscheidungen betreffend Zoll- oder Verbrauchsteuerdelikte sowie sonstige Vergehen in Zusammenhang mit von den Zollämtern zu vollziehenden Rechtsvorschriften den Zollämtern als Finanzstrafbehörden, sonst den Finanzämtern als Finanzstrafbehörden.
-(4) Die örtliche Zuständigkeit der Finanzstrafbehörden richtet sich nach dem inländischen Wohnsitz oder Aufenthalt der Person, gegen die die Geldsanktion ausgesprochen worden ist; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), nach dessen Sitz oder nach dem Ort dessen Betriebes oder dessen Niederlassung im Inland. Können diese Orte nicht festgestellt werden, so ist der Ort maßgebend, an dem sich Vermögen befindet, in das die Entscheidung vollstreckt werden soll. Ist nach diesen Bestimmungen die Zuständigkeit einer bestimmten Finanzstrafbehörde nicht feststellbar, so ist die Vollstreckung durch die zuerst mit der Sache befasste sachlich zuständige Finanzstrafbehörde vorzunehmen.
+(3) Die Durchführung der Vollstreckung obliegt für Strafentscheidungen betreffend Zoll- oder Verbrauchsteuerdelikte sowie sonstige Vergehen in Zusammenhang mit vom Zollamt Österreich zu vollziehenden Rechtsvorschriften dem Zollamt Österreich als Finanzstrafbehörde, sonst dem Amt für Betrugsbekämpfung als Finanzstrafbehörde.
+(Anm.: Abs. 4 aufgehoben durch Art. 37 Z 2, BGBl. I Nr. 104/2019)
 (5) Ist eine österreichische Finanzstrafbehörde, die eine zur Vollstreckung übermittelte Entscheidung erhält, nicht zuständig, die erforderlichen Maßnahmen für deren Vollstreckung zu treffen, so ist diese Entscheidung von Amts wegen der zuständigen Behörde oder dem gemäß § 53b Abs. 1 und 2 EU-JZG zuständigen Gericht zu übermitteln.
 
 ## § 10
