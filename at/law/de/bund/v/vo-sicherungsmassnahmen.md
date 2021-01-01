@@ -79,9 +79,9 @@ language_status: "official"
 § 10. An Sammelgefäßen sind Vorrichtungen zur Probenentnahme oder Probenmeßhähne anzubringen. Derartige Vorrichtungen, können auch an anderen Stellen der Herstellungsanlage angebracht werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12054328","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40229004","since":"2021-01-01"} -->
 
-§ 11. Am Rohbrenngerät kann ein Schau- oder Standglas angebracht werden. Das Feinbrenngerät ist mit einer derartigen Einrichtung auszustatten. Das Zollamt kann besondere Schutzmaßnahmen gegen Bruch anordnen. Für die Gläser sind Ersatzstücke bereitzuhalten.
+§ 11. Am Rohbrenngerät kann ein Schau- oder Standglas angebracht werden. Das Feinbrenngerät ist mit einer derartigen Einrichtung auszustatten. Das Zollamt Österreich kann besondere Schutzmaßnahmen gegen Bruch anordnen. Für die Gläser sind Ersatzstücke bereitzuhalten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12054329","since":"1995-01-01"} -->
@@ -101,9 +101,9 @@ language_status: "official"
 § 14. In Verschlußbrennereien sind an Destillationskolonnen Temperaturmeßgeräte zur Überwachung der austretenden Flüssigkeiten, an Destillationskolonnen, die ausschließlich der Reinigung dienen, gesicherte Fernschreibethermometer zur Überwachung des Lutterwassers anzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12054332","since":"1995-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40229005","since":"2021-01-01"} -->
 
-§ 15. Angelegte Sicherungen dürfen nur durch das Zollamt entfernt werden. Ist zum Zeitpunkt des Beginns eines angemeldeten Brennverfahrens das Brenngerät gesichert, kann der Betriebsleiter nach Vermerk im Betriebsbuch die Sicherung, die die Inbetriebnahme des Gerätes verhindert, entfernen. Treten während eines Herstellungsverfahrens Gebrechen auf, so können im Einvernehmen mit dem Zollamt zur Durchführung von Reparaturen Plomben selbständig entfernt werden. Austretender Alkohol ist aufzufangen und zur Alkoholfeststellung vorzuführen.
+§ 15. Angelegte Sicherungen dürfen nur durch das Zollamt Österreich entfernt werden. Ist zum Zeitpunkt des Beginns eines angemeldeten Brennverfahrens das Brenngerät gesichert, kann der Betriebsleiter nach Vermerk im Betriebsbuch die Sicherung, die die Inbetriebnahme des Gerätes verhindert, entfernen. Treten während eines Herstellungsverfahrens Gebrechen auf, so können im Einvernehmen mit dem Zollamt Österreich zur Durchführung von Reparaturen Plomben selbständig entfernt werden. Austretender Alkohol ist aufzufangen und zur Alkoholfeststellung vorzuführen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40229006","since":"2020-12-19"} -->
