@@ -139,7 +139,7 @@ erfolgt;
 - 13. „Wissenstransfer“: die Bereitstellung von Wissen durch Teile der Gesellschaft an andere Teile der Gesellschaft.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40201773","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2c","id":"NOR40225113","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Zulässigkeit des Einsatzes bereichsspezifischer Personenkennzeichen**
 § 2c. (1) Die folgenden wissenschaftlichen Einrichtungen sind jedenfalls berechtigt bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen:
@@ -161,7 +161,7 @@ erhalten haben, für die vereinbarte Dauer, mindestens jedoch fünf Jahre ab Zue
 - 13. Universitäten nach dem Universitätsgesetz 2002,
 - 14. wissenschaftliche Bibliotheken sowie
 - 15. die Zentralanstalt für Meteorologie und Geodynamik (ZAMG) gemäß § 22.
-(2) Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie hat auf begründeten, schriftlichen Antrag mit Bescheid für die Gültigkeitsdauer von maximal fünf Jahren zu bestätigen, dass die antragstellenden wissenschaftlichen Einrichtungen, die nicht in Abs. 1 angeführt sind, Tätigkeiten der Forschung und experimentellen Entwicklung (§ 2b Z 10) durchführen und daher berechtigt sind bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen.
+(2) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf begründeten, schriftlichen Antrag mit Bescheid für die Gültigkeitsdauer von maximal fünf Jahren zu bestätigen, dass die antragstellenden wissenschaftlichen Einrichtungen, die nicht in Abs. 1 angeführt sind, Tätigkeiten der Forschung und experimentellen Entwicklung (§ 2b Z 10) durchführen und daher berechtigt sind bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen.
 (3) Der Antrag gemäß Abs. 2 hat jedenfalls zu enthalten:
 - 1. bei wissenschaftlichen Einrichtungen (§ 2b Z 12), die
   - a) natürliche Personen sind, die Namensangaben gemäß § 2g Abs. 2 Z 1 und
@@ -181,15 +181,15 @@ sind,
   - b) keine Maßnahme gemäß Art. 58 Abs. 2 Buchstaben f bis j DSGVO gesetzt wurde,
 - 6. in den Fällen des Abs. 1 Z 5, 8 und 9 einen Nachweis über das Vorliegen der jeweiligen Voraussetzung sowie
 - 7. die maximale, fünf Jahre nicht übersteigende Dauer der Bestätigung.
-(4) Die wissenschaftlichen Einrichtungen haben Umstände, die zur Entziehung der Bestätigung führen könnten, unverzüglich und möglichst binnen 72 Stunden, nachdem ihnen diese Umstände bekannt wurden, der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technolgie zu melden. Erfolgt die Meldung nicht binnen 72 Stunden, so ist ihr eine Begründung für die Verzögerung beizufügen.
+(4) Die wissenschaftlichen Einrichtungen haben Umstände, die zur Entziehung der Bestätigung führen könnten, unverzüglich und möglichst binnen 72 Stunden, nachdem ihnen diese Umstände bekannt wurden, der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden. Erfolgt die Meldung nicht binnen 72 Stunden, so ist ihr eine Begründung für die Verzögerung beizufügen.
 (5) Die Verlängerung der Bestätigung ist mit Bescheid zu verweigern oder eine bestehende Bestätigung mit Bescheid zu entziehen, wenn die Voraussetzungen der Bestätigung nicht oder nicht mehr vorliegen oder die Bestätigung erschlichen wurde.
 (6) Die Verlängerung der Bestätigung kann mit Bescheid verweigert oder eine bestehende Bestätigung mit Bescheid entzogen werden, wenn in den letzten drei Jahren
 - 1. eine Untersagung gemäß § 22 Abs. 4 DSG erfolgte oder
 - 2. eine Maßnahme gemäß Art. 58 Abs. 2 DSGVO gesetzt wurde.
-(7) Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie hat wissenschaftliche Einrichtungen, denen eine Bestätigung gemäß Abs. 2 ausgestellt wurde, mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen.
+(7) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat wissenschaftliche Einrichtungen, denen eine Bestätigung gemäß Abs. 2 ausgestellt wurde, mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR40201774","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2d","id":"NOR40225114","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Grundlegende Bestimmungen zum Schutz personenbezogener Daten**
 § 2d. (1) Für Verarbeitungen nach diesem Abschnitt sind insbesondere folgende angemessene Maßnahmen, wie sie insbesondere in Art. 9 Abs. 2 Buchstabe j sowie Art. 89 Abs. 1 DSGVO vorgesehen sind, einzuhalten:
@@ -230,7 +230,7 @@ erfolgen oder
 - 2. die Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen für den Tätigkeitsbereich „Forschung“ (bPK-BF-FO) sowie von verschlüsselten bPK gemäß § 13 Abs. 2 E-GovG innerhalb der in Art. 12 Abs. 3 DSGVO genannten Frist von der Stammzahlenregisterbehörde verlangen, wenn
   - a) die Antragstellerin oder der Antragsteller eine wissenschaftliche Einrichtung gemäß § 2c Abs. 1 ist oder über eine gültige Bestätigung gemäß § 2c Abs. 2 verfügt,
   - b) die Kosten für die Ausstattung mit bereichsspezifischen Personenkennzeichen ersetzt werden und
-  - c) die Antragstellerin oder der Antragsteller zumindest Vorname, Nachname und Geburtsdatum für jeden auszustattenden Datensatz bereitstellt
+  - c) die Antragstellerin oder der Antragsteller zumindest Vorname, Familienname und Geburtsdatum für jeden auszustattenden Datensatz bereitstellt
 sowie
 - 3. von Verantwortlichen, die bundesgesetzlich vorgesehene Register – mit Ausnahme der in den Bereichen der Gerichtsbarkeit sowie der Rechtsanwälte und Notare im Rahmen des jeweiligen gesetzlichen Wirkungsbereichs geführten Register und des Strafregisters – führen, sowie im Falle von ELGA von der ELGA-Ombudsstelle, die Bereitstellung von Daten (§ 2b Z 5) innerhalb der in Art. 12 Abs. 3 DSGVO genannten Frist aus diesen Registern in elektronischer Form verlangen, wobei Namensangaben durch bereichsspezifische Personenkennzeichen „Forschung“ (bPK-BF-FO) zu ersetzen sind, es sei denn die Namensangaben sind zur Erreichung von Zwecken gemäß Art. 89 Abs. 1 DSGVO erforderlich, wenn
   - a) die Verarbeitung ausschließlich für Zwecke der Lebens- und Sozialwissenschaften erfolgt,
@@ -265,7 +265,7 @@ erfolgen darf („broad consent“).
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 9 siehe Anlage 5)
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40201775","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2e","id":"NOR40225115","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Qualitätsmanagement**
 § 2e. (1) Die Feststellung der mittel- und langfristigen Wirkungen dient
@@ -295,15 +295,15 @@ erfolgen darf („broad consent“).
   - e) Studienfach.
 (3) Zur Feststellung der Wirkungen gemäß Abs. 1, die von der Tätigkeit von wissenschaftlichen Einrichtungen gemäß § 2c Abs. 1 oder von wissenschaftlichen Einrichtungen, die über eine gültige Bestätigung gemäß § 2c Abs. 2 verfügen, ausgelöst werden, dürfen diese sowie die allenfalls zuständigen Bundesministerinnen und Bundesminister
 - 1. von der Stammzahlenregisterbehörde eine kostenlose Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen Amtliche Statistik wie Verantwortliche des öffentlichen Bereichs gemäß § 10 Abs. 2 E-GovG sowie
-- 2. die Übermittlung von in Abs. 2 angeführten Daten von öffentlichen Stellen (§ 2b Z 8) und Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1)
+- 2. die Übermittlung von in Abs. 2 angeführten Daten von öffentlichen Stellen (§ 2b Z 8) und Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1)
 verlangen.
-(4) Zur Feststellung der Wirkungen gemäß Abs. 1 der Tätigkeit von Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1) sind die Abs. 2 und 3 auf diese sowie die allenfalls zuständigen Bundesministerinnen und Bundesminister mit der Maßgabe anzuwenden, dass
+(4) Zur Feststellung der Wirkungen gemäß Abs. 1 der Tätigkeit von Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1) sind die Abs. 2 und 3 auf diese sowie die allenfalls zuständigen Bundesministerinnen und Bundesminister mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der natürlichen Personen gemäß Abs. 2 die natürlichen Personen und sonstigen Betroffenen (§ 6 Abs. 4 E-GovG) treten, die Art89-Mittel beantragt oder erhalten haben, sowie
 - 2. bei sonstigen Betroffenen (Z 1) an die Stelle der bereichsspezifischen Personenkennzeichen deren Stammzahl tritt.
 (Anm.: Datenschutz-Folgenabschätzung siehe Anlage 6)
 
 ## § 2f
-<!-- {"label":"§ 2f","id":"NOR40201776","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2f","id":"NOR40225116","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Datengrundlagen für Tätigkeiten zu Zwecken gemäß Art. 89 Abs. 1 DSGVO**
 § 2f. (1) Wissenschaftliche Einrichtungen (§ 2b Z 12) dürfen Forschungsmaterial (§ 2b Z 6) für Zwecke gemäß Art. 89 Abs. 1 DSGVO insbesondere sammeln, archivieren und systematisch erfassen und dazu sämtliche Daten (§ 2b Z 5) verarbeiten, die erforderlich sind, um einen optimalen Zugang zu Daten (§ 2b Z 5) und Forschungsmaterial für Zwecke gemäß Art. 89 Abs. 1 DSGVO („Repositories“) zu gewährleisten, wie insbesondere:
@@ -349,13 +349,13 @@ gespeichert und gegebenenfalls sonst verarbeitet werden.
 (5) Für Zwecke der Lehre, insbesondere das Verfassen schriftlicher Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlicher und künstlerischer Arbeiten durch Studierende, dürfen sämtliche personenbezogene Daten verarbeitet werden, wenn sichergestellt ist, dass – außer zulässigen Verarbeitungen – keine Übermittlung an Empfängerinnen oder Empfänger zu anderen Zwecken als gemäß Art. 89 Abs. 1 DSGVO erfolgt.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 5 siehe Anlage 10)
 (6) Für Zwecke der medizinischen Forschung und sterbefallbezogener Analysen darf die Bundesanstalt Statistik Österreich wissenschaftlichen Einrichtungen nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes das Sterbedatum und die Todesursache von Betroffenen übermitteln. Die wissenschaftlichen Einrichtungen und deren Angehörige unterliegen hinsichtlich dieser Daten der Geheimhaltungspflicht gemäß § 17 Abs. 3 des Bundesstatistikgesetzes 2000 und dürfen diese Daten ausschließlich für wissenschaftliche Zwecke verwenden.
-(7) An Medizinischen Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, ist vor Übermittlung gemäß Abs. 6 die Ethikkommission gemäß § 30 UG zu befassen. An anderen wissenschaftlichen Einrichtungen (§ 2b Z 12) ist – sofern eingerichtet – eine Ethikkommission gemäß § 8c KAKuG oder eine vergleichbare Ethikkommission zu befassen.“
+(7) An Medizinischen Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, ist vor Übermittlung gemäß Abs. 6 die Ethikkommission gemäß § 30 UG zu befassen. An anderen wissenschaftlichen Einrichtungen (§ 2b Z 12) ist – sofern eingerichtet – eine Ethikkommission gemäß § 8c KAKuG oder eine vergleichbare Ethikkommission zu befassen.
 
 ## § 2g
-<!-- {"label":"§ 2g","id":"NOR40201777","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2g","id":"NOR40225117","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
-**Verarbeitungen durch Art 89-Förder- und Zuwendungsstellen**
-§ 2g. (1) Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1) dürfen zur Vergabe von Art89-Mitteln für die Entwicklung und Erschließung der Künste und Zwecken gemäß Art. 89 Abs. 1 DSGVO sowie der Geltendmachung, Ausübung und Verteidigung von Rechtsansprüchen insbesondere
+**Verarbeitungen durch Art-89-Förder- und Zuwendungsstellen**
+§ 2g. (1) Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1) dürfen zur Vergabe von Art89-Mitteln für die Entwicklung und Erschließung der Künste und Zwecken gemäß Art. 89 Abs. 1 DSGVO sowie der Geltendmachung, Ausübung und Verteidigung von Rechtsansprüchen insbesondere
 - 1. Anträge, Anbote, Verträge, Gutachten sowie sonstige Daten im Sinne des § 2b Z 5 („Förderunterlagen“) verarbeiten, d.h. insbesondere an andere Art 89-Förder- und Zuwendungsstellen, öffentliche Stellen, Gutachterinnen und Gutachter sowie Auftragsverarbeiter übermitteln, wobei Förderunterlagen jedenfalls für die Dauer von zehn Jahren, und zwar
   - a) im Falle der Zurücknahme oder Nichtweiterverfolgung des Antrags oder Anbots oder einer negativen Entscheidung ab dem letzten Kontakt und
   - b) im Falle einer positiven Entscheidung ab dem Ende des Jahres der Auszahlung der gesamten Art89-Mittel (§ 2b Z 2) oder des gesamten Entgelts,
@@ -429,7 +429,7 @@ von Empfängerinnen und Empfängern von Art89-Mitteln, Auftragswerberinnen und -
 - 1. Gesundheitsdaten und
 - 2. personenbezogene Daten über strafrechtliche Verurteilungen und Straftaten
 umfassen.
-(4) Empfängerinnen und Empfängern von Art89-Mitteln, Beauftragte sowie Art 89-Förder- und Zuwendungsstellen dürfen für Zwecke der Abwicklung, der Dokumentation und Beweissicherung, des Monitorings und der Revision von Art89-Mitteln (§ 2b Z 2) sowie Beauftragungen über Abs. 2 hinaus insbesondere folgende Daten verarbeiten:
+(4) Empfängerinnen und Empfängern von Art89-Mitteln, Beauftragte sowie Art-89-Förder- und Zuwendungsstellen dürfen für Zwecke der Abwicklung, der Dokumentation und Beweissicherung, des Monitorings und der Revision von Art89-Mitteln (§ 2b Z 2) sowie Beauftragungen über Abs. 2 hinaus insbesondere folgende Daten verarbeiten:
 - 1. Angaben zur näheren Beschreibung des Projekts, wie etwa Titel, Laufzeit, Thema und Klassifikation,
 - 2. Angaben zu allen im Rahmen des Projekts beschäftigten Personen, wie insbesondere
   - a) Arbeitsverträge,
@@ -445,11 +445,11 @@ umfassen.
   - c) Leistungsdaten sowie
 - 4. sonstige Kostennachweise.
 (5) Für die Verarbeitungen gemäß Abs. 1 Z 1 und 2 sowie Abs. 4 sind das Recht auf Löschung gemäß Art. 17 Abs. 3 Buchstabe b DSGVO und das Widerspruchsrecht gemäß Art. 21 Abs. 6 DSGVO ab dem Zeitpunkt der Zuerkennung von Art89-Mitteln ausgeschlossen.
-(6) Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1) haben über geplante Verarbeitungen gemäß Abs. 1 öffentlich einsehbar im Internet zu informieren.
-(7) Die Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1) sind Verantwortliche im Sinne des Art. 4 Nr. 7 DSGVO der Verarbeitungen gemäß Abs. 1.
+(6) Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1) haben über geplante Verarbeitungen gemäß Abs. 1 öffentlich einsehbar im Internet zu informieren.
+(7) Die Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1) sind Verantwortliche im Sinne des Art. 4 Nr. 7 DSGVO der Verarbeitungen gemäß Abs. 1.
 
 ## § 2h
-<!-- {"label":"§ 2h","id":"NOR40201778","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2h","id":"NOR40225118","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Erhöhung der Transparenz bei Verarbeitungen gemäß Art. 89 DSGVO**
 § 2h. (1) Wissenschaftliche Einrichtungen (§ 2b Z 12) dürfen
@@ -471,7 +471,7 @@ oder
   - c) Angaben zum Lebenslauf
 von Wissenschaftlerinnen oder Wissenschaftlern sowie ihnen nahestehenden Personen verarbeiten.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 1 siehe Anlage 14)
-(2) Zum Zwecke der Wahrnehmung der Aufsichtspflicht haben wissenschaftliche Einrichtungen (§ 2b Z 12) sowie Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1), die öffentliche Stellen im Sinne des § 2b Z 8 sind, der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister auf Anfrage – auch personenbezogene – Auswertungen zu den zumindest teilweise aus öffentlichen Mitteln finanzierten Art89-Mitteln zu übermitteln.
+(2) Zum Zwecke der Wahrnehmung der Aufsichtspflicht haben wissenschaftliche Einrichtungen (§ 2b Z 12) sowie Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1), die öffentliche Stellen im Sinne des § 2b Z 8 sind, der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister auf Anfrage – auch personenbezogene – Auswertungen zu den zumindest teilweise aus öffentlichen Mitteln finanzierten Art89-Mitteln zu übermitteln.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 2 siehe Anlage 15)
 
 ## § 2i
@@ -511,7 +511,7 @@ Die Löschung ist nur unter den Voraussetzungen des Abs. 4 zulässig.
 in Mitgliedstaaten der Europäischen Union zulässig.
 
 ## § 2k
-<!-- {"label":"§ 2k","id":"NOR40201781","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2k","id":"NOR40225119","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Organisatorische Aspekte und Rechtsschutz**
 § 2k. (1) Abweichend von § 5 Abs. 4 DSG müssen die Datenschutzbeauftragten im Ressortbereich des Bundesministeriums für Bildung, Wissenschaft und Forschung – außer in der Zentralstelle – weder dem Bundesministerium noch der jeweiligen nachgeordneten Dienststelle noch einer sonstigen öffentlichen Stelle oder Behörde angehören.
@@ -520,7 +520,7 @@ in Mitgliedstaaten der Europäischen Union zulässig.
 - 2. erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 DSG nicht nur auf öffentliche Stellen (§ 2b Z 8) und Behörden, sondern – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter von öffentlichen Stellen (§ 2b Z 8) und Behörden.
 (3) Die Identifikation von Arbeitnehmerinnen und Arbeitnehmern von wissenschaftlichen Einrichtungen gemäß § 2c Abs. 1 sowie von wissenschaftlichen Einrichtungen, die über eine gültige Bestätigung gemäß § 2c Abs. 2 verfügen, darf in den Datenverarbeitungen dieser wissenschaftlichen Einrichtungen mittels bereichsspezifischer Personenkennzeichen erfolgen. Die wissenschaftlichen Einrichtungen dürfen zu diesem Zweck die kostenlose Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen für den Tätigkeitsbereich „Personalverwaltung“ (bPK-PV) von der Stammzahlenregisterbehörde wie Verantwortliche des öffentlichen Bereichs verlangen.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 3 siehe Anlage 18)
-(4) Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund des § 2d Abs. 2, 3, 6, 8 und 9, des § 2e Abs. 2 bis 5, des § 2f Abs. 1 bis 5, des § 2g Abs. 1 bis 4, des § 2h Abs. 1 bis 3, des § 2i Abs. 1, 4 und 5 sowie des Abs. 3 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die in diesem Abschnitt genannten Art 89-Förder- und Zuwendungsstellen noch öffentlichen Stellen noch wissenschaftlichen Einrichtungen Datenschutz-Folgenabschätzungen durchführen müssen.
+(4) Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund des § 2d Abs. 2, 3, 6, 8 und 9, des § 2e Abs. 2 bis 5, des § 2f Abs. 1 bis 5, des § 2g Abs. 1 bis 4, des § 2h Abs. 1 bis 3, des § 2i Abs. 1, 4 und 5 sowie des Abs. 3 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die in diesem Abschnitt genannten Art-89-Förder- und Zuwendungsstellen noch öffentlichen Stellen noch wissenschaftlichen Einrichtungen Datenschutz-Folgenabschätzungen durchführen müssen.
 (5) Das Bundesverwaltungsgericht ist zur Entscheidung über Anträge wegen Rechtswidrigkeit des Verhaltens von Verantwortlichen, die Register gemäß § 2d Abs. 2 Z 3 führen, sowie im Falle von ELGA von der ELGA-Ombudsstelle, in Angelegenheiten gemäß § 2d Abs. 2 Z 3, zuständig.
 
 ## § 2l
@@ -546,10 +546,10 @@ in Mitgliedstaaten der Europäischen Union zulässig.
 § 7. Jede Bundesministerin oder jeder Bundesminister hat vorzusorgen, dass von nachgeordneten Dienststellen ihres oder seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen ihres oder seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind von der zuständigen Bundesministerin oder vom zuständigen Bundesminister der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40201749","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40225120","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Forschungs- und Technologiebericht**
-§ 8. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat bis zum 1. Juni eines jeden Jahres einen Lagebericht über die aus Bundesmitteln geförderte Forschung, Technologie und Innovation in Österreich vorzulegen.
+§ 8. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort dem Nationalrat bis zum 1. Juni eines jeden Jahres einen Lagebericht über die aus Bundesmitteln geförderte Forschung, Technologie und Innovation in Österreich vorzulegen.
 (2) Die Bundesregierung hat dem Nationalrat in Abständen von drei Jahren bis zum 1. Juni des betroffenen Jahres einen umfassenden Bericht über die Lage und Bedürfnisse von Forschung, Technologie und Innovation in Österreich vorzulegen.
 
 ## § 9
@@ -823,7 +823,7 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (9) Zivilrechtliche Vertragsverhältnisse zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung gemäß § 26 erlöschen mit Ablauf des 31. Dezember 2015. Dies gilt auch für die Vereinbarung zwischen der Universität Wien, dem Institut für Österreichische Geschichtsforschung und dem Bundesminister für Wissenschaft und Forschung vom 24. Februar 2011 über die Sicherung der bestehenden Zusammenarbeit zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40225172","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 38","id":"NOR40225121","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
@@ -864,12 +864,12 @@ außer Kraft.
 - 2. die für die Bereitstellung von Daten (§ 2b Z 5) gemäß § 2d Abs. 2 Z 3 zu ersetzenden Kosten näher zu regeln.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40202184","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40225122","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Vollziehung**
 § 39. Mit der Vollziehung ist
-- 1. hinsichtlich des § 2c Abs. 2 bis 7 die Bundesminsiterin oder der Bundesminister für Verkehr, Innovation und Technologie,
-- 2. hinsichtlich des § 8 Abs. 1 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie,
+- 1. hinsichtlich des § 2c Abs. 2 bis 7 die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
+- 2. hinsichtlich des § 8 Abs. 1 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort sowie der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
 - 3. hinsichtlich des § 8 Abs. 2, § 11 Abs. 2 sowie des § 13 Abs. 2 die Bundesregierung,
 - 4. hinsichtlich des 5. Abschnittes die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
 - 5. hinsichtlich des § 38b die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister sowie
