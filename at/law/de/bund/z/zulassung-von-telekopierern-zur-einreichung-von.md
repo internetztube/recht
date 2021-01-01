@@ -13,9 +13,9 @@ language_status: "official"
 # Zulassung von Telekopierern zur Einreichung von Anbringen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159085","since":"2014-01-01","amended_by":"BGBl. II Nr. 447/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40230722","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 1. Für Anbringen im Sinn des § 86a Abs. 1 erster Satz BAO, die in Abgaben-, Monopol- oder Finanzstrafangelegenheiten an das Bundesministerium für Finanzen, an die Verwaltungsgerichte, an ein Finanzamt oder an ein Zollamt gerichtet werden, wird die Einreichung unter Verwendung eines Telekopierers (Telefaxgerätes) zugelassen.
+§ 1. Für Anbringen im Sinn des § 86a Abs. 1 erster Satz BAO, die in Abgaben-, Monopol- oder Finanzstrafangelegenheiten an das Bundesministerium für Finanzen, an die Verwaltungsgerichte, an ein Finanzamt, an das Zollamt Österreich oder an das Amt für Betrugsbekämpfung gerichtet werden, wird die Einreichung unter Verwendung eines Telekopierers (Telefaxgerätes) zugelassen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40036302","since":"2002-11-01","amended_by":"BGBl. II Nr. 395/2002"} -->
