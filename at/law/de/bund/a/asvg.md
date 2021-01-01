@@ -11807,6 +11807,14 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) Die Österreichische Gesundheitskasse hat für die Durchführung der zweimal zu erfolgenden Impfung sowie für die jeweilige Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
 
+## § 748
+<!-- {"label":"§ 748","id":"NOR40231465","since":"2021-01-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+
+**Übernahme der Kosten für die Softwareimplementierung des Elektronischen Impfpasses**
+§ 748. (1) Jene Ärztinnen und Ärzte, Gruppenpraxen und selbstständigen Ambulatorien, die in einem Vertragsverhältnis zu einem Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz stehen, sowie Primärversorgungseinheiten erhalten die ausgewiesenen tatsächlichen Kosten, die für die Implementierung der für den Elektronischen Impfpass notwendigen Software sowie die Anschaffung eines Scanners angefallen sind, gegen entsprechenden Nachweis durch die Österreichische Gesundheitskasse ersetzt. Dies gilt auch für jene Wahlärztinnen und Wahlärzte bzw. Wahl-Gruppenpraxen, die am 31. Dezember 2020 an das e-card-System angebunden waren. Die ersetzbaren Kosten sind mit maximal 1 300 Euro begrenzt.
+(2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten zu ersetzen, wobei ein Betrag in Höhe von 5,28 Mio. EUR aus dem COVID19-Krisenbewältigungsfonds zu bedecken ist.
+(3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
