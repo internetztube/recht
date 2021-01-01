@@ -81,19 +81,19 @@ Zur Erreichung der in diesem Gesetz definierten Ziele (§§ 1 und 2) sind als F�
 vorzusehen.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"LBG40017254","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"Art. 1 § 6","id":"LBG40023188","since":"2021-01-01","amended_by":"LGBl. Nr. 87/2020"} -->
 
 **3. Abschnitt**
 **Durchführung der Förderung**
 **§ 6**
 **Förderungsstelle**
-(1) Die Landesregierung hat sich zur Durchführung der Förderungsmaßnahmen gemäß § 5 dieses Gesetzes der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG zu bedienen, welche sich mittelbar zu 100% im Eigentum des Landes befindet. Der Gesellschaftsvertrag der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG hat im Unternehmensgegenstand als Zweck der Gesellschaft die Durchführung der Förderungsmaßnahmen gemäß § 5 des Landes Wirtschaftsförderungsgesetz 1994 - WiföG zu bestimmen.
-(2) Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG ist in Erfüllung ihrer gesellschaftsvertraglichen Aufgaben mit der Durchführung der Maßnahmen gemäß § 5 Z 1 und 2, insbesondere der Begutachtung, der Abwicklung und der Kontrolle, zu betrauen, dabei sind Förderungsansuchen oder sonstige Unterlagen, die als Entscheidungsgrundlage herangezogen werden können, bei dieser Gesellschaft einzubringen. Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG hat dafür Vorschläge der Förderkommission einzuholen. Die näheren Bestimmungen über die Voraussetzungen für die Gewährung einer Förderung und die vom Förderungswerber vorzulegenden Unterlagen sind von der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG in Richtlinien festzulegen. Die Erlassung sowie die Änderung dieser Richtlinien erfolgt nach vorheriger Genehmigung durch die Landesregierung und sind im Landesamtsblatt für das Burgenland zu verlautbaren. Die erstmalige Erlassung dieser Richtlinien kann durch die Landesregierung erfolgen.
-(3) Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 1 und 2 obliegt der Landesregierung. Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 3 bis 5 und die Durchführung aller Maßnahmen im Sinne des § 5 obliegt der WiBuG, die sich dabei auch anderer Rechtsträger bedienen kann. Sämtliche Entscheidungen erfolgen unter Beachtung der Zielsetzungen der §§ 1 und 2 und der Schwerpunkte des § 3.
-(4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG der Landesregierung jährlich zu berichten.
+(1) Die Landesregierung hat sich zur Durchführung der Förderungsmaßnahmen gemäß § 5 dieses Gesetzes der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH zu bedienen, welche sich mittelbar zu 100% im Eigentum des Landes befindet. Der Gesellschaftsvertrag der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH hat im Unternehmensgegenstand als Zweck der Gesellschaft die Durchführung der Förderungsmaßnahmen gemäß § 5 des Landes Wirtschaftsförderungsgesetz 1994 - WiföG zu bestimmen.
+(2) Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH ist in Erfüllung ihrer gesellschaftsvertraglichen Aufgaben mit der Durchführung der Maßnahmen gemäß § 5 Z 1 und 2, insbesondere der Begutachtung, der Abwicklung und der Kontrolle, zu betrauen, dabei sind Förderungsansuchen oder sonstige Unterlagen, die als Entscheidungsgrundlage herangezogen werden können, bei dieser Gesellschaft einzubringen. Die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH hat dafür Vorschläge der Förderkommission einzuholen. Die näheren Bestimmungen über die Voraussetzungen für die Gewährung einer Förderung und die vom Förderungswerber vorzulegenden Unterlagen sind von der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH in Richtlinien festzulegen. Die Erlassung sowie die Änderung dieser Richtlinien erfolgt nach vorheriger Genehmigung durch die Landesregierung und sind im Landesamtsblatt für das Burgenland zu verlautbaren. Die erstmalige Erlassung dieser Richtlinien kann durch die Landesregierung erfolgen.
+(3) Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 1 und 2 obliegt der Landesregierung. Die Entscheidung über Maßnahmen im Sinne des § 5 Abs. 1 Z 3 bis 5 und die Durchführung aller Maßnahmen im Sinne des § 5 obliegt der WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH, die sich dabei auch anderer Rechtsträger bedienen kann. Sämtliche Entscheidungen erfolgen unter Beachtung der Zielsetzungen der §§ 1 und 2 und der Schwerpunkte des § 3.
+(4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH der Landesregierung jährlich zu berichten.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"LBG40022380","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"Art. 1 § 7","id":"LBG40022447","since":"2021-01-01","amended_by":"LGBl. Nr. 87/2020"} -->
 
 **§ 7**
 **Förderkommission**
@@ -112,7 +112,7 @@ vorzusehen.
 (8) Die Aufgaben der Förderkommission sind:
 - 1. Die Beratung und Erstattung eines Vorschlages zu der Vergabe von Landesförderungsmittel.
 - 2. Die Beratung und Erstattung eines Vorschlages zu von der Europäischen Union und/oder vom Bund kofinanzierten Projekten.
-- 3. Die Vorschläge sind der Geschäftsführung der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG zur Information, sowie im Wege des nach der Referatseinteilung zuständigen Regierungsmitglieds der Landesregierung ausschließlich in gebündelter Form je Förderkommissionssitzung zur Entscheidung gemäß § 6 Abs. 3 vorzulegen.
+- 3. Die Vorschläge sind der Geschäftsführung der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH zur Information, sowie im Wege des nach der Referatseinteilung zuständigen Regierungsmitglieds der Landesregierung ausschließlich in gebündelter Form je Förderkommissionssitzung zur Entscheidung gemäß § 6 Abs. 3 vorzulegen.
 (9) Die näheren Bestimmungen über die Behandlung der Förderungsfälle und insbesondere die Einberufung und Durchführung der Sitzungen werden in einer Geschäftsordnung, die sich die Förderkommission zu geben hat, getroffen.
 (10) Sitzungen der Förderkommission können in dringenden Fällen auch in Form einer Telefon- oder Videokonferenz durchgeführt werden. Dabei gelten die Bestimmungen über Präsenzsitzungen sinngemäß.
 (11) In dringenden Fällen kann der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über Präsenzsitzungen sinngemäß. Der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung der Förderkommission zu berichten.
@@ -129,11 +129,11 @@ Die Förderungsmittel zur Finanzierung der Förderungsmaßnahmen gemäß § 5 si
 - 4. sonstige Mittel.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"LBG40017004","since":"2015-03-07","amended_by":"LGBl. Nr. 13/2015"} -->
+<!-- {"label":"Art. 1 § 9","id":"LBG40023189","since":"2021-01-01","amended_by":"LGBl. Nr. 87/2020"} -->
 
 **§ 9**
 **Kontrolle**
-Die Landesregierung hat dem Landtag jährlich über die nach diesem Gesetz im Laufe eines Haushaltsjahres getroffenen Maßnahmen und ihre Bedeutung für die wirtschaftliche Entwicklung des Burgenlandes sowie über die daraus resultierende finanzielle Belastung des Landes zu berichten. In den Bericht der Landesregierung ist der Bericht der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG aufzunehmen.
+Die Landesregierung hat dem Landtag jährlich über die nach diesem Gesetz im Laufe eines Haushaltsjahres getroffenen Maßnahmen und ihre Bedeutung für die wirtschaftliche Entwicklung des Burgenlandes sowie über die daraus resultierende finanzielle Belastung des Landes zu berichten. In den Bericht der Landesregierung ist der Bericht der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH aufzunehmen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12005130","since":"1994-01-01"} -->
