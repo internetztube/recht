@@ -12,32 +12,6 @@ language_status: "official"
 
 # Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40147382","since":"2014-03-01"} -->
-
-§ 1. (1) 24% der pauschalierten Beihilfe gemäß § 1a Gesundheits- und Sozialbereich-Beihilfengesetz, BGBl. I Nr. 746/1996, sind der Sozialversicherungsanstalt der Bauern zu überweisen.
-(2) (Anm.: Tritt mit Ablauf des 31.12.2013 außer Kraft.)
-(3) Unter Krankenversicherungsaufwendungen ist – abweichend von Abs. 2 – für Tatbestände, die nach dem 31. Dezember 2010 und vor dem 1. Jänner 2014 verwirklicht wurden, die auf folgende Weise berechnete Bemessungsgrundlage der Beihilfe nach § 1 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz, BGBl. I Nr. 746/1996 in der Fassung vor BGBl. I Nr. 22/2012 zu verstehen:
-Die Aufwendungen entsprechend der Erfolgsrechnungen der Sozialversicherungsträger für den Versicherungszweig der Krankenversicherung, wie sie nach den gemäß § 444 Abs. 6 ASVG, BGBl. Nr. 189/1955, erlassenen Weisungen für die Rechnungslegung und Rechnungsführung bei den Sozialversicherungsträgern und dem Hauptverband erstellt werden, werden um die Investitionsausgaben vermehrt, dann um folgende Positionen verringert, soweit sie in die Erfolgsrechnung aufgenommen und nicht aufwandsmindernd verbucht werden:
-- a) Aufwendungen für eigene Kranken- und Kuranstalten einschließlich Investitionsausgaben,
-- b) nicht abziehbare Vorsteuern für Investitionen in eigenen Einrichtungen, soweit sie nicht bereits nach lit. a auszuscheiden waren,
-- c) Kostenersätze jedweder Art durch andere Sozialversicherungsträger,
-- d) Abschreibungen des Anlagevermögens einschließlich Buchwertabgänge,
-- e) Abschreibungen von Regressforderungen,
-- f) Eingänge abgeschriebener Forderungen, soweit ihr Ausfall als Aufwand geltend gemacht wurde,
-- g) Rücklagenzuführungen,
-- h) Pauschal- und Einzelrabatte für Heilmittel oder Heilbehelfe,
-- i) Skontoerträge,
-- j) die in der Erfolgsrechnung unter der Position „Kostenbeteiligungen“ ausgewiesenen Beträge,
-- k) Ersätze für zu Unrecht erbrachte Leistungen,
-- l) Aufwendungen, die im Zusammenhang mit Erträgen aus zwingend umsatzsteuerpflichtigen Tätigkeiten stehen,
-- m) Aufwendungen für Sterbefürsorge mit Ausnahme der Begräbniskostenzuschüsse gemäß § 116 Abs. 5 ASVG,
-- n) Aufwendungen für Zwecke der bloßen Vermögensverwaltung, wie insbesondere
-  - - für Grundstücke, Bauwerke, soweit sie anderen Zwecken als denen der sozialen Krankenversicherung dienen, insbesondere der Erzielung von Einkünften,
-  - - Aufwendungen für das Finanzvermögen einschließlich Wertberichtigungen und Veräußerungsverlusten,
-- o) Aufwendungen, die nach § 12 KStG 1988, BGBl. Nr. 401, nicht als Betriebsausgaben geltend gemacht werden dürfen.
-Die Bestimmungen des § 2 Abs. 5 Gesundheits- und Sozialbereich-Beihilfengesetz bleiben unberührt. Soweit die Weisungen für die Rechnungslegung und Rechnungsführung bei den Sozialversicherungsträgern und dem Hauptverband geändert werden, sind sie in der Fassung anzuwenden, die auf die Erfolgsrechnung 2011 zum 31.12.2011 heranzuziehen war.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40147376","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
@@ -70,17 +44,12 @@ Die Bestimmungen des § 2 Abs. 5 Gesundheits- und Sozialbereich-Beihilfengesetz 
 § 3. Der Ausgleichssatz für die Alten-, Behinderten- und Pflegeheime gem. § 3 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz beträgt 4% des Entgelts ohne Ausgleich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40147378","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40228965","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 4. (1) Unter Entgelte aus öffentlichen Mitteln im Sinne des § 2 Gesundheits- und Sozialbereich-Beihilfengesetz fallen auch Entgelte für nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Leistungen, die an andere Kranken- und Kuranstalten, die nach diesen Umsatzsteuerbestimmungen befreite Leistungen bewirken, erbracht werden.
 (2) Falls eine steuerfreie Leistung einer Kranken- oder Kuranstalt im Zusammenhang mit der Inanspruchnahme der Sonderklasse einem Patienten ganz oder teilweise weiterverrechnet wird, zählt dieser Betrag nicht zu den Entgelten aus öffentlichen Mitteln und fällt unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Er ist daher der leistungserbringenden Kranken- oder Kuranstalt mitzuteilen.
 (3) Entgelte für im Ausland versicherte Patienten - soweit sie nicht über einen Landesfonds oder einen inländischen Sozialversicherungsträger abgerechnet werden - sind solchen für Privatpatienten gleichzusetzen und fallen daher unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Falls seitens der Kranken- oder Kuranstalt keine Verrechnung mit dem Patienten oder dessen Versicherung erfolgt, ist für die Ermittlung des Kürzungsbetrages vereinfachend der jeweilige anstaltsbezogene Pflegegebührensatz (inklusive Vorsteuerkostenzuschlag) heranzuziehen.
-(4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in Wien bis zum 20. des auf den Zahlungseingang folgenden Monats schriftlich zu erklären und abzuführen.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40147379","since":"2013-01-31"} -->
-
-§ 5. Mit der Einhebung und der zwangsweisen Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 Gesundheits- und Sozialbereich-Beihilfengesetz wird das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in Wien betraut.
+(4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Finanzamt für Großbetriebe bis zum 20. des auf den Zahlungseingang folgenden Monats schriftlich zu erklären und abzuführen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40228966","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
