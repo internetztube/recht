@@ -1234,7 +1234,7 @@ S 23, vom 26. Mai 1941, RMinBl. S 141, und vom 20. April 1943, RZBl. S 81, ausge
 <!-- {"label":"§ 115","id":"NOR40218963","since":"2021-01-01"} -->
 
 § 115. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Bestimmungen anderer Bundesgesetze, auf welche dieses Bundesgesetz verweist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Die Zuständigkeit der Zollämter bestimmt sich, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nach dem Abgabenverwaltungsorganisationsgesetz.
+(Anm.: Abs. 2 aufgehoben durch Art. 8 Z 29, BGBl. I Nr. 104/2019)
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12055432","since":"1996-08-21"} -->
@@ -1316,7 +1316,7 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 ## § 116k
 <!-- {"label":"§ 116k","id":"NOR40224204","since":"2021-01-01"} -->
 
-§ 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist auch auf § 84 in der Fassung des Finanz-Organisationsreformgesetzes BGBl. I Nr. 104/2019 anwendbar.
+§ 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft.
 
 ## § 116l
 <!-- {"label":"§ 116l","id":"NOR40230926","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
