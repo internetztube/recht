@@ -35,11 +35,11 @@ language_status: "official"
 § 3b. Die Zollstellen können nach Maßgabe des § 11 Abs. 9 ZollR-DG fallweise über Ansuchen die Durchführung von Amtshandlungen außerhalb des Amtsplatzes, welche nicht in Zusammenhang mit einer konkreten Abfertigung stehen, bewilligen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40185282","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40230751","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Abschnitt C**
 **Übertragung von Zuständigkeiten (§ 40 Abs. 2 und § 118 Abs. 4 ZollR-DG)**
-§ 6. Zuständige Zollbehörde zur Erteilung von verbindlichen Zolltarifauskünften (vZTA) und von Bescheiden gemäß § 119 ZollR-DG ist das Zollamt Wien.
+§ 6. Zuständige Zollbehörde zur Erteilung von verbindlichen Zolltarifauskünften (vZTA) ist das Zollamt Österreich.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40185299","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
@@ -62,10 +62,10 @@ language_status: "official"
 § 10. Reisende dürfen die Anmeldung im Sinne des Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446 dadurch abgeben, dass sie innen an der Windschutzscheibe des von ihnen benutzten Personenwagens eine Papier- oder Kunststoffscheibe anbringen, die ein Zeichen nach dem Muster im Anhang aufweist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40185284","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40230752","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Zu Art. 83 Abs. 1 Buchstabe b und Abs. 3 der Delegierten Verordnung (EU) Nr. 2015/2446**
-§ 13. Die Zollbehörden können die Sicherheitsleistung in Form der Verpfändung von Sparurkunden von Kreditinstituten mit Sitz oder Niederlassung im Anwendungsgebiet zulassen.
+§ 13. Das Zollamt Österreich kann die Sicherheitsleistung in Form der Verpfändung von Sparurkunden von Kreditinstituten mit Sitz oder Niederlassung im Anwendungsgebiet zulassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40185285","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
@@ -80,7 +80,7 @@ language_status: "official"
 § 14a. Bei Einfuhren nicht kommerzieller Art kann die Bewilligung der Endverwendung oder der aktiven Veredelung auch Personen erteilt werden, die nicht im Zollgebiet der Union ansässig sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185286","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40230753","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Abschnitt E**
 **Verwaltung von Zollkontingenten und Zollplafonds sowie unionsweite Überwachung (§ 52 ZollR-DG)**
@@ -89,30 +89,25 @@ language_status: "official"
 - 2. in einer im Informatikverfahren abgegebenen Zollanmeldung oder
 (Anm.: Z 3 aufgehoben durch BGBl. II Nr. 197/2016)
 - 4. bei Zollplafonds auch in einer mündlichen Zollanmeldung, oder
-- 5. im Falle der Wiedereröffnung oder rückwirkenden Eröffnung eines Zollkontingents – ausgenommen bei Zutreffen des § 21 – in einem Antrag an das Zollamt.
+- 5. im Falle der Wiedereröffnung oder rückwirkenden Eröffnung eines Zollkontingents – ausgenommen bei Zutreffen des § 21 – in einem Antrag an das Zollamt Österreich.
 Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, die für die Anwendung des beantragten Zollsatzes erforderlich sind.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40185287","since":"2016-07-22"} -->
-
-§ 17. In einer Zollanmeldung gestellte Anträge nach § 15 Z 4 sind von der Zollstelle am Tag der Annahme der Zollanmeldung und der Überlassung der Ware mittels Fernkopie an das Zollamt Linz Wels zu übermitteln.
-
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40185288","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40230754","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 19. Das Zollamt Linz Wels hat alle eingehenden
+§ 19. Das Zollamt Österreich hat alle eingehenden
 - 1. Zollkontingentanträge an die Europäische Kommission – im Folgenden: Kommission – zu übermitteln, es sei denn, dass die Kommission die Erschöpfung des Kontingents bekannt gegeben hat;
 - 2. Zollplafondanträge der Kommission zu den von dieser bekannt gegebenen Zeitpunkten zu melden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40185289","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40230755","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 20. Bei Zollkontingenten und Zollplafonds ist bei der Berechnung der Abgaben der Kontingentzollsatz bzw. der Plafondzollsatz anzuwenden. Bei Zollkontingenten ist außerdem eine Sicherheitsleistung gemäß Art. 91 des Zollkodex zu erheben. Die Sicherheitsleistung ist in Höhe der Differenz zwischen den Abgaben, berechnet nach dem Kontingentzollsatz und den Abgaben, berechnet nach dem günstigsten weltweit anwendbaren Zollsatz, der außerhalb des Kontingents vorgesehen ist und für den die Voraussetzungen erfüllt sind, zu erheben.
+§ 20. Bei Zollkontingenten und Zollplafonds ist bei der Berechnung der Abgaben der Kontingentzollsatz bzw. der Plafondzollsatz anzuwenden. Bei Zollkontingenten, welche gemäß Artikel 53 der Durchführungsverordnung (EU) Nr. 2015/2447 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 558 in der geltenden Fassung als kritisch gelten, ist außerdem eine Sicherheitsleistung gemäß Art. 91 des Zollkodex zu erheben. Die Sicherheitsleistung ist in Höhe der Differenz zwischen den Abgaben, berechnet nach dem Kontingentzollsatz und den Abgaben, berechnet nach dem günstigsten weltweit anwendbaren Zollsatz, der außerhalb des Kontingents vorgesehen ist und für den die Voraussetzungen erfüllt sind, zu erheben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40185290","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40230756","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Linz Wels in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Linz Wels im Rahmen der Nacherhebung dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Linz Wels in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Europäische Kommission zu übermitteln.
+§ 21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Österreich in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Österreich im Rahmen der Nacherhebung dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Österreich in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Europäische Kommission zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40185291","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
@@ -120,10 +115,9 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 § 22. Die Zollkontingente und Zollplafonds sind im Österreichischen Gebrauchszolltarif angeführt. Der von der Europäischen Kommission bekannt gegebene Stand über die Eröffnung, Wiedereröffnung oder Erschöpfung von Kontingenten bzw. über die Nichtanwendung von Zollplafonds ist in der automatisierten Datenbank des Gebrauchszolltarifs (§ 51 Abs. 3 ZollR-DG) enthalten. Soweit dieser Stand nicht durch Verordnung festgelegt wird, ist die automatisierte Datenbank des Gebrauchszolltarifs verbindlich.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40185292","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40230757","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 23. (1) Bei Waren, die einer unionsweiten Überwachung nach Art. 55 der Durchführungsverordnung (EU) Nr. 2015/2447 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 434 vom 29.12.2015 S. 558 in der geltenden Fassung, unterliegen, ist die Zollanmeldung in gleicher Weise wie jene mit Zollkontingent- oder Zollplafondanträgen an das Zollamt Linz Wels zu übermitteln (§ 17).
-(2) Das Zollamt Linz Wels hat alle eingehenden Zollanmeldungen oder Meldungen zu den festgelegten Zeitpunkten der Europäischen Kommission zu melden.
+§ 23. Bei Waren, die einer unionsweiten Überwachung nach Art. 55 der Durchführungsverordnung (EU) Nr. 2015/2447 unterliegen, hat das Zollamt Österreich alle eingehenden Zollanmeldungen zu den festgelegten Zeitpunkten der Europäischen Kommission zu melden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40051826","since":"2004-05-01"} -->
@@ -224,7 +218,7 @@ oder
 - 4. Abs. 1 Z 4 das Zweifache.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40230758","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40230761","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Abschnitt J**
 **Schlussbestimmungen**
