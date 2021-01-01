@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40218847","since":"2018-08-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40230776","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 - (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -65,10 +65,10 @@ language_status: "official"
 (2) Die Veranlassung einer amtlichen einfachen oder vidimierten Abschrift oder die Vidimierung einer von der Partei selbst verfaßten Abschrift oder die Überreichung einer Schrift zur amtlichen Aufbewahrung ist kein amtlicher Gebrauch im Sinne des Abs. 1.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40119816","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40218848","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 9. (1) Wird eine feste Gebühr, die nicht vorschriftsmäßig entrichtet wurde, mit Bescheid festgesetzt, so ist eine Gebührenerhöhung im Ausmaß von 50 vH der verkürzten Gebühr zu erheben.
-(2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren, mit Ausnahme der Wettgebühren nach § 33 TP 17 Abs. 1 Z 1, eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
+(2) Das Finanzamt Österreich kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren, mit Ausnahme der Wettgebühren nach § 33 TP 17 Abs. 1 Z 1, eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40050769","since":"2007-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
@@ -78,7 +78,7 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218849","since":"2018-08-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40230777","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 11. (1) Die Gebührenschuld entsteht
 - 1. bei Ansuchen um Erteilung und Ausfolgung eines Aufenthaltstitels (§ 14 Tarifpost 8 Abs. 4) sowie bei den im § 14 Tarifpost 10 Abs. 1 Z 1 bis 9 angeführten Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40218858","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40246230","since":"2021-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -529,19 +529,19 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40124245","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40218851","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen.
+§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt Österreich anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt Österreich, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Verpflichtung zur Selbstberechnung (§ 33 Tarifpost 5 Abs. 5) oder die Bewilligung zur Selbstberechnung (§ 3 Abs. 4) oder wird von der Befugnis zur Selbstberechnung (§ 3 Abs. 4a) Gebrauch gemacht, so entfällt für die übrigen die Anzeigepflicht.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12042977","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
+<!-- {"label":"§ 32","id":"NOR40218852","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
+§ 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt Österreich nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40205266","since":"2017-11-11","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40218853","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -569,10 +569,10 @@ Tarifpost 5
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 150 Euro nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
 (5)
-- 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten.
+- 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt Österreich zu entrichten.
 - 2. Der Bundesminister für Finanzen kann mit Verordnung Ausnahmen von der Verpflichtung zur Selbstberechnung der Gebühr nach Z 1 für atypische oder gemischte Rechtsgeschäfte, für Rechtsgeschäfte, bei denen Leistungen von einem erst in Zukunft ermittelbaren Betrag abhängen, sowie für Bestandgeber, denen eine persönliche Befreiung von den Gebühren zukommt, bestimmen. Für Fälle, in denen die vom Bestandnehmer zu erbringenden Nebenleistungen in der über das Rechtsgeschäft errichteten Urkunde der Höhe nach nicht festgehalten sind, können weiters mit Verordnung des Bundesministers für Finanzen für Gruppen von Bestandobjekten Durchschnittssätze aufgestellt werden; diese sind auf Grund von Erfahrungen über die Höhe der bei der jeweiligen Gruppe von Bestandobjekten üblicherweise anfallenden Kosten festzusetzen.
-- 3. Der Bestandgeber hat dem Finanzamt über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
-- 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
+- 3. Der Bestandgeber hat dem Finanzamt Österreich über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
+- 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt Österreich zu entrichten. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
 - 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
 (Anm.: Tarifpost 6 aufgehoben durch BGBl. Nr. 48/1981)
 Tarifpost 7
@@ -601,7 +601,7 @@ Tarifpost 11
 - 2. Hoffnungskäufe beweglicher Sachen, vom Kaufpreise 2 vH;
 - 3. Leibrentenverträge, die nicht von Versicherungsanstalten abgeschlossen werden, wenn gegen die Leibrente bewegliche Sachen überlassen werden, vom Werte der Leibrente, mindestens aber vom Werte der Sachen 2 vH;
 (2) Eine Wette gilt auch dann als im Inland abgeschlossen, wenn sie vom Inland in das Ausland vermittelt (§ 28 Abs. 3) wird oder wenn die Teilnahme an dem Rechtsgeschäft Wette vom Inland aus erfolgt.
-(3) Die Wettgebühr nach Abs. 1 Z 1 ist, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten. Die Gebühr ist am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur Gebührenentrichtung Verpflichtete eine Abrechnung unter Verwendung des amtlichen Vordrucks beim Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel vorzulegen; dies gilt als Gebührenanzeige. Die Abrechnung ist elektronisch zu übermitteln, sofern dies dem Verpflichteten auf Grund der technischen Voraussetzungen zumutbar ist. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Übermittlung der Abrechnung und das Verfahren mit Verordnung näher zu regeln.
+(3) Die Wettgebühr nach Abs. 1 Z 1 ist, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten. Die Gebühr ist am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur Gebührenentrichtung Verpflichtete eine Abrechnung unter Verwendung des amtlichen Vordrucks beim Finanzamt Österreich vorzulegen; dies gilt als Gebührenanzeige. Die Abrechnung ist elektronisch zu übermitteln, sofern dies dem Verpflichteten auf Grund der technischen Voraussetzungen zumutbar ist. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Übermittlung der Abrechnung und das Verfahren mit Verordnung näher zu regeln.
 (4) Nicht gebührenpflichtig nach Abs. 1 sind
 - 1. Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind,
 - 2. Differenzgeschäfte.
@@ -643,7 +643,7 @@ Tarifpost 22
 (6) Die Gebühr ist
 - a) bei Inlandswechseln vom Aussteller oder Inhaber oder Akzeptanten,
 - b) bei Auslandswechseln vom ersten inländischen Inhaber oder Akzeptanten
-selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Auf dem Wechsel ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Gebührenschuldners, der die Selbstberechnung durchgeführt hat, enthält. Der Gebührenschuldner, der die Selbstberechnung durchgeführt hat, hat dem Finanzamt eine Anmeldung über das Rechtsgeschäft unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31.
+selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt Österreich zu entrichten. Auf dem Wechsel ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Gebührenschuldners, der die Selbstberechnung durchgeführt hat, enthält. Der Gebührenschuldner, der die Selbstberechnung durchgeführt hat, hat dem Finanzamt eine Anmeldung über das Rechtsgeschäft unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31.
 (7) Gebührenfrei sind
 - 1. Finanzwechsel und deren Prolongationen, die für einen ERP-Kredit beigebracht werden müssen, sofern sie mit einem von der Oesterreichischen Nationalbank oder von einem von der Geschäftsführung des ERP-Fonds ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
 - 2. Finanzwechsel und deren Prolongationen, die für einen Kredit, für den eine Refinanzierungszusage der Exportfonds-Gesellschaft mit beschränkter Haftung besteht, beigebracht werden müssen, sofern sie mit einem von der Exportfonds-Gesellschaft mit beschränkter Haftung oder von einem von dieser ermächtigten Kreditinstitut zu fertigenden Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind;
@@ -651,16 +651,16 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 4. Finanzwechsel und deren Prolongationen über Forderungen aus Ausfuhrgeschäften und Kreditverträgen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, sofern sie von einem Bevollmächtigten des Bundes im Sinne des § 5 Abs. 1 Ausfuhrförderungsgesetz 1981 mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40124247","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40218854","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **IV. Abschnitt.**
 **Schlußbestimmungen.**
-§ 34. (1) Die Organe der Gebietskörperschaften sind verpflichtet, die bei ihnen anfallenden Schriften und Amtshandlungen auf die Einhaltung der Vorschriften dieses Bundesgesetzes zu überprüfen. Stellen sie hiebei eine Verletzung der Gebührenvorschriften fest, so haben sie hierüber einen Befund aufzunehmen und diesen dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu übersenden. Die näheren Bestimmungen über die Befundaufnahme werden durch Verordnung getroffen.
-(2) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel ist berechtigt, bei Behörden, Ämtern und öffentlich-rechtlichen Körperschaften die Einhaltung der Vorschriften dieses Bundesgesetzes von Zeit zu Zeit durch eine Nachschau zu überprüfen.
+§ 34. (1) Die Organe der Gebietskörperschaften sind verpflichtet, die bei ihnen anfallenden Schriften und Amtshandlungen auf die Einhaltung der Vorschriften dieses Bundesgesetzes zu überprüfen. Stellen sie hiebei eine Verletzung der Gebührenvorschriften fest, so haben sie hierüber einen Befund aufzunehmen und diesen dem Finanzamt Österreich zu übersenden. Die näheren Bestimmungen über die Befundaufnahme werden durch Verordnung getroffen.
+(2) Das Finanzamt Österreich ist berechtigt, bei Behörden, Ämtern und öffentlich-rechtlichen Körperschaften die Einhaltung der Vorschriften dieses Bundesgesetzes von Zeit zu Zeit durch eine Nachschau zu überprüfen.
 (Anm.: Abs. 3 aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40222275","since":"2020-07-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40230780","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
