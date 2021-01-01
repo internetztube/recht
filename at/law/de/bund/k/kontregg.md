@@ -92,7 +92,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40205306","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40230825","since":"2021-01-01","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **3. Teil**
 **Konteneinschau und Rechtsschutz**
@@ -101,18 +101,18 @@ language_status: "official"
 - 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen,
 - 2. zu erwarten ist, dass die Auskunft geeignet ist, die Zweifel aufzuklären und
 - 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
-(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsersuchen und ihre Begründung sind im Abgabenakt zu dokumentieren.
+(2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsersuchen und ihre Begründung sind im Abgabenakt zu dokumentieren. Auskunftsverlangen der Finanzämter oder des Zollamtes können auch vom Fachbereichsleiter oder der Fachbereichsleiterin unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch die Fachbereichsleiterin oder den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen.
 (3) Im Verfahren zur Veranlagung der Einkommensteuer, der Körperschaftsteuer und der Umsatzsteuer sind Auskunftsverlangen (Abs. 1) nicht zulässig, außer wenn – nach Ausräumung von Zweifeln durch einen Ergänzungsauftrag nach § 161 Abs. 1 BAO – die Abgabenbehörde Bedenken gegen die Richtigkeit der Abgabenerklärung hat, ein Ermittlungsverfahren gemäß § 161 Abs. 2 BAO einleitet und der Abgabepflichtige vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 (4) Wenn der Abgabepflichtige nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40205307","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40230826","since":"2021-01-01","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Besonderer Rechtsschutz**
 § 9. (1) (Verfassungsbestimmung) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
 (2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde folgende Unterlagen elektronisch vorzulegen:
 - 1. die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
-- 2. das vom Leiter der Abgabenbehörde unterfertigte Auskunftsverlangen, und
+- 2. das gemäß § 8 Abs. 2 der Abgabenbehörde unterfertigte Auskunftsverlangen, und
 - 3. die Begründung.
 (3) Das Bundesfinanzgericht prüft auf Basis des vorgelegten Auskunftsverlangens das Vorliegen der Voraussetzungen für eine Konteneinschau nach diesem Gesetz. Die Entscheidung ist tunlichst binnen 3 Tagen zu treffen.
 (4) (Verfassungsbestimmung) Gegen den Beschluss des Bundesfinanzgerichts nach Abs. 1 kann ein Rekurs eingelegt werden, über den das Bundesfinanzgericht durch einen Senat entscheidet. § 288 BAO ist sinngemäß anzuwenden.
