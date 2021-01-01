@@ -13,14 +13,16 @@ language_status: "official"
 # Gesundheits- und Ernährungssicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40176693","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40227903","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Erstes Hauptstück**
 **Allgemeine Bestimmungen**
 **Ziel des Gesetzes**
-§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung übertragbarer und nicht übertragbarer Krankheiten beim Menschen werden mit 1. Juni 2002 die „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ (im Folgenden als Agentur bezeichnet) errichtet und mit 1. Juni 2002 das Bundesamt für Ernährungssicherheit sowie mit 1. Jänner 2006 das Bundesamt für Sicherheit im Gesundheitswesen eingerichtet. Mit 1. Jänner 2016 wird zur Unterstützung des Bundesministeriums für Gesundheit und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Büro für veterinärbehördliche Zertifizierung eingerichtet.
+§ 1. (1) Zur Wahrung des Schutzes der Gesundheit von Menschen, Tieren und Pflanzen, zur wirksamen und effizienten Evaluierung und Bewertung der Ernährungssicherheit und zur epidemiologischen Überwachung übertragbarer und nicht übertragbarer Krankheiten beim Menschen werden mit 1. Juni 2002 die „Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH“ (im Folgenden als Agentur bezeichnet) errichtet und mit 1. Juni 2002 das Bundesamt für Ernährungssicherheit sowie mit 1. Jänner 2006 das Bundesamt für Sicherheit im Gesundheitswesen eingerichtet. Mit 1. Jänner 2016 wird zur Unterstützung des Bundesministeriums für Gesundheit und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Büro für veterinärbehördliche Zertifizierung eingerichtet. Mit 1. Jänner 2021 wird zur Unterstützung des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz das Bundesamt für Verbrauchergesundheit eingerichtet; dieses nimmt seine Tätigkeit mit 1. Jänner 2022 auf.
 (2) Zur Wahrung der Sicherheit und der Qualität der Ernährung ist ein hohes Niveau des Gesundheitsschutzes und des Schutzes der Verbraucherinteressen unter Berücksichtigung des Vorsorgeprinzips und unter Beachtung des Standes der Wissenschaften anzustreben.
 (3) Zur Wahrung der Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie zur Bekämpfung übertragbarer und nicht übertragbarer Krankheiten ist ein hohes Niveau des Gesundheitsschutzes unter Beachtung des Standes der Wissenschaften anzustreben.
+(4) Zur Wahrung der Sicherheit und Qualität entlang der Lebensmittelkette ist ein hohes Niveau des Gesundheitsschutzes und des Schutzes der Verbraucherinteressen, insbesondere betreffend den Schutz vor Täuschung, anzustreben. Zur Prävention und Bekämpfung von Tierseuchen ist ein hohes Niveau des Gesundheitsschutzes unter Beachtung des Standes der Wissenschaften anzustreben.
+(5) Zur Wahrung der Erhaltung der Boden- und Pflanzengesundheit und des Naturhaushaltes sowie eines hohen Selbstversorgungsgrades in der landwirtschaftlichen Produktion zur Sicherstellung einer nachhaltigen Ernährungsgrundlage ist ein hohes Niveau unter Berücksichtigung der Kreislaufwirtschaft, der Ressourceneffizienz und des Vorsorgeprinzips zum Schutz von Mensch, Tier und Umwelt anzustreben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40029375","since":"2002-04-20"} -->
@@ -63,7 +65,7 @@ language_status: "official"
 - 2. auf die berechtigte Verbrauchererwartung hinsichtlich Zusammensetzung, Qualität, Aufmachung, Kennzeichnung und Art des Inverkehrbringens des Lebensmittels Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40227904","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40227921","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Zweites Hauptstück**
 **Einrichtung des Bundesamtes für Ernährungssicherheit, des Bundesamtes für Sicherheit im Gesundheitswesen, Einrichtung des Büros für veterinärbehördliche Zertifizierung und Errichtung der Agentur**
@@ -148,8 +150,32 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz kann Bestimmungen über die Voraussetzungen und Anforderungen an Personen, die als Sachverständige gemäß Abs. 4 tätig sein wollen, mittels Verordnung erlassen.
 (8) Zur Beratung und Sicherstellung der Funktionsfähigkeit des Büros sowie des Meinungsaustausches mit den involvierten Behörden, Bundesministerien, gesetzlichen Interessenvertretungen der Wirtschaftsbeteiligten und interessierten Wirtschaftsbeteiligten ist ein Beirat einzurichten. Den Vorsitz in diesem Beirat führt ein/eine von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ernannter Bediensteter/ernannte Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Beirat hat in regelmäßigen Abständen, jedenfalls einmal pro Jahr, zu tagen. Das Büro hat für den Beirat eine Geschäftsordnung zu erstellen und diese auf der Internetseite des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
 
+## § 6e
+<!-- {"label":"§ 6e","id":"NOR40227925","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Vierter Abschnitt**
+**Büro für Tabakkoordination**
+**Einrichtung und Aufgaben des Büros für Tabakkoordination**
+§ 6e. (1) Als gemeinsame Einrichtung des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie der Agentur wird ein Büro für Tabakkoordination (im Folgenden als „Tabak-Büro“ bezeichnet) eingerichtet.
+(2) Vom Tabak-Büro sind im Auftrag des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz insbesondere folgende Aufgaben in Zusammenhang mit der Vollziehung des Tabak- und Nichtraucherinnen bzw. Nichtraucherschutzgesetzes – TNRSG, BGBl. Nr. 431/1995, wahrzunehmen:
+- 1. Planung der gesetzlich vorgesehenen Überwachung und Kontrolle von Tabak- und verwandten Erzeugnissen nach den Vorgaben des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, einschließlich weiterer Veranlassungen und Ergebnisdokumentation;
+- 2. Überwachung und Beprobung der in Verkehr stehenden Tabak- und verwandten Erzeugnisse, im Umfang des jeweiligen jährlichen Prüfplanes bzw. im Anlassfall, durch besonders geschulte Organe der Agentur;
+- 3. Untersuchung, Analytik, Begutachtung und Risikobewertung von Tabak- und verwandten Erzeugnissen, einschließlich der Überwachung der Berichterstattung von Herstellern oder Herstellerinnen bzw. Importeuren oder Importeurinnen, sowie Kontrolle und Bewertung der Meldedaten;
+- 4. Vorbereitung des Schriftverkehrs mit Behörden, Handelsbetrieben und Wirtschaftsunternehmen insbesondere im Falle von Mängelfeststellungen bei Tabak- und verwandten Erzeugnissen, einschließlich der Vorbereitung der Einleitung von Verwaltungsstrafverfahren und deren Dokumentation;
+- 5. Mitbetreuung der Schnellwarn-, Kommunikations- und Informationssysteme, insbesondere der Schnittstellen zu RAPEX, iRASFF, ICSMS, EWS/EBDD und der Vergiftungszentrale der Gesundheit Österreich GmbH unter Berücksichtigung der Bestimmungen des § 8 Abs. 2 Z 23 soweit Tabak- und verwandte Erzeugnisse betroffen sind;
+- 6. Fachliche und rechtliche Bearbeitung von Eingaben und Anfragen durch Behörden, Wirtschaftsvertreter oder Wirtschaftsvertreterinnen, Interessenvertretungen, internationalen Organisationen und Personen der Allgemeinbevölkerung, in Vorbereitung der Erledigung der Eingaben und Anfragen durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz als zuständige Behörde. Rechtsfragen von grundsätzlicher Bedeutung oder Eingaben, deren Erledigung sich der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz vorbehält, verbleiben in der unmittelbaren Zuständigkeit des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz;
+- 7. Fachliche und organisatorische Angelegenheiten der pauschalierten Jahresgebühren gemäß § 9 Abs. 9 TNRSG in Verbindung mit der Festlegung einer kostendeckenden Jahresgebühr für die Überwachung von Tabakerzeugnissen für die Zulassung neuartiger Tabakerzeugnisse – TabGebV, BGBl. II Nr. 43/2017 einschließlich der Durchführung der Evaluierung gemäß § 9 Abs. 10 TNRSG;
+- 8. Fachliche Beurteilung im Rahmen der Zulassung von neuartigen Tabakerzeugnissen gemäß § 10a TNRSG in Verbindung mit der Verordnung der Bundesministerin für Gesundheit und Frauen hinsichtlich der Zulassung neuartiger Tabakerzeugnisse – NTZulV, BGBl. II Nr. 42/2017;
+- 9. Fachliche Aufgabenstellungen der Erhebung der Inhaltsstoffe von Tabakerzeugnissen nach der Tabakerzeugnis-Inhaltsstoffe-Erhebungsverordnung – TIEV, BGBl. II Nr. 16/2010;
+- 10. Veröffentlichung von fachlichen Informationen zu Tabak- und verwandten Erzeugnissen;
+- 11. Erstattung von fachlichen Berichten, Gutachten, Evaluierungen und Stellungnahmen zu Tabak- und verwandten Erzeugnissen;
+- 12. Mitwirkung an nationalen und internationalen Projekten und Arbeitsgruppen im Fachbereich.
+(3) Ein Mitglied der Geschäftsführung der Agentur ist durch Ernennungsbescheid, der vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu erlassen ist, mit der Leitung des Tabak-Büros zu betrauen. In dieser Funktion ist dieses Mitglied der Geschäftsführung als Leiter des Tabak-Büros in fachlichen Angelegenheiten an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gebunden. Dieses Mitglied der Geschäftsführung der Agentur als Leiter des Tabak-Büros kann, sofern zweckmäßig, im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz einen fachkundigen Bediensteten der Agentur mit der administrativen stellvertretenden Leitung des Büros betrauen.
+(4) Gebühren gemäß § 10g TNRSG fließen unmittelbar der Agentur zu. Die Gebühren sind ausschließlich zur Abdeckung der Erfordernisse und Aufwendungen des Tabak-Büros gemäß Abs. 2 heranzuziehen.
+(5) Das Tabak-Büro hat zur Erfüllung der in Abs. 2 angeführten Aufgaben eine ausreichende Anzahl fachlich und rechtlich befähigter Mitarbeiter oder Mitarbeiterinnen und geeignete technische Ausrüstung einzusetzen sowie sich dazu der Agentur zu Gebote stehenden Mittel zu bedienen. Wenn es zweckmäßig und kostensparend ist, kann das Tabak-Büro zur Erfüllung seiner Aufgaben auch externe Sachverständige anderer Stellen mit einschlägiger Qualifikation oder technische Ausrüstung externer Stellen heranziehen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40227907","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40227926","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Dritter Abschnitt**
 **Errichtung der Agentur**
@@ -163,7 +189,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40227908","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40227927","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -216,7 +242,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in Abs. 1 bis 6 genannten Aufgaben erforderlich und im Sinne einer sparsamen und zweckmäßigen Verwaltungsführung gelegen ist, kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz der Agentur durch Verordnung weitere Aufgaben übertragen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40227909","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 8a","id":"NOR40227929","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Arbeitsprogramm zur Aufgabenwahrnehmung**
 § 8a. (1) Die Agentur hat dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und der Bundesministerin für Landwirtschaft, Regionen und Tourismus jährlich ein Arbeitsprogramm zur Aufgabenwahrnehmung vorzulegen. Das Arbeitsprogramm hat sich auf die nach § 12 zur Verfügung gestellten Mittel zu beziehen und ist vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und von der Bundesministerin für Landwirtschaft, Regionen und Tourismus fristgerecht jedes Jahr nach Vorschlag der Agentur festzulegen und der Geschäftsführung zur Budgeterstellung zu übermitteln. Die inhaltliche Abstimmung des Arbeitsprogramms inklusive etwaiger Themenschwerpunkte im Arbeitsprogramm ist mit den Eigentümerministerien zeitgerecht vorzunehmen. Arbeitsprogramm und Budgeterstellung müssen die strategische Grundausrichtung der Agentur umfassen.
@@ -226,7 +252,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet: „In den § 6a Abs. 5a und 6, § 6b Abs. 1, 2, 3 Z 1 sowie Abs. 4 bis 8, § 8a Abs. 1 und 2, § 12 Abs. 8, § 13 Abs. 14 sowie § 20 Abs. 7 werden das Wort „Gesundheit“, in den § 6 Abs. 4, § 6a Abs. 2 und 4, § 7 Abs. 2 2. und 3. Satz sowie Abs. 6, § 8 Abs. 3 Z 1 sowie Abs. 6 und 8, § 10 Abs. 2 und 3 Z 1 und 4 sowie Abs. 5, § 11 Abs. 2, 5a und 6 sowie 8, § 12 Abs. 4, § 16, § 20 Abs. 2 bis 4 die Wortfolge „Gesundheit und Frauen“ und in den §§ 6a Abs. 1 Z 8 die Wortfolge „Gesundheit, Familie und Jugend“ jeweils durch die Wortfolge „Soziales, Gesundheit, Pflege und Konsumentenschutz“ ersetzt.“ Der zu ersetzende Begriff lautet in Abs. 2 „Gesundheit und Frauen“)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40203675","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40227910","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Besondere Grundsätze bei der Aufgabenwahrnehmung**
 § 9. (1) Die Agentur hat bei der Wahrnehmung ihrer Aufgaben insbesondere folgende Grundsätze zu beachten:
@@ -234,16 +260,19 @@ Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet
 - 2. Anwendung von Methoden und Verfahren nach international anerkannten wissenschaftlichen Grundsätzen und Standards und deren Offenlegung;
 - 3. Laufende Überprüfung ihrer Arbeit auf Qualitätsverbesserungen und Rationalisierungsmöglichkeiten.
 (2) Die Dienstnehmer der Agentur sind bei der Erfüllung ihrer Aufgaben zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333, sind sinngemäß anzuwenden.
-(3) Eine Entbindung von der Verschwiegenheitspflicht der Dienstnehmer der Agentur und der dieser gemäß § 13 Abs. 1 Z 1, Abs. 1a und Abs. 2 bis 4 zur dauernden Dienstleistung zugewiesenen Bundesbeamten kann entsprechend des jeweiligen Amtsbereiches nur durch den Leiter des Bundesamtes für Ernährungssicherheit bzw. durch den Vorsitzenden des Bundesamtes für Sicherheit im Gesundheitswesen erfolgen. Für die gemäß § 13 Abs. 1 Z 2 und Abs. 1b der Agentur zur dauernden Dienstleistung zugewiesenen Bundesbeamten erfolgt die Entbindung von der Verschwiegenheitspflicht durch den Bundesminister für Gesundheit.
+(3) Eine Entbindung von der Verschwiegenheitspflicht der Dienstnehmer der Agentur und der dieser zur dauernden Dienstleistung zugewiesenen Bundesbeamten erfolgt im Amts- und Wirkungsbereich des Bundesamtes für Ernährungssicherheit durch den Leiter des Bundesamtes für Ernährungssicherheit.
+(3a) Eine Entbindung von der Verschwiegenheitspflicht der Dienstnehmer der Agentur und der dieser zur dauernden Dienstleistung zugewiesenen Bundesbeamten erfolgt im Amts- und Wirkungsbereich des Bundesamtes für Sicherheit im Gesundheitswesen durch den Vorsitzenden des Bundesamtes für Sicherheit im Gesundheitswesen.
+(3b) Eine Entbindung von der Verschwiegenheitspflicht der Dienstnehmer der Agentur und der dieser zur dauernden Dienstleistung zugewiesenen Bundesbeamten erfolgt im Amts- und Wirkungsbereich des Bundesamtes für Verbrauchergesundheit durch den Leiter des Bundesamtes für Verbrauchergesundheit.
+(3c) In den Bereichen, welche nicht in den Amts- und Wirkungsbereich eines der vorgenannten Bundesämter, sondern in den Aufgabenbereich der Agentur fallen, erfolgt eine Entbindung von der Verschwiegenheitspflicht der Dienstnehmer der Agentur und der dieser zur dauernden Dienstleistung zugewiesenen Bundesbeamten, wenn nur ein Geschäftsführer der Agentur bestellt ist, durch diesen; sind mehrere bestellt durch die Geschäftsführer der Agentur gemeinsam. Die Agentur informiert im Falle der Entbindung gemäß diesem Absatz den jeweils zuständigen Bundesminister bzw. die jeweils zuständige Bundesministerin.
 (4) Wahrnehmungen, die die Vollziehung hoheitlicher Aufgaben berühren, sind auch dann zu verwerten, wenn sie bei der Ausübung nichthoheitlicher Aufgaben gewonnen wurden.
 (5) Dienststellen des Bundes, der Länder, Städte und Gemeinden und juristische Personen öffentlichen Rechts sind verpflichtet, der Agentur jene Daten zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigt. Zum Zweck der Bekämpfung übertragbarer Krankheiten sind zur Vermeidung unmittelbar drohender schwerwiegender Gesundheitsgefährdungen auch personenbezogene Daten bekannt zu geben, wenn die Agentur im Auftrag der zur Vollziehung von Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten zuständigen Behörden dies zur Ermittlung der Infektionsquelle unbedingt benötigt.
 (6) Die Agentur ist verpflichtet, Befunde, die im Hinblick auf Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten relevant sind, sowie alle sonstigen damit zusammehängenden Informationen den zuständigen Behörden umgehend zu übermitteln.
-(7) Personenbezogene Daten dürfen nur zu Zwecken, die in diesem Bundesgesetz als Aufgaben der Agentur gemäß § 8, eines Bundesamtes gemäß §§ 6 oder 6a oder des Büros gemäß § 6b festgelegt sind, unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, verarbeitet werden.
+(7) Die Agentur hat in Erfüllung der Aufgaben gemäß § 8, eines Bundesamtes gemäß §§ 6, 6a und 6c sowie der Büros gemäß § 6b und § 6e personenbezogene Daten, insbesondere im Sinne einer rechtlichen Verpflichtung sowie im öffentlichen Interesse gemäß Art. 6 Abs. 1 lit. c und lit. e der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, so zu verarbeiten, dass diese nicht für andere als die in diesem Bundesgesetz vorgesehenen Zwecke verwendet, gesichert und nicht länger als unbedingt erforderlich gespeichert sowie anschließend gelöscht werden. Die Agentur hat in Erfüllung der Aufgaben des Bundesamtes für Sicherheit im Gesundheitswesen gemäß § 6a personenbezogene Daten besonderer Kategorien, insbesondere im Sinne eines öffentlichen Interesses im Bereich der öffentlichen Gesundheit gemäß Art. 9 Abs. 2 lit. g und lit. i Datenschutz-Grundverordnung, rechtmäßig zu verarbeiten.
 (8) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 7 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 (9) Werden Daten gemäß Abs. 7 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auch auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40227911","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40227931","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Organe der Agentur**
 § 10. (1) Die Geschäftsführung der Agentur besteht aus bis zu drei Mitgliedern, die unter Anwendung der Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, zu bestellen sind. Die Funktionsperiode beträgt fünf Jahre. Geht ein Bundesbeamter als Geschäftsführer ein Dienstverhältnis mit der Agentur ein, so ist dieser Bundesbeamte für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Geschäftsführung hat bis Mai 2003 ein Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Das Unternehmenskonzept hat insbesondere die von der Agentur angestrebten Strategien und die angestrebte Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
@@ -267,7 +296,7 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet: „In den § 6a Abs. 5a und 6, § 6b Abs. 1, 2, 3 Z 1 sowie Abs. 4 bis 8, § 8a Abs. 1 und 2, § 12 Abs. 8, § 13 Abs. 14 sowie § 20 Abs. 7 werden das Wort „Gesundheit“, in den § 6 Abs. 4, § 6a Abs. 2 und 4, § 7 Abs. 2 2. und 3. Satz sowie Abs. 6, § 8 Abs. 3 Z 1 sowie Abs. 6 und 8, § 10 Abs. 2 und 3 Z 1 und 4 sowie Abs. 5, § 11 Abs. 2, 5a und 6 sowie 8, § 12 Abs. 4, § 16, § 20 Abs. 2 bis 4 die Wortfolge „Gesundheit und Frauen“ und in den §§ 6a Abs. 1 Z 8 die Wortfolge „Gesundheit, Familie und Jugend“ jeweils durch die Wortfolge „Soziales, Gesundheit, Pflege und Konsumentenschutz“ ersetzt.“ Der zu ersetzende Begriff ist in § 10 Abs. 3 Z 4 nicht enthalten.)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40227912","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40227932","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Wissenschaftliche Beiräte für Gesundheit und Ernährungssicherheit**
 § 11. (1) Für die Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft werden wissenschaftliche Beiräte eingerichtet.
@@ -281,7 +310,7 @@ Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet
 (8) Zur Beratung der Agentur, des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie der Bundesministerin für Landwirtschaft, Regionen und Tourismus in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40227913","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40227933","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Bundesmittel**
 § 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6, 6b Abs. 2 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
@@ -396,9 +425,9 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (3) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die bis 1. Mai 2003 zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Der Wert des übergegangenen Vermögens ist in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Agentur zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu den übergegangenen Einrichtungen gehören. Soweit in diesem Bundesgesetz nicht anders geregelt, sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen (§ 6a Abs. 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) mit Ausnahme der Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98, sinngemäß anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 Z 4 des Aktiengesetzes 1965, BGBl. Nr. 98. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095651","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40227938","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
-**Drittes Hauptstück**
+**Viertes Hauptstück**
 **Sonstige Bestimmungen**
 **Überleitung der Bundeseinrichtungen und Übergangsbestimmungen**
 § 18. (1) Die Agentur umfasst mit 1. Juni 2002 die folgenden nachgeordneten Dienststellenbereiche des Bundesministeriums für Gesundheit und Frauen:
@@ -421,11 +450,11 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40203676","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40227939","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in § 8 Abs. 1 bis 3 genannten Aufgaben erforderlich ist, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung der Agentur weitere Aufgaben, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes von Bundesanstalten oder Bundesämtern im Wirkungsbereich des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wahrgenommen werden, übertragen.
+(2) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in § 8 Abs. 1 bis 3 genannten Aufgaben erforderlich ist, kann die Bundesministerin für Landwirtschaft, Regionen und Tourismus durch Verordnung der Agentur weitere Aufgaben, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes von Bundesanstalten oder Bundesämtern im Wirkungsbereich der Bundesministerin für Landwirtschaft, Regionen und Tourismus wahrgenommen werden, übertragen.
 (3) Die §§ 2 bis 5 finden bei der Vollziehung des § 6 keine Anwendung.
 (4) Die Agentur ist eine öffentliche Stelle im Sinne Datenschutz-Grundverordnung.
 (5) Die Agentur gilt als Körperschaft öffentlichen Rechts im Sinne des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, und des Organhaftpflichtgesetzes, BGBl. Nr. 181/1967.
@@ -440,7 +469,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (12) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung bei der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (13) Die Agentur stellt eine gemeinnützige Körperschaft zur Gesundheitspflege im Sinne des § 8 Z 2 des Kommunalsteuergesetzes 1993 dar.
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
-(15) Einnahmen aus Tätigkeiten gemäß den §§ 6, 6a, 6b und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7, in Bezug auf die Aufgaben gemäß §§ 6a, 6b Abs. 2 und 8 Abs. 2 Z 13 bis 16 sowie in Bezug auf die Aufgabe nach § 8 Abs. 2 Z 17 jeweils in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem sind im Jahresabschluss der Agentur diese Aufgabenbereiche jeweils in einem gesonderten Abschnitt auszuweisen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben sowie Einnahmen nach § 6b ausschließlich zur Finanzierung der in den § 6b genannten Aufgaben verwendet werden.
+(15) Einnahmen aus Tätigkeiten gemäß den §§ 6 bis 6e, 8 und 17a sowie 17d, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß §§ 6a und 8 Abs. 2 Z 13 bis 16 in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben verwendet werden.
 (16) Die Agentur hat sicherzustellen, dass die Entlohnung ihrer Dienstnehmer nicht von der Anzahl oder dem Ergebnis von oder von den Einnahmen aus Untersuchungen für Privatpersonen gemäß § 45 Lebensmittelgesetz 1975 (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) oder aus vergleichbarer Untersuchungstätigkeit im Veterinärbereich (§ 8 Abs. 2 Z 7) abhängt.
 (17) Die Untersuchung und Begutachtung von Proben, die nach den aufgrund des Pflanzenschutzgrundsatzgesetzes, BGBl. I Nr. 140/1999, erlassenen Pflanzenschutzgesetzen der Länder in amtlicher Probenahme gezogen und an die Agentur zur Untersuchung und Begutachtung übermittelt werden, gilt als amtliche Feststellung im Sinne des Artikels 2 Abs. 1 lit. i der Richtlinie 2000/29/EG über Maßnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse (ABl. Nr. L 169 vom 10. Juli 2000, S 1).
 (18) Die Überschrift vor § 3, § 3a samt Überschrift, die Überschriften vor § 4 und § 5, die Überschrift des Zweiten Hauptstückes, die Überschrift vor § 6, § 6a samt Überschrift, § 8 Abs. 2 Z 1 bis 3 und Z 13 bis 15, Abs. 3 Z 2, Abs. 4 und Abs. 7, § 9 Abs. 3, 5 und 6, § 10 Abs. 2 Z 1, § 11 Abs. 5a, § 12 Abs. 1 Einleitungssatz, Abs. 3a, Abs. 7 und Abs. 8, § 13 Abs. 1a, 2a, 7a, 8a, 13 und 14, § 14 Abs. 1 zweiter Satz, Abs. 3 und Abs. 4, § 17 Abs. 1 zweiter Satz und Abs. 2, § 18 Abs. 1a und Abs. 5a, § 19 Abs. 15, 18, 19 und 20 sowie § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -452,10 +481,17 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (24) § 6a Abs. 1 Z 6, § 6a Abs. 4 und 6 und § 8 Abs. 2 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 treten mit Inkrafttreten des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008 in Kraft.
 (25) § 12 Abs. 1a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft.
 (26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
-(26) Die Methoden für Saatgut und Sorten gemäß § 5 Saatgutgesetz 1997 sind Verordnungen des Bundesamtes für Ernährungssicherheit. Diese sind gemäß § 6 Abs. 7 in den Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit kundzumachen. Die Bestimmung des § 19 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Juli 2013 in Kraft.
-(27) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2023 17,175 Millionen Euro.
-(27) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
-(28) Die Änderungen in § 6a Abs. 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2006, die Änderungen in § 12b Abs. 1 und § 19 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(27) Die Methoden für Saatgut und Sorten gemäß § 5 Saatgutgesetz 1997 sind Verordnungen des Bundesamtes für Ernährungssicherheit. Diese sind gemäß § 6 Abs. 7 in den Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit kundzumachen. Die Bestimmung des § 19 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Juli 2013 in Kraft.
+(28) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2023 17,175 Millionen Euro.
+(29) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
+(30) Die Änderungen in § 6a Abs. 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2006, die Änderungen in § 12b Abs. 1 und § 19 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(Anm.: Abs. 31 und 32 treten mit 1.1.2022 in Kraft)
+(33) Für die Vorbereitung der Funktionsfähigkeit des Bundesamtes für Verbrauchergesundheit gemäß § 6c dürfen insbesondere die
+- 1. Schaffung räumlicher Voraussetzungen,
+- 2. Einstellung oder Zuteilung von Personal und
+- 3. Erlassung von Gebührentarifverordnungen
+bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
+(34) Verordnungen aufgrund dieses Bundesgesetzes dürfen bereits ab Kundmachung dieses Bundesgesetzes vorbereitet und erlassen werden, treten jedoch erst mit dem Zeitpunkt an dem die Grundlage für ihre Erlassung in Kraft tritt, in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40227919","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
