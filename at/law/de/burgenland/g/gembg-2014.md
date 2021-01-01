@@ -57,7 +57,7 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Gemeinde und Gemeindebediensteten nicht berührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40018495","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 5","id":"LBG40023292","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **§ 5**
 **Stellenausschreibung**
@@ -354,7 +354,7 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 (2) Auf die Versetzung und Dienstzuteilung von Bediensteten der Gemeindeverbände und Verwaltungsgemeinschaften sind die §§ 15 und 16 des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, anzuwenden.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"LBG40022420","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 29a","id":"LBG40023242","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 29a**
 **Telearbeit**
@@ -364,7 +364,7 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 - 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
 (2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
 - 1. Art, Umfang und Qualität der in Telearbeit zu erledigenden dienstlichen Aufgaben,
-- 2. die dienstlichen Abläufe und die Art der Kommunikation zwischen Vorgesetzten und Bediensteten der Dienststelle und den Telearbeit verrichtenden Bediensteten,
+- 2. die dienstlichen Abläufe und die Art der Kommunikation zwischen Vorgesetzten und Bediensteten der Dienststelle und der Telearbeit verrichtenden Bediensteten,
 - 3. die Zeiten der dienstlichen Erreichbarkeit während der Telearbeit und
 - 4. die Anlassfälle und Zeiten der Anwesenheitspflicht an der Dienststelle.
 (3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
@@ -642,7 +642,7 @@ Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer i
 (3) Kommen Gemeindebedienstete diesen Verpflichtungen nicht nach, so verlieren sie für die Dauer der Säumnis den Anspruch auf ihre Bezüge, es sei denn, sie machen glaubhaft, dass der Erfüllung dieser Verpflichtungen unabwendbare Hindernisse entgegengestanden sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40016410","since":"2015-01-01"} -->
+<!-- {"label":"§ 51","id":"LBG40023293","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **§ 51**
 **Nebenbeschäftigung**
@@ -733,7 +733,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40022967","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 57","id":"LBG40023841","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -754,7 +754,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 | 12 | - | 3.993,00 | 2.829,90 | 2.436,70 | 2.294,80 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40022968","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 58","id":"LBG40023842","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -810,7 +810,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40022969","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 62","id":"LBG40023843","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1161,7 +1161,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40022970","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 88","id":"LBG40023844","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1848,7 +1848,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schriftliches Zeugnis über die Dauer und die Art ihrer Dienstleistung auszustellen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"LBG40018499","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 134","id":"LBG40023294","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **V. HAUPTSTÜCK**
 **Zuständigkeit**
@@ -1875,7 +1875,7 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
   - h) sowie zur Kündigung von Dienstverhältnissen gemäß § 127.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40016494","since":"2015-01-01"} -->
+<!-- {"label":"§ 135","id":"LBG40023295","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **§ 135**
 **Zuständigkeit - Gemeindeverband, Verwaltungsgemeinschaft**
@@ -2062,7 +2062,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40022971","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 150c","id":"LBG40023851","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2092,7 +2092,7 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
-<!-- {"label":"§ 150d","id":"LBG40019192","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 150d","id":"LBG40023318","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **3. Abschnitt**
 **Besondere Bestimmungen für Betreuungspersonen der Entlohnungsgruppen gb1 und gb2**
@@ -2108,7 +2108,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. Septe
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40022972","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 151","id":"LBG40023852","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2150,7 +2150,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40022973","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 151c","id":"LBG40023853","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2191,7 +2191,7 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40022974","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 151e","id":"LBG40023854","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 151e**
 **Dienstzulagen**
@@ -2277,7 +2277,7 @@ Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die bereits
 Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet sich nach § 150c Abs. 1 in Verbindung mit § 151c Abs. 1. § 150c Abs. 2 ist anzuwenden.
 
 ## § 151n
-<!-- {"label":"§ 151n","id":"LBG40019195","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 151n","id":"LBG40023319","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **3. Abschnitt**
 **Besondere Bestimmungen für pädagogische Fachkräfte der Entlohnungsgruppen gb1 und gb2**
@@ -2475,7 +2475,7 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (3) Abweichend von Abs. 1 und von § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist das VIIa. Hauptstück nicht auf jene Helferinnen und Helfer anzuwenden, für die gemäß § 10 GemBÜG 2014 weiterhin das Gemeindebedienstetengesetz 1971 gilt.
 
 ## § 157i
-<!-- {"label":"§ 157i","id":"LBG40018095","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 157i","id":"LBG40023860","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 157i**
 **Anpassung der Wahrungszulagen für das Jahr 2016**
@@ -2519,7 +2519,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2019 um 2,33% und danach um einen Fixbetrag in der Höhe von 19,50 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157o
-<!-- {"label":"§ 157o","id":"LBG40022421","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 157o","id":"LBG40022979","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **IXa. HAUPTSTÜCK**
 **Fristenhemmung durch COVID-19**
@@ -2529,7 +2529,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 (2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40022976","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 158","id":"LBG40023296","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2610,7 +2610,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40023297","since":"2020-12-29","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 162","id":"LBG40023859","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**

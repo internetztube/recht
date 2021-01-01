@@ -278,15 +278,15 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (7) Gemäß Abs. 6 angezeigte Mängel oder Abweichungen, für die in der Prüfbescheinigung Vorschläge zur Behebung der Mängel oder zur Beseitigung der Abweichungen vom konsensgemäßen Zustand innerhalb einer angemessenen Frist enthalten sind, bilden keine Verwaltungsübertretungen im Sinne des § 29, sofern die Behebung oder die Beseitigung innerhalb der angemessenen Frist der Behörde nachgewiesen wird.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40022276","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 28","id":"LBG40023125","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 28**
 **Anwendung des 1. Abschnittes**
 (1) Die Bestimmungen des ersten Abschnittes dieses Gesetzes finden mit Ausnahme der §§ 1, 2 Abs. 1 und 6 Abs. 1 Z 2 sinngemäß Anwendung.
 (2) § 7 Abs. 2 findet sinngemäß Anwendung, wenn die für den Mobilheimplatz vorgesehene Fläche dem § 21 widerspricht.
 (3) § 16 Abs. 2 findet mit der Maßgabe Anwendung, dass die Bezirksverwaltungsbehörde neben der Sperre des gesamten Mobilheimplatzes bei Nichtbefolgung von Aufträgen durch den Betreiber auch die Sperre von einzelnen Aufstellplätzen verfügen kann.
-(4) In anhängigen behördlichen Verfahren wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2020 gehemmt.
-(5) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2020 den angesetzten Endtermin 31. Mai 2020 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
+(4) In anhängigen behördlichen Verfahren wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2021 gehemmt.
+(5) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2021 den angesetzten Endtermin 31. Mai 2021 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40019966","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
