@@ -257,7 +257,7 @@ zu operationalisieren.
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40225160","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
-**Inkrafttreten**
+**Inkraft- und Außerkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
 (2) § 1 Abs. 8, § 3 Abs. 2 Z 12, Abs. 4 und 5 sowie § 10a samt Überschrift in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (3) § 9 Abs. 4 und § 10 Abs. 3 treten mit Ablauf des 24. Mai 2018 außer Kraft.
