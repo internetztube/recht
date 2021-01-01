@@ -761,7 +761,6 @@ Im Fall der Billigkeit wegen Existenzgefährdung des Abgabenschuldners im Sinn d
 
 **Zu Art. 243 bis 249 des Zollkodex**
 § 80. Der Bundesminister für Finanzen kann mit Verordnung Teile des Anwendungsgebiets zu Freizonen erklären.
-(2) Zuständig für alle Vorgänge im Zusammenhang mit der Freizone ist das Zollamt, in dessen Bereich die Freizone gelegen ist. Sofern die Bereiche mehrerer Zollämter betroffen sind, ist das Zollamt zuständig, in dessen Bereich sich der flächenmäßig größte Teil der Freizone befindet.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40178683","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -792,7 +791,6 @@ mit gesonderter Entscheidung (§ 185 BAO),
 
 **Besondere Ermächtigung**
 § 88. Soweit im Zollrecht der Union für die Anwendung der außertariflichen Einfuhr- oder Ausfuhrabgabenbefreiungen eine besondere Ermächtigung oder Zulassung vorgesehen ist, ist diese auf Antrag jedem zu erteilen, der aus seinen persönlichen, amtlichen oder betrieblichen Umständen heraus in der Lage ist, die Voraussetzungen für die Abgabenbefreiung oder die Verwendungspflicht zu erfüllen.
-(2) Für die Ermächtigung oder Zulassung ist das Zollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12056557","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
