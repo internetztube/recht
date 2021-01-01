@@ -36,11 +36,11 @@ language_status: "official"
 - 2. die Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen für Zwecke der Erhebung von lohnabhängigen Abgaben
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40224509","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40223755","since":"2021-01-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Prüfung lohnabhängiger Abgaben und Beiträge**
 § 4. Die Prüfung lohnabhängiger Abgaben und Beiträge stellt eine Außenprüfung gemäß § 147 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, dar und umfasst
-- 1. die Lohnsteuerprüfung gemäß § 86 EStG 1988,
+- 1. die Lohnsteuerprüfung gemäß § 86 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988,
 - 2. die Sozialversicherungsprüfung gemäß § 41a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, und
 - 3. die Kommunalsteuerprüfung gemäß § 14 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993.
 
