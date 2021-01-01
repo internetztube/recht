@@ -32,10 +32,15 @@ language_status: "official"
 (5) Der Antrag, einen von einem Revisionsverband bestellten Revisor gemäß den Abs. 3 oder 4 zu entheben, kann erst gestellt werden, wenn die Genossenschaft beziehungsweise der Revisor den Revisionsverband um die Bestellung eines anderen Revisors ersucht hat und der Revisionsverband dieses Ersuchen abgelehnt oder nicht binnen drei Wochen hierüber entschieden hat. Im Fall des Abs. 3 ist dieses Ersuchen binnen zwei Wochen ab der Bekanntgabe des Revisors zu stellen. Der Antrag bei Gericht ist binnen zwei Wochen ab Kenntnis der Entscheidung des Revisionsverbands oder ab dem Ablauf der für diese Entscheidung offenen Frist zu stellen. Im Verfahren ist dem Revisionsverband Gelegenheit zu geben, einen anderen Revisor zu bestellen oder dem Gericht für den Fall, daß dem Antrag auf Enthebung stattgegeben wird, andere Revisoren namhaft zu machen. Soweit gegen die namhaft gemachten Revisoren keine Bedenken im Sinn des Abs. 3 bestehen, ist der Revisor aus deren Kreis zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40181427","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40227797","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
 
 **Auswahl des Revisors**
-§ 3. (1) Als Revisor darf nur ein eingetragener Revisor, ein Beeideter Wirtschaftsprüfer und Steuerberater, eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft, ein Beeideter Buchprüfer und Steuerberater oder eine Buchprüfungs- und Steuerberatungsgesellschaft bestellt werden.
+§ 3. (1) Als Revisor darf bestellt werden:
+- 1. bei nicht abschlussprüfungspflichtigen Genossenschaften ein in die Liste gemäß § 17a Abs. 2 eingetragener Revisor und
+- 2. bei abschlussprüfungspflichtigen und nicht abschlussprüfungspflichtigen Genossenschaften außerdem
+  - a) ein in die Liste gemäß § 17a Abs. 2 eingetragener Revisor, der entweder über eine aufrechte Bescheinigung gemäß § 35 oder § 36 des Abschlussprüfer-Aufsichtsgesetzes (APAG), BGBl. I Nr. 83/2016, oder an seiner Stelle der Prüfungsbetrieb des Revisionsverbandes darüber verfügt, er für den Revisionsverband tätig wird und ihm dieser die Methode der Qualitätssicherung vorgibt, oder
+  - b) ein Wirtschaftsprüfer, der entweder über eine aufrechte Bescheinigung gemäß § 35 oder § 36 APAG oder an seiner Stelle der Prüfungsbetrieb des Revisionsverbandes darüber verfügt, er für den Revisionsverband tätig wird und ihm dieser die Methode der Qualitätssicherung vorgibt, oder
+  - c) eine Wirtschaftsprüfungsgesellschaft, die über eine aufrechte Bescheinigung gemäß § 35 oder § 36 APAG verfügt.
 (2) Gesetzliche Vertreter, Mitglieder des Aufsichtsrats, Arbeitnehmer oder Mitglieder der zu prüfenden Genossenschaft sowie sonstige Personen, bei denen die Besorgnis der Befangenheit besteht oder ein Ausschlussgrund vorliegt, dürfen nicht als Revisoren bestellt werden. Ein Revisor hat derartige Umstände dem Vorstand des Revisionsverbands, der ihn bestellt hat, oder dem Gericht, das ihn bestellt hat, unverzüglich bekanntzugeben.
 (3) Die bloße Mitgliedschaft in einem Revisionsverband bewirkt keine Befangenheit oder Ausgeschlossenheit des von diesem Revisionsverband bestellten Revisors bei der Durchführung einer Revision, einer Abschlussprüfung oder einer Bankprüfung. Die Befangenheit oder Ausgeschlossenheit eines Organmitglieds oder Mitarbeiters eines Revisionsverbands kann nicht den Schluss begründen, dass auch eine andere Person, die bei diesem Revisionsverband oder einem anderen unter derselben Bezeichnung agierenden Revisionsverband angestellt oder von diesem Revisionsverband bestellt worden ist, befangen oder ausgeschlossen wäre, es sei denn, dass der Mitarbeiter oder das Organmitglied auf das Ergebnis der Prüfung Einfluss nehmen kann. Die Revisionsverbände haben Vorkehrungen zu treffen, um sicherzustellen, dass die Revisoren und Personen, die möglicherweise in der Lage wären, Einfluss auf Abschlussprüfungen zu nehmen, die Grundsätze der Unabhängigkeit einhalten.
 
@@ -90,13 +95,13 @@ language_status: "official"
 (3) Die Kosten der Revision dürfen nicht von der Erbringung zusätzlicher Leistungen für das geprüfte Unternehmen beeinflusst oder bestimmt sein und an keinerlei Bedingungen geknüpft werden.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40070320","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40227798","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
 
 **Verantwortlichkeit des Revisors und des Revisionsverbands**
 § 10. (1) Der Revisor, der Revisionsverband und ihre Gehilfen sowie die bei der Revision mitwirkenden gesetzlichen Vertreter des Revisionsverbands oder einer Prüfungsgesellschaft sind zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstehenden Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner.
 (2) Der Revisor ist zur gewissenhaften und unparteiischen Revision verpflichtet. Verletzt er vorsätzlich oder fahrlässig diese Pflicht, so ist er der Genossenschaft und, wenn ein Unternehmen im Sinne des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Revisoren haften als Gesamtschuldner. Die Ersatzpflicht aus der Revision abschlussprüfungspflichtiger Genossenschaften (§ 22 Abs. 6 GenG) richtet sich nach § 275 Abs. 2 UGB, bei der Revision anderer Genossenschaften ist sie mit 350 000 Euro bei Fahrlässigkeit beschränkt. Diese Beschränkungen gelten auch, wenn an der Revision mehrere Revisoren beteiligt waren, mehrere zum Ersatz verpflichtende Handlungen begangen wurden oder durch diese Handlungen auch Pflichten gemäß § 275 Abs. 2 UGB verletzt wurden, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben. Ergibt sich die Haftung des Revisors auch aus seiner Tätigkeit als Bankprüfer, so bestimmt sich die Beschränkung der Ersatzpflicht nach § 62a BWG.
 (3) Für Ersatzansprüche gegen einen Revisor aus der Revision (Abs. 2), der Abschlussprüfung (§ 275 Abs. 2 UGB) und der Bankprüfung haftet der Revisionsverband als Ausfallsbürge. Auch soweit der Revisionsverband aus der Verletzung ihn selbst treffender Pflichten haftet, gilt für ihn die jeweilige Beschränkung dieser Ersatzansprüche.
-(4) Wenn Ersatzansprüche gegen einen Revisor (Abs. 3) nicht durch einen Revisionsverband ausreichend sichergestellt sind, gilt für den Revisor § 88 Abs. 1 zweiter Satz WTBG sinngemäß.
+(4) Wenn Ersatzansprüche gegen einen Revisor gemäß Abs. 3 nicht durch einen Revisionsverband ausreichend sichergestellt sind, hat der Revisor seine Bestellung abzulehnen, es sei denn, dass diese Ersatzansprüche sowohl dem Grunde als auch der Höhe nach im Deckungsumfang einer anderen Vermögensschaden-Haftpflichtversicherung enthalten sind.
 (5) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
 
 ## Art. 1 § 11
@@ -113,7 +118,7 @@ language_status: "official"
 (2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 500 Euro zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR40098236","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40227799","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
 
 **Zweiter Abschnitt**
 **Zulassung als Revisor**
@@ -123,8 +128,8 @@ language_status: "official"
 - 2. die Hochschulreife,
 - 3. die besondere Vertrauenswürdigkeit und
 - 4. geordnete wirtschaftliche Verhältnisse.
-(2) Weitere Voraussetzung für die Zulassung als Revisor ist die erfolgreich abgelegte Fachprüfung und eine zumindest dreijährige Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer und Steuerberater oder einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft oder bei einem Buchprüfer und Steuerberater oder einer Buchprüfungs- und Steuerberatungsgesellschaft, wenn sich die Tätigkeit insbesondere auf die Prüfung von Jahresabschlüssen und der Gebarung von Genossenschaften oder Kapitalgesellschaften erstreckt.
-(3) Für Personen, welche die Fachprüfung für Steuerberater erfolgreich abgelegt haben, verkürzt sich die Mindestdauer der Tätigkeit gemäß Abs. 2 auf zwei Jahre.
+(2) Weitere Voraussetzung für die Zulassung als Revisor ist die erfolgreich abgelegte Fachprüfung und eine zumindest dreijährige praktische Tätigkeit bei einem Revisionsverband oder bei einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft.
+(3) Von der praktischen Tätigkeit gemäß Abs. 2 müssen mindestens zwei Jahre auf eine hauptberufliche, Abschlussprüfungen umfassende Tätigkeit entfallen.
 (4) Auf die Dauer der Tätigkeit gemäß Abs. 2 sind anzurechnen:
 - 1. andere zulässige praktische Tätigkeiten, welche die für den Beruf des Revisors erforderlichen qualifizierten Kenntnisse vermitteln, im Höchstausmaß von einem Jahr,
 - 2. Tätigkeiten als Revisionsassistent in der Prüfungsstelle des Sparkassen-Prüfungsverbandes im Höchstausmaß von einem Jahr,
@@ -152,10 +157,17 @@ language_status: "official"
 - 3. gegen den Revisionsanwärter innerhalb der letzten zehn Jahre ein Antrag auf Konkurseröffnung gestellt, der Antrag aber mangels eines voraussichtlich hinreichenden Vermögens abgewiesen und die Zahlungsunfähigkeit nicht beseitigt worden ist.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR40098239","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40227800","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
 
 **Zulassung zur Fachprüfung**
-§ 14. Die Vereinigung österreichischer Revisionsverbände hat einen Revisionsanwärter, der die Voraussetzungen nach § 13 Abs. 1 erfüllt und eine ausreichende praktische Erfahrung (§ 13 Abs. 2) nachweist, auf dessen Antrag zur Fachprüfung zum Genossenschaftsrevisor zuzulassen und davon sowie vom Prüfungstermin den Revisionsanwärter und gegebenenfalls den Revisionsverband, bei dem dieser angestellt ist, schriftlich zu informieren.
+§ 14. Die Vereinigung österreichischer Revisionsverbände hat einen Revisionsanwärter, der die Voraussetzungen nach § 13 Abs. 1 erfüllt und eine mindestens 18monatige praktische Tätigkeit gemäß § 13 Abs. 2 und 4 nachweist, auf dessen Antrag zur Fachprüfung zum Genossenschaftsrevisor zuzulassen und davon sowie vom Prüfungstermin den Revisionsanwärter und gegebenenfalls den Revisionsverband, bei dem dieser angestellt ist, schriftlich zu informieren.
+
+## Art. 1 § 14a
+<!-- {"label":"Art. 1 § 14a","id":"NOR40227803","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
+
+**Verfall von Teilprüfungen**
+§ 14a. (1) Bereits bestandene Teilprüfungen im Rahmen der Fachprüfung für Genossenschaftsrevisoren verfallen sieben Jahre nach der Zulassung zum Prüfungsverfahren.
+(2) Mit dem Verfall gemäß Abs. 1 gelten sowohl die erteilte Zulassung zur Fachprüfung als auch die Prüfungsgebühren für verfallen.
 
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR40098240","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -167,34 +179,37 @@ language_status: "official"
 (4) Zur Beschlussfähigkeit der Kommission ist die Anwesenheit aller Mitglieder erforderlich. Die Mitglieder können sich von ihren Stellvertretern vertreten lassen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40098241","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40227801","since":"2021-01-01","amended_by":"BGBl. I Nr. 26/2021"} -->
 
 **Inhalt und Ablauf der Prüfung**
-§ 16. (1) Die Fachprüfung zum Genossenschaftsrevisor umfaßt alle im folgenden genannten Sachgebiete, besteht aus einem schriftlichen und mündlichen Teil und dient der Feststellung, ob der Prüfungskandidat eine theoretische Ausbildung auf dem Niveau eines Universitätsabschlusses erhalten hat. Die Prüfung hat überdies die Fähigkeit des Prüfungskandidaten zur praktischen Anwendung der erforderlichen theoretischen Kenntnisse bei der Revision und der Abschlußprüfung zu gewährleisten.
+§ 16. (1) Die Fachprüfung zum Genossenschaftsrevisor umfasst alle im folgenden genannten Sachgebiete, besteht aus einem schriftlichen und mündlichen Teil und dient der Feststellung, ob der Prüfungskandidat eine theoretische Ausbildung auf dem Niveau eines Universitätsabschlusses erhalten hat. Die Prüfung hat überdies die Fähigkeit des Prüfungskandidaten zur praktischen Anwendung der erforderlichen theoretischen Kenntnisse bei der Revision und der Abschlussprüfung zu gewährleisten.
 (2) Die Prüfung der theoretischen Kenntnisse muss unter besonderer Beachtung des Genossenschafts- und Revisionsrechts folgende Sachgebiete umfassen:
 - 1. Theorie und Grundsätze des allgemeinen Rechnungswesens,
-  - – Vorschriften und Grundsätze für die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
-  - – betriebliches Rechnungswesen und Kostenrechnung,
-  - – internationale Rechnungslegungsstandards,
-  - – wirtschaftliches Prüfungswesen,
-  - – Analyse des Jahresabschlusses,
-  - – internationale Prüfungsgrundsätze,
-  - – Gebarungsprüfung,
-  - – Risikomanagement und interne Kontrolle,
-  - – gesetzliche und standesrechtliche Vorschriften für Abschlussprüfung und Abschlussprüfer, Berufsgrundsätze und Unabhängigkeit und,
+  - a) Vorschriften und Grundsätze für die Aufstellung des Jahresabschlusses und des konsolidierten Abschlusses sowie Bewertung und Erfolgsermittlung,
+  - b) betriebliches Rechnungswesen und Kostenrechnung,
+  - c) internationale Rechnungslegungsstandards,
+  - d) wirtschaftliches Prüfungswesen,
+  - e) Analyse des Jahresabschlusses,
+  - f) internationale Prüfungsgrundsätze,
+  - g) Gebarungsprüfung,
+  - h) Risikomanagement und interne Kontrolle und
+  - i) gesetzliche und standesrechtliche Vorschriften für Abschlussprüfung und Abschlussprüfer, Berufsgrundsätze und Unabhängigkeit und
 - 2. soweit die Rechnungsprüfung und die Revision davon berührt werden,
-  - – Gesellschaftsrecht und Corporate Governance,
-  - – Insolvenzrecht,
-  - – Steuerrecht,
-  - – Bürgerliches Recht und Unternehmensrecht,
-  - – Arbeitsrecht und Sozialversicherungsrecht,
-  - – Informationssysteme und Informatik,
-  - – Betriebswirtschaft,
-  - – Volkswirtschaft und Finanzwissenschaft,
-  - – Mathematik und Statistik und
-  - – wesentliche Grundzüge der betrieblichen Finanzverwaltung.
-(3) Die schriftliche Prüfung besteht aus drei Klausurarbeiten, von denen sich eine schwerpunktmäßig mit der Rechnungslegung und Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften und/oder Kapitalgesellschaften zu befassen hat, eine mit Betriebswirtschaftslehre und eine mit Rechtslehre einschließlich Steuerrecht. Die Prüfungsfragen für jede Klausurarbeit sind so zu stellen, dass diese vom Prüfungskandidaten in sechs Stunden ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach sieben Stunden zu beenden.
+  - a) Gesellschaftsrecht und Corporate Governance,
+  - b) Insolvenzrecht,
+  - c) Steuerrecht,
+  - d) Bürgerliches Recht und Unternehmensrecht,
+  - e) Arbeitsrecht und Sozialversicherungsrecht,
+  - f) Informationssysteme und Informatik,
+  - g) Betriebswirtschaft,
+  - h) Volkswirtschaft und Finanzwissenschaft,
+  - i) Mathematik und Statistik,
+  - j) wesentliche Grundzüge der betrieblichen Finanzverwaltung und
+  - k) Bankrecht und gemeinnütziges Wohnungsrecht.
+(3) Die schriftliche Prüfung besteht aus vier Klausurarbeiten, von denen sich eine schwerpunktmäßig mit der Rechnungslegung, eine mit der Pflichtprüfung von Jahresabschlüssen und Konzernabschlüssen von Genossenschaften und Kapitalgesellschaften, eine mit Betriebswirtschaftslehre und eine mit Rechtslehre zu befassen hat. Die Prüfungsfragen für jede Klausurarbeit sind so zu stellen, dass diese vom Prüfungskandidaten in drei Stunden ausgearbeitet werden können. Die jeweilige Klausurarbeit ist nach dreieinhalb Stunden zu beenden.
 (4) Über die bestandene Prüfung ist dem Prüfungskandidaten ein Zeugnis auszustellen, das von allen Kommissionsmitgliedern zu unterfertigen ist.
+(5) Die Prüfungskandidaten haben für jeden Prüfungsabschnitt (Klausurarbeit, mündliche Prüfung, Wiederholung von mündlichen Teilprüfungen, Mündliche Ergänzungsprüfung für Wirtschaftsprüfer) eine vom Vorstand der Vereinigung Österreichischer Revisionsverbände per Beschluss festzusetzende Prüfungsgebühr zu bezahlen, die höchstens die Hälfte der im Zusammenhang mit dieser Prüfung pro Kandidat anteilig anfallenden Kosten ausmachen darf. Die andere Hälfte ist von den Mitgliedern der VÖR nach dem Verhältnis der von ihnen in den letzten drei Jahren vor der konkreten Prüfung entsandten Prüfungskandidaten zu bezahlen.
+(6) Wenn der Prüfungswerber nachweist, dass die Entrichtung der Prüfungsgebühr in der nach Abs. 5 festgesetzten Höhe für ihn wegen seiner Einkommensverhältnisse, insbesondere unter Berücksichtigung allfälliger Sorgepflichten und des Fehlens einer Kostenübernahmezusage seines Revisionsverbandes, eine erhebliche wirtschaftliche Härte darstellt, dann ist über seinen Antrag die Prüfungsgebühr vom Vorstand der Vereinigung Österreichischer Revisionsverbände entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers und gegebenenfalls unter Berücksichtigung der Gründe für das Fehlen einer Kostenübernahmezusage des entsendenden Revisionsverbandes zu ermäßigen. Die Prüfungsgebühr ist in diesem Fall mit mindestens zwei Fünftel des nach Abs. 5 festgesetzten Betrages festzusetzen. Die Differenz zum ursprünglich nach Abs. 5 festgesetzten Betrag ist von den Mitgliedern der VÖR unter sinngemäßer Anwendung des Abs. 5 Satz 2 zu bezahlen.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR40098242","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
