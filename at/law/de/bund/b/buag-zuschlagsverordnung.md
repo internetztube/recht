@@ -46,10 +46,10 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (2) Der Arbeitnehmer erwirbt als Anwartschaft 693,43/1000 der in der Anwartschaftsperiode geleisteten Zuschläge (§ 3a Abs. 1).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40219564","since":"2020-01-01","amended_by":"BGBl. II Nr. 383/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40228679","since":"2021-01-01","amended_by":"BGBl. II Nr. 564/2020"} -->
 
 **Zuschlag – Abfertigung**
-§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2020/1 bis 2020/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2021/1 bis 2021/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40228680","since":"2020-12-16","amended_by":"BGBl. II Nr. 564/2020"} -->
