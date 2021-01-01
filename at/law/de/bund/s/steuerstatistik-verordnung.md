@@ -13,13 +13,13 @@ language_status: "official"
 # Steuerstatistik-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131106","since":"2011-08-10","amended_by":"BGBl. II Nr. 252/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40227323","since":"2021-01-01","amended_by":"BGBl. II Nr. 477/2020"} -->
 
 **Anordnung der statistischen Erhebungen und Statistiken**
 § 1. (1) Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat in Erfüllung der
-- 1. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1,
-- 2. Verordnung (EG) Nr. 177/2008 zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke und zur Aufhebung der Verordnung (EWG) Nr. 2186/93, ABl. Nr. L 61 vom 05.03.2008 S. 6,
-- 3. Verordnung (EG) Nr. 295/2008 über die strukturelle Unternehmensstatistik, ABl. Nr. L 97 vom 09.04.2008 S. 13, und
+- 1. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, und
+- 2. Verordnung (EU) Nr. 2152/2019 über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken, ABl. Nr. L 327 vom 17.12.2019 S. 1
+(Anm.: Z 3 aufgehoben durch Z 2c, BGBl. II Nr. 477/2020)
 in Verbindung mit Anlage I Z 17 des Bundesstatistikgesetzes 2000 statistische Erhebungen über die Lohn-, Einkommen-, Umsatz- und Körperschaftsteuer sowie über Transferzahlungen durchzuführen und die Statistiken gemäß Abs. 2 zu erstellen.
 (2) Die erhobenen Daten hat die Bundesanstalt zu verwenden:
 - 1. zur Erstellung von Statistiken über Steuern,
@@ -103,16 +103,15 @@ Die Daten der bei den Finanzbehörden seit der Erhebung im Vormonat eingelangten
 - 2. das gemäß Anhang, Abschnitt B bis D, F, G und I erhobene Merkmal „Klassifizierung (d.h. zugehöriger Code) laut ÖNACE“ mit dem entsprechenden Merkmal auf Vollständigkeit und Richtigkeit zu überprüfen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40131116","since":"2011-08-10","amended_by":"BGBl. II Nr. 252/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40227324","since":"2021-01-01","amended_by":"BGBl. II Nr. 477/2020"} -->
 
 **Verweisungen**
 § 11. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, in der Fassung der Verordnung (EU) Nr. 715/2010, ABl. Nr. L 210 vom 11.08.2010 S. 1;
-- 2. Verordnung (EG) Nr. 177/2008 zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke und zur Aufhebung der Verordnung (EWG) Nr. 2186/93 des Rates, ABl. Nr. L 61 vom 05.03.2008 S. 6;
-- 3. Verordnung (EG) Nr. 295/2008 über die strukturelle Unternehmensstatistik, ABl. Nr. L 97 vom 09.04.2008 S. 13, in der Fassung der Verordnung (EG) Nr. 251/2009, ABl. Nr. L 86 vom 31.03.2009 S. 170;
-- 4. Erwerbs- und Wohnungsstatistikverordnung 2010, BGBl. II Nr. 111/2010;
-- 5. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009;
-- 6. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009.
+- 1. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, zuletzt geändert durch die delegierte Verordnung (EU) Nr. 1342/2015, ABl. Nr. L 207 vom 04.08.2015 S. 35;
+- 2. Verordnung (EU) Nr. 2152/2019 über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken, ABl. Nr. L 327 vom 17.12.2019 S. 1;
+- 3. Erwerbs- und Wohnungsstatistikverordnung 2010 – EWStV 2010, BGBl. II Nr. 111/2010;
+- 4. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019;
+- 5. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40227327","since":"2020-11-14","amended_by":"BGBl. II Nr. 477/2020"} -->
