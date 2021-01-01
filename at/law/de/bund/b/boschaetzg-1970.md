@@ -20,7 +20,7 @@ language_status: "official"
 - 1. die Untersuchung des Bodens auf seine Beschaffenheit und die kartenmäßige Darstellung des Untersuchungsergebnisses (Bestandsaufnahme),
 - 2. die Feststellung der Ertragsfähigkeit auf Grund der natürlichen Ertragsbedingungen, das sind Bodenbeschaffenheit, Geländegestaltung, klimatische Verhältnisse (§ 32 Abs. 3 Z 1 des Bewertungsgesetzes 1955, BGBl. Nr. 148) und Wasserverhältnisse.
 (3) Die Feststellungen der Bodenschätzung (Abs. 2) sind in den Schätzungsbüchern (Feldschätzungsbuch, Schätzungsreinbuch) und in den Schätzungskarten (Feldschätzungskarte und Schätzungsreinkarte) festzuhalten. Die Erfassung und Verwaltung der Bodenschätzungsergebnisse hat nach Maßgabe der technischen und personellen Möglichkeiten automationsunterstützt zu erfolgen.
-(4) Für die Durchführung der Bodenschätzung ist örtlich das Finanzamt zuständig, in dessen Bereich die zu schätzende Bodenfläche gelegen ist. Sachlich sind die Finanzämter mit allgemeinem Aufgabenkreis zuständig.
+(4) Für die Durchführung der Bodenschätzung ist das Finanzamt Österreich zuständig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40143635","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -52,9 +52,9 @@ Dem Bundesschätzungsbeirat gehören an:
 - 1. ein vom Bundesminister für Finanzen allgemein oder im einzelnen Fall beauftragter rechtskundiger Bundesbediensteter als Vorsitzender des jeweiligen Landesschätzungsbeirates,
 - 2. der technische Leiter der Bodenschätzung für das jeweilige Bundesland,
 - 3. drei unter Bedachtnahme auf den Vorschlag der zuständigen Landeslandwirtschaftskammer berufene Mitglieder, die die im Abs. 1 Z 3 vorgesehenen Voraussetzungen erfüllen. Eine gleichzeitige Mitgliedschaft im Bundesschätzungsbeirat und in Landesschätzungsbeiräten ist möglich.
-(3) Das Bundesministerium für Finanzen oder eine vom Bundesminister für Finanzen beauftragte besondere Organisationseinheit hat zur Durchführung der Bodenschätzung für die einzelnen Finanzamtsbereiche Schätzungsausschüsse zu bilden.
+(3) Das Finanzamt Österreich hat im Einvernehmen mit dem Bundesministerium für Finanzen zur Durchführung der Bodenschätzung für bestimmte abgegrenzte örtliche Bereiche Schätzungsausschüsse nach Erfordernis zu bilden.
 Diesen gehören an:
-- 1. der Vorstand des zuständigen Finanzamtes (§ 1 Abs. 4) als Leiter des Schätzungsausschusses,
+- 1. der Vorstand oder die Vorständin des zuständigen Finanzamtes (§ 1 Abs. 4) oder von ihm beauftragte rechtskundige Bedienstete des Finanzamtes als Leiter bzw. Leiterin des Schätzungsausschusses,
 - 2. ein Bediensteter des Bodenschätzungsdienstes als Stellvertreter des Leiters des Schätzungsausschusses für die technische Durchführung der Bodenschätzung,
 - 3. zwei unter Bedachtnahme auf den Vorschlag der zuständigen Landeslandwirtschaftskammer berufene Mitglieder, die die im Abs. 1 Z 3 vorgesehenen Voraussetzungen erfüllen; soweit von der Landeslandwirtschaftskammer keine Personen namhaft gemacht werden, ist von der Beiziehung solcher Mitglieder abzusehen,
 - 4. ein Bediensteter der Vermessungsbehörde für die vermessungstechnischen Belange; es sei denn, dass vermessungstechnische Arbeiten für den Schätzungsausschuss nicht erforderlich sind.
@@ -68,7 +68,7 @@ Diesen gehören an:
 § 5. (1) Als Vergleichsflächen der Bodenschätzung dienen die Musterstücke. Diese sind Bodenflächen, die zur Sicherung der Gleichmäßigkeit der Bodenschätzung und zur Schaffung feststehender Hauptstützpunkte vom Bundesministerium für Finanzen nach Beratung im Bundesschätzungsbeirat auszuwählen und zu schätzen sind (Bundesmusterstücke).
 (2) Die Musterstücke sind in allen Teilen des Bundesgebietes so auszuwählen, daß das einzelne Musterstück für seine Umgebung kennzeichnend ist, so daß die Gesamtheit der Musterstücke einen Querschnitt über die im Bundesgebiet hauptsächlich vorhandenen Bodenflächen hinsichtlich ihrer natürlichen Ertragsfähigkeit darstellt.
 (3) Die Musterstücke sind nach ihrer durch die natürlichen Ertragsbedingungen bewirkten Ertragsfähigkeit zueinander ins Verhältnis zu setzen. Dieses Verhaltnis ist in einem Hundertsatz (Wertzahl) auszudrücken. Die ertragsfähigste Bodenfläche erhält die Wertzahl 100.
-(4) Das Bundesministerium für Finanzen oder eine vom Bundesminister für Finanzen beauftragte besondere Organisationseinheit hat im Bedarfsfall unter Beachtung der für die Bundesmusterstücke geltenden Grundsätze weitere Musterstücke (Landesmusterstücke) nach Beratung im Landesschätzungsbeirat des Bundeslandes, in dem das Landesmusterstück gelegen ist, auszuwählen und zu schätzen.
+(4) Das Bundesministerium für Finanzen oder das vom Bundesministerium für Finanzen beauftragte Finanzamt Österreich hat im Bedarfsfall unter Beachtung der für die Bundesmusterstücke geltenden Grundsätze weitere Musterstücke (Landesmusterstücke) nach Beratung im Landesschätzungsbeirat des jeweiligen Bundeslandes, in dem das Musterstück gelegen ist, auszuwählen und zu schätzen. Weiters hat das Finanzamt Österreich auch den Bundesschätzungsbeirat (Abs. 1) bei der Aufgabenerfüllung zu unterstützen.
 (5) Die Ergebnisse der Schätzung der Bundesmusterstücke und der Landesmusterstücke sind vom Bundesminister für Finanzen im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die gemäß § 8 Abs. 1 für die Musterstücke zu ermittelnden Wertzahlen erhalten durch die Kundmachung rechtsverbindliche Kraft. Hiebei sind für jedes Musterstück die die Ertragsfähigkeit dieses Musterstückes beeinflussenden Umstände anzuführen.
 (6) Sofern Musterstücke nicht mehr als Vergleichsflächen geeignet sind, ist dies im Sinne des Abs. 5 ebenfalls kundzumachen.
 
