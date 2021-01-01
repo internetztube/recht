@@ -5071,7 +5071,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40223072","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+<!-- {"label":"§ 378","id":"NOR40231070","since":"2021-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 378. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum des Weiterbezuges bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
@@ -5121,6 +5121,14 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (6) Abweichend von § 156a Abs. 9 sind für das Kalenderjahr 2021
 - 1. die Beträge nach § 156a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,031 zu vervielfachen;
 - 2. die Beträge nach § 156a Abs. 3 Z 2 und Abs. 4 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,019 zu vervielfachen.
+
+## § 384
+<!-- {"label":"§ 384","id":"NOR40229978","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+
+**Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
+§ 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. September 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
+(2) Die Sozialversicherungsanstalt hat für die Durchführung der zweimal zu erfolgenden Impfung sowie für die jeweilige Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
 
 ## § 385
 <!-- {"label":"§ 385","id":"NOR40229979","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
