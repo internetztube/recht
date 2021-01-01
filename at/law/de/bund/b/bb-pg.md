@@ -74,12 +74,12 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40185828","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40229511","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten**
 § 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit Ablauf des Monats in Anspruch genommen werden, in dem das 60. Lebensjahr vollendet wird. Beamten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit im Sinne des Abs. 1 vorliegt.
-(3) Der Beamte des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
+(3) Der Beamte des Dienststandes, der sein 50. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
 (4) Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden.
 (5) Die Abs. 1 bis 4 sind auf Beamte, die vor dem 1. Jänner 1955 geboren sind, nicht anzuwenden.
 
@@ -238,11 +238,11 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172013","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40229512","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
-(2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
+(2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt. Teile von Prozentpunkten des Anteils sind verhältnismäßig zu berücksichtigen.
 (3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Todestag des Beamten oder der Beamtin, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage des verstorbenen Ehegatten oder der verstorbenen Ehegattin das Einkommen nach Abs. 4 der letzten vier Kalenderjahre vor dem Todestag, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Behinderung oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (4) Als Einkommen nach Abs. 3 gelten:
 - 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4,
