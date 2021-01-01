@@ -59,15 +59,15 @@ wobei die zu Z 1 abgebildeten grafischen Darstellungen als Muster-Spezifikation 
 wobei die zu Z 1 abgebildeten grafischen Darstellungen als Muster-Spezifikation für die Z 2 bis 9 gelten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40217196","since":"2019-08-28","amended_by":"BGBl. II Nr. 255/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40217197","since":"2021-01-01","amended_by":"BGBl. II Nr. 255/2019"} -->
 
 § 6. Die Anhänge E1 bis E6 enthalten die geschützten grafischen Darstellungen der folgenden Dienst-, Funktions- und Sprachenabzeichen:
 - 1. Dienstabzeichen „Bundespolizei“ und „Bundespolizei Kriminaldienst“;
-- 2. Funktionsabzeichen „Exekutivdienstabzeichen“;
-- 3. Funktionsabzeichen „Basisabzeichen“, „Alpinpolizei“, , „Bereitschaftseinheit“, „Diensthundeführer“, „Einsatzkommando Cobra“, „Einsatztrainer“, „Entschärfungsdienst“, „Flugpolizei“, „Gefahrstoffkundiges Organ“, „Landesverkehrsabteilung“, „Polizeiarzt“, „Polizeimusik“, „PUMA“, „Sanitätsdienst“, „Schiffsführer“ und „Strahlenspürer“;
+- 2. Funktionsabzeichen „Basisabzeichen“, „Exekutivdienstabzeichen“;
+- 3. Funktionsabzeichen „Alpinpolizei“, , „Bereitschaftseinheit“, „Diensthundeführer“, „Einsatzkommando Cobra“, „Einsatztrainer“, „Entschärfungsdienst“, „Flugpolizei“, „Gefahrstoffkundiges Organ“, „Landesverkehrsabteilung“, „Polizeiarzt“, „Polizeimusik“, „PUMA“, „Sanitätsdienst“, „Schiffsführer“ und „Strahlenspürer“;
 - 4. Funktionsabzeichen „Polizei-Alpinist“, „Polizei-Hochalpinist“, „Polizei-Bergführer“ in Silber, „Polizei-Bergführer“ in Gold, „Polizei-Einsatzpilot“, „Polizei-Flugtechniker“, „Polizei-Fluglehrer“, „Polizei-Schiffsführer“ und „Polizei-Strahlenspürer“;
 - 5. folgende Funktionsabzeichen im Bereich „Großer Sicherheits- und Ordnungsdienst“: „Einsatzeinheit Burgenland“, „Einsatzeinheit Kärnten“, „Einsatzeinheit Niederösterreich“, „Einsatzeinheit Oberösterreich“, „Einsatzeinheit Salzburg“, „Einsatzeinheit Steiermark“, „Einsatzeinheit Tirol“, „Einsatzeinheit Vorarlberg“, „Einsatzeinheit Wien“, , „Einsatzkontingent Delfin 500“, „Ordnungsdiensteinheit“ und „WEGA“;
-- 5a. Funktionsabzeichen „Ordnungsdiensteinheit“, „Aufarbeitungskontingent“ und „Ausgleichsmaßnahmen“;
+(Anm.: Z 5a mit Ablauf des 31.12.2020 außer Kraft)
 - 6. Sprachenabzeichen nach dem Muster des dargestellten Abzeichens, wobei das Wort „Sprachausbildung“ als Muster-Spezifikation für alle Sprachen sowie die grafische Darstellung der Flagge der Europäischen Union als Muster-Spezifikation für alle Nationalflaggen gelten.
 
 ## § 8
@@ -111,7 +111,7 @@ BUNDESMINISTERIUM FÜR INNERES
 (Anm.: Anhang D als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40217202","since":"2019-08-28","amended_by":"BGBl. II Nr. 255/2019"} -->
+<!-- {"label":"Anl. 5","id":"NOR40217203","since":"2021-01-01","amended_by":"BGBl. II Nr. 255/2019"} -->
 
 **Anhang E**
 BUNDESMINISTERIUM FÜR INNERES
