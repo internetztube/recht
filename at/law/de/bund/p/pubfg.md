@@ -94,7 +94,7 @@ language_status: "official"
 (2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria); diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40222613","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40222615","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 § 9. (1) Bei der KommAustria ist ein Beirat einzurichten.
 Ihm gehören an:
@@ -112,7 +112,7 @@ Ihm gehören an:
 (4) Die Mitglieder und Ersatzmitglieder des Beirates werden vom Bundeskanzler für eine Funktionsperiode von drei Kalenderjahren bestellt. Sie üben ihre Funktion ehrenamtlich aus. In unmittelbarer Aufeinanderfolge darf ein Mitglied oder Ersatzmitglied dem Beirat nur während zwei Funktionsperioden angehören. Die Mitglieder und Ersatzmitglieder sind zur Verschwiegenheit über Tatsachen verpflichtet, die ihnen ausschließlich gemäß § 8 Abs. 1 bekannt werden.
 (5) Der Beirat ist erstmals von der KommAustria einzuberufen. Ein Vertreter der KommAustria hat die Sitzung zu eröffnen und bis zur Wahl des Vorsitzenden den Vorsitz zu führen. Der Beirat hat aus dem Kreis seiner Mitglieder einen Vorsitzenden und einen Stellvertreter zu wählen. Im Fall der Verhinderung des Vorsitzenden hat der Stellvertreter den Vorsitz zu führen.
 (6) Der Beirat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter, anwesend ist; er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Ist ein Mitglied verhindert, so wird es durch das für dieses Mitglied bestellte Ersatzmitglied vertreten.
-(6a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(Anm.: Abs. 6a mit Ablauf des 31.12.2020 außer Kraft getreten)
 (7) Der Beirat hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 
 ## § 10
