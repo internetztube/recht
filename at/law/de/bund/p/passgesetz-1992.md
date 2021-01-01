@@ -293,7 +293,7 @@ oder
 (2) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40202666","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 22a","id":"NOR40229646","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Verarbeitung personenbezogener Daten anlässlich der Antragstellung und in lokalen Anwendungen**
 § 22a. (1) Die Passbehörden sind ermächtigt, bei Antragstellung auf Ausstellung eines Reisepasses oder Personalausweises
@@ -309,7 +309,7 @@ oder
 - j) Lichtbild,
 - k) die Papillarlinienabdrücke zweier Finger,
 - l) Unterschrift sowie
-- m) das bereichsspezifische Personenkennzeichen (bPK, § 9 EGovernment-Gesetz) und
+- m) das bereichsspezifische Personenkennzeichen (bPK) gemäß § 9 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, und
 - n) Namen, Geschlecht und Geburtsdaten miteingetragener Kinder
 des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder Personalausweis zu verarbeiten und diese Daten hiefür dem Auftragsverarbeiter gemäß § 3 Abs. 6 zu übermitteln.
 (2) Die örtlich zuständige Passbehörde ist ermächtigt, weitere für das Ausstellungsverfahren und sonstige Verfahren nach diesem Bundesgesetz erforderliche personenbezogene Daten (Verfahrensdaten) zu ermitteln und gemeinsam mit den darauf Bezug habenden Daten nach Abs. 1 sowie die weiteren Daten nach § 22b Abs. 1 automationsunterstützt zu verarbeiten.
@@ -320,11 +320,11 @@ des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen sind drei Jahre lang aufzubewahren.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40211756","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 22b","id":"NOR40229647","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Verarbeitung personenbezogener Daten im Rahmen der zentralen Evidenz**
 § 22b. (1) Die Passbehörden sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die für die Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten nach § 22a Abs. 1 mit Ausnahme der lit. k sowie ab dem Zeitpunkt der Ausstellung
-- a. die Ausstellungsbehörde,
+- a) die Ausstellungsbehörde,
 - b) das Ausstellungsdatum,
 - c) die Pass- oder Personalausweisnummer,
 - d) die Gültigkeitsdauer,
@@ -340,11 +340,15 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 - 2. der betroffenen Person ein Reisepass oder Passersatz gemäß §§ 14 oder 15 versagt oder entzogen worden ist oder
 - 3. die Passbehörde über die Anordnung zur Abnahme eines Reisedokuments nach § 107 des Bundesgesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen (Außerstreitgesetz – AußStrG), BGBl. I Nr. 111/2003, oder den Widerruf einer solchen Maßnahme unterrichtet wird.
 Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und die Verhinderung missbräuchlicher Verarbeitung von Reisedokumenten sowie die Information der Behörden über bestehende Versagungs- und Entziehungsgründe. Für die Verwendung der Lichtbilddaten gilt § 22a Abs. 3 letzter Satz sinngemäß.
-(3) Die Passbehörden sind ermächtigt, die von ihnen in der zentralen Evidenz gespeicherten personenbezogenen Daten aus Anlass eines konkreten Verfahrens für die Zwecke nach Abs. 1 letzter Satz und Abs. 2 letzter Satz zu verarbeiten. Ein Abruf der personenbezogenen Daten ist nur anhand der in § 22a Abs. 3 genannten Suchkriterien zulässig.
-(4) Über Anfrage im Einzelfall dürfen gemäß Abs. 1 und 2 verarbeitete Daten bestimmter Personen an die Passbehörden für Zwecke von Verfahren nach diesem Bundesgesetz, an die Sicherheitsbehörden, ordentliche Gerichte und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege übermittelt werden. Im Falle der Einräumung einer Möglichkeit zum automatisierten Abruf der personenbezogenen Daten ist ein solcher nur anhand der in § 22a Abs. 3 genannten Suchkriterien zu gestatten. Sonst sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(3) Die Passbehörden sind ermächtigt,
+- 1. die von ihnen in der zentralen Evidenz gespeicherten personenbezogenen Daten aus Anlass eines konkreten Verfahrens für die Zwecke nach Abs. 1 letzter Satz und Abs. 2 vorletzter Satz sowie
+- 2. die in der zentralen Evidenz gespeicherten personenbezogenen Daten für Zwecke von Verfahren nach diesem Bundesgesetz
+zu verarbeiten. Ein Abruf der personenbezogenen Daten ist nur anhand der in § 22a Abs. 3 genannten Suchkriterien zulässig. Die Verwendung eines gemäß Z 2 gespeicherten Lichtbilds ist mit Ausnahme der Beauskunftung nur innerhalb von sechs Monaten, nachdem das Lichtbild erstmals in der zentralen Evidenz verarbeitet wurde, zulässig.
+(4) Über Anfrage im Einzelfall dürfen gemäß Abs. 1 und 2 verarbeitete Daten bestimmter Personen an die Passbehörden für Zwecke von Verfahren nach diesem Bundesgesetz, an die Stammzahlenregisterbehörde zum Zwecke des elektronischen Datennachweises gemäß § 18 Abs. 1 EGovG, an die Sicherheitsbehörden, ordentliche Gerichte und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege übermittelt werden. Im Falle der Einräumung einer Möglichkeit zum automatisierten Abruf der personenbezogenen Daten ist ein solcher nur anhand der in § 22a Abs. 3 genannten Suchkriterien zu gestatten. Sonst sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(4a) Über Anfrage im Einzelfall dürfen Namen, Geburtsdaten, Lichtbild sowie Pass- oder Personalausweisnummer bestimmter Personen an Behörden übermittelt werden, sofern diese die Identität einer Person im Rahmen einer gesetzlich übertragenen Aufgabe festzustellen haben und dies anders nicht oder nicht in der nach den Umständen gebotenen Zeit möglich ist. Abs. 4 zweiter Satz gilt.
 (5) Die Protokollierungsregelungen des § 22a Abs. 6 finden auch auf die zentralen Evidenzen nach Abs. 1 und 2 dieser Bestimmung Anwendung.
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
-(7) Der Bundesminister für Inneres hat auf ein unter Verwendung der Funktion Bürgerkarte gestelltes Verlangen des Betroffenen einen Vermerk, dass der Betroffene rechtzeitig über den Ablauf der Gültigkeitsdauer seines Reisedokumentes informiert wird, in der zentralen Evidenz zu verarbeiten und den Betroffenen in angemessener Zeit vor Ablauf der Gültigkeitsdauer seines Reisedokumentes zu verständigen. Eine Verständigung hat zu unterbleiben und der diesbezügliche Vermerk ist zu löschen, sofern der Betroffene dies verlangt. Der Bundesminister für Inneres ist ermächtigt, einen späteren Zeitpunkt, ab dem Betroffene über den Ablauf der Gültigkeitsdauer ihrer Reisedokumente verständigt werden können, durch Verordnung festzulegen.
+(7) Der Bundesminister für Inneres hat auf ein unter Verwendung der Funktion Elektronischer Identitätsnachweis (EID) gestelltes Verlangen des Betroffenen einen Vermerk, dass der Betroffene rechtzeitig über den Ablauf der Gültigkeitsdauer seines Reisedokumentes informiert wird, in der zentralen Evidenz zu verarbeiten und den Betroffenen in angemessener Zeit vor Ablauf der Gültigkeitsdauer seines Reisedokumentes zu verständigen. Eine Verständigung hat zu unterbleiben und der diesbezügliche Vermerk ist zu löschen, sofern der Betroffene dies verlangt. Der Bundesminister für Inneres ist ermächtigt, einen späteren Zeitpunkt, ab dem Betroffene über den Ablauf der Gültigkeitsdauer ihrer Reisedokumente verständigt werden können, durch Verordnung festzulegen.
 (8) Die Staatsbürgerschaftsbehörde ist ermächtigt und auf Anfrage verpflichtet, der Behörde Daten, über die sie rechtmäßig verfügt und die für Verfahren oder für die Einleitung eines Verfahrens nach diesem Bundesgesetz benötigt werden, zu übermitteln. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 22c
@@ -383,7 +387,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40211757","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40229648","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -395,9 +399,9 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (6) Die §§ 3 Abs. 3, 11a, 15a Abs. 1 und Abs. 2 Z 2, 16 Abs. 2 und 3, 18 Abs. 1, 19 Abs. 6 und 7, 22a, 22b Abs. 1 und 2 und 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2001 treten mit 1. Mai 2001 in Kraft, die §§ 3 Abs. 4 und 19 Abs. 2 in der Fassung desselben Bundesgesetzes treten mit 1. Oktober 2001 in Kraft; § 22b Abs. 4 tritt mit Ablauf des 30. April 2001 außer Kraft.
 (7) Die §§ 16 Abs. 1 Z 1, 19 Abs. 5, 20 Abs. 5 und 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 treten mit 1. Februar 2003 in Kraft. Reisepässe, Personalausweise und Sammelreisepässe, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 von einer Bundespolizeidirektion ausgestellt wurden, behalten auch nach In-Kraft-Treten dieses Bundesgesetzes ihre Gültigkeit.
 (8) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2005 tritt mit 26. Oktober 2005 in Kraft.
-(9) Die §§ 3, 3 Abs. 2, 2a und 5 bis 10, 4, 4a, 5 Abs. 1, 6 Abs. 1, 7, 8 Abs. 3, 4 und 5, 9 Abs. 3 und 5, 10, 10a, 10a Abs. 2, 11 Abs. 1, 12 Abs. 1 und 2, 13 Abs. 1, 14 Abs. 1 und 3, 15 Abs. 5, 16 Abs. 1 und 2, 4, 5 und 6, 17 Abs. 2, 18 Abs. 1, 19 Abs. 6, 22 Abs. 2, 22a, 22b, 22c und 25c treten mit dem gemäß § 3 Abs. 8 festgelegten Zeitpunkt in Kraft. Gleichzeitig tritt § 20 außer Kraft. Mit Kundmachung dieses Bundesgesetzes, in der Fassung des BGBl. I Nr. 44/2006, darf ein Probebetrieb durchgeführt werden; die allein für den Probebetrieb verarbeiteten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes.
+(9) Die §§ 3, 3 Abs. 2, 2a und 5 bis 10, 4, 4a, 5 Abs. 1, 6 Abs. 1, 7, 8 Abs. 3, 4 und 5, 9 Abs. 3 und 5, 10, 10a, 10a Abs. 2, 11 Abs. 1, 12 Abs. 1 und 2, 13 Abs. 1, 14 Abs. 1 und 3, 15 Abs. 5, 16 Abs. 1 und 2, 4, 5 und 6, 17 Abs. 2, 18 Abs. 1, 19 Abs. 6, 22 Abs. 2, 22a, 22b, 22c und 25c treten mit dem gemäß § 3 Abs. 8 festgelegten Zeitpunkt in Kraft (Anm. 1). Gleichzeitig tritt § 20 außer Kraft. Mit Kundmachung dieses Bundesgesetzes, in der Fassung des BGBl. I Nr. 44/2006, darf ein Probebetrieb durchgeführt werden; die allein für den Probebetrieb verarbeiteten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes.
 (10) Die bis zum In-Kraft-Treten des Passgesetzes, in der Fassung des BGBl. I Nr. 44/2006, in den Registern der Passbehörden verwendeten ZMR-Zahlen dürfen bis zu diesem Zeitpunkt weiterverwendet werden.
-(11) Die §§ 3 Abs. 2, 5 und 5a, 4a Abs. 1 Z 3 und 4, 8 Abs. 1, 9 Abs. 5 Z 1, 14 Abs. 1 Z 1 und Abs. 4, 15 Abs. 2 Z 1, Abs. 2a und 3, 16 Abs. 1, 2, 3 und 5, 17 Abs. 1, 19 Abs. 3 und 5, 22a Abs. 1, 3 und 5a, 22b Abs. 1, 22d samt Überschrift und 26 treten mit dem gemäß § 3 Abs. 8 festzulegenden Zeitpunkt in Kraft, gleichzeitig treten § 11 Abs. 3 und § 19 Abs. 7 und 8 außer Kraft. Mit Kundmachung dieses Bundesgesetzes in der Fassung BGBl. I Nr. 6/2009 darf ein Testbetrieb durchgeführt werden; die allein für den Testbetrieb verwendeten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes.
+(11) Die §§ 3 Abs. 2, 5 und 5a, 4a Abs. 1 Z 3 und 4, 8 Abs. 1, 9 Abs. 5 Z 1, 14 Abs. 1 Z 1 und Abs. 4, 15 Abs. 2 Z 1, Abs. 2a und 3, 16 Abs. 1, 2, 3 und 5, 17 Abs. 1, 19 Abs. 3 und 5, 22a Abs. 1, 3 und 5a, 22b Abs. 1, 22d samt Überschrift und 26 treten mit dem gemäß § 3 Abs. 8 festzulegenden Zeitpunkt in Kraft (Anm. 2), gleichzeitig treten § 11 Abs. 3 und § 19 Abs. 7 und 8 außer Kraft. Mit Kundmachung dieses Bundesgesetzes in der Fassung BGBl. I Nr. 6/2009 darf ein Testbetrieb durchgeführt werden; die allein für den Testbetrieb verwendeten personenbezogenen Daten sind nach diesem unverzüglich zu löschen, spätestens jedoch mit Inkrafttreten dieses Bundesgesetzes.
 (12) § 8 Abs. 5, die Überschrift des § 9 und § 17 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2009 treten mit 15. Juni 2009 in Kraft; gleichzeitig tritt § 9 Abs. 1 bis 4 außer Kraft.
 (13) In § 15a entfallen mit Ablauf des 14. Juni 2012 in Abs. 1 die Z 2 und in Abs. 2 Z 2 der erste Halbsatz; zu diesem Zeitpunkt bestehende Miteintragungen werden ungültig.
 (14) Die §§ 5 Abs. 1 Z 4 und 5, 6 Abs. 1 Z 7 und 8 sowie 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009, treten mit 1. Jänner 2010 in Kraft.
@@ -406,6 +410,11 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (16) § 17 Abs. 1, § 22 samt Überschrift, § 22b Abs. 4 sowie der Eintrag im Inhaltsverzeichnis zu § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 (17) Der Eintrag im Inhaltsverzeichnis zu § 22c, § 3 Abs. 5a bis 9, § 16 Abs. 3 und 6, § 17 Abs. 2, die Überschrift zu § 22a samt Eintrag im Inhaltsverzeichnis, § 22a Abs. 1, 3, 4 und 6, die Überschrift zu § 22b samt Eintrag im Inhaltsverzeichnis, § 22b Abs. 1 bis 4 und 6, § 22c Abs. 4 sowie § 22d Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (18) § 22b Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit 1. März 2019 in Kraft. Sofern hinsichtlich § 22b Abs. 7 die technischen und organisatorischen Voraussetzungen zu diesem Zeitpunkt noch nicht vorliegen, ist der Bundesminister für Inneres ermächtigt, durch Verordnung einen späteren Zeitpunkt für das Inkrafttreten festzulegen.
+(19) § 22a Abs. 1 lit. m und § 22b Abs. 1 lit. a und Abs. 3 bis 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 22b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet erst ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 EGovG letzter Satz im Bundesgesetzblatt kundmacht (Anm. 3).
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 223/2006: 16.6.2006
+Anm. 2: gemäß BGBl. II Nr. 79/2009: 30.3.2009
+Anm. 3: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
