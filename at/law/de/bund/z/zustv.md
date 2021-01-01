@@ -253,7 +253,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (Anm.: Anlage 3 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40191656","since":"2017-03-17","amended_by":"BGBl. II Nr. 76/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40221232","since":"2021-01-01","amended_by":"BGBl. II Nr. 77/2020"} -->
 
 **Anlage 4 (§ 12 Abs. 2)**
 | Kennziffer | Verwendungsbestimmung |
@@ -268,7 +268,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 | 26 | zur Verwendung von Möbeltransporten bestimmt (§ 106 Abs. 13 KFG 1967) |
 | 27 | zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3 KFG 1967 bestimmt |
 | 28 | zur Verwendung im Rahmen des Schaustellergewerbes bestimmt |
-| 29 | zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen, Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes bestimmt |
+| 29 | zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen, Stadtrundfahrten-, Mietwagengewerbes mit Omnibussen oder Gästewagengewerbes bestimmt |
 | 30 | zur Verwendung im Bereich des Straßendienstes gemäß § 27 Abs. 1 StVO 1960 BGBl. Nr. 159/1960, zuletzt geändert mit BGBl. I Nr. 6/2017 (StVO 1960) bestimmt |
 | 31 | ausschließlich oder vorwiegend zur Verwendung für Arbeiten des Straßendienstes auf beleuchteten Straßen bestimmt |
 | 32 | zur Verwendung im Bereich der Kanalwartung und –revision gemäß § 27 Abs. 5 StVO 1960 bestimmt |
