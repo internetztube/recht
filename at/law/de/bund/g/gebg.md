@@ -177,7 +177,8 @@ Tarifpost
 - 5. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
 - a) von 120 Euro, bei Kindern unter 6 Jahren von 75 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels. Der im Inland tätig werdenden Gebietskörperschaft steht je Ansuchen ein Pauschalbetrag von 15 Euro zu;
-- b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro.
+- b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro;
+- c) von 61,50 Euro, bei Personen, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet haben, von 26,30 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“. Erfolgt das Ansuchen um Erteilung oder Neuausstellung bei einer Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Ansuchen ein Pauschalbetrag in Höhe von 15 Euro zu. Die Erteilung oder Neuausstellung ist von den Verwaltungsabgaben des Bundes befreit.
 (4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
@@ -186,11 +187,11 @@ Tarifpost
   - 2. Gesuche um Erteilung von Unterstützungen und
 sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 3. Gesuche um die Verleihung eines Stipendiums sowie Eingaben in Unterrichtsangelegenheiten (einschließlich Begründung und Beendigung des Schulverhältnisses) und in Prüfungsangelegenheiten öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen, der Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme von Eingaben im Verfahren betreffend Eignungserklärung von Unterrichtsmitteln, Externistenprüfungen, Nostrifikation ausländischer Zeugnisse und Ersatzbestätigungen für verlorene Zeugnisse;
-- 4. Eingaben an Verwaltungsbehörden, außer an Zollbehörden in den Fällen der Z 4a, und an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht in Abgabensachen;
-- 4a. Eingaben an Zollbehörden und an das Bundesfinanzgericht in Angelegenheiten des Zollrechts oder der sonstigen Eingangs- oder Ausgangsabgaben;
+- 4. Eingaben an Verwaltungsbehörden, außer an das Zollamt Österreich in den Fällen der Z 4a, und an die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht und das Bundesfinanzgericht in Abgabensachen;
+- 4a. Eingaben an das Zollamt Österreich und an das Bundesfinanzgericht in Angelegenheiten des Zollrechts oder der sonstigen Eingangs- oder Ausgangsabgaben;
 - 5. Eingaben in konsularischen Angelegenheiten an österreichische Vertretungsbehörden im Ausland;
 - 6. Eingaben (Ansuchen, Anträge) in Bewirtschaftungsangelegenheiten (zum Beispiel Ansuchen um Bezugscheine, Dringlichkeitsbescheinigungen, Kontingentscheine usw.);
-- 7. Eingaben im Verwaltungsstrafverfahren.
+- 7. Eingaben im Verwaltungsstrafverfahren;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben um Befreiung von der Rundfunk-, Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
@@ -211,8 +212,9 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
-- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von Freiwilligenorganisationen gemäß § 3 Abs. 1 Freiwilligengesetz.
-- 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht.
+- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von Freiwilligenorganisationen gemäß § 3 Abs. 1 Freiwilligengesetz;
+- 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht;
+- 30. Ansuchen um Austausch einer bis zum Ablauf des Übergangszeitraumes ausgestellten Bescheinigung des Daueraufenthaltes (§ 53a NAG), einer Daueraufenthaltskarte (§ 54a NAG) oder eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45 NAG) gegen den Aufenthaltstitel „Artikel 50 EUV“. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen.
 Tarifpost
 **7 Protokolle (Niederschriften)**
 | (1) 1. | Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist |
@@ -245,7 +247,7 @@ bei Kindern unter 6 Jahren 100 Euro,
 (4a) Ausstellung
 - 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 15 Euro,
 - 2. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 56 Euro.
-(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ................................................................…………………………………………20 Euro.
+(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ausgenommen in Verfahren zur Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“ .............................................................…………………………………………20 Euro.
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
 (4c) Ausstellung
 - 1. einer Karte für Geduldete (§ 46a FPG) 26,30 Euro,
@@ -349,20 +351,22 @@ Tarifpost
 - 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich der An- oder Abmeldung auf den Meldezetteln angebracht werden;
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden;
 - 22. Zeugnisse, die von gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstellen in Erfüllung der ihnen übertragenen Aufgaben ausgestellt werden;
-- 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
+- 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften vom Zollamt Österreich ausgestellt oder anerkannt werden;
 - 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 25. Zeugnisse über Dienstleistungen;
 - 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
 - 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen;
 - 28. Zeugnisse, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
-- 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können.
+- 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können;
+- 30. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäische Union und der Europäischen Atomgemeinschaft (Austrittsabkommen).
+(3) Die Bestätigung über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäische Union und der Europäischen Atomgemeinschaft (Austrittsabkommen) ist von den Verwaltungsabgaben des Bundes befreit.
 (Anm.: Tarifpost 15)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 119,80 Euro, |
 | b) | über die erteilte Bewilligung von Überstellungsfahrten ausgestellt werden (Überstellungsfahrtschein), feste Gebühr ……………........………..…………. | 83,60 Euro. |
 (2) Die Gebührenschuld entsteht mit der Ausfertigung des Zulassungsscheines (Überstellungsfahrtscheines) durch die Zulassungsstelle. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Zulassungsschein (Überstellungsfahrtschein) ausgestellt wird. Die Gebühr ist bei der Zulassungsstelle einzuzahlen. § 241 Abs. 2 und Abs. 3 BAO gilt sinngemäß. Die Zulassungsstelle darf den Zulassungsschein (Überstellungsfahrtschein) nur nach erfolgter Zahlung der Gebühr aushändigen.
-(3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten.
+(3) Der Rechtsträger der Zulassungsstelle haftet für die Gebühr. Er hat gesondert für jede von ihm eingerichtete Zulassungsstelle die Gebühr für die in einem Kalendermonat erteilten Zulassungen und bewilligten Überstellungsfahrten bis zum 15. des nächstfolgenden Monats (Fälligkeitstag) an das Finanzamt Österreich zu entrichten.
 (4) Die Gebührenpflicht gemäß TP 14 für Zulassungsscheine (Überstellungsfahrtscheine), die von Behörden des Bundes oder der Länder ausgestellt sind, bleibt unberührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 144/2001)
 Tarifpost
