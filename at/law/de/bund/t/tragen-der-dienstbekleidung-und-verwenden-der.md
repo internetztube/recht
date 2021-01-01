@@ -13,7 +13,7 @@ language_status: "official"
 # Tragen der Dienstbekleidung und Verwenden der dienstlichen Ausrüstungssorten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230728","since":"2020-12-18","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40230725","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Grundsatz**
 § 1. (1) Den Organen der Finanzämter, der Zollämter und der Steuerfahndung sind von den Dienstbehörden in Entsprechung der im Finanzressort anzuwendenden Erlässe und Richtlinien die vorgesehenen Bekleidungs- und Ausrüstungssorten bei zu stellen. Diese sind entsprechend der Dienstvorschriften zu verwenden, bleiben Eigentum des Bundesministeriums für Finanzen, sind stets in gutem Zustand zu erhalten und sind nach dem Ausscheiden aus dem aktiven Dienst der Dienstbehörde zurück zu stellen.
@@ -39,10 +39,10 @@ genehmigt werden.
 (2) Die Verpflichtung zur Einholung einer Bewilligung zum Tragen der Dienstkleidung und eventueller Ausrüstung von der autorisierten Behörde des fremden Staates bleibt unberührt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40100725","since":"2008-07-30"} -->
+<!-- {"label":"§ 4","id":"NOR40230726","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Ausweispflicht**
-§ 4. (1) Ungeachtet einer Verpflichtung zum Tragen einer Dienstbekleidung haben sich die Bediensteten der Finanz- und Zollämter bei der Dienstverrichtung gegenüber Bürgerinnen und Bürgern soweit vorgesehen mit dem Dienstabzeichen (Kokarde), auf Verlangen jedenfalls mit dem Dienstausweis oder der Dienstkarte auszuweisen.
+§ 4. (1) Ungeachtet einer Verpflichtung zum Tragen einer Dienstbekleidung haben sich die Bediensteten der Finanzämter, des Zollamtes Österreich, des Amtes für Betrugsbekämpfung und des Prüfdienstes für Lohnabgaben und Beiträge bei der Dienstverrichtung gegenüber Bürgerinnen und Bürgern soweit vorgesehen mit dem Dienstabzeichen (Kokarde), auf Verlangen jedenfalls mit dem Dienstausweis oder der Dienstkarte auszuweisen.
 (2) Eine Ausweisleistung nach Abs. 1 kann unterbleiben, sofern dadurch die Erfüllung der Aufgabenstellung oder der Zweck des Einschreitens gefährdet wäre.
 
 ## § 5
