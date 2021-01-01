@@ -158,15 +158,16 @@ für den Vergleich ist der Arbeitsplatz maßgebend, mit dem die Beamtin oder der
 - 4. der Leistung
   - a) des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 – WG 2001, BGBl. I Nr. 146/2001, des Zivildienstes nach dem Zivildienstgesetz 1986 – ZDG, BGBl. Nr. 679/1986, eines Dienstes, aufgrund dessen der Beamte nach § 12c Abs. 2 ZDG nicht mehr zur Ableistung des Zivildienstes heranzuziehen ist, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
   - b) eines den in lit. a angeführten Diensten vergleichbaren militärischen Dienstes oder zivilen Ersatzpflichtdienstes in einem Mitgliedstaat des Europäischen Wirtschaftsraums, in der Türkischen Republik oder in der Schweizerischen Eidgenossenschaft.
-(3) Über die in Abs. 2 angeführten Zeiten hinaus sind Zeiten der Ausübung einer einschlägigen Berufstätigkeit oder eines einschlägigen Verwaltungspraktikums als Vordienstzeiten anrechenbar. Eine Berufstätigkeit oder ein Verwaltungspraktikum ist einschlägig, insoweit eine fachliche Erfahrung vermittelt wird, durch die
+(3) Über die in Abs. 2 angeführten Zeiten hinaus sind Zeiten der Ausübung einer nützlichen Berufstätigkeit oder eines nützlichen Verwaltungspraktikums bis zum Ausmaß von insgesamt höchstens zehn Jahren als Vordienstzeiten anrechenbar. Eine Berufstätigkeit oder ein Verwaltungspraktikum ist nützlich, insoweit eine fachliche Erfahrung vermittelt wird, durch die
 - 1. eine fachliche Einarbeitung auf dem neuen Arbeitsplatz überwiegend unterbleiben kann oder
 - 2. ein erheblich höherer Arbeitserfolg durch die vorhandene Routine zu erwarten ist.
+Für den Vergleich ist der Arbeitsplatz maßgebend, mit dem die Beamtin oder der Beamte in den ersten sechs Monaten des öffentlich-rechtlichen Bundesdienstverhältnisses überwiegend betraut ist.
 (4) Ausgeschlossen von einer Anrechnung sind die Zeiten
 - 1. die nach Abs. 2 Z 1 und 2 zu berücksichtigen wären, wenn die Beamtin oder der Beamte aufgrund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat,
 - 2. in einem Dienstverhältnis nach Abs. 2 Z 1 und 2, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen sind, oder
 - 3. welche im Zustand der Ämterunfähigkeit zurückgelegt wurden.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
-(5) Die Beamtin oder der Beamte ist bei Dienstantritt von der Dienstbehörde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie oder er hat sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 oder 3 mitzuteilen. Die Dienstbehörde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Vorrückung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist. Die Feststellung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport, wenn das Ausmaß aller anrechenbaren Vordienstzeiten insgesamt die Dauer von zehn Jahren übersteigt.
+(5) Die Beamtin oder der Beamte ist bei Dienstantritt von der Dienstbehörde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie oder er hat sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 oder 3 mitzuteilen. Die Dienstbehörde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Vorrückung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist.
 (6) Teilt die Beamtin oder der Beamte eine Vordienstzeit nicht innerhalb von drei Monaten nach der gemäß Abs. 5 erfolgten Belehrung mit, ist ein späterer Antrag auf Anrechnung dieser Vordienstzeit unzulässig. Der Nachweis über eine Vordienstzeit ist spätestens bis zum Ablauf eines Jahres nach dem Tag der Belehrung zu erbringen. Wird der Nachweis nicht fristgerecht erbracht, ist die Vordienstzeit nicht anrechenbar.
 (7) Vordienstzeiten sind jedenfalls anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 169c pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
@@ -1888,36 +1889,36 @@ Die §§ 8 und 10 sind sinngemäß anzuwenden.
 | 1 | 2 | 3 |
 | Euro |
 | a) in der Verwendungsgruppe L PH |
-| I | 964,8 | 1 031,0 | 1 095,1 |
-| II | 867,7 | 928,4 | 985,9 |
-| III | 771,6 | 824,5 | 875,4 |
-| IV | 674,4 | 721,9 | 767,1 |
-| V | 579,5 | 618,2 | 656,7 |
+| I | 978,8 | 1 045,9 | 1 111,0 |
+| II | 880,3 | 941,9 | 1 000,2 |
+| III | 782,8 | 836,5 | 888,1 |
+| IV | 684,2 | 732,4 | 778,2 |
+| V | 587,9 | 627,2 | 666,2 |
 | b) in der Verwendungsgruppe L 1 |
-| I | 861,0 | 919,5 | 975,7 |
-| II | 773,8 | 829,1 | 878,7 |
-| III | 687,8 | 736,3 | 781,5 |
-| IV | 601,6 | 643,6 | 684,5 |
-| V | 516,7 | 552,0 | 586,2 |
+| I | 873,5 | 932,8 | 989,8 |
+| II | 785,0 | 841,1 | 891,4 |
+| III | 697,8 | 747,0 | 792,8 |
+| IV | 610,3 | 652,9 | 694,4 |
+| V | 524,2 | 560,0 | 594,7 |
 | c) in der Verwendungsgruppe L 2a 2 |
-| I | 394,0 | 426,1 | 458,1 |
-| II | 323,5 | 348,9 | 375,3 |
-| III | 259,4 | 279,2 | 299,2 |
-| IV | 217,5 | 232,8 | 249,4 |
-| V | 181,1 | 194,3 | 207,5 |
+| I | 399,7 | 432,3 | 464,7 |
+| II | 328,2 | 354,0 | 380,7 |
+| III | 263,2 | 283,2 | 303,5 |
+| IV | 220,7 | 236,2 | 253,0 |
+| V | 183,7 | 197,1 | 210,5 |
 | d) in den Verwendungsgruppen L 2a 1 und L 2b 1 |
-| I | 306,9 | 334,4 | 361,0 |
-| II | 258,3 | 280,4 | 299,2 |
-| III | 216,4 | 232,8 | 249,4 |
-| IV | 179,8 | 195,3 | 207,5 |
-| V | 130,2 | 140,3 | 149,1 |
+| I | 311,4 | 339,2 | 366,2 |
+| II | 262,0 | 284,5 | 303,5 |
+| III | 219,5 | 236,2 | 253,0 |
+| IV | 182,4 | 198,1 | 210,5 |
+| V | 132,1 | 142,3 | 151,3 |
 | e) in der Verwendungsgruppe L 3 |
-| I | 243,0 | 248,4 | 263,7 |
-| II | 179,8 | 186,5 | 199,8 |
-| III | 168,9 | 173,4 | 183,3 |
-| IV | 121,3 | 124,8 | 132,6 |
-| V | 84,9 | 87,2 | 91,7 |
-| VI | 59,6 | 61,7 | 67,4 |
+| I | 246,5 | 252,0 | 267,5 |
+| II | 182,4 | 189,2 | 202,7 |
+| III | 171,3 | 175,9 | 186,0 |
+| IV | 123,1 | 126,6 | 134,5 |
+| V | 86,1 | 88,5 | 93,0 |
+| VI | 60,5 | 62,6 | 68,4 |
 (2a) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
 - 1. die Dienstzulagenstufe 3 in den Verwendungsgruppen
   - a) L PH, L 1 und L 2a nach 21 Jahren und sechs Monaten,
@@ -1983,7 +1984,7 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 - 13. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt zwei Drittel der Dienstzulage, die dem Inhaber der Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 165/2005)
-(4) Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 87,2 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 159,0 €.
+(4) Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 88,5 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 161,3 €.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
 - 1. Fremdsprachlehrern an Mittelschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
@@ -1991,21 +1992,21 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
-| in der Verwendungs-gruppe | in der Zulagenstufe |
+| in der Verwendungsgruppe | in der Zulagenstufe |
 | 1 | 2 | 3 |
 | Euro |
-| L 3 | 96,0 | 135,8 | 192,1 |
-| L 2b 1 | 29,9 | 40,9 | 58,5 |
-Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 5 (7. Monat), die Zulagenstufe 3 ab der Gehaltsstufe 11 (7. Monat). In der Verwendungsgruppe L 3 erhöht sich die erforderliche Verweildauer in der jeweiligen Gehaltsstufe um sechs Monate. In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachenlehrpersonen an Polytechnischen Schulen und bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 48,7 €. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 14,4 €.
+| L 3 | 97,4 | 137,8 | 194,9 |
+| L 2b 1 | 30,3 | 41,5 | 59,3 |
+Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 5 (7. Monat), die Zulagenstufe 3 ab der Gehaltsstufe 11 (7. Monat). In der Verwendungsgruppe L 3 erhöht sich die erforderliche Verweildauer in der jeweiligen Gehaltsstufe um sechs Monate. In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachenlehrpersonen an Polytechnischen Schulen und bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 49,4 €. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 14,6 €.
 (7) Wird ein Lehrer, auf den die Bestimmungen der Abs. 4 bis 6 anzuwenden sind, nur zum Teil in einer den Anspruch auf die Dienstzulage begründenden Verwendung oder in Verwendungen beschäftigt, die den Anspruch auf verschiedene Dienstzulagen begründen, so gebührt die jeweilige Dienstzulage nur im Verhältnis des Beschäftigungsausmaßes in der den Anspruch begründenden Verwendung zur vollen Lehrverpflichtung in dieser Verwendung.
 (8) Lehrern der Verwendungsgruppe L 1 an Praxisschulen an Pädagogischen Hochschulen und Religionslehrern der Verwendungsgruppe L1 an Praxisschulen an Pädagogischen Hochschulen gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Praxisschulen an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen an Pädagogischen Hochschulen verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
-(9) Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an einer Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 951,3 €.
+(9) Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an einer Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 965,1 €.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40230325","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung eines Schulclusters oder einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 640,2 €.
+(2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 649,5 €.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 55/2012)
 (4) Lehrern der Verwendungsgruppe L 2a 2, die an Pädagogischen Hochschulen, privaten Pädagogischen Hochschulen, Studiengängen, Hochschullehrgängen oder Lehrgängen mitverwendet werden und die Ernennungserfordernisse für die Verwendungsgruppe PH 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt für die Dauer einer solchen Mitverwendung eine Dienstzulage. Die Dienstzulage ist ausgehend von § 59 Abs. 4a zu bemessen und gebührt in dem dem Anteil dieser Mitverwendung entsprechenden Ausmaß.
 (4a) Die Dienstzulage gemäß Abs. 4 gebührt
@@ -2070,13 +2071,13 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 <!-- {"label":"§ 59a","id":"NOR40230326","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 96,0 €,
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 145,7 €.
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 97,4 €,
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 147,8 €.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 153/2009)
 Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrerer Kinder mit sonderpädagogischem Förderbedarf in der betreffenden Klasse.
-(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung eine Dienstzulage von 96,0 €.
-(2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 20,9 €.
-(3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 145,7 €; § 58 Abs. 7 gilt sinngemäß.
+(2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung eine Dienstzulage von 97,4 €.
+(2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 21,2 €.
+(3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 147,8 €; § 58 Abs. 7 gilt sinngemäß.
 (4) Eine Dienstzulage gebührt
 - 1. Klassenlehrern der Verwendungsgruppe L 2a 1 oder L 2a 2 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, Lehrern für Sonderschulen der Verwendungsgruppe L 2a 2, die als für Kinder mit sonderpädagogischem Förderbedarf an der Volksschule zusätzlich eingesetzte Lehrer mit der Erteilung praxisschulmäßigen Unterrichts für die Ausbildung von Studierenden für das Lehramt für Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts an Volksschulen betraut sind, sowie Religionslehrern der Verwendungsgruppe
 L 2a 1 oder L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
@@ -2107,7 +2108,7 @@ die an allgemein bildenden Pflichtschulen ganzjährig mit der Erteilung praxissc
 Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage je betreutem Studierenden nur einem Lehrer.
 (5a) Abweichend vom Abs. 5 gilt folgendes:
 - 1. Ist auf einen Lehrer der Verwendungsgruppe L 2a 2 § 64a anzuwenden, so bemißt sich der Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt, das dem Lehrer gebühren würde, wenn er ausgehend von der sich aus § 64a ergebenden besoldungsrechtlichen Stellung zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre.
-- 2. Im Falle des Abs. 4 Z 3 beträgt die Dienstzulage mindestens 115,9 €.
+- 2. Im Falle des Abs. 4 Z 3 beträgt die Dienstzulage mindestens 117,6 €.
 - 3. Wird der Unterricht im halben Umfang des Unterrichts an einer einer Pädagogischen Hochschule eingegliederten Praxisschule erteilt, so gebührt die Hälfte des sich aus Abs. 5 und den Z 1 und 2 ergebenden Betrages.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
 
@@ -2116,53 +2117,53 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 
 § 59b. (1) An Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch und Kommunikation, Angewandte Mathematik bzw. Lebende Fremdsprache
-  - a) 68,4 €, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
-  - b) 86,1 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
-  - c) 102,6 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
+  - a) 69,4 €, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
+  - b) 87,3 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
+  - c) 104,1 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch und Kommunikation, Angewandte Mathematik bzw. Lebende Fremdsprache
-  - a) 68,4 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
-  - b) 86,1 € wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
-  - c) 86,1 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
-  - d) 102,6 €, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
+  - a) 69,4 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - b) 87,3 € wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
+  - c) 87,3 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
+  - d) 104,1 €, wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf
 Schülergruppen zu koordinieren haben,
 - 3. Leiter einer als selbständige Schule geführten Polytechnischen Schule sowie Lehrer, die mit der Leitung einer solchen Schule betraut sind,
-  - a) 68,4 €, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
-  - b) 86,1 €, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
+  - a) 69,4 €, wenn an der betreffenden Schule in weniger als 60 Schülergruppen,
+  - b) 87,3 €, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
-- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 35,3 €.
+- 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 35,8 €.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht.
 (1a) An Mittelschulen gebührt den Lehrpersonen der Verwendungsgruppen L 2a für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrpersonen in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
-  - a) 68,4 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
-  - b) 86,1 €, wenn sie denselben Gegenstand in mehreren Klassen oder mehrere dieser Gegenstände in einer Klasse oder in mehreren Klassen jeweils im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
+  - a) 69,4 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
+  - b) 87,3 €, wenn sie denselben Gegenstand in mehreren Klassen oder mehrere dieser Gegenstände in einer Klasse oder in mehreren Klassen jeweils im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
 - 2. Koordinatorinnen bzw. Koordinatoren
-  - a) 86,1 €, wenn die Mittelschule bis zu zwölf Klassen aufweist,
-  - b) 102,6 €, wenn die Mittelschule mehr als zwölf Klassen aufweist,
+  - a) 87,3 €, wenn die Mittelschule bis zu zwölf Klassen aufweist,
+  - b) 104,1 €, wenn die Mittelschule mehr als zwölf Klassen aufweist,
 - 3. Leiterinnen und Leitern
-  - a) 68,4 €, wenn die Mittelschule bis zu acht Klassen aufweist,
-  - b) 86,1 €, wenn die Mittelschule mehr als acht Klassen aufweist.
+  - a) 69,4 €, wenn die Mittelschule bis zu acht Klassen aufweist,
+  - b) 87,3 €, wenn die Mittelschule mehr als acht Klassen aufweist.
 Es dürfen bis zu drei Koordinatorinnen oder Koordinatoren gemäß Z 2 pro Schule bestellt werden; einer Lehrperson gebührt höchstens eine Dienstzulage gemäß Z 2. Für die an Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gilt Z 1 mit folgender Maßgabe: die Zulage gemäß lit. a gebührt auch dann, wenn sie in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß lit. b gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten. Z 1 findet ferner auf Lehrpersonen der Verwendungsgruppe L 2a an nach dem Lehrplan der Mittelschule geführten Sonderschulen Anwendung, soweit diese nach dem Lehrplan der Mittelschule unterrichten.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 68,4 €, wenn sie in einer oder zwei,
-  - b) 86,1 €, wenn sie in drei oder vier,
-  - c) 94,9 € wenn sie in fünf oder mehr
+  - a) 69,4 €, wenn sie in einer oder zwei,
+  - b) 87,3 €, wenn sie in drei oder vier,
+  - c) 96,3 € wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen,
 - 2. Fachkoordinatoren an ganzjährigen und saisonmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 68,4 €, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
-  - b) 86,1 €, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf
+  - a) 69,4 €, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für fünf bis elf,
+  - b) 87,3 €, wenn sie im Schuljahr an der betreffenden Schule die Unterrichtstätigkeit der Lehrer für mindestens zwölf
 Schülergruppen zu koordinieren haben,
 - 3. Fachkoordinatoren an lehrgangsmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
-  - a) 68,4 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber – bezogen auf das ganze Schuljahr – für weniger als zwölf,
-  - b) 86,1 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr für zwölf bis 16,
-  - c) 94,9 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer bezogen auf das ganze Schuljahr für mehr als 16
+  - a) 69,4 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber – bezogen auf das ganze Schuljahr – für weniger als zwölf,
+  - b) 87,3 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr – für zwölf bis 16,
+  - c) 96,3 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr – für mehr als 16
 Schülergruppen zu koordinieren haben,
-- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 67,4 €,
-- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 34,2 €.
+- 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 68,4 €,
+- 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 34,7 €.
 Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 (3) An Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung gebührt den nach § 2 der Verordnung BGBl. Nr. 135/1985 bestellten Fachkoordinatoren für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Fachkoordinatoren, die den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 4 bis 8 Klassen zu koordinieren haben,
-- 1. 102,6 € in einer der Verwendungsgruppen L 2 oder L 3,
-- 2. 120,3 € in der Verwendungsgruppe L 1.
+- 1. 104,1 € in einer der Verwendungsgruppen L 2 oder L 3,
+- 2. 122,0 € in der Verwendungsgruppe L 1.
 Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat.
 (4) Dem Lehrer, der als Schülerberater an einer Mittelschule verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Mittelschulen mit
 - bis zu 4 Klassen 60%
@@ -2172,7 +2173,7 @@ Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn
 - 13 bis 15 Klassen 110%
 - 16 bis 18 Klassen 120%
 - mehr als 18 Klassen 130%
-von 134,6 €. Die Dienstzulage gebührt je Mittelschule nur einem Lehrer. Je Mittelschule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 136,6 €. Die Dienstzulage gebührt je Mittelschule nur einem Lehrer. Je Mittelschule darf nur ein Lehrer als Schülerberater verwendet werden.
 (5) Dem Lehrer, der als Schülerberater an einer Sonderschule mit mindestens zwei Klassen der fünften bis neunten Schulstufe verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Sonderschulen mit
 - 2 Klassen der 5. bis 9. Schulstufe 60%
 - 3 Klassen der 5. bis 9. Schulstufe 80%
@@ -2181,7 +2182,7 @@ von 134,6 €. Die Dienstzulage gebührt je Mittelschule nur einem Lehrer. Je Mi
 - 6 Klassen der 5. bis 9. Schulstufe 130%
 - 7 Klassen der 5. bis 9. Schulstufe 145%
 - mehr als 7 Klassen der 5. bis 9. Schulstufe 160%
-von 44,2 €. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer. Je Sonderschule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 44,8 €. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer. Je Sonderschule darf nur ein Lehrer als Schülerberater verwendet werden.
 (6) Dem Lehrer, der als Schülerberater an einer selbständigen Polytechnischen Schule verwendet wird, gebührt für die Dauer dieser Verwendung eine ruhegenußfähige Dienstzulage. Die Dienstzulage beträgt an Polytechnischen Schulen mit
 - 1 bis 2 Klassen 40%
 - 3 bis 4 Klassen 60%
@@ -2194,7 +2195,7 @@ von 44,2 €. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer. Je Son
 - 17 bis 18 Klassen 200%
 - 19 bis 20 Klassen 220%
 - mehr als 20 Klassen 240%
-von 134,6 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehrer. An einer Polytechnischen Schule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 136,6 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehrer. An einer Polytechnischen Schule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR40197595","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -2239,9 +2240,9 @@ vorgesehenen Arbeitsplatz verwendet werden,
   - b) Religionslehrer an Berufsschulen oder an Polytechnischen Schulen vorgesehenen Arbeitsplatz verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage.
 (1a) Die Dienstzulage nach Abs. 1 beträgt
-- 1. bei einer Verwendung nach Abs. 1 Z 1 87,2 € und sie erhöht sich ab einem Besoldungsdienstalter von 17 Jahren und sechs Monaten auf 100,5 €,
-- 2. bei einer Verwendung nach Abs. 1 Z 2 87,2 € und sie erhöht sich ab einem Besoldungsdienstalter von 18 Jahren und sechs Monaten auf 100,5 €,
-- 3. bei einer Verwendung nach Abs. 1 Z 3 159,0 €.
+- 1. bei einer Verwendung nach Abs. 1 Z 1 88,5 € und sie erhöht sich ab einem Besoldungsdienstalter von 17 Jahren und sechs Monaten auf 102,0 €,
+- 2. bei einer Verwendung nach Abs. 1 Z 2 88,5 € und sie erhöht sich ab einem Besoldungsdienstalter von 18 Jahren und sechs Monaten auf 102,0 €,
+- 3. bei einer Verwendung nach Abs. 1 Z 3 161,3 €.
 (2) Die Dienstzulage nach Abs. 1 beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und
 - 1. im Fall des Abs. 1 Z 1 dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
 - 2. im Fall des Abs. 1 Z 2 oder 3 jenem Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2a 1, das der Lehrer im Fall einer Überstellung in diese Verwendungsgruppe erhalten würde.
@@ -2249,8 +2250,8 @@ Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die – ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen – in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden,
-eine Dienstzulage von 57,4 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 48,7 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
-(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 17,7 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 14,4 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
+eine Dienstzulage von 58,2 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 49,4 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
+(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 18,0 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 14,6 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 und Abs. 5a Z 1 und 2.
 (7) Die Dienstzulage nach Abs. 6 gebührt,
@@ -2333,9 +2334,9 @@ zur Gänze unterbleibt.
 - 2. bei einem Lehrer, der auf Grund der Diensteinteilung an sechs Tagen der Woche Unterricht zu erteilen hat, ein Sechstel
 der Vergütung gemäß Abs. 1 und 2. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 1 und 2 (mit Ausnahme des Abs. 5 Z 6) zur Gänze einzustellen.
 (8) Einem Lehrer, der außerhalb seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten gehinderten Lehrers herangezogen wird, gebührt für jede Vertretungsstunde, die in der jeweiligen Woche über eine Vertretungsstunde und im jeweiligen Unterrichtsjahr über zehn Vertretungsstunden hinausgeht, eine Vergütung. Diese Vergütung beträgt
-- 1. 38,7 € für Lehrer der Verwendungsgruppen L 1 und L PH,
-- 2. 33,1 € für Lehrer anderer Verwendungsgruppen.
-Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 34,2 €, für andere Verwendungsgruppen 29,9 €. Auf Lehrpersonen, auf die Abs. 12 anzuwenden ist, tritt an die Stelle von zehn Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
+- 1. 39,3 € für Lehrer der Verwendungsgruppen L 1 und L PH,
+- 2. 33,6 € für Lehrer anderer Verwendungsgruppen.
+Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 34,7 €, für andere Verwendungsgruppen 30,3 €. Auf Lehrpersonen, auf die Abs. 12 anzuwenden ist, tritt an die Stelle von zehn Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
 (8a) Für die Vertretung eines Lehrers, der an der Erfüllung seiner Erziehertätigkeit oder Aufsichtsführung gemäß den §§ 10 und 12 Abs. 3 BLVG gehindert ist, gebühren die in Abs. 8 Z 1 und 2 genannten Beträge im Ausmaß von
 - 1. 50% für eine Beschäftigungsstunde an Werktagen,
 - 2. 25% für eine Nachtdienststunde an Werktagen oder je Stunde einer Tätigkeit nach § 10 Abs. 6 BLVG,
@@ -2390,11 +2391,11 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 **Vergütung für Kustodiate und Nebenleistungen**
 § 61b. (1) Einer Lehrperson, der von der Schulleitung im Rahmen der der Schule zugewiesenen Ressourcen die Verwaltung eines Kustodiates oder die Erbringung einer Nebenleistung übertragen wird, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 - 1. wenn das Kustodiat oder die Nebenleistung von der Schulleitung mit einer Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist,
-  - a) in der Höhe von 167,8 € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
-  - b) in der Höhe von 142,4 € für Lehrpersonen der übrigen Verwendungsgruppen;
+  - a) in der Höhe von 170,2 € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
+  - b) in der Höhe von 144,5 € für Lehrpersonen der übrigen Verwendungsgruppen;
 - 2. wenn das Kustodiat oder die Nebenleistung von der Schulleitung mit einer halben Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist,
-  - a) in der Höhe von 83,9, € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
-  - b) in der Höhe von 71,2 € für Lehrpersonen der übrigen Verwendungsgruppen.
+  - a) in der Höhe von 85,1 € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
+  - b) in der Höhe von 72,2 € für Lehrpersonen der übrigen Verwendungsgruppen.
 (Anm.: Abs. 2 aufgehoben durch Art. 31 Z 120, BGBl. I Nr. 138/2017)
 (3) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
@@ -2410,9 +2411,9 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 
 **Vergütung für die Klassenführung bei den Landeslehrern**
 § 61c. (1) Einem Lehrer
-- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 94,9 €,
-- 2. an Mittelschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 94,9 €,
-- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 157,8 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
+- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 96,3 €,
+- 2. an Mittelschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 96,3 €,
+- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 160,1 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (4) Auf Lehrer an Berufsschulen, die aus Gründen der Schulorganisation die Klassenvorstandsgeschäfte während des Unterrichtsjahres in unterschiedlichem Ausmaß zu führen haben, sind Abs. 1 und 3 mit der Maßgabe anzuwenden, dass die Gesamthöhe der Vergütung in einem Schuljahr jener eines Lehrers entspricht, der die Führung von Klassenvorstandsgeschäften gleichmäßig während des gesamten Unterrichtsjahres zu führen hat.
@@ -2520,15 +2521,15 @@ des Referenzbetrages gemäß § 3 Abs. 4 je betreuter Arbeit. Dabei ist der Geha
 (2) Die Abgeltung für die Betreuung der abschließenden Arbeiten gemäß Abs. 1 gebührt im Fall des Betreuungswechsels der zunächst betreuenden und der die Betreuung fortsetzenden Lehrperson in Abhängigkeit vom jeweiligen Zeitraum ihrer aufrechten Bestellung zur Betreuerin bzw. zum Betreuer (Bestellungszeitraum) in der Betreuungsphase. Als Betreuungsphase gelten die Kalendermonate September bis April des Schuljahres, in dessen Verlauf die Betreuung stattzufinden hat. Für jeden vom Bestellungszeitraum erfassten Kalendermonat in der Betreuungsphase gebührt je ein Achtel der Abgeltung gemäß Abs. 1. Beträgt der Betreuungszeitraum des letzten Schuljahres aufgrund der schulrechtlichen Vorschriften weniger als acht Monate, gebührt der die abschließende Arbeit (zuletzt) betreuenden Lehrperson die Abgeltung gemäß Abs. 1 auch für die restlichen Monate. Im Falle des Wechsels während eines Monats gebührt der auf diesen Monat entfallende Betrag den beiden Lehrpersonen anteilig entsprechend der jeweiligen Betreuungsdauer. Einer Lehrperson, welche die Betreuung der abschließenden Arbeit deshalb nicht weiterführen kann, weil eine Schülerin oder ein Schüler diese abbricht, gebührt die anteilige Abgeltung für die Kalendermonate bis zum Abbruch der Arbeit; erfolgt der Abbruch während eines Kalendermonats gebührt der auf diesen Monat entfallende Betrag aliquot.
 (3) Der Lehrperson, die gemäß den geltenden Prüfungsordnungen mit der Abhaltung von Unterrichtseinheiten im Rahmen von Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung im Rahmen der Abschlussprüfung, der Diplomprüfung, der teilzentralen Reifeprüfung oder der teilzentralen Reife- und Diplomprüfung betraut ist, gebührt für jede gehaltene Unterrichtseinheit eine Abgeltung in Höhe von 2,5 von Hundert des Referenzbetrages gemäß § 3 Abs. 4. Arbeitsgruppen dürfen pro Prüfungsgebiet der mündlichen Abschlussprüfung, Diplomprüfung, Reifeprüfung oder Reife- und Diplomprüfung zum jeweiligen Haupttermin in der Anzahl gebildet werden, die dem Ergebnis der Teilung der Gesamtzahl der im Prüfungsgebiet zu betreuenden Prüfungskandidatinnen und Prüfungskandidaten durch 20, gegebenenfalls aufgerundet auf die nächste ganze Zahl, entspricht. Die Arbeitsgruppen dürfen im Umfang von bis zu vier Unterrichtseinheiten geführt werden.
 (4) Für die Vorbereitung von Prüfungskandidatinnen und Prüfungskandidaten auf die mündliche Prüfung nach der Klausurprüfung im Rahmen einer Reifeprüfung (Reife- und Diplomprüfung) an Schulen für Berufstätige (Prüfungsordnung AHS-B, BGBl. II Nr. 400/1999, sowie Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS, BGBl. II Nr. 70/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015), einer Diplomprüfung an der Bildungsanstalt für Elementarpädagogik – Kolleg oder einer Diplomprüfung an der Bildungsanstalt für Sozialpädagogik – Kolleg (Prüfungsordnung Kollegs und Sonderformen für Berufstätige an Bildungsanstalten, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015) gebührt
-- 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 230,8 € und
-- 2. Lehrpersonen der übrigen Verwendungsgruppen eine Abgeltung von 201,0 €
+- 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 234,1 € und
+- 2. Lehrpersonen der übrigen Verwendungsgruppen eine Abgeltung von 203,9 €
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für sie an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 (5) War in der für die Zulassung zur Prüfung maßgebenden Klasse der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 4 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jener Klasse vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
 (6) Sind für die gemäß Abs. 4 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 4 ausschließlich für einen Prüfungstermin.
 (7) Hatte die Lehrperson in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülerinnen und Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für die Lehrperson bei der Anwendung der Abs. 4 bis 6 als eine einzelne Klasse.
 (8) Die Abgeltung nach Abs. 4 erhöht sich
-- 1. für Lehrpersonen der Verwendungsgruppen L PH und L 1 um 29,9 € und
-- 2. für Lehrpersonen der übrigen Verwendungsgruppen um 26,5 €
+- 1. für Lehrpersonen der Verwendungsgruppen L PH und L 1 um 30,3 € und
+- 2. für Lehrpersonen der übrigen Verwendungsgruppen um 26,9 €
 für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs. 4 letzter Satz ist anzuwenden.
 
 ## § 63c
@@ -4250,26 +4251,26 @@ nicht anzuwenden.
 **Anwendungsbereich und Gehalt**
 § 117a. (1) Dieser Abschnitt ist auf die Beamtinnen und Beamten in der Fernmeldebehörde anzuwenden. Der Begriff „Fernmeldebehörde“ umfasst alle Verwendungen bei der Fernmeldebehörde in der Zentralstelle und im nachgeordneten Fernmeldebüro.
 (2) Das Gehalt des Beamten der Fernmeldebehörde wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
-| in der Verwendungsgruppe |
-| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 | PF 1 |
+| in der Gehaltsstufe | in der Verwendungsgruppe |
+| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 | PF 1 |
 | Euro |
-| 1 | 1 840,3 | 1 840,3 | 2 058,6 | 2 058,6 | 2 058,6 | 2 561,4 |
-| 2 | 1 859,7 | 1 899,4 | 2 101,5 | 2 101,5 | 2 101,5 | 2 686,6 |
-| 3 | 1 885,6 | 1 953,2 | 2 153,0 | 2 154,1 | 2 154,1 | 2 818,3 |
-| 4 | 1 916,6 | 1 962,8 | 2 212,2 | 2 215,4 | 2 251,9 | 2 957,9 |
-| 5 | 1 953,2 | 1 983,4 | 2 277,8 | 2 286,6 | 2 337,1 | 3 103,1 |
-| 6 | 1 996,2 | 2 015,4 | 2 353,7 | 2 369,0 | 2 423,8 | 3 256,8 |
-| 7 | 2 044,5 | 2 058,6 | 2 437,1 | 2 460,1 | 2 519,6 | 3 416,1 |
-| 8 | 2 100,4 | 2 113,2 | 2 526,1 | 2 560,2 | 2 628,4 | 3 584,3 |
-| 9 | 2 162,8 | 2 177,7 | 2 623,9 | 2 667,8 | 2 748,2 | 3 758,9 |
-| 10 | 2 231,5 | 2 254,0 | 2 726,1 | 2 785,4 | 2 877,7 | 3 941,2 |
-| 11 | 2 307,5 | 2 343,8 | 2 836,0 | 2 912,9 | 3 019,5 | 4 130,2 |
-| 12 | 2 391,0 | 2 445,9 | 2 952,4 | 3 048,0 | 3 172,2 | 4 326,9 |
-| 13 | 2 480,0 | 2 559,0 | 3 075,5 | 3 191,8 | 3 337,0 | 4 530,3 |
-| 14 | 2 576,6 | 2 684,3 | 3 206,3 | 3 344,5 | 3 512,8 | 4 686,1 |
-| 15 | 2 679,0 | 2 818,3 | 3 344,5 | 3 507,4 | 3 701,8 | -- |
-| 16 | 2 785,4 | 2 963,4 | 3 488,6 | 3 678,8 | 3 902,8 | -- |
-| 17 | 2 841,4 | 3 038,2 | 3 526,0 | 3 722,7 | 3 954,5 | -- |
+| 1 | 1 867,0 | 1 867,0 | 2 088,4 | 2 088,4 | 2 088,4 | 2 598,5 |
+| 2 | 1 886,7 | 1 926,9 | 2 132,0 | 2 132,0 | 2 132,0 | 2 725,6 |
+| 3 | 1 912,9 | 1 981,5 | 2 184,2 | 2 185,3 | 2 185,3 | 2 859,2 |
+| 4 | 1 944,4 | 1 991,3 | 2 244,3 | 2 247,5 | 2 284,6 | 3 000,8 |
+| 5 | 1 981,5 | 2 012,2 | 2 310,8 | 2 319,8 | 2 371,0 | 3 148,1 |
+| 6 | 2 025,1 | 2 044,6 | 2 387,8 | 2 403,4 | 2 458,9 | 3 304,0 |
+| 7 | 2 074,1 | 2 088,4 | 2 472,4 | 2 495,8 | 2 556,1 | 3 465,6 |
+| 8 | 2 130,9 | 2 143,8 | 2 562,7 | 2 597,3 | 2 666,5 | 3 636,3 |
+| 9 | 2 194,2 | 2 209,3 | 2 661,9 | 2 706,5 | 2 788,0 | 3 813,4 |
+| 10 | 2 263,9 | 2 286,7 | 2 765,6 | 2 825,8 | 2 919,4 | 3 998,3 |
+| 11 | 2 341,0 | 2 377,8 | 2 877,1 | 2 955,1 | 3 063,3 | 4 190,1 |
+| 12 | 2 425,7 | 2 481,4 | 2 995,2 | 3 092,2 | 3 218,2 | 4 389,6 |
+| 13 | 2 516,0 | 2 596,1 | 3 120,1 | 3 238,1 | 3 385,4 | 4 596,0 |
+| 14 | 2 614,0 | 2 723,2 | 3 252,8 | 3 393,0 | 3 563,7 | 4 754,0 |
+| 15 | 2 717,8 | 2 859,2 | 3 393,0 | 3 558,3 | 3 755,5 | -- |
+| 16 | 2 825,8 | 3 006,4 | 3 539,2 | 3 732,1 | 3 959,4 | -- |
+| 17 | 2 882,6 | 3 082,3 | 3 577,1 | 3 776,7 | 4 011,8 | -- |
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2015)
 
 ## § 117b
@@ -4295,19 +4296,19 @@ nicht anzuwenden.
 | auf Arbeitsplätzen der Verwendungsgruppe | in der Funktionsgruppe | in der Zulagenstufe |
 | 1 | 2 | 3 |
 | Euro |
-| S | 1 394,1 | 2 660,2 | 4 257,6 |
-| PF 1 | 2 | 920,6 | 1 227,5 | 2 455,1 |
-| 3 | 844,5 | 1 151,3 | 1 534,4 |
-| PF 2 | 1 | 815,7 | 1 142,5 | 1 387,6 |
-| 1b | 163,3 | 734,1 | 1 387,6 |
-| 2 | 326,7 | 734,1 | 979,1 |
-| 2b | 114,9 | 326,7 | 979,1 |
-| 3 | 163,3 | 326,7 | 653,6 |
-| 3b | 114,9 | 326,7 | 653,6 |
-| PF 3 | 2 | 114,9 | 228,4 | 343,2 |
+| PF 1 | S | 1 414,3 | 2 698,8 | 4 319,3 |
+| 2 | 933,9 | 1 245,3 | 2 490,7 |
+| 3 | 856,7 | 1 168,0 | 1 556,6 |
+| PF 2 | 1 | 827,5 | 1 159,1 | 1 407,7 |
+| 1b | 165,7 | 744,7 | 1 407,7 |
+| 2 | 331,4 | 744,7 | 993,3 |
+| 2b | 116,6 | 331,4 | 993,3 |
+| 3 | 165,7 | 331,4 | 663,1 |
+| 3b | 116,6 | 331,4 | 663,1 |
+| PF 3 | 2 | 116,6 | 231,7 | 348,2 |
 Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinngemäß mit der Maßgabe, dass die Verwendungsgruppen der Post- und Fernmeldehoheitsverwaltung den Verwendungsgruppen des Post- und Fernmeldewesens gleicher Zahl entsprechen.
 (2) Durch die für die Verwendungsgruppe PF 1 und für die Funktionsgruppe S der Verwendungsgruppe PF 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(3) Der Sachbearbeiterin oder dem Sachbearbeiter in der Abteilung Technik im Fernmeldebüro, die oder der dauernd mit der Ausübung dieser Verwendung betraut ist, gebührt eine ruhegenußfähige Funktionszulage in der Höhe von .
+(3) Der Sachbearbeiterin oder dem Sachbearbeiter in der Abteilung Technik im Fernmeldebüro, die oder der dauernd mit der Ausübung dieser Verwendung betraut ist, gebührt eine ruhegenußfähige Funktionszulage in der Höhe von 99,7 €.
 (4) Die Abs. 1 bis 3 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
 
 ## § 117d
@@ -4324,47 +4325,47 @@ Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinn
 
 **Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage**
 § 117e. (1) Der Beamtin oder dem Beamten der Fernmeldebehörde gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
-| in der Verwendungsgruppe |
-| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
+| in der Gehaltsstufe | in der Verwendungsgruppe |
+| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 107,1 | 0,0 | 0,0 | 181,1 |
-| 2 | 20,9 | 98,3 | 0,0 | 0,0 | 159,0 |
-| 3 | 35,3 | 97,2 | 1,0 | 0,0 | 175,5 |
-| 4 | 24,2 | 120,3 | 2,1 | 18,7 | 187,6 |
-| 5 | 16,6 | 143,5 | 4,5 | 26,5 | 208,7 |
-| 6 | 10,9 | 163,3 | 7,8 | 27,5 | 234,1 |
-| 7 | 7,8 | 182,1 | 12,1 | 31,0 | 257,3 |
-| 8 | 6,6 | 198,7 | 17,7 | 34,2 | 277,1 |
-| 9 | 7,8 | 213,0 | 23,2 | 39,8 | 295,9 |
-| 10 | 12,1 | 225,3 | 31,0 | 46,3 | 312,4 |
-| 11 | 18,7 | 234,1 | 39,8 | 54,0 | 327,9 |
-| 12 | 28,6 | 240,6 | 48,7 | 63,0 | 340,0 |
-| 13 | 39,8 | 244,0 | 58,5 | 72,9 | 351,0 |
-| 14 | 54,0 | 246,1 | 69,5 | 84,9 | 359,8 |
-| 15 | 70,6 | 247,3 | 82,9 | 98,3 | 365,4 |
-| 16 | 89,4 | 246,1 | 96,0 | 112,5 | 367,7 |
-| 17 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
+| 1 | 0,0 | 108,7 | 0,0 | 0,0 | 183,7 |
+| 2 | 21,2 | 99,7 | 0,0 | 0,0 | 161,3 |
+| 3 | 35,8 | 98,6 | 1,0 | 0,0 | 178,0 |
+| 4 | 24,6 | 122,0 | 2,1 | 19,0 | 190,3 |
+| 5 | 16,8 | 145,6 | 4,6 | 26,9 | 211,7 |
+| 6 | 11,1 | 165,7 | 7,9 | 27,9 | 237,5 |
+| 7 | 7,9 | 184,7 | 12,3 | 31,4 | 261,0 |
+| 8 | 6,7 | 201,6 | 18,0 | 34,7 | 281,1 |
+| 9 | 7,9 | 216,1 | 23,5 | 40,4 | 300,2 |
+| 10 | 12,3 | 228,6 | 31,4 | 47,0 | 316,9 |
+| 11 | 19,0 | 237,5 | 40,4 | 54,8 | 332,7 |
+| 12 | 29,0 | 244,1 | 49,4 | 63,9 | 344,9 |
+| 13 | 40,4 | 247,5 | 59,3 | 74,0 | 356,1 |
+| 14 | 54,8 | 249,7 | 70,5 | 86,1 | 365,0 |
+| 15 | 71,6 | 250,9 | 84,1 | 99,7 | 370,7 |
+| 16 | 90,7 | 249,7 | 97,4 | 114,1 | 373,0 |
+| 17 | 100,8 | 248,6 | 100,8 | 118,7 | 374,0 |
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
-| in der Verwendungsgruppe |
-| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
+| in der Gehaltsstufe | in der Verwendungsgruppe |
+| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 112,5 | 0,0 | 0,0 | 176,6 |
-| 2 | 40,9 | 83,9 | 0,0 | 0,0 | 152,3 |
-| 3 | 28,6 | 109,4 | 1,0 | 0,0 | 183,3 |
-| 4 | 19,7 | 132,6 | 3,3 | 25,4 | 188,8 |
-| 5 | 13,4 | 154,5 | 5,5 | 26,5 | 215,3 |
-| 6 | 8,8 | 173,4 | 8,8 | 28,6 | 239,6 |
-| 7 | 6,6 | 190,9 | 13,4 | 31,0 | 262,7 |
-| 8 | 6,6 | 206,4 | 18,7 | 35,3 | 282,6 |
-| 9 | 9,9 | 219,7 | 25,4 | 41,9 | 300,3 |
-| 10 | 15,4 | 229,6 | 33,1 | 48,7 | 316,8 |
-| 11 | 23,2 | 237,2 | 40,9 | 55,3 | 331,2 |
-| 12 | 33,1 | 243,0 | 50,7 | 65,2 | 343,2 |
-| 13 | 46,3 | 246,1 | 61,7 | 76,1 | 353,3 |
-| 14 | 61,7 | 247,3 | 72,9 | 88,3 | 361,0 |
-| 15 | 79,4 | 247,3 | 84,9 | 101,6 | 366,4 |
-| 16 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
-| 17 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
+| 1 | 0,0 | 114,1 | 0,0 | 0,0 | 179,2 |
+| 2 | 41,5 | 85,1 | 0,0 | 0,0 | 154,5 |
+| 3 | 29,0 | 111,0 | 1,0 | 0,0 | 186,0 |
+| 4 | 20,0 | 134,5 | 3,3 | 25,8 | 191,5 |
+| 5 | 13,6 | 156,7 | 5,6 | 26,9 | 218,4 |
+| 6 | 8,9 | 175,9 | 8,9 | 29,0 | 243,1 |
+| 7 | 6,7 | 193,7 | 13,6 | 31,4 | 266,5 |
+| 8 | 6,7 | 209,4 | 19,0 | 35,8 | 286,7 |
+| 9 | 10,0 | 222,9 | 25,8 | 42,5 | 304,7 |
+| 10 | 15,6 | 232,9 | 33,6 | 49,4 | 321,4 |
+| 11 | 23,5 | 240,6 | 41,5 | 56,1 | 336,0 |
+| 12 | 33,6 | 246,5 | 51,4 | 66,1 | 348,2 |
+| 13 | 47,0 | 249,7 | 62,6 | 77,2 | 358,4 |
+| 14 | 62,6 | 250,9 | 74,0 | 89,6 | 366,2 |
+| 15 | 80,6 | 250,9 | 86,1 | 103,1 | 371,7 |
+| 16 | 100,8 | 248,6 | 100,8 | 118,7 | 374,0 |
+| 17 | 100,8 | 248,6 | 100,8 | 118,7 | 374,0 |
 (1b) Übersteigt bei einer dauernden Verwendung in der Verwendungsgruppe PF 2 die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (2) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (3) Abs. 1 ist auf Beamte, die solche Tätigkeiten mindestens durch 29 aufeinanderfolgende Kalendertage ausüben, ohne in die betreffende Funktionsgruppe ernannt zu sein, mit der Maßgabe anzuwenden, daß hiefür anstelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Die Verwendungsabgeltung vermindert sich um die Hälfte der Funktionszulage und einer allfällig gebührenden Verwendungszulage, die der Beamtin oder dem Beamten gebührt.
@@ -6348,21 +6349,21 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
 | Gehaltsstufe | Gehalt |
 | Euro |
-| 2 | 2 488,8 |
-| 3 | 2 690,9 |
-| 4 | 2 973,3 |
-| 5 | 3 134,9 |
-| 6 | 3 295,3 |
-| 7 | 3 456,8 |
-| 8 | 3 618,2 |
-| 9 | 3 780,8 |
-| 10 | 3 944,5 |
-| 11 | 4 106,1 |
-| 12 | 4 245,6 |
-| 13 | 4 318,1 |
-| 14 | 4 388,6 |
-| 15 (1. und 2. Jahr) | 4 458,7 |
-| 15 (ab 3. Jahr) | 4 511,4 |
+| 2 | 2 524,9 |
+| 3 | 2 729,9 |
+| 4 | 3 016,4 |
+| 5 | 3 180,4 |
+| 6 | 3 343,1 |
+| 7 | 3 506,9 |
+| 8 | 3 670,7 |
+| 9 | 3 835,6 |
+| 10 | 4 001,7 |
+| 11 | 4 165,6 |
+| 12 | 4 307,2 |
+| 13 | 4 380,7 |
+| 14 | 4 452,2 |
+| 15 (1. und 2. Jahr) | 4 523,4 |
+| 15 (ab 3. Jahr) | 4 576,8 |
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 (5) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (6) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
