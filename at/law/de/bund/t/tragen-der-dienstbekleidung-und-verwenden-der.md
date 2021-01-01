@@ -16,7 +16,7 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40230725","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Grundsatz**
-§ 1. (1) Den Organen der Finanzämter, der Zollämter und der Steuerfahndung sind von den Dienstbehörden in Entsprechung der im Finanzressort anzuwendenden Erlässe und Richtlinien die vorgesehenen Bekleidungs- und Ausrüstungssorten bei zu stellen. Diese sind entsprechend der Dienstvorschriften zu verwenden, bleiben Eigentum des Bundesministeriums für Finanzen, sind stets in gutem Zustand zu erhalten und sind nach dem Ausscheiden aus dem aktiven Dienst der Dienstbehörde zurück zu stellen.
+§ 1. (1) Den Organen der Finanzämter, des Zollamtes Österreich und des Amtes für Betrugsbekämpfung sind von den Dienstbehörden in Entsprechung der im Finanzressort anzuwendenden Erlässe und Richtlinien die vorgesehenen Bekleidungs- und Ausrüstungssorten bei zu stellen. Diese sind entsprechend der Dienstvorschriften zu verwenden, bleiben Eigentum des Bundesministeriums für Finanzen, sind stets in gutem Zustand zu erhalten und sind nach dem Ausscheiden aus dem aktiven Dienst der Dienstbehörde zurück zu stellen.
 (2) Außer Dienst dürfen im Allgemeinen weder Dienstbekleidungs- noch Ausrüstungsstücke getragen werden.
 (3) Für bestimmte Anlässe (§ 2) können Ausnahmen für das Tragen der Dienstbekleidung, insbesondere auch das Tragen einer Repräsentationsdienstbekleidung, gestattet werden.
 
