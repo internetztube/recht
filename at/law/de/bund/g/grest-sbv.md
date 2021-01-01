@@ -13,9 +13,9 @@ language_status: "official"
 # Grunderwerbsteuer-Selbstberechnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40171459","since":"2015-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40230708","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 1. (1) Die Abgabenbehörde hat die für die Erhebung der Gerichtsgebühr erforderlichen und vom Parteienvertreter im Zug einer Selbstberechnung nach § 11 Abs. 1 GrEStG 1987 über FinanzOnline erfassten Daten elektronisch der Justiz zu übermitteln.
+§ 1. (1) Das Finanzamt Österreich hat die für die Erhebung der Gerichtsgebühr erforderlichen und vom Parteienvertreter im Zug einer Selbstberechnung nach § 11 Abs. 1 GrEStG 1987 über FinanzOnline erfassten Daten elektronisch der Justiz zu übermitteln.
 (2) Bei jedem im Zug einer Selbstberechnung über FinanzOnline erfassten Erwerbsvorgang ist pro Erwerber als Schlüssel für die betreffenden Daten nach Abs. 1 eine Vorgangsnummer zu generieren. Diese Vorgangsnummer ist dem Parteienvertreter ersichtlich zu machen.
 
 ## § 2
@@ -37,9 +37,9 @@ language_status: "official"
 (2) Werden vom Parteienvertreter Daten eines Rechtsvorganges, der auf Anmeldung wartet, nachträglich verändert, so hat eine vollständige Übermittlung der Daten nach Abs. 1 unter Berücksichtigung der Änderungen zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171461","since":"2015-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40230710","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 3. Die Abgabenbehörde hat für jeden Anmeldungszeitraum (§ 13 Abs. 1 GrEStG 1987) die Daten gemäß § 2 sowie alle für diesen Anmeldungszeitraum gemäß § 1 Abs. 2 generierten Vorgangsnummern pro Erwerber zu übermitteln.
+§ 3. Das Finanzamt Österreich hat für jeden Anmeldungszeitraum (§ 13 Abs. 1 GrEStG 1987) die Daten gemäß § 2 sowie alle für diesen Anmeldungszeitraum gemäß § 1 Abs. 2 generierten Vorgangsnummern pro Erwerber zu übermitteln.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40171462","since":"2015-07-01"} -->
@@ -47,9 +47,9 @@ language_status: "official"
 § 4. Die Datenübermittlungen nach §§ 2 und 3 erfolgen täglich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171463","since":"2015-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40230711","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 5. Hat die Abgabenbehörde die Grunderwerbsteuer mittels Bescheid nach § 201 BAO festgesetzt (§ 16 GrEStG 1987), so hat sie diese Tatsache der Justiz ohne unnötigen Aufschub elektronisch mitzuteilen.
+§ 5. Hat das Finanzamt Österreich die Grunderwerbsteuer mittels Bescheid nach § 201 BAO festgesetzt (§ 16 GrEStG 1987), so hat sie diese Tatsache der Justiz ohne unnötigen Aufschub elektronisch mitzuteilen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40209477","since":"2018-11-22","amended_by":"BGBl. II Nr. 287/2018"} -->
