@@ -765,10 +765,12 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (2) § 85 gilt sinngemäß. Zur Entscheidung über eine Beschwerde in Strafsachen ist das Oberlandesgericht zuständig, betrifft die Beschwerde eine Verletzung durch ein Organ des Obersten Gerichtshofs, dieser. Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40095100","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 86","id":"NOR40227471","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
-**Qualifikation von Sachverständigen, Dolmetscherinnen und Dolmetschern**
-§ 86. Die vom Gericht beigezogenen Sachverständigen, Dolmetscherinnen oder Dolmetscher haben zu Beginn ihrer Tätigkeit im Verfahren ihre Ausbildung und Qualifikation kurz darzulegen; bei allgemein beeideten und gerichtlich zertifizierten Sachverständigen, Dolmetscherinnen oder Dolmetschern genügt der Hinweis auf die aufrechte Zertifizierung (§ 1 SDG).
+**Auswahl von Sachverständigen, Dolmetscherinnen und Dolmetschern**
+§ 86. (1) Als Sachverständige, Dolmetscherinnen und Dolmetscher sind vorrangig Personen zu bestellen, die in die Gerichtssachverständigen- und Gerichtsdolmetscherliste (§ 2 Abs. 1 SDG) eingetragen sind, bei Dolmetscherinnen und Dolmetschern vorrangig eine von der Justizbetreuungsagentur zur Verfügung gestellte geeignete Person.
+(2) Unter der Voraussetzung, dass eine in Abs. 1 genannte Person nicht oder nicht rechtzeitig zur Verfügung steht, kann auch eine andere geeignete Person bestellt werden. Diesfalls hat die betreffende Person vor oder gegebenenfalls mit dem Beginn ihrer Tätigkeit im Verfahren ihre Ausbildung und Qualifikation darzulegen und ihre Vertrauenswürdigkeit nachzuweisen; von einem Nachweis der Vertrauenswürdigkeit kann nur dann abgesehen werden, wenn dies aufgrund der Besonderheiten der Verfahrensart und der konkreten Umstände des Tätigwerdens ausnahmsweise nicht erforderlich erscheint. Bei fehlender Qualifikation oder unzureichendem Nachweis der Vertrauenswürdigkeit ist von einer Bestellung Abstand zu nehmen.
+(3) Bei den in Abs. 1 genannten Personen genügt der Hinweis auf die aufrechte Zertifizierung (§ 1 SDG) oder die Bereitstellung durch die Justizbetreuungsagentur.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12013012","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -812,7 +814,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40214640","since":"2020-01-01","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 89c","id":"NOR40227472","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
@@ -833,7 +835,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 - 8. die Finanzprokuratur (§ 1 ProkG) und
 - 9. die Rechtsanwaltskammern
 zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
-(5a) Sachverständige sowie Dolmetscherinnen und Dolmetscher sind nach Maßgabe der technischen Möglichkeiten, insbesondere zum Zweck der Übermittlung von Gutachten oder Übersetzungen, zur Teilnahme am elektronischen Rechtsverkehr (§ 89a) verpflichtet. Diese Verpflichtung entfällt, wenn die Teilnahme am elektronischen Rechtsverkehr für die Sachverständige oder den Sachverständigen oder die Dolmetscherin oder den Dolmetscher im Einzelfall nicht zumutbar ist; dies ist insbesondere dann der Fall, wenn sie mit einem unverhältnismäßigen Aufwand für die Sachverständige oder den Sachverständigen oder die Dolmetscherin oder den Dolmetscher verbunden wäre, etwa im Hinblick auf die geringe Zahl an Bestellungen. Von der Nutzung des elektronischen Rechtsverkehrs kann abgesehen werden, wenn diese im Einzelfall, insbesondere im Hinblick auf den Gutachtensgegenstand oder die Verwertbarkeit des Gutachtens, untunlich ist.
+(5a) Sachverständige sowie Dolmetscherinnen und Dolmetscher sind nach Maßgabe der technischen Möglichkeiten, insbesondere zum Zweck der Übermittlung von Gutachten oder Übersetzungen, zur Teilnahme am elektronischen Rechtsverkehr (§ 89a) verpflichtet. Diese Verpflichtung entfällt, wenn die Teilnahme am elektronischen Rechtsverkehr für die Sachverständige oder den Sachverständigen oder die Dolmetscherin oder den Dolmetscher im Einzelfall nicht zumutbar ist; dies ist insbesondere dann der Fall, wenn sie mit einem unverhältnismäßigen Aufwand für die Sachverständige oder den Sachverständigen oder die Dolmetscherin oder den Dolmetscher verbunden wäre, etwa im Hinblick auf die geringe Zahl an Bestellungen. Von der Nutzung des elektronischen Rechtsverkehrs kann abgesehen werden, wenn diese im Einzelfall, insbesondere im Hinblick auf den Gutachtensgegenstand oder die Verwertbarkeit des Gutachtens, untunlich ist. Für im elektronischen Rechtsverkehr übermittelte Gutachten oder Übersetzungen entfällt das Erfordernis der Unterfertigung.
 (6) Ein Verstoß gegen Abs. 5 oder Abs. 5a ist wie ein Formmangel zu behandeln, der zu verbessern ist.
 (Anm.: Abs. 7 mit Ablauf des 30.9.2012 außer Kraft getreten)
 
