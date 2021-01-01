@@ -13,12 +13,12 @@ language_status: "official"
 # Forschungsförderungsgesellschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204750","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40225091","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Errichtung der Österreichischen Forschungsförderungsgesellschaft mbH**
-§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung, Innovation und Digitalisierung (FTEI+D) in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
-(2) Die Gesellschafterrechte sind von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen.
-(3) Das Stammkapital der Gesellschaft beträgt 35 000,-- Euro und ist vor Anmeldung der Gesellschaft je zur Hälfte von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort einzuzahlen. Das Stammkapital wird mit Eintragung der Übertragungen des Vermögens gemäß § 2 Abs. 1 bis 4 in das Firmenbuch der Gesellschaft von 35 000,-- Euro um 14 535 000,-- Euro auf 14 570 000,-- Euro erhöht. Die durch die Erhöhung des Stammkapitals neu geschaffene Stammeinlage im Nennbetrag von 14 535 000,-- Euro ist durch die Übertragung des Vermögens gemäß § 2 Abs. 1 bis 4 zur Gänze aufgebracht.
+§ 1. (1) Zur Umsetzung von Maßnahmen, die der Forschung, Technologieentwicklung, Innovation und Digitalisierung (FTEI+D) in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
+(2) Die Gesellschafterrechte sind von der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen.
+(3) Das Stammkapital der Gesellschaft beträgt 35 000,-- Euro und ist vor Anmeldung der Gesellschaft je zur Hälfte von der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort einzuzahlen. Das Stammkapital wird mit Eintragung der Übertragungen des Vermögens gemäß § 2 Abs. 1 bis 4 in das Firmenbuch der Gesellschaft von 35 000,-- Euro um 14 535 000,-- Euro auf 14 570 000,-- Euro erhöht. Die durch die Erhöhung des Stammkapitals neu geschaffene Stammeinlage im Nennbetrag von 14 535 000,-- Euro ist durch die Übertragung des Vermögens gemäß § 2 Abs. 1 bis 4 zur Gänze aufgebracht.
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
 (5) Die Gesellschaft ist unter Beifügung der Errichtungserklärung und der gemäß GmbH-Gesetz – GmbHG geforderten Angaben beim Handelsgericht Wien rückwirkend zum Stichtag ihres Entstehens zum Firmenbuch anzumelden.
 (6) Soweit dieses Gesetz keine oder keine abweichenden Bestimmungen enthält, ist auf die Gesellschaft das GmbH-Gesetz – GmbHG anzuwenden.
@@ -37,13 +37,13 @@ language_status: "official"
 (7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40204751","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40225092","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Aufgaben der Gesellschaft**
 § 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung, Innovation und Digitalisierung (FTEI+D) zum Nutzen Österreichs.
 (2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene, die der FTEI+D dienen, berechtigt. Dazu zählen insbesondere:
 - 1. Förderung von FTEI+D-Vorhaben natürlicher und juristischer Personen;
-- 2. Durchführung strategischer Fördermaßnahmen und -programme für FTEI+D;
+- 2. Durchführung und Abwicklung strategischer Fördermaßnahmen und -programme für FTEI+D;
 - 3. Förderung der Kooperation von Wissenschaft und Wirtschaft;
 - 4. Unterstützung der österreichischen Wirtschaft und Wissenschaft in allen Belangen der Teilnahme an europäischen und internationalen Forschungs- und Technologiekooperationen sowie der Digitalisierung;
 - 5. Vertretung der österreichischen Interessen gegenüber den relevanten europäischen und internationalen Institutionen im Auftrag des Bundes;
@@ -62,52 +62,52 @@ Dies gilt auch für Sonderzahlungen.
 (6) Bezugsberechtigte von Ruhe- und Versorgungsbezügen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsbezüge die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 6.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40204752","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40225093","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Förderungsmaßnahmen**
 § 4. (1) Die Förderungen werden nach den Grundsätzen der Transparenz, Unabhängigkeit und Fairness vergeben.
-(2) Für die Durchführung und Abwicklung von Förderungsmaßnahmen sind von den zuständigen Bundesministerinnen oder Bundesministern für ihren Wirkungsbereich im Einvernehmen mit mit der Bundesministerin oder dem Bundesminister für Finanzen Richtlinien zu erlassen, die auf die spezifischen Anforderungen von FTEI+D-Vorhaben Bedacht nehmen. Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, die förderbaren Kosten, persönliche und sachliche Voraussetzungen für das Erlangen der Förderung, Art und Ausmaß der Förderung, die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt), das Verfahren sowie den Gerichtsstand. Dabei sind die wettbewerbsrechtlichen Regeln der Europäischen Union zu beachten. Die Richtlinien sind in geeigneter Form, jedenfalls aber im Amtsblatt zur Wiener Zeitung kundzumachen. Aus besonderen, in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfangs solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
+(2) Für die Durchführung und Abwicklung von Förderungsmaßnahmen sind von den zuständigen Bundesministerinnen oder Bundesministern für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen Richtlinien zu erlassen, die auf die spezifischen Anforderungen von FTEI+D-Vorhaben Bedacht nehmen. Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, die förderbaren Kosten, persönliche und sachliche Voraussetzungen für das Erlangen der Förderung, Art und Ausmaß der Förderung, die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt), das Verfahren sowie den Gerichtsstand. Dabei sind die wettbewerbsrechtlichen Regeln der Europäischen Union zu beachten. Die Richtlinien sind von der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister im Internet zu veröffentlichen.
 (3) Die Gesellschaft übernimmt im Zuge der Gesamtrechtsnachfolge auch die zum Zeitpunkt der Vermögensübertragung (§ 2) bestehenden Richtlinien der übertragenden Einrichtungen. Die auf Grund bestehender Richtlinien der übertragenden Einrichtungen durchgeführten Maßnahmen sind zu übernehmen und fortzuführen.
 (4) Die Gesellschaft, deren Errichtungserklärung die Gewährung langfristiger Investitionskredite für Forschungszwecke an die gewerbliche Wirtschaft in Österreich als einen Hauptzweck der Gesellschaft vorzusehen hat, ist berechtigt, Darlehen gemäß § 5 Abs. 2 Z 2 des Bundesgesetzes über die Verwaltung der ERP-Counterpart-Mittel (ERP-Fonds-Gesetz), BGBl. Nr. 207/1962, zuletzt geändert durch BGBl. I Nr. 133/2003, zu erhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40053628","since":"2004-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40225094","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Finanzierung**
 § 5. Die Finanzierung der Gesellschaft erfolgt aus:
-- 1. Zuwendungen, die ihr der Bund zur Durchführung von operationellen Maßnahmen zur Erfüllung des Arbeitsprogramms nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel leistet;
-- 2. Zuwendungen, die ihr der Bund zur Deckung der administrativen Aufwendungen, die ihr in Erfüllung ihres Arbeitsprogramms entstehen, nach Maßgabe der im jeweiligen Bundesfinanzgesetz bereitgestellten Mittel leistet;
+- 1. Zuwendungen, die ihr der Bund aufgrund einer Finanzierungsvereinbarung gemäß §§ 5 ff des Forschungsfinanzierungsgesetzes (FoFinaG), BGBl. I Nr. 75/2020, zur Umsetzung der operationellen Maßnahmen, sowie zur Deckung der damit einhergehenden administrativen Aufwendungen leistet (operationellen und administrativen Kosten);
+- 2. Zuwendungen durch den Bund zur Deckung der administrativen Aufwendungen, die ihr in Erfüllung von Aufgaben außerhalb der Z 1 entstehen;
 - 3. Entgelten für die Erbringung von Leistungen an Dritte;
 - 4. Einnahmen aus Beauftragungsverträgen;
-- 5. sonstigen öffentlichen oder privaten Zuwendungen;
+- 5. sonstigen öffentlichen oder privaten Zuwendungen und
 - 6. sonstigen Einnahmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201968","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40225095","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Aufsichtsrat**
 § 6. (1) Die Gesellschaft hat einen Aufsichtsrat. Der Aufsichtsrat besteht aus zehn Mitgliedern. Bei Stimmengleichheit gibt, außer im Falle von einstimmig oder mit qualifizierter Mehrheit zu fassenden Beschlüssen, die Stimme des Aufsichtsratsvorsitzenden den Ausschlag.
-(2) Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie entsendet den Vorsitzenden sowie zwei weitere Mitglieder, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort den stellvertretenden Vorsitzenden sowie zwei weitere Mitglieder des Aufsichtsrates. Die Bundesministerinnen oder Bundesminister haben bei der Ausübung ihrer Entsendungsrechte darauf zu achten, dass jeweils zumindest eines der zu entsendenden Mitglieder über unternehmerische Erfahrung verfügt. Je ein Aufsichtsratsmitglied wird von der Vereinigung der Österreichischen Industrie, der Wirtschaftskammer Österreich, der Bundesarbeiterkammer, sowie dem Österreichischen Gewerkschaftsbund entsandt.
+(2) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie entsendet den Vorsitzenden sowie zwei weitere Mitglieder, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort den stellvertretenden Vorsitzenden sowie zwei weitere Mitglieder des Aufsichtsrates. Die Bundesministerinnen oder Bundesminister haben bei der Ausübung ihrer Entsendungsrechte darauf zu achten, dass jeweils zumindest eines der zu entsendenden Mitglieder über unternehmerische Erfahrung verfügt. Je ein Aufsichtsratsmitglied wird von der Vereinigung der Österreichischen Industrie, der Wirtschaftskammer Österreich, der Bundesarbeiterkammer, sowie dem Österreichischen Gewerkschaftsbund entsandt.
 (3) Der Vorsitzende des Aufsichtsrates hat über unternehmerische Erfahrung zu verfügen.
 (4) Der Vorsitzende und der Stellvertreter des Vorsitzenden des Rates für Forschung und Technologieentwicklung sowie der Vorsitzende des Aufsichtsrates des Fonds zur Förderung der wissenschaftlichen Forschung (Wissenschaftsfonds) sind den Sitzungen des Aufsichtsrates zur Beratung beizuziehen.
 (5) Auf die Entsendung der Mitglieder der betrieblichen Arbeitnehmervertretung sind die einschlägigen Bestimmungen des Bundesgesetzes betreffend die Arbeitsverfassung (Arbeitsverfassungsgesetz – ArbVG), BGBl. Nr. 22/1974, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40201969","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40225096","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Geschäftsführung**
-§ 7. (1) Die Gesellschaft hat zwei Geschäftsführer. Die Errichtungserklärung hat der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort das Recht vorzubehalten, je ein Mitglied der Geschäftsführung zu bestellen. Die Bestellung und die Abberufung bedarf der Zustimmung des Aufsichtsrates. § 30g Abs. 4 letzter Halbsatz GmbHG ist sinngemäß anzuwenden. Bei Vorliegen besonderer Dringlichkeit können die Geschäftsführer auch ohne die Zustimmung des Aufsichtsrats abberufen werden.
+§ 7. (1) Die Gesellschaft hat zwei Geschäftsführer. Die Errichtungserklärung hat der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort das Recht vorzubehalten, je ein Mitglied der Geschäftsführung zu bestellen. Die Bestellung und die Abberufung bedarf der Zustimmung des Aufsichtsrates. § 30g Abs. 4 letzter Halbsatz GmbHG ist sinngemäß anzuwenden. Bei Vorliegen besonderer Dringlichkeit können die Geschäftsführer auch ohne die Zustimmung des Aufsichtsrats abberufen werden.
 (2) Auf die Bestellung der Geschäftsführer findet das Bundesgesetz über Transparenz bei der Stellenbesetzung im staatsnahen Unternehmensbereich (Stellenbesetzungsgesetz), BGBl. I Nr. 26/1998, Anwendung.
-(3) Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort haben gemeinsam ehestmöglich die für die Bestellung der ersten Geschäftsführung der Gesellschaft erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung gemeinsam vorzunehmen und die Bestellungs- und Entsendungsakte zu setzen.
+(3) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort haben gemeinsam ehestmöglich die für die Bestellung der ersten Geschäftsführung der Gesellschaft erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung gemeinsam vorzunehmen und die Bestellungs- und Entsendungsakte zu setzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40201970","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40225097","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
-**Programme und Unternehmenskonzept**
-§ 8. (1) Die Gesellschaft hat unter Bedachtnahme auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere der Forschungsstrategien des Bundes, Mehrjahresprogramme für die Umsetzung der in § 3 genannten Aufgaben zu erstellen.
-(2) Die Mehrjahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren. Die Gesellschaft hat bis 30. September eines jeden Jahres ein Arbeitsprogramm samt Jahresbudget für das Folgejahr und Vorschaurechnungen vorzulegen. Für 2005 ist ein interimistisches Arbeitsprogramm bis spätestens 31. Oktober 2004 zur Genehmigung vorzulegen.
-(3) Die Programme werden von den Geschäftsführern erarbeitet und vom Aufsichtsrat beschlossen und sind der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Genehmigung vorzulegen. Diese Bundesministerinnen oder Bundesminister haben hinsichtlich der europäischen Rahmenprogramme für Forschung und Entwicklung das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
-(4) Das erste Mehrjahresprogramm ist bis spätestens 12 Monate nach In-Kraft-Treten dieses Gesetzes vorzulegen. Gleichzeitig mit dem ersten Mehrjahresprogramm hat die Gesellschaft ein vom Aufsichtsrat beschlossenes Unternehmenskonzept zur angestrebten Weiterentwicklung der Gesellschaft und ihrer Geschäftsbereiche der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Genehmigung vorzulegen.
+**Finanzierungsvereinbarungen und Planungsgrundlagen**
+§ 8. (1) Die Finanzierungsvereinbarungen gemäß §§ 5 ff FoFinaG und die jährlichen Umsetzungsplanungen gemäß § 5 Abs. 6 FoFinaG sind dem Aufsichtsrat zur Information vorzulegen.
+(2) Die Gesellschaft hat unter Bedachtnahme auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere der FTI-Strategie der Bundesregierung, ein Mehrjahresprogramm für die Umsetzung der in § 3 genannten Aufgaben zu erstellen. Das Mehrjahresprogramm hat insbesondere die Förderungsprogramme der Finanzierungsvereinbarungen darzustellen und gilt für den Zeitraum einer Finanzierungsperiode gemäß § 5 Abs. 4 FoFinaG.
+(3) Die Mehrjahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren. Die Gesellschaft hat darin auch die Umsetzungsplanungen der Finanzierungsvereinbarungen darzustellen. Die Gesellschaft hat bis zum 31. Oktober eines jeden Jahres ein Arbeitsprogramm samt Jahresbudget für das Folgejahr und eine Vorschaurechnung vorzulegen.
+(4) Die Mehrjahres- und Arbeitsprogramme werden vom Aufsichtsrat beschlossen und sind der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, sowie der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Genehmigung vorzulegen. Diese Bundesministerinnen oder Bundesminister haben hinsichtlich der europäischen Rahmenprogramme für Forschung und Entwicklung das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40202236","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -119,7 +119,7 @@ Dies gilt auch für Sonderzahlungen.
 (4) Die Mitarbeiter der Gesellschaft, die Mitglieder der Organe und Beiräte sowie die Sachverständigen sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für die Gesellschaft zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse der Gesellschaft oder eines Förderwerbers gelegen ist, zu Verschwiegenheit verpflichtet. Daten dürfen an Dritte nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder die betroffene Person in die Übermittlung eingewilligt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40201971","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40227885","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Geschäftsbereiche**
 § 10. (1) Der Geschäftsführung obliegt es, im Einvernehmen mit dem Aufsichtsrat Geschäftsbereiche (Bereiche) und Beiräte einzurichten. Die Erlassung der Geschäftsordnung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
@@ -128,14 +128,14 @@ Dies gilt auch für Sonderzahlungen.
 (4) Sämtliche Arbeitsstätten der Gesellschaft bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40201972","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40225099","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Haftungsbestimmungen**
-§ 11. (1) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, die Gesellschaft schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 3 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 4 und auf § 12 sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 3 zu regeln. Der Abschluss dieses Vertrages bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
+§ 11. (1) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, die Gesellschaft schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 3 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 4 und auf § 12 sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 3 zu regeln. Der Abschluss dieses Vertrages bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
 (2) Die Bundesministerin oder der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils aushaftenden Gesamtobligo in Höhe von 320 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf die Bundesministerin oder der Bundesminister für Finanzen eine Verpflichtung nur bis zu 6 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf die Bundesministerin oder der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte von der Gesellschaft besicherte Obligo des geförderten Unternehmens einen Betrag von 12 000 000,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
 (3) Die Gesellschaft hat für Haftungen gemäß Abs. 1 ein Konto für Haftungsrücklagen einzurichten und mit mindestens fünf Prozent des jeweiligen Haftungsobligos zu dotieren.
 (4) Der Bund kann von der Gesellschaft aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 3 die Summe der Gutschriften übersteigt.
-(5) Der vom Bund gem. § 11a Abs. 1 FTFG mit dem FFF abgeschlossene Vertrag geht im Rahmen der mit § 2 normierten Gesamtrechtsnachfolge auf die Gesellschaft über. Sollte dieser Vertrag modifiziert oder neu abgeschlossen werden, bedarf dies der Zustimmung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
+(5) Der vom Bund gem. § 11a Abs. 1 FTFG mit dem FFF abgeschlossene Vertrag geht im Rahmen der mit § 2 normierten Gesamtrechtsnachfolge auf die Gesellschaft über. Sollte dieser Vertrag modifiziert oder neu abgeschlossen werden, bedarf dies der Zustimmung der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40201973","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -151,7 +151,7 @@ Dies gilt auch für Sonderzahlungen.
 § 13. Auf Verpflichtungen zur Schadloshaltung, die die Bundesministerin oder der Bundesminister für Finanzen gemäß diesem Bundesgesetz übernimmt, ist § 66 Abs. 2 Bundeshaushaltsgesetz – BHG nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40106182","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40227888","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Abgaben und Gebührenbefreiung**
 § 14. (1) Die Verwendung des Vermögens der in § 2 Abs. 2 bis 4 genannten Körperschaften gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 des Bundesgesetzes betreffend allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes verwalteten Abgaben (Bundesabgabenordnung – BAO), BGBl. Nr. 194/1961.
@@ -182,15 +182,15 @@ Dies gilt auch für Sonderzahlungen.
 (5) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40201976","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40225102","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Vollziehung**
 § 18. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 3 sowie der §§ 11 bis 15 die Bundesministerin oder der Bundesminister für Finanzen,
 - 2. hinsichtlich des § 4 Abs. 1 die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen,
-- 3. hinsichtlich des § 6 Abs. 2 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort,
-- 4. hinsichtlich des § 14 Abs. 2 die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Technologie,
-- 5. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort gemeinsam, hinsichtlich des § 1 Abs. 2 zweiter Satz sowie des § 8 Abs. 3 zweiter Satz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
+- 3. hinsichtlich des § 6 Abs. 2 die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort,
+- 4. hinsichtlich des § 14 Abs. 2 die Bundesministerin oder der Bundesminister für Justiz,
+- 5. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort gemeinsam, hinsichtlich des § 1 Abs. 2 zweiter Satz sowie des § 8 Abs. 4 zweiter Satz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40201977","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
