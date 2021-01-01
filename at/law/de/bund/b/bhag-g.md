@@ -27,37 +27,36 @@ language_status: "official"
 (4) Die Buchhaltungsagentur ist nicht auf Gewinn ausgerichtet. Das Geschäftsjahr der Buchhaltungsagentur ist das Kalenderjahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40153565","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40227496","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **2. Abschnitt**
 **Aufgaben, Pflichten**
 **Aufgaben**
-§ 2. (1) Aufgabe der Buchhaltungsagentur ist die Führung der Buchhaltung des Bundes für die haushaltsführenden Stellen nach § 7 Abs. 1 Z 1, 2, 4 und 5 BHG 2013, in der Folge Organe des Bundes genannt, und für die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) unter Anwendung der Haushaltsvorschriften des Bundes, insbesondere des BHG 2013. Die Buchhaltungsagentur ist insoweit ausführendes Organ nach § 5 Abs. 1 BHG 2013.
-(2) Für die Aufgaben nach § 9 Abs. 3 und 5 BHG 2013 besteht Betriebspflicht. Der Bundesminister für Finanzen hat mit Zustimmung der Bundesregierung mit der Buchhaltungsagentur eine Rahmenvereinbarung abzuschließen, in der die Art und Weise der Erfüllung dieser Aufgaben näher bestimmt und Grundsätze für das dafür zu leistende Entgelt festgelegt werden.
-(3) Sonstige Aufgaben für die Organe des Bundes und die vom Bund verwalteten Rechtsträger (Abs. 1) darf die Buchhaltungsagentur auf Grund einer Vereinbarung übernehmen, wenn diese ihrer Art nach mit der Haushaltsverrechnung des Bundes in Zusammenhang stehen und hierdurch die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben nach Abs. 1 nicht beeinträchtigt wird.
-(4) Die Buchhaltungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Anstaltzweckes notwendig und nützlich erscheinen. Dazu zählen insbesondere die Berechtigung Tochtergesellschaften zu gründen, Gesellschaftsverhältnisse einzugehen und Beteiligungen zu erwerben, sofern der Gesellschaftszweck die Erbringung von Rechnungswesenleistungen für Gebietskörperschaften oder für Rechtsträger, die mittelbar oder unmittelbar im Ausmaß von mindestens 25% im Eigentum von Gebietskörperschaften stehen, ist. Die Buchhaltungsagentur darf jedoch keinesfalls die Stellung eines persönlich haftenden Gesellschafters übernehmen. Sie darf sich im Einvernehmen mit dem jeweiligen Auftraggeber zur Erfüllung der Aufgaben nach Abs. 3 dieser Gesellschaften als Subunternehmer bedienen. Die Aufgaben nach Abs. 1 und 2 sind jedenfalls von der Buchhaltungsagentur unmittelbar zu besorgen. Die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben nach Abs. 1 darf nicht beeinträchtigt werden.
+§ 2. (1) Der Buchhaltungsagentur obliegt die Besorgung der Buchhaltungsaufgaben des Bundes für haushaltsführende Stellen nach § 7 Abs. 1 Z 1, 2, 4 und 5 BHG 2013, in der Folge Organe des Bundes genannt, und für die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) unter Anwendung der Haushaltsvorschriften des Bundes, insbesondere des BHG 2013. Die Buchhaltungsagentur ist insoweit ausführendes Organ nach § 5 Abs. 1 BHG 2013.
+(2) Für die Aufgaben nach § 9 Abs. 3 und 5 BHG 2013 besteht Betriebspflicht (gesetzliche Leistungen). Der Bundesminister für Finanzen hat mit der Buchhaltungsagentur eine Rahmenvereinbarung abzuschließen, in der die Art und Weise der Erfüllung dieser Aufgaben näher bestimmt und Grundsätze für die Finanzierung durch den Bundesminister für Finanzen festgelegt werden. Die gesetzlichen Leistungen sind unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erfüllen.
+(3) Sonstige Aufgaben (vertragliche Leistungen) für die Organe des Bundes und die vom Bund verwalteten Rechtsträger (Abs. 1) darf die Buchhaltungsagentur auf Grund einer Vereinbarung übernehmen, wenn diese ihrer Art nach mit der Haushaltsverrechnung des Bundes in Zusammenhang stehen und hierdurch die zeit- und ordnungsgemäße Wahrnehmung der gesetzlichen Leistungen (Abs. 2) nicht beeinträchtigt wird. Die Buchhaltungsagentur ist für Angelegenheiten des Rechnungswesens oder damit zusammenhängenden Dienstleistungen zu beauftragen, wenn diese bei gleichem Leistungsinhalt und gleichen sonstigen vertraglichen Konditionen von einem Dritten nicht günstiger angeboten werden und dadurch die zeit- und ordnungsgemäße Wahrnehmung der gesetzlichen Leistungen nach Abs. 2 nicht beeinträchtigt wird.
+(3a) Für die gesetzlichen Leistungen gemäß Abs. 2 und für die vertraglichen Leistungen gemäß Abs. 3 sind getrennte Rechnungskreise einzurichten.
+(4) Die Buchhaltungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Anstaltzweckes notwendig und nützlich erscheinen. Dazu zählen insbesondere die Berechtigung Tochtergesellschaften zu gründen, Gesellschaftsverhältnisse einzugehen und Beteiligungen zu erwerben, sofern der Gesellschaftszweck die Erbringung von Rechnungswesenleistungen für Gebietskörperschaften oder für Rechtsträger, die mittelbar oder unmittelbar im Ausmaß von mindestens 25% im Eigentum von Gebietskörperschaften stehen, ist. Die Buchhaltungsagentur darf jedoch keinesfalls die Stellung eines persönlich haftenden Gesellschafters übernehmen. Sie darf sich im Einvernehmen mit dem jeweiligen Auftraggeber zur Erfüllung der Aufgaben nach Abs. 3 dieser Gesellschaften als Subunternehmer bedienen. Die Aufgaben nach Abs. 2 sind jedenfalls von der Buchhaltungsagentur unmittelbar zu besorgen. Die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben nach Abs. 2 darf nicht beeinträchtigt werden.
 (5) Die Tätigkeiten der Buchhaltungsagentur für den Bund und die Gebietskörperschaften auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen des Bilanzbuchhaltergesetzes, BGBl. I Nr. 161/2006, und des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999.
 (6) Die Buchhaltungsagentur und ihre Gesellschaften (Abs. 4) sind nach Maßgabe einer Bevollmächtigung ihrer Auftraggeber berechtigt, diese im Umfang des § 2 Abs. 1 Z 5 und 6 des Bilanzbuchhaltungsgesetzes (BibuG), BGBl. I Nr. 161/2006, zu vertreten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40153566","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40227497","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Grundsätze bei der Aufgabenerfüllung**
-§ 3. (1) Die Agentur hat alle Organe des Bundes und die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) gleich zu behandeln.
+§ 3. (1) Die Buchhaltungsagentur hat alle Organe des Bundes und die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) gleich zu behandeln.
 (2) Die Buchhaltungsagentur hat ein elektronisches Aktensystem, das den sicheren und zuverlässigen Austausch von elektronischen Akten mit Organen des Bundes gewährleistet, sowie ein elektronisches Haushaltsverrechnungssystem, das den sicheren und zuverlässigen Austausch von Buchhaltungsdaten gewährleistet, einzurichten.
 (3) Arbeitnehmer der Buchhaltungsagentur, die Leistungen für das Bundesministerium für Landesverteidigung erbringen oder berechtigt sind, auf dessen Daten zuzugreifen, können vor der Betrauung mit dieser Aufgabe einer Verlässlichkeitsprüfung unterzogen werden. Im Rahmen der Aufgabenerfüllung soll den besonderen Sicherheitsinteressen durch Vereinbarung zwischen dem Bundesminister für Landesverteidigung und dem Bundesminister für Finanzen Rechnung getragen werden, etwa über technische Rahmenbedingungen oder entsprechende Kontrollmechanismen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40051477","since":"2004-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40227498","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Entgeltlichkeit der Leistungen**
 § 4. (1) Die Buchhaltungsagentur erbringt ihre Leistungen gegen Entgelt.
-(2) Die Höhe der Entgelte ist aufgrund einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen.
-(3) Die Entgelte für Leistungen gemäß § 2 Abs. 2 werden von der Buchhaltungsagentur nach Anhörung des Beirates gemäß § 18 festgelegt und bedürfen der Genehmigung des Bundesministers für Finanzen.
-(4) Die Vereinbarung mit der Buchhaltungsagentur für Leistungen nach § 2 Abs. 3 hat für den Bund dasjenige Organ abzuschließen, das die Leistung bestellt. In der Vereinbarung sind insbesondere die zu übernehmenden Aufgaben, die Art und Weise ihrer Erfüllung und das zu entrichtende Entgelt festzulegen.
-(5) Die Entgelte für Leistungen der Buchhaltungsagentur sind von demjenigen Organ des Bundes zu entrichten, für das die Buchhaltungsagentur die Aufgabe erfüllt.
-(6) Der Bund finanziert entsprechend dem Bedarf Aufwendungen und Investitionen im Rahmen der Errichtung der Buchhaltungsagentur im Gesamtausmaß von bis zu € 2.560.000 (einmalige Startkosten) und eine Bareinlage zum Ausgleich von Personalkostenrückstellungen im Gesamtausmaß von bis zu € 12.120.000. Weiters leistet der Bund zur Darstellung eines Anstaltskapitals eine Bareinlage in Höhe von € 70.000.
-(7) Eine Finanzierung der Aufgaben gemäß § 2 Abs. 3 durch Mittel aus den Aufgaben gemäß § 2 Abs. 1 ist unzulässig.
+(2) Für die Erbringung von Leistungen gemäß § 2 Abs. 3 (vertragliche Leistungen) ist vom bestellenden Organ ein angemessenes Entgelt zu entrichten, das ausgehend von einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit festzulegen ist. Die interne Kostenrechnung und die Entgeltkalkulation sind dem Bundesminister für Finanzen zur Genehmigung vorzulegen.
+(3) Die Vereinbarung mit der Buchhaltungsagentur für Leistungen nach § 2 Abs. 3 (vertragliche Leistungen) hat für den Bund dasjenige Organ abzuschließen, das die Leistung bestellt. In der Vereinbarung sind insbesondere die zu übernehmenden Aufgaben, die Art und Weise ihrer Erfüllung und das zu entrichtende Entgelt festzulegen.
+(4) Der Bund finanziert entsprechend dem Bedarf Aufwendungen und Investitionen im Rahmen der Errichtung der Buchhaltungsagentur im Gesamtausmaß von bis zu € 2.560.000 (einmalige Startkosten) und eine Bareinlage zum Ausgleich von Personalkostenrückstellungen im Gesamtausmaß von bis zu € 12.120.000. Weiters leistet der Bund zur Darstellung eines Anstaltskapitals eine Bareinlage in Höhe von € 70.000.
+(5) Der Bundesminister für Finanzen hat die Aufwendungen der Buchhaltungsagentur unter Einrechnung quartalsweise zu leistender Vorschüsse in dem Ausmaß abzudecken, in dem diese sämtliche Erträge übersteigen, höchstens jedoch im Ausmaß des genehmigten Jahresbudgets des § 9 Abs. 1 Z 1.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40051478","since":"2004-05-01"} -->
@@ -83,15 +82,15 @@ language_status: "official"
 - 3. Beirat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40201424","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40227499","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Bestellung, Abberufung und Rücktritt der Geschäftsführung**
 § 7. (1) Die Buchhaltungsagentur hat einen oder zwei Geschäftsführer Die Bestellung von Prokuristen durch die Geschäftsführung ist zulässig und bedarf der Zustimmung durch den Aufsichtsrat.
-(2) Auf die Besetzung von Geschäftsführungspositionen findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, Anwendung. Die Bestellung zum Geschäftsführer erfolgt durch den Bundesminister für Finanzen auf die Dauer von bis zu fünf Jahren.
+(2) Auf die Besetzung von Geschäftsführungspositionen findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, Anwendung. Die Bestellung zum Geschäftsführer erfolgt durch den Bundesminister für Finanzen auf die Dauer von bis zu fünf Jahren. Ist nur ein Geschäftsführer bestellt und scheidet dieser vor Ende seiner Funktionsperiode aus, so hat der Bundesminister für Finanzen unverzüglich eine Person mit der Vertretung der Buchhaltungsagentur bis zur Bestellung eines neuen Geschäftsführers zu beauftragen; das Stellenbesetzungsgesetz findet hierbei keine Anwendung.
 (3) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen durch den Bundesminister für Finanzen aus wichtigen Gründen jederzeit widerrufen werden.
 (4) Geht ein Bediensteter des Bundes als Geschäftsführer ein befristetes Dienstverhältnis mit der Buchhaltungsagentur ein, so ist er für die Dauer seines Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Beurlaubung eines Bediensteten aus diesem Grund darf insgesamt zehn Jahre nicht überschreiten.
 (5) Ein Geschäftsführer kann unbeschadet der Entschädigungsansprüche der Buchhaltungsagentur aus bestehenden Verträgen seinen Rücktritt gegenüber dem Bundesminister für Finanzen erklären. Liegt ein wichtiger Grund hierfür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 30 Tagen wirksam. Vom Rücktritt ist der Vorsitzende des Aufsichtsrates zu verständigen.
-(6) Der Bundesminister für Finanzen kann ein Mitglied des Aufsichtsrates für den Zeitraum einer Vakanz der Funktion eines Geschäftsführers (Abs. 3 und 4) mit der Vertretung der Buchhaltungsagentur bis zur Bestellung eines neuen Geschäftsführers beauftragen. In dieser Zeit darf das betroffene Mitglied des Aufsichtsrates seine Tätigkeit als Aufsichtsratsmitglied nicht ausüben.
+(Anm.: Abs. 6 aufgehoben durch Art. 6 Z 5, BGBl. I Nr. 135/2020)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40201425","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
@@ -112,12 +111,16 @@ language_status: "official"
 (6) Ein ehemaliger Geschäftsführer ist der Buchhaltungsagentur gegenüber für die Dauer von fünf Jahren nach Beendigung seiner Funktion verpflichtet, im Rahmen des Zumutbaren Auskunft über seine Geschäftsführung sowie die Geschäfte und Vermögenswerte der Buchhaltungsagentur zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40201426","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40227500","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Budget**
-§ 9. (1) Die Geschäftsführung hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen vorzulegen.
-(2) Die Jahresbudgets sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Buchhaltungsagentur zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
-(3) Für das erste Geschäftsjahr hat der Bundesminister für Finanzen ein provisorisches Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Budgets gemäß § 8 Abs. 5.
+§ 9. (1) Die Geschäftsführung hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen zur Genehmigung vorzulegen. Dabei ist das Jahresbudget in getrennten Rechnungskreisen zu erstellen:
+- 1. in das Jahresbudget für die gesetzlichen Aufgaben gemäß § 2 Abs. 2 (gesetzliche Leistungen),
+- 2. in das Jahresbudget für die sonstigen Aufgaben gemäß § 2 Abs. 3 (vertragliche Leistungen).
+Dabei sind die Aufwendungen und Erträge innerhalb der einzelnen Rechnungskreise abzubilden.
+(2) Die Jahresbudgets sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit sowie der Transparenz und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Buchhaltungsagentur zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
+(3) Erstmalig mit der Erstellung des Jahresbudgets 2022 ist dem Bundesminister für Finanzen ein Effizienzsteigerungsprogramm samt mittelfristigem Konsolidierungsplan vorzulegen. Das Effizienzsteigerungsprogramm hat dabei insbesondere Rationalisierungs- und Einsparungsziele samt korrespondierenden Maßnahmen zu beinhalten.
+(4) In den folgenden Jahren ist das Effizienzsteigerungsprogramm samt Konsolidierungsplan, Rationalisierungs- und Einsparungszielen sowie korrespondierenden Maßnahmen jährlich, gleichzeitig mit dem Jahresbudget, vorzulegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40201427","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
@@ -127,11 +130,13 @@ language_status: "official"
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrates mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten, im Falle der Mündlichkeit ist ein schriftlicher Bericht dem Aufsichtsrat nachzureichen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40201428","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40227501","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Planungs- und Berichtssystem**
 § 11. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichtssystems zu sorgen, das die Erfüllung ihrer Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Durchführung eines Beteiligungs- und Finanzcontrollings gewährleistet.
 (2) Im Geschäftsführungskonzept gemäß § 8 Abs. 5, in den Jahresbudgets gemäß § 9 Abs. 1, in den gemäß § 10 Abs. 1 von der Geschäftsführung dem Aufsichtsrat zu erstattenden Berichten, im Planungs- und Berichtssystem gemäß § 11 sowie im Rechnungswesen der Buchhaltungsagentur sind jedenfalls die gesetzlichen Aufgaben gemäß § 2 Abs. 2 sowie die sonstigen Aufgaben gemäß § 2 Abs. 3 in getrennten Rechnungskreisen darzustellen.
+(3) Über die Umsetzung des Effizienzsteigerungsprogrammes ist dem Bundesminister für Finanzen halbjährlich, binnen eines Monats, zu berichten.
+(4) Aufzeichnungen über die interne Kostenrechnung für die Ausübung von gesetzlichen Leistungen gemäß § 2 Abs. 2 sind fortzuführen und dem Bundesminister für Finanzen halbjährlich binnen eines Monats vorzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40201429","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
@@ -151,29 +156,21 @@ language_status: "official"
 § 13. Unter sinngemäßer Anwendung der §§ 189 bis 243 UGB sind ein Jahresabschluss und ein Lagebericht der Buchhaltungsagentur zu erstellen, durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen und dem Aufsichtsrat zur Prüfung vorzulegen. Der vom Bundesminister für Finanzen festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 119 Abs. 3 Z 4 BHG 2013) und beim Firmenbuch einzureichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40201430","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40227502","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Aufsichtsrat**
 § 14. (1) Der Aufsichtsrat setzt sich wie folgt zusammen:
-- 1. drei Mitglieder werden vom Bundesminister für Finanzen bestellt,
-- 2. je ein Mitglied wird entsandt vom:
-  - a) Bundeskanzler,
-  - b) Bundesminister für Landesverteidigung,
-  - c) Bundesminister für Inneres,
-  - d) Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
-  - e) Bundesminister für Verkehr, Innovation und Technologie,
-  - f) Bundesminister für Justiz
-- 3. zusätzlich wird eine entsprechende Anzahl von Mitgliedern in sinngemäßer Anwendung von § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandt.
-- 4. Bei der erstmaligen Entsendung in den Aufsichtsrat und bis zu einer Entsendung durch den gem. § 21 (8) gewählten Betriebsrat können durch das zuständige Personalvertretungsorgan auch maximal 2 Mitglieder eines anderen Personalvertretungsorgans des Bundes in den Aufsichtsrat als Mitglieder gemäß Abs. 1 Z 3 entsendet werden.
-(2) Die Mitglieder des Aufsichtsrates gemäß Abs. 1 Z 1 und 2 werden für die Funktionsdauer des Aufsichtsrates von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Aufsichtsrates. Scheidet ein Mitglied vorzeitig aus, ist der Aufsichtsrat durch Neubestellungen oder Neuentsendung zu ergänzen. Nach Ablauf der Funktionsperiode hat der Aufsichtsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Aufsichtsrat zusammentritt. Eine Wiederbestellung oder Wiederentsendung zum Mitglied des Aufsichtsrates ist zulässig.
-(3) Die in Abs. 1 Z 1 und 2 angeführten Aufsichtsratsmitglieder sind vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abzuberufen, wenn
-- 1. das Mitglied dies beantragt;
-- 2. das Mitglied sich der Vernachlässigung seiner Pflichten schuldig macht;
-- 3. das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
+- 1. Sechs Mitglieder werden vom Bundesminister für Finanzen bestellt, wobei der Bundesministerin für Justiz und dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport jeweils ein Nominierungsrecht für ein Mitglied zukommt.
+- 2. Zusätzlich wird eine entsprechende Anzahl von Mitgliedern in sinngemäßer Anwendung von § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandt.
+(2) Die Mitglieder des Aufsichtsrates gemäß Abs. 1 Z 1 werden für die Funktionsdauer des Aufsichtsrates von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Aufsichtsrates. Scheidet ein Mitglied vorzeitig aus, ist der Aufsichtsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Aufsichtsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Aufsichtsrat zusammentritt. Eine Wiederbestellung zum Mitglied des Aufsichtsrates ist zulässig.
+(3) Die in Abs. 1 Z 1 angeführten Aufsichtsratsmitglieder sind vor Ablauf der Funktionsperiode vom bestellenden Organ von ihrer Funktion abzuberufen, wenn das Mitglied
+- 1. dies beantragt,
+- 2. sich der Vernachlässigung seiner Pflichten schuldig macht oder
+- 3. wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
 (4) Der Vorsitzende des Aufsichtsrates und dessen Stellvertreter werden aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1 vom Bundesminister für Finanzen bestellt.
-(5) Außer im Fall der Beauftragung eines Mitglieds des Aufsichtsrates gemäß § 7 Abs. 6 mit der Geschäftsführung können die Aufsichtsratsmitglieder nicht zugleich leitende Angestellte der Buchhaltungsagentur sein.
-(6) Die Geschäftsführung hat jede Neubestellung und Abberufung von Mitgliedern des Aufsichtsrates unverzüglich zur Eintragung in das Firmenbuch anzumelden.
-(7) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen. Die gemäß § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandten Mitglieder haben Anspruch darauf, dass in jedem Ausschuss des Aufsichtsrates mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Buchhaltungsagentur und der Geschäftsführung betreffen.
+(5) Aufsichtsratsmitglieder können nicht zugleich Mitglieder der Geschäftsführung oder leitende Angestellte der Buchhaltungsagentur sein.
+(6) Die Geschäftsführung hat jede Änderung im Aufsichtsrat unverzüglich zur Eintragung in das Firmenbuch anzumelden.
+(7) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen. Die gemäß § 110 des Arbeitsverfassungsgesetzes vom Betriebsrat entsandten Mitglieder haben Anspruch darauf, dass in jedem Ausschuss des Aufsichtsrates mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Buchhaltungsagentur und der Geschäftsführung betreffen.
 (8) Der Aufsichtsrat gibt sich eine Geschäftsordnung, die der Genehmigung des Bundesministers für Finanzen bedarf.
 (9) Die Mitglieder des Aufsichtsrates haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundesminister für Finanzen festzulegen ist.
 (10) Die im § 8 Abs. 2 für die Geschäftsführung getroffenen Anordnungen finden auch auf den Aufsichtsrat Anwendung. Sind die Mitglieder des Aufsichtsrates zugleich mit der Geschäftsführung zum Ersatz eines Schadens verpflichtet, so haften sie mit dieser zur ungeteilten Hand.
@@ -191,16 +188,16 @@ language_status: "official"
 (7) Über die Verhandlungen und Beschlüsse des Aufsichtsrates ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40051489","since":"2004-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR40227503","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Beschlüsse des Aufsichtsrates**
-§ 16. (1) Der Aufsichtsrat ist beschlussfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der Mitglieder gemäß § 14 Abs. 1 Z 1 und 2, unter ihnen der Vorsitzende oder sein Stellvertreter, anwesend ist.
+§ 16. (1) Der Aufsichtsrat ist beschlussfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der Mitglieder gemäß § 14 Abs. 1 Z 1, unter ihnen der Vorsitzende oder sein Stellvertreter, anwesend ist.
 (2) Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (3) In dringenden Fällen kann schriftlich, telegraphisch, mittels Telefax oder auf geeignetem elektronischen Wege abgestimmt werden, ohne dass der Aufsichtsrat zu einer Sitzung zusammentritt (Rundlaufverfahren), wenn kein Mitglied des Aufsichtsrates innerhalb der vom Vorsitzenden festzulegenden Frist von mindestens drei Arbeitstagen nach Versendung der Unterlagen gegen dieses Verfahren widerspricht.
 (4) Im Rundlaufverfahren kommt ein Beschluss zustande, wenn alle Aufsichtsratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter ihre Stimme abgegeben haben. Die Vertretung durch andere Aufsichtsratsmitglieder ist im Rundlaufverfahren nicht zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40201432","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40227504","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Aufgaben und Befugnisse des Aufsichtsrates**
 § 17. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Die Mitglieder des Aufsichtsrates sind der Buchhaltungsagentur gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Weisungs- und Aufsichtsbefugnisse des Bundesministers für Finanzen bleiben unberührt.
@@ -209,7 +206,7 @@ language_status: "official"
 (4) Der Aufsichtsrat hat den Bundesminister für Finanzen unverzüglich und schriftlich zu informieren, wenn das Wohl der Buchhaltungsagentur es erfordert.
 (5) Dem Aufsichtsrat obliegen insbesondere folgende Aufgaben:
 - 1. Prüfung des von der Geschäftsführung erstellten Geschäftsführungskonzeptes und Jahresbudgets sowie Empfehlung bezüglich deren Genehmigung an den Bundesminister für Finanzen;
-- 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 2 und Empfehlung bezüglich deren Festsetzung durch den Bundesminister für Finanzen;
+- 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 3 (vertragliche Leistungen) und Empfehlung bezüglich deren Festsetzung durch den Bundesminister für Finanzen;
 - 3. Erstattung von Vorschlägen an den Bundesminister für Finanzen zur Bestellung des Abschlussprüfers des Jahresabschlusses;
 - 4. Prüfung des Jahresabschlusses und des Lageberichtes der Buchhaltungsagentur und Berichterstattung darüber an den Bundesminister für Finanzen;
 - 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Entlastung der Geschäftsführung;
@@ -225,21 +222,22 @@ language_status: "official"
 - 15. Vertretung der Buchhaltungsagentur beim Abschluss von Rechtsgeschäften mit der Geschäftsführung;
 - 16. Vertretung der Buchhaltungsagentur in Rechtsstreitigkeiten mit der Geschäftsführung.
 (6) Im Bericht des Aufsichtsrates gemäß Abs. 5 Z 4 an den Bundesminister für Finanzen ist mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Buchhaltungsagentur während des Geschäftsjahres geprüft hat, und ob diese Prüfungen oder die Abschlussprüfung zu wesentlichen Beanstandungen Anlass gegeben haben.
-(7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 und 2 sind gegenüber dem Bundesminister für Finanzen und gegenüber den sie entsendenden Organen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
+(7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 sind gegenüber dem Bundesminister für Finanzen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40201433","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40227505","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Beirat**
-§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 6 Abs. 1 BHG 2013). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind die Mitglieder des Aufsichtsrates und die Geschäftsführung zu laden Der Beirat muss mindestens vierteljährlich eine Sitzung abhalten.
+§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 6 Abs. 1 BHG 2013). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind die Mitglieder des Aufsichtsrates und die Geschäftsführung zu laden Der Beirat muss mindestens halbjährlich eine Sitzung abhalten.
 (2) Der Beirat hat insbesondere die Aufgaben:
 - 1. Unterstützung eines regelmäßigen wechselseitigen Informationsflusses zwischen der Buchhaltungsagentur und den Nutzern;
 - 2. Erstattung von Empfehlungen in Bezug auf die Aufgaben der Buchhaltungsagentur;
-- 3. Erörterung fachlicher Themen und Problemstellungen im Hinblick auf die Aufgaben der Buchhaltungsagentur.
+- 3. Erörterung fachlicher Themen und Problemstellungen im Hinblick auf die Aufgaben der Buchhaltungsagentur;
+- 4. Erörterung über Art und Umfang der vertraglichen Leistungen gemäß § 2 Abs. 3 sowie deren Entgelte.
 (3) Empfehlungen gemäß Abs. 2 Z 2 können an die Geschäftsführung oder den Bundesminister für Finanzen gerichtet werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40201434","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40227506","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **5. Abschnitt**
 **Aufsichtsrecht des Bundes**
@@ -251,7 +249,7 @@ language_status: "official"
 - 3. die Genehmigung der Geschäftsordnung des Aufsichtsrates;
 - 4. die Bestellung des Abschlussprüfers des Jahresabschlusses;
 - 5. Beschlussfassung betreffend die Verwendung des Bilanzgewinnes oder verlustes;
-- 6. die Genehmigung des Geschäftsführungskonzeptes und des Jahresbudgets.
+- 6. die Genehmigung des Geschäftsführungskonzeptes, des Effizienzsteigerungsprogrammes, des Jahresbudgets (§ 9 Abs. 1 Z 1 und 2) sowie der internen Kostenrechnung und der Entgeltkalkulation gemäß § 2 Abs. 3 (vertragliche Leistungen).
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40201435","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
@@ -270,18 +268,17 @@ language_status: "official"
 (9) Bis zum 30. Juni 2006 können weitere Beamte dem Amt der Buchhaltungagentur zur Dienstleistung zugewiesen werden. Für diese werden die für Beamte geltenden Bestimmungen des 6. Abschnittes dieses Bundesgesetzes ab dem Tag ihrer Dienstzuweisung wirksam.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40051494","since":"2004-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR40227507","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Vertragsbedienstete**
 § 21. (1) Vertragsbedienstete, die am Tag vor den Zeitpunkten, die § 101 Abs. 10 BHG, BGBl. I Nr. 37/2004 festlegt, einer Buchhaltung des Bundes im Sinne des § 6 Abs. 1 BHG, BGBl. Nr. 213/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, mit Ausnahme der gemäß § 6 Abs. 1 iVm § 5 Abs. 2 Z 2 BHG eingerichteten Buchhaltungen, zur Dienstleistung zugewiesen sind, werden ab dem nachfolgenden Tag Arbeitnehmer der Buchhaltungsagentur. Die Buchhaltungsagentur setzt die Rechte und Pflichten des Bundes gegenüber den vertraglichen Bediensteten fort. Für diese gelten die Bestimmungen des Dienst- und Besoldungsrechts, insbesondere des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, weiter; der Abschluss sondervertraglicher Regelungen nach § 36 des Vertragsbedienstetengesetzes 1948 ist nicht mehr zulässig. Die §§ 32 Abs. 2 Z 4, 66 Abs. 5, 67 des Vertragsbedienstetengesetzes 1948 sind nicht anzuwenden.
 (2) Die Arbeitnehmer gemäß Abs. 1 haben, wenn sie innerhalb von 18 Monaten nach dem Wirksamwerden des für die neu eintretenden Bediensteten geltenden Kollektivvertrages oder einer auf diesen gestützten Betriebs- oder Einzelvereinbarung ihre Bereitschaft zum Ausscheiden aus dem Dienstverhältnis nach den auf sie gemäß Abs. 1 weiter anzuwendenden Rechtsvorschriften erklären, Anspruch auf gleichzeitige Aufnahme in ein Arbeitsverhältnis zur Buchhaltungsagentur nach den für Neueintretende geltenden Rechtsgrundlagen. Ein Anspruch auf Abfertigung besteht im Zusammenhang mit diesem Ausscheiden nicht. Die im vorangegangenen Dienstverhältnis verbrachte Dienstzeit ist in diesem Fall für alle zeitabhängigen Ansprüche anzurechnen.
-(3) Die Arbeitnehmer gemäß Abs. 1 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet und die Bestimmungen des § 80 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des Gehaltsgesetzes 1956 finden weiterhin sinngemäß Anwendung. Bei Rückstellung oder Entzug steht die Dienst- oder Naturalwohnung wieder jenem Ressort zur Verfügung aus dessen Vollzugsbereich der Arbeitnehmer der Agentur zugewiesen wurde. Die Rechte des Dienstgebers im Sinne des § 80 des Beamten-Dienstrechtsgesetzes 1979 nimmt der Bundesminister für Finanzen wahr.
+(3) Die Arbeitnehmer gemäß Abs. 1 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet und die Bestimmungen des § 80 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und der §§ 24a bis 24c des Gehaltsgesetzes 1956 finden weiterhin sinngemäß Anwendung. Bei Rückstellung oder Entzug steht die Dienst- oder Naturalwohnung wieder jenem Ressort zur Verfügung aus dessen Vollzugsbereich der Arbeitnehmer der Buchhaltungsagentur zugewiesen wurde. Die Rechte des Dienstgebers im Sinne des § 80 des Beamten-Dienstrechtsgesetzes 1979 nimmt der Bundesminister für Finanzen wahr.
 (4) Wechseln die Arbeitnehmer gemäß Abs. 1 von diesem Dienstverhältnis zur Buchhaltungsagentur unmittelbar in ein Dienstverhältnis zum Bund, so sind sie so zu behandeln, als ob dieses Dienstverhältnis zur Buchhaltungsagentur ein solches zum Bund gewesen wäre.
 (5) Anwartschaften auf Abfertigungen und Jubiläumszuwendungen von Arbeitnehmern gemäß Abs. 1 werden von der Buchhaltungsagentur übernommen.
 (6) Für die Befriedigung der bezugsrechtlichen Ansprüche der Bediensteten gemäß Abs. 1 hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich am Tag vor dem Eintritt der Buchhaltungsagentur in den Dienstvertrag aus der für die genannten Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit und der vorgesehenen regelmäßigen Vorrückungen und der allgemeinen Gehaltserhöhungen des Bundes ergibt.
 (7) Den Arbeitnehmern gemäß Abs. 1 bleiben alle im Rahmen der das Dienstrecht der Vertragsbediensteten regelnden Rechtsvorschriften zustehenden Rechte gewahrt.
-(8) Bis zur Konstituierung des zu wählenden Betriebsrates fungiert der Dienststellenausschuss beim Bundesministerium für Finanzen ab dem In-Kraft-Treten dieses Bundesgesetzes als Vertretung der Arbeitnehmer der Buchhaltungsagentur. Er hat für die Ausschreibung von Betriebsratswahlen so zeitgerecht Sorge zu tragen, dass der neugewählte Betriebsrat spätestens 6 Monate nach dem letzten sich aus § 101 Abs. 10 BHG, BGBl. I Nr. 37/2004, ergebenden Termin seine Tätigkeit aufnehmen kann.
-(9) Für weitere Vertragsbedienstete des Bundes, die bis 30. Juni 2006 in ein Beschäftigungsverhältnis zur Buchhaltungsagentur wechseln, werden die für Vertragsbedienstete geltenden Bestimmungen des 6. Abschnittes dieses Bundesgesetzes ab dem Tag ihrer Aufnahme in ein Beschäftigungsverhältnis zur Buchhaltungsagentur wirksam.
+(8) Für weitere Vertragsbedienstete des Bundes, die bis 30. Juni 2006 in ein Beschäftigungsverhältnis zur Buchhaltungsagentur wechseln, werden die für Vertragsbedienstete geltenden Bestimmungen des 6. Abschnittes dieses Bundesgesetzes ab dem Tag ihrer Aufnahme in ein Beschäftigungsverhältnis zur Buchhaltungsagentur wirksam.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40051495","since":"2004-05-01"} -->
@@ -362,11 +359,10 @@ Die Änderung der § 1 Abs. 3 Z 2, § 7 Abs. 1 erster und zweiter Satz, § 7 Abs
 (5) § 2 Abs. 1 bis 4, § 3 Abs. 1, § 4 samt Überschrift § 7 Abs. 2, § 9 samt Überschrift, § 11 Abs. 3 und 4, § 14 samt Überschrift, § 16 Abs. 1, § 17 Abs. 5 Z 2 und Abs. 7, § 18 Abs. 1 und Abs. 2 Z 3 und 4, § 19 Abs. 3 Z 6, § 21 Abs. 3 und 8 sowie § 32 Z 2, 3 und 4 in der Fassung des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, treten mit 1. Jänner 2021 in Kraft; gleichzeitig tritt § 7 Abs. 6 außer Kraft. § 9 Abs. 3 und 4 sowie § 11 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40051505","since":"2004-05-01"} -->
+<!-- {"label":"§ 32","id":"NOR40227509","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Vollziehung**
 § 32. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 3 Abs. 3 erster Satz der Bundesminister für Landesverteidigung; hinsichtlich des Abs. 3 zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Landesverteidigung;
-- 2. hinsichtlich des § 4 Abs. 4 und 5 und des § 18 Abs. 1 der jeweils zuständige Bundesminister;
-- 3. hinsichtlich des § 14 Abs. 1 Z 2 der Bundeskanzler, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung und der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
-- 4. im Übrigen der Bundesminister für Finanzen.
+- 2. hinsichtlich des § 4 Abs. 3 und des § 18 Abs. 1 der jeweils zuständige Bundesminister;
+- 3. im Übrigen der Bundesminister für Finanzen.
