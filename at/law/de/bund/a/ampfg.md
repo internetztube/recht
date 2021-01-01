@@ -64,7 +64,7 @@ language_status: "official"
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40209538","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2018"} -->
+<!-- {"label":"§ 2a","id":"NOR40227682","since":"2021-01-01"} -->
 
 **Arbeitslosenversicherungsbeitrag bei geringem Einkommen**
 § 2a. (1) Abweichend von § 2 beträgt der vom Arbeitnehmer zu tragende Anteil des Arbeitslosenversicherungsbeitrages bei einer monatlichen Beitragsgrundlage
@@ -76,6 +76,7 @@ language_status: "official"
 (4) Ergibt sich auf Grund von Nachverrechnungen ein höherer Beitragssatz, ist der Differenzbetrag bei der nächsten Beitragsüberweisung abzuführen.
 (5) Abs. 1 und 2 gelten für selbständig Erwerbstätige und sonstige gemäß § 3 AlVG Versicherte mit der Maßgabe, dass bei einer innerhalb der jeweiligen Betragsgrenzen liegenden Beitragsgrundlage an Stelle des vom Arbeitnehmer zu tragenden Anteils die Hälfte des Arbeitslosenversicherungsbeitrages entsprechend vermindert wird.
 (6) Abs. 1 Z 3 ist auf Lehrverhältnisse (Lehrlinge) auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat, nicht anzuwenden.
+(7) Während der Dauer der Kurzarbeit ist der vom Arbeitnehmer zu tragende Anteil auf Grund des der verkürzten Arbeitszeit entsprechenden Entgeltes – einschließlich Kurzarbeitsunterstützung – zu entrichten. Der Anteil richtet sich bei entsprechend geringem Einkommen nach Abs. 1 Z 1 bis 3; bei darüber liegendem Einkommen beträgt er die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40128676","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
@@ -239,10 +240,11 @@ language_status: "official"
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40222259","since":"2020-03-21","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40228758","since":"2021-01-01","amended_by":"BGBl. I Nr. 4/2021"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
-§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Die Bundesministerin für Familie, Arbeit und Jugend wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1000 Millionen Euro für das Jahr 2020 mit Verordnung den Erfordernissen aus der Bewältigung der durch die Bedrohung durch Covid-19 resultierenden Gegebenheiten entsprechend anzupassen.
+§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Die Bundesministerin für Arbeit, Familie und Jugend wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro für das Jahr 2020 und für das Jahr 2021 mit Verordnung an die Erfordernisse zur Bewältigung der Folgen der COVID19-Krise entsprechend anzupassen.
+(1a) Die Bundesministerin für Arbeit, Familie und Jugend hat dem Ausschuss für Arbeit und Soziales des Nationalrats monatlich einen Bericht vorzulegen, in dem sämtliche nach Abs. 1 ergriffenen Maßnahmen detailliert dargestellt sind. Der Bericht hat dabei insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
 (2) Die Obergrenze für die Bedeckung von Beihilfen und Maßnahmen aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand beträgt für Personen, die das 50. Lebensjahr vollendet haben und länger als 90 Tage beim Arbeitsmarktservice vorgemerkt sind oder zwar kürzer als 90 Tage vorgemerkt sind, aber deren Beschäftigungschancen wegen gesundheitlicher Einschränkungen oder langer Abwesenheit vom Arbeitsmarkt (WiedereinsteigerInnen, arbeitsmarktferne Personen) erschwert sind, jährlich bis zu 165 Mio. € und für Personen, die beim Arbeitsmarktservice vorgemerkt sind und deren Arbeitslosigkeit im Geschäftsfall 365 Tage überschreitet, jährlich bis zu 105 Mio. €. Von den Mitteln für diese Personengruppen sind im Bundesdurchschnitt 60 vH für arbeitsplatznahe Qualifizierungen (Programm AQUA, Implacementstiftungen), Eingliederungsbeihilfen und Kombilohn zu verwenden.
 (3) Ausgaben zur Eingliederung von arbeitsfähigen Asylberechtigten und subsidiär Schutzberechtigten sowie von Personen, die mit hoher Wahrscheinlichkeit den Status des/der Asylberechtigten oder subsidiär Schutzberechtigten erhalten werden, in den Arbeitsmarkt im Rahmen eines Integrationsjahres nach dem IJG (§ 1 Abs. 2 Z 17) sind im Jahr 2018 bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
 (4) Ausgaben für Beihilfen und Maßnahmen im Rahmen der Beschäftigungsaktion 20.000 zur Schaffung und Förderung von Arbeitsplätzen in Gemeinden, über gemeinnützige Trägervereine und Unternehmen für über 50-jährige Langzeitbeschäftigungslose sind ab Juli 2017 bis 30. Juni 2019 bis zu einer Obergrenze von 185 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
