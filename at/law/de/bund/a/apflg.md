@@ -77,12 +77,12 @@ language_status: "official"
 - 5. aus berücksichtigungswürdigen Gründen keine dem § 4 entsprechende Ausbildung absolvieren können.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40185557","since":"2016-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40228885","since":"2021-01-01","amended_by":"BGBl. I Nr. 164/2020"} -->
 
 **Zuständigkeit**
 § 8. (1) Das SMS hat die erforderlichen institutionellen Maßnahmen zur Umsetzung der Ausbildungspflicht zu setzen sowie die Bürogeschäfte für die Steuerungsgruppe und den Beirat zu führen.
 (2) Das SMS kann sich bei der (nicht hoheitlichen) Aufgabenerfüllung Dritter (Dienstleister) bedienen.
-(3) Das SMS hat auf seiner Homepage im Internet eine Liste jener Bildungs- und Ausbildungsmaßnahmen gemäß § 11 Abs. 6 Z 2 kundzumachen, deren Absolvierung oder erfolgreicher Abschluss die bestehende Ausbildungspflicht erfüllen.
+(3) Das SMS hat auf seiner Homepage im Internet die gemäß § 11 Abs. 6 Z 2 kundgemachte Liste jener Berufs- und Ausbildungsmaßnahmen zur Verfügung zu stellen, deren Absolvierung oder erfolgreicher Abschluss die bestehende Ausbildungspflicht erfüllt.
 (4) Auf Antrag der Erziehungsberechtigten hat das SMS mit Bescheid festzustellen, ob eine Maßnahme oder eine Beschäftigung im Einzelfall die Ausbildungspflicht gemäß § 4 Abs. 2 erfüllt. Dabei ist insbesondere darauf Bedacht zu nehmen, ob die Maßnahme oder Beschäftigung die arbeitsmarktbezogenen Chancen der Jugendlichen verbessern kann.
 (5) Das SMS hat Hinweisen auf Verletzungen der Ausbildungspflicht nachzugehen, eine eingehende Überprüfung zu veranlassen und wenn diese ergibt, dass eine den Erziehungsberechtigten vorwerfbare Verletzung der Ausbildungspflicht vorliegt, eine Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
 
@@ -121,7 +121,7 @@ language_status: "official"
 (5) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe sowie des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Die (stellvertretende) Mitgliedschaft begründet keine gesonderten Entgeltansprüche.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40185560","since":"2016-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40228886","since":"2021-01-01","amended_by":"BGBl. I Nr. 164/2020"} -->
 
 **Organisation und Aufgaben von Steuerungsgruppe und Beirat**
 § 11. (1) Den Vorsitz in der Steuerungsgruppe führt der Vertreter (die Vertreterin) des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz.
@@ -131,7 +131,7 @@ language_status: "official"
 (5) Die Steuerungsgruppe kann zur Erfüllung ihrer Aufgaben fachlich geeignete Personen anhören oder beiziehen.
 (6) Die Steuerungsgruppe hat folgende Aufgaben:
 - 1. Erstellung und Beschluss einer Geschäftsordnung.
-- 2. Vorschlag einer Liste von Bildungs- und Ausbildungsmaßnahmen (Arten von Ausbildungen), deren Absolvierung die Ausbildungspflicht erfüllt. Die Liste ist zumindest halbjährlich auf erforderliche Änderungen zu überprüfen und bei Änderungen dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zur Genehmigung vorzulegen.
+- 2. Vorschlag einer Liste von Bildungs- und Ausbildungsmaßnahmen (Arten von Ausbildungen), deren Absolvierung die Ausbildungspflicht erfüllt. Die Liste ist zumindest halbjährlich auf erforderliche Änderungen zu überprüfen und bei Bedarf zu ändern. Die Liste ist von der Bundesministerin für Arbeit, Familie und Jugend zu genehmigen und kundzumachen.
 - 3. Berichterstattung an den Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Umsetzung der Ausbildungspflicht, die Tätigkeit der Koordinierungsstellen, vorhandene Problemlagen und Folgewirkungen der Ausbildungspflicht. Der Bericht ist zumindest einmal jährlich vorzulegen.
 - 4. Laufende Beobachtung der Umsetzung und Wirkung sowie darauf basierend Abstimmung und gegebenenfalls Entwicklung von Programmen, Projekten und Maßnahmen innerhalb der einzelnen Ressorts sowie ressortübergreifend im Sinne akkordierten Vorgehens zur Verfolgung der Zielsetzungen gemäß § 2.
 (7) Das SMS hat der Steuerungsgruppe auf deren Verlangen vorhandene Informationen und Unterlagen, die zur Erfüllung ihrer Aufgaben erforderlich sind, zur Verfügung zu stellen.
@@ -146,7 +146,7 @@ language_status: "official"
 (3) Die Koordinierungsstellen haben insbesondere mit den Erziehungsberechtigten, Trägern der Kinder- und Jugendhilfe, Jugendeinrichtungen, Schulen, Erwachsenenbildungseinrichtungen, Lehrlingsstellen, Lehr- und Ausbildungsbetrieben und sonstigen Trägern von Ausbildungsmaßnahmen sowie dem AMS und dem SMS zusammenzuarbeiten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40210609","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40228887","since":"2021-01-01","amended_by":"BGBl. I Nr. 164/2020"} -->
 
 **Meldeverpflichtungen**
 § 13. (1) Die Erziehungsberechtigten haben die Koordinierungsstelle zu verständigen, wenn Jugendliche (§ 3) nicht innerhalb von vier Monaten nach Beendigung oder vorzeitiger Beendigung eines Schulbesuches oder einer beruflichen Ausbildung eine Bildungs- oder Ausbildungsmaßnahme begonnen haben. Die Verständigung hat umgehend, spätestens binnen zwei Wochen nach Ablauf des Viermonatszeitraums, zu erfolgen.
@@ -157,9 +157,9 @@ language_status: "official"
 - 4. die Anschrift am Heimatort und, sofern zusätzlich vorhanden, des der Bildungseinrichtung nächst gelegenen Wohnsitzes sofern dieser in Österreich liegt (Zustelladresse) entsprechend den Angaben der Erziehungsberechtigten oder der Jugendlichen,
 - 5. das Beginndatum der jeweiligen Ausbildung unter Angabe deren Bezeichnung sowie der Schulformenkennzahl und
 - 6. das Beendigungsdatum und die Beendigungsform der jeweiligen Ausbildung unter Angabe der Bezeichnung der beendeten Ausbildung sowie der Schulformenkennzahl.
-Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Träger von Ausbildungsmaßnahmen übermitteln die Daten unter Verwendung der Sozialversicherungsnummer. Die Bundesanstalt Statistik Österreich hat nach Eingang der Daten die Sozialversicherungsnummer durch das bereichspezifische Personenkennzeichen „Amtliche Statistik“ (bPK-AS) und das verschlüsselte bereichspezifische Personenkennzeichen „Zur Person“ (vbPK-ZP) zu ersetzen. Die Bundesanstalt Statistik Österreich hat zu diesem Zweck die Sozialversicherungsnummer an den Dachverband zu übermitteln. Dieser hat zu den betreffenden Sozialversicherungsnummern die verschlüsselten bPK-AS (vbPK-AS) und vbPK-ZP innerhalb von zwei Wochen rückzuübermitteln. Die Bundesanstalt Statistik Österreich hat in der Folge die erhaltenen bPK mit den Daten der entsprechenden Personen zu verknüpfen und die Sozialversicherungsnummern unverzüglich zu löschen. Das AMS, der Dachverband sowie das SMS übermitteln die Daten mit dem vbPK-AS sowie dem vbPK-ZP.
+Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Träger von Ausbildungsmaßnahmen haben die Daten unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (vbPKAS) und des verschlüsselten bereichsspezifischen Personenkennzeichens „Zur Person“ (vbPKZP) oder der Sozialversicherungsnummer, wenn die bereichsspezifischen Personenkennzeichen nicht vorliegen, zu übermitteln. Die Bundesanstalt Statistik Österreich hat nach Eingang der Daten die Sozialversicherungsnummer durch das bereichspezifische Personenkennzeichen „Amtliche Statistik“ (bPK-AS) und das verschlüsselte bereichspezifische Personenkennzeichen „Zur Person“ (vbPK-ZP) zu ersetzen. Die Bundesanstalt Statistik Österreich hat zu diesem Zweck die Sozialversicherungsnummer an den Dachverband zu übermitteln. Dieser hat zu den betreffenden Sozialversicherungsnummern die verschlüsselten bPK-AS (vbPK-AS) und vbPK-ZP innerhalb von zwei Wochen rückzuübermitteln. Die Bundesanstalt Statistik Österreich hat in der Folge die erhaltenen bPK mit den Daten der entsprechenden Personen zu verknüpfen und die Sozialversicherungsnummern unverzüglich zu löschen. Das AMS, der Dachverband sowie das SMS übermitteln die Daten mit dem vbPK-AS sowie dem vbPK-ZP.
 (3) Die gemäß Abs. 2 verpflichteten Institutionen sind zur Verarbeitung der im Abs. 2 genannten personenbezogenen Daten sowie im Fall der zur Übermittlung verpflichteten Institutionen zur Verarbeitung des Namens der Jugendlichen und deren Erziehungsberechtigten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ermächtigt.
-(4) Die Übermittlung der Daten gemäß Abs. 2 hat jeweils zu den Stichtagen Anfang Februar, April, Juni und Oktober jedes Kalenderjahres (längstens binnen sieben Werktagen) zu erfolgen. Die Übermittlung der Daten der Schulen gemäß Abs. 2 hat ausschließlich in einem von der Bundesanstalt Statistik Österreich vorgegebenen Datenformat mittels dem von der Bundesanstalt Statistik Österreich bereitgestellten Webservice oder der bereitgestellten Portalapplikation zu erfolgen. Jede Datenlieferung der Schulen hat unter Verwendung der Schulkennzahl alle für den jeweiligen Stichtag relevanten Zu- und Abgänge zu enthalten. Die zur Einhaltung der Meldepflicht durch die Schulen erforderlichen Vorkehrungen hat der jeweilige Schulerhalter zu treffen.
+(4) Die Übermittlung der Daten gemäß Abs. 2 hat jeweils zu den Stichtagen 1. März, 10. Juni und 10. November jedes Kalenderjahres (längstens binnen sieben Werktagen) zu erfolgen. Liegen zwischen den Stichtagen keine Zu- oder Abgänge vor, so hat eine Leermeldung zu erfolgen. Die Übermittlung der Daten der Schulen gemäß Abs. 2 hat ausschließlich in einem von der Bundesanstalt Statistik Österreich vorgegebenen Datenformat mittels dem von der Bundesanstalt Statistik Österreich bereitgestellten Webservice oder der bereitgestellten Portalapplikation zu erfolgen. Jede Datenlieferung der Schulen hat unter Verwendung der Schulkennzahl alle für den jeweiligen Stichtag relevanten Zu- und Abgänge zu enthalten. Die zur Einhaltung der Meldepflicht durch die Schulen erforderlichen Vorkehrungen hat der jeweilige Schulerhalter zu treffen.
 (5) Für jene indirekt personenbezogenen Daten, für die binnen vier Monaten nach einem Abgang weder ein Zugang in einer Schule, einer Lehrstelle oder einer Ausbildungsmaßnahme eines nicht vom AMS oder SMS beauftragten Trägers noch eine Betreuung des AMS oder des SMS gemeldet wurde, hat die Bundesanstalt Statistik Österreich das vbPK-ZP verknüpft mit den Daten gemäß Abs. 2 dem SMS zu übermitteln. Das SMS erhält über das vbPK-ZP aus dem Zentralen Melderegister innerhalb von zwei Wochen den Personenbezug und informiert die nach dem Wohnsitz zuständige Koordinierungsstelle zur weiteren Kontaktaufnahme.
 (6) Das AMS und das SMS dürfen die gemäß Abs. 2 erfassten Daten unter Verwendung des Namens von Jugendlichen, die aus deren Betreuung ausscheiden, und deren Erziehungsberechtigten zusätzlich auch direkt einer Koordinierungsstelle übermitteln, damit rascher ein Verfahren nach § 14 eingeleitet werden kann.
 (7) Die Bundesanstalt Statistik Österreich handelt in der Durchführung des § 13 als gesetzlicher Auftragsverarbeiter für das SMS. Sie darf dem SMS jedoch Daten ausschließlich unter den Voraussetzungen des Abs. 5 übermitteln. Die Bundesanstalt Statistik Österreich erbringt ihre Leistungen nach dieser Bestimmung gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000, BGBl I Nr. 163/1999.
@@ -252,7 +252,7 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (4) Betreffend die Meldeverpflichtungen von Schulen gemäß § 13 Abs. 2 ist, soweit es sich um land- und forstwirtschaftliche Bundesschulen handelt, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit der Vollziehung betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40210610","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40228888","since":"2021-01-01","amended_by":"BGBl. I Nr. 164/2020"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt, mit Ausnahme der §§ 4, 13 und 17, mit 1. August 2016 in Kraft und gilt in Bezug auf Jugendliche, die frühestens mit Ende des Schuljahres 2016/2017 ihre allgemeine Schulpflicht erfüllt haben. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
@@ -261,3 +261,4 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (4) § 17 tritt auf Grund der Tatsache, dass erst ab diesem Zeitpunkt ein ausreichendes Unterstützungsangebot für das Verfahren bei Nichterfüllung der Ausbildungspflicht (§ 14) bereit gestellt werden kann, mit 1. Juli 2018 in Kraft und gilt für Sachverhalte, die sich nach dem 30. Juni 2018 ereignet haben.
 (5) § 13 Abs. 7 und § 15 Abs. 1 bis 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (6) § 5 Abs. 2 und § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(7) § 8 Abs. 3, § 11 Abs. 6 Z 2 sowie § 13 Abs. 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2020 treten mit 1. Jänner 2021 in Kraft.
