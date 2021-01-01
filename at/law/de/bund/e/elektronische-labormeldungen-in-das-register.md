@@ -13,12 +13,12 @@ language_status: "official"
 # Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40224773","since":"2020-07-18","amended_by":"BGBl. II Nr. 323/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40229391","since":"2021-01-01","amended_by":"BGBl. II Nr. 626/2020"} -->
 
 § 1. (1) Labors im Sinne dieser Verordnung sind Einrichtungen, die Erreger anzeigepflichtiger Krankheiten beim Menschen direkt oder indirekt diagnostizieren.
 (2) Labors sind verpflichtet, ihrer Meldeverpflichtung nach § 3 Abs. 1 Z 1a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in der jeweils geltenden Fassung, elektronisch in das Register anzeigepflichtiger Krankheiten nachzukommen.
 (3) Die Meldung umfasst folgende Datenarten:
-- 1. Daten zur Identifikation von Erkrankten, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Sozialversicherungsnummer),
+- 1. Daten zur Identifikation von Erkrankten, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Wohnsitz, soweit vorhanden Telefonnummer und E-Mail-Adresse sowie Sozialversicherungsnummer),
 - 2. Art des Erregers,
 - 3. untersuchtes Material,
 - 4. Details zur Untersuchungsmethode,
@@ -47,7 +47,7 @@ language_status: "official"
 (5) Die Weitergabe des Zertifikats ist unzulässig. Der Verlust des Zertifikats ist unverzüglich dem Bundesministerium für Gesundheit bekannt zu geben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40229392","since":"2020-12-31","amended_by":"BGBl. II Nr. 626/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40229393","since":"2021-01-01","amended_by":"BGBl. II Nr. 626/2020"} -->
 
 § 4. (1) Die Verpflichtung zur elektronischen Meldung tritt mit 1. Jänner 2014 in Kraft.
 (2) Labors, die ihre Tätigkeit nach dem 1. Jänner 2014 aufnehmen, haben sicherzustellen, dass sie mit Aufnahme ihrer Tätigkeit der Verpflichtung zur elektronischen Meldung entsprechen können.
