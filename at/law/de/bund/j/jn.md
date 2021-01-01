@@ -439,7 +439,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40165311","since":"2015-01-01","amended_by":"BGBl. I Nr. 78/2014"} -->
+<!-- {"label":"§ 49","id":"NOR40229287","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Zweiter Theil.**
 **Von der Gerichtsbarkeit in Streitsachen.**
@@ -457,7 +457,7 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 - 3. Streitigkeiten über die Bestimmung oder Berichtungen von Grenzen unbeweglicher Güter, sowie Streitigkeiten über die Dienstbarkeit der Wohnung und über Ausgedinge;
 - 4. Streitigkeiten wegen Besitzstörung, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten thatsächlichen Besitzstandes gerichtet ist;
 - 5. alle Streitigkeiten aus Bestandverträgen über die im § 560 ZPO bezeichneten Sachen und mit ihnen in Bestand genommene bewegliche Sachen sowie aus genossenschaftlichen Nutzungsverträgen (§ 1 Abs. 1 Mietrechtsgesetz) und aus dem im § 1103 ABGB bezeichneten Vertrag über solche Sachen einschließlich der Streitigkeiten über die Eingehung, das Bestehen und die Auflösung solcher Verträge, die Nachwirkungen hieraus und wegen Zurückhaltung der vom Mieter oder Pächter eingebrachten oder der sonstigen dem Verpächter zur Sicherstellung des Pachtzinses haftenden Fahrnisse, schließlich Streitigkeiten zwischen wem immer über verbotene Ablösen (§ 27 Mietrechtsgesetz);
-(Anm.: Z 6 aufgehoben durch § 99 Z 2 lit. a, BGBl. Nr. 104/1985)
+- 6. Streitigkeiten nach § 549 ZPO;
 - 7. Streitigkeiten zwischen Reedern, Schiffern, Flößern, Fuhrleuten oder Wirten und ihren Auftraggebern, Reisenden und Gästen über die aus diesen Verhältnissen entspringenden Verpflichtungen;
 - 8. Streitigkeiten wegen Viehmängel.
 (3) Die im Abs. 2 Z 1 bis 2d begründete Zuständigkeit besteht auch in Fällen, in denen der Rechtsstreit vom Rechtsnachfolger einer Partei oder von einer Person geführt wird, die kraft Gesetzes anstelle der ursprünglichen Person hiezu befugt ist.
@@ -548,6 +548,11 @@ Bei Streitigkeiten, welche nur die Sicherstellung einer Forderung oder ein Pfand
 
 **§. 59.**
 Bei Klagen auf Vornahme von Arbeiten oder anderen persönlichen Leistungen, auf Duldung oder Unterlassung, auf Abgabe von Willenserklärungen ist die vom Kläger angegebene Höhe seines Interesses als Wert des Streitgegenstandes anzusehen.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40229288","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+
+§ 59a. Bei Klagen auf Unterlassung nach § 549 ZPO gilt der Betrag von 5 000 Euro als Streitwert.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40106051","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->

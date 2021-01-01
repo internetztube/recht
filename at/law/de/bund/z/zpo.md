@@ -3694,20 +3694,21 @@ zutrifft;
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40106071","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 502","id":"NOR40229294","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
 **Zulässigkeit.**
 § 502. (1) Gegen das Urteil des Berufungsgerichts ist die Revision nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert insgesamt 5 000 Euro nicht übersteigt.
-(3) Weiters ist die Revision außer im Fall des § 508 Abs. 3 jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 5 000 Euro, nicht aber insgesamt 30 000 Euro übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
-(4) In den im § 49 Abs. 2 Z 1 und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision außer im Fall des § 508 Abs. 3 jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 30 000 Euro nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
+(3) Weiters ist die Revision – außer im Fall des § 508 Abs. 3 – jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 5 000 Euro, nicht aber insgesamt 30 000 Euro übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
+(4) In den im § 49 Abs. 2 Z 1 und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision – außer im Fall des § 508 Abs. 3 – jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 30 000 Euro nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
 (5) Die Abs. 2 und 3 gelten nicht
 - 1. für die im § 49 Abs. 2 Z 2a und 2b JN bezeichneten familienrechtlichen Streitigkeiten;
 - 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
 - 3. für Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen Anspruch gegen eine Partei klagsweise geltend macht.
-- 4. für Streitigkeiten in Arbeits- und Sozialrechtssachen.
+- 4. für Streitigkeiten in Arbeits- und Sozialrechtssachen;
+- 5. für Streitigkeiten nach § 549.
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR12020646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4139,10 +4140,21 @@ Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder 
 (4) Bei Vorliegen der Voraussetzungen nach Art. 7 Abs. 3 der Verordnung hat das Gericht von Amts wegen ein Versäumungsurteil nach § 396 zu fällen. Ein Widerspruch nach § 397a ist zulässig.
 (5) Das für das Europäische Bagatellverfahren zuständige Gericht erster Instanz ist auch für die Überprüfung nach Art. 18 der Verordnung zuständig; hiefür gelten die §§ 149 und 153 entsprechend. Erklärt das Gericht das Urteil nach Art. 18 der Verordnung für nichtig, so tritt der Rechtsstreit in die Lage zurück, in der er sich vor dem zur Nichtigerklärung führenden Verfahrensschritt befunden hat.
 
-## § 555
-<!-- {"label":"§ 555","id":"NOR40119961","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+## § 549
+<!-- {"label":"§ 549","id":"NOR40229297","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Zweiter Abschnitt**
+**Mandatsverfahren**
+**Verfahren wegen erheblicher Verletzung von Persönlichkeitsrechten in einem elektronischen Kommunikationsnetz**
+§ 549. (1) In Rechtstreitigkeiten über Klagen, in denen ausschließlich Ansprüche auf Unterlassung wegen einer erheblichen, eine natürliche Person in ihrer Menschenwürde beeinträchtigenden Verletzung von Persönlichkeitsrechten in einem elektronischen Kommunikationsnetz geltend gemacht werden, hat das Gericht auf Antrag der klagenden Partei ohne vorhergehende mündliche Verhandlung und ohne Vernehmung der beklagten Partei einen Unterlassungsauftrag zu erlassen, wenn sich der behauptete Anspruch aus den Angaben in der Klage schlüssig ableiten lässt. Der Klage ist ein Nachweis aus dem elektronischen Kommunikationsnetz anzuschließen, der die rechtsverletzenden Inhalte darstellt oder ersichtlich macht.
+(2) Der Unterlassungsauftrag hat den Ausspruch auf Unterlassung der geltend gemachten Verletzung und die Aufschrift „Unterlassungsauftrag“ zu enthalten sowie auszusprechen, dass die beklagte Partei, wenn sie den geltend gemachten Anspruch bestreitet, gegen den Auftrag binnen vierzehn Tagen Einwendungen zu erheben hat. Es ist darüber zu belehren, dass der Unterlassungsauftrag nur durch die Erhebung von Einwendungen bekämpft werden kann und dass im Fall der Erhebung von Einwendungen das ordentliche Verfahren über die Klage stattfinden wird.
+(3) Der Unterlassungsauftrag ist der beklagten Partei mit der Klage zuzustellen. Gegen den Unterlassungsauftrag können binnen einer Notfrist von vierzehn Tagen ab Zustellung nur Einwendungen erhoben werden. Es genügt, wenn aus dem Schriftstück die Absicht, Einwendungen zu erheben, hervorgeht. Die im Unterlassungsauftrag enthaltene Kostenentscheidung kann mit Rekurs angefochten werden. Die §§ 556 Abs. 5, 557 Abs. 2 bis 6 und 558 gelten sinngemäß.
+(4) Das Gericht kann dem Unterlassungsauftrag auf Antrag der klagenden Partei vorläufige Vollstreckbarkeit zuerkennen, wenn die Fortwirkung der behaupteten rechtsverletzenden Handlung für die klagende Partei unzumutbar oder mit erheblichen Nachteilen verbunden oder mit tragenden Grundwertungen der österreichischen Rechtsordnung nicht vereinbar ist. Die vorläufige Vollstreckbarkeit tritt ein, sobald der Beschluss über ihre Zuerkennung zugestellt wurde und wirkt bis zur rechtskräftigen Beendigung des Verfahrens. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
+(5) Die Bundesministerin für Justiz wird ermächtigt, für die Klage und den Antrag auf Erlassung eines Unterlassungsauftrags ein Formblatt aufzulegen und im Internet auf der Website der Justiz abrufbar zu halten.
+
+## § 555
+<!-- {"label":"§ 555","id":"NOR40229295","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+
 **Verfahren in Wechselstreitigkeiten**
 § 555. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage außer dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann die klagende Partei begehren, dass der beklagten Partei aufgetragen werde, binnen der Notfrist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld samt den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
 (2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann der Zahlungsauftrag nur erlassen werden, wenn außer den in Abs. 1 bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.

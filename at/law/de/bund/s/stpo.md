@@ -287,14 +287,14 @@ aufzuheben.
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40194066","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40229374","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
 - 1. des Vergehens der Nötigung (§ 105 StGB),
 - 2. des Vergehens der gefährlichen Drohung (§ 107 StGB),
 - 3. des Vergehens der beharrlichen Verfolgung (§ 107a StGB),
-- 3a. des Vergehens der fortgesetzten Belästigung im Wege einer Telekommunikation oder eines Computersystems (§ 107c StGB),
+- 3a. des Vergehens der fortdauernden Belästigung im Wege einer Telekommunikation oder eines Computersystems (§ 107c StGB),
 - 3b. des Vergehens der Geschenkannahme durch Machthaber (§ 153a StGB),
 - 3c. des Vergehens des Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB),
 - 4. des Vergehens der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB),
@@ -314,7 +314,7 @@ aufzuheben.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40194068","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40229398","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -322,7 +322,8 @@ aufzuheben.
 - 2. das Verfahren zur Entscheidung über Anträge auf Beschlagnahme, Verwertung sichergestellter oder beschlagnahmter Vermögenswerte und auf Verhängung und Fortsetzung der Untersuchungshaft sowie über Anträge auf Bewilligung anderer Zwangsmittel (§ 105),
 - 3. die Entscheidung über Einsprüche wegen behaupteter Verletzung eines subjektiven Rechts durch die Staatsanwaltschaft oder die Kriminalpolizei (§§ 106 und 107),
 - 4. die Entscheidung über Anträge auf Einstellung des Ermittlungsverfahrens (§ 108),
-- 5. die Überprüfung der Höchstdauer des Ermittlungsverfahrens (§ 108a).
+- 5. die Überprüfung der Höchstdauer des Ermittlungsverfahrens (§ 108a),
+- 6. das Verfahren zur Entscheidung über Anträge auf Anordnungen zur Ausforschung des Beschuldigten (§ 71 Abs. 1 zweiter Satz).
 (2) Dem Landesgericht als Geschworenengericht obliegt das Hauptverfahren wegen
 - 1. Straftaten, die mit lebenslanger oder einer Freiheitsstrafe bedroht sind, deren Untergrenze mehr als fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt,
 - 2. des Verbrechens der Überlieferung an eine ausländische Macht (§ 103 StGB),
@@ -548,12 +549,12 @@ aufzuheben.
 (2) Soweit die Bestimmungen dieses Gesetzes auf den Beschuldigten verweisen und im Einzelnen nichts anderes bestimmt wird, sind sie auch auf Verdächtige, Angeklagte und auf Personen anzuwenden, gegen die ein Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB geführt wird.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40189434","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 49","id":"NOR40229376","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **2. Abschnitt**
 **Der Beschuldigte**
 **Rechte des Beschuldigten**
-§ 49. Der Beschuldigte hat insbesondere das Recht,
+§ 49. (1) Der Beschuldigte hat insbesondere das Recht,
 - 1. vom Gegenstand des gegen ihn bestehenden Verdachts sowie über seine wesentlichen Rechte im Verfahren informiert zu werden (§ 50),
 - 2. einen Verteidiger zu wählen (§ 58) und einen Verfahrenshilfeverteidiger zu erhalten (§§ 61 und 62),
 - 3. Akteneinsicht zu nehmen (§§ 51 bis 53),
@@ -566,6 +567,7 @@ aufzuheben.
 - 10. an der Hauptverhandlung, an einer kontradiktorischen Vernehmung von Zeugen und Mitbeschuldigten (§ 165 Abs. 2) und an einer Tatrekonstruktion (§ 150) teilzunehmen,
 - 11. Rechtsmittel und Rechtsbehelfe zu erheben,
 - 12. Übersetzungshilfe zu erhalten (§ 56).
+(2) Der Beschuldigte hat das Recht, dass Opfern, Privatbeteiligten oder Privatanklägern Akteneinsicht (§ 68) nur insoweit gewährt wird, als dies zur Wahrung ihrer Interessen erforderlich ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40181022","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
@@ -737,7 +739,7 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 4. „Subsidiarankläger“ jeder Privatbeteiligte, der eine von der Staatsanwaltschaft zurückgezogene Anklage aufrecht hält.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40208399","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+<!-- {"label":"§ 66","id":"NOR40229377","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **2. Abschnitt**
 **Opfer und Privatbeteiligte**
@@ -753,9 +755,9 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 6. an einer kontradiktorischen Vernehmung von Zeugen und Beschuldigten (§ 165) und an einer Tatrekonstruktion (§ 150 Abs. 1) teilzunehmen,
 - 7. während der Hauptverhandlung anwesend zu sein und Angeklagte, Zeugen und Sachverständige zu befragen sowie zu ihren Ansprüchen gehört zu werden,
 - 8. die Fortführung eines durch die Staatsanwaltschaft eingestellten Verfahrens zu verlangen (§ 195 Abs. 1).
-(2) Opfern im Sinne des § 65 Z 1 lit. a oder b sowie Opfern (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) ist auf ihr Verlangen psychosoziale und juristische Prozessbegleitung zu gewähren, soweit dies zur Wahrung der prozessualen Rechte der Opfer unter größtmöglicher Bedachtnahme auf ihre persönliche Betroffenheit erforderlich ist. Opfern, die in ihrer sexuellen Integrität verletzt worden sein könnten und das vierzehnte Lebensjahr noch nicht vollendet haben, ist jedenfalls psychosoziale Prozessbegleitung zu gewähren. Psychosoziale Prozessbegleitung umfasst die Vorbereitung der Betroffenen auf das Verfahren und die mit ihm verbundenen emotionalen Belastungen sowie die Begleitung zu Vernehmungen im Ermittlungs- und Hauptverfahren, juristische Prozessbegleitung die rechtliche Beratung und Vertretung durch einen Rechtsanwalt. Die Bundesministerin für Justiz ist ermächtigt, bewährte geeignete Einrichtungen vertraglich zu beauftragen, Opfern im Sinne des § 65 Z 1 lit. a oder b sowie Opfern (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) nach Prüfung der gesetzlichen Voraussetzungen Prozessbegleitung zu gewähren.
+(Anm.: Abs. 2 aufgehoben durch Art. 10 Z 5, BGBl. I Nr. 148/2020)
 (3) Übersetzungshilfe ist in sinngemäßer Anwendung der Bestimmungen des § 56 zu gewähren. Als wesentliche Aktenstücke, die auf Verlangen des Opfers zu übersetzen sind, gelten die schriftliche Bestätigung der Anzeige (§ 80 Abs. 1), die Verständigung von der Einstellung des Ermittlungsverfahrens und deren Begründung (§ 194 Abs. 2) sowie eine Ausfertigung des Urteils und der Strafverfügung (§ 491); bei der Prüfung der Erforderlichkeit tritt an Stelle der Erforderlichkeit zur Wahrung der Verteidigungsrechte jene zur Wahrung der Rechte und Interessen des Opfers (§ 10).
-(4) Der Bundesminister für Justiz ist ermächtigt, nähere Bestimmungen über die Voraussetzungen der Beauftragung einer Einrichtung nach Abs. 2 und im Einvernehmen mit der Bundesministerin für Bildung und Frauen sowie der Bundesministerin für Familien und Jugend über Qualitätsstandards der Prozessbegleitung, insbesondere über die Aus- und Weiterbildung von Prozessbegleitern, im Verordnungsweg zu erlassen.
+(Anm.: Abs. 4 aufgehoben durch Art. 10 Z 5, BGBl. I Nr. 148/2020)
 
 ## § 66a
 <!-- {"label":"§ 66a","id":"NOR40217874","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
@@ -776,8 +778,22 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 (3) Ist ein gesetzlicher Vertreter des minderjährigen Opfers der Straftat verdächtig oder überwiesen, besteht sonst die Gefahr eines Widerstreitens der Interessen des minderjährigen Opfers und seines gesetzlichen Vertreters oder kann dem minderjährigen Opfer im Strafverfahren kein gesetzlicher Vertreter beistehen, so ist beim Pflegschaftsgericht die Bestellung eines Kurators anzuregen.
 (4) Einem Opfer, dem auf Antrag Rechte nach Abs. 2 nicht gewährt werden, sind die Gründe dafür mitzuteilen.
 
+## § 66b
+<!-- {"label":"§ 66b","id":"NOR40229390","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+
+**Prozessbegleitung**
+§ 66b. (1) Auf ihr Verlangen ist
+- a) Opfern im Sinne des § 65 Z 1 lit. a oder b,
+- b) Opfern (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB),
+- c) Opfern (§ 65 Z 1) von beharrlicher Verfolgung (§ 107a StGB), fortdauernder Belästigung im Wege einer Telekommunikation oder eines Computersystems (§ 107c StGB) und Verhetzung (§ 283 StGB),
+- d) Opfern (§ 65 Z 1) von übler Nachrede (§ 111 StGB), Vorwurf einer schon abgetanen gerichtlich strafbaren Handlung (§ 113 StGB), Beleidigung (§ 115 StGB) und Verleumdung (§ 297 StGB), wenn auf Grund bestimmter Anhaltspunkte angenommen werden kann, dass eine solche Tat im Wege einer Telekommunikation oder unter Verwendung eines Computersystems begangen wurde, und
+- e) Minderjährigen, die Zeugen von Gewalt im sozialen Nahraum (Gewalt in der Familie, Gewalt an Kindern) waren,
+psychosoziale und juristische Prozessbegleitung zu gewähren, soweit dies zur Wahrung ihrer prozessualen Rechte unter größtmöglicher Bedachtnahme auf ihre persönliche Betroffenheit erforderlich ist. Opfern, die in ihrer sexuellen Integrität verletzt worden sein könnten und das vierzehnte Lebensjahr noch nicht vollendet haben, ist jedenfalls psychosoziale Prozessbegleitung zu gewähren.
+(2) Psychosoziale Prozessbegleitung umfasst die Vorbereitung der Betroffenen auf das Verfahren und die mit ihm verbundenen emotionalen Belastungen sowie die Begleitung zu Vernehmungen im Ermittlungs- und Hauptverfahren, juristische Prozessbegleitung die rechtliche Beratung und Vertretung durch einen Rechtsanwalt.
+(3) Die Bundesministerin für Justiz ist ermächtigt, bewährte geeignete Einrichtungen vertraglich zu beauftragen, den in Abs. 1 genannten Personen nach Prüfung der gesetzlichen Voraussetzungen Prozessbegleitung zu gewähren sowie durch Verordnung nähere Bestimmungen über die Voraussetzungen der Beauftragung solcher Einrichtungen und im Einvernehmen mit der Bundesministerin für Frauen und Integration im Bundeskanzleramt sowie der Bundesministerin für Arbeit, Familien und Jugend über Qualitätsstandards der Prozessbegleitung, insbesondere über die Aus- und Weiterbildung von Prozessbegleitern, zu erlassen.
+
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40202484","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 67","id":"NOR40229378","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Privatbeteiligung**
 § 67. (1) Opfer haben das Recht, den Ersatz des durch die Straftat erlittenen Schadens oder eine Entschädigung für die Beeinträchtigung ihrer strafrechtlich geschützten Rechtsgüter zu begehren. Das Ausmaß des Schadens oder der Beeinträchtigung ist von Amts wegen festzustellen, soweit dies auf Grund der Ergebnisse des Strafverfahrens oder weiterer einfacher Erhebungen möglich ist. Wird für die Beurteilung einer Körperverletzung oder Gesundheitsschädigung ein Sachverständiger bestellt, so ist ihm auch die Feststellung der Schmerzperioden aufzutragen.
@@ -794,7 +810,7 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 3. Beschwerde gegen die gerichtliche Einstellung des Verfahrens nach § 87 zu erheben,
 - 4. zur Hauptverhandlung geladen zu werden und Gelegenheit zu erhalten, nach dem Schlussantrag der Staatsanwaltschaft ihre Ansprüche auszuführen und zu begründen.
 - 5. Berufung wegen ihrer privatrechtlichen Ansprüche nach § 366 zu erheben.
-(7) Privatbeteiligten ist – soweit ihnen nicht juristische Prozessbegleitung zu gewähren ist (§ 66 Abs. 2) – Verfahrenshilfe durch unentgeltliche Beigebung eines Rechtsanwalts zu bewilligen, soweit die Vertretung durch einen Rechtsanwalt im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Durchsetzung ihrer Ansprüche zur Vermeidung eines nachfolgenden Zivilverfahrens erforderlich ist, und sie außerstande sind, die Kosten ihrer anwaltlichen Vertretung ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten. Als notwendiger Unterhalt ist derjenige anzusehen, den die Person für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt. Für die Beigebung und Bestellung eines solchen Vertreters gelten die Bestimmungen der § 61 Abs. 4, § 62 Abs. 1, 2 und 4 sowie § 63 Abs. 1 sinngemäß.
+(7) Privatbeteiligten ist – soweit ihnen nicht juristische Prozessbegleitung zu gewähren ist (§ 66b) – Verfahrenshilfe durch unentgeltliche Beigebung eines Rechtsanwalts zu bewilligen, soweit die Vertretung durch einen Rechtsanwalt im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Durchsetzung ihrer Ansprüche zur Vermeidung eines nachfolgenden Zivilverfahrens erforderlich ist, und sie außerstande sind, die Kosten ihrer anwaltlichen Vertretung ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten. Als notwendiger Unterhalt ist derjenige anzusehen, den die Person für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt. Für die Beigebung und Bestellung eines solchen Vertreters gelten die Bestimmungen der § 61 Abs. 4, § 62 Abs. 1, 2 und 4 sowie § 63 Abs. 1 sinngemäß.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40217875","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
@@ -813,7 +829,7 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 (3) Im Fall einer Sicherstellung nach § 110 Abs. 1 Z 2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40217876","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 70","id":"NOR40229379","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Recht auf Information**
 § 70. (1) Sobald ein Ermittlungsverfahren geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 bis 67) zu informieren. Dies darf nur so lange unterbleiben, als besondere Umstände befürchten lassen, dass ansonsten der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 sind spätestens im Zeitpunkt ihrer Vernehmung darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich von
@@ -822,21 +838,22 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 3. der Flucht und Wiederergreifung des Geflohenen (§ 106 Abs. 4 StVG) sowie
 - 4. dem ersten unbewachten Verlassen der Anstalt oder der bevorstehenden oder erfolgten Entlassung des Strafgefangenen (§ 149 Abs. 5 StVG)
 verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
-(2) Spätestens vor ihrer ersten Vernehmung sind Opfer im Sinn des § 65 Z 1 lit. a oder b sowie Opfer (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) überdies über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren.
+(2) Spätestens vor ihrer ersten Vernehmung sind Opfer im Sinn des § 66b Abs. 1 lit. a bis d überdies über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren.
 (3) Nach erfolgter Belehrung kann das Opfer in jeder Lage des Verfahrens erklären, auf weitere Verständigungen und Ladungen zu verzichten, in welchem Fall von einer weiteren Beteiligung des Opfers am Verfahren Abstand zu nehmen ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40050530","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40229380","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **3. Abschnitt**
 **Privatankläger und Subsidiarankläger**
 **Privatankläger**
-§ 71. (1) Strafbare Handlungen, deren Begehung nur auf Verlangen des Opfers zu verfolgen sind, bezeichnet das Gesetz. Das Hauptverfahren wird in diesen Fällen auf Grund einer Anklage des Privatanklägers oder seines selbstständigen Antrags auf Erlassung vermögensrechtlicher Anordnungen nach § 445 durchgeführt; ein Ermittlungsverfahren findet nicht statt.
-(2) In den Fällen des § 117 Abs. 2 und 3 StGB ist das Opfer dann zur Privatanklage berechtigt, wenn es oder seine vorgesetzte Stelle die Ermächtigung zur Strafverfolgung nicht erteilt oder zurückzieht (§ 92). Zur Anklage nicht berechtigt ist, wer ausdrücklich darauf verzichtet oder die Begehung der strafbaren Handlung verziehen hat. Die §§ 57 und 58 StGB bleiben unberührt.
-(3) Die Privatanklage ist beim zuständigen Gericht einzubringen. Sie hat den Erfordernissen einer Anklageschrift (§ 211) zu entsprechen. Die Berechtigung zur Privatanklage und allfällige privatrechtliche Ansprüche sind, soweit sie nicht offensichtlich sind, in der Begründung darzulegen. Für einen selbstständigen Antrag gilt Gleiches.
-(4) Das Gericht hat den Antrag dem Angeklagten und den Haftungsbeteiligten mit der Information zuzustellen, dass sie berechtigt seien, sich dazu binnen 14 Tagen zu äußern. Danach hat das Gericht, soweit es nicht nach § 485 oder § 451 vorgeht, die Hauptverhandlung anzuberaumen.
-(5) Der Privatankläger hat grundsätzlich die gleichen Rechte wie die Staatsanwaltschaft. Zwangsmaßnahmen zu beantragen ist er jedoch nur insofern berechtigt, als dies zur Sicherung von Beweisen oder vermögensrechtlichen Anordnungen erforderlich ist. Die Festnahme des Beschuldigten oder die Verhängung oder Fortsetzung der Untersuchungshaft zu beantragen ist er nicht berechtigt.
-(6) Kommt der Privatankläger nicht zur Hauptverhandlung oder stellt er nicht die erforderlichen Anträge, so wird angenommen, dass er auf die Verfolgung verzichtet habe. In diesen Fällen ist das Verfahren durch Beschluss einzustellen.
+§ 71. (1) Strafbare Handlungen, deren Begehung nur auf Verlangen des Opfers zu verfolgen sind, bezeichnet das Gesetz. Zur Ausforschung des Beschuldigten einer Straftat wegen übler Nachrede (§ 111 StGB), Vorwurf einer schon abgetanen gerichtlich strafbaren Handlung (§ 113 StGB) oder Beleidigung (§ 115 StGB), die im Wege einer Telekommunikation oder unter Verwendung eines Computersystems begangen wurden, kann das Opfer bei Gericht (§ 31 Abs. 1 Z 6) einen Antrag auf Anordnungen nach § 76a oder § 135 Abs. 2 Z 2 stellen, der den Erfordernissen eines Beweisantrags (§ 55) zu entsprechen hat. Das Opfer hat die Berechtigung zur Antragstellung, soweit sie nicht offensichtlich ist, in der Begründung darzulegen. Das Gericht hat über die Anordnung der beantragten Ermittlungsmaßnahmen nach den dafür maßgeblichen Bestimmungen zu entscheiden. § 104 Abs. 1 letzter Satz und § 210 Abs. 3 zweiter Satz gelten sinngemäß.
+(2) Im Falle seiner Ausforschung hat das Gericht dem Beschuldigten den Beschluss nach Abs. 1 unverzüglich zuzustellen und ihn über sein Recht, Beschwerde (§ 87) zu erheben, zu informieren. Sobald der Beschluss gegenüber dem Beschuldigten rechtskräftig geworden ist, hat das Gericht die ermittelten Daten nach § 76a oder das in Schriftform übertragene Ergebnis (§ 134 Z 5) dem Opfer mitzuteilen. Andernfalls ist das Opfer zu informieren, dass die Ausforschung des Beschuldigten nicht möglich war oder die Mitteilung der Daten nicht zulässig ist.
+(3) Das Hauptverfahren wegen in Abs. 1 genannter Straftaten wird auf Grund einer Privatanklage, die den Erfordernissen einer Anklageschrift (§ 211) zu entsprechen hat, oder eines selbstständigen Antrags des Privatanklägers auf Erlassung vermögensrechtlicher Anordnungen nach § 445 durchgeführt. Privatanklagen sind beim zuständigen Gericht, im Fall einer Antragstellung nach Abs. 1 binnen sechs Wochen ab Auskunftserteilung nach Abs. 2 zweiter Satz, einzubringen. Die Berechtigung zur Privatanklage und allfällige privatrechtliche Ansprüche sind, soweit sie nicht offensichtlich sind, in der Begründung darzulegen. Gleiches gilt für einen selbstständigen Antrag auf Erlassung vermögensrechtlicher Anordnungen nach § 445.
+(4) In den Fällen des § 117 Abs. 2 und 3 StGB ist das Opfer dann zur Privatanklage berechtigt, wenn es oder seine vorgesetzte Stelle die Ermächtigung zur Strafverfolgung nicht erteilt oder zurückzieht (§ 92). Zur Anklage nicht berechtigt ist, wer ausdrücklich darauf verzichtet oder die Begehung der strafbaren Handlung verziehen hat. § 57 und § 58 StGB bleiben unberührt.
+(5) Verspätete (Abs. 3) Privatanklagen und selbstständige Anträge auf Erlassung vermögensrechtlicher Anordnungen nach § 445 hat das Gericht mit Beschluss zurückzuweisen und im Übrigen die Privatanklage oder den Antrag auf Erlassung vermögensrechtlicher Anordnungen nach § 445 dem Angeklagten oder Antragsgegner und den Haftungsbeteiligten mit der Information zuzustellen, dass sie berechtigt sind, sich dazu binnen 14 Tagen zu äußern. Danach hat das Gericht, soweit es nicht nach § 451 oder § 485 vorgeht, die Hauptverhandlung anzuberaumen.
+(6) Im Hauptverfahren hat der Privatankläger grundsätzlich die gleichen Rechte wie die Staatsanwaltschaft; Zwangsmaßnahmen zu beantragen ist er jedoch nur insofern berechtigt, als dies zur Sicherung von Beweisen oder vermögensrechtlichen Anordnungen erforderlich ist. Die im 9. Hauptstück geregelten Zwangsmaßnahmen zu beantragen, ist er nicht berechtigt.
+(7) Kommt der Privatankläger nicht zur Hauptverhandlung oder stellt er nicht die erforderlichen Anträge, so wird angenommen, dass er auf die Verfolgung verzichtet habe. In diesen Fällen ist das Verfahren durch Beschluss einzustellen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40092922","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -895,10 +912,10 @@ verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
 (6) Kriminalpolizei, Staatsanwaltschaften und Gerichte sind zum Zweck der Vorbeugung einer mit beträchtlicher Strafe bedrohten Handlung (§ 17 SPG) gegen Leben, Gesundheit, Freiheit oder Sittlichkeit berechtigt, nach diesem Gesetz ermittelte personenbezogene Daten, die zulässig in einem Strafverfahren Verwendung finden können, an die Teilnehmer einer sicherheitspolizeilichen Fallkonferenz (§ 22 Abs. 2 SPG) zu übermitteln. Dies hat jedenfalls dann zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Übermittlung verfolgten Zwecke überwiegen.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40128449","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 76a","id":"NOR40229381","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Auskunft über Stamm- und Zugangsdaten**
-§ 76a. (1) Anbieter von Kommunikationsdiensten sind auf Ersuchen von kriminalpolizeilichen Behörden, Staatsanwaltschaften und Gerichten, die sich auf die Aufklärung des konkreten Verdachts einer Straftat einer bestimmten Person beziehen, zur Auskunft über Stammdaten eines Teilnehmers (§ 90 Abs. 7 TKG) verpflichtet.
+§ 76a. (1) Anbieter von Kommunikationsdiensten und sonstige Diensteanbieter (§ 3 Z 2 ECG) sind auf Ersuchen von kriminalpolizeilichen Behörden, Staatsanwaltschaften und Gerichten, die sich auf die Aufklärung des konkreten Verdachts einer Straftat einer bestimmten Person beziehen, zur Auskunft über Stammdaten eines Teilnehmers (§ 90 Abs. 7 TKG) oder Nutzers eines sonstigen Dienstes (§ 3 Z 4 ECG) verpflichtet.
 (2) Gleiches gilt auf Anordnung der Staatsanwaltschaft (§ 102) für die Auskunft über folgende in § 99 Abs. 5 Z 2 TKG erwähnte Daten des Inhabers der betroffenen technischen Einrichtung:
 - 1. Name, Anschrift und Teilnehmerkennung des Teilnehmers, dem eine öffentliche IP- Adresse zu einem bestimmten Zeitpunkt unter Angabe der zugrunde liegenden Zeitzone zugewiesen war, es sei denn, dass diese Zuordnung eine größere Zahl von Teilnehmern erfassen würde;
 - 2. die bei Verwendung von E-Mail Diensten dem Teilnehmer zugewiesene Teilnehmerkennung;
@@ -3755,7 +3772,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 380. Sofern die besonderen Vorschriften über die Gerichtsgebühren nichts anderes bestimmen, sind in Strafsachen keine Gebühren zu entrichten.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR40202508","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 381","id":"NOR40229382","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalkostenbeitrag als Anteil an den im Folgenden nicht besonders angeführten Kosten des Strafverfahrens, einschließlich der Kosten der Ermittlungen der Kriminalpolizei und der zur Durchführung von Anordnungen der Staatsanwaltschaft oder des Gerichts notwendigen Amtshandlungen;
@@ -3767,7 +3784,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 6. die Kosten der Vollstreckung des Strafurteiles einschließlich der Kosten der Überstellung von Strafgefangenen in den in- oder ausländischen Strafvollzug, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
 - 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
 - 8. die Kosten der Verteidiger und anderer Vertreter;
-- 9. einen Pauschalbetrag als Anteil an den Kosten der Prozessbegleitung (§ 66 Abs. 2) bis zu 1 000 Euro.
+- 9. einen Pauschalbetrag als Anteil an den Kosten der Prozessbegleitung (§ 66b) bis zu 1 000 Euro.
 (2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3 und 7 bis 9 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) ist innerhalb der folgenden Grenzen zu bemessen (Abs. 5):
 - 1. im Verfahren vor dem Landesgericht als Geschworenengericht von 500 Euro bis 10 000 Euro
@@ -3825,9 +3842,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (3) Die Verpflichtung zum Ersatz der Kosten trifft jedoch den rechtskräftig Verurteilten nur für seine Person; sie geht nicht auf die Erben über. Von mehreren Angeklagten ist jeder einzelne zur Tragung des Pauschalkostenbeitrages, der dem gegen ihn gefällten Erkenntnis entspricht, sowie der Kosten zu verurteilen, die durch seine Verteidigung oder durch besondere, nur bei ihm eingetretene Ereignisse oder durch sein besonderes Verschulden entstanden sind. Zur Bezahlung aller anderen Kosten des Strafverfahrens sind sämtliche Angeklagten zur ungeteilten Hand zu verurteilen, sofern das Gericht nicht besondere Gründe findet, eine Beschränkung dieser Haftung eintreten zu lassen.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR40093941","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 390","id":"NOR40229383","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 390. (1) Wird das Strafverfahren auf andere Weise als durch einen Schuldspruch beendigt, so sind die Kosten in der Regel vom Bunde zu tragen. Soweit aber das Strafverfahren auf Begehren eines Privatanklägers oder gemäß § 72 lediglich auf Antrag des Privatbeteiligten stattgefunden hat, ist diesen der Ersatz aller infolge ihres Einschreitens aufgelaufenen Kosten in der das Verfahren für die Instanz erledigenden Entscheidung aufzutragen. Den Privatbeteiligten trifft jedoch kein Kostenersatz, wenn das Strafverfahren nach dem 11. Hauptstück beendet wird.
+(1a) In Strafverfahren wegen übler Nachrede (§ 111 StGB), Vorwurf einer schon abgetanen gerichtlich strafbaren Handlung (§ 113 StGB), oder Beleidigung (§ 115 StGB), die im Wege einer Telekommunikation oder unter Verwendung eines Computersystems begangen wurden, ist der Privatankläger oder Antragsteller (§ 71 Abs. 1) nur zum Kostenersatz verpflichtet, wenn er den Vorwurf wissentlich falsch erhoben hat.
 (2) Haben mehrere Privatankläger oder Privatbeteiligte wegen derselben Handlung erfolglos Bestrafung derselben Personen begehrt, so haften sie für die Kosten des Strafverfahrens zur ungeteilten Hand. Haben sie erfolglos die Bestrafung verschiedener Personen oder die Bestrafung derselben Personen wegen verschiedener Handlungen begehrt, so haftet jeder für die besonderen Kosten, die nur durch seinen Antrag entstanden sind, und für den Pauschalkostenbeitrag, der zu entrichten gewesen wäre, wenn seine Anklage den einzigen Gegenstand des Verfahrens gebildet hätte; die Anteile der einzelnen Ankläger an den gemeinsamen Kosten hat das Gericht nach dem Maß ihrer Beteiligung am Verfahren zu bestimmen.
 (3) Die Staatsanwaltschaft kann nie zum Ersatze der Kosten verurteilt werden.
 (4) Wurde endlich das Strafverfahren durch eine wissentlich falsche Anzeige veranlaßt, so hat die Kosten der Anzeiger zu ersetzen.
@@ -3847,13 +3865,14 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 145/1969, Art. II Z. 4)
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40164034","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 393","id":"NOR40229384","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Angeklagter, dem ein Verteidiger nach § 61 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.
 (2) Einem nach § 61 Abs. 2 beigegebenen Verteidiger sind, soweit nicht nach § 56 Abs. 2 vorzugehen ist, auf sein Verlangen die nötig gewesenen und wirklich bestrittenen baren Auslagen vom Bund zu vergüten. Zu diesen Auslagen gehören auch die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war; solche Kosten sind bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 93/2007)
 (4) In den Fällen, in denen dem Beschuldigten, dem Privatankläger, dem Privatbeteiligten (§ 72) oder dem, der eine wissentlich falsche Anzeige gemacht hat, der Ersatz der Prozeßkosten überhaupt zur Last fällt, haben diese Personen auch alle Kosten der Verteidigung und der Vertretung zu ersetzen.
+(4a) Wird ein Strafverfahren wegen übler Nachrede (§ 111 StGB), Vorwurf einer schon abgetanen gerichtlich strafbaren Handlung (§ 113 StGB) oder Beleidigung (§ 115 StGB), die im Wege einer Telekommunikation oder unter Verwendung eines Computersystems begangen wurden, auf andere Weise als durch einen Schuldspruch beendigt, so hat im Haupt- und Rechtsmittelverfahren der Privatankläger dem Angeklagten alle Kosten der Verteidigung zu ersetzen, sofern nicht ohnedies eine Ersatzpflicht nach Abs. 4 vorliegt.
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
@@ -3876,9 +3895,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 394. Gebührt dem Verteidiger oder dem Vertreter gemäß § 73 eine Belohnung, so ist ihre Bestimmung sowohl in dem Falle, wenn sich der Beschuldigte, der Privatankläger oder der Privatbeteiligte selbst einen solchen wählte, als auch dann, wenn dem Angeklagten ein Verteidiger von Amts wegen beigegeben wurde, dem freien Übereinkommen zwischen dem Vertreter und dem Zahlungspflichtigen überlassen.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR40164036","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 395","id":"NOR40229385","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
-§ 395. (1) Wird über die Höhe der gemäß § 393 Abs. 4 zu ersetzenden Kosten keine Einigung erzielt, so hat das Gericht, das in erster Instanz entschieden hat, auf Antrag eines der Beteiligten die zu ersetzenden Kosten mit Beschluss zu bestimmen. Vor der Bemessung der Gebühren ist dem Gegner des Antragstellers Gelegenheit zur Äußerung zu geben. Wird der Antrag von der zum Ersatze der Kosten verurteilten Partei gestellt, so hat das Gericht dem Gegner aufzutragen, seine Gebührenrechnung binnen einer angemessenen Frist vorzulegen, widrigenfalls die Gebühren auf Grund der vom Antragsteller beigebrachten und sonst dem Gerichte zur Verfügung stehenden Behelfe bestimmt würden.
+§ 395. (1) Wird über die Höhe der gemäß § 393 Abs. 4 oder Abs. 4a zu ersetzenden Kosten keine Einigung erzielt, so hat das Gericht, das in erster Instanz entschieden hat, auf Antrag eines der Beteiligten die zu ersetzenden Kosten mit Beschluss zu bestimmen. Vor der Bemessung der Gebühren ist dem Gegner des Antragstellers Gelegenheit zur Äußerung zu geben. Wird der Antrag von der zum Ersatze der Kosten verurteilten Partei gestellt, so hat das Gericht dem Gegner aufzutragen, seine Gebührenrechnung binnen einer angemessenen Frist vorzulegen, widrigenfalls die Gebühren auf Grund der vom Antragsteller beigebrachten und sonst dem Gerichte zur Verfügung stehenden Behelfe bestimmt würden.
 (2) Bei der Bemessung der Gebühren ist auch zu prüfen, ob die vorgenommenen Vertretungshandlungen notwendig waren oder sonst nach der Beschaffenheit des Falles gerechtfertigt sind. Die Kosten des Bemessungsverfahrens sind als Kosten des Strafverfahrens anzusehen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 93/2007)
 (4) Einer rechtzeitig eingebrachten Beschwerde gegen einen Beschluss gemäß Abs. 1 kommt aufschiebende Wirkung zu.
@@ -4662,7 +4681,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40221676","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 516a","id":"NOR40229387","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4677,6 +4696,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (9) § 135a, § 136 Abs. 1 Z 3, § 137 Abs. 1, § 138 Abs. 1 und 2, § 140 Abs. 1 Z 2 und 4, § 144 Abs. 3, § 145 Abs. 3 und 4, § 147 Abs. 1 Z 2a und 5 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 dienen der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 15.03.2017 S. 6.
 (10) § 66 Abs. 2 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2018 dienen der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 15.03.2017 S. 6.
 (11) § 59 Abs. 5, § 61 Abs. 2, § 62 Abs. 2a und § 171 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 dienen der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1.
+(12) § 66b in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 dient der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012, S. 57.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

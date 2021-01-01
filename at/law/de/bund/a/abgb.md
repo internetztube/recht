@@ -112,6 +112,14 @@ language_status: "official"
 **Rechtliche Vermuthung derselben.**
 § 17. Was den angebornen natürlichen Rechten angemessen ist, dieses wird so lange als bestehend angenommen, als die gesetzmäßige Beschränkung dieser Rechte nicht bewiesen wird.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40229401","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+
+**Wahrnehmung der Persönlichkeitsrechte**
+§ 17a. (1) Persönlichkeitsrechte sind im Kern nicht übertragbar.
+(2) In den Eingriff in ein Persönlichkeitsrecht kann nur eingewilligt werden, soweit dies nicht gegen die guten Sitten verstößt. Die Einwilligung in den Eingriff in den Kernbereich eines Persönlichkeitsrechts kann nur vom entscheidungsfähigen Träger des Persönlichkeitsrechts selbst erteilt werden, soweit gesetzlich nichts anderes bestimmt ist.
+(3) Die Persönlichkeitsrechte einer Person wirken nach dem Tod in ihrem Andenken fort. Verletzungen des Andenkens können die mit dem Verstorbenen im ersten Grad Verwandten und der überlebende Ehegatte, eingetragene Partner oder Lebensgefährte Zeit ihres Lebens geltend machen, andere Verwandte in auf- oder absteigender Linie nur für zehn Jahre nach dem Ablauf des Todesjahres. Jedenfalls zulässig sind im öffentlichen Interesse liegende Eingriffe zu Archivzwecken, zu wissenschaftlichen und zu künstlerischen Zwecken.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12017708","since":"1812-01-01"} -->
 
@@ -125,9 +133,12 @@ language_status: "official"
 § 19. Jedem, der sich in seinem Rechte gekränkt zu seyn erachtet, steht es frey, seine Beschwerde vor der durch die Gesetze bestimmten Behörde anzubringen. Wer sich aber mit Hintansetzung derselben der eigenmächtigen Hülfe bedienet, oder, wer die Gränzen der Nothwehre überschreitet, ist dafür verantwortlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12017710","since":"1812-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40229400","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
-§ 20. Auch solche Rechtsgeschäfte, die das Oberhaupt des Staates betreffen, aber auf dessen Privat-Eigenthum, oder auf die in dem bürgerlichen Rechte gegründeten Erwerbungsarten sich beziehen, sind von den Gerichtsbehörden nach den Gesetzen zu beurtheilen.
+**Unterlassungs- und Beseitigungsanspruch**
+§ 20. (1) Wer in einem Persönlichkeitsrecht verletzt worden ist oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung und auf Beseitigung des widerrechtlichen Zustandes klagen. Der Anspruch auf Unterlassung umfasst auch den Anspruch auf Beseitigung eines der Unterlassungsverpflichtung widerstreitenden Zustandes. Unter den Voraussetzungen des § 17a Abs. 3 können auch die dort genannten Personen klagen.
+(2) Wird in einem Medium im Zusammenhang mit der Tätigkeit eines Arbeit- oder Dienstnehmers dieser in seinem Ansehen oder seiner Privatsphäre verletzt und ist dieses Verhalten geeignet, die Möglichkeiten des Arbeit- oder Dienstgebers, den Arbeit- oder Dienstnehmer einzusetzen, nicht unerheblich zu beeinträchtigen oder das Ansehen des Arbeit- oder Dienstgebers erheblich zu schädigen, so hat dieser unabhängig vom Anspruch des Arbeit- oder Dienstnehmers einen eigenen Anspruch auf Unterlassung und Beseitigung. Entsprechendes gilt für ehrenamtlich Tätige und Organe einer Körperschaft. Die Geltendmachung des Anspruchs des Arbeit- oder Dienstgebers ist nicht von der Zustimmung des Arbeit- oder Dienstnehmers abhängig. Eine Pflicht zur gerichtlichen Geltendmachung für den Arbeit- oder Dienstgeber bezüglich die den Arbeit- oder Dienstnehmer betreffende Persönlichkeitsrechtsverletzung insbesondere aufgrund der arbeitsrechtlichen Fürsorgepflicht besteht nicht.
+(3) Bedient sich derjenige, der eine Verletzung eines Persönlichkeitsrechts begangen hat oder von dem eine solche Verletzung droht, hiezu der Dienste eines Vermittlers, so kann auch dieser auf Unterlassung und Beseitigung geklagt werden. Liegen beim Vermittler die Voraussetzungen für einen Ausschluss der Verantwortlichkeit nach dem ECommerce-Gesetz vor, kann er jedoch erst nach Abmahnung geklagt werden. Diensteanbieter nach § 13 ECommerce-Gesetz gelten nicht als Vermittler im Sinne dieser Bestimmung.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40192976","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -6277,7 +6288,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (6) Ist der Dienstnehmer nach Antritt des Dienstverhältnisses wegen eines Einsatzes als freiwilliges Mitglied einer Katastrophenhilfsorganisation, eines Rettungsdienstes oder einer freiwilligen Feuerwehr bei einem Großschadensereignis nach § 3 Z 2 lit. b des Katastrophenfondsgesetzes, BGBl. Nr. 201/1996 oder als Mitglied eines Bergrettungsdienstes an der Dienstleistung verhindert, so hat er unbeschadet seiner Ansprüche nach Abs. 5 einen Anspruch auf Fortzahlung des Entgelts, wenn das Ausmaß und die Lage der Dienstfreistellung mit dem Dienstgeber vereinbart wird.
 
 ## § 1155
-<!-- {"label":"§ 1155","id":"NOR40221524","since":"2020-03-15","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 1155","id":"NOR40221526","since":"2021-01-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 1155. (1) Auch für Dienstleistungen, die nicht zustande gekommen sind, gebührt dem Dienstnehmer das Entgelt, wenn er zur Leistung bereit war und durch Umstände, die auf Seite des Dienstgebers liegen, daran verhindert worden ist; er muß sich jedoch anrechnen, was er infolge Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
 (2) Wurde er infolge solcher Umstände durch Zeitverlust bei der Dienstleistung verkürzt, so gebührt ihm angemessene Entschädigung.
@@ -7337,11 +7348,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1328. Wer jemanden durch eine strafbare Handlung oder sonst durch Hinterlist, Drohung oder Ausnutzung eines Abhängigkeits- oder Autoritätsverhältnisses zur Beiwohnung oder sonst zu geschlechtlichen Handlungen mißbraucht, hat ihm den erlittenen Schaden und den entgangenen Gewinn zu ersetzen sowie eine angemessene Entschädigung für die erlittene Beeinträchtigung zu leisten.
 
 ## § 1328a
-<!-- {"label":"§ 1328a","id":"NOR40045309","since":"2004-01-01","amended_by":"BGBl. I Nr. 91/2003"} -->
+<!-- {"label":"§ 1328a","id":"NOR40229402","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **1b. am Recht auf Wahrung der Privatsphäre**
 § 1328a. (1) Wer rechtswidrig und schuldhaft in die Privatsphäre eines Menschen eingreift oder Umstände aus der Privatsphäre eines Menschen offenbart oder verwertet, hat ihm den dadurch entstandenen Schaden zu ersetzen. Bei erheblichen Verletzungen der Privatsphäre, etwa wenn Umstände daraus in einer Weise verwertet werden, die geeignet ist, den Menschen in der Öffentlichkeit bloßzustellen, umfasst der Ersatzanspruch auch eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(2) Abs. 1 ist nicht anzuwenden, sofern eine Verletzung der Privatsphäre nach besonderen Bestimmungen zu beurteilen ist. Die Verantwortung für Verletzungen der Privatsphäre durch Medien richtet sich allein nach den Bestimmungen des Mediengesetzes, BGBl. Nr. 314/1981, in der jeweils geltenden Fassung.
+(2) Abs. 1 ist nicht anzuwenden, sofern eine Verletzung der Privatsphäre nach besonderen Bestimmungen zu beurteilen ist. Die Verantwortung für Verletzungen der Privatsphäre durch Medien richtet sich bei Dazwischentreten eines medienrechtlich Verantwortlichen allein nach den Bestimmungen des Mediengesetzes, BGBl. Nr. 314/1981, in der jeweils geltenden Fassung.
 
 ## § 1329
 <!-- {"label":"§ 1329","id":"NOR12019073","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
