@@ -13,9 +13,9 @@ language_status: "official"
 # Militärflugplatz-Nebenwegverkehrs-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109000","since":"2009-08-04"} -->
+<!-- {"label":"§ 1","id":"NOR40230729","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 1. (1) Die örtlich zuständige Militärflugleitung hat die Landung des aus einem Drittstaat einfliegenden und den Abflug des nach einem Drittstaat abfliegenden Luftfahrzeuges im Sinne von § 31 Abs. 1 Z 3 ZollR-DG jeweils 90 Minuten vorher dem örtlich zuständigen Zollamt zu melden. Die Meldung hat folgende Mindestangaben zu enthalten:
+§ 1. (1) Die örtlich zuständige Militärflugleitung hat die Landung des aus einem Drittstaat einfliegenden und den Abflug des nach einem Drittstaat abfliegenden Luftfahrzeuges im Sinne von § 31 Abs. 1 Z 3 ZollR-DG jeweils 90 Minuten vorher dem Zollamt Österreich zu melden. Die Meldung hat folgende Mindestangaben zu enthalten:
 - - Daten des Flugzeuges (Kennzeichen und Type)
 - - Flugplatz im Herkunfts- oder Bestimmungsland
 - - Abflug-/Landungszeit
@@ -35,15 +35,9 @@ Sämtliche Änderungen wie der Ausfall des Fluges oder auch allfällige zeitlich
 (4) Über Flüge aus und in Drittstaaten sind Aufzeichnungen zu führen, welche den Zollbehörden auf Verlangen vorzulegen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109002","since":"2009-08-04"} -->
+<!-- {"label":"§ 3","id":"NOR40230730","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 3. Folgende Militärflugplätze in Österreich fallen unter diese Verordnung und befinden sich in der örtlichen Zuständigkeit der angeführten Zollämter:
-| Militärflugplatz | örtlich zuständiges Zollamt |
-| Tulln-Langenlebarn | St. Pölten Krems Wiener Neustadt |
-| Wiener Neustadt West | St. Pölten Krems Wiener Neustadt |
-| Linz (Hörsching) | Linz Wels |
-| Zeltweg | Graz |
-| Aigen | Graz |
+§ 3. Folgende Militärflugplätze in Österreich fallen unter diese Verordnung und befinden sich im Zuständigkeitsbereich des Zollamtes Österreich: Tulln-Langenlebarn, Wiener Neustadt West, Linz (Hörsching), Zeltweg und Aigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40230731","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
