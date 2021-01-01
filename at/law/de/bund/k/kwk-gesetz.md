@@ -63,31 +63,6 @@ language_status: "official"
 **Herkunftsnachweise**
 § 6. Die Anerkennung der Herkunftsnachweise sowie die Überwachung sind in den aufgrund der grundsatzgesetzlichen Regelungen gemäß § 71 ElWOG 2010 erlassenen Landesgesetzen geregelt.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40164191","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
-
-**Teil 2**
-**Förderung neuer und erneuerter hocheffizienter KWK**
-**Investitionszuschüsse für neue und erneuerte KWK-Anlagen**
-§ 7. (1) Die Errichtung einer neuen KWK-Anlage und die Erneuerung einer KWK-Anlage mit einer Engpassleistung von mehr als 100 kW, die unmittelbar und effizienzmaximiert Wärme und elektrische Energie als Koppelprodukte erzeugt, kann durch einen Investitionszuschuss gefördert werden, wenn die Anlage
-- 1. der Erzeugung von Prozesswärme oder dem Betrieb der öffentlichen Fernwärmeversorgung dient,
-- 2. eine Einsparung des Primärenergieträgereinsatzes und der CO2-Emissionen im Vergleich zu getrennter Strom- und Wärmeerzeugung erzielt und
-- 3. die in § 8 Abs. 2 enthaltenen Effizienzkriterien erfüllt.
-Eine Förderung neuer oder erneuerter KWK-Anlagen ist auch dann zulässig, wenn die Energieträger Abfall, Klärschlamm oder Ablauge zumindest teilweise eingesetzt werden. Die Einrechnung von Raumwärme ist zulässig, sofern die öffentliche Fernwärmeversorgung oder Erzeugung von Prozesswärme überwiegt. Eine Erneuerung ist vom Errichter durch ein Gutachten eines Wirtschaftsprüfers zu belegen.
-(2) Eine Förderung gemäß Abs. 1 erfolgt auf Basis eines Antrags. Hinsichtlich der Antragstellung, Berechnung der Förderwürdigkeit der Anlage und der Gewährung der Förderung gelten die Bestimmungen des § 24 ÖSG 2012 mit der Maßgabe, dass bei der Wirtschaftlichkeitsberechnung auch tatsächliche Wärmeerlöse zu berücksichtigen sind und eine Lebensdauer der Anlage von 15 Jahren anzunehmen ist.
-(3) Für die Gewährung von Investitionszuschüssen gemäß Abs. 1 sind aus den Mitteln gemäß § 10 bis 2020 jährlich 12 Mio. Euro zur Verfügung zu stellen. Von diesen Mitteln sind 7 Mio. Euro für die Förderung von KWK-Anlagen zu verwenden, die gewerblich oder industriell verwendet werden. Sollten für Mittel innerhalb eines Kalenderjahres keine Anträge gestellt werden, sind sie einmalig für das nächste Kalenderjahr für alle einlangenden Anträge auf Investitionszuschüsse vorzutragen. Werden für diese Mittel auch dann keine Anträge gestellt, sind sie nach Ablauf des Jahres an das Bundesministerium für Wissenschaft, Forschung und Wirtschaft zu überweisen.
-(4) Nach Maßgabe der Förderwürdigkeit der Anlage gemäß Abs. 2 und der verfügbaren Mittel gemäß Abs. 3 können maximal 30% des unmittelbar für die Errichtung der KWK-Anlage erforderlichen Investitionsvolumens (exklusive Grundstückskosten) sowie maximal 60% der beihilfefähigen Mehrkosten als Investitionszuschuss gewährt werden, maximal jedoch bei KWK-Anlagen mit einer Engpassleistung
-- 1. von 100 kW bis 1 MW 250 Euro/kW,
-- 2. von 1 MW bis 5 MW 200 Euro/kW,
-- 3. von 5 MW bis 20 MW 175 Euro/kW,
-- 4. von 20 MW bis 100 MW 150 Euro/kW,
-- 5. von über 100 MW 125 Euro/kW,
-wobei das Investitionsvolumen sowie der durch den Investitionszuschuss abzudeckende Förderbedarf der Abwicklungsstelle für Investitionszuschüsse (§ 29 ÖSG 2012) nachzuweisen ist. Andere für die Errichtung oder Erneuerung der KWK-Anlagen erhaltene Förderungen sind in Anrechnung zu bringen.
-(5) Anlagen, deren Errichtung oder Betrieb auf Basis anderer Bestimmungen, wie beispielsweise gemäß § 25 Ökostromgesetz 2012 oder gemäß Umweltförderungsgesetz, unterstützt wird, sind von der Zuerkennung eines Investitionszuschusses ausgeschlossen. Nach dem 31. Dezember 2020 darf eine Förderung neuer KWK-Anlagen nicht mehr gewährt werden.
-(6) Wird die Anlage nicht innerhalb von 3 Jahren nach Zusicherung des Investitionszuschusses durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft in Betrieb genommen, gilt der Antrag auf Investitionszuschuss als zurückgezogen und die Zusicherung des Investitionszuschusses als verfallen. Diese Frist kann von der Abwicklungsstelle für die Gewährung von Investitionszuschüssen einmal um weitere zwei Jahre verlängert werden, wenn besonders berücksichtigungswürdige Gründe vorliegen. Die Inbetriebnahme ist durch eine Bestätigung des Netzbetreibers der Abwicklungsstelle für Investitionszuschüsse nachzuweisen.
-(7) Bei der Gewährung des Investitionszuschusses ist sicher zu stellen, dass das nach dem Gemeinschaftsrecht höchstzulässige Förderausmaß nicht überschritten wird. Die von der Kommission festgelegten harmonisierten Wirkungsgrad-Referenzwerte gemäß Art. 14 der Richtlinie zur 2012/27/EG über die Förderung einer am Nutzwärmebedarf orientierten Kraft-Wärme-Kopplung sind als Kriterien in den Berechnungen zu berücksichtigen.
-(8) Werden gemäß § 10 eingenommene Mittel nicht gemäß Abs. 3 für Zwecke der Förderung von KWK-Anlagen verwendet, sind sie an das Bundesministerium für Wissenschaft, Forschung und Wirtschaft zu überweisen. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat in diesem Fall dafür Sorge zu tragen, dass aus dem Budget des Ministeriums diese Mittel oder eine gleiche Summe für Zwecke der Förderung des Leitungsausbaus gemäß den Bestimmungen des Wärme- und Kälteleitungsausbaugesetzes eingesetzt werden.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40164192","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
 
@@ -107,18 +82,6 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 **Abwicklung der Gewährung von Investitionszuschüssen**
 § 9. (1) Die Abwicklung der Gewährung von Investitionszuschüssen erfolgt durch die Abwicklungsstelle für die Gewährung von Investitionszuschüssen (§ 29 ÖSG 2012). Im Rahmen der Richtlinien für die Gewährung von Investitionszuschüssen gemäß § 30 ÖSG 2012 sind auch Regelungen über die Gewährung von Investitionszuschüssen nach diesem Bundesgesetz zu erlassen.
 (2) Die Beratung des Bundesministers für Wissenschaft, Forschung und Wirtschaft bei der Entscheidung zur Gewährung von Investitionszuschüssen gemäß § 7 obliegt dem Energiebeirat (§ 20 Energie-Control-Gesetz).
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40164194","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
-
-**KWK-Pauschale**
-§ 10. (1) Die für die Gewährung von Förderungen nach diesem Bundesgesetz erforderlichen Mittel werden durch die KWK-Pauschale aufgebracht.
-(2) Die KWK-Pauschale ist von allen an das öffentliche Netz angeschlossenen Endverbrauchern in Euro pro Zählpunkt zu leisten, von den Netzbetreibern in Rechnung zu stellen und gemeinsam mit dem jeweiligen Netznutzungsentgelt von den an ihren Netzen angeschlossenen Endverbrauchern einzuheben.
-(3) Die KWK-Pauschale beträgt bis einschließlich 2020 pro Kalenderjahr:
-- 1. für die an den Netzebenen 1 bis 4 angeschlossenen Netznutzer 4 950 Euro;
-(4) Bei einer Nutzung des Netzes von weniger als einem Kalenderjahr ist pro angefangenem Kalendermonat ein Zwölftel der jeweiligen KWK-Pauschale gemäß Abs. 3 zu entrichten.
-(5) Die vereinnahmten Mittel sind von den Netzbetreibern vierteljährlich an die Abwicklungsstelle für Investitionszuschüsse abzuführen. Die Abwicklungsstelle ist berechtigt, die KWK-Pauschale vorab zu pauschalieren und vierteljährlich in der Quartalsmitte gegen nachträgliche Abrechnung einzuheben. Die Netzbetreiber und die Verrechnungsstellen haben der Abwicklungsstelle sämtliche für die Bemessung und Pauschalierung der KWK-Pauschale erforderlichen Daten und sonstigen Informationen zur Verfügung zu stellen.
-(6) Die KWK-Pauschale ist auf den Rechnungen für die Netznutzung gesondert auszuweisen bzw. gesondert zu verrechnen. Bei Nichtbezahlung der KWK-Pauschale durch Endverbraucher sind die Netzbetreiber verpflichtet, die erforderlichen Maßnahmen zur außergerichtlichen oder gerichtlichen Einbringlichmachung der KWK-Pauschale zu ergreifen. In Streitigkeiten zwischen Netzbetreibern und Endverbrauchern sowie der Abwicklungsstelle und Netzbetreibern betreffend die Leistung der KWK-Pauschale entscheiden die ordentlichen Gerichte.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40164197","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
