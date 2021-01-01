@@ -13,7 +13,7 @@ language_status: "official"
 # Sozialversicherungs-Ergänzungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264438","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40264442","since":"2021-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) In diesem Bundesgesetz bedeuten die Ausdrücke
@@ -37,6 +37,7 @@ die Zugangsstelle nach Art. 1 Abs. 2 lit. a der Durchführungsverordnung;
 - 10. „Verbindungsstelle“
 die Verbindungsstelle nach Art. 1 Abs. 2 lit. b der Durchführungsverordnung.
 (2) In diesem Bundesgesetz haben andere Ausdrücke die Bedeutung, die ihnen nach der Verordnung und der Durchführungsverordnung zukommt.
+(3) Sofern das Abkommen über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits, ABl. Nr. L 149 vom 30.04.2021, S. 10, inhaltlich deckungsgleiche Bestimmungen enthält wie die Verordnung oder die Durchführungsverordnung, findet dieses Bundesgesetz entsprechend Anwendung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40264439","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
