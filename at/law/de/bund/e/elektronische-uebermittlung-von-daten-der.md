@@ -13,7 +13,7 @@ language_status: "official"
 # Elektronische Übermittlung von Daten der Lohnzettel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230713","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40230724","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 1. (1) Die elektronische Übermittlung der Daten von
 - – Meldungen gemäß § 3 Abs. 2 EStG 1988,
@@ -71,9 +71,9 @@ kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngem
 § 8. Sobald die Daten durch die Übermittlungsstelle als nicht fehlerhaft erkannt wurden, ist die Übermittlung abgeschlossen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40055072","since":"2004-09-02"} -->
+<!-- {"label":"§ 9","id":"NOR40230716","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 9. Von der elektronischen Übermittlung der Daten kann das Finanzamt der Betriebsstätte einen zur Übermittlung Verpflichteten oder dessen Beauftragten ausschließen, wenn er Versuche oder Handlungen unternimmt, die auf eine Störung des ordnungsmäßigen Ablaufes der Übermittlungen hinzielen oder eine Störung zur Folge haben.
+§ 9. Von der elektronischen Übermittlung der Daten kann das Finanzamt einen zur Übermittlung Verpflichteten oder dessen Beauftragten ausschließen, wenn er Versuche oder Handlungen unternimmt, die auf eine Störung des ordnungsmäßigen Ablaufes der Übermittlungen hinzielen oder eine Störung zur Folge haben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40055073","since":"2004-09-02"} -->
