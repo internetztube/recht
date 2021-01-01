@@ -129,11 +129,10 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 § 12. Die in den §§ 5, 10, 11 und 14 geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12052709","since":"1993-12-01"} -->
+<!-- {"label":"§ 13","id":"NOR40217633","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-**Örtliche Zuständigkeit des Finanzamtes**
-§ 13. (1) Für die Zerlegung und Zuteilung der Bemessungsgrundlage ist das Finanzamt örtlich zuständig, in dessen Bereich sich die Unternehmensleitung befindet.
-(2) Ist diese im Ausland, ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Unternehmers befindet; für Wanderunternehmen ist die (voraussichtlich) längste inländische Betriebsdauer maßgebend, bei gleich langer Dauer die zuletzt ausgeübte unternehmerische Tätigkeit.
+**Zuständigkeit des Finanzamtes**
+§ 13. Die Zerlegung und Zuteilung der Bemessungsgrundlage ist von dem für die Erhebung der Lohnsteuer zuständigen Finanzamt durchzuführen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40223706","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
