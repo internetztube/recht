@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gesundheitsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40019771","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40025366","since":"2021-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **1. Hauptstück**
 **Krankenanstaltenfinanzierung und weitere Aufgaben nach der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens**
@@ -22,12 +22,12 @@ language_status: "official"
 **§ 1**
 **Burgenländischer Gesundheitsfonds**
 Zur Wahrnehmung der Aufgaben der Krankenanstaltenfinanzierung nach diesem Gesetz sowie zur Wahrnehmung weiterer Aufgaben aufgrund
-- 1. der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017,
+- 1. der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017, in der Fassung des Gesetzes LGBl. Nr. 106/2022,
 - 2. der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017
 wird der Burgenländische Gesundheitsfonds („BURGEF“) als Fonds mit eigener Rechtspersönlichkeit weitergeführt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019772","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40025367","since":"2021-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -35,7 +35,7 @@ wird der Burgenländische Gesundheitsfonds („BURGEF“) als Fonds mit eigener 
 - 1. öffentliche Krankenanstalten gemäß § 1 Abs. 2 Z 1 und 2 Bgld. KAG 2000 sowie
 - 2. private Krankenanstalten der im § 1 Abs. 2 Z 1 Bgld. KAG 2000 bezeichneten Art, die gemäß § 42 Bgld. KAG 2000 gemeinnützig geführt werden,
 soweit diese Krankenanstalten am 31. Dezember 1996 Zuschüsse des Krankenanstalten-Zusammenarbeitsfonds erhalten haben.
-(2) Vereinbarung OF ist die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017.
+(2) Vereinbarung OF ist die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017, in der Fassung des Gesetzes LGBl. Nr. 106/2022.
 (3) Vereinbarung ZG ist die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017.
 
 ## § 3
@@ -156,7 +156,7 @@ Der Bund verfügt über ein Vetorecht gegen Beschlüsse, die gegen geltendes Rec
 (10) Den Vertreterinnen und Vertretern des Bundes, des Landes, der Gemeinden und der Sozialversicherung sind in der Gesundheitsplattform auf Verlangen Auskünfte über finanzierungsrelevante und planungsrelevante Angelegenheiten von den beteiligten Finanzierungspartnerinnen und Finanzierungspartnern zu erteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40019781","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40025370","since":"2021-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 11**
 **Aufgaben der Gesundheitsplattform**
@@ -186,7 +186,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 1. Ressourcenplanung im Pflegebereich,
 - 2. Bericht über Festlegungen der Landes-Zielsteuerungskommission.
 (4) Die Gesundheitsplattform kann einzelne Aufgaben an die Landes-Zielsteuerungskommission übertragen.
-(5) Die Gesundheitsplattform hat zumindest einen der Volkszahl des Burgenlandes entsprechenden Anteil an 15 Millionen Euro von den Zuschüssen für krankenhausentlastende Maßnahmen gemäß Abs. 2 Z 1 lit. a jährlich in den Jahren 2017 bis 2022 im Voranschlag gesondert auszuweisen.
+(5) Die Gesundheitsplattform hat zumindest einen der Volkszahl des Burgenlandes entsprechenden Anteil an 15 Millionen Euro von den Zuschüssen für krankenhausentlastende Maßnahmen gemäß Abs. 2 Z 1 lit. a jährlich im Voranschlag gesondert auszuweisen.
 (6) Bei Einschränkungen des Leistungsangebotes ist einvernehmlich vorzugehen. Die bislang maßgebliche Vertragslage ist dabei zu berücksichtigen. Die finanziellen Folgen von plan- und vertragswidrigen Leistungseinschränkungen hat jene Institution zu tragen, die sie verursacht hat.
 
 ## § 12
