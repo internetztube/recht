@@ -51,7 +51,7 @@ language_status: "official"
 (2) Suchtgifte gemäß § 2 Abs. 2 und 3, die nicht im Anhang I des Übereinkommens über psychotrope Stoffe enthalten sind, und psychotrope Stoffe dürfen überdies nach Maßgabe des § 6 Abs. 5 auch für die Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, erworben, besessen, erzeugt, verarbeitet, befördert sowie eingeführt werden. Die sonstigen für die Herstellung solcher Erzeugnisse maßgeblichen Vorschriften bleiben unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176817","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40229027","since":"2021-01-01","amended_by":"BGBl. I Nr. 7/2021"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb und Besitz**
 § 6. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtmitteln ist, sofern im folgenden nicht anderes bestimmt ist, nur gestattet
@@ -61,11 +61,13 @@ language_status: "official"
 - 1. durch die im Abs. 1 Z 2 genannten Institute und Anstalten für wissenschaftliche Zwecke sowie
 - 2. durch die im § 6a Abs. 1 genannten Gesellschaften für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke.
 (3) Den Wachkörpern des Bundes und den Behörden, denen die Vollziehung dieses Gesetzes obliegt, ist der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen Suchtmittel in Vollziehung dieses Gesetzes zukommen.
-(4) Den Sanitätseinrichtungen des Bundesheeres ist die Verarbeitung, der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
+(4) Dem Bundesministerium für Landesverteidigung und den fachlich befassten Dienststellen des Bundesheeres ist die Verarbeitung, der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
 (4a) Den organisierten Notarztdiensten ist die Verarbeitung, der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die notärztliche Tätigkeit benötigen.
 (4b) Den Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969) sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Strafgefangenen oder Untergebrachten benötigen.
+(4c) Dem Bundesministerium für Inneres und den ihm nachgeordneten Landespolizeidirektionen ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Personen benötigen.
+(4d) Gebietskörperschaften ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die Erfüllung der gesetzlich vorgesehenen Aufgaben der Tierseuchenbekämpfung benötigen.
 (5) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind und zur Herstellung dieser Erzeugnisse ein Suchtmittel gemäß § 5 Abs. 2 benötigen, ist die Erzeugung, Verarbeitung, der Erwerb, Besitz und die Einfuhr dieses Suchtmittels nur nach Maßgabe einer Bewilligung des Bundesministers oder der Bundesministerin für Gesundheit gestattet.
-(6) Die nach Abs. 1 Z 1 Berechtigten dürfen Suchtmittel nur an die nach Abs. 1, 3, 4, 4a oder 4b Berechtigten sowie an öffentliche Apotheken und Anstaltsapotheken abgeben, Suchtmittel gemäß § 5 Abs. 2 überdies auch an die nach Abs. 5 Berechtigten.
+(6) Die nach Abs. 1 Z 1 Berechtigten dürfen Suchtmittel nur an die nach Abs. 1, 3, 4, 4a, 4b, 4c oder 4d Berechtigten sowie an öffentliche Apotheken und Anstaltsapotheken abgeben, Suchtmittel gemäß § 5 Abs. 2 überdies auch an die nach Abs. 5 Berechtigten.
 (7) Den nach Abs. 5 Berechtigten ist nicht gestattet
 - 1. das Inverkehrsetzen von Suchtmitteln gemäß § 5 Abs. 2 und
 - 2. das Inverkehrsetzen der unter Verwendung solcher Suchtmittel hergestellten Erzeugnisse, sofern eine Rückgewinnung der Suchtmittel durch leicht anwendbare Mittel möglich ist.
@@ -344,7 +346,7 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 (3) Als Beginn der Behandlung im Sinne des Abs. 1 Z 3 gilt das Datum jenes Tages, an dem der Arzt für einen Patienten, erstmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, erstmals nach der Unterbrechung ein Rezept für ein Substitutionsmittel ausstellt oder ein Substitutionsmittel an den Patienten abgibt oder beim Patienten anwendet. Für den Fall, dass der Patient ohne Abmachung nicht mehr bei dem Arzt erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. Als Ende der Behandlung im Sinne des Abs. 1 Z 4 gilt das Datum jenes Tages, an dem der Arzt für diesen Patienten letztmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, letztmals vor der Unterbrechung ein Rezept für ein Substitutionsmittel ausgestellt oder ein Substitutionsmittel an den Patienten abgegeben oder beim Patienten angewendet hat. Für den Fall, dass der Patient ohne Abmachung beim Arzt nicht mehr erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. In diesem Fall gilt das Datum des letzten Rezepts vor der Behandlungsunterbrechung als Behandlungsende.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40193986","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
+<!-- {"label":"§ 24c","id":"NOR40229030","since":"2021-01-01","amended_by":"BGBl. I Nr. 7/2021"} -->
 
 **Meldungen und Übermittlungen betreffend suchtgiftbezogene Todesfälle**
 § 24c. (1) Dem Bundesministerium für Gesundheit sind unverzüglich zu melden oder übermitteln
@@ -367,7 +369,7 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 - 11. das Datum der Meldung,
 - 12. die meldende Behörde.
 (3) Die Meldungen und Übermittlungen gemäß Abs. 1 und 2 haben auf elektronischem Weg zu erfolgen und können auch online erfolgen.
-(4) Die Leiterinnen/Leiter und Sachverständigen gemäß Abs. 1 Z 2 und die Statistik Österreich haben dem Bundesministerium für Gesundheit und Frauen auf Anforderung Unterlagen im Sinne des Abs. 1 Z 2 und 3 auch in Fällen zu übermitteln, in denen das Ergebnis der Leichenöffnung oder Obduktion oder der Totenbeschau zwar keinen Hinweis auf einen Zusammenhang zwischen dem Tod und dem Konsum von Suchtmitteln erbracht hat, das Bundesministerium für Gesundheit und Frauen aber der Unterlagen zur Klärung der Sachlage bedarf weil Hinweise vorliegen, dass der Konsum von Suchtmitteln oder neuen psychoaktiven Substanzen todesursächlich gewesen sein soll.
+(4) Die Leiterinnen/Leiter und Sachverständigen gemäß Abs. 1 Z 2 und die Statistik Österreich haben dem Bundesministerium für Gesundheit und Frauen auf Anforderung Unterlagen im Sinne des Abs. 1 Z 2 und 3 auch in Fällen zu übermitteln, in denen das Ergebnis der Leichenöffnung oder Obduktion oder der Totenbeschau zwar keinen Hinweis auf einen Zusammenhang zwischen dem Tod und dem Konsum von Suchtmitteln erbracht hat, das Bundesministerium für Gesundheit und Frauen aber der Unterlagen zur Klärung der Sachlage bedarf, weil Hinweise vorliegen, dass der Konsum von Suchtmitteln oder neuen psychoaktiven Substanzen todesursächlich gewesen sein soll.
 
 ## § 24d
 <!-- {"label":"§ 24d","id":"NOR40203914","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -730,7 +732,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40221554","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 47","id":"NOR40229032","since":"2021-01-01","amended_by":"BGBl. I Nr. 7/2021"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -751,7 +753,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (17) Das Inhaltsverzeichnis, die Überschrift vor § 8a, § 8a Abs. 1, 1a, 1b sowie 4 und 5, § 14 Abs. 3, § 24c Abs. 4, § 24d, § 44 Abs. 1 Z 1 und Abs. 5, § 44a sowie § 47 Abs. 18 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 24d Abs. 2 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 darf auf Personen angewendet werden, die im Jahr 2002 oder später verstorben sind.
 (19) Das Inhaltsverzeichnis, § 8a Abs. 1a dritter Satz, Abs. 2 Z 1 und 2 und Abs. 3, 5 und 6, § 12 Abs. 4, die Überschrift zum 4. Hauptstück, die Überschrift zu § 24 und § 24d, § 24d Abs. 1 und 3 sowie § 25 Abs. 1 erster Satz, Abs. 2, Abs. 3 Abs. 5 Z 1 bis 3, Abs. 7 Z 1 und Z 3, Abs. 10 Z 1 und 2, Abs. 11, Abs. 12 und Abs. 14 erster, vierter und fünfter Satz in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
-(20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
