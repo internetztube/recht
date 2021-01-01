@@ -19,10 +19,10 @@ language_status: "official"
 **Allgemeiner Teil**
 **Regelungsgegenstand**
 § 1. (1) Dieses Bundesgesetz regelt die externe Qualitätssicherung an folgenden hochschulischen postsekundären Bildungseinrichtungen:
-- 1. Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, (Anm. 1)
-- 2. Universität für Weiterbildung Krems nach DUK-Gesetz 2004, BGBl. I Nr. 22/2004,
-- 3. Erhalter von Fachhochschul-Studiengängen nach Fachhochschul-Studiengesetz (FHStG), BGBl. Nr. 340/1993,
-- 4. Privatuniversitäten nach Universitäts-Akkreditierungsgesetz (UniAkkG), BGBl. I Nr. 168/1999, und nach Privatuniversitätengesetz (PUG), BGBl. I Nr. 74/2011.
+- 1. Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002,
+- 2. Fachhochschulen nach Fachhochschulgesetz (FHG), BGBl. Nr. 340/1993,
+- 3. Privathochschulen und Privatuniversitäten nach Privathochschulgesetz (PrivHG), BGBl. I Nr. 77/2020,
+- 4. Öffentlichen Pädagogischen Hochschulen und anerkannten privaten Pädagogischen Hochschulen nach Hochschulgesetz 2005 (HG), BGBl. I Nr. 30/2006.
 (2) Die externe Qualitätssicherung der Bildungseinrichtungen gemäß Abs. 1 erfolgt durch:
 - 1. Zertifizierung des Qualitätsmanagementsystems von Bildungseinrichtungen;
 - 2. Akkreditierung von Studien;
@@ -30,8 +30,6 @@ language_status: "official"
 - 4. Aufsicht über die nach diesem Bundesgesetz akkreditierten Bildungseinrichtungen und die nach diesem Bundesgesetz akkreditierten Studien.
 (3) Die externe Qualitätssicherung soll im Zusammenspiel mit den internen Qualitätsmanagementsystemen der in Abs. 1 genannten Bildungseinrichtungen gewährleisten, dass diese hohen Anforderungen entsprechen und ihre Qualität laufend weiterentwickeln.
 (4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
-(______________
-Anm. 1: Art. 1 Z 2 der Novelle BGBl. I Nr. 77/2020 lautet: „In § 1 Abs. 1 werden die Z 1 bis 4 durch folgende Z 1 bis 4 ersetzt: …“. § 37 Abs. 8 lautet: „… § 1 Abs. 1 Z 2 bis 5, … treten mit 1. Jänner2021 in Kraft.“. Abs. 1 Z 1 ist daher formell mit 25.7.2020 in Kraft getreten.)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40225333","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -57,12 +55,13 @@ Anm. 1: Art. 1 Z 2 der Novelle BGBl. I Nr. 77/2020 lautet: „In § 1 Abs. 1 wer
 - 3. Berichte an den Nationalrat im Wege der zuständigen Bundesministerin oder des zuständigen Bundesministers;
 - 4. Veröffentlichung der Ergebnisberichte der Qualitätssicherungsverfahren;
 - 5. kontinuierliche begleitende Aufsicht akkreditierter hochschulischer Bildungseinrichtungen und Studien hinsichtlich der Akkreditierungsvoraussetzungen;
-- 6. Aufgaben gemäß den Bestimmungen des FHStG und des PUG;
+- 6. Aufgaben gemäß den Bestimmungen des FHG und des PrivHG;
 - 7. Zertifizierung von Bildungseinrichtungen nach Audit;
 - 8. Durchführung von Studien und Systemanalysen, Evaluierungen und Projekten;
 - 9. Information und Beratung zu Fragen der Qualitätssicherung und Qualitätsentwicklung;
 - 10. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
 - 11. Durchführung der Meldeverfahren für Studien ausländischer Bildungseinrichtungen;
+- 12. Information und Beratung zu Fragen der Anerkennung nicht-formal und informell erworbener Kompetenzen.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat sich regelmäßig einer externen Evaluierung nach internationalen Standards zu unterziehen.
 
 ## § 4
@@ -411,13 +410,15 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 1. im Falle einer befristeten Akkreditierung durch Zeitablauf, wenn nicht spätestens neun Monate vor Ablauf der Akkreditierung ein Antrag auf Verlängerung gestellt wurde. Ist das Verfahren zur Verlängerung der Akkreditierung nicht binnen neun Monaten abgeschlossen, so verlängert sich die Akkreditierung bis zum Abschluss des Verfahrens. Das Erlöschen ist mit Bescheid festzustellen;
 - 2. im Falle der Auflösung der juristischen Person, die als Rechtsträger der Bildungseinrichtung fungierte, mit dem Zeitpunkt ihrer Auflösung;
 - 3. durch Widerruf aller Programmakkreditierungen oder der institutionellen Akkreditierung der Bildungseinrichtung;
+- 4. im Falle der Nichterfüllung von Auflagen;
+- 5. im Falle eines Antrags der Bildungseinrichtung auf Einstellung einer Akkreditierung.
 (2) Die Akkreditierung ist durch das Board mit Bescheid zu widerrufen:
-- 1. bei Wegfall der gesetzlichen Voraussetzungen gemäß FHStG oder PUG für die ununterbrochene Dauer von mindestens sechs Monaten;
-- 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002 und FHStG;
+- 1. bei Wegfall der gesetzlichen Akkreditierungsvoraussetzungen gemäß FHG oder PrivHG;
+- 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002 und FHG;
 - 3. bei Anbieten nicht-akkreditierter Studien, die zu akademischen Graden führen sollen;
 - 4. bei schweren Verstößen gegen gesetzliche Regelungen, wenn dadurch der ordnungsgemäße Betrieb des Studienganges gefährdet ist;
 - 5. in den in §§ 23 und 24 genannten Fällen.
-(3) Im Falle des Erlöschens oder des Widerrufes der Akkreditierung von Fachhochschul-Studiengängen oder von Studien an Privatuniversitäten hat der Erhalter oder der Träger der Privatuniversität der Agentur für Qualitätssicherung und Akkreditierung Austria einen Vorschlag zu erstatten, der den Studierenden der betroffenen Studien einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Zur Finanzierung auslaufender Studien ist vom Erhalter oder vom Träger der Privatuniversität finanzielle Vorsorge zu treffen. Diese muss im Zuge des Akkreditierungsverfahrens nachgewiesen werden.
+(3) Im Falle des Erlöschens oder des Widerrufes der Akkreditierung von Fachhochschul-Studiengängen oder von Studien an Privathochschulen oder Privatuniversitäten hat der Erhalter oder der Träger der Privathochschule oder Privatuniversität der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden der betroffenen Studien einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Zur Finanzierung auslaufender Studien ist vom Erhalter oder vom Träger der Privatuniversität finanzielle Vorsorge zu treffen. Diese muss im Zuge des Akkreditierungsverfahrens nachgewiesen werden.
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
 
 ## § 27
@@ -485,8 +486,8 @@ Bei der Durchführung der Evaluierung sind vorhandene Ergebnisse von Verfahren d
 **6. Abschnitt**
 **Berichtswesen**
 **Tätigkeitsbericht und Bericht der Agentur für Qualitätssicherung und Akkreditierung Austria zur Entwicklung der Qualitätssicherung**
-§ 28. (1) Das Board hat jährlich einen Tätigkeitsbericht zu erstellen und diesen der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln. In diesem Bericht sind insbesondere die durchgeführten Qualitätssicherungsverfahren, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist von der zuständigen Bundesministerin oder dem zuständigen Bundesminister dem Nationalrat vorzulegen und darüber hinaus durch das Board in geeigneter Weise zu veröffentlichen.
-(2) Auf Basis der jährlichen Berichte der Erhalter von Fachhochschul-Studiengängen und von Privatuniversitäten an die Agentur für Qualitätssicherung und Akkreditierung Austria sowie des Berichtswesens der Universitäten gemäß UG und der Universität für Weiterbildung Krems gemäß DUK-Gesetz 2004 hat die Agentur für Qualitätssicherung und Akkreditierung Austria mindestens alle drei Jahre einen Bericht zur Entwicklung der Qualitätssicherung an hochschulischen Bildungseinrichtungen zu erstellen und zu veröffentlichen.
+§ 28. (1) Das Board hat jährlich bis zum 31. Mai einen Tätigkeitsbericht über das vorangegangene Kalenderjahr zu erstellen und diesen der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln. In diesem Bericht sind insbesondere die durchgeführten Qualitätssicherungsverfahren, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist von der zuständigen Bundesministerin oder dem zuständigen Bundesminister dem Nationalrat vorzulegen und darüber hinaus durch das Board in geeigneter Weise zu veröffentlichen.
+(2) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat mindestens alle drei Jahre einen Bericht zur Entwicklung der Qualitätssicherung an hochschulischen Bildungseinrichtungen zu erstellen und zu veröffentlichen.
 (3) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die ihr zur Verfügung stehenden statistischen Informationen aus dem Fachhochschulbereich der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln.
 
 ## § 29
