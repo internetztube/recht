@@ -998,10 +998,10 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40222256","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 76a","id":"NOR40229506","since":"2021-01-01","amended_by":"BGBl. I Nr. 163/2020"} -->
 
-§ 76a. (1) § 4 Abs. 1, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
-(2) § 23a Abs. 6 und § 28 Abs. 6, Abs. 7 erster und dritter Satz, Abs. 8 erster Satz und Abs. 11 in der Fassung BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
+§ 76a. (1) § 4 Abs. 1 letzter Satz, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
+(2) § 23a Abs. 6 und § 28 Abs. 6, Abs. 7 erster und dritter Satz, Abs. 8 erster Satz und Abs. 11 in der Fassung BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
