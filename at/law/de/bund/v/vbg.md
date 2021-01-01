@@ -304,34 +304,34 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40220535","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40230188","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt des Entlohnungsschemas I**
 § 11. (1) Das Monatsentgelt der vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | a | b | c | d | e |
 | stufe | Euro |
-| 1 | 2 408,6 | 1 905,9 | 1 694,3 | 1 625,4 | 1 555,6 |
-| 2 | 2 464,5 | 1 948,8 | 1 729,6 | 1 653,4 | 1 571,7 |
-| 3 | 2 520,7 | 1 992,0 | 1 766,2 | 1 682,4 | 1 587,9 |
-| 4 | 2 576,6 | 2 036,0 | 1 803,9 | 1 710,4 | 1 602,9 |
-| 5 | 2 642,5 | 2 082,1 | 1 839,3 | 1 739,4 | 1 620,1 |
-| 6 | 2 736,0 | 2 130,5 | 1 875,8 | 1 767,3 | 1 635,0 |
-| 7 | 2 831,6 | 2 180,0 | 1 912,4 | 1 795,2 | 1 651,2 |
-| 8 | 2 927,1 | 2 244,4 | 1 948,8 | 1 824,2 | 1 667,4 |
-| 9 | 3 020,6 | 2 316,3 | 1 984,4 | 1 852,2 | 1 683,4 |
-| 10 | 3 115,0 | 2 404,2 | 2 023,0 | 1 881,2 | 1 699,6 |
-| 11 | 3 209,4 | 2 500,8 | 2 062,8 | 1 908,0 | 1 715,7 |
-| 12 | 3 302,8 | 2 595,4 | 2 102,5 | 1 937,1 | 1 730,8 |
-| 13 | 3 398,5 | 2 690,9 | 2 145,5 | 1 965,0 | 1 747,9 |
-| 14 | 3 500,6 | 2 784,4 | 2 187,4 | 1 995,0 | 1 764,1 |
-| 15 | 3 623,6 | 2 879,9 | 2 229,4 | 2 023,0 | 1 779,1 |
-| 16 | 3 748,9 | 2 974,5 | 2 272,4 | 2 054,2 | 1 795,2 |
-| 17 | 3 872,1 | 3 068,8 | 2 317,4 | 2 084,3 | 1 812,5 |
-| 18 | 3 996,1 | 3 163,4 | 2 361,4 | 2 117,6 | 1 827,4 |
-| 19 | 4 090,8 | 3 257,9 | 2 404,2 | 2 149,9 | 1 843,6 |
-| 20 | -- | 3 281,0 | 2 449,2 | 2 183,1 | 1 858,5 |
-| 21 | -- | -- | 2 471,2 | 2 199,3 | 1 868,3 |
+| 1 | 2 443,5 | 1 933,5 | 1 718,9 | 1 649,0 | 1 578,2 |
+| 2 | 2 500,2 | 1 977,1 | 1 754,7 | 1 677,4 | 1 594,5 |
+| 3 | 2 557,3 | 2 020,9 | 1 791,8 | 1 706,8 | 1 610,9 |
+| 4 | 2 614,0 | 2 065,5 | 1 830,1 | 1 735,2 | 1 626,1 |
+| 5 | 2 680,8 | 2 112,3 | 1 866,0 | 1 764,6 | 1 643,6 |
+| 6 | 2 775,7 | 2 161,4 | 1 903,0 | 1 792,9 | 1 658,7 |
+| 7 | 2 872,7 | 2 211,6 | 1 940,1 | 1 821,2 | 1 675,1 |
+| 8 | 2 969,5 | 2 276,9 | 1 977,1 | 1 850,7 | 1 691,6 |
+| 9 | 3 064,4 | 2 349,9 | 2 013,2 | 1 879,1 | 1 707,8 |
+| 10 | 3 160,2 | 2 439,1 | 2 052,3 | 1 908,5 | 1 724,2 |
+| 11 | 3 255,9 | 2 537,1 | 2 092,7 | 1 935,7 | 1 740,6 |
+| 12 | 3 350,7 | 2 633,0 | 2 133,0 | 1 965,2 | 1 755,9 |
+| 13 | 3 447,8 | 2 729,9 | 2 176,6 | 1 993,5 | 1 773,2 |
+| 14 | 3 551,4 | 2 824,8 | 2 219,1 | 2 023,9 | 1 789,7 |
+| 15 | 3 676,1 | 2 921,7 | 2 261,7 | 2 052,3 | 1 804,9 |
+| 16 | 3 803,3 | 3 017,6 | 2 305,3 | 2 084,0 | 1 821,2 |
+| 17 | 3 928,2 | 3 113,3 | 2 351,0 | 2 114,5 | 1 838,8 |
+| 18 | 4 054,0 | 3 209,3 | 2 395,6 | 2 148,3 | 1 853,9 |
+| 19 | 4 150,1 | 3 305,1 | 2 439,1 | 2 181,1 | 1 870,3 |
+| 20 | – | 3 328,6 | 2 484,7 | 2 214,8 | 1 885,4 |
+| 21 | – | – | 2 507,0 | 2 231,2 | 1 895,4 |
 (2) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter gemäß Abs. 1 vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem Arbeitsplatz betraut, der einer höheren Entlohnungsgruppe des Entlohnungsschemas I zugeordnet ist, gebührt für die Dauer dieser Verwendung das Monatsentgelt dieser Entlohnungsgruppe. Die Entlohnungsstufe ist nach Maßgabe des § 15 zu ermitteln.
 
 ## § 12
@@ -352,34 +352,34 @@ der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
 der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40220536","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40230189","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt des Entlohnungsschemas II**
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | p 1 | p 2 | p 3 | p 4 | p 5 |
 | stufe | Euro |
-| 1 | 1 701,7 | 1 666,3 | 1 633,0 | 1 597,5 | 1 563,1 |
-| 2 | 1 739,4 | 1 698,5 | 1 660,9 | 1 621,1 | 1 579,3 |
-| 3 | 1 774,7 | 1 729,6 | 1 691,0 | 1 642,6 | 1 595,4 |
-| 4 | 1 812,5 | 1 761,9 | 1 719,0 | 1 664,1 | 1 610,4 |
-| 5 | 1 848,9 | 1 793,1 | 1 747,9 | 1 687,7 | 1 627,7 |
-| 6 | 1 885,6 | 1 825,3 | 1 775,9 | 1 709,2 | 1 643,6 |
-| 7 | 1 922,0 | 1 855,4 | 1 804,9 | 1 730,8 | 1 659,8 |
-| 8 | 1 959,7 | 1 887,7 | 1 832,7 | 1 754,4 | 1 674,9 |
-| 9 | 1 997,2 | 1 918,9 | 1 860,9 | 1 775,9 | 1 692,0 |
-| 10 | 2 034,8 | 1 951,1 | 1 889,7 | 1 798,5 | 1 708,2 |
-| 11 | 2 074,7 | 1 982,2 | 1 917,8 | 1 821,1 | 1 724,3 |
-| 12 | 2 116,5 | 2 015,4 | 1 946,7 | 1 842,6 | 1 741,5 |
-| 13 | 2 158,5 | 2 050,0 | 1 974,6 | 1 866,1 | 1 756,5 |
-| 14 | 2 201,3 | 2 083,3 | 2 003,6 | 1 887,7 | 1 772,7 |
-| 15 | 2 244,4 | 2 118,7 | 2 033,8 | 1 910,3 | 1 788,8 |
-| 16 | 2 287,6 | 2 155,2 | 2 064,9 | 1 932,7 | 1 804,9 |
-| 17 | 2 332,7 | 2 192,7 | 2 096,0 | 1 955,3 | 1 821,1 |
-| 18 | 2 376,7 | 2 228,3 | 2 129,3 | 1 976,8 | 1 837,1 |
-| 19 | 2 421,8 | 2 265,9 | 2 161,6 | 2 000,6 | 1 853,3 |
-| 20 | 2 465,7 | 2 304,2 | 2 194,9 | 2 023,0 | 1 870,5 |
-| 21 | 2 487,7 | 2 322,8 | 2 211,1 | 2 034,8 | 1 878,0 |
+| 1 | 1 726,4 | 1 690,5 | 1 656,7 | 1 620,7 | 1 585,8 |
+| 2 | 1 764,6 | 1 723,1 | 1 685,0 | 1 644,6 | 1 602,2 |
+| 3 | 1 800,4 | 1 754,7 | 1 715,5 | 1 666,4 | 1 618,5 |
+| 4 | 1 838,8 | 1 787,4 | 1 743,9 | 1 688,2 | 1 633,8 |
+| 5 | 1 875,7 | 1 819,1 | 1 773,2 | 1 712,2 | 1 651,3 |
+| 6 | 1 912,9 | 1 851,8 | 1 801,7 | 1 734,0 | 1 667,4 |
+| 7 | 1 949,9 | 1 882,3 | 1 831,1 | 1 755,9 | 1 683,9 |
+| 8 | 1 988,1 | 1 915,1 | 1 859,3 | 1 779,8 | 1 699,2 |
+| 9 | 2 026,2 | 1 946,7 | 1 887,9 | 1 801,7 | 1 716,5 |
+| 10 | 2 064,3 | 1 979,4 | 1 917,1 | 1 824,6 | 1 733,0 |
+| 11 | 2 104,8 | 2 010,9 | 1 945,6 | 1 847,5 | 1 749,3 |
+| 12 | 2 147,2 | 2 044,6 | 1 974,9 | 1 869,3 | 1 766,8 |
+| 13 | 2 189,8 | 2 079,7 | 2 003,2 | 1 893,2 | 1 782,0 |
+| 14 | 2 233,2 | 2 113,5 | 2 032,7 | 1 915,1 | 1 798,4 |
+| 15 | 2 276,9 | 2 149,4 | 2 063,3 | 1 938,0 | 1 814,7 |
+| 16 | 2 320,8 | 2 186,5 | 2 094,8 | 1 960,7 | 1 831,1 |
+| 17 | 2 366,5 | 2 224,5 | 2 126,4 | 1 983,7 | 1 847,5 |
+| 18 | 2 411,2 | 2 260,6 | 2 160,2 | 2 005,5 | 1 863,7 |
+| 19 | 2 456,9 | 2 298,8 | 2 192,9 | 2 029,6 | 1 880,2 |
+| 20 | 2 501,5 | 2 337,6 | 2 226,7 | 2 052,3 | 1 897,6 |
+| 21 | 2 523,8 | 2 356,5 | 2 243,2 | 2 064,3 | 1 905,2 |
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2015)
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 82/2010)
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
@@ -499,7 +499,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 - 2. an die Stelle der Dienstfreistellung nach § 17 Abs. 1 BDG 1979, § 78a BDG 1979 oder § 78c Abs. 3 BDG 1979 eine Dienstfreistellung nach § 29g, § 29i Abs. 1 in Verbindung mit § 17 Abs. 1 BDG 1979 oder § 29j Abs. 3 VBG tritt.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40089023","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 20a","id":"NOR40230190","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sabbatical**
 § 20a. (1) Mit einem Vertragsbediensteten kann eine Dienstfreistellung in der Dauer von mindestens sechs und höchstens zwölf Monaten gegen anteilige Kürzung der Bezüge innerhalb einer Rahmenzeit von zwei bis fünf vollen Jahren vereinbart werden, wenn
@@ -510,7 +510,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 (4) Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragsbedienstete entsprechend demjenigen Beschäftigungsausmaß, das für ihn ohne Sabbatical gelten würde, Dienst zu leisten.
 (5) Auf Ansuchen des Vertragsbediensteten kann das Sabbatical beendet werden, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 (6) Das Sabbatical endet bei
-- 1. Karenzurlaub oder Karenz,
+- 1. Karenzurlaub oder Karenz (mit Ausnahme des Frühkarenzurlaubs gemäß § 29o),
 - 2. gänzlicher Dienstfreistellung oder Außerdienststellung,
 - 3. Präsenz-, Ausbildungs- oder Zivildienst,
 - 4. Suspendierung,
@@ -554,15 +554,15 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (2) § 12f GehG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40220537","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40230191","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
-| p 1 bis p 5, e, d, c, b | 177,7 € |
+| p 1 bis p 5, e, d, c, b | 180,3 € |
 | a | 1 bis 7 (2. Jahr 6. Monat) |
-| a | ab 7 (2. Jahr 7. Monat) | 226,3 € |
+| a | ab 7 (2. Jahr 7. Monat) | 229,6 € |
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (Anm.: Abs. 5 mit Ablauf des 31.12.2003 außer Kraft getreten)
@@ -615,11 +615,11 @@ tritt.
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40125752","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24b","id":"NOR40230192","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ansprüche während des Beschäftigungsverbots nach den §§ 3 und 5 MSchG**
 § 24b. (1) Für Vertragsbedienstete, deren Dienstverhältnis zum Bund nach dem 31. Dezember 2010 begründet wird, gelten anstelle des § 24 Abs. 8 die folgenden Abs. 2 und 3.
-(2) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des Durchschnitts der in den letzten drei Monaten vor Eintritt des Beschäftigungsverbots gebührenden Bezüge erreichen. Ist dies nicht der Fall, gebührt ihnen eine Ergänzung darauf. § 8a Abs. 2 ist sinngemäß anzuwenden. Sofern das Dienstverhältnis zum Zeitpunkt des Eintrittes des Beschäftigungsverbots gemäß MSchG karenziert ist, ist der Durchschnitt der letzten drei Monate vor Antritt der Karenz maßgebend.
+(2) Der Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG (Beschäftigungsverbot) nicht beschäftigt werden darf, keine Bezüge. Wenn die laufenden Barleistungen des Sozialversicherungsträgers in einem Kalendermonat die Höhe des um 17% erhöhten Nettoauszahlungsbetrags nicht erreichen, der sich unter Außerachtlassung der Sonderzahlungen bei sinngemäßer Anwendung von § 13d Abs. 1 bis 4 GehG für die Zeit des Beschäftigungsverbots in diesem Kalendermonat ergeben würde, gebührt der Vertragsbediensteten eine Ergänzung darauf. Die Auszahlung erfolgt an den Terminen nach § 18 Abs. 1.
 (3) Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des § 24 Abs. 1.
 
 ## § 25
@@ -646,7 +646,7 @@ worden ist.
 § 25a. Erleidet eine Vertragsbedienstete oder ein Vertragsbediensteter einen Dienstunfall gemäß § 90 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, oder einen Arbeitsunfall gemäß § 175 Abs. 1 ASVG in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten, bestehen Ansprüche auf besondere Hilfeleistungen nach Maßgabe der Bestimmungen der §§ 23a bis 23f GehG.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230338","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40230339","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besoldungsdienstalter**
 § 26. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
@@ -727,7 +727,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 1 bis 3 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 
 ## § 27e
-<!-- {"label":"§ 27e","id":"NOR40221638","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 27e","id":"NOR40221640","since":"2021-01-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Verbrauch des Erholungsurlaubes**
 § 27e. (1) Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Vertragsbediensteten angemessen Rücksicht zu nehmen ist. Der Vertragsbedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
@@ -896,7 +896,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40212493","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 29f","id":"NOR40230340","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Pflegefreistellung**
 § 29f. (1) Der Vertragsbedienstete hat – unbeschadet des § 29a – Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
@@ -907,7 +907,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht unbeschadet des § 29a Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
 (Anm.: Abs. 5 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 102/2018)
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
@@ -1007,7 +1007,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 § 29n. Die §§ 79c bis 79i BDG 1979 sind anzuwenden.
 
 ## § 29o
-<!-- {"label":"§ 29o","id":"NOR40230343","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 29o","id":"NOR40230344","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Frühkarenzurlaub**
 § 29o. (1) Einer Vertragsbediensteten oder einem Vertragsbediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
@@ -1592,22 +1592,22 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40220560","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40230351","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
 | in der Entlohnungsstufe | Euro |
-| 1 | 2 781,1 |
-| 2 | 3 165,6 |
-| 3 | 3 551,1 |
-| 4 | 3 936,7 |
-| 5 | 4 322,5 |
-| 6 | 4 708,2 |
-| 7 | 4 946,5 |
+| 1 | 2 821,4 |
+| 2 | 3 211,5 |
+| 3 | 3 602,6 |
+| 4 | 3 993,8 |
+| 5 | 4 385,2 |
+| 6 | 4 776,5 |
+| 7 | 5 018,2 |
 (2) Bei der Anwendung des § 15 gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
-(3) Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
+(3) § 26 Abs. 3 ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Nützlichkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
 - 2. in die Entlohnungsstufe 3 fünf Jahre,
@@ -1619,7 +1619,7 @@ an Dienstleistung entfallen.
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40230352","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 46a","id":"NOR40230353","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -1654,17 +1654,18 @@ an Dienstleistung entfallen.
 (12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10, 11, 11a, 11b und 11c ist § 21 Abs. 1 nicht anzuwenden. Wird die Vertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"NOR40220547","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46b","id":"NOR40230354","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für Schulcluster-Leitung und Schulleitung**
 § 46b. (1) Vertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 43a Abs. 2 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D (Abs. 3 und 4) zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule(n) Bedacht zu nehmen.
 (3) Die Dienstzulage beträgt
-| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
+| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur |
+| Kategorie |
 | A | B | C | D |
 | Euro |
-| bis zu 5 Jahre | 687,8 | 1 204,4 | 1 432,8 | 1 662,4 |
-| mehr als 5 Jahre | 802,6 | 1 432,8 | 1 662,4 | 1 892,1 |
+| bis zu 5 Jahre | 697,8 | 1 221,9 | 1 453,6 | 1 686,5 |
+| mehr als 5 Jahre | 814,2 | 1 453,6 | 1 686,5 | 1 919,5 |
 (4) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 (5) Vertragslehrpersonen, die gemäß § 37a zur Schulleiterin oder zum Schulleiter bestellt worden sind und deren Schulleitungsfunktion gemäß § 43b Abs. 1 geendet hat, gebührt für die ersten sechs Jahre nach Beendigung der Funktion nach Maßgabe der folgenden Bestimmungen eine Dienstzulage in Höhe des für sie im Abs. 3 oder im § 46a Abs. 10 vorgesehenen Betrages:
 - 1. Eine Erhöhung aufgrund der Funktionsdauer findet nicht statt.
@@ -1679,23 +1680,23 @@ an Dienstleistung entfallen.
   - d) Überstellung in eine andere Entlohnungsgruppe.
 
 ## § 46c
-<!-- {"label":"§ 46c","id":"NOR40220548","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46c","id":"NOR40230377","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für Abteilungs- und Fachvorstehung**
 § 46c. (1) Vertragslehrpersonen, die in die Funktion Abteilungs- oder Fachvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt:
 - 1. für die Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen mit Ausnahme der Bildungsanstalten für Elementarpädagogik und der Bildungsanstalten für Sozialpädagogik:
-  - a) 802,6 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
-  - b) 974,7 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
+  - a) 814,2 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
+  - b) 988,8 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
 - 2. für die Abteilungsvorstehung an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik:
-  - a) 802,6 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 974,7 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
+  - a) 814,2 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 988,8 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
 - 3. für die Abteilungsvorstehung an Bundessportakademien:
-  - a) 802,6 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 974,7 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
+  - a) 814,2 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 988,8 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
 - 4. für die Fachvorstehung:
-  - a) 344,4 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
-  - b) 516,7 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
+  - a) 349,4 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
+  - b) 524,2 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
 
 ## § 46d
 <!-- {"label":"§ 46d","id":"NOR40160614","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1704,7 +1705,7 @@ an Dienstleistung entfallen.
 § 46d. Der mit Leitungsaufgaben teilbetrauten Vertragslehrperson (§ 45b Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 46a Abs. 10 oder § 46b und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 46e
-<!-- {"label":"§ 46e","id":"NOR40220549","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46e","id":"NOR40230383","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fächervergütung**
 § 46e. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -1712,46 +1713,46 @@ an Dienstleistung entfallen.
 - 2. in der Sekundarstufe 2 in Unterrichtsgegenständen verwendet werden, die gemäß BLVG in die Lehrverpflichtungsgruppe I oder II eingereiht sind (Fächervergütung A) oder
 - 3. in der Sekundarstufe 2 in Unterrichtsgegenständen verwendet werden, die gemäß BLVG in die Lehrverpflichtungsgruppe III eingereiht sind (Fächervergütung B).
 (2) Die Vergütung beträgt je gemäß Lehrfächerverteilung regelmäßig zu erbringender Wochenstunde
-- 1. als Fächervergütung C: 27,5 €,
-- 2. als Fächervergütung A: 35,3 €,
-- 3. als Fächervergütung B: 14,4 €.
+- 1. als Fächervergütung C: 27,9 €,
+- 2. als Fächervergütung A: 35,8 €,
+- 3. als Fächervergütung B: 14,6 €.
 (3) Für die Zeit der Hauptferien gebührt die Vergütung in dem Ausmaß, das dem Durchschnitt der im Unterrichtsjahr zustehenden Vergütung entspricht.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 46f
-<!-- {"label":"§ 46f","id":"NOR40220550","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46f","id":"NOR40230718","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für die Koordination im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion**
-§ 46f. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 951,3 €.
+§ 46f. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 965,1 €.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40220551","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 47","id":"NOR40230385","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 47. (1) Überschreitet die Vertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 40a Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 40a Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 40a Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 46; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Vertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 38,7 €. Auf Vertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
+(4) Einer Vertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 39,3 €. Auf Vertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
 (5) Stunden einer Aufsichtsführung während der Klausurprüfung einer abschließenden Prüfung gemäß den schulunterrichtsrechtlichen Bestimmungen, die die Vertragslehrperson außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zu leisten hat, gelten als Vertretungsstunden im Sinne des Abs. 4.
 (6) Auf Vertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
 - 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Vertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen die Vertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 46; für die Bemessung sind Dienstzulagen und Vergütungen dem Monatsentgelt nicht zuzuzählen.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40220552","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 47a","id":"NOR40230386","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
-§ 47a. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 41,9 € pro Tag.
-(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 206,4 €.
+§ 47a. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 42,5 € pro Tag.
+(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 209,4 €.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR40220553","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 47b","id":"NOR40230387","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abgeltungen im Zusammenhang mit abschließenden Prüfungen**
 § 47b. (1) § 63b Abs. 1 bis 3 GehG ist auf Vertragslehrpersonen anzuwenden.
 (2) § 63b Abs. 4 bis 8 GehG ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass
-- 1. gemäß Abs. 4 für jede Monatswochenstunde 215,3 € gebührt und
-- 2. der Zuschlag gemäß Abs. 8 27,5 € beträgt.
+- 1. gemäß Abs. 4 für jede Monatswochenstunde 218,4 € gebührt und
+- 2. der Zuschlag gemäß Abs. 8 27,9 € beträgt.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40197774","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1766,12 +1767,40 @@ an Dienstleistung entfallen.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40160578","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 48a","id":"NOR40230388","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Lehrpersonen an Pädagogischen Hochschulen eingegliederten Praxisschulen**
-§ 48a. (1) §§ 37a Abs. 1 bzw. 90a Abs. 1 sind auf Lehrpersonen an (privaten) Pädagogischen Hochschulen eingegliederten Praxisschulen nicht anzuwenden.
+§ 48a. (1) Der Besetzung einer freien Stelle einer Lehrperson an einer der Pädagogischen Hochschule eingegliederten Praxisschule hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die § 37a Abs. 2 sowie §§ 203 bis 203h und § 207m BDG 1979 mit der Maßgabe anzuwenden, dass
+- 1. an die Stelle der Dienstbehörde die Personalstelle tritt,
+- 2. an die Stelle der Schulleitung das Rektorat tritt und die Schulleitung vom Rektorat einzubeziehen ist,
+- 3. ein Ausschreibungs- und Bewerbungsverfahren ergänzend zu § 203 Abs. 2 BDG 1979 nicht einzuleiten ist, wenn die Stelle mit einer Landeslehrperson besetzt werden soll, die
+  - a) die Ernennungserfordernisse erfüllt und
+  - b) die bisherige Verwendung auf Grund eines gleichartigen Ausschreibungs- und Bewerbungsverfahrens erlangt hat,
+- 4. die Ausschreibung gemäß § 203a Abs. 1 und 2 BDG 1979 dem Rektorat obliegt,
+- 5. an die Stelle der ausschreibenden Stelle in § 203b Abs. 3 BDG 1979 die Personalstelle tritt,
+- 6. die Ausschreibung anstelle von § 203c BDG 1979 auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ sowie auf der Website der Bildungsdirektion des Bundeslandes in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu verlautbaren ist und zusätzlich auch auf andere geeignete Weise verlautbart werden kann und
+- 7. vor der Übermittlung der Auswahl an die Personalstelle gemäß § 203h Abs. 3 BDG 1979 der Schulleitung das Recht einzuräumen ist, einen Auswahlvorschlag zu erstellen und dem Rektorat vorzulegen.
 (2) Eine Verwendung an der Pädagogischen Hochschule außerhalb der Praxisschule ist, soweit sie nicht im Rahmen eines Lehrbeauftragtenverhältnisses erbracht wird, nach den Bestimmungen des § 48c zu behandeln, wobei die Zuweisung der Rektorin oder dem Rektor obliegt.
-(3) Die Leitung der einer Pädagogischen Hochschule eingegliederten Praxisschule gemäß § 22 Abs. 1 Hochschulgesetz 2005 erfolgt im Rahmen einer auf die Dauer von bis zu fünf Schuljahren vorzunehmenden Betrauung. Neuerliche Betrauungen sind zulässig. Die mit der Leitung betraute Lehrperson führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
+(3) Der Besetzung einer freien Planstelle für die Leitung einer einer Pädagogischen Hochschule eingegliederten Praxisschule hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 207a bis 207i und § 207m BDG 1979 mit der Maßgabe anzuwenden, dass
+- 1. an die Stelle der Dienstbehörde die Personalstelle tritt,
+- 2. an die Stelle der Bildungsdirektorin oder des Bildungsdirektors das Rektorat tritt,
+- 3. an die Stelle der Bildungsdirektion die Pädagogische Hochschule tritt,
+- 4. der Aufschub einer Ausschreibung gemäß § 207a Abs. 2 BDG 1979 durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu veranlassen ist,
+- 5. die Betrauung gemäß § 207a Abs. 3 BDG 1979 der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung obliegt,
+- 6. die Ausschreibung zusätzlich zu § 207c BDG 1979 auch auf der Website der Bildungsdirektion des Bundeslandes, in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu verlautbaren ist,
+- 7. der Begutachtungskommission anstelle der Mitglieder gemäß § 207f Abs. 2 in Verbindung mit Abs. 7 BDG 1979
+  - a) die Rektorin oder der Rektor oder eine von ihr oder ihm zu entsendende fachlich geeignete Vertretung als Vorsitzende oder Vorsitzender,
+  - b) eine oder ein durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu entsendende Expertin oder zu entsendender Experte,
+  - c) ein vom zuständigen Zentralausschuss zu entsendendes Mitglied sowie
+  - d) ein von der Gewerkschaft Öffentlicher Dienst zu entsendendes Mitglied
+als stimmberechtigte Mitglieder angehören,
+- 8. der Begutachtungskommission anstelle der Mitglieder gemäß § 207f Abs. 3 BDG 1979
+  - a) eine Expertin oder ein Experte jener Einrichtung, die das Assessment gemäß § 207f Abs. 10 BDG 1979 durchführt (Personalberaterin oder Personalberater),
+  - b) eine Vertreterin oder ein Vertreter der Eltern oder Erziehungsberechtigten aus dem Schulforum der betroffenen Schule sowie
+  - c) die oder der Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen oder eine von ihr oder ihm zu entsendende fachlich geeignete Vertretung
+als beratende Mitglieder angehören und
+- 9. bei einer Lehrperson, die ein aufrechtes (karenziertes) Dienstverhältnis als Landeslehrperson innehat, § 207i Abs. 3 sowie § 207h Abs. 4 BDG 1979 nicht anzuwenden sind.
+(4) Betrauungen von Lehrpersonen mit der Leitung einer einer Pädagogischen Hochschule eingegliederten Praxisschule gemäß § 48a Abs. 3 in der bis zum 31. Dezember 2020 geltenden Fassung bleiben bis zum Ablauf der festgelegten Funktionsdauer aufrecht.
 
 ## § 48b
 <!-- {"label":"§ 48b","id":"NOR40160579","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1924,7 +1953,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
 ## § 48o
-<!-- {"label":"§ 48o","id":"NOR40220555","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 48o","id":"NOR40230395","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt und Dienstzulagen**
 § 48o. (1) Auf das Monatsentgelt der Vertragshochschullehrperson sind anzuwenden:
@@ -1933,11 +1962,11 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 - 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
 (2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
 (3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
-- 1. in der Entlohnungsgruppe ph 1: 516,7 €,
-- 2. in den übrigen Entlohnungsgruppen: 287,0 €.
+- 1. in der Entlohnungsgruppe ph 1: 524,2 €
+- 2. in den übrigen Entlohnungsgruppen: 291,2 €.
 71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Durch das Monatsentgelt und die Dienstzulage gemäß Abs. 3 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Vertragshochschullehrpersonen sind die §§ 16 bis 18 GehG nicht anzuwenden.
-(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 640,2 €.
+(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 649,5 €.
 (6) Vertragshochschullehrpersonen der Entlohnungsgruppe ph 3, die die Anstellungserfordernisse für die Entlohnungsgruppe ph 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Entgelt der Entlohnungsgruppe ph 2 in der Entlohnungsstufe, die sich im Falle einer Überstellung in diese Entlohnungsgruppe ergeben würde. § 59e GehG ist für die Bemessung der Differenzzulagen sinngemäß anzuwenden.
 (7) Während der Dauer einer Dienstzuteilung gemäß § 48f Abs. 2 ruht der Anspruch auf Dienstzulage gemäß Abs. 3 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt II) anzuwenden.
 (8) Bei der erstmaligen Einreihung in die Entlohnungsgruppen ph 2 und ph 3 gelten Vertragshochschullehrpersonen, die
@@ -1946,13 +1975,13 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 
 ## § 48p
-<!-- {"label":"§ 48p","id":"NOR40220556","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 48p","id":"NOR40230397","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Lehrvergütung**
 § 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
 (2) Die Vergütung beträgt für jeweils 32 Lehrveranstaltungsstunden, die den Grenzwert gemäß Abs. 1 oder 4 übersteigen,
-- 1. in der Entlohnungsgruppe ph 1: 92,7 €,
-- 2. in den übrigen Entlohnungsgruppen: 46,3 €.
+- 1. in der Entlohnungsgruppe ph 1: 94,0 €,
+- 2. in den übrigen Entlohnungsgruppen: 47,0 €.
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
 (4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
@@ -2018,14 +2047,14 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 (2) Eine oder ein gemäß § 32 Minderheiten-Schulgesetz für Kärnten, BGBl. Nr. 101/1959, oder gemäß den §§ 15 und 16 Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, bestellte Schulinspektorin oder Schulinspektor führt die Verwendungsbezeichnung „Schulinspektorin“ oder „Schulinspektor“. Die oder der gemäß § 32 Abs. 3 Minderheiten-Schulgesetz für Kärnten zur Landesschulinspektorin bestellte Vertragsbedienstete oder zum Landesschulinspektor bestellter Vertragsbediensteter führt die Verwendungsbezeichnung „Landesschulinspektorin“ oder „Landesschulinspektor“.
 
 ## § 48v
-<!-- {"label":"§ 48v","id":"NOR40220561","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 48v","id":"NOR40230402","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Entgelt**
 § 48v. (1) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beträgt:
 | in der Entlohnungsstufe | Euro |
-| 1 | 5 569,7 |
-| 2 | 6 270,6 |
-| 3 | 6 865,0 |
+| 1 | 5 650,5 |
+| 2 | 6 361,5 |
+| 3 | 6 964,5 |
 (2) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beginnt mit der Entlohnungsstufe 1.
 (3) Die oder der Vertragsbedienstete des Schulqualitätsmanagements rückt nach jeweils fünf Jahren in die nächsthöhere für sie oder ihn vorgesehene Entlohnungsstufe vor. Zeiten, in denen die oder der Vertragsbedienstete mit der Funktion Schulqualitätsmanagement betraut war, sind für die Vorrückung anzurechnen.
 (4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) oder als Vertragsbedienstete oder Vertragsbediensteter in der Schulevaluation sowie Zeiten, in denen die oder der Vertragsbedienstete mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
@@ -2034,13 +2063,13 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 (7) Vertragsbedienstete des Schulqualitätsmanagements, die unmittelbar vor dem Zeitpunkt der Wirksamkeit der Bestellung (oder einer Betrauung gemäß § 48r Abs. 9) als Vertragslehrpersonen in den Entlohnungsgruppen l ph, l 1 oder l 2 eine Schule (einen Schulcluster) mit mindestens 25 Klassen geleitet haben und die mindestens fünf Jahre die Leitung einer Schule (eines Schulclusters) inne hatten, gebührt eine Dienstzulage in der Höhe von 12,5% des Referenzbetrages gemäß § 3 Abs. 4 GehG.
 
 ## § 48w
-<!-- {"label":"§ 48w","id":"NOR40220630","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 48w","id":"NOR40230409","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für die Leitung einer Bildungsregion**
 § 48w. (1) Der oder dem Vertragsbediensteten des Schulqualitätsmanagements in der Funktion Leitung einer Bildungsregion (§ 48s Abs. 2) gebührt eine Dienstzulage. Diese Dienstzulage beträgt
 | Funktionsdauer | Euro |
-| bis zu 5 Jahre | 1 023,1 |
-| mehr als 5 Jahre | 1 216,4 |
+| bis zu 5 Jahre | 1 037,9 |
+| mehr als 5 Jahre | 1 234,0 |
 (2) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter des Schulqualitätsmanagements mit der Leitung einer Bildungsregion betraut (§ 48s Abs. 3), gebührt ihr oder ihm eine Dienstzulage, wie sie gemäß Abs. 1 für eine Funktionsdauer von bis zu fünf Jahren vorgesehen ist.
 (3) Ist ein Organ der Schulaufsicht für das Minderheitenschulwesen in Kärnten oder im Burgenland mit der Leitung der in der Bildungsdirektion eingerichteten Abteilung für das Minderheitenschulwesen betraut oder übt es die Funktion einer Landesschulinspektorin oder eines Landesschulinspektors gemäß § 32 Abs. 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, aus, gebührt ihm eine Dienstzulage gemäß Abs. 1.
 (4) § 48v Abs. 7 ist auf eine Vertragsbedienstete oder einen Vertragsbediensteten des Schulqualitätsmanagements in der Funktion Leitung einer Bildungsregion nicht anzuwenden.
@@ -2292,22 +2321,22 @@ der Semesterstunde anzurechnen.
 (5) Die vom Assistenten erbrachten wissenschaftlichen (künstlerischen) Leistungen sind nach Maßgabe besonderer Rechtsvorschriften im Rahmen einer späteren Grundausbildung für eine andere Verwendung im Bundesdienst angemessen zu berücksichtigen. Hiebei ist auf Antrag des Assistenten die Stellungnahme eines von ihm namhaft gemachten Experten einzuholen.
 
 ## § 49q
-<!-- {"label":"§ 49q","id":"NOR40220566","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 49q","id":"NOR40230411","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Entgelt**
 § 49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
 - 1. für Assistenten, die nicht von Z 2 oder 3 erfasst sind,
-  - a) 52 652,0 €,
-  - b) 62 960,1 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+  - a) 53 415,5 €,
+  - b) 63 873,0 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
 - 2. für Assistenten in ärztlicher Verwendung im nichtklinischen Bereich
-  - a) 57 806,1 €,
-  - b) 68 113,2 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
+  - a) 58 644,3 €,
+  - b) 69 100,8 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält;
 - 3. für Assistenten in ärztlicher oder zahnärztlicher Verwendung im Klinischen Bereich einer Medizinischen Universität
-  - a) 62 960,1 €,
-  - b) 73 267,2 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
+  - a) 63 873,0 €,
+  - b) 74 329,6 €, wenn der Assistent Lehrveranstaltungen gemäß § 49n Abs. 3 im Ausmaß von durchschnittlich vier Semesterstunden abhält.
 (1a) Für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, tritt an die Stelle
-- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 64 800,5 €,
-- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 75 106,7 €.
+- 1. des Betrages im Abs. 1 Z 3 lit. a der Betrag 65 740,1 €,
+- 2. des Betrages im Abs. 1 Z 3 lit. b der Betrag 76 195,7 €.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Assistent nur während eines Teiles des Jahres verwendet, ist das Entgelt anteilig zu kürzen. Wird der Assistent während eines Kalenderjahres teils im Klinischen, teils im nichtklinischen Bereich als Arzt verwendet, gebührt das Entgelt gemäß Abs. 1 Z 2 und 3 anteilig nach der Dauer der Verwendung im jeweiligen Bereich.
@@ -2369,22 +2398,22 @@ Arbeitsplatz besteht und
 (3) Die Aufgaben des Staff Scientist sind vom Leiter der Organisationseinheit, der der Staff Scientist zugeordnet ist, unter Berücksichtigung der Widmung des Arbeitsplatzes schriftlich festzulegen und bei Bedarf anzupassen. Der Staff Scientist und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Der Staff Scientist hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität zu erfüllen.
 
 ## § 49v
-<!-- {"label":"§ 49v","id":"NOR40220567","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 49v","id":"NOR40230423","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Entgelt**
 § 49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
 | in der Entlohnungsstufe | Euro |
-| 1 | 2 734,9 |
-| 2 | 3 094,2 |
-| 3 | 3 196,3 |
-| 4 | 3 462,3 |
-| 5 | 3 729,3 |
-| 6 | 3 997,5 |
-| 7 | 4 234,7 |
-| 8 | 4 472,0 |
-| 9 | 4 625,8 |
-| 10 | 4 780,7 |
-| 11 | 4 882,8 |
+| 1 | 2 774,6 |
+| 2 | 3 139,1 |
+| 3 | 3 242,6 |
+| 4 | 3 512,5 |
+| 5 | 3 783,4 |
+| 6 | 4 055,5 |
+| 7 | 4 296,1 |
+| 8 | 4 536,8 |
+| 9 | 4 692,9 |
+| 10 | 4 850,0 |
+| 11 | 4 953,6 |
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. § 19 ist mit der Maßgabe anzuwenden, dass Vertragsbedienstete nach einer Dienstzeit von sieben Jahren in die Entlohnungsstufe 2 und sodann nach jeweils vier Jahren in die Entlohnungsstufen 3 bis 11 vorrücken.
 (3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß § 27 des Universitätsgesetzes 2002, soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
 (4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Universität verwendet werden, ist § 40c des Gehaltsgesetzes 1956 in Verbindung mit § 78 dieses Bundesgesetzes anzuwenden.
@@ -2503,7 +2532,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 § 54. Auf das Monatsentgelt der vollbeschäftigten Vertragsassistentin oder des vollbeschäftigten Vertragsassistenten sind die Bestimmungen über das Monatsentgelt der Vertragslehrpersonen der Entlohnungsgruppe l 1 anzuwenden.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40220568","since":"2020-01-01","amended_by":"RGBl. Nr. 112/2019"} -->
+<!-- {"label":"§ 54a","id":"NOR40230426","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage (Forschungszulage)**
 § 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -2515,47 +2544,47 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 aufweist, gebührt eine Dienstzulage, wenn sie oder er das Erfordernis nach § 52 Abs. 2 Z 2 erfüllt. Ab Erlangung der Lehrbefugnis als Universitätsdozentin oder Universitätsdozent oder in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung, gebührt eine erhöhte Dienstzulage. Die Dienstzulage beträgt
 | in der Entlohnungs- stufe | ohne Lehr- befugnis | mit Lehr- befugnis oder gleichzu- wertender Befähigung |
 | Euro |
-| 1 | 83,9 | 298,1 |
-| 2 | 117,0 | 416,2 |
-| 3 | 197,6 | 503,3 |
-| 4 | 205,2 | 507,8 |
-| 5 | 203,1 | 506,7 |
-| 6 | 201,0 | 510,0 |
-| 7 | 207,5 | 508,9 |
-| 8 | 206,4 | 500,0 |
-| 9 | 192,1 | 499,0 |
-| 10 | 205,2 | 512,1 |
-| 11 | 205,2 | 512,1 |
-| 12 | 205,2 | 515,6 |
-| 13 | 204,2 | 514,4 |
-| 14 | 214,1 | 457,1 |
-| 15 | 194,3 | 485,7 |
-| 16 | 97,2 | 678,9 |
-| 17 | 388,5 | 970,3 |
-| 18 | 388,5 | 970,3 |
-| 19 | 388,5 | 970,3 |
+| 1 | 85,1 | 302,4 |
+| 2 | 118,7 | 422,2 |
+| 3 | 200,5 | 510,6 |
+| 4 | 208,2 | 515,2 |
+| 5 | 206,0 | 514,0 |
+| 6 | 203,9 | 517,4 |
+| 7 | 210,5 | 516,3 |
+| 8 | 209,4 | 507,3 |
+| 9 | 194,9 | 506,2 |
+| 10 | 208,2 | 519,5 |
+| 11 | 208,2 | 519,5 |
+| 12 | 208,2 | 523,1 |
+| 13 | 207,2 | 521,9 |
+| 14 | 217,2 | 463,7 |
+| 15 | 197,1 | 492,7 |
+| 16 | 98,6 | 688,7 |
+| 17 | 394,1 | 984,4 |
+| 18 | 394,1 | 984,4 |
+| 19 | 394,1 | 984,4 |
 (4a) Abweichend von Abs. 4 beträgt die Dienstzulage bei einer Vertragsassistentin oder einem Vertragsassistenten, die oder der nach § 94a Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Entlohnungs- stufe | ohne Lehr- befugnis | mit Lehr- befugnis oder gleichzu- wertender Befähigung |
 | Euro |
-| 1 | 90,6 | 387,5 |
-| 2 | 195,3 | 502,3 |
-| 3 | 205,2 | 508,9 |
-| 4 | 205,2 | 505,7 |
-| 5 | 198,7 | 510,0 |
-| 6 | 206,4 | 511,1 |
-| 7 | 212,0 | 501,3 |
-| 8 | 187,6 | 494,5 |
-| 9 | 205,2 | 512,1 |
-| 10 | 205,2 | 512,1 |
-| 11 | 205,2 | 510,0 |
-| 12 | 205,2 | 533,2 |
-| 13 | 198,7 | 458,1 |
-| 14 | 259,4 | 453,6 |
-| 15 | 0,0 | 581,8 |
-| 16 | 388,5 | 970,3 |
-| 17 | 388,5 | 970,3 |
-| 18 | 388,5 | 970,3 |
-| 19 | 388,5 | 970,3 |
+| 1 | 91,9 | 393,1 |
+| 2 | 198,1 | 509,6 |
+| 3 | 208,2 | 516,3 |
+| 4 | 208,2 | 513,0 |
+| 5 | 201,6 | 517,4 |
+| 6 | 209,4 | 518,5 |
+| 7 | 215,1 | 508,6 |
+| 8 | 190,3 | 501,7 |
+| 9 | 208,2 | 519,5 |
+| 10 | 208,2 | 519,5 |
+| 11 | 208,2 | 517,4 |
+| 12 | 208,2 | 540,9 |
+| 13 | 201,6 | 464,7 |
+| 14 | 263,2 | 460,2 |
+| 15 | 0,0 | 590,2 |
+| 16 | 394,1 | 984,4 |
+| 17 | 394,1 | 984,4 |
+| 18 | 394,1 | 984,4 |
+| 19 | 394,1 | 984,4 |
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -2572,10 +2601,10 @@ aufweist, gebührt eine Dienstzulage, wenn sie oder er das Erfordernis nach § 5
 § 54c. Auf die Abgeltung der Lehrtätigkeit ist § 52 des Gehaltsgesetzes 1956 anzuwenden. § 21 ist auf diese Geldleistungen nicht anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40220569","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 54e","id":"NOR40230435","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
-§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 426,1 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 581,8 €.
+§ 54e. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsassistenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 432,3 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 590,2 €.
 (2) Unterbleibt die Mitwirkung an den in Abs. 1 genannten Aufgaben länger als einen Monat, ruht die Vergütung nach Abs. 1 vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages des Unterbleibens der Mitwirkung. Zeiträume
 - 1. eines Urlaubs, während dessen der Vertragsassistent den Anspruch auf Monatsentgelt behält,
 - 2. einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung des Monatsentgelts oder
@@ -2611,31 +2640,31 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor“.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40220570","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 56","id":"NOR40230436","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt**
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
 | in der Ent- |
 | lohnungs- | Euro |
 | stufe |
-| 1 | 2 874,5 |
-| 2 | 3 082,0 |
-| 3 | 3 574,4 |
-| 4 | 3 775,3 |
-| 5 | 3 977,4 |
-| 6 | 4 183,0 |
-| 7 | 4 381,8 |
-| 8 | 4 578,4 |
-| 9 | 4 783,1 |
-| 10 | 4 986,2 |
-| 11 | 5 188,4 |
-| 12 | 5 397,0 |
-| 13 | 5 648,7 |
-| 14 | 5 986,0 |
-| 15 | 6 371,6 |
-| 16 | 6 661,7 |
-| 17 | 6 757,3 |
-| 18 | 7 047,3 |
+| 1 | 2 916,2 |
+| 2 | 3 126,7 |
+| 3 | 3 626,2 |
+| 4 | 3 830,0 |
+| 5 | 4 035,1 |
+| 6 | 4 243,7 |
+| 7 | 4 445,3 |
+| 8 | 4 644,8 |
+| 9 | 4 852,5 |
+| 10 | 5 058,5 |
+| 11 | 5 263,6 |
+| 12 | 5 475,3 |
+| 13 | 5 730,6 |
+| 14 | 6 072,8 |
+| 15 | 6 464,0 |
+| 16 | 6 758,3 |
+| 17 | 6 855,3 |
+| 18 | 7 149,5 |
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40172485","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -2660,10 +2689,10 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 § 56c. Dem Vertragsdozenten gebührt für jedes Semester, in dem er Lehrveranstaltungen abhält, eine Kollegiengeldabgeltung gemäß § 51 oder § 51a des Gehaltsgesetzes 1956 in dem für Universitätsdozenten vorgesehenen Ausmaß.
 
 ## § 56e
-<!-- {"label":"§ 56e","id":"NOR40220571","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 56e","id":"NOR40230437","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
-§ 56e. (1) Den an der Medizinischen Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 426,1 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 581,8 €.
+§ 56e. (1) Den an der Medizinischen Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Vertragsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 432,3 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 590,2 €.
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
@@ -2780,35 +2809,35 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) Bei der Verwendung als Direktorin oder Direktor einer Schule für Gesundheits- und Krankenpflege nach dem GuKG ist die Verwendungsbezeichnung „Direktorin“ oder „Direktor“ vorgesehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40220572","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 61","id":"NOR40230507","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt des Entlohnungsschemas K**
 § 61. Das Monatsentgelt der vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | k 1 | k 2 | k 3 | k 4 | k 5 | k 6 |
 | stufe | Euro |
-| 1 | 2 605,3 | 2 351,3 | 2 467,9 | 2 140,2 | 2 073,5 | 1 915,5 |
-| 2 | 2 672,3 | 2 412,0 | 2 529,5 | 2 190,7 | 2 121,9 | 1 945,6 |
-| 3 | 2 756,9 | 2 487,7 | 2 590,9 | 2 241,1 | 2 171,4 | 1 975,8 |
-| 4 | 2 894,2 | 2 609,6 | 2 652,5 | 2 292,0 | 2 218,5 | 2 008,0 |
-| 5 | 3 030,4 | 2 732,6 | 2 714,0 | 2 343,8 | 2 268,0 | 2 038,0 |
-| 6 | 3 166,7 | 2 854,6 | 2 774,3 | 2 396,4 | 2 319,5 | 2 070,3 |
-| 7 | 3 302,8 | 2 976,5 | 2 848,1 | 2 460,1 | 2 377,8 | 2 106,8 |
-| 8 | 3 440,3 | 3 098,6 | 2 927,1 | 2 527,3 | 2 442,5 | 2 147,6 |
-| 9 | 3 576,5 | 3 220,7 | 3 005,2 | 2 594,3 | 2 507,4 | 2 189,6 |
-| 10 | 3 713,9 | 3 342,5 | 3 083,1 | 2 661,4 | 2 572,2 | 2 230,4 |
-| 11 | 3 847,9 | 3 464,5 | 3 160,0 | 2 728,2 | 2 637,2 | 2 272,4 |
-| 12 | 3 969,9 | 3 586,3 | 3 238,2 | 2 794,3 | 2 701,9 | 2 316,3 |
-| 13 | 4 086,3 | 3 709,5 | 3 331,5 | 2 874,5 | 2 774,3 | 2 359,1 |
-| 14 | 4 203,8 | 3 829,3 | 3 429,3 | 2 956,8 | 2 855,7 | 2 400,8 |
-| 15 | 4 320,4 | 3 941,2 | 3 527,0 | 3 039,2 | 2 937,1 | 2 443,8 |
-| 16 | 4 440,1 | 4 044,5 | 3 626,0 | 3 123,7 | 3 017,2 | 2 487,7 |
-| 17 | 4 570,7 | 4 149,0 | 3 723,7 | 3 206,3 | 3 097,5 | 2 529,5 |
-| 18 | 4 704,9 | 4 254,4 | 3 822,7 | 3 288,7 | 3 177,6 | 2 573,4 |
-| 19 | 4 856,6 | 4 370,9 | 3 910,4 | 3 372,1 | 3 258,9 | 2 616,2 |
-| 20 | 5 007,1 | 4 488,5 | 3 996,1 | 3 454,5 | 3 339,2 | 2 659,0 |
-| 21 | -- | -- | 4 113,8 | 3 570,0 | 3 440,3 | 2 711,9 |
-| 22 | -- | -- | 4 146,7 | 3 600,6 | 3 500,6 | 2 744,8 |
+| 1 | 2 643,1 | 2 385,4 | 2 503,7 | 2 171,2 | 2 103,6 | 1 943,3 |
+| 2 | 2 711,0 | 2 447,0 | 2 566,2 | 2 222,5 | 2 152,7 | 1 973,8 |
+| 3 | 2 796,9 | 2 523,8 | 2 628,5 | 2 273,6 | 2 202,9 | 2 004,4 |
+| 4 | 2 936,2 | 2 647,4 | 2 691,0 | 2 325,2 | 2 250,7 | 2 037,1 |
+| 5 | 3 074,3 | 2 772,2 | 2 753,4 | 2 377,8 | 2 300,9 | 2 067,6 |
+| 6 | 3 212,6 | 2 896,0 | 2 814,5 | 2 431,1 | 2 353,1 | 2 100,3 |
+| 7 | 3 350,7 | 3 019,7 | 2 889,4 | 2 495,8 | 2 412,3 | 2 137,3 |
+| 8 | 3 490,2 | 3 143,5 | 2 969,5 | 2 563,9 | 2 477,9 | 2 178,7 |
+| 9 | 3 628,4 | 3 267,4 | 3 048,8 | 2 631,9 | 2 543,8 | 2 221,3 |
+| 10 | 3 767,8 | 3 391,0 | 3 127,8 | 2 700,0 | 2 609,5 | 2 262,7 |
+| 11 | 3 903,7 | 3 514,7 | 3 205,8 | 2 767,8 | 2 675,4 | 2 305,3 |
+| 12 | 4 027,5 | 3 638,3 | 3 285,2 | 2 834,8 | 2 741,1 | 2 349,9 |
+| 13 | 4 145,6 | 3 763,3 | 3 379,8 | 2 916,2 | 2 814,5 | 2 393,3 |
+| 14 | 4 264,8 | 3 884,8 | 3 479,0 | 2 999,7 | 2 897,1 | 2 435,6 |
+| 15 | 4 383,0 | 3 998,3 | 3 578,1 | 3 083,3 | 2 979,7 | 2 479,2 |
+| 16 | 4 504,5 | 4 103,1 | 3 678,6 | 3 169,0 | 3 060,9 | 2 523,8 |
+| 17 | 4 637,0 | 4 209,2 | 3 777,7 | 3 252,8 | 3 142,4 | 2 566,2 |
+| 18 | 4 773,1 | 4 316,1 | 3 878,1 | 3 336,4 | 3 223,7 | 2 610,7 |
+| 19 | 4 927,0 | 4 434,3 | 3 967,1 | 3 421,0 | 3 306,2 | 2 654,1 |
+| 20 | 5 079,7 | 4 553,6 | 4 054,0 | 3 504,6 | 3 387,6 | 2 697,6 |
+| 21 | – | – | 4 173,5 | 3 621,8 | 3 490,2 | 2 751,2 |
+| 22 | – | – | 4 206,8 | 3 652,8 | 3 551,4 | 2 784,6 |
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12109160","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2997,121 +3026,121 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40220573","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 71","id":"NOR40230515","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt der Entlohnungsschemata v und h**
 § 71. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v wird durch die Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und beträgt
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | v1 | v2 | v3 | v4 | v5 |
 | stufe | Euro |
-| 1 | 2 917,2 | 2 168,1 | 1 933,9 | 1 812,5 | 1 725,3 |
-| 2 | 3 082,0 | 2 217,5 | 1 969,4 | 1 840,3 | 1 743,7 |
-| 3 | 3 273,2 | 2 310,9 | 2 012,2 | 1 870,5 | 1 761,9 |
-| 4 | 3 435,8 | 2 417,4 | 2 048,8 | 1 898,3 | 1 779,1 |
-| 5 | 3 607,3 | 2 525,0 | 2 083,3 | 1 927,4 | 1 797,3 |
-| 6 | 3 769,9 | 2 630,5 | 2 119,7 | 1 956,4 | 1 815,7 |
-| 7 | 3 878,8 | 2 741,4 | 2 155,2 | 1 984,4 | 1 833,9 |
-| 8 | 3 968,6 | 2 811,9 | 2 191,7 | 2 013,4 | 1 849,9 |
-| 9 | 4 026,9 | 2 868,8 | 2 227,1 | 2 042,4 | 1 865,1 |
-| 10 | 4 085,2 | 2 925,0 | 2 264,8 | 2 071,3 | 1 879,1 |
-| 11 | 4 143,4 | 2 982,1 | 2 302,1 | 2 100,4 | 1 894,1 |
-| 12 | 4 201,7 | 3 039,2 | 2 339,3 | 2 130,5 | 1 908,0 |
-| 13 | 4 258,8 | 3 097,5 | 2 377,8 | 2 158,5 | 1 924,1 |
-| 14 | 4 317,0 | 3 154,6 | 2 414,0 | 2 188,4 | 1 938,1 |
-| 15 | 4 374,3 | 3 211,9 | 2 452,6 | 2 217,5 | 1 953,2 |
-| 16 | 4 432,4 | 3 268,7 | 2 489,8 | 2 247,7 | 1 967,2 |
-| 17 | 4 490,7 | 3 325,9 | 2 527,3 | 2 277,8 | 1 982,2 |
-| 18 | 4 533,5 | 3 383,1 | 2 565,7 | 2 309,6 | 1 997,2 |
-| 19 | -- | 3 440,3 | 2 602,0 | 2 341,5 | 2 011,2 |
-| 20 | -- | 3 456,8 | 2 640,4 | 2 391,0 | 2 026,3 |
-| 21 | -- | -- | 2 659,0 | 2 422,8 | 2 033,8 |
+| 1 | 2 959,5 | 2 199,5 | 1 961,9 | 1 838,8 | 1 750,3 |
+| 2 | 3 126,7 | 2 249,7 | 1 998,0 | 1 867,0 | 1 769,0 |
+| 3 | 3 320,7 | 2 344,4 | 2 041,4 | 1 897,6 | 1 787,4 |
+| 4 | 3 485,6 | 2 452,5 | 2 078,5 | 1 925,8 | 1 804,9 |
+| 5 | 3 659,6 | 2 561,6 | 2 113,5 | 1 955,3 | 1 823,4 |
+| 6 | 3 824,6 | 2 668,6 | 2 150,4 | 1 984,8 | 1 842,0 |
+| 7 | 3 935,0 | 2 781,2 | 2 186,5 | 2 013,2 | 1 860,5 |
+| 8 | 4 026,1 | 2 852,7 | 2 223,5 | 2 042,6 | 1 876,7 |
+| 9 | 4 085,3 | 2 910,4 | 2 259,4 | 2 072,0 | 1 892,1 |
+| 10 | 4 144,4 | 2 967,4 | 2 297,6 | 2 101,3 | 1 906,3 |
+| 11 | 4 203,5 | 3 025,3 | 2 335,5 | 2 130,9 | 1 921,6 |
+| 12 | 4 262,6 | 3 083,3 | 2 373,2 | 2 161,4 | 1 935,7 |
+| 13 | 4 320,6 | 3 142,4 | 2 412,3 | 2 189,8 | 1 952,0 |
+| 14 | 4 379,6 | 3 200,3 | 2 449,0 | 2 220,1 | 1 966,2 |
+| 15 | 4 437,7 | 3 258,5 | 2 488,2 | 2 249,7 | 1 981,5 |
+| 16 | 4 496,7 | 3 316,1 | 2 525,9 | 2 280,3 | 1 995,7 |
+| 17 | 4 555,8 | 3 374,1 | 2 563,9 | 2 310,8 | 2 010,9 |
+| 18 | 4 599,2 | 3 432,2 | 2 602,9 | 2 343,1 | 2 026,2 |
+| 19 | – | 3 490,2 | 2 639,7 | 2 375,5 | 2 040,4 |
+| 20 | – | 3 506,9 | 2 678,7 | 2 425,7 | 2 055,7 |
+| 21 | – | – | 2 697,6 | 2 457,9 | 2 063,3 |
 (1a) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter gemäß Abs. 1 vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem Arbeitsplatz betraut, der einer höheren Entlohnungsgruppe des Entlohnungsschemas v zugeordnet ist, gebührt für die Dauer dieser Verwendung das Monatsentgelt dieser Entlohnungsgruppe. Die Entlohnungsstufe ist nach Maßgabe der §§ 15 und 77 zu ermitteln. Ist der höherwertige Arbeitsplatz einer Entlohnungsgruppe zugeordnet, für die gemäß § 66 Abs. 2 eine längere Dauer der Ausbildungsphase vorgesehen ist als auf dem bisherigen Arbeitsplatz und hat die oder der Vertragsbedienstete diese noch nicht absolviert, richtet sich das Monatsentgelt für die Restdauer dieser Ausbildungsphase nach § 72. Ist dieses Monatsentgelt niedriger als das auf dem bisherigen Arbeitsplatz zustehende Monatsentgelt einschließlich einer allfälligen Funktionszulage, gebührt hingegen das bisherige Monatsentgelt bis zum Ende dieser Ausbildungsphase weiter.
 (2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und beträgt
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | h1 | h2 | h3 | h4 | h5 |
 | stufe | Euro |
-| 1 | 1 945,6 | 1 864,0 | 1 823,1 | 1 779,1 | 1 735,1 |
-| 2 | 1 981,0 | 1 893,0 | 1 851,1 | 1 803,9 | 1 754,4 |
-| 3 | 2 025,2 | 1 921,0 | 1 881,2 | 1 826,4 | 1 771,7 |
-| 4 | 2 060,6 | 1 951,1 | 1 910,3 | 1 849,9 | 1 789,9 |
-| 5 | 2 096,0 | 1 979,0 | 1 939,2 | 1 873,6 | 1 809,1 |
-| 6 | 2 132,7 | 2 009,2 | 1 968,2 | 1 897,3 | 1 826,4 |
-| 7 | 2 168,1 | 2 037,0 | 1 997,2 | 1 919,9 | 1 844,7 |
-| 8 | 2 205,6 | 2 067,1 | 2 026,3 | 1 943,6 | 1 860,9 |
-| 9 | 2 242,2 | 2 096,0 | 2 055,2 | 1 965,0 | 1 875,8 |
-| 10 | 2 278,9 | 2 126,2 | 2 084,3 | 1 987,6 | 1 890,8 |
-| 11 | 2 317,4 | 2 155,2 | 2 114,4 | 2 009,2 | 1 904,8 |
-| 12 | 2 354,7 | 2 185,3 | 2 143,3 | 2 030,4 | 1 919,9 |
-| 13 | 2 393,1 | 2 216,5 | 2 173,5 | 2 054,2 | 1 936,0 |
-| 14 | 2 430,6 | 2 251,9 | 2 202,5 | 2 075,7 | 1 949,9 |
-| 15 | 2 467,9 | 2 287,6 | 2 231,5 | 2 097,1 | 1 963,9 |
-| 16 | 2 506,4 | 2 326,2 | 2 262,6 | 2 119,7 | 1 979,0 |
-| 17 | 2 543,7 | 2 364,5 | 2 292,0 | 2 141,3 | 1 995,0 |
-| 18 | 2 582,2 | 2 402,0 | 2 325,1 | 2 163,8 | 2 009,2 |
-| 19 | 2 620,7 | 2 440,4 | 2 357,0 | 2 188,4 | 2 024,1 |
-| 20 | 2 657,9 | 2 477,8 | 2 406,2 | 2 218,5 | 2 038,0 |
-| 21 | 2 677,7 | 2 497,6 | 2 439,3 | 2 239,0 | 2 045,6 |
+| 1 | 1 973,8 | 1 891,0 | 1 849,5 | 1 804,9 | 1 760,3 |
+| 2 | 2 009,7 | 1 920,4 | 1 877,9 | 1 830,1 | 1 779,8 |
+| 3 | 2 054,6 | 1 948,9 | 1 908,5 | 1 852,9 | 1 797,4 |
+| 4 | 2 090,5 | 1 979,4 | 1 938,0 | 1 876,7 | 1 815,9 |
+| 5 | 2 126,4 | 2 007,7 | 1 967,3 | 1 900,8 | 1 835,3 |
+| 6 | 2 163,6 | 2 038,3 | 1 996,7 | 1 924,8 | 1 852,9 |
+| 7 | 2 199,5 | 2 066,5 | 2 026,2 | 1 947,7 | 1 871,4 |
+| 8 | 2 237,6 | 2 097,1 | 2 055,7 | 1 971,8 | 1 887,9 |
+| 9 | 2 274,7 | 2 126,4 | 2 085,0 | 1 993,5 | 1 903,0 |
+| 10 | 2 311,9 | 2 157,0 | 2 114,5 | 2 016,4 | 1 918,2 |
+| 11 | 2 351,0 | 2 186,5 | 2 145,1 | 2 038,3 | 1 932,4 |
+| 12 | 2 388,8 | 2 217,0 | 2 174,4 | 2 059,8 | 1 947,7 |
+| 13 | 2 427,8 | 2 248,6 | 2 205,0 | 2 084,0 | 1 964,1 |
+| 14 | 2 465,8 | 2 284,6 | 2 234,4 | 2 105,8 | 1 978,2 |
+| 15 | 2 503,7 | 2 320,8 | 2 263,9 | 2 127,5 | 1 992,4 |
+| 16 | 2 542,7 | 2 359,9 | 2 295,4 | 2 150,4 | 2 007,7 |
+| 17 | 2 580,6 | 2 398,8 | 2 325,2 | 2 172,3 | 2 023,9 |
+| 18 | 2 619,6 | 2 436,8 | 2 358,8 | 2 195,2 | 2 038,3 |
+| 19 | 2 658,7 | 2 475,8 | 2 391,2 | 2 220,1 | 2 053,4 |
+| 20 | 2 696,4 | 2 513,7 | 2 441,1 | 2 250,7 | 2 067,6 |
+| 21 | 2 716,5 | 2 533,8 | 2 474,7 | 2 271,5 | 2 075,3 |
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2015)
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 82/2010)
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40220574","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 72","id":"NOR40230516","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Höhe des Monatsentgelts während der Ausbildungsphase**
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
 | in der Ent- | in der Entlohnungsgruppe |
 | lohnungs- | v1 | v2 | v3 | v4 |
 | stufe | Euro |
-| 1 | 2 780,1 | 2 071,3 | 1 848,9 | 1 732,9 |
-| 2 | 2 936,0 | 2 117,6 | 1 883,3 | 1 761,9 |
-| 3 | 3 118,3 | 2 202,5 | 1 925,3 | 1 788,8 |
-| 4 | 3 272,2 | 2 304,2 | 1 958,6 | 1 816,7 |
-| 5 | 3 435,8 | 2 405,2 | 1 992,0 | 1 843,6 |
-| 6 | 3 587,4 | 2 506,4 | 2 025,2 | 1 871,5 |
-| 7 | 3 690,7 | 2 611,9 | 2 059,6 | 1 898,3 |
-| 8 | 3 777,6 | 2 680,0 | 2 092,9 | 1 926,4 |
-| 9 | 3 832,5 | 2 732,6 | 2 127,3 | 1 953,2 |
-| 10 | 3 887,5 | 2 787,5 | 2 161,6 | 1 980,0 |
-| 11 | 3 942,4 | 2 841,4 | 2 196,0 | 2 008,0 |
-| 12 | 3 996,1 | 2 896,4 | 2 230,4 | 2 034,8 |
-| 13 | 4 052,2 | 2 950,3 | 2 264,8 | 2 062,8 |
-| 14 | 4 107,2 | 3 005,2 | 2 300,8 | 2 089,7 |
-| 15 | 4 162,0 | 3 059,0 | 2 336,1 | 2 118,7 |
-| 16 | 4 217,1 | 3 112,9 | 2 372,3 | 2 145,5 |
-| 17 | 4 273,1 | 3 166,7 | 2 407,5 | 2 174,5 |
-| 18 | 4 313,7 | 3 221,7 | 2 443,8 | 2 202,5 |
-| 19 | -- | 3 276,5 | 2 478,9 | 2 233,7 |
-| 20 | -- | 3 291,9 | 2 515,1 | 2 277,8 |
-| 21 | -- | -- | 2 532,7 | 2 308,6 |
+| 1 | 2 820,4 | 2 101,3 | 1 875,7 | 1 758,0 |
+| 2 | 2 978,6 | 2 148,3 | 1 910,6 | 1 787,4 |
+| 3 | 3 163,5 | 2 234,4 | 1 953,2 | 1 814,7 |
+| 4 | 3 319,6 | 2 337,6 | 1 987,0 | 1 843,0 |
+| 5 | 3 485,6 | 2 440,1 | 2 020,9 | 1 870,3 |
+| 6 | 3 639,4 | 2 542,7 | 2 054,6 | 1 898,6 |
+| 7 | 3 744,2 | 2 649,8 | 2 089,5 | 1 925,8 |
+| 8 | 3 832,4 | 2 718,9 | 2 123,2 | 1 954,3 |
+| 9 | 3 888,1 | 2 772,2 | 2 158,1 | 1 981,5 |
+| 10 | 3 943,9 | 2 827,9 | 2 192,9 | 2 008,7 |
+| 11 | 3 999,6 | 2 882,6 | 2 227,8 | 2 037,1 |
+| 12 | 4 054,0 | 2 938,4 | 2 262,7 | 2 064,3 |
+| 13 | 4 111,0 | 2 993,1 | 2 297,6 | 2 092,7 |
+| 14 | 4 166,8 | 3 048,8 | 2 334,2 | 2 120,0 |
+| 15 | 4 222,3 | 3 103,4 | 2 370,0 | 2 149,4 |
+| 16 | 4 278,2 | 3 158,0 | 2 406,7 | 2 176,6 |
+| 17 | 4 335,1 | 3 212,6 | 2 442,4 | 2 206,0 |
+| 18 | 4 376,2 | 3 268,4 | 2 479,2 | 2 234,4 |
+| 19 | – | 3 324,0 | 2 514,8 | 2 266,1 |
+| 20 | – | 3 339,6 | 2 551,6 | 2 310,8 |
+| 21 | – | -- | 2 569,4 | 2 342,1 |
 (1a) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter gemäß Abs. 1 vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem Arbeitsplatz betraut, der einer höheren Entlohnungsgruppe des Entlohnungsschemas v zugeordnet ist, gebührt für die Dauer dieser Verwendung das Monatsentgelt dieser Entlohnungsgruppe. Die Entlohnungsstufe ist nach Maßgabe der §§ 15 und 77 zu ermitteln.
 (2) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2 und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
 | in der Entlohnungs- stufe | in der Entlohnungsgruppe |
 | h1 | h2 | h3 |
 | Euro |
-| 1 | 1 860,9 | 1 782,3 | 1 744,7 |
-| 2 | 1 895,2 | 1 810,2 | 1 771,7 |
-| 3 | 1 936,0 | 1 838,3 | 1 800,5 |
-| 4 | 1 969,4 | 1 866,1 | 1 827,4 |
-| 5 | 2 003,6 | 1 893,0 | 1 854,3 |
-| 6 | 2 037,0 | 1 921,0 | 1 882,2 |
-| 7 | 2 071,3 | 1 948,8 | 1 909,1 |
-| 8 | 2 105,8 | 1 975,8 | 1 938,1 |
-| 9 | 2 140,2 | 2 003,6 | 1 965,0 |
-| 10 | 2 175,7 | 2 030,4 | 1 993,0 |
-| 11 | 2 209,9 | 2 059,6 | 2 019,8 |
-| 12 | 2 244,4 | 2 086,4 | 2 047,6 |
-| 13 | 2 280,0 | 2 116,5 | 2 075,7 |
-| 14 | 2 316,3 | 2 149,9 | 2 102,5 |
-| 15 | 2 351,3 | 2 183,1 | 2 131,6 |
-| 16 | 2 387,6 | 2 217,5 | 2 159,5 |
-| 17 | 2 423,8 | 2 254,0 | 2 187,4 |
-| 18 | 2 459,1 | 2 288,8 | 2 216,5 |
-| 19 | 2 496,4 | 2 325,1 | 2 247,7 |
-| 20 | 2 531,6 | 2 362,5 | 2 292,0 |
-| 21 | 2 550,2 | 2 380,1 | 2 323,9 |
+| 1 | 1 887,9 | 1 808,1 | 1 770,0 |
+| 2 | 1 922,7 | 1 836,4 | 1 797,4 |
+| 3 | 1 964,1 | 1 865,0 | 1 826,6 |
+| 4 | 1 998,0 | 1 893,2 | 1 853,9 |
+| 5 | 2 032,7 | 1 920,4 | 1 881,2 |
+| 6 | 2 066,5 | 1 948,9 | 1 909,5 |
+| 7 | 2 101,3 | 1 977,1 | 1 936,8 |
+| 8 | 2 136,3 | 2 004,4 | 1 966,2 |
+| 9 | 2 171,2 | 2 032,7 | 1 993,5 |
+| 10 | 2 207,2 | 2 059,8 | 2 021,9 |
+| 11 | 2 241,9 | 2 089,5 | 2 049,1 |
+| 12 | 2 276,9 | 2 116,7 | 2 077,3 |
+| 13 | 2 313,1 | 2 147,2 | 2 105,8 |
+| 14 | 2 349,9 | 2 181,1 | 2 133,0 |
+| 15 | 2 385,4 | 2 214,8 | 2 162,5 |
+| 16 | 2 422,2 | 2 249,7 | 2 190,8 |
+| 17 | 2 458,9 | 2 286,7 | 2 219,1 |
+| 18 | 2 494,8 | 2 322,0 | 2 248,6 |
+| 19 | 2 532,6 | 2 358,8 | 2 280,3 |
+| 20 | 2 568,3 | 2 396,8 | 2 325,2 |
+| 21 | 2 587,2 | 2 414,6 | 2 357,6 |
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40220575","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 73","id":"NOR40230517","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Funktionszulage**
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -3119,20 +3148,20 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | in der |
 | Bewertungs- | Euro |
 | gruppe |
-| v1/2 | 505,7 |
-| v1/3 | 632,4 |
-| v1/4 | 1 526,7 |
-| v2/2 | 55,3 |
-| v2/3 | 283,6 |
-| v2/4 | 415,1 |
-| v2/5 | 545,3 |
-| v2/6 | 1 057,6 |
-| v3/2, h1/2 | 40,9 |
-| v3/3, h1/3 | 142,4 |
-| v3/4, h1/4 | 251,8 |
-| v3/5 | 370,8 |
-| v4/2, h2/2 | 44,2 |
-| v4/3, h2/3 | 105,0 |
+| v1/2 | 513,0 |
+| v1/3 | 641,6 |
+| v1/4 | 1 548,8 |
+| v2/2 | 56,1 |
+| v2/3 | 287,7 |
+| v2/4 | 421,1 |
+| v2/5 | 553,2 |
+| v2/6 | 1 072,9 |
+| v3/2, h1/2 | 41,5 |
+| v3/3, h1/3 | 144,5 |
+| v3/4, h1/4 | 255,5 |
+| v3/5 | 376,2 |
+| v4/2, h2/2 | 44,8 |
+| v4/3, h2/3 | 106,5 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für die Dauer von zwölf Monaten ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird. Die Erklärung wird frühestens mit dem Monatsersten des Abgabemonats wirksam. Wird ein späterer Zeitpunkt bestimmt, wird die Erklärung mit dem Monatsersten des genannten Monats wirksam. Durch die Abberufung vom Arbeitsplatz bzw. durch die Beendigung der Betrauung wird der Ausschluss des Abs. 3 jedenfalls mit Ablauf des jeweiligen Kalendermonats beendet.
 (3b) Hat die oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 3a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
@@ -3142,20 +3171,20 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 (7) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter des Entlohnungsschemas v vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem Arbeitsplatz betraut, der einer höheren Bewertungsgruppe des Entlohnungsschemas v zugeordnet ist, gebührt für die Dauer der vorübergehenden Betrauung die für diese Bewertungsgruppe vorgesehene Funktionszulage. Dies gilt nicht, solange sich die oder der Vertragsbedienstete in der Ausbildungsphase befindet. Ist der vorübergehend ausgeübte Arbeitsplatz einer höheren Entlohnungsgruppe zugeordnet, für die gemäß § 66 Abs. 2 eine längere Ausbildungsphase vorgesehen ist als auf dem bisherigen Arbeitsplatz, ist dabei diese maßgeblich. Im Fall des § 71 Abs. 1a letzter Satz gebührt hingegen für die Dauer dieser Ausbildungsphase die auf dem bisherigen Arbeitsplatz zustehende Funktionszulage weiter.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40220576","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 74","id":"NOR40230518","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fixes Monatsentgelt**
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
 (2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
 - 1. in der Bewertungsgruppe v1/5
-- a) für die ersten fünf Jahre 8 740,5 €,
-- b) ab dem sechsten Jahr 9 226,0 €,
+  - a) für die ersten fünf Jahre 8 867,2 €,
+  - b) ab dem sechsten Jahr 9 359,8 €,
 - 2. in der Bewertungsgruppe v1/6
-- a) für die ersten fünf Jahre 9 316,2 €,
-- b) ab dem sechsten Jahr 9 801,8 €,
+  - a) für die ersten fünf Jahre 9 451,3 €,
+  - b) ab dem sechsten Jahr 9 943,9 €,
 - 3. in der Bewertungsgruppe v1/7
-- a) für die ersten fünf Jahre 9 801,8 €,
-- b) ab dem sechsten Jahr 10 477,6 €.
+  - a) für die ersten fünf Jahre 9 943,9 €,
+  - b) ab dem sechsten Jahr 10 629,5 €.
 Abweichend davon gebührt der oder dem Vertragsbediensteten bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 BMG oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein fixes Monatsentgelt in der Höhe des Fixgehalts nach § 31 Abs. 2 Z 3 lit. b GehG.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
@@ -3543,7 +3572,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40230520","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90a","id":"NOR40230522","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207q BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -3610,33 +3639,33 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 90e
-<!-- {"label":"§ 90e","id":"NOR40220583","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 90e","id":"NOR40230536","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 90e. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
-| in der | in der |
-| Entloh- | Entlohnungsgruppe |
-| nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
-| stufe | Euro |
-| 1 | 2 820,6 | 2 657,9 | 2 417,4 | 2 264,8 | 2 036,0 | 1 833,9 |
-| 2 | 2 877,7 | 2 741,4 | 2 486,6 | 2 327,3 | 2 071,3 | 1 862,9 |
-| 3 | 3 108,4 | 2 855,7 | 2 553,6 | 2 391,0 | 2 108,0 | 1 890,8 |
-| 4 | 3 339,2 | 3 051,3 | 2 639,3 | 2 470,2 | 2 146,6 | 1 918,9 |
-| 5 | 3 571,1 | 3 255,7 | 2 784,4 | 2 599,6 | 2 230,4 | 1 956,4 |
-| 6 | 3 802,8 | 3 457,9 | 2 949,1 | 2 732,6 | 2 333,9 | 2 013,4 |
-| 7 | 4 036,7 | 3 656,7 | 3 121,7 | 2 871,1 | 2 438,3 | 2 084,3 |
-| 8 | 4 271,0 | 3 862,3 | 3 311,7 | 3 021,6 | 2 540,3 | 2 159,5 |
-| 9 | 4 503,8 | 4 067,6 | 3 502,9 | 3 174,2 | 2 643,6 | 2 237,9 |
-| 10 | 4 739,0 | 4 258,8 | 3 696,3 | 3 329,4 | 2 748,2 | 2 316,3 |
-| 11 | 4 975,1 | 4 462,1 | 3 889,7 | 3 482,0 | 2 878,8 | 2 396,4 |
-| 12 | 5 210,3 | 4 665,4 | 4 083,0 | 3 636,9 | 3 020,6 | 2 475,6 |
-| 13 | 5 444,3 | 4 869,7 | 4 276,4 | 3 791,8 | 3 162,4 | 2 556,9 |
-| 14 | 5 702,5 | 5 071,9 | 4 464,3 | 3 942,4 | 3 302,8 | 2 652,5 |
-| 15 | 6 026,7 | 5 285,0 | 4 639,1 | 4 079,7 | 3 433,7 | 2 762,4 |
-| 16 | 6 338,7 | 5 478,5 | 4 823,5 | 4 224,8 | 3 562,3 | 2 872,2 |
-| 17 | 6 649,6 | 5 574,1 | 5 010,3 | 4 374,3 | 3 700,7 | 2 979,9 |
-| 18 | 6 882,5 | 5 863,9 | 5 144,3 | 4 479,8 | 3 832,5 | 3 089,8 |
-| 19 | -- | -- | -- | -- | 3 863,3 | 3 144,8 |
+| in der Entlohnungs-stufe | in der |
+| Entlohnungsgruppe |
+| l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
+| Euro |
+| 1 | 2 861,5 | 2 696,4 | 2 452,5 | 2 297,6 | 2 065,5 | 1 860,5 |
+| 2 | 2 919,4 | 2 781,2 | 2 522,7 | 2 361,0 | 2 101,3 | 1 889,9 |
+| 3 | 3 153,5 | 2 897,1 | 2 590,6 | 2 425,7 | 2 138,6 | 1 918,2 |
+| 4 | 3 387,6 | 3 095,5 | 2 677,6 | 2 506,0 | 2 177,7 | 1 946,7 |
+| 5 | 3 622,9 | 3 302,9 | 2 824,8 | 2 637,3 | 2 262,7 | 1 984,8 |
+| 6 | 3 857,9 | 3 508,0 | 2 991,9 | 2 772,2 | 2 367,7 | 2 042,6 |
+| 7 | 4 095,2 | 3 709,7 | 3 167,0 | 2 912,7 | 2 473,7 | 2 114,5 |
+| 8 | 4 332,9 | 3 918,3 | 3 359,7 | 3 065,4 | 2 577,1 | 2 190,8 |
+| 9 | 4 569,1 | 4 126,6 | 3 553,7 | 3 220,2 | 2 681,9 | 2 270,3 |
+| 10 | 4 807,7 | 4 320,6 | 3 749,9 | 3 377,7 | 2 788,0 | 2 349,9 |
+| 11 | 5 047,2 | 4 526,8 | 3 946,1 | 3 532,5 | 2 920,5 | 2 431,1 |
+| 12 | 5 285,8 | 4 733,0 | 4 142,2 | 3 689,6 | 3 064,4 | 2 511,5 |
+| 13 | 5 523,2 | 4 940,3 | 4 338,4 | 3 846,8 | 3 208,3 | 2 594,0 |
+| 14 | 5 785,2 | 5 145,4 | 4 529,0 | 3 999,6 | 3 350,7 | 2 691,0 |
+| 15 | 6 114,1 | 5 361,6 | 4 706,4 | 4 138,9 | 3 483,5 | 2 802,5 |
+| 16 | 6 430,6 | 5 557,9 | 4 893,4 | 4 286,1 | 3 614,0 | 2 913,8 |
+| 17 | 6 746,0 | 5 654,9 | 5 082,9 | 4 437,7 | 3 754,4 | 3 023,1 |
+| 18 | 6 982,3 | 5 948,9 | 5 218,9 | 4 544,8 | 3 888,1 | 3 134,6 |
+| 19 | – | – | – | – | 3 919,3 | 3 190,4 |
 (2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem durchschnittlichen Beschäftigungsausmaß. Während der Hauptferien gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
@@ -3781,26 +3810,26 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 (2) § 90d Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 90o
-<!-- {"label":"§ 90o","id":"NOR40220584","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 90o","id":"NOR40230544","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Jahresentlohnung des Entlohnungsschemas II L**
 § 90o. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
 | in der Entlohnungs- gruppe | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe | für jede Jahreswochenstunde Euro |
-| l ph | 2 563,2 |
-| I | 1 966,8 |
-| II | 1 862,4 |
-| III | 1 770,0 |
-| l 1 | IV | 1 538,4 |
-| IV a | 1 609,2 |
-| IV b | 1 646,4 |
-| V | 1 474,8 |
-| l 2a 2 | 1 302,0 |
-| l 2a 1 | 1 219,2 |
-| l 2b 1 | 1 078,8 |
-| l 3 | 990,0 |
+| l ph | 2 600,4 |
+| I | 1 995,6 |
+| II | 1 888,8 |
+| III | 1 795,2 |
+| l 1 | IV | 1 561,2 |
+| IV a | 1 633,2 |
+| IV b | 1 670,4 |
+| V | 1 496,4 |
+| l 2a 2 | 1 321,2 |
+| l 2a 1 | 1 237,2 |
+| l 2b 1 | 1 094,4 |
+| l 3 | 1 004,4 |
 
 ## § 90p
-<!-- {"label":"§ 90p","id":"NOR40230539","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90p","id":"NOR40230540","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 90p. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -3831,7 +3860,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 88,3 € jährlich.
 
 ## § 90q
-<!-- {"label":"§ 90q","id":"NOR40230541","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90q","id":"NOR40230542","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 90q. (1) An Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 818,0 €, wenn sie in einer Schülergruppe oder Klasse,
@@ -3850,13 +3879,13 @@ Für die an Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zus
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 90r
-<!-- {"label":"§ 90r","id":"NOR40220587","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 90r","id":"NOR40230546","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 90r. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt sofern nicht § 10 Abs. 9 BLVG anzuwenden ist für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
-- in der Entlohnungsgruppe l 1 4 895,7 €,
-- in den Entlohnungsgruppen l 2a 4 325,0 €,
-- in den Entlohnungsgruppen l 2b 3 595,3 €,
-- in der Entlohnungsgruppe l 3 . 2 700,1 €.
+- in der Entlohnungsgruppe l 1 4 966,7 €,
+- in den Entlohnungsgruppen l 2a 4 387,7 €,
+- in den Entlohnungsgruppen l 2b 3 647,4 €,
+- in der Entlohnungsgruppe l 3 . 2 739,3 €.
 § 60a Abs. 3, 4, 8 und 9 des Gehaltsgesetzes 1956 ist sinngemäß anzuwenden.
 (2) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in dem im Abs. 1 angeführten Ausmaß, aber mindestens im Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt sofern nicht § 10 Abs. 9 BLVG anzuwenden ist – für die Dauer der Verwendung eine Erzieherzulage im halben Ausmaß der im Abs. 1 angeführten Ansätze. § 60a Abs. 6 bis 9 des Gehaltsgesetzes 1956 ist sinngemäß anzuwenden.
 (3) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher verwendet werden, gebührt keine Erzieherzulage.
@@ -4184,15 +4213,15 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 § 94e. Wurde eine Vertragsbedienstete oder ein Vertragsbediensteter eines bisherigen Landesschulrates oder des Stadtschulrates für Wien im Zuge der Einrichtung der Bildungsdirektionen gemäß dem BDEG mit einem niedriger bewerteten Arbeitsplatz betraut oder wurde ihr oder sein Arbeitsplatz einer niedrigeren Bewertungsgruppe derselben Entlohnungsgruppe zugeordnet, ist auf sie oder ihn § 69 mit der Maßgabe anzuwenden, dass § 69 Abs. 2 erster Satz für die Dauer von acht Jahren ab dieser Betrauung bzw. Zuordnung, längstens bis 31. Dezember 2026 nicht anzuwenden ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40220592","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 95","id":"NOR40230551","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt IX**
 **Schlussbestimmungen**
 **Sonderverträge und Teuerungszulage**
-§ 95. (1) Das monatliche Sonderentgelt jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2020 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2020 um 2,25%, mindestens jedoch um 50,0 € erhöht, sofern
+§ 95. (1) Das monatliche Sonderentgelt jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2021 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2021 um 1,45% erhöht, sofern
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
-(2) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2020 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2020 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
+(2) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2021 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2021 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
 (3) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (4) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
