@@ -38,7 +38,7 @@ language_status: "official"
 § 4. Für die Einziehung von Abgaben gemäß § 2 Abs. 1 ist das SEPA-Lastschriftmandat im elektronischen Weg über FinanzOnline zu erteilen oder unter Verwendung eines von der Finanzverwaltung auf der Website des Bundesministeriums für Finanzen zur Verfügung gestellten Formulars unterschrieben im Original an die auf dem Formular genannte Adresse zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40215532","since":"2019-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40227899","since":"2021-01-01","amended_by":"BGBl. II Nr. 531/2020"} -->
 
 **Voraussetzungen für die Einziehung und Verlust der Gültigkeit des Lastschriftmandats**
 § 5. (1) Ein SEPA-Lastschriftmandat kann für die Einziehung von Abgaben gemäß § 2 Abs. 1 nur erteilt werden, wenn
@@ -47,9 +47,10 @@ language_status: "official"
 - 3. kein Antrag auf Aussetzung der Einhebung gemäß § 212a BAO eingebracht und
 - 4. kein Insolvenzverfahren über das Vermögen des Abgabepflichtigen eröffnet wurde.
 (2) Ein gemäß § 4 erteiltes SEPA-Lastschriftmandat verliert seine Gültigkeit, wenn
-- 1. die in Abs. 1 genannten Voraussetzungen nach Mandatserteilung eintreten,
-- 2. die Abgabenschuld aus Gründen, die vom Mandatsgeber zu vertreten sind, nicht gemäß § 213 BAO verrechnet werden kann oder
-- 3. während eines Zeitraums von 36 Monaten ab Erteilung oder ab der letzten Transaktion keine Einziehung mehr erfolgt.
+- 1. die in Abs. 1 für die Erteilung genannten Voraussetzungen nach Mandatserteilung nicht mehr vorliegen,
+- 2. die Abgabenschuld aus Gründen, die vom Mandatsgeber zu vertreten sind, nicht gemäß § 213 BAO verrechnet werden kann,
+- 3. während eines Zeitraums von 36 Monaten ab Erteilung oder ab der letzten Transaktion keine Einziehung mehr erfolgt oder
+- 4. der Abgabepflichtige verstorben ist. Diesfalls endet die Gültigkeit des SEPA-Lastschriftmandats mit dem Todestag.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40215533","since":"2019-07-01"} -->
