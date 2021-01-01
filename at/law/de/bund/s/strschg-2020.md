@@ -616,7 +616,7 @@ so gering wie möglich sind,
 (2) Die Bewilligungsinhaberin/der Bewilligungsinhaber hat Ereignisse mit tatsächlicher oder potenzieller unfallbedingter Exposition unverzüglich zu analysieren und Aufzeichnungen darüber zu führen. Die Ergebnisse der Analysen und die vorgesehenen Maßnahmen zur künftigen Vermeidung solcher Ereignisse sind unverzüglich nach Vorliegen der zuständigen Behörde zu melden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40223940","since":"2020-08-01"} -->
+<!-- {"label":"§ 48","id":"NOR40223941","since":"2021-01-01"} -->
 
 **10. Abschnitt**
 **Nukleare Sicherheit bei kerntechnischen Anlagen**
@@ -640,7 +640,7 @@ so gering wie möglich sind,
 (4) Die Bewilligungsinhaberin/der Bewilligungsinhaber hat sicherzustellen, dass ihr/sein mit Aufgaben im Bereich der nuklearen Sicherheit kerntechnischer Anlagen betrautes Personal eine entsprechende Aus- und Fortbildung auf dem Gebiet der nuklearen Sicherheit und der anlageninternen Notfallvorsorge erhält.
 (5) Die zuständige Behörde hat sicherzustellen, dass die mit Aufgaben im Bereich der nuklearen Sicherheit kerntechnischer Anlagen betrauten Personen eine entsprechende Aus- und Fortbildung auf dem Gebiet der nuklearen Sicherheit und der anlageninternen Notfallvorsorge erhalten.
 (6) Von der Behörde bei Forschungsreaktoren einbezogene Sachverständige haben mindestens die gemäß § 52 Z 4 für Beauftragte für nukleare Sicherheit im Verordnungsweg festgelegten Aus- und Fortbildungserfordernisse zu erfüllen.
-(Anm.: Abs. 7 tritt mit 1.1.2021 in Kraft)
+(7) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat dafür Sorge zu tragen, dass die tatsächliche Unabhängigkeit der gemäß § 153 Abs. 1 Z 1 lit. c für Forschungsreaktoren zuständigen Behörde im Sinne des Artikel 5 Abs. 2 der Richtlinie 2009/71/Euratom geändert durch die Richtlinie 2014/87/Euratom von ungebührlicher Beeinflussung in ihrer Regulierungsfunktion sichergestellt ist.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40223942","since":"2020-08-01"} -->
@@ -1948,7 +1948,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Der Verfall von Strahlenquellen kann zusätzlich ausgesprochen werden, sofern diese mit einer Verwaltungsübertretung gemäß Abs. 1 im Zusammenhang stehen, es sei denn, der Wert der Strahlenquellen steht außer Verhältnis zur Bedeutung der Tat und zum Ausmaß des Verschuldens.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40224046","since":"2020-08-01"} -->
+<!-- {"label":"§ 153","id":"NOR40224047","since":"2021-01-01"} -->
 
 **7. Teil**
 **Zuständigkeiten**
@@ -1957,11 +1957,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 1. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für
   - a) Entsorgungsanlagen,
   - b) die Beförderung von radioaktiven Materialien, die nicht gemäß § 15 Abs. 3 Z 1 im Verordnungsweg von der Bewilligungspflicht ausgenommen ist,
-(Anm.: lit. c bis e treten mit 1.1.2021 in Kraft)
-- 2. der Bundesminister für Bildung, Wissenschaft und Forschung für
-  - a) Forschungsreaktoren,
-  - b) Teilchenbeschleuniger im Bereich der Universitäten und der Forschungsinstitute der österreichischen Akademie der Wissenschaften, sofern nicht Z 3 lit. a oder b anderes bestimmen,
-  - c) Tätigkeiten in universitären Organisationseinheiten gemäß § 20 Abs. 4 Universitätsgesetz 2000 (UG), BGBl. I Nr. 120/2000, in denen Forschungsreaktoren oder Teilchenbeschleuniger gemäß lit. b betrieben werden;
+  - c) Forschungsreaktoren,
+  - d) Teilchenbeschleuniger im Bereich der Universitäten und der Forschungsinstitute der österreichischen Akademie der Wissenschaften, sofern nicht Z 3 lit. a oder b anderes bestimmen,
+  - e) Tätigkeiten in universitären Organisationseinheiten gemäß § 20 Abs. 4 Universitätsgesetz 2000 (UG), BGBl. I Nr. 120/2000, in denen Forschungsreaktoren oder Teilchenbeschleuniger gemäß lit. d betrieben werden;
+(Anm.: Z 2 mit Ablauf des 31.12.2020 außer Kraft getreten)
 - 3. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für
   - a) Tätigkeiten in humanmedizinischen strahlentherapeutischen Einrichtungen, in denen Teilchenbeschleuniger betrieben werden,
   - b) Teilchenbeschleuniger, die für die Erzeugung von Radionukliden zur Herstellung von Radiopharmaka betrieben werden;

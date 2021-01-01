@@ -1870,13 +1870,6 @@ Schiffsführerschulen
 - 6. die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG des Rates, ABl. Nr. L 389 vom 30.12.2006 S. 1, zuletzt geändert durch Richtlinie 2012/49/EU, ABl. Nr. L 6 vom 10.01.2013 S. 49;
 - 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8.
 
-## § 152b
-<!-- {"label":"§ 152b","id":"NOR40222672","since":"2020-03-14","amended_by":"BGBl. I Nr. 24/2020"} -->
-
-**Bestimmungen in Zusammenhang mit COVID-19**
-§ 152b. (1) Die in diesem Bundesgesetz und in den aufgrund dieses Bundesgesetzes erlassenen Verordnungen geregelten Dokumente, Urkunden, Nachweise und dergleichen mit zeitlich begrenzter Gültigkeit, die nach dem 13. März 2020 enden würde und die aufgrund der zur Verhinderung der Verbreitung von COVID-19 erlassenen beschränkenden Maßnahmen nicht verlängert werden kann, behalten bis längstens 31. Mai 2020 im Bundesgebiet ihre Gültigkeit. Materiellrechtliche Fristen nach diesem Bundesgesetz und den aufgrund dieses Bundesgesetzes erlassenen Verordnungen, die nach dem 13. März 2020 ablaufen würden und die aufgrund der Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 erlassen wurden, nicht verlängert werden können, werden bis zum Ablauf des 31. Mai 2020 gehemmt.
-(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, durch Verordnung den in Abs. 1 genannten Zeitpunkt bis längstens 31. Dezember 2020 zu verlängern, soweit dies aufgrund von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 erforderlich ist.Es können dabei auch Ausnahmen von der Verlängerung bzw. Fristenhemmung für bestimmte Fälle vorgesehen werden, soweit dies aus einem der in § 16 Abs.1 genannten Gründe erforderlich ist.
-
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40208861","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
