@@ -42,7 +42,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (10a) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
 (11) § 6 ist auch auf Landeslehrer gemäß § 1 LLDG 1985 und auf Landesvertragslehrpersonen im Sinne des § 27 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (12) Auf Landesvertragslehrpersonen ist § 124f LLDG 1985 anzuwenden.
-(13) Solange der Bund ganz oder teilweise die Kosten der Besoldung der Landeslehrpersonen trägt (Art. IV des Bundesverfassungsgesetzes vom 28. April 1975, BGBl. Nr. 316/1975), darf den Landesvertragslehrpersonen die Tätigkeit der Landesvertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist (§ 8 Abs. 17a) und die Funktion der Abteilungsvorstehung nur im Einvernehmen mit dem Bundesministerium für Landwirtschaft, Regionen und Tourismus übertragen werden.
+(Anm.: Abs. 13 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 168/2020)
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
@@ -59,7 +59,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 - 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
 - 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten.
 (4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(5) Bei einer Verwendung in fachpraktischen Unterrichtsgegenständen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 berufsbegleitend absolviert werden.
+(5) Bei einer Verwendung an Berufsschulen und bei einer Verwendung in fachpraktischen Unterrichtsgegenständen an Fachschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1lit. a berufsbegleitend absolviert werden.
 (6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LLDG 1985) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
@@ -67,6 +67,14 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (10) Die in Anlage Art. I Abs. 5 bis 13 LLDG 1985 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (10a) Die Erfüllung der Voraussetzungen gemäß Artikel II Z 1.3 der Anlage zum LLDG 1985 gilt als Nachweis der Lehrbefähigung im Sinne des Abs. 2 Z 1 und 2.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
+(12) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen oder gemäß Abs. 11 aufgenommen werden dürfen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 VBG aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40229606","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
+
+**Ausschreibungspflicht**
+§ 3a. (1) Der Besetzung einer freien Planstelle hat, soweit nicht eine Besetzung mit einer im Dienststand stehenden Landesvertragslehrperson in Aussicht genommen ist, ein Ausschreibungs- und Bewerbungsverfahren voranzugehen.
+(2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40197230","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -103,7 +111,10 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 § 6. (1) Voraussetzung für die Bestellung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, und im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ im Umfang von mindestens 60 ECTS.
 (2) Die zu Mentorinnen oder Mentoren Bestellten haben im Bedarfsfall Landesvertragslehrpersonen in der Induktionsphase zu betreuen. Einer Mentorin oder einem Mentor dürfen gleichzeitig bis zu drei Landesvertragslehrpersonen in der Induktionsphase zugewiesen werden.
 (3) Die Mentorin oder der Mentor hat die Landesvertragslehrperson in der Induktionsphase bei der Planung und Gestaltung des Unterrichtes zu beraten, mit ihr deren Tätigkeit in Unterricht und Erziehung zu analysieren und zu reflektieren, sie im erforderlichen Ausmaß anzuleiten und sie in ihrer beruflichen Entwicklung zu unterstützen. Die Mentorin oder der Mentor hat den Unterricht der Landesvertragslehrperson in der Induktionsphase im erforderlichen Ausmaß zu beobachten. Die Mentorin oder der Mentor hat ein Entwicklungsprofil der Landesvertragslehrperson in der Induktionsphase zu erstellen und bis spätestens drei Monate vor Ablauf der Induktionsphase ein Gutachten zu deren Verwendungserfolg zu erstatten.
-(4) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die einen einschlägigen Lehrgang im Umfang von mindestens 30 ECTS absolviert haben oder die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
+(4) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen und als Mentoren eingesetzt werden, die
+- 1. eine fünfjährige Verwendung als Besuchs- und Praxisschullehrkraft aufweisen oder
+- 2. einen einschlägigen Lehrgang im Umfang von mindestens 30 ECTS absolviert haben oder
+- 3. die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40185811","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -153,6 +164,7 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Sat
 (12) Die Landesvertragslehrperson ist zum Einsatz und zur berufsbegleitenden Weiterentwicklung ihrer professionsorientierten Kompetenzen verpflichtet und hat auf Anordnung Fortbildungsveranstaltungen bis zum Ausmaß von 15 Stunden pro Schuljahr in der unterrichtsfreien Zeit zu besuchen. Fortbildung darf nur bei Vorliegen eines wichtigen dienstlichen Interesses mit Unterrichtsentfall verbunden sein.
 (13) Die Landesvertragslehrperson hat ihre Vorbildfunktion im Sinne der Aufgaben der Schule auszuüben, dabei hat sie insbesondere einen achtungsvollen Umgang mit den ihr anvertrauten jungen Menschen zu pflegen und das Schaffen von Arbeitsbedingungen zu unterlassen, die deren menschliche Würde verletzen oder dies bezwecken oder sonst diskriminierend sind.
 (14) Die Landesvertragslehrperson hat auf Anordnung Aufgaben im Rahmen von Spezialfunktionen zu erfüllen, wenn sie die dafür vorgesehene Aus- oder Fortbildung absolviert hat.
+(14a) Das landesgesetzlich zuständige Organ kann für die pädagogischfachliche Betreuung der für den lehrplanmäßigen Unterricht verwendeten Informationstechnologie-Arbeitsplätze die Unterrichtsverpflichtung um bis zu drei Wochenstunden vermindern.
 (15) Bei der teilbeschäftigten Landesvertragslehrperson entspricht eine Wochenstunde der Unterrichtsverpflichtung 4,545% der Vollbeschäftigung. An die Stelle der weiteren zwei zu erbringenden Wochenstunden (Abs. 3 dritter Satz) tritt die dem Anteil des Beschäftigungsausmaßes an der Vollbeschäftigung entsprechende Zahl von Wochenstunden. Beauftragungen mit Aufgaben gemäß Abs. 3 Z 1 bis 3 dürfen nur bei einem Beschäftigungsausmaß von mindestens 50% erfolgen. Je Wochenstunde der Unterrichtsverpflichtung sind im Verlauf des Unterrichtsjahres 3,273 Stunden an Beratungstätigkeit zu erbringen.
 (16) Die Landesvertragslehrperson kann verpflichtet werden, an dem der Schule angeschlossenen Schülerheim Erzieherdienst zu leisten bzw. ihrer Ausbildung angemessene Tätigkeiten in dem der Schule angeschlossenen Lehrbetrieb bzw. Lehrhaushalt zu verrichten; sie kann ferner zur Schülerbetreuung während des Pflichtpraktikums und im Absolventenberatungsdienst verwendet werden. Zeiten, für die die Landesvertragslehrperson im Lehrbetrieb oder im Lehrhaushalt oder zur Schülerbetreuung während des Pflichtpraktikums verwendet wird, sind je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
 (17) Bei einer Landesvertragslehrperson, die gemäß § 14 Abs. 1 zweiter Satz mit der Leitung einer Schule oder mehrerer Schulen betraut ist, ist die Ausübung der Leitungsfunktion der Unterrichtserteilung im nachstehenden Ausmaß gleichzuhalten:
@@ -252,10 +264,11 @@ an Dienstleistung entfallen.
 
 **Bestellung der Schulleitung**
 § 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter bestellt, sind auf sie anstelle der §§ 26 und 26a LLDG 1985 die nachstehenden Absätze anzuwenden.
-(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens sechsjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des Hochschullehrganges „Schulmanagement: Professionell führen – nachhaltig entwickeln“ im Umfang von 90 ECTS.
-(3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
-(4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 14 Abs. 1 erster Satz vorliegen.
-(5) Abweichend von Abs. 2 dürfen bis zum Schuljahr 2029/2030 auch Lehrpersonen als Schulleiterinnen oder als Schulleiter eingesetzt werden, die einen einschlägigen Lehrgang im Umfang von 30 ECTS absolviert haben.
+(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des ersten Teiles (20 ECTS) des Hochschullehrganges „Schulen professionell führen“ oder einer inhaltlich gleichwertigen Ausbildung.
+(3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Landesvertragslehrperson in der Funktion Schulleitung ist verpflichtet, binnen vier Jahren und sechs Monaten den Hochschullehrgang „Schulen professionell führen“ im Gesamtumfang von 60 ECTS erfolgreich zu absolvieren. Auf diesen Hochschullehrgang können Ausbildungen oder Lehrgänge angerechnet werden, soweit sie gleichwertig sind und dies im Hinblick auf die Ziele des Hochschullehrganges „Schulen professionell führen“ zweckmäßig ist; auch die gänzliche Anrechnung ist zulässig.
+(4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Bewerbungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 14 Abs. 1 erster Satz vorliegen.
+(5) Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung nach Befassung des zuständigen Personalvertretungsorganes gemäß § 9 Abs. 3 lit. a Bundes-Personalvertretungsgesetz (PVG), BGBl. Nr. 133/1967, von der Leitungsfunktion (vorzeitig) abberufen.
+(6) Kann die Verpflichtung zur Absolvierung des Hochschullehrgangs „Schulen professionell führen“ gemäß § 15 Abs. 3 zweiter Satz aufgrund von Maßnahmen zu COVID-19 nicht rechtzeitig erfüllt werden, hat die landesgesetzlich zuständige Personalstelle auf Antrag der Inhaberin oder des Inhabers der Leitungsfunktion die für die Absolvierung vorgesehene Frist um ein Jahr zu erstrecken. Diese Erstreckung bewirkt eine Verlängerung der Funktionsdauer gemäß § 15 Abs. 3 erster Satz um ein Jahr.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40159396","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -271,9 +284,11 @@ an Dienstleistung entfallen.
 <!-- {"label":"§ 17","id":"NOR40229600","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Abteilungsvorstehung**
-§ 17. (1) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung an land- und forstwirtschaftlichen Fachschulen ausgewählt und bestellt, sind auf sie die Abs. 2 und 3 und § 22 anzuwenden.
-(2) Die Bestellung einer Landesvertragslehrperson zur Abteilungsvorstehung ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Abteilungsvorstehung bei Nichtbewährung vorzeitig abberufen.
-(3) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 2 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Abteilungsvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion auszuschreiben.
+§ 17. (1) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung an land- und forstwirtschaftlichen Fachschulen ausgewählt und bestellt, sind auf sie die Abs. 3 bis 5 und § 22 anzuwenden.
+(2) Die Bestellung einer Abteilungsvorstehung ist nur an einer land- und forstwirtschaftlichen Fachschule zulässig, an der es mehr als eine Fachrichtung gibt. Wird eine land- und forstwirtschaftliche Berufsschule auf Grund schulbehördlicher Vorgaben in organisatorischer Verbindung mit einer land- und forstwirtschaftlichen Fachschule geführt und obliegt die Leitung der Leiterin oder dem Leiter der land- und forstwirtschaftlichen Fachschule, so darf auch an dieser land- und forstwirtschaftlichen Berufsschule eine Abteilungsvorstehung bestellt werden. Die land- und forstwirtschaftliche Berufsschule gilt in diesem Falle als eigene Fachrichtung.
+(3) Die Funktion Abteilungsvorstehung ist im Ausschreibungs- und Bewerbungsverfahren zu besetzen. Ein Ausschreibungs- und Bewerbungsverfahren ist jedoch nicht durchzuführen, wenn die Schule nicht mindestens zehn Vollbeschäftigtigungsäquivalente (§ 8 Abs. 17) aufweist.
+(4) Die Bestellung einer Landesvertragslehrperson zur Abteilungsvorstehung ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Abteilungsvorstehung bei Nichtbewährung vorzeitig abberufen.
+(5) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 4 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Bewerbungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Abteilungsvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion auszuschreiben
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40159398","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -291,26 +306,26 @@ an Dienstleistung entfallen.
 <!-- {"label":"§ 18a","id":"NOR40229601","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Mit der Leitung teilbetraute Landesvertragslehrperson**
-§ 18a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung oder Fachvorstehung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
+§ 18a. (1) Wird für eine Landesvertragslehrperson in der Funktion Schulleitung oder Abteilungsvorstehung die Lehrverpflichtung herabgesetzt, ist eine geeignete Landeslehrperson mit der (dem Ausmaß der Herabsetzung entsprechenden) Vertretung der Inhaberin oder des Inhabers der Leitungsfunktion zu betrauen. Die mit der Leitung teilbetraute Landesvertragslehrperson hat während der Abwesenheit der Inhaberin oder des Inhabers der Leitungsfunktion – gegebenenfalls entsprechend den von dieser oder diesem erteilten Weisungen – die anfallenden Leitungsaufgaben wahrzunehmen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40229602","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Entgelt**
-§ 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
-| in der Entlohnungsstufe | Euro |
-| 1 | 2 781,1 |
-| 2 | 3 165,6 |
-| 3 | 3 551,1 |
-| 4 | 3 936,7 |
-| 5 | 4 322,5 |
-| 6 | 4 708,2 |
-| 7 | 4 946,5 |
+§ 19. (1) Das Monatsentgelt für vollbeschäftigte Landesvertragslehrpersonen im Pädagogischen Dienst beträgt:
+| in der Entlohnungs-stufe | Euro |
+| 1 | 2 821,4 |
+| 2 | 3 211,5 |
+| 3 | 3 602,6 |
+| 4 | 3 993,8 |
+| 5 | 4 385,2 |
+| 6 | 4 776,5 |
+| 7 | 5 018,2 |
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
-(Anm.: Abs. 3 aufgehoben durch Art. 8 Z 2, BGBl. I Nr. 112/2019)
+(3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
 - 2. in die Entlohnungsstufe 3 fünf Jahre,
@@ -375,12 +390,12 @@ an Dienstleistung entfallen.
 <!-- {"label":"§ 23","id":"NOR40229603","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
 
 **Fächervergütung**
-§ 23. (1) Landesvertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
+§ 23. (1) Landesvertragslehrpersonen im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
 - 1. in Unterrichtsgegenständen verwendet werden, die gemäß § 43 LLDG 1985 in die Lehrverpflichtungsgruppe 1 eingereiht sind (Fächervergütung A),
 - 2. in Unterrichtsgegenständen verwendet werden, die gemäß § 43 LLDG 1985 in die Lehrverpflichtungsgruppe 2 oder gemäß § 53 LLDG 1985 in die Lehrverpflichtungsgruppe 5 eingereiht sind (Fächervergütung B)
 (2) Die Vergütung beträgt je gemäß Lehrfächerverteilung regelmäßig zu erbringender Wochenstunde
-- 1. als Fächervergütung A: 35,3 €,
-- 2. als Fächervergütung B: 14,4 €.
+- 1. als Fächervergütung A: 35,8 €,
+- 2. als Fächervergütung B: 14,6 €.
 (3) Für die Zeit der Hauptferien gebührt die Vergütung in dem Ausmaß, das dem Durchschnitt der im Unterrichtsjahr zustehenden Vergütung entspricht.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
@@ -434,11 +449,11 @@ Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 - f) abweichend von § 90a VBG sich die Aufnahme von Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985, BGBl. Nr. 296, vorgesehenen Regelungen bestimmt,
 - g) abweichend von § 35 Abs. 1 Z 1 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 28 richtet,
 - h) an die Stelle des Ausdrucks „Lehrer“ in den §§ 118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt,
-- i) bezüglich
-  - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule (einschließlich der Land- und forstwirtschaftlichen berufspädagogischen Akademie) § 22 Abs. 1 erster Satz,
-  - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung § 22 Abs. 1 zweiter Satz,
-  - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a,
-sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
+  - i). bezüglich
+    - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule oder einer in der Verwaltung des Bundes stehenden Pädagogischen Hochschule § 22 Abs. 1 erster Satz,
+    - bb) der Mitverwendung an einer in der Verwaltung des Bundes stehenden Schule oder an einer in der Verwaltung des Bundes stehenden Pädagogischen Hochschule § 22 Abs. 1 zweiter Satz,
+    - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 3,
+sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-Dienstrechtsgesetzes anzuwenden sind,
 - j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel I und Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden sind.
 - k) abweichend von Abs. 2 lit. j sind einzureihen:
   - aa) Landesvertragslehrpersonen des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Fachschulen in allgemein bildenden Unterrichtsgegenständen verwendet werden,
@@ -446,7 +461,8 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
     - 2. in die Entlohnungsgruppe l 1, wenn sie die Voraussetzungen gemäß § 3 Abs. 2 Z 1 und 2 erfüllen.
   - bb) Landesvertragslehrpersonen des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Fachschulen in allgemein bildenden Unterrichtsgegenständen verwendet werden, sind in die Entlohnungsgruppe l 1 einzureihen, wenn sie die Voraussetzungen gemäß Artikel II Z 1.3 der Anlage zum LLDG 1985 erfüllen und eine Verwendung gemäß § 27a Z 1 oder 2 Unterrichtspraktikumsgesetz, BGBl. Nr. 145/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016, aufweisen.
 - l) sich die Betrauung mit der Leitung bzw. die Besetzung von Leiterinnen- und Leiterstellen nach den für die Betrauung bzw. Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz vorgesehenen Regelungen bestimmt. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
-- m) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
+- m) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind,
+- n) bezüglich der Abteilungsvorstehung und der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung die §§ 56a und 56b, 114a und 114b des Land- und forstwirtschaftlichen Landeslehrpersonen-Dienstrechtsgesetzes anzuwenden sind.
 (3) Landesvertragslehrpersonen führen:
 - 1. in der Entlohnungsgruppe l 1 die Verwendungsbezeichnung „Professorin d. (unter Hinzufügung der Bezeichnung der Schule)“ oder „Professor d. (unter Hinzufügung der Bezeichnung der Schule)“,
 - 2. in der Entlohnungsgruppe l 2 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrerin“ oder „Berufsschullehrer“ oder „Fachschullehrerin“ oder „Fachschullehrer“ sowie
@@ -537,6 +553,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 2 Abs. 13, § 3 Abs. 6 sowie § 32 Abs. 1 und 2 mit 29. Jänner 2020,
 - 2. § 19 Abs. 1 und 3, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2021,
 - 3. die Überschrift zu § 12, § 12 Abs. 8 und 9 sowie § 27 Abs. 2 lit. g und j mit dem der Kundmachung folgenden Tag.
+(23) Die §§ 2 Abs. 13, 3 Abs. 5, 3 Abs. 12, 6 Abs. 4, 8 Abs. 14a, 15 Abs. 2 bis 6, 18a Abs. 1, 19 Abs. 1, 23 Abs. 1 und 27 Abs. 2 und die §§ 3a und 17 samt Überschriften in der Fassung BGBl. I Nr. 168/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 6 in der Fassung BGBl. I Nr. 168/2020, tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
