@@ -459,10 +459,10 @@ Liegt die vom Führerscheinbesitzer angegebene Adresse nicht in Österreich, so 
 - 5. die Vorgangsweise bei der Ausstellung des Führerscheines und des vorläufigen Führerscheines.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40216937","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40229706","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
-§ 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
+§ 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 15a und des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
 - 1. den für das von ihm gelenkte Kraftfahrzeug vorgeschriebenen Führerschein, Heeresführerschein oder Heeresmopedausweis,
 - 2. bis zum Erhalt des Führerscheines (§ 13 Abs. 4) den vorläufigen Führerschein und einen amtlichen Lichtbildausweis,
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 61/2011)
@@ -489,6 +489,20 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (3) Der Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung kann unbeschadet des § 23 Abs. 3a die Ausstellung eines neuen Führerscheines beantragen, wenn er seinen Wohnsitz (§ 5 Abs. 1 Z 1) nach Österreich verlegt hat. Anlässlich dieser Neuausstellung ist jedenfalls die Frist gemäß § 17a Abs. 1 vom Zeitpunkt der behördlichen Entscheidung zu berechnen und in den Führerschein einzutragen, die in § 17a Abs. 2 genannten Klassen dürfen nach Wunsch des Antragstellers entweder bis zu dem im ausländischen Führerschein eingetragenen Zeitpunkt befristet werden (§ 20 Abs. 5) oder gemäß § 17a Abs. 2 aufgrund einer Wiederholungsuntersuchung neu berechnet und eingetragen werden. Vor Ausstellung des neuen Führerscheines hat die Behörde im Ausstellungsstaat und in dem Staat, in dem der Antragsteller zuletzt wohnhaft war (Herkunftstaat), anzufragen, ob dort Gründe gegen die Ausstellung vorliegen und allenfalls die Ausstellung zu verweigern, insbesondere dann, wenn keine gültige Lenkberechtigung vorliegt. Wurde der EWR-Führerschein auf Grund einer in einem Nicht-EWR-Staat erteilten Lenkberechtigung ausgestellt, so ist eine Lenkberechtigung nach Maßgabe des § 23 zu erteilen.
 (4) Mit der Zustellung oder Ausfolgung des neuen Führerscheines verliert der alte Führerschein seine Gültigkeit und ist, falls dies möglich ist, der Behörde abzuliefern oder von der Behörde einzuziehen. Führerscheine, die in einem EWR-Staat ausgestellt wurden, sind von der Behörde an die Ausstellungsbehörde zurückzustellen. Die Ablieferung oder das Einziehen eines ungültig gewordenen vorläufigen Führerscheines bei oder durch die Behörde ist nicht erforderlich.
 (5) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung für die Ausstellung eines Führerscheines gemäß Abs. 3 festzusetzen, in welchem Berechtigungsumfang jene ausländischen Führerscheine umzuschreiben sind, die nicht der Richtlinie 2006/126/EG des Europäischen Parlaments und des Rates entsprechen.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40229710","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+
+**Digitaler Dokumentennachweis**
+§ 15a. (1) Der Inhaber eines EID (§§ 4 ff EGovG), der über einen Scheckkartenführerschein verfügt und die für den digitalen Dokumentennachweis zur Verfügung gestellte Applikation nutzt und damit den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht eine Kontrolle des Führerscheines über Dateneinsicht in das Führerscheinregister ermöglicht, ist von der Verpflichtung gemäß § 14 Abs. 1, den Führerschein mitzuführen auf Fahrten im Bundesgebiet befreit. Ist die Dateneinsicht aufgrund von Problemen des mobilen Gerätes der kontrollierten Person nicht möglich, so ist das wie ein Nichtmitführen des Führerscheines zu behandeln.
+(2) Der in Abs. 1 genannte Inhaber eines EID ist berechtigt, im Führerscheinregister in folgende Daten seines aktuellen Führerscheines Einsicht zu nehmen:
+- 1. § 16a Abs. 1 Z 1 lit. a bis c und f und
+- 2. § 16a Abs. 1 Z 3 lit. a bis g.
+(3) Der in Abs. 1 genannte Inhaber eines EID ist berechtigt, folgende Daten seines aktuellen Führerscheines aus dem Führerscheinregister einem Dritten, der die ebenfalls die genannte Funktion nutzt, zur Verfügung zu stellen:
+- 1. § 16a Abs. 1 Z 1 lit. a bis c und f und
+- 2. § 16a Abs. 1 Z 3 lit. a bis f sowie lit. g soweit es die Befristung betrifft.
+(4) Für den Nachweis in vereinfachter Form gemäß § 4 Abs. 6 EGovG für andere Zwecke als zum Nachweis der Lenkberechtigung können die Daten gemäß Abs. 3 für die Dauer von höchstens drei Monaten zum EID dieser Person gespeichert werden. Es ist in der Applikation ersichtlich zu machen, wann die Daten zuletzt aktualisiert wurden sowie klarzustellen, dass es sich nicht um einen Nachweis der Lenkberechtigung handelt.
+(5) Zum Zweck der Eintragung der in Abs. 2 genannten Daten in die Personenbindung gemäß § 4 Abs. 5 EGovG sowie zum Zweck des Nachweises deren Bestands in vereinfachter Form gemäß § 4 Abs. 6 EGovG sind diese der Stammzahlenregisterbehörde zugänglich zu machen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40203984","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -1157,10 +1171,11 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (2) Zu diesem Zweck sind erforderlichenfalls, je nach Lage des Falles und Art des Fahrzeuges oder der Beladung, Zwangsmaßnahmen, wie etwa Abnahme der Fahrzeugschlüssel, Absperren oder Einstellen des Fahrzeuges, Anbringen von technischen Sperren und dergleichen anzuwenden. Solche Zwangsmaßnahmen sind unverzüglich aufzuheben, wenn der Grund für ihre Anwendung weggefallen ist oder wenn eine andere Person, bei der keine Hinderungsgründe gegeben sind, beabsichtigt, das Fahrzeug in Betrieb zu nehmen und zu lenken.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40071572","since":"2006-10-01","amended_by":"BGBl. I Nr. 152/2005"} -->
+<!-- {"label":"§ 39","id":"NOR40229707","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Vorläufige Abnahme des Führerscheines**
 § 39. (1) Die Organe des öffentlichen Sicherheitsdienstes und der Straßenaufsicht haben einem Kraftfahrzeuglenker, aus dessen Verhalten deutlich zu erkennen ist, dass er insbesondere infolge Alkohol- oder Suchtmittelgenusses, Einnahme von Medikamenten oder eines außergewöhnlichen Erregungs- oder Ermüdungszustandes nicht mehr die volle Herrschaft über seinen Geist und seinen Körper besitzt, den Führerschein, den Mopedausweis oder gegebenenfalls beide Dokumente vorläufig abzunehmen, wenn er ein Kraftfahrzeug lenkt, in Betrieb nimmt oder versucht, es in Betrieb zu nehmen. Weiters haben die Organe die genannten Dokumente vorläufig abzunehmen, wenn ein Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder mehr oder ein Alkoholgehalt der Atemluft von 0,4 mg/l oder mehr festgestellt wurde oder der Lenker eine Übertretung gemäß § 99 Abs. 1 lit. b oder c StVO 1960 begangen hat, wenn der Lenker ein Kraftfahrzeug gelenkt hat, in Betrieb genommen hat oder versucht hat, es in Betrieb zu nehmen, auch wenn anzunehmen ist, dass der Lenker in diesem Zustand kein Kraftfahrzeug mehr lenken oder in Betrieb nehmen wird. Außerdem haben diese Organe Personen, denen die Lenkberechtigung mit Bescheid vollstreckbar entzogen wurde oder über die ein mit Bescheid vollstreckbares Lenkverbot verhängt wurde und die der Ablieferungsverpflichtung der Dokumente nicht nachgekommen sind, den Führerschein, den Mopedausweis oder gegebenenfalls beide Dokumente abzunehmen. Ebenso können diese Organe bei mit technischen Hilfsmitteln festgestellten Geschwindigkeitsübertretungen, die mit einer Entziehung geahndet werden, den Führerschein vorläufig abnehmen. Bei der vorläufigen Abnahme ist eine Bescheinigung auszustellen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Führerscheines oder Mopedausweises erforderlichen Schritte enthalten sind.
+(1a) Wurde der Führerschein vorläufig abgenommen, so ist diese Abnahme in das Führerscheinregister durch die Organe des öffentlichen Sicherheitsdienstes und der Organe der Straßenaufsicht einzutragen. Liegen die Voraussetzungen zur vorläufigen Abnahme des Führerscheines vor (Abs. 1) und ist die Abnahme nicht möglich, weil der Führerschein nicht mitgeführt wird, so ist dieser Umstand ins Führerscheinregister einzutragen und darüber eine Bescheinigung gemäß Abs. 1 auszustellen. Durch die ausgefolgte Bescheinigung gilt der Führerschein auch in diesen Fällen als vorläufig abgenommen und es sind dieselben Rechtsfolgen daran geknüpft, wie im Falle einer physischen Abnahme.
 (2) Der vorläufig abgenommene Führerschein oder Mopedausweis ist unverzüglich der Behörde vorzulegen, in deren örtlichem Wirkungsbereich er abgenommen wurde; wurde der Führerschein oder Mopedausweis jedoch wegen eines außergewöhnlichen Erregungs- oder Ermüdungszustandes vorläufig abgenommen, so ist er dem Besitzer wieder auszufolgen, wenn dieser die volle Herrschaft über seinen Geist und seinen Körper vor Ablauf von zwei Tagen, gerechnet vom Tage der vorläufigen Abnahme, wiedererlangt hat.
 (3) Die im Abs. 2 angeführte Behörde hat den vorläufig abgenommenen Führerschein dem Besitzer auf Antrag binnen drei Tagen, gerechnet vom Tage der vorläufigen Abnahme, auszufolgen, sofern nicht ein Entziehungsverfahren eingeleitet wird.
 (4) Wird kein Entziehungsverfahren eingeleitet oder der vorläufig abgenommene Führerschein nach Ablauf der dreitägigen Frist nicht ausgefolgt, ist er unverzüglich der Behörde zu übermitteln, in deren örtlichem Wirkungsbereich der Führerscheinbesitzer seinen Wohnsitz hat.
@@ -1240,7 +1255,7 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin ausüben. Dies gilt auch, wenn die Lenkberechtigung für die Klasse C gemäß § 17a Abs. 2 verlängert wird. Im Fall der Wiedererteilung der Lenkberechtigung geht diese Berechtigung hingegen verloren.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40222674","since":"2020-03-14","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 41b","id":"NOR40231654","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
 § 41b. (1) Die in diesem Bundesgesetz und in den aufgrund dieses Bundesgesetzes erlassenen Verordnungen geregelte Dokumente, Urkunden, Nachweise und dergleichen mit zeitlich begrenzter Gültigkeit, die nach dem 13. März 2020 enden würde und die aufgrund der zur Verhinderung der Verbreitung von COVID-19 erlassenen beschränkenden Maßnahmen nicht verlängert werden kann, behalten bis längstens 31. Mai 2020 im Bundesgebiet ihre Gültigkeit. Materiellrechtliche Fristen nach diesem Bundesgesetz und den aufgrund dieses Bundesgesetzes erlassenen Verordnungen, die nach dem 13. März 2020 ablaufen würden und die aufgrund der zur Verhinderung der Verbreitung von COVID-19 erlassenen beschränkenden Maßnahmen nicht verlängert werden können, werden bis zum Ablauf des 31. Mai 2020 gehemmt.
@@ -1253,7 +1268,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40222673","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40229708","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1287,12 +1302,14 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (26) § 16 Abs. 1 und 4, die Überschrift zu § 16b, § 16b Abs. 4a, 4b, 6 und 8 sowie § 36 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (27) § 4 Abs. 6, § 5 Abs. 1, § 11a samt Überschrift, § 14 Abs. 7, § 16b Abs. 6, § 18a Abs. 5, § 33 Abs. 1 und § 34b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am Tag nach der Kundmachung in Kraft. § 7 Abs. 7 und 8, § 11 Abs. 6, § 14 Abs. 1a, § 30 Abs. 2, § 30a Abs. 2 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am 1. September 2019 in Kraft.
 (28) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, tritt rückwirkend am 14. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
+(29) § 14 Abs. 1, § 15a, § 39 Abs. 1a und § 44 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und finden erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises im Führerscheinregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt kundzumachen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40172263","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40229709","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
 
 **Vollzugsbestimmungen**
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
 (2) Mit der Vollziehung des § 27 Abs. 2 ist der Bundesminister für Inneres betraut; er hat hierfür das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
 (3) Mit der Vollziehung des § 22 Abs. 1 bis 4 und 8 ist der Bundesminister für Landesverteidigung und Sport betraut. Er hat hierfür das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
 (4) Mit der Vollziehung der §§ 17a Abs. 2 soweit es um Stempelgebühren und Verwaltungsabgaben geht und 22 Abs. 1 jeweils letzter Satz ist der Bundesminister für Finanzen betraut.
+(5) Mit der Vollziehung des § 15a und § 43 Abs. 29 ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut.
