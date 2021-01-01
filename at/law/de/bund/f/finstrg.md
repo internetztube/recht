@@ -282,10 +282,10 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (2) Für von der Finanzstrafbehörde zu ahndende Finanzvergehen von Verbänden sind die §§ 2, 3, 4 Abs. 1, 5, 10, 11 und 12 Abs. 2 des Verbandsverantwortlichkeitsgesetzes sinngemäß anzuwenden. Die Verbandsgeldbuße ist nach der für das Finanzvergehen, für das der Verband verantwortlich ist, angedrohten Geldstrafe zu bemessen. Im Übrigen gelten die Bestimmungen dieses Abschnittes, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind.
 
 ## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR40163383","since":"2014-10-01","amended_by":"BGBl. I Nr. 65/2014"} -->
+<!-- {"label":"Art. 1 § 29","id":"NOR40218770","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Selbstanzeige.**
-§ 29. (1) Wer sich eines Finanzvergehens schuldig gemacht hat, wird insoweit straffrei, als er seine Verfehlung darlegt (Selbstanzeige). Die Darlegung hat, wenn die Handhabung der verletzten Abgaben- oder Monopolvorschriften den Zollämtern obliegt, gegenüber einem Zollamt, sonst gegenüber einem Finanzamt zu erfolgen. Sie ist bei Betretung auf frischer Tat ausgeschlossen.
+§ 29. (1) Wer sich eines Finanzvergehens schuldig gemacht hat, wird insoweit straffrei, als er seine Verfehlung darlegt (Selbstanzeige). Die Darlegung hat, wenn die Handhabung der verletzten Abgaben- oder Monopolvorschriften dem Zollamt Österreich obliegt, gegenüber diesem, sonst gegenüber einem Finanzamt oder dem Amt für Betrugsbekämpfung zu erfolgen. Sie ist bei Betretung auf frischer Tat ausgeschlossen.
 (2) War mit einer Verfehlung eine Abgabenverkürzung oder ein sonstiger Einnahmenausfall verbunden, so tritt die Straffreiheit nur insoweit ein, als der Behörde ohne Verzug die für die Feststellung der Verkürzung oder des Ausfalls bedeutsamen Umstände offen gelegt werden, und binnen einer Frist von einem Monat die sich daraus ergebenden Beträge, die vom Anzeiger geschuldet werden, oder für die er zur Haftung herangezogen werden kann, tatsächlich mit schuldbefreiender Wirkung entrichtet werden. Die Monatsfrist beginnt bei selbst zu berechnenden Abgaben (§§ 201 und 202 BAO) mit der Selbstanzeige, in allen übrigen Fällen mit der Bekanntgabe des Abgaben- oder Haftungsbescheides zu laufen und kann durch Gewährung von Zahlungserleichterungen (§ 212 BAO) auf höchstens zwei Jahre verlängert werden. Lebt die Schuld nach Entrichtung ganz oder teilweise wieder auf, so bewirkt dies unbeschadet der Bestimmungen des § 31 insoweit auch das Wiederaufleben der Strafbarkeit.
 (3) Straffreiheit tritt nicht ein,
 - a) wenn zum Zeitpunkt der Selbstanzeige Verfolgungshandlungen (§ 14 Abs. 3) gegen den Anzeiger, gegen andere an der Tat Beteiligte oder gegen Hehler gesetzt waren,
@@ -610,7 +610,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 2 000 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR40216019","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR40224325","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **ZWEITER ABSCHNITT.**
 **Finanzstrafverfahren.**
@@ -640,7 +640,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren endgültig einzustellen.
 
 ## Art. 1 § 56
-<!-- {"label":"Art. 1 § 56","id":"NOR40202638","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 1 § 56","id":"NOR40218772","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **ZWEITER UNTERABSCHNITT.**
 **Verwaltungsbehördliches Finanzstrafverfahren.**
@@ -653,7 +653,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (5) Für Verfahren wegen Finanzvergehen gegen Verbände gelten die Bestimmungen über das verwaltungsbehördliche Finanzstrafverfahren, soweit sie nicht ausschließlich auf natürliche Personen anwendbar sind, mit folgender Maßgabe:
 - 1. Der Verband hat in dem gegen ihn und auch in dem gegen den beschuldigten Entscheidungsträger oder Mitarbeiter geführten Verfahren die Rechte eines Beschuldigten (belangter Verband); auch die der Tat verdächtigen Entscheidungsträger und Mitarbeiter haben in beiden Verfahren die Rechtsstellung eines Beschuldigten.
 - 2. Soweit sich die im ersten Satz dieses Absatzes genannten Verfahrensvorschriften auf Verdächtige, Beschuldigte oder Strafen beziehen, sind darunter der belangte Verband oder die Verbandsgeldbuße zu verstehen.
-- 3. Die Zuständigkeit der Finanzstrafbehörde zur Durchführung des Finanzstrafverfahrens gegen den Beschuldigten begründet auch die Zuständigkeit für das Verfahren gegen den belangten Verband; die Verfahren sind in der Regel gemeinsam zu führen.
+- 3. Verfahren gegen den Beschuldigten und den belangten Verband sind in der Regel gemeinsam zu führen.
 - 4. Die Finanzstrafbehörde kann von der Verfolgung eines Verbandes absehen, wenn in Abwägung der Schwere der Tat, des Gewichts der Pflichtverletzung oder des Sorgfaltsverstoßes, der Folgen der Tat und der zu erwartenden Höhe der Verbandsgeldbuße eine Verfolgung und Sanktionierung verzichtbar erscheint, es sei denn, dass die Verfolgung geboten ist, um der Begehung von Taten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken oder wegen eines sonstigen besonderen öffentlichen Interesses.
 
 ## Art. 1 § 56a
@@ -672,7 +672,7 @@ Gestellte Fragen sind nur soweit aufzunehmen, als dies für das Verständnis der
 (3) Soweit dies für die Beurteilung der Sache und der Ergebnisse der Amtshandlung erforderlich ist oder eine vernommene Person es verlangt, ist ihre Aussage wörtlich wieder zu geben. Über dieses Recht ist die vernommene Person zu belehren.
 
 ## Art. 1 § 56b
-<!-- {"label":"Art. 1 § 56b","id":"NOR40205299","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 56b","id":"NOR40224326","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Vernehmung mittels technischer Einrichtung zur Ton- und Bildübertragung**
 § 56b. (1) Ist der Aufenthaltsort eines Zeugen oder Beschuldigten außerhalb des örtlichen Zuständigkeitsbereiches der Finanzstrafbehörde gelegen, kann die Vernehmung unter Verwendung technischer Einrichtungen zur Ton- oder Ton- und Bildübertragung erfolgen. Gleiches gilt, wenn ein Zeuge wegen seines Alters, wegen Krankheit oder Gebrechlichkeit oder aus sonstigen erheblichen Gründen nicht in der Lage ist, zu erscheinen.
@@ -743,36 +743,25 @@ Diese Information ist auf der Homepage des Bundesministeriums für Finanzen zu v
 (2) Auf den erforderlichen Inhalt der Beschwerde und das Verfahren sind § 24a Abs. 2 bis 4 Bundesfinanzgerichtsgesetz (BFGG) sowie die §§ 62 Abs. 2 zweiter und dritter Satz, 150 Abs. 3, 155, 156 Abs. 1 bis 4, 157, 158 erster Satz, 160, 161 Abs. 1 erster Satz, 162 und 163 sinngemäß anzuwenden.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40216020","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40218773","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **II. Hauptstück.**
 **Behörden des verwaltungsbehördlichen Finanzstrafverfahrens und organisatorische Bestimmungen zum Beschwerdeverfahren.**
 **A. Zuständigkeit.**
-§ 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden zuständig:
-- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden, und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften oder andere Rechtsvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
-- b) für Abgabenhehlerei und Monopolhehlerei jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
-- c) für Finanzvergehen nach § 49a jenes Finanzamt, in dessen Bereich dieses Finanzvergehen entdeckt worden ist.
-- d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 104/2010)
-- f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Vorschriften zuständigen Finanzämter; sonst das Finanzamt, das für die Erhebung der Abgaben vom Einkommen des durch die verletzten Vorschriften Verpflichteten zuständig wäre; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
-- g) das Finanzamt Wien 9/18/19 Klosterneuburg, wenn in den Fällen der lit. c, d oder f ein Finanzamt mit allgemeinem Aufgabenkreis mit Sitz in Wien zuständig wäre.
+§ 58. (1) Zur Durchführung des Finanzstrafverfahrens sind zuständig:
+  - a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden sowie für Abgabenhehlerei und Monopolhehlerei, und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften oder andere Rechtsvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, das Zollamt Österreich als Finanzstrafbehörde;
+  - b) für alle übrigen Finanzvergehen das Amt für Betrugsbekämpfung als Finanzstrafbehörde;
+  - c) in den Fällen des § 52 jene Finanzstrafbehörde, die für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre.
+Dem Vorstand der Finanzstrafbehörde obliegt die Erstellung der jeweiligen Geschäftsverteilung. Diese ist auf der Internet-Seite des Bundesministeriums für Finanzen zu veröffentlichen.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde,
 - a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 10 000 Euro, bei allen übrigen Finanzvergehen 33 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
 (3) Die Finanzstrafbehörden sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amts- und Rechtshilfe zuständig, wenn die Amts- oder Rechtshilfehandlung in ihrem Amtsbereich vorzunehmen ist.
 
 ## Art. 1 § 59
-<!-- {"label":"Art. 1 § 59","id":"NOR40144880","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 59","id":"NOR40218774","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 59. (1) Hat jemand durch dieselbe Tat eine Zuwiderhandlung gegen Abgabenvorschriften und eine Zuwiderhandlung gegen Monopolvorschriften oder eine Abgabenhehlerei und eine Monopolhehlerei begangen, so ist das Strafverfahren gemeinsam bei der nach § 58 für die Verfolgung der Zuwiderhandlung gegen die Abgabenvorschriften oder für die Verfolgung der Abgabenhehlerei zuständigen Finanzstrafbehörde durchzuführen.
-(2) Die Zuständigkeit einer Finanzstrafbehörde zur Durchführung des Finanzstrafverfahrens gegen einen Täter begründet auch ihre Zuständigkeit gegenüber anderen an der Tat Beteiligten sowie gegenüber jenen Personen, welche sich einer Hehlerei mit Beziehung auf das Finanzvergehen schuldig gemacht haben. Zur Durchführung der mündlichen Verhandlung und zur Fällung des Erkenntnisses ist hinsichtlich aller dieser Personen, mit Ausnahme jener, die keinen Einspruch gegen die Strafverfügung erhoben haben, ein Spruchsenat berufen, wenn die Voraussetzungen des § 58 Abs. 2 auch nur hinsichtlich einer dieser Personen zutreffen. Die gemeinsame Oberbehörde kann jedoch, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint, die getrennte Durchführung des Strafverfahrens gegen eine oder mehrere der oben genannten Personen anordnen und eine Verfügung nach § 60 treffen.
-(3) Eine Finanzstrafbehörde, die von einer strafbaren Tat Kenntnis erlangt, ist im Rahmen der Bestimmungen über die sachliche Zuständigkeit der Finanzstrafbehörden zur Durchführung des Finanzstrafverfahrens zuständig, solange Gefahr im Verzug gegeben ist oder solange nicht ein Umstand hervorgekommen ist, der die ausschließliche Zuständigkeit einer anderen Finanzstrafbehörde begründet.
-
-## Art. 1 § 60
-<!-- {"label":"Art. 1 § 60","id":"NOR40144881","since":"2014-01-01"} -->
-
-§ 60. (1) An Stelle der gemäß § 58 zuständigen Finanzstrafbehörde kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten, für die Durchführung des Finanzstrafverfahrens eine andere sachlich zuständige Finanzstrafbehörde bestimmt werden.
-(2) Die Verfügung gemäß Abs. 1 trifft die den beteiligten Finanzstrafbehörden gemeinsame Oberbehörde.
+§ 59. Zur Durchführung der mündlichen Verhandlung und zur Fällung des Erkenntnisses ist hinsichtlich des Täters und anderer an der Tat Beteiligten sowie jener Personen, welche sich einer Hehlerei mit Beziehung auf das Finanzvergehen schuldig gemacht haben, mit Ausnahme jener, die keinen Einspruch gegen die Strafverfügung erhoben haben, ein Spruchsenat berufen, wenn die Voraussetzungen des § 58 Abs. 2 auch nur hinsichtlich einer dieser Personen zutreffen.
 
 ## Art. 1 § 61
 <!-- {"label":"Art. 1 § 61","id":"NOR40144882","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -791,28 +780,19 @@ Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung oblie
 (3) Die Entscheidung über alle anderen Rechtsmittel obliegt einem Richter eines Senates für Finanzstrafrecht beim Bundesfinanzgericht als Einzelrichter.
 
 ## Art. 1 § 64
-<!-- {"label":"Art. 1 § 64","id":"NOR40144884","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 64","id":"NOR40218775","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 64. (1) Die Finanzstrafbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Sind zwei oder mehrere Finanzstrafbehörden zur Durchführung des Strafverfahrens zuständig, so hat jene Behörde das Verfahren durchzuführen, die zuerst vom Finanzvergehen Kenntnis erlangt hat. Untersuchungshandlungen sind nicht deswegen anfechtbar, weil sie von einer unzuständigen Behörde vorgenommen wurden.
+§ 64. (1) Die Finanzstrafbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Untersuchungshandlungen sind nicht deswegen anfechtbar, weil sie von einer unzuständigen Behörde vorgenommen wurden.
 (2) Der Spruchsenat hat auch dann das Verfahren zu Ende zu führen, wenn sich im Zuge der mündlichen Verhandlung ergibt, daß die im § 58 Abs. 2 umschriebenen Voraussetzungen für seine Entscheidungsbefugnis nicht gegeben sind. Ergibt sich jedoch, daß das Gericht oder ein anderer Senat zuständig wäre, so hat der Senat seine Nichtzuständigkeit auszusprechen.
 (3) Wenn zwei Spruchsenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befasst wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40144973","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40218776","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **B. Spruchsenate und Senate für Finanzstrafrecht beim Bundesfinanzgericht.**
 **1. Spruchsenate.**
-§ 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
-- a) beim Finanzamt Wien 9/18/19 Klosterneuburg als dessen Organ und als Organ sämtlicher Finanzämter der Länder Niederösterreich und Burgenland,
-beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
-beim Finanzamt Salzburg-Stadt als Organ sämtlicher Finanzämter des Landes Salzburg,
-beim Finanzamt Graz-Stadt als Organ sämtlicher Finanzämter des Landes Steiermark,
-beim Finanzamt Klagenfurt als Organ sämtlicher Finanzämter des Landes Kärnten,
-beim Finanzamt Innsbruck als Organ sämtlicher Finanzämter des Landes Tirol und
-beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlberg;
-diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel;
-- b) beim Zollamt Wien als Organ sämtlicher Zollämter der Länder Wien, Niederösterreich und Burgenland, sowie bei den anderen Zollämtern als deren Organe.
-(2) Bei den in Abs. 1 genannten Finanz- und Zollämtern ist jeweils eine Geschäftsstelle zur organisatorischen Abwicklung der Spruchsenatsverfahren einzurichten.
+§ 65. (1) Spruchsenate haben als Organe des Amtes für Betrugsbekämpfung und des Zollamtes Österreich in Feldkirch, Graz, Innsbruck, Klagenfurt, Linz, Salzburg und Wien zu bestehen.
+(2) Zur organisatorischen Abwicklung der Spruchsenatsverfahren sind jeweils Geschäftsstellen einzurichten.
 
 ## Art. 1 § 66
 <!-- {"label":"Art. 1 § 66","id":"NOR40144974","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -821,9 +801,9 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (Anm.: (2)) Die Spruchsenate bestehen aus drei Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Finanzbeamter der Verwendungsgruppe A oder A1 oder ein Finanzbediensteter der Entlohnungsgruppe a oder v1 als Behördenbeisitzer und ein Laienbeisitzer.
 
 ## Art. 1 § 67
-<!-- {"label":"Art. 1 § 67","id":"NOR40149210","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"Art. 1 § 67","id":"NOR40218777","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen.
+§ 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei ist jene Finanzstrafbehörde zu bezeichnen, für deren Senate sie in Betracht kommen.
 (2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind aus dem Kreis der von den gesetzlichen Berufsvertretungen in die Senate beim Bundesfinanzgericht entsendeten Mitglieder zu entnehmen.
 (3) Die Bestellung gemäß Abs. 1 gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
@@ -840,15 +820,15 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (6) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat der Vorstand der Finanzstrafbehörde, bei der die Spruchsenate eingerichtet sind, zu bestimmen.
 
 ## Art. 1 § 69
-<!-- {"label":"Art. 1 § 69","id":"NOR40144887","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 69","id":"NOR40218778","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind auf der Internet-Seite des Bundesministeriums für Finanzen (www.bmf.gv.at) zu veröffentlichen. Sie sind auch zur Einsicht in der Finanzstrafbehörde, bei der der Senat eingerichtet ist (§ 65), aufzulegen oder an der Amtstafel der Behörde, bei der der Senat eingerichtet ist (§ 65), anzuschlagen.
+§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind auf der Internet-Seite des Bundesministeriums für Finanzen (www.bmf.gv.at) zu veröffentlichen. Sie sind auch zur Einsicht in der jeweils gemäß § 65 Abs. 2 eingerichteten Geschäftsstelle aufzulegen oder an einer dortigen Amtstafel anzuschlagen.
 
 ## Art. 1 § 70
-<!-- {"label":"Art. 1 § 70","id":"NOR40149211","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"Art. 1 § 70","id":"NOR40218779","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Beschwerde an das Bundesverwaltungsgericht zulässig.
-(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Spruchsenate.
+§ 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt dem Amt für Betrugsbekämpfung und dem Zollamt Österreich für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Beschwerde an das Bundesverwaltungsgericht zulässig.
+(2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt dem Amt für Betrugsbekämpfung und dem Zollamt Österreich für die bei ihnen eingerichteten Spruchsenate.
 
 ## Art. 1 § 71
 <!-- {"label":"Art. 1 § 71","id":"NOR40144889","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -992,7 +972,7 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (5) Der Vernehmung ist ein Dolmetscher gemäß § 57 Abs. 4 beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos, hochgradig hörbehindert oder stumm ist.
 
 ## Art. 1 § 85
-<!-- {"label":"Art. 1 § 85","id":"NOR40205282","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 85","id":"NOR40218780","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **B. Festnahme, Vorführung, vorläufige Verwahrung und Untersuchungshaft.**
 § 85. (1) Die Finanzstrafbehörde kann zum Zweck der Vorführung und vorläufigen Verwahrung die Festnahme des eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, Verdächtigen anordnen:
@@ -1000,7 +980,7 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 - b) wenn er flüchtig ist oder sich verborgen hält oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten;
 - c) wenn er andere an der Tat Beteiligte, Hehler, Zeugen oder Sachverständige zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versucht hat oder wenn auf Grund bestimmter Tatsachen die Gefahr besteht, er werde dies versuchen; oder
 - d) wenn auf Grund bestimmter Tatsachen anzunehmen ist, er werde das ihm angelastete versuchte Finanzvergehen ausführen oder in unmittelbarer Folge ein weiteres gleichartiges Finanzvergehen begehen.
-(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden, der Zollämter und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Personen befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
+(2) Die Anordnung der Festnahme bedarf eines Bescheides des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Auf Grund dieser Anordnung sind die Organe der Finanzstrafbehörden, des Zollamtes Österreich und des öffentlichen Sicherheitsdienstes zur Festnahme der verdächtigen Personen befugt. Der Bescheid muß sogleich bei der Festnahme oder doch innerhalb der nächsten 24 Stunden dem Festgenommenen zugestellt werden.
 (3) Ausnahmsweise kann die Festnahme durch die im Abs. 2 genannten Organe auch ohne schriftliche Anordnung vorgenommen werden
 - a) in den Fällen des Abs. 1 lit. a sowie
 - b) in den Fällen des Abs. 1 lit. b bis d, wenn die Einholung der schriftlichen Anordnung wegen Gefahr im Verzug nicht tunlich ist.
@@ -1021,7 +1001,7 @@ Dem Festgenommenen sind die Gründe für die Festnahme und für die Annahme von 
 (2) Fluchtgefahr ist jedenfalls nicht anzunehmen, wenn der Beschuldigte sich in geordneten Lebensverhältnissen befindet und einen festen Wohnsitz im Inland hat, es sei denn, daß er bereits Anstalten zur Flucht getroffen hat.
 
 ## Art. 1 § 87
-<!-- {"label":"Art. 1 § 87","id":"NOR40144898","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 87","id":"NOR40224327","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 87. (1) Die Verhängung der Untersuchungshaft bedarf eines Bescheides. In der Begründung sind insbesondere auch die Tatsachen anzugeben, auf Grund derer die Finanzstrafbehörde das Vorliegen eines oder mehrerer der im § 86 Abs. 1 angeführten Haftgründe angenommen hat. Dieser Bescheid samt Begründung ist dem Beschuldigten sofort bekanntzugeben und binnen 24 Stunden auch schriftlich zuzustellen. Die mündliche Bekanntgabe ist in einer Niederschrift festzuhalten.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 14/2013)
@@ -1075,10 +1055,10 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - b) wenn bezüglich des Inhalts der Sendungen der Verdacht eines Schmuggels oder einer Hinterziehung von Eingangs- oder Ausgangsabgaben besteht.
 
 ## Art. 1 § 90
-<!-- {"label":"Art. 1 § 90","id":"NOR40144901","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 90","id":"NOR40218781","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 90. (1) Die beschlagnahmten Gegenstände sind amtlich zu verwahren. Bereitet die amtliche Verwahrung Schwierigkeiten, so sind die Gegenstände einer dritten Person in Verwahrung zu geben; sie können aber auch dem bisherigen Inhaber belassen werden, wenn hiedurch der Zweck der Beschlagnahme nicht gefährdet wird. In solchen Fällen ist ein Verbot zu erlassen, über die Gegenstände zu verfügen, wobei hinsichtlich der Benützung, Pflege und Wertsicherung der Gegenstände die erforderlichen Bedingungen und Auflagen festzulegen sind. Die Gegenstände können auch durch amtliche Verschlüsse gesichert werden.
-(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde wie finanzbehördlich gepfändete Gegenstände verwertet werden; in Grenznähe beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollgrenzdienststellen im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
+(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde wie finanzbehördlich gepfändete Gegenstände verwertet werden; in Grenznähe beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollstelle im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
 (3) Die Verwertung nach Abs. 2 hat jedoch solange zu unterbleiben, als die verfallsbedrohten Gegenstände für Beweiszwecke benötigt werden.
 
 ## Art. 1 § 91
@@ -1114,9 +1094,9 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (5) Wird die Öffnung der zu durchsuchenden Räume oder Behältnisse verweigert, so kann sie das mit der Durchsuchung befaßte Organ entweder selbst öffnen oder aber die Öffnung durch andere Personen veranlassen.
 
 ## Art. 1 § 95
-<!-- {"label":"Art. 1 § 95","id":"NOR40144903","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 95","id":"NOR40218782","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen der Finanzstrafbehörde, dem nächsten Finanzamt (Zollamt) oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
+§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen in die nächste Amtsräumlichkeit der Bundesfinanzverwaltung oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
 
 ## Art. 1 § 96
 <!-- {"label":"Art. 1 § 96","id":"NOR12043126","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1124,10 +1104,10 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 96. Werden die gesuchten Beweismittel vorgefunden, so sind sie zu beschlagnahmen, ohne daß es hiezu einer besonderen Anordnung bedarf. Andere Beweismittel, die auf die Begehung eines Finanzvergehens schließen lassen, sind nur dann in Beschlag zu nehmen, wenn Gefahr im Verzug ist. Im übrigen sind die für Beschlagnahmen geltenden Bestimmungen anzuwenden.
 
 ## Art. 1 § 97
-<!-- {"label":"Art. 1 § 97","id":"NOR40047382","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 97","id":"NOR40218783","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **E. Gemeinsame Bestimmungen.**
-§ 97. Die den Organen der Zollämter zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
+§ 97. Die den Organen des Zollamtes Österreich zur Ausübung ihres Dienstes in den Zollvorschriften eingeräumten Befugnisse bleiben unberührt.
 
 ## Art. 1 § 98
 <!-- {"label":"Art. 1 § 98","id":"NOR40173958","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
@@ -1141,7 +1121,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (5) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 erster und zweiter Satz StPO ermächtigt, nach der StPO erlangte personenbezogene Daten, die für die Durchführung eines Finanzstrafverfahrens erforderlich sind, den Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege zu übermitteln.
 
 ## Art. 1 § 99
-<!-- {"label":"Art. 1 § 99","id":"NOR40173959","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 99","id":"NOR40224328","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 99. (1) Die Finanzstrafbehörde ist berechtigt, von jedermann Auskunft für Zwecke des Finanzstrafverfahrens zu verlangen. Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden, Daten in allgemein lesbarer Form und andere Unterlagen, die für das Finanzstrafverfahren von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten. Im übrigen gelten die §§ 102 bis 106 und § 108 sinngemäß. Soweit dies der zur Auskunft verpflichteten Person zumutbar ist, sind elektronische Daten in einem allgemein gebräuchlichen Dateiformat in strukturierter Form so zu übermitteln, dass diese elektronisch weiterverarbeitet werden können.
 (2) Die Finanzstrafbehörde ist auch befugt, zur Klärung des Sachverhaltes Nachschauen und Prüfungen im Sinne der Abgaben- oder Monopolvorschriften anzuordnen. Die einschränkenden Bestimmungen des § 148 Abs. 3 und 5 BAO gelten für solche Prüfungen nicht. Die mit einer solchen Maßnahme betrauten Organe haben insoweit auch die Befugnisse der Organe der Finanzstrafbehörden.
@@ -1519,9 +1499,9 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR40178609","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40218785","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 146. (1) Die Zollämter können bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 2 000 Euro, verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
+§ 146. (1) Das Zollamt Österreich kann bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 2 000 Euro, verhängen und, soweit dies in den §§ 33, 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
 - a) Finanzordnungswidrigkeiten,
 - b) die Finanzvergehen nach den §§ 33 bis 37, §§ 44 bis 46, wenn der strafbestimmende Wertbetrag oder die Summe der strafbestimmenden Wertbeträge (§ 53 Abs. 1) 1 000 Euro nicht übersteigt;
@@ -1770,10 +1750,10 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 § 173. Stirbt der Beschuldigte vor Eintritt der Rechtskraft des Erkenntnisses (der Strafverfügung), so ist das Strafverfahren einzustellen. Stirbt der Bestrafte nach Rechtskraft des Erkenntnisses (der Strafverfügung), so geht die Verbindlichkeit zur Entrichtung von Geldstrafen, Wertersätzen und Kosten nicht auf die Erben über.
 
 ## Art. 1 § 174
-<!-- {"label":"Art. 1 § 174","id":"NOR12054031","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 174","id":"NOR40218786","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 174. (1) Verfallene Gegenstände sind unter sinngemäßer Anwendung der Bestimmungen der Abgabenexekutionsordnung über die Verwertung gepfändeter beweglicher Sachen zu verwerten. Sie können aber auch, wenn sie nicht nach § 171 Abs. 4 zu verwerten sind, für die Deckung des Sachaufwandes des Bundes verwendet werden. Gegenstände, die weder verwertet noch verwendet werden können, sind zu vernichten.
-(2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
+(2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollstellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
 <!-- {"label":"Art. 1 § 175","id":"NOR40161308","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -1948,11 +1928,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Nach Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren sind die nach Abs. 1 aufgeschobenen Rechtshandlungen nachzuholen, das unterbrochene Gerichtsverfahren aufzunehmen oder bereits geleistete Entschädigungsbeträge zurückzufordern, es sei denn, daß der Geschädigte diese Beträge gutgläubig verbraucht hat.
 
 ## Art. 1 § 194a
-<!-- {"label":"Art. 1 § 194a","id":"NOR40144975","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 194a","id":"NOR40218787","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **XV. Hauptstück**
 **Finanzstrafregister**
-§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 9/18/19 Klosterneuburg als Finanzstrafbehörde für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
+§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Amt für Betrugsbekämpfung für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
 
 ## Art. 1 § 194b
 <!-- {"label":"Art. 1 § 194b","id":"NOR40123261","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -1999,15 +1979,15 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (4) Soweit personenbezogene Daten durch die Finanzstrafbehörden, die für sie tätigen Organe oder durch den Bundesminister für Finanzen verarbeitet werden, sind die Bestimmungen der §§ 57a bis 57d über die Verarbeitung personenbezogener Daten sinngemäß anzuwenden.
 
 ## Art. 1 § 196
-<!-- {"label":"Art. 1 § 196","id":"NOR40205295","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 196","id":"NOR40218788","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 196. (1) Bei der Aufklärung und Verfolgung gerichtlich strafbarer Finanzvergehen werden die Finanzstrafbehörden im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig. Die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse haben bei gerichtlich strafbaren Finanzvergehen an Stelle der Sicherheitsbehörden die Finanzstrafbehörden und ihre Organe wahrzunehmen.
 (2) Nur wenn die Finanzstrafbehörden oder ihre Organe nicht rechtzeitig einschreiten können oder das aufzuklärende Finanzvergehen auch den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist, haben auf Anordnung der Staatsanwaltschaft die Sicherheitsbehörden einzuschreiten.
-(3) Wo in den folgenden Bestimmungen die Finanzstrafbehörde genannt wird, ist darunter die Behörde zu verstehen, der das verwaltungsbehördliche Finanzstrafverfahren wegen eines Finanzvergehens zustünde, wenn dieses nicht von den Gerichten zu ahnden wäre. Die gemeinsame Oberbehörde kann aus Zweckmäßigkeitsgründen, insbesondere zur Wahrung des Beschleunigungsgebotes, verfügen, dass die Rechte und Pflichten der Finanzstrafbehörde durch eine andere sachlich zuständige Finanzstrafbehörde erster Instanz wahrzunehmen sind. Darüber ist der Staatsanwaltschaft zu berichten.
-(4) Auch im Ermittlungsverfahren wegen gerichtlich strafbarer Finanzvergehen stehen der Finanzstrafbehörde die in den §§ 99 Abs. 1 bis 4 und 120 Abs. 3 eingeräumten Befugnisse zu und, wenn es sich bei der Finanzstrafbehörde um ein Zollamt handelt, die den Zollämtern und ihren Organen in den Zollvorschriften eingeräumten Befugnisse. § 120 Abs. 4 gilt sinngemäß.
+(3) Wo in den folgenden Bestimmungen die Finanzstrafbehörde genannt wird, ist darunter die Behörde zu verstehen, der das verwaltungsbehördliche Finanzstrafverfahren wegen eines Finanzvergehens zustünde, wenn dieses nicht von den Gerichten zu ahnden wäre.
+(4) Auch im Ermittlungsverfahren wegen gerichtlich strafbarer Finanzvergehen stehen der Finanzstrafbehörde die in den §§ 99 Abs. 1 bis 4 und 120 Abs. 3 eingeräumten Befugnisse zu und, wenn es sich bei der Finanzstrafbehörde um das Zollamt Österreich handelt, die dem Zollamt Österreich und seinen Organen in den Zollvorschriften eingeräumten Befugnisse. § 120 Abs. 4 gilt sinngemäß.
 
 ## Art. 1 § 196a
-<!-- {"label":"Art. 1 § 196a","id":"NOR40088729","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 196a","id":"NOR40224330","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **2. Ergänzungen der Strafprozeßordnung.**
 **Zu § 31**
@@ -2226,7 +2206,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 226. Werden neue Tatsachen und Beweismittel, die gegen die gerichtliche Zuständigkeit sprechen, während eines Rechtsmittelverfahrens beigebracht, so entscheidet das Rechtsmittelgericht endgültig, ob die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens gegeben sei.
 
 ## Art. 1 § 227
-<!-- {"label":"Art. 1 § 227","id":"NOR40218790","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Art. 1 § 227","id":"NOR40224332","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Zu § 381.**
 § 227. (1) Zu den Kosten des Strafverfahrens gehören auch die Auslagen, die der Finanzstrafbehörde als Privatbeteiligtem oder Ankläger an Stelle der Staatsanwaltschaft erwachsen; sie fallen nicht unter die Pauschalkosten.
