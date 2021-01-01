@@ -1034,13 +1034,6 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 **Gebührenfreiheit**
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
-## § 99a
-<!-- {"label":"§ 99a","id":"NOR40223020","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
-
-**Sonderbestimmung in Zusammenhang mit COVID-19**
-§ 99a. (1) Abweichend von §§ 54 Abs. 4 dritter Satz und 85 Abs. 3 erster Satz können Beschlüsse im Umlaufweg gefasst werden, wobei die Beschlussfassung im Umlaufweg der Zustimmung aller Mitglieder bedarf.
-(2) Abweichend von §§ 52 Abs. 1 und 82 Abs. 1 kann die im ersten Halbjahr 2020 abzuhaltende Vollversammlung bzw. Hauptversammlung im 2. Halbjahr 2020 stattfinden oder mit der im 2. Halbjahr abzuhaltenden Vollversammlung bzw. Hauptversammlung zusammengelegt werden. Abweichend von § 66 Abs. 2 ist der beschlossene Rechnungsabschluss für das Haushaltsjahr 2019 der Aufsichtsbehörde unverzüglich nach Beschlussfassung vorzulegen. In diesem Zusammenhang hat der Vorstand den Rechnungsabschluss jedenfalls bis spätestens 30. September 2020 zu beschließen und unverzüglich der Aufsichtsbehörde zur Kenntnis zu übermitteln.
-
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40223019","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
