@@ -172,10 +172,10 @@ zu erfolgen.
 (5) Gebühren gemäß Abs. 1 und 3 sind Abgaben im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, und ausschließliche Bundesabgaben. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn die Gebühr entrichtet wurde oder deren Entrichtung sichergestellt ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40017023","since":"2001-04-01"} -->
+<!-- {"label":"§ 14","id":"NOR40218990","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Nachschau**
-§ 14. (1) Die Organe der Punzierungskontrolle sind befugt, überall, wo Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, Nachschau zu halten und die Einhaltung der Vorschriften dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen zu überprüfen. Zur Nachschau können auch Organe der Sicherheitsbehörden, der Zollbehörden oder der Gemeinde zugezogen werden.
+§ 14. (1) Die Organe der Punzierungskontrolle sind befugt, überall, wo Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, Nachschau zu halten und die Einhaltung der Vorschriften dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen zu überprüfen. Zur Nachschau können auch Organe der Sicherheitsbehörden oder der Gemeinde zugezogen werden.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der Betriebszeit vorzunehmen. Die Kontrollorgane haben dabei jede unnötige Störung des Betriebes sowie unnötiges Aufsehen zu vermeiden.
 (3) Zur Nachschau ist der Inhaber des Betriebes, wenn er nicht anwesend ist, sein Stellvertreter oder der Verkaufsberechtigte beizuziehen.
 (4) Die in Abs. 3 genannten Personen haben den Kontrollorganen auf Verlangen insbesondere
@@ -198,10 +198,10 @@ zu erfolgen.
 § 16. Für Amtshandlungen der Punzierungskontrollorgane und des Edelmetallkontrolllabors sind keine Kommissionsgebühren gemäß § 77 AVG 1991, BGBl. Nr. 50, zu entrichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40132221","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40218991","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Registrierung**
-§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Zollamt Wien schriftlich ihre Registrierung zu beantragen.
+§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Zollamt Österreich schriftlich ihre Registrierung zu beantragen.
 (2) Gewerbetreibende haben
 - 1. ihren Namen,
 - 2. die Art des Gewerbes,
@@ -218,7 +218,7 @@ anzugeben.
 - 2. die Absolvierung einer in § 6 der Verordnung des Bundesministers für Unterricht und Kunst über die Beurteilung der Tätigkeit als freiberuflicher bildender Künstler durch eine Kommission im Hinblick auf die Sozialversicherungspflicht, BGBl. Nr. 55/1980, in der Fassung BGBl. Nr. 192/1994, genannten Bildungseinrichtungen,
 - 3. der Beibringung der Bestätigung der Künstlereigenschaft durch eine Berufsvereinigung für bildende Künstler
 erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und die Gewerbebehörde anzuhören.
-(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Zollamt Wien spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
+(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Zollamt Österreich spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017027","since":"2001-04-01"} -->
@@ -226,7 +226,7 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 § 18. Der Importeur von Edelmetallgegenständen, die zu Handelszwecken ins Bundesgebiet verbracht werden, hat bei der Zollabfertigung seine Registrierung gemäß § 17 nachzuweisen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40132222","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40218992","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 19. (1) Die zur Registrierung beantragte Verantwortlichkeits- oder Ausfuhrpunze darf nicht mit
 - 1. anderen registrierten Verantwortlichkeits- oder Ausfuhrpunzen,
@@ -234,21 +234,17 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 - 3. Punzen einer unabhängigen ausländischen Edelmetallkontrollstelle
 verwechselt werden können.
 (2) Sofern Feingehaltsprüfungen gemäß § 9 nicht vom Verantwortlichen gemäß § 10 Abs. 1 selbst und auch nicht von einem Beauftragten gemäß § 11 Abs. 1 durchgeführt werden, hat der Verantwortliche bei den Angaben gemäß § 17 Abs. 2 Z 6 auch den Namen oder die Firma des mit den Feingehaltsüberprüfungen Beauftragten anzugeben.
-(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Zollamt Wien schriftlich bekannt zu geben.
-(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Zollamt Wien zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
+(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Zollamt Österreich schriftlich bekannt zu geben.
+(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Zollamt Österreich zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
 (5) In das Register (§ 28 Abs. 4) sind die Ergebnisse jeder amtlichen Überprüfung des Betriebes aufzunehmen. Die Registrierung kann auch automationsunterstützt erfolgen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40149187","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40218993","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Zuständigkeit**
-§ 21. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich der §§ 20 und 27 Abs. 2 dem Zollamt Wien. Die Beschwerde an das Bundesverwaltungsgericht ist zulässig. Das Zollamt Wien hat sich zur Erfüllung seiner Aufgaben zu bedienen:
+§ 21. Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich des § 27 Abs. 2 dem Zollamt Österreich. Die Beschwerde an das Bundesverwaltungsgericht ist zulässig. Das Zollamt Österreich hat sich zur Erfüllung seiner Aufgaben zu bedienen:
 - 1. der Punzierungskontrollorgane,
-- 2. des Edelmetallkontrolllabors.
-(2) Als Standort der Punzierungskontrollorgane können auch andere Zollämter vorgesehen werden. Der Bundesminister für Finanzen hat unter Bedachtnahme auf
-- 1. die Erfordernisse einer effizienten und kostengünstigen Kontrolle sowie
-- 2. die Erfordernisse der Wirtschaft und des Konsumentenschutzes, insbesondere im Hinblick auf § 13,
-diese Standorte durch Verordnung festzulegen.
+2. des Edelmetallkontrolllabors.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40017032","since":"2001-04-01"} -->
@@ -286,7 +282,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Liegt der Feingehalt nicht mehr als drei Tausendteile unter dem angebrachten Feingehalt, so sind bei fahrlässiger oder erstmaliger Begehung die in Abs. 1 Z 1 und 2 genannten Verwaltungsübertretungen mit Geldstrafe bis zu 360 Euro zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40132225","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40218994","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 25. (1) Wer es unterlässt
 - 1. auf von ihm für das Verbringen aus dem Bundesgebiet erzeugten Edelmetallgegenständen eine Ausfuhrpunze gemäß § 7 Abs. 1 anzubringen,
@@ -301,11 +297,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. den Kontrollorganen bei der Nachschau alle überwachungspflichtigen Gegenstände vorzuzeigen,
 - 11. den Kontrollorganen die erforderlichen Auskünfte zu erteilen und Einsicht in die erforderlichen Unterlagen zu gewähren,
 - 12. die Edelmetallgegenstände gemäß § 15 Abs. 1 zur Überprüfung vorzulegen,
-- 13. dem Zollamt Wien die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
+- 13. dem Zollamt Österreich die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
 - 14. Meldungen gemäß § 17 Abs. 4 zu erstatten,
 - 15. die Änderung seiner registrierten Daten gemäß § 19 Abs. 3 bekannt zu geben,
 - 16. seine Stempel für die Verantwortlichkeitspunze oder für die Ausfuhrpunze dem § 19 Abs. 4 gemäß vorzulegen,
-- 17. dem Zollamt Wien die gemäß § 29 Abs. 1 vorgesehenen Meldungen zu erstatten,
+- 17. dem Zollamt Österreich die gemäß § 29 Abs. 1 vorgesehenen Meldungen zu erstatten,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro zu bestrafen.
 (2) Wer den Kontrollorganen bei der Nachschau
 - 1. den Zutritt zu Räumen verwehrt, in denen überwachungspflichtige Gegenstände verkauft, gelagert, erzeugt oder geprüft werden,
@@ -339,12 +335,17 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Die Strafbarkeit von Verletzungen der Vorschriften des Punzierungsgesetzes, BGBl. Nr. 68/1954, und der Durchführungsverordnung zum Punzierungsgesetz, BGBl. Nr. 385/1967, die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, ist nach dem zur Zeit der Tat geltenden Recht zu beurteilen. War die Strafverfolgung zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits eingeleitet, so ist das Verfahren nach bisherigem Recht fortzusetzen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40132227","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+<!-- {"label":"§ 28a","id":"NOR40218995","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 28a. (1) Zum Zeitpunkt des Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 eingeleitete Verfahren gemäß §§ 13, 14, 15, 17, 19, 26 und 27 Abs. 2 zweiter Satz sind vom Zollamt Wien fortzuführen. Gebühren gemäß § 13 sind ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 vom Zollamt Wien einzuheben.
 (2) Das bisher beim Bundesministerium für Finanzen gemäß § 17 geführte Register ist ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 vom Zollamt Wien zu führen.
-(3) Bis zur Erlassung einer Verordnung des Bundesministers für Finanzen gemäß § 21 Abs. 2 gelten die Zollämter Wien, Linz, Salzburg und Graz als Standorte der Punzierungskontrollorgane gemäß § 21 Abs. 2.
+(Anm.: Abs. 3 aufgehoben durch Art. 66 Z 6, BGBl. I Nr. 104/2019)
 (4) Mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 endet die Mitgliedschaft der in den Punzierungsbeirat entsendeten Mitglieder.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40218997","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+§ 28b. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 104/2019 eingeleitete Verfahren gemäß §§ 13, 14, 15, 17, 19, 26 und 27 Abs. 2 zweiter Satz sind vom Zollamt Österreich fortzuführen. Gebühren gemäß § 13 sind ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2019 vom Zollamt Österreich einzuheben. Das bisher beim Zollamt Wien gemäß § 17 geführte Register ist ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2019 vom Zollamt Österreich zu führen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40017038","since":"2001-04-01"} -->
