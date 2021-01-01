@@ -55,12 +55,12 @@ language_status: "official"
 § 5. Ist nach den §§ 3 oder 4 und der Anlage zu dieser Verordnung der Strafvollzug in der Außenstelle eines gerichtlichen Gefangenenhauses durchzuführen, so ist der Vollzug in jenem gerichtlichen Gefangenenhaus einzuleiten, zu dem die Außenstelle gehört.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40210989","since":"2019-01-01","amended_by":"BGBl. II Nr. 360/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40230162","since":"2021-01-01","amended_by":"BGBl. II Nr. 607/2020"} -->
 
 **Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 6. (1) Für die Unterbringung von männlichen zurechnungsunfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 1 StGB) sind die Justizanstalten Göllersdorf und Asten, für die Unterbringung von männlichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist die Justizanstalt Wien-Mittersteig und für die Unterbringung von entwöhnungsbedürftigen Rechtsbrechern (§ 22 StGB) die Justizanstalt Wien-Favoriten für drogen- und alkoholabhängige Rechtsbrecher eingerichtet.
+§ 6. (1) Für die Unterbringung von männlichen zurechnungsunfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 1 StGB) sind die Justizanstalten Göllersdorf, Asten und Wien-Favoriten, für die Unterbringung von männlichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist die Justizanstalt Wien-Mittersteig eingerichtet.
 (2) Die Unterbringung von weiblichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist in der Justizanstalt Asten zu vollziehen.
-(3) Ob der Vollzug einer der erwähnten oder einer anderen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in einer nach Abs. 1 besonders eingerichteten Anstalt, in einer besonderen Abteilung einer allgemeinen Anstalt zum Vollzug von Freiheitsstrafen (§ 8 Abs. 2 StVG) oder in einer öffentlichen Krankenanstalt für Psychiatrie (§ 158 Abs. 4 StVG) durchzuführen ist, wird in allen Fällen, ausgenommen Abs. 2, auf Grund des § 161 StVG vom Bundesministerium für Justiz im Einzelfall angeordnet.
+(3) Ob der Vollzug einer der erwähnten oder einer anderen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in einer nach Abs. 1 besonders eingerichteten Anstalt, in einer besonderen Abteilung einer allgemeinen Anstalt zum Vollzug von Freiheitsstrafen (§§ 158 Abs. 5, 159 Abs. 1 und 160 Abs. 1 StVG) oder in einer öffentlichen Krankenanstalt für Psychiatrie (§ 158 Abs. 4 StVG) durchzuführen ist, wird in allen Fällen, ausgenommen Abs. 2, auf Grund des § 161 StVG vom Bundesministerium für Justiz im Einzelfall angeordnet.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40171657","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
