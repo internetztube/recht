@@ -128,16 +128,19 @@ Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffe
 § 10. Der Unternehmer hat bei der Lieferung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218516","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40224250","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Normverbrauchsabgabe obliegt dem Finanzamt Österreich.
+§ 11. (1) Die Erhebung der Normverbrauchsabgabe obliegt
+- 1. in jenen Fällen, in denen der Abgabenschuldner ein Unternehmer im Sinne des § 2 UStG 1994 ist, dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt,
+- 2. in allen anderen Fällen dem Finanzamt Österreich.
+Abweichend von Z 1 und 2 ist in jenen Fällen, in denen ein Fahrzeug im Inland ohne die kraftfahrrechtlich erforderliche Zulassung verwendet wird, jedenfalls das Finanzamt Österreich zuständig.
 (2) In den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 hat der Abgabenschuldner spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat.
 (3) In den Fällen des § 7 Abs. 1 Z 1a (soweit nicht in Abs. 2 erfasst) und Z 2 hat der Abgabenschuldner spätestens einen Monat nach der Zulassung (Fälligkeitstag) eine Anmeldung einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat.
 (4) Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 2 oder 3 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40218517","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40224251","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
@@ -145,17 +148,17 @@ Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffe
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
 (2) Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
-(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes beim Finanzamt Österreich gestellt werden.
+(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40218518","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 12a","id":"NOR40224252","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 12a. (1) Wird ein Fahrzeug
 - – durch den Zulassungsbesitzer selbst nachweislich ins Ausland verbracht oder geliefert
 - – durch einen befugten Fahrzeughändler nachweislich ins Ausland verbracht oder geliefert
 - – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweislich ins Ausland verbracht oder geliefert,
 dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet, wenn die Fahrgestellnummer (die Fahrzeugidentifizierungsnummer) bekanntgegeben wird und wenn das Fahrzeug im Zeitpunkt des Antrages in der Genehmigungsdatenbank gemäß § 30a KFG 1967 gesperrt und nicht im Inland zum Verkehr zugelassen ist. Die Höhe der Vergütung ist mit dem Betrag der tatsächlich für das Fahrzeug entrichteten Normverbrauchsabgabe begrenzt.
-(2) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes beim Finanzamt Österreich gestellt werden.
+(2) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes in jenen Fällen, in denen der Antragsteller ein Unternehmer im Sinne des § 2 UStG 1994 ist, bei dem für die Erhebung der Umsatzsteuer des Antragstellers zuständigen Finanzamt gestellt werden, in allen anderen Fällen beim Finanzamt Österreich.
 (Anm.: Abs. 3 aufgehoben durch Art. 62 Z 3, BGBl. I Nr. 104/2019)
 
 ## § 13
