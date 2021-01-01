@@ -1085,7 +1085,7 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 <!-- {"label":"§ 84","id":"NOR40224202","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Überwachungspflichtige Geräte**
-§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung im Voraus schriftlich anzuzeigen.
+§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt Österreich den Beginn und das voraussichtliche Ende der Benützung im Voraus schriftlich anzuzeigen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40218959","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
