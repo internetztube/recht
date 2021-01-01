@@ -464,7 +464,7 @@ soweit dadurch der Schutz der Arbeitnehmer/innen berührt wird. Dabei bleiben di
 - 2. Wagenkippanlagen,
 - 3. Eisenbahnsicherungsanlagen,
 - 4. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
-- 5. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS),
+- 5. Technische Einrichtungen gemäß § 26 Abs. 2 Z 2 und Abs. 3 Z 1 (z. B. Signalgesteuerte Warnsysteme – SCWS, Automatische Warnsysteme an Gleisen – ATWS, Personenaktivierte Warnsysteme – LOWS).
 - 6. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
 - 7. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
 (2) Die Abnahmeprüfung nach Abs. 1 muss mindestens die Prüfinhalte des § 7 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
@@ -482,7 +482,7 @@ soweit dadurch der Schutz der Arbeitnehmer/innen berührt wird. Dabei bleiben di
 - 3. Wagenkippanlagen,
 - 4. Eisenbahnsicherungsanlagen,
 - 5. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
-- 6. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS),
+- 6. Technische Einrichtungen gemäß § 26 Abs. 2 Z 2 und Abs. 3 Z 1 (z. B. Signalgesteuerte Warnsysteme – SCWS, Automatische Warnsysteme an Gleisen – ATWS, Personenaktivierte Warnsysteme – LOWS).
 - 7. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
 - 8. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
 (2) Die wiederkehrende Prüfung muss mindestens die Prüfinhalte des § 8 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
@@ -504,7 +504,7 @@ soweit dadurch der Schutz der Arbeitnehmer/innen berührt wird. Dabei bleiben di
 § 41. (1) Für den Fall, dass die folgenden Arbeitsmittel ortsveränderlich eingesetzt werden, sind sie nach jeder Aufstellung an einem neuen Einsatzort vor ihrer Verwendung einer Prüfung zu unterziehen:
 - 1. Eisenbahnsicherungsanlagen,
 - 2. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
-- 3. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS).
+- 3. Technische Einrichtungen gemäß § 26 Abs. 2 Z 2 und Abs. 3 Z 1 (z. B. Signalgesteuerte Warnsysteme – SCWS, Automatische Warnsysteme an Gleisen – ATWS, Personenaktivierte Warnsysteme – LOWS).
 (2) Die Prüfung nach Aufstellung muss mindestens die Prüfinhalte des § 10 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
 (3) Für die Prüfung nach Aufstellung sind geeignete fachkundige Personen heranzuziehen.
 (4) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 3 nicht berührt.
