@@ -66,7 +66,7 @@ language_status: "official"
 § 9. Die elektronische Datenübermittlung hat nach der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006 in der jeweils geltenden Fassung, im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40193198","since":"2017-05-11","amended_by":"BGBl. II Nr. 122/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40230698","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 10. (1) Für die Teilnahme an der Datenübermittlung betreffend Sonderausgaben in FinanzOnline gilt:
 - 1. Folgende übermittlungspflichtige Organisationen sind ohne bescheidmäßige Zulassung gemäß Z 2 Teilnehmer an der Datenübermittlung:
@@ -81,7 +81,7 @@ language_status: "official"
   - i) die Internationale Anti-Korruptions-Akademie (IACA)
   - j) die Diplomatische Akademie
   - k) ein Landesfeuerwehrverband und eine freiwillige Feuerwehr. Der Österreichische Bundesfeuerwehrverband hat dem Bundesministerium für Finanzen die Landesfeuerwehrverbände und die Bezeichnungen der freiwilligen Feuerwehren im Bundesgebiet für die Teilnahme an der Datenübermittlung bekannt zu geben und allfällige nachträgliche Änderungen zu melden.
-- 2. Andere als die in Z 1 genannten übermittlungspflichtigen Organisationen haben beim Finanzamt Wien 1/23 unter Verwendung des amtlichen Formulars den Antrag zu stellen, als Teilnehmer an der Datenübermittlung zugelassen zu werden. Das Finanzamt Wien 1/23 hat festzustellen, ob die Voraussetzungen für die Datenübermittlung vorliegen und über den Antrag bescheidmäßig abzusprechen. Jede Änderung der tatsächlichen Verhältnisse, die auf die bescheidmäßige Zulassung von Einfluss ist, ist dem Finanzamt Wien 1/23 innerhalb eines Monats anzuzeigen.
+- 2. Andere als die in Z 1 genannten übermittlungspflichtigen Organisationen haben beim Finanzamt Österreich unter Verwendung des amtlichen Formulars den Antrag zu stellen, als Teilnehmer an der Datenübermittlung zugelassen zu werden. Das Finanzamt Österreich hat festzustellen, ob die Voraussetzungen für die Datenübermittlung vorliegen und über den Antrag bescheidmäßig abzusprechen. Jede Änderung der tatsächlichen Verhältnisse, die auf die bescheidmäßige Zulassung von Einfluss ist, ist dem Finanzamt Österreich innerhalb eines Monats anzuzeigen.
 (2) Teilnehmer an der Datenübermittlung gemäß Z 1 lit. b bis k und Z 2 sind auf der Homepage des Bundesministeriums für Finanzen als spendenbegünstigte Organisation zu veröffentlichen.
 (3) Teilnehmer können sich zur Datenübermittlung eines namhaft zu machenden Dienstleisters (insbesondere eines Rechenzentrums) bedienen. Die Beendigung des Dienstleistungsverhältnisses ist unverzüglich mitzuteilen. Im Einzelfall kann der Dienstleister aus den in § 6 FonV 2006 genannten Gründen ausgeschlossen oder abgelehnt werden.
 (4) Für die Anmeldung übermittlungspflichtiger Organisationen zu FinanzOnline gilt § 3 FOnV 2006 entsprechend. Keine Anmeldung zu FinanzOnline ist für die in Abs. 1 Z 1 genannten Organisationen und solche Einrichtungen erforderlich, die bereits Teilnehmer gemäß § 2 Abs. 1 FOnV 2006 sind.
