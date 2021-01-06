@@ -51,11 +51,6 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 - 1. für die Senatspräsidenten die Reihung als Rat,
 - 2. das Lebensalter.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12011190","since":"1985-01-05"} -->
-
-§ 5. Urlaube erteilt dem Präsidenten der Bundeskanzler, den sonstigen Mitgliedern der Präsident. Ein Urlaub von mehr als zwei Monaten bedarf der Zustimmung des Bundeskanzlers.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40148046","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -255,14 +250,14 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (5) Die Revision ist beim Verwaltungsgericht einzubringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40189078","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40228869","since":"2021-01-06","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Revisionsfrist**
 § 26. (1) Die Frist zur Erhebung einer Revision gegen ein Erkenntnis eines Verwaltungsgerichtes (Revisionsfrist) beträgt sechs Wochen. Sie beginnt
 - 1. in den Fällen des Art. 133 Abs. 6 Z 1 B-VG dann, wenn das Erkenntnis dem Revisionswerber zugestellt wurde, mit dem Tag der Zustellung, wenn das Erkenntnis dem Revisionswerber nur mündlich verkündet wurde, jedoch mit dem Tag der Verkündung;
 - 2. in den Fällen des Art. 133 Abs. 6 Z 2 B-VG dann, wenn das Erkenntnis der belangten Behörde des Verfahrens vor dem Verwaltungsgericht zugestellt wurde, mit dem Tag der Zustellung;
 - 3. in den Fällen des Art. 133 Abs. 6 Z 3 B-VG dann, wenn das Erkenntnis dem zuständigen Bundesminister zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem er von dem Erkenntnis Kenntnis erlangt hat;
-- 4. in den Fällen des Art. 133 Abs. 6 Z 4 B-VG dann, wenn das Erkenntnis der Schulbehörde zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem sie von dem Erkenntnis Kenntnis erlangt hat;
+(Anm.: Z 4 aufgehoben durch Art. 3 Z 7, BGBl. I Nr. 2/2021)
 - 5. in den Fällen des Art. 133 Abs. 8 B-VG dann, wenn das Erkenntnis dem auf Grund des Bundes- oder Landesgesetzes zur Erhebung der Revision befugten Organ zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem es von dem Erkenntnis Kenntnis erlangt hat.
 (2) Ist das Erkenntnis bereits einer anderen Partei zugestellt worden, kann die Revision bereits ab dem Zeitpunkt erhoben werden, in dem der Revisionswerber von dem Erkenntnis Kenntnis erlangt hat.
 (3) Hat die Partei innerhalb der Revisionsfrist die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Revisionsfrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Revisionsfrist mit der Zustellung des abweisenden Beschlusses an die Partei.
@@ -786,7 +781,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40222448","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 79","id":"NOR40235326","since":"2021-01-06","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
