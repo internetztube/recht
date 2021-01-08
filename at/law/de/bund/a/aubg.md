@@ -120,10 +120,10 @@ language_status: "official"
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40203321","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40230982","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Statistische Erfassung**
-§ 12. (1) Die Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) hat in ihrer Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, unter Heranziehung der gemäß § 10 Abs. 3 Z 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, an die Bundesanstalt übermittelten personenbezogenen Daten eine Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen zu führen und jährlich zu veröffentlichen.
+§ 12. (1) Die Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) hat in ihrer Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, unter Heranziehung der gemäß § 19 Abs. 3 Z 2 des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, an die Bundesanstalt übermittelten personenbezogenen Daten eine Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen zu führen und jährlich zu veröffentlichen.
 (2) Der Bundesminister für Europa, Integration und Äußeres hat der Bundesanstalt die Kosten für die Erstellung der Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen abzugelten. Der Kostenersatz beträgt für das Kalenderjahr 2017 18 500 Euro und für die einmalige Implementierung 9 250 Euro. Die Beträge für das Jahr 2018 und für die Folgejahre unterliegen einer jährlichen Valorisierung nach dem von der Bundesanstalt veröffentlichten Verbraucherpreisindex plus 0,5%.
 (3) Im Jahr 2019 und in Folge alle drei Jahre sind die Kosten für die Durchführung der Statistiken nach diesem Bundesgesetz einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz bei Bedarf für die Jahre ab 2019 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, offen zu legen.
 
@@ -139,10 +139,11 @@ language_status: "official"
 betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40203322","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40230983","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung in Kraft, soweit in Abs. 2 nicht anderes bestimmt ist.
 (2) § 4 dieses Bundesgesetzes tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Europa, Integration und Äußeres durch Verordnung als jenen feststellt, ab dem das Anerkennungsportal eingerichtet ist, spätestens am 31. Dezember 2016.
 (3) Die Bestimmungen dieses Bundesgesetzes sind auf Verfahren zur Anerkennung und Bewertung die bei Inkrafttreten dieses Bundesgesetzes anhängig waren, nicht anzuwenden.
 (4) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
+(5) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
