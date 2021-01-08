@@ -403,7 +403,7 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 5. Den Gutachterinnen und Gutachtern stehen pauschalierte Gebühren zu. Das Ausmaß der Gebühren ist vom Board der Agentur für Qualitätssicherung und Akkreditierung Austria im Einvernehmen mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister durch Verordnung festzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40225351","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40230935","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Erlöschen und Widerruf der Akkreditierung**
 § 26. (1) Die Akkreditierung erlischt:
@@ -414,7 +414,7 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 5. im Falle eines Antrags der Bildungseinrichtung auf Einstellung einer Akkreditierung.
 (2) Die Akkreditierung ist durch das Board mit Bescheid zu widerrufen:
 - 1. bei Wegfall der gesetzlichen Akkreditierungsvoraussetzungen gemäß FHG oder PrivHG;
-- 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002 und FHG;
+- 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021 und FHG;
 - 3. bei Anbieten nicht-akkreditierter Studien, die zu akademischen Graden führen sollen;
 - 4. bei schweren Verstößen gegen gesetzliche Regelungen, wenn dadurch der ordnungsgemäße Betrieb des Studienganges gefährdet ist;
 - 5. in den in §§ 23 und 24 genannten Fällen.
@@ -651,7 +651,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (12) Die Pädagogischen Hochschulen haben das erste Audit gemäß § 22 zwischen 1. Jänner 2023 und 31. Dezember 2025 durchzuführen und zu beenden. Dieses Audit hat nach einheitlichen Standards zu erfolgen, die für die einzelnen Pädagogischen Hochschulen im Ziel- und Leistungsplan gemäß § 30 HG festgelegt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40225359","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40230936","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -662,6 +662,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (6) § 1 Abs. 4, § 18 Abs. 4 sowie die §§ 31 und 35a in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 3 Abs. 3 Z 10 und 11, § 9 Abs. 1 Z 14 und 15, §§ 27 bis 27b sowie § 36 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2018 treten mit 1. Jänner 2019 in Kraft.
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 bis 5, § 2 Z 1, § 3 Abs. 3 Z 6 und 12, § 4 Abs. 2 und 3, § 5 Abs. 2 Z 1 lit. e, § 6 Abs. 1 Z 1 und Abs. 2, § 8 Abs. 2, § 9 Abs. 1 Z 10 und 13, § 10 Abs. 1, § 11 Abs. 1 und 2, § 12 Abs. 2, 3, 5 und 7, § 15 Abs. 2, § 18 Abs. 1 bis 3, § 19 Abs. 1 und 1a, § 20 Abs. 2, § 22 Abs. 2, 3 und 5; § 23 samt Überschrift, § 24 samt Überschrift, § 25 Abs. 4 und 6, § 26 Abs. 1 Z 4 und 5, Abs. 2 Z 1 und 2, Abs. 3, § 27 Abs. 8, § 27a Abs. 5, § 27b Abs. 5, § 28 Abs. 1 und 2, § 29 samt Überschrift, § 29 Abs. 1, § 31 Abs. 2 Z 1 bis 3 und Abs. 7 und § 36 Abs. 9 bis 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
+(9) § 26 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
