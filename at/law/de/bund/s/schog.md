@@ -1242,7 +1242,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40228136","since":"2020-12-16","amended_by":"BGBl. I Nr. 133/2020"} -->
+<!-- {"label":"§ 131","id":"NOR40230602","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1421,6 +1421,7 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 1. § 128d samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 79 Abs. 1 Z 1a tritt mit 1. September 2021 in Kraft.
 (43) § 8 lit. h, § 39 Abs. 1, § 43 Abs. 3, § 55a Abs. 1, § 57, § 68a Abs. 1 und § 71in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2020 treten mit 1. September 2021 klassen- und schulstufenweise aufsteigend in Kraft.
+(44) § 128c Abs. 5, § 128d samt Überschrift und § 128e in der Fassung BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
