@@ -13,7 +13,7 @@ language_status: "official"
 # KWK-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40222694","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40230504","since":"2021-01-08","amended_by":"BGBl. I Nr. 12/2021"} -->
 
 **Teil 1**
 **Grundsätze**
@@ -102,13 +102,14 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 (2) Betreiber von anerkannten Anlagen auf Basis erneuerbarer Energieträger sind zur Ausgabe von handelbaren Zertifikaten berechtigt, die in einem anderen EU-Mitgliedstaat, EWR-Vertragsstaat oder in einem Drittstaat Verwendung finden können.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40222696","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 12a","id":"NOR40230505","since":"2021-01-08","amended_by":"BGBl. I Nr. 12/2021"} -->
 
 **Sonderregelung im Zusammenhang mit COVID-19**
 § 12a. (1) Eine am 16. März 2020 laufende Frist nach § 7 Abs. 6, die in weniger als einem Jahr endet, wird um 6 Monate verlängert.
+(2) Eine am 3. November 2020 laufende Frist nach § 7 Abs. 6, die in weniger als einem Jahr endet, wird um 6 Monate verlängert.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40222695","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40230506","since":"2021-01-08","amended_by":"BGBl. I Nr. 12/2021"} -->
 
 **Inkrafttretensbestimmungen**
 § 13. (Verfassungsbestimmung) (1) Die Bestimmungen dieses Bundesgesetzes treten, mit Ausnahme der im Abs. 2 angeführten Bestimmung, nach Genehmigung oder Nichtuntersagung der Kommission der Europäischen Gemeinschaften gemäß Art. 88 Abs. 3 EGV in Kraft. Der Bundesminister für Wirtschaft und Arbeit hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
@@ -116,6 +117,7 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 (3) § 1 und § 11 Abs. 4 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 7 und § 10 treten mit 31. Dezember 2020 außer Kraft. § 7 ist auf Förderungen, die bis zum 31. Dezember 2020 gewährt werden, weiterhin anwendbar.
 (5) Das Inhaltsverzeichnis (Anm.: das KWK-Gesetz hat keines), § 1 samt Überschrift und § 13 Abs. 4 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 samt Überschrift und § 12a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2021, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40164198","since":"2015-02-01","amended_by":"BGBl. I Nr. 72/2014"} -->
