@@ -696,7 +696,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 10. Abgabepflichtige, die Teil einer Organschaft im Sinn des § 2 Abs. 2 Z 2 UStG 1994 sind, wenn der Organträger oder zumindest ein Organ gemäß Z 1 bis 3 oder 5 bis 9 in die Zuständigkeit des Finanzamtes für Großbetriebe fällt;
 - 11. Abgabepflichtige, für die der Wechsel in die begleitende Kontrolle rechtskräftig festgestellt worden ist.
 (2) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen zuständig für die Erhebung sämtlicher bundesgesetzlich geregelter Abgaben. Ausgenommen davon sind
-- 1. die Abgaben, die durch das Zollamt Österreich zu erheben sind (§ 64),
+- 1. die Abgaben, die durch das Zollamt Österreich zu erheben sind (§ 62),
 - 2. die Gebühren im Sinn des Gebührengesetzes 1957, BGBl. Nr. 267/1957,
 - 3. die Gebühren im Sinn des Konsulargebührengesetzes, BGBl. Nr. 100/1992,
 - 4. die Gerichts- und Justizverwaltungsgebühren im Sinn des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984,
