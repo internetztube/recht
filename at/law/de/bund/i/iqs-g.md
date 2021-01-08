@@ -61,7 +61,7 @@ Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1.
 
 **Daten, Datenschutz**
 § 5. (1) Das IQS hat bei der Wahrnehmung sämtlicher Aufgaben die Grundsätze des Datenschutzes zu wahren.
-(2) Das IQS ist berechtigt, bei seinen Untersuchungen Daten aus den gemäß dem Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, eingerichteten Gesamtevidenzen der Schülerinnen und Schüler sowie der Studierenden zu verwenden und vorhandene Auswertungen aus diesen Evidenzen zu nutzen.
+(2) Das IQS ist berechtigt, bei seinen Untersuchungen Daten aus den gemäß dem Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021, eingerichteten Gesamtevidenzen der Schülerinnen und Schüler sowie der Studierenden zu verwenden und vorhandene Auswertungen aus diesen Evidenzen zu nutzen.
 (3) Das IQS ist nicht berechtigt, Auskunftsbegehren gemäß dem Auskunftspflichtgesetz, BGBl. Nr. 287/1987, betreffend schulstandortbezogene Daten zu beantworten.
 
 ## § 6
@@ -170,3 +170,5 @@ Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1.
 § 16. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Ausschreibung zur Direktorin oder zum Direktor des IQS kann bereits vor Einrichtung des IQS und die Bestellung mit Wirksamkeit 1. Jänner 2020 erfolgen. Mit dem Zeitpunkt der Bestellung der Direktorin oder des Direktors des IQS endet die Bestellung der Direktorin oder des Direktors des BIFIE gemäß § 9 des BIFIE-Gesetzes 2008. Die Direktorin oder der Direktor des IQS übt bis zum Ablauf des 30. Juni 2020 die Funktion der Direktorin oder des Direktors des BIFIE aus.
 (3) Die zum Bund mit Stichtag 1. Juli 2020 überzuleitenden Arbeitnehmerinnen und Arbeitnehmer können bereits vor dem 1. Juli 2020 die Grundausbildung absolvieren. Die diesbezüglichen Bestimmungen im VBG sowie in der Grundausbildungsverordnung – BMBF, BGBl. II Nr. 49/2015, sind sinngemäß anzuwenden.
+(4) § 2 Abs. 2 Z 1 sowie § 4 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
