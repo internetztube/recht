@@ -94,7 +94,7 @@ language_status: "official"
 (2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria); diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40222615","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40229963","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 § 9. (1) Bei der KommAustria ist ein Beirat einzurichten.
 Ihm gehören an:
@@ -112,7 +112,7 @@ Ihm gehören an:
 (4) Die Mitglieder und Ersatzmitglieder des Beirates werden vom Bundeskanzler für eine Funktionsperiode von drei Kalenderjahren bestellt. Sie üben ihre Funktion ehrenamtlich aus. In unmittelbarer Aufeinanderfolge darf ein Mitglied oder Ersatzmitglied dem Beirat nur während zwei Funktionsperioden angehören. Die Mitglieder und Ersatzmitglieder sind zur Verschwiegenheit über Tatsachen verpflichtet, die ihnen ausschließlich gemäß § 8 Abs. 1 bekannt werden.
 (5) Der Beirat ist erstmals von der KommAustria einzuberufen. Ein Vertreter der KommAustria hat die Sitzung zu eröffnen und bis zur Wahl des Vorsitzenden den Vorsitz zu führen. Der Beirat hat aus dem Kreis seiner Mitglieder einen Vorsitzenden und einen Stellvertreter zu wählen. Im Fall der Verhinderung des Vorsitzenden hat der Stellvertreter den Vorsitz zu führen.
 (6) Der Beirat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter, anwesend ist; er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Ist ein Mitglied verhindert, so wird es durch das für dieses Mitglied bestellte Ersatzmitglied vertreten.
-(Anm.: Abs. 6a mit Ablauf des 31.12.2020 außer Kraft getreten)
+(6a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 (7) Der Beirat hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 
 ## § 10
@@ -126,7 +126,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40222614","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40229964","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -142,6 +142,7 @@ Ihm gehören an:
 (11) Im Jahr 2014 ist § 2 Abs. 5 letzter Satz in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, mit der Maßgabe anzuwenden, dass die sich ergebende Gesamtsumme um 1 250 000 Euro zu reduzieren ist.
 (12) § 7 Abs. 5 und 6 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Mai 2014 in Kraft. § 3 Abs. 2 in der Fassung des genannten Bundesgesetzes tritt mit 1. Juli 2014 in Kraft. § 2 Abs. 1, 2, 4 und 5 sowie § 3 Abs. 1 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2015 in Kraft.
 (13) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(14) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
