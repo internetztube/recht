@@ -177,7 +177,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40224253","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40230679","since":"2021-01-08","amended_by":"BGBl. I Nr. 18/2021"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -204,6 +204,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (22) Auf Kraftfahrzeuge, deren CO2-Emissionen auch nach dem 31. Dezember 2019 ausschließlich nach dem Neuen Europäischen Fahrzyklus („NEFZ“) gemäß der Verordnung (EG) Nr. 692/2008 zur Durchführung und Änderung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. Nr. L 199 vom 28.07.2008, S. 1 ermittelt wurden und für die eine Ausnahmegenehmigung für Fahrzeuge einer auslaufenden Serie im Sinne des Art. 27 der Richtlinie 2007/46/EG erteilt wurde, findet § 6 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017 weiterhin Anwendung.
 (23) § 11 Abs. 1, § 12 Abs. 3 und § 12a Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (24) § 11 Abs. 1, § 12 Abs. 3 und § 12a Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
+(25) § 1 Z 4, § 2, § 3, § 6 und § 12 Abs. 1 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021, treten mit 1. Juli 2021 in Kraft. Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juni 2021 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. November 2021 erfolgt, kann die bis zum 30. Juni 2021 geltende Rechtslage angewendet werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
