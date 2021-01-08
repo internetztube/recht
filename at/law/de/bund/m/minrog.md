@@ -2027,10 +2027,10 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (10) Wer die Pflicht zur Berichterstattung nach § 222b Abs. 2 oder 5 missachtet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro, im Fall ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen, zu bestrafen.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40026488","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 194","id":"NOR40230523","since":"2021-01-08","amended_by":"BGBl. I Nr. 14/2021"} -->
 
 **XVI. Hauptstück**
-**Aufhebungs-, Übergangs- und Schlußbestimmungen**
+**Aufhebungs-, Übergangs- und Schlussbestimmungen; Meldungen und Kontrollen nach unionsrechtlichen Vorschriften**
 **Aufhebung von Rechtsvorschriften**
 § 194. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren die folgenden Rechtsvorschriften ihre Wirksamkeit, soweit sie noch gelten und die Übergangsbestimmungen nicht anderes festlegen:
 - 1. das Berggesetz 1975, BGBl. Nr. 259;
@@ -2311,7 +2311,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (5) Ein Unternehmen hat dem Bundesminister für Wissenschaft, Forschung und Wirtschaft unverzüglich zu melden, dass es selbst oder über Tochterunternehmen Tätigkeiten ausübt, für die eine Berichtspflicht nach Abs. 2 in Betracht kommt, sowie den Ort der Ausübung und die Angabe, ob das Unternehmen selbst oder über Tochterunternehmen als Lizenzinhaber oder Betreiber Offshore-Erdöl- und –Erdgasaktivitäten außerhalb der Europäischen Union durchführt. Änderungen der für die Berichtspflicht maßgeblichen Verhältnisse sind dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ebenso zu melden.
 
 ## § 222c
-<!-- {"label":"§ 222c","id":"NOR40230525","since":"2021-01-01","amended_by":"BGBl. I Nr. 14/2021"} -->
+<!-- {"label":"§ 222c","id":"NOR40230526","since":"2021-01-08","amended_by":"BGBl. I Nr. 14/2021"} -->
 
 § 222c. (Anm.: Abs. 1 samt Überschrift tritt mit 08.01.2021 in Kraft.)
 (2) Unionseinführer (Art. 2 lit. l der Verordnung (EU) 2017/821), die in einem Kalenderjahr in Anhang I der Verordnung (EU) 2017/821 angeführte Minerale oder Metalle, in denen Zinn, Tantal, Wolfram oder Gold enthalten sind oder die daraus bestehen, in mindestens den im Anhang I der Verordnung (EU) 2017/821 in der jeweils geltenden Fassung festgelegten Mengen in die Europäische Union eingeführt haben, haben die EU-Erstimporte in Österreich jeweils spätestens bis zum 31. März des Folgejahres der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus zu melden.
@@ -2322,7 +2322,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (7) Zur Information der Öffentlichkeit über die Lieferkettenpolitik von Unionseinführern ist die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus befugt, die Namen der Unionseinführer, falls deren Importmengen im vorangegangenen Kalenderjahr die im Anhang I der Verordnung (EU) 2017/821 in der jeweils geltenden Fassung festgelegten Mengen erreicht haben, sowie deren Internetadressen auf der Homepage des Bundesministeriums für Landwirtschaft, Regionen und Tourismus zu veröffentlichen. Die Namen und die Internetadressen der Unionseinführer, für die die Verordnung (EU) 2017/821 nicht oder nicht mehr gilt, sind unverzüglich zu löschen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40217694","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 223","id":"NOR40230524","since":"2021-01-08","amended_by":"BGBl. I Nr. 14/2021"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2373,6 +2373,8 @@ sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfal
 (36) Eine bei Inkrafttreten des § 182 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2015 bestehende unterirdische Gasspeicheranlage in natürlichen Erdformationen, Aquiferen, Salzkavernen oder stillgelegten Minen gilt als „sonstiger Betrieb“ im Sinne des § 182 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2015 in Verbindung mit § 84b Z 7 der Gewerbeordnung 1994.
 (37) Durch das Bundesgesetz BGBl. I Nr. 95/2016 werden für den Anwendungsbereich dieses Bundesgesetzes Art. 3 Z 13 und Art. 12 Abs. 1 der Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG sowie der Verordnung (EG) Nr. 1013/2006, ABl. Nr. L 140 vom 05.06.2009 S. 114, zuletzt geändert durch die Richtlinie 2011/92/EU, ABl. Nr. L 26 vom 28.01.2012 S. 1, umgesetzt.
 (38) § 191 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(39) Das Inhaltsverzeichnis, die Überschrift zum XVI. Hauptstück und § 222c Abs. 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(40) § 222c Abs. 2 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2021 tritt am 1. Jänner 2021 in Kraft.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40172333","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->
