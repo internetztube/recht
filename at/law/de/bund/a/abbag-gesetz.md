@@ -61,7 +61,7 @@ language_status: "official"
 (2) Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im Einzelnen vertraglich zu regeln.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40222326","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 3b","id":"NOR40228881","since":"2021-01-08","amended_by":"BGBl. I Nr. 4/2021"} -->
 
 **Richtlinien zur Gewährung von finanziellen Maßnahmen**
 § 3b. (1) Finanzielle Maßnahmen gemäß § 2 Abs. 2 Z 7 dürfen nur zu Gunsten von Unternehmen gesetzt werden, die ihren Sitz oder eine Betriebsstätte in Österreich haben und ihre wesentliche operative Tätigkeit in Österreich ausüben.
@@ -72,7 +72,7 @@ language_status: "official"
 - 3. Höhe der finanziellen Maßnahmen,
 - 4. Laufzeit der finanziellen Maßnahmen,
 - 5. Auskunfts- und Einsichtsrechte des Bundes oder des Bevollmächtigten.
-(4) Der Bundesminister für Finanzen hat dem Budgetausschuss quartalsweise einen detailliert dargestellten Bericht, in dem sämtliche Maßnahmen zugunsten von Unternehmen gem. § 3b Abs. 1, die zu Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) geboten sind, die nach diesem Bundesgesetz ergriffen wurden, vorzulegen. Der Bericht hat insbesondere die finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
+(4) Der Bundesminister für Finanzen hat dem Budgetausschuss monatlich einen detailliert dargestellten Bericht, in dem sämtliche Maßnahmen zugunsten von Unternehmen gem. § 3b Abs. 1, die zu Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) geboten sind, die nach diesem Bundesgesetz ergriffen wurden, vorzulegen. Der Bericht hat insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40164135","since":"2014-08-01"} -->
