@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246230","since":"2021-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40246231","since":"2021-01-08","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -684,7 +684,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (9) Bestandverträge im Zusammenhang mit Veranstaltungen, deren Bestandzeitraum zur Gänze zwischen 1. März 2020 und 31. März 2021 liegt und deren Ausführung wegen der COVID19 Krisensituation gänzlich unterbleibt, sind von den Hundertsatzgebühren befreit. Wurde die Hundertsatzgebühr bereits festgesetzt, so ist auf Antrag der Abgabenbescheid vom Finanzamt Österreich mit Bescheid aufzuheben. Wurde die Hundertsatzgebühr bereits selbstberechnet, ist auf Antrag vom Finanzamt Österreich ein Bescheid zu erlassen, wonach die Hundertsatzgebühr nicht festgesetzt wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40224272","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40230781","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -738,8 +738,9 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (40) In der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten in Kraft,
 - 1. § 3 Abs. 2 Z 2 erster Satz, § 11 Abs. 1 Z 1 sowie § 14 Tarifpost 6 Abs. 5 Z 24 mit 1. August 2018,
 - 2. § 14 Tarifpost 5 Abs. 3 Z 3 und Tarifpost 6 Abs. 3 lit. a mit 1. Jänner 2020 und sind auf Ansuchen und Beilagen anzuwenden, die nach dem 31. Dezember 2019 eingebracht werden.
-(41) § 35 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, tritt mit 1. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
+(41) § 35 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, tritt mit 1. März 2020 in Kraft und mit 31. März 2021 außer Kraft.
 (42) § 14 Tarifpost 6 Abs. 5 Z 4 und Z 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
+(43) § 3 Abs. 2 Z 2, § 11 Abs. 1 Z 1, § 14 Tarifpost 6 Abs. 3 lit. b und lit. c, § 14 Tarifpost 6 Abs. 5 Z 7, Z 28, Z 29 und Z 30, § 14 Tarifpost 8 Abs. 4b, § 14 Tarifpost 14 Abs. 2 Z 29 und Z 30, § 14 Tarifpost 14 Abs. 3 sowie § 35 Abs. 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
