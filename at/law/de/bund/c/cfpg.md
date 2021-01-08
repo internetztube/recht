@@ -34,12 +34,12 @@ language_status: "official"
 § 1a. Gegenstand einer Plausibilisierung nach diesem Bundesgesetz sind in strukturierter Form im Wege von FinanzOnline übermittelte Anträge auf einen Zuschuss gemäß § 1 Z 1 lit. a.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225650","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40230800","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Rechtsrahmen der Prüfung**
 § 2. (1) Bei der Erfüllung der Aufgaben, die durch dieses Bundesgesetz übertragen werden, handeln die Finanzämter als Gutachter und nicht in ihrer Funktion als Abgabenbehörde des Bundes.
 (2) Auf die Prüfung von Förderungen gemäß § 1 sind § 143, § 144, § 146, § 146a, § 148 Abs. 1, 2, 4 und 5, § 149, § 150 sowie § 153f Abs. 1 und 3 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden.
-(3) Soweit durch einen Bediensteten der Republik Österreich im Rahmen der in diesem Gesetz geregelten Tätigkeit ein Schaden verursacht wird, haftet dieser einem Dritten nicht unmittelbar. Der Bund kann den Bediensteten nach den Bestimmungen des Dienstnehmerhaftpflichtgesetzes (DHG), BGBl. Nr. 80/1965, wie ein Versicherer in Anspruch nehmen.
+(3) Soweit durch einen Bediensteten der Republik Österreich im Rahmen der in diesem Gesetz oder in einer auf § 3b Abs. 3 des ABBAG-Gesetzes gestützten Verordnung geregelten Tätigkeit ein Schaden verursacht wird, haftet dieser einem Dritten nicht unmittelbar. Der Bund kann den Bediensteten nach den Bestimmungen des Dienstnehmerhaftpflichtgesetzes (DHG), BGBl. Nr. 80/1965, wie ein Versicherer in Anspruch nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40223303","since":"2020-05-15"} -->
@@ -97,10 +97,11 @@ zu übermitteln.
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz die Übermittlung von sozialversicherungsrechtlichen Daten zu regeln, soweit sie für diese Plausibilisierung erforderlich sind.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40223578","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
+<!-- {"label":"§ 8b","id":"NOR40230801","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Ergänzungsgutachten**
-§ 8b. Hat die COFAG auf Grund des übermittelten Berichts (§ 8a) begründete Zweifel am Ergebnis der automationsunterstützten Risikoanalyse kann sie vom Bundesminister für Finanzen im Einzelfall eine ergänzende Analyse (Ergänzungsgutachten) anfordern. In der Anforderung ist der Grund für den Zweifel anzugeben. Für die Erstellung des Ergänzungsgutachtens kann eine Förderungsprüfung gemäß § 7 beauftragt werden. Der Bundesminister für Finanzen wird ermächtigt, die Erstellung des Ergänzungsgutachtens mit Verordnung näher zu regeln.
+§ 8b. (1) Hat die COFAG auf Grund des übermittelten Berichts (§ 8a) begründete Zweifel am Ergebnis der automationsunterstützten Risikoanalyse kann sie vom Bundesminister für Finanzen im Einzelfall eine ergänzende Analyse (Ergänzungsgutachten) anfordern. In der Anforderung ist der Grund für den Zweifel anzugeben. Für die Erstellung des Ergänzungsgutachtens kann eine Förderungsprüfung gemäß § 7 beauftragt werden. Der Bundesminister für Finanzen wird ermächtigt, die Erstellung des Ergänzungsgutachtens mit Verordnung näher zu regeln.
+(2) Abs. 1 gilt nicht für Zuschüsse auf Grundlage der Verordnung BGBl. II Nr. 503/2020.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40223309","since":"2020-05-15"} -->
@@ -137,10 +138,10 @@ die Richtigkeit der vom Zuschussempfänger zum Zwecke der Erlangung eines Zuschu
 (2) Das die Lohnsteuerprüfung durchführende Organ ist berechtigt, anlässlich der Durchführung einer Lohnsteuerprüfung die Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Auszahlung angegebenen Daten zu überprüfen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40223313","since":"2020-05-15"} -->
+<!-- {"label":"§ 13","id":"NOR40230802","since":"2021-01-08"} -->
 
 **Beauftragte Kurzarbeitsbeihilfenprüfung**
-§ 13. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG (§ 1 Z 3) auch dann vorzunehmen, wenn keine Lohnsteuerprüfung oder Nachschau durchgeführt werden soll.
+§ 13. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt oder das Amt für Betrugsbekämpfung die Prüfung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG (§ 1 Z 3) auch dann vorzunehmen, wenn keine Lohnsteuerprüfung oder Nachschau durchgeführt werden soll. Organe des Amtes für Betrugsbekämpfung werden bei der Prüfung der Kurzarbeitsbeihilfe als Organ des zuständigen Finanzamtes tätig.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40223314","since":"2020-05-15"} -->
