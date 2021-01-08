@@ -48,12 +48,13 @@ language_status: "official"
 - 3. Investitionsprojekte (Art. Investitionsvolumen, Projektbeginn), für die Anträge gestellt oder für die ein Zweckzuschuss gewährt wurde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40227543","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40228838","since":"2021-01-08","amended_by":"BGBl. I Nr. 4/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 und § 3 Abs. 1 Z 7 und 8, in der Fassung BGBl. I Nr. 23/2020, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 3 Abs. 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020, tritt mit 1. Jänner 2021 in Kraft.
+(4) § 3 Abs. 5 und 6 sowie § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2021 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40228839","since":"2021-01-01","amended_by":"BGBl. I Nr. 4/2021"} -->
