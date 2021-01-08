@@ -332,7 +332,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40228140","since":"2020-12-16","amended_by":"BGBl. I Nr. 133/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40230644","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -401,6 +401,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 1. § 8a Abs. 1 Z 3, 4 und 5, § 11 Abs. 1 Z 8b und 9, § 18 Abs. 1 sowie § 19 Abs. 1 Z 3 und 4 treten mit 1. September 2020 in Kraft, gleichzeitig tritt § 8c samt Überschrift außer Kraft;
 - 2. § 4 Abs. 3 und 4, § 6 Abs. 5, § 8a Abs. 2, § 31c Abs. 4, § 32 Abs. 1 und 2, § 36 sowie § 41 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 7 Abs. 1, § 16 Abs. 3 und § 17 Abs. 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2020 treten mit 1. September 2021 klassen- und schulstufenweise aufsteigend in Kraft.
+(18) § 31c Abs. 5 und § 31d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
