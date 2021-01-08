@@ -67,7 +67,8 @@ language_status: "official"
   - - Erwerbsart
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40159184","since":"2013-12-17","amended_by":"BGBl. II Nr. 451/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40230989","since":"2021-01-08","amended_by":"BGBl. II Nr. 7/2021"} -->
 
 § 4. (1) Die Verordnung tritt mit 1. Juli 2002 in Kraft.
-(2) § 3 tritt mit 1. Jänner 2014 in Kraft.
+(2) § 3 in der Fassung der Verordnung BGBl. II Nr. 451/2013 tritt mit 1. Jänner 2014 in Kraft.
+(3) § 1 in der Fassung der Verordnung BGBl. II Nr. 7/2021 tritt mit 1. Jänner 2021 in Kraft.
