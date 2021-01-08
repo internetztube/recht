@@ -218,7 +218,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (8) Für den Fall der Überschreitung des in § 4 geregelten Höchstbetrages um bis zu 10 vH ist eine Geldbuße in der Höhe von bis zu 15 vH des Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 10 vH hinaus, so ist eine zusätzliche Geldbuße um bis zu 25 vH dieses zweiten Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 25 vH hinaus, so ist eine weitere Geldbuße um bis zu 100 vH dieses dritten Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 50 vH hinaus, so ist zusätzlich noch eine weitere Geldbuße um bis zu 150 vH dieses vierten Überschreitungsbetrages zu verhängen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40222590","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40229943","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Unabhängiger Parteien-Transparenz-Senat**
 § 11. (1) (Verfassungsbestimmung) Zur Verhängung von Geldbußen und Geldstrafen nach diesem Bundesgesetz ist der unabhängige Parteien-Transparenz-Senat eingerichtet, der aufgrund der vom Rechnungshof übermittelten Unterlagen zu entscheiden hat. Die Mitglieder und Ersatzmitglieder des Senates sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
@@ -242,7 +242,7 @@ gebunden.
 (6) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
 (7) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
 (8) Der Senat entscheidet bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig. Entscheidungen über Geldbußen sind auf der Website des Senates und zusammen mit dem Rechenschaftsbericht der betroffenen Partei auch auf deren Website zu veröffentlichen. Die Entscheidungen des Senates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Bei Beschwerden gegen Entscheidungen des Unabhängigen Parteien-Transparenz-Senates entscheidet das Bundesverwaltungsgericht durch Senat.
-(8a) Eine Beschlussfassung im Umlaufweg ist zulässig.
+(8a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 (9) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 11a
@@ -303,7 +303,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 § 15a. Die Grenze für Spendenannahmen im Gesamtwert von 750 000 Euro pro Kalenderjahr beträgt für den Zeitraum ab dem Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des Kalenderjahres 2019 375 000 Euro. Spenden, die vor dem Inkrafttreten dieses Bundesgesetzes gewährt wurden, bleiben außer Betracht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40222591","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40229944","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 16. (1) (Verfassungsbestimmung) Vorbehaltlich der in Abs. 3 getroffenen Anordnung treten § 1, § 3, § 6 Abs. 10, § 11 Abs. 1 und 6 sowie § 14 Abs. 1 mit 1. Juli 2012 in Kraft; gleichzeitig tritt das Parteiengesetz, BGBl. Nr. 404/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, mit Ausnahme seines § 4 außer Kraft. Soweit dies zur Anpassung an § 3 erforderlich ist, ist die Abänderung landesgesetzlicher Regelungen bis spätestens bis zum Ablauf des 31. Dezember 2012 vorzunehmen.
@@ -314,3 +314,4 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 (6) § 14 Abs. 3 in der Fassung des Bundesgesetzes 25/2018 (Anm.: BGBl. I Nr. 25/2018) tritt mit 1. Jänner 2018 in Kraft.
 (7) § 14 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2019 treten mit 1. Jänner 2019 in Kraft.
 (8) § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 außer Kraft. § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
