@@ -119,5 +119,6 @@ language_status: "official"
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40230817","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Vollziehung**
 § 14. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Mit der Vollziehung des § 1 Abs. 3, des § 8 und des § 9 ist auch der Bundesminister für europäische und internationale Angelegenheiten, und mit der Vollziehung des § 2 Abs. 1 ist auch – soweit es sich um zivilrechtliche Bestimmungen handelt – der Bundesminister für Justiz betraut.
