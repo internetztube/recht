@@ -13,32 +13,36 @@ language_status: "official"
 # Internationales Steuervergütungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40043735","since":"2003-08-21"} -->
+<!-- {"label":"§ 1","id":"NOR40230803","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Umsatzsteuer**
 § 1. (1) Anspruch auf Vergütung von der österreichischen Umsatzsteuer nach diesem Bundesgesetz haben die folgenden Vergütungsberechtigten:
 - 1. In Österreich errichtete ausländische Vertretungsbehörden hinsichtlich der ausschließlich für ihren amtlichen Gebrauch empfangenen Lieferungen und sonstigen Leistungen.
 - 2. Im diplomatischen oder berufskonsularischen Rang stehende Mitglieder der ausländischen Vertretungsbehörden hinsichtlich Lieferungen und sonstige Leistungen, die für ihren persönlichen Gebrauch bestimmt sind.
+(1a) Ist aufgrund internationaler Verpflichtungen eine Steuervergütung erforderlich, kommt dieses Bundesgesetz sinngemäß zur Anwendung, insoweit das Verfahren dazu nicht geregelt ist.
 (2) Ausländische Vertretungsbehörden im Sinne dieses Bundesgesetzes sind diplomatische Missionen, berufskonsularische Vertretungen sowie ständige Vertretungen bei internationalen Organisationen, die ihren Amtssitz in Österreich haben.
 (3) Die Umsatzsteuervergütung wird den Vergütungsberechtigten aller Staaten unter der Voraussetzung gewährt, dass österreichischen Vertretungsbehörden und ihren im diplomatischen oder berufskonsularischen Rang stehenden Mitgliedern in diesen Staaten eine mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung zukommt. Liegt diese mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung insgesamt nicht vor, so besteht kein Anspruch auf Umsatzsteuervergütung; eine reziprozitätsbedingt bloß eingeschränkte Umsatzsteuervergütung erfolgt nicht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40062060","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40230804","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Vergütbare Umsatzsteuer und Nachweispflichten**
 § 2. (1) Vergütbar sind jene Umsatzsteuerbeträge, die in einer an den Vergütungsberechtigten ausgestellten Rechnung eines Unternehmers gesondert ausgewiesen sind und vom Vergütungsberechtigten getragen werden. Zu diesem Zweck sind die Vergütungsberechtigten berechtigt, vom leistenden Unternehmer die Ausstellung einer Rechnung mit gesondertem Steuerausweis zu verlangen. § 11 UStG 1994 gilt sinngemäß.
 (2) Ein Anspruch auf Umsatzsteuervergütung besteht nur hinsichtlich jener Lieferungen und sonstigen Leistungen, deren Entgelt zuzüglich der Umsatzsteuer mindestens 73 Euro beträgt. Werden von einem Unternehmer mehrere Leistungen gemeinsam erbracht und wird hierüber nach den üblichen Regeln des Geschäftsverkehrs eine einheitliche Rechnung im Sinne des § 11 UStG 1994 ausgestellt, so ist das Gesamtentgelt der Rechnung zuzüglich Umsatzsteuer maßgebend. In den Fällen des § 6 Abs. 1 Z 6 lit. d UStG 1994 besteht kein Anspruch auf Umsatzsteuervergütung.
 (3) Der Vergütungsberechtigte ist verpflichtet, jene Rechnungen, hinsichtlich derer er Umsatzsteuervergütung geltend macht, samt Zahlungsbeleg sieben Jahre ab dem Ablauf des Kalenderjahres, in dem die Umsatzsteuervergütung geltend gemacht wurde, aufzubewahren und der zuständigen Behörde über deren Ersuchen zur Einsichtnahme in geordneter Form vorzulegen.
 (4) Hinsichtlich der Vergütungsberechtigten im Sinne des § 1 Abs. 1 Z 2 gilt weiters, dass die Vergütung für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 2 900 Euro pro Kalenderjahr nicht übersteigen darf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40062061","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40230805","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Pauschalierung und Ortskräftevorbehalt**
 § 3. (1) Anstelle einer Steuervergütung auf Basis der einzelnen Lieferungen und sonstigen Leistungen gemäß der §§ 2, 10 und 11 können Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 eine einheitliche pauschale Vergütung in Höhe von 110 Euro je angefangenem oder vollem Kalendermonat, in dem die Voraussetzungen für die Vergütung der Umsatzsteuer erfüllt sind, in Anspruch nehmen. Die Vergütungsberechtigten haben in diesem Fall die Inanspruchnahme der Pauschalvergütung jeweils in ihrem ersten für ein Kalenderjahr eingereichten Vergütungsantrag zu erklären und sind daran für dieses Kalenderjahr gebunden. Eine gesonderte Inanspruchnahme der pauschalen Vergütung für Umsatzsteuer, Elektrizitätsabgabe oder Erdgasabgabe ist nicht zulässig.
 (2) Personen, die im Sinn des Artikels 38 des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Angehörige der Republik Österreich oder in ihr ständig ansässig sind, haben keinen Vergütungsanspruch.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40043738","since":"2003-08-21"} -->
+<!-- {"label":"§ 4","id":"NOR40230806","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Umsatzsteuervergütungsverfahren**
 § 4. (1) Vergütungszeitraum ist das Kalendervierteljahr. Für jeden Vergütungszeitraum ist ein gesonderter Antrag zu stellen, der mit dem auf den Ablauf des Vergütungszeitraums beginnenden Tag eingereicht werden kann. Der Antrag darf nur Vergütungsbeträge von Rechnungen, deren Ausstellungsdatum innerhalb dieses Vergütungszeitraums liegt, enthalten. Wurde für ein Kalenderjahr gemäß § 3 Z 2 die Pauschalierung in Anspruch genommen, so ist für jeden Vergütungszeitraum ein eigener Antrag zwecks Auszahlung des jeweiligen pauschalen Vergütungsbetrages einzureichen.
 (2) Der Antrag auf Umsatzsteuervergütung ist nach dem amtlichen Vordruck unmittelbar bei der zuständigen Behörde einzureichen. Die Einreichung hat durch die ausländischen Vertretungsbehörden und im Fall des entlastungsberechtigten Personals internationaler Organisationen durch die internationale Organisation zu erfolgen.
 (3) Die zuständige Behörde ist berechtigt, die geltend gemachten Ansprüche auf Umsatzsteuervergütung unter Mitwirkung der Vergütungsberechtigten auf ihre Richtigkeit zu prüfen und zu diesem Zweck die Vergütungsberechtigten um Vorlage der Rechnungen (§ 2 Abs. 3) zu ersuchen. Wird dieser Mitwirkung nicht entsprochen, so ist für den Vergütungszeitraum, auf den sich das Ersuchen um Rechnungsvorlage bezieht, keine Umsatzsteuer zu vergüten. Ergibt sich auf Grund der vorgelegten Rechnungen ein geringerer Umsatzsteuerbetrag als nach diesem Bundesgesetz vergütbar ist, so ist, vorbehaltlich des § 3 Z 1, nur der geringere Betrag an Umsatzsteuer zu vergüten.
@@ -47,8 +51,9 @@ language_status: "official"
 (6) Wenn schriftliche Erledigungen zu ergehen haben, ist § 11 Abs. 2 Zustellgesetz nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40043739","since":"2003-08-21"} -->
+<!-- {"label":"§ 5","id":"NOR40230807","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Sperrfrist und Rückzahlung zu Unrecht vergüteter Umsatzsteuer**
 § 5. (1) Werden Gegenstände, hinsichtlich derer Umsatzsteuer vergütet wurde, innerhalb von zwei Jahren ab der Anschaffung entgeltlich oder unentgeltlich abgegeben, so ist die vergütete Umsatzsteuer zurückzuzahlen oder auf den Vergütungsbetrag des Vergütungszeitraumes, in dem die entgeltliche oder unentgeltliche Abgabe erfolgt, anzurechnen. Ein allenfalls verbleibender Restbetrag ist auf geltend gemachte Umsatzsteuerbeträge späterer Vergütungszeiträume anzurechnen.
 (2) Für Kraftfahrzeuge, die gemäß § 6 Abs. 1 Z 6 lit. d UStG 1994 steuerfrei geliefert wurden, gilt die jeweilige Sperrfrist nach § 93 Abs. 1 ZollR-DG. Würden bei sinngemäßer Anwendung des § 93 Abs. 1 ZollR-DG die Einfuhrabgaben nicht erhoben, so erfolgt auch keine Nacherhebung der Umsatzsteuer. Andernfalls ist die Umsatzsteuer beim Vergütungsberechtigten, dem steuerfrei geliefert wurde, nachzuerheben. Zu diesem Zweck gilt die Umsatzsteuer mit dem Steuerbetrag, der sich bei steuerpflichtiger Lieferung ergeben hätte, als vergütet. Die Nacherhebung hat nach Abs. 1 zu erfolgen.
 (3) Für neue Kraftfahrzeuge, die von Vergütungsberechtigten im Sinne des § 1 Abs. 1 gemäß Art. 6 Abs. 2 Z 3 in Verbindung mit § 93 Abs. 1 ZollR-DG steuerfrei erworben wurden, gilt Abs. 2 sinngemäß.
@@ -96,20 +101,23 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40043746","since":"2003-08-21"} -->
+<!-- {"label":"§ 12","id":"NOR40230814","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Geschlechtsneutrale Formulierung**
 § 12. Die verwendeten personenbezogenen Bezeichnungen gelten für Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40062064","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40230815","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
+**Schluss- und Übergangsbestimmungen**
 § 13. (1) Dieses Bundesgesetz ist auf Vergütungszeiträume ab dem 1. Jänner 2004 anzuwenden.
 (2) Umsatzsteuervergütungen nach dem Bundesgesetz vom 19. Mai 1976 über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder (BGBl. Nr. 257/1976, zuletzt geändert durch BGBl. I Nr. 59/2001), Vergütungen von Elektrizitätsabgabe nach § 6 Abs. 4 Elektrizitätsabgabegesetz und Vergütungen von Erdgasabgabe nach § 7 Abs. 4 Erdgasabgabegesetz haben letztmalig für den Abrechnungszeitraum zweites Halbjahr 2003 zu erfolgen. Käme es auf Grund des Übergangs von der Anwendung der genannten Gesetze zu diesem Bundesgesetz zu einer doppelten Vergütung oder zu keiner Vergütung, so steht der Anspruch auf Vergütung insgesamt einmal zu.
-(3) § 7 tritt mit 1. Juli 2002 in Kraft. Mit diesem Tag kann auch die Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten zur näheren Regelung der Übermittlung der Daten in Kraft gesetzt werden.
+(3) § 7 tritt mit 1. Juli 2002 in Kraft. Mit diesem Tag kann auch die Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten zur näheren Regelung der Übermittlung der Daten in Kraft gesetzt werden.
 (4) § 2 Abs. 4, § 3, § 10 Abs. 2 und § 11 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004, sind erstmalig auf Vergütungszeiträume ab dem 1. Jänner 2005 anzuwenden.
+(5) §§ 6, 7, 8, 9, 10, 11 und 14 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40230816","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40230817","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 14. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Mit der Vollziehung des § 1 Abs. 3, des § 8 und des § 9 ist auch der Bundesminister für europäische und internationale Angelegenheiten, und mit der Vollziehung des § 2 Abs. 1 ist auch – soweit es sich um zivilrechtliche Bestimmungen handelt – der Bundesminister für Justiz betraut.
