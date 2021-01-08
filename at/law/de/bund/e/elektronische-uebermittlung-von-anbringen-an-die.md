@@ -26,12 +26,13 @@ language_status: "official"
 § 2. Wird ein Anbringen gemäß § 1 eingereicht, ist das Original des Anbringens vor Einreichung zu unterschreiben und sieben Jahre zu Beweiszwecken aufzubewahren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225984","since":"2020-08-14","amended_by":"BGBl. II Nr. 359/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40229900","since":"2021-01-08","amended_by":"BGBl. II Nr. 5/2021"} -->
 
 § 3. (1) Diese Verordnung tritt mit 15. März 2020 in Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 359/2020 tritt mit 1. Juni 2020 in Kraft.
+(3) § 1 in der Fassung der Verordnung BGBl. II Nr. 5/2021 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40225982","since":"2020-08-14","amended_by":"BGBl. II Nr. 359/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40229901","since":"2021-01-08","amended_by":"BGBl. II Nr. 5/2021"} -->
 
-§ 4. Diese Verordnung tritt mit Ablauf des 31. Dezember 2027 außer Kraft.
+§ 4. Diese Verordnung tritt mit Ablauf des 31. März 2028 außer Kraft.
