@@ -51,11 +51,11 @@ language_status: "official"
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40216861","since":"2019-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40230928","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder persönlich vorzustellen.
-(1a) Zum Zweck der frühzeitigen Organisation und Bereitstellung von treffsicheren Fördermaßnahmen im Rahmen des Unterrichts nach dem Lehrplan der 1. Schulstufe oder der Vorschulstufe sowie weiters zum Zweck der Klassenbildung und der Klassenzuweisung haben die Erziehungsberechtigten allfällige Unterlagen, Erhebungen und Förderergebnisse, die während der Zeit des Kindergartenbesuches zum Zweck der Dokumentation des Entwicklungsstandes, insbesondere des Sprachstandes (Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache oder von Kindern mit Deutsch als Zweitsprache) erstellt, durchgeführt bzw. erhoben wurden, vorzulegen. Die Vorlage kann in Papierform oder in elektronischer Form erfolgen. Kommen die Erziehungsberechtigten dieser Verpflichtung trotz Aufforderung der Schulleiterin oder des Schulleiters innerhalb angemessener Frist nicht nach, hat die Schulleiterin oder der Schulleiter die Leiterin oder den Leiter einer besuchten elementaren Bildungseinrichtung um die Übermittlung der Unterlagen, Erhebungen und Förderergebnisse zu ersuchen. Der Schulleiter hat diese personenbezogenen Daten im Sinne des Art. 4 Z 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und Informationen gemäß den Bestimmungen des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, zu verarbeiten und ist darüber hinaus ermächtigt, allenfalls nach Maßgabe landesgesetzlicher Bestimmungen automationsunterstützt übermittelte personenbezogene Daten und Informationen zu erfassen und zu verarbeiten.
+(1a) Zum Zweck der frühzeitigen Organisation und Bereitstellung von treffsicheren Fördermaßnahmen im Rahmen des Unterrichts nach dem Lehrplan der 1. Schulstufe oder der Vorschulstufe sowie weiters zum Zweck der Klassenbildung und der Klassenzuweisung haben die Erziehungsberechtigten allfällige Unterlagen, Erhebungen und Förderergebnisse, die während der Zeit des Kindergartenbesuches zum Zweck der Dokumentation des Entwicklungsstandes, insbesondere des Sprachstandes (Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache oder von Kindern mit Deutsch als Zweitsprache) erstellt, durchgeführt bzw. erhoben wurden, vorzulegen. Die Vorlage kann in Papierform oder in elektronischer Form erfolgen. Kommen die Erziehungsberechtigten dieser Verpflichtung trotz Aufforderung der Schulleiterin oder des Schulleiters innerhalb angemessener Frist nicht nach, hat die Schulleiterin oder der Schulleiter die Leiterin oder den Leiter einer besuchten elementaren Bildungseinrichtung um die Übermittlung der Unterlagen, Erhebungen und Förderergebnisse zu ersuchen. Der Schulleiter hat diese personenbezogenen Daten im Sinne des Art. 4 Z 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und Informationen gemäß den Bestimmungen des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, insbesondere zum Bildungsverlauf vor Beginn der allgemeinen Schulpflicht, zu verarbeiten und ist darüber hinaus ermächtigt, allenfalls nach Maßgabe landesgesetzlicher Bestimmungen automationsunterstützt übermittelte personenbezogene Daten und Informationen zu erfassen und zu verarbeiten.
 (2) Die Aufnahme der schulpflichtig gewordenen Kinder in die Volksschule hat in der Regel auf Grund der Schülereinschreibung für den Anfang des folgenden Schuljahres zu erfolgen.
 (2a) Die Aufnahme der schulpflichtig gewordenen Kinder, die schulreif sind, hat in die erste Schulstufe zu erfolgen.
 (2b) Schulreif ist ein Kind, wenn
@@ -161,11 +161,11 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (3) Befreiungen gemäß Abs. 1 sind von der Bildungsdirektion mit Bescheid auszusprechen. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40203800","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40230929","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **E. Erfüllung der allgemeinen Schulpflicht**
 **Feststellung der Erfüllung der allgemeinen Schulpflicht**
-§ 16. (1) Zur Überprüfung der Erfüllung der allgemeinen Schulpflicht haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Abs. 1 Z 1 lit. a, b, c, e, f, g und h des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, zu den mit Verordnung gemäß § 6 Abs. 2 des Bildungsdokumentationsgesetzes festgelegten Stichtagen der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiter der Bildungsdirektionen im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten jener Schülerinnen und Schüler, die bis einschließlich der 10. Schulstufe eine zur Erfüllung der allgemeinen Schulpflicht geeignete Schule besuchen, automationsunterstützt zu übermitteln:
+§ 16. (1) Zur Überprüfung der Erfüllung der allgemeinen Schulpflicht haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 lit. b des Bildungsdokumentationsgesetzes 2020, zu den mit Verordnung gemäß § 7 Abs. 4 des Bildungsdokumentationsgesetzes 2020 festgelegten Stichtagen der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiter der Bildungsdirektionen im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten jener Schülerinnen und Schüler, die bis einschließlich der 10. Schulstufe eine zur Erfüllung der allgemeinen Schulpflicht geeignete Schule besuchen, automationsunterstützt zu übermitteln:
 - 1. Die Namen (Vor- und Familiennamen),
 - 2. das Geburtsdatum,
 - 3. das Geschlecht,
@@ -185,7 +185,7 @@ Die Eltern oder sonstigen Erziehungsberechtigten haben den Besuch einer Schule g
 - 3. von ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2 erfassten Personen
 sind unverzüglich nach erfolgtem Datenabgleich und beendeter Datenauswertung zu löschen.
 (7) Hinsichtlich der verbleibenden, nur von den gemäß Abs. 5 übermittelten Datensätzen erfassten Personen haben die Bildungsdirektionen in ihrem örtlichen Wirkungsbereich Vorkehrungen zu treffen, die nach Möglichkeit zur Erfüllung der Schulpflicht durch die betroffenen Personen führen. Ist dies binnen angemessener, höchstens zweiwöchiger Frist nicht möglich, so ist gemäß § 24 Abs. 4 bei der Bezirksverwaltungsbehörde Strafanzeige zu erstatten. Unverzüglich nach Feststellung der Erfüllung der Schulpflicht oder nach Erstattung der Strafanzeige, spätestens mit Ende des Kalenderjahres, sind auch diese Datensätze zu löschen.
-(8) Die Spezifizierung der in Abs. 1 genannten Informationen einschließlich der Festlegung der Übermittlungsformate hat durch Verordnung des zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen. § 8 Abs. 2 des Bildungsdokumentationsgesetzes findet hinsichtlich der Datensicherheitsbestimmungen Anwendung.
+(8) Die Spezifizierung der in Abs. 1 genannten Informationen einschließlich der Festlegung der Übermittlungsformate hat durch Verordnung des zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen. § 4 Abs. 5 des Bildungsdokumentationsgesetzes 2020 findet hinsichtlich der Datensicherheitsbestimmungen Anwendung.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12121415","since":"1985-02-22"} -->
@@ -322,7 +322,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40222302","since":"2020-04-05"} -->
+<!-- {"label":"§ 30","id":"NOR40230930","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -397,6 +397,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (25) § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (26) § 28b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
+(27) § 6 Abs. 1a sowie § 16 Abs. 1 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
