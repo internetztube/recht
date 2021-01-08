@@ -457,15 +457,15 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40224282","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 48b","id":"NOR40230786","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
-(2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
-- 1. eine entsprechende Anfrage gestellt hat,
-- 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind und
-- 3. sich verpflichtet hat, die Kosten für die Datenaufbereitung und –übermittlung anteilig zu tragen.
-Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung, sowie die Berechnung und Entrichtung der zu tragenden Kosten zu bestimmen.
+(2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung und sonstige (vorübergehende) Aufenthalte betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
+- 1. eine entsprechende Anfrage gestellt hat und
+- 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind.
+(Anm.: Z 3 aufgehoben durch Art. 5 Z 2 lit. d, BGBl. I Nr. 3/2021)
+Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung zu bestimmen.
 (2b) Die Abgabenbehörden sind berechtigt, den Finanzstrafbehörden für Zwecke der Sicherung, Einhebung und Einbringung der Geldstrafen und Wertersätze sowie im Finanzstrafverfahren angefallener sonstiger Geldansprüche Daten zu übermitteln.
   - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
     - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999 – DSG),
@@ -678,7 +678,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40230789","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 61","id":"NOR40230795","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
@@ -3024,17 +3024,17 @@ zugestellt wurde, von neuem zu laufen.
 (4) Die Entscheidung über Änderungen und Zurücknahmen nach Abs. 1 und 2 steht der Abgabenbehörde zu, die für die Erlassung des zu ändernden bzw. zurückzunehmenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40220074","since":"2021-01-01","amended_by":"BGBl. I Nr. 2/2020"} -->
+<!-- {"label":"§ 295","id":"NOR40230791","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
 (2a) Ist ein Bescheid von einem Bescheid gemäß § 48 Abs. 2 oder 4 abzuleiten, ist er ungeachtet des Eintritts der Rechtskraft oder der Verjährung im Fall der nachträglichen Erlassung oder Aufhebung des Bescheides von Amts wegen aufzuheben oder insoweit abzuändern, als der Bescheid sich auf den Spruch des abgeleiteten Bescheides auswirkt.
 (3) Ein Bescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieses Bescheides anders hätte lauten müssen oder dieser Bescheid nicht hätte ergehen dürfen, wäre bei seiner Erlassung ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene andere Bescheid rechtskräftig geworden ist.
-(4) Wird eine Bescheidbeschwerde, die gegen ein Dokument, das Form und Inhalt eines
-- – Feststellungsbescheides (§ 188) oder eines
-- – Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
-gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Bescheid ist, so sind auf das Dokument gestützte Änderungsbescheide (Abs. 1) auf Antrag der Partei (§ 78) aufzuheben.
-(5) Die Entscheidung über Aufhebungen und Änderungen nach den Abs. 1 bis 3 steht der Abgabenbehörde zu, die für die Erlassung des aufzuhebenden bzw. zu ändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
+(4) Wird eine Bescheidbeschwerde, die gegen ein Dokument, das Form und Inhalt
+- – eines Feststellungsbescheides (§ 188) oder
+- – eines Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
+gerichtet ist, als unzulässig zurückgewiesen, weil das Dokument kein Bescheid ist, sind auf das Dokument gestützte Bescheide auf Antrag der Partei aufzuheben. Der Antrag ist innerhalb eines Jahres ab Rechtskraft der Zurückweisung zu stellen. Der an die Stelle des aufgehobenen Bescheides tretenden Abgabenfestsetzung steht, soweit sie im das Dokument ersetzenden Bescheid enthaltene Feststellungen übernimmt, der Eintritt der Verjährung nicht entgegen, wenn die Festsetzung innerhalb eines Jahres ab Aufhebung erfolgt. § 209a Abs. 2 erster Satz gilt sinngemäß, wenn gegen den das Dokument ersetzenden Bescheid fristgerecht Beschwerde erhoben wird.
+(5) Die Entscheidung über Aufhebungen und Änderungen nach den Abs. 1 bis 4 steht der Abgabenbehörde zu, die für die Erlassung des aufzuhebenden bzw. zu ändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295a
 <!-- {"label":"§ 295a","id":"NOR40145152","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -3251,7 +3251,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40225715","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 323","id":"NOR40230792","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3331,6 +3331,8 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (66) § 158 Abs. 4f ist auf Auszahlungen anzuwenden, die nach dem 31. Dezember 2019 erfolgen. Die in § 158 Abs. 4f Z 1 bis 9 angeführten Daten, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zu übermitteln. Angeforderte Verrechnungsunterlagen, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zur Verfügung zu stellen.
 (67) § 49 Z 2 und Z 3, § 54 Abs. 3, § 54a, § 60 Abs. 2, § 61 Abs. 4, § 62 Abs. 1, § 63 Abs. 1 Z 6, § 64, die Unterabschnittsüberschrift vor § 76, sowie § 215 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft. § 61 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Oktober 2020 in Kraft.
 (68) § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 tritt mit 1. Jänner 2020 in Kraft. Für die Anwendung des § 125 BAO ab dem Kalenderjahr 2020 ist hinsichtlich der in den Jahren 2018 und 2019 ausgeführten Umsätze bereits auf die erhöhte Umsatzgrenze abzustellen. Die auf Grund des § 125 Abs. 2 in der Fassung des Bundesgesetzes BGBl Nr. 194/1961 erlassene Verordnung gilt als auf Grund des § 125 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 erlassen.
+(Anm.: Abs. 69 wurde nicht vergeben)
+(70) § 48 Abs. 1 bis 4, § 56 Abs. 2, § 60 Abs. 2 Z 6 und § 61 Abs. 4 Z 7 und § 148 Abs. 3a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft. § 323e tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
@@ -3383,12 +3385,12 @@ zuständig gewesen ist.
 (12) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Zollamt zuständig ist, auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 323c
-<!-- {"label":"§ 323c","id":"NOR40225604","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
+<!-- {"label":"§ 323c","id":"NOR40230793","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
 
 **Sonderregelungen aufgrund der Maßnahmen zur Bekämpfung von COVID-19**
 § 323c. (1) In anhängigen behördlichen Verfahren der Abgabenbehörden werden alle im ordentlichen Rechtsmittelverfahren (7. Abschnitt Unterabschnitt A) vorgesehenen Fristen, deren fristauslösendes Ereignis in die Zeit nach dem 16. März 2020 fällt, sowie Fristen, die bis zum 16. März noch nicht abgelaufen sind, bis zum Ablauf des 30. April 2020 unterbrochen. Sie beginnen mit 1. Mai 2020 neu zu laufen.
 (Anm.: Abs. 2 und 3 aufgehoben durch Art. 3 Z 3 lit. a, BGBl. I Nr. 96/2020)
-(4) Bis zum Ablauf des 31. Dezember 2020 gelten folgende Sonderregelungen:
+(4) Bis zum Ablauf des 31. März 2021 gelten folgende Sonderregelungen:
 - 1. Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Augenscheine und sonstige Beweisaufnahmen sind nur durchzuführen, wenn sichergestellt ist, dass am Ort der Amtshandlung zwischen den anwesenden Personen ein Abstand von mindestens einem Meter eingehalten werden kann. Unter Berücksichtigung der jeweiligen Gefährdungslage kann der Leiter der Amtshandlung gegenüber den an der Amtshandlung teilnehmenden Personen weitere Maßnahmen zum Zweck der Verhinderung der Verbreitung von COVID-19 anordnen. Der Leiter der Amtshandlung hat für die Einhaltung dieser Maßnahmen zu sorgen. Ein Verstoß gegen diese Maßnahmen gilt als Störung der Amtshandlung gemäß § 112 Abs. 2. Wird gegen diese Maßnahmen im Zuge einer mündlichen Verhandlung verstoßen, hat der Ausschluss der betreffenden Person unter sinngemäßer Anwendung des § 274 Abs. 4 zweiter Satz zu erfolgen.
 - 2. Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Augenscheine und sonstige Beweisaufnahmen können unter Verwendung geeigneter technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden.
 - 3. Soweit von der Möglichkeit gemäß Z 2 Gebrauch gemacht wird, ist den Personen, die der Amtshandlung beigezogen werden, Gelegenheit zu geben, unter Verwendung der technischen Einrichtungen zur Wort- und Bildübertragung an der betreffenden Amtshandlung teilzunehmen. Sind der Amtshandlung Parteien beizuziehen, sind diese aufzufordern, bekanntzugeben, ob ihnen solche technischen Einrichtungen zur Wort- und Bildübertragung zur Verfügung stehen; ist dies nicht der Fall, so kann, mit Ausnahme einer mündlichen Verhandlung, die Amtshandlung auch in ihrer Abwesenheit durchgeführt werden. Diesfalls ist den Parteien, die aus diesem Grund an der Amtshandlung nicht teilnehmen können, in sonst geeigneter Weise Gelegenheit zu geben, ihre Rechte auszuüben bzw. bei der Feststellung des Sachverhalts mitzuwirken.
@@ -3403,20 +3405,15 @@ zuständig gewesen ist.
 (9) Für Anträge auf Rückzahlung sonstiger Gutschriften im Sinne des Abs. 6 ist § 239 BAO sinngemäß anzuwenden. Die Anwendung des § 239a BAO bleibt unberührt.
 (10) Die Abs. 6 bis 9 finden auf sonstige Gutschriften Anwendung, die aus Bescheiden oder Erkenntnissen resultieren, welche nach dem 10. Mai 2020 bekanntgegeben werden oder im Zusammenhang mit einer Selbstberechnung nach dem 10. Mai 2020 bekanntgegeben werden.
 (11) Stundungen gemäß § 212 Abs. 1, die nach dem 15. März 2020 bewilligt worden sind und deren Stundungsfrist am 30. September oder am 1. Oktober 2020 endet, bleiben bis 15. Jänner 2021 unter Einbeziehung jener Abgaben aufrecht, welche bis spätestens 25. September 2020, im Falle von Vorauszahlungen gemäß § 45 EStG 1988 bis spätestens 27. November 2020, auf dem Abgabenkonto verbucht wurden.
+(11a) Stundungen gemäß Abs. 11 bleiben bis 31. März 2021 aufrecht. Abgaben, die auf dem selben Abgabenkonto gebucht werden und die zwischen dem 26. September 2020 und dem 28. Februar 2021 fällig werden, sind bis zum 31. März 2021 zu entrichten. Die Stundung sowie die gesetzliche Zahlungsfrist enden mit der Eröffnung eines Insolvenzverfahrens über das Vermögen des Abgabenschuldners.
+(11b) Stundungen, die zwischen dem 1. Oktober 2020 und dem 28. Februar 2021 beantragt werden, sind abweichend von den Voraussetzungen des § 212 Abs. 1 bis 31. März 2021 zu bewilligen. Abgaben, die zwischen dem 1. Oktober 2020 und dem 28. Februar 2021 fällig werden, sind bis zum 31. März 2021 zu entrichten. Die Stundung sowie die gesetzliche Zahlungsfrist enden mit der Eröffnung eines Insolvenzverfahrens über das Vermögen des Abgabenschuldners.
 (12) Die Abgabenbehörde hat auf Antrag des Abgabepflichtigen die Entrichtung von Abgaben im Sinne des § 212 Abs. 1 in zwölf angemessenen Monatsraten zu bewilligen, wenn vor der Antragstellung kein Terminverlust (§ 230 Abs. 5) hinsichtlich einer bereits zuvor bewilligten Ratenzahlung nach diesem Absatz eingetreten ist und der Antrag bis zum Ende der Stundungsfrist, spätestens jedoch am 30. September 2020, eingebracht wird. Sofern hinsichtlich dieser Ratenbewilligung kein Terminverlust eintritt, hat die Abgabenbehörde, wenn die sofortige oder sofortige volle Entrichtung des verbleibenden Abgabenbetrages für den Abgabepflichtigen mit erheblichen Härten verbunden wäre, auf Antrag die Entrichtung in angemessenen Raten für weitere sechs Monate zu gewähren.
-(13) Unbeschadet aller sonstigen Vorschriften des § 212 Abs. 2 sind für den Zeitraum zwischen 15. März 2020 und 15. Jänner 2021 keine Stundungszinsen vorzuschreiben. Die Stundungszinsen betragen für Zeiträume
-- 1. ab dem 16. Jänner 2021 bis 28. Februar 2021 zwei Prozent,
-- 2. ab dem 1. März 2021 bis 30. April 2021 zweieinhalb Prozent,
-- 3. ab dem 1. Mai 2021 bis 30. Juni 2021 drei Prozent,
-- 4. ab dem 1. Juli 2021 bis 31. August 2021 dreieinhalb Prozent,
-- 5. ab dem 1. September 2021 bis 31. Oktober 2021 vier Prozent,
-- 6. ab dem 1. November 2021 viereinhalb Prozent
-jeweils über dem geltenden Basiszinssatz pro Jahr.
+(13) Unbeschadet aller sonstigen Vorschriften des § 212 Abs. 2 sind ab 15. März 2020 bis 31. März 2021 keine Stundungszinsen vorzuschreiben. Ab 1. April 2021 bis 31. März 2024 betragen die Stundungszinsen zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr.
 (14) Hinsichtlich
-- 1. vor dem 15. März 2020 bewilligter Zahlungserleichterungen, für die gemäß § 212 Abs. 2 nach dem 15. März 2020 bis zum 15. Jänner 2021 Stundungszinsen festzusetzen wären sowie
-- 2. Anspruchszinsen betreffend Nachforderungen (§ 205), die für den Veranlagungszeitraum 2020 festzusetzen wären,
+- 1. vor dem 15. März 2020 bewilligter Zahlungserleichterungen, für die gemäß § 212 Abs. 2 nach dem 15. März 2020 bis zum 31. März 2021 Stundungszinsen festzusetzen wären sowie
+- 2. Anspruchszinsen betreffend Nachforderungen (§ 205), die für den Veranlagungszeitraum 2019 oder 2020 festzusetzen wären,
 ist von der Vorschreibung abzusehen.
-(15) Für Abgaben mit Fälligkeit zwischen dem 15. März 2020 und 31. Oktober 2020 sind abweichend von § 217 Abs. 2 und 3 keine Säumniszuschläge zu entrichten.
+(15) Für Abgaben mit Fälligkeit zwischen dem 15. März 2020 und 31. März 2021 sind abweichend von § 217 Abs. 2 und 3 keine Säumniszuschläge zu entrichten.
 (16) Die Abs. 11 bis 15 gelten nicht für Landes- und Gemeindeabgaben.
 
 ## § 323d
