@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222596","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40229960","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Presseförderungskommission**
 § 4. (1) Zur Beratung der KommAustria in Fragen, die dieses Bundesgesetz betreffen, wird die Presseförderungskommission eingerichtet.
@@ -66,7 +66,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 - 2. Diese sechs Mitglieder haben sich binnen zweier Wochen nach Konstituierung auf einen nicht aus ihrem Kreis stammenden Vorsitzenden zu einigen, widrigenfalls ist diese Person vom Präsidentenrat des Österreichischen Rechtsanwaltskammertages binnen weiterer zwei Wochen zu bestimmen. Bis zur Wahl bzw. Bestimmung wird der Vorsitz durch eines der vom Bundeskanzler bestellten Mitglieder geführt. Die Funktionsperiode des Vorsitzenden beträgt zwei Jahre. Scheidet der Vorsitzende vorzeitig aus, hat für den Rest der Funktionsperiode eine Neuwahl stattzufinden. Wiederwahl ist möglich.
 - 3. Der Vorsitzende und die anderen Presseförderungskommissionsmitglieder dürfen in keinem Arbeits- oder Gesellschaftsverhältnis zu einer Tages- oder Wochenzeitung oder zu einem sonstigen Ansuchenden um Presseförderung stehen.
 - 4. Die Presseförderungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder und der Vorsitzende anwesend sind. Sie fasst ihre Beschlüsse, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende ist stimmberechtigt.
-(Anm.: Z 4a tritt mit Ablauf des 31.12.2020 außer Kraft)
+- 4a. Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 - 5. Die Presseförderungskommission hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 - 6. Die Presseförderungskommission kann zu ihren Beratungen Auskunftspersonen beiziehen.
 (4) Der Presseförderungskommission obliegt es,
@@ -190,7 +190,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40224490","since":"2020-07-25","amended_by":"BGBl. I Nr. 82/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40229961","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
 § 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
@@ -204,3 +204,4 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (8a) Die für die auf das Jahr 2019 bezogenen Ansuchen (§ 3 und § 14) vom Bund für die Vertriebsförderung von Tageszeitungen (§ 6) bereitzustellenden Mittel betragen insgesamt 5 244 750 Euro und die für die auf das Jahr 2019 bezogenen Ansuchen für Vertriebsförderung von Wochenzeitungen (§ 7) bereitzustellenden Mittel betragen insgesamt 4 467 750 Euro.
 (9) § 4 Abs. 3 Z 4a und Abschnitt IVa in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (10) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(11) § 4 Abs. 3 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
