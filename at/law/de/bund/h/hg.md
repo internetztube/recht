@@ -1014,12 +1014,12 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (2) Aufnahmeverfahren für Studien sind unbeschränkt wiederholbar.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40202610","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 53","id":"NOR40230933","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Matrikelnummer, Studierendenevidenz**
 § 53. (1) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner inländischen Pädagogischen Hochschule, Universität, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, hat die Pädagogische Hochschule anlässlich der erstmaligen Zulassung zum Studium eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
-(2) Der Rektor oder die Rektorin hat hinsichtlich der zum Studium an der Pädagogischen Hochschule zugelassenen Studierenden eine Evidenz zu führen, die neben der Matrikelnummer als bildungseinrichtungsspezifisches Personenkennzeichen die gemäß dem Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, zu erfassenden Daten zu enthalten hat.
-(3) Folgende Prüfungsdaten gemäß § 3 Abs. 3 Z 9 des Bildungsdokumentationsgesetzes müssen mindestens 80 Jahre in geeigneter Form aufbewahrt werden:
+(2) Der Rektor oder die Rektorin hat hinsichtlich der zum Studium an der Pädagogischen Hochschule zugelassenen Studierenden eine Evidenz zu führen, die neben der Matrikelnummer als bildungseinrichtungsspezifisches Personenkennzeichen die gemäß dem Bildungsdokumentationsgesetz 2020, BGBl. I Nr. 20/2021, zu erfassenden Daten zu enthalten hat.
+(3) Folgende Prüfungsdaten gemäß § 9 Z 15 des Bildungsdokumentationsgesetzes 2020 müssen mindestens 80 Jahre in geeigneter Form aufbewahrt werden:
 - 1. die Bezeichnung von Prüfungen oder das Thema der wissenschaftlichen oder künstlerischen Arbeiten,
 - 2. die vergebenen ECTS-Anrechnungspunkte,
 - 3. die Beurteilung,
@@ -1358,7 +1358,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40224765","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 80","id":"NOR40230934","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1408,6 +1408,8 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 - 3. § 12 Abs. 1 bis 2a, § 12 Abs. 9 Z 1, 1a, 1b, 2, 4, 6 und 7, § 13 Abs. 2 Z 1, § 13 Abs. 3, § 13 Abs. 4, § 14 Abs. 1 bis 4, § 15 Abs. 3 Z 3, 12 und 13, § 17 Abs. 1 Z 2, 2a, 2b, 2c, § 28 Abs. 2 Z 1, § 29, § 30 Abs. 1 und Abs. 3 sowie § 31 Abs. 1 und 3 treten mit 1. April 2021 in Kraft,
 - 4. das Inhaltsverzeichnis hinsichtlich der den § 47 betreffenden Zeile, § 17 Abs. 1 Z 7 und § 47 samt Überschrift treten am 31. Dezember 2020 außer Kraft,
 - 5. § 20 Abs. 2 Z 4 tritt mit Ablauf des 31. März 2021 außer Kraft.
+(18) § 3 Abs. 1, 3 bis 5 und 7 bis 9 und § 7 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
+(19) § 53 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
