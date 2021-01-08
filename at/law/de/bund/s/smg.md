@@ -732,7 +732,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40229032","since":"2021-01-01","amended_by":"BGBl. I Nr. 7/2021"} -->
+<!-- {"label":"§ 47","id":"NOR40229031","since":"2021-01-08","amended_by":"BGBl. I Nr. 7/2021"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -754,6 +754,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (18) § 24d Abs. 2 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 darf auf Personen angewendet werden, die im Jahr 2002 oder später verstorben sind.
 (19) Das Inhaltsverzeichnis, § 8a Abs. 1a dritter Satz, Abs. 2 Z 1 und 2 und Abs. 3, 5 und 6, § 12 Abs. 4, die Überschrift zum 4. Hauptstück, die Überschrift zu § 24 und § 24d, § 24d Abs. 1 und 3 sowie § 25 Abs. 1 erster Satz, Abs. 2, Abs. 3 Abs. 5 Z 1 bis 3, Abs. 7 Z 1 und Z 3, Abs. 10 Z 1 und 2, Abs. 11, Abs. 12 und Abs. 14 erster, vierter und fünfter Satz in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
+(21) § 6 Abs. 4, 4c, 4d und 6, § 24c Abs. 4 sowie § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl I Nr. 7/2021 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
