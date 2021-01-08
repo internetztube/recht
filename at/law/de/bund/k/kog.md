@@ -120,11 +120,11 @@ language_status: "official"
 § 8. Die KommAustria wird in der Vollversammlung, in Senaten oder durch einzelne Mitglieder tätig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40222604","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40229946","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Vollversammlung**
 § 9. (1) Die Vollversammlung besteht aus allen Mitgliedern. Die Vollversammlung ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig und entscheidet mit einfacher Mehrheit der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.(Anm. 1)
-(Anm.: Abs. 1a mit Ablauf des 31.12.2020 außer Kraft getreten)
+(1a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 (2) Die konstituierende Sitzung und alle weiteren Sitzungen werden vom Vorsitzenden einberufen.
 (3) Die Vollversammlung hat folgende Aufgaben:
 - 1. Erlassung und Änderung der Geschäftsordnung und der Geschäftsverteilung;
@@ -136,7 +136,7 @@ language_status: "official"
 Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 3 wird nach dem Wort „den“ die Wortfolge „die Berichtsteile der Einzelmitglieder beinhaltenden und zusammenfassenden“ eingefügt.“. Die Anweisung konnte nicht durchgeführt werden. Möglicherweise sollte die Wortfolge in § 9 Abs. 3 Z 3 eingefügt werden.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40222605","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40229947","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Senate**
 § 10. (1) Durch die Geschäftsordnung ist die zur Erfüllung der gesetzlichen Aufgaben erforderliche Anzahl von Senaten einzurichten.
@@ -144,7 +144,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Führung der laufenden Geschäfte der Senate besorgt der jeweilige Senatsvorsitzende. Als laufende Geschäfte gelten nach Maßgabe der Geschäftsordnung insbesondere jene Erledigungen, die der Vorbereitung einer Entscheidung oder Stellungnahme der KommAustria in den einen Senat betreffenden Angelegenheiten dienen, die Einholung von für die Beschlussfassung erforderlichen Auskünften und Informationen, die Durchführung des notwendigen Schriftverkehrs mit Antragstellern, sonstigen Personen und Einrichtungen und die Erlassung von verfahrensleitenden Verfügungen, soweit sie nicht verfahrensbeendend wirken. Der Senatsvorsitzende leitet mündliche Verhandlungen, handhabt die Sitzungspolizei, verkündet gegebenenfalls den Bescheid und unterfertigt das Verhandlungsprotokoll sowie die Urschrift des Bescheides. Er entscheidet über die Gebühren für Zeugen und Beteiligte sowie über die Festsetzung von Gebühren für nichtamtliche Sachverständige und nichtamtliche Dolmetscher. Der Senatsvorsitzende entscheidet auch über Anträge auf Zuerkennung der aufschiebenden Wirkung, die im Zusammenhang mit Anträgen auf Wiedereinsetzung in den vorigen Stand gestellt werden.
 (4) Die Senatsvorsitzenden können nach Maßgabe der Geschäftsordnung die Führung der laufenden Geschäfte auch anderen Mitgliedern übertragen, soweit sie Angelegenheiten betreffen, in denen diese Mitglieder mit der Erarbeitung von Erledigungsentwürfen betraut sind (Berichterstatter).
 (5) Die Senate entscheiden bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig.
-(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
+(5a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40119418","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -466,7 +466,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (8) Der nach Abs. 1 in Verbindung mit § 23 Abs. 4 zu erstellende Bericht der RTR-GmbH hat auch Daten über die Entwicklung im Bereich der Fernsehfilmproduktion zu enthalten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40222606","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40229948","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Fachbeirat**
 § 28. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus dem Fonds an Förderungswerber und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
@@ -474,7 +474,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die vom Bundeskanzler für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Filmwesen zu sein und über mehrjährige einschlägige Praxis zu verfügen. Sie sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind aus den unter dem Titel Fernsehfonds Austria zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte einen Vorsitzenden zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
-(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
+(5a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
 - 2. durch Tod,
@@ -527,7 +527,7 @@ ist nicht zulässig.
 (8) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage für die Zwecke der Förderung zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40222607","since":"2021-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40229949","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Fachbeirat**
 § 32. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus den beiden Fonds nach § 29 und § 30 und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
@@ -535,7 +535,7 @@ ist nicht zulässig.
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die von der Bundesregierung für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Rundfunkbereich zu sein und über mehrjährige einschlägige Praxis zu verfügen. Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind je zur Hälfte aus den für die beiden Fonds nach § 29 und § 30 zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte eine/n Vorsitzende/n zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
-(Anm.: Abs. 5a mit Ablauf des 31.12.2020 außer Kraft getreten)
+(5a) Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
 - 2. durch Tod,
@@ -754,7 +754,7 @@ enthalten.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40229260","since":"2020-12-24","amended_by":"BGBl. I Nr. 151/2020"} -->
+<!-- {"label":"§ 44","id":"NOR40229950","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -790,6 +790,7 @@ entfallen.
 (23) § 9 Abs. 1a und § 10 Abs. 5a, § 28 Abs. 5a und § 32 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (24) § 2 Abs. 1 Z 12 bis 15 und Abs. 3 Z 14, § 13 Abs. 4, § 17 Abs. 1 Z 4 und 5 sowie Abs. 7 und 8, § 19 Abs. 3 Z 3 und 5a, § 20 Abs. 1 und 2, der 2a. Abschnitt , § 21 Abs. 1, § 26 Abs. 1 und 2, § 29 Abs. 1 und 3, § 32a samt Überschrift, § 32b samt Überschrift, § 33 samt Überschrift, § 35 Abs. 1, § 35a samt Überschrift, § 39 Abs. 1, § 39a samt Überschrift, § 41 und § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. Die in § 32b Abs. 4 und § 33 Abs. 3c vorgesehenen Berichte sind erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
 (25) § 2 Abs. 1 und 3, § 13 Abs. 4, § 17 Abs. 6a und § 19 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2020 treten mit 1. Jänner 2021 in Kraft.
+(23a) § 9 Abs. 1a, § 10 Abs. 5a, § 28 Abs. 5a und § 32 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 45 Abs. 17 tritt am 1. April 2020 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40229956","since":"2020-12-24","amended_by":"BGBl. I Nr. 10/2021"} -->
