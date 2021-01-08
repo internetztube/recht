@@ -26,12 +26,12 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach erfolgreicher Absolvierung der Pflichtschulabschluss-Prüfung können zusätzliche Teilprüfungen über jene Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 abgelegt werden, deren erfolgreiche Absolvierung gemäß der auf Grund des Abs. 4 ergangenen Verordnung im Hinblick auf den beabsichtigten weiterführenden Schulbesuch erforderlich ist. Auf zusätzliche Teilprüfungen zur Pflichtschulabschluss-Prüfung finden die nachstehenden Bestimmungen über die Pflichtschulabschluss-Prüfung bzw. über Teilprüfungen derselben sinngemäß Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40212138","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40230931","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Zulassung zur Pflichtschulabschluss-Prüfung**
 § 2. (1) Zur Pflichtschulabschluss-Prüfung sind Personen auf Antrag zuzulassen, die am Tag des Antretens zur Pflichtschulabschluss-Prüfung oder zur ersten Teilprüfung derselben das 16. Lebensjahr vollendet und die 8. Schulstufe nach dem Lehrplan der Hauptschule, der Neuen Mittelschule, der Mittelschule, der Polytechnischen Schule oder der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule nicht oder nicht erfolgreich abgeschlossen haben.
 (2) Der Antrag auf Zulassung ist bei der öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Mittelschule einzubringen, vor deren Prüfungskommission die Ablegung der Pflichtschulabschluss-Prüfung beabsichtigt wird.
-(3) Der Antrag hat neben den in § 3 Abs. 1 und Abs. 2 Z 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, genannten Angaben zu enthalten:
+(3) Der Antrag hat neben den in § 5 Abs. 1 Z 3, 6 bis 10, 12, 13 und 15 des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, genannten Angaben zu enthalten:
 - 1. die Angabe der zuletzt besuchten Schule,
 - 2. Angaben über die gewählte Prüfungsform, sofern gemäß § 3 eine Wahlmöglichkeit besteht,
 - 3. das gewählte Prüfungsgebiet gemäß § 3 Abs. 1 Z 4,
@@ -156,7 +156,7 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 12a. Schülerinnen und Schüler, die bis zum 1. September 2020 zur Pflichtschulabschluss-Prüfung zugelassen wurden, sind berechtigt, diese nach Maßgabe dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018 bis Ablauf des Schuljahres 2022/23 abzuschließen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40212142","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40230932","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
@@ -170,6 +170,7 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 - 2. § 1 Abs. 4 Z 2 sowie § 8 Abs. 2 Z 2 treten mit 1. September 2019 in Kraft;
 - 3. § 2 Abs. 1 und 2, § 3 Abs. 2 erster Satz, § 6 Abs. 2 und 3 letzter Satz, § 12a samt Überschrift sowie Anlagen 1 und 2 treten mit 1. September 2020; gleichzeitig tritt § 6 Abs. 6 letzter Satz außer Kraft;
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
+(5) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40212143","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
