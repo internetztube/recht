@@ -208,7 +208,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, Abs. 4a und Abs. 4b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1 und Abs. 1a, Abs. 4a und Abs. 4b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
@@ -240,14 +240,14 @@ Tarifpost
 (4) Erteilung, Ausfolgung und Neuausstellung eines Aufenthaltstitels durch eine Behörde mit dem Sitz im Inland
 - 1. auf Antrag
   - a) befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 NAG) 20 Euro,
-bei Kindern unter 6 Jahren 50 Euro,
+  - bei Kindern unter 6 Jahren 50 Euro,
   - b) unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 70 Euro,
-bei Kindern unter 6 Jahren 100 Euro,
+  - bei Kindern unter 6 Jahren 100 Euro,
 - 2. von Amts wegen 140 Euro.
 (4a) Ausstellung
 - 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 15 Euro,
 - 2. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 56 Euro.
-(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ausgenommen in Verfahren zur Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“ .............................................................…………………………………………20 Euro.
+(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ausgenommen in Verfahren zur Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“ ............................................................…………………………………………20 Euro.
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
 (4c) Ausstellung
 - 1. einer Karte für Geduldete (§ 46a FPG) 26,30 Euro,
