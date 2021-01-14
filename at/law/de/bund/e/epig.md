@@ -339,7 +339,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 § 25. Durch Verordnung wird auf Grund der bestehenden Gesetze und Staatsverträge bestimmt, welchen Maßnahmen zur Verhütung der Einschleppung einer Krankheit aus dem Auslande der Einlaß von Seeschiffen sowie anderer dem Personen- oder Frachtverkehre dienenden Fahrzeuge, die Ein- und Durchfuhr von Waren und Gebrauchsgegenständen, endlich der Eintritt und die Beförderung von Personen unterworfen werden.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40228850","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
+<!-- {"label":"§ 25a","id":"NOR40226638","since":"2021-01-14","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 § 25a. (1) In einer Verordnung nach § 25 kann geregelt werden, dass Personen, die aus Staaten oder Gebieten mit Vorkommen von COVID-19 einreisen oder innerhalb eines bestimmten Zeitraums vor der Einreise dort aufhältig waren und dies die epidemiologische Situation erfordert, verpflichtet sind, der für den Wohnsitz oder Aufenthalt örtlich zuständigen Bezirksverwaltungsbehörde als Gesundheitsbehörde die in Abs. 2 genannten Daten bekannt zu geben.
 (2) Daten gemäß Abs. 1 sind:
@@ -353,7 +353,11 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 - 8. Ort der Quarantäne (Adresse),
 - 9. Kontaktdaten (Telefonnummer, E-Mail-Adresse),
 - 10. Vorliegen eines ärztlichen Zeugnisses.
-(Anm.: Abs. 3 bis 7 treten gemäß § 50 Abs. 16 zu dem Zeitpunkt in Kraft, in dem der für das Gesundheitswesen zuständige Bundesminister durch Verordnung feststellt, dass die technischen Voraussetzungen für die Vollziehung gegeben sind)
+(3) Die Bekanntgabe der in Abs. 2 genannten Daten gemäß Abs. 1 hat mittels elektronischen Formulars über www.oesterreich.gv.at zu erfolgen. Eine entsprechende Sendebestätigung ist bei Einreise mitzuführen und bei einer Kontrolle auf Verlangen vorzuweisen.
+(4) Aus Gründen, die sich aus der besonderen Situation der betroffenen Person ergeben, kann der Verpflichtung gemäß Abs. 1 auch durch händisches Ausfüllen eines Formulars bei der Grenzkontrolle nachgekommen werden. Die für die Grenzübertrittsstelle örtlich zuständige Bezirksverwaltungsbehörde hat das ausgefüllte Formular unter Einhaltung geeigneter Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO unverzüglich an die für den Wohnsitz oder Aufenthalt zuständige Bezirksverwaltungsbehörde zu übermitteln. Bei elektronischer Übermittlung ist das Originalformular nach derselben zu vernichten.
+(5) Die jeweils für den Wohnsitz oder Aufenthalt örtlich zuständige Bezirksverwaltungsbehörde ist berechtigt, die ihr gemäß Abs. 3 und 4 übermittelten personenbezogenen Daten für den Zeitraum von 28 Tagen ab dem Datum der Einreise gemäß Abs. 2 Z 4 zu speichern. Die Daten dienen ausschließlich der Information der Bezirksverwaltungsbehörde zur Erlangung von Kenntnis der in ihrem Gebiet aufhältigen Personen, um die in einer Verordnung nach § 25 vorgesehenen Maßnahmen überprüfen zu können, sowie dem Zweck der Kontaktpersonennachverfolgung (§ 5) im Zusammenhang mit SARSCoV-2. Nach Ablauf dieser Frist hat die Bezirksverwaltungsbehörde die Daten zu löschen.
+(6) Datenschutzrechtlich Verantwortliche gemäß Art. 4 Z 7 DSGVO ist die jeweils zuständige Bezirksverwaltungsbehörde als Gesundheitsbehörde. Die Bundesrechenzentrum GmbH ist hinsichtlich der Übermittlung der gemäß Abs. 3 bekannt gegebenen Daten Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO. Die Verpflichtungen nach § 28 Abs. 3 DSGVO sind einzuhalten. Die bekannt gegebenen Daten sind durch die Bundesrechenzentrum GmbH unmittelbar nach Übermittlung an die zuständige Bezirksverwaltungsbehörde zu löschen. Geeignete Datensicherheitsmaßnahmen gemäß § 32 DSGVO sind vorzusehen.
+(7) Art. 13 und 14, Art. 18 und Art. 21 DSGVO finden gemäß Art. 23 Abs. 1 lit. e DSGVO keine Anwendung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12130010","since":"1947-08-22"} -->
