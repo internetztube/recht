@@ -33,13 +33,13 @@ ausgeführt hat.
 § 2. Erstattungszeitraum ist nach der Wahl des Unternehmers ein Zeitraum von mindestens drei Monaten bis zu höchstens einem Kalenderjahr. Der Erstattungszeitraum kann weniger als drei Monate umfassen, wenn es sich um den restlichen Zeitraum des Kalenderjahres handelt. In dem Antrag für diesen Zeitraum können auch abziehbare Vorsteuerbeträge aufgenommen werden, die in vorangegangene Erstattungszeiträume des betreffenden Kalenderjahres fallen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40228968","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40230168","since":"2021-01-15","amended_by":"BGBl. II Nr. 16/2021"} -->
 
 **Erstattungsverfahren für im übrigen Gemeinschaftsgebiet ansässige Unternehmer**
-§ 3. (1) Der im übrigen Gemeinschaftsgebiet ansässige Unternehmer hat den Erstattungsantrag auf elektronischem Weg über das in dem Mitgliedstaat, in dem er ansässig ist, eingerichtete elektronische Portal zu übermitteln. Der Antrag ist binnen neun Monaten nach Ablauf des Kalenderjahres zu stellen, in dem der Erstattungsanspruch entstanden ist. In dem Antrag hat der Unternehmer den zu erstattenden Betrag selbst zu berechnen. Der Erstattungsantrag gilt nur dann als vorgelegt, wenn er alle in den Art. 8, 9 und 11 der Richtlinie 2008/9/EG des Rates vom 12. Februar 2008 zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige (ABl. Nr. L 44 S. 23) festgelegten Angaben enthält. Die Abgabenbehörde kann zusätzliche Informationen anfordern, welche auch die Einreichung des Originals oder einer Durchschrift der Rechnung oder des Einfuhrdokumentes umfassen können. Diese Anforderung kann auch mit E-Mail erfolgen. Die Zustellung des E-Mails gilt mit dessen Absendung als bewirkt, ausgenommen der Antragsteller weist nach, dass ihm das E-Mail nicht zugestellt worden ist.
+§ 3. (1) Der im übrigen Gemeinschaftsgebiet ansässige Unternehmer hat den Erstattungsantrag auf elektronischem Weg über das in dem Mitgliedstaat, in dem er ansässig ist, eingerichtete elektronische Portal zu übermitteln. Der Antrag ist vorbehaltlich des § 28 Abs. 53 Z 1 und 2 UStG 1994 binnen neun Monaten nach Ablauf des Kalenderjahres zu stellen, in dem der Erstattungsanspruch entstanden ist. In dem Antrag hat der Unternehmer den zu erstattenden Betrag selbst zu berechnen. Der Erstattungsantrag gilt nur dann als vorgelegt, wenn er alle in den Art. 8, 9 und 11 der Richtlinie 2008/9/EG des Rates vom 12. Februar 2008 zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige (ABl. Nr. L 44 S. 23) festgelegten Angaben enthält. Die Abgabenbehörde kann zusätzliche Informationen anfordern, welche auch die Einreichung des Originals oder einer Durchschrift der Rechnung oder des Einfuhrdokumentes umfassen können. Diese Anforderung kann auch mit E-Mail erfolgen. Die Zustellung des E-Mails gilt mit dessen Absendung als bewirkt, ausgenommen der Antragsteller weist nach, dass ihm das E-Mail nicht zugestellt worden ist.
 (Anm.: Abs. 1a aufgehoben durch Art. 2 Z 3, BGBl. II Nr. 579/2020)
 (2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen.
-(3) Bescheide im Erstattungsverfahren können elektronisch, über das in dem Mitgliedstaat, in dem der Unternehmer ansässig ist, eingerichtete elektronische Portal, zugestellt werden. Die Zustellung kann auch mit E-Mail erfolgen. Abs. 1 letzter Satz gilt entsprechend.
+(3) Bescheide im Erstattungsverfahren können elektronisch, über das in dem Mitgliedstaat, in dem der Unternehmer ansässig ist, eingerichtete elektronische Portal, zugestellt werden. Die Zustellung gilt mit dem Einlangen im elektronischen Portal des Mitgliedstaates, in dem der Unternehmer ansässig ist, als bewirkt. Die Zustellung kann auch mit E-Mail erfolgen. Abs. 1 letzter Satz gilt entsprechend.
 (4) Für den zu erstattenden Betrag ist bei Fristversäumnis nach Maßgabe der Abs. 5 bis 11 eine Säumnisabgeltung festzusetzen.
 (5) Die Säumnisabgeltung ist festzusetzen, wenn nach Ablauf von vier Monaten und zehn Werktagen nach Eingang des Erstattungsantrages bei der Abgabenbehörde des Erstattungsstaates keine Zahlung des zu erstattenden Betrages erfolgt.
 (6) Fordert die Abgabenbehörde zusätzliche Informationen gemäß Abs. 1 an, so besteht der Anspruch auf die Säumnisabgeltung erst mit Ablauf von zehn Werktagen nach Ablauf einer Frist von zwei Monaten ab Entsprechung der Aufforderung. Die Säumnisabgeltung ist diesfalls jedoch frühestens mit Ablauf von zehn Werktagen nach Ablauf einer Frist von sechs Monaten ab Eingang des Erstattungsantrages festzusetzen.
@@ -51,11 +51,11 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (11) Eine Säumnisabgeltung, die den Betrag von 50 Euro nicht erreicht, ist nicht festzusetzen.
 
 ## Art. 1 § 3a
-<!-- {"label":"Art. 1 § 3a","id":"NOR40228971","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"Art. 1 § 3a","id":"NOR40230169","since":"2021-01-15","amended_by":"BGBl. II Nr. 16/2021"} -->
 
 **Erstattungsverfahren für nicht im Gemeinschaftsgebiet ansässige Unternehmer**
 § 3a. (1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat die Erstattung mittels amtlich vorgeschriebenem Vordruck beim Finanzamt Österreich zu beantragen. Der Antrag ist binnen sechs Monaten nach Ablauf des Kalenderjahres zu stellen, in dem der Erstattungsanspruch entstanden ist. In dem Antrag hat der Unternehmer den zu erstattenden Betrag selbst zu berechnen. Dem Erstattungsantrag sind die Rechnungen und die Belege über die entrichtete Einfuhrumsatzsteuer im Original beizufügen.
-(2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen.
+(2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen. Von der Erstattung ausgeschlossen sind die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen.
 (3) Der Unternehmer muss dem Finanzamt Österreich in den Fällen des § 1 Abs. 1 Z 1 durch behördliche Bescheinigung des Staates, in dem er ansässig ist, nachweisen, dass er als Unternehmer unter einer Steuernummer eingetragen ist.
 
 ## Art. 1 § 4
@@ -66,7 +66,7 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (2) Die abziehbaren Vorsteuerbeträge sind in den Fällen des Abs. 1 durch Vorlage der Rechnungen und zollamtlichen Belege (Einfuhrumsatzsteuer) im Original nachzuweisen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40228970","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"Art. 2","id":"NOR40230170","since":"2021-01-15","amended_by":"BGBl. II Nr. 16/2021"} -->
 
 **Artikel II**
 (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft und ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 1995 fallen.
@@ -76,3 +76,5 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (5) Art. I § 1 Abs. 1, § 3 und § 3a, jeweils in der Fassung der Verordnung BGBl. II Nr. 222/2009, sind erstmals auf Vorsteuererstattungsanträge anzuwenden, die nach dem 31. Dezember 2009 gestellt werden.
 (6) Art. I § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 158/2014 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2015 fallen.
 (7) Art. I § 1 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 579/2020 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2021 fallen. Art. I § 3a Abs. 1 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
+(8) Art. I § 3 Abs. 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 16/2021 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2021 fallen.
+(9) § 3a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 16/2021 ist erstmals auf Vorsteuerbeträge anzuwenden, die auf den Bezug von Kraftstoffen nach dem 14. Jänner 2021 entfallen.
