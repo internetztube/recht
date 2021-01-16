@@ -353,7 +353,7 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (2) Wird eine zusätzliche Bestimmung oder Anforderung gemäß Abs. 1 im Geltungsbereich gemäß § 14 trotz eines seitens der Bundesministerin bzw. des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie an die betreffende Prüfungsorganisation gerichteten, mit Begründung versehenen Hinweises, dass die zusätzliche Bestimmung oder Anforderung im Widerspruch zu dieser Verordnung steht, im Geltungsbereich gemäß § 14 weiterhin angewendet, hat als erwiesen zu gelten, dass die administrative Infrastruktur der Organisation gemäß § 15 Abs. 2 Z 3 SeeSchFG, insbesondere hinsichtlich des Kenntnisstands gemäß § 16, im Geltungsbereich gemäß § 14 nicht ausreicht.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40223216","since":"2020-05-09"} -->
+<!-- {"label":"§ 34","id":"NOR40230984","since":"2021-01-16","amended_by":"BGBl. II Nr. 18/2021"} -->
 
 **7. Hauptstück**
 **Übergangsbestimmungen**
@@ -364,8 +364,8 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (4) Für die zum Zeitpunkt des Inkrafttretens dieser Verordnung nicht abgeschlossenen Prüfungen nach JachtPrO gilt:
 - 1. Vollständig abgelegte theoretische Prüfungen für Motorjachten nach JachtPrO gelten als nach den Bestimmungen dieser Verordnung für Jachten mit Motorantrieb abgelegt;
 - 2. vollständig abgelegte theoretische Prüfungen für Segeljachten nach JachtPrO gelten nach erfolgreicher Ablegung einer Prüfung über die in § 25 Abs. 3 angeführten Prüfungsteile als nach den Bestimmungen dieser Verordnung für Jachten mit Motor- und Segelantrieb abgelegt;
-- 3. nicht vollständig abgelegte theoretische Prüfungen nach JachtPrO sind bis spätestens 31. Dezember 2020 gemäß § 25 JachtPrO abzuschließen;
-- 4. noch ausstehende praktische Prüfungen können bis längstens 31. Dezember 2020 nach JachtPrO abgenommen werden.
+- 3. nicht vollständig abgelegte theoretische Prüfungen nach JachtPrO sind bis spätestens 30. Juni 2021 gemäß § 25 JachtPrO abzuschließen;
+- 4. noch ausstehende praktische Prüfungen können bis längstens 30. Juni 2021 nach JachtPrO abgenommen werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40223217","since":"2020-05-09"} -->
