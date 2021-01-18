@@ -132,7 +132,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217676","since":"2019-10-28","amended_by":"BGBl. II Nr. 283/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40228306","since":"2021-01-18","amended_by":"BGBl. II Nr. 554/2020"} -->
 
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
 (2) Nach Bezirken und Wirtschaftsklassen sind eingerichtet:
@@ -152,10 +152,11 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 (3) Die Zuständigkeit der regionalen Geschäftsstellen gemäß Abs. 2 richtet sich, soweit Abs. 4 und Abs. 5 nicht anderes bestimmen,
 - 1. für Personen nach deren Wohnbezirk und
 - 2. für Unternehmen nach deren Zugehörigkeit zur Wirtschaftsklasse des jeweiligen Fachzentrums.
-(4) Das Arbeitsmarktservice Wien Jugendliche ist eingerichtet
-- 1. für Personen, die zum Zeitpunkt der Antragstellung das 21. Lebensjahr noch nicht vollendet haben, und
+(4) Das Arbeitsmarktservice Wien Jugendliche I ist eingerichtet
+- 1. für Personen, die zum Zeitpunkt der Antragstellung das 25. Lebensjahr noch nicht vollendet haben, mit den Geburtsmonaten Jänner bis Juni, und
 - 2. für Unternehmen hinsichtlich der Beschäftigung von Personen (unabhängig vom Lebensalter) auf Lehr- oder Ausbildungsplätzen
 und örtlich für ganz Wien zuständig.
+(4a) Das Arbeitsmarktservice Wien Jugendliche II ist eingerichtet für Personen, die zum Zeitpunkt der Antragstellung das 25. Lebensjahr noch nicht vollendet haben, mit den Geburtsmonaten Juli bis Dezember und örtlich für ganz Wien zuständig.
 (5) Für Angelegenheiten und Verfahren nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung, ist das Arbeitsmarktservice Wien Esteplatz (Abs. 2 Z 1) sowohl für Personen als auch für Unternehmen örtlich für ganz Wien zuständig.
 
 ## § 5
