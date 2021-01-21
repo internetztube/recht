@@ -13,16 +13,16 @@ language_status: "official"
 # COVID-19-Zweckzuschussgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40227795","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40230580","since":"2021-01-21","amended_by":"BGBl. I Nr. 24/2021"} -->
 
 **Zweckzuschuss**
 § 1. (1) Der Bund leistet aus Mitteln des COVID-19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in Höhe ihrer zusätzlich entstandenen Aufwendungen aufgrund der COVID-19-Krise
-- 1. für Schutzausrüstung im Zeitraum März bis Dezember 2020,
-- 2. für Personalkosten für die telefonische Gesundheitsberatung unter der Rufnummer 1450 im Zeitraum März bis Dezember 2020, und
-- 3. für Barackenspitäler im Zeitraum März bis Dezember 2020,
-- 4. durch Verzicht auf seine Ansprüche gegen die Länder gemäß § 1 Abs. 2 des Bundesgesetzes, mit dem eine Ermächtigung zur Verfügung über Bundesvermögen erteilt wird, BGBl. I Nr. 23/2020 in der Fassung BGBl. I Nr. 44/2020, auf Aufrechnung aus der Verteilung von medizinischen Produkten, die vom Bund zur Verhinderung der Ausbreitung von SARS-CoV- 2 sowie zur Behandlung von Covid-19-Patienten im Zeitraum März bis Dezember 2020 beschafft wurden,
-- 5. für alle im direkten Zusammenhang mit nach Z 2 entstandenen Kosten, wie Infrastrukturkosten sowie Recruiting- und Schulungskosten, im Zeitraum von März 2020 bis Dezember 2020 und
-- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis Dezember 2020.
+- 1. für Schutzausrüstung im Zeitraum März 2020 bis Juni 2021,
+- 2. für Personalkosten für die telefonische Gesundheitsberatung unter der Rufnummer 1450 sowie für telefonische Gesundheitsberatungen mit gleicher Ausrichtung wie die Rufnummer 1450 im Zeitraum März 2020 bis Juni 2021,
+- 3. für Barackenspitäler im Zeitraum März 2020 bis Juni 2021,
+- 4. durch Verzicht auf seine Ansprüche gegen die Länder gemäß § 1 Abs. 2 des Bundesgesetzes, mit dem eine Ermächtigung zur Verfügung über Bundesvermögen erteilt wird, BGBl. I Nr. 23/2020 in der Fassung BGBl. I Nr. 44/2020, auf Aufrechnung aus der Verteilung von medizinischen Produkten, die vom Bund zur Verhinderung der Ausbreitung von SARS-CoV-2 sowie zur Behandlung von COVID-19-Patienten im Zeitraum März 2020 bis Juni 2021 beschafft wurden,
+- 5. für alle im direkten Zusammenhang mit nach Z 2 entstandenen Kosten, wie Infrastrukturkosten sowie Recruiting- und Schulungskosten, im Zeitraum von März 2020 bis Juni 2021 und
+- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis Juni 2021.
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
@@ -58,8 +58,9 @@ language_status: "official"
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40227796","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40230581","since":"2021-01-21","amended_by":"BGBl. I Nr. 24/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Der § 1 Abs. 1 Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 1 Abs. 1 Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und ist auf Aufwendungen ab dem März 2020 anzuwenden. § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt rückwirkend mit 1. Dezember 2020 in Kraft. § 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft.
