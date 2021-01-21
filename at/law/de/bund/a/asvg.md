@@ -11813,6 +11813,12 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten zu ersetzen, wobei ein Betrag in Höhe von 5,28 Mio. EUR aus dem COVID19-Krisenbewältigungsfonds zu bedecken ist.
 (3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 749
+<!-- {"label":"§ 749","id":"NOR40230585","since":"2021-01-21","amended_by":"BGBl. I Nr. 22/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 22/2021**
+§ 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
