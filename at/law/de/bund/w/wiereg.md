@@ -381,15 +381,15 @@ Vgl. BGBl. I Nr. 164/2023)
 (10) Die Registerbehörde hat Statistiken über die Nutzung des Registers, die Effektivität des Registers und über die angedrohten und festgesetzten Zwangsstrafen gemäß § 16 und die verhängten Strafen wegen Finanzvergehen gemäß § 15 zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40216610","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40230906","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Strafbestimmungen**
 § 15. (1) Eines Finanzvergehens macht sich schuldig, wer
 - 1. eine unrichtige oder unvollständige Meldung (§ 5) abgibt und dadurch wirtschaftliche Eigentümer nicht offenlegt,
 - 2. seiner Meldepflicht (§ 5) trotz zweimaliger Aufforderung nicht nachkommt,
 - 3. bei Wegfall einer Meldebefreiung nach § 6 keine, eine unrichtige oder eine unvollständige Meldung abgibt,
-- 4. Änderungen der Angaben über die wirtschaftlichen Eigentümer nicht binnen vier Wochen nach Kenntnis der Änderung übermittelt (§ 5 Abs. 1), oder
-- 5. seinen Status als Trustee nicht gemäß § 3 Abs. 4 offenlegt und die Angaben über die wirtschaftlichen Eigentümer des Trusts oder der trustähnlichen Vereinbarung nicht gemäß § 3 Abs. 4 übermittelt
+- 4. Änderungen der Angaben über die wirtschaftlichen Eigentümer nicht binnen vier Wochen nach Kenntnis der Änderung übermittelt (§ 5 Abs. 1),
+- 5. seinen Status als Trustee nicht gemäß § 3 Abs. 4 offenlegt und die Angaben über die wirtschaftlichen Eigentümer des Trusts oder der trustähnlichen Vereinbarung nicht gemäß § 3 Abs. 4 übermittelt, oder
 und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen. Wer die Tat grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (2) Wer unter Verletzung von § 3 Abs. 2 die für die Erfüllung der Sorgfaltspflichten gemäß § 3 Abs. 1 erforderlichen Kopien der Dokumente und Informationen nicht bis mindestens fünf Jahre nach dem Ende des wirtschaftlichen Eigentums der natürlichen Person aufbewahrt, macht sich eines Finanzvergehens schuldig, und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen. Wer die Tat grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer, ohne den Tatbestand des Abs. 1 zu erfüllen, im Zuge der Übermittlung eines Compliance-Packages vorsätzlich falsche oder verfälschte Dokumente an das Register übermittelt, macht sich eines Finanzvergehens schuldig, und ist mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen.
@@ -435,7 +435,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (Anm.: Abs. 3 und 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40222251","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40230907","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -444,10 +444,11 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (4) Die §§ 9 Abs. 2, 10a, 15 Abs. 4 und 20 Abs. 1 sowie die Änderung des Inhaltsverzeichnisses in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. Oktober 2018 in Kraft.
 (5) § 1 Abs. 2 Z 17 und 18 und Abs. 4, § 2 Z 2 lit. a und c, § 3 Abs. 3 bis 5, § 4, § 5 Abs. 1 Z 3 lit. a und b sowie Abs. 1 Schlussteil, § 5 Abs. 5, § 7 Abs. 3, § 9 Abs. 1 Z 15 und 16, Abs. 2, 3, 5 Z 2 und Abs. 9, § 10, § 11 Abs. 1, 3, 5 und 8, § 12 Abs. 3 bis 5 und 7, § 13 Abs. 1 bis 4, § 14, § 15 Abs. 1, 2, 4, 6 bis 8, § 16 Abs. 1, § 17 Abs. 1 Z 1 und § 20 Abs. 2 Z 2 sowie die Änderungen des Inhaltsverzeichnis zu § 10 treten in der Fassung des BGBl. Nr. 62/2019 mit 10. Jänner 2020 in Kraft. § 3 Abs. 2, § 5 Abs. 1 Z 4 und Abs. 7, § 5a samt Überschrift, § 9 Abs. 4 Z 7a bis 7c, § 9 Abs. 5a und 5b, § 11 Abs. 2a, § 12 Abs. 6, § 15 Abs. 3 und 5, § 17 Abs. 1 Z 3a und 4 sowie die Änderung des Inhaltsverzeichnis zu § 5a in der Fassung des BGBl. I Nr. 62/2019 treten mit 10. November 2020 in Kraft. § 5 Abs. 6 tritt mit 10. März 2021 in Kraft. Die Änderungen in § 5 Abs. 1 Z 3 lit. a und b sind auf Meldungen anzuwenden, die nach dem 10. Jänner 2020 übermittelt werden.
 (6) § 14 Abs. 6 und § 16 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
-(4) (Anm.: richtig: Abs. 7) § 18 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(7) § 18 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(8) § 1 Abs. 2 Einleitungssatz, § 1 Abs. 2 Z 17 bis 19, § 1 Abs. 2 Schlussteil, § 3 Abs. 6 bis 8, § 5a Abs. 1 Z 3, § 5a Abs. 5 und 8, § 7 Abs. 2, § 9 Abs. 1 Z 11, § 9 Abs. 2, § 9 Abs. 9, § 11 Abs. 1, § 15 Abs. 1 Z 3 und 6 und § 20 Abs. 1 Z 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 treten am 1. April 2021 in Kraft. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 ist auf meldepflichtige ausländische Rechtsträger sowie Trusts und trustähnliche Vereinbarungen anzuwenden, deren Verwaltung sich nicht im Inland oder in einem anderen Mitgliedstaat befindet, die sich nach dem 1. April 2021 verpflichtet haben, Eigentum an einem im Inland gelegenen Grundstück zu erwerben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40216604","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40230908","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -474,7 +475,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 - 21. Finanzmarkt-Geldwäschegesetz (FM-GwG), BGBl. I Nr. 118/2016,
 - 22. Bundesgesetz zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014;
 - 23. Bundesgesetz über die Sanierung und Abwicklung von Banken (Sanierungs- und Abwicklungsgesetz – BaSAG), BGBl. I Nr. 98/2014;
-- 24. Strafgesetzbuch (StGB), BGBl. Nr. 60/1974.
+- 24. Strafgesetzbuch (StGB), BGBl. Nr. 60/1974;
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
 - 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, zuletzt geändert durch die Richtlinie (EU) 2018/843 vom 30. Mai 2018.
@@ -494,9 +495,9 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40198729","since":"2017-11-11"} -->
+<!-- {"label":"Art. 1","id":"NOR40230909","since":"2021-01-23"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 150/2017, zu den §§ 5, 7, 9 und 10, BGBl. I Nr. 136/2017)**
-Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
+**(Anm.: aus BGBl. I Nr. 25/2021, zu den §§ 1, 3, 5a, 7, 9, 11, 15 und 20, BGBl. I Nr. 136/2017)**
+Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43, Art. 4 bis 6 der Richtlinie (EU) 2019/1153 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, ABl. Nr. L 186 vom 11.07.2019 S. 122 und Art. 3 der Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 161, umgesetzt.
