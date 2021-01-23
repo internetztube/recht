@@ -368,10 +368,10 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40217565","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40230851","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Amtshilfe**
-§ 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger (Anm. 1), soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind.
+§ 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger (Anm. 1), soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind. Amtshilfeleistungen nach dieser Bestimmung haben auch ohne vorhergehendes Ersuchen zu erfolgen.
 (2) Es arbeiten unbeschadet anderer bundesgesetzlicher Bestimmungen mit der FMA in wechselseitiger Hilfeleistung zusammen:
 - 1. die Gerichte,
 - 2. der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen,
@@ -380,8 +380,14 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 5. die Übernahmekommission,
 - 6. die E-Control GmbH,
 - 7. die Bundeswettbewerbsbehörde,
-- 8. das zuständige Börseunternehmen nach dem BörseG 2018.
-(3) Eine Amtshilfeleistung der FMA gegenüber der Finanzverwaltung erfolgt unbeschadet des Abs. 2 Z 2 nur im Zusammenhang mit Finanzstrafverfahren.
+- 8. das zuständige Börseunternehmen nach dem BörseG 2018,
+- 9. die Abgabenbehörden des Bundes,
+- 10. die Abschlussprüferaufsichtsbehörde.
+(3) Eine Amtshilfeleistung der FMA an Abgabenbehörden des Bundes hat durch Erteilung von Auskünften zu erfolgen und nur in folgenden Fällen stattzufinden:
+- 1. bei Vorliegen substantiierter Hinweise auf Praktiken, Modelle oder Szenarien, die steuerschädliche Verhaltensweisen indizieren, ermöglichen oder vereinfachen und im Zusammenhang mit konkreten Finanzinstrumenten oder -dienstleistungen sowie deren Emittenten, Anbietern, Intermediären und sonstigen Finanzdienstleistern stehen;
+- 2. bei Rechtsfragen im Zusammenhang mit Bundesgesetzen, welche in § 2 Abs. 1 bis 4 angeführt sind.
+Im Rahmen der Amtshilfe nach Z 1 sind neben einer Zusammenfassung des Sachverhalts möglichst genaue und umfassende Angaben über die betroffenen natürlichen und juristischen Personen sowie die Finanzinstrumente oder -dienstleistungen zu übermitteln.
+(3a) Die gemäß § 194a Finanzstrafgesetz – FinStrG, BGBl. Nr. 129/1958, zuständige Behörde ist verpflichtet, der FMA im Einzelfall Auskünfte aus dem Finanzstrafregister über rechtskräftige, noch nicht getilgte Bestrafungen zu erteilen. Auskünfte können von der FMA ausschließlich im Zusammenhang mit der Prüfung geordneter wirtschaftlicher Verhältnisse im Rahmen der Eignungsprüfung von Geschäftsleitern, Aufsichtsratsmitgliedern und Inhabern von Schlüsselfunktionen („Fit Proper Verfahren“) oder Eigentümerkontrollverfahren angefordert werden. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
 (6) Die Oesterreichische Nationalbank kann sich zur Vornahme der ihr gemeinschaftsrechtlich übertragenen, in den Aufgabenbereich des Europäischen Systems der Zentralbanken (ESZB) fallenden Überprüfungen im Einvernehmen mit der FMA auch der Prüforgane der FMA bedienen, wenn hierdurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
@@ -658,7 +664,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40224560","since":"2020-07-25","amended_by":"BGBl. I Nr. 89/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40230852","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -702,6 +708,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (40) § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, tritt mit 1. Juli 2020 in Kraft.
 (41) § 22 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (42) § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2020 tritt mit 1. September 2020 in Kraft.
+(43) § 21 Abs. 1, Abs. 2 Z 9 und 10 sowie Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -712,9 +719,9 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40200889","since":"2018-04-25"} -->
+<!-- {"label":"Art. 1","id":"NOR40230853","since":"2021-01-23"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 2, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
-Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 25/2021, zu § 21, BGBl. I Nr. 97/2001)**
+Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43, Art. 4 bis 6 der Richtlinie (EU) 2019/1153 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, ABl. Nr. L 186 vom 11.07.2019 S. 122 und Art. 3 der Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 161, umgesetzt.
