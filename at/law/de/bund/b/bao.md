@@ -436,7 +436,7 @@ sein Besteuerungsrecht nicht endgültig in jenem Umfang ausgeübt hat, von dem d
 (5) Ist Abs. 1 nicht anwendbar, kann der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen. Dies gilt nur für bundesrechtlich geregelte Abgaben, die von Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40192197","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 48a","id":"NOR40230895","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **E. Abgabenrechtliche Geheimhaltungspflicht.**
 § 48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§ 2 lit. b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
@@ -454,13 +454,13 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - a) wenn sie der Durchführung eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens dient,
 - b) wenn sie auf Grund einer gesetzlichen Verpflichtung erfolgt oder wenn sie im zwingenden öffentlichen Interesse gelegen ist,
 - c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten oder
-- d) soweit sie nach § 48b Abs. 3 befugt ist.
+- d) soweit sie nach § 48b Abs. 2, 3 oder 4 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40230786","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 48b","id":"NOR40230896","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
-(2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
+(2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher, finanzmarktrechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
 (2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung und sonstige (vorübergehende) Aufenthalte betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
 - 1. eine entsprechende Anfrage gestellt hat und
 - 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind.
@@ -479,6 +479,11 @@ berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur 
     - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
     - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
     - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
+(4) Die Abgabenbehörden sind in folgenden Fällen berechtigt, der Finanzmarktaufsichtsbehörde (FMA) durch Erteilung von Auskünften Amtshilfe zu leisten:
+- 1. bei Vorliegen substantiierter Hinweise auf Verletzungen von Bestimmungen der in § 2 Abs. 1 bis 4 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, angeführten Bundesgesetze, einschließlich Hinweise auf unerlaubte Geschäftsbetriebe gemäß den in § 22b Abs. 1 FMABG und § 32b des Finanzmarkt-Geldwäschegesetzes – FMGwG, BGBl. I Nr. 118/2016, genannten Bestimmungen, sowie Pflichtverletzungen nach dem FMGwG von Verpflichteten nach § 1 Abs. 1 FMGwG;
+- 2. bei Vorliegen substantiierter Hinweise, dass Unternehmen, die über eine Berechtigung nach einem der in § 2 Abs. 1 bis 4 FMABG angeführten Bundesgesetze verfügen, in Anlagebetrug oder systematisch in Modelle der Steuerhinterziehung involviert sind;
+- 3. bei Abgabenrückständen, wenn diese im Zusammenhang mit der Prüfung geordneter wirtschaftlicher Verhältnisse oder Eigentümerkontrollverfahren im Einzelfall von der FMA als erforderlich angesehen werden.
+Im Rahmen der Amtshilfe nach Z 1 bis 3 sind möglichst genaue und umfassende Angaben über die betroffenen natürlichen oder juristischen Personen und eine Zusammenfassung des Sachverhalts zu übermitteln. Die Erteilung von Auskünften kann in den Fällen der Z 1 und 2 auch ohne vorhergehendes Ersuchen der FMA erfolgen. Die Übermittlung substantiierter Hinweise nach Z 1 hat ausschließlich durch das Finanzamt für Großbetriebe, jene nach Z 2 hat durch die Abgabenbehörde, die jeweils davon Kenntnis erlangt hat, zu erfolgen. Sofern in Fällen der Z 2 eine Sachverhaltsdarstellung oder Anzeige an die Staatsanwaltschaft erfolgt, ist diese der FMA zur Kenntnis zu bringen.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR40104633","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -3251,7 +3256,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40230792","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 323","id":"NOR40230897","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3326,10 +3331,10 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 - 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
 (62) § 48, § 118 Abs. 9, § 205a Abs. 2a, § 212a Abs. 2a, 5a, 7 und 9, § 230 Abs. 6, § 271 Abs. 3, § 271a, § 295 Abs. 2a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019, treten mit 1. September 2019 in Kraft.
 (63) § 1 Abs. 3, §§ 49 bis 63, § 95, § 121a Abs. 1 und 7, §§ 146a und 146b, §§ 153a bis 153g sowie § 240 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Jänner 2021 in Kraft. § 70 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
-(64) § 49 Z 2 bis 4, § 54 Abs. 3, § 60 Abs. 2, § 61 Abs. 4 und Abs. 7, § 62 Abs. 1, § 63 Abs. 1 Z 6 sowie die Unterabschnittsüberschrift vor § 76, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
+(64) § 49 Z 2 und 3, § 54 Abs. 3, § 60 Abs. 2, § 61 Abs. 4 und Abs. 7, § 62 Abs. 1, § 63 Abs. 1 Z 6 sowie die Unterabschnittsüberschrift vor § 76, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (65) § 48f Abs. 2, § 90a und § 90b, jeweils in der Fassung des BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. Alle gemäß § 90a Abs. 2 in der Fassung vor dem BGBl. I Nr. 103/2019 erlassenen Bewilligungsbescheide sind mit Ablauf des 31. Dezember 2019 aufgehoben.
 (66) § 158 Abs. 4f ist auf Auszahlungen anzuwenden, die nach dem 31. Dezember 2019 erfolgen. Die in § 158 Abs. 4f Z 1 bis 9 angeführten Daten, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zu übermitteln. Angeforderte Verrechnungsunterlagen, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zur Verfügung zu stellen.
-(67) § 49 Z 2 und Z 3, § 54 Abs. 3, § 54a, § 60 Abs. 2, § 61 Abs. 4, § 62 Abs. 1, § 63 Abs. 1 Z 6, § 64, die Unterabschnittsüberschrift vor § 76, sowie § 215 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft. § 61 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Oktober 2020 in Kraft.
+(67) § 49 Z 2 bis 4, § 54 Abs. 3, § 54a, § 60 Abs. 2, § 61 Abs. 4, § 62 Abs. 1, § 63 Abs. 1 Z 6, § 64, die Unterabschnittsüberschrift vor § 76, sowie § 215 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft. § 61 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Oktober 2020 in Kraft.
 (68) § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 tritt mit 1. Jänner 2020 in Kraft. Für die Anwendung des § 125 BAO ab dem Kalenderjahr 2020 ist hinsichtlich der in den Jahren 2018 und 2019 ausgeführten Umsätze bereits auf die erhöhte Umsatzgrenze abzustellen. Die auf Grund des § 125 Abs. 2 in der Fassung des Bundesgesetzes BGBl Nr. 194/1961 erlassene Verordnung gilt als auf Grund des § 125 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 erlassen.
 (Anm.: Abs. 69 wurde nicht vergeben)
 (70) § 48 Abs. 1 bis 4, § 56 Abs. 2, § 60 Abs. 2 Z 6 und § 61 Abs. 4 Z 7 und § 148 Abs. 3a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft. § 323e tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
@@ -3385,7 +3390,7 @@ zuständig gewesen ist.
 (12) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Zollamt zuständig ist, auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 323c
-<!-- {"label":"§ 323c","id":"NOR40230793","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 323c","id":"NOR40230898","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Sonderregelungen aufgrund der Maßnahmen zur Bekämpfung von COVID-19**
 § 323c. (1) In anhängigen behördlichen Verfahren der Abgabenbehörden werden alle im ordentlichen Rechtsmittelverfahren (7. Abschnitt Unterabschnitt A) vorgesehenen Fristen, deren fristauslösendes Ereignis in die Zeit nach dem 16. März 2020 fällt, sowie Fristen, die bis zum 16. März noch nicht abgelaufen sind, bis zum Ablauf des 30. April 2020 unterbrochen. Sie beginnen mit 1. Mai 2020 neu zu laufen.
@@ -3415,6 +3420,8 @@ zuständig gewesen ist.
 ist von der Vorschreibung abzusehen.
 (15) Für Abgaben mit Fälligkeit zwischen dem 15. März 2020 und 31. März 2021 sind abweichend von § 217 Abs. 2 und 3 keine Säumniszuschläge zu entrichten.
 (16) Die Abs. 11 bis 15 gelten nicht für Landes- und Gemeindeabgaben.
+(17) Abweichend von § 10 UStG 1994 ermäßigt sich die Steuer auf 0% für die Lieferungen und die innergemeinschaftlichen Erwerbe von Schutzmasken, die nach dem 22. Jänner 2021 und vor dem 1. Juli 2021 ausgeführt werden bzw. sich ereignen.
+(18) Ergänzend zu §113a Medizinproduktegesetz wird festgelegt, dass Schnelltests zum Nachweis eines Vorliegens einer Infektion mit SARS-CoV-2, die durch den Hersteller für eine Probennahme im anterior nasalen Bereich in Verkehr gebracht und mit einer CE-Kennzeichnung gemäß dem Medizinproduktegesetz oder auf der Grundlage der Richtlinie 98/79/EG ergangenen nationalen Vorschriften anderer Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum versehen sind, jedoch vom Hersteller bisher nicht zur Eigenanwendung in Verkehr gebracht wurden, im Falle einer Pandemie grundsätzlich auch zur Eigenanwendung verwendet werden können. Eine Verwendung zu diesem Zweck ist nur zulässig, wenn der Hersteller, dessen Bevollmächtigter oder ein Inverkehrbringer dieser Tests bestätigt, dass bei Eigenanwendung ein Sicherheits- und Leistungsniveau erreicht wird, das die Funktionstauglichkeit und die Einsatztauglichkeit für den geplanten Zweck gewährleistet und im Wege einer Selbstverpflichtung die Einhaltung dieser Anforderungen durch Übermittlung einer entsprechenden Bestätigung an das Bundesamt für Sicherheit im Gesundheitswesen bestätigt. Den anterior nasalen Tests sind andere ähnlich minimal invasive Tests gleichzuhalten. Das Bundesamt für Sicherheit im Gesundheitswesen wird in diesen Fällen nicht von Amtswegen tätig. Diese Bestimmung tritt mit 30. Juni 2021 außer Kraft.
 
 ## § 323d
 <!-- {"label":"§ 323d","id":"NOR40221538","since":"2020-03-22"} -->
@@ -3450,15 +3457,12 @@ Abgesehen von den Voraussetzungen für die Gewährung der Ratenzahlung ist im ü
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und hinsichtlich der §§ 82, 158 Abs. 3, 160, 229 und 233 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40196813","since":"2017-09-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40230873","since":"2021-01-23"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 136/2017, zu § 115, BGBl. Nr. 194/1961)**
-Durch dieses Bundesgesetz werden
-- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
-- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
-umgesetzt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 25/2021, zu den §§ 48a, 48b und 323c, BGBl. Nr. 194/1961)**
+Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43, Art. 4 bis 6 der Richtlinie (EU) 2019/1153 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, ABl. Nr. L 186 vom 11.07.2019 S. 122 und Art. 3 der Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 161, umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160607","since":"1989-12-30"} -->
