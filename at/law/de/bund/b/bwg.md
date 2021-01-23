@@ -3190,7 +3190,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40214182","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 107","id":"NOR40230833","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3308,6 +3308,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (100) § 69 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 tritt mit 1. Jänner 2019 in Kraft.
 (101) § 21 Abs. 4, 5 und 6, § 98 Abs. 5d, § 99c Abs. 6, § 99d Abs. 1, 2 und 3, § 99f und § 103v in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2018 treten ein Monat nach der Kundmachung im Bundesgesetzblatt in Kraft.
 (102) Das Inhaltsverzeichnis, die Überschrift vor § 35, § 35 Abs. 1 sowie § 98 Abs. 3 Z 10 und Abs. 5b Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. § 35 Abs. 3 tritt mit Ablauf des 30. Juni 2019 außer Kraft.
+(103) § 38 Abs. 2 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 tritt mit 1. März 2021 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3324,12 +3325,12 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40198754","since":"2018-09-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40230831","since":"2021-01-23"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 150/2017 zu den §§ 3, 75 und 105, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
+**(Anm.: aus BGBl. I Nr. 25/2021, zu § 38, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43, Art. 4 bis 6 der Richtlinie (EU) 2019/1153 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, ABl. Nr. L 186 vom 11.07.2019 S. 122 und Art. 3 der Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 161, umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
