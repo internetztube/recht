@@ -120,20 +120,20 @@ language_status: "official"
 **Konteneinschau und Rechtsschutz**
 **Auskunftsverlangen an Kreditinstitute**
 § 8. (1) Die Abgabenbehörde ist berechtigt, in einem Ermittlungsverfahren nach Maßgabe des § 165 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, über Tatsachen einer Geschäftsverbindung von Kreditinstituten Auskunft zu verlangen, wenn
-- 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen,
+- 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen, oder im Fall, dass der Abgabepflichtige trotz Aufforderung keine Angaben macht oder gemacht hat, Grund zur Annahme besteht, dass der Abgabepflichtige Angaben machen müsste, um Bestand und Umfang seiner Abgabepflicht offen zu legen,
 - 2. zu erwarten ist, dass die Auskunft geeignet ist, die Zweifel aufzuklären und
 - 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
 (2) Auskunftsverlangen bedürfen der Schriftform und sind vom Leiter der Abgabenbehörde zu unterfertigen. Auskunftsersuchen und ihre Begründung sind im Abgabenakt zu dokumentieren. Auskunftsverlangen der Finanzämter oder des Zollamtes können auch vom Fachbereichsleiter oder der Fachbereichsleiterin unterfertigt werden. Auskunftsverlangen des Amtes für Betrugsbekämpfung sind, soweit sie im Abgabenverfahren erfolgen, durch die Fachbereichsleiterin oder den Fachbereichsleiter der aktenführenden Abgabenbehörde zu unterfertigen.
-(3) Im Verfahren zur Veranlagung der Einkommensteuer, der Körperschaftsteuer und der Umsatzsteuer sind Auskunftsverlangen (Abs. 1) nicht zulässig, außer wenn – nach Ausräumung von Zweifeln durch einen Ergänzungsauftrag nach § 161 Abs. 1 BAO – die Abgabenbehörde Bedenken gegen die Richtigkeit der Abgabenerklärung hat, ein Ermittlungsverfahren gemäß § 161 Abs. 2 BAO einleitet und der Abgabepflichtige vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
+(3) Außerhalb einer Außenprüfung sind im Verfahren zur Veranlagung der Einkommensteuer, der Körperschaftsteuer und der Umsatzsteuer Auskunftsverlangen (Abs. 1) nicht zulässig, es sei denn, dass – nach Ausräumung von Zweifeln durch einen Ergänzungsauftrag nach § 161 Abs. 1 BAO – die Abgabenbehörde Bedenken gegen die Richtigkeit der Abgabenerklärung hat, Ermittlungen gemäß § 161 Abs. 2 BAO einleitet und der Abgabepflichtige vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 (4) Wenn der Abgabepflichtige nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40230830","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **Besonderer Rechtsschutz**
-§ 9. (1) (Verfassungsbestimmung) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
+§ 9. (1) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
 (2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde folgende Unterlagen elektronisch vorzulegen:
-- 1. die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
+- 1. als Nachweis betreffend die Wahrung des Parteiengehörs zu § 8 Abs. 1 Z 1 die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
 - 2. das gemäß § 8 Abs. 2 der Abgabenbehörde unterfertigte Auskunftsverlangen, und
 - 3. die Begründung.
 (3) Das Bundesfinanzgericht prüft auf Basis des vorgelegten Auskunftsverlangens das Vorliegen der Voraussetzungen für eine Konteneinschau nach diesem Gesetz. Die Entscheidung ist tunlichst binnen 3 Tagen zu treffen.
