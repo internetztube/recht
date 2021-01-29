@@ -1718,7 +1718,7 @@ Sie können jedoch nach Maßgabe der folgenden Bestimmungen durch Beitragsentric
 Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem Einlangen beim Versicherungsträger anspruchs- bzw. leistungswirksam.
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR40182396","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 107a","id":"NOR40228044","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 107a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten unter der Voraussetzung, daß eine Beitragszeit nach diesem Bundesgesetz vorangeht oder nachfolgt, überdies bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
@@ -1729,7 +1729,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 5. die Wahlkinder;
 - 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
 (3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist (60-Kalendermonate-Frist), so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist (60-Kalendermonate-Frist), sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
-(4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
+(4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5 und 6.
 (5) Für den Elternteil,
 - 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
@@ -5560,6 +5560,18 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (6) Abweichend von § 147a Abs. 9 sind für das Kalenderjahr 2021
 - 1. die Beträge nach § 147a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,031 zu vervielfachen;
 - 2. die Beträge nach § 147a Abs. 3 Z 2 und Abs. 4 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,019 zu vervielfachen.
+
+## § 377
+<!-- {"label":"§ 377","id":"NOR40228049","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 28/2021**
+§ 377. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 in Kraft:
+- 1. mit 1. Jänner 2021 § 372 Abs. 5;
+- 2. mit 1. Jänner 2022 die §§ 46 Abs. 1a und 135a samt Überschrift.
+(2) § 111 Abs. 8 tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(3) § 46 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist nur auf Leistungen anzuwenden, deren Stichtag (§ 104 Abs. 2) nach dem 31. Dezember 2020 liegt.
+(4) Auf Personen, die die Anspruchsvoraussetzungen nach § 111 Abs. 8 in der am 31. Dezember 2021 geltenden Fassung spätestens am 31. Dezember 2021 erfüllen, ist die genannte Bestimmung weiterhin anzuwenden; § 135a ist dabei nicht anzuwenden.
+(5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
 <!-- {"label":"§ 378","id":"NOR40230080","since":"2021-01-01","amended_by":"BGBl. I Nr. 158/2021"} -->
