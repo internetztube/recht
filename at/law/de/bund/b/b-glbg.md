@@ -95,16 +95,16 @@ eine weniger günstige Behandlung erfährt.
 § 6. Bei der Einreihung von Verwendungen und Arbeitsplätzen in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit der Frauen einerseits und der Männer andererseits zu verwenden, die zu einer Diskriminierung führen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40205687","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40229497","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Einkommensberichte des Bundes**
-§ 6a. (1) Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
+§ 6a. (1) Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
 - 1. die Anzahl der Frauen und die Anzahl der Männer in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe und
 - 2. das Medianeinkommen von vollbeschäftigten Frauen und Männern in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe
 zu enthalten.
 Das Einkommen von Teilzeitbeschäftigten ist auf Vollzeitbeschäftigung und jenes von unterjährig beschäftigten Dienstnehmerinnen und Dienstnehmern auf Jahresbeschäftigung hochzurechnen.
 (2) Der Bericht ist derart zu anonymisieren, dass keine Rückschlüsse auf Einzelpersonen möglich sind.
-(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport auf der Website des Bundesministeriums für öffentlichen Dienst und Sport zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
+(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundesministerin oder vom Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport auf der Website des Bundesministeriums für Kunst, Kultur, öffentlichen Dienst und Sport zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
 (4) Für Dienstnehmerinnen und Dienstnehmer, für die es kein anzuwendendes Verwendungs-, Entlohnungs- oder Gehaltsgruppenschema gibt, gilt abweichend von Abs. 1 und 3, dass
 - 1. ein Bericht nur zu erstatten ist, wenn die Anzahl dieser Dienstnehmerinnen und Dienstnehmer in der jeweiligen Dienststelle mehr als 150 beträgt,
 - 2. der Bericht entsprechend der für sie zur Anwendung gelangenden Besoldungsstruktur zu erstellen ist,
@@ -467,7 +467,7 @@ zu enthalten und ist unverzüglich von der Bundeskanzlerin oder dem Bundeskanzle
 - 6. Arbeitskreise für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40205694","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40229499","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **1. Abschnitt**
 **Gleichbehandlungskommission**
@@ -476,7 +476,7 @@ zu enthalten und ist unverzüglich von der Bundeskanzlerin oder dem Bundeskanzle
 (2) Der Kommission gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. zwei Personen, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben haben,
-- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
+- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. zwei Vertreterinnen oder Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. je vier Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
@@ -499,14 +499,14 @@ Wiederbestellungen sind zulässig.
 (2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40205695","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 22b","id":"NOR40229500","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Zusammensetzung der Senate**
 § 22b. (1) Jeder Senat hat aus der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter und weiteren Mitgliedern zu bestehen. Ein Mitglied kann auch beiden Senaten angehören.
 (2) Jedem Senat gehören als Mitglieder an:
 - 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. eine Person, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben hat,
-- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
+- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
@@ -652,7 +652,7 @@ behauptet,
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40205704","since":"2018-01-09","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40229501","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **4. Abschnitt**
 **Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen**
@@ -662,7 +662,7 @@ behauptet,
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Die im Abs. 2 Z 2 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister im Bundeskanzleramt für Frauen, Familien und Jugend zu führen
+(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister im Bundeskanzleramt für Frauen und Integration zu führen
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40052865","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -752,7 +752,7 @@ behauptet,
 - 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40205703","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40229502","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **III. Teil**
 **Sonderbestimmungen**
@@ -773,7 +773,7 @@ behauptet,
 - 11. an Stelle der Veröffentlichung auf der Website des Bundeskanzleramtes die Veröffentlichung auf einer entsprechenden Website des Landes zu erfolgen hat,
 - 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind,
 - 13. an die Stelle der Bundeskanzlerin oder des Bundeskanzlers jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
-- 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundesministeriums für öffentlichen Dienst und Sport die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
+- 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundesministeriums für Kunst, Kultur, öffentlichen Dienst und Sport die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
 - 15. an die Stelle der Übermittlung des Einkommensberichts an die Leiterin oder den Leiter der Zentralstelle die Übermittlung an das gemäß § 42 Z 2 des Bundes-Personalvertretungsgesetzes-PVG, BGBl. Nr. 133/1967, zuständige Personalvertretungsorgan zu erfolgen hat.
 
 ## § 41
