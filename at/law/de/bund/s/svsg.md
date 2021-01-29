@@ -258,14 +258,14 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 § 22. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40210653","since":"2020-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40228055","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Zusammensetzung der Verwaltungskörper**
 § 23. (1) Der Verwaltungsrat besteht aus zehn Versicherungsvertreter/inne/n.
 (2) Die Hauptversammlung setzt sich zusammen aus
 - 1. den Mitgliedern des Verwaltungsrates,
 - 2. den Vorsitzenden der Landesstellenausschüsse,
-- 3. drei Senior/inn/envertreter/inne/n, die vom Bundesseniorenbeirat zu entsenden sind,
+- 3. drei Senior/inn/envertreter/inne/n, die vom Österreichischen Seniorenrat zu entsenden sind,
 - 4. drei Behindertenvertreter/inne/n, von denen je einer/eine vom ÖZIV Bundesverband, vom Österreichischen Behindertenrat sowie vom Kriegsopfer- und Behindertenverband Österreich zu entsenden ist,
 - 5. zehn weiteren Versicherungsvertreter/inne/n.
 Die Versicherungsvertreter/innen nach den Z 1 und 2 sind in der Hauptversammlung auf die Zahl der Versicherungsvertreter/innen jener Gruppe anzurechnen, der sie im Verwaltungsrat bzw. in den Landesstellenausschüssen angehören.
