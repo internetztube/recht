@@ -3256,7 +3256,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40230897","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 323","id":"NOR40231027","since":"2021-01-30","amended_by":"BGBl. I Nr. 29/2021"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3337,7 +3337,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (67) § 49 Z 2 bis 4, § 54 Abs. 3, § 54a, § 60 Abs. 2, § 61 Abs. 4, § 62 Abs. 1, § 63 Abs. 1 Z 6, § 64, die Unterabschnittsüberschrift vor § 76, sowie § 215 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft. § 61 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Oktober 2020 in Kraft.
 (68) § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 tritt mit 1. Jänner 2020 in Kraft. Für die Anwendung des § 125 BAO ab dem Kalenderjahr 2020 ist hinsichtlich der in den Jahren 2018 und 2019 ausgeführten Umsätze bereits auf die erhöhte Umsatzgrenze abzustellen. Die auf Grund des § 125 Abs. 2 in der Fassung des Bundesgesetzes BGBl Nr. 194/1961 erlassene Verordnung gilt als auf Grund des § 125 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 erlassen.
 (Anm.: Abs. 69 wurde nicht vergeben)
-(70) § 48 Abs. 1 bis 4, § 56 Abs. 2, § 60 Abs. 2 Z 6 und § 61 Abs. 4 Z 7 und § 148 Abs. 3a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft. § 323e tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(70) § 48 Abs. 1 bis 4, § 56 Abs. 2, § 60 Abs. 2 Z 6, § 61 Abs. 4 Z 7, § 148 Abs. 3a und § 323e, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
