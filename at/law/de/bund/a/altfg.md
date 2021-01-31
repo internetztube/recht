@@ -121,12 +121,6 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 **Sprachliche Gleichbehandlung**
 § 8. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
-## § 8a
-<!-- {"label":"§ 8a","id":"NOR40204670","since":"2018-08-01"} -->
-
-**Übergangsbestimmung**
-§ 8a. Für Angebote, die vor dem Ablauf des Tages der Kundmachung veröffentlicht wurden, gilt bis zum 31. Dezember 2018 dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40204666","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
 
