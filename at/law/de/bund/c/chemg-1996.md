@@ -63,7 +63,7 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 - 5. Verordnung (EU) 2019/1021 über persistente organische Schadstoffe, ABl. Nr. L 169 vom 25.06.2019 S. 45 (im Folgenden: POPV),
 - 6. Verordnung (EG) Nr. 1005/2009 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. Nr. L 286 vom 31.10.2009 S. 1 (im Folgenden: EU-OzonV),
 - 7. Verordnung (EU) 2017/852 über Quecksilber und zur Aufhebung der Verordnung (EG) Nr. 1102/2008, ABl. Nr. L 137 vom 24.05.2017 S. 1 (im Folgenden: EU-QuecksilberV) und
-- 8. Verordnung (EU) Nr. 98/2013 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, ABl. Nr. L 39 vom 09.02.2013, S. 1 – soweit nicht die Durchführung und Vollziehung durch das Bundeskriminalamt-Gesetz, BGBl. I Nr. 22/2002 geregelt ist –
+- 8. Verordnung (EU) 2019/1148 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, zur Änderung der Verordnung (EG) Nr. 1907/2006 und zur Aufhebung der Verordnung (EU) Nr. 98/2013, ABl. Nr. L 186 vom 11.07.2019 S. 1 – soweit nicht die Durchführung und Vollziehung durch das Bundeskriminalamt-Gesetz, BGBl. I Nr. 22/2002 geregelt ist –
 dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm in diesen Verordnungen (EG und EU) und darauf beruhenden Rechtsakten eingeräumten Ermächtigungen.
 (2) Bezüglich derjenigen Regelungen in diesem Bundesgesetz, in denen auf EU-Rechtsakte verwiesen oder Bezug genommen wird oder mit denen EU-Rechtsakte umgesetzt sind, gilt auch der jeweils dort festgelegte Anwendungsbereich einschließlich der diesbezüglich normierten Ausnahmen. Soweit dieses Bundesgesetz auf die REACH-V oder die CLP-V verweist oder Bezug nimmt, gilt dieses Bundesgesetz nicht für
 - 1. Stoffe und Gemische, die der zollamtlichen Überwachung unterliegen, sofern sie weder behandelt noch verarbeitet werden, und die sich in vorübergehender Verwahrung oder in Freizonen oder in Freilagern zur Wiederausfuhr oder im Transitverkehr befinden,
@@ -163,25 +163,69 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40228470","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
-**Verordnung (EU) Nr. 98/2013 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe**
-§ 10. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist die zuständige Behörde für die Durchführung und Vollziehung der Verordnung (EU) Nr. 98/2013, soweit nicht die Bundesministerin bzw. der Bundesminister für Inneres zuständig ist. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch geeignete Maßnahmen sicherzustellen:
-- 1. Verbote und Beschränkungen der Bereitstellung, der Verbringung, des Besitzes und der Verwendung gemäß Art. 4;
-- 2. Kennzeichnung gemäß Art. 5;
-- 3. Etablierung eines Registrierungssystems für die Bereitstellung (Art. 3 Z 4), einschließlich einer Meldung für das Verbringen (Art. 3 Z 5) der in Art. 4 Abs. 3 angeführten Ausgangsstoffe für Explosivstoffe.
-(2) Bei der Führung des Registers im Rahmen des Registrierungssystems gemäß Abs. 1 Z 3 und bei der Verwendung der personenbezogenen Daten haben die Wirtschaftsteilnehmer (Art. 3 Z 9 der Verordnung (EU) Nr. 98/2013) den Bestimmungen der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung; im Folgenden: DSGVO), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie den Bestimmungen des Bundesgesetzes zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten (Datenschutzgesetz – DSG), BGBl. I Nr. 165/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 120/2017, nachzukommen, indem sie sicher stellen, dass
-- 1. die personenbezogenen Daten nicht für andere als die in diesem Bundesgesetz hinsichtlich der in der Verordnung (EU) Nr. 98/2013 vorgesehenen Zwecke verwendet werden,
-- 2. die Mitarbeiter, die mit der Führung der Aufzeichnungen betraut sind, über die gemäß der DSGVO und dem DSG bestehenden Verpflichtungen belehrt werden,
-- 3. nur jene Personen, die mit der Führung der Aufzeichnungen betraut sind, Zugriff zum Register erhalten,
-- 4. die Daten vor der Einsicht und dem Zugriff Unbefugter geschützt werden,
-- 5. die im Betrieb geltenden Datensicherheitsmaßnahmen so zur Verfügung stehen, dass die Mitarbeiter sich jederzeit darüber informieren können,
-- 6. tatsächlich durchgeführte Verwendungsvorgänge zwecks Nachvollziehbarkeit ihrer Zulässigkeit im notwendigen Ausmaß protokolliert werden,
-- 7. die Daten nach dem in der Verordnung (EU) Nr. 98/2013 vorgegebenen Zeitraum (fünf Jahre) gelöscht werden und
-- 8. die nach Z 2 bis 7 getroffenen Maßnahmen dokumentiert werden, um die Kontrolle und Beweissicherung zu erleichtern.
-(3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat in Ausführung der Verordnung (EU) Nr. 98/2013 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung näher zu regeln:
-- 1. ein Registrierungssystem gemäß Art. 4 Abs. 3 in Verbindung mit Art. 8 der Verordnung (EU) Nr. 98/2013 und – für den Fall des Verbringens nach Österreich – eine Meldung an die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für in Art. 4 Abs. 3 angeführte Ausgangsstoffe für Explosivstoffe in bestimmten Konzentrationsbereichen sowie
-- 2. die Ausführung der Kennzeichnung gemäß Art. 5.
-(4) Zur Wahrnehmung der Aufgaben als nationale Kontaktstelle ist die Behörde (Meldestelle für Ausgangsstoffe von Explosivstoffen gemäß § 4 Abs. 2 Z 4 des Bundeskriminalamt-Gesetzes (BKA-G), BGBl. I Nr. 22/2002) ermächtigt, von natürlichen und juristischen Personen die hiefür erforderlichen Auskünfte einzuholen und die hiefür erforderlichen Daten zu verwenden. Weiters ist sie ermächtigt, personenbezogene Daten über Erwerber von Ausgangsstoffen für Explosivstoffe, die sie bei der Vollziehung von Bundes- oder Landesgesetzen ermittelt hat, zu verwenden und mit Stellen anderer Staaten auszutauschen, die im Rahmen der Ziele der Verordnung (EU) Nr. 98/2013 tätig sind.
-(5) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann bei Vorliegen der in Art. 13 der Verordnung (EU) Nr. 98/2013 angeführten Voraussetzungen die dort jeweils vorgesehenen vorläufigen Maßnahmen treffen und hat die Europäische Kommission und die anderen Mitgliedstaaten gemäß Art. 13 Abs. 4 unverzüglich unter Angabe der Gründe hiervon zu unterrichten. Sofern die Europäische Kommission nach der Überprüfung Maßnahmen gemäß Art. 13 Abs. 5 setzt oder vorschlägt, sind die nationalen Maßnahmen entsprechend anzupassen.
+**Ausgangsstoffe für Explosivstoffe**
+§ 10. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist die zuständige Behörde für die Durchführung und Vollziehung der Verordnung (EU) 2019/1148, soweit nicht die Bundesministerin bzw. der Bundesminister für Inneres zuständig ist. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch geeignete Vorkehrungen folgende Bereiche sicherzustellen:
+- 1. Verbote und Beschränkungen der Bereitstellung, der Verbringung, des Besitzes und der Verwendung gemäß Art. 5;
+- 2. Genehmigungssystem für Erwerb, Verbringung, Besitz oder Verwendung von beschränkten Ausgangsstoffen für Explosivstoffe durch Mitglieder der Allgemeinheit gemäß Art. 6;
+- 3. Unterrichtung der Lieferkette gemäß Art. 7;
+- 4. Überprüfung bei Verkauf gemäß Art. 8.
+(2) Abweichend von den Verboten gemäß Artikel 5 Abs. 1 in Verbindung mit Anhang I der Verordnung (EU) 2019/1148 dürfen beschränkte Ausgangsstoffe für Explosivstoffe Mitgliedern der Allgemeinheit bereitgestellt oder von diesen verbracht, besessen oder verwendet werden, wenn für diese Stoffe oder Gemische, die diese Stoffe enthalten, eine Genehmigung gemäß Art. 6 der Verordnung (EU) 2019/1148 erteilt wurde und der Wirtschaftsteilnehmer, der sie bereitstellt, jeweils die Menge des beschränkten Ausgangsstoffes für Explosivstoffe in der Genehmigung protokolliert und die Informationen gemäß Art. 8 Abs. 4 der Verordnung (EU) 2019/1148 aufbewahrt.
+(3) Zur Erlangung einer Genehmigung für einen beschränkten Ausgangsstoff gemäß Art. 6 der Verordnung (EU) 2019/1148 hat eine natürliche Person, die ein rechtmäßiges Interesse an Erwerb, Verbringen, Besitz oder Verwendung eines beschränkten Ausgangsstoffes für Explosivstoffe hat (im Folgenden: der Antragsteller), unter persönlicher Vorlage eines amtlichen Lichtbildausweises einen Antrag an die örtlich zuständige Bezirksverwaltungsbehörde zu stellen, der folgende Angaben enthält:
+- 1. Namen;
+- 2. Geschlecht;
+- 3. (gegebenenfalls) frühere Namen;
+- 4. Geburtsdatum;
+- 5. Wohnanschrift;
+- 6. Staatsangehörigkeit;
+- 7. bei einmaligem Erwerb, Verbringen, Besitz und Verwendung des beschränkten Ausgangsstoffes für Explosivstoffe:
+  - a) Bezeichnung des beschränkten Ausgangsstoffs für Explosivstoffe;
+  - b) Höchstmenge;
+  - c) Höchstkonzentration;
+  - d) beantragte Verwendung und Begründung für nachweislichen Bedarf;
+- 8. bei mehrmaligem Erwerb, Verbringen, Besitz und Verwendung des beschränkten Ausgangsstoffes für Explosivstoffe:
+  - a) Bezeichnung des beschränkten Ausgangsstoffs für Explosivstoffe;
+  - b) Höchstmenge, die zu einem beliebigen Zeitpunkt beim Antragsteller vorliegen wird;
+  - c) Höchstkonzentration;
+  - d) beantragte Verwendung und Begründung für nachweislichen Bedarf;
+- 9. Aufbewahrungsvorkehrungen (Lagerort und Angaben, wie der beschränkte Ausgangsstoff für Explosivstoffe verwahrt wird, um den Zugriff durch Dritte zu verhindern);
+- 10. Verwendungsort (falls nicht identisch mit der Wohnanschrift).
+Ein Muster für ein Antragsformular mit den in Z 1 bis 10 genannten Inhalten ist auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
+(4) Dem Antrag gemäß Abs. 3 ist ein schlüssiges Gutachten eines allgemein beeideten und gerichtlich zertifizierten Sachverständigen für Chemie, eines staatlich befugten und beeideten Ingenieurkonsulenten oder eines Zivilingenieurs für Chemie oder technische Chemie anzuschließen, mit dem nachgewiesen wird, dass
+- 1. für die beantragte Verwendung des beschränkten Ausgangsstoffes für Explosivstoffe ein nachweislicher Bedarf gegeben ist,
+- 2. die beantragte Menge in einem realistischen Verhältnis zur beantragten Verwendung steht,
+- 3. der beschränkte Ausgangsstoff für Explosivstoffe für die beantragte Verwendung nicht in geringeren Konzentrationen geeignet ist und
+- 4. der beschränkte Ausgangsstoff für Explosivstoffe für die beantragte Verwendung nicht durch andere Chemikalien mit ähnlicher Wirkung oder durch andere Verfahren ersetzt werden kann.
+(5) Die Bezirksverwaltungsbehörde hat zu prüfen, ob
+- 1. der Antragsteller das 18. Lebensjahr vollendet hat,
+- 2. der Antragsteller verlässlich im Sinne des § 11 ist,
+- 3. die beantragte Verwendung rechtmäßig ist und ein Gutachten gemäß Abs. 4 vorliegt und
+- 4. die vorgeschlagenen Aufbewahrungsvorkehrungen die sichere Aufbewahrung (insbesondere versperrbar und für Dritte unzugänglich) des beschränkten Ausgangsstoffes für Explosivstoffe gewährleisten.
+(6) Die Bezirksverwaltungsbehörde hat
+- 1. bei vollständigem Vorliegen der gemäß Abs. 3 und 4 erforderlichen Informationen und Unterlagen nach erfolgter Prüfung gemäß Abs. 5 eine Entscheidung zu treffen und gegebenenfalls (wenn alle Kriterien nach Abs. 5 Z 1 bis 4 erfüllt sind) dem Antragsteller eine Genehmigung im Sinne des Art. 6 in Verbindung mit Anhang III der Verordnung (EU) 2019/1148 auszustellen und auf die Verpflichtung gemäß Art. 9 Abs. 6 der Verordnung (EU) 2019/1148, gegebenenfalls Abhandenkommen und Diebstahl zu melden, hinzuweisen;
+- 2. die Erteilung der Genehmigung abzuweisen, wenn eine oder mehrere der Voraussetzungen gemäß Abs. 5 nicht oder nicht vollständig erfüllt sind;
+- 3. nach Genehmigung gemäß Z 1 oder Abweisung gemäß Z 2 der nationalen Kontaktstelle (Abs. 13) und dem Landeshauptmann eine Kopie der Genehmigung zu übermitteln bzw. die Gründe für eine Abweisung schriftlich mitzuteilen.
+(7) Die Genehmigung kann höchstens für drei Jahre erteilt werden. Die Bezirksverwaltungsbehörde kann nach Maßgabe von Art. 6 Abs. 3 der Verordnung (EU) 2019/1148
+- 1. die Gültigkeit der Genehmigung auf einen Zeitraum unter drei Jahren begrenzen;
+- 2. bis zum Ende der Gültigkeitsdauer der Genehmigung Informationen einholen, ob die Bedingungen, unter denen die Genehmigung erteilt wurde, nach wie vor erfüllt sind.
+(8) Die Bezirksverwaltungsbehörde hat die Genehmigung mit Bescheid zu entziehen, wenn sie einen berechtigten Grund zu der Annahme hat, dass die Bedingungen, unter denen die Genehmigung erteilt wurde, nicht erfüllt sind und der Mangel nicht innerhalb einer von der Behörde gesetzten Frist behoben wird. Sie hat der nationalen Kontaktstelle (Abs. 13) und dem Landeshauptmann unverzüglich eine Kopie des Bescheides zu übermitteln.
+(9) Vor dem Verbringen gemäß Art. 3 Z 5 der Verordnung (EU) 2019/1148 eines beschränkten Ausgangsstoffes für Explosivstoffe durch ein Mitglied der Allgemeinheit nach Österreich ist hiefür bei der örtlich zuständigen Bezirksverwaltungsbehörde (sofern kein Hauptwohnsitz gegeben ist, am Bestimmungsort des Besitzes und der Verwendung des Ausgangsstoffes für Explosivstoffe) eine Genehmigung zu erlangen und diese bei dem Verbringen mitzuführen.
+(10) Genehmigungen, die in anderen Mitgliedstaaten der Europäischen Union ausgestellt wurden, werden in Österreich nicht anerkannt.
+(11) Die im Rahmen des Genehmigungsverfahrens durch die Behörde ermittelten Daten und Informationen dürfen ausschließlich für die gemäß der Verordnung (EU) 2019/1148 vorgesehenen Zwecke verwendet werden. Sie sind spätestens fünf Jahre nach dem Erlöschen der Genehmigung zu löschen.
+(12) Zur Erfüllung der Berichterstattungspflichten gemäß Art. 19 der Verordnung (EU) 2019/1148 hat
+- 1. die Bezirksverwaltungsbehörde dem Landeshauptmann jährlich bis zum 15. Jänner
+  - a) die Anzahl der eingegangenen Genehmigungsanträge für das vorangegangene Kalenderjahr,
+  - b) die Anzahl der Genehmigungen, welche im vorangegangenen Kalenderjahr erteilt wurden und
+  - c) die häufigsten Gründe für die Ablehnung einer Genehmigung,
+- 2. der Landeshauptmann der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich bis zum 25. Jänner
+  - a) die Informationen gemäß Z 1 lit. a bis c und
+  - b) einen Bericht über die im vorangegangenen Kalenderjahr durchgeführten Inspektionen nach Art. 11 der Verordnung (EU) 2019/1148 einschließlich der Anzahl der Inspektionen und der erfassten Wirtschaftsteilnehmer
+zu übermitteln.
+(13) Zur Wahrnehmung der Aufgaben als nationale Kontaktstelle ist die Behörde (Meldestelle für Ausgangsstoffe von Explosivstoffen gemäß § 4 Abs. 2 Z 4 des Bundeskriminalamt-Gesetzes (BKAG), BGBl. I Nr. 22/2002) ermächtigt, von natürlichen und juristischen Personen die hiefür erforderlichen Auskünfte einzuholen und die hiefür erforderlichen Daten zu verarbeiten. Weiters ist sie ermächtigt, personenbezogene Daten über Erwerber von Ausgangsstoffen für Explosivstoffe, die sie bei der Vollziehung von Bundes- oder Landesgesetzen ermittelt hat, zu verarbeiten und mit Stellen anderer Staaten auszutauschen, die im Rahmen der Ziele der Verordnung (EU) 2019/1148 tätig sind. Die nationale Kontaktstelle hat der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich bis zum 20. Jänner des folgenden Jahres
+- 1. die Anzahl gemeldeter verdächtiger Transaktionen und der Fälle von Abhandenkommen und Diebstahl von Ausgangsstoffen für Explosivstoffe in erheblichen Mengen,
+- 2. die in diesem Zusammenhang durchgeführten Maßnahmen, soweit dies zur Verhütung und Verfolgung der unerlaubten Herstellung von Sprengmitteln und der damit im Zusammenhang stehenden Straftaten erforderlich ist, sowie
+- 3. die durchgeführten Sensibilisierungsmaßnahmen
+mitzuteilen.
+(14) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann bei Vorliegen der in Art. 14 der Verordnung (EU) 2019/1148 angeführten Voraussetzungen die dort jeweils vorgesehenen vorläufigen Maßnahmen treffen und hat die Europäische Kommission und die anderen Mitgliedstaaten gemäß Art. 14 Abs. 4 unverzüglich unter Angabe der Gründe hiervon zu unterrichten. Sofern die Europäische Kommission nach der Überprüfung Maßnahmen gemäß Art. 14 Abs. 6 oder 7 setzt oder vorschlägt, sind die nationalen Maßnahmen entsprechend anzupassen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40228430","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
@@ -675,7 +719,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß an
 - 5. POPV,
 - 6. EU-OzonV,
 - 7. EU-QuecksilberV und
-- 8. Verordnung (EU) Nr. 98/2013 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, insoweit Verbote und Beschränkungen, die Kennzeichnung beschränkter Ausgangsstoffe und die Registrierung erfasst sind.
+- 8. Verordnung (EU) 2019/1148 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, insoweit Verbote und Beschränkungen, die Unterrichtung der Lieferkette und die Genehmigung erfasst sind.
 (2) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen.
 (3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Bundesministerin bzw. den Bundesminister für Arbeit, Familie und Jugend von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
@@ -773,8 +817,9 @@ Anm. 1: Art. 27 Z 1 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 58 Abs. 3 
 - 8. entgegen dem Art. 67 in Verbindung mit Anhang XVII der REACH-V hergestellt, in Verkehr gebracht oder verwendet werden,
 - 9. grobe Kennzeichnungs- oder Verpackungsmängel gemäß diesem Bundesgesetz oder der CLP-V aufweisen,
 - 10. als Wasch- oder Reinigungsmittel (Detergenzien) oder Tenside entgegen der Verordnung (EG) Nr. 648/2004 über Detergenzien oder entgegen einer Verordnung gemäß § 30 oder § 32 in Verkehr gebracht werden,
-- 11. als Gifte gemäß § 35 ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden oder
-- 12. als Gifte gemäß § 35 entgegen § 45 Abs. 3 an die breite Öffentlichkeit im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten oder im Wege der Selbstbedienung abgegeben werden.
+- 11. als Gifte gemäß § 35 ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden,
+- 12. als Gifte gemäß § 35 entgegen § 45 Abs. 3 an die breite Öffentlichkeit im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten oder im Wege der Selbstbedienung abgegeben werden oder
+- 13. entgegen Art. 5 der Verordnung (EU) 2019/1148 verbracht, besessen oder verwendet werden.
 Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet.
 (2) Das Verfügungsrecht über die gemäß Abs. 1 vorläufig beschlagnahmten Gegenstände steht dem Landeshauptmann zu.
 (3) Über die vorläufige Beschlagnahme hat das Überwachungsorgan dem bisher Verfügungsberechtigten eine Bescheinigung auszuhändigen, in welcher der Ort der Lagerung sowie die Art und die Menge der beschlagnahmten Gegenstände anzugeben sind. In dieser Bescheinigung ist auch auf die strafgerichtlichen Folgen der Verbringung oder Veränderung der beschlagnahmten Gegenstände sowie der Verletzung des Dienstsiegels aufmerksam zu machen.
@@ -854,12 +899,12 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 32. den Pflichten des § 62 Abs. 1 zuwiderhandelt,
 - 33. Stoffe, Gemische oder Erzeugnisse in Verkehr bringt, über die die vorläufige Beschlagnahme gemäß § 67 oder mit Bescheid die Beschlagnahme gemäß § 69 verhängt worden ist,
 - 34. einer von der zuständigen Überwachungsbehörde gemäß § 70 angeordneten Maßnahme zuwiderhandelt,
-- 35. als Wirtschaftsteilnehmer Ausgangsstoffe für Explosivstoffe oberhalb der in Anhang I der Verordnung (EU) Nr. 98/2013 festgelegten Konzentrationsgrenzen – oder, falls für in Art. 4 Abs. 3 angeführte Ausgangsstoffe Ausnahmen durch eine Registrierung gemäß einer nach § 10 Abs. 3 erlassenen Verordnung ermöglicht sind, diese unter Verletzung der Registrierungsvorschriften – für Mitglieder der Allgemeinheit bereit stellt,
-- 36. als Mitglied der Allgemeinheit einen Ausgangsstoff für Explosivstoffe oberhalb der in Anhang I der Verordnung (EU) Nr. 98/2013 festgelegten Konzentrationsgrenze – oder, falls für einen in Art. 4 Abs. 3 angeführten Ausgangsstoff eine Ausnahme durch eine Registrierung gemäß einer nach § 10 Abs. 3 erlassenen Verordnung ermöglicht ist, ohne registriert zu sein – nach Ablauf der Übergangsfrist gemäß Art. 16 der Verordnung (EU) Nr. 98/2013 besitzt oder verwendet,
-- 37. als Mitglied der Allgemeinheit einen Ausgangsstoff für Explosivstoffe oberhalb der in Anhang I der Verordnung (EU) Nr. 98/2013 festgelegten Konzentrationsgrenze – oder, falls für einen in Art. 4 Abs. 3 angeführten Ausgangsstoff eine Ausnahme durch eine Registrierung gemäß einer nach § 10 Abs. 3 erlassenen Verordnung ermöglicht ist, diesen ohne dies zuvor der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie schriftlich gemeldet zu haben – nach Österreich verbringt,
-- 38. als Wirtschaftsteilnehmer es unterlässt, seiner Prüfpflicht (Art. 9 Abs. 3 der Verordnung (EU) Nr. 98/2013) bezüglich des Vorliegens einer verdächtigen Transaktion nachzukommen, oder eine Meldung gemäß Art. 9 Abs. 3 bei Vorliegen des begründeten Verdachts einer verdächtigen Transaktion, sowie gemäß Art. 9 Abs. 4 bei Abhandenkommen erheblicher Mengen oder Diebstahl erheblicher Mengen an die nationale Kontaktstelle zu erstatten,
-- 39. Kennzeichnungsvorschriften einer gemäß § 10 Abs. 3 erlassenen Verordnung zuwiderhandelt, oder
-- 40. sonstigen Bestimmungen einer nach § 10 Abs. 3 erlassenen Verordnung zuwiderhandelt,
+- 35. entgegen Art. 5 in Verbindung mit Art. 8 Abs. 1 der Verordnung (EU) 2019/1148 einen beschränkten Ausgangsstoff für Explosivstoffe oder ein Gemisch, das die in Anhang I der Verordnung (EU) 2019/1148 angeführten Chlorate oder Perchlorate enthält, einem Mitglied der Allgemeinheit bereitstellt,
+- 36. entgegen Art. 5 der Verordnung (EU) 2019/1148 und ohne eine rechtskräftige Genehmigung gemäß § 10 erlangt zu haben, einen beschränkten Ausgangsstoff für Explosivstoffe nach Österreich verbringt, besitzt oder verwendet, oder den beschränkten Ausgangsstoff für Explosivstoffe nicht für Dritte unzugänglich aufbewahrt,
+- 37. entgegen Art. 7 der Verordnung (EU) 2019/1148 den Verpflichtungen zur Unterrichtung der Lieferkette nicht nachkommt,
+- 38. entgegen Art. 8 der Verordnung (EU) 2019/1148 seinen Verpflichtungen zur Überprüfung bei Verkauf oder zur Aufbewahrung der diesbezüglichen Daten nicht nachkommt, oder die Daten nicht den zuständigen Inspektions- und Strafverfolgungsbehörden, einschließlich der nationalen Kontaktstelle gemäß § 10 Abs. 13, auf deren Verlangen zur Verfügung stellt,
+- 39. entgegen Art. 9 der Verordnung (EU) 2019/1148 seiner Prüfpflicht bezüglich des Vorliegens einer verdächtigen Transaktion nicht nachkommt, oder eine verdächtige Transaktion, das Abhandenkommen oder den Diebstahl erheblicher Mengen eines regulierten Ausgangsstoffes für Explosivstoffe nicht der nationalen Kontaktstelle meldet,
+- 40. als Mitglied der Allgemeinheit entgegen Art. 9 Abs. 6 der Verordnung (EU) 2019/1148 Abhandenkommen und Diebstahl erheblicher Mengen eines beschränkten Ausgangsstoffes nicht der nationalen Kontaktstelle meldet,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 € bis zu 20180 €, im Wiederholungsfall bis zu 40375 € zu bestrafen. Der Versuch ist strafbar.
 (2) Wer diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, Bescheiden oder sonstigen Anordnungen in einschlägigen Verordnungen der Europäischen Union oder darauf basierenden, unmittelbar anwendbaren EU-Rechtsakten zuwiderhandelt, begeht, sofern die Tat nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 090 Euro, im Wiederholungsfall bis zu 10 170 Euro zu bestrafen. Der Versuch ist strafbar.
 (3) Wurde die Tat gemäß Abs. 1 oder 2 durch das Verbringen eines Stoffes, eines Gemisches oder eines Erzeugnisses in den Geltungsbereich dieses Bundesgesetzes begangen, so gilt als Tatort der Sitz (die Niederlassung) jenes Vertreibers, der den Stoff, das Gemisch oder das Erzeugnis in den Geltungsbereich dieses Bundesgesetzes verbracht oder aus dem Ausland bezogen hat.
@@ -986,7 +1031,7 @@ das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Arbeit, F
 (4) Mit der Vollziehung des § 20 Abs. 3 und 7, soweit es sich um Betriebsanlagen im Sinne des § 74 GewO 1994 handelt, ist der Bundesminister bzw. die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 20 Abs. 3, soweit es sich um Anlagen handelt, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 (5) Mit der Vollziehung des § 62 Abs. 2 und des § 67 Abs. 8 ist, soweit es die Mitwirkung von Organen des öffentlichen Sicherheitsdienstes betrifft, die Bundesministerin bzw. der Bundesminister für Inneres betraut.
 (6) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
-(7) Mit der Vollziehung des § 10 Abs. 4 wird die Bundesministerin bzw. der Bundesminister für Inneres betraut.
+(7) Mit der Vollziehung des § 10 Abs. 13 wird die Bundesministerin bzw. der Bundesminister für Inneres betraut.
 (8) Mit der Vollziehung des § 71a wird die Bundesministerin bzw. der Bundesminister für Justiz betraut.
 (9) Mit der Vollziehung der EU-QuecksilberV gemäß diesem Bundesgesetz ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut, soweit es sich nicht um die Einfuhr von Biozidprodukten gemäß dem Biozidproduktegesetz, die Einfuhr von Pflanzenschutzmitteln im Sinne des § 5 Abs. 3 Z 4a, Amalgamabscheider gemäß dem Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215/1959, und Abfall gemäß dem Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002, handelt. Mit der Vollziehung der REACH-V gemäß diesem Bundesgesetz im Zusammenhang mit dem Aufsuchen und Gewinnen von mineralischen Rohstoffen und mit dem Aufbereiten von mineralischen Rohstoffen in Anlagen, die dem Mineralrohstoffgesetz unterliegen, ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut. Mit der Vollziehung dieses Bundesgesetzes hinsichtlich der Erfassung von Emissionen gemäß Art. 6 der POPV aus Anlagen, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, und mit der Vollziehung der diese Anlagen betreffenden Maßnahmen gemäß Art. 6 Abs. 3 der POP-V, ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 (10) Mit der Vollziehung des § 20 Abs. 8 ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
