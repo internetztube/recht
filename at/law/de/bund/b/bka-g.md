@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Der Direktor des Bundeskriminalamtes hat festzulegen, wem die Genehmigung von Entscheidungen für den Bundesminister für Inneres im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall der Verhinderung obliegt (Geschäftsordnung). Hiebei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete des Bundeskriminalamtes mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40189882","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40228363","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Zentralstellenaufgaben des Bundeskriminalamtes**
 § 4. (1) Das Bundeskriminalamt führt zur Erfüllung der dem Bundesminister für Inneres übertragenen Aufgaben der internationalen polizeilichen Kooperation das Nationale Zentralbüro der Internationalen Kriminalpolizeilichen Organisation – INTERPOL, die Nationale Europol-Stelle und das Sirene Büro.
@@ -42,7 +42,7 @@ language_status: "official"
 - 1. durch die Geldwäschemeldestelle die Entgegennahme und Analyse von Meldungen über verdächtige Transaktionen und sonstigen Informationen, die im Hinblick auf Geldwäscherei, damit zusammenhängende Vortaten oder Terrorismusfinanzierung relevant sind, sowie die Weiterleitung des Analyseergebnisses und zusätzlicher relevanter Informationen an inländische Behörden oder Stellen, soweit dies zur Bekämpfung von Geldwäscherei, damit zusammenhängender Vortaten oder Terrorismusfinanzierung erforderlich ist,
 - 2. durch die Geldwäschemeldestelle die Durchführung des erforderlichen internationalen Schriftverkehrs nach Maßgabe der §§ 8 ff Polizeikooperationsgesetz – PolKG, BGBl. I Nr. 104/1997, insbesondere den Informationsaustausch mit ausländischen Behörden, denen die Bekämpfung von Geldwäscherei, damit zusammenhängender Vortaten oder Terrorismusfinanzierung obliegt,
 - 3. die Durchführung zentraler, sicherheitsbehördlicher Maßnahmen nach dem Suchtmittelgesetz – SMG, BGBl. I Nr. 112/1997, im Bereich der Überwachung des Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen. Dies betrifft insbesondere die Entgegennahme von Meldungen nach § 23 Abs. 3 Z 4 und § 23 Abs. 4 Z 4 SMG sowie die Erstattung von Meldungen gemäß § 24a Abs. 1 Z 1 und § 24c Abs. 1 Z 1 SMG und
-- 4. durch die Meldestelle für Ausgangsstoffe von Explosivstoffen die Entgegennahme, Analyse und Weiterleitung von Meldungen nach Art. 9 der Verordnung (EU) Nr. 98/2013 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, ABl. Nr. L 39 vom 09.02.2013 S. 1.
+- 4. durch die Meldestelle für Ausgangsstoffe von Explosivstoffen die Entgegennahme, Analyse und Weiterleitung von Meldungen nach Art. 9 der Verordnung (EU) 2019/1148 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, zur Änderung der Verordnung (EG) Nr. 1907/2006 und zur Aufhebung der Verordnung (EU) Nr. 98/2013, ABl. Nr. L 186 vom 11.07.2019 S. 1.
 (3) Sofern sich der Bundesminister für Inneres Angelegenheiten der Sicherheits- oder Kriminalpolizei vorbehält, obliegt deren Besorgung dem Bundeskriminalamt, es sei denn, der Bundesminister für Inneres betraut in der Geschäftseinteilung des Bundesministeriums für Inneres eine andere Organisationseinheit mit deren Wahrnehmung.
 
 ## § 5
