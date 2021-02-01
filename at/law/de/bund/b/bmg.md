@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40220384","since":"2020-01-29","amended_by":"BGBl. I Nr. 8/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40230998","since":"2021-02-01","amended_by":"BGBl. I Nr. 30/2021"} -->
 
 **Abschnitt I**
 **Zahl der Bundesministerien**
@@ -21,7 +21,7 @@ language_status: "official"
 - 1. das Bundeskanzleramt,
 - 2. das Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport,
 - 3. das Bundesministerium für europäische und internationale Angelegenheiten,
-- 4. das Bundesministerium für Arbeit, Familie und Jugend,
+- 4. das Bundesministerium für Arbeit,
 - 5. das Bundesministerium für Bildung, Wissenschaft und Forschung,
 - 6. das Bundesministerium für Digitalisierung und Wirtschaftsstandort,
 - 7. das Bundesministerium für Finanzen,
@@ -211,7 +211,7 @@ Anm.: Z 38 der Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025 lautet:
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40220390","since":"2020-01-29","amended_by":"BGBl. I Nr. 8/2020"} -->
+<!-- {"label":"§ 17b","id":"NOR40230999","since":"2021-02-01","amended_by":"BGBl. I Nr. 30/2021"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -309,6 +309,7 @@ Anm.: Z 38 der Bundesministeriengesetz-Novelle 2025, BGBl. I Nr. 10/2025 lautet:
   - d) der aus dem Bundesministerium für Nachhaltigkeit und Tourismus in das Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie
   - e) der aus dem Bundesministerium für Verkehr, Innovation und Technologie in das Bundesministerium für Landwirtschaft, Regionen und Tourismus
 übernommenen Bediensteten anzuwenden.
+(30) § 1 Abs. 1 Z 4 sowie Abschnitt A Z 16 bis 28, die Überschrift des Abschnitts D, Abschnitt L Z 9a und Abschnitt M Z 8 des Teiles 2 der Anlage zu § 2 in der Fassung der Bundesministeriengesetz-Novelle 2021, BGBl. I Nr. 30/2021, treten mit dem der Kundmachung der genannten Novelle folgenden Tag in Kraft. Zugleich tritt Abschnitt D Z 4 bis 11 des Teiles 2 der Anlage zu § 2 in der bisher geltenden Fassung außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40161092","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
@@ -408,7 +409,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40220392","since":"2020-01-29","amended_by":"BGBl. I Nr. 8/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40231000","since":"2021-02-01","amended_by":"BGBl. I Nr. 30/2021"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -486,11 +487,28 @@ Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der 
 Dazu gehört insbesondere auch die Führung des Österreichischen Staatsarchivs.
 - 14. Angelegenheiten des Kultus.
 - 15. Angelegenheiten der kirchlichen Stiftungen und Fonds.
-- 16. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
-- 17. Koordination in Angelegenheiten des Gender Mainstreaming.
-- 18. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
-- 19. Angelegenheiten der Anwaltschaft für Gleichbehandlungsfragen.
-- 20. Angelegenheiten der Integration.
+- 16. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
+- 17. Angelegenheiten des Familienpolitischen Beirates.
+- 18. Angelegenheiten der Familienberatungsförderung.
+- 19. Angelegenheiten des Familienlastenausgleiches.
+- 20. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+  - a) Wohnungswesen;
+  - b) öffentliche Abgaben;
+  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+  - e) Volksbildung.
+- 21. Angelegenheiten der Kinder- und Jugendhilfe, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+- 22. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
+Dazu gehören insbesondere auch:
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
+Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung.
+Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
+- 23. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+- 24. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+- 25. Koordination in Angelegenheiten des Gender Mainstreaming.
+- 26. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+- 27. Angelegenheiten der Anwaltschaft für Gleichbehandlungsfragen.
+- 28. Angelegenheiten der Integration.
 Dazu gehören insbesondere auch:
 Angelegenheiten der gesellschaftlichen Integration und des Zusammenlebens von Menschen mit und ohne Migrationshintergrund.
 Koordination der allgemeinen Integrationspolitik.
@@ -550,7 +568,7 @@ Angelegenheiten der Konsulargebühren.
 Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium unterstehenden österreichischen Vertretungsbehörden im Ausland.
 Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik.
 Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
-**D. Bundesministerium für Arbeit, Familie und Jugend**
+**D. Bundesministerium für Arbeit**
 - 1. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
 Dazu gehören insbesondere auch:
   - a) Arbeitsvertragsrecht.
@@ -573,23 +591,7 @@ Dazu gehören insbesondere auch:
 Recht der Gesamtarbeitsverträge und der Festsetzung von Lohntarifen.
 - 2. Angelegenheiten des Arbeitsmarktes.
 - 3. Angelegenheiten der Arbeitslosenversicherung.
-- 4. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
-- 5. Angelegenheiten des Familienpolitischen Beirates.
-- 6. Angelegenheiten der Familienberatungsförderung.
-- 7. Angelegenheiten des Familienlastenausgleiches.
-- 8. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
-  - a) Wohnungswesen;
-  - b) öffentliche Abgaben;
-  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
-  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
-  - e) Volksbildung.
-- 9. Angelegenheiten der Kinder- und Jugendhilfe, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
-- 10. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
-Dazu gehören insbesondere auch:
-Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
-Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung.
-Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
-- 11. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+(Anm.: Z 4 bis 11 entfallen gemäß BGBl. I Nr. 30/2021)
 **E. Bundesministerium für Bildung, Wissenschaft und Forschung**
 - 1. Koordination im Bereich der Elementarpädagogik.
 - 2. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfasst ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Landwirtschaft, Regionen und Tourismus fällt; Kindergarten- und Hortwesen.
@@ -878,6 +880,7 @@ Angelegenheiten der Siedlungswasserwirtschaft und der Gewässerökologie sowie d
 Angelegenheiten des Umwelt- und Wasserwirtschaftsfonds.
 - 8. Angelegenheiten des Pflanzenschutzes.
 - 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
+- 9a. Angelegenheiten der Berufsausbildung der Arbeiterinnen und Arbeiter in der Land- und Forstwirtschaft.
 - 10. Land- und forstwirtschaftliches Börsewesen.
 - 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
 - 12. Angelegenheiten der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten.
@@ -900,7 +903,7 @@ Dazu gehören insbesondere auch Angelegenheiten der Mutterschafts- und der Säug
 - 5. Koordination in Pflegeangelegenheiten.
 - 6. Allgemeine Bevölkerungspolitik.
 - 7. Angelegenheiten der Seniorenpolitik.
-- 8. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Arbeit, Familie und Jugend.
+- 8. Freiwilligenpolitik im Einvernehmen mit dem Bundeskanzleramt.
 - 9. Angelegenheiten des Gesundheitswesens.
 Dazu gehören insbesondere auch:
 Allgemeine Gesundheitspolitik.
