@@ -99,14 +99,6 @@ language_status: "official"
 § 11a. (1) Die Zahlungsfristen nach § 141 Abs. 1 erster Satz und nach § 169 Abs. 1 Z 1 lit. a IO betragen jeweils drei Jahre.
 (2) Abs. 1 gilt für Anträge auf Abschluss eines Sanierungsplans, die bis 31. Dezember 2021 eingebracht werden.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40226682","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
-
-**V. Hauptstück**
-**Eigenkapitalersatzrecht**
-**Kredite nach dem Eigenkapitalersatz-Gesetz**
-§ 13. Ein Kredit im Sinne des § 1 EKEG liegt nicht vor, wenn ein Geldkredit nach Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des 31. Jänner 2021 für nicht mehr als 120 Tage gewährt und zugezählt wird und für den die Gesellschaft weder ein Pfand noch eine vergleichbare Sicherheit aus ihrem Vermögen bestellt hat.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40222519","since":"2020-04-05"} -->
 
