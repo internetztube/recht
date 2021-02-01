@@ -52,7 +52,7 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 11, BGBl. I Nr. 44/2018)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228383","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40228469","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Geltungsbereich**
 § 5. (1) Dieses Bundesgesetz bezieht sich auf Stoffe, Gemische und Erzeugnisse und legt Anforderungen für diese hinsichtlich Herstellung, Inverkehrbringen und Verwendung sowie Umgangsmodalitäten und Qualifikationsanforderungen für Personen fest, die mit Chemikalien umgehen. Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt vorsieht oder auf die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz abstellt, ist es nur auf Stoffe, Gemische und Erzeugnisse anzuwenden, die berufsmäßig hergestellt oder in Verkehr gebracht werden. Weiters stellt dieses Bundesgesetz die Durchführung und Vollziehung der in den folgenden EU-Verordnungen:
@@ -161,7 +161,7 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 (2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat der Europäischen Kommission für jedes Jahr bis zum 30. Juni des Folgejahres auf elektronischem Wege die Angaben gemäß Art. 26 Abs. 1 lit. a bis c der EU-OzonV zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40228388","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40228470","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Verordnung (EU) Nr. 98/2013 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe**
 § 10. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist die zuständige Behörde für die Durchführung und Vollziehung der Verordnung (EU) Nr. 98/2013, soweit nicht die Bundesministerin bzw. der Bundesminister für Inneres zuständig ist. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch geeignete Maßnahmen sicherzustellen:
@@ -182,6 +182,33 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 - 2. die Ausführung der Kennzeichnung gemäß Art. 5.
 (4) Zur Wahrnehmung der Aufgaben als nationale Kontaktstelle ist die Behörde (Meldestelle für Ausgangsstoffe von Explosivstoffen gemäß § 4 Abs. 2 Z 4 des Bundeskriminalamt-Gesetzes (BKA-G), BGBl. I Nr. 22/2002) ermächtigt, von natürlichen und juristischen Personen die hiefür erforderlichen Auskünfte einzuholen und die hiefür erforderlichen Daten zu verwenden. Weiters ist sie ermächtigt, personenbezogene Daten über Erwerber von Ausgangsstoffen für Explosivstoffe, die sie bei der Vollziehung von Bundes- oder Landesgesetzen ermittelt hat, zu verwenden und mit Stellen anderer Staaten auszutauschen, die im Rahmen der Ziele der Verordnung (EU) Nr. 98/2013 tätig sind.
 (5) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann bei Vorliegen der in Art. 13 der Verordnung (EU) Nr. 98/2013 angeführten Voraussetzungen die dort jeweils vorgesehenen vorläufigen Maßnahmen treffen und hat die Europäische Kommission und die anderen Mitgliedstaaten gemäß Art. 13 Abs. 4 unverzüglich unter Angabe der Gründe hiervon zu unterrichten. Sofern die Europäische Kommission nach der Überprüfung Maßnahmen gemäß Art. 13 Abs. 5 setzt oder vorschlägt, sind die nationalen Maßnahmen entsprechend anzupassen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40228430","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
+
+**Verlässlichkeit**
+§ 11. (1) Als verlässlich im Sinne des § 10 Abs. 5 Z 2 ist ein Mensch anzusehen, wenn
+  - a) Tatsachen die Annahme rechtfertigen, dass er den beantragten beschränkten Ausgangsstoff für Explosivstoffe nicht missbräuchlich oder fahrlässig verwenden und mit ihm sorgfältig umgehen wird und
+  - b) die Voraussetzungen des Abs. 2 nicht vorliegen.
+(2) Nicht als verlässlich im Sinne des § 10 Abs. 5 Z 2 gilt ein Mensch, der wegen einer strafbaren Handlung zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen von einem Gericht verurteilt worden ist, und wenn die Verurteilung noch nicht getilgt ist. Dies gilt auch, wenn ein vergleichbarer Tatbestand im Ausland verwirklicht wurde.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40228431","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
+
+**Datenschutz**
+§ 12. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Bundesministerin bzw. der Bundesminister für Inneres sind Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), die über die Zwecke und Mittel der Verarbeitung personenbezogener Daten nach Maßgabe der Verordnung (EU) 2019/1148 und der §§ 10 und 11 dieses Bundesgesetzes entscheiden.
+(2) Die Landeshauptleute und die Bezirksverwaltungsbehörden sind Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO, die die im Rahmen des Genehmigungssystems gemäß Art. 6 in Verbindung mit Anhang III der Verordnung (EU) 2019/1148 erhobenen personenbezogenen Daten verarbeiten. Sie haben die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(3) Die nationale Kontaktstelle gemäß § 10 Abs. 13 ist Auftragsverarbeiter im Sinne des Art. 4 Z 8 DSGVO und verarbeitet in dieser Funktion die personenbezogenen Daten, die über verdächtige Transaktionen, Abhandenkommen und Diebstahl gemäß Art. 9 der Verordnung (EU) 2019/1148 durch Wirtschaftsteilnehmer und Online-Marktplätze gemeldet werden. Sie hat die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(4) Die in Abs. 2 und 3 genannten Behörden dürfen personenbezogene Daten nur verarbeiten, wenn dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich und verhältnismäßig ist.
+(5) Bei der Verarbeitung von personenbezogenen Daten haben die Wirtschaftsteilnehmer (Art. 3 der Verordnung (EU) 2019/1148) den Bestimmungen der DSGVO sowie den Bestimmungen des Bundesgesetzes zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten (Datenschutzgesetz – DSG), BGBl. I Nr. 165/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 14/2019, nachzukommen, indem sie sicherstellen, dass
+- 1. die personenbezogenen Daten nicht für andere als die in diesem Bundesgesetz hinsichtlich der in der Verordnung (EU) 2019/1148 vorgesehenen Zwecke verarbeitet werden,
+- 2. die Mitarbeiter, die mit der Führung der Aufzeichnungen betraut sind, über die gemäß der DSGVO und dem DSG bestehenden Verpflichtungen belehrt werden,
+- 3. nur jene Personen, die mit der Führung der Aufzeichnungen betraut sind, Zugriff zu den Daten erhalten,
+- 4. die Daten vor der Einsicht und dem Zugriff Unbefugter geschützt werden,
+- 5. die im Betrieb geltenden Datensicherheitsmaßnahmen so zur Verfügung stehen, dass die Mitarbeiter sich jederzeit darüber informieren können,
+- 6. tatsächlich durchgeführte Verarbeitungsvorgänge zwecks Nachvollziehbarkeit ihrer Zulässigkeit im notwendigen Ausmaß protokolliert werden,
+- 7. die Daten nach dem in Art. 8 Abs. 4 der Verordnung (EU) 2019/1148 vorgegebenen Zeitraum gelöscht werden und
+- 8. die nach Z 2 bis 7 getroffenen Maßnahmen dokumentiert werden, um die Kontrolle und Beweissicherung zu erleichtern.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40228389","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
@@ -635,7 +662,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß an
 § 56. Personen, denen Geschäfts- oder Betriebsgeheimnisse im Sinne des § 55 Abs. 1 ausschließlich aus ihrer beruflichen Tätigkeit bekannt geworden sind, sind zur Wahrung der Vertraulichkeit dieser Daten verpflichtet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40228413","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 57","id":"NOR40228472","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **V. Abschnitt**
 **Überwachung, besondere Verfahrensvorschriften**
@@ -732,7 +759,7 @@ Anm. 1: Art. 27 Z 1 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 58 Abs. 3 
 (3) Die Gebühren sind vom Bundesamt für Ernährungssicherheit mit Bescheid vorzuschreiben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40228420","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 67","id":"NOR40228473","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes, der darauf beruhenden Verwaltungsakte oder der nachstehend genannten Verordnungen der Europäischen Union Stoffe, Gemische oder Erzeugnisse einschließlich ihrer Verpackung (im Folgenden: Gegenstände) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, dass sie
@@ -784,7 +811,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40228421","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 71","id":"NOR40228474","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
@@ -838,10 +865,10 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 �
 (3) Wurde die Tat gemäß Abs. 1 oder 2 durch das Verbringen eines Stoffes, eines Gemisches oder eines Erzeugnisses in den Geltungsbereich dieses Bundesgesetzes begangen, so gilt als Tatort der Sitz (die Niederlassung) jenes Vertreibers, der den Stoff, das Gemisch oder das Erzeugnis in den Geltungsbereich dieses Bundesgesetzes verbracht oder aus dem Ausland bezogen hat.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40167898","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 71a","id":"NOR40228475","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Gerichtliche Strafbestimmung**
-§ 71a. Wer einen Stoff nach den Anhängen I oder II der Verordnung (EU) Nr. 98/2013 oder Gemische oder Stoffe, die diese Stoffe enthalten, mit dem Vorsatz erwirbt, besitzt oder einem anderen überlässt, dass dieser bei der vorschriftswidrigen Erzeugung von Schieß- oder Sprengmitteln verwendet werde, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. § 175 Abs. 2 des Strafgesetzbuches, BGBl. Nr. 60/1974, gilt sinngemäß
+§ 71a. Wer einen Stoff nach den Anhängen I oder II der Verordnung (EU) 2019/1148 oder Gemische oder Stoffe, die diese Stoffe enthalten, mit dem Vorsatz erwirbt, besitzt oder einem anderen überlässt, dass dieser bei der vorschriftswidrigen Erzeugung von Schieß- oder Sprengmitteln verwendet werde, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. § 175 Abs. 2 des Strafgesetzbuches, BGBl. Nr. 60/1974, gilt sinngemäß
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12141739","since":"1997-03-01"} -->
@@ -927,7 +954,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 �
 § 77a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits ab dem auf die Kundmachung der durchzuführenden Gesetzesbestimmung folgenden Tag erlassen werden; sie dürfen jedoch nicht früher als die betreffende Gesetzesbestimmung in Kraft treten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40228428","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 78","id":"NOR40228476","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Vollziehungsklausel**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, der REACHV, der CLPV und der sonstigen in § 5 Abs. 1 genannten Verordnungen (EG bzw. EU) sowie der zu diesen Verordnungen (EG bzw. EU) ergangenen Änderungsrechtsakte, delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Union ist, soweit Abs. 4, 5, 7, 8, 9 und 10 nicht anderes bestimmen, die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
