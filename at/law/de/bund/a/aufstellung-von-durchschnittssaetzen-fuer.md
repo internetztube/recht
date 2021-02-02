@@ -70,7 +70,7 @@ Expatriates sind Arbeitnehmer,
 § 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten aus dieser Tätigkeit geltend gemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201013","since":"2018-04-17","amended_by":"BGBl. II Nr. 68/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40231101","since":"2021-02-02","amended_by":"BGBl. II Nr. 39/2021"} -->
 
 § 6. (1) Diese Verordnung ist anzuwenden,
 - 1. wenn die Einkommensteuer im Wege des Abzugs vom Arbeitslohn erhoben wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2001 enden,
@@ -81,3 +81,4 @@ Expatriates sind Arbeitnehmer,
 - 1. die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung 2016,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2015 enden.
 (4) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 68/2018 ist erstmalig bei der Veranlagung für das Kalenderjahr 2018 anzuwenden.
+(5) § 1 Z 9 ist auch anwendbar, wenn aufgrund der COVID-19-Krise im Kalenderjahr 2020 nicht mehr als die Hälfte der Gesamtarbeitszeit im Außendienst verbracht wurde.
