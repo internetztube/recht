@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191921","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40231174","since":"2021-02-04","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -26,7 +26,7 @@ language_status: "official"
 - 7. Schulen für Tourismus,
 - 8. Schulen für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
-- 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
+- 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik,
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
 
 ## § 2
@@ -133,7 +133,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40194203","since":"2017-07-05","amended_by":"BGBl. II Nr. 178/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40231172","since":"2021-02-04","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -163,3 +163,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 1. § 10 Abs. 1 Z 3 tritt mit 1. September 2018 in Kraft;
 - 2. § 10 Abs. 1 Z 4 tritt mit 1. September 2019 in Kraft.
 § 10 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung außer Kraft.
+(11) § 1 Abs. 1 Z 11, § 9 Abs. 2 und § 9a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 51/2021 treten mit 1. September 2021 in Kraft.
