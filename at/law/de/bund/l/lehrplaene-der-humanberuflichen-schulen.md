@@ -57,7 +57,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese durch die zuständige Schulbehörde zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217000","since":"2019-08-10","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40231167","since":"2021-02-04","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 § 4. (1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht), und zwar hinsichtlich des § 1 und der Anlagen A1, A2, A6, A12, A13, C3 bis C7 und F1 in der Fassung der Verordnung BGBl. II Nr. 239/2016, wie folgt in Kraft:
 - 1. § 1, § 2 und § 3 sowie die Anlage A1 treten mit 1. September 2016 in Kraft.
@@ -67,6 +67,7 @@ language_status: "official"
 (2) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 235/2019 treten wie folgt in Kraft:
 - 1. Die Anlage A1 Abschnitt I und Abschnitt VI Unterabschnitt D, die Anlage A2 Abschnitt I und Abschnitt VI Unterabschnitt D, die Anlage A3 Abschnitt I und Abschnitt VI Unterabschnitt G, die Anlage A4 Abschnitt I und Abschnitt VI Unterabschnitt G, die Anlage A6 Abschnitt I und Abschnitt VI Unterabschnitt E, die Anlage A7 Abschnitt I und Abschnitt VI Unterabschnitt E, die Anlage B1 Abschnitt I und Abschnitt VI Unterabschnitt G, die Anlage B2 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage B4 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage C1 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage C3 Abschnitt I und Abschnitt VI sowie die Anlage E1 Abschnitt I und Abschnitt VI Unterabschnitt E treten mit 1. September 2019 in Kraft;
 - 2. die Anlage A5 Abschnitt I und Abschnitt VI Unterabschnitt C und F, die Anlage A8 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage A9 Abschnitt I und Abschnitt VI Unterabschnitt G, die Anlage A10 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage A11 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage B3 Abschnitt I und Abschnitt VI Unterabschnitt G, die Anlage C2 Abschnitt I und Abschnitt VI Unterabschnitt F, die Anlage C4 Abschnitt I und Abschnitt VI Unterabschnitt E, die Anlage D1 Abschnitt I und Abschnitt VI Unterabschnitt G sowie die Anlage F1 Abschnitt I und Abschnitt VI Unterabschnitt F treten hinsichtlich des I., II., III. und IV. Jahrganges jeweils am 1. September 2019 und hinsichtlich des V. Jahrganges jeweils am 1. September 2020 in Kraft.
+(3) § 1 Z 10a und Z 22a sowie die Anlagen A10a und C4a (mit Ausnahme der Lehrpläne für den Religionsunterricht) in der Fassung der Verordnung BGBl. II Nr. 51/2021 treten hinsichtlich des I. Jahrganges mit 1. September 2021 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40176315","since":"2015-11-18"} -->
