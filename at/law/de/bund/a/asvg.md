@@ -11754,12 +11754,20 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742
-<!-- {"label":"§ 742","id":"NOR40226702","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
+<!-- {"label":"§ 742","id":"NOR40231463","since":"2021-02-08","amended_by":"BGBl. I Nr. 35/2021"} -->
 
-**COVID-19-Test**
+**COVID-19-Test im niedergelassenen Bereich**
 § 742. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
+
+## § 742a
+<!-- {"label":"§ 742a","id":"NOR40231466","since":"2021-02-08","amended_by":"BGBl. I Nr. 35/2021"} -->
+
+**COVID-19-Test in öffentlichen Apotheken**
+§ 742a. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
+(2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 743
 <!-- {"label":"§ 743","id":"NOR40226703","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
