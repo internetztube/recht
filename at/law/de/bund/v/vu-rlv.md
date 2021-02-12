@@ -293,7 +293,7 @@ zu umfassen. Die Grundsätze für Kursänderungen und Portefeuilleveränderungen
 soweit sie nicht den Funktionsbereichen Regulierung der Versicherungsfälle, Vermögensverwaltung oder Leistungen an Dritte zuzuordnen sind oder auf die Geschäftsaufbringung und Bestanderhaltung entfallen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40175539","since":"2016-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40231290","since":"2021-02-12","amended_by":"BGBl. II Nr. 65/2021"} -->
 
 **Sonstige versicherungstechnische Aufwendungen und Erträge**
 § 29. (1) Der Posten 10. „Sonstige versicherungstechnische Aufwendungen“ gemäß § 146 Abs. 2 und 3 sowie der Posten 11. „Sonstige versicherungstechnische Aufwendungen gemäß § 146 Abs. 4 VAG 2016 umfasst alle technischen Aufwendungen, die keinem Funktionsbereich zuzuordnen sind. Dies sind insbesondere:
@@ -311,7 +311,7 @@ soweit sie nicht den Funktionsbereichen Regulierung der Versicherungsfälle, Ver
 - 3. Gewinne aus der Veräußerung von Teilen der Betriebs- und Geschäftsausstattung, die nach Aufrechnung mit entsprechenden Verlusten verbleiben und
 - 4. den anteiligen Gewinn aus der Grenzversicherung.
 (3) Versicherungssteueraufwand und Versicherungssteuerertrag sind zu saldieren. Ergibt sich als Saldo ein Aufwand, so ist dieser in den sonstigen versicherungstechnischen Aufwendungen zu erfassen. Ergibt sich als Saldo ein Ertrag, so ist dieser in den sonstigen versicherungstechnischen Erträgen auszuweisen.
-(4) Die Wechselkursdifferenzen aus Kapitalanlagen sind in den versicherungstechnischen Aufwendungen oder Erträgen zu erfassen. Alle übrigen Wechselkursdifferenzen sind in den nicht-versicherungstechnischen Aufwendungen bzw. Erträgen zu erfassen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 65/2021)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40175540","since":"2016-01-01"} -->
@@ -349,10 +349,11 @@ soweit sie nicht den Funktionsbereichen Regulierung der Versicherungsfälle, Ver
 (6) Für die Vorlage gemäß Abs. 1 und 2 gilt § 31 sinngemäß.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40187631","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40231291","since":"2021-02-12","amended_by":"BGBl. II Nr. 65/2021"} -->
 
 **7. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten**
 § 33. (1) Die Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (2) § 3 Abs. 1, 1a und 3, § 15 Abs. 2a, § 25a samt Überschrift sowie § 26 Abs. 1 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 323/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Der Titel und die §§ 8 und 29a in der Fassung der Verordnung BGBl. II Nr. 65/2021 treten mit 15. Februar 2021 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2020 beginnen. Die §§ 8 und 29 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 323/2016 sind letztmalig auf Geschäftsjahre anzuwenden, die vor dem 1. Jänner 2021 enden. Die §§ 8 und 29a in der Fassung der Verordnung BGBl. II Nr. 65/2021 dürfen für den Jahresabschluss zum 31. Dezember 2020 anstelle der §§ 8 und 29 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 323/2016 angewendet werden. In diesem Fall ist die Auswirkung der vorzeitigen Anwendung im Anhang anzuführen.
