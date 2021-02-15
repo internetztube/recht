@@ -77,10 +77,10 @@ Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abz�
 § 7. Der Grundsatz der Vorsicht erfordert bei der Berechnung der versicherungstechnischen Rückstellungen gemäß § 150 VAG 2016 eine vorsichtige Bewertung der Risiken und drohenden Verluste.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40175518","since":"2016-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40231289","since":"2021-02-15","amended_by":"BGBl. II Nr. 65/2021"} -->
 
 **Kursänderungen**
-§ 8. Lauten die zu Beginn des Geschäftsjahres aus dem Vorjahr grundsätzlich unverändert zu übernehmenden versicherungstechnischen Rückstellungen auf fremde Währung, so sind sie auf den Kurswert am Ende des Geschäftsjahres umzurechnen. Sich hieraus ergebende Kursgewinne sind in den sonstigen nicht-versicherungstechnischen Erträgen und Kursverluste in den sonstigen nicht-versicherungstechnischen Aufwendungen auszuweisen.
+§ 8. Lauten die zu Beginn des Geschäftsjahres aus dem Vorjahr grundsätzlich unverändert zu übernehmenden versicherungstechnischen Rückstellungen auf fremde Währung, so sind sie auf den Kurswert am Ende des Geschäftsjahres umzurechnen. Sich hieraus ergebende Kursgewinne sind in den sonstigen Erträgen aus Kapitalanlagen und Zinsenerträgen und Kursverluste in den sonstigen Aufwendungen aus Kapitalanlagen auszuweisen, soweit eine währungskongruente Bedeckung erfolgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40175519","since":"2016-01-01"} -->
@@ -312,6 +312,12 @@ soweit sie nicht den Funktionsbereichen Regulierung der Versicherungsfälle, Ver
 - 4. den anteiligen Gewinn aus der Grenzversicherung.
 (3) Versicherungssteueraufwand und Versicherungssteuerertrag sind zu saldieren. Ergibt sich als Saldo ein Aufwand, so ist dieser in den sonstigen versicherungstechnischen Aufwendungen zu erfassen. Ergibt sich als Saldo ein Ertrag, so ist dieser in den sonstigen versicherungstechnischen Erträgen auszuweisen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 65/2021)
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40231292","since":"2021-02-15","amended_by":"BGBl. II Nr. 65/2021"} -->
+
+**Wechselkursdifferenzen**
+§ 29a. Die Wechselkursdifferenzen aus Kapitalanlagen sind im Falle von Kursgewinnen in den sonstigen Erträgen aus Kapitalanlagen und Zinsenerträgen und im Falle von Kursverlusten in den sonstigen Aufwendungen aus Kapitalanlagen zu erfassen. Alle übrigen Wechselkursdifferenzen sind mit Ausnahme der in § 8 genannten Kursgewinne und Kursverluste in den sonstigen nicht-versicherungstechnischen Aufwendungen bzw. Erträgen zu erfassen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40175540","since":"2016-01-01"} -->
