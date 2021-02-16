@@ -34,7 +34,7 @@ language_status: "official"
 (6) Gem. Art. 10 der Durchführungsverordnung kann der Weingarten in hinreichend begründeten Fällen auch auf einer anderen Fläche des Betriebs gepflanzt werden als der, für die die Genehmigung erteilt wurde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40224656","since":"2020-07-08","amended_by":"BGBl. II Nr. 304/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40224657","since":"2021-02-16","amended_by":"BGBl. II Nr. 304/2020"} -->
 
 **Einschränkungen für Genehmigungen für Neuanpflanzungen**
 § 3. (1) Die Ausstellung von Genehmigungen für Neuanpflanzungen wird gemäß § 26 Abs. 1 Weingesetz 2009 in Verbindung mit Art. 63 Abs. 2 lit. b der VO (EU) Nr. 1308/2013 wie folgt eingeschränkt:
@@ -46,7 +46,7 @@ für die geschützte Ursprungsbezeichnung „Kärnten“ auf höchstens 25 ha pr
 für die geschützte Ursprungsbezeichnung „Oberösterreich“ auf höchstens 15 ha pro Jahr und
 für die geschützten Ursprungsbezeichnungen „Salzburg“, „Tirol“ und „Vorarlberg“ in Summe auf höchstens 5 ha pro Jahr.
 (2) Wenn die zulässigen Anträge auf Neuauspflanzungen die gemäß Abs. 1 zur Verfügung gestellten Flächen und/oder 1% der tatsächlich mit Reben bepflanzten Gesamtfläche Österreichs überschreiten, wird gemäß § 26 Abs. 2 Weingesetz 2009 in Verbindung mit Art. 64 Abs. 2 lit. h der VO (EU) Nr. 1308/2013 das Prioritätskriterium „Vergrößerung kleiner und mittlerer Betriebe“ angewendet. Die Schwellenwerte gemäß Anhang II lit. H der Delegierten Verordnung betragen mindesten 0,5 ha und höchstens 50 ha. Der Antragsteller muss zum Zeitpunkt der Antragstellung bereits über eine Rebfläche verfügen. Die Reihung erfolgt gemäß der Größe der bereits vorhandenen Rebfläche, wobei Antragsteller mit kleinerer vorhandener Rebfläche denen mit größerer vorhandener Rebfläche vorgereiht werden.
-(3) Wenn die zulässigen Anträge auf Neuauspflanzungen die gemäß Abs. 1 für die geschützte Ursprungsbezeichnung „Steiermark“ zur Verfügung gestellten Flächen überschreiten, wird zusätzlich und vorrangig zum Prioritätskriterium „Vergrößerung kleiner und mittlerer Betriebe“ auch das Prioritätskriterium „Junglandwirte“ gem. Art. 64 Abs. 2 lit. a der VO (EU) Nr. 1308/2013 angewendet. Als Junglandwirte gelten natürliche Personen gem. Kapitel 16.3.1 der Sonderrichtlinie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Umsetzung von Projektmaßnahmen im Rahmen des Österreichischen Programms für ländliche Entwicklung 2014-2020.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 304/2020)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40188233","since":"2016-12-06"} -->
