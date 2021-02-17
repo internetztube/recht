@@ -171,11 +171,11 @@ zu melden.
 (3) Brieftaubenwettbewerbe dürfen dabei außerhalb der in Anlage 1 genannten Gebiete auch grenzüberschreitend innerhalb des Gemeinschaftsgebietes der Europäischen Union gestattet werden, wenn gesichert ist, dass derartige Wettbewerbe nur außerhalb von Hochrisikogebieten gestartet und beendet werden und die Tiere auch keine solchen Gebiete sowie in Anlage 1 genannte Gebiete überqueren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40228213","since":"2020-12-07","amended_by":"BGBl. II Nr. 546/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40231317","since":"2021-02-17","amended_by":"BGBl. II Nr. 70/2021"} -->
 
 **Pflichten des Tierhalters in Gebieten mit erhöhtem Geflügelpest-Risiko**
 § 8. (1) In den in Anlage 1 genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel dauerhaft in Stallungen oder jedenfalls in geschlossenen Haltungsvorrichtungen, die zumindest oben abgedeckt sind, so zu halten, dass der Kontakt zu Wildvögeln und deren Kot bestmöglich hintangehalten wird und zu wildlebenden Wasservögeln jedenfalls ausgeschlossen ist. Brieftauben dürfen in der Umgebung der Schläge zu Übungs- und Trainingszwecken aufgelassen werden, vorausgesetzt, die Tiere werden im Schlag gefüttert und getränkt.
-(2) Ausgenommen von den Anforderungen von Abs. 1 sind Haltungen bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
+(2) Ausgenommen von den Anforderungen von Abs. 1 sind Betriebe mit weniger als 350 Tieren, wenn sich diese in Haltungen befinden, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
 - 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
 - 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
 (3) Die Tränkung der Tiere darf nicht mit Wasser aus Sammelbecken für Oberflächenwasser, zu dem Wildvögel Zugang haben, erfolgen.
@@ -841,13 +841,14 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40092021","since":"2007-11-10"} -->
+<!-- {"label":"§ 62","id":"NOR40231318","since":"2021-02-17","amended_by":"BGBl. II Nr. 70/2021"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung treten folgende Verordnungen außer Kraft:
 - 1. die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz über Schutz- und Tilgungsmaßnahmen zur Bekämpfung der Klassischen Geflügelpest (Geflügelpest-Verordnung), BGBl. Nr. 465/1995, und
 - 2. die Geflügelpest-Biosicherheitsverordnung 2006, BGBl. II Nr. 189/2006, idF BGBl. II Nr. 211/2006.
+(3) § 8 Abs. 2 in der Fassung von BGBl. II Nr. 70/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40228214","since":"2020-12-07","amended_by":"BGBl. II Nr. 546/2020"} -->
