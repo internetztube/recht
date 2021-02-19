@@ -441,7 +441,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40022513","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 32","id":"LBG40023375","since":"2021-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -1206,7 +1206,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen dieses Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40022517","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 95","id":"LBG40023378","since":"2021-02-19","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1218,6 +1218,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (6) Die Änderungen des Inhaltsverzeichnisses, § 12 Abs. 2 Z 10 und 15, § 13 Abs. 3 Z 7 und 8, § 20 Abs. 2, § 26 Abs. 4 Z 2 und 3, § 57a, die Überschrift zu § 63, §§ 63a, 64, 65 Abs. 2 Z 2 bis 4, Abs. 3 und 5, §§ 67, 68 Abs. 2 bis 4, § 69 Abs. 1 und 2, §§ 71, 72 Abs. 1 und 6, § 73 Abs. 3, §§ 74, 75 Abs. 4, § 84 Abs. 2 Z 4, § 89a Abs. 1 Z 9 und § 94 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 72/2019 treten am 1. Jänner 2020 in Kraft; gleichzeitig entfällt § 70 Abs. 3.
 (7) § 69 Abs. 5, § 71 Abs. 4 und § 72 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
 (8) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) § 32 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->

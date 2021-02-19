@@ -428,7 +428,7 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (3) Der Bürgermeister, die Mitglieder des Gemeindevorstands, die Ortsvorsteher und ein Vertreter jeder Gemeinderatspartei sind berechtigt an den Sitzungen der Ausschüsse, denen sie nicht als Mitglieder angehören, mit beratender Stimme teilzunehmen. Der Obmann hat von jeder Sitzung den Bürgermeister, die Mitglieder des Gemeindevorstands und die Ortsvorsteher zu verständigen. Die Bestimmungen dieses Absatzes gelten nicht für den Prüfungsausschuss (§ 78).
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40022503","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 35","id":"LBG40023330","since":"2021-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **5. Abschnitt**
 **Geschäftsführung**
@@ -1222,7 +1222,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 § 12 zweiter Satz, § 15 Abs. 2 erster Satz und § 17 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40022507","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 99","id":"LBG40023334","since":"2021-02-19","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 99**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1234,6 +1234,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (6) Die Änderungen des Inhaltsverzeichnisses, § 24 Abs. 1 Z 3 und 4, § 25 Abs. 2 Z 5 und 6, § 29 Abs. 2, § 60a, die Überschrift zu § 66, §§ 66a, 67 Abs. 2 bis 6, § 68 Abs. 2 Z 2 bis 4, Abs. 3 und 5, §§ 70, 71 Abs. 2 bis 4, § 72 Abs. 1 und 2, §§ 74, 75 Abs. 1 und 6, § 76 Abs. 1 und 3, §§ 77, 78 Abs. 1 letzter Satz, Abs. 2, 4 und 7, § 87 Abs. 2 Z 4, die Überschrift zu § 92, § 92a Abs. 1 Z 9 und § 97 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 72/2019 treten am 1. Jänner 2020 in Kraft; gleichzeitig entfällt § 73 Abs. 3.
 (7) § 72 Abs. 5, § 74 Abs. 4 und § 75 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
 (8) § 35 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) § 35 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 72 Abs. 5 und § 74 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004097","since":"2003-08-13"} -->
