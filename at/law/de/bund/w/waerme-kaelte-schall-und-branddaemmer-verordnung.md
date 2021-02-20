@@ -12,6 +12,11 @@ language_status: "official"
 
 # Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40231389","since":"2021-02-20","amended_by":"BGBl. II Nr. 84/2021"} -->
+
+§ 3. Die dem bisherigen Text vorangestellte Paragrafenbezeichnung, § 1 Z 3 lit. b, § 1 Z 5 lit. a, § 1 Z 8 lit. a, § 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 84/2021 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40102659","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
 
