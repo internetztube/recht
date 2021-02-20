@@ -13,13 +13,13 @@ language_status: "official"
 # Beirat für Baukultur im Bundeskanzleramt
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102231","since":"2008-10-28"} -->
+<!-- {"label":"§ 1","id":"NOR40231369","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Einsetzung des Beirats für Baukultur**
-§ 1. Im Bundeskanzleramt wird ein Beirat für Baukultur (Beirat) eingesetzt.
+§ 1. Im Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport wird ein Beirat für Baukultur (Beirat) eingesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102232","since":"2008-10-28"} -->
+<!-- {"label":"§ 2","id":"NOR40231370","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Aufgaben**
 § 2. (1) Aufgabe des Beirats ist die Beratung der im Beirat vertretenen Dienststellen auf Bundesebene bei der Wahrnehmung ihrer jeweiligen Zuständigkeiten, insbesondere zu den folgenden Fragestellungen:
@@ -31,31 +31,19 @@ language_status: "official"
 - 6. Maßnahmen zur Stärkung des öffentlichen Bewusstseins für die Bedeutung zeitgenössischer Architektur und Baukultur;
 - 7. Maßnahmen zur Förderung der Wettbewerbskultur durch den Bund, andere öffentliche Auftraggeber und private Anbieter öffentlich genutzter Bauten;
 - 8. Weiterführung des Baukulturreports.
-(2) Der Beirat legt jährlich einen Tätigkeitsbericht vor, der vom Bundeskanzler der Bundesregierung zur Kenntnis zu bringen ist.
+(2) Der Beirat legt jährlich einen Tätigkeitsbericht vor, der vom Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport der Bundesregierung zur Kenntnis zu bringen ist.
 (3) Im Hinblick auf die in diesem Bereich bestehenden Zuständigkeiten werden auch die Länder und Gemeinden an den Beratungen beteiligt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109750","since":"2009-09-02","amended_by":"BGBl. II Nr. 280/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40231371","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Zusammensetzung des Beirats**
 § 3. Dem Beirat gehören die folgenden Mitglieder und Ersatzmitglieder an:
 - 1. Je ein Mitglied und ein Ersatzmitglied in Vertretung folgender Bundesdienststellen:
-  - a) Bundeskanzleramt;
-  - b) Bundeskanzleramt als das für die Koordination in Angelegenheiten der Regionalpolitik zuständige Bundesministerium;
-  - c) Bundesministerium für europäische und internationale Angelegenheiten;
-  - d) Bundesministerium für Arbeit, Soziales und Konsumentenschutz;
-  - e) Bundesministerium für Finanzen;
-  - f) Bundesministerium für Gesundheit;
-  - g) Bundesministerium für Inneres;
-  - h) Bundesministerium für Justiz;
-  - i) Bundesministerium für Landesverteidigung und Sport;
-  - j) Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
-  - k) Bundesministerium für Unterricht, Kunst und Kultur;
-  - l) Bundesministerium für Verkehr, Innovation und Technologie;
-  - m) Bundesministerium für Wirtschaft, Familie und Jugend;
-  - n) Bundesministerium für Wissenschaft und Forschung;
-  - o) Bundesimmobiliengesellschaft (BIG);
-  - p) Bundesdenkmalamt.
+  - a) jedes Bundesministerium;
+  - b) zusätzlich ein Mitglied und ein Ersatzmitglied in Vertretung des jeweils für die Koordination in Angelegenheiten der Regionalpolitik zuständigen Bundesministeriums;
+  - c) Bundesimmobiliengesellschaft (BIG);
+  - d) Bundesdenkmalamt.
 - 2. Zwei Mitglieder und Ersatzmitglieder in Vertretung der Gemeinden, davon je ein Mitglied und Ersatzmitglied nominiert durch
   - a) Österreichischen Städtebund;
   - b) Österreichischen Gemeindebund.
@@ -75,12 +63,12 @@ language_status: "official"
 § 3a. Die Länder werden an den Beratungen beteiligt. Sie können dafür je einen Vertreter oder eine Vertreterin zu den Sitzungen entsenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102234","since":"2008-10-28"} -->
+<!-- {"label":"§ 4","id":"NOR40231372","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Mitglieder des Beirats**
-§ 4. (1) Die Funktionsperiode der Mitglieder des Beirats beträgt fünf Jahre. Eine einmalige Wiederbestellung ist zulässig.
+§ 4. (1) Die Funktionsperiode der Mitglieder des Beirats beträgt fünf Jahre. Eine mehrmalige Wiederbestellung ist zulässig.
 (2) Bei der Bestellung der Mitglieder ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
-(3) Aus dem Kreis der Mitglieder bestellt der Bundeskanzler einen Vorsitzenden oder eine Vorsitzende des Beirats und zwei Stellvertreter oder Stellvertreterinnen des oder der Vorsitzenden auf fünf Jahre. Eine einmalige Wiederbestellung ist zulässig.
+(3) Aus dem Kreis der Mitglieder bestellt der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport einen Vorsitzenden oder eine Vorsitzende des Beirats und zwei Stellvertreter oder Stellvertreterinnen des oder der Vorsitzenden auf fünf Jahre. Eine mehrmalige Wiederbestellung ist zulässig.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40109751","since":"2009-09-02","amended_by":"BGBl. II Nr. 280/2009"} -->
@@ -92,28 +80,28 @@ language_status: "official"
 (4) Der Beirat kann zu seinen Sitzungen, soweit es erforderlich ist, weitere Experten oder Expertinnen, die keine regulären Mitglieder des Beirats sind, zur fachlichen Erörterung eines Tagesordnungspunktes bzw. sonstige Auskunftspersonen beiziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40102236","since":"2008-10-28"} -->
+<!-- {"label":"§ 6","id":"NOR40231373","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Leitung und Ablauf der Sitzungen**
 § 6. (1) Der oder die Vorsitzende eröffnet und leitet die Sitzung. Zu Beginn der Sitzung ist die endgültige Tagesordnung festzulegen.
 (2) Der Beirat kann beschließen, dass über seine Beratungen und die diesen zu Grunde liegenden Unterlagen sowie deren Teile Vertraulichkeit zu wahren ist.
 (3) Über die Ergebnisse der Beratungen des Beirats ist ein Protokoll zu erstellen. Darin sind allfällige, von der überwiegenden Meinung abweichende Auffassungen festzuhalten.
 (4) Der Beirat tagt im Plenum. Zur Vorberatung von Gegenständen kann der Beirat Arbeitsgruppen einsetzen.
-(5) Soweit es nicht die Erfüllung der Aufgaben des Beirats erfordert, tagt der Beirat im Bundeskanzleramt.
+(5) Soweit es nicht die Erfüllung der Aufgaben des Beirats erfordert, tagt der Beirat im Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport.
 (6) Zur Beschlussfähigkeit des Beirats ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich. Der Beirat hat bei der Beschlussfassung größtmöglichen Konsens anzustreben. Er fällt seine Beschlüsse mit Stimmenmehrheit der anwesenden Mitglieder, eine Stimmenthaltung ist unzulässig.
 (7) Bei Stimmengleichheit entscheidet die Stimme des oder der Vorsitzenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40102237","since":"2008-10-28"} -->
+<!-- {"label":"§ 7","id":"NOR40231374","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Geschäftsordnung**
-§ 7. Nähere Regelungen betreffend die Führung der Geschäfte trifft der Beirat in einer Geschäftsordnung. Sie bedarf der Genehmigung des Bundeskanzlers.
+§ 7. Nähere Regelungen betreffend die Führung der Geschäfte trifft der Beirat in einer Geschäftsordnung. Sie bedarf der Genehmigung des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40102238","since":"2008-10-28"} -->
+<!-- {"label":"§ 8","id":"NOR40231375","since":"2021-02-20","amended_by":"BGBl. II Nr. 81/2021"} -->
 
 **Geschäftsstelle**
-§ 8. (1) Das Bundeskanzleramt unterstützt als Geschäftsstelle den Beirat und den oder die Vorsitzende bei der Erfüllung der Aufgaben.
+§ 8. (1) Das Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport unterstützt als Geschäftsstelle den Beirat und den Vorsitzenden oder die Vorsitzende bei der Erfüllung der Aufgaben.
 (2) Dabei obliegt es der Geschäftsstelle insbesondere
 - 1. die laufenden Geschäfte des Beirats zu führen;
 - 2. zusammen mit dem oder der Vorsitzenden auf die Einhaltung der Geschäftsordnung zu achten;
