@@ -306,7 +306,7 @@ ohne unnötigen Aufschub bekannt zu geben.
 § 24. Die Organe der Abgabenbehörde sind berechtigt, die Übereinstimmung der im Gutachten ausgewiesenen Softwarekomponente laut § 21 Abs. 2 mit der im geschlossenen Gesamtsystem im Einsatz befindlichen Softwarekomponente zu überprüfen. Dazu muss das geschlossene Gesamtsystem eine Eingabemöglichkeit eines Startwertes zur lokalen Abfrage der Softwaresignaturwertes zur Verfügung stellen sowie den Softwaresignaturwert der Komponente berechnen und anzeigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40224481","since":"2020-07-10","amended_by":"BGBl. II Nr. 313/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40231384","since":"2021-02-20","amended_by":"BGBl. II Nr. 83/2021"} -->
 
 **5. Hauptstück Schlussbestimmungen**
 **Inkrafttreten bzw. Übergangsbestimmung**
@@ -314,7 +314,7 @@ ohne unnötigen Aufschub bekannt zu geben.
 (2) Abweichend von Abs. 1 treten § 1 bis 3, § 5 Abs. 1, § 7 Abs. 1, § 17 Abs. 5 und § 19 Abs. 2 mit 1. Jänner 2016 in Kraft.
 (3) Abweichend von Abs. 1 und 2 treten die § 6, § 15, § 16, § 18, § 21 und § 22 mit 1. Juli 2016 in Kraft.
 (4) Diese Verordnung wurde gemäß der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG und zur Aufhebung des Beschlusses 87/95/EWG und des Beschlusses Nr. 1673/2006/EG, ABl. Nr. L 316 vom 14.11.2012 S. 12, bei der Europäischen Kommission unter der Notifikationsnummer 2015/515/A notifiziert.
-(5) Abweichend von § 9 Abs. 2 Z 4 sind auf Barumsätze betreffend Umsätze im Zeitraum nach dem 30. Juni 2020 und vor dem 1. Jänner 2021 der Betrag der Barzahlung getrennt nach Steuersätzen gemäß § 10 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, in der jeweils geltenden Fassung, oder die davon abweichenden Steuersätze gemäß § 28 Abs. 51 und 52 UStG 1994 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2020 in die Signatur- bzw. Siegelerstellung einzubeziehen.
+(5) Abweichend von § 9 Abs. 2 Z 4 sind auf Barumsätze betreffend Umsätze im Zeitraum nach dem 30. Juni 2020 und vor dem 1. Jänner 2022 der Betrag der Barzahlung getrennt nach Steuersätzen gemäß § 10 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, in der jeweils geltenden Fassung, oder die davon abweichenden Steuersätze gemäß § 28 Abs. 52 UStG 1994 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 in die Signatur- bzw. Siegelerstellung einzubeziehen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40185871","since":"2017-04-01","amended_by":"BGBl. II Nr. 210/2016"} -->
