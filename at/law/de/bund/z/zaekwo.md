@@ -90,12 +90,13 @@ zu tragen.
 (2) Die Mitglieder und Ersatzmitglieder der Kreiswahlkommissionen werden auf Vorschlag der jeweiligen Landeszahnärztekammer von der Hauptwahlkommission bestellt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40076860","since":"2006-03-28"} -->
+<!-- {"label":"§ 10","id":"NOR40231405","since":"2021-02-23","amended_by":"BGBl. II Nr. 88/2021"} -->
 
 **Beobachter/Beobachterinnen in den Kreiswahlkommissionen**
 § 10. (1) Jede Wählergruppe, deren Wahlvorschlag gemäß § 21 verlautbart wurde, kann eine Person ihres Vertrauens in die jeweilige Kreiswahlkommission als Beobachter/Beobachterin entsenden. Diese Person ist dem/der Vorsitzenden der Kreiswahlkommission spätestens am fünften Tag vor der Wahl durch den/die Zustellungsbevollmächtigten/Zustellungsbevollmächtigte der Wählergruppe schriftlich namhaft zu machen.
 (2) Die Österreichische Zahnärztekammer ist berechtigt, einen/eine Bediensteten/Bedienstete des Kammeramtes als Beobachter/Beobachterin in die Kreiswahlkommissionen zu entsenden. Dieser/Diese ist berechtigt, an den Beratungen der Kreiswahlkommissionen teilzunehmen.
-(3) Jeder/Jede Beobachter/Beobachterin gemäß Abs. 1 und 2 ist berechtigt, als Zeuge/Zeugin bei der Wahlhandlung und der Stimmenauszählung anwesend zu sein.
+(2a) Jede Landeszahnärztekammer ist berechtigt, einen/eine Bediensteten/Bedienstete des Landessekretariats als Beobachter/Beobachterin in die jeweilige Kreiswahlkommissionen zu entsenden. Dieser/Diese ist berechtigt, an den Beratungen der jeweiligen Kreiswahlkommissionen teilzunehmen.
+(3) Jeder/Jede Beobachter/Beobachterin gemäß Abs. 1 bis 2a ist berechtigt, als Zeuge/Zeugin bei der Wahlhandlung und der Stimmenauszählung anwesend zu sein.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40076861","since":"2006-03-28"} -->
@@ -210,7 +211,7 @@ schriftlich einen begründeten Einspruch gegen die Wählerliste seines Wahlkreis
 (6) Nach Abschluss des Einspruchsverfahrens hat die Hauptwahlkommission die Wählerlisten abzuschließen und den Kreiswahlkommissionen für den jeweiligen Wahlkreis zu übermitteln. Die abgeschlossenen Wählerlisten sind der Wahl zugrundezulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40180615","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40231406","since":"2021-02-23","amended_by":"BGBl. II Nr. 88/2021"} -->
 
 **4. Abschnitt**
 **Wahlvorschläge**
@@ -221,7 +222,7 @@ schriftlich einen begründeten Einspruch gegen die Wählerliste seines Wahlkreis
 - 2. ein Verzeichnis der wahlwerbenden Personen, das
   - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der zweiten Vizepräsidenten/Vizepräsidentin jeweils eine Person und
   - b. für den/die Finanzreferenten/Finanzreferentin und die übrigen im jeweiligen Landesausschuss festgelegten Funktionen jeweils eine Person als Delegierter/Delegierte und eine Person als Ersatzperson für den Fall, dass der/die Delegierte die Funktion nicht oder nicht mehr bekleiden kann, (Sukzessor/Sukzessorin)
-unter Angabe der Vor- und Familien- bzw. Nachnamen, der Geburtsdaten und der Anschrift des Berufssitzes, Dienstortes oder Hauptwohnsitzes (§ 10 Abs. 3 ZÄKG) zu enthalten hat;
+unter Angabe der Vor- und Familiennamen, der Geburtsdaten und der Anschrift des Berufssitzes, Dienstortes oder Hauptwohnsitzes (§ 10 Abs. 3 ZÄKG) zu enthalten hat;
 - 3. die Bezeichnung der Funktion, für die jede wahlwerbende Person kandidiert oder als Sukzessor/Sukzessorin (Z 2 lit. b) zur Verfügung steht;
 - 4. die eigenhändig unterschriebene Erklärung jeder einzelnen im Wahlvorschlag verzeichneten wahlwerbenden Person, aus der ersichtlich ist, dass sie die Voraussetzungen für die Wählbarkeit erfüllt und mit der Aufnahme in den Wahlvorschlag einverstanden ist;
 - 5. die Unterzeichnung von der nachstehend angeführten Mindestzahl an wahlberechtigten Personen:
@@ -269,7 +270,7 @@ unter Angabe der Vor- und Familien- bzw. Nachnamen, der Geburtsdaten und der Ans
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 91/2011)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40180616","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40231407","since":"2021-02-23","amended_by":"BGBl. II Nr. 88/2021"} -->
 
 **5. Abschnitt**
 **Wahlkuverts, Stimmzettel und Wahllokal**
@@ -281,7 +282,7 @@ unter Angabe der Vor- und Familien- bzw. Nachnamen, der Geburtsdaten und der Ans
 herzustellen.
 (3) Die amtlichen Stimmzettel (Abs. 2 Z 1) haben dem Muster der Anlage zu entsprechen, wobei
 - 1. die Wahlvorschläge in der Reihenfolge gemäß § 21 Abs. 2 aufzulisten sind,
-- 2. die Namen der wahlwerbenden Personen (Familien- bzw. Nachnamen und diesem vorangestellt der erste Buchstabe des Vornamens) jeweils in gleicher Schriftgröße anzuführen sind und
+- 2. die Namen der wahlwerbenden Personen (Familiennamen und diesem vorangestellt der erste Buchstabe des Vornamens) jeweils in gleicher Schriftgröße anzuführen sind und
 - 3. insbesondere für den Fall, dass mehr als die im Muster angeführten Funktionen zu wählen sind, sicherzustellen ist, dass der Stimmzettel eine untrennbare Einheit ist.
 (4) Die Rückkuverts (Abs. 2 Z 2) sind mittels Vordrucks an die jeweilige Kreiswahlkommission zu adressieren und mit dem Absender der jeweiligen wahlberechtigten Person zu versehen.
 
@@ -372,7 +373,7 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 (9) Wahlkuverts, welche nach 12.00 Uhr am Wahltag einlangen, sind samt Rückkuvert ungeöffnet mit dem Vermerk „zu spät eingelangt“ zu den Wahlakten zu legen. Der Vorgang ist in der Niederschrift zu vermerken.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40076879","since":"2006-03-28"} -->
+<!-- {"label":"§ 29","id":"NOR40231408","since":"2021-02-23","amended_by":"BGBl. II Nr. 88/2021"} -->
 
 **Stimmenzählung**
 § 29. (1) Wenn alle bei der Kreiswahlkommission vorliegenden Wahlkuverts gemäß § 28 behandelt worden sind, erklärt der/die Vorsitzende die Stimmenabgabe für geschlossen.
@@ -385,6 +386,7 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen;
 - 2. die Summe der gültigen Stimmen;
 - 3. die auf die einzelnen wahlwerbenden Personen entfallenden abgegeben gültigen Stimmen.
+(4) Die Kreiswahlkommission darf Bedienstete der Geschäftsstelle der Kreiswahlkommission zur Unterstützung bei der Stimmzählung heranziehen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40076880","since":"2006-03-28"} -->
@@ -580,16 +582,16 @@ hat der Landesausschuss für die verbleibende Funktionsperiode unverzüglich ein
 § 47. Spätestens drei Monate nach Verlautbarung der Wahlergebnisse der erstmaligen Wahlen in die Landeszahnärztekammern hat der/die provisorische Präsident/Präsidentin der Österreichischen Zahnärztekammer den Bundesausschuss zur konstituierenden Sitzung einzuberufen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40180618","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
+<!-- {"label":"§ 48","id":"NOR40231409","since":"2021-02-23","amended_by":"BGBl. II Nr. 88/2021"} -->
 
 **11. Abschnitt**
 **Schlussbestimmungen**
 **Verweise**
 § 48. Sofern in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 2. Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015,
-- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016,
-- 4. Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
+- 2. Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018 und die Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020,
+- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 und die Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020,
+- 4. Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 und die Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40180620","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
