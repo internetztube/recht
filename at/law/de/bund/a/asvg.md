@@ -1920,10 +1920,10 @@ für 2026: 33 839,36 €)
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die Beiträge können in einer die Aufwendungen voraussichtlich nicht deckenden Höhe festgesetzt werden, wenn eine gesetzliche Verpflichtung zur Leistung des Unterschiedsbetrages zwischen den Aufwendungen und den Beiträgen für die jeweilige Personengruppe besteht. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40211051","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 75a","id":"NOR40231470","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
 
-**Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung**
-§ 75a. (1) Übersteigen in einem Geschäftsjahr die gesamten Leistungsaufwendungen der Österreichischen Gesundheitskasse für die mit Verordnung nach § 9 in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung und für ihre anspruchsberechtigten Angehörigen die von den Ländern für diese Personen entrichteten Beiträge zur Krankenversicherung, so leistet der Bund den Unterschiedsbetrag zwischen den gesamten Leistungsaufwendungen und den für diese Personen durch die Länder geleisteten Beiträgen.
+**Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung**
+§ 75a. (1) Übersteigen in einem Geschäftsjahr die gesamten Leistungsaufwendungen der Österreichischen Gesundheitskasse für die mit Verordnung nach § 9 in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung und für ihre anspruchsberechtigten Angehörigen die von den Ländern für diese Personen entrichteten Beiträge zur Krankenversicherung, so leistet der Bund den Unterschiedsbetrag zwischen den gesamten Leistungsaufwendungen und den für diese Personen durch die Länder geleisteten Beiträgen.
 (2) Bei der Ermittlung der geleisteten Beiträge nach Abs. 1 sind auch Ersätze für Leistungsaufwendungen (geleistete Regresse), Rezeptgebühren, Kostenbeteiligungen und Beihilfen für nicht abziehbare Vorsteuer zu berücksichtigen.
 (3) Der Bund überweist den Unterschiedsbetrag nach Abs. 1 an die Österreichische Gesundheitskasse. Der der Österreichische Gesundheitskasse nach Abs. 1 gebührende Betrag des Bundes ist monatlich im erforderlichen Ausmaß zu bevorschussen. Die Endabrechnung erfolgt, sobald die Österreichische Gesundheitskasse das endgültige Gebarungsergebnis vorlegt; jedenfalls ist die Endabrechnung jeweils bis zum 31. Oktober des Folgejahres vorzunehmen.
 
@@ -11769,6 +11769,15 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 742b
+<!-- {"label":"§ 742b","id":"NOR40231467","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
+
+**SARS-CoV-2-Antigentests zur Eigenanwendung**
+§ 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(3) Der Krankenversicherungsträger hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 743
 <!-- {"label":"§ 743","id":"NOR40226703","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
@@ -11848,6 +11857,18 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 22/2021**
 § 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
+
+## § 751
+<!-- {"label":"§ 751","id":"NOR40231469","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 35/2021**
+§ 751. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2021 in Kraft:
+- 1. mit dem auf den Tag der Kundmachung folgenden Tag § 742b samt Überschrift;
+- 2. mit 1. April 2021 die §§ 733, 746 Abs. 4 und 750 samt Überschrift;
+- 3. rückwirkend mit 8. Februar 2021 die Überschrift zu § 742 und § 742a samt Überschrift;
+- 4. rückwirkend mit 1. Jänner 2021 § 748 Abs. 1.
+(2) Die §§ 742a und 742b samt Überschriften treten mit 30. Juni 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(3) § 742a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 742b ist auf jene SARS-CoV-2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
