@@ -5107,6 +5107,15 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Der Bund hat der Versicherungsan stalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 380b
+<!-- {"label":"§ 380b","id":"NOR40231460","since":"2021-02-27","amended_by":"BGBl. I Nr. 36/2021"} -->
+
+**SARSCoV2-Antigentests zur Eigenanwendung**
+§ 380b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARSCoV2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19Krisenbewältigungsfonds zu ersetzen.
+(4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 381
 <!-- {"label":"§ 381","id":"NOR40226692","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
@@ -5159,6 +5168,16 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 § 385. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 in Kraft:
 - 1. mit 1. Jänner 2021 die §§ 378 Abs. 3 bis 5 und 384 samt Überschrift;
 - 2. rückwirkend mit 1. Mai 2020 die §§ 164 Abs. 4 und 164a samt Überschrift.
+
+## § 386
+<!-- {"label":"§ 386","id":"NOR40231461","since":"2021-02-27","amended_by":"BGBl. I Nr. 36/2021"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 36/2021**
+§ 386. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 in Kraft:
+- 1. mit dem auf den Tag der Kundmachung folgenden Tag § 380b samt Überschrift;
+- 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 380 und § 380a samt Überschrift.
+(2) Die §§ 380a und 380b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 30. Juni 2021 außer Kraft. Dauert die COVID19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(3) § 380a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 380b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
