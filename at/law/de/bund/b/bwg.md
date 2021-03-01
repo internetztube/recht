@@ -1187,7 +1187,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40200734","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40230832","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1204,7 +1204,8 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 10. für Zwecke des automatischen Informationsaustausches von Informationen über Finanzkonten gemäß dem Gemeinsamer Meldestandard-Gesetz – GMSG, BGBl. I Nr. 116/2015;
 - 11. gegenüber Abgabenbehörden des Bundes auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
 - 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
-- 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015.
+- 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015;
+- 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
