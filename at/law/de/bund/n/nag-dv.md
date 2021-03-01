@@ -412,7 +412,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
   - b) bei Kindern über 18 Jahre und bei Angehörigen in aufsteigender Linie als Aufenthaltstitel „Daueraufenthalt – EG“.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40221005","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40231296","since":"2021-03-01","amended_by":"BGBl. II Nr. 66/2021"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -426,6 +426,8 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (7) Aufenthaltstitel gemäß § 1 können bis zum Ablauf des 9. Juli 2020 auch nach dem Muster der Anlage A in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 (8) Lichtbildausweise für EWR-Bürger gemäß § 4 können bis zum Ablauf des 2. August 2026 auch nach dem Muster der Anlage D in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 (9) Bis zum Ablauf des 2. August 2026 können Aufenthaltskarten gemäß § 5 Abs. 1 auch nach dem Muster der Anlage E und Daueraufenthaltskarten gemäß § 5 Abs. 2 auch nach dem Muster der Anlage F, jeweils in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
+(10) Bis zum Ablauf des 1. August 2021 können Anmeldebescheinigungen gemäß § 3 Abs. 1 auch nach dem Muster der Anlage B, Bescheinigungen des Daueraufenthalts gemäß § 3 Abs. 2 auch nach dem Muster der Anlage C und Bestätigungen über die rechtzeitige Antragstellung gemäß § 50a Abs. 3 NAG auch nach dem Muster der Anlage I, jeweils in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, ausgestellt werden.
+(11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40231297","since":"2021-02-12","amended_by":"BGBl. II Nr. 66/2021"} -->
@@ -459,16 +461,16 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (Anm.: Anlage A ist als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40196736","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40231298","since":"2021-03-01","amended_by":"BGBl. II Nr. 66/2021"} -->
 
 **Anlage B – Anmeldebescheinigung**
-/Dokumente/Bundesnormen/NOR40196736/image001.png
+(Anm.: Anlage B als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40196737","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"Anl. 3","id":"NOR40231299","since":"2021-03-01","amended_by":"BGBl. II Nr. 66/2021"} -->
 
 **Anlage C – Bescheinigung des Daueraufenthalts**
-/Dokumente/Bundesnormen/NOR40196737/image001.png
+(Anm.: Anlage C als PDF dokumentiert)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40221011","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
@@ -495,15 +497,16 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (Anm.: Anlage G als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40115165","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"Anl. 8","id":"NOR40231300","since":"2021-03-01","amended_by":"BGBl. II Nr. 66/2021"} -->
 
-/Dokumente/Bundesnormen/NOR40115165/image001.png
+**Anlage H**
+(Anm.: Anlage H als PDF dokumentiert)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40196738","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"Anl. 9","id":"NOR40231301","since":"2021-03-01","amended_by":"BGBl. II Nr. 66/2021"} -->
 
-**Anlage I – Bestätigung über die Antragstellung gem § 50a Ab.s 3 NAG**
-/Dokumente/Bundesnormen/NOR40196738/image001.png
+**Anlage I – Bestätigung über die Antragstellung gem. § 50a Abs. 3 NAG**
+(Anm.: Anlage I als PDF dokumentiert)
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR40160277","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
