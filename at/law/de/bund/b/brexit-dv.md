@@ -126,9 +126,3 @@ language_status: "official"
 
 **Anlage A – Bestätigung über die Antragstellung**
 (Anm.: Anlage 1 als PDF dokumentiert)
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40229336","since":"2021-01-01"} -->
-
-**Anlage B – Bestätigung über die Antragstellung**
-(Anm.: Anlage 2 als PDF dokumentiert)
