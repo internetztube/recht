@@ -2430,12 +2430,12 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (7) Die der Bundesimmobiliengesellschaft m.b.H. gegenüber den Universitäten insgesamt aufgrund von vertraglichen Vereinbarungen zustehenden Mietforderungen reduzieren sich für die Jahre 2018 bis 2021 um 17.391.000 Euro jährlich. Der gemäß § 12 Abs. 2 festgelegte Gesamtbetrag für die Leistungsvereinbarungsperiode 2016 bis 2018 sowie der gemäß § 141b festgelegte Gesamtbetrag für die Leistungsvereinbarungsperiode 2019 bis 2021 verringern sich im gleichen Ausmaß. Das Rektorat ist verpflichtet, ein Angebot der Bundesimmobiliengesellschaft m.b.H. zur Reduktion der der Bundesimmobiliengesellschaft m.b.H. vertraglich zustehenden Mietforderungen auch unter allfälligen Bedingungen anzunehmen, sofern diese für die Universität wirtschaftlich vertretbar sind. Das zwischen der Bundesministerin oder dem Bundesminister und einer Universität in der Leistungsvereinbarung für die Periode 2016 bis 2018 vereinbarte Globalbudget der Universität verringert sich in jenem Ausmaß, in dem die Bundesimmobiliengesellschaft m.b.H. die ihr gegenüber dieser Universität aufgrund vertraglicher Vereinbarung zustehenden Mietforderungen für das Jahr 2018 reduziert.
 
 ## § 141b
-<!-- {"label":"§ 141b","id":"NOR40201586","since":"2018-02-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 141b","id":"NOR40227884","since":"2021-03-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **6a. Abschnitt**
 **Zukünftige kapazitätsorientierte, studierendenbezogene Universitätsfinanzierung**
 **Leistungsvereinbarungen für den Zeitraum 2019 bis 2021**
-§ 141b. Der Gesamtbetrag zur Finanzierung der Universitäten (§ 12 Abs. 2) beträgt für die Leistungsvereinbarungsperiode 2019 bis 2021 10,992 Milliarden €.
+§ 141b. Der Gesamtbetrag zur Finanzierung der Universitäten (§ 12 Abs. 2) beträgt für die Leistungsvereinbarungsperiode 2019 bis 2021 11 004 600 000 €.
 
 ## § 141c
 <!-- {"label":"§ 141c","id":"NOR40200484","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
