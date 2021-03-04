@@ -31,14 +31,14 @@ language_status: "official"
 - 3. den Inhalt von Verträgen im Sektor Milch.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211291","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40231611","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Zuständigkeit**
 § 2. (1) Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist, soweit nicht in Abs. 3 andere Zuständigkeiten festgelegt sind, die „Agrarmarkt Austria“ (AMA) zuständig.
 (2) Die AMA ist weiters zuständig
 - 1. als Zertifizierungsbehörde für Hopfen gemäß Art. 77 der Verordnung (EU) Nr. 1308/2013 und
 - 2. für die Kontrolle des aus Drittländern eingeführten Hopfens gemäß Art. 190 der Verordnung (EU) Nr. 1308/2013.
-(3) Der Bundesminister bzw. die Bundesministerin für Nachhaltigkeit und Tourismus ist zuständig für die Festlegung
+(3) Der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus ist zuständig für die Festlegung
 - 1. der nationalen Strategie und des nationalen Rahmens gemäß Art. 36 der Verordnung (EU) Nr. 1308/2013 sowie
 - 2. verbindlicher Bestimmungen für die Steuerung des Angebots bei Käse mit geschützter Ursprungsbezeichnung oder geschützter geografischer Angabe gemäß Art. 150 der Verordnung (EU) Nr. 1308/2013.
 
@@ -87,10 +87,10 @@ Die AMA ist berechtigt weitere Informationen im Sektor Obst und Gemüse, insbeso
 (7) Die in den Abs. 1 bis 6 genannten Melde-, Berichts- und Mitteilungspflichten gelten für anerkannte Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und Branchenverbände, deren Mitglieder bzw. Erzeuger sowie sinngemäß für diejenigen Dritten und Tochtergesellschaften, welche die ausgelagerten Tätigkeiten gemäß § 8 übernommen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40211293","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40231612","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Duldungs- und Mitwirkungspflichten**
-§ 5. (1) Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und Branchenverbände haben den Organen und Beauftragten des Bundesministers bzw. der Bundesministerin für Nachhaltigkeit und Tourismus, der AMA, des Rechnungshofes und der Europäischen Union (im Folgenden: Prüforgane) das Betreten der Geschäfts-, Betriebs- und Lagerräume während der Geschäfts- oder Betriebszeiten auch ohne Vorankündigung zu gestatten.
+§ 5. (1) Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und Branchenverbände haben den Organen und Beauftragten des Bundesministers bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der AMA, des Rechnungshofes und der Europäischen Union (im Folgenden: Prüforgane) das Betreten der Geschäfts-, Betriebs- und Lagerräume während der Geschäfts- oder Betriebszeiten auch ohne Vorankündigung zu gestatten.
 (2) Die Prüforgane sind ermächtigt, in die Buchhaltung und in alle Unterlagen, die die Prüforgane für ihre Prüfung für erforderlich erachten, Einsicht zu nehmen. Die Prüforgane haben die Störung des Geschäftsbetriebes und jedes Aufsehen tunlichst zu vermeiden.
 (3) Bei der Prüfung hat eine geeignete und informierte Auskunftsperson anwesend zu sein, Auskünfte zu erteilen und die erforderliche Unterstützung zu leisten.
 (4) Die Prüforgane können die zeitweilige Überlassung von Aufzeichnungen und Unterlagen verlangen und haben in diesem Fall deren Aushändigung zu bestätigen.
@@ -106,7 +106,7 @@ Die AMA ist berechtigt weitere Informationen im Sektor Obst und Gemüse, insbeso
 (2) Abs. 1 gilt auch für Unterlagen und Belege von Dritten über gemäß Art. 155 der Verordnung (EU) Nr. 1308/2013 ausgelagerte Tätigkeiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40211294","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40231613","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **2. Abschnitt**
 **Erzeugerorganisationen, deren Vereinigungen und Branchenverbände**
@@ -132,18 +132,19 @@ aufweist, wobei bei Neugründungen von Erzeugerorganisationen, die nicht als Zus
 (5) Die Abs. 1 bis 4 sind auch auf Erzeugerorganisationen anzuwenden, denen Mitglieder aus anderen Mitgliedstaaten angehören, sofern die Erzeugerorganisation ihren Sitz sowie die Finanzbuchhaltung in Österreich hat.
 (6) Für Erzeugerorganisationen im Sektor Obst und Gemüse in den Bundesländern Burgenland, Niederösterreich, Oberösterreich, Steiermark und Wien gelten abweichend von Abs. 2 Z 2 und Z 3 lit. b folgende sektorbezogene Anerkennungsvoraussetzungen:
 - 1. Der Erzeugerorganisation gehören mindestens 20 Erzeuger, die im Sektor Obst und Gemüse jährlich mindestens 500 kg für Zwecke der Vermarktung produzieren, an.
-- 2. Die Erzeugerorganisation weist eine jährliche Mindestmenge, ausgedrückt durch den Wert der vermarkteten Erzeugung, in Höhe von 4 Millionen Euro auf.
-- 3. Bei einer Erzeugerorganisation, bei der sich der Wert der Erzeugung überwiegend aus der Vermarktung von Äpfeln ergibt, liegt eine jährliche Mindestmenge, ausgedrückt durch den Wert der vermarkteten Erzeugung, in Höhe von 15 Millionen Euro und ab dem Kalenderjahr 2027 in Höhe von 23 Millionen Euro vor.
+- 2. Die Erzeugerorganisation weist eine jährliche Mindestmenge, ausgedrückt durch den Wert der vermarkteten Erzeugung, in Höhe von 3 Millionen Euro auf.
+- 3. Bei einer Erzeugerorganisation, bei der sich der Wert der Erzeugung überwiegend aus der Vermarktung von Äpfeln ergibt, liegt eine jährliche Mindestmenge, ausgedrückt durch den Wert der vermarkteten Erzeugung, in Höhe von 7 Millionen Euro vor.
 Zur Bestimmung dieser Schwellenwerte ist eine Erzeugerorganisation jenem Bundesland zuzurechnen, in dem die Mehrheit der Erzeugung stattfindet. Im Zweifelsfall sind die höchsten Schwellenwerte heranzuziehen.
+(7) In begründeten Ausnahmefällen kann eine Erzeugerorganisation im Sektor Obst und Gemüse abweichend von Abs. 6 auch dann anerkannt werden, wenn es sich für dieses Erzeugnis um die einzige Erzeugerorganisation in einem Umkreis von 250 km handelt und ihr mindestens zehn Erzeuger angehören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211295","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40231614","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Auslagerung von Aufgaben**
 § 8. (1) Die Auslagerung von Geschäftsfeldern ist im Rahmen des Anerkennungsverfahrens bzw. des Verfahrens zur Änderung der Anerkennung zu prüfen und zu entscheiden. Zeitlich befristete Auslagerungen im Sektor Obst und Gemüse sind im Rahmen der operationellen Programme zu beantragen.
-(2) Erzeugerorganisationen können die Steuerung der Erzeugung, die Anlieferung, die Lagerung, die Sortierung, die Aufbereitung und die Vermarktung der Erzeugnisse auslagern, wobei die Erzeugerorganisationen oder ihre angeschlossenen Erzeuger zumindest drei dieser Tätigkeiten selbst ausüben müssen.
-(3) Die Auslagerung der Vermarktung ist überdies nur zulässig, wenn die Vermarktung durch eine andere Erzeugerorganisation, eine Vereinigung von Erzeugerorganisationen oder eine Tochtergesellschaft, die der 90 %-Regel gemäß Art. 22 Abs. 8 der Verordnung (EU) 2017/891 genügt, erfolgt.
-(4) In anderen als in Abs. 3 genannten Fällen ist die Auslagerung der Vermarktung nur zulässig, wenn – unbeschadet der wettbewerbsrechtlichen Beurteilung – die Erzeugerorganisation mit mindestens 25% Geschäftsanteilen an dem oder jeweils an den Vermarktungsunternehmen beteiligt ist. Weiters hat die Erzeugerorganisation zum Zweck der Auslagerung der Vermarktung eine schriftliche Geschäftsvereinbarung mit jedem Vermarkter abzuschließen, wobei die Erzeugerorganisation sicherzustellen hat, dass sie weiterhin für die Durchführung der ausgelagerten Tätigkeit, die allgemeine Verwaltungskontrolle und die Überwachung der Geschäftsvereinbarung verantwortlich bleibt. Zusätzlich zu den gemäß Art. 13 Abs. 3 der Verordnung (EU) 2017/891 geforderten Vertragsinhalten ist jedenfalls festzulegen, dass
+(2) Erzeugerorganisationen können die Steuerung der Erzeugung, die Anlieferung, die Lagerung, die Sortierung, die Aufbereitung und die Vermarktung der Erzeugnisse auslagern.
+(3) Die Auslagerung der Vermarktung ist überdies nur zulässig, wenn die Vermarktung durch eine Vereinigung von Erzeugerorganisationen oder durch eine Gesellschaft, an der die Erzeugerorganisation zumindest mit 50 % Geschäftsanteilen beteiligt ist, erfolgt.
+(4) Im Fall der Auslagerung der Vermarktung ist in der von der Erzeugerorganisation abzuschließenden schriftlichen Geschäftsvereinbarung – zusätzlich zu den gemäß Art. 13 Abs. 3 der Verordnung (EU) 2017/891 geforderten Vertragsinhalten – jedenfalls festzulegen, dass
 - 1. der Erzeugerorganisation die Preisgestaltung, die Wahl der Absatzmärkte und der Käufer obliegt,
 - 2. der Vermarkter gegenüber der Erzeugerorganisation die umfassende Berichtspflicht zu sämtlichen Angeboten des Vermarkters, zu den erzielten Verkaufsmengen, untergliedert nach Sorten, Qualitäten und Größen, sowie zu den erzielten Nettoverkaufspreisen samt Verpackung, untergliedert nach Sorten, Qualitäten und Größen, zu den Verkaufsunterlagen, zu allfälligen Kundenreklamationen und zu sonstigen Daten, die zur Kontrolle der Überwachung der Vermarktungstätigkeit erforderlich sind, hat,
 - 3. die Erzeugerorganisation berechtigt ist, beim Vermarkter alle zur Kontrolle erforderlichen Unterlagen einzusehen und
@@ -158,11 +159,11 @@ Zur Bestimmung dieser Schwellenwerte ist eine Erzeugerorganisation jenem Bundesl
 (3) Wenn ein Nichterzeuger Mitglied einer Erzeugerorganisation ist, darf dieses Mitglied außerhalb der Erzeugerorganisation keiner Tätigkeit nachgehen, die im Widerspruch zu den von der Erzeugerorganisation zu erfüllenden gesetzlichen Aufgaben steht oder die geeignet sein kann, die Erzeuger im Abstimmungsverhalten zu beeinflussen. Ebenso darf das Mitglied nicht gleichzeitig maßgeblich an der Entscheidungsfindung eines Handelsunternehmens, welches den Handel mit den sektorspezifischen Produkten der Erzeugerorganisation zum Gegenstand hat, beteiligt sein.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40211297","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40231615","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Stimmrechtsanteil der Mitglieder**
 § 10. (1) Der Erzeugerorganisation ist die Anerkennung zu versagen, wenn einzelne Mitglieder einen derartig großen Einfluss auf die Erzeugerorganisation ausüben können, dass eine demokratische Willensbildung in der Erzeugerorganisation nicht gewährleistet ist.
-(2) Besitzt ein Mitglied der Erzeugerorganisation mehr als 20% der Stimmrechte, so ist die Anerkennung jedenfalls zu versagen. Ebenso ist die Anerkennung zu versagen, wenn das kleinste Stimmrecht nicht mindestens 1/20 des größten Stimmrechts entspricht. Bestimmt sich das Stimmrecht nach der Anbaufläche, ist der Mindestanteil des kleinsten Stimmrechts entsprechend zu ermitteln
+(2) Besitzt ein Mitglied der Erzeugerorganisation mehr als 20% der Stimmrechte, so ist die Anerkennung zu versagen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40211298","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
@@ -177,19 +178,18 @@ Zur Bestimmung dieser Schwellenwerte ist eine Erzeugerorganisation jenem Bundesl
 § 12. Die Frist für die schriftlich der Erzeugerorganisation mitzuteilende Kündigung der Mitgliedschaft beträgt sechs Monate vor Ende des Wirtschaftsjahres. Die Kündigung wird mit Ende des Wirtschaftsjahres wirksam.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40211300","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40231616","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Übergangsregelungen für bestehende Erzeugerorganisationen**
 § 13. (1) Erzeugerorganisationen, die gemäß der Verordnung über Erzeugerorganisationen für Obst und Gemüse und Vereinigungen von Erzeugerorganisationen für Obst und Gemüse (Obst- und Gemüse EO-VO), BGBl. II Nr. 444/2008, oder gemäß der Milchzusammenschlüsse-Verordnung (MZV), BGBl. II Nr. 343/2012 in der Fassung der Verordnung, BGBl. II Nr. 52/2013, vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft anerkannt worden sind, sind innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung von der AMA dahingehend zu überprüfen, ob die Anerkennungsvoraussetzungen noch vorliegen.
 (2) Erzeugerorganisationen, die gemäß der Verordnung über die Anerkennung von Erzeugerorganisationen und deren Vereinigungen, BGBl. Nr. 726/1995 in der Fassung der _Verordnung BGBl. II Nr. 351/1999, anerkannt worden sind, sind innerhalb von vier Jahren nach Inkrafttreten dieser Verordnung von der AMA dahingehend zu überprüfen, ob die Anerkennungsvoraussetzungen gemäß § 7 vorliegen. Die AMA hat darüber bescheidmäßig abzusprechen.
-(3) Erzeugerorganisationen, die gemäß der Erzeuger-Rahmenbedingungen-Verordnung, BGBl. II Nr. 326/2015, vor dem 31. Dezember 2017 anerkannt worden sind, sowie Erzeugerorganisationen, die nach Überprüfung gemäß Abs. 1 und 2 noch anerkannt sind, haben spätestens bis 31. Dezember 2020 die Voraussetzungen gemäß § 8 zu erfüllen.
+(3) Erzeugerorganisationen, die gemäß der Erzeuger-Rahmenbedingungen-Verordnung, BGBl. II Nr. 326/2015, vor dem 31. Dezember 2017 anerkannt worden sind, sowie Erzeugerorganisationen, die nach Überprüfung gemäß Abs. 1 und 2 noch anerkannt sind, haben spätestens 31. Dezember 2022 die Voraussetzungen gemäß § 8 zu erfüllen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40211311","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 13a","id":"NOR40231617","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Überprüfung bestehender Erzeugerorganisationen und Vereinigungen von Erzeugerorganisationen**
-§ 13a. (1) Erzeugerorganisationen oder Vereinigungen von Erzeugerorganisationen, die kein operationelles Programm durchführen, sind alle fünf Jahre von der AMA dahingehend zu überprüfen, ob die Anerkennungsvoraussetzungen noch vorliegen.
-(2) Für Erzeugerorganisationen gemäß § 7 Abs. 6 Z 3 erfolgt im Jahr 2026 eine Evaluierung der von den einzelnen Erzeugerorganisationen erfolgten bzw. angepeilten Einhaltung der ab 2027 maßgeblichen jährlichen Mindestvermarktungsmenge und Beurteilung, wie weit dies zur besseren Erreichung der Ziele gem. Art. 152 der Verordnung (EU) Nr. 1308/2013 beigetragen hat.
+§ 13a. Erzeugerorganisationen oder Vereinigungen von Erzeugerorganisationen, die kein operationelles Programm durchführen, sind alle fünf Jahre von der AMA dahingehend zu überprüfen, ob die Anerkennungsvoraussetzungen noch vorliegen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40175624","since":"2015-10-15"} -->
@@ -240,20 +240,20 @@ anzuschließen.
 (2) Ist der Verstoß gemäß Abs. 1 behebbar, kann anstelle der Entziehung der Anerkennung diese für einen bestimmten Zeitraum ausgesetzt werden, um der Organisation die Wiedererfüllung der Anerkennungsvoraussetzungen zu ermöglichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40211304","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40231618","since":"2021-03-04"} -->
 
 **3. Abschnitt**
 **Aufgaben im Sektor Obst und Gemüse**
 **Betriebsfonds**
 § 18. (1) Im Rahmen des Betriebsfonds gemäß Art. 32 der Verordnung (EU) 1308/2013 sind für jede Aktion des operationellen Programms (einschließlich der Finanzierung von Maßnahmen des Krisenmanagements und der Krisenprävention gemäß § 22) innerhalb der Finanzbuchhaltung Aufzeichnungen zu führen, die es ermöglichen, alle Ausgaben und Einnahmen nachzuvollziehen und einer bestimmten Aktion zuzuordnen.
-(2) Der Referenzzeitraum für die Berechnung der Finanzbeihilfe entspricht dem Bilanzjahr der Erzeugerorganisation. Der Wert der vermarkteten Erzeugung wird aufgrund des Referenzzeitraums ermittelt, der zwei Jahre vor dem Jahr, für das die Finanzbeihilfe beantragt wird, liegt (n-2). Erzeugerorganisationen, die einen von den Bestimmungen der vorstehenden Sätze abweichenden Referenzzeitraum verwenden, haben diesen Referenzzeitraum im Zuge der Beantragung ihres nächsten operationellen Programms (Mehrjahresprogramm) anzupassen.
+(2) Der Referenzzeitraum für die Berechnung der Finanzbeihilfe entspricht dem Bilanzjahr der Erzeugerorganisation. Der Wert der vermarkteten Erzeugung wird aufgrund des Referenzzeitraums ermittelt, der zwei Jahre vor dem Jahr, für das die Finanzbeihilfe beantragt wird, liegt (n-2). Weicht das Bilanzjahr vom Kalenderjahr ab, wird ab der Jahrestranche 2022 auf jenes Bilanzjahr abgestellt, das zwei Jahre vor dem Jahr, für das die Finanzbeihilfe beantragt wird, endet. Liegt eine Rumpfbilanz vor, ist dieser Zeitraum soweit auf den davorliegenden Zeitraum (n-3) auszudehnen, dass der Referenzzeitraum zwölf Monate beträgt.
 (3) Der Wert der vermarkteten Erzeugung ist jährlich auf der Grundlage des tatsächlichen Werts der Erzeugung, die im Referenzzeitraum von der Erzeugerorganisation vermarktet wird, zu berechnen.
 (4) Der Wert der vermarkteten Erzeugung kann vorbehaltlich der Genehmigung durch die AMA auf der Stufe „ab Tochtergesellschaft“ berechnet werden.
 (5) Die Erzeugerorganisation hat der AMA jährlich bis zum 15. September den voraussichtlichen Betrag des Betriebsfonds für das folgende Jahr mitzuteilen. In begründeten Ausnahmefällen kann die AMA einen späteren Zeitpunkt festlegen.
-(6) Der Jahresabschluss einer Erzeugerorganisation hat den erzielten Wert der vermarkteten Erzeugung gesondert auszuweisen. Nebenaufzeichnungen zum Jahresabschluss, welche eindeutig aus der Finanzbucchhaltung nachvollziehbar sind, sind als Anhang dem Jahresabschluss beizufügen und vom Wirtschaftsprüfer zu bestätigen.
+(6) Der Jahresabschluss einer Erzeugerorganisation hat den erzielten Wert der vermarkteten Erzeugung gesondert auszuweisen. Nebenaufzeichnungen zum Jahresabschluss, welche eindeutig aus der Finanzbuchhaltung nachvollziehbar sind, sind als Anhang dem Jahresabschluss beizufügen und vom Wirtschaftsprüfer zu bestätigen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40211305","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40231619","since":"2021-03-04"} -->
 
 **Operationelle Programme**
 § 19. (1) Die Erzeugerorganisation hat der AMA jährlich bis zum 15. September, für das Jahr 2016 jedoch bis zum 15. Oktober 2015, das operationelle Programm für das folgende Jahr mitzuteilen.
@@ -263,17 +263,24 @@ anzuschließen.
 festgesetzt. Vorschusszahlungen oder Teilzahlungen, die weniger als 1 000 Euro betragen, können nicht beantragt werden. Überschreitet die Höhe der Beihilfe 100 000 Euro, sind jedenfalls Teilzahlungen gemäß Z 2 zu beantragen.
 (3) Für beihilfefähige Ausgaben im Rahmen der operationellen Programme können Standardpauschalsätze festgelegt werden, sofern dies nach den in § 1 genannten Rechtsakten zulässig ist.
 (3a) Beihilfen für Rechnungen, deren förderwürdiger Betrag weniger als 1 000 Euro beträgt, sind ausgeschlossen.
-(3b) Der Marktwert einer zur Förderung eingereichten Aktion ist durch zumindest ein Vergleichsangebot zu belegen, wenn der eingereichte Rechnungsbetrag für diese Aktion 5 000 Euro übersteigt. Überschreitet der eingereichte Rechnungsbetrag die Grenze von 50 000 Euro, so sind zumindest zwei Vergleichsangebote vorzulegen.
-(4) Für das abgeschlossene Investitionsvorhaben gilt eine Behaltefrist von fünf Jahren ab Zahlung der letzten Förderrate, die für dieses Investitionsvorhaben bewilligt wurde. Dies bedeutet, dass innerhalb des Zeitraumes von fünf Jahren entweder keine erheblichen Veränderungen an der Investition erfolgt sind oder sich die Besitzverhältnisse nicht verändert haben oder die Betriebstätigkeit nicht aufgegeben wurde.
+(3b) Im Rahmen der Genehmigungsanträge betreffend die operationellen Programme und ihre Änderungen ist
+- 1. zum Beleg der Kohärenz bei allen Aktionen die Notwendigkeit und bei materiellen Investitionen einschließlich Software mit einem voraussichtlichen Investitionsvolumen von mehr als 20 000 Euro auch die Wirtschaftlichkeit nachzuweisen,
+- 2. der Marktwert einer zur Förderung eingereichten Aktion mit einem Volumen
+  - a) bis zu 5 000 Euro mit einer Plausibilisierungsunterlage,
+  - b) mit einem Volumen zwischen 5 000 Euro und 50 000 Euro mit zwei Plausibilisierungsunterlagen und
+  - c) mit einem Volumen von mehr als 50 000 Euro mit drei Plausibilisierungsunterlagen
+zu belegen. Kann die erforderliche Anzahl an Plausibilisierungsunterlagen mangels in Frage kommender Marktteilnehmer nicht vorgelegt werden, ist diese Tatsache gegenüber der AMA mit entsprechenden Anfragen glaubhaft zu machen. Darüber hinaus hat je Aktion ein Zuschlag zu erfolgen und ist für materielle Investitionen einschließlich Software ab einem Volumen über 5 000 Euro ein Lastenheft zu erstellen und
+- 3. der Zeitraum – nach Quartalen, in denen die Aktion jeweils umgesetzt werden soll, bestimmt – anzugeben. Kann eine Aktion nicht wie vorgesehen im angegebenen Zeitraum umgesetzt werden, ist dies umgehend nach Bekanntwerden der AMA zu melden.
+(4) Für abgeschlossene Investitionsvorhaben gilt eine Behaltefrist von fünf Jahren ab Zahlung der letzten Förderrate, die für dieses Investitionsvorhaben bewilligt wurde, jedoch höchstens zehn Jahre ab Inbetriebnahme. Dies bedeutet, dass innerhalb des Zeitraumes von fünf Jahren entweder keine erheblichen Veränderungen an der Investition erfolgt sind oder sich die Besitzverhältnisse nicht verändert haben oder die Betriebstätigkeit nicht aufgegeben wurde. Wechselt ein angeschlossener Erzeuger innerhalb der Behaltefrist einer oder mehrerer von ihm genutzten Investitionen die Erzeugerorganisation und nutzt sie für Erzeugnisse, für welche die zweite Erzeugerorganisation anerkannt ist, weiter, muss die Investition oder ihr Restwert nicht wieder eingezogen werden. Je austretendem Erzeuger ist der AMA eine Übersicht über die sich weiterhin in der Behaltefrist befindlichen Investitionen zu übermitteln.
 (5) Maßnahmen, die sowohl im Zuge der operationellen Programme als auch als Vorhaben im Programm zur Entwicklung des Ländlichen Raums gemäß der Verordnung (EU) Nr. 1305/2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005, ABl. Nr. L 347 vom 20.12.2013 S. 487, förderbar sind, sind grundsätzlich im Rahmen der operationellen Programme zu beantragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40211306","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40231620","since":"2021-03-04"} -->
 
 **Änderung der operationellen Programme**
-§ 20. (1) Änderungen der operationellen Programme innerhalb des Abwicklungsjahres sind genehmigungspflichtig. Eine derartige Änderung ist bis zu zweimal innerhalb des Abwicklungsjahres bis 15. Oktober zu beantragen. Die Änderung ist nur zulässig, wenn Ereignisse eintreten, die zum Zeitpunkt der Programmvorlage nicht vorhersehbar waren. Die allgemeinen Ziele der operationellen Programme müssen erhalten bleiben und der Betrag des Betriebsfonds darf nicht überschritten werden.
-(2) Innerhalb des operationellen Programms können ohne vorherige Genehmigung der AMA die bewilligten Mittel einer Maßnahme um bis zu 20% überschritten werden, sofern der Gesamtbetrag, der für das operationelle Programm genehmigt wurde, nicht überschritten wird und der Überschreitungsbetrag nur für bereits bewilligte Aktionen verwendet wird. Betriebsfondsmittel können ohne Genehmigung der AMA von einer Maßnahme zu einer anderen transferiert werden.
-(3) Innerhalb des Abwicklungsjahres ist eine nur teilweise Durchführung des operationellen Programms zulässig, sofern die Höhe des gebilligten Betrages um höchstens 30% unterschritten wird und die AMA unverzüglich, spätestens jedoch bis zum nächstfolgenden 30. September des Jahres, in Kenntnis gesetzt wird. Die allgemeinen Ziele der operationellen Programme müssen erhalten bleiben.
+§ 20. (1) Änderungen der operationellen Programme innerhalb des Abwicklungsjahres sind genehmigungspflichtig. Eine derartige Änderung ist bis zu dreimal innerhalb des Abwicklungsjahres bis 15. Oktober zu beantragen. Die allgemeinen Ziele der operationellen Programme müssen bei Änderungen erhalten bleiben und der ursprünglich gebilligte Betrag des Betriebsfonds darf um höchstens 25% überschritten werden.
+(2) Innerhalb des operationellen Programms können ohne vorherige Genehmigung der AMA die bewilligten Mittel einer Aktion um bis zu 20% überschritten werden, sofern der Gesamtbetrag, der für das operationelle Programm genehmigt wurde, nicht überschritten wird. Betriebsfondsmittel können zu diesem Zweck ohne Genehmigung der AMA von einer Aktion zu einer anderen Aktion innerhalb des gesamten operationellen Programms transferiert werden.
+(3) Innerhalb des Abwicklungsjahres ist eine nur teilweise Durchführung des operationellen Programms zulässig, sofern die Höhe des gebilligten Betrages um höchstens 30% unterschritten wird und die AMA unverzüglich, spätestens jedoch bis zum nächstfolgenden 15. Oktober des Jahres, in Kenntnis gesetzt wird. Die allgemeinen Ziele der operationellen Programme müssen erhalten bleiben.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40211307","since":"2018-12-28"} -->
@@ -315,12 +322,12 @@ festgesetzt. Vorschusszahlungen oder Teilzahlungen, die weniger als 1 000 Euro b
 § 23a. Die Absatzförderungs- und Kommunikationsmaßnahmen müssen geeignet sein, das Erscheinungsbild der betreffenden Produkte in Bezug auf Produktionsstandards, Qualität und Sicherheit sowie Ernährungsgewohnheiten zu fördern.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40211308","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40231621","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **4. Abschnitt**
 **Aufgaben im Sektor Milch**
 **Steuerung des Angebots bei bestimmtem Käse**
-§ 24. Anerkannte Erzeugerorganisationen, Branchenverbände oder eine Vereinigung von Wirtschaftsbeteiligten gemäß Art. 3 Nummer 2 der Verordnung (EU) Nr. 1151/2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 343 vom 14.12.2012 S. 8, können eine Anfrage gemäß Art. 150 der Verordnung (EG) Nr. 1308/2013 auf Festlegung verbindlicher Bestimmungen für die Steuerung des Angebots bei Käse mit geschützter Ursprungsbezeichnung oder geschützter geografischer Angabe beim Bundesminister bzw. bei der Bundesministerin für Nachhaltigkeit und Tourismus einbringen. Gleichzeitig sind die Unterlagen zum Nachweis der Erfüllung der Voraussetzungen vorzulegen.
+§ 24. Anerkannte Erzeugerorganisationen, Branchenverbände oder eine Vereinigung von Wirtschaftsbeteiligten gemäß Art. 3 Nummer 2 der Verordnung (EU) Nr. 1151/2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 343 vom 14.12.2012 S. 8, können eine Anfrage gemäß Art. 150 der Verordnung (EG) Nr. 1308/2013 auf Festlegung verbindlicher Bestimmungen für die Steuerung des Angebots bei Käse mit geschützter Ursprungsbezeichnung oder geschützter geografischer Angabe beim Bundesminister bzw. bei der Bundesministerin für Landwirtschaft, Regionen und Tourismus einbringen. Gleichzeitig sind die Unterlagen zum Nachweis der Erfüllung der Voraussetzungen vorzulegen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40211313","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
@@ -342,10 +349,10 @@ den Abschluss eines schriftlichen Vertrags oder die Vorlage eines schriftlichen 
 (2) Abs. 1 ist auf Erstankäufer, die jährlich höchstens 24 000 kg Rohmilch übernehmen, nicht anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40175636","since":"2015-10-15"} -->
+<!-- {"label":"§ 26","id":"NOR40231622","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **Umrechnungsfaktor**
-§ 26. Erfolgt die Ersterfassung der Milch in Liter, ist mit dem Faktor 1,025 auf Kilogramm umzurechnen. Die auf eine Nachkommastelle in Kilogramm erfassten Milchliefermengen eines Milcherzeugers sind monatlich zusammenzuzählen und auf ganze Kilogramm kaufmännisch zu runden.
+§ 26. Erfolgt die Ersterfassung der Milch in Liter, ist mit dem Faktor 1,025 auf Kilogramm umzurechnen. Bei Ersterfassungen, die ab dem 1. Jänner 2022 erfolgen, ist mit dem Faktor 1,03 auf Kilogramm umzurechnen. Die auf eine Nachkommastelle in Kilogramm erfassten Milchmengen eines Milcherzeugers sind monatlich zusammenzuzählen und auf ganze Kilogramm kaufmännisch zu runden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40211309","since":"2019-01-01","amended_by":"BGBl. II Nr. 373/2018"} -->
@@ -410,7 +417,7 @@ in die Auflistung aufnehmen. Liegen diese Voraussetzungen nicht oder nicht mehr 
 § 30. Zur Überprüfung der Einhaltung der in diesem Abschnitt geregelten Vorgaben gelten die in § 5 genannten Verpflichtungen auch für von Erstankäufern, Labors oder Milcherzeugern eingeschaltete Dritte und im Fall des vollständigen oder teilweisen Übergangs des Betriebs auch für den Rechtsnachfolger.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40211310","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40231623","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -418,6 +425,8 @@ in die Auflistung aufnehmen. Liegen diese Voraussetzungen nicht oder nicht mehr 
 (1a) Die § 1 Abs. 1 Z 4 bis 6, § 2 Abs. 3, § 4 Abs. 2 lit. b, Abs. 5 Z 1 und 4 und Abs. 6a, § 5 Abs. 1, § 7 Abs. 2 Z 2 und 3 und Abs. 6, § 8, § 9 Abs. 2, § 10 Abs. 2, § 11 samt Überschrift, § 12 samt Überschrift, § 13 Abs. 2 und 3, § 13a samt Überschrift, § 15 Abs. 1 Z 4, Abs. 1a und Abs. 2, § 16 Abs. 1, § 17 Abs. 1, § 18 Abs. 3 und 6, § 19 Abs. 3a und 3b, § 20 samt Überschrift, § 21 Abs. 2, § 23a samt Überschrift, § 24 und § 24a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 373/2018 treten mit dem der Verlautbarung dieser Verordnung folgenden Tag in Kraft.
 (1b) § 27 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 373/2018 tritt mit 1. Jänner 2019 in Kraft.
 (1c) § 19 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 373/2018 gilt erstmals für Anträge ab dem operationellen Programm 2019.
+(1d) Die § 2 Abs. 3, § 5 Abs. 1, § 7 Abs. 6 Z 2 und 3 und Abs. 7, § 8 Abs. 2 bis 4, § 10 Abs. 2, § 13 Abs. 3, § 13a, § 18 Abs. 2 und 6, § 19 Abs. 3b und 4, § 20, § 24 und § 26 in der Fassung der Verordnung BGBl. II Nr. 97/2021 treten mit dem der Verlautbarung dieser Verordnung folgenden Tag in Kraft.
+(1e) Die § 7 Abs. 6 Z 2 und 3 und Abs. 7, § 8 Abs. 2 bis 4, § 13 Abs. 3, § 18 Abs. 2 und 6 und § 19 Abs. 3b und 4, § 20 in der Fassung der Verordnung BGBl. II Nr. 97/2021 gelten erstmals für Anträge ab dem operationellen Programm 2021.
 (2) Mit Inkrafttreten dieser Verordnung treten
 - 1. die Verordnung über Erzeugerorganisationen für Obst- und Gemüse und Vereinigungen von Erzeugerorganisationen für Obst- und Gemüse (Obst- und Gemüse EO-VO), BGBl. II Nr. 444/2008,
 - 2. die Milchzusammenschlüsse-Verordnung (MZV), BGBl. II Nr. 343/2012 in der Fassung der Verordnung, BGBl. II Nr. 52/2013, und
