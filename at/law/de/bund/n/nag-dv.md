@@ -320,6 +320,15 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 § 10b. (1) Die nach den §§ 51 bis 55 und 57 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
+## § 10c
+<!-- {"label":"§ 10c","id":"NOR40231302","since":"2021-03-23","amended_by":"BGBl. II Nr. 66/2021"} -->
+
+**4c. Abschnitt**
+**Zu §§ 43b und 62 NAG**
+**Weitere Tätigkeiten im Sinne der §§ 43b Abs. 1 Z 2 und 62 Abs. 1 Z 2**
+§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 263/2019, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
+(2) Als weitere Tätigkeiten im Sinne des § 62 Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 3, 5, 10 oder 15 AuslBVO vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40073050","since":"2006-01-01"} -->
 
