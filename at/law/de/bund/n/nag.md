@@ -127,7 +127,7 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 betrauen und als dezentrale Informationszentren bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40226992","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40227007","since":"2021-03-23","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
@@ -641,13 +641,14 @@ verfügen.
 (2) Eine Haftungserklärung ist zulässig. § 47 Abs. 5 gilt sinngemäß.
 
 ## § 43b
-<!-- {"label":"§ 43b","id":"NOR40198408","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 43b","id":"NOR40226998","since":"2021-03-23","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **„Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“**
-§ 43b. Drittstaatsangehörigen kann eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
+§ 43b. (1) Drittstaatsangehörigen kann eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen,
-- 2. eine Tätigkeit, die gemäß § 1 Abs. 2 lit. b, c, d, f, g oder i AuslBG oder § 1 Z 1, 2, 4, 7, 8, 9 oder 12 AuslBVO vom sachlichen Geltungsbereich des AuslBG ausgenommen ist, ausüben und
+- 2. sie eine Tätigkeit, die gemäß § 1 Abs. 2 lit. b, c, d, f, g oder i AuslBG vom sachlichen Geltungsbereich des AuslBG ausgenommen ist, ausüben und
 - 3. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
+(2) Der Bundesminister für Inneres kann mit Verordnung weitere Tätigkeiten, die gemäß der AuslBVO vom sachlichen Geltungsbereich des AuslBG ausgenommen sind, als Tätigkeiten im Sinne des Abs. 1 Z 2 festlegen.
 
 ## § 43c
 <!-- {"label":"§ 43c","id":"NOR40205361","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
@@ -999,13 +1000,14 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung als mobiler Forscher sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40198420","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 62","id":"NOR40227003","since":"2021-03-23","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Sonderfälle unselbständiger Erwerbstätigkeit**
-§ 62. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
-- 1. sie die Voraussetzungen des 1. Teiles erfüllen und
-- 2. eine Tätigkeit, die gemäß § 1 Abs. 2 lit. e oder j AuslBG oder § 1 Z 3, 5, 10 oder 15 AuslBVO vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist, ausüben und
+§ 62. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
+- 1. sie die Voraussetzungen des 1. Teiles erfüllen,
+- 2. sie eine Tätigkeit, die gemäß § 1 Abs. 2 lit. e oder j AuslBG vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist, ausüben und
 - 3. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
+(2) Der Bundesminister für Inneres kann mit Verordnung weitere Tätigkeiten, die gemäß der AuslBVO vom sachlichen Geltungsbereich des AuslBG ausgenommen sind, als Tätigkeiten im Sinne des Abs. 1 Z 2 festlegen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40198421","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
