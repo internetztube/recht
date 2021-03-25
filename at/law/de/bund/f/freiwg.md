@@ -473,7 +473,7 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40231631","since":"2021-01-01","amended_by":"BGBl. I Nr. 43/2021"} -->
+<!-- {"label":"§ 46","id":"NOR40231632","since":"2021-03-25","amended_by":"BGBl. I Nr. 43/2021"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
@@ -487,6 +487,7 @@ sein.
 (10) § 27 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 27 Z 2 tritt mit Ablauf des 31. August 2021 außer Kraft.
 (11) § 27a Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 27a Abs. 1 letzter Satz tritt mit Ablauf des 31. August 2021 außer Kraft.
 (12) § 36 Abs. 1a sowie § 41 Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 46 Abs. 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
