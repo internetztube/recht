@@ -200,6 +200,19 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerk
 (12) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (Anm.: Abs. 13 aufgehoben durch Art. 26 Z 4, BGBl. I Nr. 37/2018)
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40231549","since":"2021-03-25","amended_by":"BGBl. I Nr. 50/2021"} -->
+
+**EWR-Anerkennung – Partieller Zugang**
+§ 11a. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet des kardiotechnischen Dienstes erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit im kardiotechnischen Dienst zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem kardiotechnischen Dienst nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten kardiotechnischen Dienst in Österreich zu erlangen;
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom kardiotechnischen Dienst erfassten Tätigkeiten trennen;
+- 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2) § 11 Abs. 2 bis 13 ist anzuwenden.
+(3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die Patienten und die Dienstgeber eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40097308","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
