@@ -258,6 +258,19 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerk
 (12) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (13) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40231551","since":"2021-03-25","amended_by":"BGBl. I Nr. 50/2021"} -->
+
+**EWR-Anerkennung – Partieller Zugang**
+§ 18a. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet des Sanitäters erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Tätigkeit als Sanitäter zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem Beruf bzw. den Tätigkeiten des Sanitäters nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten Beruf bzw. den gesamten Tätigkeiten des Sanitäters in Österreich zu erlangen;
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom Berufsbild bzw. Tätigkeitsbereich des Sanitäters erfassten Tätigkeiten trennen;
+- 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2) § 18 Abs. 2 bis 13 ist anzuwenden.
+(3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf bzw. ihre Tätigkeit unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die Patienten und die Einrichtungen gemäß § 23 eindeutig über den Umfang ihrer Tätigkeitsberechtigung zu informieren.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40097369","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
 
