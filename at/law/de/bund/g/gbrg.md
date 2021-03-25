@@ -43,16 +43,16 @@ eingerichtet.
 umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203399","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40231525","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
 
 **2. Abschnitt**
 **Gesundheitsberuferegister**
 **Registrierungsbehörden**
 § 4. (1) Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die auf Grund der Ausübung ihres Berufs Mitglieder der Arbeiterkammer gemäß § 10 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991, sind, sind durch die Bundesarbeitskammer im übertragenen Wirkungsbereich zu registrieren. Die Bundesarbeitskammer hat die übertragenen Aufgaben unabhängig von ihren im eigenen Wirkungsbereich wahrzunehmenden Aufgaben gemäß Arbeiterkammergesetz 1992 ohne Unterschied der zu registrierenden Personen durchzuführen.
 (2) Die Bundesarbeitskammer kann die Arbeiterkammern mit der Durchführung der Verwaltungsverfahren gemäß Abs. 1 betrauen, die im Namen der Bundesarbeitskammer durchzuführen sind.
-(3) Die Bundesarbeitskammer und die Arbeiterkammern sind bei der Wahrnehmung der Aufgaben gemäß Abs. 1 und 2 Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO).
-(4) Der Gesundheit Österreich GmbH obliegt die Durchführung des Registrierungsverfahrens für jene Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die nicht von Abs. 1 erfasst sind.
-(5) Für Angehörige der Gesundheitsberufe gemäß § 1 Abs. 2, die sowohl unter Abs. 1 fallen als auch freiberuflich ihren Beruf ausüben, richtet sich die Zuständigkeit der Registrierungsbehörde gemäß Abs. 1 oder 4 nach der überwiegenden Art der Berufsausübung (freiberuflich, im Dienstverhältnis).
+(3) Der Gesundheit Österreich GmbH obliegt die Durchführung des Registrierungsverfahrens für jene Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die nicht von Abs. 1 erfasst sind.
+(4) Für Angehörige der Gesundheitsberufe gemäß § 1 Abs. 2, die sowohl unter Abs. 1 fallen als auch freiberuflich ihren Beruf ausüben, richtet sich die Zuständigkeit der Registrierungsbehörde gemäß Abs. 1 oder 3 nach der überwiegenden Art der Berufsausübung (freiberuflich, im Dienstverhältnis).
+(5) Die Bundesarbeitskammer und die Arbeiterkammern sowie die Gesundheit Österreich GmbH sind bei der Wahrnehmung der Aufgaben gemäß Abs. 1 bis 3 Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO).
 (6) Zugriffsberechtigt auf das Register sind ausschließlich autorisierte Mitarbeiter/innen der Bundesarbeitskammer, der Arbeiterkammern und der Gesundheit Österreich GmbH. Die Erteilung der Zugriffsberechtigungen ist durch die Registrierungsbehörden nachvollziehbar zu dokumentieren. Die Dokumentation ist dem Bundesministerium für Gesundheit und Frauen auf dessen Verlangen zu übermitteln.
 (7) Der/Die Bundesminister/in für Gesundheit und Frauen hat zur Gewährleistung einer qualitativ hochwertigen und einheitlichen Registrierung dafür Sorge zu tragen, dass die Vernetzung und der Austausch der Registrierungsbehörden erfolgen.
 
@@ -66,7 +66,7 @@ umgesetzt.
 (4) Die Gesundheit Österreich GmbH kann für die Führung des Gesundheitsberuferegisters und den damit verbundenen Aufwendungen von den Registrierungsbehörden einen Ersatz der Kosten verlangen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203401","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40231526","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
 
 **Inhalt des Gesundheitsberuferegisters**
 § 6. (1) Das Gesundheitsberuferegister ist nach den erfassten Gesundheitsberufen zu gliedern.
@@ -101,7 +101,7 @@ umgesetzt.
 - 3. Absolvierte Aus-, Fort-, Weiter- und Sonderausbildungen bzw. Spezialisierungen,
 - 4. berufsbezogene Telefonnummer, E-Mailadresse und Webadresse
 in das Gesundheitsberuferegister eintragen lassen.
-(4) Die unter Abs. 2 Z 1 bis 4, 11, 12, 14, 15, 18 bis 20 sowie Abs. 3 angeführten Daten sind von der Gesundheit Österreich GmbH auf www.gesundheit.gv.at öffentlich zugänglich zu machen. Jeder ist berechtigt, in den öffentlichen Teil des Gesundheitsberuferegisters Einsicht zu nehmen.
+(4) Die unter Abs. 2 Z 1 bis 3, 11, 12, 14, 15, 18 bis 20 sowie Abs. 3 angeführten Daten sind von der Gesundheit Österreich GmbH auf www.gesundheit.gv.at öffentlich zugänglich zu machen. Jeder ist berechtigt, in den öffentlichen Teil des Gesundheitsberuferegisters Einsicht zu nehmen.
 (5) Die Daten gemäß Abs. 2 sind bis zum Ablauf von zehn Jahren nach der Streichung aus dem Gesundheitsberuferegister aufzubewahren.
 (6) Jede in das Gesundheitsberuferegister eingetragene Person ist berechtigt, in ihre Daten kostenfrei einzusehen und Eintragungen gemäß Abs. 3 sowie Änderungsmeldungen gemäß § 17 vorzunehmen. Jede Änderung durch eine eingetragene Person ist von der Registrierungsbehörde zu dokumentieren.
 
@@ -216,7 +216,7 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40203404","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40231527","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
 
 **4. Abschnitt**
 **Eintragung in das Gesundheitsberuferegister**
@@ -232,20 +232,21 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 7. erforderlichenfalls Nachweis über die Kenntnisse der deutschen Sprache (Abs. 5).
 Sofern die Nachweise nicht in deutscher Sprache ausgestellt sind, sind diese auch in Übersetzung durch eine/n gerichtlich beeidete/n Übersetzer/in vorzulegen. Die Registrierungsbehörden haben die vorgelegten Nachweise zu dokumentieren.
 (2) Der Antrag gemäß Abs. 1 kann eigenhändig unterschrieben persönlich oder im Rahmen eines Onlineverfahrens mittels elektronischer Signatur eingebracht werden.
-(3) Zum Nachweis der Vertrauenswürdigkeit sind
-- 1. eine Strafregisterbescheinigung oder ein vergleichbarer Nachweis und
-- 2. eine Disziplinarstrafregisterbescheinigung oder ein vergleichbarer Nachweis, sofern dies die Rechts- und Verwaltungsvorschriften des Heimat- oder Herkunftsstaats vorsehen,
-jenes oder jener Staaten, in dem bzw. in denen sich der Berufsangehörige in den letzten fünf Jahren jeweils mehr als sechs Monate aufgehalten hat, vorzulegen. Die Nachweise dürfen zum Zeitpunkt des Antrags nicht älter als drei Monate sein.
+(3) Zum Nachweis der Vertrauenswürdigkeit ist eine Strafregisterbescheinigung gemäß § 10 Abs. 1 Strafregistergesetz 1968, BGBl. Nr. 277/1968, oder ein vergleichbarer Nachweis jenes oder jener Staaten, in dem bzw. in denen sich der/die Berufsangehörige in den letzten fünf Jahren jeweils mehr als sechs Monate aufgehalten hat, vorzulegen. Die Nachweise dürfen zum Zeitpunkt des Antrags nicht älter als drei Monate sein.
 (4) Zum Nachweis der gesundheitlichen Eignung ist ein ärztliches Zeugnis vorzulegen, das zum Zeitpunkt des Antrags nicht älter als drei Monate sein darf.
 (5) Sofern sich die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache nicht aus den vorgelegten Personal- und Ausbildungsnachweisen oder dem Lebens- und Berufsweg ergeben, sind die Sprachkenntnisse, insbesondere durch Bestätigungen bzw. Zeugnisse über die Absolvierung von Sprachkursen, nachzuweisen.
 (6) Die Nachweise gemäß Abs. 1a Z 4 bis 7 sind bei persönlicher Einbringung des Antrages im Original oder in beglaubigter Abschrift vorzulegen. Im Rahmen des Onlineverfahrens sind diese Nachweise nur dann im Original oder in beglaubigter Kopie nach Aufforderung der Registrierungsbehörde vorzulegen, wenn Zweifel an der Echtheit der Urkunden bestehen. Darüber hinaus ist die Vorlage des Qualifikationsnachweises im Original oder in beglaubigter Kopie nicht erforderlich, sofern
-- 1. der Qualifikationsnachweis gemäß § 15 Abs. 8 zweiter Satz der Gesundheit Österreich GmbH übermittelt wurde, oder
+- 1. der Qualifikationsnachweis gemäß Abs. 8a übermittelt wurde oder
 - 2. der Qualifikationsnachweis im Rahmen eines EWR-Anerkennungsverfahrens oder Berufszulassungsverfahrens durch den/die Bundesminister/in für Gesundheit und Frauen geprüft worden ist, oder
 - 3. es sich um einen Qualifikationsnachweis handelt, der im Bildungsstandregister gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, enthalten ist und der über die technische Infrastruktur des/der Bundesminister/in für Gesundheit und Frauen im Wege der elektronischen Einsicht überprüft werden kann. Entsprechende Auskünfte sind bei mit Zustimmung des/der Antragstellers/-in durch die Bundesanstalt „Statistik Österreich“ mittels Webservice zu erteilen.
 (7) Die Vorlage des Nachweises des Hauptwohnsitzes bzw. gewöhnlichen Aufenthalts kann durch eine Abfrage des Zentralen Melderegisters durch die Registrierungsbehörde ersetzt werden. Der/Die Bundesminister/in für Inneres ist ermächtigt, den Registrierungsbehörden, ausschließlich zum Zweck der Registrierung über die technische Infrastruktur des/der Bundesminister/in für Gesundheit und Frauen auf deren Verlangen eine Abfrage gemäß § 16a Abs. 4 Meldegesetz, BGBl. Nr. 9/1992, auf das Zentrale Melderegister zu eröffnen.
-(8) Die Vorlage der Nachweise gemäß Abs. 1a Z 2 und 5 kann entfallen, sofern dies durch eine Abfrage auf innerstaatliche Register möglich ist. Weiters können Träger von Ausbildungseinrichtungen für Gesundheitsberufe gemäß § 1 Abs. 2 mit Einwilligung der Absolventen/-innen Nachweise über abgeschlossene Ausbildungen, die Voraussetzung zur Erlangung der jeweiligen Berufsberechtigung sind, auf elektronischem Weg der Gesundheit Österreich GmbH übermitteln. Der/Die Bundesminister/in für Gesundheit und Frauen kann nähere Vorschriften über die technischen Anforderungen an die Übermittlung festlegen. Die Vorlage des Nachweises gemäß Abs. 1a Z 4 entfällt in diesem Fall.
+(8) Die Vorlage der Nachweise gemäß Abs. 1a Z 2 und 5 kann entfallen, sofern dies durch eine Abfrage auf innerstaatliche Register möglich ist.
+(8a) Mit Einwilligung der Absolventen/-innen können
+- 1. Träger von Fachhochschulstudiengängen für Gesundheitsberufe gemäß § 1 Abs. 2 an die Gesundheit Österreich GmbH sowie
+- 2. Gesundheits- und Krankenpflegeschulen und Lehrgänge für Pflegeassistenz an die Bundesarbeitskammer bzw. die zuständige Arbeiterkammer
+von ihnen ausgestellte Qualifikationsnachweise auf elektronischem Weg übermitteln. In diesem Fall kann die Vorlage der Nachweise gemäß Abs. 1a Z 4 entfallen.
 (9) Die Registrierungsbehörde hat unverzüglich den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen, und den Antrag ohne unnötigen Aufschub, spätestens innerhalb von drei Monaten nach vollständiger Vorlage der Unterlagen, zu erledigen.
-(10) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 bis 2, ist sie von der Registrierungsbehörde in das Gesundheitsberuferegister einzutragen. Die berufliche Tätigkeit darf bereits mit Antragstellung und Vorlage der vollständigen Unterlagen gemäß Abs. 1a aufgenommen werden. Personen, die ihre Berufstätigkeit unmittelbar nach dem erfolgreichen Abschluss ihrer Ausbildung aufnehmen wollen, können ihren Qualifikationsnachweis binnen einer Woche nachreichen.
+(10) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 bis 2, ist sie von der Registrierungsbehörde in das Gesundheitsberuferegister einzutragen. Die berufliche Tätigkeit darf bereits mit Antragstellung und Vorlage der vollständigen Unterlagen gemäß Abs. 1a aufgenommen werden. Personen, die ihre Berufstätigkeit unmittelbar nach dem erfolgreichen Abschluss ihrer österreichischen Ausbildung aufnehmen wollen, können ihren Qualifikationsnachweis längstens binnen eines Monats nachreichen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40192685","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -329,6 +330,16 @@ zu enthalten.
 In diesem Fall hat die Registrierungsbehörde die Berufseinstellung mit Bescheid festzustellen.
 (2) Bei einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Registrierungsbehörde die Eintragung aus dem Gesundheitsberuferegister zu streichen und den Berufsausweis einzuziehen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR40231530","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
+
+**Höherqualifizierung**
+§ 23. (1) Berufsangehörige, die
+- 1. als Pflegeassistenten/-innen oder Pflegefachassistenten/-innen in das Gesundheitsberuferegister eingetragen sind und
+- 2. in der Folge einen Qualifikationsnachweis in der Pflegefachassistenz bzw. im gehobenen Dienst für Gesundheits- und Krankenpflege erwerben,
+sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krankenpflegeberufs hinsichtlich des in Z 1 genannten Gesundheits- und Krankenpflegeberufs von der Registrierungsbehörde aus dem Gesundheitsberuferegister zu streichen.
+(2) Anlässlich der Streichung gemäß Abs. 1 ist der bisherige Berufsausweis durch die Registrierungsbehörde einzuziehen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40186866","since":"2018-07-01"} -->
 
@@ -383,16 +394,18 @@ In diesem Fall hat die Registrierungsbehörde die Berufseinstellung mit Bescheid
 § 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40203407","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40231529","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
 
 **Inkrafttreten**
 § 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
-(2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
+(2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
 (3) § 10 sowie der 4. und 5. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017, treten mit 1. Juli 2018 in Kraft.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit 1. Juli 2018 in Kraft.
 (5) § 15 Abs. 1 2. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018, tritt mit 1. Juli 2018 in Kraft.
-(5) Das Inhaltsverzeichnis, § 4 Abs. 3, § 5 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1, 1a, 4 und 5 sowie § 26 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
-(6) § 10 Abs. 6, § 15 Abs. 8 und § 25 Abs. 1 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
+(6) Das Inhaltsverzeichnis, § 4 Abs. 3, § 5 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1, 1a, 4 und 5 sowie § 26 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 10 Abs. 6, § 15 Abs. 8 und § 25 Abs. 1 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
+(8) Das Inhaltsverzeichnis, § 4 Abs. 3 bis 5, § 6 Abs. 4, § 15 Abs. 3, Abs. 6 Z 1, Abs. 8, 8a und 10, § 23 samt Überschrift und § 29 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Mit 1. Juli 2021 tritt § 19 Abs. 2 Z 4 außer Kraft. Vor dem 1. Juli 2021 gemäß § 19 in der Fassung vor der Novelle BGBl. I Nr. 49/2021 ausgestellte Berufsausweise behalten bis zum Ablauf ihrer Gültigkeitsdauer ihre Gültigkeit.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->
