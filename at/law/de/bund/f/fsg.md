@@ -1261,7 +1261,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40229708","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40231653","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2020"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1296,6 +1296,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (27) § 4 Abs. 6, § 5 Abs. 1, § 11a samt Überschrift, § 14 Abs. 7, § 16b Abs. 6, § 18a Abs. 5, § 33 Abs. 1 und § 34b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am Tag nach der Kundmachung in Kraft. § 7 Abs. 7 und 8, § 11 Abs. 6, § 14 Abs. 1a, § 30 Abs. 2, § 30a Abs. 2 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am 1. September 2019 in Kraft.
 (28) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, tritt rückwirkend am 14. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
 (29) § 14 Abs. 1, § 15a, § 39 Abs. 1a und § 44 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und finden erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises im Führerscheinregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt kundzumachen.
+(30) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und am 1. Oktober 2021 außer Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40229709","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
