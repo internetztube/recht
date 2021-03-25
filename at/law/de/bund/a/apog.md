@@ -159,7 +159,7 @@ sind Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweize
 (2) Jede Bezeichnung oder Titelführung, die geeignet ist, die Berechtigung zur Ausübung des Apothekerberufes, die Zugehörigkeit zu dieser Berufsgruppe oder das Vorliegen einer Apotheke im Sinne dieses Bundesgesetzes vorzutäuschen, ist verboten.
 
 ## § 3g
-<!-- {"label":"§ 3g","id":"NOR40179708","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3g","id":"NOR40231547","since":"2021-03-25","amended_by":"BGBl. I Nr. 50/2021"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 3g. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft dürfen in österreichischen Apotheken ohne vorherige Erteilung der allgemeinen Berufsberechtigung durch die Österreichische Apothekerkammer vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen, wenn sie zur Ausübung des Apothekerberufs rechtmäßig in einem der angeführten Staaten niedergelassen sind.
@@ -170,7 +170,7 @@ sind Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweize
 - 3. Berufsqualifikationsnachweis und
 - 4. Erklärung über das Vorliegen der für die Ausübung des Apothekerberufes notwendigen Kenntnisse der deutschen Sprache.
 (4) Die Meldung ist einmal jährlich, gerechnet ab dem Datum des Eingangs der Meldung bei der Österreichischen Apothekerkammer, zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend oder gelegentlich Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber den in den Urkunden gemäß Abs. 3 Z 1 bis 3 bescheinigten Sachverhalten sind die hiefür erforderlichen Urkunden neuerlich vorzulegen.
-(5) Die Urkunden und Bescheinigungen gemäß Abs. 3 sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Sie dürfen, ausgenommen der Berufsqualifikationsnachweis gemäß Abs. 3 Z 3, bei ihrer Vorlage nicht älter als drei Monate sein. Vom Dienstleistungserbringer im Sinne des Abs. 1 können dabei Informationen über Einzelheiten zu einem Versicherungsschutz verlangt werden.
+(5) Die Urkunden und Bescheinigungen gemäß Abs. 3 Z 2 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Vom Dienstleistungserbringer im Sinne des Abs. 1 können dabei Informationen über Einzelheiten zu einem Versicherungsschutz verlangt werden.
 (6) Die Österreichische Apothekerkammer hat vor Aufnahme der Dienstleistung in Österreich die Berufsqualifikation des Dienstleistungserbringers nachzuprüfen, sofern
 - 1. die Nachprüfung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des Dienstleistungsempfängers auf Grund einer mangelnden Berufsqualifikation des Dienstleistungserbringers erforderlich ist und
 - 2. der Dienstleistungserbringer keine entsprechende Berufsqualifikation gemäß § 3c Abs. 2, 3, 4 oder 7b nachweist.
