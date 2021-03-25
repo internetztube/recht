@@ -68,12 +68,12 @@ language_status: "official"
 (6) Ein Beschluss über die Verlängerung einer Frist ist in der Insolvenzdatei bekanntzumachen; er kann nicht angefochten werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40229280","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40231655","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
 
 **Aussetzung der Insolvenzantragspflicht bei Überschuldung**
-§ 9. (1) Eine Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, besteht nicht bei einer im Zeitraum von 1. März 2020 bis 31. März 2021 eingetretenen Überschuldung.
+§ 9. (1) Eine Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, besteht nicht bei einer im Zeitraum von 1. März 2020 bis 30. Juni 2021 eingetretenen Überschuldung.
 (2) Während des in Abs. 1 genannten Zeitraums ist ein Insolvenzverfahren auf Antrag eines Gläubigers nicht zu eröffnen, wenn der Schuldner überschuldet, aber nicht zahlungsunfähig ist.
-(3) Ist der Schuldner bei Ablauf des 31. März 2021 überschuldet, so hat er die Eröffnung des Insolvenzverfahrens ohne schuldhaftes Zögern, spätestens aber innerhalb von 60 Tagen nach Ablauf des 31. März 2021 oder 120 Tage nach Eintritt der Überschuldung, je nachdem welcher Zeitraum später endet, zu beantragen. Unberührt bleibt die Verpflichtung des Schuldners, bei Eintritt der Zahlungsunfähigkeit die Eröffnung des Insolvenzverfahrens zu beantragen.
+(3) Ist der Schuldner bei Ablauf des 30. Juni 2021 überschuldet, so hat er die Eröffnung des Insolvenzverfahrens ohne schuldhaftes Zögern, spätestens aber innerhalb von 60 Tagen nach Ablauf des 30. Juni 2021 oder 120 Tage nach Eintritt der Überschuldung, je nachdem welcher Zeitraum später endet, zu beantragen. Unberührt bleibt die Verpflichtung des Schuldners, bei Eintritt der Zahlungsunfähigkeit die Eröffnung des Insolvenzverfahrens zu beantragen.
 (4) Während des in Abs. 1 genannten Zeitraums entfällt die an die Überschuldung anknüpfende Haftung gemäß § 84 Abs. 3 Z 6 AktG.
 
 ## § 10
@@ -106,7 +106,7 @@ language_status: "official"
 § 15. Abweichend von § 24 Unterhaltsvorschussgesetz 1985 (UVG), BGBl. Nr. 451/1985, ist für Entscheidungen über die Gewährung von Vorschüssen nach § 7 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, keine Pauschalgebühr zu entrichten. Soweit vor dem Inkrafttreten dieses Bundesgesetzes in einem Beschluss über die Bewilligung solcher Vorschüsse nach § 13 Abs. 1 Z 6 UVG bereits die Zahlungspflicht für eine Pauschalgebühr ausgesprochen wurde, tritt diese von Gesetzes wegen außer Kraft; bereits bezahlte Beträge sind insoweit zurückzuzahlen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40229281","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40231656","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
 
 **VII. Hauptstück**
 **Inkrafttreten und Außerkrafttreten**
@@ -117,4 +117,6 @@ language_status: "official"
 (5) § 2 Abs. 1, § 2 Abs. 6, § 9 Abs. 1, § 9 Abs. 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (6) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 tritt mit Ablauf des 31. Jänner 2021 außer Kraft.
 (7) §§ 1, 9, 11a samt Überschrift und § 17 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-(8) §§ 6, 7, 11 und 15 treten mit 30. Juni 2021 außer Kraft. § 9 tritt mit 31. März 2021 außer Kraft. § 11a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(8) §§ 6, 7, 11 und 15 treten mit 30. Juni 2021 außer Kraft. § 11a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(9) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt am 1. Jänner 2021 in Kraft.
+(10) Für das Außerkrafttreten der §§ 9 und 10 gilt Abs. 1 nicht.
