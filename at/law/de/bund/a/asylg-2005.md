@@ -885,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40229266","since":"2020-12-24","amended_by":"BGBl. I Nr. 146/2020"} -->
+<!-- {"label":"§ 73","id":"NOR40231602","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -911,6 +911,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (21) § 29 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 tritt mit 1. Jänner 2021 in Kraft. Wird der in § 2 Abs. 3 Z 2 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019, festgelegte Zeitpunkt mit einer Verordnung gemäß § 2 Abs. 4 BBU-Errichtungsgesetz verschoben, gilt § 29 Abs. 4 und 5 bis zu dem in dieser Verordnung festgelegten Zeitpunkt in der Fassung vor dem Bundesgesetz BGBl. I Nr. 53/2019 weiter.
 (22) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 (23) § 2 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(24) § 58 Abs. 9 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
