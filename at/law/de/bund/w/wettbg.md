@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Generaldirektor für Wettbewerb und im Verhinderungsfall der Stellvertreter sind bei der Besorgung der in § 2 genannten Aufgaben weisungsfrei und unabhängig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192532","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40228083","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
 
 **Aufgaben der Bundeswettbewerbsbehörde**
 § 2. (1) Zur Erreichung ihrer Ziele gemäß § 1 ist die Bundeswettbewerbsbehörde befugt zur Untersuchung und Bekämpfung vermuteter oder drohender Wettbewerbsverzerrungen oder -beschränkungen (§ 1), insbesondere durch Ausübung der in den folgenden Ziffern genannten Befugnisse:
@@ -34,9 +34,9 @@ language_status: "official"
 - 5. Abgabe von Stellungnahmen zu allgemeinen Fragen der Wirtschaftspolitik,
 - 6. Antragstellung nach § 7 Abs. 2 Bundesgesetz zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen,
 - 7. Geltendmachung von Unterlassungsansprüchen nach § 14 Abs. 1 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, wobei die §§ 11 bis 14 WettbG keine Anwendung finden,
-- 8. Durchführung eines Wettbewerbsmonitorings, insbesondere über die Entwicklung der Wettbewerbsintensität in einzelnen Wirtschaftszweigen oder wettbewerbsrechtlich relevanten Märkten,
-- 9. Wahrnehmung der Aufgaben nach § 6a des Bundesgesetzes über den Österreichischen Rundfunk (ORF-Gesetz), BGBl. Nr. 379/1984 sowie
-- 10. Wahrnehmung der Aufgaben nach § 3 Abs. 1 Z 3 Bundesgesetz über die Zusammenarbeit von Behörden im Verbraucherschutz (Verbraucherbehörden-Kooperationsgesetz – VBKG), BGBl. I Nr. 148/2006.
+- 8. Durchführung eines Wettbewerbsmonitorings, insbesondere über die Entwicklung der Wettbewerbsintensität in einzelnen Wirtschaftszweigen oder wettbewerbsrechtlich relevanten Märkten sowie
+- 9. Wahrnehmung der Aufgaben nach § 6a des Bundesgesetzes über den Österreichischen Rundfunk (ORF-Gesetz), BGBl. Nr. 379/1984.
+(Anm.: Z 10 aufgehoben durch Art 3 Z 3, BGBl. I Nr. 57/2021)
 (2) Der Bundeswettbewerbsbehörde obliegt die Geschäftsführung für die Wettbewerbskommission (§ 16).
 (3) Die Bundeswettbewerbsbehörde nimmt ihre Befugnisse von Amts wegen wahr.
 (4) Die Bundeswettbewerbsbehörde veröffentlicht in regelmäßigen Zeitabständen, zumindest aber jedes Jahr, einen Bericht über ihre Tätigkeit. Dieser Bericht ist nach Anhörung der Wettbewerbskommission vom Bundesminister für Wirtschaft, Familie und Jugend unverzüglich dem Nationalrat vorzulegen. Im Übrigen kann die Bundeswettbewerbsbehörde über von ihr geführte Verfahren von öffentlicher Bedeutung, über Untersuchungen von Wirtschaftszweigen sowie über die Durchführung eines Wettbewerbsmonitorings unter Wahrung von Geschäfts- und Betriebsgeheimnissen informieren. § 35b Staatsanwaltschaftsgesetz über die Information der Medien ist sinngemäß anzuwenden.
@@ -284,7 +284,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, entscheidet die Bundeswettbewerbsbehörde in den Fällen, in denen sie zur Bescheiderlassung zuständig ist, in oberster Instanz und unterliegen ihre Bescheide nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202709","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40228084","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
@@ -295,6 +295,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (6) § 11a Abs. 3 und § 11a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013 treten mit 1. Jänner 2014 in Kraft. § 11a Abs. 7 tritt mit 1.1.2014 außer Kraft.
 (7) Der § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 gilt für alle Verfahren, die nach Inkrafttreten dieses Bundesgesetzes eingeleitet wurden.
 (8) § 10 Abs. 1 und 1a sowie § 11 Abs. 3 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 14 Abs. 3 außer Kraft.
+(9) § 2 Abs. 1 Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2021 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft; zugleich tritt § 2 Abs. 1 Z 10 außer Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40096452","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
