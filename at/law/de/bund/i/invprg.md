@@ -21,10 +21,10 @@ language_status: "official"
 (3) Die liquiden Mittel werden der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auf Anforderung bedarfsgerecht zur Verfügung gestellt. Hiefür werden maximal drei Milliarden Euro zur Verfügung gestellt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225228","since":"2020-07-25"} -->
+<!-- {"label":"§ 2","id":"NOR40231562","since":"2021-03-26","amended_by":"BGBl. I Nr. 52/2021"} -->
 
 **COVID-19 Investitionsprämie**
-§ 2. (1) Gefördert werden materielle und immaterielle aktivierungspflichtige Neuinvestitionen in das abnutzbare Anlagevermögen eines Unternehmens an österreichischen Standorten, für die zwischen dem 1. September 2020 und 28. Februar 2021 diese Förderung beantragt werden kann. Erste Maßnahmen im Zusammenhang mit der Investition müssen zwischen 1. August 2020 und 28. Februar 2021 gesetzt werden.
+§ 2. (1) Gefördert werden materielle und immaterielle aktivierungspflichtige Neuinvestitionen in das abnutzbare Anlagevermögen eines Unternehmens an österreichischen Standorten, für die zwischen dem 1. September 2020 und 28. Februar 2021 diese Förderung beantragt werden kann. Erste Maßnahmen im Zusammenhang mit der Investition müssen zwischen 1. August 2020 und 31. Mai 2021 gesetzt werden.
 (2) Nicht förderungsfähig sind insbesondere klimaschädliche Investitionen, unbebaute Grundstücke, Finanzanlagen, Unternehmensübernahmen und aktivierte Eigenleistungen. Detaillierungen dazu sind in der Förderungsrichtlinie gemäß § 3 Abs. 1 vorzunehmen.
 (3) Als klimaschädliche Investitionen gelten Investitionen in die Errichtung bzw. die Erweiterung von Anlagen, die der Förderung, dem Transport oder der Speicherung fossiler Energieträger dienen, sowie die Errichtung von Anlagen, die fossile Energieträger direkt nutzen. Die Investitionsprämie für Investitionen in bestehende Anlagen, die fossile Energieträger direkt nutzen, kann nur in Anspruch genommen werden, wenn eine substanzielle Treibhausgasreduktion durch die Investition erzielt wird.
 (4) Als Förderungswerber kommen bestehende und neugegründete Unternehmen aller Branchen und aller Größen mit Sitz oder Betriebsstätte in Österreich in Betracht.
@@ -59,11 +59,12 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung – unter Beachtung der datenschutzrechtlichen Regelungen – auf ihre Anfrage unter Verwendung einer elektronischen Schnittstelle soweit verfügbar Daten zu übermitteln, die für die Kontrolle des Zuschusses notwendig sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40229041","since":"2021-01-01","amended_by":"BGBl. I Nr. 167/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40231563","since":"2021-03-26","amended_by":"BGBl. I Nr. 52/2021"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
 (1a) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 110/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
 (1b) § 1 Abs. 3 letzter Satz in der Fassung des BGBl. I Nr. 167/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
+(1c) § 2 Abs. 1 letzter Satz in der Fassung des BGBl. I Nr. 52/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2025 außer Kraft.
 (2) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hinsichtlich des § 3 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, betraut.
