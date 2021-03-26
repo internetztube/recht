@@ -107,7 +107,7 @@ language_status: "official"
 § 12. Die verwendeten personenbezogenen Bezeichnungen gelten für Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40230815","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40231591","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 13. (1) Dieses Bundesgesetz ist auf Vergütungszeiträume ab dem 1. Jänner 2004 anzuwenden.
@@ -115,6 +115,7 @@ language_status: "official"
 (3) § 7 tritt mit 1. Juli 2002 in Kraft. Mit diesem Tag kann auch die Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten zur näheren Regelung der Übermittlung der Daten in Kraft gesetzt werden.
 (4) § 2 Abs. 4, § 3, § 10 Abs. 2 und § 11 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004, sind erstmalig auf Vergütungszeiträume ab dem 1. Jänner 2005 anzuwenden.
 (5) §§ 6, 7, 8, 9, 10, 11 und 14 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
+(6) Die §§ 1 Abs. 1a, 4 Abs. 2, 6 Abs. 2 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40230817","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
