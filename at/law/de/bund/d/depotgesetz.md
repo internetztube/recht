@@ -13,7 +13,7 @@ language_status: "official"
 # Depotgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40171417","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40231513","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Vorschriften**
@@ -21,6 +21,7 @@ language_status: "official"
 (1) Wertpapiere im Sinne dieses Bundesgesetzes sind Aktien, Genußscheine, Wandelschuldverschreibungen, Gewinnschuldverschreibungen, Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, Bankschuldverschreibungen, Kassenobligationen, Kassenscheine, Investmentzertifikate und sonstige Wertpapiere, wenn diese vertretbar sind, sowie Nebenurkunden (Zins-, Gewinnanteil-, Erträgnis- und Erneuerungsscheine), nicht jedoch Papiergeld.
 (2) Verwahrer im Sinne dieses Bundesgesetzes ist, wer auf Grund des Kreditwesengesetzes oder auf Grund besonderer bundesgesetzlicher Regelungen zur Verwahrung von Wertpapieren berechtigt ist.
 (3) Wertpapiersammelbank im Sinne dieses Bundesgesetzes ist, wer als Zentralverwahrer gemäß Art. 16 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zugelassen oder als Drittland-Zentralverwahrer gemäß Art. 25 der Verordnung (EU) Nr. 909/2014 anerkannt ist.
+(4) Eine digitale Sammelurkunde im Sinne dieses Bundesgesetzes kommt für die Vertretung der in § 24 lit. b genannten Wertpapiere in Betracht. Die digitale Sammelurkunde entsteht durch Anlegung eines elektronischen Datensatzes bei einer Wertpapiersammelbank auf Basis der an die Wertpapiersammelbank vom Emittenten, in der von der Wertpapiersammelbank vorgegebenen strukturierten Form, elektronisch mitgeteilten Angaben über die Rechte im Umfang der Gutschriften auf den bei der Wertpapiersammelbank geführten Depots. Voraussetzung dafür ist, dass die Wertpapiersammelbank die in Abschnitt A des Anhangs zur Verordnung (EU) Nr. 909/2014 genannten Kerndienstleistungen im Inland erbringt. Mit Anteilen an einer solcherart ausgestellten und begebenen digitalen Sammelurkunde sind dieselben Rechte und wertpapierrechtlichen Funktionen verbunden wie mit Anteilen an einer Sammelurkunde gemäß § 24 lit a und b.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12028055","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
@@ -57,11 +58,11 @@ language_status: "official"
 (2) Die Bestimmungen des § 6 sind sinngemäß auf Ansprüche der Miteigentümer oder sonstiger dinglich Berechtigter anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40130208","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40231514","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **§ 6. Ausfolgungsansprüche des Hinterlegers und Verfügungsbefugnis des Verwahrers bei der Sammelverwahrung**
 (1) Dem Hinterleger sind auf sein Verlangen die seinem Anteil am Sammelbestand (§ 5 Abs. 1) entsprechenden Wertpapiere auszufolgen; die von ihm hinterlegten Stücke kann er nicht zurückfordern. Der Verwahrer hat die Ausfolgung insoweit zu verweigern, als sich infolge eines Verlustes am Sammelbestand die dem Hinterleger gebührende Menge verringert hat. Er haftet dem Hinterleger für den Ausfall, es sei denn, daß der Verlust am Sammelbestand auf Umständen beruht, die er nicht zu vertreten hat.
-(2) Zählt auch eine Zwischensammelurkunde (§ 24 lit. a) zum Sammelbestand eines Verwahrers, so darf dieser die Ausfolgung der Wertpapiere für jenen Zeitraum verweigern, der zur Herstellung der einzelnen Wertpapiere erforderlich ist. Wird der Sammelbestand durch eine Sammelurkunde gemäß § 24 lit. b oder lit. d vertreten, so entfällt der Ausfolgungsanspruch.
+(2) Zählt auch eine Zwischensammelurkunde (§ 24 lit. a) zum Sammelbestand eines Verwahrers, so darf dieser die Ausfolgung der Wertpapiere für jenen Zeitraum verweigern, der zur Herstellung der einzelnen Wertpapiere erforderlich ist. Wird der Sammelbestand durch eine Sammelurkunde gemäß § 24 lit. b, d oder e vertreten, so entfällt der Ausfolgungsanspruch.
 (3) Der Verwahrer bedarf zur Ausfolgung des Anteiles am Sammelbestand an den Hinterleger gemäß Abs. 1 sowie zur Entnahme der ihm selbst gebührenden Menge keiner Zustimmung der übrigen Berechtigten. In anderer Weise darf der Verwahrer den Sammelbestand nicht verringern.
 (4) Diese Vorschriften sind im Falle der Drittverwahrung auf Zwischenverwahrer sinngemäß anzuwenden.
 
@@ -201,31 +202,34 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 (8) Die vorstehenden Bestimmungen sind auch im Verfahren über die Geschäftsaufsicht sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40130209","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40231515","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **V. ABSCHNITT**
 **Sammelurkunden Bundesschuldbuchforderungen**
 § 24. Die Bestimmungen über die Sammelverwahrung und Verschaffung von Eigentum an Sammelbestandanteilen sowie die Bestimmungen des § 23 gelten sinngemäß für die Anteile
 - a) an einer Zwischensammelurkunde, die vorübergehend die Einzelstücke vertritt,
 - b) an einer Sammelurkunde, die nach den Ausgabebedingungen Schuldverschreibungen oder Investmentzertifikate vertritt,
-- c) an einer Bundesschuldbuchforderung und
-- d) an einer Aktiensammelurkunde.
+- c) an einer Bundesschuldbuchforderung,
+- d) an einer Aktiensammelurkunde und
+- e) an einer digitalen Sammelurkunde.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12040918","since":"1999-04-28","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40231516","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **VII. ABSCHNITT**
 **Schlußbestimmungen**
 **§ 27. Inkrafttreten des Depotgesetzes**
 (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1970 in Kraft.
 (2) § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 tritt mit 1. Mai 1999 in Kraft.
+(3) § 1 Abs. 4, § 6 Abs. 2, § 24 lit. c bis e, § 28 Abs. 3 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40171418","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40231517","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **§ 28. Übergangsbestimmungen**
 (1) Ermächtigungen, die einem Kreditinstitut auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
 (2) Ist ein Kreditinstitut am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt dieses Kreditinstitut als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut. Ein derartiges Kreditinstitut oder eine die Funktion der Wertpapiersammelbank oder eine die Funktion der Wertpapiersammelbank fortsetzende Tochtergesellschaft dieses Kreditinstituts gilt nach Inkrafttreten der Verordnung (EU) Nr. 909/2014 weiterhin als Wertpapiersammelbank, solange gemäß Art. 69 Abs. 4 der Verordnung (EU) Nr. 909/2014 weiterhin nationale Vorschriften anzuwenden sind.
+(3) Sammelurkunden gemäß § 24 lit. a und b, die bei einer Wertpapiersammelbank hinterlegt sind, können bei dieser über Auftrag des Emittenten ohne Zustimmung des Hinterlegers mit unveränderten Bedingungen durch digitale Sammelurkunden gemäß § 24 lit. e ersetzt werden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40171419","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
@@ -240,10 +244,10 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 (2) Die Finanzmarktaufsichtsbehörde (FMA) hat den Bundesminister für Justiz über den Wegfall des Anwendungsbereichs der Verordnung des Bundesministers für Justiz vom 9. April 1965, BGBl. Nr. 95/1965, durch die Erteilung der Zulassung als Zentralverwahrer gemäß Art. 16 der Verordnung (EU) Nr. 909/2014 zu unterrichten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12028083","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
+<!-- {"label":"§ 30","id":"NOR40231518","since":"2021-03-26","amended_by":"BGBl. I Nr. 51/2021"} -->
 
 **Vollzugsklausel**
-§ 30. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 1 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 30. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 1 Abs. 3 und 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40171420","since":"2015-06-19"} -->
