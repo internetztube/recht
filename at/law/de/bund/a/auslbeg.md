@@ -694,7 +694,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40223616","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 34","id":"NOR40231570","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -748,6 +748,7 @@ beschäftigt.
 (49) § 3 Abs. 5, § 18 Abs. 12, § 26, § 27 Abs. 1 und 5, § 27a Abs. 1 und 2, § 28a, § 28b, § 30 Abs. 1, § 30a, § 32a Abs. 8 und § 35 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (50) § 32c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2020 außer Kraft. Dauert die COVID-19-Krisensituation über diesen Zeitpunkt hinaus an, so ist die Bundesministerin für Arbeit, Familie und Jugend ermächtigt, das Außerkrafttreten durch Verordnung um jeweils zwei Monate, nicht jedoch über den 31. Dezember 2020 hinaus, zu verschieben.
 (51) Die §§ 5 Abs. 4, 28 Abs. 1 Z 1 lit. b und Z 4 sowie 35 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit 1. Juli 2020 in Kraft. Die §§ 28 Abs. 1 Z 1 lit. c und Z 5 sowie 32a samt Überschrift treten mit Ablauf des 30. Juni 2020 außer Kraft. Die für Staatsangehörige der Republik Kroatien und für Arbeitgeber mit Betriebssitz in diesem Mitgliedstaat nach diesem Bundesgesetz erteilten Berechtigungen oder Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 30. Juni 2020 ihre Gültigkeit.
+(52) § 1 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
