@@ -11027,6 +11027,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 137/2013**
 § 679. (1) Die §§ 8 Abs. 1 Z 4 und 5, 36 Abs. 1 Z 19 und 20, 44 Abs. 1 Z 19 und 20, 52 Abs. 3a, 138 Abs. 2 lit. g und h sowie 162 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) Die Pensionsversicherungsanstalt leistet an die BauarbeiterUrlaubs- und Abfertigungskasse am 1. Juni 2014 einen Betrag von 6,5 Millionen Euro. Die Pensionsversicherungsanstalt leistet in den Jahren 2015 und 2016 einen Betrag in der Höhe von 13 Millionen Euro und ab dem Jahr 2017 einen Betrag von 11 Millionen Euro, soweit mindestens 1 700 Personen jährlich einen Antrag auf Gewährung von Überbrückungsgeld nach § 13l des BauarbeiterUrlaubs- und Abfertigungsgesetzes oder auf Gewährung einer Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld nach § 13m des BauarbeiterUrlaubs- und Abfertigungsgesetzes stellen. Werden weniger Anträge gestellt, so gebührt der aliquote Teil dieses Betrages. Der Betrag ab dem Jahr 2015 ist in den Monaten Jänner, Juni, September und Oktober als Vorauszahlung jeweils in der Höhe eines Viertels des Gesamtbetrages zu leisten. Die Differenz zwischen der Vorauszahlung und der Abrechnung auf der Grundlage der tatsächlich erfolgten Anträge ist mit der jeweils nächstfolgenden Vorauszahlung gegenzurechnen.
+(3) Im Jahr 2021 fließt der nach Abs. 2 zustehende Betrag dem Sachbereich Schlechtwetterentschädigung in der Bauarbeiter-Urlaubs- und Abfertigungskasse zu.
 
 ## § 680
 <!-- {"label":"§ 680","id":"NOR40178810","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -11762,8 +11763,8 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 ## § 742a
 <!-- {"label":"§ 742a","id":"NOR40232076","since":"2021-04-01","amended_by":"BGBl. I Nr. 68/2021"} -->
 
-**COVID-19-Test in öffentlichen Apotheken**
-§ 742a. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
+**COVID-19-Tests in öffentlichen Apotheken und ärztlichen Hausapotheken**
+§ 742a. (1) Die öffentlichen Apotheken und ärztlichen Hausapotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
