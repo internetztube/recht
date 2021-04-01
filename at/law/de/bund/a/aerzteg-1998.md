@@ -2071,7 +2071,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
-- 1. Durchführung von Verfahren betreffend ärztliche Ausbildungsstätten und Lehrambulatorien gemäß §§ 6a Abs. 3 Z 2, 9, 10, 13 und 13a,
+- 1. Durchführung von Verfahren betreffend ärztliche Ausbildungsstätten und Lehrambulatorien gemäß §§ 6a Abs. 3 Z 2, 9, 13 und 13a,
 (Anm.: Z 2 und 3 aufgehoben durch Z 17, BGBl. I Nr. 86/2020)
 - 4. Qualitätssicherung der ärztlichen Berufsausübung ausgenommen im Bereich der Fortbildung, im Hinblick auf überwiegende Interessen der Allgemeinheit durch
   - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität, insbesondere zur Wahrnehmung der Ergebnisqualitätsmessung und sicherung im niedergelassenen Bereich gemäß § 7 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 81/2013,
@@ -2084,7 +2084,7 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 7. laufende elektronische Übermittlung der gemäß dem Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, erforderlichen Daten aus der Ärzteliste an die Bundesministerin/den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie
 - 8. die Anerkennung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2) und Weiterbildungslehrgängen (§ 40a Abs. 1) sowie die Ausstellung und Einziehung von notärztlichen Diplomen (§ 40 Abs. 6 und § 40a Abs. 2 jeweils in Verbindung mit § 15 Abs. 1 und 5).
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
-- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 13, 13a, 35, 37, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
+- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 13, 13a, 35, 37, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
 - 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
 - 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
 - 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
