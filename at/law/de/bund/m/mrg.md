@@ -292,7 +292,7 @@ ab 1.11.2022: 1,06 Euro
 ab 1.7.2023: 1,12 Euro)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40167129","since":"2015-01-01","amended_by":"BGBl. I Nr. 100/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40231920","since":"2021-04-01","amended_by":"BGBl. I Nr. 59/2021"} -->
 
 **Vereinbarungen über die Höhe des Hauptmietzinses**
 § 16. (1) Vereinbarungen zwischen dem Vermieter und dem Mieter über die Höhe des Hauptmietzinses für einen in Hauptmiete gemieteten Mietgegenstand sind ohne die Beschränkungen der Abs. 2 bis 5 bis zu dem für den Mietgegenstand im Zeitpunkt des Abschlusses des Mietvertrages nach Größe, Art, Beschaffenheit, Lage, Ausstattungs- und Erhaltungszustand angemessenen Betrag zulässig, wenn
@@ -309,8 +309,9 @@ ab 1.7.2023: 1,12 Euro)
 - 5. die gegenüber der mietrechtlichen Normwohnung niedrigere Ausstattungskategorie bei einer Wohnung der Ausstattungskategorie B und bei einer Wohnung der Ausstattungskategorie C durch entsprechende Abstriche.
 (3) Für werterhöhende oder wertvermindernde Abweichungen gemäß Abs. 2 Z 3 sind je Quadratmeter der Nutzfläche und Monat Zuschläge oder Abstriche bis zur Höhe von 0,33 vH der Differenz zwischen dem der Richtwertermittlung zugrunde gelegten Grundkostenanteil (§ 3 Abs. 2 und 5 und § 6 RichtWG) und den der Lage des Hauses entsprechenden Grundkostenanteilen je Quadratmeter der Nutzfläche zulässig, die unter Berücksichtigung der nach der Bauordnung zulässigen Bebaubarkeit für die Anschaffung von bebauten Liegenschaften, die überwiegend Wohnzwecken dienen, in dieser Lage (Wohnumgebung) üblicherweise aufgewendet werden.
 (4) Ein Zuschlag nach Abs. 3 ist nur dann zulässig, wenn die Liegenschaft, auf der sich die Wohnung befindet, eine Lage aufweist, die besser ist als die durchschnittliche Lage (§ 2 Abs. 3 RichtWG), und wenn die für den Lagezuschlag maßgebenden Umstände dem Mieter in Schriftform bis spätestens bei Zustandekommen des Mietvertrages ausdrücklich bekanntgegeben worden sind.
-(5) Liegen die Voraussetzungen des Abs. 1 nicht vor, so darf der für eine Wohnung der Ausstattungskategorie D vereinbarte Hauptmietzins je Quadratmeter der Nutzfläche und Monat 0,66 Euro (Anm.: gemäß BGBl. II Nr. 62/2014 ab 1.4.2014: 0,86 Euro und gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 0,90 Euro) nicht übersteigen; befindet sich diese Wohnung jedoch in brauchbarem Zustand, so darf ein Hauptmietzins bis zu einem Betrag von 1,32 Euro (Anm.: ab 1.4.2014: 1,71 Euro und ab 1.2.2018: 1,80 Euro) je Quadratmeter der Nutzfläche und Monat vereinbart werden.
+(5) Liegen die Voraussetzungen des Abs. 1 nicht vor, so darf der für eine Wohnung der Ausstattungskategorie D vereinbarte Hauptmietzins je Quadratmeter der Nutzfläche und Monat 0,66 Euro (Anm. 1) nicht übersteigen; befindet sich diese Wohnung jedoch in brauchbarem Zustand, so darf ein Hauptmietzins bis zu einem Betrag von 1,32 Euro (Anm. 2) je Quadratmeter der Nutzfläche und Monat vereinbart werden.
 (6) Die in Abs. 5 genannten Beträge vermindern oder erhöhen sich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 oder des an seine Stelle tretenden Index gegenüber der für Februar 2001 verlautbarten Indexzahl ergibt, wobei Änderungen solange nicht zu berücksichtigen sind, als sie 5 vH dieser Indexzahl und in der Folge 5 vH der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Bei der Berechnung der neuen Beträge sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Bundesminister für Justiz hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen; die Kundmachung hat in den Fällen einer Erhöhung auch einen Hinweis auf die in Abs. 9 zweiter Satz angeführten weiteren Voraussetzungen für eine Erhöhung des Hauptmietzinses zu enthalten.
+(6a) Auch wenn die Veränderung des Verbraucherpreisindex 2000 schon mit der im Februar 2021 für Dezember 2020 verlautbarten Indexzahl die in Abs. 6 festgelegte Schwelle übersteigt, erfolgt eine Valorisierung nach Abs. 6 auf Grund der Indexzahl für Dezember 2020 erst ein Jahr später, daher mit 1. April 2022.
 (7) Der nach Abs. 1 bis 6 höchstzulässige Hauptmietzins vermindert sich im Fall eines befristeten Hauptmietvertrags (§ 29 Abs. 1 Z 3) um 25 vH. Wird der befristete Hauptmietvertrag in einen Mietvertrag auf unbestimmte Zeit umgewandelt, so gilt die Verminderung des nach Abs. 1 bis 6 höchstzulässigen Hauptmietzinses ab dem Zeitpunkt der Umwandlung nicht mehr, sofern sie im Hauptmietvertrag ziffernmäßig durch Gegenüberstellung des für ein unbefristetes Mietverhältnis zulässigen und des tatsächlich vereinbarten Hauptmietzinses schriftlich ausgewiesen wurde.
 (Anm.: Abs. 7a und 7b aufgehoben durch BGBl. I Nr. 36/2000)
 (8) Mietzinsvereinbarungen sind insoweit unwirksam, als der vereinbarte Hauptmietzins den nach Abs. 1 bis 7 zulässigen Höchstbetrag überschreitet. Die Unwirksamkeit ist binnen drei Jahren gerichtlich (bei der Gemeinde, § 39) geltend zu machen. Bei befristeten Hauptmietverhältnissen (§ 29 Abs. 1 Z 3) endet diese Frist frühestens sechs Monate nach Auflösung des Mietverhältnisses oder nach seiner Umwandlung in ein unbefristetes Mietverhältnis; die Verjährungsfrist beträgt in diesem Fall zehn Jahre.
@@ -318,6 +319,17 @@ ab 1.7.2023: 1,12 Euro)
 (10) Die Beschränkungen der Abs. 2 bis 7 gelten nicht für Vereinbarungen über die zeitlich begrenzte Erhöhung des Hauptmietzinses zur Deckung der Kosten der Erhaltung und von nützlichen Verbesserungen im Sinn der §§ 3 und 4 sowie zur Deckung der Kosten von geförderten Sanierungsmaßnahmen. Solche Vereinbarungen sind nur in Schriftform und frühestens ein halbes Jahr nach Abschluß des Mietvertrags zulässig; das Ausmaß der Erhöhung und der Erhöhungszeitraum sind ausdrücklich zu vereinbaren. Bei befristeten Mietverträgen sind solche Vereinbarungen überdies nur zulässig, sofern der Erhöhungszeitraum vor dem Ablauf des Mietverhältnisses endet.
 (11) Vereinbarungen gemäß Abs. 10 sind auch für spätere Mieter rechtswirksam, sofern ihnen bei Abschluß des Mietvertrages das Ausmaß der Erhöhung und der Erhöhungszeitraum schriftlich bekanntgegeben wurde und bei einem befristeten Mietvertrag der Erhöhungszeitraum vor dem Ablauf des Mietverhältnisses endet.
 (12) Mietzinsvorschriften in förderungsrechtlichen Bestimmungen bleiben unberührt.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 10/2018 ab 1.2.2018: 0,90 Euro
+gemäß BGBl. II Nr. 138/2022 ab 1.4.2022: 0,95 Euro
+gemäß BGBl. II Nr. 209/2022 ab 1.6.2022: 1,00 Euro
+gemäß BGBl. II Nr. 363/2022 ab 1.11.2022: 1,06 Euro
+gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 1,12 Euro
+Anm. 2: ab 1.2.2018: 1,80 Euro
+ab 1.4.2022: 1,90 Euro
+ab 1.6.2022: 2,00 Euro
+ab 1.11.2022: 2,12 Euro
+ab 1.7.2023: 2,23 Euro)
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12037214","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
@@ -1061,6 +1073,14 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 **(Anm.: aus BGBl. I Nr. 19/1999, zu § 40, BGBl. Nr. 520/1981)**
 (Anm.: Z 1 Inkrafttretensbestimmung)
 - 2. § 40 Abs. 1 MRG ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn die Frist zur Anrufung des Gerichtes zum Zeitpunkt des Inkraftretens dieses Bundesgesetzes noch nicht zu laufen begonnen hat.
+
+## Art. 3 § 2
+<!-- {"label":"Art. 3 § 2","id":"NOR40231925","since":"2021-04-01"} -->
+
+**Artikel 3**
+**Inkrafttreten, Übergangsbestimmung, Außerkrafttreten, Vollziehung**
+**(Anm.: aus BGBl. I Nr. 59/2021, zu § 16, BGBl. Nr. 520/1981)**
+§ 2. § 16 Abs. 6a des Mietrechtsgesetzes in der Fassung dieses Bundesgesetzes gilt für Valorisierungen nach § 16 Abs. 6 MRG nach der am 1. Februar 2018 mietrechtlich wirksam gewordenen Erhöhung (BGBl. II Nr. 10/2018). § 16 Abs. 6a MRG tritt mit Ablauf des 31. März 2025 außer Kraft, bleibt aber für die nach dieser Bestimmung vorgenommenen Valorisierungen weiter anwendbar.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160246","since":"1986-01-01"} -->
