@@ -3626,7 +3626,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40232068","since":"2020-03-11","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 175","id":"NOR40232069","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Arbeitsunfall.**
 § 175. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Beschäftigung ereignen.
@@ -11022,7 +11022,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 678. Die §§ 8 Abs. 1 Z 2 lit. j, 10 Abs. 6b Z 8 und 9, 14 Abs. 1 Z 13 und 14, 18b Abs. 1a, 31c Abs. 3, 36 Abs. 1 Z 18 und 19, 41 Abs. 4, 44 Abs. 1 Z 18 und 19, 52 Abs. 4 erster Satz sowie Z 5 und 6, 143 Abs. 1, 162 Abs. 3 lit. c und 166 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 679
-<!-- {"label":"§ 679","id":"NOR40190899","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2017"} -->
+<!-- {"label":"§ 679","id":"NOR40232074","since":"2021-04-01","amended_by":"BGBl. I Nr. 68/2021"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 137/2013**
 § 679. (1) Die §§ 8 Abs. 1 Z 4 und 5, 36 Abs. 1 Z 19 und 20, 44 Abs. 1 Z 19 und 20, 52 Abs. 3a, 138 Abs. 2 lit. g und h sowie 162 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2014 in Kraft.
@@ -11601,7 +11601,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (7) Die Österreichische Gesundheitskasse und die jeweilige Stiftung sind berechtigt und verpflichtet, im Wege einer Kooperationsvereinbarung das Service für die Begünstigten der Stiftung sowie die Versicherten der Österreichischen Gesundheitskasse kostengünstig und versichertenfreundlich sicherzustellen.
 
 ## § 733
-<!-- {"label":"§ 733","id":"NOR40231058","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 733","id":"NOR40231462","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **Beitragsrechtliche Erleichterungen für Dienstgeber/innen auf Grund der Coronavirus-Pandemie**
 § 733. (1) Für die mit Betretungsverbot belegten Unternehmungen nach der Verordnung BGBl. II Nr. 96/2020 in der jeweils geltenden Fassung und für die nach § 20 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in Verbindung mit der Verordnung BGBl. II Nr. 74/2020 von Betriebsbeschränkungen oder Schließungen betroffenen Unternehmen sind die Beiträge für die Beitragszeiträume Februar, März und April 2020 verzugszinsenfrei zu stunden.
@@ -11612,20 +11612,20 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (4) In den Kalendermonaten März, April und Mai 2020 sind abweichend von § 114 Abs. 1 Z 2 bis 6 keine Säumniszuschläge vorzuschreiben.
 (5) Für Unternehmungen nach Abs. 1 sind für die Beitragszeiträume Februar, März und April 2020 die von den Dienstgeber/inne/n zu entrichtenden Beiträge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, oder nach den Landarbeitsordnungen, in Vorarlberg nach dem Land- und Forstarbeitsgesetz, verzugszinsenfrei zu stunden. Für nicht von Abs. 1 erfasste Unternehmungen können die von den Dienstgeber/inne/n zu entrichtenden Beiträge im Sinne des ersten Satzes verzugszinsenfrei gestundet werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können.
 (6) Die Abs. 1 bis 5 sind auch auf den von § 30a B-KUVG erfassten Personenkreis anzuwenden.
-(7) Die nach den Abs. 1, 2 und 5 gestundeten verzugszinsenfreien Beiträge sind spätestens am 31. März 2021 einzuzahlen. Wird glaubhaft gemacht, dass diese Beiträge teilweise oder zur Gänze wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität zu diesem Zeitpunkt nicht entrichtet werden können, so können für die noch nicht entrichteten Beiträge dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. Juni 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
+(7) Die nach den Abs. 1, 2 und 5 gestundeten verzugszinsenfreien Beiträge sind spätestens am 30. Juni 2021 einzuzahlen. Wird glaubhaft gemacht, dass diese Beiträge teilweise oder zur Gänze wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität zu diesem Zeitpunkt nicht entrichtet werden können, so können für die noch nicht entrichteten Beiträge dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. September 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
 (8) Für Beiträge für die Beitragszeiträume Mai bis Dezember 2020 können dem Dienstgeber auf Antrag bis zu drei Monaten Stundungen und bis längstens Dezember 2021 Ratenzahlungen gewährt werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können.
-(8a) Die Beiträge, für die nach Abs. 8 Stundungen und Ratenzahlungen gewährt wurden, sind abweichend von diesen bereits getroffenen Vereinbarungen spätestens am 31. März 2021 einzuzahlen. Wird glaubhaft gemacht, dass diese Beiträge teilweise oder zur Gänze wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität zu diesem Zeitpunkt nicht entrichtet werden können, so können für die noch nicht entrichteten Beiträge dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. Juni 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung. Es steht dem Dienstgeber frei, bislang nach Abs. 8 gewährte Stundungen und Ratenvereinbarungen unverändert aufrecht zu belassen.
-(8b) Für Beiträge für die Beitragszeiträume Jänner und Februar 2021 können dem Dienstgeber auf Antrag Stundungen bis zum 31. März 2021 gewährt werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können. Aus denselben Gründen können für die zu diesem Zeitpunkt noch nicht entrichteten Beiträge für die genannten Beitragszeiträume dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. Juni 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
-(8c) Wurden im Zeitraum vom 1. April 2021 bis zum 30. Juni 2022 bereits 40% der ursprünglichen Beitragsschuld beglichen, so können bis längstens 31. März 2024 unter folgenden Voraussetzungen Raten gewährt werden:
-- 1. Gegenstand des Antrages auf Ratenzahlung sind Beiträge, für die bereits bis 30. Juni 2022 ein Ratenzahlungsmodell gewährt worden ist, die aber in diesem Ratenzahlungszeitraum nicht vollständig entrichtet werden konnten.
-- 2. Im Ratenzahlungszeitraum bis 30. Juni 2022 ist kein Terminverlust eingetreten.
-- 3. Der Antrag ist bis zum 30. Juni 2022 einzubringen.
+(8a) Die Beiträge, für die nach Abs. 8 Stundungen und Ratenzahlungen gewährt wurden, sind abweichend von diesen bereits getroffenen Vereinbarungen spätestens am 30. Juni 2021 einzuzahlen. Wird glaubhaft gemacht, dass diese Beiträge teilweise oder zur Gänze wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität zu diesem Zeitpunkt nicht entrichtet werden können, so können für die noch nicht entrichteten Beiträge dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. September 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung. Es steht dem Dienstgeber frei, bislang nach Abs. 8 gewährte Stundungen und Ratenvereinbarungen unverändert aufrecht zu belassen.
+(8b) Für Beiträge für die Beitragszeiträume Jänner bis Mai 2021 können dem Dienstgeber auf Antrag Stundungen bis zum 30. Juni 2021 gewährt werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können. Aus denselben Gründen können für die zu diesem Zeitpunkt noch nicht entrichteten Beiträge für die genannten Beitragszeiträume dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. September 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
+(8c) Wurden im Zeitraum vom 1. Juli 2021 bis zum 30. September 2022 bereits 40% der ursprünglichen Beitragsschuld beglichen, so können bis längstens 30. Juni 2024 unter folgenden Voraussetzungen Raten gewährt werden:
+- 1. Gegenstand des Antrages auf Ratenzahlung sind Beiträge, für die bereits bis 30. September 2022 ein Ratenzahlungsmodell gewährt worden ist, die aber in diesem Ratenzahlungszeitraum nicht vollständig entrichtet werden konnten.
+- 2. Im Ratenzahlungszeitraum bis 30. September 2022 ist kein Terminverlust eingetreten.
+- 3. Der Antrag ist bis zum 30. September 2022 einzubringen.
 - 4. Der Ratenzahlungszeitraum beträgt längstens 21 Monate.
-- 5. Der Antragsteller hat glaubhaft zu machen, dass er den zum 30. Juni 2022 verbliebenen Beitragsrückstand zusätzlich zu den zu entrichtenden Beiträgen innerhalb des beantragten Ratenzahlungszeitraumes entrichten kann.
+- 5. Der Antragsteller hat glaubhaft zu machen, dass er den zum 30. September 2022 verbliebenen Beitragsrückstand zusätzlich zu den zu entrichtenden Beiträgen innerhalb des beantragten Ratenzahlungszeitraumes entrichten kann.
 (9) Beiträge, für die der Dienstgeber auf Grund von Kurzarbeit, Freistellung nach § 735 oder Absonderung nach § 7 des Epidemiegesetzes 1950 einen Anspruch auf Beihilfe, Erstattung oder Vergütung durch den Bund oder das Arbeitsmarktservice hat, sind verzugszinsenfrei bis zum 15. des auf die Beihilfen-, Erstattungs- oder Vergütungsauszahlung zweitfolgenden Kalendermonates einzuzahlen. Die Dreitagesfrist nach § 59 Abs. 1 ist anzuwenden. Die Abs. 7 bis 8c gelten nicht für diese Beiträge.(Anm. 1)
 (10) Die Abs. 7 bis 9 gelten auch für die nach dem BMSVG oder nach den Landarbeitsordnungen, in Vorarlberg nach dem Land- und Forstarbeitsgesetz, zu entrichtenden Beiträge.
 (11) Die während der Stundungs- sowie der Teil- und Ratenzahlungszeiträume nach den Abs. 7 bis 8b geleisteten Zahlungen können weder nach der Insolvenzordnung, RGBl. Nr. 337/1914, noch nach der Anfechtungsordnung, RGBl. Nr. 337/1914, angefochten werden.
-(12) Abweichend von § 13a Abs. 2 IESG schuldet der Insolvenz-Entgelt-Fonds für die Beitragszeiträume Februar 2020 bis Februar 2021 dem zur Beitragseinhebung zuständigen Krankenversicherungsträger Dienstnehmerbeitragsanteile für nach § 733 gestundete Beiträge oder offene Ratenzahlungen, soweit diese bis längstens vier Jahre vor der Eröffnung des Insolvenzverfahrens bzw. vor jenen Zeitpunkten, die dieser nach § 1 Abs. 1 IESG gleichgestellt sind, rückständig sind. Mit Eröffnung eines Insolvenzverfahrens oder Abweisung mangels kostendeckenden Vermögens sind durch Stundung oder Ratenzahlungen noch offene Beiträge sofort zu zahlen. Vom Insolvenz-Entgelt-Fonds können die offenen Beiträge in diesen Fällen auch im Rahmen einer Jahresabrechnung gezahlt werden.
+(12) Abweichend von § 13a Abs. 2 IESG schuldet der Insolvenz-Entgelt-Fonds für die Beitragszeiträume Februar 2020 bis Mai 2021 dem zur Beitragseinhebung zuständigen Krankenversicherungsträger Dienstnehmerbeitragsanteile für nach § 733 gestundete Beiträge oder offene Ratenzahlungen, soweit diese bis längstens vier Jahre vor der Eröffnung des Insolvenzverfahrens bzw. vor jenen Zeitpunkten, die dieser nach § 1 Abs. 1 IESG gleichgestellt sind, rückständig sind. Mit Eröffnung eines Insolvenzverfahrens oder Abweisung mangels kostendeckenden Vermögens sind durch Stundung oder Ratenzahlungen noch offene Beiträge sofort zu zahlen. Vom Insolvenz-Entgelt-Fonds können die offenen Beiträge in diesen Fällen auch im Rahmen einer Jahresabrechnung gezahlt werden.
 (13) Für Meldeverstöße nach § 114 Abs. 1 Z 2 bis 6 im Zeitraum von 1. Juni bis zum 31. August 2020 sind keine Säumniszuschläge vorzuschreiben.
 (14) Die Abs. 7 bis 13 sind auch auf den von § 30a B-KUVG erfassten Personenkreis anzuwenden.
 (Anm.: Abs. 15 aufgehoben durch Art. 1 Z 11, BGBl. I Nr. 158/2020 (Anm. 2))
@@ -11634,7 +11634,7 @@ Anm. 1: Die Novelle BGBl. I Nr. 158/2020 wurde berücksichtigt.
 Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 28/2021 lautet: „Dem § 733 wird folgender Abs. 15 angefügt:…“. Die Änderung tritt rückwirkend mit 1.6.2020 in Kraft. Allerdings wurde Abs. 15 in der Fassung des Sozialversicherungs-Änderungsgesetzes 2020 bereits mit Ablauf des 31.5.2020 durch das 2. Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 158/2020 aufgehoben.)
 
 ## § 734
-<!-- {"label":"§ 734","id":"NOR40231059","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 734","id":"NOR40232070","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Schlussbestimmungen zu Art. 45 des Bundesgesetzes BGBl. I Nr. 23/2020**
 § 734. (1) § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 (Anm. 1) außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
@@ -11762,7 +11762,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
 ## § 742a
-<!-- {"label":"§ 742a","id":"NOR40231466","since":"2021-02-08","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 742a","id":"NOR40232076","since":"2021-04-01","amended_by":"BGBl. I Nr. 68/2021"} -->
 
 **COVID-19-Test in öffentlichen Apotheken**
 § 742a. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
@@ -11819,7 +11819,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (5) Die §§ 262a und 286a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 sind auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 746
-<!-- {"label":"§ 746","id":"NOR40229989","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 746","id":"NOR40231464","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 158/2020**
 § 746. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 in Kraft:
@@ -11830,7 +11830,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (1a) (Verfassungsbestimmung) § 744 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 tritt mit 1. Jänner 2021 in Kraft.
 (2) § 733 Abs. 15 in der Fassung des Sozialversicherungs-Änderungsgesetzes 2020 tritt rückwirkend mit Ablauf des 31. Mai 2020 außer Kraft.
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2020 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2020 bis 31. Jänner 2021 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
-(4) Abweichend von § 59 Abs. 1 dritter Satz berechnet sich der Hundertsatz der rückständigen Beiträge im Zeitraum vom 1. April 2021 bis zum 30. Juni 2022 aus dem Basiszinssatz zuzüglich zwei Prozentpunkten.
+(4) Abweichend von § 59 Abs. 1 dritter Satz berechnet sich der Hundertsatz der rückständigen Beiträge im Zeitraum vom 1. Juli 2021 bis zum 30. September 2022 aus dem Basiszinssatz zuzüglich zwei Prozentpunkten.
 (5) Für Versicherungsfälle der Mutterschaft, die ab dem 11. März 2020 eingetreten sind, bleiben für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie abweichend von § 162 Abs. 3 in den Fällen der Kurzarbeit nach lit. b diese Zeiten dann nicht außer Betracht, sofern dies für die Versicherte günstiger ist und dem zuständigen Krankenversicherungsträger die entsprechenden Unterlagen nach § 361 Abs. 3 vorgelegt werden. Der zum Vergleich heranzuziehende Arbeitsverdienst umfasst das Arbeitsentgelt, das während der Kurzarbeit gebührte, einschließlich der Kurzarbeitsunterstützung.
 (6) Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten, die im ersten, zweiten und vierten Quartal 2020 Leistungen erbracht und die vertraglich vereinbarten Ordinationstage weitgehend eingehalten haben, erhalten eine allfällige Differenz zwischen den im jeweiligen Quartal 2020 tatsächlich gebührenden Honoraren und 80% der Honorare des Vergleichszeitraumes des Vorjahres abzüglich allenfalls COVID-19-bedingten Zuschüsse, Entschädigungen und Beihilfen ausgezahlt. Der ausgezahlte Differenzbetrag ist der Österreichischen Gesundheitskasse vom Bund aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
@@ -11857,6 +11857,14 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 22/2021**
 § 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
+
+## § 750
+<!-- {"label":"§ 750","id":"NOR40231468","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+
+**Informationsschreiben Impfung gegen SARS-CoV-2**
+§ 750. (1) Der Dachverband hat die nach den Bundesgesetzen krankenversicherten Personen und deren anspruchsberechtigte Angehörige, welche am 1. März 2021 der COVID19Risikogruppe nach der COVID19RisikogruppeVerordnung, BGBl. II Nr. 203/2020, zugeordnet waren, und bis 1. April 2021 noch keine Impfung gegen SARSCoV2 erhalten haben, über ihr erhöhtes Risiko, schwer an COVID-19 zu erkranken, und die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARSCoV2 zu informieren. Dies gilt nicht für Personen, die am 1. März 2021 das 16. Lebensjahr noch nicht vollendet hatten. Der Bund hat dem Dachverband die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(2) Zum Zweck der Ermittlung der gemäß Abs. 1 in Betracht kommenden Personen ist der Dachverband berechtigt, die im zentralen Impfregister (§ 24c GTelG 2012) gespeicherten Daten zu den COVID-19-Impfungen einmalig mit eigenen Daten zu verknüpfen (abzugleichen). Für die Verknüpfung ist das bPK-SV zu verwenden. Eine Verarbeitung dieser Daten für andere Zwecke ist unzulässig. Nach der Verarbeitung sind diese Daten umgehend zu löschen. Die ELGA GmbH als für das Impfregister Verantwortliche (§ 27 Abs. 17 GTelG 2012 iVm § 4b eHealth-Verordnung, BGBl. II Nr. 449/2020) ist verpflichtet, dem Dachverband die notwendigen Daten bereitzustellen. Bei der Protokollierung nach § 24f Abs. 5 GTelG ist ein Hinweis darauf aufzunehmen, dass die Datenverarbeitung zum Zweck der Ermittlung der gemäß Abs. 1 in Betracht kommenden Personen erfolgt ist.
+(3) Der Dachverband ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 751
 <!-- {"label":"§ 751","id":"NOR40231469","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
