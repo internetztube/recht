@@ -26,7 +26,7 @@ language_status: "official"
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40233119","since":"2021-01-01","amended_by":"BGBl. I Nr. 80/2021"} -->
+<!-- {"label":"§ 1a","id":"NOR40233120","since":"2021-04-01"} -->
 
 **Sonderbestimmungen für bevölkerungsweite Testungen**
 § 1a. Für die Abwicklung von bevölkerungsweiten Testungen im Rahmen von Screeningprogrammen nach § 5a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950 in der jeweils geltenden Fassung, und deren Kostentragung gilt Folgendes:
@@ -34,7 +34,7 @@ language_status: "official"
 - 2. Der Bund ersetzt den Gemeinden zusätzlich zum Kostenersatz gemäß Z 1 den Aufwand für zusätzliche Überstunden von Gemeindebediensteten und von Bediensteten in von ihnen ausgegliederten Rechtsträgern, die durch die Abwicklung von bevölkerungsweiten Testungen anfallen.
 - 3. Die Kostentragung des Bundes umfasst nicht den Aufwand für räumliche Infrastruktur, die von den Ländern oder Gemeinden zur Durchführung von bevölkerungsweiten Testungen von Rechtsträgern in deren jeweiligem Eigentum angemietet werden; bei einer teilweisen Beteiligung des Landes bzw. der Gemeinde wird der Kostenersatz aliquot gekürzt.
 - 4. Kostenersätze an Gemeinden werden im Wege der Länder beim Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege der Länder ausbezahlt.
-- 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20,- Euro je Stunde für medizinisch geschultes Personal und von bis zu 10,- Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 € im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieher/innen dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
+- 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20,- Euro je Stunde für medizinisch geschultes Personal und von bis zu 10,- Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 € im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieher/innen dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
 
 ## § 1b
 <!-- {"label":"§ 1b","id":"NOR40233116","since":"2021-01-01","amended_by":"BGBl. I Nr. 80/2021"} -->
@@ -58,7 +58,7 @@ language_status: "official"
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40230581","since":"2021-01-21","amended_by":"BGBl. I Nr. 24/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40231991","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
