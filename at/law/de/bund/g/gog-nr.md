@@ -481,13 +481,14 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (6) Eine Anfrage gemäß Abs. 1 kann auch außerhalb einer Tagung an ein Mitglied der Bundesregierung gerichtet werden. In diesem Fall hat der Befragte binnen 20 Arbeitstagen nach Übergabe der Anfrage an den Präsidenten des Nationalrates zu antworten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12014638","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 32","id":"NOR40232228","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **§ 32**
 (1) Zur Vorberatung der Verhandlungsgegenstände werden Ausschüsse gewählt. Der Nationalrat setzt die Zahl der Mitglieder und Ersatzmitglieder jedes zu wählenden Ausschusses fest. Die Mitglieder und Ersatzmitglieder werden auf die Klubs im Verhältnis der Zahl der ihnen angehörenden Abgeordneten nach den im § 30 festgelegten Grundsätzen verteilt. Die Klubs machen die auf sie entfallenden Ausschuß- und Ersatzmitglieder dem Präsidenten namhaft; diese gelten damit als gewählt. Sobald dem Präsidenten mitgeteilte Veränderungen im Stärkeverhältnis der Klubs es erfordern, hat der Nationalrat innerhalb einer Woche nach Einlangen der Mitteilung beim Präsidenten oder — falls während dieses Zeitraums keine Sitzungen stattfinden — spätestens in der auf die Mitteilung zweitfolgenden Sitzung eine Neuwahl der bestehenden Ausschüsse durchzuführen. Bis zur Konstituierung der neugewählten Ausschüsse führen die bestehenden Ausschüsse ihre Geschäfte in der bisherigen Zusammensetzung weiter. Die Ausschußverhandlungen während einer Gesetzgebungsperiode erfahren durch eine solche Neuwahl keine Unterbrechung.
 (2) Abweichend von den Bestimmungen des Abs. 1 kann der Nationalrat nach Beratung in der Präsidialkonferenz auf Vorschlag des Präsidenten beschließen, daß die Zusammensetzung von Ausschüssen in der Weise vorgenommen wird, daß bei der Verteilung der Mitglieder und Ersatzmitglieder auf die Klubs von den im § 30 festgelegten Grundsätzen abgewichen wird, sofern die Mehrheitsbildungsverhältnisse im Ausschuß die Mehrheitsbildungsverhältnisse im Plenum widerspiegeln.
 (3) Ist ein Ausschußmitglied verhindert, so wird es durch ein gewähltes Ersatzmitglied desselben Klubs vertreten.
 (4) Ein verhindertes Ausschußmitglied kann statt durch ein Ersatzmitglied auch durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann des Ausschusses vertreten werden.
+(5) Im Immunitätsausschuss und im Unvereinbarkeitsausschuss soll ein Ausschussmitglied gemäß Abs. 3 oder 4 vertreten werden, soweit es von einem im Ausschuss behandelten Gegenstand persönlich betroffen ist.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40166720","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
@@ -713,12 +714,12 @@ in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender 
 (12) Auf die Vertagung der Verhandlung, tatsächliche Berichtigungen, die Debatte und Abstimmung über Anträge zur Geschäftsbehandlung, die Reihenfolge der Abstimmungen sowie den Ruf zur Sache und zur Ordnung finden die für die Sitzungen des Nationalrates geltenden Bestimmungen sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40166726","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 42","id":"NOR40232229","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **VII. Berichterstattung der Ausschüsse**
 **§ 42**
 (1) Der Ausschuß wählt am Schluß der Verhandlungen einen Berichterstatter für den Nationalrat, der das Ergebnis derselben, insbesondere hinsichtlich der Beschlüsse des Ausschusses, in einem schriftlichen Bericht zusammenfaßt. Hiebei hat er im Fall der Berichterstattung über ein Volksbegehren eine in knapper Form gehaltene persönliche Stellungnahme des Bevollmächtigten im Sinne des § 37 Abs. 4, soweit sie vom Hauptbericht abweicht, zu berücksichtigen. Der Bericht wird, vom Obmann und vom Berichterstatter unterfertigt, dem Präsidenten des Nationalrates übergeben, der die Vervielfältigung und die Verteilung an die Abgeordneten verfügt.
-(1a) Berichte über ein Volksbegehren sind darüber hinaus dem Bevollmächtigten im Sinne des § 37 Abs. 4 sowie den Stellvertretern gemäß § 3 Abs. 3 Z 3 Volksbegehrengesetz 1973 zuzustellen. Weiters verfügt der Präsident die Veröffentlichung der Berichte über ein Volksbegehren im Amtsblatt der Wiener Zeitung. Schließlich haben Personen, die in der Wählerevidenz eingetragen sind und ihren Hauptwohnsitz im Bundesgebiet haben, das Recht, auf Anforderung umgehend und kostenlos diese Berichte auf dem Postweg zu erhalten.
+(1a) Berichte über ein Volksbegehren sind darüber hinaus dem Bevollmächtigten im Sinne des § 37 Abs. 4 sowie den Stellvertretern gemäß § 3 Abs. 3 Z 3 Volksbegehrengesetz 1973 zuzustellen. Weiters sind diese Berichte auf der Website des Parlaments zu veröffentlichen. Schließlich haben Personen, die in der Wählerevidenz eingetragen sind und ihren Hauptwohnsitz im Bundesgebiet haben, das Recht, auf Anforderung umgehend und kostenlos diese Berichte auf dem Postweg zu erhalten.
 (2) Der Ausschuß kann, solange der Bericht an den Nationalrat nicht erstattet ist, seine Beschlüsse jederzeit abändern. Die Stimmenzahl, mit der ein Beschluß geändert werden soll, darf nicht geringer sein als jene, mit welcher der abzuändernde Beschluß gefaßt wurde. Ist die Stimmenzahl, mit welcher der frühere Beschluß gefaßt war, nicht mehr festzustellen, so ist zur Abänderung des Beschlusses Zweidrittelmehrheit der anwesenden Mitglieder nötig.
 (3) Sobald der Bericht an den Nationalrat erstattet ist, kann er nur mit dessen Zustimmung zurückgenommen werden.
 (4) Wenn eine Minderheit von wenigstens drei stimmberechtigten Teilnehmern an den Ausschußverhandlungen (§ 32) ein abgesondertes Gutachten abgeben will, hat sie das Recht, einen besonderen schriftlichen Bericht (Minderheitsbericht) zu erstatten.
@@ -777,11 +778,12 @@ Kann ein Untersuchungsausschuß innerhalb einer ihm gemäß § 43 gesetzten Fris
 (2) Kann eine Abstimmung oder eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, unterbricht der Präsident die Sitzung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12014649","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 49","id":"NOR40232230","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **§ 49**
 (1) Der Präsident eröffnet die Sitzung zur anberaumten Stunde ohne Rücksicht auf die Anzahl der anwesenden Abgeordneten und macht die ihm notwendig erscheinenden Mitteilungen. Insbesondere gibt er die entschuldigten Abgeordneten sowie Vertretungen zeitweilig verhinderter Mitglieder der Bundesregierung (Art. 73 B-VG) bekannt.
 (2) Mitteilungen des Präsidenten können auch im Laufe oder am Schlusse der Sitzung vorgebracht werden.
+(2a) Mitteilungen gemäß Abs. 1 und 2 können auch durch einen Hinweis auf eine schriftliche, im Sitzungssaal verteilte Mitteilung erfolgen.
 (3) Der Präsident verkündet den Übergang zur Tagesordnung.
 (4) Vor Eingang in die Tagesordnung kann der Präsident eine Umstellung der Gegenstände der Tagesordnung vornehmen sowie die Debatte über mehrere Gegenstände der Tagesordnung zusammenfassen. Werden Einwendungen erhoben, entscheidet der Nationalrat ohne Debatte.
 (5) Auf Vorschlag des Präsidenten oder auf Antrag eines Abgeordneten kann der Nationalrat mit Zweidrittelmehrheit vor Eingang in die Tagesordnung beschließen, daß ein Verhandlungsgegenstand von der Tagesordnung abgesetzt oder daß ein nicht auf der Tagesordnung stehender Gegenstand in Verhandlung genommen wird.
@@ -1076,7 +1078,7 @@ Im Fall der Z 3 ist die Verhandlung erledigt.
 (7) Nach Beendigung der Debatte sind die Anträge abzustimmen. Der Präsident kann die Abstimmungen an den Beginn der nächsten Sitzung verlegen.
 
 ## § 74b
-<!-- {"label":"§ 74b","id":"NOR40170794","since":"2015-08-01","amended_by":"BGBl. I Nr. 62/2015"} -->
+<!-- {"label":"§ 74b","id":"NOR40232231","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **Xb. Besondere Bestimmungen zur Erörterung von EU-Themen**
 § 74b. (1) Der Erörterung von EU-Themen sind
@@ -1090,7 +1092,7 @@ gewidmet. § 31d Abs. 5 bleibt unberührt.
 (3) EU-Erklärungen von Mitgliedern der Bundesregierung finden zweimal pro Jahr in zeitlicher Nähe zu einer Tagung des Europäischen Rates oder Rates der EU statt. Sie dienen der Information des Nationalrates über Themen des Europäischen Rates oder Rates der EU, deren Auswirkungen auf Österreich und die Positionen der Österreichischen Bundesregierung dazu.
 (4) EU-Erklärungen sollen insgesamt nicht länger als 25 Minuten dauern. Jedem Redner kommt in der darauf folgenden Debatte eine Redezeit von zehn Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
 (5) In der Debatte über eine EU-Erklärung dürfen nur Entschließungsanträge gestellt werden.
-(6) Bei der Erörterung von EU-Themen gemäß Abs. 1 kann jeder Klub ein in Österreich gewähltes Mitglied des Europäischen Parlaments namhaft machen, das an den Verhandlungen mit beratender Stimme teilnimmt, sofern er dies spätestens 48 Stunden vor der Debatte – Samstage, Sonntage und gesetzliche Feiertage nicht eingerechnet – schriftlich ankündigt. Das jeweilige Mitglied des Europäischen Parlaments hat dem selben parlamentarischen Klub im Sinne des Klubfinanzierungsgesetzes 1985 BGBl. Nr. 156/1985, anzugehören wie die Abgeordneten des verlangenden Klubs. Jedes Mitglied des Europäischen Parlaments darf sich einmal mit einer Redezeit von maximal fünf Minuten zum Wort melden. Diese wird nicht auf die Gesamtredezeit des verlangenden Klubs angerechnet. Die Rednerreihenfolge wird unter Beachtung der Grundsätze des § 60 Abs. 4 vom Präsidenten nach Rücksprache mit den Mitgliedern der Präsidialkonferenz festgelegt.
+(6) Bei der Erörterung von EU-Themen gemäß Abs. 1 kann jeder Klub ein in Österreich gewähltes Mitglied des Europäischen Parlaments namhaft machen, das an den Verhandlungen mit beratender Stimme teilnimmt. Das jeweilige Mitglied des Europäischen Parlaments hat dem selben parlamentarischen Klub im Sinne des Klubfinanzierungsgesetzes 1985 BGBl. Nr. 156/1985, anzugehören wie die Abgeordneten des verlangenden Klubs. Jedes Mitglied des Europäischen Parlaments darf sich einmal mit einer Redezeit von maximal fünf Minuten zum Wort melden. Diese wird nicht auf die Gesamtredezeit des verlangenden Klubs angerechnet. Die Rednerreihenfolge wird unter Beachtung der Grundsätze des § 60 Abs. 4 vom Präsidenten nach Rücksprache mit den Mitgliedern der Präsidialkonferenz festgelegt.
 
 ## § 74c
 <!-- {"label":"§ 74c","id":"NOR40141054","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
@@ -1492,7 +1494,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40223640","since":"2020-06-09","amended_by":"BGBl. I Nr. 45/2020"} -->
+<!-- {"label":"§ 109","id":"NOR40232232","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1505,9 +1507,10 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (8) § 11 Abs. 4, die Überschrift und Bezeichnung des Abschnitts IV., § 19a, § 21 Abs. 1, § 31d Abs. 5a, § 37 Abs. 2a, § 41 Abs. 6a, § 74b Abs. 3 und § 76 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2015 treten mit 1. August 2015 in Kraft.
 (9) § 2 Abs. 2 bis 2c und 8 bis 10 sowie § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
 (10) Der letzte Satz des § 107 idF BGBl. I Nr. 45/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2021 außer Kraft.
+(11) § 32 Abs. 5, § 42 Abs. 1a zweiter Satz, § 49 Abs. 2a und § 74b Abs. 6 erster Satz sowie § 56 Abs. 1 und 2 der Anlage 1 zum Geschäftsordnungsgesetz 1975 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 23b in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 tritt mit 1. August 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40166743","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **Anlage 1 zum GOG**
 **VERFAHRENSORDNUNG FÜR PARLAMENTARISCHE UNTERSUCHUNGSAUSSCHÜSSE**
@@ -1849,8 +1852,8 @@ Die Auskunftsperson hat im Fall des Ausschlusses das Recht, die Befragung in Anw
 § 55. (1) Als Beugestrafe wegen Nichtbefolgung einer Ladung als Auskunftsperson kommt eine Geldstrafe in der Höhe von 500 Euro bis 5 000 Euro, im Wiederholungsfall in der Höhe von 2 000 Euro bis 10 000 Euro in Betracht.
 (2) Als Beugestrafe wegen ungerechtfertigter Verweigerung der Aussage kommt eine Geldstrafe bis zu 1 000 Euro in Betracht.
 **Zuständigkeit und Verfahren des Bundesverwaltungsgerichts**
-§ 56. (1) In den Fällen der §§ 36 Abs. 1 und 4 und 45 Abs. 2 entscheidet das Bundesverwaltungsgericht durch Senat.
-(2) In den Fällen der §§ 36 Abs. 1 und 45 Abs. 2 hat das Bundesverwaltungsgericht binnen vierzehn Tagen zu entscheiden.
+§ 56. (1) In den Fällen der §§ 36 Abs. 1 und 4 und 45 Abs. 2 entscheidet das Bundesverwaltungsgericht durch Senat. Das Bundesverwaltungsgericht hat die für seine Entscheidung notwendigen Ermittlungen durchzuführen.
+(2) In den Fällen der §§ 36 Abs. 1 und 45 Abs. 2 hat das Bundesverwaltungsgericht binnen vier Wochen zu entscheiden.
 (3) Jeder Beschluss gemäß Abs. 1 hat eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde beim Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision beim Verwaltungsgerichtshof zu enthalten. Das Bundesverwaltungsgericht hat ferner hinzuweisen:
 - 1. auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
 - 2. auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt;
