@@ -196,17 +196,31 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 wahrzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40202622","since":"2019-01-01","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40224749","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Hochschulrat**
-§ 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
-- 1. drei von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellende Mitglieder,
-- 2. der Bildungsdirektor oder die Bildungsdirektorin der Bildungsdirektion, in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
-- 3. ein von der Landesregierung zu bestellendes Mitglied.
-(2) Abweichend von Abs. 1 Z 1 bis 3 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
-- 1. drei von der Bundesministerin oder vom Bundesminister für Nachhaltigkeit und Tourismus zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
+§ 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere im Bereich der Bildung, der Wissenschaft, der Ökonomie, der Kultur, des Rechts bzw. an einer postsekundären Bildungseinrichtung, tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse, Qualifikationen und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Dem Hochschulrat gehören an:
+- 1. die Bildungsdirektorin oder der Bildungsdirektor jener Bildungsdirektion, in deren örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, oder die oder der von dieser bzw. diesem zu entsendende(n) Leiterin bzw. Leiter des Pädagogischen Dienstes,
+- 2. zwei von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellende Mitglieder,
+- 3. ein von der Landesregierung des Landes, in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat, zu bestellendes Mitglied,
+- 4. ein vom Hochschulkollegium gewähltes Mitglied.
+(2) Abweichend von Abs. 1 Z 1 bis 4 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
+- 1. zwei von der Bundesministerin oder vom Bundesminister für Landwirtschaft, Regionen und Tourismus zu bestellende Mitglieder, wobei eines der Mitglieder abweichend von Abs. 2a Z 8 aus dem Verwaltungsbereich „Angelegenheiten des land- und forstwirtschaftlichen Schulwesens“ des Bundesministeriums für Landwirtschaft, Regionen und Tourismus zu bestellen ist,
 - 2. ein von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellendes Mitglied,
-- 3. ein von der Landwirtschaftskammer Österreich zu bestellendes Mitglied.
+- 3. ein von der Landwirtschaftskammer Österreich zu bestellendes Mitglied,
+- 4. ein vom Hochschulkollegium gewähltes Mitglied.
+(2a) Dem Hochschulrat dürfen keine
+- 1. Mitglieder der Bundesregierung,
+- 2. Staatssekretärinnen und Staatssekretäre,
+- 3. Mitglieder einer Landesregierung, des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers,
+- 4. Funktionäre einer politischen Partei auf Bundes- oder Landesebene,
+- 5. Personen, die eine der Funktionen gemäß Z 1 bis 4 in den letzten vier Jahren ausgeübt haben,
+- 6. im aktiven Dienststand befindliche Angehörige der Pädagogischen Hochschulen in Österreich gemäß § 72 Z 2 bis 4 oder von postsekundären Bildungseinrichtungen, mit welchen die betreffende Pädagogische Hochschule eine Vereinbarung gemäß § 39b hinsichtlich ordentlicher Studien abgeschlossen hat,
+- 7. Personen, die an der betreffenden Pädagogischen Hochschule in den letzten vier Jahren Mitglied des Rektorats waren,
+- 8. Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Pädagogischen Hochschulen und Universitäten zuständigen Bundesministeriums,
+- 9. Mitarbeiterinnen oder Mitarbeiter des Kabinetts eines Bundesministers oder Bundesministerin oder Büros eines Staatssekretärs oder einer Staatssekretärin oder
+- 10. Personen, die in den letzten vier Jahren Mitarbeiterinnen oder Mitarbeiter gemäß Z 8 oder 9 waren,
+angehören. Die Mitgliedschaft in mehr als einem Hochschulrat ist unzulässig. Geschäftsbeziehungen zwischen einem Mitglied des Hochschulrats und der Pädagogischen Hochschule bedürfen der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister, die nur dann erteilt werden darf, wenn keine Befangenheit vorliegt. Mögliche Interessenkonflikte haben die Mitglieder dem Hochschulrat unverzüglich zu melden. Ein Mitglied eines Hochschulrats darf nicht in einem Weisungs- oder Kontrollverhältnis zu einem anderen Mitglied desselben Hochschulrats stehen.
 (3) Die Mitgliedschaft im Hochschulrat endet
 - 1. durch Ablauf der Funktionsperiode,
 - 2. durch Verzicht,
@@ -221,13 +235,15 @@ wahrzunehmen.
 (7) Der Hochschulrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen Beschluss ist die unbedingte Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der oder die Vorsitzende. Die Vertretung eines an einer Beratung oder Beschlussfassung verhinderten Mitgliedes sowie die Übertragung des Stimmrechtes an eine andere Person sind unzulässig. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Ausschüsse eingerichtet werden.
 (8) Das Rektorat, der oder die Vorsitzende des Hochschulkollegiums, der oder die Vorsitzende des Arbeitskreises für Gleichbehandlungsfragen und der oder die Vorsitzende der Hochschülerinnen- und Hochschülerschaft oder der Hochschulvertretung an der betreffenden Pädagogischen Hochschule haben das Recht, in den Sitzungen des Hochschulrates zu Tagesordnungspunkten angehört zu werden, die ihren Aufgabenbereich betreffen.
 (9) Der Hochschulrat hat folgende Aufgaben:
-- 1. Ausschreibung der Funktionen des Rektors oder der Rektorin und des Vizerektors oder der Vizerektorin sowie Durchführung des Auswahlverfahrens und Erstellung eines Reihungsvorschlages aller Bewerber und Bewerberinnen für die Bestellung durch das zuständige Regierungsmitglied,
-- 2. Beratung des Rektorates in wesentlichen strategischen Angelegenheiten der Hochschulentwicklung,
+- 1. Ausschreibung der Funktionen der Rektorin oder des Rektors spätestens acht Monate vor dem voraussichtlichen Freiwerden dieser Funktion oder innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Ausscheidens sowie die Durchführung des Auswahlverfahrens und die Erstellung eines Gutachtens gemäß § 13 Abs. 3 für die Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
+- 1a. Stellungnahme bei Wiederbestellung von amtierenden Rektorinnen und Rektoren (§ 13 Abs. 4),
+- 1b. Stellungnahme zum Vorschlag der Rektorin oder des Rektors betreffend die Bestellung der Vizerektorinnen und Vizerektoren durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
+- 2. Beratung des Rektorates in wesentlichen strategischen, ökonomischen und wissenschaftlichen Angelegenheiten der Hochschulentwicklung,
 - 3. Stellungnahme zu den Entwürfen von Curricula,
-- 4. Beschlussfassung über den Entwurf des Organisationsplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
+- 4. Stellungnahme zum Entwurf des Organisationsplanes,
 - 5. Genehmigung der Satzung und der Geschäftsordnung des Hochschulrates,
-- 6. Beschlussfassung über den Entwurf des Ziel- und Leistungsplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
-- 7. Beschlussfassung über den Entwurf des jährlichen Ressourcenplanes und Veranlassung der Vorlage an das zuständige Regierungsmitglied,
+- 6. Stellungnahme zum Entwurf des Ziel- und Leistungsplanes,
+- 7. Stellungnahme zum Entwurf des jährlichen Ressourcenplanes,
 - 8. Berichtspflicht an das zuständige Regierungsmitglied bei schwerwiegenden Rechtsverstößen von Hochschulorganen sowie bei Gefahr eines schweren wirtschaftlichen Schadens,
 - 9. Stellungnahme bei der Abberufung des Rektors oder der Rektorin oder eines Vizerektors oder einer Vizerektorin durch das zuständige Regierungsmitglied,
 - 10. Stellungnahme zur beabsichtigten Betrauung mit der Leitung eines Institutes der Pädagogischen Hochschule gemäß § 16,
@@ -237,39 +253,43 @@ wahrzunehmen.
 (12) Der Hochschulrat hat eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung festzulegen hat.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196555","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40224750","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Rektor, Rektorin**
 § 13. (1) Der Rektor bzw. die Rektorin leitet die Pädagogische Hochschule, ist der oder die Vorgesetzte des an der Pädagogischen Hochschule tätigen Lehr- und Verwaltungspersonals, vertritt die Pädagogische Hochschule nach außen und koordiniert die Tätigkeit der Organe der Pädagogischen Hochschule. Er bzw. sie hat darüber hinaus alle Aufgaben nach diesem Bundesgesetz wahrzunehmen, die nicht einem anderen Hochschulorgan zugewiesen sind.
 (2) Zum Rektor oder zur Rektorin darf nur eine Person mit
-- 1. einem abgeschlossenen Hochschulstudium sowie einer dem Aufgabenprofil entsprechenden wissenschaftlichen Qualifikation,
+- 1. einem abgeschlossenen Doktoratsstudium sowie einer dem Aufgabenprofil entsprechenden wissenschaftlichen Qualifikation,
 - 2. der Fähigkeit zur organisatorischen und wirtschaftlichen Leitung einer Pädagogischen Hochschule,
 - 3. mehrjähriger Erfahrung in Lehre und Forschung sowie Kenntnis der österreichischen und internationalen Forschungs- und Bildungslandschaft und
 - 4. Erfahrung in der internationalen Bildungskooperation
 bestellt werden.
-(3) Die Ausschreibung der Funktion des Rektors oder der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Bewerbungen haben ein Konzept zur Weiterentwicklung der Pädagogischen Hochschule zu enthalten. Die einlangenden Bewerbungen sind den nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, zuständigen Organen der Personalvertretung(en), dem Hochschulkollegium und dem Arbeitskreis für Gleichbehandlungsfragen zu übermitteln. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Reihungsvorschlag mit allen Bewerbern und Bewerberinnen für die Bestellung zum Rektor oder zur Rektorin sowie die eingelangten Stellungnahmen der nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), des Hochschulkollegiums und des Arbeitskreises für Gleichbehandlungsfragen vorzulegen. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt.
-(4) Zwölf Monate vor Ablauf der Funktionsperiode hat der Hochschulrat die Funktion auszuschreiben.
+(3) Die Ausschreibung der Funktion des Rektors oder der Rektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Bewerbungen haben ein Konzept zur Weiterentwicklung der Pädagogischen Hochschule zu enthalten. Die einlangenden Bewerbungen sind den nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, zuständigen Organen der Personalvertretung(en), dem Hochschulkollegium und dem Arbeitskreis für Gleichbehandlungsfragen zu übermitteln. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Findet ein Bewerbungsgespräch statt, haben diese das Recht, eine ergänzende schriftliche Stellungnahme binnen zwei Wochen nach dem zuletzt geführten Bewerbungsgespräch an die zuständige Bundesministerin oder den zuständigen Bundesminister zu übermitteln. Der Hochschulrat hat der zuständigen Bundesministerin oder dem zuständigen Bundesminister nach Durchführung des Verfahrens ein begründetes Gutachten gemeinsam mit den eingelangten schriftlichen Stellungnahmen vorzulegen. Das Gutachten hat die Angabe,
+- 1. welche der Bewerberinnen und Bewerber als nicht geeignet und welche Bewerberinnen und Bewerber als geeignet anzusehen sind und
+- 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind,
+zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt. Die Bewerberin oder der Bewerber hat keinen Rechtsanspruch auf Betrauung mit der ausgeschriebenen Funktion. Sie oder er hat keine Parteistellung.
+(4) Gibt die amtierende Rektorin oder der amtierende Rektor bis längstens neun Monate vor dem Ende der Funktionsperiode sowie vor der Ausschreibung der Funktion ihr oder sein Interesse bekannt, die Funktion für eine weitere Funktionsperiode auszuüben, kann eine Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister ohne Ausschreibung erfolgen. Vor der Bestellung hat die zuständige Bundesministerin oder der zuständige Bundesminister die zuständigen Organe der Personalvertretung(en), den Arbeitskreis für Gleichbehandlungsfragen, den Hochschulrat und das Hochschulkollegium darüber zu informieren. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben.
 (5) Kommt bis zum Ablauf der Funktionsperiode die Bestellung eines neuen Organs nicht zustande, hat das bis dahin im Amt gewesene Organ seine Funktion bis zur Bestellung eines neuen Organs vorübergehend weiter auszuüben.
 (6) Der Rektor oder die Rektorin steht in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Rektor oder zur Rektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 (7) Das zuständige Regierungsmitglied kann den Rektor bzw. die Rektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Rektor bzw. die Rektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner bzw. ihrer Funktion abberufen. Dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40196556","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40224751","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Vizerektoren, Vizerektorinnen**
-§ 14. (1) An der Pädagogischen Hochschule ist ein Vizerektor oder eine Vizerektorin oder sind unter Bedachtnahme auf die innere Struktur der Pädagogischen Hochschule auch zwei Vizerektoren oder Vizerektorinnen zu bestellen. Der oder die Vizerektor(en) oder Vizerektorin(nen) sind Mitglieder des Rektorats und haben den Rektor oder die Rektorin im Verhinderungsfall zu vertreten, auf den ihnen im Organisationsplan zugeordneten Aufgabengebieten zu unterstützen und im Falle eines vorzeitigen Ausscheidens des Rektors oder der Rektorin dessen oder deren Aufgaben bis zur Bestellung eines neuen Rektors oder einer neuen Rektorin wahrzunehmen. Dabei haben diese bezüglich jener Aufgabengebiete, die nicht ausdrücklich einem Vizerektor oder einer Vizerektorin zugeordnet sind, einvernehmlich vorzugehen.
-(2) Bei der Auswahl der Vizerektoren oder der Vizerektorinnen ist darauf zu achten, dass die Kompetenzen im Rektorat folgende Bereiche abdecken:
-- 1. Lehre und Forschung,
-- 2. Studien- und Organisationsrecht,
-- 3. Schulentwicklung und
-- 4. Hochschulentwicklung (Personal- und Organisationsentwicklung).
-(3) Die Ausschreibung der Funktion des Vizerektors oder der Vizerektorin und die Durchführung des Auswahlverfahrens obliegen dem Hochschulrat. Die Ausschreibung der Funktion des Vizerektors oder der Vizerektorin kann ohne die Angabe der Aufgabengebiete unter Bedachtnahme auf Abs. 2 erfolgen. Die einlangenden Bewerbungen sind den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), dem Hochschulkollegium und dem Arbeitskreis für Gleichbehandlungsfragen zu übermitteln. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben. Der Hochschulrat hat dem zuständigen Regierungsmitglied einen Reihungsvorschlag mit allen Bewerbern und Bewerberinnen für die Bestellung zum Vizerektor oder zur Vizerektorin sowie die eingelangten Stellungnahmen der nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en), des Hochschulkollegiums und des Arbeitskreises für Gleichbehandlungsfragen vorzulegen. Der (designierte) Rektor oder die (designierte) Rektorin ist berechtigt, eine Stellungnahme zur Reihung an das zuständige Regierungsmitglied abzugeben. Die Bestellung erfolgt durch das zuständige Regierungsmitglied für eine Funktionsperiode von fünf Studienjahren, wobei bei einer Bestellung vor dem 1. Oktober dasjenige Studienjahr, während dessen die Bestellung erfolgt, als erstes Studienjahr gilt.
-(4) § 13 Abs. 4 und 5 finden Anwendung.
+§ 14. (1) Die Rektorin oder der Rektor bestimmt unter Bedachtnahme auf die innere Struktur der Pädagogischen Hochschule, ob eine Vizerektorin oder ein Vizerektor oder zwei Vizerektorinnen oder Vizerektoren bestellt werden. Die Bestellung erfolgt durch die zuständige Bundesministerin oder den zuständigen Bundesminister auf Vorschlag der Rektorin oder des Rektors für eine Funktionsperiode, die jener der Rektorin oder des Rektors entspricht. Vor der Bestellung hat die zuständige Bundesministerin oder der zuständige Bundesminister die zuständigen Organe der Personalvertretung(en), den Arbeitskreis für Gleichbehandlungsfragen, den Hochschulrat und das Hochschulkollegium darüber zu informieren. Diese haben das Recht, binnen drei Wochen eine begründete schriftliche Stellungnahme abzugeben.
+(2) Die Vizerektorinnen oder Vizerektoren sind Mitglieder des Rektorats und haben die Rektorin oder den Rektor im Verhinderungsfall zu vertreten, auf den ihnen im Organisationsplan zugeordneten Aufgabengebieten zu unterstützen und im Falle eines vorzeitigen Ausscheidens der Rektorin oder des Rektors deren oder dessen Aufgaben bis zur Bestellung einer neuen Rektorin oder eines neuen Rektors wahrzunehmen. Dabei haben die Vizerektorinnen oder Vizerektoren bezüglich jener Aufgabengebiete, die nicht ausdrücklich einer Vizerektorin oder einem Vizerektor zugeordnet sind, einvernehmlich vorzugehen. Sämtliche Angelegenheiten des Abs. 3 Z 4 sind einer Vizerektorin oder einem Vizerektor zuzuordnen.
+(3) Bei der Auswahl der Vizerektorinnen oder der Vizerektoren ist darauf zu achten, dass die Kompetenzen im Rektorat folgende Bereiche abdecken:
+- 1. Ausbildung,
+- 2. Forschung,
+- 3. Studien- und Organisationsrecht,
+- 4. Fort- und Weiterbildung sowie Schulentwicklungsberatung und
+- 5. Hochschulentwicklung (Personal- und Organisationsentwicklung).
+(4) Scheidet die Rektorin oder der Rektor vor Ablauf der Funktionsperiode aus dem Amt aus oder ist zum Zeitpunkt des Ablaufes der Funktionsperiode noch keine neue Rektorin oder kein neuer Rektor bestellt, endet die Funktion der Vizerektorinnen und Vizerektoren mit dem Zeitpunkt des Amtsantritts der auf Vorschlag der neuen Rektorin oder des neuen Rektors bestellten Vizerektorinnen und Vizerektoren. § 13 Abs. 5 ist anwendbar.
 (5) Die Vizerektoren und die Vizerektorinnen stehen in einem auf die Dauer der Ausübung der Funktion zeitlich befristeten, besonderen vertraglichen Dienstverhältnis zum Bund gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86/1948. Die Aufnahme in dieses Dienstverhältnis erfolgt durch das zuständige Regierungsmitglied. Wird eine Person zum Vizerektor oder zur Vizerektorin bestellt, die bereits in einem Dienstverhältnis zum Bund steht, so ist sie für die Dauer der Ausübung der Funktion im bereits bestehenden Dienstverhältnis unter Entfall der Bezüge beurlaubt.
 (6) Das zuständige Regierungsmitglied kann einen Vizerektor oder eine Vizerektorin wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder, wenn der Vizerektor oder die Vizerektorin sich für die Erfüllung der dienstlichen Aufgaben als gesundheitlich ungeeignet erweist, vorzeitig von seiner oder ihrer Funktion abberufen. Dem Rektor oder der Rektorin, dem Hochschulrat, dem Hochschulkollegium, den nach dem Bundes-Personalvertretungsgesetz zuständigen Organen der Personalvertretung(en) und dem Arbeitskreis für Gleichbehandlungsfragen ist die Möglichkeit der Abgabe einer Stellungnahme einzuräumen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40224752","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40224766","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Rektorat**
 § 15. (1) Das Rektorat besteht aus dem Rektor oder der Rektorin und den ein oder zwei als Vizerektor oder Vizerektorin bestellten Personen.
@@ -311,7 +331,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40224753","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40224767","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Hochschulkollegium**
 § 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
@@ -375,7 +395,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (2) Die Besetzung der Arbeitsplätze für den Rektoratsdirektor oder für die Rektoratsdirektorin und das sonstige Verwaltungspersonal erfolgt durch das zuständige Regierungsmitglied gemäß den dienstrechtlichen Bestimmungen, wobei hinsichtlich des Rektoratsdirektors oder der Rektoratsdirektorin dem Rektor oder der Rektorin ein Anhörungsrecht zukommt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40224755","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40224768","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ausschreibung**
 § 20. (1) Die Funktionen der Rektorin oder des Rektors (§ 13) sowie die Planstellen für Hochschullehr- und Vertragshochschullehrpersonen (§ 18) sind auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die Ausschreibung kann zusätzlich auf andere geeignete Weise erfolgen.
@@ -455,7 +475,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) Ist der Hochschulrat im Sinne des Abs. 2 oder in einer Angelegenheit des § 12 säumig, hat das zuständige Regierungsmitglied die Ersatzvornahme vorzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40224757","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40224769","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **7. Abschnitt**
 **Innerer Aufbau der Pädagogischen Hochschule**
@@ -473,8 +493,14 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) In die Satzung können Bestimmungen betreffend Maßnahmen bei Plagiaten oder anderem Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von schriftlichen Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Arbeiten aufgenommen werden. Darüber hinaus kann das Rektorat über einen allfälligen Ausschluss vom Studium in der Dauer von höchstens zwei Semestern bei schwerwiegendem und vorsätzlichem Plagiieren oder schwerwiegendem und vorsätzlichem anderen Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von Abschlussarbeiten (Bachelorarbeiten sowie wissenschaftliche und künstlerische Arbeiten) mit Bescheid entscheiden.
 (4) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40224758","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+
+**Organisationsplan**
+§ 29. Der Organisationsplan ist vom Rektorat entsprechend den von der zuständigen Bundesministerin oder vom zuständigen Bundesminister vorzugebenden Rahmenrichtlinien zu erstellen; dem Hochschulrat und dem Hochschulkollegium ist Gelegenheit zur Stellungnahme zu geben. Der Organisationsplan ist der zuständigen Bundesministerin oder dem zuständigen Bundesminister gemeinsam mit den allfälligen Stellungnahmen des Hochschulrats und des Hochschulkollegiums zur Kenntnis zu bringen. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
+
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40224759","since":"2021-01-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40224770","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ziel- und Leistungsplan**
 § 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Entwurf des Ziel- und Leistungsplanes für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Lehramtsstudien in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
@@ -484,16 +510,16 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) Der Hochschulrat hat den Entwurf des Ziel- und Leistungsplanes innerhalb von vier Wochen zu beschließen und die Vorlage an das zuständige Regierungsmitglied zu veranlassen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40196569","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40224760","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ressourcenplan**
-§ 31. (1) Das Rektorat hat dem Hochschulrat einmal jährlich einen Entwurf des Ressourcenplanes für das kommende Jahr zur Beschlussfassung vorzulegen.
+§ 31. (1) Das Rektorat hat einmal jährlich einen Entwurf des Ressourcenplanes für das kommende Jahr zu erstellen und diesen dem Hochschulrat zur Stellungnahme vorzulegen.
 (2) Der Ressourcenplan hat unter Beachtung der Vorgaben des zuständigen Regierungsmitglieds den zur Erreichung der Ziele und Erbringung der Leistungen notwendigen Personal-, Raum-, Anlagen- und Aufwandsbedarf zu enthalten. Zusätzlich sind im Hinblick auf den Ziel- und Leistungsplan Angaben
 - 1. zum Grad der Zielerreichung,
 - 2. zum Erfolg der Maßnahmen oder zu notwendigen Anpassungen und
 - 3. zum Leistungsangebot
 aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlich eines Rechnungsabschlusses zur Tätigkeit der Pädagogischen Hochschule im Rahmen der eigenen Rechtspersönlichkeit, zum abgelaufenen Jahr sowie eine Darstellung der erwarteten Entwicklung des Leistungsangebots und der dafür einzusetzenden Ressourcen für die kommenden drei Jahre zu enthalten. In den Ressourcenplan sind darüber hinaus betriebs- und finanztechnische sowie outputorientierte Kennzahlen aufzunehmen.
-(3) Der Hochschulrat hat nach Beschlussfassung die Vorlage des Entwurfs an das zuständige Regierungsmitglied zu veranlassen.
+(3) Die Rektorin oder der Rektor hat den Entwurf des Ressourcenplanes der zuständigen Bundesministerin oder dem zuständigen Bundesminister gemeinsam mit einer allfälligen Stellungnahme des Hochschulrats zur Genehmigung vorzulegen.
 (4) Sämtliche Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied alle zweckdienlichen Auskünfte zu erteilen, Unterlagen vorzulegen und von ihm angeordnete Erhebungen durchzuführen.
 
 ## § 31a
