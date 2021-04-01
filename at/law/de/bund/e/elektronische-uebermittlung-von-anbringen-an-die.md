@@ -13,9 +13,9 @@ language_status: "official"
 # Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40229899","since":"2021-01-01","amended_by":"BGBl. II Nr. 5/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40231986","since":"2021-04-01","amended_by":"BGBl. II Nr. 129/2021"} -->
 
-§ 1. Bis zum Ablauf des 31. März 2021 ist die Einreichung folgender Anbringen betreffend die Entrichtung von Geldstrafen und Wertersätzen, von Kosten des Strafverfahrens sowie der Zwangs- und Ordnungsstrafen aufgrund von im Zusammenhang mit den Maßnahmen zur Verhinderung der Verbreitung des Coronavirus stehenden wirtschaftlichen Notlagen per E-Mail an den Postkorb corona@bmf.gv.at zulässig:
+§ 1. Bis zum Ablauf des 30. Juni 2021 ist die Einreichung folgender Anbringen betreffend die Entrichtung von Geldstrafen und Wertersätzen, von Kosten des Strafverfahrens sowie der Zwangs- und Ordnungsstrafen aufgrund von im Zusammenhang mit den Maßnahmen zur Verhinderung der Verbreitung des Coronavirus stehenden wirtschaftlichen Notlagen per E-Mail an den Postkorb corona@bmf.gv.at zulässig:
 - 1. Ansuchen um Stundung oder Ratenzahlung gemäß § 172 Abs. 1 FinStrG iVm § 212 Abs. 1 Bundesabgabenordnung – BAO, BGBl Nr. 194/1961;
 - 2. Anregungen auf Abstandnahme von der Festsetzung von Stundungszinsen gemäß § 172 Abs. 1 FinStrG iVm § 206 Abs. 1 lit. a BAO;
 - 3. Anträge auf Herabsetzung oder Nichtfestsetzung von Säumniszuschlägen gemäß § 172 Abs. 1 FinStrG iVm § 217 Abs. 7 BAO.
