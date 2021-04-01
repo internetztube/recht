@@ -291,7 +291,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 (7) Durch die Nichteinhaltung der Schriftform und der Bestimmungen der Abs. 3 und 4 wird keine Nichtigkeit des Lehrvertrages bewirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40226678","since":"2020-09-01","amended_by":"BGBl. I Nr. 112/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40231911","since":"2021-04-01","amended_by":"BGBl. I Nr. 60/2021"} -->
 
 **Dauer des Lehrverhältnisses**
 § 13. (1) Der Lehrvertrag ist für die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b), bei gleichzeitiger Ausbildung in zwei Lehrberufen für die sich aus § 6 Abs. 2 ergebende Zeit, abzuschließen. Eine kürzere als diese Zeit darf nur vereinbart werden, wenn
@@ -320,7 +320,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 - 1. wenn sich der Lehrling bzw. die Auszubildende/der Auszubildende der Betreuung ihres/seines Kindes widmet, bis zum 31. Dezember des Jahres des Eintritts in die Schulausbildung,
 - 2. bei Vorliegen gesundheitlicher Gründe des Lehrlings bzw. der Auszubildenden/des Auszubildenden sowie
 - 3. wenn dies zur Ermöglichung von Kurzarbeit im Lehrbetrieb gemäß § 37b des Arbeitsmarktservicegesetzes erforderlich ist.
-Bei der Erlernung eines Lehrberufes gemäß § 1 darf, mit Ausnahme bei Kurzarbeit (Ziffer 3), die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) um bis zu zwei Jahre verlängert werden. Bei der Erlernung eines Lehrberufes gemäß § 8b Abs. 1 darf die in dieser Bestimmung festgelegte zulässige Gesamtdauer der verlängerten Lehrzeit zusätzlich um ein Jahr verlängert werden. Bei einer Ausbildung gemäß § 8b Abs. 2 darf die gesamte Ausbildungszeit vier Jahre nicht übersteigen. Im Falle gesundheitlicher Gründe (Ziffer 2) ist eine ärztliche Bestätigung beizubringen. Im Fall der Ziffer 3 kann die tägliche oder wöchentliche Ausbildungszeit für die Dauer der Beihilfengewährung bis zur Gänze, jedoch längstens bis zum 31. März 2021, reduziert werden.
+Bei der Erlernung eines Lehrberufes gemäß § 1 darf, mit Ausnahme bei Kurzarbeit (Ziffer 3), die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) um bis zu zwei Jahre verlängert werden. Bei der Erlernung eines Lehrberufes gemäß § 8b Abs. 1 darf die in dieser Bestimmung festgelegte zulässige Gesamtdauer der verlängerten Lehrzeit zusätzlich um ein Jahr verlängert werden. Bei einer Ausbildung gemäß § 8b Abs. 2 darf die gesamte Ausbildungszeit vier Jahre nicht übersteigen. Im Falle gesundheitlicher Gründe (Ziffer 2) ist eine ärztliche Bestätigung beizubringen. Im Fall der Ziffer 3 kann die tägliche oder wöchentliche Ausbildungszeit für die Dauer der Beihilfengewährung bis zur Gänze, jedoch längstens bis zum 30. Juni 2021, reduziert werden.
 (8) Abs. 7 ist im Falle der Z 3 auch auf Lehrverträge bzw. Ausbildungsverträge anzuwenden, die unter die land- und forstwirtschaftlichen Berufsausbildungsordnungen bzw. land- und forstwirtschaftlichen Berufsausbildungsgesetze der Länder fallen. Abs. 7 letzter Satz ist anzuwenden.
 
 ## § 13a
@@ -1044,7 +1044,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40226679","since":"2020-10-10","amended_by":"BGBl. I Nr. 112/2020"} -->
+<!-- {"label":"§ 36","id":"NOR40231912","since":"2021-04-01","amended_by":"BGBl. I Nr. 60/2021"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1062,6 +1062,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (11) § 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Jänner 2018 in Kraft.
 (12) § 19c Abs. 7, § 19e Abs. 1, § 19f, § 19g Abs. 1, 2 und 3, § 20 Abs. 7 sowie § 31d Abs. 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (13) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2020 tritt rückwirkend mit 1. September 2020 in Kraft.
+(14) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2021 tritt mit 1. April 2021 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
