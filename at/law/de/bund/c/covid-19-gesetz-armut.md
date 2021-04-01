@@ -47,17 +47,27 @@ zur Verfügung gestellt.
 § 5. (1) Nach Abwicklung der Unterstützungsleistungen gemäß § 1 Z 1 verbleibende Mittel werden im Jahr 2021 zur Finanzierung von Energiekostenzuschüssen des Bundes an Haushalte mit Bezug von Leistungen der Sozialhilfe oder Mindestsicherung eingesetzt.
 (2) Als Zuwendung gemäß § 1 Z 2 können nach Maßgabe der budgetären Mittel maximal 100 Euro pro Haushalt vorgesehen werden. § 4 gilt sinngemäß.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40231919","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
+
+**Weitere Mittel zur Bekämpfung pandemiebedingter Armutsfolgen**
+§ 5a. (1) Zur Bekämpfung pandemiebedingter Armutsfolgen werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz weitere Mittel in Höhe von 26 Millionen Euro bereitgestellt. Aus diesen Mitteln können
+- 1. bis zu 14 Millionen Euro zur weiteren Gewährung von Kinderzuwendungen und
+- 2. 12 Millionen Euro zur Durchführung von Projekten für besonders vulnerable Personengruppen
+eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwendungen gemäß Z 2 verwendet werden.
+(2) Mit den Zuwendungen gemäß Abs. 1 Z 1 sollen Eltern, die mit 31. Juli 2021 Leistungen der Sozialhilfe oder Mindestsicherung beziehen oder bezogen haben, für ihre Kinder eine weitere einmalige und nicht rückzahlbare Unterstützung zur besseren Bewältigung der Folgen der COVID19-Krise in Höhe von höchstens 200 Euro pro Kind erhalten. § 4 gilt sinngemäß.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40228609","since":"2020-12-16"} -->
+<!-- {"label":"§ 6","id":"NOR40231916","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
 **Länder**
-§ 6. Mit der effektiven Auszahlung der finanziellen Zuwendungen gemäß § 1 können auch die Länder betraut werden.
+§ 6. Mit der Auszahlung der finanziellen Zuwendungen gemäß § 1 und § 5a Abs. 1 Z 1 können auch die Länder betraut werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40228610","since":"2020-12-16"} -->
+<!-- {"label":"§ 7","id":"NOR40231917","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
 **Richtlinien des Bundes**
-§ 7. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Richtlinien die näheren Grundsätze über die konkrete Verwendung der Zuwendungen gemäß § 1 nach Abstimmung mit den Ländern und im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Die Richtlinien haben insbesondere folgende Punkte zu enthalten:
+§ 7. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Richtlinien die näheren Grundsätze über die konkrete Verwendung der Zuwendungen gemäß § 1 und § 5a Abs. 1 Z 1 nach Abstimmung mit den Ländern und im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Die Richtlinien haben insbesondere folgende Punkte zu enthalten:
 - 1. Rechtsgrundlagen, Ziele;
 - 2. den Gegenstand der Zuwendungen;
 - 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer Unterstützung aus Bundesmitteln;
@@ -76,7 +86,8 @@ zur Verfügung gestellt.
 § 8. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40228612","since":"2020-12-16"} -->
+<!-- {"label":"§ 9","id":"NOR40231918","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
 **Inkrafttreten**
-§ 9. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 5a, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
