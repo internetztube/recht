@@ -395,9 +395,10 @@ Vgl. BGBl. I Nr. 164/2023)
 § 15. (1) Eines Finanzvergehens macht sich schuldig, wer
 - 1. eine unrichtige oder unvollständige Meldung (§ 5) abgibt und dadurch wirtschaftliche Eigentümer nicht offenlegt,
 - 2. seiner Meldepflicht (§ 5) trotz zweimaliger Aufforderung nicht nachkommt,
-- 3. bei Wegfall einer Meldebefreiung nach § 6 keine, eine unrichtige oder eine unvollständige Meldung abgibt,
+- 3. bei Wegfall einer Meldebefreiung nach § 6 oder in den Fällen des § 3 Abs. 8 vor der Beurkundung oder Aufnahme einer Notariatsurkunde zum Zwecke des Erwerbs eines im Inland gelegenen Grundstücks keine, eine unrichtige oder eine unvollständige Meldung abgibt und dadurch wirtschaftliche Eigentümer nicht offenlegt,
 - 4. Änderungen der Angaben über die wirtschaftlichen Eigentümer nicht binnen vier Wochen nach Kenntnis der Änderung übermittelt (§ 5 Abs. 1),
 - 5. seinen Status als Trustee nicht gemäß § 3 Abs. 4 offenlegt und die Angaben über die wirtschaftlichen Eigentümer des Trusts oder der trustähnlichen Vereinbarung nicht gemäß § 3 Abs. 4 übermittelt, oder
+- 6. seinen Status als meldepflichtiger ausländischer Rechtsträger nicht gemäß § 3 Abs. 6 offenlegt und die Angaben über die wirtschaftlichen Eigentümer des meldepflichtigen ausländischen Rechtsträgers nicht gemäß § 3 Abs. 6 übermittelt
 und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen. Wer die Tat grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (2) Wer unter Verletzung von § 3 Abs. 2 die für die Erfüllung der Sorgfaltspflichten gemäß § 3 Abs. 1 erforderlichen Kopien der Dokumente und Informationen nicht bis mindestens fünf Jahre nach dem Ende des wirtschaftlichen Eigentums der natürlichen Person aufbewahrt, macht sich eines Finanzvergehens schuldig, und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen. Wer die Tat grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer, ohne den Tatbestand des Abs. 1 zu erfüllen, im Zuge der Übermittlung eines Compliance-Packages vorsätzlich falsche oder verfälschte Dokumente an das Register übermittelt, macht sich eines Finanzvergehens schuldig, und ist mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen.
@@ -484,6 +485,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 - 22. Bundesgesetz zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014;
 - 23. Bundesgesetz über die Sanierung und Abwicklung von Banken (Sanierungs- und Abwicklungsgesetz – BaSAG), BGBl. I Nr. 98/2014;
 - 24. Strafgesetzbuch (StGB), BGBl. Nr. 60/1974;
+- 25. Grunderwerbsteuergesetz 1987 (GrEStG 1987), BGBl. Nr. 309/1987.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
 - 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, zuletzt geändert durch die Richtlinie (EU) 2018/843 vom 30. Mai 2018.
