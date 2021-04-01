@@ -20,7 +20,7 @@ language_status: "official"
 (3) Die bei einer Altlast angeführten Grundstücksnummern stellen die im Grundbuch eingetragenen Grundstücksnummern zum Zeitpunkt der Ausweisung der Altlast oder zum angegebenen Datum der Prioritätenklassifizierung dar.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40227996","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40232224","since":"2021-04-01","amended_by":"BGBl. II Nr. 140/2021"} -->
 
 § 2. (1) Die Verordnung tritt mit 1. Juli 2004 in Kraft.
 (2) Die Anhänge 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 341/2004 treten mit 15. September 2004 in Kraft.
@@ -51,6 +51,7 @@ language_status: "official"
 (27) Die Anhänge 3, 4, 5, 6 und 9 in der Fassung der Verordnung BGBl. II Nr. 272/2019 treten mit 01.09.2019 in Kraft.
 (28) Die Anhänge 2, 3, 4, 5 und 9 in der Fassung der Verordnung BGBl. II Nr. 295/2020 treten mit 15.07.2020 in Kraft.
 (29) Die Anhänge 1, 3, 4, 5, 7 und 9 in der Fassung der Verordnung BGBl. II Nr. 534/2020 treten mit 1. Dezember 2020 in Kraft.
+(30) Die Anhänge 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 140/2021 treten mit 01.04.2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40227997","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
@@ -111,7 +112,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40224266","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40232225","since":"2021-04-01","amended_by":"BGBl. II Nr. 140/2021"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -363,9 +364,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.07.2016 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| ALTLAST K32: Perboratanlage Treibach-Althofen |
+| Bezirk: | Sankt Veit an der Glan |
+| Gemeinde: | Althofen |
+| Katastralgemeinde: | Althofen (74001) |
+| Grundstücksnummer: Katastralgemeinde: Grundstücksnummer: | 750/6 Treibach (74017) 59/1 |
+| Art der Altlast: | Altlast |
+| Datum der Altlastausweisung: | 01.04.2021 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40227998","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40232226","since":"2021-04-01","amended_by":"BGBl. II Nr. 140/2021"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -1104,6 +1114,23 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.12.2020 |
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+| ALTLAST N91: Metallwarenerzeugung Häusermann |
+| Bezirk: | Horn |
+| Gemeinde: | Gars am Kamp |
+| Katastralgemeinde: | Zitternberg (10071) |
+| Grundstücksnummern: | 348/2, 348/3 |
+| Art der Altlast: | Altlast |
+| Datum der Altlastausweisung: | 01.04.2021 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |
+| ALTLAST N92: Karbolineumfabrik Avenarius Amstetten |
+| Bezirk: | Amstetten (Stadt) |
+| Gemeinde: | Amstetten |
+| Katastralgemeinde: Grundstücksnummern: | Amstetten (03003) 801/1, 801/4, 802/6, 3020/1 |
+| Art der Altlast: | Altlast |
+| Datum der Altlastausweisung: | 01.04.2021 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40227999","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
