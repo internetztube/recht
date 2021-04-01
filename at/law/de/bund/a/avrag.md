@@ -121,6 +121,15 @@ endet.
 **Entgelt bei Pauschalentgeltvereinbarungen**
 § 2g. Enthält der Arbeitsvertrag oder der Dienstzettel das Entgelt als Gesamtsumme, die Grundgehalt oder -lohn und andere Entgeltbestandteile einschließt, ohne den Grundgehalt oder -lohn im Sinne des § 2 Abs. 2 Z 9 betragsmäßig anzuführen, hat dieser/diese Arbeitnehmer/in zwingend Anspruch auf den Grundgehalt oder -lohn einschließlich der branchen- und ortsüblichen Überzahlungen, der am Arbeitsort vergleichbaren Arbeitnehmer/innen von vergleichbaren Arbeitgeber/innen gebührt (Ist-Grundgehalt, Ist-Grundlohn). Der Ist-Grundgehalt oder Ist-Grundlohn ist der Berechnung der abzugeltenden Entgeltbestandteile zugrunde zu legen, soweit der Kollektivvertrag in Bezug auf die Berechnung von Entgeltbestandteilen nicht Abweichendes vorsieht, das zwingenden gesetzlichen Bestimmungen nicht entgegenstehen darf.
 
+## § 2h
+<!-- {"label":"§ 2h","id":"NOR40232052","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+
+**Homeoffice**
+§ 2h. (1) Arbeit im Homeoffice liegt vor, wenn eine Arbeitnehmerin oder ein Arbeitnehmer regelmäßig Arbeitsleistungen in der Wohnung erbringt.
+(2) Arbeit im Homeoffice ist zwischen der Arbeitnehmerin oder dem Arbeitnehmer und der Arbeitgeberin oder dem Arbeitgeber aus Beweisgründen schriftlich zu vereinbaren.
+(3) Die Arbeitgeberin oder der Arbeitgeber hat die für das regelmäßige Arbeiten im Homeoffice erforderlichen digitalen Arbeitsmittel bereitzustellen. Davon kann durch Vereinbarung abgewichen werden, wenn die Arbeitgeberin oder der Arbeitgeber die angemessenen und erforderlichen Kosten für die von der Arbeitnehmerin oder dem Arbeitnehmer für die Erbringung der Arbeitsleistung zur Verfügung gestellten digitalen Arbeitsmittel trägt. Die Kosten können auch pauschaliert abgegolten werden.
+(4) Die Vereinbarung nach Abs. 2 kann von einer Arbeitsvertragspartei bei Vorliegen eines wichtigen Grundes unter Einhaltung einer Frist von einem Monat zum Letzten eines Kalendermonats gelöst werden. Die Vereinbarung kann eine Befristung sowie Kündigungsregelungen beinhalten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118123","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
@@ -376,7 +385,7 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40228007","since":"2020-12-16","amended_by":"BGBl. I Nr. 131/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40232051","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -429,6 +438,7 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 - 46. § 18b Abs. 1a in der Fassung des Bundesgesetzes BGBL. I Nr. 72/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 18b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2020 tritt rückwirkend mit 16. März 2020 in Kraft und mit 31. Dezember 2024 außer Kraft.
 - 47. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020 tritt mit dem 1. Oktober 2020 in Kraft und gilt bis 31. Oktober 2020, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2022.
 - 48. § 18b Abs. 1, Abs. 1b und Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020 tritt mit 1. November 2020 in Kraft und gilt bis 9. Juli 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Dezember 2022. Dem Arbeitnehmer ab 1. November 2020 bereits gewährte Sonderbetreuungszeit ist auf einen geltend gemachten Anspruch auf Sonderbetreuungszeit oder eine vereinbarte Sonderbetreuungszeit nach diesem Bundesgesetz anzurechnen; für die Vergütung dieser Zeiten gilt § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020.
+- 49. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
