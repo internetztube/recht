@@ -1830,7 +1830,7 @@ zugeordnet. Hinsichtlich der zeitlichen Befristung des Dienstverhältnisses trit
 Zusätzlich muss in beiden Fällen die Voraussetzung gemäß § 38 Abs. 2 Z 3 erfüllt werden.
 
 ## § 48e
-<!-- {"label":"§ 48e","id":"NOR40230391","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48e","id":"NOR40230392","since":"2021-04-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt IIa**
 **Sonderbestimmungen für Vertragshochschullehrpersonen**
@@ -1846,7 +1846,7 @@ der Verwendungsgruppe PH 3 die Entlohnungsgruppe ph 3.
 (6) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer der mit einer Vertragshochschullehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis. Die neuerliche Begründung eines Dienstverhältnisses oder eine Verwendung über diesen Zeitpunkt hinaus ist nur im Falle der Bewährung bei der Erfüllung der Aufgaben gemäß § 48g zulässig.
 (7) Planstellen der Entlohnungsgruppe ph 2 können von der zuständigen Personalstelle mit der Widmung Assistenz versehen werden. Diese Planstellen dürfen mit Personen besetzt werden, die über eine abgeschlossene Universitäts- oder Hochschulausbildung durch den Erwerb eines Diplom- oder Mastergrades gemäß § 87 Abs. 1 Universitätsgesetz 2002 bzw. § 66 Abs. 1 UniStG oder § 65 Abs. 1 HG verfügen und ein Doktoratsstudium in einem für ihre Verwendung einschlägigen Fachbereich betreiben. § 4 Abs. 4 ist nicht anzuwenden. Das Dienstverhältnis ist zunächst auf zwei Jahre zu befristen, eine Verlängerung um weitere zwei Jahre ist im Falle der Bewährung bei der Erfüllung der Aufgaben gemäß § 48g zulässig.
 (8) Das Dienstverhältnis gemäß Abs. 7 verlängert sich um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG, der Leistung des Präsenz-, Ausbildungs- oder Zivildienstes, längstens jedoch um zwei Jahre. Solche Verlängerungen treten nicht ein, wenn die Assistenz als Ersatzkraft für eine unter Entfall der Bezüge beurlaubte Vertragshochschullehrperson aufgenommen worden ist.
-(9) Einer Überstellung in die Entlohnungsgruppe ph 1 hat ein Ausschreibungs- und Bewerbungsverfahren (§ 20 Hochschulgesetz 2005) voranzugehen.
+(9) Einer Überstellung in die Entlohnungsgruppe ph 1 hat ein Ausschreibungs- und Bewerbungsverfahren (§ 20 Hochschulgesetz 2005) voranzugehen. Das Vorliegen der Voraussetzungen gemäß Anlage 1 Z 22a Abs. 1 oder 2 BDG 1979 hat das Rektorat binnen vier Monaten ab Einlangen der vollständigen Bewerbungsunterlagen festzustellen. Bevor eine Einreihung in die Entlohnungsgruppe ph 1 zum in der Ausschreibung bezeichneten Zeitpunkt erfolgt, müssen diese Voraussetzungen vorliegen und nachgewiesen sein. Ist dem Rektorat das Einhalten der viermonatigen Frist nicht möglich, so kann die Besetzung der Planstelle auch rückwirkend bis zum in der Ausschreibung bezeichneten Zeitpunkt erfolgen.
 
 ## § 48f
 <!-- {"label":"§ 48f","id":"NOR40139727","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
