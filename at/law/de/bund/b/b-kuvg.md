@@ -1394,7 +1394,7 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40232063","since":"2020-03-11","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 90","id":"NOR40232066","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Dienstunfall**
 § 90. (1) Dienstunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion ereignen.
@@ -3086,11 +3086,11 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 § 256. § 65a Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40231073","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 257","id":"NOR40232064","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Schlussbestimmungen zu Art. 46 des Bundesgesetzes BGBl. I Nr. 23/2020**
 § 257. (1) § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021(Anm. 1) außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11.März 2020 eingetreten sind.
-(2) Dauert die COVID-19-Pandemie über den 31. März 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten nach Abs. 1 bis längstens 30. Juni 2021 verschieben.
+(Anm.: Abs. 2 aufgehoben durch Art. 6 Z 3, BGBl. I Nr. 61/2021)
 (_____________________
 Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
 
@@ -3150,7 +3150,7 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
 ## § 261a
-<!-- {"label":"§ 261a","id":"NOR40231476","since":"2021-02-08","amended_by":"BGBl. I Nr. 36/2021"} -->
+<!-- {"label":"§ 261a","id":"NOR40233136","since":"2021-04-01","amended_by":"BGBl. I Nr. 81/2021"} -->
 
 **COVID19-Test in öffentlichen Apotheken**
 § 261a. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV2 (COVID19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARSCoV2 vermuten lassen.
@@ -3195,6 +3195,16 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 261 und § 261a samt Überschrift.
 (2) Die §§ 261a und 261b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 30. Juni 2021 außer Kraft. Dauert die COVID19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 261a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 261b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR40232065","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 61/2021**
+§ 266. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 in Kraft:
+- 1. mit 1. April 2021 § 90 Abs. 1a und 1b in der Fassung der Z 2;
+- 2. rückwirkend mit 11. März 2020 § 90 Abs. 1b in der Fassung der Z 1.
+(2) § 257 Abs. 2 tritt mit Ablauf des 31. März 2021 außer Kraft.
+(3) § 90 Abs. 1b in der Fassung der Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 ist auf jene Versicherungsfälle anzuwenden, die vom 11. März 2020 bis 31. März 2021 eingetreten sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
