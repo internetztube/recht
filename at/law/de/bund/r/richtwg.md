@@ -47,22 +47,22 @@ language_status: "official"
 (2) Der Richtwert ist bis spätestens 28. Februar 1994 für jedes Bundesland festzusetzen und wird mit 1. März 1994 wirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40180174","since":"2016-04-01","amended_by":"BGBl. I Nr. 12/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40231921","since":"2021-04-01","amended_by":"BGBl. I Nr. 59/2021"} -->
 
 **Wertsicherung der Richtwerte**
-§ 5. (1) Für den Zeitraum vom 1. April 2014 bis zum 31. März 2017 gelten folgende Richtwerte:
-- 1. für das Bundesland Burgenland 4,92 Euro
-- 2. für das Bundesland Kärnten 6,31 Euro
-- 3. für das Bundesland Niederösterreich 5,53 Euro
-- 4. für das Bundesland Oberösterreich 5,84 Euro
-- 5. für das Bundesland Salzburg 7,45 Euro
-- 6. für das Bundesland Steiermark 7,44 Euro
-- 7. für das Bundesland Tirol 6,58 Euro
-- 8. für das Bundesland Vorarlberg 8,28 Euro
-- 9. für das Bundesland Wien 5,39 Euro.
+§ 5. (1) Für den Zeitraum vom 1. April 2019 bis zum 31. März 2022 gelten folgende Richtwerte:
+- 1. für das Bundesland Burgenland 5,30 Euro
+- 2. für das Bundesland Kärnten 6,80 Euro
+- 3. für das Bundesland Niederösterreich 5,96 Euro
+- 4. für das Bundesland Oberösterreich 6,29 Euro
+- 5. für das Bundesland Salzburg 8,03 Euro
+- 6. für das Bundesland Steiermark 8,02 Euro
+- 7. für das Bundesland Tirol 7,09 Euro
+- 8. für das Bundesland Vorarlberg 8,92 Euro
+- 9. für das Bundesland Wien 5,81 Euro.
 Eine gesonderte Kundmachung dieser Richtwerte durch den Bundesminister für Justiz findet nicht statt.
-(2) Ab dem 1. April 2017 vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte jedes zweite Jahr in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2010 des jeweiligen Vorjahrs gegenüber dem Indexwert 107,9 (Durchschnittswert des Jahres 2013) ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Der Bundesminister für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
-(Anm.: zu den Richtwerten vgl. BGBl. II Nr. 62/2017 und BGBl. II Nr. 70/2019)
+(2) Am 1. April 2022 und ein weiteres Mal am 1. April 2023 und danach sodann jedes zweite Jahr vermindern oder erhöhen sich die in Abs. 1 angeführten Richtwerte in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Jahresdurchschnittswerts des Verbraucherpreisindex 2010 des jeweiligen Vorjahrs gegenüber dem Indexwert 116,3 (Durchschnittswert des Jahres 2018) ergibt. Bei der Berechnung der neuen Richtwerte sind Beträge, die einen halben Cent nicht übersteigen, auf den nächstniedrigeren ganzen Cent abzurunden und Beträge, die einen halben Cent übersteigen, auf den nächsthöheren ganzen Cent aufzurunden. Die neuen Beträge gelten jeweils ab dem 1. April des betreffenden Jahres. Die Bundesministerin für Justiz hat die geänderten Richtwerte und den Zeitpunkt, in dem die Richtwertänderung mietrechtlich wirksam wird, im Bundesgesetzblatt kundzumachen.
+(Anm.: zu den Richtwerten vgl. BGBl. II Nr. 81/2023)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40105107","since":"2009-04-01","amended_by":"BGBl. I Nr. 25/2009"} -->
@@ -80,6 +80,14 @@ Eine gesonderte Kundmachung dieser Richtwerte durch den Bundesminister für Just
 **Inkrafttreten, Übergangsbestimmung, Vollziehung**
 **(Anm.: aus BGBl. I Nr. 12/2016, zu § 5, BGBl. Nr. 800/1993)**
 § 2. § 5 des Richtwertgesetzes in der Fassung dieses Bundesgesetzes gilt für die Höhe der Richtwerte ab dem 1. April 2014; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung.
+
+## Art. 3 § 3
+<!-- {"label":"Art. 3 § 3","id":"NOR40231922","since":"2021-04-01"} -->
+
+**Artikel 3**
+**Inkrafttreten, Übergangsbestimmung, Außerkrafttreten, Vollziehung**
+**(Anm.: aus BGBl. I Nr. 59/2021, zu § 5, BGBl. Nr. 800/1993)**
+§ 3. § 5 des Richtwertgesetzes in der Fassung dieses Bundesgesetzes gilt für die Höhe der Richtwerte ab dem 1. April 2019; für die Richtwerthöhe vor diesem Zeitpunkt gilt diese Bestimmung in ihrer früheren Fassung
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40048045","since":"2005-01-01"} -->
