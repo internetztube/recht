@@ -254,6 +254,12 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 (3) Es kann auch die Person, die Anspruch auf die Familienbeihilfe für ein Kind hat, beantragen, dass die Überweisung der Familienbeihilfe auf ein Girokonto dieses Kindes erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde. Dieser Antrag kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 und § 8a.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40231915","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
+
+§ 15. (1) Für Personen, die im Zeitraum von einschließlich März 2020 bis einschließlich Februar 2021 für zumindest einen Monat Anspruch auf Familienbeihilfe für ein Kind haben, finden die während dieses Zeitraumes vorliegenden Anspruchsvoraussetzungen im unmittelbaren Anschluss an den Anspruchszeitraum bis März 2021 in Bezug auf dieses Kind weiter Anwendung, solange während dieses Zeitraumes keine andere Person anspruchsberechtigt wird.
+(2) Für die Maßnahme nach Abs. 1 ist ein Betrag von höchstens 102 Mio. Euro aus Mitteln des COVID19-Krisenbewältigungsfonds bereitzustellen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40217811","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
@@ -581,7 +587,7 @@ bezieht.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40227680","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 38a","id":"NOR40231913","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
 **ABSCHNITT IIa**
 **Familienhärteausgleich**
@@ -589,14 +595,14 @@ bezieht.
 (2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
 (3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Personen mit Staatsangehörigkeit zu einem EU-Mitgliedsland, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet, Flüchtlinge gemäß Asylgesetz 2005 in der geltenden Fassung, die voraussichtlich dauerhaft im Bundesgebiet bleiben werden, sowie Drittstaatsangehörige sein.
 (4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
-(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 100 Mio. Euro Euro bereitgestellt. Dem Familienhärteausgleich werden zusätzlich einmalig 50 Mio. Euro aus dem COVID19Krisenbewältigungsfonds bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
+(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 100 Mio. Euro Euro bereitgestellt. Dem Familienhärteausgleich werden zusätzlich einmalig 50 Mio. Euro aus dem COVID19Krisenbewältigungsfonds bereitgestellt. Dem Familienhärteausgleich werden weitere 50 Mio. Euro aus dem COVID19-Krisenbewältigungsfonds bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
 (6) Die Bundesministerin für Arbeit, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
 - 1. Rechtsgrundlagen, Ziele,
 - 2. den Gegenstand der finanziellen Zuwendung,
 - 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer finanziellen Zuwendung,
 - 4. das Ausmaß und die Art der Sach- oder Geldleistung,
 - 5. das Verfahren,
-- 6. die Geltungsdauer (wonach eine Antragstellung bis spätestens 31. März 2021 zu erfolgen hat).
+- 6. die Geltungsdauer (wonach eine Antragstellung bis spätestens 30. Juni 2021 zu erfolgen hat).
 (7) Abweichend von Abs. 3 sollen aufgrund des außerordentlichen COVID-19 Krisengeschehens auch Subsidiär Schutzberechtigte gemäß § 8 Asylgesetz 2005 in der geltenden Fassung eine finanzielle Zuwendung auf Basis der zu erlassenden Richtlinie erhalten können.
 (8) Zur effektiven Umsetzung der Ziele dieser finanziellen Zuwendungen können auch die Länder unter entsprechender Abgeltung ihrer administrativen Aufwendungen betraut werden. Dabei sind insbesondere auch datenschutzrechtliche Regelungen beachtlich.
 (9) Dem Familienhärteausgleich werden zusätzlich zu den Mitteln gem. Abs.5 einmalig aus dem COVID-19-Krisenbewältigungsfonds 30 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Eltern, die mit Stichtag 28. Februar arbeitslos gemäß § 12 AlVG waren und Arbeitslosengeld oder Notstandshilfe bezogen haben, für ihre Kinder eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können. Anspruchsberechtigt sind Eltern mit Hauptwohnsitz in Österreich, wenn zumindest für ein Kind im Haushalt Familienbeihilfe bezogen wird. Ausgenommen sind Eltern, die Sozialhilfe oder Mindestsicherung beziehen. Als Zuwendung werden gewährt: 50 Euro pro Kind und Monat für maximal drei Monate. Die Zuwendung wird einmalig ausbezahlt und ist nicht rückzahlbar.
@@ -1183,7 +1189,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40227681","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40231914","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1266,6 +1272,8 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (47) §§ 8 Abs. 9, 14 Abs. 4 und 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (48) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 treten mit 1. Jänner 2020 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2020 anzuwenden. § 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (49) § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 Kraft.
+(Anm.: Abs. 50 wurde nicht vergeben)
+(51) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass Nachzahlungen an Familienbeihilfe bis spätestens vier Monate nach diesem Tag zu erfolgen haben. § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass die Bereitstellung der Mittel bis spätestens vier Monate nach diesem Tag zu erfolgen hat. § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
