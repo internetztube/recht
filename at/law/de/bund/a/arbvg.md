@@ -1048,7 +1048,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40123096","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 97","id":"NOR40232053","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Betriebsvereinbarungen**
 § 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
@@ -1083,7 +1083,8 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 62b);
 - 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
 - 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf;
-- 26. Festlegung von Rahmenbedingungen für die in § 47 Abs. 3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG.
+- 26. Festlegung von Rahmenbedingungen für die in § 47 Abs. 3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG;
+- 27. Festlegung von Rahmenbedingungen für Arbeit im Homeoffice.
 (2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet – insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt – auf Antrag eines der Streitteile die Schlichtungsstelle.
 (3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
 (4) Die Kündigung von Betriebsvereinbarungen gemäß Abs. 1 Z 18a oder 18b ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
@@ -2842,7 +2843,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40229119","since":"2021-01-01","amended_by":"BGBl. I Nr. 170/2020"} -->
+<!-- {"label":"§ 264","id":"NOR40232054","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2894,6 +2895,7 @@ zu erfolgen hat.
 (33) § 170 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 (34) § 170 Abs. 1 und § 264 Abs. 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 31. Oktober 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 1 festgesetzten Endtermin 31. Oktober 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 (35) §§ 26 Abs. 1 bis 3, 27 Abs. 1 bis 3, 28 Abs. 1 bis 3, 49 Abs. 1, § 52 Abs. 1, 149, 158 Abs. 1 Z 4 und 5 sowie 164 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2020 treten mit 1. Jänner 2021 in Kraft.
+(36) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 

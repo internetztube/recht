@@ -11637,10 +11637,8 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 <!-- {"label":"§ 734","id":"NOR40232070","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Schlussbestimmungen zu Art. 45 des Bundesgesetzes BGBl. I Nr. 23/2020**
-§ 734. (1) § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 (Anm. 1) außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
-(2) Dauert die COVID-19-Pandemie über den 31. März 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten nach Abs. 1 bis längstens 30. Juni 2021 verschieben.
-(________________________
-Anm. 1: Art. 1 Z 8 der Novelle BGBl. I Nr. 28/2021 lautet: „…, der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
+§ 734. (1) § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
+(Anm.: Abs. 2 aufgehoben durch Art. 5 Z 4, BGBl. I Nr. 61/2021)
 
 ## § 735
 <!-- {"label":"§ 735","id":"NOR40231060","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
@@ -11877,6 +11875,17 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 - 4. rückwirkend mit 1. Jänner 2021 § 748 Abs. 1.
 (2) Die §§ 742a und 742b samt Überschriften treten mit 30. Juni 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 742a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 742b ist auf jene SARS-CoV-2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
+
+## § 752
+<!-- {"label":"§ 752","id":"NOR40232071","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 61/2021**
+§ 752. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 in Kraft:
+- 1. mit 1. April 2021 § 175 Abs. 1a und 1b in der Fassung der Z 3;
+- 2. rückwirkend mit 1. Jänner 2021 § 49 Abs. 3 Z 30 und 31;
+- 3. rückwirkend mit 11. März 2020 § 175 Abs. 1b in der Fassung der Z 2.
+(2) § 734 Abs. 2 tritt mit Ablauf des 31. März 2021 außer Kraft.
+(3) § 175 Abs. 1b in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 ist auf jene Versicherungsfälle anzuwenden, die vom 11. März 2020 bis 31. März 2021 eingetreten sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
