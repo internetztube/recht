@@ -953,15 +953,6 @@ zu übermitteln.
 (2) Abweichend von den §§ 13k Abs. 1, 13o und 21 Abs. 2 sind im Zeitraum von 16. März 2020 bis 15. Mai 2020 keine Zuschläge zu entrichten.
 (3) Abweichend von § 7 Abs. 6 verfallen Urlaubsansprüche, die in den Jahren 2017 und 2018 erworben wurden, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. Mai des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Urlaubsansprüche, die in den Jahren 2019 und 2020 erworben werden, verfallen bis zum 30. April des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist.
 
-## § 39b
-<!-- {"label":"§ 39b","id":"NOR40225167","since":"2020-07-25"} -->
-
-**Vorzeitige Auszahlung der Abfertigung gemäß Abschnitt III**
-§ 39b. (1) Arbeitnehmer haben bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c Anspruch auf vorzeitige Auszahlung der Abfertigung, wenn sie unmittelbar vor Antragstellung mindestens zwei Monate in keinem Arbeitsverhältnis mehr stehen, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind, in diesem Zeitraum kein Überbrückungsgeld gemäß § 13l beziehen und zum Zeitpunkt der Antragstellung arbeitslos sind.
-(2) Der Antrag auf Auszahlung der Abfertigung ist bis spätestens 30. September 2020 vom Arbeitnehmer an die Urlaubs- und Abfertigungskasse zu richten. Im Antrag hat der Arbeitnehmer zu erklären, dass er unmittelbar vor Antragstellung mindestens zwei Monate in keinem Arbeitsverhältnis mehr steht, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind, und dass er zum Zeitpunkt der Antragstellung arbeitslos ist.
-(3) Übersteigen im Zeitpunkt der Antragstellung die für die Abgeltung des Abfertigungsanspruchs erworbenen anrechenbaren Beschäftigungszeiten die Zahl der für diesen Abfertigungsanspruch erforderlichen Beschäftigungswochen nach § 13d Abs. 1, sind diese übersteigenden Beschäftigungszeiten von der Urlaubs- und Abfertigungskasse als restlicher Abfertigungsbetrag bis spätestens 15. Februar 2021 entweder Betrieblichne Vorsorgekasse nach § 33b zu überweisen oder an den Arbeitnehmer auszuzahlen. Der Arbeitnehmer hat im Antrag nach Abs. 2 bekanntzugeben, ob der restliche Abfertigungsbetrag der Betrieblichen Vorsorgekasse nach § 33b zu überweisen oder ihm auszuzahlen ist. Der restliche Abfertigungsbetrag berechnet sich unter sinngemäßer Anwendung des § 21 Abs. 3 Z 1 lit. a, wobei die Grundlage für die Berechnung des Abfertigungsanspruchs der kollektivvertragliche Stundenlohn nach § 13d Abs. 2 ist. Der restliche Abfertigungsbetrag gebührt nicht, sofern der Arbeitnehmer bereits zwölf Monatsentgelte an Abfertigung erhalten hat.
-(4) Der Anspruch auf Abfertigung nach Abs. 1 ist für die Berechnung der Verfallsfrist nach § 13g nicht zu berücksichtigen.
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40227689","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
