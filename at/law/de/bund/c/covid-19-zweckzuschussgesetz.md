@@ -45,6 +45,32 @@ language_status: "official"
 (3) Der Kostenersatz gemäß Abs. 1 erfolgt unter Anwendung der Bestimmungen des § 1a Z 2 bis 4 auf Impfstellen, umfasst auch die Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, und ist bis 31. Dezember 2021 befristet. In den Richtlinien gemäß § 2 können auch Obergrenzen für die Stundensätze für das herangezogene ärztliche, medizinische und nichtmedizinische Personal vorgesehen werden.
 (4) § 1a Z 5 ist auch auf Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, anzuwenden.
 
+## § 1c
+<!-- {"label":"§ 1c","id":"NOR40231992","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+
+**Aufwand für COVID19-Tests in öffentlichen Apotheken**
+§ 1c. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Durchführung von Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV 2 (COVID19Test) ersetzen.
+(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlosen COVID19Tests von Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, einschließlich deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
+(3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
+
+## § 1d
+<!-- {"label":"§ 1d","id":"NOR40231993","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+
+**Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
+§ 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
+(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit die genannten Personen vor dem 1. Jänner 2006 geboren wurden und für diese nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
+(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
+
+## § 1e
+<!-- {"label":"§ 1e","id":"NOR40231994","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+
+**Mehraufwand der Rettungs und Krankentransportdienste**
+§ 1e. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in dem Ausmaß, wie die Länder den Rettungs und Krankentransportdiensten die aufgrund von COVID19 entstandenen zusätzlichen Aufwendungen für Rettungs- und Krankentransportleistungen ersetzen. Als zusätzlich entstandene Aufwendungen im Sinn dieser Bestimmung gelten
+- 1. der Mehraufwand aufgrund des Transports von Personen, die zum Zeitpunkt des Transportes als COVID19-Verdachstfälle gegolten haben,
+- 2. der Mehraufwand aufgrund des Rettungs- und Krankentransports von an COVID19 erkrankten Personen, soweit nach sozialversicherungsrechtlichen Bestimmungen kein Anspruch auf einen Kostenersatz gegenüber den Krankenversicherungsträgern geltend gemacht werden kann, sowie
+- 3. der Mehraufwand für besondere Hygiene- und Desinfektionsmaßnahmen (einschließlich des dadurch erhöhten Personalaufwandes und der Verwendung von Schutzbekleidung), der aufgrund von COVID19 bei Rettungs- und Krankentransporten notwendig ist.
+(2) In den Richtlinien gemäß § 2 können auch Obergrenzen für den Ersatz einzelner Aufwendungen sowie pauschalierte Sätze pro Transport vorgesehen werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40224423","since":"2020-07-08"} -->
 
@@ -64,3 +90,7 @@ language_status: "official"
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Der § 1 Abs. 1 Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 1 Abs. 1 Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und ist auf Aufwendungen ab dem März 2020 anzuwenden. § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt rückwirkend mit 1. Dezember 2020 in Kraft. § 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft.
+(4) § 1a Z 5 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 tritt mit 1. April 2021 in Kraft; § 1a Z 5 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 tritt rückwirkend mit 1. Dezember 2020 in Kraft.
+(5) § 1a Z 5 ist für Testungen in Epidemiegebieten (§ 24 des Epidemiegesetzes 1950) ab dem Kalendermonat März 2021 so anzuwenden, dass anstelle des Betrages von 537,78 € der Betrag von 1 000,48 € tritt.
+(6) Die §§ 1c bis 1e in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 1c ist dabei auf Aufwendungen der öffentlichen Apotheken für COVID-19-Tests ab dem 8. Februar 2021, § 1d auf Aufwendungen der öffentlichen Apotheken für die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung ab dem 27. Februar 2021 und § 1e auf Aufwendungen der Rettungs und Krankentransportdienste ab dem 1. März 2020 anzuwenden.
+(7) Die §§ 1c und 1d samt Überschriften treten mit 30. Juni 2021 außer Kraft. Verschiebt der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch eine Verordnung nach § 751 Abs. 2 ASVG das Außerkrafttreten der §§ 742a und 742b ASVG, so treten die §§ 1c und 1d mit dem in dieser Verordnung für die §§ 742a und 742b ASVG genannten Datum für das Außerkrafttreten außer Kraft.
