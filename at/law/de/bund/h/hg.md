@@ -297,7 +297,7 @@ zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied f�
 (3) Das Rektorat hat folgende Aufgaben:
 - 1. Festlegung der allgemeinen Zulassungsfrist,
 - 2. Erstellung der Satzung,
-- 3. Erstellung des Entwurfes eines Organisationsplanes der Pädagogischen Hochschule zur Vorlage an den Hochschulrat zur Beschlussfassung,
+- 3. Erstellung des Entwurfes eines Organisationsplanes der Pädagogischen Hochschule,
 - 4. Ausschreibung von Planstellen für Lehrpersonal gemäß § 18 Abs. 1 Z 1, Durchführung des Auswahlverfahrens, Bewertung der Ergebnisse und Vorlage eines begründeten Besetzungsantrages an das zuständige Regierungsmitglied,
 - 4a. Ausschreibung von Planstellen für Lehrpersonen an eingegliederten Praxisschulen sowie für die Funktion der Schulleitung an eingegliederten Praxisschulen gemäß § 22 Abs. 3 sowie Durchführung des Bewerbungsverfahrens gemäß den dienstrechtlichen Bestimmungen,
 - 5. Antragstellung betreffend Zuweisung und Mitverwendung von Lehrenden gemäß § 18 Abs. 1 Z 2 und 3 sowie von Bundeslehrpersonal, Bundesvertragslehrpersonal, Landeslehrpersonal oder Landesvertragslehrpersonal, land- und forstwirtschaftliches Landeslehr- oder land- und forstwirtschaftliches Landesvertragslehrpersonal, das vorübergehend zur Dienstleistung an eine eingegliederte Praxisschule gemäß § 22 zugewiesen oder an einer eingegliederten Praxisschule mitverwendet werden soll, an die zuständige Dienstbehörde oder Personalstelle,
@@ -307,8 +307,8 @@ zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied f�
 - 9. Einhebung der Studienbeiträge in der gesetzlich festgelegten Höhe,
 - 10. Veranlassung von Evaluierungen und Veröffentlichung von Evaluierungsergebnissen (§ 33),
 - 11. Stellungnahme zu den Entwürfen von Curricula und Genehmigung der Curricula,
-- 12. Erstellung eines Entwurfs eines Ziel- und Leistungsplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
-- 13. Erstellung eines Entwurfs eines jährlichen Ressourcenplanes für die Pädagogische Hochschule und Vorlage an den Hochschulrat zur Beschlussfassung,
+- 12. Erstellung eines Entwurfs eines Ziel- und Leistungsplanes für die Pädagogische Hochschule,
+- 13. Erstellung eines Entwurfs eines jährlichen Ressourcenplanes für die Pädagogische Hochschule,
 - 14. Budgetplanung und interne Budgetzuteilung gemäß dem genehmigten Ressourcenplan,
 - 15. Betrauung mit der Leitung eines im Organisationsplan vorgesehenen Institutes,
 - 16. Personalplanung und Personalentwicklung an der Pädagogischen Hochschule,
@@ -317,8 +317,7 @@ zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied f�
 - 19. Genehmigung der Geschäftsordnung des Rektorates,
 - 20. Betriebs- und Benutzungsordnungen für die Dienstleistungseinrichtungen und
 - 21. Regelungen für die Benützung von Räumen und Einrichtungen der Pädagogischen Hochschule durch Hochschulangehörige und im Rahmen der eigenen Rechtspersönlichkeit.
-(4) Das Rektorat kann Entscheidungen anderer Organe mit
-Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Hochschulrat ist in schwerwiegenden Fällen zu informieren.
+(4) Das Rektorat kann Entscheidungen anderer Organe mit Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Hochschulrat ist in schwerwiegenden Fällen zu informieren.
 (5) Das Rektorat entscheidet mit Stimmenmehrheit, wobei das Zustandekommen eines gültigen Beschlusses der Stimme des Rektors oder der Rektorin bedarf. Bei Stimmengleichheit gibt die Stimme des Rektors oder der Rektorin den Ausschlag. Die Geschäftsordnung gemäß Abs. 6 kann das Beschlusserfordernis der Einstimmigkeit vorsehen.
 (6) Das Rektorat hat eine Geschäftsordnung zu erlassen, die im Mitteilungsblatt zu verlautbaren ist. In der Geschäftsordnung ist in Übereinstimmung mit dem Organisationsplan jedenfalls festzulegen, welche Agenden gemäß Abs. 3 den einzelnen Mitgliedern des Rektorats allein zukommen und welche Agenden von mehreren oder von allen Mitgliedern des Rektorats gemeinsam wahrzunehmen sind. Entscheidungen in wirtschaftlichen Angelegenheiten sind jedenfalls von mindestens zwei Mitgliedern des Rektorats zu treffen. In der Geschäftsordnung ist auch die Vertretungsbefugnis festzulegen.
 
@@ -336,7 +335,10 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 **Hochschulkollegium**
 § 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
 - 1. Stellungnahme in Fragen der Entwicklung der inneren Organisation und Kommunikation (Organisationsplan, Satzung),
-- 2. Stellungnahme im Rahmen des Auswahlverfahrens zur Bestellung des Rektors oder der Rektorin und des Vizerektors oder der Vizerektorin,
+- 2. Stellungnahme im Rahmen des Auswahlverfahrens zur Bestellung des Rektors oder der Rektorin,
+- 2a. Stellungnahme bei Wiederbestellung von amtierenden Rektorinnen und Rektoren (§ 13 Abs. 4),
+- 2b. Stellungnahme zum Vorschlag der Rektorin oder des Rektors betreffend die Bestellung der Vizerektorinnen und Vizerektoren durch die zuständige Bundesministerin oder den zuständigen Bundesminister,
+- 2c. Wahl eines Mitglieds des Hochschulrates (§ 12 Abs. 1 Z 4 und Abs. 2 Z 4) und Mitteilung des Ergebnisses der Wahl an die zuständige Bundesministerin oder den zuständigen Bundesminister,
 - 3. Stellungnahme bei der Abberufung des Rektors oder der Rektorin oder des Vizerektors oder der Vizerektorin,
 - 4. Erlassung des Curriculums sowie der Prüfungsordnung,
 - 5. Beratung in pädagogischen Fragen,
@@ -403,7 +405,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 - 1. die dienstrechtlichen Erfordernisse,
 - 2. die besonderen Kenntnisse und Fähigkeiten, die für die Erfüllung der mit der Funktion, der Planstelle oder des Arbeitsplatzes verbundenen Anforderungen erwartet werden,
 - 3. – im Fall des Rektors oder der Rektorin – die Voraussetzungen des § 13 Abs. 2,
-- 4. – im Fall des Vizerektors oder der Vizerektorin – das im Organisationsplan der Funktion zugewiesene Aufgabengebiet,
+(Anm.: Z 4 aufgehoben durch Z 29, BGBl. I Nr. 101/2020
 - 5. die Art des Auswahlverfahrens,
 - 6. die Einreichungsstelle für die Bewerbungen und
 - 7. die Bewerbungsfrist, die nicht weniger als einen Monat betragen darf.
@@ -482,7 +484,7 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 **Satzung**
 § 28. (1) Jede Pädagogische Hochschule hat durch Verordnung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften auf Grund der bestehenden Gesetze und Verordnungen zu erlassen (Satzung). Die Satzung ist vom Rektorat zu erlassen und abzuändern, dem Hochschulkollegium ist Gelegenheit zur Stellungnahme zu geben. Die Erlassung sowie jede Änderung der Satzung bedarf zu ihrer Wirksamkeit der Genehmigung durch den Hochschulrat.
 (2) In der Satzung sind insbesondere folgende Angelegenheiten zu regeln:
-- 1. Wahlordnungen für die Mitglieder des Lehr- und des Verwaltungspersonals im Hochschulkollegium,
+- 1. Wahlordnungen für die Wahl des Mitglieds im Hochschulrat sowie der Mitglieder des Lehr- und des Verwaltungspersonals im Hochschulkollegium,
 - 2. Einrichtung eines für die Vollziehung der studienrechtlichen Bestimmungen zuständigen monokratischen Organs und Festlegung von Rahmenbedingungen für eine etwaige Delegation von Aufgaben,
 - 3. studienrechtliche Bestimmungen nach Maßgabe des 2. Hauptstückes dieses Bundesgesetzes,
 - 4. Zusammensetzung des Arbeitskreises für Gleichbehandlungsfragen,
@@ -503,11 +505,11 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 <!-- {"label":"§ 30","id":"NOR40224770","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Ziel- und Leistungsplan**
-§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Entwurf des Ziel- und Leistungsplanes für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Lehramtsstudien in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
+§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der von der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu verordnenden Rahmenbedingungen einen Entwurf des Ziel- und Leistungsplanes für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Stellungnahme vorzulegen. Die Aufnahme der Angebote von Lehramtsstudien in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
 (2) Inhalt des Ziel- und Leistungsplans sind insbesondere:
 - 1. strategische Ziele, Schwerpunkte, Profilbildung, Stand und Entwicklung des Qualitätsmanagementsystems,
 - 2. die zur Erreichung der Ziele und Schwerpunkte notwendigen Maßnahmen sowie zu erbringenden Leistungen in qualitativer und quantitativer Hinsicht.
-(3) Der Hochschulrat hat den Entwurf des Ziel- und Leistungsplanes innerhalb von vier Wochen zu beschließen und die Vorlage an das zuständige Regierungsmitglied zu veranlassen.
+(3) Die Rektorin oder der Rektor hat den Entwurf des Ziel- und Leistungsplanes der zuständigen Bundesministerin oder dem zuständigen Bundesminister gemeinsam mit einer allfälligen Stellungnahme des Hochschulrats zur Genehmigung vorzulegen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40224760","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
