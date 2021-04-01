@@ -13,8 +13,10 @@ language_status: "official"
 # Bauarbeiter-Schlechtwetterentschädigungsgesetz 1957
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40185938","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40232212","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
 
+**1. Abschnitt**
+**Allgemeine Bestimmungen zur Schlechtwetterentschädigung**
 **Geltungsbereich.**
 § 1. (1) Unter den Geltungsbereich dieses Bundesgestzes fallen Betriebe folgender Art:
 Hoch- und Tiefbaubetriebe einschließlich der Schachtbaubetriebe sowie Eisenbiegerbetriebe, Straßenbaubetriebe einschließlich des Güterwegebaues, Brückenbaubetriebe mit Ausnahme der Stahlbrückenbaubetriebe, Bahnoberbaubetriebe,
@@ -127,9 +129,26 @@ Brunnenmeisterbetriebe.
 (8) Der Aufwand an Rückerstattungen (Abs. 3) umfaßt auch die Zinsen für Kredite, die zur Auszahlung der Rückerstattung notwendig sind. Der Zinssatz kann höchstens 1 Prozentpunkt über dem jeweils geltenden Basiszinssatz gemäß § 1 Abs. 1 des Bundesgesetzes, mit dem im Zivilrecht begleitende Maßnahmen für die Einführung des Euro getroffen werden, BGBl. I Nr. 125/1998, liegen.
 (9) Die BUAK ist verpflichtet, nicht benötigte Beitragseinnahmen bestmöglich zu veranlagen. Zur Festlegung der bestmöglichen Anlageform ist ein von der Bundesfinanzierungsagentur erstelltes Anlagekonzept heranzuziehen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40028077","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40232218","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
 
+**2. Abschnitt**
+**Sonderbestimmungen bei langfristigen Entsendungen**
+**Geltungsbereich**
+§ 12a. (1) Dieser Abschnitt gilt für die Beschäftigung von Arbeitnehmern ohne gewöhnlichen Arbeitsort in Österreich, die von einem Arbeitgeber im Sinne des § 1 zur Arbeitsleistung oder im Rahmen einer Arbeitskräfteüberlassung nach Österreich entsandt werden, sofern die tatsächliche Entsendung oder Überlassung die Dauer von zwölf Monaten überschreitet. Legt der Arbeitgeber der Bauarbeiter-Urlaubs- und Abfertigungskasse eine mit einer Begründung versehene Mitteilung in deutscher oder englischer Sprache vor, so verlängert sich der Zeitraum nach dem ersten Satz dieser Bestimmung auf 18 Monate. Bei der Berechnung der Entsendungsdauer ist die Dauer einer Entsendung eines ersetzten Arbeitnehmers zu berücksichtigen. Die Mitteilung ist gegebenenfalls mit einer Meldung gemäß § 22 Abs. 2 bis 3 BUAG zu übermitteln.
+(2) Dieser Abschnitt gilt auch für die Beschäftigung von Arbeitnehmern in Betrieben im Sinne des § 1 mit gewöhnlichem Arbeitsort in Österreich, wenn die Beschäftigung im Rahmen eines Arbeitsverhältnisses zu einem Arbeitgeber mit Sitz außerhalb Österreichs erfolgt.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40232219","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
+
+**Schlechtwetterentschädigung**
+§ 12b. Der Arbeitgeber hat dem Arbeitnehmer, der wegen Schlechtwetters im Sinne des § 3 einen Arbeitsausfall erleidet, der mit einem Lohnausfall verbunden ist, eine Schlechtwetterentschädigung in Höhe von mindestens 60 vH des Lohnes, der unter Zugrundelegung der auf das jeweilige Arbeitsverhältnis anzuwendenden Normalarbeitszeit ohne Arbeitsausfall gebührt hätte, zu gewähren. Unter Lohn ist das gemäß § 3 Lohn- und Sozialdumping-Bekämpfungsgesetz – LSDBG, BGBl. I Nr. 44/2016, zustehende Entgelt zu verstehen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40232214","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
+
+**3. Abschnitt**
+**Schlussbestimmungen**
 **Unterstützung der Urlaubs- und Abfertigungskasse**
 § 13. (1) Alle Behörden und Ämter, das Arbeitsmarktservice und die Träger der Sozialversicherung sowie die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Urlaubs- und Abfertigungskasse im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden und Rechtsträgern ist die Urlaubs- und Abfertigungskasse verpflichtet.
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten sind von der ersuchenden Stelle zu erstatten.
