@@ -218,7 +218,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 (12) Bei der Anerkennung von Ausbildungsstätten und der Festsetzung von Ausbildungsstellen sind die Zahl der betroffenen Turnusärzte und Abteilungen oder sonstigen Organisationseinheiten sowie die entsprechenden organisatorischen Rahmenbedingungen von abteilungs- oder organisationseinheitsübergreifender Tätigkeit gemäß § 7 Abs. 3 vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190735","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40222765","since":"2021-04-01","amended_by":"BGBl. I Nr. 26/2020"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten für die Ausbildung gemäß § 8 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten, einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, Sonderkrankenanstalten, Untersuchungsanstalten der Gesundheitsverwaltung, arbeitsmedizinische Zentren gemäß § 80 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches anerkannt worden sind.
@@ -233,12 +233,12 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 (5) Zum Zweck der längerfristigen Sicherstellung der fachärztlichen Versorgung der österreichischen Bevölkerung kann die Bundesministerin für Gesundheit nach Anhörung der Kommission für die ärztliche Ausbildung gemäß Artikel 44 der Vereinbarung gemäß Artikel 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung BGBl. I Nr. 199/2013, im Rahmen der Verordnung über die Ärzte-Ausbildung (§ 24 Abs. 1) darüber hinaus festlegen, dass vom ausbildungsrechtlichen Erfordernis des Abs. 4 bei der Festsetzung von Ausbildungsstellen in einzelnen zu bestimmenden Sonderfächern für eine zu bestimmende Dauer abzusehen ist, sofern nicht die Bewilligung einer einzigen Ausbildungsstelle angestrebt wird. Zusätzlich kann die Bundesministerin für Gesundheit durch Verordnung Begleitmaßnahmen zur Sicherung der Ausbildungsqualität festlegen.
 (6) Die Anerkennung als Ausbildungsstätte und Festsetzung von Ausbildungsstellen hat erforderlichenfalls unter Auflagen und Bedingungen zu erfolgen, wenn deren Erfüllung oder Einhaltung für die gesetzmäßige Ausübung der Ausbildungstätigkeit, die Sicherstellung eines qualitativ hochwertigen Ausbildungsniveaus oder zur Wahrung der Ausbildungsvoraussetzungen nach diesem Gesetz geboten ist.
 (7) Die erstmalige Anerkennung als Ausbildungsstätte wird für einen Zeitraum von sieben Jahren erteilt, gerechnet ab dem im Anerkennungsbescheid festgelegten Wirksamkeitsdatum. Der Zeitraum verlängert sich jeweils um sieben Jahre, sofern das Rezertifizierungsverfahren gemäß § 13a ergibt, dass die Voraussetzungen für die Anerkennung weiterhin bestehen.
-(8) Die Anerkennung als Ausbildungsstätte ist unbeschadet des in Abs. 7 festgelegten Anerkennungszeitraumes von der Österreichischen Ärztekammer zurückzunehmen oder einzuschränken, wenn
+(8) Die Anerkennung als Ausbildungsstätte ist unbeschadet des in Abs. 7 festgelegten Anerkennungszeitraumes zurückzunehmen oder einzuschränken, wenn
 - 1. die für die Anerkennung als Ausbildungsstätte erforderlichen Voraussetzungen schon ursprünglich nicht gegeben waren oder
 - 2. diese teilweise oder zur Gänze weggefallen sind oder
 - 3. Tatsachen vorliegen, aus denen sich ergibt, dass die Anforderungen an die Ausbildung nicht oder nicht mehr erfüllt werden oder
 - 4. Veränderungen im Versorgungsauftrag, der Leistungsstatistik und/oder der personellen oder materiellen Ausstattung der Ausbildungsstätte auftreten, die die Ausbildung nicht mehr gewährleisten.
-Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies der Österreichischen Ärztekammer unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
+Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
 (9) Mit der Anerkennung als Ausbildungsstätte kann das Anerkennungsausmaß entsprechend eingeschränkt werden, wenn die Ausbildungsstätte nicht das gesamte Gebiet der betreffenden Sonderfach-Grundausbildung oder Sonderfach-Schwerpunktausbildung umfasst oder die von ihr erbrachten medizinischen Leistungen nicht gewährleisten, dass Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten auf dem jeweiligen Gebiet der betreffenden Sonderfach-Grundausbildung oder Sonderfach-Schwerpunktausbildung zur Gänze vermittelt werden können.
 (10) Eine rückwirkende Anerkennung als Ausbildungsstätte oder rückwirkende Festsetzung einer Ausbildungsstelle für die Ausbildung in einem Sonderfach ist nur auf Antrag und nur für einen Zeitraum von höchstens einem Jahr gerechnet ab Antragstellung zulässig. In diesem Zeitraum müssen die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sein.
 (11) Die Ausbildungsstätten sind in das von der Österreichischen Ärztekammer elektronisch geführte Verzeichnis der Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches aufzunehmen. Das Verzeichnis ist laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen.
@@ -348,12 +348,12 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (4) Ist das Verfahren gemäß Abs. 1 nicht bis zum Ablauf der Anerkennung oder der Bewilligung bescheidmäßig abgeschlossen, gilt die Anerkennung oder Bewilligung bis zum Ende des Verfahrens weiter.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40211897","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 13b","id":"NOR40222766","since":"2021-04-01","amended_by":"BGBl. I Nr. 26/2020"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
 - 1. § 5a,
-- 2. §§ 6a, 9 und 10 unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
+- 2. §§ 6a, 9 unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
 - 3. §§ 12, 12a, 13, 13a, 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 28, 30 Abs. 2, 35, 37, 39 Abs. 2 , 40 Abs. 2 Z 2 und Abs. 6 in Verbindung mit 15 Abs. 1 und 5, 40 Abs. 9 sowie 40a Abs. 1 und 2 in Verbindung mit 15 Abs. 1 und 5 und 40a Abs. 4 und 5
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
@@ -2067,7 +2067,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40225259","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 117c","id":"NOR40225258","since":"2021-04-01","amended_by":"BGBl. I Nr. 86/2020"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
