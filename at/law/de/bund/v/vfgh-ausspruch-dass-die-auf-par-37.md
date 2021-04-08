@@ -1,0 +1,18 @@
+---
+title: "VfGH-Ausspruch, dass die auf § 37 Sicherheitspolizeigesetz (SPG) gestützte Verordnung der LPD Wien vom 10. Dezember 2019, gesetzwidrig war"
+short: "VfGH-Ausspruch, dass die auf § 37 Sicherheitspolizeigesetz (SPG) gestützte Verordnung der LPD Wien vom 10. Dezember 2019, gesetzwidrig war"
+type: "kundmachungen"
+first_published: "BGBl. II Nr. 148/2021"
+source_id: "20011513"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# VfGH-Ausspruch, dass die auf § 37 Sicherheitspolizeigesetz (SPG) gestützte Verordnung der LPD Wien vom 10. Dezember 2019, gesetzwidrig war
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40232400","since":"2021-04-08"} -->
+
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 9. März 2021, V 433/2020-9, dem Bundesminister für Inneres zugestellt am 25. März 2021, erkannt, dass die auf § § 37 Sicherheitspolizeigesetz (SPG) gestützte Verordnung der Landespolizeidirektion Wien vom 10. Dezember 2019, kundgemacht durch Verlesen im Festsaal der Technischen Universität Wien von 21.38 Uhr bis 21.39 Uhr und am Gang beim Festsaal der Technischen Universität Wien von 21.43 Uhr bis 21.44 Uhr, gesetzwidrig war.
