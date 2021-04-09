@@ -13,13 +13,13 @@ language_status: "official"
 # IG-L–Messkonzeptverordnung 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138202","since":"2012-04-13"} -->
+<!-- {"label":"§ 1","id":"NOR40232483","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **1. Abschnitt**
 **Kontrolle der Einhaltung der Immissionsgrenzwerte und Immissionszielwerte der Konzentration zum dauerhaften Schutz der menschlichen Gesundheit sowie der Reduzierung der Exposition**
 **Einteilung des Bundesgebietes in Untersuchungsgebiete**
-§ 1. (1) Untersuchungsgebiete bezüglich der Messung von Schwefeldioxid (SO2), Kohlenstoffmonoxid (CO), Stickstoffdioxid (NO2), PM10, PM2,5 sowie Arsen (As), Kadmium (Cd), Nickel (Ni) und Benzo(a)pyren in der PM10-Fraktion zur Überwachung der Immissionsgrenzwerte zum dauerhaften Schutz der menschlichen Gesundheit sind das Gebiet jedes Bundeslandes exklusive der in § 2 genannten Ballungsräume sowie die in § 2 genannten Ballungsräume.
-(2) Das Bundesgebiet ist ein Untersuchungsgebiet bezüglich der Messung von Blei (Pb) in PM10 und Benzol zur Überwachung der Immissionsgrenzwerte zum dauerhaften Schutz der menschlichen Gesundheit.
+§ 1. (1) Untersuchungsgebiete bezüglich der Messung von Schwefeldioxid (SO2), Kohlenstoffmonoxid (CO), Stickstoffdioxid (NO2), PM10, PM2,5 sowie Benzo(a)pyren in der PM10-Fraktion zur Überwachung der Immissionsgrenzwerte zum dauerhaften Schutz der menschlichen Gesundheit sind das Gebiet jedes Bundeslandes exklusive der in § 2 genannten Ballungsräume sowie die in § 2 genannten Ballungsräume.
+(2) Das Bundesgebiet ist ein Untersuchungsgebiet bezüglich der Messung von Arsen (As), Kadmium (Cd), Nickel (Ni), Blei (Pb) in PM10 und Benzol zur Überwachung der Immissionsgrenzwerte zum dauerhaften Schutz der menschlichen Gesundheit.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40196247","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
@@ -30,6 +30,12 @@ language_status: "official"
 - 2. das Gebiet der Landeshauptstadt Graz und die Gebiete der Gemeinden Feldkirchen bei Graz, Gössendorf, Raaba-Grambach, Hausmannstätten, Seiersberg-Pirka und Hart bei Graz (Ballungsraum Graz) und
 - 3. das Gebiet der Landeshauptstadt Linz und die Gebiete der Gemeinden Steyregg, Asten, St. Florian, Leonding, Pasching, Traun und Ansfelden (Ballungsraum Linz).
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40232493","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
+
+**Belastungsschwerpunkte**
+§ 2a. Belastungsschwerpunkte im Sinne dieser Verordnung sind Bereiche innerhalb von Untersuchungsgebieten, in denen die höchsten Konzentrationen auftreten, denen die Bevölkerung wahrscheinlich direkt oder indirekt über einen Zeitraum ausgesetzt sein wird, der im Vergleich zur Mittelungszeit der betreffenden Grenzwerte signifikant ist.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40138204","since":"2012-04-13"} -->
 
@@ -38,10 +44,10 @@ language_status: "official"
 (2) Für die Messung von SO2, CO, NO2, PM10, PM2,5, Pb in PM10 und Benzol sowie As, Cd, Ni und Benzo(a)pyren in der PM10-Fraktion gelten die Datenqualitätsziele gemäß Anlage 4.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40196248","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40232484","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Anzahl der Messstellen und deren regionale Verteilung**
-§ 4. (1) Luftgütemessungen sind repräsentativ über das Untersuchungsgebiet zu verteilen; sie sind vorrangig in größeren Städten sowie in höher belasteten Gebieten durchzuführen. Bei der Auswahl der Standorte der Messstellen sind die Bevölkerungsverteilung und die Emissionssituation zu berücksichtigen; Immissionsschwerpunkte sind jedenfalls zu erfassen. Die unterschiedlichen klimatischen und topographischen Naturräume innerhalb der Untersuchungsgebiete sind repräsentativ abzudecken. Siedlungsgebiete mit unterschiedlicher Belastung und Bevölkerungsdichte sind derart vom Luftgütemessnetz abzudecken, dass durch die Situierung der Messstellen an Standorten, die für die Exposition der Bevölkerung allgemein repräsentativ sind, Aussagen über die Belastung der menschlichen Gesundheit möglich sind.
+§ 4. (1) Luftgütemessstellen sind in den jeweiligen Untersuchungsgebieten so zu situieren, dass sie sowohl Belastungsschwerpunkte als auch Bereiche, die für die Exposition der Bevölkerung allgemein repräsentativ sind, abdecken. Bei der Auswahl der Standorte der Messstellen sind die Bevölkerungsverteilung und die Emissionssituation zu berücksichtigen. Siedlungsgebiete mit unterschiedlicher Belastung und Bevölkerungsdichte sind derart vom Luftgütemessnetz abzudecken, dass durch die Situierung der Messstellen an Standorten, die für die Exposition der Bevölkerung allgemein repräsentativ sind, Aussagen über die Belastung der menschlichen Gesundheit möglich sind.
 (2) Die Schadstoffe NO2 und PM10 sind in jedem Untersuchungsgebiet, ausgenommen die Ballungsräume, an mindestens
 - 1. einer Messstelle, die für die Hintergrundbelastung in ländlichen Siedlungsgebieten (Gemeinden mit weniger als 5 000 Einwohnern) repräsentativ ist;
 - 2. einer Messstelle im städtischen Hintergrund in Gemeinden mit 5 000 bis 20 000 Einwohnern;
@@ -50,57 +56,68 @@ language_status: "official"
 - 5. einem verkehrsnahen Belastungsschwerpunkt
 zu messen.
 (3) Die Schadstoffe NO2 und PM10 sind in den Ballungsräumen an jeweils mindestens einer städtischen Hintergrundmessstelle und an einem verkehrsnahen Belastungsschwerpunkt zu messen.
-(4) Der Schadstoff PM2,5 ist in jedem Untersuchungsgebiet, in dem mindestens zwei Messstellen betrieben werden, an mindestens einer städtischen Hintergrundmessstelle und an einem verkehrsnahen Belastungsschwerpunkt zu messen.
-(5) Der Schadstoff CO ist in Untersuchungsgebieten mit mehr als 1 000 000 Einwohnern an mindestens einem verkehrsnahen Belastungsschwerpunkt zu messen.
+(4) Der Schadstoff PM2,5 ist in jedem Untersuchungsgebiet, in dem mindestens zwei Messstellen (exklusive der Messstellen gemäß § 22) betrieben werden, an mindestens einer städtischen Hintergrundmessstelle und an einem verkehrsnahen Belastungsschwerpunkt zu messen.
+(5) Der Schadstoff CO ist in Städten mit mehr als 100 000 Einwohnern zu messen.
 (5a) Der Schadstoff Benzo(a)pyren ist an Belastungsschwerpunkten zu messen.
 (5b) Für Benzo(a)pyren sind in jedem Untersuchungsgebiet Vorerkundungsmessungen derart durchzuführen, dass sie eine Bewertung der Benzo(a)pyren-Konzentration in Relation zum Immissionsgrenzwert erlauben.
 (6) Bei der Auswahl der Standorte ist den in Anlage 2 angeführten Kriterien zu folgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196249","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40232485","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 § 5. (1) Für die Luftschadstoffe SO2, CO, NO2, PM10, PM2,5 und Benzo(a)pyren in der PM10-Fraktion ist pro Untersuchungsgebiet die in der Tabelle 1 angeführte Mindestanzahl an Messstellen gemäß § 5 Abs. 1 IG-L einzurichten und zu betreiben. Die Trendmessstellen gemäß § 26 sowie die Benzo(a)pyren-Messstellen gemäß § 5 Abs. 5 sind ein Teil dieser Mindestanzahl.
 Tabelle 1: Mindestanzahl der Messstellen pro Schadstoff pro Untersuchungsgebiet (zusätzliche Hin-tergrundmessstellen des Umweltbundesamtes in Klammer)
-| Untersuchungsgebiet | SO2 | NO2 | PM10 | PM2,5 (**) | Benzo(a)pyren in PM10 | CO | Benzol(*) |
-| Burgenland | 2 (1) | 3 (1) | 3 (1) | 1 (1) | (1) | (1) | 0 |
-| Kärnten | 5 (1) | 5 (1) | 6 (1) | 3 | 4 | 1(1) | 1 |
-| Niederösterreich | 9 (1) | 11 (1) | 12 (1) | 6 (1) | 4 | 2 | 0 |
-| Oberösterreich ohne BR Linz | 3 (2) | 6 (2) | 6 (2) | 4 (1) | 3 | 1 | 1 |
-| BR Linz | 3 | 6 | 6 | 3 | 1 | 1 | 1 |
-| Salzburg | 2 | 5 | 5 | 2 | 2 | 1 | 1 |
-| Steiermark ohne BR Graz | 6 | 9 (1) | 6 (1) | 3 | 4 | 1 | 0 |
-| BR Graz | 3 | 5 | 6 | 3 | 1 | 1 | 1 |
-| Tirol | 2 | 6 | 6 | 3 | 3 | 1 | 1 |
-| Vorarlberg | 0(***) | 4 | 4 | 2 | 2 | 1 | 1 |
-| Wien | 4 | 12 | 12 | 6 | 2 | 1 | 2 |
-| Summe | 39 (5) | 72 (6) | 72 (6) | 36 (3) | 26 (1) | 11 (2) | 9 |
-(*) Bei der Messung von Benzol sind nach Möglichkeit auch Toluol, Ethylbenzol und Xylole zu erfassen.
+| Untersuchungsgebiet | SO2 | NO2 | PM10 | PM2,5 (**) | Benzo(a)pyren in PM10 | CO |
+| Burgenland | 2 (1) | 3 (1) | 3 (1) | 1 (1) | (1) | (1) |
+| Kärnten | 5 (1) | 5 (1) | 6 (1) | 3 | 4 | 1(1) |
+| Niederösterreich | 9 (1) | 11 (1) | 12 (1) | 6 (1) | 4 | 2 |
+| Oberösterreich ohne BR Linz | 3 (2) | 6 (2) | 6 (2) | 4 (1) | 3 | 1 |
+| BR Linz | 3 | 6 | 6 | 3 | 1 | 1 |
+| Salzburg | 2 | 5 | 5 | 2 | 2 | 1 |
+| Steiermark ohne BR Graz | 6 | 9 (1) | 6 (1) | 3 | 4 | 1 |
+| BR Graz | 3 | 5 | 6 | 3 | 1 | 1 |
+| Tirol | 2 | 6 | 6 | 3 | 3 | 1 |
+| Vorarlberg | 0(***) | 4 | 4 | 2 | 2 | 1 |
+| Wien | 4 | 12 | 12 | 6 | 2 | 1 |
+| Summe | 39 (5) | 72 (6) | 72 (6) | 36 (3) | 26 (1) | 11 (2) |
 (**) An mindestens der Hälfte der PM2,5-Messstellen in jedem Untersuchungsgebiet ist auch PM10 mit derselben Methode zu messen.
 (***) Die Messung von SO2 erfolgt in Dornbirn mittels Passivsammlern.
-(2) In jeder Stadt mit mehr als 100 000 Einwohnern ist mindestens an einer PM10-Messstelle im zentralen Siedlungsgebiet und an einem verkehrsnahen Belastungsschwerpunkt die in Anlage 1 angeführte Referenzmethode oder ein äquivalentes gravimetrisches Verfahren anzuwenden.
+(2) In jeder Stadt mit mehr als 100 000 Einwohnern ist mindestens an einer PM10- und PM2,5Messstelle im zentralen Siedlungsgebiet und mindestens an einer PM10-Messtelle an einem verkehrsnahen Belastungsschwerpunkt die in Anlage 1 angeführte Referenzmethode oder ein äquivalentes gravimetrisches Verfahren anzuwenden.
 (3) Die PM2,5-Messung für den AEI gemäß § 2 Abs. 19 IG-L hat in den Städten Wien, Graz, Linz, Salzburg und Innsbruck an den Messstellen
 - 1. WienAKH,
 - 2. Graz Nord,
 - 3. Linz Stadtpark,
 - 4. Salzburg Lehener Park und
 - 5. Innsbruck Zentrum
-zu erfolgen. An diesen Messstellen ist die Messung mindestens bis Ende 2020 mit der Referenzmethode gemäß Anlage 1 oder mit einer äquivalenten gravimetrischen Methode durchzuführen. Für den Fall, dass infolge externer Gründe die Auflassung oder Verlegung einer dieser Messstellen notwendig ist, ist rechtzeitig für einen Ersatzstandort Vorsorge zu treffen, der gleich hoch belastet ist; dies ist durch Parallelmessungen zu dokumentieren.
+zu erfolgen. An diesen Messstellen ist die Messung mit der Referenzmethode gemäß Anlage 1 oder mit einer äquivalenten gravimetrischen Methode durchzuführen. Für den Fall, dass infolge externer Gründe die Auflassung oder Verlegung einer dieser Messstellen notwendig ist, ist rechtzeitig für einen Ersatzstandort Vorsorge zu treffen, der gleich hoch belastet ist; dies ist durch Parallelmessungen zu dokumentieren.
 (4) Die Messung der Schwermetalle Pb, As, Cd und Ni in PM10 hat zumindest an den in Tabelle 2 angeführten Standorten zu erfolgen.
 Tabelle 2: Messstellen für Schwermetalle in PM10
 | Pb | As | Cd | Ni |
 | Illmitz | x | x | x | x |
 | Graz | x | x | x | x |
 | Arnoldstein | x | x | x |
-| Treibach | x | x |
+| Treibach (Gemeinde Althofen) | x | x |
 | Linz (Neue Welt) | x | x | x | x |
 | Leoben Donawitz | x | x | x | x |
 | Brixlegg | x | x | x | x |
+| Wien | x | x | x | x |
 (5) Die Messung von polyzyklischen aromatischen Kohlenwasserstoffen (PAHs) (jedenfalls Benzo(a)pyren, Benzo(a)anthracen, Benzo(b)fluoranthen, Benzo(j)fluoranthen, Benzo(k)fluoranthen, Indeno(1,2,3-c,d)pyren und Dibenz(a,h)anthracen) hat an den Messstellen
 - 1. Illmitz,
 - 2. Graz Süd,
 - 3. Linz Neue Welt und
 - 4. Zederhaus
 zu erfolgen.
+(6) Die Messung von Benzol hat an den Messstellen
+- 1. Klagenfurt Völkermarkter Straße,
+- 2. Wels Linzerstraße,
+- 3. Linz Bernaschekplatz,
+- 4. Linz Neue Welt,
+- 5. Salzburg Rudolfsplatz,
+- 6. Graz Don Bosco,
+- 7. Graz Süd,
+- 8. Innsbruck Zentrum und
+- 9. Wien Hietzinger Kai
+zu erfolgen. Bei der Messung von Benzol sind nach Möglichkeit auch Toluol, Ethylbenzol und Xylole zu erfassen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40138207","since":"2012-04-13"} -->
@@ -109,15 +126,16 @@ zu erfolgen.
 § 6. Der Landeshauptmann hat zusätzlich zu den in den Tabellen 1 und 2 angegebenen Messstellen weitere Messstellen gemäß § 5 Abs. 2 IG-L zu betreiben, wenn dies zur Kontrolle der Einhaltung der in den Anlagen 1, 4 und 5 IG-L und einer Verordnung gemäß § 3 Abs. 5 IG-L festgelegten Immissionsgrenz-, -ziel- und Alarmwerte erforderlich ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40196250","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40232486","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Bekanntgabe der Metainformationen der Messstellen und der Messverfahren**
-§ 7. (1) Der Landeshauptmann hat die Standorte der im kommenden Kalenderjahr gemäß § 5 IG-L zur Kontrolle der in den Anlagen 1, 4 und 5 IG-L festgelegten Immissionsgrenz-, Immissionsziel- und Alarmwerte voraussichtlich ständig betriebenen Messstellen bis längstens 1. Dezember eines jeden Kalenderjahres unter Anschluss der Metainformationen gemäß Anhang II Teil D des Durchführungsbeschlusses 2011/850/EU mit Bestimmungen zu den Richtlinien 2004/107/EG und 2008/50/EG im Hinblick auf den Austausch von Informationen und die Berichterstattung über die Luftqualität, ABl. Nr. L 335 vom 17.12.2011 S. 86, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden. Liegen diese Informationen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bereits vor, so sind die Metainformationen gegenüber der Meldung aus dem Vorjahr zu aktualisieren.
+§ 7. (1) Der Landeshauptmann hat die Standorte der im kommenden Kalenderjahr gemäß § 5 IG-L zur Kontrolle der in den Anlagen 1, 4 und 5 IG-L festgelegten Immissionsgrenz-, Immissionsziel- und Alarmwerte voraussichtlich ständig betriebenen Messstellen bis längstens 1. Dezember eines jeden Kalenderjahres unter Anschluss der Metainformationen gemäß Anhang II Teil D des Durchführungsbeschlusses 2011/850/EU mit Bestimmungen zu den Richtlinien 2004/107/EG und 2008/50/EG im Hinblick auf den Austausch von Informationen und die Berichterstattung über die Luftqualität, ABl. Nr. L 335 vom 17.12.2011 S. 86, dem Umweltbundesamt zu melden. Liegen diese Informationen dem Umweltbundesamt bereits vor, so sind die Metainformationen gegenüber der Meldung aus dem Vorjahr zu aktualisieren. Das Umweltbundesamt hat die Standorte der Messstellen auf seiner Internetseite zu veröffentlichen.
 (2) Das Umweltbundesamt hat die Metainformationen gemäß Anhang II Teil B und Teil C des Durchführungsbeschlusses 2011/850/EU bereitzuhalten.
-(3) Die Messnetzbetreiber haben den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft innerhalb eines Monats über die Neuerrichtung, Verlegung oder Auflassung von Messstellen sowie über Änderungen bei einzelnen gemessenen Schadstoffen an bestehenden Messstellen zu informieren. Bei Neuerrichtung oder Verlegung von Messstellen sind die Metainformationen gemäß Anhang II Teil D des Durchführungsbeschlusses 2011/850/EU zu übermitteln.
-(4) Vorerkundungsmessstellen sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen eines Monats nach Inbetriebnahme zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Standorte dieser Messstellen in gleicher Weise wie die dauerhaft betriebenen Messstellen zu veröffentlichen.
-(5) Die Messnetzbetreiber haben die Verfahren für die Ortswahl, die Grundlageninformation für die Netzplanung und die Wahl der Messstellenstandorte zu dokumentieren und diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Abweichungen von den lokalen Standortkriterien gemäß Anlage 2 Teil III sind zu dokumentieren und zu begründen. Die Dokumentation hat auch Fotografien der Umgebung in den Haupthimmelsrichtungen und detaillierte Karten zu umfassen. Die Dokumentation ist bei Neuerrichtung, Verlegung oder Auflassung von Messstellen innerhalb eines Monats zu aktualisieren und spätestens alle fünf Jahre zu überprüfen. Das Umweltbundesamt hat eine österreichweite Dokumentation der Messnetzplanung und der Ortswahl der Messstellen zu publizieren und diese gemäß Anhang II Teil 2 lit. b der Richtlinie (EU) 2015/1480 zur Änderung bestimmter Anhänge der Richtlinien 2004/107/EG und 2008/50/EG betreffend Referenzmethoden, Datenvalidierung und Standorte für Probenahmestellen zur Bestimmung der Luftqualität, ABl. Nr. L 226 vom 29.08.2015 S. 4, an die Europäische Kommission zu übermitteln.
-(6) Für die Meldung der Metainformationen gemäß Abs. 1 und 3 sowie die Übermittlung der für die Dokumentation der Messstellen gemäß Abs. 5 erforderlichen Daten ist von den Messnetzbetreibern das vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegende digitale Format zu verwenden. Die zu verwendenden digitalisierten Formblätter werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt.
+(3) Die Messnetzbetreiber haben das Umweltbundesamt innerhalb eines Monats über Veränderungen der Standortcharakteristik, die Neuerrichtung, Verlegung oder Auflassung von Messstellen sowie über Änderungen bei einzelnen gemessenen Schadstoffen an bestehenden Messstellen zu informieren. Die Metainformationen gemäß Anhang II Teil D des Durchführungsbeschlusses 2011/850/EU sind zu übermitteln.
+(4) Vorerkundungsmessstellen sind dem Umweltbundesamt binnen eines Monats nach Inbetriebnahme zu melden. Das Umweltbundesamt hat die Standorte dieser Messstellen in gleicher Weise wie die dauerhaft betriebenen Messstellen zu veröffentlichen.
+(5) Die Messnetzbetreiber haben die Verfahren für die Ortswahl, die Grundlageninformation für die Netzplanung und die Wahl der Messstellenstandorte zu dokumentieren und diese dem Umweltbundesamt zu übermitteln. Abweichungen von den lokalen Standortkriterien gemäß Anlage 2 Teil III sind zu dokumentieren und zu begründen. Die Dokumentation hat auch Fotografien der Umgebung in den Haupthimmelsrichtungen und detaillierte Karten zu umfassen. Die Dokumentation ist erforderlichenfalls, insbesondere bei Neuerrichtung, Verlegung oder Auflassung von Messstellen, innerhalb eines Monats zu aktualisieren und spätestens alle fünf Jahre zu überprüfen, um sicherzustellen, dass Auswahlkriterien, Messnetzplanung und Standortwahl nach wie vor aktuell und dauerhaft optimal sind. Das Umweltbundesamt hat eine österreichweite Dokumentation der Messnetzplanung und der Ortswahl der Messstellen zu publizieren und diese gemäß Anhang II Teil 2 lit. b der Richtlinie (EU) 2015/1480 zur Änderung bestimmter Anhänge der Richtlinien 2004/107/EG und 2008/50/EG betreffend Referenzmethoden, Datenvalidierung und Standorte für Probenahmestellen zur Bestimmung der Luftqualität, ABl. Nr. L 226 vom 29.08.2015 S. 4, an die Europäische Kommission zu übermitteln.
+(6) Für die Meldung der Metainformationen gemäß Abs. 1 und 3 sowie die Übermittlung der für die Dokumentation der Messstellen gemäß Abs. 5 erforderlichen Daten hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ein digitales Format festzulegen. Aufbauend auf dem festgelegten digitalen Format hat das Umweltbundesamt digitalisierte Formblätter zur Verfügung zu stellen, die von den Messnetzbetreibern zu verwenden sind.
+(7) Eine Evaluierung des bestehenden Luftgütemessnetzes und des nationalen Hintergrundmessnetzes in Hinblick auf die Erfüllung der Anforderungen dieser Verordnung ist in regelmäßigen Abständen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie vorzunehmen und in einem Bericht zu dokumentieren und zu veröffentlichen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40138209","since":"2012-04-13"} -->
@@ -200,10 +218,10 @@ zu erfolgen.
 § 18. Für die Messung des Staubniederschlags sowie die Probenahme von Pb und Cd im Staubniederschlag ist ein Messverfahren gemäß Anlage 1 anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40138220","since":"2012-04-13"} -->
+<!-- {"label":"§ 19","id":"NOR40232487","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Anzahl der Messstellen und deren regionale Verteilung**
-§ 19. (1) Der Landeshauptmann hat gemäß § 5 IG-L Messungen des Staubniederschlags sowie von Pb und Cd im Staubniederschlag durchzuführen; diese sind jedenfalls an den Immissionsschwerpunkten vorzunehmen, die in entsprechenden Vorerhebungen zu ermitteln sind. Die Messstellen sind nach Möglichkeit repräsentativ auf Gemeinden unterschiedlicher Bevölkerungszahl zu verteilen. Nach Möglichkeit sind auch As und Ni zu messen.
+§ 19. (1) Der Landeshauptmann hat gemäß § 5 IG-L Messungen des Staubniederschlags sowie von Pb und Cd im Staubniederschlag durchzuführen; diese sind jedenfalls an den Belastungsschwerpunkten vorzunehmen, die in entsprechenden Vorerhebungen zu ermitteln sind. Die Messstellen sind nach Möglichkeit repräsentativ auf Gemeinden unterschiedlicher Bevölkerungszahl zu verteilen. Nach Möglichkeit sind auch As und Ni zu messen.
 (2) Messungen der Deposition der Schwermetalle Pb, As, Cd und Ni sind zumindest an folgenden industrienahen Standorten durchzuführen:
 - 1. Arnoldstein,
 - 2. Linz,
@@ -384,10 +402,10 @@ Tabelle 4: Mindestanzahl der Messstellen pro Schadstoff pro Untersuchungsgebiet 
 (3) Bei Überschreitung von Grenz-, Alarm- und Zielwerten gemäß Anlagen 1, 2, 4 und 5 IG-L sowie einer Verordnung gemäß § 3 Abs. 5 IG-L ist eine Feststellung gemäß § 7 IG-L in die Berichte gemäß Abs. 1 und 2 aufzunehmen. Bei Grenzwerten gemäß Anlagen 1 und 2 IG-L und bei Grenzwerten in einer Verordnung gemäß § 3 Abs. 5 IG-L ist anzugeben, ob eine Statuserhebung gemäß § 8 IG-L durchzuführen ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40196257","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40232488","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Berichtspflichten gemäß Richtlinien und Entscheidungen der Europäischen Union**
-§ 36. (1) Zur Erfüllung der Berichtspflichten gemäß den folgenden Richtlinien und Entscheidungen bedient sich der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft des Umweltbundesamtes:
+§ 36. (1) Zur Erfüllung der Berichtspflichten gemäß den folgenden Richtlinien und Entscheidungen bedient sich die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie des Umweltbundesamtes:
 - 1. Richtlinie 91/692/EWG zur Vereinheitlichung und zweckmäßigen Gestaltung der Berichte über die Durchführung bestimmter Umweltschutzrichtlinien, ABl. Nr. L 377 vom 31.12.1991 S. 48, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1,
 - 2. Richtlinie 2008/50/EG über Luftqualität und saubere Luft für Europa, ABl. Nr. L 152 vom 11.06.2008 S. 1, zuletzt geändert durch die Richtlinie (EU) 2015/1480, ABl. Nr. L 226 vom 29.08.2015 S. 4,
 - 3. Richtlinie 2004/107/EG über Arsen, Kadmium, Quecksilber, Nickel und polyzyklische aromatische Kohlenwasserstoffe in der Luft, ABl. Nr. L 23 vom 26.01.2005 S. 3, zuletzt geändert durch die Richtlinie (EU) 2015/1480, ABl. Nr. L 226 vom 29.08.2015 S. 4 und
@@ -410,11 +428,12 @@ Tabelle 4: Mindestanzahl der Messstellen pro Schadstoff pro Untersuchungsgebiet 
 § 38. Die in dieser Verordnung verwendeten Funktions- und Personenbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40196258","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40232489","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 39. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Verordnung über das Messkonzept zum Immissionsschutzgesetz-Luft, BGBl. II Nr. 263/2004, zuletzt geändert durch BGBl. II Nr. 500/2006, außer Kraft.
 (2) Der Langtitel, § 2 Z 2, § 4 Abs. 5a und 5b, Tabelle 1 in § 5 Abs. 1, § 5 Abs. 3 Z 1 und Z 4, § 7 samt Überschrift, § 15 Abs. 2 Z 2, § 25 Z 8 bis 11, § 29 Abs. 3, § 30, § 31 Abs. 1 und 3, § 35 Abs. 2, § 36, Anlage 1 samt Bezeichnung und Überschrift, Anlage 2 Teil III samt Bezeichnung und Überschrift, Anlage 3 samt Bezeichnung und Überschrift und Anlage 4 samt Bezeichung und Überschrift in der Fassung der Verordnung BGBl. II Nr. 208/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Der Titel, § 1, § 2a samt Überschrift, § 4 Abs. 1, 4 und 5, § 5 Abs. 1 bis 4 und 6, § 7 Abs. 1 und 3 bis 7, § 19 Abs. 1, § 36 Abs. 1, Anlage 2, Anlage 3 und Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 154/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196259","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
@@ -462,11 +481,11 @@ Die ausführlichen Prüfberichte und alle Prüfergebnisse sind anderen zuständi
 Beim Volumen gasförmiger Schadstoffe ist als Normzustand eine Temperatur von 293 K und ein atmosphärischer Druck von 101,3 kPa zugrunde zu legen. Bei Partikeln und in Partikeln zu analysierenden Stoffen (zB Schwermetalle) werden für die Angabe des Probenvolumens die Umgebungsbedingungen – mittlere Lufttemperatur und mittlerer Luftdruck am Tag der Messungen – zugrunde gelegt.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40196260","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40232490","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Anlage 2: Standortkriterien**
 **I. Allgemeines**
-Die Luftqualität wird in allen Gebieten und Ballungsräumen nach folgenden Kriterien beurteilt:
+Die Luftqualität wird in allen Untersuchungsgebieten nach folgenden Kriterien beurteilt:
 - 1. Die Luftqualität wird an allen Orten, mit Ausnahme der in Punkt 2 genannten Orte, nach den in den Abschnitten II und III für die Lage der Probenahmestellen für ortsfeste Messungen festgelegten Kriterien beurteilt. Die in den Abschnitten II und III niedergelegten Grundsätze gelten auch insoweit, als sie für die Bestimmung der spezifischen Orte von Belang sind, an denen die Konzentrationen der einschlägigen Schadstoffe ermittelt werden, wenn die Luftqualität durch orientierende Messungen oder Modellierung beurteilt wird.
 - 2. Die Einhaltung der zum Schutz der menschlichen Gesundheit festgelegten Grenzwerte wird an folgenden Orten nicht beurteilt:
   - a) Orte innerhalb von Bereichen, zu denen die Öffentlichkeit keinen Zugang hat und in denen es keine festen Wohnunterkünfte gibt;
@@ -475,25 +494,25 @@ Die Luftqualität wird in allen Gebieten und Ballungsräumen nach folgenden Krit
 **II. Großräumige Standortkriterien**
 - a) Schutz der menschlichen Gesundheit
 Die Probenahmestellen, an denen Messungen zum Schutz der menschlichen Gesundheit vorgenommen werden, sollen so gelegt werden, dass
-  - i) Daten zu den Bereichen innerhalb von Gebieten und Ballungsräumen gewonnen werden, in denen die höchsten Konzentrationen auftreten, denen die Bevölkerung wahrscheinlich direkt oder indirekt über einen im Verhältnis zur Mittelungszeit der betreffenden Grenzwerte signifikanten Zeitraum ausgesetzt sein wird;
-  - ii) Daten zu Konzentrationen in anderen Bereichen innerhalb von Gebieten und Ballungsräumen gewonnen werden, die für die Exposition der Bevölkerung im Allgemeinen repräsentativ sind.
-Die Probenahmestellen sollen im Allgemeinen so gelegt werden, dass die Messung sehr begrenzter und kleinräumiger Umweltbedingungen in ihrer unmittelbaren Nähe vermieden wird. Probenahmestellen sollten möglichst auch für ähnliche Orte repräsentativ sein, die nicht in ihrer unmittelbaren Nähe gelegen sind. Als Anhaltspunkt gilt, dass eine Probenahmestelle so gelegen sein soll, dass sie – soweit möglich – für die Luftqualität eines Straßenabschnittes von nicht weniger als 100 m Länge bei Probenahmestellen für den Verkehr und mehreren Quadratkilometern bei Probenahmestellen für städtische Hintergrundquellen repräsentativ ist.
+  - i) Daten zu den Bereichen innerhalb von Untersuchungsgebieten gewonnen werden, in denen die höchsten Konzentrationen auftreten, denen die Bevölkerung wahrscheinlich direkt oder indirekt über einen im Verhältnis zur Mittelungszeit der betreffenden Grenzwerte signifikanten Zeitraum ausgesetzt sein wird;
+  - ii) Daten zu Konzentrationen in anderen Bereichen innerhalb von Untersuchungsgebieten gewonnen werden, die für die Exposition der Bevölkerung im Allgemeinen repräsentativ sind.
+Die Probenahmestellen sollen im Allgemeinen so gelegt werden, dass die Messung sehr begrenzter und kleinräumiger Umweltbedingungen in ihrer unmittelbaren Nähe vermieden wird. Probenahmestellen sollten möglichst auch für ähnliche Orte repräsentativ sein, die nicht in ihrer unmittelbaren Nähe gelegen sind. Als Anhaltspunkt gilt, dass eine Probenahmestelle so gelegen sein soll, dass sie – soweit möglich – für die Luftqualität eines Straßenabschnittes von nicht weniger als 100 m Länge bei Probenahmestellen für den Verkehr und nicht weniger als 250 m mal 250 m bei Probenahmestellen für Industriegebiete sowie eines Gebiets von mehreren Quadratkilometern bei Probenahmestellen für städtische Hintergrundquellen repräsentativ ist.
 - b) Schutz von Ökosystemen und der Vegetation
 Die Probenahmestellen, an denen Messungen zum Schutz von Ökosystemen und der Vegetation vorgenommen werden, sollen so gelegt werden, dass sie nicht im unmittelbaren Einflussbereich von NOx- bzw. SO2-Emittenten liegen. In Ballungsräumen sind keine Messungen vorzunehmen. Die Luftqualität soll für einen Bereich von einigen zehn Quadratkilometern repräsentativ sein.
 **III. Lokale Standortkriterien**
 Leitlinien über die Situierung von Messstellen:
-Der Luftstrom um den Messeinlass darf nicht beeinträchtigt werden (bei Probenahmestellen an der Baufluchtlinie sollte die Luft in einem Bogen von mindestens 270° oder 180° frei strömen können), und im Umfeld des Messeinlasses dürfen keine Hindernisse vorhanden sein, die den Luftstrom beeinflussen (Gebäude, Balkone, Bäume und andere Hindernisse sollten einige Meter entfernt sein und Probenahmestellen, die für die Luftqualität an der Baufluchtlinie repräsentativ sind, sollten mindestens 0,5 m vom nächsten Gebäude entfernt sein).
+Der Luftstrom um den Messeinlass darf nicht beeinträchtigt werden (die Luft sollte grundsätzlich in einem Bogen von mindestens 270° bzw. – bei Probenahmestellen an der Baufluchtlinie – von 180° frei strömen), und im Umfeld des Messeinlasses dürfen keine Hindernisse vorhanden sein, die den Luftstrom beeinflussen (Gebäude, Balkone, Bäume und andere Hindernisse sollten einige Meter entfernt sein, und Probenahmestellen, die für die Luftqualität an der Baufluchtlinie repräsentativ sind, sollten mindestens 0,5 m vom nächsten Gebäude entfernt sein).
 Der Messeinlass muss sich grundsätzlich in einer Höhe zwischen 1,5 m (Atemzone) und 4 m über dem Boden befinden. Ein höher situierter Einlass kann ebenfalls sinnvoll sein, wenn die Messstation für ein großes Gebiet repräsentativ ist.
 Der Messeinlass darf nicht in nächster Nähe von Quellen platziert werden, um die unmittelbare Einleitung von Emissionen, die nicht mit der Umgebungsluft vermischt sind, zu vermeiden.
 Die Abluftleitung der Messstation ist so zu legen, dass ein Wiedereintritt der Abluft in den Messeinlass vermieden wird.
-Bei allen Schadstoffen müssen die Messstationen in verkehrsnahen Zonen mindestens 25 m vom Rand verkehrsreicher Kreuzungen und höchstens 10 m vom Fahrbahnrand entfernt sein. Als verkehrsreiche Kreuzung gilt in diesem Fall eine Kreuzung, die den Verkehrsstrom unterbricht und Emissionsschwankungen (Stop Go) gegenüber dem Rest der Straße verursacht.
+Bei allen Schadstoffen müssen verkehrsnahe Messstationen mindestens 25 m vom Rand verkehrsreicher Kreuzungen und höchstens 10 m vom Fahrbahnrand entfernt sein. Als verkehrsreiche Kreuzung gilt in diesem Fall eine Kreuzung, die den Verkehrsstrom unterbricht und Emissionsschwankungen (Stop Go) gegenüber dem Rest der Straße verursacht.
 Jede Abweichung von den genannten Kriterien ist nach den Verfahrensvorschriften gemäß § 7 Abs. 5 umfassend zu dokumentieren.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40196261","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"Anl. 3","id":"NOR40232491","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Anlage 3: Trendmessstellen**
-| Zone | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb | As | Cd | Ni |
+| Untersuchungsgebiet | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb | As | Cd | Ni |
 | B | ländlicher Hintergrund | Illmitz | x | x | x | x | x | x | x | x | x | x |
 | K | industrienah | Arnoldstein | x | x | x |
 | K | Großstadt, städtischer Hintergrund | Klagenfurt Sterneckstraße | x | x | x | x |
@@ -502,7 +521,7 @@ Jede Abweichung von den genannten Kriterien ist nach den Verfahrensvorschriften 
 | K | ländlicher Hintergrund | Obervellach | x | x |
 | K | industrienah | Treibach | x | x |
 | K | ländlicher Hintergrund | Vorhegg | x | x | x | x |
-| N | Kleinstadt, Einflussbe-reich von Bratislava | Hainburg | x | x | x |
+| N | Kleinstadt, Einflussbereich von Bratislava | Hainburg | x | x | x |
 | N | stadtnaher ländlicher Hintergrund | Stixneusiedl | x | x | x |
 | N | ländlicher Hintergrund | Heidenreich-stein | x | x | x |
 | N | Kleinstadt, städtischer Hintergrund | Mödling | x | x | x |
@@ -514,13 +533,13 @@ Jede Abweichung von den genannten Kriterien ist nach den Verfahrensvorschriften 
 | O | Kleinstadt, städtischer Hintergrund | Braunau Zentrum | x | x | x |
 | O | Kleinstadt, städtischer Hintergrund | Wels Linzerstraße | x | x | x | x |
 | O | ländlicher Hintergrund | Zöbelboden | x | x | x |
-| O-L | Großstadt, verkehrs- und industrienah | Linz Neue Welt | x | x | x | x | x | x | x | x | x | x |
+| O-L | Großstadt, verkehrs und industrienah | Linz Neue Welt | x | x | x | x | x | x | x | x | x | x |
 | O-L | Großstadt, städtischer Hintergrund | Linz Stadtpark | x | x | x |
 | O-L | Großstadt, verkehrsnah | Linz Römerberg | x | x |
 | S | Großstadt, verkehrsnah | Salzburg Rudolfsplatz | x | x | x | x | x | x |
 | S | Großstadt, städtischer Hintergrund | Salzburg Lehener Park | x | x | x | x |
 | S | Kleinstadt, städtischer Hintergrund | Tamsweg Untere Postgasse | x | x |
-| S | Ländliches Siedlungs-gebiet | Zederhaus | x | x |
+| S | Ländliches Siedlungsgebiet | Zederhaus | x | x |
 | St | Kleinstadt, städtischer Hintergrund | Leoben Zentrum | x | x |
 | St | Kleinstadt, städtischer Hintergrund | Köflach | x | x | x |
 | St | Kleinstadt, industrienah | Leoben Donawitz | x | x | x | x | x | x | x | x |
@@ -540,50 +559,50 @@ Jede Abweichung von den genannten Kriterien ist nach den Verfahrensvorschriften 
 | W | Großstadt, städtischer Hintergrund, Zentrum | Wien AKH | x | x | x | x |
 | W | Großstadt, städtischer Hintergrund, Stadtrand | Wien Kendlerstraße | x | x |
 | W | Großstadt, verkehrsnah, Autobahn | Wien A 23-Wehlistraße | x | x | x | x | x |
-| W | Großstadt, verkehrsnah, Durchzugs-straße | Wien Hietzinger Kai | x | x |
-| W | Großstadt, verkehrsnah, innerstädt-isch | Wien Taborstraße | x | x |
+| W | Großstadt, verkehrsnah, Durchzugsstraße | Wien Hietzinger Kai | x | x |
+| W | Großstadt, verkehrsnah, innerstädtisch | Wien Taborstraße | x | x |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40196262","since":"2017-08-03","amended_by":"BGBl. II Nr. 208/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40232492","since":"2021-04-09","amended_by":"BGBl. II Nr. 154/2021"} -->
 
 **Anlage 4: Datenqualitätsziele**
-**Datenqualitätsziele für die Luftqualitätsbeurteilung für die Schadstoffe SO2, NO2, NOx, CO, Benzol, PM10, PM2,5 und Pb**
+**I. Datenqualitätsziele für die Luftqualitätsbeurteilung für die Schadstoffe SO2, NO2, NOx, CO, Benzol, PM10, PM2,5 und Pb**
 | SO2, NO2, NOx und CO | Benzol | Partikel (PM10/PM2,5) und Pb |
 | Ortsfeste Messungen: |
 | Unsicherheit | 15% | 25% | 25% |
 | Mindestdatenerfassung | 90% | 90% | 90% |
 | Mindestmessdauer: |
-| - städtischer Hintergrund und Verkehr (*) | - | 35% | - |
-| - Industriegebiete | - | 90% | - |
+| - städtischer Hintergrund und Verkehr (*) | – | 35% | – |
+| - Industriegebiete | – | 90% | – |
 | Orientierende Messungen: |
 | Unsicherheit | 25% | 30% | 50% |
 | Mindestdatenerfassung | 90% | 90% | 90% |
 | Mindestmessdauer (*) | 14% | 14% | 14% |
 (*) Eine Stichprobe pro Woche, gleichmäßig verteilt über das Kalenderjahr, oder 8 Wochen gleichmäßig verteilt über das Kalenderjahr.
-Die Unsicherheit (bei einem Vertrauensbereich von 95%) der Messmethoden wird in Einklang mit den Grundsätzen des CEN-Leitfadens für die Bestimmung der Messunsicherheit („Guide to the Expression of Uncertainty in Measurement“ – ENV 13005:1999), der Methodik nach ISO 5725:1994 sowie der Anleitungen im CEN-Bericht über Schätzungen der Messunsicherheit („Air Quality – Approach to Uncertainty Estimation for Ambient Air Reference Measurement Methods“ – CR 14377:2002E) beurteilt. Die in der obigen Tabelle angegebenen Prozentsätze für die Unsicherheit gelten für Einzelmessungen, gemittelt über den betreffenden Zeitraum in Bezug auf den Grenzwert bei einem Vertrauensbereich von 95%. Die Unsicherheit für ortsfeste Messungen gilt für den Bereich des jeweiligen Grenzwertes Die Anforderungen für die Mindestdatenerfassung und die Mindestmessdauer erstrecken sich nicht auf Datenverlust aufgrund der regelmäßigen Kalibrierung und der üblichen Wartung der Messstelle.
+Die Unsicherheit (bei einem Vertrauensbereich von 95%) der Messmethoden wird in Einklang mit den Grundsätzen des CEN-Leitfadens für die Bestimmung der Messunsicherheit („Guide to the Expression of Uncertainty in Measurement“ – ENV 13005:1999), der Methodik nach ISO 5725:1994 sowie der Anleitungen im CEN-Bericht über Schätzungen der Messunsicherheit („Air Quality – Approach to Uncertainty Estimation for Ambient Air Reference Measurement Methods“ – CR 14377:2002E) beurteilt. Die in der obigen Tabelle angegebenen Prozentsätze für die Unsicherheit gelten für Einzelmessungen, gemittelt über den betreffenden Zeitraum in Bezug auf den Grenzwert bei einem Vertrauensbereich von 95%. Die Unsicherheit für ortsfeste Messungen gilt für den Bereich des jeweiligen Grenzwertes. Die Anforderungen für die Mindestdatenerfassung und die Mindestmessdauer erstrecken sich nicht auf Datenverlust aufgrund der regelmäßigen Kalibrierung und der üblichen Wartung der Messstelle.
 Für die Messung von Benzol ist eine aktive oder passive Probenahme zulässig. Für die Messung von Benzol mit einem passiven Probenahmeverfahren hat die Probenahmedauer des Einzelwertes in der Regel eine bis vier Wochen zu betragen. Die Exposition der Sammler soll nach Möglichkeit lückenlos über den gesamten Messzeitraum erfolgen. Die aktive Probenahme kann kontinuierlich oder diskontinuierlich erfolgen. Bei diskontinuierlicher Probenahme ist eine repräsentative Anzahl von Stichproben zu nehmen. Zur Erhöhung der Aussagesicherheit der Messwerte und zum Ausgleich eventueller Ausfälle sind bei passiver Probenahme erforderlichenfalls Doppelexpositionen durchzuführen. Als Messwert ist der arithmetische Mittelwert der auswertbaren Einzelbestimmungen heranzuziehen.
-**Datenqualitätsziele für die Konzentration von Benzo[a]pyren, Arsen, Kadmium, Nickel, polyzyklischen aromatischen Kohlenwasserstoffen (PAHs), gesamtem gasförmigen Quecksilber und Deposition von Arsen, Kadmium, Nickel, PAHs und Quecksilber**
+**II. Datenqualitätsziele für die Konzentration von Benzo[a]pyren, Arsen, Kadmium, Nickel, polyzyklischen aromatischen Kohlenwasserstoffen (PAHs), gesamtem gasförmigen Quecksilber und Deposition von Arsen, Kadmium, Nickel, PAHs und Quecksilber**
 | B(a)P | As, Cd, Ni | PAHs außer B(a)P, gesamtes gasförmiges Hg | Gesamtdeposition von As, Cd, Ni, PAHs und Hg |
 | Ortsfeste Messungen und orientierende Messungen: |
 | Unsicherheit | 50% | 40% | 50% | 70% |
 | Mindestdatenerfassung | 90% | 90% | 90% | 90% |
 | Mindestmessdauer: |
-| – ortsfeste Messungen (***) | 33% | 50% | - | - |
+| – ortsfeste Messungen (***) | 33% | 50% | – | – |
 | – orientierende Messungen (**) (***) | 14% | 14% | 14% | 33% |
 (**) Orientierende Messungen sind Messungen, die weniger häufig vorgenommen werden, jedoch die anderen Datenqualitätsziele erfüllen.
 (***) Über das Jahr verteilt, um unterschiedlichen klimatischen und durch menschliche Aktivitäten bedingten Verhältnissen Rechnung zu tragen.
-Die (auf der Grundlage eines Vertrauensbereichs von 95% ausgedrückte) Unsicherheit der bei der Beurteilung der Immissionskonzentrationen verwendeten Methoden wird gemäß den Prinzipien des CEN-Leitfadens für die Messunsicherheit (ENV 13005:1999), den ISO 5725:1994-Verfahren und den Hinweisen des CEN-Berichts über Luftqualität – Ansatz für die Einschätzung des Unsicherheitsgrads bei Referenzmethoden zur Messung der Luftqualität (CR 14377:2002 E) errechnet. Die Prozentsätze für die Unsicherheit werden für einzelne Messungen angegeben, die über typische Probenahmezeiten hinweg gemittelt werden, und zwar für einen Vertrauensbereich von 95%. Die Unsicherheit der Messungen gilt für den Bereich des entsprechenden Zielwerts. Ortsfeste und orientierende Messungen müssen gleichmäßig über das Jahr verteilt werden, um verfälschte Ergebnisse zu vermeiden.
+Die (auf der Grundlage eines Vertrauensbereichs von 95% ausgedrückte) Unsicherheit der bei der Beurteilung der Immissionskonzentrationen verwendeten Methoden wird gemäß den Prinzipien des CEN-Leitfadens für die Messunsicherheit (ENV 13005:1999), den ISO 5725:1994-Verfahren und den Hinweisen des CEN-Berichts über Luftqualität – Ansatz für die Einschätzung des Unsicherheitsgrads bei Referenzmethoden zur Messung der Luftqualität (CR 14377:2002 E) errechnet. Die Prozentsätze für die Unsicherheit werden für einzelne Messungen angegeben, die über typische Probenahmezeiten hinweg gemittelt werden, und zwar für einen Vertrauensbereich von 95%. Die Unsicherheit der Messungen gilt für den Bereich des entsprechenden Grenzwertes. Ortsfeste und orientierende Messungen müssen gleichmäßig über das Jahr verteilt werden, um verfälschte Ergebnisse zu vermeiden.
 Die Anforderungen an Mindestdatenerfassung und Mindestzeiterfassung berücksichtigen nicht den Verlust von Daten aufgrund einer regelmäßigen Kalibrierung oder der normalen Wartung der Instrumente. Eine vierundzwanzigstündige Probenahme ist bei der Messung von Benzo(a)pyren und anderen polyzyklischen aromatischen Kohlenwasserstoffen erforderlich. Während eines Zeitraums von bis zu einem Monat genommene Einzelproben können mit der gebotenen Vorsicht als Sammelprobe zusammengefasst und analysiert werden, vorausgesetzt, die angewandte Methode gewährleistet stabile Proben für diesen Zeitraum. Die drei verwandten Stoffe Benzo(b)fluoranthen, Benzo(j)fluoranthen und Benzo(k)fluoranthen lassen sich nur schwer analytisch trennen. In diesen Fällen können sie als Summe gemeldet werden. Die Probenahmen müssen gleichmäßig über die Wochentage und das Jahr verteilt sein. Für die Messung der Depositionsraten werden über das Jahr verteilte monatliche oder wöchentliche Proben empfohlen.
 Die Vorschriften für Einzelproben gemäß dem vorherigen Absatz gelten auch für Arsen, Kadmium, Nickel und das gesamte gasförmige Quecksilber. Auch die Entnahme von Teilproben aus PM10-Filtern zur anschließenden Untersuchung auf Metalle ist zulässig, sofern erwiesen ist, dass die Teilprobe für die Gesamtprobe repräsentativ ist und die Nachweiseffizienz beim Abgleich mit den relevanten Datenqualitätszielen nicht beeinträchtigt wird. Als Alternative zur täglichen Probenahme können Proben zur Untersuchung des Metallgehalts von PM10 auch wöchentlich entnommen werden, vorausgesetzt, die Erfassungseigenschaften werden dadurch nicht beeinträchtigt.
 Die Messnetzbetreiber dürfen anstelle einer „bulk-Probenahme“ nur dann eine „wet-only“-Probenahme verwenden, wenn sie nachweisen können, dass der Unterschied zwischen ihnen nicht mehr als 10% ausmacht. Die Depositionsraten sollten generell in μg/m2 pro Tag angegeben werden.
 Die Messnetzbetreiber können eine Mindestzeiterfassung anwenden, die unter dem in der Tabelle angegebenen Wert liegt, jedoch nicht weniger als 14% bei ortsfesten Messungen und 6% bei orientierenden Messungen, sofern sie nachweisen können, dass die Unsicherheit bei einem Vertrauensbereich von 95% für den Jahresdurchschnitt, berechnet auf der Grundlage der Datenqualitätsziele in der Tabelle gemäß ISO 11222:2002 – „Ermittlung der Unsicherheit von zeitlichen Mittelwerten von Luftbeschaffenheitsmessungen“ eingehalten wird.
-**Standardbedingungen**
+**III. Standardbedingungen**
 Für Stoffe, die in der PM10-Fraktion zu analysieren sind, bezieht sich das Probenahmevolumen auf die Umgebungsbedingungen.
-**Qualitätssicherung bei der Beurteilung der Luftqualität – Validierung der Daten**
+**IV. Qualitätssicherung bei der Beurteilung der Luftqualität – Validierung der Daten**
 Um die Genauigkeit der Messungen und die Einhaltung der Datenqualitätsziele sicherzustellen, haben die Messnetzbetreiber und das Umweltbundesamt Folgendes sicherzustellen:
 - 1. alle Messungen, die im Zusammenhang mit der Beurteilung der Luftqualität gemäß §§ 5 und 6 vorgenommen werden, können im Sinne der Anforderungen der harmonisierten Norm für Prüf- und Kalibrierlaboratorien rückverfolgt werden;
-- 2. die Messnetzbetreiber und das Umweltbundesamt verfügen über ein Qualitätssicherungs- und Qualitätskontrollsystem, das zur Gewährleistung einer kontinuierlichen Präzision der Messgeräte eine regelmäßige Wartung vorsieht. Das Qualitätssystem nicht akkreditierter Messnetzbetreiber wird bei Bedarf, zumindest jedoch alle fünf Jahre, vom Umweltbundesamt überprüft;
+- 2. die Messnetzbetreiber und das Umweltbundesamt verfügen über ein Qualitätssicherungs- und Qualitätskontrollsystem, das zur Gewährleistung einer kontinuierlichen Präzision der Messgeräte eine regelmäßige Wartung vorsieht. Das Qualitätssystem der Messnetzbetreiber und des Umweltbundesamtes wird bei Bedarf, zumindest jedoch alle fünf Jahre, von einem österreichischen Referenzlabor überprüft;
 - 3. für die Datenerfassung und -übermittlung wird ein Qualitätssicherungs- und Qualitätskontrollverfahren eingeführt und die Messnetzbetreiber und das Umweltbundesamt nehmen aktiv an den entsprechenden unionsweiten Qualitätssicherungsprogrammen teil;
-- 4. die österreichischen Referenzlaboratorien werden vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beauftragt. Die österreichischen Referenzlaboratorien sind nach der relevanten harmonisierten Norm für Prüf- und Kalibrierlaboratorien, auf die im Amtsblatt der Europäischen Union gemäß Artikel 2 Nr. 9 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. Nr. L 218 vom 13.08.2008 S. 30 verwiesen wird, für die Referenzmethoden gemäß Anlage 1 akkreditiert, und zwar zumindest für die Schadstoffe, deren Konzentrationen über der unteren Beurteilungsschwelle liegen. Das Umweltbundesamt ist zuständig für die Koordinierung der von der Gemeinsamen Forschungsstelle der Europäischen Kommission durchgeführten unionsweiten Qualitätssicherungsprogramme in Österreich, ebenso wie für die Koordinierung – auf einzelstaatlicher Ebene – der ordnungsgemäßen Anwendung von Referenzmethoden und den Nachweis der Gleichwertigkeit von Nichtreferenzmethoden. Österreichische Referenzlaboratorien, die Vergleichsprüfungen auf nationaler Ebene durchführen, müssen nach der relevanten harmonisierten Norm für Eignungsprüfungen ebenfalls akkreditiert sein;
+- 4. die österreichischen Referenzlaboratorien werden vom Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie beauftragt. Die österreichischen Referenzlaboratorien sind nach der relevanten harmonisierten Norm für Prüf- und Kalibrierlaboratorien, auf die im Amtsblatt der Europäischen Union gemäß Artikel 2 Nr. 9 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. Nr. L 218 vom 13.08.2008 S. 30 verwiesen wird, für die Referenzmethoden gemäß Anlage 1 akkreditiert, und zwar zumindest für die Schadstoffe, deren Konzentrationen über der unteren Beurteilungsschwelle gemäß Artikel 2 Z 13 der Richtlinie 2008/50/EG über Luftqualität und saubere Luft für Europa, ABl. Nr. L 152 vom 11.06.2008 S. 1 liegen. Das Umweltbundesamt ist zuständig für die Koordinierung der von der Gemeinsamen Forschungsstelle der Europäischen Kommission durchgeführten unionsweiten Qualitätssicherungsprogramme in Österreich, ebenso wie für die Koordinierung – auf einzelstaatlicher Ebene – der ordnungsgemäßen Anwendung von Referenzmethoden und den Nachweis der Gleichwertigkeit von Nichtreferenzmethoden. Österreichische Referenzlaboratorien, die Vergleichsprüfungen auf nationaler Ebene durchführen, müssen nach der relevanten harmonisierten Norm für Eignungsprüfungen ebenfalls akkreditiert sein;
 - 5. die österreichischen Referenzlaboratorien nehmen mindestens alle drei Jahre an den von der Gemeinsamen Forschungsstelle der Europäischen Kommission durchgeführten unionsweiten Qualitätssicherungsprogrammen teil. Sind die Ergebnisse dieser Beteiligung unbefriedigend, hat das österreichische Labor bei der nächsten Vergleichsprüfung nachweislich Abhilfe zu schaffen und der Gemeinsamen Forschungsstelle einen entsprechenden Bericht vorlegen;
 - 6. die österreichischen Referenzlaboratorien unterstützen die Tätigkeit des von der Europäischen Kommission errichteten Europäischen Netzes nationaler Referenzlaboratorien.
