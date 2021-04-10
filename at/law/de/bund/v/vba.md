@@ -196,7 +196,7 @@ language_status: "official"
 - 5. mit „spp“: wenn andere Arten als humanpathogen bekannt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172375","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40232496","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Gemäß § 95 Abs. 1 ASchG wird festgestellt, daß die Behörde von den Bestimmungen dieser Verordnung, mit Ausnahme jener des § 9 Abs. 1, keine Ausnahme zulassen darf.
@@ -212,9 +212,10 @@ language_status: "official"
 - 2. bei unbeabsichtigter Verwendung: die in § 4, § 5 Abs. 4, § 7 Abs. 3, § 10 und § 12 Abs. 2 Z 1 dieser Verordnung vorgesehenen Verpflichtungen.
 (6) Diese Verordnung tritt am 1. November 1998 in Kraft.
 (7) § 1 Abs. 1 und Abs. 2, § 2 Abs. 1 und Abs. 3 sowie § 3 Z 5 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
+(8) In Anhang 1 treten RG2.11 bis RG2.14, RG3.1, RG3.11 bis RG3.12 und RG4.12 bis RG4.13 in der Fassung der Verordnung BGBl. II Nr. 156/2021 mit dem der Kundmachung folgenden Tag in Kraft. Soweit nicht der biologische Arbeitsstoff SARS-CoV-2 verwendet wird, sind sie jedoch erst ab dem 20. November 2021 anzuwenden. § 13 Abs. 4, 7 und 8 Z 3 und 5 sowie Anhang 2 in der Fassung der Verordnung BGBl. II Nr. 156/2021 treten am 20. November 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12115754","since":"1998-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40232497","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
 **Anhang 1**
 **ZUSÄTZLICHE SCHUTZMASSNAHMEN**
@@ -247,8 +248,12 @@ language_status: "official"
 | Arbeitsgeräten und Anlagenteilen in geschlossenen Apparaturen erfolgen. Ist dies nicht |
 | möglich, müssen die mit biologischen Arbeitsstoffen verunreinigten Teile vor dem Öffnen |
 | dekontaminiert werden. |
+| RG2.11 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss eine wirksame Kontrolle von Überträgern wie Nagetieren oder Insekten gewährleistet werden. |
+| RG2.12 | Die Oberflächen von Werkbänken und Böden müssen wasserundurchlässig und leicht zu reinigen sein. |
+| RG2.13 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss für die sichere Entsorgung von Tierkörpern im Rahmen eines validierten Inaktivierungsprozesses gesorgt werden. |
+| RG2.14 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss der Arbeitsraum mit einem Beobachtungsfenster oder einer vergleichbaren Vorrichtung versehen sein, die die Beobachtung der im Arbeitsraum anwesenden Personen oder Tiere ermöglicht. |
 | RG3: Zusätzliche Schutzmaßnahmen für Risikogruppe 3 |
-| RG3.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.3 bis RG2.10 auch für Risikogruppe 3. |
+| RG3.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.3 bis RG2.10 und RG2.14 auch für Risikogruppe 3. |
 | RG3.2 | Arbeitsbereiche, in denen biologische Arbeitsstoffe der Risikogruppe 3 verwendet werden, |
 | dürfen nur über eine mit zwei selbstschließenden Türen ausgestattete Schleuse zu betreten |
 | und zu verlassen sein. Die Türen der Schleuse müssen gegeneinander verriegelt sein und |
@@ -290,6 +295,8 @@ language_status: "official"
 | dem Arbeitsraum gebracht werden. Dies gilt auch für Abfälle (einschließlich Tierkörpern). |
 | RG3.10 | Eine wirksame Kontrolle von Überträgern wie Nagetiere oder Insekten muß |
 | gewährleistet werden. |
+| RG3.11 | Die Oberflächen von Werkbänken und Böden müssen wasserundurchlässig und leicht zu reinigen sein. Bei der Ermittlung und Beurteilung der Gefahren ist zu berücksichtigen, ob das auch für andere Flächen erforderlich ist. |
+| RG3.12 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss jedes Labor über eine eigene Ausrüstung verfügen. |
 | RG4: Zusätzliche Schutzmaßnahmen für Risikogruppe 4 |
 | RG4.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.4 bis RG2.7, RG2.9 und RG2.10 auch für |
 | Risikogruppe 4. |
@@ -340,6 +347,8 @@ language_status: "official"
 | RG4.11 | Abfälle (einschließlich Tierkörper) müssen innerhalb des Arbeitsraumes dekontaminiert |
 | werden. Erforderlichenfalls muß in der Arbeitsstätte ein Verbrennungsofen für Tierkörper |
 | vorhanden sein. |
+| RG4.12 | Die Oberflächen von Werkbänken, Wänden, Böden und Decken müssen wasserundurchlässig und leicht zu reinigen sein. |
+| RG4.13 | Jedes Labor muss über eine eigene Ausrüstung verfügen. |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40226238","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
