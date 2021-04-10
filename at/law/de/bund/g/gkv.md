@@ -462,7 +462,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40226247","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"§ 33","id":"NOR40232499","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -481,9 +481,39 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Abweichend von Anhang I (Stoffliste) beträgt der TRK-Wert für Chrom (VI)-Verbindungen bis zum 17. Jänner 2025
 - 1. für alle Arbeiten als Tagesmittelwert 0,02 mg/m³ einatembare Fraktion,
 - 2. für Schweiß- oder Plasmaschneidearbeiten oder ähnliche raucherzeugende Arbeitsverfahren als Tagesmittelwert 0,05 mg/m³ einatembare Fraktion.
+(6) Für die nachstehenden Arbeitsstoffe gelten bis 10. Juli 2021 abweichend von Anhang I/2021 in der Fassung BGBl. II Nr. 156/2021 folgende Grenzwerte:
+- 1. Cadmium und seine anorganischen Verbindungen:
+  - a) Batterieherstellung, thermische Zink-, Blei- und Kupfergewinnung, Schweißen cadmiumhaltiger Legierungen: als Tagesmittelwert 0,03 E mg/m³, als Kurzzeitwert 0,12 E mg/m³, 15(Miw), 4x pro Schicht.
+  - b) im übrigen: als Tagesmittelwert 0,015 E mg/m³, als Kurzzeitwert 0,06 E mg/m³, 15(Miw), 4x pro Schicht.
+- 2. Beryllium und anorganische Berylliumverbindungen:
+  - a) Schleifen von Be-Metall und -Legierungen: als Tagesmittelwert 0,005 E mg/m³, als Kurzzeitwert 0,02 E mg/m³, 15(Miw), 4x pro Schicht.
+  - b) im übrigen: als Tagesmittelwert 0,002 E mg/m³, als Kurzzeitwert 0,008 E mg/m³, 15(Miw), 4x pro Schicht.
+- 3. Arsensäure und ihre Salze sowie anorganische Arsenverbindungen: als Tagesmittelwert 0,1 E mg/m³, als Kurzzeitwert 0,4 E mg/m³, 15(Miw), 4x pro Schicht.
+- 4. 4,4‘-Methylen-bis(2-chloranilin): als Tagesmittelwert 0,02 mg/m³, als Kurzzeitwert 0,08 mg/m³, 15(Miw), 4x pro Schicht.
+(7) Für die nachstehenden Arbeitsstoffe gelten bis 19. Mai 2021 abweichend von Anhang I/2021 in der Fassung BGBl. II Nr. 156/2021 folgende Grenzwerte:
+- 1. Anilin und seine Salze:
+  - a) als Tagesmittelwert 2 ppm (8 mg/m³),
+  - b) als Kurzzeitwert 10 ppm (40 mg/m³), 30(Miw), 2x pro Schicht.
+- 2. Chlormethan (R 40):
+  - a) als Tagesmittelwert 50 ppm (105 mg/m³),
+  - b) als Kurzzeitwert 200 ppm (420 mg/m³), 15(Miw), 4x pro Schicht.
+- 3. Isopropylbenzol:
+  - a) als Tagesmittelwert 20 ppm (100 mg/m³),
+  - b) als Kurzzeitwert 50 ppm (250 mg/m³), 15(Miw), 4x pro Schicht.
+- 4. Butylacetat alle Isomere (außer tert-Butylacetat): Isobutylacetat, n-Butylacetat, sec-Butylacetat:
+  - a) als Tagesmittelwert 100 ppm (480 mg/m³),
+  - b) als Kurzzeitwert 100 ppm (480 mg/m³), Mow.
+- 5. 3-Methyl-1-Butanol (Isoamylalkohol):
+  - a) als Tagesmittelwert 100 ppm (360 mg/m³),
+  - b) als Kurzzeitwert 200 ppm (720 mg/m³), 15(Miw), 4x pro Schicht.
+- 6. Phosphoroxidchlorid:
+  - a) als Tagesmittelwert 0,2 ppm (1,3 mg/m³),
+  - b) als Kurzzeitwert 0,8 ppm (5,1 mg/m³), 15(Miw), 4x pro Schicht.
+(8) Der Grenzwert für Trimethylamin in der Fassung BGBl. II Nr. 156/2021 tritt mit 20. Mai 2021 in Kraft.
+(9) Vor Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 156/2021 aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide über dieselbetriebene Flurförderfahrzeuge in geschlossenen Räumen gelten bis zum 20. Februar 2023, im Untertage- und Tunnelbau bis 20. Februar 2026, unberührt weiter.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40226248","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"§ 34","id":"NOR40232500","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -504,20 +534,21 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (14) Mit dem ihrer Kundmachung folgenden Tag treten in Kraft: § 10 Abs. 1 Z 2, § 10a Abs. 1 Z 2, § 15 Abs. 4, weiters der Eintrag zu Formaldehyd in Anhang I/2011 sowie der Eintrag Formaldehyd im Abschnitt „A2 Stoffe“ des Anhangs III/2011, jeweils in der Fassung BGBl. II Nr. 288/2017. Gleichzeitig tritt der Eintrag Formaldehyd im Abschnitt „B-Stoffe“ des Anhangs III/2011, außer Kraft.
 (15) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 (16) Der Titel der Verordnung, das Inhaltsverzeichnis, § 8 Abs. 4, § 15 Abs. 4, § 16 Abs. 2 Z 3, § 33 Abs. 5, die Anhänge I, III, V, VI, in der Fassung der Verordnung BGBl. II Nr. 382/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. Mit Ablauf des 17. Jänner 2023 tritt § 16 Abs. 2 Z 3 letzter Satz außer Kraft.
+(17) Der Titel der Verordnung, das Inhaltsverzeichnis, § 33 Abs. 6 bis 9, Anhang I/2021 (Stoffliste), in Anhang III Abschnitt C die Ziffern 7 und 14 bis 15 sowie die Titel zu den Anhängen III, V und VI in der Fassung der Verordnung BGBl. II Nr. 156/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40226249","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40232501","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
-**Anhang I/2020**
+**Anhang I/2021**
 **STOFFLISTE**
 **(MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2020 als PDF dokumentiert)
+(Anm.: Anhang I/2021 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40226250","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40232502","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
-**Anhang III/2020**
-**LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
+**Anhang III/2021**
+**(LISTE KREBSERZEUGENDER ARBEITSSTOFFE)**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
 **A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
 4-Aminobiphenyl und seine Salze
@@ -887,7 +918,7 @@ Vinylacetat
 - 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
 - 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
 - 6) Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
-- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
+- 7) Polyzyklische aromatische Kohlenwasserstoffgemische, insbesondere solche, die Benzo[a]pyren enthalten, gelten als eindeutig krebserzeugend. Dazu gehören auch Pyrolyseprodukte aus organischem Material, insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereigase und Steinkohlenruß.
 - 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
 - 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
 - 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte.
@@ -900,12 +931,14 @@ Vinylacetat
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend.
 - 12) o-Tolidin basierte Farbstoffe.
 - 13) Alveolengängige Stäube von kristallinem Siliziumdioxid (Quarzfeinstaub), die bei Arbeiten entstehen, bei denen aufgrund eines Arbeitsverfahrens eine Exposition gegenüber Quarzfeinstaub besteht, gelten als eindeutig krebserzeugend.
+- 14) Arbeiten, bei denen eine Exposition gegenüber Dieselmotoremissionen besteht, gelten als eindeutig krebserzeugend.
+- 15) Arbeiten mit Mineralölen, die zuvor in Verbrennungsmotoren zur Schmierung oder Kühlung der beweglichen Teile des Motors verwendet wurden, gelten als eindeutig krebserzeugend.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40226251","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"Anl. 5","id":"NOR40232503","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
-**Anhang V/2020**
-**(LISTE VON HÖLZERN DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)**
+**Anhang V/2021**
+**(LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)**
 **(Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995), eindeutig krebserzeugend sind insbesondere:**
 Afrikanisches Mahagony (Khaya)
 Afrormosioa (Pericopis Elata)
@@ -940,9 +973,9 @@ Weide (Salix)
 Weißbuche (Carpinus)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40226252","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"Anl. 6","id":"NOR40232504","since":"2021-04-10","amended_by":"BGBl. II Nr. 156/2021"} -->
 
-**Anhang VI/2020**
+**Anhang VI/2021**
 **(LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE)**
 **Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
 **Liste F: Kann die Fruchtbarkeit beeinträchtigen**
