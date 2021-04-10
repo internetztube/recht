@@ -226,13 +226,13 @@ Bauwerke oder Bauwerksteile, in denen gefährliche Stoffe gelagert werden, müss
 Bauwerke müssen so geplant und ausgeführt sein, dass bei ihrer Nutzung Unfälle vermieden werden, durch die das Leben oder die Gesundheit von Personen gefährdet werden, wie zB Rutsch-, Stolper-, Absturz- oder Aufprallunfälle. Dabei ist entsprechend dem Verwendungszweck besonders auch auf Kinder, ältere Personen und Personen mit Behinderungen Rücksicht zu nehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40018242","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 24","id":"LBG40023525","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
 
 **§ 24**
 **Erschließung**
 (1) Alle Bauwerksteile sind so zu erschließen, dass sie entsprechend dem Verwendungszweck sicher zugänglich und benutzbar sind. Die Durchgangshöhen bei Türen, Toren, Treppen sind so zu bemessen, dass eine gefahrlose Benützung möglich ist.
 (2) Die vertikale Erschließung hat durch Treppen oder Rampen zu erfolgen. Wenn es aufgrund des Verwendungszwecks unter Bedachtnahme auf die Bauwerkshöhe erforderlich ist, sind die Treppen in Treppenhäusern anzuordnen und zusätzlich Aufzüge zu errichten. Jedenfalls muss in Bauwerken mit Aufenthaltsräumen mit drei und mehr oberirdischen Geschoßen sowie in Garagen mit drei oder mehr unterirdischen Geschoßen ein Aufzug errichtet werden, welcher alle Geschoße miteinander verbindet. Diese Verpflichtung gilt nicht für Einfamilien-, Zweifamilien- und Reihenhäuser.
-(3) Für den Einbau, den Betrieb, die Wartung und die Prüfung, die Kontrolle, den Umbau und die Modernisierung von Aufzügen, die Bauwerke, ausgenommen gewerbliche Betriebsanlagen, dauerhaft bedienen, finden die Bestimmungen des 1. und 2. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 (HBV 2009), BGBl. II Nr. 210/2009, in der Fassung der Verordnung BGBl. II Nr. 228/2014, sowie die Bestimmungen des 1., 2. und 3. Abschnittes der Aufzüge-Sicherheitsverordnung 2015 (ASV 2015), BGBl. II Nr. 280/2015, sinngemäß Anwendung. Zur Gewährleistung der Sicherheit rechtmäßig bestehender Aufzüge sind die Bestimmungen des 3. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 sinngemäß anzuwenden.
+(3) Für den Einbau, den Betrieb, die Wartung und die Prüfung, die Kontrolle, den Umbau und die Modernisierung von Aufzügen, die Bauwerke, ausgenommen gewerbliche Betriebsanlagen, dauerhaft bedienen, finden die Bestimmungen des 1. und 2. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 (HBV 2009), BGBl. II Nr. 210/2009, in der Fassung der Verordnung BGBl. II Nr. 350/2016, sowie die Bestimmungen des 1., 2. und 3. Abschnittes der Aufzüge-Sicherheitsverordnung 2015 (ASV 2015), BGBl. II Nr. 280/2015, in der Fassung der Verordnung BGBl. II Nr. 198/2016, sinngemäß Anwendung. Zur Gewährleistung der Sicherheit rechtmäßig bestehender Aufzüge sind die Bestimmungen des 3. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 sinngemäß anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40008707","since":"2008-07-01"} -->
@@ -389,26 +389,27 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehend Bestand haben, sowie für land- oder forstwirtschaftliche Betriebsbauten untergeordneter Bedeutung und Glashäuser sind Ausnahmen von den Abschnitten 1 bis 6 zulässig, sofern Gefährdungen der Sicherheit und der Gesundheit von Personen ausgeschlossen bleiben. Die wirksame Einschränkung der Brandausbreitung im Brandfall muss auch bei diesen Bauwerken gewährleistet sein.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40018244","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 36","id":"LBG40023526","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
 
 **§ 36**
 **Richtlinien**
-(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2015 eingehalten werden:
+(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2019 eingehalten werden:
 - 1. OIB-Richtlinie 1, Mechanische Festigkeit und Standsicherheit, Anlage 1,
 - 2. OIB-Richtlinie 2, Brandschutz, Anlage 2,
-- 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 2.1,
-- 4. OIB-Richtlinie 2.2, Brandschutz bei Garagen, überdachten Stellplätzen und Parkdecks, Anlage 2.2,
-- 5. OIB-Richtlinie 2.3, Brandschutz bei Gebäuden mit einem Fluchtniveau von mehr als 22 m, Anlage 2.3,
-- 6. OIB-Richtlinie 3, Hygiene, Gesundheit und Umweltschutz, Anlage 3,
-- 7. OIB-Richtlinie 4, Nutzungssicherheit und Barrierefreiheit, Anlage 4,
-- 8. OIB-Richtlinie 5, Schallschutz, Anlage 5,
-- 9. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Anlage 6,
-- 10. OIB-Richtlinien - Begriffsbestimmungen, Anlage 7,
-- 11. OIB-Richtlinien - Zitierte Normen und sonstige technische Regelwerke, Anlage 8.
-Die angeführten Richtlinien werden mit Ausnahme von Punkt 2.1.5. der OIB-Richtlinie 4 hiemit für verbindlich erklärt.
+- 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 3,
+- 4. OIB-Richtlinie 2.2 Brandschutz bei Garagen, überdachten Stellplätzen und Parkdecks, Anlage 4,
+- 5. OIB-Richtlinie 2.3, Brandschutz bei Gebäuden mit einem Fluchtniveau von mehr als 22m, Anlage 5,
+- 6. OIB-Richtlinie 3, Hygiene, Gesundheit und Umweltschutz, Anlage 6,
+- 7. OIB-Richtlinie 4, Nutzungssicherheit und Barrierefreiheit, Anlage 7,
+- 8. OIB-Richtlinie 5, Schallschutz, Anlage 8,
+- 9. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Anlage 9,
+- 10. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Nationaler Plan, Anlage 10,
+- 11. OIB-Richtlinien, Begriffsbestimmungen, Anlage 11,
+- 12. OIB-Richtlinien, Zitierte Normen und sonstige technische Regelwerke, Anlage 12.
+Die angeführten Richtlinien werden hiermit für verbindlich erklärt.
 (2) (Anm.: entfallen mit LGBl. Nr. 72/2016)
 (3) (Anm.: entfallen mit LGBl. Nr. 72/2016)
-(4) Die Behörde kann auf Antrag Abweichungen von den Richtlinien zulassen, wenn die Bauwerberin oder der Bauwerber nachweisen, dass das gleiche Schutzniveau wie bei Anwendung der Richtlinien erreicht wird.
+(4) Die Behörde kann auf Antrag oder von Amts wegen Abweichungen von den Richtlinien zulassen, wenn die Bauwerberin oder der Bauwerber nachweisen, dass das gleiche Schutzniveau wie bei Anwendung der Richtlinien erreicht wird.
 (5) Außer den Fällen des Abs. 4 kann die Behörde auf Antrag in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen ausnahmsweise Abweichungen von den Richtlinien zulassen, wenn den in § 1 festgelegten Anforderungen trotzdem entsprochen wird.
 
 ## § 37
@@ -463,11 +464,16 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 - 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40018836","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+<!-- {"label":"§ 40a","id":"LBG40023527","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
 
 **§ 40a**
 **Ladestationen für Elektrofahrzeuge**
-Bei der Errichtung von PKW-Abstellplätzen mit jeweils mehr als 50 Stellplätzen sind, soweit dort nicht ohnehin entsprechende Elektroinstallationen errichtet werden, zumindest je 50 Stellplätze Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen.
+(1) Beim Neubau von Nicht-Wohngebäuden, die über mehr als zehn Stellplätze verfügen, sind für jeden zehnten Stellplatz mindestens ein Ladepunkt sowie für mindestens jeden fünften Stellplatz, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen. Dies gilt auch bei größeren Renovierungen von solchen Nicht-Wohngebäuden, sofern
+- 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
+- 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
+(2) Beim Neubau von Wohngebäuden, die über Stellplätze verfügen, sind für jeden dieser Stellplätze, soweit dort nicht ohnehin entsprechende Elektroinstallationen errichtet werden, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen. Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
+- 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
+- 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40008723","since":"2008-07-01"} -->
@@ -479,7 +485,7 @@ Bei der Errichtung von PKW-Abstellplätzen mit jeweils mehr als 50 Stellplätzen
 (3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40018837","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+<!-- {"label":"§ 42","id":"LBG40023528","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
@@ -490,15 +496,18 @@ Bei der Errichtung von PKW-Abstellplätzen mit jeweils mehr als 50 Stellplätzen
 - 2. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13;
 - 3. Richtlinie 2014/61/EU über Maßnahmen zur Reduzierung der Kosten des Ausbaus von Hochgeschwindigkeitsnetzen für die elektronische Kommunikation, ABl. Nr. L 155 vom 23.05.2014 S. 1;
 - 4. Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251;
-- 5. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1.
+- 5. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1;
+- 6. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13, in der Fassung der Richtlinie 2018/844/EU, ABl. Nr. L 156 vom 30.05.2018 S. 75;
+- 7. Richtlinie 2013/59/Euratom für den Schutz vor den Gefahren einer Explosion gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinie 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. Nr. L 13 vom 17.01.2014 S. 1.
 (2) Soweit in dieser Verordnung auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in der in Abs. 1 angeführten Fassung anzuwenden.
 (3) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert:
 - 1. LGBl. Nr. 63/2008 (Notifikationsnummer 2008/088/A);
 - 2. LGBl. Nr. 12/2013 (Notifikationsnummer 2012/489/A).
 (4) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2016/300/A).
+(5) Diese Novelle, LGBl. Nr. 22/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2020/843/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40018838","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+<!-- {"label":"§ 43","id":"LBG40023529","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
 
 **§ 43**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -507,3 +516,4 @@ Bei der Errichtung von PKW-Abstellplätzen mit jeweils mehr als 50 Stellplätzen
 (3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
 (4) § 24 Abs. 3, § 34 Abs. 5, 7 und 8, § 36 Abs. 1, §§ 37a, 40 Abs. 2, § 42 Abs. 1 und 4 sowie die Überschrift zu § 43 in der Fassung der Verordnung LGBl. Nr. 72/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 36 Abs. 2 und 3 und § 39.
 (5) §§ 34a, 34b, 40a und 42 Abs. 1 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(6) § 24 Abs. 3, § 36 Abs. 1 und 4, § 40a sowie § 42 Abs. 1 und 5 treten mit dem der Kundmachung folgenden Tag in Kraft.
