@@ -106,10 +106,11 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 (2) (Verfassungsbestimmung) Über die Zulässigkeit der weiteren Ausübung einer solchen Tätigkeit entscheidet der Unvereinbarkeitsausschuß – im Falle der Mitglieder der Landtage der zuständige Ausschuß der Landtage – mit einfacher Stimmenmehrheit. Richtern, Staatsanwälten, Beamten im Exekutivdienst (Wachebeamten) sowie im übrigen öffentlichen Sicherheitsdienst, Beamten im militärischen Dienst und Bediensteten im Finanz- oder Bodenschätzungsdienst ist die weitere Ausübung ihrer dienstlichen Aufgaben untersagt, es sei denn, der Ausschuß beschließt im Einzelfall, daß die weitere Ausübung zulässig ist, weil ungeachtet der Mitgliedschaft im Vertretungskörper auf Grund der im Einzelfall obliegenden Aufgaben eine objektive und unbeeinflußte Amtsführung gewährleistet ist. Sonstigen öffentlich Bediensteten ist die Ausübung einer Tätigkeit untersagt, wenn dies der Ausschuß beschließt, weil eine objektive und unbeeinflußte Amtsführung nicht gewährleistet ist. In diesen Fällen ist dem betroffenen Mitglied des Nationalrates oder Bundesrates innerhalb von zwei Monaten ein mindestens gleichwertiger, zumutbarer Arbeitsplatz zuzuweisen oder, wenn dies nicht möglich ist, mit seiner Zustimmung ein möglichst gleichwertiger Arbeitsplatz; verweigert das Mitglied seine Zustimmung, ist es mit Ablauf dieser Frist unter Entfall der Dienstbezüge außer Dienst zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40153789","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40231909","since":"2021-04-14","amended_by":"BGBl. I Nr. 70/2021"} -->
 
 § 7. (1) Der Unvereinbarkeitsausschuß hat innerhalb dreier Monate Beschluß zu fassen; er teilt seine Beschlüsse dem Präsidenten oder Vorsitzenden mit, der sie dem Vertretungskörper zur Kenntnis bringt.
 (2) Lautet der Beschluß dahin, daß eine in § 6 Abs. 2 Z 1 erwähnte Tätigkeit mit der Ausübung des Mandates unvereinbar ist, so hat der Präsident oder Vorsitzende den Betroffenen hievon zu verständigen und ihn aufzufordern, ihm innerhalb von drei Monaten nachzuweisen, daß er dem Beschluß entsprochen habe. Der Präsident oder Vorsitzende hat nach Ablauf dieser Frist dem Vertretungskörper Bericht zu erstatten.
+(3) (Verfassungsbestimmung) Der Unvereinbarkeitsausschuss kann Mitglieder der Bundesregierung, Staatssekretäre sowie Mitglieder des Nationalrates oder des Bundesrates zur Vorlage weiterer Informationen oder Nachweise betreffend ihre Berufsausübung, ihr Eigentum oder ihre Anteilsrechte an einem Unternehmen, ihre leitenden Stellungen oder ihre Dienstverhältnisse zu einer Gebietskörperschaft auffordern, soweit diesbezüglich eine Melde- oder Anzeigepflicht besteht. Dazu hat er eine angemessene Frist zu setzen. Diese hemmt die Frist zur Beschlussfassung gemäß Abs. 1. Der Vorsitzende hat die betroffene Person über diesbezügliche Beschlüsse des Ausschusses schriftlich zu informieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40153790","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
@@ -148,9 +149,12 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40196830","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40231910","since":"2021-04-14","amended_by":"BGBl. I Nr. 70/2021"} -->
 
-§ 14. (Verfassungsbestimmung) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 tritt mit 1. Jänner 2019 in Kraft.
+§ 14. (Verfassungsbestimmung) (1) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 tritt mit 1. Jänner 2019 in Kraft.
+(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021 treten in Kraft:
+- 1. § 6 Abs. 5 mit 1. Juli 2021;
+- 2. § 7 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40140818","since":"2013-01-01"} -->
