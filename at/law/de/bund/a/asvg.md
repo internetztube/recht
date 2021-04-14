@@ -11888,6 +11888,13 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) § 734 Abs. 2 tritt mit Ablauf des 31. März 2021 außer Kraft.
 (3) § 175 Abs. 1b in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 ist auf jene Versicherungsfälle anzuwenden, die vom 11. März 2020 bis 31. März 2021 eingetreten sind.
 
+## § 754
+<!-- {"label":"§ 754","id":"NOR40232077","since":"2021-04-14","amended_by":"BGBl. I Nr. 68/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 68/2021**
+§ 754. (1) § 679 Abs. 3, die Überschrift zu § 742a sowie § 742a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2021 treten mit 1. April 2021 in Kraft.
+(2) § 679 Abs. 2 und 3 tritt mit 1. Jänner 2022 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
