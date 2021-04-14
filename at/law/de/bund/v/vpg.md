@@ -1,0 +1,164 @@
+---
+title: "Verhältnismäßigkeitsprüfungs-Gesetz"
+short: "VPG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 67/2021"
+source_id: "20011518"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Verhältnismäßigkeitsprüfungs-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40232559","since":"2021-04-14"} -->
+
+**Ziel**
+§ 1. Durch dieses Bundesgesetz wird die Richtlinie (EU) 2018/958 über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 9.7.2018 S. 25, in österreichisches Recht umgesetzt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40232560","since":"2021-04-14"} -->
+
+**Gegenstand und Anwendungsbereich**
+§ 2. (1) Dieses Bundesgesetz regelt die Durchführung von Verhältnismäßigkeitsprüfungen vor der Erlassung von Rechtsvorschriften des Bundes, die die Aufnahme oder Ausübung eines reglementierten Berufs im Geltungsbereich der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S 22, in der Fassung der Richtlinie 2013/55/EU, ABl. Nr. L 345 vom 28.12.2013 S 132, oder einer bestimmten Art seiner Ausübung beschränken, einschließlich des Führens einer Berufsbezeichnung und der im Rahmen dieser Berufsbezeichnung erlaubten beruflichen Tätigkeiten.
+(2) Ein reglementierter Beruf im Sinne dieses Bundesgesetzes ist eine berufliche Tätigkeit oder eine Gruppe beruflicher Tätigkeiten, bei der die Aufnahme oder Ausübung oder eine der Arten der Ausübung direkt oder indirekt durch Rechtsvorschriften an den Besitz bestimmter Berufsqualifikationen gebunden ist; eine Art der Ausübung ist insbesondere die Führung einer Berufsbezeichnung, die durch Rechtsvorschriften auf Personen beschränkt ist, die über eine bestimmte Berufsqualifikation verfügen.
+(3) Die Regelungen dieses Bundesgesetzes gelten nicht für die Durchführung von Verhältnismäßigkeitsprüfungen vor Erlassung von Rechtsvorschriften,
+- 1. die den Zugang zu reglementierten Berufen oder deren Ausübung nicht beschränken, einschließlich redaktioneller Änderungen oder technischer Anpassungen des Inhalts von Ausbildungsgängen oder der Aktualisierung von Ausbildungsvorschriften,
+- 2. die reglementierte Berufe betreffen, für die in einem gesonderten Rechtsakt der Europäischen Union spezifische Anforderungen an einen bestimmten Beruf festgelegt sind, soweit dieser Rechtsakt den Mitgliedstaaten keine Wahl der genauen Art und Weise der Umsetzung dieser Anforderungen lässt oder
+- 3. für die in einem gesonderten bundesgesetzlichen Rechtsakt die Richtlinie (EU) 2018/958 in innerstaatliches Recht umgesetzt ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40232561","since":"2021-04-14"} -->
+
+**Grundsätze der Verhältnismäßigkeit und Nichtdiskriminierung**
+§ 3. (1) Neu eingeführte oder geänderte Rechtsvorschriften gemäß § 2 Abs. 1 haben folgenden Grundsätzen zu entsprechen:
+- 1. sie müssen für die Verwirklichung des angestrebten Ziels geeignet sein und dürfen nicht über das zur Erreichung dieses Ziels erforderliche Maß hinaus gehen (Grundsatz der Verhältnismäßigkeit);
+- 2. sie dürfen in Bezug auf Berufsangehörige, die dem Recht der Europäischen Union unterliegen, weder eine direkte noch eine indirekte Diskriminierung aufgrund der Staatsangehörigkeit oder des Wohnsitzes enthalten (Grundsatz der Nichtdiskriminierung).
+(2) Zur Sicherstellung der Einhaltung dieser Grundsätze ist vor der Erlassung neuer oder geänderter Rechtsvorschriften gemäß § 2 Abs. 1 eine Verhältnismäßigkeitsprüfung nach den Bestimmungen dieses Bundesgesetzes durchzuführen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40232562","since":"2021-04-14"} -->
+
+**Verpflichtete Organe**
+§ 4. (1) Die Verhältnismäßigkeitsprüfung ist von dem jeweils zuständigen Bundesminister, der jeweils zuständigen Bundesministerin bzw. der gegebenenfalls zuständigen Bundesregierung vor Erlassung einer Verordnung oder der Einbringung eines Gesetzesantrags in den Nationalrat durchzuführen. Wenn Gesetzesvorschläge von der Bundesregierung gemäß Art. 41 Abs. 1 BVG als Regierungsvorlagen dem Nationalrat zur parlamentarischen Behandlung vorgelegt werden, hat das zuständige Organ die Verhältnismäßigkeitsprüfung bereits vor Einbringung in den Ministerrat durchzuführen.
+(2) Sind andere Organe als der Nationalrat, eine Bundesministerin, ein Bundesminister oder die Bundesregierung ermächtigt, Rechtsvorschriften gemäß § 2 Abs. 1 zu erlassen, so obliegt ihnen die Durchführung der Verhältnismäßigkeitsprüfung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40232563","since":"2021-04-14"} -->
+
+**Anforderungen an die Verhältnismäßigkeitsprüfung**
+§ 5. (1) Der Umfang der Verhältnismäßigkeitsprüfung gemäß § 3 Abs. 2 muss im Verhältnis zu der Art, dem Inhalt und den Auswirkungen der neuen bzw. geänderten Vorschrift stehen.
+(2) Jede Vorschrift im Sinne des § 2 Abs. 1 ist so ausführlich zu erläutern, dass eine Bewertung der Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit ermöglicht wird.
+(3) Die Gründe für die Beurteilung einer Vorschrift im Sinne des § 2 Abs. 1 als gerechtfertigt und verhältnismäßig müssen durch qualitative und, soweit möglich und relevant, quantitative Elemente substantiiert werden.
+(4) Bei der Durchführung der Verhältnismäßigkeitsprüfung ist auf Relevanz, auf inhaltliche Konsistenz, auf Verständlichkeit, auf Nachvollziehbarkeit, auf Vergleichbarkeit und auf Überprüfbarkeit zu achten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40232564","since":"2021-04-14"} -->
+
+**Inhalt der Verhältnismäßigkeitsprüfung**
+§ 6. (1) Im Rahmen der Verhältnismäßigkeitsprüfung gemäß § 3 Abs. 2 sind insbesondere folgende Inhalte zu prüfen:
+- 1. Rechtfertigung durch Ziele des Allgemeininteresses, die konkreten Risiken entgegenwirken sollen;
+- 2. Geeignetheit und Angemessenheit der Regelung;
+- 3. Verhältnismäßigkeit der Regelung unter Berücksichtigung gelinderer Mittel;
+- 4. Verhältnis zu bestehenden Vorschriften und kombinatorische Effekte insbesondere in Bezug auf bestimmte berufsrechtliche Anforderungen;
+- 5. Auswirkungen auf den freien Personen- und Dienstleistungsverkehr, die Wahlmöglichkeit für Verbraucher und die Qualität der Dienstleistung;
+- 6. berufsspezifische Zusammenhänge zwischen der beruflichen Tätigkeit und der Berufsqualifikation;
+- 7. spezifische Anforderungen an die vorübergehende Erbringung von Dienstleistungen;
+- 8. Nichtdiskriminierung im Sinne des § 3 Abs. 1 Z 2.
+(2) Die Verhältnismäßigkeitsprüfung ist unter Berücksichtigung der in § 5 festgelegten Anforderungen nach dem in der Anlage angeführten Prüfschema durchzuführen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40232565","since":"2021-04-14"} -->
+
+**Begutachtungsverfahren**
+§ 7. Die verpflichteten Organe im Sinne des § 4 haben den Entwurf der Rechtsvorschriften gemäß § 2 Abs. 1 einschließlich der Erläuterungen und der Verhältnismäßigkeitsprüfung gemäß § 6 vor der Erlassung einem allgemeinen Begutachtungsverfahren zu unterziehen. Der Entwurf samt Erläuterungen und Verhältnismäßigkeitsprüfung ist im Rahmen des Begutachtungsverfahrens für jedermann zugänglich zu veröffentlichen und es ist eine allgemeine Möglichkeit zur Stellungnahme zu geben.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40232566","since":"2021-04-14"} -->
+
+**Überwachung**
+§ 8. (1) Nach der Erlassung von Vorschriften gemäß § 2 Abs. 1 haben die verpflichteten Organe im Sinne des § 4 deren Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit im Sinne des § 3 Abs. 1 Z 1 zu überwachen sowie Entwicklungen, die nach der Erlassung der betreffenden Vorschriften eingetreten sind, Rechnung zu tragen.
+(2) Bei der Überwachung gemäß Abs. 1 ist auf Relevanz, auf inhaltliche Konsistenz, auf Verständlichkeit, auf Nachvollziehbarkeit, auf Vergleichbarkeit und auf Überprüfbarkeit zu achten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40232567","since":"2021-04-14"} -->
+
+**Vollziehung**
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der oder die nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, bzw. der oder die nach besonderen Vollziehungsvorschriften in den Materiengesetzen jeweils zuständige Bundesminister oder jeweils zuständige Bundesministerin oder gegebenenfalls die Bundesregierung betraut.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40232568","since":"2021-04-14"} -->
+
+**Inkrafttreten**
+§ 10. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40232569","since":"2021-04-14"} -->
+
+**Anlage (zu § 6)**
+**Inhalte der Verhältnismäßigkeitsprüfung**
+**1. Allgemeininteresse:**
+a. Aufgrund welchen Allgemeininteresses ist die Regelung erforderlich?
+- 1. öffentliche Ordnung
+- 2. öffentliche Sicherheit
+- 3. öffentliche Gesundheit
+- 4. Erhaltung des finanziellen Gleichgewichts der Systeme der sozialen Sicherung
+- 5. Schutz der Verbraucher und Dienstleistungsempfänger; Gewährleistung der Qualität der gewerblichen einschließlich der handwerklichen Arbeit
+- 6. Schutz der Arbeitnehmer
+- 7. Wahrung der geordneten Rechtspflege
+- 8. Gewährleistung der Lauterkeit des Geschäftsverkehrs, Betrugsbekämpfung und die Verhinderung von Steuerhinterziehung und Steuervermeidung sowie die Sicherstellung einer wirksamen Steueraufsicht
+- 9. Verkehrssicherheit
+- 10. Schutz der Umwelt und der städtischen Umwelt
+- 11. Tiergesundheit
+- 12. geistiges Eigentum
+- 13. Schutz und Erhaltung des nationalen historischen und künstlerischen Erbes
+- 14. Ziele der Sozialpolitik
+- 15. Ziele der Kulturpolitik
+- 16. Sonstiges
+b. Bei der Reglementierung von Gesundheitsberufen, die Auswirkungen auf die Patientensicherheit haben, dient diese der Sicherstellung eines hohen Gesundheitsschutzniveaus?
+c. Welchen Risiken für Berufsangehörige, Verbraucher und Dritte soll das angestrebte Ziel des Allgemeininteresses entgegenwirken?
+**2. Angemessenheit**
+Inwiefern ist die Regelung geeignet, die Ziele des genannten Allgemeininteresses in systematischer und kohärenter Weise zu erreichen (Angemessenheit) und inwiefern wird den Risiken bei vergleichbaren Tätigkeiten in ähnlicher Weise entgegengewirkt?
+**3. Verhältnismäßigkeit in Bezug auf gelindere Mittel**
+Weshalb ist das angestrebte Ziel nicht durch gelindere Mittel oder bestehende Regelungen erreichbar (Verhältnismäßigkeit)? Warum kann das Ziel nicht durch Maßnahmen erreicht werden, die gelinder sind, als die Tätigkeiten vorzubehalten, dies insbesondere wenn die Vorschriften nur durch den Verbraucherschutz gerechtfertigt sind und sich die identifizierten Risiken auf das Verhältnis zwischen dem Berufsangehörigen und dem Verbraucher beschränken und sich deshalb nicht negativ auf Dritte auswirken?
+**4. Kombinatorische Effekte**
+In welchem Verhältnis stehen die Regelungen zu bestehenden Vorschriften, die den Berufszugang oder dessen Ausübung beschränken? Wie tragen die neuen oder geänderten Regelungen kombiniert mit anderen Anforderungen zum Erreichen desselben im Allgemeininteresses liegenden Ziel bei und sind sie hiefür notwendig?
+Folgende Anforderungen sind zu prüfen, sofern diese für die Art und den Inhalt der neu eingeführten oder geänderten Vorschrift relevant sind:
+  - a. Tätigkeitsvorbehalte, geschützte Berufsbezeichnung oder sonstige Form der Reglementierung, bei der die Aufnahme oder Ausübung oder eine der Arten der Ausübung direkt oder indirekt durch Rechts- und Verwaltungsvorschriften an den Besitz bestimmter Berufsqualifikationen gebunden ist;
+  - b. Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+  - c. Vorschriften in Bezug auf Berufsorganisation, Standesregeln und Überwachung;
+  - d. Pflichtmitgliedschaft in einer Berufsorganisation, Registrierungs- und Genehmigungsregelungen, insbesondere wenn diese Anforderungen den Besitz einer bestimmten Berufsqualifikation implizieren;
+  - e. quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl der Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen;
+  - f. Anforderungen an bestimmte Rechtsformen oder Anforderungen in Bezug auf die Beteiligungsstruktur oder Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+  - g. geografische Beschränkungen, einschließlich dann, wenn der Beruf in Teilen eines Mitgliedstaats in einer Weise reglementiert ist, die sich von der Reglementierung in anderen Teilen unterscheidet;
+  - h. Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken, sowie Unvereinbarkeitsregeln;
+  - i. Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+  - j. Anforderungen an Sprachkenntnisse, soweit diese für die Ausübung des Berufs erforderlich sind;
+  - k. festgelegte Mindest- und/oder Höchstpreisanforderungen;
+  - l. Anforderungen für die Werbung;
+  - m. Sonstige Anforderungen.
+**5. Auswirkungen**
+Welche Auswirkungen haben die Regelungen auf
+  - a. den freien Personen- und Dienstleistungsverkehr,
+  - b. die Wahlmöglichkeit für Verbraucher,
+  - c. die Qualität der Dienstleistung?
+In welcher Weise wurden diese Auswirkungen bei der Beurteilung der Verhältnismäßigkeit berücksichtigt?
+**6. Berufsspezifische Zusammenhänge**
+Die folgenden Anforderungen sind zu prüfen, sofern sie für die Art und den Inhalt der neu eingeführten oder geänderten Vorschrift relevant sind.
+a. Welcher Zusammenhang besteht zwischen
+- 1. dem Umfang der von einem Beruf erfassten oder einem Beruf vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation,
+- 2. der Komplexität der betreffenden Aufgaben und der Notwendigkeit, dass diejenigen, die sie wahrnehmen, im Besitz einer bestimmten Berufsqualifikation sind, insbesondere in Bezug auf Niveau, Eigenart und Dauer der erforderlichen Ausbildung oder Erfahrung,
+- 3. dem Grad an Autonomie bei der Ausübung des Berufs und den Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen?
+b. Kann die berufliche Qualifikation auf alternativen Wegen erlangt werden?
+c. Können die dem Beruf vorbehaltenen Tätigkeiten mit anderen Berufen geteilt oder nicht geteilt werden und warum?
+d. Gibt es im Bereich des Berufs relevante wissenschaftliche und technologische Entwicklungen, die Auswirkungen auf den Abbau oder die Verstärkung der Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern haben? Wie werden diese Entwicklungen berücksichtigt?
+**7. Vorübergehende Erbringung von Dienstleistungen**
+Wie ist der Grundsatz der Verhältnismäßigkeit im Hinblick auf spezifische Anforderungen für die vorübergehende Erbringung von Dienstleistungen sichergestellt, z.B. im Hinblick auf
+  - a. eine automatische vorübergehende Eintragung oder einer Pro-forma-Mitgliedschaft bei einer Berufsorganisation gemäß Artikel 6 Abs. 1 lit. a Richtlinie 2005/36/EG;
+  - b. eine vorherige Meldung einschließlich der geforderten Dokumente gemäß Artikel 7 Abs. 1 und Abs. 2 Richtlinie 2005/36/EG oder eine sonstige gleichwertige Anforderung;
+  - c. die Zahlung einer Gebühr oder von Entgelten, die vom Dienstleistungserbringer für die Verwaltungsverfahren im Zusammenhang mit dem Zugang zum Beruf oder dessen Ausübung gefordert werden;
+  - d. sonstige Anforderungen.
+**8. Nichtdiskriminierung**
+Bewirkt die Regelung eine direkte oder indirekte Ungleichbehandlung aufgrund der Staatsangehörigkeit oder des Wohnsitzes, wenn ja, aus welchen Gründen ist eine solche Ungleichbehandlung gerechtfertigt?
