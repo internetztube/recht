@@ -428,8 +428,14 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (5) Die Hauptversammlung ist nur bei Anwesenheit von wenigstens einem Drittel der Kammermitglieder beschlußfähig. Die Beschlüsse über die Erlassung oder Änderung der Geschäftsordnungen (Abs. 2 lit. a) sowie über den Verlust eines Mandates (Abs. 2 lit. g) bedürfen der Zweidrittelmehrheit, alle anderen Beschlüsse der absoluten Stimmenmehrheit der bei der Abstimmung anwesenden Kammermitglieder. Der Vorsitzende hat sich der Stimme zu enthalten. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 (6) Im Fall der Beschlussunfähigkeit der Hauptversammlung hat unter Hinweis darauf deren neuerliche Einberufung mit gleicher Tagesordnung für einen höchstens zwei Wochen später liegenden Termin zu erfolgen. Hiezu sind alle Kammermitglieder nachweislich (Abs. 1) zu laden. Sie kann aber auch mit einer mindestens halbstündigen Zuwartefrist am selben Tag durchgeführt werden. Diese Hauptversammlung ist ohne Rücksicht auf die Zahl der Anwesenden beschlussfähig.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40233181","since":"2021-04-14","amended_by":"BGBl. I Nr. 88/2021"} -->
+
+§ 34a. (1) Enthält ein Vorschlag des Vorstands an die Hauptversammlung in einer Angelegenheit des § 34 Abs. 2 lit. a Vorschriften, die die Aufnahme oder Ausübung des Berufs des Patentanwalts oder die Tätigkeit als Patentanwaltsanwärter beschränken oder dazu bestehende Vorschriften ändern, so hat der Vorstand vor einer Beschlussfassung zu prüfen, ob die vorgeschlagenen Vorschriften den Grundsätzen der Verhältnismäßigkeit und der Nichtdiskriminierung entsprechen.
+(2) Ein Vorschlag im Sinn des Abs. 1 ist den Kammermitgliedern so zeitgerecht zur Kenntnis zu bringen, dass sie eine Stellungnahme dazu binnen einer angemessenen, eine Woche nicht unterschreitenden Frist abgeben können. Der Vorschlag ist überdies auf der Website der Patentanwaltskammer allgemein zugänglich bereitzustellen, wobei auch hier die Möglichkeit zu einer Stellungnahme binnen einer Frist von zumindest einer Woche ab der Bereitstellung bestehen muss. Anhand der eingelangten Stellungnahmen hat der Vorstand gegebenenfalls eine nochmalige Prüfung des Vorschlags gemäß Abs. 1 vorzunehmen und diesen erforderlichenfalls zu überarbeiten.
+
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40214218","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
+<!-- {"label":"§ 35","id":"NOR40242149","since":"2021-04-14","amended_by":"BGBl. I Nr. 88/2021"} -->
 
 § 35. (1) Der Vorstand besteht aus dem Präsidenten, dem Vizepräsidenten und drei weiteren Vorstandsmitgliedern. Die Einberufung des Vorstandes erfolgt durch den Präsidenten, bei seiner Verhinderung durch den Vizepräsidenten; die Beschlußfähigkeit des Vorstandes ist bei Anwesenheit von fünf Mitgliedern (Ersatzmitgliedern) gegeben.
 (2) In den Wirkungskreis des Vorstandes fallen alle Angelegenheiten, die nicht durch dieses Gesetz ausdrücklich einem anderen Organ zugewiesen sind, jedenfalls
@@ -450,6 +456,7 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 - o) die Erlassung einer Schiedsordnung und einer Schlichtungsordnung.
 (3) Die Beschlüsse des Vorstandes bedürfen einer Mehrheit von vier Stimmen.
 (4) Richtlinien nach Abs. 2 lit. d bedürfen der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie.
+(5) Enthält ein Vorschlag in einer Angelegenheit des Abs. 2 lit. d Vorschriften, die die Aufnahme oder die Ausübung des Berufs des Patentanwalts oder die Tätigkeit als Patentanwaltsanwärter beschränken oder dazu bestehende Vorschriften ändern, so hat der Vorstand vor einer Beschlussfassung zu prüfen, ob die vorgeschlagenen Vorschriften den Grundsätzen der Verhältnismäßigkeit und der Nichtdiskriminierung entsprechen. § 34a Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12027657","since":"1967-07-07"} -->
