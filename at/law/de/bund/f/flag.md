@@ -1189,7 +1189,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40231914","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
+<!-- {"label":"§ 55","id":"NOR40232572","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1272,7 +1272,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (47) §§ 8 Abs. 9, 14 Abs. 4 und 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (48) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 treten mit 1. Jänner 2020 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2020 anzuwenden. § 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (49) § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 Kraft.
-(Anm.: Abs. 50 wurde nicht vergeben)
+(50) § 39l in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 (51) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass Nachzahlungen an Familienbeihilfe bis spätestens vier Monate nach diesem Tag zu erfolgen haben. § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass die Bereitstellung der Mittel bis spätestens vier Monate nach diesem Tag zu erfolgen hat. § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
