@@ -895,7 +895,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40227700","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 73","id":"NOR40232571","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -933,6 +933,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (33) Die §§ 7 Abs. 1, 18 Abs. 3, 25 Abs. 3 und 5, 26 Abs. 6, 27 Abs. 4, 5, 6, 6a und 7, 27a Abs. 2, 3, 4 und 5, 50 Abs. 3, 52 Abs. 1a, 2 und 3, 53 Abs. 1, 60 Abs. 2, 3 und 5, 62 Abs. 1 Z 4, 64 Abs. 5 und 6, 69 Abs. 2, 3 und 5 sowie § 71a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (34) § 47a und § 72 Z 2 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (35) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt rückwirkend mit 1. Oktober 2020 in Kraft.
+(36) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
