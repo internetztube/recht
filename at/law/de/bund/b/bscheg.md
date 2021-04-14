@@ -160,9 +160,8 @@ Brunnenmeisterbetriebe.
 § 14. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40028079","since":"1971-01-09","amended_by":"BGBl. Nr. 4/1971"} -->
+<!-- {"label":"§ 15","id":"NOR40232220","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
 
-**Schlußbestimmungen.**
 § 15. Die im Verfahren nach diesem Bundesgesetz erforderlichen Anträge und deren Beilagen, sowie Vollmachten amtlichen Ausfertigungen und Bescheide sind von den Stempel- und Rechtsgebühren des Bundes sowie von den Bundesverwaltungsabgaben befreit.
 
 ## § 16
@@ -194,7 +193,7 @@ Brunnenmeisterbetriebe.
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40227686","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40232216","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
 
 **Inkrafttreten**
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
@@ -213,6 +212,7 @@ Brunnenmeisterbetriebe.
 (14) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (15) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 tritt mit 1. April 2020 in Kraft.
 (16) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
+(17) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt mit 1. Jänner 2022 in Kraft. § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft. § 20 samt Überschrift tritt mit 1. Jänner 2022 außer Kraft. Die Abschnittsbezeichnungen vor § 1, nach § 12 und vor § 13, § 12a sowie § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 treten mit 1. April 2021 in Kraft. § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 ist auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. März 2021 begonnen haben.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40232217","since":"2021-01-01","amended_by":"BGBl. I Nr. 71/2021"} -->
