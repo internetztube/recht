@@ -744,7 +744,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40227794","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40232284","since":"2021-04-16","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -774,6 +774,7 @@ Die in Frage kommenden Datenarten sind:
 (22) § 23a samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (23) § 10 Abs. 1a, § 10a Abs. 1 lit. k, § 10a Abs. 8, § 11 Abs. 5, § 15 Abs. 1 sowie § 25 Abs. 21 bis 23 treten mit 01. Jänner 2018 in Kraft.
 (24) § 16 Abs. 2, 5, 6, 7 und 8, § 19a Abs. 1 Z 1 und 2, § 22 Abs. 2, 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 22 Abs. 4a tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(25) § 7a Abs. 3, § 7s, § 8 Abs. 5 zweiter Satz, § 8 Abs. 6 lit. a, § 22a Abs. 10 und § 26 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021 treten mit 1. Juli 2021 in Kraft.
 (25) § 10 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Art. 3 § 25a
