@@ -274,7 +274,7 @@ stehen.
 § 28b. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40196023","since":"2017-08-02","amended_by":"BGBl. I Nr. 126/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40232290","since":"2021-04-16","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Wirksamkeit und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1992 in Kraft.
@@ -282,11 +282,12 @@ stehen.
 (1b) Die §§ 3 Abs. 1 und 2, 5 Abs. 1, 6 Abs. 1 und 3, 8, 9 Abs. 2, 11 Abs. 1, 12 Abs. 1, 2 und 7, 13 Abs. 1 und 24 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003, treten mit 1. Jänner 2004 in Kraft.
 (1c) § 3 Abs. 2 und 3 sowie § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2005, treten mit 1. Juli 2005 in Kraft.
 (1d) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+(1e) § 1 Abs. 3, § 2 Z 2 und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021 treten mit 1. Juli 2021 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 28 Z 2 im Einvernehmen mit dem Bundesminister für Inneres betraut
-- 1. für Dienstverhältnisse zum Bund der Bundeskanzler; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister;
-- 2. für Dienstverhältnisse der Lehrer gemäß Art. 14a Abs. 2 lit. a bis d B-VG der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler;
+- 1. für Dienstverhältnisse zum Bund die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister;
+- 2. für Dienstverhältnisse der Lehrer gemäß Art. 14a Abs. 2 lit. a bis d B-VG die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport;
   - 3. a) für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG),
   - b) für Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14 a Abs. 3 lit. b B-VG),
-  - c) für Arbeitsverhältnisse, die dem Landarbeitsgesetz 1984 unterliegen, das Land;
+  - c) für Arbeitsverhältnisse, die dem Landarbeitsgesetz 2021 unterliegen, das Land;
     - (Anm.: lit d aufgehoben durch Art. 8 Z 2BGBl. I Nr. 126/2017)
-- 4. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+- 4. im Übrigen die Bundesministerin bzw. der Bundesminister für Arbeit.
