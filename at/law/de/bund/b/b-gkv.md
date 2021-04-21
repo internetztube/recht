@@ -13,10 +13,10 @@ language_status: "official"
 # Bundes-Grenzwerteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40226766","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40233094","since":"2021-04-21","amended_by":"BGBl. II Nr. 177/2021"} -->
 
-**Anwendung von Bestimmungen der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe**
-§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, BGBl. II Nr. 253/2001 in der jeweiligen Fassung, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
+**Anwendung von Bestimmungen der Verordnung des Bundesministers für Arbeit über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe**
+§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5 sowie der Anhänge der Verordnung des Bundesministers für Arbeit über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2021 – GKV), BGBl. II Nr. 253/2001 in der jeweiligen Fassung, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
 - 1. in allen Zitaten an die Stelle des Ausdruckes „ASchG“ der Ausdruck „B-BSG“,
 - 2. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer“ der Begriff „Bedienstete“ oder „Bediensteter“ und
 - 3. an die Stelle des Begriffes „Arbeitgeber“ oder „Arbeitgeberin“ der Begriff „Dienstgeber“
@@ -25,9 +25,9 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (3) § 22 Abs. 4 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates „§ 95 Abs. 2“ das Zitat „§ 87 Abs. 2“ tritt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40226767","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40233095","since":"2021-04-21","amended_by":"BGBl. II Nr. 177/2021"} -->
 
-**Übergangsbestimmungen**
+**Inkrafttretens- und Übergangsbestimmungen**
 § 2. (1) Gemäß § 104 Abs. 4 B-BSG wird festgestellt, dass mit dem In-Kraft-Treten dieser Verordnung außer Kraft treten:
 - 1. die in § 99 Abs. 3 B-BSG genannte Verlautbarung von Grenzwerten,
 - 2. der gemäß § 99 Abs. 5 B-BSG als Bundesgesetz geltende letzte Satz des § 16 Abs. 5 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983 in der Fassung BGBl. Nr. 450/1994.
@@ -42,3 +42,4 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (10) Messungen, die bereits vor In-Kraft-Treten der Verordnung der Bundesregierung über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, in der Fassung BGBl. II Nr. 77/2007, durchgeführt wurden, gelten als Grenzwert-Vergleichsmessungen, sofern sie die Voraussetzungen nach § 28 Abs. 2 oder § 31 Abs. 1 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe erfüllen.
 (11) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
 (12) § 33 Abs. 5 der Verordnung der Bundesministerin für Arbeit, Familie und Jugend über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2020 – GKV), in der Fassung der Verordnung BGBl. II Nr. 382/2020, gilt sinngemäß auch für die Beschäftigung von Bediensteten in Dienststellen des Bundes.
+(13) § 33 Abs. 6 bis 8 der Verordnung des Bundesministers für Arbeit über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2021 – GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 156/2021, gilt sinngemäß auch für die Beschäftigung von Bediensteten in Dienststellen des Bundes.
