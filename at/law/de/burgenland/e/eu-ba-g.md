@@ -13,13 +13,17 @@ language_status: "official"
 # Burgenländisches EU-Berufsangelegenheiten-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020247","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
+<!-- {"label":"§ 1","id":"LBG40023541","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und auf Staatsangehörige eines EU-Mitgliedstaates, eines EWR-Vertragsstaates oder der Schweiz oder als deren begünstigte Angehörige sowie Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Vorschriften der Europäischen Union hinsichtlich der Bedingungen der Niederlassung und Arbeitsbedingungen oder der Anerkennung von Diplomen, Zertifikaten und sonstigen Berufsqualifikationsnachweisen gleichgestellt sind, anzuwenden, die als Selbständige oder abhängig Beschäftigte, einschließlich der Angehörigen der freien Berufe, einen landesgesetzlich reglementierten Beruf ausüben wollen und die hierfür erforderlichen Berufsqualifikationen in einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat, in der Schweiz oder in Drittstaaten, sofern diese Qualifikationen nach den Rechtsvorschriften der Europäischen Union anzuerkennen sind, erworben haben.
+(1) Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und auf Staatsangehörige eines EU-Mitgliedstaates, eines EWR-Vertragsstaates oder der Schweiz oder als deren begünstigte Angehörige sowie Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Vorschriften der Europäischen Union hinsichtlich der Bedingungen der Niederlassung und Arbeitsbedingungen oder der Anerkennung von Diplomen, Zertifikaten und sonstigen Berufsqualifikationsnachweisen gleichgestellt sind, anzuwenden, die als Selbständige oder abhängig Beschäftigte, einschließlich der Angehörigen der freien Berufe, einen landesgesetzlich reglementierten Beruf ausüben wollen und die hierfür erforderlichen Berufsqualifikationen in einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat, in der Schweiz oder in Drittstaaten, sofern diese Qualifikationen nach den Rechtsvorschriften der Europäischen Union anzuerkennen sind, erworben haben.
+(2) Dieses Gesetz regelt auch die Durchführung der Verhältnismäßigkeitsprüfung in Bezug auf
+- 1. Gesetzesvorschläge im Sinne des Art. 29 L-VG sowie
+- 2. Entwürfe von Verordnungen, die aufgrund von Landesgesetzen erlassen werden,
+sofern diese in Bezug auf einen landesgesetzlich zu regelnden Beruf eine Berufsreglementierung im Sinne der Richtlinie 2018/958/EU zum Gegenstand haben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40020036","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
@@ -91,16 +95,17 @@ vorlegen.
 (3) Einschreiterinnen oder Einschreiter können bei der Behörde nach Maßgabe der vorhandenen technischen Voraussetzungen elektronische Kopien von Originaldokumenten anfertigen lassen. Die Übereinstimmung der elektronischen Kopie mit dem Original ist durch eine Amtssignatur im Sinne des § 19 E-Government-Gesetz zu bestätigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40020037","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 8","id":"LBG40023542","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
 
 **III. Abschnitt**
 **Grenzüberschreitende Verwaltungszusammenarbeit**
 **§ 8**
 **Verwaltungszusammenarbeit**
-(1) Die Behörden sind in jenen Fällen, in denen sie sachlich und örtlich zuständig sind, zur Verwaltungszusammenarbeit mit den zuständigen Behörden der anderen EU-Mitgliedstaaten, der anderen EWR-Vertragsstaaten und der Schweiz verpflichtet und haben diesen Amtshilfe zu leisten, soweit dies im Rahmen der Bestimmungen der Richtlinie 2005/36/EG erforderlich ist.
+(1) Die Behörden sind in jenen Fällen, in denen sie sachlich und örtlich zuständig sind, zur Verwaltungszusammenarbeit mit den zuständigen Behörden der anderen EU-Mitgliedstaaten, der anderen EWR-Vertragsstaaten und der Schweiz verpflichtet und haben diesen Amtshilfe zu leisten, soweit dies im Rahmen der Bestimmungen der Richtlinie 2005/36/EG und der Richtlinie 2018/958/EU erforderlich ist.
 (2) Der gegenseitige Informationsaustausch gemäß Abs. 1 umfasst insbesondere:
-- 1. Informationen im Sinne des Art. 8 der Richtlinie 2005/36/EG sowie
-- 2. Informationen über das Vorliegen disziplinarischer oder strafrechtlicher Sanktionen oder über sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung der Tätigkeiten auswirken können (Art. 56 Abs. 2 der Richtlinie 2005/36/EG).
+- 1. Informationen im Sinne des Art. 8 der Richtlinie 2005/36/EG,
+- 2. Informationen über das Vorliegen disziplinarischer oder strafrechtlicher Sanktionen oder über sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung der Tätigkeiten auswirken können (Art. 56 Abs. 2 der Richtlinie 2005/36/EG) sowie
+- 3. den gegenseitigen Austausch von Informationen nach Art. 10 der Richtlinie 2018/958/EU.
 Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen und die datenschutzrechtlichen Bestimmungen sind einzuhalten.
 (3) Die Behörde hat die ihr im Rahmen des Informationsaustausches nach Abs. 2 von den Behörden anderer EU-Mitgliedstaaten, anderer EWR-Vertragsstaaten und der Schweiz übermittelten Informationen zu prüfen und diese über die aufgrund der übermittelten Informationen allenfalls gezogenen Konsequenzen zu unterrichten.
 
@@ -139,6 +144,113 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 (4) Fehlt es an einer innerstaatlichen Zuständigkeit, hat die Verbindungsstelle das Ersuchen um Verwaltungszusammenarbeit unter begründetem Hinweis darauf unverzüglich an die ersuchende Behörde zurückzustellen.
 (5) Die Verbindungsstelle ist bei Erfüllung ihrer Aufgaben nach den Abs. 3 und 4 gesetzlicher Dienstleister (§ 10 Abs. 2 DSG 2000) der zur Verwaltungszusammenarbeit verpflichteten Stellen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"LBG40023546","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**IIIa. Abschnitt**
+**Verhältnismäßigkeitsprüfung vor der Erlassung neuer Berufsreglementierungen**
+**§ 11a**
+**Gegenstand**
+(1) Gesetzesvorschläge und Entwürfe von Verordnungen, die einen landesgesetzlich zu regelnden Beruf zum Gegenstand haben, sind einer Verhältnismäßigkeitsprüfung zu unterziehen, sofern diese
+- 1. Regelungen vorsehen, welche die Aufnahme oder die Ausübung des betreffenden Berufes oder einer bestimmten Art seiner Ausübung einschließlich des Führens einer Berufsbezeichnung und der im Rahmen dieser Berufsbezeichnung erlaubten beruflichen Tätigkeiten beschränken,
+- 2. im Zusammenhang mit der vorübergehenden und gelegentlichen Ausübung des betreffenden Berufes spezifische Anforderungen im Sinne von Titel II der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen vorsehen oder
+- 3. bestehende Regelungen nach Z 1 oder 2 ändern.
+(2) Gesetzesvorschlägen und Entwürfen von Verordnungen, die einer Verhältnismäßigkeitsprüfung zu unterziehen sind, müssen Erläuterungen beigegeben werden, welche die für die beabsichtigte Berufsreglementierung maßgebenden Gründe so ausführlich darlegen, dass auf ihrer Grundlage die Verhältnismäßigkeitsprüfung durchgeführt werden kann. Diesem Erfordernis kann durch einen Hinweis auf eine dem jeweiligen Entwurf angeschlossene Verhältnismäßigkeitsprüfung entsprochen werden.
+(3) Eine Verhältnismäßigkeitsprüfung kann unterbleiben, wenn ein Gesetzesvorschlag oder Entwurf einer Verordnung der Durchführung eines Rechtsaktes im Rahmen der Europäischen Union dient, der spezifische Anforderungen an einen bestimmten Beruf derart festlegt, dass hinsichtlich der Art und Weise ihrer Umsetzung kein Spielraum verbleibt.
+(4) Die Landesregierung hat Entwicklungen im Bereich der landesgesetzlich geregelten Berufe, für die Reglementierungen im Sinne des Abs. 1 Z 1 oder 2 bestehen, zu verfolgen und auf dieser Grundlage deren Verhältnismäßigkeit regelmäßig zu evaluieren.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"LBG40023547","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11b**
+**Zuständigkeit, Veranlassung der Durchführung**
+(1) Für die Durchführung der Verhältnismäßigkeitsprüfung ist das Amt der Burgenländischen Landesregierung zuständig. Es ist dabei an keine Weisungen gebunden. Die Landesregierung hat das Recht, sich über alle Angelegenheiten, die im Zusammenhang mit der Durchführung der Verhältnismäßigkeitsprüfung stehen, zu unterrichten. Das Amt der Burgenländischen Landesregierung hat der Landesregierung auf Verlangen die erforderlichen Auskünfte zu erteilen.
+(2) Das Amt der Burgenländischen Landesregierung hat die Verhältnismäßigkeitsprüfung objektiv und unabhängig durchzuführen:
+- 1. bei Gesetzesvorschlägen, die als Vorlagen der Landesregierung an den Landtag gelangen sollen, auf Verlangen der Landesregierung,
+- 2. (Verfassungsbestimmung) bei Gesetzesvorschlägen, die als Anträge von Abgeordneten oder von Ausschüssen oder als Volksbegehen an den Landtag gelangen, auf Verlangen des Ausschusses des Landtages,
+- 3. bei Entwürfen von Verordnungen der Landesregierung auf Verlangen der Landesregierung,
+- 4. bei Entwürfen von sonstigen Verordnungen auf Verlangen der jeweils zur Verordnungserlassung zuständigen Behörde.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"LBG40023548","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11c**
+**Inhalt, Form**
+(1) Im Rahmen der Verhältnismäßigkeitsprüfung ist zu prüfen, ob die betreffenden Regelungen
+- 1. keine ungerechtfertigte direkte oder indirekte Diskriminierung aufgrund der Staatsangehörigkeit oder des Wohnsitzes darstellen,
+- 2. durch Ziele des Allgemeininteresses im Sinne des § 11d gerechtfertigt sind und
+- 3. für die Verwirklichung dieser Ziele geeignet sind und nicht über das zur Erreichung dieser Ziele erforderliche Maß im Sinne des § 11e hinausgehen.
+(2) Im Rahmen der Verhältnismäßigkeitsprüfung sind die Gründe für die Betrachtung einer Regelung als gerechtfertigt und verhältnismäßig durch qualitative und, soweit möglich und relevant, quantitative Elemente zu substantiieren.
+(3) Im Übrigen ist die Verhältnismäßigkeitsprüfung derart vorzunehmen, dass ihr Umfang im Verhältnis zu der Art, dem Inhalt und den Auswirkungen der betreffenden Regelungen steht.
+(4) Die Verhältnismäßigkeitsprüfung hat schriftlich auf rechtlich sachverständiger Grundlage zu erfolgen. Sie hat die wesentlichen Aspekte der vorgenommenen Prüfung und deren Ergebnis zu enthalten.
+(5) Die Verhältnismäßigkeitsprüfung und deren Ergebnis sind anzuschließen:
+- 1. bei Gesetzesvorschlägen im Sinne des § 11b Abs. 2 Z 1 der Vorlage der Landesregierung an den Landtag,
+- 2. (Verfassungsbestimmung) bei Gesetzesvorschlägen im Sinne des § 11b Abs. 2 Z 2 dem Ausschussbericht,
+- 3. bei Entwürfen von Verordnungen der Landesregierung, wenn diese nach der Geschäftsordnung der Burgenländischen Landesregierung eines Kollegialbeschlusses bedürfen, dem Beschlussantrag, sonst dem dem zuständigen Mitglied der Landesregierung vorzulegenden beschlussreifen Entwurf,
+- 4. bei Entwürfen von sonstigen Verordnungen dem der zu ihrer Erlassung zuständigen Behörde vorzulegenden beschlussreifen Entwurf.
+
+## § 11d
+<!-- {"label":"§ 11d","id":"LBG40023549","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11d**
+**Rechtfertigung durch Ziele des Allgemeininteresses**
+(1) Regelungen sind insbesondere dann durch Ziele des Allgemeininteresses gerechtfertigt, wenn sie aus Gründen der öffentlichen Ordnung, der öffentlichen Sicherheit oder der öffentlichen Gesundheit oder durch sonstige zwingende Gründe des Allgemeininteresses objektiv gerechtfertigt sind; hierzu zählen etwa die Erhaltung des finanziellen Gleichgewichts der Systeme der sozialen Sicherung, der Schutz der Verbraucherinnen und Verbraucher, der Dienstleistungsempfängerinnen und Dienstleistungsempfänger sowie der Arbeitnehmerinnen und Arbeitnehmer, die Wahrung der geordneten Rechtspflege, die Gewährleistung der Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung und die Verhinderung von Steuerhinterziehung und Steuervermeidung sowie die Sicherstellung einer wirksamen Steueraufsicht, die Verkehrssicherheit, der Schutz der Umwelt und der städtischen Umwelt, die Tiergesundheit, das geistige Eigentum, der Schutz und die Erhaltung des nationalen historischen und künstlerischen Erbes, Ziele der Sozialpolitik und Ziele der Kulturpolitik.
+(2) Gründe, die rein wirtschaftlicher Natur sind, oder rein verwaltungstechnische Gründe stellen keine zwingenden Gründe des Allgemeininteresses dar, die eine Beschränkung des Zugangs zu reglementierten Berufen oder ihrer Ausübung rechtfertigen können.
+
+## § 11e
+<!-- {"label":"§ 11e","id":"LBG40023550","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11e**
+**Verhältnismäßigkeit**
+(1) Bei der Beurteilung, ob eine Regelung für die Verwirklichung des angestrebten Zieles geeignet ist und nicht über das zur Erreichung dieses Zieles erforderliche Maß hinausgeht, ist Folgendes zu berücksichtigen:
+- 1. die Eigenart der mit den angestrebten Zielen des Allgemeininteresses verbundenen Risiken, insbesondere der Risiken für Dienstleistungsempfängerinnen und Dienstleistungsempfänger, einschließlich Verbraucherinnen und Verbraucher, Berufsangehörige und Dritte,
+- 2. ob bestehende Regelungen spezifischer oder allgemeiner Art, etwa die Regelungen in Rechtsvorschriften auf dem Gebiet der Produktsicherheit oder des Verbraucherschutzes, nicht ausreichen, um das angestrebte Ziel zu erreichen,
+- 3. die Eignung der Vorschriften hinsichtlich ihrer Angemessenheit zur Erreichung des angestrebten Zieles, und ob sie diesem Ziel tatsächlich in kohärenter und systematischer Weise gerecht werden und somit den Risiken entgegenwirken, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden,
+- 4. die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Union, die Wahlmöglichkeiten für die Verbraucherinnen und Verbraucher und die Qualität der bereitgestellten Dienstleistungen,
+- 5. die Möglichkeit des Rückgriffs auf gelindere Mittel zur Erreichung des im Allgemeininteresse liegenden Zieles; wenn die Vorschriften nur durch den Verbraucherschutz gerechtfertigt sind und sich die identifizierten Risiken auf das Verhältnis zwischen dem Berufsangehörigen und dem Verbraucher beschränken und sich deshalb nicht negativ auf Dritte auswirken, ist insbesondere zu prüfen, ob das Ziel durch Maßnahmen erreicht werden kann, die gelinder sind, als die Tätigkeiten vorzubehalten,
+- 6. die Wirkung der neuen oder geänderten Regelungen, wenn sie mit anderen Regelungen, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken, kombiniert werden, und insbesondere, wie die neuen oder geänderten Regelungen kombiniert mit anderen Anforderungen zum Erreichen desselben im Allgemeininteresse liegenden Zieles beitragen und ob sie hierfür notwendig sind.
+(2) Soweit dies in Bezug auf die Art und den Inhalt der betreffenden Regelungen von Belang ist, ist weiters zu berücksichtigen:
+- 1. der Zusammenhang zwischen dem Umfang der von einem Beruf erfassten oder einem Beruf vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation,
+- 2. der Zusammenhang zwischen der Komplexität der betreffenden Aufgaben und der Notwendigkeit, dass diejenigen, die sie wahrnehmen, im Besitz einer bestimmten Berufsqualifikation sind, insbesondere in Bezug auf Niveau, Eigenart und Dauer der erforderlichen Ausbildung oder Erfahrung,
+- 3. die Möglichkeit zum Erlangen der beruflichen Qualifikation auf alternativen Wegen,
+- 4. ob und warum die bestimmten Berufen vorbehaltenen Tätigkeiten mit anderen Berufen geteilt oder nicht geteilt werden können,
+- 5. der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Zieles, insbesondere wenn die mit einem reglementierten Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen,
+- 6. die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbraucherinnen und Verbrauchern tatsächlich abbauen oder verstärken können.
+(3) Im Rahmen des Abs. 1 Z 6 ist die Auswirkung der betreffenden Regelung, wenn sie mit einer oder mehreren Anforderungen kombiniert wird, zu prüfen, wobei die Tatsache zu berücksichtigen ist, dass diese Auswirkungen sowohl positiv als auch negativ sein können, und insbesondere die folgenden:
+- 1. Tätigkeitsvorbehalte, geschützte Berufsbezeichnung oder jede sonstige Form der Reglementierung im Sinne von Art. 3 Abs. 1 lit. a der Richtlinie 2005/36/EG,
+- 2. Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung,
+- 3. Vorschriften in Bezug auf Berufsorganisation, Standesregeln und Überwachung,
+- 4. Pflichtmitgliedschaft in einer Berufsorganisation, Registrierungs- und Genehmigungsregelungen, insbesondere wenn diese Anforderungen den Besitz einer bestimmten Berufsqualifikation implizieren,
+- 5. quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl der Arbeitnehmerinnen und Arbeitnehmer, Geschäftsführerinnen und Geschäftsführer oder Vertreterinnen und Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen,
+- 6. Anforderungen an bestimmte Rechtsformen oder Anforderungen in Bezug auf die Beteiligungsstruktur oder Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen,
+- 7. geografische Beschränkungen, einschließlich dann, wenn der Beruf in einer Weise reglementiert ist, die sich von der Reglementierung in anderen Ländern unterscheidet,
+- 8. Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken, sowie Unvereinbarkeitsregeln,
+- 9. Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht,
+- 10. Anforderungen an Sprachkenntnisse, soweit diese für die Ausübung des Berufs erforderlich sind,
+- 11. festgelegte Mindest- und/oder Höchstpreisanforderungen,
+- 12. Anforderungen für die Werbung.
+(4) Im Fall von Regelungen nach § 11a Abs. 1 Z 2, gegebenenfalls in Verbindung mit Z 3, ist zusätzlich zu prüfen ob mit den betroffenen spezifischen Anforderungen der Grundsatz der Verhältnismäßigkeit eingehalten wird. Dies gilt auch für Regelungen, die
+- 1. eine automatische vorübergehende Eintragung oder eine Pro-forma-Mitgliedschaft bei einer Berufsorganisation gemäß Art. 6 Abs. 1 Buchstabe a der Richtlinie 2005/36/EG,
+- 2. eine vorherige Meldung gemäß Art. 7 Abs. 1 der Richtlinie 2005/36/EG, die Vorlage der nach Abs. 2 des genannten Artikels geforderten Dokumente oder eine sonstige gleichwertige Anforderung,
+- 3. die Zahlung einer Gebühr oder von Entgelten, die von der Dienstleistungserbringerin oder vom Dienstleistungserbringer für die Verwaltungsverfahren im Zusammenhang mit dem Zugang zu reglementierten Berufen oder deren Ausübung gefordert werden,
+vorsehen. Dies gilt jedoch nicht für Maßnahmen, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll, die im Einklang mit dem Unionsrecht anzuwenden sind.
+
+## § 11f
+<!-- {"label":"§ 11f","id":"LBG40023551","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11f**
+**Öffentliche Konsultation, Mitwirkung von Interessenträgern**
+(1) Gesetzesvorschläge im Sinne des § 11b Abs. 2 Z 1 sind im Rahmen des Begutachtungsverfahrens auf der Internetseite des Landes zu veröffentlichen. Dabei ist jedermann Gelegenheit zur Stellungnahme innerhalb der Begutachtungsfrist zu geben. Findet ein Begutachtungsverfahren aufgrund der besonderen Dringlichkeit des Gesetzes nicht statt, so ist der Gesetzentwurf möglichst frühzeitig zum Zweck der Information der Allgemeinheit auf der Internetseite des Landes zu veröffentlichen. In diesem Fall ist der Gesetzentwurf weiters zumindest mit den beruflichen Vertretungen, deren Wirkungsbereich vom Gesetzentwurf berührt wird, auf geeignete Weise zu erörtern.
+(2) (Verfassungsbestimmung) Gesetzesvorschläge im Sinne des § 11b Abs. 2 Z 2 sind nach der Beschlussfassung im Ausschuss über die Durchführung der Verhältnismäßigkeitsprüfung auf der Internetseite des Landtages zu veröffentlichen. Gleichzeitig ist jedermann Gelegenheit zur Stellungnahme an die Landtagsdirektion innerhalb einer angemessen festzusetzenden Frist zu geben. Ist dies aufgrund der besonderen Dringlichkeit des Gesetzes nicht möglich, so ist der Gesetzentwurf zum Zweck der Information der Allgemeinheit auf der Internetseite des Landtages zu veröffentlichen. In diesem Fall ist der Gesetzentwurf weiters zumindest mit den beruflichen Vertretungen, deren Wirkungsbereich vom Gesetzentwurf berührt wird, auf geeignete Weise zu erörtern.
+(3) Für Verordnungsentwürfe gilt Abs. 1 sinngemäß.
+
+## § 11g
+<!-- {"label":"§ 11g","id":"LBG40023552","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
+
+**§ 11g**
+**Eigener Wirkungsbereich**
+Die Gemeinden haben die in diesem Abschnitt geregelten Angelegenheiten im eigenen Wirkungsbereich wahrzunehmen, sofern die Bezug habende Verordnung nach den Verwaltungsvorschriften im eigenen Wirkungsbereich der Gemeinde zu erlassen ist. Sonstige Selbstverwaltungskörper - ausgenommen gesetzliche berufliche Interessenvertretungen - haben die in diesem Abschnitt geregelten Angelegenheiten im übertragenen Wirkungsbereich und in Weisungsbindung gegenüber der Landesregierung wahrzunehmen, sofern die Bezug habende Verordnung nach den Verwaltungsvorschriften im übertragenen Wirkungsbereich des Selbstverwaltungskörpers zu erlassen ist.
+
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40017674","since":"2016-01-18"} -->
 
@@ -150,18 +262,18 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 (2) Behörde im Sinne des III. Abschnitts dieses Gesetzes ist auch das Landesverwaltungsgericht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40020039","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 13","id":"LBG40023543","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
 
 **§ 13**
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013;
-- 2. E-Government-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Gesetzes BGBl. I Nr. 83/2013;
-- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018;
+- 2. EGovernment-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018;
+- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40020248","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
+<!-- {"label":"§ 14","id":"LBG40023544","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
 
 **§ 14**
 **Umsetzungshinweise**
@@ -177,13 +289,16 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 9. die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132;
 - 10. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 094 vom 28.03.2014 S. 375;
 - 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
-- 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21.
+- 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21;
+- 13. Richtlinie 2018/958/EU über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 09.07.2018 S. 25.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40020249","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
+<!-- {"label":"§ 15","id":"LBG40023545","since":"2021-04-27","amended_by":"LGBl. Nr. 25/2021"} -->
 
 **§ 15**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 18. Jänner 2016 in Kraft.
 (2) Das Inhaltsverzeichnis, § 2 Abs. 7, § 8 Abs. 2, § 9 Abs. 2 und § 13 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 13 Abs. 2 Z 4.
-(2) §§ 1 und 14 in der Fassung des Gesetzes LGBl. Nr. 51/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) §§ 1 und 14 in der Fassung des Gesetzes LGBl. Nr. 51/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) Der Titel, das Inhaltsverzeichnis, §§ 1, 8 Abs. 1 und 2, die Abschnittsbezeichnung und die Überschrift des IIIa. Abschnittes, §§ 11a, 11b Abs. 1 und 2 Z 1, 3 und 4, § 11c Abs. 1 bis 4 und Abs. 5 Z 1, 3 und 4, §§ 11d und 11e, § 11f Abs. 1 und 3, §§ 11g und § 13 Abs. 2, § 14 Z 12 und 13 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) (Verfassungsbestimmung) § 11b Abs. 2 Z 2, § 11c Abs. 5 Z 2 und § 11f Abs. 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
