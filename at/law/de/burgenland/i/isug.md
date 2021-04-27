@@ -26,7 +26,7 @@ language_status: "official"
 - 2. die Sicherstellung, dass Umweltinformationen selbstverständlich zunehmend öffentlich zugänglich gemacht und verbreitet werden, um eine möglichst umfassende und systematische Verfügbarkeit und Verbreitung von Umweltinformationen in der Öffentlichkeit zu erreichen. Dafür wird die Verwendung insbesondere von Computer-Telekommunikation und elektronischer Technologien gefördert, soweit diese verfügbar sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40016344","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 2","id":"LBG40023561","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 2**
 **Geltungsbereich**
@@ -39,10 +39,10 @@ language_status: "official"
 - 3. Anlagen zur Behandlung und Verarbeitung von Milch, wenn die eingehende Milchmenge 200 t pro Tag übersteigt (Jahresdurchschnittswert);
 - 4. Anlagen zum Schlachten mit einer Schlachtkapazität (Tierkörper) von mehr als 50 Tonnen pro Tag;
 - 5. Anlagen zur Beseitigung oder Verwertung von Tierkörpern und tierischen Abfällen mit einer Verarbeitungskapazität von mehr als 10 Tonnen pro Tag;
-- 6. alle sonstigen Anlagen, die im Anhang I der Industrieemissions-Richtlinie angeführt sind (IPPC-Anlagen).
-(2) Der 3. Abschnitt dieses Gesetzes gilt für Betriebe, in denen im Anhang 2 genannte gefährliche Stoffe mindestens in einer
-- 1. im Anhang 2 Teil 1 Spalte 2 und Teil 2 Spalte 2 oder
-- 2. im Anhang 2 Teil 1 Spalte 3 und Teil 2 Spalte 3
+- 6. alle sonstigen Anlagen, die in Anlage 1 angeführt sind (IPPC-Anlagen).
+(2) Der 3. Abschnitt dieses Gesetzes gilt für Betriebe, in denen in der Anlage 5 genannte gefährliche Stoffe mindestens in einer
+- 1. in Anlage 5 Teil 1 Spalte 2 (Mengenschwelle für gefährliche Stoffe im Sinne der Anlage 1 für die Anwendung von Anforderungen an Betriebe der unteren Klasse) und Teil 2 Spalte 2 (Mengenschwelle hinsichtlich namentlich aufgeführter gefährlicher Stoffe für die Anwendung in Betrieben der unteren Klasse) oder
+- 2. in Anlage 5 Teil 1 Spalte 3 (Mengenschwelle für gefährliche Stoffe im Sinne der Anlage 1 für die Anwendung von Anforderungen an Betriebe der oberen Klasse) und Teil 2 Spalte 3 (Mengenschwelle hinsichtlich namentlich aufgeführter gefährlicher Stoffe für die Anwendung in Betrieben der oberen Klasse)
 angegebenen Menge vorhanden sind.
 (3) Die Anforderungen des 3. Abschnitts dieses Gesetzes müssen zusätzlich zu den sonstigen Anforderungen nach diesem Landesgesetz oder nach anderen bundes- oder landesgesetzlichen Bestimmungen erfüllt sein. Sie sind keine Voraussetzungen zur Genehmigung der den Betrieb umfassenden Anlage und begründen keine Parteistellung.
 (4) Der 4. Abschnitt dieses Gesetzes gilt für Umweltinformationen, die sich auf Angelegenheiten beziehen, die in Gesetzgebung Landessache sind.
@@ -63,16 +63,16 @@ unterliegen.
 (4) Dieses Gesetz gilt auch nicht hinsichtlich jener Umweltauswirkungen, für die eine Genehmigung gemäß § 21a des Immissionsschutzgesetzes-Luft (IG-L), BGBl. I Nr. 115/1997, in der Fassung des Gesetzes BGBl. I Nr. 77/2010, erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40017903","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40023562","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
 (1) Im Sinne des 2. und 3. Abschnitts dieses Gesetzes bedeutet:
-Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungstand fortschrittlicher Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen, welche am wirksamsten zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt sind. Bei der Festlegung des Standes der Technik sind unter Beachtung der sich aus einer bestimmten Maßnahme ergebenden Kosten und ihres Nutzens und des Grundsatzes der Vorsorge und der Vorbeugung im Allgemeinen wie auch im Einzelfall die Kriterien des Anhang 3 zu berücksichtigen.
+Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungstand fortschrittlicher Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen, welche am wirksamsten zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt sind. Bei der Festlegung des Standes der Technik sind unter Beachtung der sich aus einer bestimmten Maßnahme ergebenden Kosten und ihres Nutzens und des Grundsatzes der Vorsorge und der Vorbeugung im Allgemeinen wie auch im Einzelfall die Kriterien der Anlage 3 zu berücksichtigen.
 (2) Im Sinne des 2. Abschnitts dieses Gesetzes bedeutet:
 - 1. Industrieemissions-Richtlinie: Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S. 17;
 - 2. Umweltverschmutzung: die durch menschliche Tätigkeiten direkt oder indirekt bewirkte Freisetzung von Stoffen, Erschütterungen, Wärme oder Lärm in die Luft, das Wasser oder den Boden, die der menschlichen Gesundheit oder der Umweltqualität schaden oder zu einer Schädigung von Sachwerten oder zu einer unzumutbaren Beeinträchtigung oder Störung des durch die Umwelt bedingten Wohlbefindens eines gesunden, normal empfindenden Menschen oder von anderen zulässigen Nutzungen der Umwelt führen können;
-- 3. Anlage: eine ortsfeste technische Einheit, in der eine oder mehrere der in Anhang I der Industrieemissions-Richtlinie genannten Tätigkeiten sowie andere unmittelbar damit verbundene Tätigkeiten durchgeführt werden, die mit den an diesem Standort durchgeführten Tätigkeiten in einem technischen Zusammenhang stehen und die Auswirkungen auf die Emissionen und die Umweltverschmutzung haben können;
+- 3. Anlage: eine ortsfeste technische Einheit, in der eine oder mehrere der in Anlage 1 genannten Tätigkeiten sowie andere unmittelbar damit verbundene Tätigkeiten durchgeführt werden, die mit den an diesem Standort durchgeführten Tätigkeiten in einem technischen Zusammenhang stehen und die Auswirkungen auf die Emissionen und die Umweltverschmutzung haben können;
 - 4. (Anm: entfallen mit LGBl. Nr. 41/2014)
 - 5. Wesentliche Änderung: eine Änderung der Beschaffenheit oder der Funktionsweise oder eine Erweiterung einer Anlage, die erhebliche nachteilige Auswirkungen auf den Menschen oder auf die Umwelt haben kann oder für sich genommen einen Schwellenwert nach § 2 Abs. 1 erreicht;
 - 6. Emission: die von Punktquellen oder diffusen Quellen der Anlage ausgehende direkte oder indirekte Freisetzung von Stoffen, Erschütterungen, Wärme oder Lärm in die Luft, das Wasser oder den Boden;
@@ -84,22 +84,44 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 - 12. Umgebungslärm: jene zu unzumutbaren Belastungen beitragenden Geräusche im Freien, die von menschlichen Aktivitäten verursacht werden und vom Straßenverkehr, vom Eisenbahnverkehr, vom zivilen Luftverkehr oder von Geländen für industrielle Tätigkeit ausgehen. Lärm, der von betroffenen Personen selbst verursacht wird, sowie Lärm innerhalb von Wohnungen, Nachbarschaftslärm, Lärm am Arbeitsplatz, Lärm in Verkehrsmitteln oder Lärm, der auf militärische Tätigkeiten in militärischen Gebieten zurückzuführen ist, ist kein Umgebungslärm;
 - 13. Aktionsplan: ein Plan zur Regelung von Lärmproblemen und von Lärmauswirkungen, erforderlichenfalls einschließlich der Lärmminderung;
 - 14. Strategische Lärmkarte: eine Karte zur Gesamtbewertung der auf verschiedene Lärmquellen zurückzuführenden Lärmbelastung in einem bestimmten Gebiet oder für die Gesamtprognosen für ein solches Gebiet;
-- 15. BVT-Merkblatt: ein aus dem gemäß Art. 13 der Industrieemissions-Richtlinie organisierten Informationsaustausch hervorgehendes Dokument, das für bestimmte Tätigkeiten erstellt wird und insbesondere die angewandten Techniken, die derzeitigen Emissions- und Verbrauchswerte, die für die Festlegung des Standes der Technik sowie der BVT-Schlussfolgerungen berücksichtigten Techniken sowie alle Zukunftstechniken beschreibt, wobei den Kriterien in Anhang III der Industrieemissions-Richtlinie besonders Rechnung getragen wird;
+- 15. BVT-Merkblatt: ein aus dem gemäß Art. 13 der Industrieemissions-Richtlinie organisierten Informationsaustausch hervorgehendes Dokument, das für bestimmte Tätigkeiten erstellt wird und insbesondere die angewandten Techniken, die derzeitigen Emissions- und Verbrauchswerte, die für die Festlegung des Standes der Technik sowie der BVT-Schlussfolgerungen berücksichtigten Techniken sowie alle Zukunftstechniken beschreibt, wobei den Kriterien in Anlage 3 besonders Rechnung getragen wird;
 - 16. BVT-Schlussfolgerungen: ein Dokument, das die Teile eines BVT-Merkblatts mit den Schlussfolgerungen zum Stand der Technik, ihrer Beschreibung, Informationen zur Bewertung ihrer Anwendbarkeit, den mit den besten verfügbaren Techniken assoziierten Emissionswerten, den dazugehörigen Überwachungsmaßnahmen, den dazugehörigen Verbrauchswerten sowie gegebenenfalls einschlägigen Standortsanierungsmaßnahmen enthält;
 - 17. Zukunftstechnik: eine neue Technik für eine industrielle Tätigkeit, die bei gewerblicher Nutzung entweder ein höheres allgemeines Umweltschutzniveau oder zumindest das gleiche Umweltschutzniveau und größere Kostenersparnisse bieten könnte als bestehende beste verfügbare Techniken;
 - 18. Bericht über den Ausgangszustand: Informationen über den Stand der Verschmutzung des Bodens und des Grundwassers durch die relevanten gefährlichen Stoffe; der Bericht enthält die Informationen, die erforderlich sind, um den Stand der Boden- und Grundwasserverschmutzung zu ermitteln, damit ein quantifizierter Vergleich mit dem Zustand bei der Auflassung oder endgültigen Schließung der Anlage vorgenommen werden kann. Der Bericht enthält mindestens:
   - a) Informationen über die derzeitige Nutzung und - falls verfügbar - über die frühere Nutzung des Anlagengeländes sowie
   - b) falls verfügbar - bestehende Informationen über Boden- und Grundwassermessungen, die den Zustand zum Zeitpunkt der Erstellung des Berichts widerspiegeln, oder alternativ dazu neue Boden- und Grundwassermessungen bezüglich der Möglichkeit einer Verschmutzung des Bodens und des Grundwassers durch gefährliche Stoffe, die durch die betreffende Anlage verwendet, erzeugt oder freigesetzt werden sollen;
-- 19. Umweltinspektionen: alle Maßnahmen, einschließlich Besichtigung vor Ort, Überwachung der Emissionen und Überprüfung interner Berichte und Folgedokumente, Überprüfung der Eigenüberwachung, Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Anlage, die von der zuständigen Behörde zur Prüfung und Förderung der Einhaltung der Genehmigung durch die Anlage und gegebenenfalls zur Überwachung ihrer Auswirkungen auf die Umwelt getroffen werden.
+- 19. Umweltinspektionen: alle Maßnahmen, einschließlich Besichtigung vor Ort, Überwachung der Emissionen und Überprüfung interner Berichte und Folgedokumente, Überprüfung der Eigenüberwachung, Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Anlage, die von der zuständigen Behörde zur Prüfung und Förderung der Einhaltung der Genehmigung durch die Anlage und gegebenenfalls zur Überwachung ihrer Auswirkungen auf die Umwelt getroffen werden;
+- 20. Umweltqualitätsnorm: die Gesamtheit von Anforderungen, die zu einem gegebenen Zeitpunkt in einer gegebenen Umwelt oder einem bestimmten Teil davon nach den Rechtsvorschriften der Europäischen Union erfüllt werden müssen;
+- 21. Mit den besten verfügbaren Techniken assoziierte Emissionswerte: der Bereich von Emissionswerten, die unter normalen Betriebsbedingungen unter Verwendung einer besten verfügbaren Technik oder einer Kombination von besten verfügbaren Techniken entsprechend der Beschreibung in den BVT-Schlussfolgerungen erzielt werden, ausgedrückt als Mittelwert für einen vorgegebenen Zeitraum unter spezifischen Referenzbedingungen;
+- 22. Boden: die oberste Schicht der Erdkruste, die sich zwischen dem Grundgestein und der Oberfläche befindet. Der Boden besteht aus Mineralpartikeln, organischem Material, Wasser, Luft und lebenden Organismen;
+- 23. Brennstoff: alle festen, flüssigen oder gasförmigen brennbaren Stoffe;
+- 24. Feuerungsanlage: jede technische Einrichtung, in der Brennstoffe im Hinblick auf die Nutzung der dabei erzeugten Wärme oxidiert werden;
+- 25. Rauchfang (Schornstein): eine Konstruktion, die einen oder mehrere Kanäle aufweist, über die Abgase in die Luft abgeleitet werden;
+- 26. Betriebsstunden: der in Stunden ausgedrückte Zeitraum, in dem sich eine Feuerungsanlage vollständig oder teilweise in Betrieb befindet und Emissionen in die Luft abgibt, ohne die Zeitabschnitte des An- und Abfahrens;
+- 27. Schwefelabscheidegrad: das Verhältnis der Schwefelmenge, die von einer Feuerungsanlage in einem bestimmten Zeitraum nicht in die Luft abgeleitet wird, zu der Schwefelmenge des Festbrennstoffs, der im gleichen Zeitraum in die Feuerungsanlage eingebracht und verbraucht wird;
+- 28. Einheimischer fester Brennstoff: ein natürlich vorkommender fester Brennstoff, der in einer eigens für diesen Brennstoff konzipierten Feuerungsanlage verfeuert wird und der vor Ort gewonnen wird;
+- 29. Maßgeblicher Brennstoff: unter den Brennstoffen, die in einer Mehrstofffeuerungsanlage verwendet werden, in welcher Destillations- oder Konversionsrückstände aus der Rohölraffinierung allein oder zusammen mit anderen Brennstoffen für den Eigenverbrauch verfeuert werden, der Brennstoff mit dem höchsten Emissionsgrenzwert nach Anlage 4 Teil 1 oder - im Falle von mehreren Brennstoffen mit gleichem Emissionsgrenzwert - der Brennstoff, der von diesen Brennstoffen die größte Wärmemenge liefert;
+- 30. Biomasse:
+  - a) Produkte land- oder forstwirtschaftlichen Ursprungs aus pflanzlichem Material, die als Brennstoff zur energetischen Rückgewinnung verwendet werden können;
+  - b) nachstehende Abfälle:
+    - aa) pflanzliche Abfälle aus der Land- und Forstwirtschaft;
+    - bb) pflanzliche Abfälle aus der Nahrungsmittelindustrie, falls die erzeugte Wärme genutzt wird;
+    - cc) faserige pflanzliche Abfälle aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden und die erzeugte Wärme genutzt wird;
+    - dd) Korkabfälle;
+    - ee) Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, und zu denen insbesondere solche Holzabfälle aus Bau- und Abbruchabfällen gehören;
+- 31. Mehrstofffeuerungsanlage: eine Feuerungsanlage, die gleichzeitig oder wechselweise mit zwei oder mehr Brennstoffen beschickt werden kann;
+- 32. Gasturbine: jede rotierende Maschine, die thermische Energie in mechanische Arbeit umwandelt und hauptsächlich aus einem Verdichter, aus einer Brennkammer, in der Brennstoff zur Erhitzung des Arbeitsmediums oxidiert wird, und aus einer Turbine besteht;
+- 33. Gasmotor: ein nach dem Ottoprinzip arbeitender Verbrennungsmotor mit Fremdzündung des Kraftstoffs oder - im Falle von Zweistoffmotoren - mit Selbstzündung des Kraftstoffs;
+- 34. Dieselmotor: ein nach dem Dieselprinzip arbeitender Verbrennungsmotor mit Selbstzündung des Kraftstoffs.
 (3) Im Sinne des 3. Abschnitts dieses Gesetzes bedeutet:
 - 1. Betrieb: der gesamte unter der Aufsicht einer Betriebsinhaberin oder eines Betriebsinhabers (Z 2) stehende Bereich, in dem gefährliche Stoffe in einer oder in mehreren technischen Einheiten des Betriebs einschließlich gemeinsamer oder verbundener Infrastrukturen und Tätigkeiten vorhanden sind;
-- 2. Betrieb der unteren Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anhang 2 Teil 1 Spalte 2 oder Anhang 2 Teil 2 Spalte 2 genannten Mengen entsprechen oder darüber, aber unter den in Anhang 2 Teil 1 Spalte 3 oder Anhang 2 Teil 2 Spalte 3 genannten Mengen liegen, wobei gegebenenfalls die Additionsregel gemäß Anhang 2 Anmerkung 4 angewendet wird;
-- 3. Betrieb der oberen Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anhang 2 Teil 1 Spalte 3 oder Anhang 2 Teil 2 Spalte 3 genannten Mengen entsprechen oder darüber liegen, wobei gegebenenfalls die Additionsregel gemäß Anhang 2 Anmerkung 4 angewendet wird;
+- 2. Betrieb der unteren Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anlage 5 Teil 1 Spalte 2 oder Anlage 5 Teil 2 Spalte 2 genannten Mengen entsprechen oder darüber, aber unter den in Anlage 5 Teil 1 Spalte 3 oder Anlage 5 Teil 2 Spalte 3 genannten Mengen liegen, wobei gegebenenfalls die Additionsregel gemäß Anlage 5 Anmerkung 4 angewendet wird;
+- 3. Betrieb der oberen Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anlage 5 Teil 1 Spalte 3 oder Anlage 5 Teil 2 Spalte 3 genannten Mengen entsprechen oder darüber liegen, wobei gegebenenfalls die Additionsregel gemäß Anlage 5 Anmerkung 4 angewendet wird;
 - 4. Benachbarter Betrieb: ein Betrieb, der sich so nah bei einem anderen Betrieb befindet, dass dadurch das Risiko oder die Folgen eines schweren Unfalls vergrößert werden;
 - 5. Betriebsinhaberin und Betriebsinhaber: jede natürliche oder juristische Person, die den Betrieb besitzt oder betreibt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des Betriebs übertragen worden ist;
-- 6. Gefährliche Stoffe: Stoffe, Gemische oder Zubereitungen, die in Anhang 2 Teil 1 aufgeführt sind oder die die in Anhang 2 Teil 2 festgelegten Kriterien erfüllen und als Rohstoff, Endprodukt, Nebenprodukt, Rückstand oder Zwischenprodukt vorhanden sind, einschließlich derjenigen, bei denen vernünftigerweise davon auszugehen ist, dass sie bei einem Unfall anfallen;
+- 6. Gefährliche Stoffe: Stoffe, Gemische oder Zubereitungen, die in Anlage 5 Teil 1 aufgeführt sind oder die die in Anlage 5 Teil 2 festgelegten Kriterien erfüllen und als Rohstoff, Endprodukt, Nebenprodukt, Rückstand oder Zwischenprodukt vorhanden sind, einschließlich derjenigen, bei denen vernünftigerweise davon auszugehen ist, dass sie bei einem Unfall anfallen;
 - 7. Gemisch: ein Gemisch oder eine Lösung, die aus zwei oder mehr Stoffen besteht;
-- 8. Vorhandensein gefährlicher Stoffe: das in einem Betrieb technisch mögliche Vorhandensein eines gefährlichen Stoffes oder das in einem Betrieb bei einem außer Kontrolle geratenen industriell-chemischen Produktionsverfahren mögliche Entstehen eines gefährlichen Stoffes, jeweils in einem mindestens die im Anhang 2 festgelegten Mengenschwellen erreichten Ausmaß;
+- 8. Vorhandensein gefährlicher Stoffe: das in einem Betrieb technisch mögliche Vorhandensein eines gefährlichen Stoffes oder das in einem Betrieb bei einem außer Kontrolle geratenen industriell-chemischen Produktionsverfahren mögliche Entstehen eines gefährlichen Stoffes, jeweils in einem mindestens die im Anlage 5 festgelegten Mengenschwellen erreichten Ausmaß;
 - 9. Schwerer Unfall: ein Ereignis - zB eine Emission, ein Brand oder eine Explosion größeren Ausmaßes -, das sich aus unkontrollierten Vorgängen in einem unter den 3. Abschnitt dieses Gesetzes fallenden Betrieb ergibt, das unmittelbar oder später innerhalb oder außerhalb des Betriebs zu einer ernsten Gefahr für die menschliche Gesundheit oder die Umwelt führt und bei dem ein oder mehrere gefährliche Stoffe beteiligt sind;
 - 10. Gefahr: das Wesen eines gefährlichen Stoffes oder einer konkreten Situation, das darin besteht, der menschlichen Gesundheit oder der Umwelt Schaden zufügen zu können;
 - 11. Risiko: die Wahrscheinlichkeit, dass innerhalb einer bestimmten Zeitspanne oder unter bestimmten Umständen eine bestimmte Wirkung eintritt;
@@ -132,7 +154,7 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 (3) Nicht von Abs. 1 erfasste Änderungen einer vom Geltungsbereich dieses Gesetzes erfassten Anlage, die Auswirkungen auf die Umwelt haben können, sind der Behörde spätestens vier Wochen vor ihrer Ausführung anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007523","since":"2007-03-01"} -->
+<!-- {"label":"§ 5","id":"LBG40023563","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 5**
 **Parteistellung, Beteiligung der Öffentlichkeit**
@@ -142,12 +164,16 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 - 3. die Nachbarinnen und Nachbarn;
 - 4. die Burgenländische Landesumweltanwaltschaft;
 - 5. alle Personen, denen nach anderen anzuwendenden landesrechtlichen Vorschriften Parteistellung zukommt;
-- 6. Umweltorganisationen, die gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, zuletzt geändert durch das Gesetz BGBl. I Nr. 149/2006, anerkannt sind, soweit sie während der Auflagefrist gemäß Abs. 2 und 3 schriftliche Einwendungen erhoben haben. Die Umweltorganisationen können die Einhaltung von Umweltschutzvorschriften im Verfahren geltend machen und Rechtsmittel ergreifen;
+- 6. Umweltorganisationen, im Sinne des § 3 Abs. 2 Z 11, soweit sie während der Auflagefrist gemäß Abs. 2 und 3 schriftliche Einwendungen erhoben haben. Die Umweltorganisationen können die Einhaltung von Umweltschutzvorschriften im Verfahren geltend machen und Rechtsmittel ergreifen;
 - 7. Umweltorganisationen aus einem anderen Staat,
   - a) sofern für die zu genehmigende Errichtung, den zu genehmigenden Betrieb oder die zu genehmigende wesentliche Änderung einer Anlage im Sinne des § 2 Abs. 1 eine Benachrichtigung des anderen Staates gemäß § 6 erfolgt ist,
   - b) sofern die zu genehmigende Errichtung, der zu genehmigende Betrieb oder die zu genehmigende wesentliche Änderung einer Anlage im Sinne des § 2 Abs. 1 voraussichtlich Auswirkungen auf jenen Teil der Umwelt des anderen Staates hat, für dessen Schutz die Umweltorganisation eintritt,
   - c) sofern sich die Umweltorganisation im anderen Staat am Genehmigungsverfahren betreffend eine Anlage im Sinne des § 2 Abs. 1 beteiligen könnte, wenn diese Anlage im anderen Staat errichtet, betrieben oder wesentlich geändert wird, und
   - d) soweit sie während der Auflagefrist gemäß Abs. 2 und 3 schriftliche Einwendungen erhoben haben. Die Umweltorganisationen können die Einhaltung von Umweltschutzvorschriften im Verfahren geltend machen und Rechtsmittel ergreifen.
+(1a) Die Parteistellung in folgenden Verfahren entspricht jener des Abs. 1:
+- 1. zur Erteilung oder Aktualisierung einer Genehmigung für eine Anlage nach § 8 Abs. 2b oder
+- 2. zur Aktualisierung der Genehmigung oder der Genehmigungsauflagen für eine Anlage im Einklang mit § 9 Abs. 8 Z 3.
+(1b) Umweltorganisationen im Sinne des § 3 Abs. 2 Z 11 und Umweltorganisationen aus einem anderen Staat können unabhängig von der Beteiligung am Entscheidungsverfahren Rechtsmittel ergreifen.
 (2) Die Behörde hat den Antrag um Genehmigung einer Anlage oder um Genehmigung einer wesentlichen Änderung einer Anlage im redaktionellen Teil zweier im Bundesland weit verbreiteter Tageszeitungen und auf der Internetseite der Behörde bekannt zu geben. Diese Bekanntmachung hat, unter Wahrung von allfälliger Geschäfts- und Betriebsgeheimnisse, jedenfalls zu enthalten:
 - 1. den Hinweis, bei welcher Behörde der Antrag sowie die zum Zeitpunkt der Bekanntmachung bei der Behörde vorliegenden wichtigsten entscheidungsrelevanten Berichte und Empfehlungen innerhalb eines bestimmten, mindestens sechs Wochen betragenden Zeitraumes während der Amtsstunden zur Einsichtnahme aufliegen und dass jede Person innerhalb dieses mindestens sechswöchigen Zeitraumes zum Antrag Stellung nehmen kann;
 - 2. den Hinweis, dass die Entscheidung mit Bescheid erfolgt;
@@ -156,31 +182,36 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 (3) Die Behörde hat im redaktionellen Teil zweier im Bundesland weit verbreiteter Tageszeitungen und auf der Internetseite der Behörde bekannt zu geben, dass die Entscheidung über die Genehmigung der Anlage innerhalb eines bestimmten Zeitraumes bei der Behörde während der Amtsstunden zur Einsichtnahme aufliegt. Betriebs- und Geschäftsgeheimnisse sind zu wahren. Diese Bekanntgabe hat auch Angaben über das Verfahren zur Beteiligung der Öffentlichkeit zu enthalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007524","since":"2007-03-01"} -->
+<!-- {"label":"§ 6","id":"LBG40023564","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 6**
 **Grenzüberschreitende Auswirkungen**
 (1) Wenn die Verwirklichung eines Vorhabens für die Errichtung, den Betrieb oder die wesentliche Änderung einer Anlage erhebliche Auswirkungen auf die Umwelt eines anderen Staates haben könnte oder wenn ein solcher Staat ein diesbezügliches Ersuchen stellt, hat die Behörde diesen Staat, spätestens wenn die Bekanntgabe nach § 4 Abs. 2 erfolgt, über das Vorhaben zu benachrichtigen. In diesem Fall sind verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen und über den Ablauf des Verfahrens zu erteilen. Dem Staat ist eine angemessene, mindestens achtwöchige Frist für die Mitteilung einzuräumen, ob er am Verfahren teilzunehmen wünscht.
 (2) Wünscht der Staat am Verfahren teilzunehmen, so sind ihm die Antragsunterlagen sowie allfällige entscheidungsrelevante Unterlagen, die der Behörde zum Zeitpunkt der Bekanntgabe gemäß Abs. 1 noch nicht vorgelegen sind, zuzuleiten und ist ihm eine angemessene Frist zur Stellungnahme einzuräumen, die es ihm ermöglicht, seinerseits den Antrag der Öffentlichkeit zugänglich zu machen und ihr Gelegenheit zur Stellungnahme zu geben. Erforderlichenfalls sind Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung schädlicher grenzüberschreitender Umweltauswirkungen zu führen. Einem solchen Staat sind ferner die Ergebnisse des Ermittlungsverfahrens und die Entscheidung über den Genehmigungsantrag zu übermitteln.
-(3) Einem am Verfahren teilnehmenden Staat sind ferner die Ergebnisse des Ermittlungsverfahrens, die wesentlichen Entscheidungsgründe, Angaben über das Verfahren zur Beteiligung der Öffentlichkeit und die Entscheidung über den Genehmigungsantrag zu übermitteln.
+(3) Einem am Verfahren teilnehmenden Staat sind ferner die Ergebnisse des Ermittlungsverfahrens, die wesentlichen Entscheidungsgründe, Angaben über das Verfahren zur Beteiligung der Öffentlichkeit und die Entscheidung über den Genehmigungsantrag zu übermitteln. Die übermittelten Informationen enthalten außerdem die Bezeichnung des für die betreffende Anlage oder Tätigkeit maßgeblichen BVT-Merkblatts, die Genehmigungsauflagen sowie die Gründe für die Gewährung von Ausnahmen.
 (4) Wird im Rahmen eines in einem anderen Staat durchgeführten Verfahrens betreffend die Genehmigung oder die wesentliche Änderung einer dem § 4 unterliegenden Anlage der Genehmigungsantrag übermittelt, so hat die Behörde im Sinne des § 5 Abs. 2 vorzugehen. Bei der Behörde eingelangte Stellungnahmen sind von der Behörde dem Staat zu übermitteln, in dem das Projekt, auf das sich der Genehmigungsantrag bezieht, verwirklicht werden soll.
 (5) Die Absätze 1 bis 4 gelten für Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, nur nach Maßgabe des Grundsatzes der Gegenseitigkeit.
 (6) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016347","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 7","id":"LBG40023565","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 7**
 **Bewilligung, Anzeige der Änderung, Fertigstellung der Anlage**
-(1) Die Bewilligung darf unter Berücksichtigung von § 2 Abs. 5 nur dann erteilt werden, wenn die Anlage so errichtet, betrieben und aufgelassen wird, dass
+(1) Die Bewilligung darf unter Berücksichtigung von § 4 Abs. 1 und 2 nur dann erteilt werden, wenn die Anlage so errichtet, betrieben und aufgelassen wird, dass
 - 1. alle geeigneten Vorsorgemaßnahmen gegen Umweltverschmutzungen, insbesondere durch den Einsatz von dem Stand der Technik entsprechenden technologischen Verfahren, Einrichtungen und Betriebsweisen getroffen werden;
 - 2. keine erheblichen Umweltverschmutzungen verursacht werden;
 - 3. der Anfall von Abfällen vermieden wird, andernfalls diese nach dem Stand der Technik zur Wiederverwendung vorbereitet, recycelt oder sonst verwertet werden oder, wenn dies aus technischen oder wirtschaftlichen Gründen nicht möglich ist, entsorgt werden, wobei nachteilige Auswirkungen auf die Umwelt nach Möglichkeit zu vermeiden oder zu vermindern sind;
 - 4. die Energie effizient verwendet wird;
 - 5. die notwendigen Maßnahmen ergriffen werden, um Unfälle zu verhindern und deren Folgen zu begrenzen, und
 - 6. die erforderlichen Maßnahmen getroffen werden, um bei der Auflassung der Anlage die Gefahr einer Umweltverschmutzung zu vermeiden und um einen zufriedenstellenden Zustand des Anlagengeländes im Sinne des § 12 herzustellen.
+(1a) Die Behörde gemäß § 27 kann Genehmigungsauflagen auf Grundlage einer besten verfügbaren Technik festlegen, die in keiner der einschlägigen BVT-Schlussfolgerungen beschrieben ist. In diesem Fall ist zu gewährleisten, dass
+- 1. diese Technik unter besonderer Berücksichtigung der in Anlage 4 aufgeführten Kriterien bestimmt wird und
+- 2. die Anforderungen des § 8 erfüllt werden.
+Erhalten die im ersten Satz genannten BVT-Schlussfolgerungen keine mit den besten verfügbaren Techniken assoziierten Emissionsgrenzwerte, so sorgt die zuständige Behörde dafür, dass die im ersten Satz genannte Technik ein Umweltschutzniveau gewährleistet, das den in den BVT-Schlussfolgerungen beschriebenen besten verfügbaren Techniken gleichwertig ist.
+(1b) Liegen für eine Tätigkeit oder einen Typ eines Produktionsprozesses, die oder der innerhalb einer Anlage durchgeführt wird, keine BVT-Schlussfolgerungen vor oder decken diese Schlussfolgerungen nicht alle potenziellen Umweltauswirkungen der Tätigkeit oder des Prozesses ab, so legt die zuständige Behörde nach vorheriger Konsultation des Betreibers auf der Grundlage der besten verfügbaren Techniken, die sie für die betreffenden Tätigkeiten oder Prozesse bestimmt hat, die Genehmigungsauflagen fest, wobei sie den Kriterien der Anlage 4 besonders Rechnung trägt.
 (2) Der Bewilligungsbescheid hat, wenn dies zur Erreichung der nach Abs. 1 geschützten Interessen erforderlich ist, insbesondere zu enthalten:
-- 1. dem Stand der Technik entsprechende Emissionsgrenzwerte für Schadstoffe des Anhanges II der Industrieemissions-Richtlinie und für sonstige Schadstoffe, die von der betreffenden Anlage in relevanter Menge emittiert werden können, wobei die mögliche Verlagerung der Verschmutzung von einem Medium (Wasser, Luft, Boden) in ein anderes zu berücksichtigen ist, um so zu einem hohen Schutzniveau für die Umwelt insgesamt beizutragen. Gegebenenfalls können diese Emissionsgrenzwerte durch dem Stand der Technik entsprechende äquivalente Parameter und äquivalente technische Maßnahmen, die ein gleichwertiges Umweltschutzniveau gewährleisten, erweitert oder ersetzt werden; hierbei sind die technische Beschaffenheit der betreffenden Anlage, ihr Standort und die jeweiligen örtlichen Umweltbedingungen zu berücksichtigen;
+- 1. dem Stand der Technik entsprechende Emissionsgrenzwerte für Schadstoffe der Anlage 2 und für sonstige Schadstoffe, die von der betreffenden Anlage in relevanter Menge emittiert werden können, wobei die mögliche Verlagerung der Verschmutzung von einem Medium (Wasser, Luft, Boden) in ein anderes zu berücksichtigen ist, um so zu einem hohen Schutzniveau für die Umwelt insgesamt beizutragen. Gegebenenfalls können diese Emissionsgrenzwerte durch dem Stand der Technik entsprechende äquivalente Parameter und äquivalente technische Maßnahmen, die ein gleichwertiges Umweltschutzniveau gewährleisten, erweitert oder ersetzt werden; hierbei sind die technische Beschaffenheit der betreffenden Anlage, ihr Standort und die jeweiligen örtlichen Umweltbedingungen zu berücksichtigen;
 - 2. Anforderungen an die Überwachung der Emissionen (einschließlich der Messmethode, der Messhäufigkeit, der Bewertungsverfahren und des Messortes) und die Vorgabe, dass in den Fällen, in denen § 8 Abs. 3 angewendet wurde, die Ergebnisse der genannten Emissionsüberwachung für die gleichen Zeiträume und Referenzbedingungen verfügbar sind wie für die mit den besten verfügbaren Techniken assoziierten Emissionswerte; die Überwachungsauflagen sind gegebenenfalls auf die in den BVT-Schlussfolgerungen beschriebenen Überwachungsanforderungen zu stützen;
 - 3. angemessene Auflagen zum Schutz des Bodens und des Grundwassers sowie angemessene Anforderungen an die regelmäßige Wartung und die Überwachung der Maßnahmen zur Vermeidung der Verschmutzung des Bodens und des Grundwassers im Sinne des § 134a Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 98/2013;
 - 4. angemessene Anforderungen betreffend die wiederkehrende Überwachung des Bodens und des Grundwassers auf die relevanten gefährlichen Stoffe, die wahrscheinlich vor Ort anzutreffen sind, unter Berücksichtigung möglicher Boden- und Grundwasserverschmutzungen auf dem Gelände der Anlage im Sinne des § 134a Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 98/2013; die wiederkehrende Überwachung hat mindestens alle fünf Jahre für das Grundwasser und mindestens alle zehn Jahre für den Boden zu erfolgen, es sei denn, die Überwachung erfolgt anhand einer systematischen Beurteilung des Verschmutzungsrisikos;
@@ -189,12 +220,18 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 - 7. über den Stand der Technik hinausgehende geeignete Auflagen, wenn und soweit dies zur Verhinderung des Überschreitens eines unionsrechtlich festgelegten Immissionsgrenzwertes erforderlich ist;
 - 8. geeignete Auflagen zur weitest gehenden Verminderung der weiträumigen oder grenzüberschreitenden Umweltverschmutzung;
 - 9. Bedingungen für die Überprüfung der Einhaltung der Emissionsgrenzwerte, insbesondere eine mindestens jährliche Meldung, oder einen Verweis auf die geltenden anderweitig genannten Anforderungen.
-(3) Verfügt der Betreiber einer Anlage über eine Genehmigung zur Emission von Treibhausgasen nach § 4 Emissionszertifikategesetz, BGBl. I Nr. 46/2004, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, entfällt die Festlegung von Emissionsgrenzwerten für direkte Emissionen dieses Gases, es sei denn, dies ist erforderlich um sicherzustellen, dass keine erhebliche lokale Umweltverschmutzung verursacht wird. Die Behörde hat die Bewilligung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen. Die Kundmachung im Amtsblatt hat auch einen Hinweis auf die erfolgte Beteiligung der Öffentlichkeit nach § 5 zu enthalten.
+(2a) Die Betreiberin oder der Betreiber ist verpflichtet, der zuständigen Behörde gemäß § 27 mindestens jährlich Folgendes vorzulegen:
+- 1. Informationen auf der Grundlage der Ergebnisse der unter § 7 Abs. 2 Z 2 genannten Emissionsüberwachung und sonstige erforderliche Daten, die der zuständigen Behörde die Prüfung der Einhaltung der Genehmigungsauflagen ermöglichen und
+- 2. in den Fällen, in denen § 8 Abs. 2a angewendet wird, eine Zusammenfassung der Ergebnisse der Emissionsüberwachung, die einen Vergleich mit den besten verfügbaren Techniken assoziierten Emissionswerten ermöglicht.
+(3) Verfügt der Betreiber einer Anlage über eine Genehmigung zur Emission von Treibhausgasen nach § 4 Emissionszertifikategesetz, BGBl. I Nr. 46/2004, zuletzt geändert durch das Gesetz BGBl. I Nr. 34/2006, entfällt die Festlegung von Emissionsgrenzwerten für direkte Emissionen dieses Gases, es sei denn, dies ist erforderlich um sicherzustellen, dass keine erhebliche lokale Umweltverschmutzung verursacht wird. Die Behörde hat die Bewilligung zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Homepage für die Allgemeinheit abrufbar zu halten. Im Amtsblatt für das Land Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen. Die Kundmachung im Amtsblatt hat auch einen Hinweis auf die erfolgte Beteiligung der Öffentlichkeit nach § 5 zu enthalten. Falls erforderlich, wird die Genehmigung durch die zuständige Behörde entsprechend geändert.
+(3a) Die Behörde hat die Entscheidung über die Erteilung, Überprüfung oder Aktualisierung einer Genehmigung, die Ergebnisse der vor der Entscheidung durchgeführten Konsultationen und ihre Berücksichtigung im Rahmen der Entscheidung sowie die Bezeichnung des für die betreffende Anlage oder Tätigkeit maßgeblichen BVT-Merkblatts zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Website für die Allgemeinheit abrufbar zu halten. Im Landesamtsblatt für das Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen.
+(3b) Im Falle der Gewährung einer Ausnahme gemäß § 8 Abs. 2b sind die genauen Gründe für die Gewährung der Ausnahme nach den Kriterien dieser Bestimmung und die damit verbundenen Auflagen der Öffentlichkeit zugänglich zu machen.
+(3c) Die Ergebnisse der entsprechend den Genehmigungsauflagen erforderlichen Überwachung der Emissionen, die bei den zuständigen Behörden vorliegen, sind gemäß § 7 Abs. 3 der Öffentlichkeit zugänglich zu machen.
 (4) Die Anzeige der Änderung einer Anlage nach § 4 Abs. 3 ist, wenn dies zur Erreichung der nach Abs. 1 geschützten Interessen erforderlich ist, von der Behörde unter gleichzeitiger Vorschreibung geeigneter Auflagen zur Wahrung dieser Interessen innerhalb von sechs Wochen mit Bescheid zur Kenntnis zu nehmen. Bedarf das angezeigte Vorhaben jedoch einer Bewilligung nach § 4 Abs. 1, hat die Behörde das Vorhaben innerhalb von sechs Wochen ab Einlangen der vollständigen und ordnungsgemäß belegten Anzeige mit Bescheid zu untersagen. Das angezeigte Vorhaben gilt jedenfalls als genehmigt, wenn nicht binnen sechs Wochen der Bescheid zur Kenntnisnahme oder zur Untersagung erlassen wird.
 (5) Die Fertigstellung der Anlage ist der Behörde vor der Inbetriebnahme von der Betreiberin oder dem Betreiber anzuzeigen. Die Behörde hat die Anlage darauf zu prüfen, ob sie der Bewilligung entspricht, und darüber einen Bescheid zu erlassen. Im Überprüfungsbescheid ist die Beseitigung festgestellter Abweichungen aufzutragen. Geringfügige Abweichungen, die den Anforderungen des § 7 nicht widersprechen, können jedoch mit Bescheid genehmigt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40016348","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 8","id":"LBG40023566","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 8**
 **Emissionsgrenzwerte für Schadstoffe**
@@ -202,6 +239,8 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 (2) Die Emissionsgrenzwerte für Schadstoffe gelten an jenem Punkt der Anlage, an dem die Emissionen die Anlage verlassen, wobei eine etwaige Verdünnung bei der Festsetzung der Grenzwerte nicht zu berücksichtigen ist.
 (2a) Die Behörde hat gemäß § 7 Abs. 2 Z 1 Emissionsgrenzwerte in Genehmigungen festzulegen, mit denen sichergestellt wird, dass die Emissionen unter normalen Betriebsbedingungen die mit den besten verfügbaren Techniken assoziierten Emissionswerte der BVT-Schlussfolgerungen gemäß § 8a nicht überschreiten. Diese Emissionsgrenzwerte werden für die gleichen oder kürzeren Zeiträume und unter denselben Referenzbedingungen ausgedrückt wie die mit den besten verfügbaren Techniken assoziierten Emissionswerte. Die Behörde kann Emissionsgrenzwerte festlegen, die in Bezug auf Werte, Zeiträume und Referenzbedingungen abweichen. Werden Abweichungen festgelegt, so hat die Behörde mindestens jährlich die Ergebnisse der Emissionsüberwachung zu bewerten, um sicherzustellen, dass die Emissionen unter normalen Betriebsbedingungen die mit den besten verfügbaren Techniken assoziierten Emissionswerte nicht überschritten haben.
 (2b) Abweichend von Abs. 2a kann die Behörde unbeschadet der anzuwendenden Vorschriften auf Antrag der Inhaberin oder des Inhabers einer Anlage in besonderen Fällen weniger strenge Grenzwerte festlegen, wenn eine Bewertung ergibt, dass die Erreichung der mit den besten verfügbaren Techniken assoziierten Emissionswerte entsprechend der Beschreibung in den BVT-Schlussfolgerungen auf Grund des geografischen Standortes und der lokalen Umweltbedingungen der betroffenen Anlage oder der technischen Merkmale der betroffenen Anlage gemessen am Umweltnutzen zu unverhältnismäßig höheren Kosten führen würde. Das Vorliegen dieser Voraussetzung ist im Antrag darzulegen. Im Bewilligungsbescheid sind die Ergebnisse der Bewertung sowie die Festlegung bestimmter Auflagen zu begründen. Die Behörde führt als Teil jeder Prüfung gemäß § 9 Abs. 5 eine erneute Bewertung durch.
+(2c) Die nach Abs. 2 bis 2b festgelegten Emissionsgrenzwerte dürfen die gegebenenfalls in den Anhängen der Industrieemissions-Richtlinie festgesetzten Emissionsgrenzwerte jedoch nicht überschreiten.
+(2d) Die zuständige Behörde stellt in jedem Fall sicher, dass keine erheblichen Umweltverschmutzungen verursacht werden und ein hohes Schutzniveau für die Umwelt insgesamt erreicht wird.
 (3) Bei der indirekten Einleitung von Schadstoffen in das Wasser darf die Wirkung einer Kläranlage bei der Festsetzung der Emissionsgrenzwerte der Anlage berücksichtigt werden, wenn ein insgesamt gleichwertiges Umweltschutzniveau sichergestellt wird und es dadurch nicht zu einer höheren Belastung der Umwelt kommt.
 (4) Die Behörde kann auf Antrag der Inhaberin oder des Inhabers für einen Gesamtzeitraum von höchstens 9 Monaten vorübergehende Abweichungen von den Auflagen gemäß Abs. 2a sowie gemäß § 7 Abs. 1 Z 1 für die Erprobung und Anwendung von Zukunftstechniken genehmigen, sofern nach dem festgelegten Zeitraum die Anwendung der betreffenden Technik beendet wird oder im Rahmen der Tätigkeit mindestens die mit den besten verfügbaren Techniken assoziierten Emissionswerte erreicht werden.
 
@@ -213,20 +252,47 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 (1) BVT-Schlussfolgerungen sind als Referenzdokumente für die Erteilung der Bewilligung für Anlagen gemäß § 4 Abs. 1 mit dem Tag der Veröffentlichung im Amtsblatt der Europäischen Union anzuwenden.
 (2) Bis zum Vorliegen von BVT-Schlussfolgerungen gemäß Abs. 1 gelten Schlussfolgerungen zu den besten verfügbaren Techniken aus BVT-Merkblättern, die von der Europäischen Kommission vor dem 6. Jänner 2011 angenommen worden sind, als Referenzdokumente für die Erteilung der Genehmigung für eine Anlage gemäß § 4. Davon ausgenommen sind BVT-Schlussfolgerungen zur Festlegung von Grenzwerten gemäß § 8 Abs. 2a und 2b.
 
+## § 8b
+<!-- {"label":"§ 8b","id":"LBG40023553","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**§ 8b**
+**Allgemein bindende Vorschriften**
+(1) Für die Anlage 1 angeführten Tätigkeiten hat die Landesregierung unter Bedachtnahme auf vergleichbare bundesrechtliche Vorschriften durch Verordnung allgemein bindende Vorschriften zu erlassen, um ein integriertes Konzept und ein gleich hohes Schutzniveau für die Umwelt wie mit Genehmigungsauflagen zu gewährleisten.
+(2) Beim Betrieb von Anlagen nach diesem Abschnitt hat die Betreiberin oder der Betreiber sicherzustellen, dass jeweils die besten verfügbaren Techniken anzuwenden sind, ohne dass die Anwendung einer bestimmten Technik oder Technologie von der Behörde vorgeschrieben wird, um die Einhaltung der §§ 7 und 8 zu gewährleisten.
+(3) Allgemein bindende Vorschriften sind laufend zu aktualisieren, um die Entwicklungen bei den besten verfügbaren Techniken zu berücksichtigen und die Einhaltung von §§ 7 und 8 sicherzustellen.
+(4) Bei Erlass der allgemein bindenden Vorschriften gemäß den Abs. 1 bis 3 ist in den Vorschriften selbst oder durch Hinweis bei ihrer Kundmachung auf die Industrieemissions-Richtlinie Bezug zu nehmen.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"LBG40023554","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**§ 8c**
+**Umweltqualitätsnormen**
+Die Behörde hat die Genehmigung zu überprüfen und erforderlichenfalls zu aktualisieren, wenn eine Umweltqualitätsnorm strengere oder zusätzliche Auflagen erfordert, als durch die Anwendung der besten verfügbaren Techniken zu erfüllen sind.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"LBG40023555","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**§ 8d**
+**Entwicklungen bei den besten verfügbaren Techniken**
+Die Behörde hat die Entwicklungen bei den besten verfügbaren Techniken und die Veröffentlichungen neuer oder aktualisierter BVT-Schlussfolgerungen laufend zu verfolgen und jeweils in geeigneter Form der Öffentlichkeit zugänglich zu machen.
+
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40016349","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 9","id":"LBG40023567","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 9**
-**Pflichten der Betreiberin oder des Betreibers, Anpassungsmaßnahmen**
+**Pflichten der Betreiberin oder des Betreibers, Anpassungsmaßnahmen, Befugnisse der Behörde**
 (1) Die Anlage ist jederzeit in einem Zustand zu erhalten, der den bei der Erteilung der Bewilligung angewendeten Rechtsvorschriften und den erteilten Auflagen entspricht und im Übrigen so in Stand zu halten, dass Beeinträchtigungen öffentlicher Interessen und fremder Rechte sowie Gefährdungen und Belästigungen von Nachbarn, soweit sie nicht durch die Bewilligung abgedeckt sind, vermieden werden. Sind die von der Betreiberin oder vom Betreiber getroffenen Instandhaltungsmaßnahmen unzureichend, so hat die Behörde der Betreiberin oder dem Betreiber die unverzügliche Behebung der Mängel mit Bescheid aufzutragen. Bei Gefahr im Verzug hat die Behörde ohne weiteres Verfahren und ohne Anhörung der Betreiberin oder des Betreibers die notwendigen Maßnahmen auf Gefahr und Kosten der Betreiberin oder des Betreibers anzuordnen und sofort durchführen zu lassen. Wenn es im Interesse der Sicherheit oder des Umweltschutzes geboten ist, kann die Behörde dabei insbesondere auch die Stilllegung der Anlage anordnen.
+(1a) Werden die Genehmigungsauflagen nicht eingehalten, hat die Betreiberin oder der Betreiber ohne unnötigen Aufschub die zuständige Behörde von diesem Umstand zu informieren und unverzüglich die erforderlichen Maßnahmen zu ergreifen, um sicherzustellen, dass die Einhaltung der Genehmigungsauflagen so schnell wie möglich wiederhergestellt wird. Auf Verlangen der Behörde hat die Betreiberin oder der Betreiber alle weiteren geeigneten Maßnahmen zu treffen, die nach Ansicht der Behörde erforderlich sind, um die Einhaltung der Anforderungen wiederherzustellen.
 (2) Wer nach diesem Gesetz oder auf Grund darauf beruhender behördlicher Anordnungen verpflichtet ist, Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus seiner Anlage durchzuführen und darüber Aufzeichnungen zu führen, hat diese Aufzeichnungen auf Aufforderung der Behörde in geeigneter Form zu übermitteln, soweit dies zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten erforderlich ist. Betriebs- und Geschäftsgeheimnisse sind zu wahren. Die näheren Anforderungen an die erforderlichen Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen entsprechend den jeweiligen Arten von Anlagen oder Schadstoffen, an die Art, den Aufbau und die Führung von Aufzeichnungen, an die Berichtszeiträume sowie die Form der Übermittlung sind von der Landesregierung unter Bedachtnahme auf vergleichbare bundesrechtliche Vorschriften durch Verordnung festzulegen.
 (3) Die Betreiberin oder der Betreiber hat ihre oder seine Anlage in Abständen von höchstens fünf Jahren durch akkreditierte Prüf- und/oder Überwachungsstellen oder Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse, auf die Übereinstimmung mit dem Genehmigungsbescheid und den zugrunde liegenden Rechtsvorschriften überprüfen zu lassen. Das Gutachten über die Durchführung dieser Überprüfung und die Ergebnisse der Überwachung der Emission der Anlage sind der Behörde unaufgefordert vorzulegen. Die Fristen für die Überprüfungen können im Genehmigungsbescheid durch die Behörde verkürzt oder verlängert werden.
-(4) Die Anlagenbetreiberin oder der Anlagenbetreiber hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
+(4) Die Anlagenbetreiberin oder der Anlagenbetreiber hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden und die Maßnahmen zur Begrenzung der Umweltauswirkungen und zur Vermeidung weiterer möglicher Vorfälle und Unfälle zu ergreifen.
 (5) Die Inhaberin oder der Inhaber hat innerhalb eines Jahres nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit einer Anlage der Behörde mitzuteilen, ob
 - 1. zur Anpassung der Anlage an den Stand der Technik insbesondere dieser BVT-Schlussfolgerungen eine genehmigungs- oder anzeigepflichtige Änderung nach § 4 und
 - 2. eine Aktualisierung der Genehmigung
 erforderlich sind. Stellt die Anpassung eine genehmigungs- oder anzeigepflichtige Änderung nach § 4 dar, ist an die Behörde der Antrag oder die Anzeige gemäß § 4 mit den erforderlichen Unterlagen und einer Darstellung der Entwicklung des Standes der Technik unverzüglich nach dieser Mitteilung an die Behörde zu übermitteln. Bis zum rechtskräftigen Abschluss eines allfälligen Verfahrens gemäß § 4 Abs. 1 oder 3 kann die Anlage entsprechend dem bisherigen Konsens weiter betrieben werden. In diesem Verfahren gilt § 8 Abs. 4 sinngemäß.
-(6) Auf Verlangen der Behörde hat die Inhaberin oder der Inhaber einer Anlage alle für die Überprüfung der Bewilligungsauflagen erforderlichen Informationen, insbesondere die Ergebnisse der Emissionsüberwachung und sonstige Daten, die einen Vergleich des Betriebs der Anlage mit dem Stand der Technik gemäß den geltenden BVT-Schlussfolgerungen und mit den mit den besten verfügbaren Techniken assoziierten Emissionswerten ermöglichen, zu übermitteln.
+(6) Auf Verlangen der Behörde hat die Inhaberin oder der Inhaber einer Anlage alle für die Überprüfung der Bewilligungsauflagen erforderlichen Informationen, insbesondere die Ergebnisse der Emissionsüberwachung und sonstige Daten, die einen Vergleich des Betriebs der Anlage mit dem Stand der Technik gemäß den geltenden BVT-Schlussfolgerungen und mit den mit den besten verfügbaren Techniken assoziierten Emissionswerten ermöglichen, zu übermitteln. Die zuständige Behörde zieht für die Überprüfung der Genehmigungsauflagen die im Zuge der Überwachung oder Inspektionen gemäß § 9a erlangten Informationen heran.
+(6a) Bei dieser Überprüfung ist allen für die betreffende Anlage geltenden und seit der Erteilung oder letzten Überprüfung der Genehmigung neuen oder aktualisierten BVT-Schlussfolgerungen Rechnung zu tragen.
+(6b) Die Betreiberin oder der Betreiber hat der zuständigen Behörde im Rahmen der Durchführung von Vor-Ort-Besichtigungen und Probenahmen jede notwendige Unterstützung zu gewähren und die zur Erfüllung ihrer oder seiner Pflichten nach diesem Abschnitt erforderlichen Informationen zu sammeln.
 (7) Ergibt die Überprüfung der Behörde, dass die Inhaberin oder der Inhaber einer Anlage Maßnahmen im Sinne des Abs. 5 nicht in ausreichendem Maß getroffen hat oder ist dies im Hinblick auf die Vorschreibung von Emissionsgrenzwerten im Sinne des § 8 erforderlich, so hat die Behörde entsprechende Maßnahmen mit Bescheid vorzuschreiben.
 (7a) Durch die Maßnahmen im Sinne der Abs. 5 bis 7 muss sichergestellt sein, dass die Anlage innerhalb von vier Jahren nach der Veröffentlichung der BVT-Schlussfolgerungen zur Haupttätigkeit der Anlage den Anforderungen im Sinne der Abs. 5 bis 7 entspricht. Wenn die Behörde bei der Anpassung von Bewilligungsauflagen im Sinne dieser Bestimmungen in begründeten Fällen feststellt, dass mehr als vier Jahre ab der Veröffentlichung von BVT-Schlussfolgerungen zur Einführung des Standes der Technik notwendig sind, kann im Genehmigungs- oder Aktualisierungsbescheid ein längerer Zeitraum festgelegt werden, sofern die Voraussetzungen des § 8 Abs. 2b erfüllt sind.
 (7b) Die Inhaberin oder der Inhaber hat regelmäßig, jedenfalls innerhalb von vier Jahren nach der Veröffentlichung der BVT-Schlussfolgerungen zur Haupttätigkeit einer Anlage oder falls durch die Behörde ein anderer Zeitraum festgelegt wurde, innerhalb dieses Zeitraums, die erforderlichen Anpassungsmaßnahmen an den Stand der Technik zu treffen.
@@ -239,7 +305,7 @@ erforderlich sind. Stellt die Anpassung eine genehmigungs- oder anzeigepflichtig
 (10) Hat die Inhaberin oder der Inhaber einer Anlage nach Ablauf der Fristen keine Anpassung an den Stand der Technik gemäß oben genannter Bestimmungen durchgeführt, so hat die Behörde die Schließung der Anlage oder der Anlagenteile, von der oder denen eine Umweltverschmutzung ausgeht, zu verfügen. Die Verfügung ist auf Antrag aufzuheben, wenn die erforderlichen Umsetzungsmaßnahmen abgeschlossen sind.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"LBG40016342","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 9a","id":"LBG40023568","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 9a**
 **Umweltinspektionen**
@@ -259,13 +325,14 @@ erforderlich sind. Stellt die Anpassung eine genehmigungs- oder anzeigepflichtig
 - 3. Teilnahme der Inhaberin oder des Inhabers einer Anlage am Unionssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) gemäß der Verordnung (EG) Nr. 1221/2009.
 (6) Nicht routinemäßige Umweltinspektionen müssen durchgeführt werden, um bei Beschwerden wegen ernsthaften Umweltbeeinträchtigungen, bei ernsthaften umweltbezogenen Unfällen und Vorfällen und bei Verstößen gegen die einschlägigen Rechtsvorschriften sobald wie möglich und gegebenenfalls vor Erteilung oder Änderung einer Genehmigung Untersuchungen vorzunehmen sind.
 (7) Nach jeder Vor-Ort-Besichtigung hat die Behörde einen Bericht mit den relevanten Feststellungen bezüglich der Einhaltung des Bewilligungskonsenses durch die betreffende Anlage und Schlussfolgerungen zur etwaigen Notwendigkeit weiterer Maßnahmen zu erstellen. Der Bericht einschließlich einer Zusammenfassung des Berichts ist der betreffenden Inhaberin oder dem betreffenden Inhaber der Anlage binnen zwei Monaten nach der Vor-Ort-Besichtigung zu übermitteln. Gleichzeitig mit der Übermittlung des Berichts ist eine angemessenen Frist zu setzen, innerhalb derer die Inhaberin oder der Inhaber eine Stellungnahme erstatten kann. Die zuständige Behörde hat die Zusammenfassung des Berichts binnen vier Monaten nach der Vor-Ort-Besichtigung im Internet unter www.burgenland.at zu veröffentlichen.
+(8) Die zuständige Behörde stellt unbeschadet des § 9 Abs. 1a sicher, dass die Betreiberin oder der Betreiber alle in dem Bericht aufgeführten erforderlichen Maßnahmen binnen angemessener Fristen ergreift.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"LBG40016343","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 9b","id":"LBG40023569","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 9b**
 **Sondervorschriften für Feuerungsanlagen**
-Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der Industrieemissions-Richtlinie anzuwenden.
+Auf Feuerungsanlagen im Sinne des § 2 Abs. 1 Z 1 sind die Bestimmungen des Kapitels III der Industrieemissions-Richtlinie und die Technischen Bestimmungen für Feuerungsanlagen gemäß Anlage 4 anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40007528","since":"2007-03-01"} -->
@@ -290,7 +357,7 @@ Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der
 (4) Durch Abs. 1 bis 3 werden keine subjektiv-öffentlichen Rechte begründet. Die Bestimmungen des 4. Abschnitts werden dadurch nicht berührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40016350","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 12","id":"LBG40023570","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 12**
 **Auflassung**
@@ -301,6 +368,7 @@ Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der
 (2a) Wird eine endgültige Schließung einer Anlage verfügt, trifft die Inhaberin oder den Inhaber der Anlage ebenfalls die Verpflichtung, der Behörde eine Bewertung und erforderlichen falls eine Darstellung der Maßnahmen vorzulegen und diese Maßnahmen durchzuführen.
 (3) Werden von der Inhaberin oder vom Inhaber der Anlage bei der Auflassung oder endgültigen Schließung der Anlage oder eines Anlagenteiles die gemäß Abs. 2 Z 1 erforderliche Bewertung und allenfalls die Darstellung notwendiger Maßnahmen nicht vorgelegt oder die Maßnahmen nicht durchgeführt, so hat die zuständige Behörde bei durch die Tätigkeiten verursachten erheblichen Boden- und Grundwasserverschmutzungen mit relevanten gefährlichen Stoffen im Vergleich zu dem im Bericht über den Ausgangszustand angegebenen Zustand die erforderlichen Maßnahmen zur Beseitigung, dieser Verschmutzung mit Bescheid aufzutragen, um das Gelände in jenen Zustand zurückzuführen. Der Bescheid ist sofort vollstreckbar.
 (3a) Werden von der Inhaberin oder vom Inhaber der Anlage bei der Auflassung oder endgültigen Schließung der Anlage oder eines Anlagenteiles die gemäß Abs. 2 Z 2 erforderliche Bewertung und allenfalls die Darstellung notwendiger Maßnahmen nicht vorgelegt oder die Maßnahmen nicht durchgeführt, so hat die zuständige Behörde bei einer durch die Tätigkeiten verursachten erheblichen Gefährdung der menschlichen Gesundheit oder der Umwelt die erforderlichen Maßnahmen zur Beseitigung, Verhütung, Eindämmung oder Verringerung relevanter gefährlicher Stoffe mit Bescheid aufzutragen, damit das Gelände unter Berücksichtigung seiner derzeitigen oder genehmigten künftigen Nutzung keine solche Gefährdung mehr darstellt. Der Bescheid ist sofort vollstreckbar.
+(3b) Die Behörde hat die Entscheidung über die getroffenen Maßnahmen zur endgültigen Einstellung der Tätigkeit gemäß Abs. 1 und 3a zur allgemeinen Einsicht während der Amtsstunden aufzulegen und im Internet auf ihrer Website für die Allgemeinheit abrufbar zu halten. Im Landesamtsblatt für das Burgenland ist auf die Auflage bei der Behörde und die Fundstelle im Internet hinzuweisen.
 (4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 oder 3a nicht berührt.
 
 ## § 12a
@@ -319,17 +387,18 @@ Die Landesregierung kann durch Verordnung geeignete Schwellenwerte für die verf
 (5) Die Bezirksverwaltungsbehörde hat das Verfahren mit den nach den einschlägigen gesetzlichen Vorschriften für die Genehmigung des Vorhabens zuständigen Behörden unbeschadet des § 39 Abs. 2b AVG zu koordinieren. Die Bewilligung ist erforderlichenfalls unter Vorschreibung von Auflagen und Bedingungen zu erteilen, wenn eine Kosten-Nutzen-Analyse nach Abs. 1 durchgeführt wurde und ihr beim Vorhaben entsprechend Rechnung getragen wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40017904","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 13","id":"LBG40023571","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **3. Abschnitt**
 **Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen (Seveso III-Betriebe)**
 **§ 13**
 **Pflichten der Betriebsinhaberin oder des Betriebsinhabers**
 (1) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 hat alle nach dem Stand der Technik notwendigen Maßnahmen zu ergreifen, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen.
+(1a) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 hat der zuständigen Behörde jederzeit, insbesondere im Hinblick auf Inspektionen und Kontrollen gemäß § 14a, nachzuweisen, dass alle erforderlichen Maßnahmen im Sinne des 3. Abschnitts getroffen wurden.
 (2) Spätestens drei Monate vor der Inbetriebnahme des Betriebs oder vor einer Änderung, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge hat, bei Betrieben, die erst zu einem Zeitpunkt nach deren Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fallen, spätestens drei Monate nach diesem Zeitpunkt, hat die Betriebsinhaberin oder der Betriebsinhaber der Behörde mitzuteilen:
 - 1. Name, Sitz und Anschrift der Inhaberin oder des Inhabers eines Betriebs sowie vollständige Anschrift der Anlage;
 - 2. Name und Funktion der für den Betrieb verantwortlichen Person;
-- 3. ausreichende Angaben zur Identifizierung oder zur Kategorie gefährlicher Stoffe;
+- 3. ausreichende Angaben zur Identifizierung der gefährlichen Stoffe und der Gefahrenkategorie von Stoffen, die beteiligt sind oder vorhanden sein können;
 - 4. Menge und physikalische Form der gefährlichen Stoffe;
 - 5. Ort und Art der Aufbewahrung der gefährlichen Stoffe;
 - 6. die im Betrieb ausgeübten oder beabsichtigten Tätigkeiten;
@@ -342,30 +411,30 @@ Die Landesregierung kann durch Verordnung geeignete Schwellenwerte für die verf
 - 5. von Änderungen der Informationen gemäß Abs. 2 Z 1 und 2.
 (4) Nach einem schweren Unfall hat die Inhaberin oder der Inhaber eines Betriebs unverzüglich in der am besten geeigneten Weise
 - 1. alle erforderlichen Abhilfe- und Sofortmaßnahmen zu treffen, um die mittel- und langfristigen Unfallfolgen abzumildern;
-- 2. der Behörde die Umstände des Unfalls, die beteiligten gefährlichen Stoffe und deren Menge, die zur Beurteilung der Unfallfolgen für Mensch und Umwelt verfügbaren Daten sowie die eingeleiteten Sofortmaßnahmen mitzuteilen;
+- 2. der Behörde die Umstände des Unfalls, die beteiligten gefährlichen Stoffe und deren Menge, die zur Beurteilung der Unfallfolgen für die menschliche Gesundheit, die Umwelt und Sachwerte verfügbaren Daten sowie die eingeleiteten Sofortmaßnahmen mitzuteilen;
 - 3. die Behörde über die Schritte zu unterrichten, die vorgesehen sind, um die mittel- und langfristigen Unfallfolgen abzumildern und eine Wiederholung eines solchen Unfalls zu vermeiden;
 - 4. diese Informationen zu aktualisieren, wenn sich bei einer eingehenderen Untersuchung zusätzliche Fakten ergeben, die eine Änderung dieser Informationen oder der daraus gezogenen Folgerungen erfordern.
 (5) Die Betriebsinhaberin und der Betriebsinhaber hat die sich nach Durchführung einer Inspektion im Sinne des § 14a ergebenden erforderlichen Maßnahmen binnen angemessener Frist einzuleiten und umzusetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40017905","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 14","id":"LBG40023572","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 14**
 **Sicherheitskonzept, Sicherheitsbericht und interner Notfallplan**
-(1) Die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 1 hat nach Maßgabe einer Verordnung gemäß Abs. 9 ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept) auszuarbeiten, zu verwirklichen und zur Einsicht der Behörde bereitzuhalten. Die Verwirklichung des Sicherheitskonzepts und gegebenenfalls die Änderung des Sicherheitskonzepts sind nachzuweisen.
-(1a) Bei neuen Betrieben und Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, ist das Sicherheitskonzept spätestens drei Monate vor Inbetriebnahme des neuen oder geänderten Betriebs zu erstellen und zur Einsicht bereit zu halten. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, hat die Ausarbeitung, Verwirklichung und Bereithaltung des Sicherheitskonzepts spätestens innerhalb von drei Monaten nach diesem Zeitpunkt zu erfolgen.
-(2) Das Sicherheitskonzept hat aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung und Begrenzung der Folgen schwerer Unfälle zu bestehen. Es hat ein hohes Schutzniveau für die menschliche Gesundheit und die Umwelt zu gewährleisten und in angemessenem Verhältnis zu den Gefahren schwerer Unfälle zu stehen.
-(3) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 Z 2 ist nach Maßgabe einer Verordnung gemäß Abs. 9 verpflichtet, einen Sicherheitsbericht zu erstellen, in dem dargelegt wird, dass
-- 1. ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept im Sinne des Abs. 2) umgesetzt wurde und ein Sicherheitsmanagementsystem zu seiner Anwendung vorhanden ist,
-- 2. die Gefahren schwerer Unfälle ermittelt und alle erforderlichen Maßnahmen zur Verhütung derartiger Unfälle und zur Begrenzung der Folgen für Mensch und Umwelt ergriffen wurden,
+(1) Die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 1 hat ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept) auszuarbeiten, zu verwirklichen und zur Einsicht der Behörde bereitzuhalten. Das Sicherheitskonzept hat sich dabei an den besten verfügbaren Techniken zu orientieren. Die Verwirklichung des Sicherheitskonzepts und gegebenenfalls dessen Änderung sind nachzuweisen.
+(2) Bei neuen Betrieben und Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, ist das Sicherheitskonzept spätestens drei Monate vor Inbetriebnahme des neuen oder geänderten Betriebs zu erstellen und zur Einsicht bereit zu halten. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, hat die Ausarbeitung, Verwirklichung und Bereithaltung des Sicherheitskonzepts spätestens innerhalb von drei Monaten nach diesem Zeitpunkt zu erfolgen.
+(3) Das Sicherheitskonzept hat aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung und Begrenzung der Folgen schwerer Unfälle zu bestehen. Es hat ein hohes Schutzniveau für die menschliche Gesundheit und die Umwelt zu gewährleisten und in angemessenem Verhältnis zu den Gefahren schwerer Unfälle zu stehen.
+(4) Die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 2 ist verpflichtet, einen Sicherheitsbericht zu erstellen, in dem dargelegt wird, dass
+- 1. ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept im Sinne des Abs. 3) umgesetzt wurde und ein Sicherheitsmanagementsystem zu seiner Anwendung vorhanden ist,
+- 2. die Gefahren schwerer Unfälle ermittelt und alle erforderlichen Maßnahmen zur Verhütung derartiger Unfälle und zur Begrenzung der Folgen für die menschliche Gesundheit, die Umwelt und Sachwerte ergriffen wurden,
 - 3. die Auslegung, die Errichtung, der Betrieb und die Instandhaltung sämtlicher technischer Anlagen und die für ihr Funktionieren erforderlichen Infrastrukturen, die im Zusammenhang mit der Gefahr schwerer Unfälle im Betrieb stehen, ausreichend sicher und zuverlässig sind,
 - 4. interne Notfallpläne vorliegen, damit bei einem schweren Unfall die erforderlichen Maßnahmen ergriffen werden können,
 - 5. den für die örtliche und die überörtliche Raumplanung zuständigen Behörden ausreichende Informationen als Grundlage für Entscheidungen über die Ansiedlung neuer Tätigkeiten oder Entwicklungen in der Nachbarschaft bestehender Anlagen bereitgestellt wurden.
-Weist die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 2 nach, dass von bestimmten Stoffen oder technischen Anlagen keine Gefahr eines schweren Unfalls ausgehen kann, so müssen diese im Sicherheitsbericht nach Maßgabe einer Verordnung gemäß Abs. 9 nicht berücksichtigt werden. Auf Antrag des Betreibers hat die Behörde mit Bescheid über die Zulässigkeit dieser Einschränkung des Sicherheitsberichts abzusprechen.
-(4) Bei Neuerrichtung oder Änderung eines Betriebs gemäß § 2 Abs. 2 Z 2 ist der Behörde mit dem Genehmigungsantrag ein vorläufiger Sicherheitsbericht vorzulegen. Dieser hat jene Teile des Sicherheitsberichts zu umfassen, die die technische Grundkonzeption und Auslegung der Einrichtungen in Bezug auf die im Betrieb vorhandenen gefährlichen Stoffe und die damit verbundene Gefahrenermittlung und -bewertung betreffen. Der vollständige Sicherheitsbericht ist der Behörde binnen angemessener Frist vor Inbetriebnahme zu übermitteln. Die Behörde hat der Betriebsinhaberin oder dem Betriebsinhaber die Ergebnisse ihrer Prüfung des Sicherheitsberichts unverzüglich, jedenfalls vor Inbetriebnahme, mitzuteilen oder den Betrieb gemäß Abs. 9 zu untersagen. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
-(5) Bei einer Änderung des Betriebs, aus der sich erhebliche Auswirkungen für die Gefahren in Zusammenhang mit schweren Unfällen ergeben können, hat die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 Z 1 das Sicherheitskonzept (Abs. 2), die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 2 den Sicherheitsbericht (Abs. 3) zu überprüfen und erforderlichenfalls zu ändern. Die Inhaberin oder der Inhaber hat das Sicherheitskonzept oder den Sicherheitsbericht zu überprüfen und zu aktualisieren, wenn geänderte Umstände oder neue sicherheitstechnische Kenntnisse dies erfordern, mindestens jedoch alle fünf Jahre.
-(6) Betriebsinhaberinnen oder Betriebsinhaber haben nach Anhörung des Betriebsrates oder, wenn ein solcher nicht besteht, der Beschäftigten einschließlich des relevanten langfristig beschäftigten Personals von Subunternehmern, einen internen Notfallplan nach Maßgabe einer Verordnung gemäß Abs. 9 für Maßnahmen innerhalb des Betriebs zu erstellen. Dieser interne Notfallplan ist der Behörde spätestens drei Monate vor Inbetriebnahme eines neuen Betriebs oder vor Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, vorzulegen. Der interne Notfallplan ist spätestens alle drei Jahre im Hinblick auf Veränderungen im Betrieb und in den Notdiensten sowie auf neue Erkenntnisse und Erfahrungen zu aktualisieren. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
-(6a) Interne Notfallpläne haben, ungeachtet des Abs. 9 mindestens folgende Angaben zu enthalten:
+Weist die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 2 nach, dass von bestimmten Stoffen oder technischen Anlagen keine Gefahr eines schweren Unfalls ausgehen kann, so müssen diese im Sicherheitsbericht nicht berücksichtigt werden. Auf Antrag der Betriebsinhaberin oder des Betriebsinhabers hat die Behörde mit Bescheid über die Zulässigkeit dieser Einschränkung des Sicherheitsberichts abzusprechen.
+(5) Bei Neuerrichtung oder Änderung eines Betriebs gemäß § 2 Abs. 2 Z 2 ist der Behörde mit dem Genehmigungsantrag ein vorläufiger Sicherheitsbericht vorzulegen. Dieser hat jene Teile des Sicherheitsberichts zu umfassen, die die technische Grundkonzeption und Auslegung der Einrichtungen in Bezug auf die im Betrieb vorhandenen gefährlichen Stoffe und die damit verbundene Gefahrenermittlung und -bewertung betreffen. Der vollständige Sicherheitsbericht ist der Behörde binnen angemessener Frist vor Inbetriebnahme zu übermitteln. Die Behörde hat der Betriebsinhaberin oder dem Betriebsinhaber die Ergebnisse ihrer Prüfung des Sicherheitsberichts unverzüglich, jedenfalls vor Inbetriebnahme, mitzuteilen oder den Betrieb zu untersagen. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
+(6) Bei einer Änderung des Betriebs, aus der sich erhebliche Auswirkungen für die Gefahren in Zusammenhang mit schweren Unfällen ergeben können, hat die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 1 das Sicherheitskonzept (Abs. 3), die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 2 den Sicherheitsbericht (Abs. 4) zu überprüfen und erforderlichenfalls zu ändern. Die Betriebsinhaberin oder der Betriebsinhaber hat das Sicherheitskonzept oder den Sicherheitsbericht zu überprüfen und zu aktualisieren, wenn geänderte Umstände oder neue sicherheitstechnische Kenntnisse dies erfordern, mindestens jedoch alle fünf Jahre. Außerdem überprüft und aktualisiert die Betriebsinhaberin oder der Betriebsinhaber den Sicherheitsbericht erforderlichenfalls nach einem schweren Unfall in ihrem oder seinem Betrieb sowie zu jedem anderen Zeitpunkt aus eigener Initiative oder auf Aufforderung der Behörde, wenn neue Sachverhalte oder neue sicherheitstechnische Erkenntnisse sowie aktuelle Erkenntnisse zur Beurteilung der Gefahren dies rechtfertigen.
+(7) Betriebsinhaberinnen oder Betriebsinhaber haben nach Anhörung des Betriebsrates oder, wenn ein solcher nicht besteht, der Beschäftigten einschließlich des relevanten langfristig beschäftigten Personals von Subunternehmern, einen internen Notfallplan für Maßnahmen innerhalb des Betriebs zu erstellen. Dieser interne Notfallplan ist der Behörde spätestens drei Monate vor Inbetriebnahme eines neuen Betriebs oder vor Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, vorzulegen. Der interne Notfallplan ist in angemessenen Abständen spätestens alle drei Jahre zu erproben und im Hinblick auf Veränderungen im Betrieb und in den Notdiensten sowie auf neue Erkenntnisse und Erfahrungen erforderlichenfalls zu aktualisieren. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
+(8) Interne Notfallpläne haben mindestens folgende Angaben zu enthalten:
 - 1. Namen oder betriebliche Stellung der Personen, die zur Einleitung von Notfallmaßnahmen ermächtigt sind, sowie der Person, die für die Durchführung und Koordinierung der Abhilfemaßnahmen auf dem Betriebsgelände verantwortlich ist;
 - 2. Namen oder betriebliche Stellung der Person, die für die Verbindung zu der für den externen Notfallplan zuständigen Behörde verantwortlich ist;
 - 3. für vorhersehbare Umstände oder Vorfälle, die für das Eintreten eines schweren Unfalls ausschlaggebend sein können, in jedem Einzelfall eine Beschreibung der Maßnahmen, die zur Kontrolle dieser Umstände oder dieser Vorfälle sowie zur Begrenzung der Folgen zu treffen sind, einschließlich einer Beschreibung der zur Verfügung stehenden Sicherheitsausrüstungen und Einsatzmittel;
@@ -373,20 +442,14 @@ Weist die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 2 nach
 - 5. Vorkehrungen für die frühzeitige Meldung des Unfalls an die für die Durchführung des externen Notfallplans zuständige Behörde, Art der Informationen, die bei der ersten Meldung mitzuteilen sind, sowie Vorkehrungen zur Übermittlung von detaillierteren Informationen, sobald diese verfügbar sind;
 - 6. wenn erforderlich Vorkehrungen zur Ausbildung des Personals in den Aufgaben, deren Wahrnehmung von ihm erwartet wird, sowie gegebenenfalls Koordinierung dieser Ausbildung mit externen Notfall- und Rettungsdiensten;
 - 7. Vorkehrungen zur Unterstützung von Abhilfemaßnahmen außerhalb des Betriebsgeländes.
-(7) Zwischen benachbarten Betrieben im Sinne des § 2 Abs. 2, bei denen auf Grund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit schwerer Unfälle besteht oder diese Unfälle besonders folgenschwer sein können, hat ein Austausch zweckdienlicher Informationen stattzufinden, die für das Sicherheitskonzept (bei Betrieben im Sinne des § 2 Abs. 2 Z 1) oder für den Sicherheitsbericht und den internen Notfallplan (bei Betrieben im Sinne des § 2 Abs. 2 Z 2) von Bedeutung sind und eine Zusammenarbeit betreffend die Unterrichtung der Öffentlichkeit sowie die Übermittlung von Angaben an die zuständige Behörde im Hinblick auf die Erstellung externer Notfallpläne entsprechend den Vorschriften des Katastrophenhilfegesetzes, LGBl. Nr. 5/1986, in der jeweils geltenden Fassung, zu erfolgen. Sofern die Behörde in diesem Zusammenhang über Informationen verfügt, welche über die Angaben gemäß § 13 Abs. 2 hinausgehen, hat sie diese Informationen den betroffenen Betriebsinhaberinnen und Betriebsinhabern zur Verfügung zu stellen.
-(8) Nach Maßgabe einer Verordnung (Abs. 9) hat die Betreiberin oder der Betreiber einer Anlage gemäß § 2 Abs. 2 Z 2
+(9) Zwischen benachbarten Betrieben im Sinne des § 2 Abs. 2, bei denen auf Grund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit schwerer Unfälle besteht oder diese Unfälle besonders folgenschwer sein können, hat ein Austausch zweckdienlicher Informationen stattzufinden, die für das Sicherheitskonzept (bei Betrieben im Sinne des § 2 Abs. 2 Z 1) oder für den Sicherheitsbericht und den internen Notfallplan (bei Betrieben im Sinne des § 2 Abs. 2 Z 2) von Bedeutung sind und eine Zusammenarbeit betreffend die Unterrichtung der Öffentlichkeit und der benachbarten Betriebsstätten, auf die der 3. Abschnitt keine Anwendung findet, sowie die Übermittlung von Angaben an die zuständige Behörde im Hinblick auf die Erstellung externer Notfallpläne entsprechend den Vorschriften des Katastrophenhilfegesetzes, LGBl. Nr. 5/1986, in der jeweils geltenden Fassung, zu erfolgen. Sofern die Behörde in diesem Zusammenhang über Informationen verfügt, welche über die Angaben gemäß § 13 Abs. 2 hinausgehen, hat sie diese Informationen den betroffenen Betriebsinhaberinnen und Betriebsinhabern zur Verfügung zu stellen.
+(10) Die Betriebsinhaberin oder der Betriebsinhaber gemäß § 2 Abs. 2 Z 2 hat
 - 1. die von einem schweren Unfall einer Anlage möglicherweise betroffenen Personen und die möglicherweise betroffenen Einrichtungen mit Publikumsverkehr, insbesondere Schulen und Krankenhäuser über die Gefahren, die Sicherheitsmaßnahmen und das richtige Verhalten im Fall eines schweren Unfalls längstens alle fünf Jahre zu informieren; diese Informationen sind alle drei Jahre zu überprüfen, erforderlichenfalls zu aktualisieren und der Öffentlichkeit ständig zugänglich zu machen; diese Informationspflicht umfasst auch Personen außerhalb des Bundesgebietes im Falle möglicher grenzüberschreitender Auswirkungen eines schweren Unfalls;
-- 2. der Öffentlichkeit den auf dem aktuellen Stand gehaltenen Sicherheitsbericht und das für eine Anlage im Sinne des § 2 Abs. 2 Z 2 zu erstellende, auf dem aktuellen Stand gehaltene, Verzeichnis der gefährlichen Stoffe zugänglich zu machen;
+- 2. der Öffentlichkeit den auf dem aktuellen Stand gehaltenen Sicherheitsbericht und das für einen Betrieb im Sinne des § 2 Abs. 2 Z 2 zu erstellende, auf dem aktuellen Stand gehaltene, Verzeichnis der gefährlichen Stoffe zugänglich zu machen;
 Geschäfts- und Betriebsgeheimnisse enthaltende Teile dürfen ausgenommen werden.
-(9) Die Landesregierung kann mit Verordnung nähere Bestimmungen über Inhalt und Form von
-- 1. Sicherheitskonzepten (Abs. 2),
-- 2. Sicherheitsberichten (Abs. 3),
-- 3. internen Notfallplänen (Abs. 6) und
-- 4. Informationen gemäß Abs. 8
-erlassen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"LBG40017914","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 14a","id":"LBG40023573","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 14a**
 **Inspektionen**
@@ -402,13 +465,13 @@ erlassen.
 - 1. die Betriebsinhaberin und der Betriebsinhaber im Zusammenhang mit den betriebsspezifischen Tätigkeiten die zur Verhütung schwerer Unfälle erforderlichen Maßnahmen ergriffen hat,
 - 2. die Betriebsinhaberin und der Betriebsinhaber angemessene Mittel zur Begrenzung der Folgen schwerer Unfälle vorgesehen hat,
 - 3. die im Sicherheitsbericht oder in anderen Berichten enthaltenen Angaben und Informationen die Gegebenheiten in dem Betrieb wiedergeben und
-- 4. bei Betrieben im Sinne des § 2 Abs. 2 Z 2 die in einer Verordnung nach § 14 Abs. 9 genannten Informationen der Öffentlichkeit zugänglich gemacht worden sind.
+- 4. bei Betrieben im Sinne des § 2 Abs. 2 Z 2 die insbesondere in § 14 Abs. 10 genannten Informationen der Öffentlichkeit zugänglich gemacht worden sind.
 (5) Nicht routinemäßige Inspektionen sind ehestmöglich durchzuführen, um schwerwiegende Beschwerden, ernste Unfälle, Zwischenfälle und die Nichteinhaltung von Vorschriften zu untersuchen.
 (6) Im Rahmen einer solchen Überprüfung dürfen Betriebsangehörige über ihre den angewendeten Sicherheitsmanagementsystemen dienenden Tätigkeiten als Auskunftspersonen befragt und Kontrollen des Bestandes an gefährlichen Stoffen vorgenommen werden.
 (7) Nach jeder Vor-Ort-Besichtigung hat die Behörde einen Bericht mit den relevanten Feststellungen bezüglich der Einhaltung des Bewilligungskonsenses durch die betreffende Anlage und Schlussfolgerungen zur etwaigen Notwendigkeit weiterer Maßnahmen zu erstellen. Der Bericht ist der betreffenden Betriebsinhaberin und dem betreffenden Betriebsinhaber der Anlage binnen vier Monaten nach der Vor-Ort-Besichtigung zu übermitteln. Gleichzeitig mit der Übermittlung des Berichts ist eine angemessene Frist zu setzen, innerhalb derer die Betriebsinhaberin und der Betriebsinhaber die weiteren Maßnahmen umzusetzen hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40017906","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 15","id":"LBG40023574","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 15**
 **Pflichten der Behörde**
@@ -421,7 +484,12 @@ erlassen.
   - d) Kurzbeschreibung der getroffenen Sofortmaßnahmen und der zur Vermeidung einer Wiederholung eines solchen Unfalls unmittelbar notwendigen Sicherheitsvorkehrungen;
 - 3. eine Ausfertigung eines allfälligen Bescheides gemäß § 14 Abs. 3 letzter Satz.
 (2) Die im Abs. 1 Z 2 genannten Angaben sind erforderlichenfalls nach Durchführung einer Inspektion gemäß § 14a zu ergänzen und der zentralen Meldestelle zu übermitteln.
-(3) (Anm.: entfallen mit LGBl. Nr. 25/2016)
+(3) Nach einem schweren Unfall hat die zuständige Behörde
+- 1. sicherzustellen, dass alle notwendigen Sofortmaßnahmen sowie alle notwendigen mittelfristigen und langfristigen Maßnahmen ergriffen werden,
+- 2. durch Inspektionen, Untersuchungen oder andere geeignete Mittel die für eine vollständige Analyse der technischen, organisatorischen und managementspezifischen Gesichtspunkte des Unfalls erforderlichen Informationen einzuholen,
+- 3. geeignete Maßnahmen zu ergreifen, um sicherzustellen, dass die Betreiberin oder der Betreiber alle erforderlichen Abhilfemaßnahmen trifft,
+- 4. Empfehlungen zu künftigen Verhütungsmaßnahmen abzugeben und
+- 5. die möglicherweise betroffenen Personen von dem eingetretenen Unfall zu unterrichten sowie gegebenenfalls von den Maßnahmen, die ergriffen wurden, um seine Folgen zu mildern.
 (4) Die Behörde hat die Inbetriebnahme oder das Weiterführen des Betriebs ganz oder teilweise zu untersagen, wenn die von der Betriebsinhaberin oder vom Betriebsinhaber getroffenen Maßnahmen zur Verhütung schwerer Unfälle oder zur Begrenzung von Unfallfolgen nach dem Stand der Technik eindeutig unzureichend sind. Gleiches gilt, wenn die Betriebsinhaberin oder der Betriebsinhaber die nach diesem Abschnitt erforderlichen Mitteilungen, Berichte oder sonstigen Informationen nicht fristgerecht übermittelt und deshalb eine Beurteilung des Betriebs nach dem Stand der Technik nicht gewährleistet ist. Die Untersagung ist aufzuheben, wenn die Voraussetzungen nicht mehr vorliegen.
 (5) Die Behörde hat die internen Notfallpläne den für den Katastrophenschutz zuständigen Behörden zur Verfügung zu stellen.
 (6) Die Behörde hat
@@ -430,6 +498,29 @@ erlassen.
 - 3. vorsorglich für zu erwartende Änderungen der Flächennutzung in der Umgebung bestehender Betriebe, die das Risiko und die Folgen eines schweren Unfalls vergrößern können,
 Sicherheitsabstände in Konsultation mit den für die örtliche und die überörtliche Raumplanung zuständigen Behörden zu errechnen und der Betriebsinhaberin oder dem Betriebsinhaber bekannt zu geben.
 (7) Die Behörde hat über den Antrag einer Inhaberin oder eines Inhabers eines Betriebs oder von Amts wegen mit Bescheid festzustellen, ob es sich um einen Betrieb im Sinne dieses Abschnitts handelt.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"LBG40023556","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**§ 15a**
+**Öffentliche Konsultationen und Öffentlichkeitsbeteiligung am Entscheidungsverfahren**
+(1) Die Behörde hat der Öffentlichkeit frühzeitig Gelegenheit zu geben, ihren Standpunkt zu spezifischen einzelnen Vorhaben darzulegen, die sich auf Folgendes beziehen:
+- 1. Planungen der Ansiedlung neuer Betriebe nach diesem Abschnitt;
+- 2. wesentliche Änderungen von Betrieben nach diesem Abschnitt, soweit für diese die in § 15 Abs. 6 vorgesehenen Verpflichtungen gelten;
+- 3. neue Entwicklungen in der Nachbarschaft von Betrieben, wenn - im Sinne des § 15 Abs. 6 - die Standortwahl oder die Entwicklungen das Risiko eines schweren Unfalls vergrößern oder die Folgen eines solchen Unfalls verschlimmern können.
+(2) Im Hinblick auf die spezifischen einzelnen Vorhaben gemäß Abs. 1 hat die Behörde nachfolgende Informationen frühzeitig im Verlauf des Entscheidungsverfahrens, spätestens jedoch, sobald die Informationen nach vernünftigem Ermessen zur Verfügung gestellt werden können, auf der Internetseite der Behörde bekanntzugeben. Diese Bekanntmachung hat, unter Wahrung allfälliger Geschäfts- und Betriebsgeheimnisse, jedenfalls zu enthalten:
+- 1. den Gegenstand des spezifischen Vorhabens;
+- 2. gegebenenfalls die Tatsache, dass ein Vorhaben Gegenstand einer einzelstaatlichen oder grenzüberschreitenden Umweltverträglichkeitsprüfung oder von Konsultationen zwischen Österreich und einem anderen Mitgliedstaat ist;
+- 3. Einzelheiten zu den jeweiligen Behörden, die für die Entscheidung zuständig sind, bei denen relevante Informationen erhältlich sind und bei denen Stellungnahmen oder Fragen eingereicht werden können, sowie zu den vorgesehenen Fristen für die Übermittlung von Stellungnahmen oder Fragen;
+- 4. die Art möglicher Entscheidungen oder, soweit vorhanden, den Entscheidungsentwurf;
+- 5. die Angaben dazu, wann, wo und in welcher Weise die einschlägigen Informationen zugänglich sind;
+- 6. die Einzelheiten zu den Vorkehrungen für die Beteiligung und Konsultation der Öffentlichkeit nach Abs. 3.
+(3) Der Öffentlichkeit ist, bevor die Entscheidung über ein spezifisches einzelnes Vorhaben gemäß Abs. 1 ergeht, Gelegenheit zu geben, innerhalb von sechs Wochen nach öffentlicher Bekanntmachung gemäß Abs. 2 gegenüber der Behörde schriftlich Stellung zu nehmen. Zur Berücksichtigung der eingelangten Stellungnahmen hat die Behörde eine Dokumentation zu erstellen. Die Stellungnahmen sind im Rahmen der Entscheidung zusammenfassend zu würdigen und angemessen zu berücksichtigen.
+(4) Die Behörde hat
+- 1. den im Entscheidungsverfahren ergangenen Bescheid und allfällige Abänderungsbescheide sowie
+- 2. die Dokumentation über die eingelangten Stellungnahmen gemäß Abs. 3 zusammen mit einer Erklärung, wie diese im Rahmen der Entscheidung berücksichtigt wurden,
+auf der Internetseite der Behörde zu veröffentlichen.
+(5) Durch Abs. 1 bis 4 werden keine subjektiv-öffentlichen Rechte begründet. Die Bestimmungen des 4. Abschnitts werden dadurch nicht berührt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40007534","since":"2007-03-01"} -->
@@ -599,7 +690,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (3) Die Inhaberin oder der Inhaber einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40022474","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
+<!-- {"label":"§ 29","id":"LBG40023575","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 29**
 **Strafbestimmungen**
@@ -616,10 +707,10 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 - 9. entgegen § 13 Abs. 3 Mitteilungen an die Behörde unterlässt oder diese nicht aktualisiert;
 - 9a. entgegen § 13 Abs. 5 die Umsetzung der im Rahmen der Inspektionen vorgeschriebenen weiteren Maßnahmen unterlässt;
 - 10. entgegen § 14 Abs. 1 kein Konzept zur Verhütung schwerer Unfälle ausarbeitet, verwirklicht und zur Einsicht der Behörde bereithält oder ein solches bei Änderungen des Betriebs nicht überprüft und erforderlichenfalls aktualisiert;
-- 11. entgegen § 14 Abs. 3 und 4 keinen Sicherheitsbericht erstellt und vorlegt, einen solchen entgegen § 14 Abs. 4 der Behörde nicht binnen angemessener Frist übermittelt oder entgegen § 14 Abs. 5 nicht überprüft oder aktualisiert;
-- 12. entgegen § 14 Abs. 6 keinen internen Notfallplan erstellt oder einen solchen nicht aktualisiert;
-- 13. entgegen § 14 Abs. 7 zweckdienliche Informationen nicht austauscht;
-- 14. entgegen § 14 Abs. 8 Z 1 möglicherweise betroffene Personen nicht über die Gefahren eines schweren Unfalls informiert, solche Informationen nicht alle drei Jahre überprüft und aktualisiert oder entgegen § 14 Abs. 8 Z 2 der Öffentlichkeit nicht ständig zugänglich macht;
+- 11. entgegen § 14 Abs. 4 und 5 keinen Sicherheitsbericht erstellt und vorlegt, einen solchen entgegen § 14 Abs. 5 der Behörde nicht binnen angemessener Frist übermittelt oder entgegen § 14 Abs. 6 nicht überprüft oder aktualisiert;
+- 12. entgegen § 14 Abs. 7 keinen internen Notfallplan erstellt oder einen solchen nicht aktualisiert;
+- 13. entgegen § 14 Abs. 9 zweckdienliche Informationen nicht austauscht;
+- 14. entgegen § 14 Abs. 10 Z 1 möglicherweise betroffene Personen nicht über die Gefahren eines schweren Unfalls informiert, solche Informationen nicht alle drei Jahre überprüft und aktualisiert oder entgegen § 14 Abs. 10 Z 2 der Öffentlichkeit nicht ständig zugänglich macht;
 - 15. entgegen § 30 Abs. 1 der Behörde nicht rechtzeitig die Maßnahmen mitteilt, die sie oder er getroffen hat oder treffen wird, um die Anforderungen des § 30 Abs. 1 erster Satz zu erfüllen.
 (2) Für den Fall der Uneinbringlichkeit einer verhängten Geldstrafe ist eine Ersatzfreiheitsstrafe von bis zu vier Wochen zu verhängen.
 
@@ -666,7 +757,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 9. Richtlinie 2012/27/EU zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG, ABl. Nr. L 315 vom 14.11.2012 S. 1.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40022476","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40023576","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
 **§ 33**
 **Inkrafttreten, Außerkrafttreten**
@@ -679,217 +770,39 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 (5) Der Kurztitel, das Inhaltsverzeichnis, § 3 Abs. 3, die Überschrift zum 3. Abschnitt, § 13 Abs. 2, 3 und 5, § 14 Abs. 1 und 1a, 2, 6, 6a, 7 und 8, §§ 14a, 15 Abs. 1 und 2, § 19 Abs. 1, § 20 Abs. 2 Z 1 und 3, § 22 Abs. 1, § 29 Abs. 1, § 32 Z 2 sowie Anhang 2 in der Fassung des Gesetzes LGBl. Nr. 25/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 15 Abs. 3 und § 19 Abs. 7.
 (6) § 20 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 Das Inhaltsverzeichnis, die Überschrift zu 2a. Abschnitt Energieeffizienz sowie § 12a, § 29 Abs.1 Z 5a sowie § 32 Z 9 in der Fassung des Gesetzes LGBl. Nr. 28/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) Das Inhaltsverzeichnis, § 2 Abs. 1 Z 6 und Abs. 2, § 3 Abs. 1, § 3 Abs. 2 Z 3, 15 und 19 bis 34, § 3 Abs. 3 Z 2, 3, 6 und 8, § 5 Abs. 1 Z 6, § 5 Abs. 1a und 1b, § 6 Abs. 3, § 7 Abs. 1 bis 3c, § 8 Abs. 2c und 2d, §§ 8b bis 8d, die Überschrift des § 9, § 9 Abs. 1a, 4 und 6 bis 6b, § 9a Abs. 8, § 9b, § 12 Abs. 3b, § 13 Abs. 1a, Abs. 2 Z 3 und Abs. 4 Z 2, §§ 14, 14a Abs. 4 Z 4, § 15 Abs. 3, § 15a und § 29 Abs. 1 Z 11 bis 14 sowie Anlage 1 bis Anlage 7 in der Fassung des Gesetzes LGBl. Nr. 26/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40016357","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"Anl. 1","id":"LBG40023577","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
-**Anhang 1**
-**Verzeichnis der jedenfalls zu berücksichtigenden Schadstoffe, sofern sie für die Festlegung der Emissionsgrenzwerte von Bedeutung sind**
-**LUFT**
-- 1. Schwefeloxide und sonstige Schwefelverbindungen
-- 2. Stickoxide und sonstige Stickstoffverbindungen
-- 3. Kohlenmonoxid
-- 4. Flüchtige organische Verbindungen
-- 5. Metalle und Metallverbindungen
-- 6. Staub
-- 7. Asbest (Schwebeteilchen und Fasern)
-- 8. Chlor und Chlorverbindungen
-- 9. Fluor und Fluorverbindungen
-- 10. Arsen und Arsenverbindungen
-- 11. Zyanide
-- 12. Stoffe und Zubereitungen mit nachgewiesenermaßen über die Luft übertragbaren krebserzeugenden, erbgutverändernden oder fortpflanzungsgefährdenden Eigenschaften
-- 13. Polychlordibenzodioxine und Polychlordibenzofurane
-**WASSER**
-- 1. Halogenorganische Verbindungen und Stoffe, die im wässrigen Milieu halogenorganische Verbindungen bilden
-- 2. Phosphororganische Verbindungen
-- 3. Zinnorganische Verbindungen
-- 4. Stoffe und Zubereitungen mit nachgewiesenermaßen in wässrigem Milieu oder über wässriges Milieu übertragbaren krebserzeugenden, erbgutverändernden oder fortpflanzungsgefährdenden Eigenschaften
-- 5. Persistente Kohlenwasserstoffe sowie beständige und bioakkumulierbare organische Giftstoffe
-- 6. Zyanide
-- 7. Metalle und Metallverbindungen
-- 8. Arsen und Arsenverbindungen
-- 9. Biozide und Pflanzenschutzmittel
-- 10. Schwebestoffe
-- 11. Stoffe, die zur Eutrophierung beitragen (insbesondere Nitrate und Phosphate)
-- 12. Stoffe, die sich ungünstig auf den Sauerstoffgehalt auswirken (und sich mittels Parametern wie BSB und CSB messen lassen)
-- 13. Stoffe die in Anhang X der Richtlinie 2000/60/EG aufgeführt sind
+**Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40017913","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"Anl. 2","id":"LBG40023578","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
-**Anhang 2**
-**Stoffliste zum 3. Abschnitt Gefährliche Stoffe**
-Auf gefährliche Stoffe, die unter die Gefahrenkategorien des Teil 1 Spalte 1 dieses Anhangs fallen, finden die in den Spalten 2 und 3 des Teil 1 genannten Mengenschwellen Anwendung.
-Sofern ein gefährlicher Stoff unter Teil 1 dieses Anhangs fällt und ebenfalls in Teil 2 aufgeführt ist, finden die in den Spalten 2 und 3 des Teil 2 genannten Mengenschwellen Anwendung.
-**Teil 1**
-**Gefahrenkategorie von Gefährlichen Stoffen**
-Dieser Teil umfasst alle gefährlichen Stoffe, die unter die Gefahrenkategorien in Spalte 1 fallen:
-| Spalte 1 | Spalte 2 | Spalte 3 |
-| Gefahrenkategorien | Mengenschwellen in Tonnen des gefährlichen Stoffs im Sinne von § 3 Abs. 3 Z 3 für die Anwendung von |
-| Anforderungen an Betriebe der unteren Klasse | Anforderungen an Betriebe der oberen Klasse |
-| Abschnitt „H“ – GESUNDHEITSGEFAHREN |
-| H1 AKUT TOXISCH Gefahrenkategorie 1, alle Expositionswege | 5 | 20 |
-| H2 AKUT TOXISCH - Gefahrenkategorie 2, alle Expositionswege; - Gefahrenkategorie 3, inhalativer Expositionsweg (siehe Anmerkung 7) | 50 | 200 |
-| H3 STOT SPEZIFISCHE ZIELORGAN-TOXIZITÄT - EINMALIGE EXPOSITION STOT SE Gefahrenkategorie 1 | 50 | 200 |
-| Abschnitt „P“ – PHYSIKALISCHE GEFAHREN |
-| P1a EXPLOSIVE STOFFE (siehe Anmerkung 8) - Instabile explosive Stoffe - Explosive Stoffe, Unterklassen 1.1, 1.2, 1.3, 1.5 oder 1.6 - Stoffe oder Gemische mit explosiven Eigenschaften nach Methode A.14 der Verordnung (EG) Nr. 440/2008 (siehe Anmerkung 9), die nicht den Gefahrenklassen organische Peroxide oder selbstzersetzliche Stoffe und Gemische zuzuordnen sind | 10 | 50 |
-| P1b EXPLOSIVE STOFFE (siehe Anmerkung 8) Explosive Stoffe, Unterklasse 1.4 (siehe Anmerkung 10) | 50 | 200 |
-| P2 ENTZÜNDBARE GASE Entzündbare Gase, Gefahrenkategorie 1 oder 2 | 10 | 50 |
-| P3a ENTZÜNDBARE AEROSOLE (siehe Anmerkung 11.1) „Entzündbares“ Aerosol der Gefahrenkategorie 1 oder 2, umfasst entzündbare Gase der Gefahrenkategorie 1 oder 2 oder entzündbare Flüssigkeiten der Gefahrenkategorie 1 | 150 (netto) | 500 (netto) |
-| P3b ENTZÜNDBARE AEROSOLE (siehe Anmerkung 11.1) „Entzündbares“ Aerosol der Gefahrenkategorie 1 oder 2, umfasst weder entzündbare Gase der Gefahrenkategorie 1 oder 2 noch entzündbare Flüssigkeiten der Gefahrenkategorie 1 (siehe Anmerkung 11.2) | 5 000 (netto) | 50 000 (netto) |
-| P4 ENTZÜNDEND (OXIDIEREND) WIRKENDE GASE Entzündend (oxidierend) wirkende Gase, Gefahrenkategorie 1 | 50 | 200 |
-| P5a ENTZÜNDBARE FLÜSSIGKEITEN - entzündbare Flüssigkeiten der Gefahrenkategorie 1 - entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, die auf einer Temperatur über ihrem Siedepunkt gehalten werden - andere Flüssigkeiten mit einem Flammpunkt von ≤ 60 °C, die auf einer Temperatur über ihrem Siedepunkt gehalten werden (siehe Anmerkung 12) | 10 | 50 |
-| P5b ENTZÜNDBARE FLÜSSIGKEITEN - entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, bei denen besondere Verarbeitungsbedingungen wie hoher Druck oder hohe Temperatur zu Gefahren schwerer Unfälle führen können - andere Flüssigkeiten mit einem Flammpunkt von ≤ 60 °C, bei denen besondere Verarbeitungsbedingungen wie hoher Druck oder hohe Temperatur zu Gefahren schwerer Unfälle führen können (siehe Anmerkung 12) | 50 | 200 |
-| P5c ENTZÜNDBARE FLÜSSIGKEITEN Entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, nicht erfasst unter P5a und P5b | 5000 | 50 000 |
-| P6a SELBSTZERSETZLICHE STOFFE UND GEMISCHE und ORGANISCHE PEROXIDE Selbstzersetzliche Stoffe und Gemische, Typ A oder B Organische Peroxide, Typ A oder B | 10 | 50 |
-| P6b SELBSTZERSETZLICHE STOFFE UND GEMISCHE und ORGANISCHE PEROXIDE Selbstzersetzliche Stoffe und Gemische, Typ C, D, E oder F Organische Peroxide, Typ C, D, E oder F | 50 | 200 |
-| P7 SELBSTENTZÜNDLICHE (PYROPHORE) FLÜSSIGKEITEN UND FESTSTOFFE Selbstentzündliche (pyrophore) Flüssigkeiten der Gefahrenkategorie 1 Selbstentzündliche (pyrophore) Feststoffe der Gefahrenkategorie 1 | 50 | 200 |
-| P8 ENTZÜNDEND (OXIDIEREND) WIRKENDE FLÜSSIGKEITEN UND FESTSTOFFE Entzündend (oxidierend) wirkende Flüssigkeiten der Gefahrenkategorie 1, 2 oder 3 Entzündend (oxidierend) wirkende Feststoffe, Gefahrenkategorie 1, 2 oder 3 | 50 | 200 |
-| Abschnitt „E“ - UMWELTGEFAHREN |
-| E1 Gewässergefährdend, Gefahrenkategorie Akut 1 oder Chronisch 1 | 100 | 200 |
-| E2 Gewässergefährdend, Gefahrenkategorie Chronisch 2 | 200 | 500 |
-| Abschnitt „O“ - ANDERE GEFAHREN |
-| O1 Stoffe oder Gemische mit dem Gefahrenhinweis EUH014 | 100 | 500 |
-| O2 Stoffe und Gemische, die bei Berührung mit Wasser entzündbare Gase entwickeln, Gefahrenkategorie 1 | 100 | 500 |
-| O3 Stoffe oder Gemische mit dem Gefahrenhinweis EUH029 | 50 | 200 |
-**Teil 2**
-**Namentlich aufgeführte gefährliche Stoffe**
-| Spalte 1 | CAS-Nr.1 | Spalte 2 | Spalte 3 |
-| Bezeichnung des gefährlichen Stoffes | Mengenschwellen in Tonnen für die Anwendung in |
-| Betrieben der unteren Klasse | Betrieben der oberen Klasse |
-| 1.1. Ammoniumnitrat (siehe Anmerkung 13) | - | 5 000 | 10 000 |
-| 1.2. Ammoniumnitrat (siehe Anmerkung 14) | - | 1 250 | 5 000 |
-| 1.3. Ammoniumnitrat (siehe Anmerkung 15) | - | 350 | 2 500 |
-| 1.4. Ammoniumnitrat (siehe Anmerkung 16) | - | 10 | 50 |
-| 2.1. Kaliumnitrat (siehe Anmerkung 17) | - | 5 000 | 10 000 |
-| 2.2. Kaliumnitrat (siehe Anmerkung 18) | - | 1 250 | 5 000 |
-| 3. Diarsenpentaoxid, Arsen(V)-Säure oder -Salze | 1303-28-2 | 1 | 2 |
-| 4. Diarsentrioxid, Arsen(III)-Säure oder -Salze | 1327-53-3 | 0,1 |
-| 5. Brom | 7726-95-6 | 20 | 100 |
-| 6. Chlor | 7782-50-5 | 10 | 25 |
-| 7. Atemgängige pulverförmige Nickel- verbindungen (Nickelmonoxid, Nickeldioxid, Nickelsulfid, Trinickeldisulfid, Dinickeltrioxid) | - | 1 |
-| 8. Ethylenimin | 151-56-4 | 10 | 20 |
-| 9. Fluor | 7782-41-4 | 10 | 20 |
-| 10. Formaldehyd (Konzentration ≥ 90 %) | 50-00-0 | 5 | 50 |
-| 11. Wasserstoff | 1333-74-0 | 5 | 50 |
-| 12. Chlorwasserstoff (verflüssigtes Gas) | 7647-01-0 | 25 | 250 |
-| 13. Bleialkyle | - | 5 | 50 |
-| 14. Verflüssigte entzündbare Gase, Kategorie 1 oder 2 (einschließlich LPG) und Erdgas (siehe Anmerkung 19) | - | 50 | 200 |
-| 15. Acetylen | 74-86-2 | 5 | 50 |
-| 16. Ethylenoxid | 75-21-8 | 5 | 50 |
-| 17. Propylenoxid | 75-56-9 | 5 | 50 |
-| 18. Methanol | 67-56-1 | 500 | 5 000 |
-| 19. 4,4’-Methylen-bis (2-chloranilin) oder seine Salze, pulverförmig | 101-14-4 | 0,01 |
-| 20. Methylisocyanat | 624-83-9 | 0,15 |
-| 21. Sauerstoff | 7782-44-7 | 200 | 2 000 |
-| 22. 2,4-Toluylendiisocyanat 2,6-Toluylendiisocyanat | 584-84-9 91-08-7 | 10 | 100 |
-| 23. Carbonyldichlorid (Phosgen) | 75-44-5 | 0,3 | 0,75 |
-| 24. Arsin (Arsentrihydrid) | 7784-42-1 | 0,2 | 1 |
-| 25. Phosphin (Phosphortrihydrid) | 7803-51-2 | 0,2 | 1 |
-| 26. Schwefeldichlorid | 10545-99-0 | 1 |
-| 27. Schwefeltrioxid | 7446-11-9 | 15 | 75 |
-| 28. Polychlordibenzofurane und Polychlordibenzodioxine (einschließlich TCDD), in TCDD-Äquivalenten berechnet (siehe Anmerkung 20) | - | 0,001 |
-| 29. Die folgenden KARZINOGENE oder Gemische, die die folgenden Karzinogene in Konzentrationen von über 5 Gewichtsprozent enthalten: 4-Aminobiphenyl oder seine Salze, Benzotrichlorid, Benzidin oder seine Salze, Bis(chlormethyl)ether, Chlormethylmethylether, 1,2-Dibromethan, Diethylsulfat, Dimethylsulfat, Dimethylcarbamoylchlorid, 1,2-Dibrom-3- chlorpropan, 1,2-Dimethylhydrazin, Dimethylnitrosamin, Hexamethylphosphortriamid, Hydrazin, 2-Naphthylamin oder seine Salze, 4-Nitrodiphenyl und 1,3-Propansulton | - | 0,5 | 2 |
-| 30. Erdölerzeugnisse und alternative Kraftstoffe a) Ottokraftstoffe und Naphta b) Kerosine (einschließlich Flugturbinenkraftstoffe) c) Gasöle (einschließlich Dieselkraftstoffe, leichtes Heizöl und Gasölmischströme) d) Schweröle e) alternative Kraftstoffe, die denselben Zwecken dienen und in Bezug auf Entflammbarkeit und Umweltgefährdung ähnliche Eigenschaften aufweisen wie die unter den Buchstaben a bis d genannten Erzeugnisse | - | 2 500 | 25 000 |
-| 31. Ammoniak, wasserfrei | 7664-41-7 | 50 | 200 |
-| 32. Bortrifluorid | 7637-07-2 | 5 | 20 |
-| 33. Schwefelwasserstoff | 7783-06-4 | 5 | 20 |
-| 34. Piperidin | 110-89-4 | 50 | 200 |
-| 35. Bis(2-dimethylaminoethyl)methylamin | 3030-47-5 | 50 | 200 |
-| 36. 3-(2-Ethylhexyloxy)propylamin | 5397-31-9 | 50 | 200 |
-| 37. Natriumhypochlorit-Gemische (*), die als gewässergefährdend - akut 1 [H400] eingestuft sind und weniger als 5 % Aktivchlor enthalten und in keine der anderen Gefahrenkategorien in Anhang 2 Teil 1 eingestuft sind (*) Vorausgesetzt, das Gemisch wäre ohne Natriumhypochlorit nicht als gewässergefährdend - akut 1 [H400] eingestuft. | - | 200 | 500 |
-| 38. Propylamin (siehe Anmerkung 21) | 107-10-8 | 500 | 2 000 |
-| 39. tert-Butylacrylat (siehe Anmerkung 21) | 1663-39-4 | 200 | 500 |
-| 40. 2-Methyl-3-butennitril (siehe Anmerkung 21) | 16529-56-9 | 500 | 2 000 |
-| 41. Tetrahydro-3,5-Dimethyl-1,3,5-thiadiazin-2-thion (Dazomet) (siehe Anmerkung 21) | 533-74-4 | 100 | 200 |
-| 42. Methylacrylat (siehe Anmerkung 21) | 96-33-3 | 500 | 2 000 |
-| 43. 3-Methylpyridin (siehe Anmerkung 21) | 108-99-6 | 500 | 2 000 |
-| 44. 1-Brom-3-chlorpropan (siehe Anmerkung 21) | 109-70-6 | 500 | 2 000 |
-| (1) Die CAS-Nummer wird nur als Hinweis angegeben. |
-Anmerkungen:
-- 1. Die Stoffe und Gemische sind gemäß der Verordnung (EG) Nr. 1272/2008 eingestuft.
-- 2. Gemische werden in der gleichen Weise behandelt wie reine Stoffe, sofern sie die Höchstkonzentrationen nicht überschreiten, die entsprechend ihren Eigenschaften in der Verordnung (EG) Nr. 1272/2008 oder deren letzten Anpassungen an den technischen Fortschritt festgelegt sind, es sei denn, dass eigens eine prozentuale Zusammensetzung oder eine andere Beschreibung angegeben ist.
-- 3. Die vorstehend angegebenen Mengenschwellen gelten je Betrieb.
-Die für die Anwendung der einschlägigen Artikel zu berücksichtigenden Mengen sind die Höchstmengen, die zu irgendeinem Zeitpunkt vorhanden sind oder vorhanden sein können. Gefährliche Stoffe, die in einem Betrieb nur in einer Menge von höchstens 2 % der relevanten Mengenschwelle vorhanden sind, bleiben bei der Berechnung der vorhandenen Gesamtmenge unberücksichtigt, wenn sie sich innerhalb eines Betriebs an einem Ort befinden, an dem sie nicht als Auslöser eines schweren Unfalls an einem anderen Ort des Betriebs wirken können.
-- 4. Soweit zutreffend, gelten die folgenden Regeln für das Addieren von Mengen gefährlicher Stoffe oder von Kategorien gefährlicher Stoffe:
-Bei einem Betrieb, in dem kein einzelner gefährlicher Stoff in einer Menge vorhanden ist, die der jeweiligen Mengenschwelle entspricht oder größer ist, wird zur Feststellung, ob der Betrieb unter die einschlägigen Vorschriften des 3. Abschnitts fällt, folgende Additionsregel angewendet.
-Der 3. Abschnitt ist auf Betriebe der oberen Klasse anzuwenden, wenn die Summe
-q1/QU1 + q2/QU2 + q3/QU3 + q4/QU4 + q5/QU5 + … größer oder gleich 1 ist,
-dabei ist qx die Menge des gefährlichen Stoffes x (oder gefährlicher Stoffe ein und derselben Kategorie), der (die) unter Teil 1 oder Teil 2 dieses Anhangs fällt (fallen),
-und QUX die in Teil 1 Spalte 3 oder Teil 2 Spalte 3 angegebene relevante Mengenschwelle für den gefährlichen Stoff oder die Kategorie x.
-Der 3. Abschnitt ist auf Betriebe der unteren Klasse anzuwenden, wenn die Summe
-q1/QL1 + q2/QL2 + q3/QL3 + q4/QL4 + q5/QL5 + … größer oder gleich 1 ist,
-dabei ist qx die Menge des gefährlichen Stoffes x (oder gefährlicher Stoffe ein und derselben Kategorie), der (die) unter Teil 1 oder 2 dieses Anhangs fällt (fallen), und QLX die in Teil 1 Spalte 2 oder Teil 2 Spalte 2 angegebene relevante Mengenschwelle für den gefährlichen Stoff oder die Kategorie x.
-Diese Regel dient zur Beurteilung der Gesundheitsgefahren, physikalischen Gefahren und Umweltgefahren. Sie ist daher dreimal anzuwenden:
-  - a) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die unter die Gefahrenkategorien „akute Toxizität 1, 2 oder 3 (Inhalation)“ oder STOT SE Gefahrenkategorie 1 fallen, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt H, Einträge H1 bis H3 fallen,
-  - b) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die explosive Stoffe, entzündbare Gase, entzündbare Aerosole, entzündend (oxidierend) wirkende Gase, entzündbare Flüssigkeiten, selbstzersetzliche Stoffe und Gemische, organische Peroxide, selbstentzündliche (pyrophore) Flüssigkeiten und Feststoffe, entzündend (oxidierend) wirkende Feststoffe und Flüssigkeiten sind, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt P, Einträge P1 bis P8 fallen,
-  - c) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die unter „gewässergefährdend - akute Gefahr 1, chronische Gefahr 1 oder chronische Gefahr 2“ fallen, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt E, Einträge E1 und E2 fallen.
-Die einschlägigen Bestimmungen des 3. Abschnitts sind anzuwenden, wenn eine der bei Buchstabe a, b oder c erhaltenen Summen größer oder gleich 1 ist.
-- 5. Gefährliche Stoffe, einschließlich Abfällen, die nicht unter die Verordnung (EG) Nr. 1272/2008 fallen, aber dennoch in einem Betrieb vorhanden sind oder vorhanden sein können und unter den im Betrieb angetroffenen Bedingungen hinsichtlich ihres Unfallpotenzials gleichwertige Eigenschaften besitzen oder besitzen können, werden vorläufig der ähnlichsten Gefahrenkategorie oder dem ähnlichsten namentlich aufgeführten gefährlichen Stoff, die/der in den Anwendungsbereich des 3. Abschnitts fällt, zugeordnet.
-- 6. Bei gefährlichen Stoffen mit Eigenschaften, die zu mehr als einer Einstufung Anlass geben, gelten für Zwecke des 3. Abschnitts die jeweils niedrigsten Mengenschwellen. Bei Anwendung der in Anmerkung 4 festgelegten Additionsregel wird jedoch die niedrigste Mengenschwelle für jede Gruppe von Kategorien in Anmerkung 4 Buchstabe a, Anmerkung 4 Buchstabe b und Anmerkung 4 Buchstabe c, die der jeweiligen Einstufung entspricht, verwendet.
-- 7. Gefährliche Stoffe, die unter akut toxisch, Gefahrenkategorie 3, oral (H 301) fallen, fallen in jenen Fällen, in denen sich weder eine Einstufung in akute Inhalationstoxizität noch eine Einstufung in akute dermale Toxizität ableiten lässt, etwa weil schlüssige Daten zur Inhalations- und zur dermalen Toxizität fehlen, unter den Eintrag H2 AKUT TOXISCH.
-- 8. Die Gefahrenklasse „explosive Stoffe“ umfasst Erzeugnisse mit Explosivstoff (siehe Anhang I Abschnitt 2.1 der Verordnung (EG) Nr. 1272/2008). Ist die Menge des explosiven Stoffs oder explosiven Gemisches in dem Erzeugnis bekannt, ist diese Menge für die Zwecke des 3. Abschnitts zu beachten. Ist die Menge des explosiven Stoffs oder explosiven Gemisches in dem Erzeugnis unbekannt, ist für die Zwecke des 3. Abschnitts das gesamte Erzeugnis als explosiv zu betrachten.
-- 9. Die Prüfung auf explosive Eigenschaften von Stoffen und Gemischen ist nur erforderlich, wenn das Screening- Verfahren nach Anhang 6, Teil 3 der Empfehlungen der Vereinten Nationen für die Beförderung gefährlicher Güter, Handbuch über Prüfungen und Kriterien (im Folgenden „UN-Handbuch über Prüfungen und Kriterien“, siehe auch Beschreibung der Methode A.14 der Verordnung (EG) Nr. 440/2008) bei dem Stoff oder dem Gemisch mögliche explosive Eigenschaften nachweist.
-- 10. Werden explosive Stoffe und Gemische der Unterklasse 1.4 aus ihrer Verpackung entfernt oder wiederverpackt, werden sie unter Eintrag P1a eingestuft, es sei denn, die Gefahr entspricht nachweislich nach wie vor der Unterklasse 1.4 im Sinne der Verordnung (EG) Nr. 1272/2008.
-- 11.1. Entzündbare Aerosole sind im Sinne der Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen (Richtlinie über Aerosolpackungen) einzustufen. Die Kategorien „extrem brennbar“ und „brennbar“ für Aerosole gemäß Richtlinie 75/324/EWG entsprechen den Gefahrenkategorien „entzündbare Aerosole, Kategorie 1 bzw. 2“ der Verordnung (EG) Nr. 1272/2008.
-- 11.2. Um diesen Eintrag zu nutzen, darf die Aerosolpackung nachweislich weder ein entzündbares Gas der Gefahrenkategorie 1 oder 2 noch eine entzündbare Flüssigkeit der Gefahrenkategorie 1 enthalten.
-- 12. Gemäß Anhang I Abschnitt 2.6.4.5 der Verordnung (EG) Nr. 1272/2008 müssen Flüssigkeiten mit einem Flammpunkt über 35 °C nicht in die Kategorie 3 eingestuft werden, wenn die Prüfung L.2 zur Bestimmung der selbstunterhaltenden Verbrennung nach dem UN-Handbuch über Prüfungen und Kriterien, Teil III Abschnitt 32, negativ ausgefallen ist. Dies gilt allerdings nicht bei veränderten Bedingungen wie einer hohen Temperatur oder Hochdruck, und daher sind solche Flüssigkeiten in diesem Eintrag eingeschlossen.
-- 13. Ammoniumnitrat (5 000/10 000): Düngemittel, die zu einer selbstunterhaltenden Zersetzung fähig sind.
-Dies gilt für Ammoniumnitrat-Mischdünger/Volldünger (Mischdünger/Volldünger enthalten Ammoniumnitrat mit Phosphat oder Pottasche), die nach der Trogprüfung der Vereinten Nationen (siehe „UN-Handbuch über Prüfungen und Kriterien“, Teil III, Unterabschnitt 38.2) zu einer selbstunterhaltenden Zersetzung fähig sind und bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-  - - gewichtsmäßig zwischen 15,75 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 15,75 % entspricht 45 % Ammoniumnitrat) und 24,5 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 24,5 % entspricht 70 % Ammoniumnitrat) beträgt und die entweder insgesamt höchstens 0,4 % brennbaren / organischen Materials enthalten oder die Anforderungen des Anhangs III-2 der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über Düngemittel erfüllen;
-  - - gewichtsmäßig höchstens 15,75 % beträgt und brennbares Material keiner Begrenzung unterliegt.
-- 14. Ammoniumnitrat (1 250/5 000): Düngemittelqualität
-Dies gilt für reine Ammoniumnitrat-Düngemittel und für Ammoniumnitrat-Mischdünger/Volldünger, die die Anforderungen des Anhangs III-2 der Verordnung (EG) Nr. 2003/2003 erfüllen und bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-  - - gewichtsmäßig größer als 24,5 % ist, ausgenommen Gemische von reinen AmmoniumnitratDüngemitteln und Dolomit, Kalkstein oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 %;
-  - - bei Gemischen von Ammoniumnitrat und Ammoniumsulfat gewichtsmäßig größer als 15,75 % ist;
-  - - bei Gemischen von reinen Ammoniumnitrat-Düngemitteln und Dolomit, Kalkstein oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 % gewichtsmäßig größer als 28 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 28 % entspricht 80 % Ammoniumnitrat) ist.
-- 15. Ammoniumnitrat (350/2 500): technische Qualität
-Dies gilt für Ammoniumnitrat und Gemische von Ammoniumnitrat, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-  - - gewichtsmäßig zwischen 24,5 % und 28 % beträgt und die höchstens 0,4 % brennbarer Stoffe enthalten;
-  - - gewichtsmäßig größer als 28 % ist und die höchstens 0,2 % brennbarer Stoffe enthalten.
-Es gilt auch für wässrige Lösungen von Ammoniumnitrat, bei denen die Konzentration von Ammoniumnitrat gewichtsmäßig größer als 80 % ist.
-- 16. Ammoniumnitrat (10/50): nicht spezifikationsgerechtes Material („Off-Specs“) und Düngemittel, die den Detonationstest nicht bestehen.
-Dies gilt für
-  - - zurückgewiesenes Material aus dem Produktionsprozess und für Ammoniumnitrat und Gemische von Ammoniumnitrat, reine Ammoniumnitrat-Düngemittel und AmmoniumnitratMischdünger/Volldünger gemäß den Anmerkungen 14 und 15, die vom Endverbraucher an einen Hersteller, eine Anlage zur vorübergehenden Lagerung oder eine Wiederaufarbeitungsanlage zum Zweck der Aufarbeitung, Wiederverwertung oder Behandlung zur sicheren Verwendung zurückgegeben werden oder wurden, weil sie die Anforderungen der Anmerkungen 14 und 15 nicht mehr erfüllen;
-  - - Düngemittel gemäß der Anmerkung 13 erster Gedankenstrich und der Anmerkung 14, die die Anforderungen des Anhangs III-2 der Richtlinie (EG) Nr. 2003/2003 nicht erfüllen.
-- 17. Kaliumnitrat (5 000/10 000)
-Dies gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat (in geprillter oder granulierter Form), der dieselben gefährlichen Eigenschaften wie reines Kaliumnitrat hat.
-- 18. Kaliumnitrat (1 250/5 000)
-Dies gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat (in kristalliner Form), der dieselben gefährlichen Eigenschaften wie reines Kaliumnitrat hat.
-- 19. Aufbereitetes Biogas
-Aufbereitetes Biogas ist unter Teil 2 Eintrag 18 einzustufen, wenn es nach anwendbaren Standards für gereinigtes und aufbereitetes Biogas aufbereitet wurde, so dass eine Erdgas äquivalente Qualität, einschließlich des Methangehalts, gewährleistet ist, und es höchstens 1 % Sauerstoff enthält.
-- 20. Polychlordibenzofurane und Polychlordibenzodioxine
-Die Berechnung der Mengen von Polychlordibenzofuranen und Polychlordibenzodioxinen erfolgt anhand der nachstehend aufgeführten Äquivalenzfaktoren:
-| WHO-Toxizitätsäquivalenzfaktor (TEF) 2005 |
-| 2,3,7,8-TCDD | 1 | 2,3,7,8-TCDF | 0,1 |
-| 1,2,3,7,8-PeCDD | 1 | 2,3,4,7,8-PeCDF | 0,3 |
-| 1,2,3,7,8-PeCDF | 0,03 |
-| 1,2,3,4,7,8-HxCDD | 0,1 |
-| 1,2,3,6,7,8-HxCDD | 0,1 | 1,2,3,4,7,8-HxCDF | 0,1 |
-| 1,2,3,7,8,9-HxCDD | 0,1 | 1,2,3,7,8,9-HxCDF | 0,1 |
-| 1,2,3,6,7,8-HxCDF | 0,1 |
-| 1,2,3,4,6,7,8-HpCDD | 0,01 | 2,3,4,6,7,8-HxCDF | 0,1 |
-| OCDD | 0,0003 | 1,2,3,4,6,7,8-HpCDF | 0,01 |
-| 1,2,3,4,7,8,9-HpCDF | 0,01 |
-| OCDF | 0,0003 |
-| (T = tetra, P = penta, Hx = hexa, Hp = hepta, O = octa) |
-Referenz - Van den Berg et al: The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds.
-- 21. Wenn dieser gefährliche Stoff auch unter P5a entzündbare Flüssigkeiten oder P5b entzündbare Flüssigkeiten fällt, finden für die Zwecke des 3. Abschnitts die niedrigsten Mengenschwellen Anwendung.
+**Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40016359","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"Anl. 3","id":"LBG40023579","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
 
-**Anhang 3**
-**Kriterien für die Ermittlung der besten verfügbaren Technik**
-- 1. der Einsatz abfallarmer Technologien;
-- 2. der Einsatz weniger gefährlicher Stoffe;
-- 3. die Förderung der Rückgewinnung und Wiederverwertung der bei den einzelnen Verfahren erzeugten und verwendeten Stoffe und gegebenenfalls der Abfälle;
-- 4. vergleichbare Verfahren, Vorrichtungen und Betriebsmethoden, die mit Erfolg im industriellen Maßstab erprobt sind;
-- 5. Fortschritte in der Technologie und in den wissenschaftlichen Erkenntnissen;
-- 6. die Art, die Auswirkungen und die Menge der jeweiligen Emissionen;
-- 7. die Zeitpunkte der Inbetriebnahme der neuen oder der bestehenden Anlagen;
-- 8. die für die Einführung einer besseren verfügbaren Technik erforderliche Zeit;
-- 9. der Verbrauch an Rohstoffen, die Art der bei den einzelnen Verfahren verwendeten Rohstoffe (einschließlich Wasser) sowie die Energieeffizienz;
-- 10. die Notwendigkeit, die nachteiligen Gesamtwirkungen der Emissionen und die Gefahren für die Umwelt soweit wie möglich zu vermeiden oder zu verringern;
-- 11. die Notwendigkeit, Unfällen vorzubeugen und deren Folgen für die Umwelt zu verringern;
-- 12. die von internationalen Organisationen veröffentlichten Informationen.
+**Anlage 3**
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40023557","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**Anlage 4**
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"LBG40023558","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**Anlage 5**
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"LBG40023559","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**Anlage 6**
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"LBG40023560","since":"2021-04-27","amended_by":"LGBl. Nr. 26/2021"} -->
+
+**Anlage 7**
