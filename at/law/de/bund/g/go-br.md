@@ -118,13 +118,14 @@ language_status: "official"
 § 12. Die Ordner haben den Präsidenten bei der Leitung der Verhandlungen, insbesondere bei der Aufrechterhaltung von Ruhe und Ordnung im Sitzungssaal, zu unterstützen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12012498","since":"1988-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40232458","since":"2021-04-28","amended_by":"BGBl. I Nr. 79/2021"} -->
 
 **Ausschüsse**
 § 13. (1) Zur Vorberatung von Verhandlungsgegenständen werden vom Bundesrat durch Wahl Ausschüsse gebildet. Der Bundesrat setzt die Zahl der Mitglieder und Ersatzmitglieder jedes zu bildenden Ausschusses fest. Zugleich ist unter Bedachtnahme auf die Stärke der Fraktionen zu bestimmen, wie viele Mitglieder und Ersatzmitglieder auf sie zu entfallen haben.
 (2) Anträge auf Einsetzung, Änderung der Zusammensetzung oder Auflösung eines Ausschusses sind gemäß § 49 mit der Maßgabe zu behandeln, daß der Präsident die Abstimmung über solche Anträge bis an den Schluß der Sitzung oder an den Beginn der folgenden Sitzung bis zum Eingang in die Tagesordnung verlegen kann.
 (3) Die Fraktionen machen die auf sie entfallenden Ausschußmitglieder und Ersatzmitglieder dem Präsidenten schriftlich namhaft, diese gelten damit als gewählt.
 (4) Ist ein Ausschußmitglied verhindert, wird es durch ein Ersatzmitglied derselben Fraktion vertreten. Auf Grund einer schriftlichen Mitteilung einer Fraktion an den Vorsitzenden des Ausschusses kann ein verhindertes Ausschußmitglied statt durch ein Ersatzmitglied auch durch einen anderen Bundesrat derselben Fraktion vertreten werden.
+(4a) Im Unvereinbarkeitsausschuss soll ein Ausschussmitglied gemäß Abs. 4 vertreten werden, soweit es von einem im Ausschuss behandelten Gegenstand persönlich betroffen ist.
 (5) Ein Ausschußmandat erlischt, wenn es zurückgelegt wird, wenn der Bundesrat der Fraktion, die ihn namhaft gemacht hat, nicht mehr angehört oder wenn die Fraktion einen anderen Bundesrat an seiner Stelle nominiert.
 (6) Das Erlöschen des Ausschußmandates wird mit dem Einlangen der diesbezüglichen schriftlichen Mitteilung beim Präsidenten wirksam.
 (7) Die Verhandlungen der Ausschüsse werden durch eine Änderung ihrer Zusammensetzung nicht unterbrochen.
@@ -800,7 +801,7 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 § 71. Wer zur Teilnahme an den Verhandlungen berechtigt ist, kann den Präsidenten ersuchen, den Ruf „zur Sache“ oder „zur Ordnung“ zu erteilen. Dies gilt auch für einen nachträglichen Ordnungsruf gemäß § 70 Abs. 3.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40170469","since":"2015-05-14","amended_by":"BGBl. I Nr. 53/2015"} -->
+<!-- {"label":"§ 72","id":"NOR40232459","since":"2021-04-28","amended_by":"BGBl. I Nr. 79/2021"} -->
 
 **VIII. Schlußbestimmungen**
 **Inkrafttreten und Aufhebung bisheriger Vorschriften**
@@ -810,3 +811,4 @@ Wenn der EU-Ausschuss nichts anderes beschließt, sind Stellungnahmen, begründe
 (4) § 59a tritt mit Ablauf des gemäß § 12 Abs. 1 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 kundzumachenden Tages in Kraft. Hinsichtlich der Dokumente gemäß § 12 Abs. 2 EUInformationsgesetz in der Fassung BGBl. I Nr. 113/2011 findet § 59a jedoch erst mit dem Ablauf des gemäß § 12 Abs. 2 EU-Informationsgesetz im Bundesgesetzblatt kundzumachenden Tages Anwendung.
 (5) §13a, 13b, § 16 Abs. 1, § 18 Abs. 3 und 4, § 20 Abs. 4 und 5, § 21a, § 27, § 38a, §43a, § 58 und die Anlage zur Geschäftsordnung des Bundesrates: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, jeweils in der Fassung des Bundesgesetzblattes BGBl. I 113/2011, treten mit 1. Jänner 2012 in Kraft.
 (6) § 7 Abs. 7, § 10 Abs. 4, § 13a Abs. 5 und 6, § 13b Abs. 2, 4, 8 und 11, § 16 Abs. 1 und 2, § 18, § 21 Abs. 2, § 21a Abs. 2, § 31, § 38b, § 39 Abs. 5, § 47 Abs. 7, § 58 Abs. 6, § 59a Abs. 2 und 4, § 63 Abs. 2, § 65 und § 70 Abs. 1 treten mit XX.XXXX.2015 in Kraft. Gleichzeitig wird die der Geschäftsordnung des Bundesrates angefügte Anlage 1 betreffend Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung EU – VO-EU) aufgehoben.
+(7) § 13 Abs. 4a in der Fassung des Bundesgesetzes BGBL I Nr. 79/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
