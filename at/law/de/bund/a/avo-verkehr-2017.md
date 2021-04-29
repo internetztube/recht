@@ -42,20 +42,20 @@ language_status: "official"
 - 8. Nachweise über die Durchführung der Koordination gemäß § 8 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40135658","since":"2012-01-24"} -->
+<!-- {"label":"§ 3","id":"NOR40233283","since":"2021-04-29","amended_by":"BGBl. II Nr. 188/2021"} -->
 
 **Sicherheitsbescheinigung**
-§ 3. (1) Im Rahmen des Nachweises der Vorkehrungen zur Gewährleistung der Sicherheit des Betriebes gemäß § 37a des Eisenbahngesetzes ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
+§ 3. (1) Im Rahmen des Nachweises gemäß §§ 194 und 195 des Eisenbahngesetze ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
 (2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes insbesondere zu umfassen:
 - 1. Nachweise über die Durchführung der Information und Unterweisung sowie über den Nachweis der Fachkenntnisse gemäß §§ 12, 14, 62 und 63 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994,
 - 2. Nachweise über den Einsatz sowie die Durchführung der Prüfung und Wartung der Schienenfahrzeuge gemäß §§ 33 Abs. 2, 37 und 38 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994,
 - 3. Nachweise über die Aktualisierung der Anforderungen gemäß § 2 Abs. 2 Z 1 bis Z 8.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40135659","since":"2012-01-24"} -->
+<!-- {"label":"§ 4","id":"NOR40233284","since":"2021-04-29","amended_by":"BGBl. II Nr. 188/2021"} -->
 
 **Sicherheitsgenehmigung**
-§ 4. (1) Im Rahmen des Nachweises der Vorkehrungen zur Gewährleistung der Sicherheit des Betriebes gemäß § 38a des Eisenbahngesetzes ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
+§ 4. (1) Im Rahmen des Nachweises gemäß §§ 199, 201 und 202 des Eisenbahngesetzes ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
 (2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes insbesondere zu umfassen:
 - 1. Nachweise über die Durchführung der Information und Unterweisung sowie über den Nachweis der Fachkenntnisse gemäß §§ 12, 14, 62 und 63 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994,
 - 2. Nachweise über die Durchführung der Instandhaltung, Reinigung und Prüfung gemäß § 17 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994,
@@ -115,7 +115,7 @@ language_status: "official"
 - 6. Prüfung des Vorliegens der Voraussetzungen gemäß § 95 Abs. 3 Z 2 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135664","since":"2012-01-24"} -->
+<!-- {"label":"§ 9","id":"NOR40233285","since":"2021-04-29","amended_by":"BGBl. II Nr. 188/2021"} -->
 
 **Betriebsbewilligung**
 § 9. (1) Vor Erteilung der Betriebsbewilligung gemäß § 48 des Seilbahngesetzes ist auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes nachzuweisen.
@@ -125,7 +125,7 @@ language_status: "official"
 - 3. Nachweis der Aktualisierung der Dokumente gemäß § 8 Abs. 2 Z 1 bis 3,
 - 4. Nachweis der Einhaltung und Umsetzung der Arbeitnehmerschutzvorschriften gemäß § 8 Abs. 2 Z 4,
 - 5. Nachweis der Einhaltung und Umsetzung der sonstigen Rechtsvorschriften gemäß § 8 Abs. 2 Z 5,
-- 6. Nachweis der Einhaltung und Umsetzung der im Sicherheitsbericht gemäß § 59 zweiter Satz des Seilbahngesetzes angeführten Maßnahmen zur Behebung von Risken und Gefahrensituationen zum Schutz der Arbeitnehmer,
+- 6. Nachweis der Einhaltung und Umsetzung der in den dem Sicherheitsbericht gemäß § 33 des Seilbahngesetzes zu Grunde liegenden Gutachten angeführten Maßnahmen zur Behebung von Risken und Gefahrensituationen zum Schutz der Arbeitnehmer,
 - 7. Nachweis der Einhaltung und Umsetzung der Voraussetzungen gemäß § 8 Abs. 2 Z 6.
 
 ## § 10
