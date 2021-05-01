@@ -224,7 +224,7 @@ Der Prüfungskandidat/die Prüfungskandidatin hat
 (2) Die Aufgaben sind so zu konzipieren, dass sie in zwei Stunden und 40 Minuten bearbeitet werden können. Die Prüfung ist nach drei Stunden und 15 Minuten zu beenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40214891","since":"2020-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR40233307","since":"2021-05-01","amended_by":"BGBl. II Nr. 196/2021"} -->
 
 **Fachgespräch**
 § 11. (1) Das Fachgespräch ist nach Beendigung der Prüfarbeit vor der gesamten Prüfungskommission abzulegen.
@@ -232,7 +232,7 @@ Der Prüfungskandidat/die Prüfungskandidatin hat
 (3) Das Fachgespräch hat sich auf folgende Kompetenzbereiche zu erstrecken:
 - a) Sicheres, hygienisches und nachhaltiges Arbeiten
 - b) Warenwirtschaft
-- c) Abrechnung
+- c) Speisen und Getränke
 (4) Zur Beurteilung des Fachgesprächs sind folgende Kriterien heranzuziehen:
 - a) die fachliche Richtigkeit
 - b) die Effizienz bzw. Wirtschaftlichkeit der vorgeschlagenen Lösungen
@@ -246,7 +246,7 @@ Der Prüfungskandidat/die Prüfungskandidatin hat
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40214893","since":"2019-05-28"} -->
+<!-- {"label":"§ 13","id":"NOR40233308","since":"2021-05-01","amended_by":"BGBl. II Nr. 196/2021"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 13. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Restaurantfachmann/Restaurantfachfrau treten mit 1. Juni 2019 in Kraft.
@@ -254,3 +254,4 @@ Der Prüfungskandidat/die Prüfungskandidatin hat
 (3) Die Bestimmungen der §§ 1 bis 3 sowie 14 und 15 der Restaurantfachmann/Restaurantfachfrau-Ausbildungsordnung, BGBl. II Nr. 375/2003 in der Fassung BGBl. II Nr. 177/2005, treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2019 außer Kraft.
 (4) Die Bestimmungen der §§ 5 bis 12 der Restaurantfachmann/Restaurantfachfrau-Ausbildungsordnung, BGBl. II Nr. 375/2003 in der Fassung BGBl. II Nr. 177/2005, betreffend die Lehrabschlussprüfung treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2020 außer Kraft.
 (5) Lehrlinge, die am 31. Mai 2019 im Lehrberuf Restaurantfachmann/Restaurantfachfrau ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 4 angeführten Prüfungsordnung antreten.
+(6) § 11 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 196/2021 tritt mit 1. Mai 2021 in Kraft.
