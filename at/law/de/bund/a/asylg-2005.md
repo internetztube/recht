@@ -717,7 +717,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40222988","since":"2020-05-06","amended_by":"BGBl. I Nr. 29/2020"} -->
+<!-- {"label":"§ 58","id":"NOR40231601","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **2. Abschnitt:**
 **Verfahren zur Erteilung von Aufenthaltstiteln**
@@ -739,7 +739,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (9) Ein Antrag auf einen Aufenthaltstitel nach diesem Hauptstück ist als unzulässig zurückzuweisen, wenn der Drittstaatsangehörige
 - 1. sich in einem Verfahren nach dem NAG befindet,
 - 2. bereits über ein Aufenthaltsrecht nach diesem Bundesgesetz oder dem NAG verfügt oder
-- 3. gemäß § 95 FPG über einen Lichtbildausweis für Träger von Privilegien und Immunitäten verfügt oder gemäß § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt ist
+- 3. gemäß § 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021, über einen Lichtbildausweis verfügt oder gemäß § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt ist
 soweit dieses Bundesgesetz nicht anderes bestimmt. Dies gilt auch im Falle des gleichzeitigen Stellens mehrerer Anträge.
 (10) Anträge gemäß § 55 sind als unzulässig zurückzuweisen, wenn gegen den Antragsteller eine Rückkehrentscheidung rechtskräftig erlassen wurde und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung des Privat- und Familienlebens gemäß § 9 Abs. 2 BFA-VG ein geänderter Sachverhalt, der eine ergänzende oder neue Abwägung gemäß Art. 8 EMRK erforderlich macht, nicht hervorgeht. Anträge gemäß §§ 56 und 57, die einem bereits rechtskräftig erledigten Antrag (Folgeantrag) oder einer rechtskräftigen Entscheidung nachfolgen, sind als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
 (11) Kommt der Drittstaatsangehörige seiner allgemeinen Mitwirkungspflicht im erforderlichen Ausmaß, insbesondere im Hinblick auf die Ermittlung und Überprüfung erkennungsdienstlicher Daten, nicht nach, ist
