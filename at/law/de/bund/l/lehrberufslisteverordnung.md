@@ -28,15 +28,16 @@ language_status: "official"
 § 3. In der Anlage 3 werden die Lehrberufe festgelegt, die außerhalb des Berufsausbildungsgesetzes auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind und die mit auf Grund des Berufsausbildungsgesetzes eingerichteten Lehrberufen verwandt sind. Weiters wird festgelegt, in welchem Ausmaß die in jenen Lehrberufen zurückgelegte Lehrzeit auf die Dauer eines gemäß dem Berufsausbildungsgesetz eingerichteten Lehrberuf angerechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40224154","since":"2020-06-25","amended_by":"BGBl. II Nr. 273/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40233311","since":"2021-05-01","amended_by":"BGBl. II Nr. 193/2021"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 14. Mai 1975, BGBl. Nr. 268/1975, mit der die Lehrberufsliste erlassen wird, zuletzt geändert durch die Verordnung BGBl. II Nr. 186/2019, außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
 (3) Die Bestimmungen in der Anlage 1 betreffend den Lehrberuf Maurer/Maurerin und die bezughabenden Regelungen in den verwandten Lehrberufen Betonbau, Betonfertigungstechnik, Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau, Betonbauspezialist/ Betonbauspezialistin – Stahlbetonhochbau, Bodenleger/Bodenlegerin, Brunnen- und Grundbau, Fertigteilhausbauer/Fertigteilhausbauerin, Gleisbautechnik, Hochbau, Hochbauspezialist/Hochbau-spezialistin – Neubau, Hochbauspezialist/Hochbauspezialistin – Sanierung, Straßenerhaltungsfachmann/Straßenerhaltungsfachfrau, Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin, Tiefbau, Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau, Tiefbauspezialist/Tiefbauspezialistin – Siedlungswasserbau, Tiefbauspezialist/Tiefbauspezialistin – Baumaschinenbetrieb und Transportbetontechnik sowie die Bestimmungen in der Anlage 2 betreffend den Ersatz der Lehrabschlussprüfung im Lehrberuf Maurer/Maurerin durch die erfolgreich abgelegte Lehrabschlussprüfung in den Lehrberufen Hochbauspezialist/Hochbauspezialistin – Neubau und Hochbauspezialist/Hochbauspezialistin – Sanierung treten mit Ablauf des 31. Dezember 2022 außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
 (4) Die Anlage 1 in der Fassung der Z 1 bis 5 der Verordnung BGBl. II Nr. 273/2020 tritt mit 1. Juli 2020 in Kraft.
+(5) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 193/2021 tritt mit 1. Mai 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40224184","since":"2020-07-01","amended_by":"BGBl. II Nr. 273/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40233313","since":"2021-05-01","amended_by":"BGBl. II Nr. 193/2021"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -470,7 +471,7 @@ language_status: "official"
 | Verwaltungsassistent | 1. 2. | voll voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Zahnärztliche Fachassistenz | 1. | voll |
-| Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachmann – Ab-fall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gerberei | 1. | voll |
 | Labortechnik | 1. 2. | voll voll |
@@ -650,6 +651,7 @@ language_status: "official"
 | Großhandelskaufmann/Großhandelskauffrau | 1. | voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
 | Immobilienkaufmann/Immobilienkauffrau | 1. | voll |
 | Industriekaufmann/Industriekauffrau | 1. | voll |
 | Kanzleiassistent/Kanzleiassistentin | 1. | voll |
@@ -687,18 +689,15 @@ language_status: "official"
 | Seilbahntechnik | 1. | voll |
 | Sonnenschutztechnik | 1. | voll |
 | Veranstaltungstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/ Entsorgungs- und Recyclingfachfrau – Abfall | 3 | Chemieverfahrenstechnik | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 3 | Chemieverfahrenstechnik, | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser | 1. 2. | voll voll |
-| Gerberei | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Maschinenbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Metallbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Stahlbaubautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Werkzeugbautechnik | 1. | voll |
 | Labortechnik | 1. | voll |
-| Mechatronik | 1. | voll |
-| Schädlingsbekämpfer | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. 2. | voll voll |
+| Entsorgungs- und Recyclingfachkraft | 1. 2. | voll voll |
 | Gerberei | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
@@ -854,9 +853,9 @@ language_status: "official"
 | Florist/Floristin | 3 | Friedhofs- und Ziergärtner/Friedhofs- und Ziergärtnerin | 1. | voll |
 | 2. | ½ |
 | Garten- und Grünflächengestaltung | 1. | voll |
-| Forsttechnik (Ausbildungsversuch) | 3 | Garten- und Grünflächengestaltung | 1. | voll |
+| Forsttechnik | 3 | Garten- und Grünflächengestaltung | 1. | voll |
 | Holztechnik | 1. | voll |
-| Foto- und Multimedia- Kaufmann/Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+| Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Berufsfotograf/Berufsfotografin | 1. | voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. | voll |
@@ -868,13 +867,14 @@ language_status: "official"
 | Einkäufer/Einkäuferin | 1. | voll |
 | Einzelhandel – alle Schwerpunkte | 1. 2. 3. | voll voll voll |
 | Eventkaufmann/Eventkauffrau | 1. | voll |
-| Finanzdienstleistung | 1. | voll |
+| Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 1. | voll |
 | Großhandelskaufmann/Großhandelskauffrau | 1. | voll |
 | Hotelkaufmann/Hotelkauffrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
 | Immobilienkaufmann/Immobilienkauffrau | 1. | voll |
 | Industriekaufmann/Industriekauffrau | 1. | voll |
+| Kanzleiassistent/Kanzleiassistentin | 1. | voll |
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. 2. | voll voll |
 | Personaldienstleistung | 1. | voll |
 | Pharmazeutisch-kaufmännische Assistenz | 1. | voll |
@@ -901,13 +901,12 @@ language_status: "official"
 | Koch/Köchin | 1. 2. 3. | voll voll voll |
 | Konditor (Zuckerbäcker)/Konditorin (Zuckerbäckerin) | 1. | voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. 2. 3. | voll voll voll |
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Druckvorstufentechnik | 1. | voll |
 | Technischer Zeichner/Technische Zeichnerin | 1. | voll |
 | Vermessungstechniker/ Vermessungstechnikerin | 1. | voll |
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recycling-fachfrau – Abfall | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recycling-fachfrau – Abwasser | 1. | voll |
 | Präparator/Präparatorin | 1. | voll |
 | Gießereitechnik – Eisen- und Stahlguss – Nichteisenmetallguss | 4 | Metalltechnik | 1. | voll |
@@ -945,7 +944,7 @@ language_status: "official"
 | Metallbearbeitung | 1. | voll |
 | Tiefbau | 1. 2. | voll voll |
 | Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
-| Gold- und Silberschmied und Juwelier/Gold- und Silberschmiedin und Juwelierin | 3,5 | Metalldesign – Schwerpunkt Gürtlerei – Schwerpunkt Gravur – Schwerpunkt Metall Druckerei | 1. 1. 1. | voll voll voll |
+| Gold- und Silberschmied und Juwelier/Gold- und Silberschmiedin und Juwelierin | 3,5 | Metalldesign – Schwerpunkt Gürtlerei – Schwerpunkt Gravur – Schwerpunkt Metalldrückerei | 1. 1. 1. | voll voll voll |
 | Gold-, Silber- und Perlensticker/Gold-, Silber- und Perlenstickerin | 3 | Textilgestaltung | 1. | voll |
 | Großhandelskaufmann/ Großhandelskauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -1060,6 +1059,7 @@ language_status: "official"
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel – Buch- und Pressegroßhandel – Verlag | 1. 1. 1. | voll voll voll |
 | Bürokaufmann/Bürokauffrau | 1. 2. 3. | voll voll voll |
 | Drogist/Drogistin | 1. | voll |
+| E-Commerce-Kaufmann/ E-Commerce-Kauffrau | 1. | voll |
 | EDV-Kaufmann/EDV-Kauffrau | 1. | voll |
 | Einkäufer/Einkäuferin | 1. | voll |
 | Einzelhandel | 1. | voll |
@@ -1088,7 +1088,7 @@ language_status: "official"
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/ Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
-| Hotel- und Gastgewerbeassistent/ Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. 3. | voll voll voll |
@@ -1124,11 +1124,11 @@ language_status: "official"
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
 | Steuerassistenz | 1. | voll |
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
-| Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Betriebsdienstleister/Betriebsdienstleisterin | 1. 2. | voll voll |
@@ -1165,7 +1165,7 @@ language_status: "official"
 | Speditionslogistik | 1. | voll |
 | Sportadministrator/Sportadministratorin | 1. 2. | voll voll |
 | Steuerassistenz | 1. | voll |
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
@@ -1320,7 +1320,7 @@ language_status: "official"
 | Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 1. 2. | voll voll |
 | Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 1. | voll |
 | Restaurantfachmann/Restaurantfachfrau | 1. | voll |
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 3 | Bäckerei | 1. 2. | voll ½ |
 | Backtechnologie | 1. 2. | voll ½ |
 | Bonbon- und Konfektmacher/Bonbon- und Konfektmacherin | 1. 2. | voll ½ |
@@ -1342,12 +1342,12 @@ language_status: "official"
 | Metalltechnik | 1. | voll |
 | Spengler/Spenglerin | 1. | voll |
 | Technischer Zeichner/Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
-| Konstrukteur – Schwerpunkt Maschinenbautechnik/ Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Maschinenbautechnik/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 | Büchsenmacher/Büchsenmacherin | 1. | voll |
 | Chirurgieinstrumentenerzeuger /Chirurgieinstrumentenerzeugerin | 1. 2. | voll voll |
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
@@ -1374,7 +1374,7 @@ language_status: "official"
 | Werkstofftechnik | 1. | voll |
 | Konstrukteur – Schwerpunkt Metallbautechnik/ Konstrukteurin – Schwerpunkt Metallbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 | Elektrotechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
@@ -1399,7 +1399,7 @@ language_status: "official"
 | Waagenhersteller/ Waagenherstellerin | 1. | voll |
 | Werkstofftechnik | 1. | voll |
 | Konstrukteur – Schwerpunkt Stahlbautechnik/ Konstrukteurin – Schwerpunkt Stahlbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
@@ -1420,11 +1420,11 @@ language_status: "official"
 | Technischer Zeichner/ Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 | Waagenhersteller/ Waagenherstellerin | 1. | voll |
 | Werkstofftechnik | 1. | voll |
-| Konstrukteur – Schwerpunkt Werkzeugbautechnik/ Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Werkzeugbautechnik/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Büchsenmacher/Büchsenmacherin | 1. 2. | voll voll |
 | Chirurgieinstrumentenerzeuger /Chirurgieinstrumentenerzeugerin | 1. | voll |
 | Elektronik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Ab-fall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
@@ -1469,7 +1469,7 @@ language_status: "official"
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Labortechnik | 3,5 bzw. 4 | Chemieverfahrenstechnik | 1. 2. | voll voll |
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abfall – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachkraft – Abwasser | 1. 1. | voll voll |
 | Lebensmitteltechnik | 1. | voll |
 | Papiertechnik | 1. | voll |
 | Pharmatechnologie | 1. | voll |
@@ -1538,7 +1538,7 @@ language_status: "official"
 | Transportbetontechnik | 1. | voll |
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. 2. | voll voll |
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abfall – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
 | Kälteanlagentechnik | 1. 2. | voll voll |
@@ -1555,7 +1555,7 @@ language_status: "official"
 | Druckvorstufentechnik | 1. | voll |
 | E-Commerce-Kaufmann/E-Commerce-Kauffrau | 1. | voll |
 | Reprografie | 1. | voll |
-| Medizinproduktekauf-mann/Medizinprodukte-kauffrau (Ausbildungsversuch) | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+| Medizinproduktekauf-mann/Medizinprodukte-kauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 | Betriebslogistikkaufmann/ Betriebslogistikkauffrau | 1. | voll |
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel – Buch- und Pressegroßhandel – Verlag | 1. 1. 1. | voll voll voll |
@@ -1904,13 +1904,12 @@ language_status: "official"
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. 2. 3. | voll voll voll |
 | Koch/Köchin | 1. | voll |
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 | Sattlerei | 3 |
 | – Reitsportsattlerei | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 | – Taschnerei | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 | – Fahrzeugsattlerei | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. 2. | voll voll |
 | Schädlingsbekämpfer | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Labortechnik | 1. | voll |
 | Präparator | 1. | voll |
@@ -2101,7 +2100,7 @@ language_status: "official"
 | Hochbauspezialist/Hochbauspezialistin – Neubau – Sanierung | 1. | voll |
 | Maurer/Maurerin | 1. | voll |
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 1. | voll |
-| Systemgastronomiefachmann | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 | Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
 | Koch/Köchin | 1. | voll |
@@ -2364,7 +2363,7 @@ language_status: "official"
 | Tischlerei | 1. | voll |
 | Tischlereitechnik – Schwerpunkt Planung – Schwerpunkt Produktion | 1. 1. | voll voll |
 | Zimmereitechnik | 1. 2. 3. | voll voll voll |
-| Zimmereitechnik (Ausbildungsversuch) | 4 | Betonbau | 1. | voll |
+| Zimmereitechnik | 4 | Betonbau | 1. | voll |
 | Betonbauspezialist/Betonbauspezialistin – Stahlbetonhochbau | 1. | voll |
 | Bootbauer/Bootbauerin | 1. | voll |
 | Fertigteilhausbau | 1. | voll |
