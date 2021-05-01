@@ -2621,11 +2621,10 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 - 5. allgemeine Fachkenntnisse über das selbständige Führen und Bedienen von Triebfahrzeugen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40176495","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 130","id":"NOR40228551","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Zuständigkeit**
-§ 130. (1) Zuständig für die Ausstellung einer Fahrerlaubnis, für die Aktualisierung von Einzelangaben einer Fahrerlaubnis, für die Erneuerung einer Fahrerlaubnis oder für die Ausstellung eines Duplikates der Fahrerlaubnis sowie für die Entziehung einer Fahrerlaubnis und die Aussetzung einer Fahrerlaubnis ist die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH. Diese hat im Verwaltungsverfahren das AVG anzuwenden.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH Weisungen zur Ausübung ihrer Zuständigkeit erteilen. In den Angelegenheiten gemäß Abs. 1 ist der Bundesminister für Verkehr, Innovation und Technologie sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5 und 68 AVG.
+§ 130. Zuständig für die Ausstellung einer Fahrerlaubnis, für die Aktualisierung von Einzelangaben einer Fahrerlaubnis, für die Erneuerung einer Fahrerlaubnis oder für die Ausstellung eines Duplikates der Fahrerlaubnis sowie für die Entziehung einer Fahrerlaubnis und die Aussetzung einer Fahrerlaubnis ist die Behörde.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40117208","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2664,27 +2663,27 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 (2) Inhalt und Merkmale der ausgestellten Fahrerlaubnis haben dem Gemeinschaftsmodell für die Fahrerlaubnis, das von der Kommission in einem Verfahren nach Art. 4 Abs. 4 der Richtlinie 2007/59/EG festgelegt wird, zu entsprechen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40117213","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 136","id":"NOR40228552","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Erneuerung der Fahrerlaubnis**
 § 136. (1) Frühestens sechs Monate vor Ablauf der Gültigkeit einer ausgestellten Fahrerlaubnis kann deren Inhaber eine Erneuerung der Fahrerlaubnis beantragen. Die Fahrerlaubnis ist mit einer Gültigkeit von höchstens zehn Jahren zu erneuern, wenn gemäß § 139 durchgeführte Überprüfungen ergeben haben, dass der Inhaber der Fahrerlaubnis noch die im § 129 Z 3 bis 5 angeführten Voraussetzungen erfüllt. Das Vorliegen dieser Voraussetzungen kann anhand der im Fahrerlaubnis-Register erfolgten Eintragungen der Angaben über die gemäß § 139 durchgeführten Überprüfungen ermittelt werden.
-(2) Der Inhaber der erneuerten Fahrerlaubnis hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH seine bisherige Fahrerlaubnis nach Zustellung der erneuerten Fahrerlaubnis unverzüglich abzuliefern. Die ursprüngliche Fahrerlaubnis ist in geeigneter Weise als ungültig zu kennzeichnen und dem Inhaber der erneuerten Fahrerlaubnis zuzustellen.
+(2) Der Inhaber der erneuerten Fahrerlaubnis hat der Behörde seine bisherige Fahrerlaubnis nach Zustellung der erneuerten Fahrerlaubnis unverzüglich abzuliefern. Die ursprüngliche Fahrerlaubnis ist in geeigneter Weise als ungültig zu kennzeichnen und dem Inhaber der erneuerten Fahrerlaubnis zuzustellen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40117214","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 137","id":"NOR40228553","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Ausstellung eines Duplikates der Fahrerlaubnis**
 § 137. (1) Im Falle einer verloren gegangenen, gestohlenen oder zerstörten Fahrerlaubnis ist auf Antrag des darin angeführten Inhabers ein Duplikat der verloren gegangenen, gestohlenen oder zerstörten Fahrerlaubnis auszustellen, wenn der Verlust, der Diebstahl oder die Zerstörung glaubhaft gemacht wird.
-(2) Wird die verloren gegangene oder gestohlene Fahrerlaubnis wieder gefunden, ist diese, wenn bereits ein Duplikat dieser verloren gewesenen oder gestohlenen Fahrerlaubnis ausgestellt worden ist, der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH abzuliefern.
+(2) Wird die verloren gegangene oder gestohlene Fahrerlaubnis wieder gefunden, ist diese, wenn bereits ein Duplikat dieser verloren gewesenen oder gestohlenen Fahrerlaubnis ausgestellt worden ist, der Behörde abzuliefern.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40117215","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 138","id":"NOR40228554","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Aktualisierung der Fahrerlaubnis**
-§ 138. Entsprechen Einzelangaben in einer Fahrerlaubnis nicht mehr der Realität, ist der Inhaber einer Fahrerlaubnis verpflichtet, deren Aktualisierung unter Beigabe der notwendigen Angaben und Nachweise zu beantragen. Diesfalls ist eine neue Fahrerlaubnis mit aktualisiertem Inhalt auszustellen. Der Inhaber der ausgestellten, aktualisierten Fahrerlaubnis hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH unverzüglich nach deren Zustellung die nicht mehr aktuelle Fahrerlaubnis abzuliefern.
+§ 138. Entsprechen Einzelangaben in einer Fahrerlaubnis nicht mehr der Realität, ist der Inhaber einer Fahrerlaubnis verpflichtet, deren Aktualisierung unter Beigabe der notwendigen Angaben und Nachweise zu beantragen. Diesfalls ist eine neue Fahrerlaubnis mit aktualisiertem Inhalt auszustellen. Der Inhaber der ausgestellten, aktualisierten Fahrerlaubnis hat der Behörde unverzüglich nach deren Zustellung die nicht mehr aktuelle Fahrerlaubnis abzuliefern.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40228719","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 139","id":"NOR40228555","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Überprüfungen**
 § 139. (1) Der Inhaber einer Fahrerlaubnis hat in den im Anhang II Abschnitt 3.1 der Richtlinie 2007/59/EG vorgegebenen Zeitabständen das Vorliegen seiner physischen Eignung durch eine Untersuchung bei einem Arbeitsmediziner bzw. bei einer arbeitsmedizinischen Stelle überprüfen zu lassen und das darüber ausgestellte Gutachten der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH und dem ihn zur selbständigen Führung und Bedienung von Triebfahrzeugen einsetzenden Eisenbahnunternehmen als Nachweis vorzulegen. Der Erstellung des Gutachtens, das eine Beurteilung darüber enthält, ob der Inhaber der Fahrerlaubnis noch über die physische Eignung zum selbständigen Führen und Bedienen von Triebfahrzeugen verfügt, sind die Ergebnisse einer ärztlichen Untersuchung, die sich zumindest auf die in Anhang II Abschnitte 3.2 der Richtlinie 2007/59/EG angeführten Punkte erstreckt, zugrunde zu legen.
@@ -2693,12 +2692,12 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 (4) Die Behörde hat die Einhaltung der Bestimmungen der Abs. 1 bis 3 durch den Inhaber einer Fahrerlaubnis zu überwachen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40117217","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 140","id":"NOR40228556","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Entzug und Aussetzung der Fahrerlaubnis**
-§ 140. (1) Eine Fahrerlaubnis ist deren Inhaber mit Bescheid zu entziehen, wenn dieser die für die Ausstellung einer Fahrerlaubnis erforderlichen Voraussetzungen auf Dauer nicht mehr erfüllt oder er die im § 139 angeführten Nachweise nicht erbringt. In dem Bescheid ist zu verfügen, dass die entzogene Fahrerlaubnis der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH abzuliefern ist.
-(2) Ist es jedoch wahrscheinlich, dass der Inhaber einer Fahrerlaubnis die für deren Ausstellung erforderlichen Voraussetzungen in einem absehbaren Zeitraum wiedererlangen wird, ist die Fahrerlaubnis bescheidmäßig auszusetzen und zu verfügen, dass die Fahrerlaubnis der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH vorläufig abzuliefern ist. Die abgelieferte Fahrerlaubnis ist dem Inhaber wieder zuzustellen, wenn dieser nachgewiesen hat, dass er die für die Ausstellung einer Fahrerlaubnis notwendigen Voraussetzungen wieder erfüllt. Mit Zustellung der Fahrerlaubnis gilt deren Aussetzung als aufgehoben.
-(3) Der Inhaber einer Fahrerlaubnis, dem bekannt ist, dass er die für die Ausstellung einer Fahrerlaubnis notwendigen Voraussetzungen nicht mehr erfüllt, ist verpflichtet, dies der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH und dem Eisenbahnunternehmen, dem er angehört, anzuzeigen.
+§ 140. (1) Eine Fahrerlaubnis ist deren Inhaber mit Bescheid zu entziehen, wenn dieser die für die Ausstellung einer Fahrerlaubnis erforderlichen Voraussetzungen auf Dauer nicht mehr erfüllt oder er die im § 139 angeführten Nachweise nicht erbringt. In dem Bescheid ist zu verfügen, dass die entzogene Fahrerlaubnis der Behörde abzuliefern ist.
+(2) Ist es jedoch wahrscheinlich, dass der Inhaber einer Fahrerlaubnis die für deren Ausstellung erforderlichen Voraussetzungen in einem absehbaren Zeitraum wiedererlangen wird, ist die Fahrerlaubnis bescheidmäßig auszusetzen und zu verfügen, dass die Fahrerlaubnis der Behörde vorläufig abzuliefern ist. Die abgelieferte Fahrerlaubnis ist dem Inhaber wieder zuzustellen, wenn dieser nachgewiesen hat, dass er die für die Ausstellung einer Fahrerlaubnis notwendigen Voraussetzungen wieder erfüllt. Mit Zustellung der Fahrerlaubnis gilt deren Aussetzung als aufgehoben.
+(3) Der Inhaber einer Fahrerlaubnis, dem bekannt ist, dass er die für die Ausstellung einer Fahrerlaubnis notwendigen Voraussetzungen nicht mehr erfüllt, ist verpflichtet, dies der Behörde und dem Eisenbahnunternehmen, dem er angehört, anzuzeigen.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40117218","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2747,7 +2746,7 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 (Anm.: Abs. 3 bis 5 aufgehoben durch Art. 1 Z 42, BGBl. I Nr. 143/2020)
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40176496","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 146","id":"NOR40228559","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Unternehmensinterne Überprüfungen**
 § 146. (1) Eisenbahnunternehmen haben ein System zur Überwachung ihrer Triebfahrzeugführer einzurichten.
@@ -2755,14 +2754,14 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 (3) Das Eisenbahnunternehmen hat dafür zu sorgen, dass Triebfahrzeuge nicht durch von ihm eingesetzte Triebfahrzeugführer selbständig geführt und bedient werden, wenn sich diese sich in einem durch Medikamente, Alkohol oder Suchtmittel sowie durch Krankheit beeinträchtigten Zustand befinden.
 (4) Das Eisenbahnunternehmen hat in regelmäßigen Zeitabständen zu überprüfen, ob der Inhaber einer Bescheinigung noch über die notwendigen schienenfahrzeugbezogenen und schienenbahnbezogenen Fachkenntnisse sowie über die notwendigen Sprachkenntnisse verfügt. Die Häufigkeit dieser Überprüfungen ist im Rahmen des Sicherheitsmanagementsystems festzulegen, wobei jedoch die im Anhang VII der Richtlinie 2007/59/EG angeführte Mindesthäufigkeit einzuhalten ist. Ergibt die Überprüfung, dass diese Fachkenntnisse noch vorhanden sind, ist dies vom Eisenbahnunternehmen durch einen Vermerk auf der Bescheinigung selbst und einen entsprechenden Eintrag im Bescheinigungs-Register festzuhalten.
 (5) Stellt die Kenntnis oder eine vorliegende ärztliche Mitteilung über eine Verschlechterung des Gesundheitszustandes eines Triebfahrzeugführers, das Ergebnis einer Überwachung eines Triebfahrzeugführers, das Ergebnis einer Überprüfung nach Abs. 4 oder die Versäumung einer Überprüfung nach Abs. 4 dessen berufliche Befähigung, dessen berufliche Eignung, das Vorliegen der für die Ausstellung seiner Fahrerlaubnis oder das Vorliegen der für die Ausstellung seiner Bescheinigung erforderlichen Voraussetzungen in Frage, hat das Eisenbahnunternehmen die zur Herstellung eines es betreffenden gesetzeskonformen Zustandes erforderlichen Maßnahmen unverzüglich zu ergreifen. Des Weiteren hat das Eisenbahnunternehmen zu überprüfen, ob die Voraussetzungen für die Ausstellung der Bescheinigung noch vorliegen und diese gegebenenfalls auszusetzen oder zu entziehen.
-(6) Stellt die Kenntnis oder eine vorliegende ärztliche Mitteilung über eine Verschlechterung des Gesundheitszustandes eines Triebfahrzeugführers sowie das Ergebnis einer Überwachung eines Triebfahrzeugführers das Vorliegen der erforderlichen Voraussetzungen für die Erteilung seiner Fahrerlaubnis in Frage, oder ist ein Triebfahrzeugführer bereits länger als drei Monate arbeitsunfähig, hat das Eisenbahnunternehmen die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH davon unverzüglich in Kenntnis zu setzen.
+(6) Stellt die Kenntnis oder eine vorliegende ärztliche Mitteilung über eine Verschlechterung des Gesundheitszustandes eines Triebfahrzeugführers sowie das Ergebnis einer Überwachung eines Triebfahrzeugführers das Vorliegen der erforderlichen Voraussetzungen für die Erteilung seiner Fahrerlaubnis in Frage, oder ist ein Triebfahrzeugführer bereits länger als drei Monate arbeitsunfähig, hat das Eisenbahnunternehmen die Behörde davon unverzüglich in Kenntnis zu setzen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40176497","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 147","id":"NOR40228560","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Beendigung des Beschäftigungsverhältnisses**
 § 147. (1) Beendigt ein Triebfahrzeugführer sein Beschäftigungsverhältnis mit einem Eisenbahnunternehmen, so wird die von diesem Eisenbahnunternehmen ausgestellte Bescheinigung ungültig. Auf sein Verlangen hat das Eisenbahnunternehmen dem ausscheidenden oder ausgeschiedenen Triebfahrzeugführer eine beglaubigte Kopie der Bescheinigung und sämtliche Nachweise, die seine Ausbildung, Qualifikation, Berufserfahrung und berufliche Befähigung ausweisen, auszufolgen.
-(2) Das Eisenbahnunternehmen hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH die Beendigung seines Beschäftigungsverhältnisses mit einem Triebfahrzeugführer unverzüglich bekanntzugeben.
+(2) Das Eisenbahnunternehmen hat der Behörde die Beendigung seines Beschäftigungsverhältnisses mit einem Triebfahrzeugführer unverzüglich bekanntzugeben.
 
 ## § 147a
 <!-- {"label":"§ 147a","id":"NOR40176541","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
@@ -2868,28 +2867,30 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 (3) Die Behörde hat den Betrieb einer Triebfahrzeugführer-Schulungseinrichtung zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder für die Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten einzustellen, wenn die Voraussetzungen für die erteilte Genehmigung des Betriebes der Triebfahrzeugführer-Schulungseinrichtung zur Gänze nicht mehr vorliegen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40117233","since":"2011-11-01","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 156","id":"NOR40228567","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **6. Hauptstück**
 **Fahrerlaubnis-Register**
 **Errichtung und Führung**
-§ 156. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat für die Erfassung aller ausgestellten, in ihren Einzelangaben aktualisierten, erneuerten, ausgesetzten, entzogenen oder als verloren, gestohlen oder zerstört gemeldeten Fahrerlaubnisse ein Fahrerlaubnis-Register zu errichten, zu führen und regelmäßig zu aktualisieren.
-(2) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt, Kostenbeiträge für die Erfassung ausgestellter, in ihren Einzelangaben aktualisierter, erneuerter, ausgesetzter, entzogener oder als verloren, gestohlen oder zerstört gemeldeter Fahrerlaubnisse im Fahrerlaubnis-Register festzulegen und vom Fahrerlaubnisinhaber einzuheben. Bei der Ermittlung der Höhe der Kostenbeiträge sind das Kostendeckungsprinzip und die Grundsätze einer pauschalierten anteiligen Anlastung sowie das Erfordernis der künftigen Eintragungen der Angaben über die gemäß § 139 durchzuführenden Überprüfungen zu berücksichtigen und ist von dem bei einer wirtschaftlichen, zweckmäßigen und sparsamen Gebarung notwendigen Aufwand bei der Erfüllung dieser Aufgaben auszugehen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH Weisungen zur Errichtung, Führung und regelmäßigen Aktualisierung des Fahrerlaubnis-Registers erteilen.
+§ 156. (1) Die Behörde hat für die Erfassung aller ausgestellten, in ihren Einzelangaben aktualisierten, erneuerten, ausgesetzten, entzogenen oder als verloren, gestohlen oder zerstört gemeldeten Fahrerlaubnisse ein Fahrerlaubnis-Register zu errichten, zu führen und regelmäßig zu aktualisieren.
+(2) Die Behörde ist berechtigt, Kostenbeiträge für die Erfassung ausgestellter, in ihren Einzelangaben aktualisierter, erneuerter, ausgesetzter, entzogener oder als verloren, gestohlen oder zerstört gemeldeter Fahrerlaubnisse im Fahrerlaubnis-Register festzulegen und vom Fahrerlaubnisinhaber einzuheben. Bei der Ermittlung der Höhe der Kostenbeiträge sind das Kostendeckungsprinzip und die Grundsätze einer pauschalierten anteiligen Anlastung sowie das Erfordernis der künftigen Eintragungen der Angaben über die gemäß § 139 durchzuführenden Überprüfungen zu berücksichtigen und ist von dem bei einer wirtschaftlichen, zweckmäßigen und sparsamen Gebarung notwendigen Aufwand bei der Erfüllung dieser Aufgaben auszugehen.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 49a, BGBl. I Nr. 143/2020)
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40134614","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+<!-- {"label":"§ 157","id":"NOR40228568","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Inhalt**
 § 157. (1) Das Fahrerlaubnis-Register hat zumindest alle in der jeweiligen Fahrerlaubnis enthaltenen Daten und Angaben über die gemäß § 139 durchgeführten Überprüfungen zu beinhalten. Jedem Triebfahrzeugführer ist eine nationale Kennnummer zuzuweisen. Darüber hinaus haben die Eckdaten des Fahrerlaubnis-Registers, wie etwa die zu registrierenden Daten, das Format dieser Daten und das Datenaustauschprotokoll, die Zugriffsrechte, die Dauer der Speicherung der Daten und das einzuhaltende Verfahren im Falle einer Insolvenz, der Festlegung der Kommission gemäß Art. 22 Abs. 4 der Richtlinie 2007/59/EG zu entsprechen.
-(2) Das gemäß § 130 Abs. 2 zuständige Eisenbahnunternehmen hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH unverzüglich eine Kopie einer ausgestellten, in ihren Einzelangaben aktualisierten, erneuerten oder duplizierten Fahrerlaubnis zur Eintragung in das Fahrerlaubnis-Register vorzulegen.
+(2) Das gemäß § 130 Abs. 2 zuständige Eisenbahnunternehmen hat der Behörde (Anm. 1) unverzüglich eine Kopie einer ausgestellten, in ihren Einzelangaben aktualisierten, erneuerten oder duplizierten Fahrerlaubnis zur Eintragung in das Fahrerlaubnis-Register vorzulegen.
+(_________________
+Anm. 1: Z 49b der Novelle BGBl. I Nr. 143/2020 lautet: „Im § 157 Abs. 2 wird die Wortfolge „Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH“ durch die Wortfolge „Die Behörde“ ersetzt.“ Richtig wäre: „Im § 157 Abs. 2 wird die Wortfolge „der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH“ durch die Wortfolge „der Behörde“ ersetzt.“)
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40151291","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 158","id":"NOR40228569","since":"2021-05-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Auskunft über Daten und Angaben**
-§ 158. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat Vorkehrungen zu treffen, dass auf begründete schriftliche Anfrage
-- 1. dem Bundesminister für Verkehr, Innovation und Technologie und dem Landeshauptmann, wenn dies zur Wahrnehmung ihrer Aufgaben nach dem Eisenbahngesetz 1957 erforderlich ist,
+§ 158. Die Behörde hat Vorkehrungen zu treffen, dass auf begründete schriftliche Anfrage
+- 1. dem Landeshauptmann, wenn dies zur Wahrnehmung seiner Aufgaben nach dem Eisenbahngesetz 1957 erforderlich ist,
 - 2. einem Triebfahrzeugführer im Hinblick auf seine Person,
 - 3. den für das Triebfahrzeugführerwesen in anderen Mitgliedstaaten der Europäischen Union oder in den anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum zuständigen Behörden, wenn der Inhaber einer Fahrerlaubnis in diesen Staaten als Triebfahrzeugführer eingesetzt wird oder eingesetzt werden soll, im Hinblick auf dessen Person,
 - 4. der Europäischen Eisenbahnagentur, wenn die Auskunftserteilung zum Zwecke der Untersuchung, wie sich die Umsetzung der Richtlinie 2007/59/EG in der Praxis auswirkt, erforderlich ist,
