@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205415","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40231582","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -33,7 +33,7 @@ language_status: "official"
 (Anm.: Z 3 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 145/2017)
 - 4. die Zurückschiebung und die Durchbeförderung von Fremden, und
 - 5. die Verhinderung und Beendigung von strafbaren Handlungen nach diesem Bundesgesetz.
-(3) Dokumente für Fremde sind Fremdenpässe (§ 88), Konventionsreisepässe (§ 94), Lichtbildausweise für Träger von Privilegien und Immunitäten (§ 95), Rückkehrausweise für Staatsbürger eines Mitgliedstaates der Europäischen Union (§ 96) und Reisedokumente für die Rückführung von Drittstaatsangehörigen (§ 97).
+(3) Dokumente für Fremde sind Fremdenpässe (§ 88), Konventionsreisepässe (§ 94), Rückkehrausweise für Staatsbürger eines Mitgliedstaates der Europäischen Union (§ 96) und Reisedokumente für die Rückführung von Drittstaatsangehörigen (§ 97).
 (4) Im Sinn dieses Bundesgesetzes ist
 - 1. Fremder: wer die österreichische Staatsbürgerschaft nicht besitzt;
 - 2. Einreise: das Betreten des Bundesgebietes;
@@ -504,10 +504,10 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (2) Drittstaaten, deren Staatsangehörige auf Grundlage des Art. 3 Abs. 2 Visakodex für den Transit über einen österreichischen Flughafen ein Visum benötigen, sind vom Bundesminister für Inneres mit Verordnung kundzumachen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40067833","since":"2006-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40231583","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
-**Träger von Privilegien und Immunitäten**
-§ 29. Fremde, denen ein Lichtbildausweis gemäß § 95 ausgestellt worden ist, benötigen während der Gültigkeitsdauer dieses Lichtbildausweises zum Aufenthalt im Bundesgebiet und zur Wiedereinreise in dieses kein Visum.
+**Träger von Vorrechten und Befreiungen**
+§ 29. Fremde, denen ein Lichtbildausweis gemäß § 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021, ausgestellt worden ist, benötigen während der Gültigkeitsdauer dieses Lichtbildausweises zum Aufenthalt im Bundesgebiet und zur Wiedereinreise in dieses kein Visum.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40198486","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
@@ -544,7 +544,7 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (4) Kinder, die nicht die österreichische Staatsbürgerschaft besitzen, halten sich während der ersten sechs Lebensmonate rechtmäßig im Bundesgebiet auf, sofern die Mutter oder ein anderer Fremder, dem Pflege und Erziehung des Kindes zukommt, rechtmäßig im Bundesgebiet niedergelassen ist; dies gilt, solange der Betreffende rechtmäßig niedergelassen bleibt, bei Ableitung vom Vater überdies nur, wenn diesem das Recht zur Pflege und Erziehung allein zukommt. Außerdem sind solche Kinder während der ersten sechs Lebensmonate rechtmäßig aufhältig, sofern und solange deren Pflege und Erziehung einem österreichischen Staatsbürger mit Hauptwohnsitz im Bundesgebiet allein zukommt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40205426","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40231584","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Pflichten des Fremden zum Nachweis der Aufenthaltsberechtigung**
 § 32. (1) Fremde sind verpflichtet, den Landespolizeidirektionen und ihren Organen auf eine bei der Vollziehung dieses Bundesgesetzes ergehende Aufforderung hin die für ihre Aufenthaltsberechtigung maßgeblichen Dokumente auszuhändigen, an der Feststellung der Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise mitzuwirken und sich erforderlichenfalls in Begleitung eines Organs an jene Stelle zu begeben, an der die Dokumente verwahrt sind. Für EWR-Bürger, Schweizer Bürger und begünstigte Drittstaatsangehörige gilt dies nur insoweit, als deren Identität und Staatsangehörigkeit nicht zweifelsfrei mit anderen Mitteln nachgewiesen werden kann und auch österreichische Staatsbürger verpflichtet sind, maßgebliche Dokumente auszuhändigen.
@@ -552,7 +552,7 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 87/2012)
 - 2. die Einholung des Reisepasses voraussichtlich nicht länger als eine Stunde in Anspruch nehmen würde.
 (3) Fremde sind in begründeten Fällen zur Überprüfung ihres Rechts zum Aufenthalt im Bundesgebiet verpflichtet, den Landespolizeidirektionen und den Organen des öffentlichen Sicherheitsdienstes auf Verlangen Auskunft über den Zweck und die beabsichtigte Dauer ihres Aufenthaltes im Bundesgebiet zu erteilen und den Besitz der Mittel zu ihrem Unterhalt nachzuweisen.
-(4) Fremde, die einen Aufenthaltstitel oder eine Dokumentation des Aufenthaltsrechtes nach dem Niederlassungs- und Aufenthaltsgesetz, einen Aufenthaltstitel nach dem AsylG 2005, Karten nach §§ 51 bis 52 AsylG 2005 oder einen Lichtbildausweis für Träger von Privilegien und Immunitäten (§ 95) innehaben, genügen Abs. 2, wenn sie diesen mit sich führen.
+(4) Fremde, die einen Aufenthaltstitel oder eine Dokumentation des Aufenthaltsrechtes nach dem Niederlassungs- und Aufenthaltsgesetz, einen Aufenthaltstitel nach dem AsylG 2005, Karten nach §§ 51 bis 52 AsylG 2005 oder einen Lichtbildausweis gemäß § 5 ASG innehaben, genügen Abs. 2, wenn sie diesen mit sich führen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40141237","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -1327,12 +1327,6 @@ Die Verlängerung der Gültigkeitsdauer einer Identitätskarte ist unzulässig.
 - 3. die Identitätskarte verfälscht, nicht mehr vollständig oder aus sonstigen Gründen unbrauchbar geworden ist.
 Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie stellen kein gültiges Dokument zum Nachweis der Identität dar.
 (6) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine ihnen vorgelegte Identitätskarte abzunehmen, wenn diese entzogen worden ist. Die Identitätskarte ist unverzüglich dem Bundesamt vorzulegen.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR40198503","since":"2017-11-01"} -->
-
-**Lichtbildausweis für Träger von Privilegien und Immunitäten**
-§ 95. Der Bundesminister für Europa, Integration und Äußeres kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40067900","since":"2006-01-01"} -->
