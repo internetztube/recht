@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188831","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40188832","since":"2021-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -29,8 +29,8 @@ language_status: "official"
 21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke Gänserndorf, Hollabrunn, Korneuburg und Mistelbach;
 - 7. Aufsichtsbezirk (NÖ Industrieviertel):
 die Stadt Wiener Neustadt; die Verwaltungsbezirke Baden, Neunkirchen und Wiener Neustadt;
-- 8. Aufsichtsbezirk (NÖ Mostviertel):
-die Städte St. Pölten und Waidhofen a. d. Ybbs; die Verwaltungsbezirke Amtstetten, Lilienfeld, Melk, St. Pölten und Scheibbs;
+- 8. Aufsichtsbezirk (NÖ Wald- und Mostviertel):
+die Städte Krems a. d. Donau, St. Pölten und Waidhofen an der Ybbs; die Verwaltungsbezirke Amstetten, Gmünd, Horn, Krems a. d. Donau, Lilienfeld, Melk, St. Pölten, Scheibbs, Waidhofen a. d. Thaya und Zwettl;
 - 9. Aufsichtsbezirk (Oberösterreich Ost):
 die Städte Linz, Steyr und Wels; die politischen Bezirke Eferding, Freistadt, Grieskirchen, Kirchdorf a. d. Krems, Linz-Land, Perg, Rohrbach, Steyr-Land, Urfahr-Umgebung und Wels-Land;
 - 10. Aufsichtsbezirk (Salzburg):
@@ -46,14 +46,13 @@ das Land Tirol;
 das Land Vorarlberg;
 - 16. Aufsichtsbezirk (Burgenland):
 das Land Burgenland;
-- 17. Aufsichtsbezirk (NÖ Waldviertel):
-die Stadt Krems a. d. Donau; die Verwaltungsbezirke Gmünd, Horn, Krems a. d. Donau, Waidhofen a. d. Thaya und Zwettl;
+(Anm.: Z 17 aufgehoben durch BGBl. II Nr. 400/2016)
 - 18. Aufsichtsbezirk (Oberösterreich West):
 die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding und Vöcklabruck.
 (Anm.: Z 19 aufgehoben durch BGBl. II Nr. 400/2016)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188826","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40188833","since":"2021-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Sitz der allgemeinen Arbeitsinspektorate**
 § 2. (1) Der Sitz der allgemeinen Arbeitsinspektorate befindet sich:
@@ -67,12 +66,12 @@ für den 13. Aufsichtsbezirk in Klagenfurt;
 für den 14. Aufsichtsbezirk in Innsbruck;
 für den 15. Aufsichtsbezirk in Bregenz;
 für den 16. Aufsichtsbezirk in Eisenstadt;
-für den 17. Aufsichtsbezirk in Krems a. d. Donau;
 für den 18. Aufsichtsbezirk in Vöcklabruck.
 - (2) Zum Sitz der allgemeinen Arbeitsinspektorate werden folgende Außenstellen eingerichtet:
 - 1. Außenstelle Wels zum Sitz in Linz
 - 2. Außenstelle Leoben zum Sitz in Graz
 - 3. Außenstelle Lienz zum Sitz in Innsbruck
+- 4. Außenstelle Krems zum Sitz in St. Pölten
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40188835","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
