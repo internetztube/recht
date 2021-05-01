@@ -95,9 +95,9 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 (3) Abs. 1 gilt auch für Personen, die vor dem 1. September 1983 im Gebiet der Republik aufgefunden worden sind. (BGBl. Nr. 170/1983, Art. I Z 6)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40112644","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40231595","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
-§ 9. Der Aufenthalt von Fremden als Träger von Privilegien und Immunitäten (§ 95 FPG), gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
+§ 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen (§ 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021) gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40154242","since":"2014-01-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -256,14 +256,14 @@ Vom Erfordernis der Niederlassung gemäß Z 1 ist abzusehen, wenn der Vater nach
 (2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn die Rückkehrentscheidung oder das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40128736","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40231596","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 § 16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. sich dieser seit mindestens sechs Jahren rechtmäßig und ununterbrochen im Bundesgebiet aufhält;
 - 2. zum Zeitpunkt der Antragstellung
   - a) dieser rechtmäßig niedergelassen war (§ 2 Abs. 2 NAG) oder
   - b) ihm zum Zeitpunkt der Antragstellung der Status des Asylberechtigten zugekommen ist oder
-  - c) dieser Inhaber eines Lichtbildausweises für Träger von Privilegien und Immunitäten (§ 95 FPG) ist;
+  - c) dieser Inhaber eines Lichtbildausweises (§ 5 ASG) ist;
 - 3. die eheliche Lebensgemeinschaft der Ehegatten nicht aufgehoben ist;
 - 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach §§ 32 oder 33 Fremder ist und
 - 5. die Ehe seit mindestens fünf Jahren aufrecht ist.
