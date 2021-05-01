@@ -13,7 +13,7 @@ language_status: "official"
 # Mechatronik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215757","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40233301","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
 
 **Lehrberuf Mechatronik**
 § 1. (1) Der Lehrberuf Mechatronik ist als Modullehrberuf eingerichtet.
@@ -27,15 +27,16 @@ language_status: "official"
 (3) Zur Vertiefung und Spezialisierung der Ausbildung kann unter Berücksichtigung von § 1 Abs. 4 ein weiteres Hauptmodul oder eines der folgenden Spezialmodule gewählt werden:
 - 1. Robotik (S1)
 - 2. SPS-Technik (S2)
+- 3. Additive Fertigung (Additive Manufacturing AM) (S3)
 (4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
-| H1 | H2 | H3 | H4 | H5 | H6 | S1 | S2 |
-| H1 | x | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 | 4 |
+| H1 | H2 | H3 | H4 | H5 | H6 | S1 | S2 | S3 |
+| H1 | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
 | H2 | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 |
-| H3 | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 |
+| H3 | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 |
 | H4 | x | x | x |
 | Dauer | 4 | 4 | 4 |
 | H5 | x | x | x | x |
@@ -54,7 +55,7 @@ language_status: "official"
 (8) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40215758","since":"2019-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40233302","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul und Hauptmodul Automatisierungstechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -118,9 +119,14 @@ language_status: "official"
 - 4. Programmieren von alternativen Programmiersystemen,
 - 5. Optimieren sowie Durchführen von Änderungen und Anpassungen an SPS-Programmen abgestimmt auf die besonderen Anforderungen der Anwendung,
 - 6. Beraten von Kunden und Kundinnen in Fragen der SPS-Programmierung und -Optimierung.
+(9) Im Spezialmodul Additive Fertigung (Additive Manufacturing AM) ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
+- 1. Erstellen und Optimieren von Stützkonstruktionen bei Bauteilen und Fertigungsprozessen auch unter Anwendung betriebsspezifischer Software,
+- 2. Vorbereiten der Fertigungsprozesse sowie Bedienen der betriebsspezifischen Maschinen und An- lagen zur Additiven Fertigung unter Beachtung der Schutzmaßnahmen und Sicherheitsregeln,
+- 3. Durchführen und Überwachen des Fertigungsprozesses,
+- 4. Nachbearbeiten additiv gefertigter Bauteile (zB Entfernen der Stützkonstruktionen, Oberflächenbehandlung, Wärmebehandlung, mechanische Bearbeitung) sowie Prüfen der Bauteile.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40215759","since":"2019-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40233303","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
 
 **Berufsbild**
 § 3. (1) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen. Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -384,6 +390,22 @@ language_status: "official"
 | 13. | Anwenden spezieller Programmiertechniken (Instanz- bzw. Multiinstanzprogrammierung) |
 | 14. | Entwickeln, Programmieren, Konfigurieren und Erstellen von Inbetriebnahmevorschriften für Anlagenkonzepte mit mehreren dezentralen Steuerungseinheiten und zentraler Verwaltung |
 | 15. | Erstellen von Konzepten und Programmen für die Mensch-Maschinen-Kommunikation |
+| Pos. | Spezialmodul Additive Fertigung (Additive Manufacturing AM) |
+| 1. | Kundengerechtes Verhalten und kundengerechte Kommunikation (zB Beraten von Kun- den/innen in Fragen der additiven Fertigungsverfahren, der Mehrwertfindung und der sich daraus ergebenden Konstruktionsplanung) |
+| 2. | Durchführen der Kostenkalkulation und Produktionsplanung inkl. Nachbearbeitung |
+| 3. | Kenntnis der verschiedenen AM-Verfahren (wie zB Pulverbett-Verfahren, FDM Fused Deposition Modeling-Verfahren usw.), deren Funktionsprinzipien und Anwendungsgebiete sowie der Vor- und Nachteile der einzelnen Verfahren |
+| 4. | Kenntnis der Konstruktionstechnik für die Herstellung optimierter Konstruktionen für die Additive Fertigung |
+| 5. | Kenntnis der Vorteile der Additiven Fertigung (zB Leichtbau, Konturnahe Kühlung usw.) und der Kompensation von Nachteilen der Additiven Fertigung (zB Hybrid-Bauweise) |
+| 6. | Erstellen und Optimieren von Stützkonstruktionen bei Bauteilen und Fertigungsprozessen |
+| 7. | Kenntnis und Anwendung der betriebsspezifischen Software betreffend Additive Fertigung wie zB Exportieren von Daten aus der Konstruktion, Prüfen der Daten in der 3D-Vorschau usw. |
+| 8. | Vorbereiten der Fertigungsprozesse (zB Simulation, Finite Elemente FE-Analyse zur Topologie-Optimierung, AM-Simulation zur Geometrieeinhaltung, Bauraumoptimierung und Bauteilorientierung hinsichtlich Funktionsweise und ökonomischer Gesichtspunkte usw.) |
+| 9. | Kenntnis der Funktionsweise, des Aufbaus sowie der Bedienung der betriebsspezifischen Maschinen und Anlagen zur Additiven Fertigung |
+| 10. | Beachten der Schutzmaßnahmen und Sicherheitsregeln zur Verhütung von Personen- und Sachschäden im betriebsspezifischen Herstellungsprozess |
+| 11. | Bedienen der betriebsspezifischen Maschinen und Anlagen zur Additiven Fertigung |
+| 12. | Anpassen der Parameter (zB Druckgeschwindigkeit, Schichthöhe, Massedurchsatz beim Druckkopf usw.) während der Fertigung |
+| 13. | Durchführen und Überwachen des Fertigungsprozesses |
+| 14. | Nachbearbeiten additiv gefertigter Bauteile (zB Entfernen der Stützkonstruktionen, Oberflächenbehandlung, Wärmebehandlung, mechanische Bearbeitung) sowie Prüfen der Bauteile |
+| 15. | Warten und Instandhalten der Systeme zur Additiven Fertigung (zB Bauplattformen, Abzieh- klingen usw.) sowie Durchführen des Material- bzw. Filterwechsels |
 (4) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
 
 ## § 4
@@ -504,7 +526,7 @@ Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, 
 - 3. EDV-Systemtechnik: Mechatronik – Hauptmodul Büro- und EDV-Systemtechnik.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40215771","since":"2019-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40233304","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 15. (1) Die Bestimmungen der §§ 1 bis 3 sowie 14 und 15 betreffend die Ausbildungsordnung für den Lehrberuf Mechatronik gemäß dieser Verordnung treten mit 1. August 2019 in Kraft.
@@ -513,3 +535,4 @@ Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, 
 (4) Die Bestimmungen der §§ 4 bis 13 und 15 betreffend die Lehrabschlussprüfung für den Lehrberuf Mechatronik, BGBl. II Nr. 120/2015, treten unbeschadet Abs. 5 mit Ablauf des 31. Dezember 2019 außer Kraft.
 (5) Lehrlinge, die am 1. August 2019 im Lehrberuf Mechatronik ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 4 enthaltenen Prüfungsvorschriften antreten.
 (6) Die Lehrzeiten, die im Lehrberuf Mechatronik gemäß der in Abs. 3 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Mechatronik gemäß dieser Verordnung ab 1. August 2019 voll anzurechnen.
+(7) § 1 Abs. 3 und 4, § 2 Abs. 9 und § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 195/2021 treten mit 1. Mai 2021 in Kraft.
