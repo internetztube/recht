@@ -13,7 +13,7 @@ language_status: "official"
 # Niederlassungs- und Aufenthaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40198387","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40231592","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **1. TEIL**
 **ALLGEMEINER TEIL**
@@ -23,7 +23,7 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz regelt die Erteilung, Versagung und Entziehung von Aufenthaltstiteln von Fremden, die sich länger als sechs Monate im Bundesgebiet aufhalten oder aufhalten wollen, sowie die Dokumentation des unionsrechtlichen Aufenthaltsrechts und den Aufenthalt von Drittstaatsangehörigen mit einem Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a).
 (2) Dieses Bundesgesetz gilt nicht für Fremde, die
 - 1. nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, oder nach vorigen asylgesetzlichen Bestimmungen zum Aufenthalt berechtigt sind oder faktischen Abschiebeschutz genießen oder sich nach Stellung eines Folgeantrages (§ 2 Abs. 1 Z 23 AsylG 2005) im Zulassungsverfahren (§ 28 AsylG 2005) befinden, soweit dieses Bundesgesetz nicht anderes bestimmt;
-- 2. nach § 95 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, über einen Lichtbildausweis für Träger von Privilegien und Immunitäten verfügen oder
+- 2. nach § 5 des Amtssitzgesetzes (ASG), BGBl I Nr. 54/2021, über einen Lichtbildausweis verfügen oder
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
@@ -678,14 +678,14 @@ verfügen.
 In der Aufnahmevereinbarung ist ferner vorzusehen, dass diese automatisch endet, wenn das Rechtsverhältnis zwischen dem Forscher und der Forschungseinrichtung beendet, der Antrag auf Erteilung einer „Niederlassungsbewilligung – Forscher“ rechtskräftig ab- oder zurückgewiesen oder die „Niederlassungsbewilligung – Forscher“ rechtskräftig entzogen wurde.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40198411","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40231593","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **„Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“**
 § 44. (1) Drittstaatsangehörigen kann eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen,
 - 2. ein Quotenplatz vorhanden ist und
 - 3. deren feste und regelmäßige monatliche Einkünfte der Höhe nach dem Zweifachen der Richtsätze des § 293 ASVG entsprechen.
-(2) Drittstaatsangehörigen kann im unmittelbaren Anschluss an ihren Aufenthalt als Träger von Privilegien und Immunitäten (§ 95 FPG) eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn sie
+(2) Drittstaatsangehörigen kann im unmittelbaren Anschluss an ihren Aufenthalt als Träger von Privilegien und Immunitäten (§ 5 ASG) eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn sie
 - 1. die Voraussetzungen des 1. Teiles erfüllen und
 - 2. in den Ruhestand versetzt worden sind.
 
