@@ -1,0 +1,210 @@
+---
+title: "Lehrabschlussprüfung in den kaufmännisch-administrativen Lehrberufen"
+short: "Lehrabschlussprüfung in den kaufmännisch-administrativen Lehrberufen"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 203/2021"
+source_id: "20011537"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Lehrabschlussprüfung in den kaufmännisch-administrativen Lehrberufen
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40233399","since":"2021-05-01"} -->
+
+§ 1. Diese Prüfungsordnung gilt für die Lehrberufe:
+(Anm.: Z 1 tritt mit 1.5.2022 in Kraft)
+- 2. Assistent/Assistentin in der Sicherheitsverwaltung
+(Anm.: Z 3 bis Z 11 treten mit 1.5.2022 in Kraft)
+- 12. Eventkaufmann/Eventkauffrau,
+(Anm.: Z 13 bis Z 29 treten mit 1.5.2022 in Kraft)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40233401","since":"2021-05-01"} -->
+
+**Gliederung**
+§ 2. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(5) Die Verwendung von Rechenbehelfen ist zulässig.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40233402","since":"2021-05-01"} -->
+
+**Theoretische Prüfung**
+§ 3. (1) Die Prüfung besteht aus dem Gegenstand Berufliche Basiskompetenzen und hat schriftlich zu erfolgen.
+(2) Der Prüfungskandidat/die Prüfungskandidatin hat Aufgaben aus folgenden Kompetenzbereichen zu bearbeiten. Aus jedem Kompetenzbereich sind von der Prüfungskommission zumindest zwei Aufgaben zu stellen. Er/Sie hat
+- 1. betriebswirtschaftliche Kompetenz
+  - a) kaufmännische Berechnungen in Zusammenhang mit der Beschaffung und/oder dem Absatz von betrieblichen Leistungen anzustellen.
+  - b) zentrale Aufgaben und Merkmale der Leistungsbereiche Beschaffung und Absatz darzustellen.
+  - c) Kaufverträge auf ihr ordnungsgemäßes Zustandekommen hin zu prüfen und/oder die vertragswidrige Erfüllung von Kaufverträgen zu erkennen und entsprechende Maßnahmen zu ergreifen.
+  - d) Arbeiten in Zusammenhang mit der Belegorganisation oder der Verbuchung laufender Geschäftsfälle durchzuführen.
+  - e) Bestimmungen des Umsatzsteuergesetzes anzuwenden und Berechnungen im Zusammenhang mit der Umsatzsteuer auszuführen.
+  - f) Rechtsformen und Gewerbearten voneinander zu unterscheiden und die Vor- und Nachteile der jeweiligen Rechtsform zu begründen.
+  - g) betriebliche Organisationsformen voneinander zu unterscheiden, Geschäftsprozesse zu erkennen und kritisch zu beurteilen.
+- 2. volkswirtschaftliche Kompetenz
+  - a) den Wirtschaftskreislauf einschließlich seiner Teilnehmer und den verschiedenen Austauschbeziehungen zu erklären.
+  - b) verschiedene Wirtschaftsordnungen voneinander abzugrenzen.
+  - c) zu erklären, in welcher Weise der Staat in die Wirtschaft eingreift.
+  - d) wichtige wirtschaftspolitische Ziele voneinander zu unterscheiden.
+  - e) Marktformen voneinander zu unterscheiden und deren Auswirkungen auf den Markt bzw. die Preisbildung zu erklären.
+  - f) zu erklären, wie Wirtschaftswachstum gemessen wird und zentrale Begriffe wie Konjunktur, BIP und Wirtschaftssektoren richtig zu verwenden.
+  - g) die Bedeutung der Außenwirtschaft darzustellen und zentrale Begriffe wie Handels-, Dienstleistungs-, Leistungs- und Zahlungsbilanz richtig zu verwenden.
+  - h) zu erklären, welche Bedeutung der Geldwert hat und zentrale Begriffe wie Inflation und Deflation, Inflationsrate, VPI und gefühlte Inflation richtig zu verwenden.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+  - a) fachliche Richtigkeit
+  - b) Vollständigkeit der Aufgabenlösung
+(4) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 150 Minuten bearbeitet werden können. Die Prüfung ist nach 195 Minuten zu beenden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40233403","since":"2021-05-01"} -->
+
+**Praktische Prüfung**
+§ 4. Die praktische Prüfung gliedert sich in die Gegenstände Kaufmännische Grundkompetenzen, Geschäftsprozesse und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40233404","since":"2021-05-01"} -->
+
+**Kaufmännische Grundkompetenzen**
+§ 5. (1) Die Prüfung hat mündlich, in Form eines kompetenzorientierten Gesprächs, vor der gesamten Prüfungskommission zu erfolgen.
+(2) Das Prüfungsgespräch hat sich auf konkrete Situationen aus dem beruflichen Alltag zu beziehen. Es hat die berufliche Kompetenz des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs des Prüfungskandidaten/der Prüfungskandidatin zu berücksichtigen.
+(3) Das Prüfungsgespräch hat sich zumindest auf zwei der folgenden Bereiche zu beziehen:
+- 1. eine Lohn- oder Gehaltsabrechnung interpretieren (anhand einer anonymisierten Abrechnung für ein Lehrlingseinkommen sowie eines anonymisierten Personalverrechnungs-Abrechnungsbelegs einer anderen Beschäftigtengruppe)
+- 2. die Grundsätze unternehmerischen Denkens bei seinen/ihren Aufgaben berücksichtigen (zB kostenbewusst handeln)
+- 3. die Grundlagen des Beschaffungsprozesses (zB Bedarfsfeststellung, Bezugsquellenauswahl) des Lehrbetriebs darstellen und daran mitwirken (zB beim Einkauf des Büromaterials)
+- 4. die Notwendigkeit der Inventur erklären und Arbeiten im Rahmen der Inventur durchführen
+- 5. die Grundlagen des Rechnungswesens des Lehrbetriebs bei der Ausführung seiner/ihrer Aufgaben berücksichtigen
+- 6. übliche Belege des Lehrberufs, wie Eingangs und Ausgangsrechnungen sowie Zahlungsbelege, nach verschiedenen Kriterien bearbeiten (zB Zuordnung nach Datum, interner und externer Herkunft, Belegart)
+- 7. das betriebliche Verfahren zur Erfolgsermittlung in seinen Grundzügen darstellen, um die von ihm/ihr im Rahmen des betrieblichen Rechnungswesens auszuführenden Arbeiten zu beurteilen
+(4) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit
+- 2. Praxistauglichkeit
+(5) Das Prüfungsgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40233405","since":"2021-05-01"} -->
+
+**1. Abschnitt**
+**Geschäftsprozesse und Fachgespräch – gemeinsame Bestimmungen**
+§ 6. (1) Die Prüfung im Gegenstand Geschäftsprozesse besteht aus einem schriftlichen und einem mündlichen Teil. Sie ist mit einer Note zu bewerten.
+(2) Für die Bewertung des schriftlichen Teils sind folgende Kriterien maßgebend:
+- 1. korrekte und vollständige Aufgabenlösung
+- 2. Praxistauglichkeit
+- 3. sprachlich korrekte und adäquate Ausdrucksweise
+(3) Die Prüfung im schriftlichen Teil hat grundsätzlich computerunterstützt zu erfolgen, abgesehen von infrastrukturbedingten Ausnahmefällen.
+(4) Die Aufgaben im schriftlichen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in 150 Minuten bearbeitet werden können. Die Prüfung ist nach 180 Minuten zu beenden.
+(5) Der mündliche Prüfungsteil hat sich ausgehend vom schriftlichen Prüfungsteil auf verschiedene damit zusammenhängende praktische Aufgabenstellungen zu erstrecken.
+(6) Für die Bewertung des mündlichen Teils sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit
+- 2. selbstständige Lösungsfindung
+(7) Der mündliche Prüfungsteil soll für jeden Prüfungskandidaten/jede Prüfungskandidatin zumindest zehn Minuten dauern. Er ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40233406","since":"2021-05-01"} -->
+
+§ 7. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit
+- 2. berufsspezifische Gesprächsführung bzw. Kundenorientierung
+(3) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin zumindest zehn Minuten dauern. Es ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40233408","since":"2021-05-01"} -->
+
+**2. Abschnitt**
+**Geschäftsprozesse und Fachgespräch – Bestimmungen für einzelne Lehrberufe**
+**Assistent/Assistentin in der Sicherheitsverwaltung**
+§ 9. (1) Für den Gegenstand Geschäftsprozesse gilt § 6. Im schriftlichen Teil ist von der Prüfungskommission zumindest eine Aufgabe aus jedem der folgenden Bereiche zu stellen: Er/Sie hat
+- 1. im Bereich Sicherheitsverwaltung
+  - a) ein Schriftstück zu erstellen (zB Sachverhaltsdarstellung).
+  - b) eine Beschwerde unter der Vorgabe von Entscheidungen und weiteren Grundlagen zu beantworten.
+- 2. im Bereich Beschaffung, Inventar- und Materialverwaltung
+  - a) eine Anfrage zu tätigen.
+  - b) Preise und Konditionen miteinander zu vergleichen, eine Bezugskalkulation durchzuführen und eine Beschaffungsentscheidung zu treffen.
+  - c) eine Bestellung durchzuführen.
+  - d) eine Rechnungskontrolle durchzuführen.
+  - e) Maßnahmen bei mangelhaften Lieferungen und Leistungen zu ergreifen.
+  - f) Lieferverzug festzustellen und Maßnahmen im Einklang mit den rechtlichen Vorgaben zu ergreifen.
+- 3. im Bereich Öffentliches Rechnungswesen
+  - a) eine Statistik aufzubereiten und gegebenenfalls eine der weiteren Aufgaben zu bearbeiten:
+  - b) die Offene-Posten-Liste zu verwalten und erforderliche Schritte im Mahnwesen zu setzen.
+  - c) Zahlungseingänge und -ausgänge ordnungsgemäß zu erfassen, den Kassastand zu überprüfen und den Kassaabschluss durchzuführen.
+- 4. im Bereich Office-Management
+  - a) Aufgaben im Rahmen der Termin- und/oder Dienstreiseorganisation durchzuführen.
+  - b) Aufgaben im Rahmen der Veranstaltungsorganisation auszuführen.
+  - c) eine Präsentation zu einem vorgegebenen Text zu erstellen.
+  - d) Informationen sinngemäß zu erfassen und zu strukturieren (zB bei der Erstellung eines Newsletters).
+(2) Für den Gegenstand Fachgespräch gilt § 7. Das Fachgespräch hat sich auf konkrete Situationen aus dem beruflichen Alltag zu beziehen. Es hat die berufliche Kompetenz des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs des Prüfungskandidaten/der Prüfungskandidatin zu berücksichtigen. Das Fachgespräch hat sich zumindest auf einen der folgenden Bereiche zu beziehen:
+- 1. Grundlagen der Verwaltung
+- 2. Durchführung von Verwaltungsaufgaben
+- 3. Information und Beratung
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40233418","since":"2021-05-01"} -->
+
+**Eventkaufmann/Eventkauffrau**
+§ 19. (1) Für den Gegenstand Geschäftsprozesse gilt § 6. Im schriftlichen Teil ist von der Prüfungskommission zumindest eine Aufgabe aus jedem der folgenden Bereiche zu stellen: Er/Sie hat
+- 1. im Bereich Konzeptentwicklung
+  - a) anhand eines Kurzbriefings ein Grundkonzept für eine Veranstaltung zu erstellen.
+- 2. im Bereich Kundenmanagement
+  - a) ein Angebot zu kalkulieren.
+  - b) ein Schriftstück im Rahmen der ordnungsgemäßen Vertragserfüllung zu erstellen.
+  - c) eine Reklamation zu bearbeiten.
+- 3. im Bereich Veranstaltungsmanagement und -durchführung
+  - a) einen Veranstaltungsplan zu erstellen (zB Ablauf- oder Regieplan).
+  - b) einen Personaleinsatzplan zu erstellen.
+- 4. im Bereich Veranstaltungsmarketing
+  - a) briefingkonforme Marketingmaßnahmen zu definieren.
+- 5. im Bereich Beschaffung
+  - a) Preise und Konditionen miteinander zu vergleichen, eine Bezugskalkulation durchzuführen und eine Beschaffungsentscheidung zu begründen.
+  - b) eine Rechnungskontrolle durchzuführen.
+  - c) Maßnahmen bei mangelhaften Lieferungen und Leistungen zu ergreifen.
+- 6. im Bereich Betriebliches Rechnungswesen
+  - a) eine Online-Zahlung vorzubereiten.
+  - b) die Offene-Posten-Liste zu verwalten und erforderliche Schritte im Mahnwesen zu setzen.
+  - c) einfache Kennzahlen zu ermitteln (zB Deckungsbeitragsermittlung).
+(2) Für den Gegenstand Fachgespräch gilt § 7. Im Fachgespräch ist im Rahmen eines simulierten Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs des Prüfungskandidaten/der Prüfungskandidatin zu berücksichtigen. Das Fachgespräch hat in Form eines Kundengesprächs stattzufinden (zB Briefinggespräch und/oder Behandlung eines Angebots).
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40233436","since":"2021-05-01"} -->
+
+**Wiederholungsprüfung**
+§ 37. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40233437","since":"2021-05-01"} -->
+
+**Eingeschränkte Zusatzprüfung**
+§ 38. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem der kaufmännisch-administrativen Lehrberufe gemäß dieser Verordnung kann eine auf den Prüfungsgegenstand Geschäftsprozesse und Fachgespräch eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes, BGBl I Nr. 112/2020 (BAG), in einem anderen kaufmännisch-administrativen Lehrberuf gemäß dieser Verordnung abgelegt werden.
+(2) Die Zusatzprüfung gemäß Abs. 1 besteht aus den Gegenständen Geschäftsprozesse und Fachgespräch für den jeweiligen Lehrberuf.
+(3) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Ländliches Betriebs- und Haushaltsmanagement gemäß § 3 Abs. 2 des land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, in der geltenden Fassung, kann eine Zusatzprüfung im Lehrberuf Betriebsdienstleister/Betriebsdienstleisterin abgelegt werden. Die Zusatzprüfung umfasst den Gegenstand Fachgespräch (§§ 7 und 11 Abs. 2).
+(4) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 BAG im Lehrberuf Hotelkaufmann/Hotelkauffrau abgelegt werden. Diese umfasst den schriftlichen Teil des Gegenstandes Geschäftsprozesse. Von der Prüfungskommission ist zumindest eine Aufgabe aus jedem der zwei folgenden Bereiche zu stellen.
+- 1. Angebotsentwicklung:
+Er/Sie hat
+  - a) einfache Kennzahlen zu ermitteln,
+  - b) eine Statistik zu erstellen oder
+  - c) ein Packageangebot zu entwickeln und zu kalkulieren.
+- 2. Veranstaltungsmanagement und -durchführung:
+Er/Sie hat
+  - a) Vorschläge für eine Veranstaltung zu erstellen oder
+  - b) Unterlagen für eine Veranstaltung aufzubereiten.
+- 3. Für die Bewertung des schriftlichen Teils sind folgende Kriterien maßgebend:
+  - a) korrekte und vollständige Aufgabenlösung,
+  - b) Praxistauglichkeit und
+  - c) sprachlich korrekte und adäquate Ausdrucksweise.
+- 4. Die Prüfung im schriftlichen Teil hat grundsätzlich computerunterstützt zu erfolgen, abgesehen von infrastrukturbedingten Ausnahmefällen.
+- 5. Die Aufgaben im schriftlichen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in 50 Minuten bearbeitet werden können. Die Prüfung ist nach 60 Minuten zu beenden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40233438","since":"2021-05-01"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 39. (1) Diese Verordnung tritt mit Ausnahme von § 1 Z 1, Z 3 bis 11 und Z 13 bis 29 sowie der §§ 8, 10 bis 18 und 20 bis 36 am 1. Mai 2021 in Kraft.
+(2) Die §§ 1 Z 1, Z 3 bis 11 und Z 13 bis 29, 8, 10 bis 18 und 20 bis 36 treten mit 1. Mai 2022 in Kraft.
+(3) Die Verordnung des Bundesministers für Wirtschaft und Arbeit über die Lehrabschlussprüfungen in den kaufmännisch-administrativen Lehrberufen, BGBl. II Nr. 245/2004, zuletzt geändert durch die Verordnung BGBl. II Nr. 153/2018, tritt mit Ausnahme der §§ 1, Z 1, Z 3 bis 11 und Z 13 bis 29 sowie der §§ 8, 10 bis 18 und 20 bis 36 mit Ablauf des 30. April 2021 außer Kraft.
+(4) Die §§ 1, Z 1, Z 3 bis 11 und Z 13 bis 29 sowie der §§ 8, 10 bis 18 und 20 bis 36 der Verordnung des Bundesministers für Wirtschaft und Arbeit über die Lehrabschlussprüfungen in den kaufmännisch-administrativen Lehrberufen, BGBl. II Nr. 245/2004, zuletzt geändert durch die Verordnung BGBl. II Nr. 153/2018, treten mit Ablauf des 30. April 2022 außer Kraft.
