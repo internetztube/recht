@@ -13,13 +13,13 @@ language_status: "official"
 # Internationales Steuervergütungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230803","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40231587","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Umsatzsteuer**
 § 1. (1) Anspruch auf Vergütung von der österreichischen Umsatzsteuer nach diesem Bundesgesetz haben die folgenden Vergütungsberechtigten:
 - 1. In Österreich errichtete ausländische Vertretungsbehörden hinsichtlich der ausschließlich für ihren amtlichen Gebrauch empfangenen Lieferungen und sonstigen Leistungen.
 - 2. Im diplomatischen oder berufskonsularischen Rang stehende Mitglieder der ausländischen Vertretungsbehörden hinsichtlich Lieferungen und sonstige Leistungen, die für ihren persönlichen Gebrauch bestimmt sind.
-(1a) Ist aufgrund internationaler Verpflichtungen eine Steuervergütung erforderlich, kommt dieses Bundesgesetz sinngemäß zur Anwendung, insoweit das Verfahren dazu nicht geregelt ist.
+(1a) Ist aufgrund völkerrechtlicher Verpflichtungen oder der Einräumung von Vorrechten und Befreiungen durch Bundesgesetz oder Verordnung eine Steuervergütung erforderlich, kommt dieses Bundesgesetz sinngemäß zur Anwendung, insoweit das Verfahren dazu nicht geregelt ist. Internationale Einrichtungen im Sinne des Amtssitzgesetzes, BGBl. I Nr. 54/2021, werden dabei ausländischen Vertretungsbehörden gleichgestellt.
 (2) Ausländische Vertretungsbehörden im Sinne dieses Bundesgesetzes sind diplomatische Missionen, berufskonsularische Vertretungen sowie ständige Vertretungen bei internationalen Organisationen, die ihren Amtssitz in Österreich haben.
 (3) Die Umsatzsteuervergütung wird den Vergütungsberechtigten aller Staaten unter der Voraussetzung gewährt, dass österreichischen Vertretungsbehörden und ihren im diplomatischen oder berufskonsularischen Rang stehenden Mitgliedern in diesen Staaten eine mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung zukommt. Liegt diese mit dem Grundsatz der Gleichbehandlung vereinbare abgabenrechtliche Stellung insgesamt nicht vor, so besteht kein Anspruch auf Umsatzsteuervergütung; eine reziprozitätsbedingt bloß eingeschränkte Umsatzsteuervergütung erfolgt nicht.
 
@@ -40,11 +40,11 @@ language_status: "official"
 (2) Personen, die im Sinn des Artikels 38 des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Angehörige der Republik Österreich oder in ihr ständig ansässig sind, haben keinen Vergütungsanspruch.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40230806","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40231588","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Umsatzsteuervergütungsverfahren**
 § 4. (1) Vergütungszeitraum ist das Kalendervierteljahr. Für jeden Vergütungszeitraum ist ein gesonderter Antrag zu stellen, der mit dem auf den Ablauf des Vergütungszeitraums beginnenden Tag eingereicht werden kann. Der Antrag darf nur Vergütungsbeträge von Rechnungen, deren Ausstellungsdatum innerhalb dieses Vergütungszeitraums liegt, enthalten. Wurde für ein Kalenderjahr gemäß § 3 Z 2 die Pauschalierung in Anspruch genommen, so ist für jeden Vergütungszeitraum ein eigener Antrag zwecks Auszahlung des jeweiligen pauschalen Vergütungsbetrages einzureichen.
-(2) Der Antrag auf Umsatzsteuervergütung ist nach dem amtlichen Vordruck unmittelbar bei der zuständigen Behörde einzureichen. Die Einreichung hat durch die ausländischen Vertretungsbehörden und im Fall des entlastungsberechtigten Personals internationaler Organisationen durch die internationale Organisation zu erfolgen.
+(2) Der Antrag auf Umsatzsteuervergütung ist nach dem amtlichen Vordruck unmittelbar bei der zuständigen Behörde einzureichen. Die Einreichung hat durch die ausländischen Vertretungsbehörden zu erfolgen.
 (3) Die zuständige Behörde ist berechtigt, die geltend gemachten Ansprüche auf Umsatzsteuervergütung unter Mitwirkung der Vergütungsberechtigten auf ihre Richtigkeit zu prüfen und zu diesem Zweck die Vergütungsberechtigten um Vorlage der Rechnungen (§ 2 Abs. 3) zu ersuchen. Wird dieser Mitwirkung nicht entsprochen, so ist für den Vergütungszeitraum, auf den sich das Ersuchen um Rechnungsvorlage bezieht, keine Umsatzsteuer zu vergüten. Ergibt sich auf Grund der vorgelegten Rechnungen ein geringerer Umsatzsteuerbetrag als nach diesem Bundesgesetz vergütbar ist, so ist, vorbehaltlich des § 3 Z 1, nur der geringere Betrag an Umsatzsteuer zu vergüten.
 (4) Der von Vergütungsberechtigten im Sinne des § 1 Abs. 1 Z 1 in einem formell mängelfreien Antrag (Abs. 2) geltend gemachte Umsatzsteuerbetrag ist ohne unnötigen Aufschub zur Auszahlung zu bringen. Auf Grund von Überprüfungen der Rechnungen (Abs. 3) festgestellte Überzahlungen sind auf geltend gemachte Umsatzsteuerbeträge späterer Vergütungszeiträume anzurechnen.
 (5) Soweit dem Vergütungsantrag entsprochen wird, unterbleibt eine schriftliche Erledigung.
@@ -60,19 +60,19 @@ language_status: "official"
 (4) Ändert sich der Steuerbetrag für eine erbrachte Leistung nach erfolgter Antragstellung oder kommt hervor, dass auf andere Weise Umsatzsteuer zu Unrecht vergütet wurde, so ist der zu Unrecht vergütete Betrag zurückzuzahlen oder auf den Umsatzsteuerbetrag des Vergütungszeitraums anzurechnen, in dem die zuständige Behörde davon Kenntnis erhalten hat. Ein allenfalls verbleibender Restbetrag ist auf geltend gemachte Umsatzsteuerbeträge späterer Vergütungszeiträume anzurechnen. Die Rückzahlung oder Anrechnung hat zu unterbleiben, wenn seit Ablauf des Kalenderjahres, in dem die Umsatzsteuer zu Unrecht vergütet wurde, ein Zeitraum von mehr als zehn Jahren verstrichen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230808","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40231589","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Elektrizitäts- und Erdgasabgabe**
 § 6. (1) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 1 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe und der Erdgasabgabe.
 (2) Vergütungsberechtigte im Sinne des § 1 Abs. 1 Z 2 haben in sinngemäßer Anwendung der für die Vergütung der Umsatzsteuer nach diesem Bundesgesetz maßgebenden Bestimmungen und nach Maßgabe der folgenden Bestimmungen Anspruch auf Vergütung der Elektrizitätsabgabe und der Erdgasabgabe:
 - 1. Die Vergütung darf für den einzelnen Vergütungsberechtigten den Gesamtbetrag von 360 Euro pro Kalenderjahr nicht übersteigen.
-- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde (die internationale Organisation), durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe oder der Erdgasabgabe beantragt.
+- 2. Voraussetzung ist weiters, dass die ausländische Vertretungsbehörde, durch welche gemäß § 4 Abs. 2 die Einreichung des Vergütungsantrages zu erfolgen hat, auf dem Vergütungsantrag bestätigt, dass sie selbst für das betreffende Kalenderjahr keine Vergütung der diesbezüglichen Elektrizitätsabgabe oder der Erdgasabgabe beantragt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40230809","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40231590","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Zuständige Behörde**
-§ 7. Zuständige Behörde im Sinne dieses Bundesgesetzes ist das Finanzamt für Großbetriebe. Die Zuständigkeit erstreckt sich ungeachtet der Bestimmungen des Bundesministeriengesetzes auf alle Angelegenheiten der ausländischen Vertretungsbehörden in Österreich und ihrer Funktionäre zur Vergütung von Umsatzsteuer. Dabei ist die zuständige Behörde berechtigt, mit den Vergütungsberechtigten unmittelbar zu verkehren.
+§ 7. Zuständige Behörde im Sinne dieses Bundesgesetzes ist das Finanzamt für Großbetriebe. Die zuständige Behörde ist berechtigt, mit den Vergütungsberechtigten unmittelbar zu verkehren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40230810","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
