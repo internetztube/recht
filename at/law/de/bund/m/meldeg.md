@@ -28,14 +28,14 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217688","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40231598","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **Meldepflicht und Ausnahmen von der Meldepflicht**
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
 (2) Nicht zu melden sind
 - 1. Menschen, denen in einer Wohnung nicht länger als drei Tage Unterkunft gewährt wird;
 - 2. ausländische Staatsoberhäupter, Regierungsmitglieder und diesen vergleichbare Persönlichkeiten sowie deren Begleitpersonen;
-- 3. Fremde, die im Besitz eines gemäß § 95 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100/2005, vom Bundesminister für Europa, Integration und Äußeres ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
+- 3. Fremde, die im Besitz eines gemäß § 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021, vom Bundesminister für europäische und internationale Angelegenheiten ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
 - 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden.
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 101/2003)
 (3) Sofern sie nach den Bestimmungen dieses Bundesgesetzes schon anderswo gemeldet sind, sind Menschen nicht zu melden,
