@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Raumplanungsgesetz 2019
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40021110","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"LBG40023581","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **I. Abschnitt**
 **Überörtliche Raumplanung**
@@ -37,6 +37,7 @@ language_status: "official"
 - 11. Öffentliche und private Dienstleistungseinrichtungen sind so zu entwickeln, dass sie in der Lage sind, ihre Versorgungsaufgaben zu erfüllen und einen wesentlichen Beitrag zur Entfaltung der Wirtschaft zu leisten.
 - 12. Der Tourismus ist unter Berücksichtigung der ökologischen Belastbarkeit und der wirtschaftlichen Tragfähigkeit des Raumes sowie der Erfordernisse des Natur- und Landschaftsschutzes zu entwickeln.
 - 13. Das Siedlungssystem soll derart entwickelt werden, dass die Bevölkerungsdichte eines Raumes mit seiner ökologischen und wirtschaftlichen Tragfähigkeit im Einklang steht und dass eine bestmögliche Abstimmung der Standorte für Wohnen, wirtschaftliche Unternehmen, öffentliche Dienstleistungseinrichtungen und Erholungsgebiete erreicht wird. Die Erhaltung und Belebung von Stadt- und Ortskernen ist zu gewährleisten.
+- 14. Als Raumordnungsgrundsatz für die Raumordnungsstruktur im Burgenland ist insbesondere die Entwicklung der Siedlungsstruktur durch die Überwachung der Ansiedlung von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen (Seveso-Betriebe), der Änderung solcher bestehender Seveso-Betriebe und von neuen Entwicklungen in der Nachbarschaft derartiger Seveso-Betriebe, einschließlich der Verkehrswege, der öffentlich genutzten Örtlichkeiten und der Siedlungsgebiete, wenn diese Ansiedlungen oder Entwicklungen Ursache schwerer Unfälle sind oder das Risiko solcher Unfälle vergrößern oder deren Folgen verschlimmern können, maßgeblich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40021111","since":"2019-08-01"} -->
@@ -115,11 +116,11 @@ Die Landesregierung hat für Zwecke der Raumplanung den Zustand des Raumes und s
 Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs- und Versorgungsgesellschaften sind verpflichtet, der Landesregierung über alle Umstände Auskunft zu geben, die für die Landesplanung von Bedeutung sind oder werden können, soweit dadurch nicht Geschäfts- oder Betriebsgeheimnisse verletzt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40022439","since":"2021-01-01","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 10","id":"LBG40023582","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 10**
 **Raumplanungsbeirat**
-(1) Zur Beratung der Landesregierung in den Angelegenheiten der Raumplanung ist beim Amt der Burgenländischen Landesregierung ein Raumplanungsbeirat einzurichten. Dieser besteht aus zwölf Mitgliedern. Jenes Mitglied der Landesregierung, welchem die Angelegenheit der Raumplanung als Referentin oder Referent untersteht, hat den Vorsitz des Raumplanungsbeirates inne. Jenes Mitglied der Landesregierung, dem die Gemeindeaufsicht untersteht, hat die Vorsitz-Stellvertretung inne. Unterstehen die Angelegenheiten der Raumplanung und der Gemeindeaufsicht demselben Mitglied der Landesregierung oder gehören die betreffenden Regierungsmitglieder derselben politischen Partei an, obliegt die Bestellung der Vorsitz-Stellvertretung der Landesregierung. Hierbei ist so vorzugehen, dass die Vorsitz-Stellvertretung einer Person zu Teil wird, die einer in der Regierung vertretenen politischen Partei zu entnehmen ist, die nicht den Vorsitz innehat. Sind die Vorsitzende oder der Vorsitzende und deren oder dessen Stellvertretung verhindert, so führt die Landesamtsdirektorin oder der Landesamtsdirektor den Vorsitz mit Stimmrecht.
+(1) Zur Beratung der Landesregierung in den Angelegenheiten der Raumplanung ist beim Amt der Burgenländischen Landesregierung ein Raumplanungsbeirat einzurichten. Dieser besteht aus zwölf Mitgliedern. Jenes Mitglied der Landesregierung, welchem die Angelegenheit der Raumplanung als Referentin oder Referent untersteht, hat den Vorsitz des Raumplanungsbeirates inne. Jenes Mitglied der Landesregierung, dem die Gemeindeaufsicht untersteht, hat die Vorsitz-Stellvertretung inne. Unterstehen die Angelegenheiten der Raumplanung und der Gemeindeaufsicht demselben Mitglied der Landesregierung oder gehören die betreffenden Regierungsmitglieder derselben politischen Partei an, obliegt die Bestellung der Vorsitz-Stellvertretung der Landesregierung. Sind in der Landesregierung mehrere politische Parteien vertreten, wird die Vorsitz-Stellvertretung einer Person zu Teil, die einer in der Regierung vertretenen politischen Partei zu entnehmen ist, die nicht den Vorsitz innehat. Sind die Vorsitzende oder der Vorsitzende und deren oder dessen Stellvertretung verhindert, so führt die Landesamtsdirektorin oder der Landesamtsdirektor den Vorsitz mit Stimmrecht.
 (2) Die sonstigen Mitglieder des Raumplanungsbeirates sind von der Landesregierung zu bestellen. Unter diesen müssen sich je eine Vertreterin oder ein Vertreter der Burgenländischen Landwirtschaftskammer, der Wirtschaftskammer Burgenland, der Kammer für Arbeiter und Angestellte für das Burgenland, des Österreichischen Gewerkschaftsbundes - Landesexekutive Burgenland, zwei Vertreterinnen oder Vertreter der Gemeinden und die Burgenländische Landesumweltanwältin oder der Burgenländische Landesumweltanwalt befinden. Die Gemeindevertreterinnen oder die Gemeindevertreter werden jenen Interessenvertretungen der Gemeinden (§ 95 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003) entnommen, die die größte und zweitgrößte Mitgliederzahl haben. Drei weitere Mitglieder sind auf Vorschlag der in der Landesregierung vertretenen politischen Parteien nach deren Stärkeverhältnis in der Landesregierung zu bestellen.
 (3) Die Funktionsdauer des Raumplanungsbeirates fällt mit jener des Landtages zusammen. Die Mitglieder des Raumplanungsbeirates bleiben bis zur Bestellung des neuen Raumplanungsbeirates im Amt. Der neue Raumplanungsbeirat ist binnen drei Monaten nach der Neuwahl des Landtages zu bestellen.
 (4) Für jedes Mitglied des Raumplanungsbeirates ist nach den Vorschriften des Abs. 2 ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung (Abs. 5) eines Mitgliedes des Raumplanungsbeirates an dessen Stelle tritt. Abs. 7 gilt auch für Ersatzmitglieder.
@@ -265,22 +266,75 @@ Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnu
 (2) Die Landesregierung kann zu den Kosten der örtlichen Raumplanung den Gemeinden mit Rücksicht auf die Bedeutung der raumordnenden Maßnahmen und im Verhältnis zur Finanzkraft der Gemeinden Zweckzuschüsse gewähren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40021133","since":"2019-08-01"} -->
+<!-- {"label":"§ 24","id":"LBG40023583","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 24**
-**Maßnahmen zur Baulandmobilisierung**
-(1) Die Gemeinden haben im Rahmen der örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Baulandmobilisierung zu treffen.
-(2) Bei der Widmung von Bauland kann die Gemeinde eine Befristung von fünf bis zehn Jahren festlegen. Diese ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde kann für unbebaute Grundstücke nach Ablauf der Frist innerhalb eines Jahres die Widmung ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht.
-(3) Die Gemeinden können im Sinne des Abs. 1 auch privatwirtschaftliche Maßnahmen setzen. Dazu zählen insbesondere
-- 1. Vereinbarungen zwischen Gemeinde und Grundeigentümerinnen oder Grundeigentümern über den Erwerb von Grundstücken zur Deckung des örtlichen Baubedarfes,
-- 2. Vereinbarungen zwischen Gemeinde und Grundeigentümerinnen oder Grundeigentümern, in denen sich die Grundeigentümerinnen oder Grundeigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten,
-- 3. Vereinbarungen zwischen Gemeinde und Grundeigentümerinnen oder Grundeigentümern über die Tragung von Erschließungskosten.
-In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtungen auch für allfällige Rechtsnachfolger gelten.
-(4) Im Interesse der Baulandmobilisierung können auch Zusammenlegungsübereinkommen abgeschlossen werden. Zusammenlegungsübereinkommen sind Verträge zwischen Gemeinde und Grundeigentümerinnen oder Grundeigentümern mit dem Ziel einer Verbesserung der Grundstücksstruktur im Hinblick auf eine geordnete und flächensparende Bebauung sowie einer entsprechenden Erschließung. Das Zusammenlegungsübereinkommen hat insbesondere zu enthalten:
+**Sparsamer Umgang mit Bauland und Maßnahmen zur Baulandmobilisierung**
+(1) Die Örtliche Raumplanung hat den sparsamen Umgang mit Bauland als besonders wichtiges Planungsziel zu berücksichtigen. Ein Baulandbestand, dessen Ausmaß den voraussichtlichen Bedarf in der Gemeinde in einem Zeitraum von fünf bis zehn Jahren übersteigt, ist zu vermeiden.
+(2) Bereits gewidmetes Bauland ist zu nutzen. Die Gemeinden haben im Rahmen der Örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Mobilisierung des Baulandes, dies tunlichst zu leistbaren Preisen im Sinne des § 24b, zu treffen. Die Neuwidmung von Bauland ist nur zulässig, wenn geeignete Maßnahmen zur Mobilisierung, wie eine Befristung gemäß Abs. 3 oder privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden.
+(3) Bei der Widmung von Bauland hat die Gemeinde eine Befristung von fünf bis zehn Jahren festzulegen, soweit nicht besondere raumplanerische Interessen für eine längere Frist oder für eine unbefristete Widmung sprechen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde hat für Grundstücke, die bei Ablauf der Frist keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht.
+(4) Die Gemeinden können im Sinne des Abs. 2 auch privatwirtschaftliche Maßnahmen setzen. Dazu zählen insbesondere
+- 1. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über den Erwerb von Grundstücken zur Deckung des örtlichen Baubedarfes durch die Gemeinde oder von ihr namhaft gemachte Interessenten,
+- 2. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern, in denen sich die Grundstückseigentümerinnen oder Grundstückseigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten,
+- 3. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über die Tragung von Erschließungskosten.
+In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtungen auch für allfällige Rechtsnachfolgerinnen und Rechtsnachfolger gelten.
+(5) Im Interesse der Baulandmobilisierung können auch Zusammenlegungsübereinkommen abgeschlossen werden. Zusammenlegungsübereinkommen sind Verträge zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern mit dem Ziel einer Verbesserung der Grundstücksstruktur im Hinblick auf eine geordnete und flächensparende Bebauung sowie einer entsprechenden Erschließung. Das Zusammenlegungsübereinkommen hat insbesondere zu enthalten:
 - 1. das Zusammenlegungsgebiet und die Neueinteilung der Grundstücke (Zusammenlegungsplan)
 - 2. die Zuweisung der neuen Grundstücke
 - 3. Tragung der Kosten der Zusammenlegungsmaßnahmen
-- 4. Tragung der Erschließungskosten.
+- 4. Tragung der Erschließungskosten
+(6) Maßnahmen zur Baulandmobilisierung gemäß Abs. 4 können nicht nur im Zeitpunkt der Widmung von Bauland, sondern auch zu einem späteren Zeitpunkt getroffen werden.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40023598","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 24a**
+**Baulandmobilisierungsabgabe**
+(1) Das Land erhebt eine Baulandmobilisierungsabgabe als gemeinschaftliche Landesabgabe im Sinne des § 6 Abs. 1 Z 4 lit. a des Finanz-Verfassungsgesetzes 1948. Die Baulandmobilisierungsabgabe fällt zu 50% dem Land und zu 50% der jeweiligen Gemeinde zu. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen.
+(2) Gegenstand der Abgabe sind unbebaute Baulandgrundstücke, die als Bauland der Widmungskategorien gemäß § 33 Abs. 3 Z 1 bis 9 ausgewiesen sind, deren aktuelle Widmung vor mehr als fünf Jahren festgelegt wurde. Der Abgabenanspruch entsteht nicht:
+- 1. in Zeiten von Bausperren,
+- 2. in Zeiten von Kennzeichnungen des Baulandgrundstücks als Aufschließungsgebiet,
+- 3. bei befristeten Baulandwidmungen bis zum Ablauf der Frist,
+- 4. in den ersten drei Jahren ab Erlangung des Eigentums, wobei das Datum des Abschlusses des Rechtstitels als relevanter Zeitpunkt heranzuziehen ist,
+- 5. in Zeiten der Geltung einer Vereinbarung gemäß § 24 Abs. 4 für das betreffende Baulandgrundstück,
+- 6. wenn die Grundstückseigentümerin oder der Grundstückseigentümer mit der Gemeinde gemäß § 24 Abs. 6 nachträglich eine Vereinbarung zur Baulandmobilisierung abschließt,
+- 7. sofern die Grundstückseigentümerin oder der Grundstückseigentümer ein Ansuchen auf Umwidmung in eine geeignete Grünfläche stellt, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht,
+- 8. wenn bereits mit der Bebauung des Baulandgrundstücks begonnen und dies der Baubehörde angezeigt wurde,
+- 9. bei einem Grundstück im ortsüblichen Ausmaß, das für eigene Kinder oder Enkelkinder, welche das 30. Lebensjahr noch nicht vollendet haben, vorgesehen ist, wobei pro Kind und Enkelkind jeweils nur ein Grundstück berücksichtigt werden darf.
+(3) Baulandgrundstücke, die im Zeitpunkt des erstmaligen Entstehens des Abgabenanspruchs unbebaut waren und in der Folge mit Bauwerken bebaut werden, deren Nutzung in Art und Umfang nicht dem Zweck der Widmung entspricht, gelten weiterhin als unbebaut.
+(4) Abgabenschuldnerin oder Abgabenschuldner ist die Eigentümerin oder der Eigentümer der Baulandgrundstücke gemäß Abs. 2, im Fall eines Baurechts jedoch die oder der Baurechtsberechtigte. Steht eine Liegenschaft im Eigentum mehrerer Eigentümerinnen und Eigentümer, ist die Abgabe im Verhältnis des jeweiligen Anteils zu tragen. Von der Abgabe befreit sind Gemeinden im Fall von eigenen Baulandgrundstücken im Gemeindegebiet sowie das Land und Unternehmen mit einer direkten oder indirekten Beteiligung des Landes oder einer Mehrheitsbeteiligung von Gemeinden.
+(5) Bemessungsgrundlagen sind:
+- 1. das Ausmaß, der im Eigentum der Abgabenschuldnerin oder des Abgabenschuldners stehenden und als Bauland gewidmeten, unbebauten Flächen im Sinne des Abs. 2,
+- 2. die Anzahl der vollen Monate im Kalenderjahr, in denen mit einer der Widmung entsprechenden Bebauung noch nicht begonnen worden ist und
+- 3. der Grundstückswert unter Anwendung des in der Verordnung gemäß § 24b Abs. 5 geregelten Quadratmeterpreises. Sollte der Durchschnittswert der von der Statistik Austria für die betreffende Gemeinde veröffentlichten Preise für Baulandgrundstücke der letzten fünf Jahre unter dem in einer Verordnung gemäß § 24b Abs. 5 geregelten Preis liegen, so ist ersterer anzuwenden.
+(6) Die Höhe der jährlich zu leistenden Abgabe ergibt sich aus einem Prozentsatz des Grundstückswertes. Der Prozentsatz für die Abgabe ist aus folgender Tabelle zu entnehmen:
+| Flächenausmaß | Prozentsatz zur Berechnung der Abgabenhöhe |
+| bis 800 m2 | 0,5% |
+| 801 m2 bis 1.000 m2 | 1% |
+| 1.001 m2 bis 1.200 m2 | 1,5% |
+| 1.201 m2 bis 1.400 m2 | 1,8% |
+| 1.401 m2 bis 1.600 m2 | 2% |
+| ab 1.601 m2 | 2,5% |
+(7) Die in Abs. 6 angeführten Prozentsätze können durch Verordnung der Landesregierung geändert werden. Dabei ist das Grundprinzip zu berücksichtigen, dass Eigentümerinnen oder Eigentümer von Baulandgrundstücken mit einem geringeren Flächenausmaß weniger stark belastet werden als Eigentümerinnen oder Eigentümer von Baulandgrundstücken mit einem großen Flächenausmaß. Ebenso können durch Verordnung der Landesregierung Ausnahmen von der Abgabenpflicht geregelt werden. Diese abweichenden Regelungen können sich auf konkrete Teile des Baulands beziehen, wenn für diese weder vom Land noch von der betroffenen Gemeinde ein erheblicher Aufwand für die Schaffung technischer oder sozialer Infrastruktur getragen wurde. Weiters sind persönliche Ausnahmen für Grundstückseigentümerinnen oder Grundstückseigentümer, die aufgrund von Rechtsvorschriften nicht zur raschen Verwertung von Liegenschaftsvermögen berechtigt sind, sowie für soziale Härtefälle zulässig.
+(8) Die Baulandmobilisierungsabgabe ist vom Amt der Landesregierung als Abgabenbehörde einzuheben. Die Abgabenbehörde hat die Grundstückseigentümerin oder den Grundstückseigentümer durch ein Informationsschreiben zunächst darüber zu informieren, dass für das Baulandgrundstück eine Abgabenpflicht besteht und zur Stellungnahme innerhalb einer Frist von vier Wochen aufzufordern. In dieser Stellungnahme ist gegebenenfalls geltend zu machen, dass eine Ausnahme von der Abgabenpflicht im Sinne des Abs. 2 Z 4 bis 9 vorliegt. Die Ausnahmen gemäß Abs. 2 Z 1 bis 3 sind von der Abgabenbehörde von Amts wegen wahrzunehmen. Nach Verstreichen der vierwöchigen Frist hat die Abgabenbehörde die Abgabe durch Bescheid festzusetzen. Hat eine Abgabenpflichtige oder ein Abgabenpflichtiger Grundstücke in mehreren Gemeindegebieten im Eigentum, kann die Abgabenbehörde je Gemeinde einen gesonderten Bescheid erlassen. Die Abgabenbehörde kann die Gemeinden im Rahmen des Verfahrens zur Abgabenfestsetzung auffordern, dem Land die folgenden Daten zur Verfügung zu stellen:
+- 1. eine Auflistung der unbebauten Baulandgrundstücke samt Grundstückseigentümerinnen und Grundstückseigentümern,
+- 2. das jeweilige Flächenausmaß der unbebauten Baulandgrundstücke,
+- 3. Informationen über anzuwendende Ausnahmebestimmungen im Sinne des Abs. 2 Z 4 bis 9 sowie
+- 4. die errechnete Höhe der Abgabenschuld.
+(9) Erfolgt im Fall des Abs. 2 Z 7 innerhalb von zwei Jahren ab Einlangen des Ansuchens auf Umwidmung in eine geeignete Grünfläche keine rechtswirksame Änderung des Flächenwidmungsplanes, hat die Behörde nachträglich die Abgabe in jener Höhe festzusetzen, in der sie ohne Anwendung der Ausnahme festzusetzen gewesen wäre. Dasselbe gilt, wenn eine Bauführung, die gemäß Abs. 2 Z 8 die Vorschreibung der Baulandmobilisierungsabgabe ausschließt, nicht innerhalb der Frist gemäß § 19 Z 2 des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998, abgeschlossen wird.
+(10) Die Abgabenbehörde ist berechtigt, die in Abs. 8 angeführten Daten zu verarbeiten und zu speichern, soweit dies zur Berechnung der Abgabenhöhe und zur Beurteilung des Vorliegens von Ausnahmen erforderlich ist.
+(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik sowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"LBG40023599","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 24b**
+**Maßnahmen zur Sicherstellung von leistbaren Baulandpreisen**
+(1) Die Gemeinden haben dafür zu sorgen, dass den Gemeindebürgerinnen und Gemeindebürgern leistbares Bauland zur Verfügung steht, welches den voraussichtlichen Bedarf der nächsten fünf bis zehn Jahre deckt.
+(2) Die Gemeinden haben ein laufendes Monitoring durchzuführen, das die Interessensbekundungen von Gemeindebürgerinnen und Gemeindebürgern, die zum Kauf angebotenen und die tatsächlich verkauften Baulandgrundstücke sowie die erzielten Preise dokumentiert. Dessen Ergebnis ist für jedes Kalenderjahr bis zum 31. März des Folgejahres der Landesregierung vorzulegen. Gemeinden, in denen ein Mangel an leistbarem Bauland vorliegt, kann die Landesregierung zur Ergreifung geeigneter Maßnahmen auffordern. Die Umsetzung dieser Maßnahmen hat gegebenenfalls Vorrang vor allen anderen Planungszielen. Die Verpflichtung zur Vorlage der Ergebnisse des Monitorings entfällt, wenn und solange im Gebiet einer Gemeinde nachweislich kein Mangel an leistbarem Bauland besteht. Widerspricht eine forcierte Nutzung von Baulandreserven den für eine Gemeinde geltenden Planungen, insbesondere ihrem Örtlichen Entwicklungskonzept, entfällt auch die Verpflichtung zur Durchführung des Monitorings.
+(3) Erwirbt die Gemeinde Grundstücke zum Zweck der Erfüllung ihrer Verpflichtungen nach Abs. 1, darf der Kaufpreis grundsätzlich den von der Landesregierung in einer Verordnung gemäß Abs. 5 festgelegten leistbaren Kaufpreis nicht übersteigen. Überschreitungen sind nur in begründeten Ausnahmefällen zulässig, soweit dies für die Gemeinde wirtschaftlich vertretbar ist.
+(4) Die Gemeinde hat Gemeindebürgerinnen oder Gemeindebürgern nach Maßgabe der Verfügbarkeit Baulandgrundstücke zu einem leistbaren Kaufpreis, der dem gemäß Abs. 5 festgesetzten Quadratmeterpreis entspricht, zu verkaufen.
+(5) Die Landesregierung hat mit Verordnung einen maximalen Quadratmeterpreis für jede Gemeinde festzulegen. Die Landesregierung hat dabei von einem durchschnittlichen Kaufpreis für Grünflächen auszugehen, die aus raumplanungsfachlicher Sicht Umwidmungspotential aufweisen. Dieser Kaufpreis ist jedenfalls im Rahmen der erstmaligen Festlegung durch Gutachten von Sachverständigen für Immobilienbewertung zu ermitteln. Der Bewertungsstichtag darf nicht mehr als sechs Monate vor dem Inkrafttreten der Verordnung liegen. Zum ermittelten Kaufpreis ist ein Aufschlag für durchschnittliche Aufschließungskosten zu berücksichtigen. Im Fall erheblicher Unterschiede innerhalb des Gemeindegebietes können für Teilbereiche unterschiedliche Werte festgelegt werden. Anpassungen können anhand von fachlich geeigneten Indexwerten erfolgen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40021134","since":"2019-08-01"} -->
@@ -332,7 +386,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (3) In Gemeinden, in welchen die Errichtung von Einkaufszentren (§ 37) zulässig ist, sind außerdem Aussagen über Bereiche zu treffen, in denen Einkaufszentren errichtet werden können. Es können Bereiche definiert werden, in denen die Errichtung von Einkaufszentren nicht möglich sein soll.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40021138","since":"2019-08-01"} -->
+<!-- {"label":"§ 29","id":"LBG40023584","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 29**
 **Verfahren**
@@ -340,7 +394,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (2) Das Örtliche Entwicklungskonzept ist vom Gemeinderat zu beschließen. Nach erfolgtem Gemeinderatsbeschluss ist das Örtliche Entwicklungskonzept zur allgemeinen Einsicht im Gemeindeamt durch acht Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und, sofern die Gemeinde über eine solche verfügt, auch auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Örtlichen Entwicklungskonzeptes samt den erforderlichen Erläuterungen, der Kundmachung und der Unterlagen betreffend den Gemeinderatsbeschluss unverzüglich mitzuteilen. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
 (3) Die im Rahmen des Verfahrens befassten Amtssachverständigen haben ihre Stellungnahmen oder Gutachten binnen acht Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
 - 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage dem Amt der Burgenländischen Landesregierung übermittelt werden und
-- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 - ZTG, BGBl. Nr. 156/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Örtlichen Entwicklungskonzeptes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
+- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Örtlichen Entwicklungskonzeptes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
   - a) Vorliegen von Widersprüchen zu den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan oder einem Entwicklungsprogramm,
   - b) Verletzung von überörtlichen Interessen, insbesondere solcher des Umweltschutzes und des Schutzes des Landschafts- und Ortsbildes,
   - c) Verhinderung oder Beeinträchtigung einer im überörtlichen Interesse liegenden Entwicklung der Gemeinde oder ihrer Nachbargemeinde.
@@ -355,12 +409,12 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 3. eine im überörtlichen Interesse liegende Entwicklung der Gemeinde oder ihrer Nachbargemeinde verhindert oder beeinträchtigt oder
 - 4. einen von der Gemeinde zu bestreitenden finanziellen Aufwand erfordern würde, wodurch die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichtes verhindert oder die ordnungsgemäße Erfüllung der der Gemeinde gesetzmäßig obliegenden Aufgaben oder ihrer privatrechtlichen Verpflichtungen gefährdet würden.
 (10) Im Falle der beabsichtigten Versagung der Genehmigung ist der Gemeinde dieser Umstand mitzuteilen und ihr Gelegenheit zur Stellungnahme innerhalb einer mit mindestens acht Wochen festzusetzenden Frist zu geben.
-(11) Die Genehmigung des Örtlichen Entwicklungskonzeptes erfolgt mit Bescheid der Landes-regierung. Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
+(11) Die Genehmigung des Örtlichen Entwicklungskonzeptes erfolgt mit Bescheid der Landesregierung. Die erfolgte Genehmigung ist im Landesamtsblatt für das Burgenland kundzumachen.
 (12) Innerhalb von zwei Wochen nach Einlangen des genehmigten Örtlichen Entwicklungskonzeptes hat die Bürgermeisterin oder der Bürgermeister dieses nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des Eisenstädter Stadtrechtes 2003 - EisStR 2003, LGBl. Nr. 56/2003, bzw. des § 79 des Ruster Stadtrechtes 2003 - Ruster StR 2003, LGBl. Nr. 57/2003 kundzumachen. Das Örtliche Entwicklungskonzept tritt mit dem ersten Tag der Kundmachung in Kraft.
 (13) Das rechtswirksame Örtliche Entwicklungskonzept ist im Gemeindeamt (Magistrat) der allgemeinen Einsicht während der Amtsstunden zugänglich zu halten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40021139","since":"2019-08-01"} -->
+<!-- {"label":"§ 30","id":"LBG40023585","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 30**
 **Anpassung und Abänderung**
@@ -372,22 +426,22 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 2. der Vollziehung von Landes- oder Bundesgesetzen oder
 - 3. übergeordneter Planungen und Maßnahmen, die unmittelbare, wesentliche Auswirkungen auf die Planungsgrundlagen der Gemeinde aufweisen,
 notwendig wird.
-(5) Darüber hinaus kann das Örtliche Entwicklungskonzept infolge Auftretens neuer Tatsachen oder Planungsabsichten, die eine wesentliche Änderung der Planungsgrundlagen der Gemeinde bedingen, abgeändert werden.
+(5) Darüber hinaus kann das Örtliche Entwicklungskonzept infolge Auftretens neuer Tatsachen oder Planungsabsichten, die eine wesentliche Änderung der Planungsgrundlagen der Gemeinde bedingen, abgeändert werden. Als neue Tatsache gilt auch das länger dauernde Unterbleiben der widmungsgemäßen Nutzung von Grundstücken im Bauland.
 (6) Für die Anpassung gemäß Abs. 2 sowie die Änderung des Örtlichen Entwicklungskonzeptes gemäß Abs. 4 und 5 sind die Bestimmungen gemäß § 29 Abs. 2 bis 12 anzuwenden. Im Falle einer Änderung gemäß Abs. 4 und 5 ist die Landesregierung vor Einleitung des Verfahrens unter Bekanntgabe der Änderungsgründe in Kenntnis zu setzen.
 (7) Kommt die Gemeinde der fristgerechten Anpassung des Örtlichen Entwicklungskonzeptes, der Aufforderung zur Anpassung oder der Abänderung gemäß Abs. 4 nicht nach oder wurde der Anpassung oder Abänderung des Örtlichen Entwicklungskonzeptes die aufsichtsbehördliche Genehmigung versagt, dürfen weitere Änderungen des Flächenwidmungsplanes nicht vorgenommen werden. Ausgenommen davon sind Änderungen des Flächenwidmungsplanes, die zur Schaffung eines für ein konkretes Bauvorhaben ausreichend großen Bauplatzes erforderlich sind, sofern die betreffende Grundfläche bereits großteils als Bauland gewidmet war.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40021140","since":"2019-08-01"} -->
+<!-- {"label":"§ 31","id":"LBG40023586","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 31**
 **Flächenwidmungsplan**
 (1) Der Flächenwidmungsplan hat das Gemeindegebiet entsprechend den Gegebenheiten der Natur und unter Berücksichtigung der abschätzbaren wirtschaftlichen, sozialen und kulturellen Entwicklung der Gemeinde räumlich zu gliedern und Widmungsarten festzulegen.
-(2) Bei der Aufstellung eines Flächenwidmungsplanes ist auf für die örtliche Raumplanung bedeutsame Maßnahmen des Bundes, des Landes und benachbarter Gemeinden Bedacht zu nehmen. Bei Bedachtnahme auf Maßnahmen des Landes sind insbesondere die sich aus § 1 ergebenden überörtlichen Interessen zu berücksichtigen.
+(2) Bei der Aufstellung eines Flächenwidmungsplanes ist auf für die örtliche Raumplanung bedeutsame Maßnahmen des Bundes, des Landes und benachbarter Gemeinden Bedacht zu nehmen. Bei Bedachtnahme auf Maßnahmen des Landes sind insbesondere die sich aus § 1 ergebenden überörtlichen Interessen zu berücksichtigen. Dabei kann in Gebieten, die von Abwanderung betroffen sind, in berücksichtigungswürdigen Einzelfällen von den Bestimmungen und Raumplanungsgrundsätzen zu geschlossener Bebauung sowie Landschaftsschutz abgegangen werden.
 (3) Der Flächenwidmungsplan besteht aus dem Wortlaut der Verordnung und der grafischen Darstellung. Die grafische Darstellung ist in digitaler Form vorzulegen. Außerdem sind schriftliche Erläuterungen, denen keine Rechtsverbindlichkeit zukommt, beizufügen.
 (4) Die Landesregierung hat die Form der Flächenwidmungspläne und die Verwendung bestimmter Planzeichen durch Verordnung zu regeln.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40021141","since":"2019-08-01"} -->
+<!-- {"label":"§ 32","id":"LBG40023587","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 32**
 **Inhalt des Flächenwidmungsplanes**
@@ -403,9 +457,10 @@ notwendig wird.
 - 3. Grünflächen im Sinne des § 40 und
 - 4. Vorbehaltsflächen im Sinne des § 41
 ein angemessener Schutzabstand gewahrt bleibt.
+(6) Auf das Ziel der Wahrung eines angemessenen Schutzabstandes im Sinne des Abs. 5 ist auch nach der Ansiedlung von Betrieben Bedacht zu nehmen. Es sind entsprechende Planungsmaßnahmen zu setzen, wenn dies aufgrund von Änderungen von Betrieben erforderlich wird. Dasselbe gilt im Fall von neuen Entwicklungen in der Nachbarschaft von Betrieben, einschließlich Verkehrswegen, öffentlich genutzten Örtlichkeiten und Wohngebieten, wenn diese Ansiedlungen oder Entwicklungen Ursache von schweren Unfällen sind oder das Risiko eines schweren Unfalls vergrößern oder die Folgen eines solchen Unfalls verschlimmern können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40021142","since":"2019-08-01"} -->
+<!-- {"label":"§ 33","id":"LBG40023588","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 33**
 **Bauland**
@@ -418,7 +473,7 @@ ein angemessener Schutzabstand gewahrt bleibt.
 zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefährdung oder Belästigung der Nachbarinnen und Nachbarn oder übermäßige Belastung des Straßenverkehrs verursachen.
 - 2. Als Dorfgebiete sind solche Flächen vorzusehen, die vornehmlich für Gebäude land- und forstwirtschaftlicher Betriebe und der sonstigen Tierhaltung, die über die übliche Haltung von Haustieren und Nutztieren zur Deckung des Eigenbedarfes hinausgeht, im Übrigen aber für Gebäude bestimmt sind, die den wirtschaftlichen, sozialen oder kulturellen Bedürfnissen der Bevölkerung des Dorfgebietes dienen (Wohngebäude samt den dazugehörigen Nebenanlagen, Gebäude für gewerbliche Kleinbetriebe, Gebäude für den Tourismus, öffentliche Gebäude usw.) und sich dem Charakter eines Dorfes anpassen.
 - 3. Als Geschäftsgebiete sind solche Flächen vorzusehen, die vorwiegend für öffentliche Bauten, Verwaltungsgebäude, Handels- und Dienstleistungsbetriebe, für Gebäude und Einrichtungen des Tourismus, für Versammlungs- und Vergnügungsstätten, im Übrigen aber für Wohngebäude samt den dazugehörigen Nebenanlagen bestimmt sind.
-- 4. Als Industriegebiete sind solche Flächen vorzusehen, die für Betriebsgebäude und betriebliche Anlagen, im Übrigen aber für die dazugehörigen Geschäfts- und Verwaltungsgebäude sowie für den Betrieb notwendige Wohngebäude und Einrichtungen bestimmt sind. In Industriegebieten können Zonen ausgewiesen werden, die ausschließlich für Betriebe oder einzelne Arten von Betrieben bestimmt sind, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen.
+- 4. Als Industriegebiete sind solche Flächen vorzusehen, die für Betriebsgebäude und betriebliche Anlagen, im Übrigen aber für die dazugehörigen Geschäfts- und Verwaltungsgebäude sowie für den Betrieb notwendige Wohngebäude und Einrichtungen bestimmt sind. In Industriegebieten können Zonen ausgewiesen werden, die ausschließlich für Betriebe oder einzelne Arten von Betrieben bestimmt sind, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen. Inhaberinnen oder Inhaber von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU fallen, sind verpflichtet, den Dienststellen des Landes und der Gemeinden auf Verlangen ausreichende Informationen zu den vom Betrieb ausgehenden Risiken als Grundlage für Entscheidungen über die Ansiedlung neuer Seveso-Betriebe, die Änderung bestehender Seveso-Betriebe oder neue Entwicklungen in der Nachbarschaft bestehender Seveso-Betriebe zu übermitteln.
 - 5. Als Betriebsgebiete sind solche Flächen vorzusehen, in denen nur gewerbliche Betriebsanlagen sowie die betriebsnotwendigen Verwaltungs- und Wohngebäude und Lagerplätze errichtet werden dürfen, die keine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarinnen und Nachbarn verursachen.
 - 6. Als gemischte Baugebiete sind solche Flächen vorzusehen, auf denen
   - a) Wohngebäude samt den dazugehörigen Nebenanlagen und
@@ -435,6 +490,27 @@ Bei der Festlegung von Baugebieten für Erholungs- oder Tourismuseinrichtungen i
   - b) Räumlichkeiten für Büros ohne angeschlossene Betriebsanlage und Räumlichkeiten für personenbezogene Dienstleistungen, solange der überwiegende Verwendungszweck der im funktionellen Zusammenhang stehenden Bauwerke in der Wohnnutzung liegt,
 zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefährdung oder Belästigung der Nachbarinnen und Nachbarn oder übermäßige Belastung des Straßenverkehrs verursachen.
 (4) Einzelhandelsbetriebe, die Lebensmittel und andere Waren des täglichen Bedarfes auf einer Verkaufsfläche unter 800 m² vertreiben, sind, unbeschadet der sonstigen Voraussetzungen des Abs. 3, im Wohngebiet, Dorfgebiet, Geschäftsgebiet, Betriebsgebiet, gemischten Baugebiet, Baugebiet für Erholungs- und Tourismuseinrichtungen und Baugebiet für förderbaren Wohnbau nur widmungskonform, sofern sie im örtlichen oder funktionellen Zusammenhang mit einem Ortsgebiet mit zusammenhängender Bebauung situiert sind.
+(5) Unbebaute Flächen, die gemäß § 33 Abs. 3 Z 1 bis 9 als Bauland gewidmet sind, sich jedoch innerhalb der 30-jährlichen Hochwasseranschlagslinie befinden, sind von der Gemeinde in eine geeignete Grünfläche umzuwidmen.
+(6) Sofern bereits Projekte zur Herstellung der Hochwasserfreiheit eingeleitet wurden, kann alternativ zur Vorgangsweise gemäß Abs. 5 für den Zeitraum von maximal fünf Jahren eine befristete Bausperre in sinngemäßer Anwendung von § 52 erlassen werden.
+(7) Sofern eine dem Abs. 5 entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten der Novelle des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 27/2021, erfolgt, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern. Dasselbe gilt, wenn die Umwidmung nicht nach Ablauf der Bausperre gemäß Abs. 6 erfolgt ist.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"LBG40023600","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 33a**
+**Gesondert zu kennzeichnendes Aufschließungsgebiet**
+(1) Flächen, die eine Baulandeignung nicht aufweisen, können als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung bestimmter Maßnahmen die uneingeschränkte Baulandeignung hergestellt werden kann. Die Baulandeignung liegt insbesondere nicht vor:
+- 1. bei einer Gefährdung durch Hangwasser (pluviales Hochwasser),
+- 2. bei einer Gefährdung durch Hangrutschung,
+- 3. bei einer Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann und
+- 4. bei nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
+(2) Als Maßnahmen kommen insbesondere in Betracht:
+- 1. die Erstellung eines Hangwasserkonzeptes für durch Hangwasser gefährdete Gebiete,
+- 2. die Erstellung eines Hangsicherungskonzeptes für durch Hangrutschung gefährdete Gebiete,
+- 3. die Erlassung von Bebauungsbestimmungen für Gebiete, bei denen eine Gefährdung des Landschafts- und Ortsbildes besteht sowie
+- 4. die Erstellung eines Maßnahmenkonzeptes für die relevanten Bereiche der Siedlungswasserwirtschaft.
+(3) Die Maßnahmen zur Herstellung der uneingeschränkten Baulandeignung gemäß Abs. 2 sind in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für die Baulandfreigabe gemäß § 45 Abs. 2 festzulegen.
+(4) Die Baulandfreigabe gemäß § 45 Abs. 2 kann erst erfolgen, wenn die Maßnahmen, die eine uneingeschränkte Baulandeignung herbeiführen, vollständig umgesetzt worden sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40021143","since":"2019-08-01"} -->
@@ -511,13 +587,14 @@ Darüber hinaus ist in Orten gemäß Abs. 2 und 3 innerhalb oder im unmittelbare
 Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen die Bewilligung Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof erhoben, ist der Fristenlauf bis zur Entscheidung darüber unterbrochen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40021147","since":"2019-08-01"} -->
+<!-- {"label":"§ 38","id":"LBG40023589","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 38**
 **Strafbestimmung**
 Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 300 Euro zu bestrafen, wer
 - 1. entgegen § 37 Abs. 4 ein Einkaufszentrum ohne Bewilligung errichtet, wesentlich erweitert, wesentlich ändert oder ein bestehendes Gebäude als Einkaufszentrum verwendet und diesen rechtswidrigen Zustand aufrecht erhält,
-- 2. die in der Bewilligung gemäß § 37 Abs. 5 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrecht erhält.
+- 2. die in der Bewilligung gemäß § 37 Abs. 5 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrecht erhält;
+- 3. als Inhaberin oder Inhaber eines Betriebes, der in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fällt, der zuständigen Behörde Informationen zu den vom Betrieb ausgehenden Risiken, die die Behörde gemäß § 33 Abs. 3 Z 4 verlangt, nicht innerhalb der gesetzten Frist vorlegt.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40021148","since":"2019-08-01"} -->
@@ -527,7 +604,7 @@ Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 300 Euro zu 
 Als Verkehrsflächen sind solche Flächen vorzusehen, die der Abwicklung des Verkehrs oder der Aufschließung des Baulandes und des Grünlandes dienen. Dazu gehören auch die für die Erhaltung und den Schutz der Verkehrsanlagen und Versorgungsleitungen erforderlichen Flächen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40021149","since":"2019-08-01"} -->
+<!-- {"label":"§ 40","id":"LBG40023590","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 40**
 **Grünflächen**
@@ -537,8 +614,26 @@ Als Verkehrsflächen sind solche Flächen vorzusehen, die der Abwicklung des Ver
 - 1. landwirtschaftlich genutzte Grünflächen, auf denen landwirtschaftliche Gebäude und landwirtschaftliche Bauwerke mit Überdachung errichtet werden;
 - 2. landwirtschaftlich genutzte Grünflächen, auf denen bestehende landwirtschaftliche Gebäude oder bestehende landwirtschaftliche Bauwerke mit Überdachung erweitert oder einer anderen landwirtschaftlichen Nutzung zugeführt werden;
 - 3. Grünflächen, auf denen bestehende nicht landwirtschaftliche Gebäude oder bestehende nicht landwirtschaftliche Bauwerke mit Überdachung einer landwirtschaftlichen Nutzung zugeführt werden.
-Von dieser gesonderten Ausweispflicht sind geringfügige Bauvorhaben im Sinne des § 16 Abs. 1 Burgenländisches Baugesetz 1997 - Bgld. BauG, LGBl. Nr. 10/1998, ausgenommen.
+Von dieser gesonderten Ausweispflicht sind geringfügige Bauvorhaben ausgenommen, denen keine baupolizeilichen Interessen gemäß § 3 Bgld. BauG entgegenstehen.
 (4) Im Fall der gesonderten Ausweisung von Grünflächen gemäß Abs. 2 und 3 kann die Gemeinde eine Befristung für einen Zeitraum von fünf bis zehn Jahren festlegen. Die Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde kann für den Fall, dass nach Ablauf der Frist eine der gesonderten Ausweisung entsprechende Nutzung nicht oder nicht mehr vorliegt, die gesonderte Ausweisung aufheben, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht besteht.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"LBG40023601","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 40a**
+**Gesondert zu kennzeichnendes Aufschließungsgebiet für Grünland**
+(1) Grünflächen gemäß § 40 Abs. 2 und 3, deren uneingeschränkter widmungsgemäßer Verwendung zur Zeit der Planerstellung öffentliche Interessen entgegenstehen, können als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung bestimmter Maßnahmen die uneingeschränkte Eignung für die widmungsgemäße Nutzung hergestellt werden kann. Diese Eignung liegt insbesondere nicht vor:
+- 1. bei einer Gefährdung durch Hangwasser (pluviales Hochwasser),
+- 2. bei einer Gefährdung durch Hangrutschung,
+- 3. bei einer Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann sowie
+- 4. bei nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
+(2) Als Maßnahmen kommen insbesondere in Betracht:
+- 1. die Erstellung eines Hangwasserkonzeptes für durch Hangwasser gefährdete Gebiete,
+- 2. die Erstellung eines Hangsicherungskonzeptes für durch Hangrutschung gefährdete Gebiete,
+- 3. die Erlassung von Bebauungsbestimmungen für Gebiete, bei denen eine Gefährdung des Landschafts- und Ortsbildes besteht sowie
+- 4. die Erstellung eines Maßnahmenkonzeptes für die relevanten Bereiche der Siedlungswasserwirtschaft.
+(3) Die Maßnahmen zur Herstellung einer uneingeschränkten Eignung für die widmungsgemäße Nutzung gemäß Abs. 2 sind in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für eine Freigabe des Grünlandes unter sinngemäßer Anwendung von § 45 Abs. 2 festzulegen.
+(4) Der Gemeinderat hat unter sinngemäßer Anwendung von § 45 Abs. 2 durch Verordnung festzustellen, dass die Maßnahmen, welche eine uneingeschränkte Eignung für die widmungsgemäße Nutzung herbeiführen, vollständig umgesetzt worden sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40021150","since":"2019-08-01"} -->
@@ -555,7 +650,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das weitere Verfahren ist § 4 Abs. 4 bis 9 anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40021151","since":"2019-08-01"} -->
+<!-- {"label":"§ 42","id":"LBG40023591","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 42**
 **Auflageverfahren**
@@ -563,7 +658,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Der Flächenwidmungsplan ist vom Gemeinderat zu beschließen. Nach erfolgtem Gemeinderatsbeschluss ist der Flächenwidmungsplan zur allgemeinen Einsicht im Gemeindeamt durch sechs Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und, sofern die Gemeinde über eine solche verfügt, auch auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Flächenwidmungsplanes samt den erforderlichen Erläuterungen, der Kundmachung und der Unterlagen betreffend den Gemeinderatsbeschluss unverzüglich mitzuteilen. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
 (3) Die im Rahmen des Verfahrens befassten Amtssachverständigen haben ihre Stellungnahmen oder Gutachten binnen sechs Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
 - 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage dem Amt der Burgenländischen Landesregierung übermittelt werden und
-- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 - ZTG, BGBl. Nr. 156/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Flächenwidmungsplanes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
+- 2. eine Erklärung von einem gewerberechtlich oder nach dem Ziviltechnikergesetz 2019 - ZTG 2019, BGBl. I Nr. 29/2019, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020, Befugten des einschlägigen Fachbereiches angeschlossen ist, in der dieser mit seiner Unterschrift bestätigt, dass folgende Kriterien, welche zu einer Versagung der Genehmigung des Flächenwidmungsplanes gemäß Abs. 9 führen können, sorgfältig und ordnungsgemäß überprüft wurden:
   - a) Vorliegen von Widersprüchen zu den Bestimmungen dieses Gesetzes, dem Landesraumordnungsplan, einem Entwicklungsprogramm oder dem Örtlichen Entwicklungskonzept,
   - b) Verletzung von überörtlichen Interessen, insbesondere solche des Umweltschutzes und des Schutzes des Landschafts- und Ortsbildes,
   - c) Verhinderung oder Beeinträchtigung einer im überörtlichen Interesse liegenden Entwicklung der Gemeinde oder ihrer Nachbargemeinde.
@@ -625,20 +720,21 @@ Vorbehaltsflächen ausgewiesen werden.
 (10) Das Vereinfachte Verfahren nach den Abs. 1 bis 5 ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40021154","since":"2019-08-01"} -->
+<!-- {"label":"§ 45","id":"LBG40023592","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 45**
 **Wirkung des Flächenwidmungsplanes**
 (1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie dem Flächenwidmungsplan nicht widersprechen.
-(2) In Aufschließungsgebieten (§ 33 Abs. 2) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist.
+(2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist.
 (3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen.
-(4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von Bauten, die nur vorübergehenden Zwecken dienen, zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
+(4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von zeitlich befristet errichteten Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
 (5) Die Notwendigkeit im Sinne des Abs. 4 ist dann anzunehmen, wenn nachgewiesen ist, dass
 - 1. die Baumaßnahme in einem sachlichen oder funktionellen Zusammenhang mit der widmungsgemäßen Nutzung steht,
 - 2. kein anderer Standort eine bessere Eignung im Hinblick auf die widmungsgemäße Nutzung bietet,
 - 3. die Baumaßnahme auf die für die widmungsgemäße Nutzung erforderliche Größe, Gestaltung und Ausstattung eingeschränkt bleibt und
 - 4. raumordnungsrelevante Gründe (zB Landschaftsbild, Zersiedelung) nicht entgegenstehen.
 (6) Bescheide, die gegen Abs. 1 verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler. Eine Nichtigerklärung ist nur innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung möglich.
+(7) Genehmigungen zur Wiedererrichtung von Bauwerken, die sich nicht auf einer dafür erforderlichen Flächenwidmung befunden haben, aber ursprünglich rechtmäßig errichtet und durch Einwirkung von höherer Gewalt untergegangen sind, können in unveränderter Größe, Form, Ausgestaltung sowie mit demselben Verwendungszweck unabhängig von der aktuellen Flächenwidmung erteilt werden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"LBG40021155","since":"2019-08-01"} -->
@@ -707,7 +803,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40021159","since":"2019-08-01"} -->
+<!-- {"label":"§ 50","id":"LBG40023593","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 50**
 **Bebauungsrichtlinien**
@@ -719,6 +815,7 @@ Vorbehaltsflächen ausgewiesen werden.
 - 3. die maximalen Gebäudehöhen (Geschoßanzahl),
 - 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude und
 - 5. die bauliche Ausnutzung der Bauplätze.
+(3a) Das Amt der Landesregierung ist von der beabsichtigten Erstellung einer Bebauungsrichtlinie unverzüglich in Kenntnis zu setzen.
 (4) Die vom Gemeinderat erlassenen Bebauungsrichtlinien sind der Landesregierung zur Genehmigung vorzulegen. Es sind die Bestimmungen des § 48 Abs. 6 bis 11 anzuwenden.
 (5) Für die Änderung und Aufhebung von Bebauungsrichtlinien ist § 49 anzuwenden. Bei der Erstellung, Änderung und Aufhebung der Bebauungsrichtlinien ist eine öffentliche Auflage nicht erforderlich.
 
@@ -731,11 +828,11 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Bescheide, die gegen Abs. 1 oder gegen § 35 verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler. Eine Nichtigerklärung ist nur innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung möglich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40021161","since":"2019-08-01"} -->
+<!-- {"label":"§ 52","id":"LBG40023594","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 52**
 **Befristete Bausperre**
-(1) Wurde die Absicht der Aufstellung eines Flächenwidmungsplanes oder eines Bebauungsplanes (Teilbebauungsplanes) ortsüblich kundgemacht oder die beabsichtigte Änderung eines Flächenwidmungsplanes oder eines Bebauungsplanes (Teilbebauungsplanes) dem Amt der Burgenländischen Landesregierung zur Kenntnis gebracht, so hat der Gemeinderat, wenn dies zur Sicherung der späteren Durchführung des aufzustellenden Planes notwendig ist, für das Gemeindegebiet oder für Teile desselben durch Verordnung eine Bausperre zu erlassen. Diese Verordnung ist von der Bürgermeisterin oder vom Bürgermeister nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen und tritt nach Ablauf des Tages ihrer Kundmachung in Kraft.
+(1) Wurde die Absicht der Aufstellung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie ortsüblich kundgemacht oder die beabsichtigte Änderung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie dem Amt der Burgenländischen Landesregierung zur Kenntnis gebracht, so hat der Gemeinderat, wenn dies zur Sicherung der späteren Durchführung des aufzustellenden Planes notwendig ist, für das Gemeindegebiet oder für Teile desselben durch Verordnung eine Bausperre zu erlassen. Diese Verordnung ist von der Bürgermeisterin oder vom Bürgermeister nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen und tritt nach Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) Die Bausperre verliert mit dem Inkrafttreten des Planes, spätestens aber zwei Jahre nach ihrer Erlassung die Wirksamkeit. Sie kann vor ihrem Ablauf zur Sicherung der Planungsvorhaben noch einmal um ein Jahr verlängert werden. Sie ist früher außer Kraft zu setzen, wenn die Voraussetzungen für ihre Erlassung weggefallen sind.
 (3) Während der Bausperre dürfen in dem betreffenden Gebiet Baubewilligungen grundsätzlich nicht erteilt werden. Ausnahmen von diesem Verbot sind nur zulässig, wenn der Gemeinderat nach Anhörung wenigstens einer oder eines Sachverständigen feststellt, dass die beantragte Grundteilung oder das Bauvorhaben die beabsichtigte Gesamtgestaltung innerhalb der Gemeinde nicht beeinträchtigt und einem allenfalls bestehenden Flächenwidmungsplan nicht widerspricht.
 
@@ -748,6 +845,38 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Eine unbillige Härte liegt vor, wenn vor dem Zeitpunkt der Kundmachung der beabsichtigten Aufstellung des Flächenwidmungsplanes oder des Bebauungsplanes (Teilbebauungsplanes) oder vor der Meldung der beabsichtigten Änderung des Flächenwidmungsplanes oder des Bebauungsplanes (Teilbebauungsplanes) im Vertrauen auf die Rechtslage nachweisbar Kosten für die Baureifmachung des Grundstückes aufgewendet worden sind.
 (3) Die Entschädigung ist von der Bürgermeisterin oder vom Bürgermeister im übertragenen Wirkungsbereich der Gemeinde nach Anhörung wenigstens einer oder eines beeideten Sachverständigen durch Bescheid festzusetzen. Gegen diesen Bescheid kann Beschwerde an das Landesverwaltungsgericht erhoben werden.
 (4) Für das Verfahren vor dem Landesverwaltungsgericht zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, ist das Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, anzuwenden.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"LBG40023602","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 53a**
+**Photovoltaikanlagen**
+(1) Anlagen zur Gewinnung von Elektrizität durch Sonnenenergie (Photovoltaikanlagen) sind vorrangig auf Dächern oder gebäudeintegriert zu errichten.
+(2) Wenn die Errichtung einer Photovoltaikanlage gemäß Abs. 1 nicht möglich ist, ist bei Erfüllung aller sonstigen gesetzlichen Vorgaben die Errichtung einer Photovoltaikanlage auf einer geeigneten Freifläche zulässig, wenn folgende Voraussetzungen erfüllt sind:
+- 1. Die Photovoltaikanlage dient vorrangig der Deckung des Eigenbedarfs des zugehörigen Gebäudes.
+- 2. Die Photovoltaikanlage wird auf der Widmungsfläche des zugehörigen Gebäudes oder auf der dem Gebäude zuordenbaren Widmungsfläche „Grünfläche-Hausgärten“ errichtet, wobei die zulässigen Widmungsflächen für die zugehörigen Gebäude auf die Widmungskategorien gemäß § 33 Abs. 3 Z 1 bis 6 und 9 eingeschränkt sind.
+- 3. Die Modulfläche der Photovoltaikanlage beträgt höchstens 35 m². Auf Betriebs- und Industriegebietsflächen ist die Modulfläche auf 100 m² beschränkt.
+(3) Die Errichtung von Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, ist nur in Eignungszonen zulässig, die von der Landesregierung durch Verordnung festzulegen sind. Dabei ist auf aus raumplanungsfachlicher Sicht zu bestimmende Ausschluss- und Konfliktkriterien, meteorologische Gegebenheiten und die Möglichkeiten aktueller sowie künftiger Netzeinspeisung Bedacht zu nehmen. Wichtige energiewirtschaftliche Interessen können das Ziel der Vermeidung nachteiliger Beeinflussungen des Landschaftsbildes (§ 1 Abs. 2 Z 4) überwiegen. Vorliegende Konzepte für eine qualifizierte Nutzung der betroffenen Flächen sind besonders zu berücksichtigen. Eine qualifizierte Nutzung besteht für Anlagen, die
+- 1. von einer Bürgerenergiegemeinschaft oder einer Erneuerbare-Energie-Gemeinschaft betrieben werden,
+- 2. eine Beteiligung von Bürgerinnen und Bürgern an der Energieproduktion oder der Finanzierung einer Photovoltaikanlage vorsehen,
+- 3. eine landwirtschaftliche Nutzung weiterhin ermöglichen,
+- 4. eine kombinierte Netznutzung mit Windkraftanlagen vorsehen,
+- 5. die Netzeinspeisung mit Energiespeicherung kombinieren oder
+- 6. die Eigenversorgung von Betriebsstätten im Burgenland (Direktleitung) sicherstellen.
+Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
+(4) Die Eignungszone ist im Flächenwidmungsplan ersichtlich zu machen. In der Eignungszone ist die Ausweisung von Grünflächen nicht landwirtschaftlicher Nutzung gemäß § 40 Abs. 2 für Photovoltaikanlagen zulässig. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, sind nur auf Flächen mit dieser Widmung zulässig.
+(5) Die Errichtung und der Betrieb von Photovoltaikanlagen, für die im Flächenwidmungsplan eine gesonderte Ausweisung im Sinne des Abs. 4 besteht, stellt ein vorrangiges öffentliches Interesse dar.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"LBG40023603","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+
+**§ 53b**
+**Windkraft- und Photovoltaikabgabe**
+(1) Als Ausgleich für die durch Photovoltaikanlagen gemäß § 53a Abs. 3 und durch Windkraftanlagen bewirkte Belastung des Landschaftsbildes erhebt das Land Abgaben.
+(2) Die Photovoltaikabgabe und die Windkraftabgabe sind gemeinschaftliche Landesabgaben gemäß § 6 Abs. 1 Z 4 lit. a Finanz-Verfassungsgesetz 1948. Sie fallen zu 50% dem Land und zu 50% jener Gemeinde zu, in deren Gemeindegebiet die Anlage errichtet wurde. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen.
+(3) Zur Entrichtung der Abgabe ist die Inhaberin oder der Inhaber der Genehmigung zur Errichtung und zum Betrieb der Anlage gemäß dem Burgenländischen Elektrizitätswesengesetz 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, und in Fällen, in denen eine solche Genehmigung nicht erforderlich ist, die Inhaberin oder der Inhaber der Baubewilligung verpflichtet. Ein Inhaberwechsel ist der Abgabenbehörde anzuzeigen. Bis zum Einlangen dieser Anzeige bleibt die frühere Inhaberin oder der frühere Inhaber Abgabenschuldnerin oder Abgabenschuldner.
+(4) Der Abgabenanspruch entsteht mit der Fertigstellung der Anlage und endet mit deren Abbruch. Die erstmalige Abgabe wird drei Monate nach Ablauf des Monats der Fertigstellung, jede weitere zum 30. Juni eines jeden Jahres fällig. Die Inhaberin oder der Inhaber der Bewilligung hat die Abgabe spätestens am Fälligkeitstag an das Land zu entrichten. Die Einhebung und zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde obliegen dem Amt der Landesregierung als Abgabenbehörde.
+(5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen durch Verordnung festzusetzen. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 700,00 Euro pro Hektar beanspruchter Fläche und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3.000,00 Euro pro Megawatt vorgesehen werden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40021163","since":"2019-08-01"} -->
@@ -768,7 +897,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40021165","since":"2019-08-01"} -->
+<!-- {"label":"§ 56","id":"LBG40023595","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -779,15 +908,17 @@ Vorbehaltsflächen ausgewiesen werden.
 (5) Am 31. Juli 2019 anhängige Verfahren nach §§ 14e und 26 des Burgenländischen Raumplanungsgesetzes - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, sind nach den Vorschriften des vorliegenden Gesetzes zu beenden.
 (6) Flächen, die gemäß § 14 Abs. 3 lit. g des Burgenländischen Raumplanungsgesetzes - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, gewidmet sind, sind an § 33 Abs. 3 Z 7 anzupassen. Sofern eine entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten des vorliegenden Gesetzes durchgeführt wird, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern.
 (7) Soweit im vorliegenden Landesgesetz auf Bestimmungen anderer Landesgesetze verwiesen wird und nicht ausdrücklich eine bestimmte Fassung genannt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(8) Für das bei Inkrafttreten der Novelle LGBl. Nr. 27/2021 gewidmete, aber noch nicht bebaute Bauland gilt § 24 Abs. 2 in der Fassung dieser Novelle mit der Maßgabe, dass binnen drei Jahren ab diesem Zeitpunkt geeignete Maßnahmen zur Mobilisierung zu treffen sind. Die nachträgliche Festlegung einer Befristung gemäß § 24 Abs. 3 ist zulässig.
+(9) § 53b gilt nicht für Anlagen, die vor Inkrafttreten der Novelle LGBl. Nr. 27/2021 rechtskräftig genehmigt wurden. Vereinbarungen über Zahlungen an Gemeinden, die einen gleichartigen wirtschaftlichen Effekt haben wie die Abgabe nach § 53b, sind unzulässig. Vereinbarungen betreffend Anlagen, die nach dem ersten Satz von der Anwendung des § 53b ausgenommen sind, bleiben unberührt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40021166","since":"2019-08-01"} -->
+<!-- {"label":"§ 57","id":"LBG40023596","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 57**
 **Umsetzungshinweise**
 Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften und Union umgesetzt:
 - 1. Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkung bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S. 30;
-- 2. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12;
+- 2. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, in der Fassung der Richtlinie (EU) 2020/367 zur Änderung des Anhangs III der Richtlinie 2002/49/EG im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132;
 - 3. Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
 
 ## § 58
@@ -798,10 +929,11 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40022318","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 59","id":"LBG40023597","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. August 2019 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Burgenländische Raumplanungsgesetz - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, außer Kraft.
 (3) § 10 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(4) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 14, § 10 Abs. 1, §§ 24, 24a, 24b, 29 Abs. 3 Z 2, § 30 Abs. 5, § 31 Abs. 2, § 32 Abs. 6, § 33 Abs. 3 Z 4, § 33 Abs. 5, 6 und 7, §§ 33a, 38 Z 3, § 40 Abs. 3, §§ 40a, 42 Abs. 3 Z 2, § 45 Abs. 2, 4, und 7, § 50 Abs. 3a, § 52 Abs. 1, §§ 53a, 53b, 56 Abs. 8 und 9 und § 57 Z 2 in der Fassung des Gesetzes LGBl. Nr. 27/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
