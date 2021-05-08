@@ -173,7 +173,7 @@ language_status: "official"
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201459","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40233476","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Zeugnisse über abschließende Prüfungen**
 § 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung sind in einem Vorprüfungszeugnis (Anlage 8) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
@@ -195,6 +195,10 @@ language_status: "official"
 - 8. der Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache;
 - 9. im Falle des Besuchs von alternativen Pflichtgegenständen:
 „Er/Sie hat in der/in den/im/in den ..... Klasse/Klassen/Jahrgang/Jahrgängen den alternativen Pflichtgegenstand ......... im Gesamtausmaß von ... Wochenstunden erfolgreich besucht.“.
+- 10. im Falle der Ablegung von Klausurprüfungen über die in der Verordnung über die Vorbereitung und Durchführung abschließender Prüfungen für das Schuljahr 2020/21, BGBl. II Nr. 11/2021, vorgesehene Mindestanzahl hinaus:
+„Er/Sie hat Klausurprüfungen über die in § 6 der Verordnung über die Vorbereitung und Durchführung abschließender Prüfungen für das Schuljahr 2020/21, BGBl. II Nr. 11/2021, vorgesehene Mindestanzahl hinaus abgelegt.“
+- 11. bei Durchführung der mündlichen Prüfung auf Grund der Verordnung über die Vorbereitung und Durchführung abschließender Prüfungen für das Schuljahr 2020/21, BGBl. II Nr. 11/2021:
+„Er/Sie ist zur mündlichen Prüfung gemäß § 6 Abs. 4 der Verordnung über die Vorbereitung und Durchführung abschließender Prüfungen für das Schuljahr 2020/21, BGBl. II Nr. 11/2021, angetreten.“
 (5) In die Zeugnisse gemäß Abs. 4 ist die Angabe des Regellehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hierbei sind
 - 1. die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren,
 - 2. der verbindliche Teil der für die Schüler der Klasse bzw. der Schule geltenden Stundentafel (Pflichtgegenstände, Verbindliche Übungen, verpflichtende Praktika), an allgemein bildenden höheren Schulen der Stundentafel der Oberstufe, wiederzugeben und
@@ -285,7 +289,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40227231","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40233477","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -325,6 +329,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 - 1. § 2 Abs. 1, 3a und Abs. 10, § 3 Abs. 1 Z 1b (in der Fassung der Z 5) sowie die Anlage 16 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 23 außer Kraft;
 - 2. § 2 Abs. 6, § 3 Abs. 1 Z 1b (in der Fassung der Z 6), § 3 Abs. 1 Z 19 und 20, § 5 Abs. 2 sowie die Anlagen 2 und 15 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 8a, 8b, 8d, 8e und 8f außer Kraft.
 (22) § 3 Abs. 1 Z 19, 21 und 23 sowie die Anlagen 2 und 15 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 6a außer Kraft.
+(23) § 6 Abs. 4 Z 10 und 11, Anlagen 2, 9, 10, 11 sowie 12 in der Fassung der Verordnung BGBl. II Nr. 210/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -333,11 +338,10 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40227232","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40233478","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Anlage 2**
-(Anm.: Jahreszeugnis als PDF dokumentiert
-Art. 6 Z 6 der Novelle BGBl. II Nr. 465/2020 lautet: „In den Anlagen 2 und 15 wird in der die Polytechnische Schule betreffenden Zeile jeweils die Wendung „Deutsch, Lebende Fremdsprache und Mathematik“ durch die Wendung „Deutsch und Kommunikation, Lebende Fremdsprache und Angewandte Mathematik“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
+(Anm.: Jahreszeugnis als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40217230","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
@@ -386,36 +390,28 @@ Z 9 und 10 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden u
 10. In Anlage 8 wird die Wendung „Prüfer/Prüferin“ durch die Wendung „Prüfer/Prüferin/Prüferinnen“ ersetzt.“.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40217234","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 9","id":"NOR40233479","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Anlage 9**
-(Anm.: Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
-Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
+(Anm.: Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40217235","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 10","id":"NOR40233480","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Anlage 10**
-(Anm.: Zeugnis über die Ablegung der abschließenden Arbeit als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
-Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
+(Anm.: Zeugnis über die Ablegung der abschließenden Arbeit als PDF dokumentiert)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40217236","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 11","id":"NOR40233481","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Anlage 11**
-(Anm.: Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
-Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
+(Anm.: Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis als PDF dokumentiert)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40217237","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 12","id":"NOR40233482","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
 
 **Anlage 12**
-(Anm.: Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
-Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
+(Anm.: Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung als PDF dokumentiert)
 
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR40217238","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
