@@ -197,17 +197,18 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40219583","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40233632","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
 (2) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
+(3) Spielzeug, das hinsichtlich Aluminium nicht der Anlage 2 Teil III Z 12, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 19. Mai 2021 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Formaldehyd nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 20. Mai 2021 in Verkehr gebracht und belassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40219584","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40233633","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009 S. 1, zuletzt geändert durch die Richtlinie (EU) 2018/725, ABl. Nr. L 122 vom 17.05.2018 S. 29, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009, S. 1, in der Fassung der Richtlinie (EU) 2019/1929, ABl. Nr. L 299 vom 20.11.2019, S. 51, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
@@ -240,7 +241,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40219585","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40233634","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -374,7 +375,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
   - c) diese Duftstoffe gegebenenfalls mit den einschlägigen Rechtsvorschriften über Nahrungsmittel in Einklang stehen. Derartige Brettspiele für den Geruchssinn, Kosmetikkoffer und Spiele für den Geschmackssinn dürfen von Kindern unter 36 Monaten nicht verwendet werden und müssen Anlage 5 Teil B Z 1 entsprechen.
 - 12. Unbeschadet der Z 3, 4 und 5 dürfen die folgenden Migrationsgrenzwerte von Spielzeug oder Spielzeugbestandteilen nicht überschritten werden:
 | Element | mg/kg in trockenen, brüchigen, staubförmigen oder geschmeidigen Spielzeugmaterialien | mg/kg in flüssigen oder haftenden Spielzeugmaterialien | mg/kg in abgeschabten Spielzeugmaterialien |
-| Aluminium | 5 625 | 1 406 | 70 000 |
+| Aluminium | 2 250 | 560 | 28 130 |
 | Antimon | 45 | 11,3 | 560 |
 | Arsen | 3,8 | 0,9 | 47 |
 | Barium | 1500 | 375 | 18750 |
@@ -412,7 +413,7 @@ Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur G
 **Anlage 2, Anhang A**
 **Liste der CMR-Stoffe und ihrer erlaubten Verwendungen gemäß Anlage 2 Teil III Z 4, 5 und 6**
 | Stoff | Einstufung | Erlaubte Verwendung |
-| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen“ |
+| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen |
 **Anlage 2, Anhang B**
 **Einstufung von Stoffen und Gemischen**
 Wegen des Zeitplans für die Durchführung der Verordnung (EG) Nr. 1272/2008 bestehen gleichwertige Arten des Verweises auf eine bestimmte Einstufung, die zu verschiedenen Zeitpunkten zu benutzen sind.
@@ -466,6 +467,7 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 | 5-Chlor-2-methylisothiazolin-3(2H)-on | 26172-55-4 | 0,75 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 | 2-Methylisothiazolin-3(2H)-on | 2682-20-4 | 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 | Phenol | 108-95-2 | 5 mg/l (Migrationsgrenzwert) in polymeren Materialien entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
+| Formaldehyd | 50-00-0 | 1,5 mg/l (Migrationsgrenzwert) in polymeren Materialien für Spielzeug 0,1 ml/m3 (Emissionsgrenzwert) in Materialien aus Kunstharzpressholz für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Textilmaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Ledermaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Papiermaterialien für Spielzeug 10 mg/kg (Gehaltsgrenzwert) in wasserbasierten Materialien für Spielzeug. |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40129607","since":"2011-07-20"} -->
