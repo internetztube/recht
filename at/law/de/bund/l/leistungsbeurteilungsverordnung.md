@@ -448,7 +448,7 @@ liegen darf.
 (4) § 11 Abs. 2 bis 3a und 4 bis 10, § 12 Abs. 1, § 15 Abs. 1, 3 und 4 sowie § 20 sind sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40223856","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40233669","since":"2021-05-12","amended_by":"BGBl. II Nr. 215/2021"} -->
 
 **6. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
@@ -469,3 +469,4 @@ liegen darf.
 (9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
 - 1. § 5 Abs. 11 lit. b (in der Fassung der Z 1), § 8 Abs. 11 lit. b (in der Fassung der Z 1), § 8 Abs. 11 lit. a und b (in der Fassung der Z 3), § 12 Abs. 1 Z 2 (in der Fassung der Z 5), § 13 lit. a und b (in der Fassung der Z 6) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 5 Abs. 11 lit. b (in der Fassung der Z 2), § 8 Abs. 11 lit. b (in der Fassung der Z 2), § 12 Abs. 1 Z 2 (in der Fassung der Z 2), § 13 lit. a und b (in der Fassung der Z 2) sowie § 14 Abs. 7 treten mit 1. September 2020 in Kraft; gleichzeitig treten § 11 Abs. 3b sowie § 14a samt Überschrift außer Kraft.
+(10) § 7 Abs. 8a in der Fassung der Verordnung BGBl. II Nr. 215/2021 tritt mit 1. September 2021 in Kraft.
