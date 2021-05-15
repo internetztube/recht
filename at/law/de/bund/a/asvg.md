@@ -11635,11 +11635,10 @@ Anm. 1: Die Novelle BGBl. I Nr. 158/2020 wurde berücksichtigt.
 Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 28/2021 lautet: „Dem § 733 wird folgender Abs. 15 angefügt:…“. Die Änderung tritt rückwirkend mit 1.6.2020 in Kraft. Allerdings wurde Abs. 15 in der Fassung des Sozialversicherungs-Änderungsgesetzes 2020 bereits mit Ablauf des 31.5.2020 durch das 2. Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 158/2020 aufgehoben.)
 
 ## § 734
-<!-- {"label":"§ 734","id":"NOR40232070","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 734","id":"NOR40233128","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
 
 **Schlussbestimmungen zu Art. 45 des Bundesgesetzes BGBl. I Nr. 23/2020**
-§ 734. (1) § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
-(Anm.: Abs. 2 aufgehoben durch Art. 5 Z 4, BGBl. I Nr. 61/2021)
+§ 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
 <!-- {"label":"§ 735","id":"NOR40231060","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
