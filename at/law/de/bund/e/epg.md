@@ -407,11 +407,12 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 § 44. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40192581","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 45","id":"NOR40233250","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 § 45. (1)Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (2) §§ 8 und 43 in der Fassung des Adoptionsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 179/2013, treten mit 1. August 2013 in Kraft.
 (4) (Anm.: richtig wäre (3)) Die §§ 4 samt Überschrift, 13, 14, 15 und 19 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. § 4 in der Fassung des 2. ErwSchG ist anzuwenden, wenn die eingetragene Partnerschaft nach dem 30. Juni 2018 begründet wird. Die §§ 14, 15 und 19 in der Fassung des 2. ErwSchG sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Schriftsatz nach dem 30. Juni 2018 bei Gericht eingebracht wurde.
+(4) § 43 Abs. 1 Z 3 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40112747","since":"2010-01-01"} -->
