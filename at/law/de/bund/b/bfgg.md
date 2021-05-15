@@ -133,7 +133,7 @@ language_status: "official"
 (10) In Wahrnehmung ihrer sich nach §§ 8 bis 10 ergebenden Aufgaben sind die Richterinnen und Richter an keine Weisungen gebunden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40225605","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40233243","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Geschäftsverteilungsausschuss**
 § 9. (1) Dem Geschäftsverteilungsausschuss obliegt die Beschlussfassung der Geschäftsverteilung, die Vorbereitung der Beschlussfassung der Geschäftsordnung und des Tätigkeitsberichts in der Vollversammlung sowie die Vorbereitung anderer Tagesordnungspunkte, insbesondere die Vorbereitung von Wahlen durch die Vollversammlung (§ 8 Abs. 2 Z 3 bis 5). Dem Geschäftsverteilungsausschuss obliegt auch die Beratung über die Ergebnisse des Controllings der Controllingstelle, die ihm zeitnahe vor der Beschlussfassung der Geschäftsverteilung gesammelt von der Präsidentin oder vom Präsidenten vorzulegen sind.
@@ -143,7 +143,7 @@ language_status: "official"
 (5) Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen.
 (6) Die gewählten Mitglieder und Ersatzmitglieder des Ausschusses bleiben bis zur Bestellung der neuen Mitglieder im Amt. Ihre Mitgliedschaft kann nur aus wichtigen dienstlichen Gründen durch Beschluss der Vollversammlung, der einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bedarf, vorzeitig beendet werden. Im Fall einer vorzeitigen Beendigung der Mitgliedschaft ist eine Nachwahl vorzunehmen; bis zu diesem Zeitpunkt tritt das erstgereihte Ersatzmitglied an die Stelle des ausgeschiedenen Mitglieds.
 (7) Die Sitzungen sind von der Präsidentin oder vom Präsidenten, im Falle ihrer oder seiner Verhinderung von ihrem oder seinem Vertreter (§ 5 Abs. 3) unter Anschluss einer Tagesordnung einzuberufen und zu leiten. Für das Verfahren im Ausschuss gelten die Bestimmungen des § 8 Abs. 3 bis 8 sinngemäß. Das Protokoll über die Sitzungen ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
-(7a) Bis zum Ablauf des 31. Dezember 2020 kann die Leiterin oder der Leiter der Sitzung die Beratung und Abstimmung im Umlaufweg unter Verwendung geeigneter technischer Kommunikationsmittel anordnen, wenn dies zur Verfahrensbeschleunigung zweckmäßig ist, die Sache eine Sitzung nicht erfordert und kein Mitglied die Anberaumung einer Sitzung beantragt. Das Protokoll über die solcherart erfolgte Beratung und Abstimmung ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
+(7a) Bis zum Ablauf des 31. Dezember 2021 kann die Leiterin oder der Leiter der Sitzung die Beratung und Abstimmung im Umlaufweg unter Verwendung geeigneter technischer Kommunikationsmittel anordnen, wenn dies zur Verfahrensbeschleunigung zweckmäßig ist, die Sache eine Sitzung nicht erfordert und kein Mitglied die Anberaumung einer Sitzung beantragt. Das Protokoll über die solcherart erfolgte Beratung und Abstimmung ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
 (8) Jede Richterin und jeder Richter (§ 3 Abs. 1) ist berechtigt, an den Geschäftsverteilungsausschuss Anträge zu stellen. Den anderen Richterinnen und Richtern steht es frei, zu diesen Anträgen Gegenanträge oder Abänderungsanträge zu stellen. Alle Anträge sind zu begründen. Der Geschäftsverteilungsausschuss kann beschließen, dass zu Sitzungen weitere Richterinnen und Richter beratend beigezogen werden.
 (9) Der Geschäftsverteilungsausschuss kann einer Einzelrichterin oder einem Einzelrichter oder Senat eine ihr oder ihm zufallende Rechtssache durch Verfügung abnehmen, wenn die Einzelrichterin oder der Einzelrichter oder Senat verhindert oder wegen des Umfangs ihrer oder seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
@@ -296,7 +296,7 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40217554","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40233244","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
@@ -306,7 +306,7 @@ language_status: "official"
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
 (5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen.
-(6) Die §§ 1 bis 14 GOG sind sinngemäß anzuwenden.
+(6) Die §§ 1 bis 14 und 15a bis 15c GOG sind sinngemäß anzuwenden.
 (7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Für elektronische Zustellungen an den Bundesminister für Finanzen, die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung sind die Bestimmungen der BAO anzuwenden. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
 
 ## § 24a
@@ -340,7 +340,7 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40219085","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40233245","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Inkrafttreten**
 § 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
@@ -349,6 +349,7 @@ language_status: "official"
 (4) § 1 Abs. 3 Z 4 und Z 5 und § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 1. September 2019 in Kraft.
 (5) § 1 Abs. 2 und 3 und § 24 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 (6) § 9 Abs. 3 und 4 sowie § 10 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist erstmals auf jene Periode des Geschäftsverteilungsausschusses anzuwenden, die im Jahr 2020 beginnt.
+(7) § 9 Abs. 7a und § 24 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (________________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 

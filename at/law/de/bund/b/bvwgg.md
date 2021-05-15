@@ -40,7 +40,7 @@ language_status: "official"
 Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster Satz, 32b, 33 Abs. 2 erster Satz, Abs. 4 und Abs. 5 und 35 des Richter- und Staatsanwaltschaftsdienstgesetzes – RStDG, BGBl. Nr. 305/1961, gelten sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189055","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40233239","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **2. Abschnitt**
 **Organe des Bundesverwaltungsgerichtes**
@@ -49,7 +49,7 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (2) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen vom Vizepräsidenten, von den Kammervorsitzenden und erforderlichenfalls von sonstigen Mitgliedern des Bundesverwaltungsgerichtes unterstützt und vertreten. Eine Einbeziehung bedarf – außer im Fall des Vizepräsidenten und der Kammervorsitzenden – der Zustimmung des betreffenden sonstigen Mitgliedes und kann vom Präsidenten jederzeit widerrufen werden. Bei der Besorgung der ihnen übertragenen Aufgaben sind die sonstigen Mitglieder an die Weisungen des Präsidenten gebunden.
 (3) Ist der Präsident verhindert, so wird er vom Vizepräsidenten, wenn auch dieser verhindert ist, von dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Kammervorsitzenden oder sonstigen Mitglied in seinem gesamten Wirkungsbereich vertreten. Dies gilt auch dann, wenn die Stelle des Präsidenten oder des Vizepräsidenten nicht besetzt ist.
 (4) Der Präsident und der Vizepräsident können neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein, soweit die Besorgung ihrer Justizverwaltungsaufgaben dadurch nicht beeinträchtigt wird.
-(5) Die §§ 1 bis 14 und 16 GOG gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
+(5) Die §§ 1 bis 14 und 15a bis 16 GOG gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40146339","since":"2014-01-01"} -->
@@ -301,7 +301,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 26. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40214142","since":"2019-05-29","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40233240","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Asylgerichtshofgesetz – AsylGHG, BGBl. I Nr. 4/2008, außer Kraft.
@@ -311,6 +311,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 (5) § 2 Abs. 5, § 3 Abs. 1, § 3 Abs. 5, § 12 Abs. 3 dritter Satz, § 21 Abs. 9 und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2017 treten mit 1. Jänner 2017 in Kraft. Der Tätigkeitsbericht für das Kalenderjahr 2016 bezieht sich auf den Zeitraum bis 31. Jänner 2017.
 (6) Das Inhaltsverzeichnis und der 6. Abschnitt samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 (7) § 19 und § 21 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 treten mit 1. Juli 2019 in Kraft.
+(8) § 3 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40146363","since":"2014-01-01"} -->
