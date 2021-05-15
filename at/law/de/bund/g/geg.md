@@ -213,7 +213,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40192929","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 19a","id":"NOR40233207","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
@@ -236,6 +236,7 @@ Jeder Bescheid, der nach Ablauf des 30. September 2013 genehmigt wird, hat einen
 (15) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Vorschreibungsverfahren anzuwenden, in denen die Vorstellung nach dem 31. Dezember 2015 erhoben wird. § 6 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 tritt mit 1. Jänner 2017 in Kraft und ist auf Vorschreibungsverfahren für Beträge aus Grund- oder Rechtsmittelverfahren anzuwenden, die nach dem 31. Dezember 2016 beim Obersten Gerichtshof anhängig gemacht werden. Für Vorschreibungsverfahren für Beträge aus Grund- oder Rechtsmittelverfahren, die vor dem 1. Jänner 2017 beim Obersten Gerichtshof anhängig gemacht wurden, bleibt der Präsident des Oberlandesgerichts Wien zuständige Behörde.
 (16) § 9 Abs. 3 und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2016 treten mit 1. Jänner 2017 in Kraft.
 (17) § 9 Abs. 2 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), tritt mit 1. Juli 2018 in Kraft.
+(18) § 1 und § 11 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
