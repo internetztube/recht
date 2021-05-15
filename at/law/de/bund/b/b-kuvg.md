@@ -3086,11 +3086,10 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 § 256. § 65a Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40232064","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 257","id":"NOR40233135","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
 
 **Schlussbestimmungen zu Art. 46 des Bundesgesetzes BGBl. I Nr. 23/2020**
-§ 257. (1) § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021(Anm. 1) außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11.März 2020 eingetreten sind.
-(Anm.: Abs. 2 aufgehoben durch Art. 6 Z 3, BGBl. I Nr. 61/2021)
+§ 257. § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021(Anm. 1) außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11.März 2020 eingetreten sind.
 (_____________________
 Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
 
@@ -3205,6 +3204,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 - 2. rückwirkend mit 11. März 2020 § 90 Abs. 1b in der Fassung der Z 1.
 (2) § 257 Abs. 2 tritt mit Ablauf des 31. März 2021 außer Kraft.
 (3) § 90 Abs. 1b in der Fassung der Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 ist auf jene Versicherungsfälle anzuwenden, die vom 11. März 2020 bis 31. März 2021 eingetreten sind.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR40233137","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 81/2021**
+§ 267. Die Überschrift zu § 261a sowie § 261a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2021 tritt rückwirkend mit 1. April 2021 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
