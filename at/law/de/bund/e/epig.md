@@ -698,7 +698,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40231456","since":"2021-02-27","amended_by":"BGBl. I Nr. 33/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40233459","since":"2021-05-15","amended_by":"BGBl. I Nr. 82/2021"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -720,6 +720,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (17) § 4 Abs. 4 Z 1, § 5a Abs. 1 und Abs. 6, § 5b Abs. 3 Z 1, § 5c samt Überschrift, § 15 Abs. 3, § 25a Abs. 1 und 2, § 28 Abs. 1 und 1a, § 28d samt Überschrift, § 40 und § 50 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 3b samt Überschrift, § 4 Abs. 4, § 5a Abs. 1, 2, 3, 7 und 8, § 5b Abs. 3, § 5c Abs. 2, § 15 Abs. 2 und 9, § 27 Abs. 1, § 28c Abs. 4, § 50 Abs. 11 und § 50c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 2 Z 5 und § 15 Abs. 9 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (19) Die Überschrift zu § 1, die §§ 4 Abs. 1, 2, 3a, 4, 6, 15, 18 bis 20, § 5a Abs. 7, § 15 Abs. 2 Z 5 und Abs. 9, die Überschrift zu § 24 und § 24, § 28c Abs. 4 und § 28d in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(19a) Die Überschrift zu § 5 sowie § 15 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2021 treten mit 19. Mai in Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
