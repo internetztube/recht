@@ -137,7 +137,7 @@ language_status: "official"
 (4) Ein mit der Sicherheitskontrolle Beauftragter eines Sicherheitsunternehmers haftet diesem für Regreßleistungen nach Abs. 2, sofern er den Schaden vorsätzlich oder grob fahrlässig verursacht hat. Im übrigen gilt das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40137952","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40233227","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Dokumentation von Angriffen und ernstzunehmenden Drohungen**
 § 15. (1) Von den Justizverwaltungsorganen sind für ihren Zuständigkeitsbereich insbesondere folgende Gewaltakte zu dokumentieren und in der Verfahrensautomation Justiz (§ 80) im Register Justizverwaltung (Jv) zu erfassen:
@@ -148,6 +148,64 @@ language_status: "official"
 - 2. jede sonstige Form einer gewalttätigen Auseinandersetzung in gerichtlichen oder staatsanwaltschaftlichen Gebäuden und deren räumlichem Nahbereich;
 - 3. Sachbeschädigungen in und an gerichtlichen und staatsanwaltschaftlichen Gebäuden sowie in deren räumlichem Nahbereich.
 (2) Das Bundesministerium für Justiz führt darüber hinaus eine Evidenz derartiger Vorfälle für den Bereich aller Gerichte und Staatsanwaltschaften.
+(3) Die näheren Vorgaben zu den Sicherheitsstandards in den Gerichtsgebäuden sind von der Bundesministerin oder dem Bundesminister für Justiz in der Sicherheitsrichtlinie zu regeln.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40233236","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+
+**Sicherheitsbeauftragte**
+§ 15a. (1) Die Leiterin oder der Leiter jeder Dienststelle hat eine geeignete Person als Sicherheitsbeauftragte oder als Sicherheitsbeauftragten zu bestellen, sofern sie oder er diese Funktion nicht selbst wahrnimmt. Für den Fall der Verhinderung ist zumindest eine Stellvertreterin oder ein Stellvertreter zu bestellen. Die oder der Sicherheitsbeauftragte und deren oder dessen Stellvertreterin oder Stellvertreter müssen Bedienstete der Dienststelle sein.
+(2) Treten Gründe auf, weshalb die Eignung der oder des Sicherheitsbeauftragten nicht mehr gegeben ist, hat die Dienststellenleitung diese oder diesen abzuberufen. Im Übrigen ist eine Abberufung jederzeit auch ohne Begründung zulässig.
+(3) Die oder der Sicherheitsbeauftragte hat durch Beratung, Dokumentation und Unterweisungen einen Beitrag zur Erhöhung der Sicherheit und zur Schärfung des Sicherheitsbewusstseins an der Dienststelle zu leisten. Dazu hat sie oder er insbesondere folgende Aufgaben wahrzunehmen:
+- 1. Beratung und Unterstützung der Dienststellenleitung in Sicherheitsfragen, insbesondere bei
+  - a) der Planung von Sicherheitskonzepten für Hochrisikoprozesse in Zusammenarbeit mit den Sicherheitsbehörden und der Justizwache,
+  - b) der Organisation und Durchführung von Informations- und Schulungsveranstaltungen sowie
+  - c) Räumungsübungen;
+- 2. Erstellung, zentrale Verwaltung und jährliche Überprüfung sowie gegebenenfalls Aktualisierung der sicherheitsrelevanten Unterlagen der Dienststelle;
+- 3. nachweisliche Unterweisung der bei der Dienststelle beschäftigten Bediensteten über die Sicherheit in gerichtlichen und staatsanwaltschaftlichen Gebäuden und Ausfolgung der dafür notwendigen Unterlagen;
+- 4. Dokumentation von sicherheitsrelevanten Wahrnehmungen und Vorfällen sowie allfällige Weiterleitung an die mit Sicherheitsaufgaben betrauten Stellen innerhalb der Justiz;
+- 5. Dokumentation von Überprüfungsergebnissen der technischen Sicherheitseinrichtungen und Weiterleitung an die jeweilige Dienststellenleitung.
+(4) Die Erfüllung der Aufgaben der oder des Sicherheitsbeauftragten ist Dienstpflicht.
+(5) Sind in einem Gerichtsgebäude mehrere Dienststellen untergebracht, sind die in Abs. 3 Z 1 und Z 5 genannten Aufgaben tunlichst von jener oder jenem Sicherheitsbeauftragten im Einvernehmen mit den anderen betroffenen Sicherheitsbeauftragten wahrzunehmen, die oder der jener Dienststelle angehört, die den größten Teil des Gerichtsgebäudes nutzt.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40233237","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+
+**Zentrale Anlaufstellen in Bedrohungsfällen**
+§ 15b. (1) Die Präsidentin oder der Präsident des Oberlandesgerichts hat in jedem Bundesland ihres oder seines Sprengels zumindest eine zentrale Anlaufstelle in Bedrohungsfällen (zentrale Anlaufstelle) vorzusehen, wobei diese beim Oberlandesgericht oder bei den Gerichtshöfen I. Instanz eingerichtet werden kann.
+(2) Die Leitung der jeweiligen zentralen Anlaufstelle obliegt der Präsidentin oder dem Präsidenten des Gerichtshofs, die oder der diese Funktion einer Richterin oder einem Richter des Gerichtshofs, allenfalls auch der oder dem Sicherheitsbeauftragten des Gerichtshofs, sofern diese oder dieser dem höheren oder dem gehobenen Dienst angehört, übertragen kann. Für den Fall der Verhinderung ist zumindest eine Stellvertreterin oder ein Stellvertreter vorzusehen. § 15a Abs. 4 gilt sinngemäß.
+(3) Aufgabe der zentralen Anlaufstellen ist es, Justizangehörige und deren Familienmitglieder in Bedrohungssituationen, die sich aus der dienstlichen Tätigkeit ergeben, zu unterstützen und einen Beitrag zur Erhöhung der Sicherheit zu leisten. Dazu haben sie
+- 1. alle Mitteilungen über Angriffe und Drohungen in ihrem Zuständigkeitsbereich entgegen zu nehmen und zu dokumentieren,
+- 2. sich daraus ergebende geeignete justizinterne Erhebungen vorzunehmen sowie allenfalls die Sicherheitsbehörden zu befassen,
+- 3. die jeweilige Dienstbehörde von festgestellten Gefährdungspotentialen umgehend zu verständigen,
+- 4. bei Bedarf andere Dienststellen über festgestellte Gefährdungspotentiale zu informieren und
+- 5. Justizangehörige, die Adressatinnen und Adressaten von Angriffen und gefährlichen Drohungen wurden, auf mögliche Unterstützung und Hilfestellungen hinzuweisen.
+(4) Zur Wahrnehmung ihrer Aufgaben sind die zentralen Anlaufstellen berechtigt,
+- 1. in die Verfahrensautomation Justiz mittels Namensabfrage und in die die Person der Angreiferin oder des Angreifers oder der oder des Drohenden betreffenden Akten Einsicht zu nehmen sowie Erhebungsersuchen und Anfragen an die solcherart ermittelten Dienststellen und Betroffenen zu richten,
+- 2. Meldung an die jeweils zuständige Sicherheitsbehörde über gefährdungsrelevante Vorfälle zu erstatten, damit diese ihre Aufgaben nach dem Sicherheitspolizeigesetz wahrnehmen kann, und,
+- 3. falls ausreichende Anhaltspunkte für die Ernsthaftigkeit und die Gefährlichkeit des Angriffs, der Drohung oder Bedrohungssituation vorliegen, die Sicherheitsbehörden zu informieren und diesen die dazu vorhandenen Informationen zur Verfügung zu stellen.
+(5) Bei Dienststellen ohne zentrale Anlaufstelle ist die oder der Sicherheitsbeauftragte zur Unterstützung der für die Dienststelle zuständigen zentralen Anlaufstelle berechtigt, in die Verfahrensautomation Justiz mittels Namensabfrage und in die die Person der Angreiferin oder des Angreifers oder der oder des Drohenden betreffenden Akten Einsicht zu nehmen. Das Ergebnis dieser Erhebungen hat die oder der Sicherheitsbeauftragte ohne Verzug der zentralen Anlaufstelle schriftlich mitzuteilen.
+(6) Die Sicherheitsbehörden haben den zentralen Anlaufstellen aufgrund der von diesen erstatteten Meldungen (Abs. 4 Z 2) die im Rahmen der Sicherheitspolizei verarbeiteten personenbezogenen Daten und Informationen zur Verfügung zu stellen, soweit dies eine wesentliche Voraussetzung zur Wahrnehmung der den Anlaufstellen übertragenen Aufgaben bildet, und mitzuteilen, ob und bejahendenfalls welche Maßnahmen in Aussicht genommen werden, sowie allfällige Verhaltensempfehlungen zu erstatten.
+(7) Die zentralen Anlaufstellen haben alle im Zuge der Prüfung von Gefährdungspotentialen vorgenommenen Erhebungen und sonstigen Veranlassungen aktenmäßig festzuhalten.
+(8) Über die von ihnen getroffenen Veranlassungen haben die zentralen Anlaufstellen die jeweils zuständige Präsidentin oder den jeweils zuständigen Präsidenten des Oberlandesgerichts umgehend zu informieren.
+(9) Die Präsidentin oder der Präsident des Oberlandesgerichts hat
+- 1. regelmäßige Schulungen für die Dienststellenleitungen und die Mitarbeiterinnen und Mitarbeiter der zentralen Anlaufstellen gemeinsam mit den Sicherheitsbehörden durchzuführen und
+- 2. über die im gesamten Sprengel gesetzten Maßnahmen einmal jährlich dem Bundesministerium für Justiz zu berichten.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR40233238","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 15c. (1) Die zuständigen Justizverwaltungsorgane dürfen zur Erfüllung ihrer Aufgaben nach §§ 15 bis 15b zum Schutz vor Angriffen und Bedrohungen gegen in Gerichtsgebäuden befindliche Personen, gegen Bedienstete auch außerhalb von Gerichtsgebäuden in oder wegen Ausübung ihrer beruflichen Funktion und gegen Gerichtsgebäude und darin befindliche Sachwerte sowie zur Unterstützung von Justizangehörigen und deren Familienmitgliedern in Bedrohungssituationen, die sich aus der dienstlichen Tätigkeit ergeben,
+- 1. zur Angreiferin oder zum Angreifer oder zur oder zum Drohenden
+  - a) die in § 53a Abs. 2 Z 1 Sicherheitspolizeigesetz angeführten Datenarten,
+  - b) Daten zu gerichtlichen und staatsanwaltschaftlichen Verfahren sowie Justizverwaltungsverfahren,
+  - c) Daten zu strafgerichtlichen Verurteilungen und Maßnahmen,
+  - d) Daten zu früheren nach den §§ 15 bis 15b dokumentierten Angriffen und Drohungen,
+- 2. zu den vom Verhalten der Angreiferin oder dem Angreifer oder der oder dem Drohenden betroffenen Personen, zu Zeuginnen und Zeugen sowie zu sonstigen Auskunftspersonen Namen, Geburtsdatum, Wohnanschrift/Dienststelle und Telefonnummer
+sowie vorfallbezogene Daten und Verwaltungsdaten verarbeiten.
+(2) Daten gemäß Abs. 1 sind nach Ablauf von fünf Jahren zu löschen. Bei mehreren Speicherungen bestimmt sich der Zeitpunkt der Löschung nach dem Zeitpunkt der letzten Speicherung. Ist im Einzelfall eine Aufbewahrung der Daten für einen längeren Zeitraum erforderlich, so kann unter Dokumentation der dafür maßgeblichen Gründe die Aufbewahrungsfrist einmalig um höchstens fünf weitere Jahre verlängert werden.
+(3) Die Übermittlung von Daten gemäß Abs. 1 ist an Sicherheitsbehörden für Zwecke der Sicherheitspolizei und Strafrechtspflege, an Staatsanwaltschaften für Zwecke der Strafrechtspflege und an alle Justizbehörden für die in Abs. 1 genannten Zwecke zulässig, im Übrigen aber nur, wenn dies gesetzlich ausdrücklich vorgesehen ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40192184","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
@@ -297,13 +355,13 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40192188","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40233228","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Jänner bis 31. Dezember (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Für die aufgrund ihrer Ernennung oder gemäß § 77 Abs. 6 und 8 RStDG oder als Sprengelrichterin oder Sprengelrichter tätigen Richterinnen und Richter kann jeweils eine eigene Gerichtsabteilung eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, dass die Richterin oder der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 (3) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
-(5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
+(5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§ 107b Abs. 3a Z 3 und §§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
 (6) Die Jugendstrafsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind derselben Gerichtsabteilung zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
 (7) Rechtsstreitigkeiten nach dem vierten Abschnitt des sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, sind tunlichst derselben Gerichtsabteilung zuzuweisen.
 _____________________________
@@ -439,16 +497,11 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 47a. Bei jedem Oberlandesgericht ist eine Justiz-Ombudsstelle zur Behandlung von Anfragen und Beschwerden über die Tätigkeit der Gerichte einzurichten.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR40152368","since":"2013-09-01"} -->
+<!-- {"label":"§ 47b","id":"NOR40233229","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Justiz-Servicecenter**
-§ 47b. (1) Nach Maßgabe des Bedarfs der rechtsuchenden Bevölkerung und der regionalen Bedeutung eines Standorts, jedenfalls aber
-- 1. an solchen Standorten, an denen Landes- und Bezirksgericht im selben Gebäude untergebracht sind, sowie
-- 2. bei Bezirksgerichten mit zumindest fünf oder mehr systemisierten vollen Richterinnen- bzw. Richterplanstellen
-kann die Bundesministerin für Justiz zur Behandlung insbesondere von einfachen und rasch zu erledigenden Ansuchen und Auskünften ein Justiz-Servicecenter einrichten.
-(2) Ein Justiz-Servicecenter kann auch gemeinsam mit einer Staatsanwaltschaft geführt werden.
-(3) Zur Mitarbeit in einem Justiz-Servicecenter sind nur solche Bedienstete des Fachdienstes heranzuziehen, die über eine entsprechende Ausbildung und mehrjährige Erfahrung im Kanzleibereich insbesondere auch in Bezug auf die Informationstechnik-Anwendungen der Justiz sowie eine entsprechende Zusatzausbildung in Fragen der Kommunikation, der Kundinnen- und Kundenbetreuung sowie eine Schulung hinsichtlich praxisbezogener Fragestellungen in kundenorientierten Bereichen verfügen. Die näheren Festlegungen für diese spezifische Zusatzausbildung sind von der Bundesministerin für Justiz zu treffen.
-(4) Für eine entsprechende personelle und räumliche Ausstattung der einzelnen Justiz-Servicecenter-Einrichtungen sowie für deren informationstechnische Anbindung an die IT-Applikationen der Justiz ist jeweils Sorge zu tragen.
+§ 47b. (1) Nach Maßgabe des Bedarfs der rechtsuchenden Bevölkerung und der regionalen Bedeutung eines Standorts, jedenfalls aber an solchen Standorten, an denen Landes- und Bezirksgericht im selben Gebäude untergebracht sind, kann die Bundesministerin oder der Bundesminister für Justiz zur Behandlung insbesondere von einfachen und rasch zu erledigenden Ansuchen und Auskünften Justiz-Servicecenter einrichten. Soweit dies tunlich ist, sind diese an Standorten, bei denen auch eine Staatsanwaltschaft untergebracht ist, gemeinsam mit dieser zu führen.
+(2) Justiz-Servicecenter können für den jeweiligen Standort (einfache Justiz-Servicecenter) oder unabhängig vom Standort zentral für alle Gerichte und Staatsanwaltschaften (zentrale Justiz-Servicecenter) eingerichtet werden. Wird von einem zentralen Justiz-Servicecenter ein protokollarisches Anbringen aufgenommen (§ 56 Abs. 1), so ist für seine Rechtzeitigkeit der Zeitpunkt der Protokollaufnahme maßgebend. Das protokollarische Anbringen ist erforderlichenfalls unverzüglich an das zuständige Gericht zu übersenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -665,12 +718,12 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (3) Bei der Erstattung von Empfehlungen und Vorschlägen ist darauf zu achten, daß auch nicht der Anschein einer Einflußnahme auf den Bereich entsteht, der in Gerichtsverfahren der Rechtsprechung vorbehalten ist.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40020406","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
+<!-- {"label":"§ 78b","id":"NOR40233230","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 § 78b. (1) Die Aufgaben der inneren Revision bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten sind einer besonderen Präsidialabteilung des Oberlandesgerichts zu übertragen. Leiter dieser Abteilung ist der hiemit beauftragte Richter des Oberlandesgerichts (Leitender Visitator). Weiters gehören der Abteilung die sonst vom Präsidenten des Oberlandesgerichts mit Aufgaben der inneren Revision betrauten Richter des Oberlandesgerichtes an.
-(2) Der Leitende Visitator wird überdies durch die Visitatoren der Landesgerichte unterstützt. Visitator des Landesgerichtes ist der Vizepräsident, bei mehreren Vizepräsidenten der damit vom Präsidenten des Oberlandesgerichtes betraute Vizepräsident. Zur Unterstützung des Visitators kann der Präsident des Oberlandesgerichtes im Rahmen der für die Justizverwaltung gebundenen Arbeitskapazitäten auch andere Richter des Landesgerichtes mit deren Zustimmung mit Aufgaben der inneren Revision betrauen.
+(2) Die Leitende Visitatorin oder der Leitende Visitator wird überdies durch die Visitatorinnen und Visitatoren der Landesgerichte unterstützt. Visitatorin oder Visitator des Landesgerichts ist die Vizepräsidentin oder der Vizepräsident, bei mehreren Vizepräsidentinnen oder Vizepräsidenten die oder der damit von der Präsidentin oder vom Präsidenten des Oberlandesgerichts betraute Vizepräsidentin oder Vizepräsident. Zur Unterstützung der Visitatorin oder des Visitators kann die Präsidentin oder der Präsident des Oberlandesgerichts mit deren Zustimmung auch andere Richterinnen und Richter des Landesgerichts im Rahmen der für die Justizverwaltung gebundenen Arbeitskapazitäten unter Anrechnung auf ihre Auslastung mit Aufgaben der inneren Revision betrauen. Darüber hinaus können Richterinnen und Richter der Landes- und Bezirksgerichte mit deren Zustimmung, jedoch ohne Anrechnung auf ihre Auslastung, mit Aufgaben der inneren Revision betraut werden.
 (3) Die Visitatoren unterstehen in dieser Funktion der Aufsicht des Leitenden Visitators.
-(4) Der Visitator des Landesgerichtes kann im gesamten Sprengel des Oberlandesgerichtes eingesetzt werden. Bei dem Gericht, bei dem er ernannt ist, darf er in dieser Funktion nicht eingesetzt werden.
+(4) Die Visitatorin oder der Visitator des Landesgerichts sowie die weiteren mit Aufgaben der inneren Revision betrauten Richterinnen und Richter können im gesamten Sprengel des Oberlandesgerichts eingesetzt werden. Bei dem Gericht, bei dem sie ernannt sind oder verwendet werden, dürfen sie in dieser Funktion nicht eingesetzt werden.
 (5) Die innere Revision bei einem Oberlandesgericht ist durch einen oder mehrere vom Bundesminister für Justiz beauftragte Leitende Visitatoren anderer Oberlandesgerichte durchzuführen.
 
 ## § 78c
@@ -714,12 +767,12 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (2) Kann mit den Maßnahmen nach Abs. 1 das Auslangen nicht gefunden werden, ist in Verfahren in bürgerlichen Rechtssachen einer solchen Partei unabhängig von ihren Einkommens- und Vermögensverhältnissen auf Antrag Verfahrenshilfe (§ 64 Abs. 1 Z 3 und 4 ZPO) zu gewähren; für die Beigebung eines Verteidigers in Strafsachen ist § 61 Abs. 2 StPO mit der Maßgabe anzuwenden, daß auf die Einkommens- und Vermögensverhältnisse des Beschuldigten nicht Bedacht zu nehmen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40058159","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 80","id":"NOR40233231","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Register und sonstige Geschäftsbehelfe**
 § 80. (1) Bei jedem Gericht sind Register und sonstige Geschäftsbehelfe zu führen, um einen Überblick über die Gesamtheit der angefallenen Sachen, deren Auffindbarkeit und den Stand der einzelnen Angelegenheiten zu bieten, die für die Erledigung der einzelnen Rechtssache nötige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesamten Geschäftsganges und der Vollziehung der einzelnen gerichtlichen Verfügungen und Aufträge zu sichern.
-(2) In die Register und Geschäftsbehelfe dürfen nur solche Daten eingetragen werden, die erforderlich sind, um den Zweck des Registers oder Geschäftsbehelfs zu erfüllen. Die Führung der Register und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts gerichtlicher Akten haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe der Verfahrensautomation Justiz (VJ) zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe dürfen vom Akteninhalt nicht abweichen.
-(3) Der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und Geschäftsbehelfe bei den Gerichten zu führen sowie welche Gattung von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und Geschäftsbehelfe und wie bei deren Führung im einzelnen zu verfahren ist, ist im VJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das VJ-Online-Handbuch ist in der jeweils aktuellen Fassung über die Intranethomepage der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
+(2) In die Register und sonstigen Geschäftsbehelfe dürfen nur solche Daten eingetragen werden, die erforderlich sind, um den Zweck des Registers oder des sonstigen Geschäftsbehelfs zu erfüllen. Die Führung der Register und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts gerichtlicher Akten haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe von Anwendungen der Informations- und Kommunikationstechnologie im System eJustiz (eJ) zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe dürfen vom Akteninhalt nicht abweichen.
+(3) Die Bundesministerin oder der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und sonstigen Geschäftsbehelfe bei den Gerichten zu führen sowie welche Gattung von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und sonstigen Geschäftsbehelfe, wie bei deren Führung im Einzelnen zu verfahren ist sowie andere interne Vorgaben zu den Anwendungen der Informations- und Kommunikationstechnologie im System eJustiz (eJ) sind im eJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das eJ-Online-Handbuch ist in der jeweils aktuellen Fassung über das Intranet der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12013009","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -731,10 +784,10 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (3) Wie die Akten in Grundbuchssachen zu bilden sind, wird durch Verordnung bestimmt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40058160","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 82","id":"NOR40233232","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Berichte**
-§ 82. Alljährlich haben die Landesgerichte den Oberlandesgerichten und diese dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges zu berichten und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
+§ 82. Die Landesgerichte können den Oberlandesgerichten und diese dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges berichten und gegebenenfalls geeignete Änderungsvorschläge unterbreiten.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40202950","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -899,10 +952,10 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (4) Kann eine Einsicht durch Sammelabfrage nicht automationsunterstützt vorgenommen werden, so ist sie schriftlich bei einem Gericht zu beantragen, das für eines der Verfahren zuständig ist, in dem die nachgefragten Daten bekanntgemacht werden könnten.
 
 ## § 89l
-<!-- {"label":"§ 89l","id":"NOR40105070","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 89l","id":"NOR40233233","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **Registerauskunft**
-§ 89l. (1) Jedermann kann beim Bezirksgericht seines Wohnsitzes oder gewöhnlichen Aufenthalts Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen zivilgerichtlichen Verfahren beantragen, in denen er Partei ist. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
+§ 89l. (1) Jedermann kann bei einem Bezirksgericht Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen zivilgerichtlichen Verfahren beantragen, in denen er Partei ist. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
 (2) Nach anderen gesetzlichen Vorschriften bestehende Auskunftsrechte bleiben unberührt.
 
 ## § 89m
@@ -1041,7 +1094,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40227473","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 98","id":"NOR40233234","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1083,13 +1136,14 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (26) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 (27) § 4 Abs. 1 und § 89c Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 treten mit 1. Juli 2019 in Kraft.
 (28) § 86 samt Überschrift und § 89c Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 treten mit 1. Jänner 2021 in Kraft.
+(29) § 15 Abs. 3, §§ 15a bis 15c samt Überschriften, § 32 Abs. 5, § 47b samt Überschrift, § 78b Abs. 2 und 4, § 80 Abs. 2 und 3, § 82 samt Überschrift, § 89l Abs. 1 sowie § 99 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
+<!-- {"label":"§ 99","id":"NOR40233235","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
 **§. 99.**
 (1) Mit dem Vollzuge dieses Gesetzes ist Mein Justizminister beauftragt. Derselbe hat alle zu dessen Durchführung erforderlichen Verordnungen und Anordnungen zu erlassen.
-(2) Mit der Vollziehung des § 14 ist die Bundesregierung, hinsichtlich der §§ 4 Abs. 5, 6 Abs. 2, §§ 8, 10 Z 2, 11 Abs. 1 Z 2 und 4 sowie § 13 – soweit sie sich auf das Einschreiten von Sicherheitsbehörden beziehen – der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+(2) Mit der Vollziehung des § 14 ist die Bundesregierung, hinsichtlich der §§ 4 Abs. 5, 6 Abs. 2, §§ 8, 10 Z 2, 11 Abs. 1 Z 2 und 4, 13 sowie § 15b Abs. 6 – soweit sie sich auf das Einschreiten von Sicherheitsbehörden beziehen – der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168757","since":"2015-02-21"} -->
