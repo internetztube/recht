@@ -291,7 +291,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (5) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die Weiter- oder Selbstversicherung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40182393","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 16","id":"NOR40233132","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -305,7 +305,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 - 2. für die nach § 4a Abs. 1 Z 2 pflichtversicherten Zivildienstleistenden dem Bundesministerium für Inneres;
 - 3. für die nach § 4a Abs. 1 Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
 - 4. für die nach § 4a Abs. 1 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger;
-- 5. für die nach § 4a Abs. 1 Z 5 pflichtversicherten Bezieher des Familienzeitbonus dem Krankenversicherungsträger;
+- 5. für die nach § 4a Abs. 1 Z 5 pflichtversicherten Bezieher des Familienzeitbonus dem Krankenversicherungsträger.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40006027","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -5615,6 +5615,12 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 374 und § 374a samt Überschrift.
 (2) Die §§ 374a und 374b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 30. Juni 2021 außer Kraft. Dauert die COVID19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 374a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 374b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR40233134","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 81/2021**
+§ 381. Die Überschrift zu § 374a sowie § 374a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2021 tritt rückwirkend mit 1. April 2021 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
