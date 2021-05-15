@@ -1423,7 +1423,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40229131","since":"2020-12-24","amended_by":"BGBl. I Nr. 144/2020"} -->
+<!-- {"label":"§ 94","id":"NOR40233260","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1478,6 +1478,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (48) § 38a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2020 tritt mit 1. September 2021 in Kraft.
 (49) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2020 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Gewaltschutzgesetz 2019, BGBl. I Nr. 105/2019, erhalten würde.
 (50) Der Bundesminister für Inneres hat bis 30. August 2022 die durch das Gewaltschutzgesetz 2019 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2020 in diesem Bundesgesetz eingeführten Maßnahmen unter Einbeziehung der bestehenden Interventionsstellen, Gewaltschutzeinrichtungen und Beratungsstellen für Gewaltprävention zu evaluieren.
+(51) § 38a Abs. 4, 6, 10 und 11 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
