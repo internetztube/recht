@@ -140,7 +140,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 (4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"LBG40017830","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 8a","id":"LBG40023618","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 8a**
 **Verfahren zur Anerkennung von Ausbildungen**
@@ -154,7 +154,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 Die Behörde kann der Antragstellerin oder dem Antragsteller die Absolvierung eines Anpassungslehrganges und zusätzlich die Ablegung einer Ergänzungsprüfung vorschreiben, wenn deren oder dessen Qualifikation dem Qualifikationsniveau nach Art. 11 lit. l der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. d der Richtlinie 2005/36/EG entsprechend eingestuft ist. Die Behörde hat den Antrag aber abzuweisen, wenn die Ausbildung der Antragstellerin oder des Antragstellers dem Qualifikationsniveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. e der Richtlinie 2005/36/EG entsprechend eingestuft ist.
 (4) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufes sind, bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der in Österreich geforderten Ausbildung aufweist.
 (5) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 8 Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Behörde hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrages unverzüglich, spätestens binnen eines Monats zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
-(6) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsanerkennungsrahmengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(6) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsangelegenheitengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 (7) Die Behörde hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
 
 ## § 8b
@@ -705,7 +705,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40020580","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
+<!-- {"label":"§ 49","id":"LBG40023619","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -715,6 +715,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (4) §§ 8, 8a bis 8d und § 47 Z 9 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) §§ 11 und 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 46 Abs. 1 Z 3.
 (6) Das Inhaltsverzeichnis, § 6 Abs. 3 und 4, § 7 Abs. 4, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1, 1a, 3, 5, 6, 7 und 9, §§ 21, 47 sowie 48 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 4/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; § 43 entfällt rückwirkend mit 1. Jänner 2018.
+(7) § 8a Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->

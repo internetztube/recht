@@ -161,7 +161,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 (4) Soweit die Berechtigung zur Berufsausübung in der Pflegehilfe nach dem Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Gesetzes BGBl. I Nr. 185/2013, nicht nachgewiesen wird, ist der Antrag auf Anerkennung gemeinsam mit einem Antrag auf Zulassung zur Berufsausübung in der Pflegehilfe oder auf Nostrifikation einer ausländischen Ausbildung nach dem genannten Bundesgesetz einzubringen; ausgenommen davon sind Anträge auf Anerkennungen als Diplom-Sozialbetreuerin BB oder Diplom-Sozialbetreuer BB, als Fach-Sozialbetreuerin BB oder Fach-Sozialbetreuer BB sowie als Heimhelferin oder Heimhelfer. Die Verfahren sind zu koordinieren.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"LBG40017849","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 7a","id":"LBG40023624","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 7a**
 **Verfahren zur Anerkennung von Ausbildungen**
@@ -171,7 +171,7 @@ Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbi
 - 2. der in diesem Gesetz geregelte Beruf im Burgenland eine oder mehrere reglementierte berufliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden reglementierten Berufes sind, und wenn sich die in Österreich geforderte Ausbildung auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die von dem Ausbildungsnachweis der Antragstellerin oder des Antragstellers abgedeckt werden.
 (3) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufes sind, bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der in Österreich geforderten Ausbildung aufweist.
 (4) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 7 Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Behörde hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrages unverzüglich, spätestens binnen eines Monats zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
-(5) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Antragstellerin oder den Antragsteller nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(5) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Antragstellerin oder den Antragsteller nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsangelegenheiten-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 (6) Die Behörde hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
 
 ## § 7b
@@ -263,7 +263,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40017848","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 13","id":"LBG40023625","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -272,3 +272,4 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (3) § 3 Abs. 8, § 4 Abs. 5, § 5 Abs. 3, § 7 Abs. 1, der Einleitungsteil zu § 11 sowie § 11 Z 3 in der Fassung des Gesetzes LGBl. Nr. 24/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft; zugleich tritt § 7 Abs. 2 außer Kraft.
 (4) § 9 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 24/2011 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (5) §§ 7, 7a bis 7d und § 11 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 7a Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.

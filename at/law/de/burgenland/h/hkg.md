@@ -771,11 +771,11 @@ ist im Sinne der Richtlinie 2005/36/EG als Ausgleichsmaßnahme ein höchstens dr
 (9) Bestehen berechtigte Zweifel, ob die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht auf Grund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40020932","since":"2019-07-01"} -->
+<!-- {"label":"§ 43","id":"LBG40023616","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 43**
 **Anerkennung ausländischer Befähigungs- oder Ausbildungsnachweise**
-Für die Anerkennung ausländischer Befähigungs- oder Ausbildungsnachweise sind die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sinngemäß anzuwenden.
+Für die Anerkennung ausländischer Befähigungs- oder Ausbildungsnachweise sind die Bestimmungen des Burgenländischen EU-Berufsangelegenheiten-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sinngemäß anzuwenden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40020933","since":"2019-07-01"} -->
@@ -987,7 +987,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (8) Das Inverkehrbringen und die Inbetriebnahme von Festbrennstoff-Einzelraumheizgeräten/Festbrennstoffkesseln ist zulässig, wenn die bis 1. Jänner 2020 in Bezug auf Festbrennstoffkessel geltenden nationalen Vorschriften hinsichtlich des Raumheizungs-Jahresnutzungsgrades sowie der Emissionen von Staub, gasförmigen organischen Verbindungen, Kohlenmonoxid und Stickoxiden eingehalten werden. Nach diesen Übergangsfristen und in Bezug auf alle anderen Produkte im Geltungsbereich der Verordnung (EU) Nr. 813/2013 darf das Inverkehrbringen und/oder die Inbetriebnahme der einschlägigen Produkte gemäß der Bestimmung des Artikel 6 der Richtlinie 2009/125/EG nicht untersagt, beschränkt oder behindert werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40023130","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 55","id":"LBG40023617","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 55**
 **Inkrafttreten, Außerkrafttreten und Notifikation**
@@ -998,3 +998,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (5) Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, und der Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, ABl. Nr. L 316 vom 14.11.2012 S. 12, sowie der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36, notifiziert (Notifikationsnummer 2018/519/A).
 (6) § 27 Abs. 1, § 28 Abs. 1, § 35 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 sowie § 54 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 27 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 28 Abs. 1 in der Fassung der Z 3 des Gesetzes LGBl. Nr. 25/2020 und § 35 Abs. 1 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020 treten mit 1. Jänner 2021 in Kraft.
 (7) § 27 Abs. 1, § 28 Abs. 1 sowie § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft.
+(8) § 43 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.

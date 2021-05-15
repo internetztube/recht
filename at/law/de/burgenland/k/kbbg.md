@@ -257,7 +257,7 @@ Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete 
 (12) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die pädagogische Hilfskraft auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zwölf aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen. In diesen Fällen ist durch den Rechtsträger die Anzahl der pädagogischen Hilfskräfte so zu bemessen, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"LBG40017825","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 14a","id":"LBG40023620","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 14a**
 **Anerkennung von Berufsqualifikationen von Helferinnen und Helfern**
@@ -291,7 +291,7 @@ Die Sachgebiete sind aufgrund eines Vergleichs zwischen der Ausbildung nach der 
 (10) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung hat die Landesregierung zu prüfen, ob die im Rahmen einer Berufspraxis der antragstellenden Person erworbenen Kenntnisse die für die Ausübung des Berufes wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen können.
 (11) Die antragstellende Person darf zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen.
 (12) Personen, deren Berufsqualifikation anerkannt wird, haben über deutsche Sprachkenntnisse zu verfügen, die für die Ausübung ihrer Berufstätigkeit in Österreich erforderlich sind.
-(13) Die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(13) Die Bestimmungen des Burgenländischen EU-Berufsangelegenheitengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40021473","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
@@ -553,7 +553,7 @@ unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Per
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40021492","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 35","id":"LBG40023621","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -567,7 +567,7 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (8) Der Besuch des Lehrgangs für sprachliche Frühförderung von zumindest einer pädagogischen Fachkraft in den Kindergärten gemäß § 10 Abs. 3 Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009, LGBl. Nr. 7, hat bis spätestens 1. Juli 2010 zu erfolgen.
 (9) Das pädagogische Konzept gemäß § 11 Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009, LGBl. Nr. 7, ist bis spätestens 1. Jänner 2010 zu erstellen.
 (10) Helferinnen oder Helfer müssen die facheinschlägige Grundausbildung gemäß § 14 Abs. 2 vorletzter Satz Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009, LGBl. Nr. 7, bis spätestens 1. September 2010 absolviert haben.
-(11) Eine zusätzliche Helferin oder ein zusätzlicher Helfer gemäß § 14 Abs. 4 Burgenländisches Kinderbildungs- und - betreuungsgesetz 2009, LGBl. Nr. 7, ist bis spätestens 1. September 2009 einzusetzen.
+(11) Eine zusätzliche Helferin oder ein zusätzlicher Helfer gemäß § 14 Abs. 4 Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009, LGBl. Nr. 7, ist bis spätestens 1. September 2009 einzusetzen.
 (12) Die Öffnungszeitenregelung des § 17 ist bis spätestens 1. September 2009 umzusetzen.
 (13) Die neugefassten § 2 Abs. 1 Z 4, §§ 3, 5 Abs. 1 dritter Satz, § 19 Abs. 2, § 21 Abs. 1, § 31 Abs. 1, 3 und 10 sowie § 35 Abs. 10, in der Fassung LGBl. Nr. 67/2009, treten am 1. September 2009 in Kraft. Die Neueintragung im Inhaltsverzeichnis sowie die neugefassten §§ 24 und 34, in der Fassung LGBl. Nr. 67/2009, treten am 1. September 2010 in Kraft. Die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 67/2009 bestehenden Kinderbetreuungseinrichtungen gelten als nach den Bestimmungen des Gesetzes über die Kinderbetreuung im Burgenland (Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009 - Bgld. KBBG 2009), LGBl. Nr. 7, als errichtet und in Betrieb genommen; § 19, in der Fassung LGBl. Nr. 67/2009, ist auch auf im Zeitpunkt des Inkrafttretens bereits anhängige Verfahren anzuwenden.
 (14) Die Änderungen durch das Landesgesetzblatt LGBl. Nr. 36/2013 treten wie folgt in Kraft:
@@ -580,3 +580,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (19) Das Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 (20) Das Inhaltsverzeichnis, §§ 1 Abs. 2 und 4, §§ 3a, 10, 24 Abs. 7, §§ 33a, 34 Abs. 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2019 treten mit dem der Kundmachung folgenden Monatsersten und § 24 Abs. 9 tritt mit 1. September 2019 in Kraft.
 (21) Das Inhaltsverzeichnis, § 2 Abs. 1, §§ 3, 3a, 4, 5, 6, 7 und 8 Abs. 1 und 7, §§ 9, 10 Abs. 1, 2, 2a und 5, § 11 Abs. 1 und 3, §§ 12, 13, 14, 16, 17, 19 Abs. 1, 2, 3 und 5, § 20 Abs. 1, 2, 3, 4, 5 und 6, § 21 Abs. 1, 3 und 4, die Überschrift des 3. Abschnittes, § 23 Abs. 1, 2, 3, 4 und 6, § 24 Abs. 1, 2, 3, 5, 6, 9 und 10, § 25 Abs. 1, 2 und 3, § 26 Abs. 2, §§ 27, 28 und 29 Abs. 1 und 3, § 30 Abs. 2 Z 2, Abs. 3 Z 3 und Abs. 4, §§ 31, 32, 33a Abs. 1 Z 7 und Abs. 1a sowie § 34 Abs. 1 Z 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 70/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig treten § 8 Abs. 8 und § 24a außer Kraft.
+(22) § 14a Abs. 13 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.

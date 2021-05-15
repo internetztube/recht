@@ -104,7 +104,7 @@ language_status: "official"
 (3) Die Landesregierung hat mit Verordnung nähere Vorschriften, insbesondere über das Aussehen und die Beschaffenheit der Ausbildungsbescheinigung, zu erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40017842","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 7","id":"LBG40023622","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 7**
 **Anerkennung von Berufsqualifikationen**
@@ -113,7 +113,7 @@ language_status: "official"
 - 2. einer oder eines Staatsangehörigen eines Drittstaates, soweit diese hinsichtlich der Bedingungen der Niederlassung und der Arbeitsbedingungen sowie der Anerkennung von Berufsqualifikationen Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund eines Staatsvertrages gleichzustellen sind,
 auszusprechen, ob und inwieweit ihre oder seine Qualifikation mit jener nach § 3 gleichwertig ist, wenn diese Person Befähigungs- oder Ausbildungsnachweise eines EU-Mitgliedstaats oder EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Bescheinigungen gemäß Art. 3 Abs. 3 der Richtlinie 2005/36/EG vorlegt, die Art. 13 Abs. 1 oder 2 der Richtlinie 2005/36/EG entsprechen. Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. a der Richtlinie.
 (2) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind von den nach den entsprechenden Rechtsvorschriften des betreffenden Staates zuständigen Behörden oder Stellen ausgestellten Befähigungs- oder Ausbildungsnachweise und gegebenenfalls Bescheinigungen über die Berufsausübung anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von zuständigen Behörden des Ausstellungsstaates eine Bestätigung der Authentizität verlangen.
-(3) Die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(3) Die Bestimmungen des Burgenländischen EU-Berufsangelegenheitengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 (4) Die Landesregierung hat der antragstellenden Person binnen eines Monats den Empfang der Unterlagen gemäß Abs. 2 zu bestätigen und ihr gegebenenfalls mitzuteilen, welche Unterlagen fehlen (§ 13 Abs. 3 AVG).
 (5) Die Landesregierung hat über einen Antrag gemäß Abs. 1 ohne unnötigen Aufschub, längstens jedoch binnen vier Monaten, zu entscheiden. Die Anerkennung gilt von Gesetzes wegen als erteilt, wenn der Bescheid nicht innerhalb von vier Monaten erlassen wurde.
 (6) Die Landesregierung darf die Absolvierung eines höchstens vierstündigen Anpassungslehrganges oder die Ablegung einer Eignungsprüfung vorschreiben, wenn die bisherige Ausbildung sich auf Fächer bezieht, die sich wesentlich von der Ausbildung gemäß § 3 unterscheiden.
@@ -345,7 +345,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40017845","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 21","id":"LBG40023623","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
@@ -354,3 +354,4 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (3) § 5 Abs. 3 und 7, § 10 Abs. 1, § 11 Abs. 4, § 12 Abs. 4 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 5 Abs. 10, § 7 Abs. 1, § 17 Abs. 2 und 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 45/2014 treten mit der Kundmachung folgenden Tag in Kraft.
 (5) §§ 7, 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 7 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
