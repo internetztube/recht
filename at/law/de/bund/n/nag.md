@@ -1218,7 +1218,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40231594","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 82","id":"NOR40233264","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1255,6 +1255,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (31) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 (32) Die §§ 8 Abs. 1 Z 12 und 13, 12 Abs. 1 Z 1, 13 Abs. 1 und 2 Z 3, 21 Abs. 2 Z 6 und 8, 41 Abs. 1 und 2, 41a Abs. 2 Z 1, 43d, 46 Abs. 1 Z 2, 56 Abs. 1 und 3, 57a sowie 80 Abs. 2 und 81 Abs. 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 8 Abs. 1 Z 10 sowie 43b und 62 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten drei Monate nach Kundmachung des Bundesgesetzes BGBl. I Nr. 145/2020 in Kraft.
 (33) Die §§ 1 Abs. 2 Z 2 und 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
+(33) § 27 Abs. 3 Z 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
