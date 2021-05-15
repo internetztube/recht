@@ -97,7 +97,7 @@ Auf das zur Instandhaltung und zum Betriebe von Dampfschiffahrt-, Flußüberfuhr
 (Entfällt.)
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12025267","since":"1953-01-18"} -->
+<!-- {"label":"Art. 13","id":"NOR40233280","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Artikel XIII.**
 Unberührt sind geblieben:
@@ -106,7 +106,7 @@ Unberührt sind geblieben:
 - 3. die Vorschriften des § 19 des kaiserlichen Patentes vom 9. August 1854, RGBl. Nr. 208, über die Einleitung eines Exekutionsverfahrens von Amts wegen; nach diesen Vorschriften können auch die von einem Strafgericht auf Grund des Jugendgerichtsgesetzes 1949, BGBl. Nr. 272, getroffenen vormundschaftsbehördlichen Verfügungen vollstreckt werden;
 - 4. (Entfällt.)
 - 5. die Vorschriften des allgemeinen Grundbuchsgesetzes über die Sicherung von Rechten und Ansprüchen durch grundbücherliche Vormerkung;
-- 6. die Vorschriften des Hofdekretes vom 5. November 1819, JGS. Nr. 1621, über die pfandweise Beschreibung der eingebrachten Fahrnisse zur Sicherstellung des Miet- und Pachtzinses;
+(Anm.: Z 6 aufgehoben durch Art. 2 Z 1 BGBl. I Nr. 86/2021)
 - 7. die Vorschriften des allgemeinen Grundbuchsgesetzes über die Bedingungen und Wirkungen der Anmerkung der Aufkündigung einer Hypothekarforderung, der Anmerkung der Hypothekarklage, der Anmerkung des Streites sowie über die Zuständigkeit zur Bewilligung dieser Anmerkungen;
 - 8. (Entfällt.)
 - 9. (Entfällt.)
