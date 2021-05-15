@@ -600,6 +600,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 98/2020**
 § 40. § 13e tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR40233268","since":"2021-05-15"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 86/2021**
+„§ 41. § 1 Abs. 3 Z 1, § 7 Abs. 7 und § 8 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
