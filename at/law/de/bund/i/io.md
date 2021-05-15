@@ -119,11 +119,11 @@ language_status: "official"
 (3) Das Exekutionsgericht hat auf Antrag des Insolvenzverwalters oder auf Ersuchen des Insolvenzgerichts ein Exekutionsverfahren wegen eines Aussonderungs- oder eines Absonderungsanspruchs, ausgenommen die Begründung eines richterlichen Pfand- oder Befriedigungsrechts, so weit und so lange aufzuschieben, als der Berechtigte Erfüllung nicht verlangen kann. Die Frist des § 256 Abs. 2 EO verlängert sich um die Zeit der Aufschiebung. Das aufgeschobene Exekutionsverfahren ist nach Ablauf der Aufschiebungsfrist nur auf Antrag des Berechtigten wieder aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40117911","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40233281","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **§ 12.**
 (1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Eröffnung des Insolvenzverfahrens; sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach § 208 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
-(2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Insolvenzgerichts oder auf Antrag des Insolvenzverwalters das Verwertungsverfahren einzustellen. Die in § 256, Absatz 2, E. O. für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
+(2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Insolvenzgerichts oder auf Antrag des Insolvenzverwalters das Verwertungsverfahren einzustellen. Die in § 256 Abs. 2, EO für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
 (3) Ist bei einer vor oder nach der Eröffnung des Insolvenzverfahrens durchgeführten Verwertung ein Erlös erzielt worden, so ist der auf ein solches Absonderungsrecht entfallende Teil in die Insolvenzmasse einzubeziehen.
 
 ## § 12a
@@ -3268,6 +3268,13 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 
 **Zahlungsplan**
 § 281. Während der am 1. November 2017 noch nicht abgelaufenen Laufzeit des Zahlungsplans kann der Schuldner neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Auf den Zahlungsplan und die Einleitung des Abschöpfungsverfahrens sind die Bestimmungen in der Fassung des Insolvenzrechtsänderungsgesetzes 2017 anzuwenden.
+
+## § 282
+<!-- {"label":"§ 282","id":"NOR40233199","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Übergangsbestimmungen zur GREx**
+§ 282. (1) § 5 Abs. 3, § 12 Abs. 1 und 3, § 101 Abs. 2, § 119 Abs. 2, §§ 183a, 183b, 184a, § 186 Abs. 2, § 188 Abs. 3, §§ 189a, 189b, § 190 Abs. 1 und 3, §§ 192a, 192b, § 201 Abs. 1 Z 3, 4 und 6 und § 205 Abs. 1 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
+(2) §§ 183a, 183b, 184a, § 186 Abs. 2, § 188 Abs. 3, §§ 189a, 189b, § 190 Abs. 1 und 3, §§ 192a, 192b, § 201 Abs. 1 und § 205 Abs. 1 in der Fassung GREx sind auf Insolvenzverfahren anzuwenden, die nach dem 30. Juni 2021 eröffnet werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
