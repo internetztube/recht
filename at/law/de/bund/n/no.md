@@ -2120,7 +2120,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40229277","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
+<!-- {"label":"§ 189","id":"NOR40233226","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2138,6 +2138,7 @@ begeht eine Standespflichtverletzung.
 (12) § 6 Abs. 2, § 7 Abs. 1, § 19 Abs. 1, § 79 Abs. 2, 2a und 5, § 119 Abs. 1, § 125a Abs. 2 Z 3 und 6 sowie § 140a Abs. 2 Z 5, 8, 13 und 14 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft. § 36b Abs. 2 bis 8, 10 und 11, § 36d, § 37 Abs. 5 bis 7, § 49 Abs. 3, § 55 Abs. 1 Z 1 und 2, § 69b Abs. 2 Z 1 und § 154 Abs. 3 bis 8 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (13) §§ 90a, 125b und 135 Abs. 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2020 in Kraft. § 90a tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 (14) §§ 69b Abs. 1, 79 Abs. 9 und 90a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit 1. Jänner 2021 in Kraft.
+(15) § 87c Abs. 3 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
