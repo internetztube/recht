@@ -433,13 +433,11 @@ Die Leistung nach Z 2 ist dem Versicherungsträger vom Bund monatlich im erforde
 § 19. Die gemäß den §§ 8, 9 und 12 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen der im § 18 Abs. 1 genannten Frist zu melden. Für die in der Krankenversicherung mitversicherten Familienangehörigen (§ 10) obliegt die gleiche Meldepflicht demjenigen, der die Anmeldung vorgenommen hat.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40043290","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40233129","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
 
 **Meldungen der Zahlungsempfänger (Leistungswerber)**
 § 20. (1) Die Leistungsempfänger bzw. Zahlungsempfänger (§ 75) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Anspruchsberechtigte auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Waisenpensionen haben während des Pensionsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
-(2) Abs. 1 gilt auch für Personen,
-- 1. die eine Leistung aus einem Versicherungsfall des Alters, der Erwerbsunfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 71/2003)
+(2) Abs. 1 gilt auch für Personen, die eine Leistung aus einem Versicherungsfall des Alters, der Erwerbsunfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12098488","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -5178,6 +5176,12 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 380 und § 380a samt Überschrift.
 (2) Die §§ 380a und 380b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 30. Juni 2021 außer Kraft. Dauert die COVID19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 380a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 380b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
+
+## § 387
+<!-- {"label":"§ 387","id":"NOR40233131","since":"2021-05-15","amended_by":"BGBl. I Nr. 81/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 81/2021**
+§ 387. Die Überschrift zu § 380a sowie § 380a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2021 tritt rückwirkend mit 1. April 2021 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
