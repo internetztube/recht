@@ -445,7 +445,7 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40233182","since":"2021-05-15","amended_by":"BGBl. I Nr. 88/2021"} -->
 
-§ 35. (1) Der Vorstand besteht aus dem Präsidenten, dem Vizepräsidenten und drei weiteren Vorstandsmitgliedern. Die Einberufung des Vorstandes erfolgt durch den Präsidenten, bei seiner Verhinderung durch den Vizepräsidenten; die Beschlußfähigkeit des Vorstandes ist bei Anwesenheit von fünf Mitgliedern (Ersatzmitgliedern) gegeben.
+§ 35. (1) Der Vorstand besteht aus dem Präsidenten, dem Vizepräsidenten und drei weiteren Vorstandsmitgliedern. Die Einberufung des Vorstandes erfolgt durch den Präsidenten, bei seiner Verhinderung durch den Vizepräsidenten. Der Vorstand ist beschlussfähig, wenn an den Beratungen und Abstimmungen fünf Mitglieder (Ersatzmitglieder) teilnehmen. Beratungen und Beschlüsse des Vorstands können in persönlicher Anwesenheit der Vorstandsmitglieder sowie mittels Videokonferenz erfolgen. Beschlüsse des Vorstands in Angelegenheiten des Abs. 2 lit. a, b, f, g, i, j und n können im Umlaufweg erfolgen, wenn dem keines der Vorstandsmitglieder widerspricht.
 (2) In den Wirkungskreis des Vorstandes fallen alle Angelegenheiten, die nicht durch dieses Gesetz ausdrücklich einem anderen Organ zugewiesen sind, jedenfalls
 - a) die Führung der Liste der Patentanwälte, der Liste der Patentanwalts-Gesellschaften und des Meldeverzeichnisses der dienstleistenden Vertreter sowie die Entscheidung über die Eintragung in diese;
 - b) die Führung der Liste der Patentanwaltsanwärter (§ 27 Abs. 2) und die Entscheidung über die Eintragung in diese (§ 27 Abs. 2 und 4);
