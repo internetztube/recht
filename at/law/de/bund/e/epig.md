@@ -108,9 +108,9 @@ language_status: "official"
 (5) Der für das Gesundheitswesen zuständige Bundesminister, die Landeshauptmänner und Bezirksverwaltungsbehörden, die Österreichische Agentur für Gesundheit und Ernährungssicherheit und die Gesundheit Österreich GmbH sind berechtigt, die Daten im Register für die in Abs. 1 genannten Zwecke zu verarbeiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40226631","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40233456","since":"2021-05-19","amended_by":"BGBl. I Nr. 82/2021"} -->
 
-**Erhebungen über das Auftreten einer Krankheit.**
+**Erhebungen über das Auftreten einer Krankheit**
 § 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
 (2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
 (3) Auf Verlangen der Bezirksverwaltungsbehörde sind alle Personen, wie insbesondere behandelnde Ärzte, Labors, Arbeitgeber, Familienangehörige und Personal von Gemeinschaftseinrichtungen, die zu den Erhebungen einen Beitrag leisten könnten, zur Auskunftserteilung verpflichtet.
@@ -276,7 +276,7 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40231452","since":"2021-02-27","amended_by":"BGBl. I Nr. 33/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40233458","since":"2021-05-19","amended_by":"BGBl. I Nr. 82/2021"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
 § 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
@@ -289,7 +289,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 - 2. Verpflichtungen zum Tragen einer mechanischen Mund-Nasen-Schutzvorrichtung,
 - 3. Beschränkung der Teilnehmerzahl,
 - 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln,
-- 5. Zur Verhinderung der Weiterverbreitung von COVID-19: Nachweis über eine lediglich geringe epidemiologische Gefahr des Teilnehmers. Ein Nachweis ist bei einem negativen Testergebnis auf SARS-CoV-2, bei einer ärztlichen Bestätigung über eine erfolgte und aktuell abgelaufene Infektion oder bei einem positiven Antikörpertest auszustellen. Eine geringe epidemiologische Gefahr kann bei einem negativen Testergebnis auf SARS-CoV-2, bei einer ärztlichen Bestätigung über eine erfolgte und aktuell abgelaufene Infektion oder bei einem positiven Antikörpertest vorliegen. Einer ärztlichen Bestätigung über eine erfolgte und aktuell abgelaufene Infektion sind ein Nachweis nach § 4 Abs. 18 und ein Absonderungsbescheid gleichzuhalten, wenn dieser für eine nachweislich an COVID-19 erkrankte Person ausgestellt wurde.
+- 5. Zur Verhinderung der Weiterverbreitung von COVID-19: Nachweis über eine lediglich geringe epidemiologische Gefahr des Teilnehmers. Ein Nachweis ist bei einem negativen Testergebnis auf SARS-CoV-2 auszustellen. Personen, für die aufgrund einer Schutzimpfung gegen COVID-19, einer ärztlichen Bestätigung über eine überstandene Infektion mit SARS-CoV-2, eines Nachweises gemäß § 4 Abs. 18 oder eines Absonderungsbescheides, der wegen einer Infektion des Bescheidadressaten mit SARS-CoV-2 erlassen wurde, oder eines durchgeführten Tests, der das Vorhandensein von Antikörpern gegen eine Infektion mit SARS-CoV-2 bestätigt, anzunehmen ist, dass von ihnen keine unverhältnismäßig größere epidemiologische Gefahr ausgeht als von Personen, die mit negativem Testergebnis auf eine Infektion mit SARS-CoV-2 getestet wurden, sind Personen, die negativ auf SARS-CoV-2 getestet wurden, grundsätzlich gleichgestellt. Ausnahmen von dieser grundsätzlichen Gleichstellung sind nur insoweit zulässig, als dies aus epidemiologischen Gründen unbedingt erforderlich ist.
 - 6. ein Präventionskonzept zur Minimierung des Infektions- sowie des Ausbreitungsrisikos. Ein Präventionskonzept ist eine programmhafte Darstellung von Regelungen zur Verhinderung der Weiterverbreitung einer näher bezeichneten meldepflichtigen Erkrankung im Sinne dieses Bundesgesetzes.
 (3) Voraussetzungen oder Auflagen im Sinne des Abs. 1 dürfen nicht die Verwendung von Contact -Tracing-Technologien umfassen. Dies gilt nicht für die Kontaktdatenerhebung gemäß § 5c.
 (4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer Zuordnung zur COVID-19-Risikogruppe nach § 735 Abs. 1 ASVG abstellen.
