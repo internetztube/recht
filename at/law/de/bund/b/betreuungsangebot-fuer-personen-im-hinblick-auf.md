@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40198192","since":"2017-10-12","amended_by":"BGBl. II Nr. 271/2017"} -->
+<!-- {"label":"Art. 1","id":"NOR40234226","since":"2021-05-20","amended_by":"BGBl. II Nr. 224/2021"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -50,7 +50,7 @@ language_status: "official"
 | Ambulantes Betreuungsangebot |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Ambulatorium für Drogenkranke Klagenfurt |
-| Rudolfsbahngürtel 30 |
+| Sankt-Peter-Straße 5 |
 | 9020 Klagenfurt am Wörthersee |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosoziales Beratungszentrum |
@@ -136,7 +136,7 @@ language_status: "official"
 | Sr. Maria Restituta Gasse 33 |
 | 2340 Mödling |
 | Suchtberatung Neunkirchen des Anton-Proksch-Instituts |
-| Eltzgasse 9 |
+| Anton-Aigner-Gasse 8 |
 | 2620 Neunkirchen |
 | Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts |
 | Lange Gasse 18 |
@@ -165,15 +165,15 @@ language_status: "official"
 | Pavillon 52 |
 | Hausmeninger Straße 221 |
 | 3362 Mauer/Amstetten |
-| Verein Grüner Kreis – „Berghof“ |
-| Königsberg 10 |
-| 2842 Thomasberg |
 | Verein Grüner Kreis – „Binder“ |
 | Mönichkirchen Nr. 99 |
 | 2872 Mönichkirchen |
 | Verein Grüner Kreis – „Ettlhof“ |
 | Spratzau 32 |
 | 2813 Lichtenegg |
+| Verein Grüner Kreis – „Königsberghof“ |
+| Königsberg 10 |
+| 2842 Thomasberg |
 | Verein Grüner Kreis – „Marienhof“ |
 | Ausschlag-Zöbern 3-5 |
 | 2870 Aspang |
@@ -194,9 +194,6 @@ language_status: "official"
 | 3021 Pressbaum Verwaltung: 1130 Wien, Bergenstammgasse 9b/8 |
 - 4. in Oberösterreich:
 | Ambulantes Betreuungsangebot |
-| Drogenberatungsstelle Circle |
-| Richard-Wagner-Straße 3 |
-| 4600 Wels |
 | Ego Braunau |
 | Beratungsstelle für Drogen- und Alkoholprobleme |
 | Ringstraße 45 |
@@ -215,12 +212,17 @@ language_status: "official"
 | Beratungsstelle für Suchtfragen |
 | Figulystraße 32 |
 | 4020 Linz |
+| Stadt Wels |
+| Dienststelle Sozialservice und Frauen |
+| Suchtberatungsstelle Circle |
+| Dragonerstraße 22 |
+| 4600 Wels |
 | Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Linz |
 | Sandgasse 11 |
 | 4020 Linz |
 | X-Dream |
 | Beratungsstelle für Suchtfragen |
-| Bahnhofstraße 8/2 |
+| Schaftgasse 2 |
 | 4400 Steyr |
 | Stationäres Betreuungsangebot |
 | Erlenhof |
@@ -237,7 +239,8 @@ language_status: "official"
 | Ambulantes Betreuungsangebot |
 | Uniklinikum Salzburg |
 | Christian-Doppler-Klinik |
-| Universitätsklinik für Psychiatrie und Psychotherapie der PMU |
+| Universitätsklinik für Psychiatrie, Psychotherapie und Psychosomatik der |
+| Paracelsus Medizinischen Privatuniversität (PMU) |
 | Bereich Suchtmedizin |
 | Substitutionsambulanz |
 | Ignaz-Harrer-Straße 79 |
@@ -300,7 +303,7 @@ language_status: "official"
 | 8053 Graz |
 | PSN Psychosoziales Netzwerk gemeinnützige GmbH |
 | Drogen- und Suchtberatungsstelle Judenburg |
-| Liechtensteingasse 1 |
+| Johann-Strauß-Gasse 90 |
 | 8750 Judenburg |
 | PSN Psychosoziales Netzwerk gemeinnützige GmbH |
 | Drogen- und Suchtberatungsstelle Knittelfeld |
@@ -399,13 +402,13 @@ language_status: "official"
 - 9. in Wien:
 | Ambulantes Betreuungsangebot |
 | Allgemeines Krankenhaus der Stadt Wien - |
-| Universitätsklinik für Psychiatrie |
+| Universitätsklinik für Psychiatrie und Psychotherapie |
 | Klinische Abteilung für Allgemeine Psychiatrie |
 | Drogenambulanz |
 | Währinger Gürtel 18-20 |
 | 1090 Wien |
-| B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen |
-| Radetzkystraße 31/1/8b |
+| Ambulatorium der Sucht- und Drogenkoordination Wien |
+| Modecenterstraße 14/Block A/3. OG |
 | 1030 Wien |
 | Kolping – Sucht- und Drogenberatung |
 | für Jugendliche und Angehörige |
@@ -422,19 +425,13 @@ language_status: "official"
 | Gumpendorfer Gürtel 8 |
 | 1060 Wien |
 | Suchthilfe Wien gemeinnützige GmbH |
+| change |
+| Nußdorfer Straße 41 |
+| 1090 Wien |
+| Suchthilfe Wien gemeinnützige GmbH |
 | jedmayer |
 | Gumpendorfer Gürtel 8 |
 | 1060 Wien |
-| Sucht- und Drogenkoordination Wien |
-| gemeinnützige GmbH |
-| Institut für Suchtdiagnostik |
-| Modecenterstraße 14/Block A/3. OG |
-| 1030 Wien |
-| Sucht- und Drogenkoordination Wien |
-| gemeinnützige GmbH |
-| Spitalsverbindungsdienst Contact |
-| Modecenterstraße 14/Block A/3. OG |
-| 1030 Wien |
 | Verein Dialog |
 | Integrative Suchtberatung Gudrunstraße |
 | Gudrunstraße 184/3 |
@@ -444,13 +441,13 @@ language_status: "official"
 | Modecenterstraße 14/Block A/4. Stock |
 | 1030 Wien |
 | Verein Dialog |
-| Integrative Suchtberatung Wassermanngasse |
-| Wassermanngasse 7 |
-| 1210 Wien |
+| Integrative Suchtberatung Nord |
+| Puchgasse 1 |
+| 1220 Wien |
 | Verein Dialog |
 | Sucht und Beschäftigung |
-| Gudrunstraße 184/2 |
-| 1100 Wien |
+| Modecenterstraße 14/Block A/4. Stock |
+| 1030 Wien |
 | Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Wien |
 | Simmeringer Hauptstraße 101 – 103 |
 | 1110 Wien |
