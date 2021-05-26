@@ -93,14 +93,14 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40227905","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 6a","id":"NOR40235530","since":"2021-05-26","amended_by":"BGBl. I Nr. 122/2021"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
 - 1. Vollziehung des Arzneimittelgesetzes, BGBl. Nr. 185/1983, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 2. Vollziehung des Arzneiwareneinfuhrgesetzes 2010, BGBl. I Nr. 79/2010, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 3. Vollziehung des Blutsicherheitsgesetzes, BGBl. I Nr. 44/1999, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
-- 4. Vollziehung des Medizinproduktegesetzes, BGBl. Nr. 657/1996, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
+- 4. Vollziehung des Medizinproduktegesetz 2021, BGBl. I Nr. 122/2021, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 5. Vollziehung des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 6. Vollziehung des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 7. die Überwachung der gemäß § 6 Abs. 1 Z 1 und 2 des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, zum Besitz, Erwerb, zur Erzeugung, Verarbeitung, Umwandlung von oder zum Verkehr mit Suchtmitteln Berechtigten hinsichtlich ihrer Gebarung mit diesen Stoffen,
