@@ -251,6 +251,11 @@ je eine Ausfertigung des Heimarbeitstarifes unter Angabe der Nummer und des Kund
 
 § 21. § 6 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 242/2013 tritt mit 1. Jänner 2014 in Kraft.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40234323","since":"2021-05-26","amended_by":"BGBl. II Nr. 230/2021"} -->
+
+§ 22. § 1 Abs. 1 Z 4 und 8, § 7 Abs. 2, § 8 Abs. 1 und 2, § 9, die Überschrift von Abschnitt 5, § 17 Abs. 1 und 2 sowie 4 bis 7 sowie die Überschrift zu Anlage 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 230/2021 treten mit 1. Juni 2021 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40139060","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
