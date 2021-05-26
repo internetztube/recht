@@ -671,7 +671,9 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 (4) § 55, § 59 Abs. 1 sowie § 60 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 67/2014 treten mit 1. April 2014 in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12115636","since":"1998-05-01"} -->
+<!-- {"label":"§ 68","id":"NOR40234328","since":"2021-05-26","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Wirksamkeitsbeginn**
-§ 68. Diese Verordnung tritt mit 1. Mai 1998 in Kraft.
+§ 68. (1) Diese Verordnung tritt mit 1. Mai 1998 in Kraft.
+(2) § 55, § 59 Abs. 1 sowie § 60 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 67/2014 treten mit 1. April 2014 in Kraft.
+(3) § 12 Abs. 1, § 23 Abs. 1 Z 1 und § 52 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 231/2021 treten mit 1. Juni 2021 in Kraft. § 67 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 67/2014 tritt mit Ablauf des 31. Mai 2021 außer Kraft. § 52 Abs. 2 tritt mit Ablauf des 31. Mai 2021 außer Kraft.
