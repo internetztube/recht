@@ -622,7 +622,8 @@ Die Einberufung ist erfolgt, wenn einer der Vorgenannten von seinem Recht auf Ei
 (5) Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12114930","since":"1998-11-01"} -->
+<!-- {"label":"§ 69","id":"NOR40234330","since":"2021-05-26","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Wirksamkeitsbeginn**
-§ 69. Diese Verordnung tritt mit 1. November 1998 in Kraft. § 63 dieser Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1997 beginnen.
+§ 69. (1) Diese Verordnung tritt mit 1. November 1998 in Kraft. § 63 dieser Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1997 beginnen.
+(2) § 12 Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 231/2021 tritt mit 1. Juni 2021 in Kraft.
