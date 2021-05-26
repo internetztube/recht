@@ -118,7 +118,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 (6) Der gültige Nachweis über die Kenntnisse der Fremdsprache Englisch im Zuge einer Zuordnungsprüfung nach der jeweils geltenden Prüfungsordnung für Sprachprüfungen im Österreichischen Bundesheer mit der Zuordnung zur Englischausbildung von höher als 1B gilt als erfolgreich abgelegte Teilprüfung des Prüfungsfaches Englisch nach § 4 Abs. 3 Z 7.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40213590","since":"2019-03-15","amended_by":"BGBl. II Nr. 73/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40234331","since":"2021-05-26","amended_by":"BGBl. II Nr. 232/2021"} -->
 
 **In- und Außerkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
@@ -126,35 +126,37 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 - 1. die Grundausbildungsverordnung M BUO 1 2013, BGBl. II Nr. 402/2012 und
 - 2. die Grundausbildungsverordnung M BUO 2 2012, BGBl. II Nr. 374/2011.
 (3) Der Titel, die Promulgationsklausel und die Anlage 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 73/2019, treten mit 1. April 2019 in Kraft.
+(4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 232/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40213591","since":"2019-04-01","amended_by":"BGBl. II Nr. 73/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40234332","since":"2021-05-26","amended_by":"BGBl. II Nr. 232/2021"} -->
 
 **Anlage 1**
-| Waffengattung oder Fachrichtung | Richtstundenanzahl | Richtstundenanzahl | Ausbildungsstätte |
-| Waffen-, Geräte- und Fachausbildung | Führen und Aufgaben im Einsatz/ Organisationselement |
+| Waffengattung oder Fachrichtung | Richtstundenanzahl | Richtstundenanzahl | Ausbildungs-stätte |
+| Waffen-, Geräte- und Fachausbildung | Führen und Aufgaben im Einsatz/Organisations-element |
 | ABC-Abwehrtruppe | 462 bis 485 | 738 bis 763 | ABC-Abwehrschule |
-| Fliegerabwehrtruppe | 535 bis 606 | 582 bis 653 | Flieger- und Flieger-abwehrtruppenschule |
-| Luftaufklärungstruppe | 699 bis 968 | 230 bis 516 | Flieger- und Flieger-abwehrtruppenschule |
-| Luftfahrzeugtechnik | 568 | 535 bis 602 | Flieger- und Flieger-abwehrtruppenschule |
-| Lufttransportdienst | 300 | 892 | Flieger- und Flieger-abwehrtruppenschule |
-| Führungsunterstützungs-truppe | 351 | 1123 | Führungs-unterstützungsschule |
+| Fliegerabwehrtruppe | 535 bis 606 | 582 bis 653 | Flieger- und Fliegerabwehr-truppenschule |
+| Luftaufklärungstruppe | 699 bis 968 | 230 bis 516 | Flieger- und Fliegerabwehr-truppenschule |
+| Luftfahrzeugtechnik | 568 | 535 bis 602 | Flieger- und Fliegerabwehr-truppenschule |
+| Lufttransportdienst | 300 | 892 | Flieger- und Fliegerabwehr-truppenschule |
+| Flugmeldetruppe | 892 | 202 | Flieger- und Fliegerabwehr-truppenschule |
+| Führungsunterstützungs-truppe | 351 | 1123 | Führungsunter-stützungsschule |
 | Musikdienst | 812 | 348 | Garde |
-| Verpflegswesen | 412 | 471 | Heereslogistikschule |
-| Feldzeugdienst | 285 | 665 | Heereslogistikschule |
-| Wirtschaftsdienst | 418 | 492 | Heereslogistikschule |
-| Personalwesen und Verwaltungsmanagement | 386 | 471 | Heereslogistikschule |
-| Technischer Dienst | 648 bis 738 | 195 | Heereslogistikschule |
-| Kraftfahr- und Transportwesen | 652 | 527 | Heereslogistikschule |
-| Artillerietruppe | 410 | 802 | Heerestruppenschule |
-| Aufklärungstruppe | 580 | 650 | Heerestruppenschule |
-| Jägertruppe und Jägertruppe/ Berufsoffiziersanwärter | 281 bis 400 | 410 bis 800 | Heerestruppenschule/ Theresianische Militärakademie |
-| Panzergrenadiertruppe | 241 bis 330 | 670 bis 800 | Heerestruppenschule |
-| Panzertruppe | 410 | 790 | Heerestruppenschule |
-| Pioniertruppe | 630 bis 1 000 | 33 bis 654 | Heerestruppenschule |
+| Verpflegswesen | 412 | 471 | Heereslogistik-schule |
+| Feldzeugdienst | 285 | 665 | Heereslogistik-schule |
+| Wirtschaftsdienst | 418 | 492 | Heereslogistik- schule |
+| Personalwesen und Verwaltungsmanagement | 386 | 471 | Heereslogistik-schule |
+| Technischer Dienst | 648 bis 738 | 195 | Heereslogistik-schule |
+| Kraftfahr- und Transportwesen | 652 | 527 | Heereslogistik-schule |
+| Artillerietruppe | 410 | 802 | Heerestruppen-schule |
+| Aufklärungstruppe | 580 | 650 | Heerestruppen-schule |
+| Jägertruppe und Jägertruppe/Berufsoffiziers-anwärter | 281 bis 400 | 410 bis 800 | Heerestruppen-schule/ Theresianische Militärakademie |
+| Panzergrenadiertruppe | 241 bis 330 | 670 bis 800 | Heerestruppen-schule |
+| Panzertruppe | 410 | 790 | Heerestruppen-schule |
+| Pioniertruppe | 630 bis 1 000 | 33 bis 654 | Heerestruppen-schule |
 | Sanitätsdienst | 576 | 573 | Sanitätsschule |
 | Jagdkommandotruppe | Anrechnung nach § 6 Abs. 2 Z 3 | Jagdkommando |
-| Militärpilot | Anrechnung nach § 6 Abs. 2 Z 4 | Flieger- und Flieger-abwehrtruppenschule |
+| Militärpilot | Anrechnung nach § 6 Abs. 2 Z 4 | Flieger- und Fliegerabwehr-truppenschule |
 | Ordnungstruppe | 750 | 276 | Kommando Militärpolizei |
 
 ## Anl. 2
