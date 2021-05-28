@@ -177,7 +177,7 @@ language_status: "official"
 § 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40225375","since":"2021-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40232298","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
@@ -195,3 +195,4 @@ language_status: "official"
 - 4. hinsichtlich der in § 11 Abs. 3 vorgesehenen Anwendung steuerrechtlicher Bestimmungen betreffend die Berücksichtigung von Kindern und der in § 6 Abs. 2 vorgesehenen steuerlichen Behandlung betreffend Zuwendungen an Privathochschulen und Privatuniversitäten die Bundesministerin oder der Bundesminister für Finanzen;
 - 5. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 (6) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 10 mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen personenbezogenen Daten gemäß Art. 4 Nr. 1 DSGVO und sonstigen Informationen voraus.
+(7) § 2 Abs. 2 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2021, tritt mit 1. Oktober 2021 in Kraft.
