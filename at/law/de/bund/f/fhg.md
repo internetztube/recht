@@ -409,7 +409,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40225396","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40232296","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -423,6 +423,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (9) Die Änderungen des Inhaltsverzeichnisses, § 2 Abs. 2, § 3 Abs. 2 Z 6, 10 und 11, § 3a, § 3b, § 4 Abs. 5 Z 2, § 4 Abs. 5a, § 5 und § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 (10) § 1, § 4 Abs. 11, § 13 Abs. 8, § 23 Abs. 4 und 5, § 23a samt Überschrift sowie § 27 Abs. 15 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (11) Der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, § 2 Abs. 1, § 2 Abs. 2a, § 2 Abs. 5 bis 7, § 2a samt Überschrift, § 3 samt Überschrift, § 3b Abs. 3 und 4, § 4, § 6, § 7, § 8, § 8a samt Überschrift, § 9 Abs. 1 und 5, § 10, § 11, § 12, § 13 Abs. 4 und 6, § 16 samt Überschrift, § 17 Abs. 2, § 18 Abs. 2 bis 4, § 19 samt Überschrift, § 22, § 23 Abs. 1 bis 3, § 26 Abs. 11 sowie § 27 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
+(12) § 3 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2021, tritt mit 1. Oktober 2021 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40225397","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
