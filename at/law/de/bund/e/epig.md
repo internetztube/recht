@@ -66,7 +66,7 @@ language_status: "official"
 § 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Bis zum Vorliegen des Testergebnisses der Nachtestung ist unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40231449","since":"2021-02-27","amended_by":"BGBl. I Nr. 33/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40232022","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2, § 28c und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, sowie zu Impfdaten aus dem zentralen Impfregister zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -92,13 +92,16 @@ language_status: "official"
 (15) Labors haben ihrer Meldeverpflichtung (§ 1 in Verbindung mit § 3 Abs. 1 Z 1a dieses Bundegesetzes und § 5 Abs. 2 des Tuberkulosegesetzes) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung Details dieser Meldungen festzulegen. Sofern diese Informationen aus fachlicher Sicht zur Bekämpfung der COVID-19-Pandemie erforderlich sind, kann dabei festgelegt werden, dass auch negative Testergebnisse auf SARS-CoV-2 zu melden sind.
 (16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
 (17) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Meldepflichtige nach § 3 Abs. 1 Z 1 ihrer Meldeverpflichtung nach § 1 auch elektronisch durch Eingabe der Meldung in das Register nachkommen können. Dabei sind von den Meldepflichtigen sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
-(18) Der Nachweis über eine erfolgte und aktuell abgelaufene Infektion an SARS-CoV-2 hat den Namen des Genesenen, das Geburtsdatum, den Umstand einer erfolgten und aktuell abgelaufenen Infektion an SARS-CoV-2, den Zeitpunkt der Genesung, die Gültigkeitsdauer, einen Barcode bzw. QR-Code und eine Amtssignatur (§ 19 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) zu enthalten.
-(19) Der Impfnachweis über eine Impfung gegen COVID-19 kann folgende Datenkategorien enthalten: den Namen des Geimpften, das Geburtsdatum, Angaben zum Impfstoff, zur verabreichten Impfung, zum impfenden Gesundheitsdiensteanbieter, einen Barcode bzw. QR-Code und eine Amtssignatur (§ 19 EGovG). Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Vorgaben über Form und Inhalt des Impfnachweises erlassen.
+(18) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Vorschriften über Form und Inhalt des Nachweises sowie den Zugang zum Nachweis erlassen, mit dem eine erfolgte und aktuell abgelaufene Infektion an SARS-CoV-2 bescheinigt wird. Der Nachweis kann folgende Datenkategorien enthalten: Angaben zur Identität des Genesenen (Nach- und Vorname/n, Geburtsdatum), den Umstand einer erfolgten und aktuell abgelaufenen Infektion an SARS-CoV-2, das Datum des ersten positiven Testergebnisses, Gültigkeitsbeginn, Gültigkeitsdauer sowie Nachweismetadaten (Nachweisaussteller, eindeutige Nachweiskennung) und Mitgliedstaat, in dem der Nachweis ausgestellt wurde. Er hat ferner einen Barcode bzw. QR-Code und eine Amtssignatur (§ 19 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) aufzuweisen. Die Überprüfung der Identität des Genesenen kann in elektronischer Form unter Mitwirkung des Genesenen erfolgen.
+(19) Der Impfnachweis über eine Impfung gegen COVID-19 kann folgende Datenkategorien enthalten: Angaben zur Identität des Geimpften (Nach- und Vorname/n, Geburtsdatum), Datum der Impfung, Angaben zum Impfstoff, zur verabreichten Impfung, zum impfenden Gesundheitsdiensteanbieter, Nachweismetadaten (Nachweisaussteller, eindeutige Nachweiskennung) und Mitgliedstaat, in dem die Impfung erfolgt ist. Er hat ferner einen Barcode bzw. QR-Code und eine Amtssignatur (§ 19 E-GovG) aufzuweisen. Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Vorgaben über Form und Inhalt des Impfnachweises erlassen.
 (20) Personen sowie deren gesetzliche oder bevollmächtigte Vertreter haben das Recht, elektronisch im Wege des Gesundheitsportals (§ 23 GTelG 2012) einen Impfnachweis und eine Bestätigung über eine erfolgte und aktuell abgelaufene Infektion mit SARS-CoV-2 in digitaler Form anzufordern oder auszudrucken oder sich von der örtlich zuständigen Bezirksverwaltungsbehörde ausdrucken zu lassen. Die Bezirksverwaltungsbehörden dürfen zu diesem Zweck personenbezogen auf das Register zugreifen.
 (21) Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, auf das Register der anzeigepflichtigen Krankheiten personenbezogen in dem Umfang zuzugreifen, als es erforderlich ist, um die Nachweise über eine erfolgte und aktuell abgelaufene Infektion an SARS-CoV-2 an die genesenen Personen zu übermitteln. Abs. 8 zweiter Satz gilt.
+(22) Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, zum Zweck der epidemiologischen Überwachung im Zusammenhang mit dem Erreger SARS-CoV-2 sowie dem Monitoring der Wirksamkeit der Pandemiebekämpfung pseudonymisierte Daten in Bezug auf gesundheits-, sozial-, erwerbs-, bildungsstatistische Merkmale zu verarbeiten. Er kann dazu Dritte als Auftragsverarbeiter heranziehen.
+(23) Zu dem in Abs. 22 genannten Zweck hat der Dachverband die mittels Verordnung konkretisierten Daten aus dem SÖS-Index (einschließlich seiner einzelnen Determinanten), der Arbeitgeber- und Brancheninformationen zur Erwerbstätigkeit sowie NACE-Code zur Branche und die Bundesanstalt „Statistik Österreich“ die mittels Verordnung konkretisierten Daten aus dem Bildungsstandregister sowie den Arbeitsmarktstatus auf Basis der „Registerbasierten Erwerbsverläufe“ auf Anfrage binnen zwei Wochen verschlüsselt und in pseudonymisierter, mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Gesundheit (vbPK-GH) versehener Form an den für das Gesundheitswesen zuständigen Bundesminister zu übermitteln. Die übermittelten Daten dürfen mit dem Register verknüpft werden und sind zu löschen, sobald sie zur Zweckerreichung nicht mehr notwendig sind.
+(24) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung weitere Register, aus denen Daten zu übermitteln sind, vorsehen und hat durch Verordnung die aus den Registern zu übermittelnden Daten zu konkretisieren.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40223135","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 4a","id":"NOR40232008","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Statistik-Register**
 § 4a. (1) Die Daten (§ 4 Abs. 3 und 14 bis 17) sind unmittelbar nach erfolgter Meldung auch in ein vom für das Gesundheitswesen zuständigen Bundesminister zu betreibendes Statistik-Register überzuführen. Dieses dient der Statistik und wissenschaftlichen Forschung.
@@ -106,6 +109,46 @@ language_status: "official"
 (3) In das Statistik-Register sind die Daten nach der Ersetzung der Daten zur Personenidentifikation durch ein nicht rückführbar verschlüsseltes eindeutiges Personenkennzeichen zu überführen. Nicht der Pseudonymisierung unterliegen das Geschlecht und das Geburtsjahr.
 (4) Gemäß Art. 5 Abs. 1 lit. e Datenschutz-Grundverordnung dürfen die Daten im Statistik-Register gemäß Art. 89 Abs. 1 der Datenschutz-Grundverordnung unbeschränkt gespeichert und gegebenenfalls sonst verarbeitet werden.
 (5) Der für das Gesundheitswesen zuständige Bundesminister, die Landeshauptmänner und Bezirksverwaltungsbehörden, die Österreichische Agentur für Gesundheit und Ernährungssicherheit und die Gesundheit Österreich GmbH sind berechtigt, die Daten im Register für die in Abs. 1 genannten Zwecke zu verarbeiten.
+(6) Der für das Gesundheitswesen zuständige Bundesminister stattet die COVID-19-bezogenen Daten des Statistik-Registers mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) aus. Der Bundesanstalt „Statistik Österreich“ sind auf deren Anfrage binnen vier Wochen zum Zweck der statistischen Aufbereitung und wissenschaftliche Erforschung der COVID-19-Krisensituation die mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) versehenen COVID-19-bezogenen Daten des Statistik-Registers zu übermitteln.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40232020","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+
+**EPI-Service**
+§ 4b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat als datenschutzrechtlich Verantwortlicher zum Zweck der Erstellung und Bereitstellung von Testnachweisen für SARS-CoV-2-Tests ein elektronisches Service („EPI-Service“) einzurichten und zu betreiben. Er kann sich dazu eines Auftragsverarbeiters bedienen.
+(2) Teststellen und Labore (Testzentren) haben alle Testergebnisse elektronisch in standardisierter Form an das EPI-Service zu übermitteln. Diese Meldungen haben folgende Daten zu enthalten:
+- 1. Nach- und Vorname/n
+- 2. Geburtsdatum
+- 3. Geschlecht
+- 4. Sozialversicherungsnummer
+- 5. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse)
+- 6. Testzentrum
+- 7. Datum und Uhrzeit der Probenabnahme
+- 8. Art des Tests
+- 9. Testergebnis
+- 10. Gültigkeitsdauer.
+(3) Das EPI-Service ergänzt ein gemeldetes Testergebnis im Wege einer ZPI- oder ZMR-Abfrage um das bPK-GH sowie um Berechnungen über die für die getestete Person festgelegte Gültigkeitsdauer des Testergebnisses und um einen QR-Code. Der QR-Code enthält folgende Daten:
+- 1. Initialen des Vornamens
+- 2. Initialen des Nachnamens
+- 3. Geburtsjahr
+- 4. Datum und Uhrzeit der Probenabnahme
+- 5. Gültigkeitsdauer.
+Diese Daten werden im EPI-Service sowie als Testnachweis im pdf-Format im Gesundheitsportal (§ 23 GTelG 2012) gespeichert und sind 14 Tage nach Ablauf der Gültigkeitsdauer des Testnachweises zu löschen. Für den Testnachweis ist auch eine Download-Möglichkeit vorzusehen.
+(4) Testzentren sind verpflichtet, der getesteten Person den Testnachweis in digitaler Form per Link zum Gesundheitsportal oder auf Verlangen der getesteten Person in gedruckter Form zugänglich zu machen. Zu diesem Zweck sind sie berechtigt, personenbezogen auf den Testnachweies im Gesundheitsportal zuzugreifen.
+
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40232021","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+
+**GreenCheck**
+§ 4c. (1) Der für das Gesundheitswesen zuständige Bundesminister als datenschutzrechtlich Verantwortlicher hat zum Zweck der Vorlage und Überprüfung von Testnachweisen für SARS-CoV-2-Tests eine elektronische Anwendung („GreenCheck“) bereitzustellen. Er kann sich dazu eines Auftragsverarbeiters bedienen. Die Anwendung muss für zumindest zwei Smartphone- bzw. Tablet-Betriebssysteme mit der höchsten Marktdurchdringung geeignet sein.
+(2) Eine Authentifizierung des Überprüfenden (§ 1 Abs. 5c COVID-19-MG) hat zu unterbleiben.
+(3) Die Identifizierung der getesteten Person durch den Überprüfenden kann durch einen amtlichen Lichtbildausweis erfolgen. Die Prüfung der Echtheit bzw. Unverfälschtheit eines gedruckten Testnachweises erfolgt mittels des QR-Codes durch Abgleich der im EPI-Service verarbeiteten Daten mit den Daten des gedruckten Testnachweises.
+(4) Die Anwendung GreenCheck hat die vom EPI-Service bereitgestellten Testdaten für den Überprüfenden wie folgt darzustellen:
+- 1. „Gültig“ (grün hinterlegt), oder
+- 2. „Abgelaufen“ (rot hinterlegt), wobei abgelaufen ein positives Testergebnis, kein aktuelles Testergebnis oder kein verfügbares Testergebnis bedeuten kann.
+Weiters sind die Initialen des Getesteten, (bei mehreren Vornamen wird nur die Initiale des im Testergebnis ersterfassten Vornamens dargestellt) und das Geburtsjahr des Getesteten darzustellen.
+(5) Die Speicherung von Identifizierungsdaten, Testdaten inklusive QR-Code sowie allfälliger anderer Daten (Logdaten) auf dem Gerät des Überprüfenden ist unzulässig.
+(6) Der für das Gesundheitswesen zuständige Bundesminister kann mit Verordnung die Anforderungen für die Registrierung und Freischaltung vergleichbarer marktgängiger Anwendungen festlegen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40233456","since":"2021-05-19","amended_by":"BGBl. I Nr. 82/2021"} -->
@@ -117,7 +160,7 @@ language_status: "official"
 (4) Im Zusammenhang mit der Ermittlung von Kontaktpersonen im Rahmen des Beschlusses Nr. 1082/2013/EU zu schwerwiegenden grenzüberschreitenden Gesundheitsgefahren und zur Aufhebung der Entscheidung Nr. 2119/98/EG, ABl. L 293 vom 5.11.2013 S 1, sind alle natürlichen und juristischen Personen, die über sachdienliche Informationen zur Ermittlung von Kontaktpersonen in grenzüberschreitenden Fällen verfügen, wie Personenbeförderungsunternehmen oder Beherbergungsbetriebe, auf Verlangen dem für das Gesundheitswesen zuständigen Bundesminister zur Auskunftserteilung verpflichtet, soweit dies im Einzelfall erforderlich ist. Diese Informationen umfassen jedenfalls den Namen und – sofern bekannt – das Geburtsdatum, die Telefonnummer sowie die E-Mail-Adresse und können etwa Angaben zur Reiseroute, zu den Mitreisenden oder zu beherbergten Gästen umfassen. Die Daten sind von den Gesundheitsbehörden unverzüglich zu löschen, wenn sie zur Kontaktpersonennachverfolgung nicht mehr erforderlich sind.(5) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40231450","since":"2021-02-27","amended_by":"BGBl. I Nr. 33/2021"} -->
+<!-- {"label":"§ 5a","id":"NOR40232009","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Durchführung von Screeningprogrammen im Rahmen der Bekämpfung von COVID-19**
 § 5a. (1) Der für das Gesundheitswesen zuständige Bundesminister kann, soweit dies zur Beurteilung der bereits gesetzten Bekämpfungsmaßnahmen, zur Planung der weiteren Bekämpfungsstrategie, zum Schutz bestimmter von der Pandemie besonders betroffener Personengruppen oder zur Sicherung der Funktionsfähigkeit des Gesundheitssystems notwendig ist, Screeningprogramme
@@ -127,20 +170,23 @@ language_status: "official"
 - 4. zum Screening von Berufsgruppen, die auf Grund ihrer Tätigkeit einem erhöhten Risiko einer COVID-19-Infektion ausgesetzt sind;
 durchführen. Dazu werden geeignete Testmethoden für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 oder Antikörpertests zur Bestätigung einer durchgemachten Infektion oder zum Nachweis einer erworbenen Immunität verwendet. Soweit derartige Programme nur ein Bundesland betreffen, kann der Landeshauptmann mit Zustimmung des Bundesministers entsprechende Screeningprogramme innerhalb des jeweiligen Bundeslandes durchführen.
 (2) Im Rahmen der Screeningprogramme dürfen folgende Datenkategorien verarbeitet werden:
-- 1. Daten zur Identifikation der an einem Screeningprogramm teilnehmenden Person (Name, Geschlecht, Geburtsdatum),
+- 1. Daten zur Identifikation der an einem Screeningprogramm teilnehmenden Person (Nach- und Vorname/n, Geschlecht, Geburtsdatum),
 - 2. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse),
 - 3. Daten zur epidemiologischen Auswertung je nach Ziel des Programms nach § 5a (Region des Aufenthalts, Art der Berufsausübung, Ort der Berufsausübung),
 - 4. eine Probematerialkennung (Proben ID), die eine eindeutige Zuordnung ermöglicht,
-- 5. Testergebnis,
-- 6. Zeitpunkt der Probenabnahme,
-- 7. Zeitpunkt des Testergebnisses,
-- 8. Art des Tests,
-- 9. Barcode oder QR-Code.
+- 5. Art des Tests,
+- 6. Bezeichnung des Tests,
+- 7. Testhersteller,
+- 8. Testzentrum oder -einrichtung,
+- 9. Datum und Uhrzeit der Probenabnahme und Erstellung des Testergebnisses,
+- 10. Testergebnis,
+- 11. Gültigkeitsdauer
+- 12. Barcode oder QR-Code.
 (3) Screeningprogramme gemäß Abs. 1 sind unter größtmöglicher Schonung der Privatsphäre der betroffenen Person durchzuführen. Die Teilnahme ist freiwillig und unentgeltlich.
 (4) Die inhaltliche Ausgestaltung sowie die Vorgaben für die organisatorische Abwicklung der Programme und die mit deren Durchführung beauftragten Organisationen, sind vom Bundesminister in geeigneter Weise zu veröffentlichen.
 (5) Im Schulbereich können Screeningprogramme gemäß Abs. 1 durch den Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem für das Gesundheitswesen zuständigen Bundesminister durchgeführt werden. Der Bundesminister für Bildung, Wissenschaft und Forschung kann Hochschulen oder hochschulische Forschungseinrichtungen mit der Durchführung der Laboruntersuchungen und Schulärzte mit der Durchführung der Untersuchungen an den Schulen beauftragen.
 (6) Für Zwecke der Kontaktaufnahme mit und Information von bestimmten Personengruppen im Zusammenhang mit Screeningprogrammen und zur Sicherstellung einer effizienten Durchführung von Screeningprogrammen, insbesondere durch Erstellung von Testverzeichnissen, sind die zuständigen Behörden berechtigt, eine Verknüpfungsanfrage gemäß § 16a Abs. 3 Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, vorzunehmen, um Daten der am Screeningprogramm teilnehmenden oder einzuladenden Personen im unbedingt erforderlichen Ausmaß zu verarbeiten.
-(7) Screeningprogramme gemäß Abs. 1 können auch zum Zweck der Erlangung eines Testergebnisses durchgeführt werden, um die auf Grund dieses Bundesgesetzes oder des COVID-19-Maßnahmengesetzes – COVID-19-MG, BGBl. I Nr. 12/2020, (§ 1 Abs. 5 Z 5) verordneten Voraussetzungen oder Auflagen zu erfüllen.
+(7) Screeningprogramme gemäß Abs. 1 können auch zum Zweck der Erlangung eines Testergebnisses durchgeführt werden, um die auf Grund dieses Bundesgesetzes oder des COVID-19-Maßnahmengesetzes – COVID-19-MG, BGBl. I Nr. 12/2020, (§ 1 Abs. 5 Z 5 und 6) verordneten Voraussetzungen oder Auflagen zu erfüllen.
 (8) Der Durchführende des Screeningprogramms hat der betroffenen Person einen Nachweis über das Ergebnis der Testung auszustellen. Das Testergebnis ist der betroffenen Person entweder in ausgedruckter Form oder datenschutzkonform in elektronischer Form unverzüglich zur Verfügung zu stellen. Der für das Gesundheitswesen zuständige Bundesminister kann nähere Bestimmungen über die Form dieses Nachweises durch Verordnung festlegen. Die Verordnung kann die Verarbeitung folgender Daten für die Erstellung des Nachweises vorsehen:
 - 1. Name,
 - 2. Geburtsdatum,
@@ -173,7 +219,7 @@ In der Verordnung ist vorzusehen, dass die Daten vom Durchführenden des Screeni
 (7) § 4 Abs. 9, 10 und 12 bis 14 gilt sinngemäß.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40230589","since":"2021-01-21","amended_by":"BGBl. I Nr. 23/2021"} -->
+<!-- {"label":"§ 5c","id":"NOR40232010","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Erhebung von Kontaktdaten**
 § 5c. (1) Zum Zweck der Ermittlung von Kontaktpersonen bei Umgebungsuntersuchungen kann, soweit und solange dies aufgrund der COVID-19-Pandemie unbedingt erforderlich und verhältnismäßig ist, längstens jedoch bis 30. Juni 2021, durch Verordnung bestimmt werden, dass
@@ -184,9 +230,13 @@ In der Verordnung ist vorzusehen, dass die Daten vom Durchführenden des Screeni
 - 5. Betreiber von nicht öffentlichen Sportstätten,
 - 6. Betreiber von Krankenanstalten und Kuranstalten,
 - 7. Betreiber von Alten-, Pflege- und Behindertenheimen und
-- 8. Veranstalter (§ 15)
+- 8. Organisatoren von Zusammenkünften (§ 5 COVID-19-MG)
 verpflichtet sind, die in Abs. 3 festgelegten personenbezogenen Daten von Personen, die sich länger als 15 Minuten am betreffenden Ort aufgehalten haben, zu erheben und der Bezirksverwaltungsbehörde auf Verlangen zu übermitteln. Betroffene Personen sind zur Bekanntgabe dieser personenbezogenen Daten verpflichtet.
-(2) Von Abs. 1 Z 8 nicht erfasst sind Veranstaltungen im privaten Wohnbereich, Versammlungen nach dem Versammlungsgesetz, BGBl. Nr. 98/1953, Zusammenkünfte von Organen politischer Parteien, und Veranstaltungen zur Religionsausübung.
+(2) Von Abs. 1 Z 8 jedenfalls nicht erfasst sind
+- 1. Zusammenkünfte im privaten Wohnbereich,
+- 2. Versammlungen nach dem Versammlungsgesetz, BGBl. Nr. 98/1953,
+- 3. Zusammenkünfte von Organen politischer Parteien und
+- 4. Zusammenkünfte zur Religionsausübung.
 (3) Verordnungen gemäß Abs. 1 können die Erhebung folgender Daten vorsehen:
 - 1. Name,
 - 2. Kontaktdaten, insbesondere, soweit vorhanden, Telefonnummer und E-Mail-Adresse,
@@ -208,11 +258,11 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40232460","since":"2021-04-09","amended_by":"BGBl. I Nr. 64/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40232477","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Absonderung Kranker.**
 § 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen verfügt werden können.
-(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen angehalten oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. Jede Anhaltung, die länger als zehn Tage aufrecht ist, ist dem Bezirksgericht von der Bezirksverwaltungsbehörde anzuzeigen, die sie verfügt hat. Das Bezirksgericht hat von Amts wegen in längstens dreimonatigen Abständen ab der Anhaltung oder der letzten Überprüfung die Zulässigkeit der Anhaltung in sinngemäßer Anwendung des § 17 des Tuberkulosegesetzes zu überprüfen, sofern die Anhaltung nicht vorher aufgehoben wurde.
+(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen angehalten oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. Jede Anhaltung, die länger als 14 Tage aufrecht ist, ist dem Bezirksgericht von der Bezirksverwaltungsbehörde anzuzeigen, die sie verfügt hat. Das Bezirksgericht hat von Amts wegen in längstens dreimonatigen Abständen ab der Anhaltung oder der letzten Überprüfung die Zulässigkeit der Anhaltung in sinngemäßer Anwendung des § 17 des Tuberkulosegesetzes zu überprüfen, sofern die Anhaltung nicht vorher aufgehoben wurde.
 (2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
 (3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
 (4) Abgesehen von den Fällen der Absonderung eines Kranken im Sinne des Abs. 2 kann die Überführung aus der Wohnung, in der er sich befindet, nur mit behördlicher Genehmigung und unter genauer Beobachtung der hiebei von der Behörde anzuordnenden Vorsichtsmaßregeln erfolgen.
@@ -276,7 +326,7 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40233458","since":"2021-05-19","amended_by":"BGBl. I Nr. 82/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40234228","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
 § 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
@@ -289,15 +339,15 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 - 2. Verpflichtungen zum Tragen einer mechanischen Mund-Nasen-Schutzvorrichtung,
 - 3. Beschränkung der Teilnehmerzahl,
 - 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln,
-- 5. Zur Verhinderung der Weiterverbreitung von COVID-19: Nachweis über eine lediglich geringe epidemiologische Gefahr des Teilnehmers. Ein Nachweis ist bei einem negativen Testergebnis auf SARS-CoV-2 auszustellen. Personen, für die aufgrund einer Schutzimpfung gegen COVID-19, einer ärztlichen Bestätigung über eine überstandene Infektion mit SARS-CoV-2, eines Nachweises gemäß § 4 Abs. 18 oder eines Absonderungsbescheides, der wegen einer Infektion des Bescheidadressaten mit SARS-CoV-2 erlassen wurde, oder eines durchgeführten Tests, der das Vorhandensein von Antikörpern gegen eine Infektion mit SARS-CoV-2 bestätigt, anzunehmen ist, dass von ihnen keine unverhältnismäßig größere epidemiologische Gefahr ausgeht als von Personen, die mit negativem Testergebnis auf eine Infektion mit SARS-CoV-2 getestet wurden, sind Personen, die negativ auf SARS-CoV-2 getestet wurden, grundsätzlich gleichgestellt. Ausnahmen von dieser grundsätzlichen Gleichstellung sind nur insoweit zulässig, als dies aus epidemiologischen Gründen unbedingt erforderlich ist.
+- 5. Nachweis über eine lediglich geringe epidemiologische Gefahr des Teilnehmers und
 - 6. ein Präventionskonzept zur Minimierung des Infektions- sowie des Ausbreitungsrisikos. Ein Präventionskonzept ist eine programmhafte Darstellung von Regelungen zur Verhinderung der Weiterverbreitung einer näher bezeichneten meldepflichtigen Erkrankung im Sinne dieses Bundesgesetzes.
 (3) Voraussetzungen oder Auflagen im Sinne des Abs. 1 dürfen nicht die Verwendung von Contact -Tracing-Technologien umfassen. Dies gilt nicht für die Kontaktdatenerhebung gemäß § 5c.
-(4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer Zuordnung zur COVID-19-Risikogruppe nach § 735 Abs. 1 ASVG abstellen.
+(4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, Behinderung, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer allfälligen Zuordnung zu einer Risikogruppe einer meldepflichtigen Erkrankung abstellen.
 (5) Die Bezirksverwaltungsbehörde kann die Einhaltung von Voraussetzungen und Auflagen – auch durch Überprüfung vor Ort – kontrollieren. Dazu sind die Organe der Bezirksverwaltungsbehörde und die von ihnen herangezogenen Sachverständigen berechtigt, Veranstaltungsorte zu betreten und zu besichtigen, sowie in alle Unterlagen, die mit der Einhaltung von Voraussetzungen und Auflagen nach diesem Bundesgesetz im Zusammenhang stehen, Einsicht zu nehmen und Beweismittel zu sichern. Der Veranstalter hat den Organen der Bezirksverwaltungsbehörde und den von diesen herangezogenen Sachverständigen das Betreten und die Besichtigung des Veranstaltungsortes zu ermöglichen, diesen die notwendigen Auskünfte zu erteilen und die erforderlichen Unterlagen vorzulegen.
-(6) Wird aufgrund des Abs. 1 eine Verordnung erlassen oder geändert und hat dies zur Folge, dass eine Veranstaltung nicht mehr bewilligt werden könnte, darf eine bereits erteilte Bewilligung für die Dauer der Geltung dieser Rechtslage nicht ausgeübt werden. Die Verordnung hat Übergangsbestimmungen für bereits bewilligte Veranstaltungen zu enthalten. Diese können bei Gefahr in Verzug entfallen. In dieser Verordnung kann abweichend vom ersten Satz angeordnet werden, dass bestehende Bewilligungen unter Einhaltung der Anordnungen dieser Verordnung, die im Zeitpunkt der Erteilung der Bewilligung nicht gegolten haben und hinreichend bestimmt sind, ausgeübt werden dürfen. In einem solchen Fall gelten die Bewilligungen für die Dauer der Geltung der neuen Rechtslage als entsprechend der Verordnung geändert. § 68 Abs. 3 AVG bleibt unberührt.
+(6) Wird aufgrund des Abs. 1 eine Verordnung erlassen oder geändert und hat dies zur Folge, dass eine Veranstaltung nicht mehr bewilligt werden könnte, darf eine bereits erteilte Bewilligung für die Dauer der Geltung dieser Rechtslage nicht ausgeübt werden. In dieser Verordnung kann abweichend vom ersten Satz angeordnet werden, dass bestehende Bewilligungen unter Einhaltung der Anordnungen dieser Verordnung, die im Zeitpunkt der Erteilung der Bewilligung nicht gegolten haben und hinreichend bestimmt sind, ausgeübt werden dürfen. In einem solchen Fall gelten die Bewilligungen für die Dauer der Geltung der neuen Rechtslage als entsprechend der Verordnung geändert. § 68 Abs. 3 AVG bleibt unberührt.
 (7) Wird auf Grund des Abs. 1 eine Verordnung erlassen oder geändert und hat dies zur Folge, dass eine allfällige Bewilligung in einer für den Veranstalter günstigeren Weise erteilt werden könnte, so kann die Behörde einen neuen Antrag auf Bewilligung nicht wegen entschiedener Sache zurückweisen.
-(8) Die Bewilligung einer Veranstaltung kann ab dem Zeitpunkt der Kundmachung einer Verordnung gemäß Abs. 1 erteilt werden, wenn der Zeitpunkt der Abhaltung der Veranstaltung nach dem Zeitpunkt des Inkrafttretens der Verordnung liegt. Die Bewilligung wird in diesem Fall mit Inkraftreten der Verordnung wirksam.
-(9) Durch Verordnung können vom für das Gesundheitswesen zuständigen Bundesminister nach dem Stand der Wissenschaft Anforderungen an die Qualität, die Modalität der Durchführung und die Aktualität des Tests sowie Form und Inhalt des Nachweises über eine epidemiologisch geringe Gefahr gemäß Abs. 2 Z 5 geregelt werden. Dabei ist vorzusehen, dass der Nachweis gemäß § 15 Abs. 2 Z 5 einheitlich gestaltet wird, insbesondere dass ausschließlich Name, Geburtsdatum, Zeitpunkt der Probenabnahme, Gültigkeitsdauer des Nachweises und Barcode bzw. QR-Code und gegebenenfalls die Amtssignatur am Nachweis ersichtlich sind. Zudem kann bestimmt werden, dass dem Veranstalter zum Beginn der Veranstaltung der Nachweis vorzuweisen und für die gesamte Dauer der Veranstaltung für eine allfällige weitere Überprüfung durch den Veranstalter oder für eine Überprüfung durch die Behörde bereitzuhalten ist. Zu diesem Zweck ist der Veranstalter im Rahmen der Eingangskontrolle zur Ermittlung von personenbezogenen Daten berechtigt. In diesem Zusammenhang ist der Veranstalter auch berechtigt, die Identität des Teilnehmers festzustellen. Eine Aufbewahrung des Nachweises und des Identitätsnachweises ist unzulässig.
+(Anm.: Abs. 8 aufgehoben durch § 50 Abs. 21 idF BGBl. I Nr. 90/2021)
+(Anm.: Abs. 9 aufgehoben durch Art. 1 Z 7, BGBl. I Nr. 90/2021)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130000","since":"1947-08-22"} -->
@@ -358,21 +408,50 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (BGBl. Nr. 449/1925, Artikel III Abs. 2.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40231453","since":"2021-02-27","amended_by":"BGBl. I Nr. 33/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40232013","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
-**Verkehrsbeschränkungen für die Personen, die sich in Epidemiegebieten aufhalten**
-§ 24. Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die in Epidemiegebieten aufhältigen Personen Verkehrbeschränkungen zu verfügen. Ebenso können Beschränkungen für den Verkehr mit den Bewohnern solcher Gebiete von außen angeordnet werden.
+**Verkehrsbeschränkungen in Bezug auf Epidemiegebiete**
+§ 24. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die in Epidemiegebieten aufhältigen Personen Verkehrsbeschränkungen anzuordnen. Ebenso können Beschränkungen für das Betreten von Epidemiegebieten angeordnet werden.
+(2) Verkehrsbeschränkungen für in Epidemiegebieten aufhältige Personen gemäß Abs. 1 sind insbesondere:
+- 1. Voraussetzungen und Auflagen für das Verlassen des Epidemiegebietes, wie
+  - a) das Vorliegen bestimmter Zwecke für das Verlassen des Epidemiegebietes,
+  - b) das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr und
+  - c) das Antreten einer selbstüberwachten Heimquarantäne nach Verlassen des Epidemiegebietes,
+- 2. die Untersagung des Verlassens des Epidemiegebietes, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
+(3) Beschränkungen für das Betreten von Epidemiegebieten gemäß Abs. 1 sind insbesondere:
+- 1. Voraussetzungen und Auflagen für das Betreten des Epidemiegebietes, wie
+  - a) das Vorliegen bestimmter Zwecke für das Betreten des Epidemiegebietes,
+  - b) das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr und
+  - c) zur Verhinderung der Verbreitung von COVID-19: die Verpflichtung zum Tragen einer den Mund- und Nasenbereich abdeckenden mechanischen Schutzvorrichtung,
+- 2. die Untersagung des Betretens des Epidemiegebietes, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
+(4) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5e COVID19-MG sinngemäß.
+(5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gelten als Epidemiegebiete gemäß Abs. 1 bestimmte örtlich abgegrenzte oder abgrenzbare Teile des Bundesgebietes, in denen außergewöhnliche regionale Umstände im Hinblick auf die Verbreitung von SARS-CoV-2 vorliegen. Außergewöhnliche regionale Umstände liegen etwa vor, wenn aufgrund der Bewertung der epidemiologischen Situation gemäß § 1 Abs. 7 COVID-19-MG im bundesweiten Vergleich ein besonders hohes Risiko der Verbreitung von SARS-CoV-2 anzunehmen ist oder wenn aufgrund wesentlich veränderter Eigenschaften des Virus die bereits gesetzten Bekämpfungsmaßnahmen oder die weitere Bekämpfungsstrategie erheblich gefährdet sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12130009","since":"1947-08-22"} -->
+<!-- {"label":"§ 25","id":"NOR40232014","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
-**Verkehrsbeschränkungen gegenüber dem Auslande.**
-§ 25. Durch Verordnung wird auf Grund der bestehenden Gesetze und Staatsverträge bestimmt, welchen Maßnahmen zur Verhütung der Einschleppung einer Krankheit aus dem Auslande der Einlaß von Seeschiffen sowie anderer dem Personen- oder Frachtverkehre dienenden Fahrzeuge, die Ein- und Durchfuhr von Waren und Gebrauchsgegenständen, endlich der Eintritt und die Beförderung von Personen unterworfen werden.
+**Verkehrsbeschränkungen gegenüber dem Ausland**
+§ 25. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die Einreise oder die Beförderung von Menschen in das Bundesgebiet oder für die Ein- und Durchfuhr von Waren Verkehrsbeschränkungen anzuordnen.
+(2) Als Einreise gilt das Betreten des Bundesgebietes.
+(3) Verkehrsbeschränkungen für die Einreise oder die Beförderung von Menschen in das Bundesgebiet gemäß Abs. 1 sind insbesondere:
+- 1. Voraussetzungen und Auflagen für die Einreise oder die Beförderung von Menschen in das Bundesgebiet wie
+  - a) das Vorliegen bestimmter Zwecke für die Einreise oder die Beförderung von Menschen in das Bundesgebiet,
+  - b) das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr,
+  - c) das Antreten einer selbstüberwachten Heimquarantäne nach Einreise in das Bundesgebiet und
+  - d) die Erhebung von Namen, Kontaktdaten und Einreise- oder Beförderungsdatum unter sinngemäßer Anwendung des § 5c Abs. 4,
+- 2. die Untersagung der Einreise in das Bundesgebiet sowie Lande-, Anlege- oder Halteverbote, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
+(4) Verkehrsbeschränkungen für die Ein- und Durchfuhr von Waren gemäß Abs. 1 sind insbesondere:
+- 1. Voraussetzungen und Auflagen für die Ein- und Durchfuhr von Waren, wie
+  - a) die Desinfektion,
+  - b) die Warenkontrolle und
+  - c) die Beschränkung der Warenein- und -durchfuhr auf bestimmte Zwecke,
+- 2. die Untersagung der Ein- und Durchfuhr von Waren, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
+(5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5e COVID19-MG sinngemäß.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40226638","since":"2021-01-14","amended_by":"BGBl. I Nr. 104/2020"} -->
+<!-- {"label":"§ 25a","id":"NOR40232015","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
-§ 25a. (1) In einer Verordnung nach § 25 kann geregelt werden, dass Personen, die aus Staaten oder Gebieten mit Vorkommen von COVID-19 einreisen oder innerhalb eines bestimmten Zeitraums vor der Einreise dort aufhältig waren und dies die epidemiologische Situation erfordert, verpflichtet sind, der für den Wohnsitz oder Aufenthalt örtlich zuständigen Bezirksverwaltungsbehörde als Gesundheitsbehörde die in Abs. 2 genannten Daten bekannt zu geben.
+§ 25a. (1) In einer Anordnung nach § 25 kann geregelt werden, dass Personen, die aus Staaten oder Gebieten mit Vorkommen von COVID-19 einreisen oder innerhalb eines bestimmten Zeitraums vor der Einreise dort aufhältig waren und dies die epidemiologische Situation erfordert, verpflichtet sind, der für den Wohnsitz oder Aufenthalt örtlich zuständigen Bezirksverwaltungsbehörde als Gesundheitsbehörde die in Abs. 2 genannten Daten bekannt zu geben.
 (2) Daten gemäß Abs. 1 sind:
 - 1. Vor- und Nachname,
 - 2. Geburtsdatum,
@@ -381,7 +460,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 - 5. etwaiges Datum der Ausreise,
 - 6. Abreisestaat oder -gebiet,
 - 7. Aufenthalt während der letzten zehn Tage vor der Einreise,
-- 8. Ort der Quarantäne (Adresse),
+- 8. Ort der selbstüberwachten Heimquarantäne (Adresse),
 - 9. Kontaktdaten (Telefonnummer, E-Mail-Adresse),
 - 10. Vorliegen eines ärztlichen Zeugnisses.
 (3) Die Bekanntgabe der in Abs. 2 genannten Daten gemäß Abs. 1 hat mittels elektronischen Formulars über www.oesterreich.gv.at zu erfolgen. Eine entsprechende Sendebestätigung ist bei Einreise mitzuführen und bei einer Kontrolle auf Verlangen vorzuweisen.
@@ -512,7 +591,7 @@ soweit sie nicht ohnedies auf Grund ihres gesetzlich festgelegten Tätigkeitsber
 (2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40226635","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40232016","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Vergütung für den Verdienstentgang.**
 § 32. (1) Natürlichen und juristischen Personen sowie Personengesellschaften des Handelsrechtes ist wegen der durch die Behinderung ihres Erwerbes entstandenen Vermögensnachteile dann eine Vergütung zu leisten, wenn und soweit
@@ -522,7 +601,7 @@ soweit sie nicht ohnedies auf Grund ihres gesetzlich festgelegten Tätigkeitsber
 - 4. sie in einem gemäß § 20 im Betrieb beschränkten oder geschlossenen Unternehmen beschäftigt sind, oder
 - 5. sie ein Unternehmen betreiben, das gemäß § 20 in seinem Betrieb beschränkt oder gesperrt worden ist, oder
 - 6. sie in Wohnungen oder Gebäuden wohnen, deren Räumung gemäß § 22 angeordnet worden ist, oder
-- 7. sie in einer Ortschaft wohnen oder berufstätig sind, über welche Verkehrsbeschränkungen gemäß § 24 verhängt worden sind,
+- 7. sie in einem Epidemiegebiet, über das Verkehrsbeschränkungen gemäß § 24 verhängt worden sind, aufhältig sind oder Beschränkungen hinsichtlich des Betretens unterworfen sind,
 und dadurch ein Verdienstentgang eingetreten ist.
 (2) Die Vergütung ist für jeden Tag zu leisten, der von der in Abs. 1 genannten behördlichen Verfügung umfaßt ist.
 (3) Die Vergütung für Personen, die in einem Arbeitsverhältnis stehen, ist nach dem regelmäßigen Entgelt im Sinne des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, zu bemessen. Die Arbeitgeber haben ihnen den gebührenden Vergütungsbetrag an den für die Zahlung des Entgelts im Betrieb üblichen Terminen auszuzahlen. Der Anspruch auf Vergütung gegenüber dem Bund geht mit dem Zeitpunkt der Auszahlung auf den Arbeitgeber über. Der für die Zeit der Erwerbsbehinderung vom Arbeitgeber zu entrichtende Dienstgeberanteil in der gesetzlichen Sozialversicherung und der Zuschlag gemäß § 21 des Bauarbeiterurlaubsgesetzes 1972, BGBl. Nr. 414, ist vom Bund zu ersetzen.
@@ -564,7 +643,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40223141","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 36","id":"NOR40232017","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Kostenbestreitung aus dem Bundesschatz.**
 § 36. (1) Aus dem Bundesschatz sind zu bestreiten:
@@ -573,7 +652,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 - c) die Kosten der Vertilgung von Tieren, durch die Krankheitskeime verbreitet werden können (§ 14);
 - d) die Kosten der Überwachung und Absonderung ansteckungsverdächtiger Personen (§ 17);
 - e) die Kosten für die Beistellung von Unterkünften (§ 22);
-- f) die Kosten der Vorkehrungen zur Einschränkung des Verkehrs mit Bewohnern verseuchter Ortschaften und Niederlassungen (§ 24);
+- f) die Kosten der Vorkehrungen für Verkehrsbeschränkungen in Bezug auf Epidemiegebiete (§ 24);
 - g) die Gebühren der Epidemieärzte (§ 27);
 - h) die Entschädigungen für die bei einer Desinfizierung beschädigten oder vernichteten Gegenstände (§§ 29 bis 31);
 - i) die Vergütungen für den Verdienstentgang (§ 32) und die Behandlungskosten gemäß § 33a Abs. 2;
@@ -691,14 +770,15 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40224094","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
+<!-- {"label":"§ 49","id":"NOR40232018","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Sonderbestimmung für die Dauer der Pandemie mit SARS-CoV-2**
 § 49. (1) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges, der aufgrund einer wegen des Auftretens von SARS-CoV-2 ergangenen behördlichen Maßnahme besteht, binnen drei Monaten vom Tag der Aufhebung der behördlichen Maßnahmen bei der Bezirksverwaltungsbehörde, in deren Bereich diese Maßnahmen getroffen wurden, geltend zu machen.
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
+(3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40233459","since":"2021-05-15","amended_by":"BGBl. I Nr. 82/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40234229","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -721,6 +801,8 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (18) § 3b samt Überschrift, § 4 Abs. 4, § 5a Abs. 1, 2, 3, 7 und 8, § 5b Abs. 3, § 5c Abs. 2, § 15 Abs. 2 und 9, § 27 Abs. 1, § 28c Abs. 4, § 50 Abs. 11 und § 50c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 2 Z 5 und § 15 Abs. 9 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (19) Die Überschrift zu § 1, die §§ 4 Abs. 1, 2, 3a, 4, 6, 15, 18 bis 20, § 5a Abs. 7, § 15 Abs. 2 Z 5 und Abs. 9, die Überschrift zu § 24 und § 24, § 28c Abs. 4 und § 28d in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
 (19a) Die Überschrift zu § 5 sowie § 15 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2021 treten mit 19. Mai in Kraft.
+(20) § 15 gelangt auf COVID19 nicht zur Anwendung.
+(21) § 4 Abs. 18, 19 und 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 5a Abs. 2 und 7, § 5c Abs. 1 Z 8, § 5c Abs. 2, § 7 Abs. 1a, § 15 Abs. 2 Z 5, § 15 Abs. 4, § 24 samt Überschrift, § 25 samt Überschrift, § 25a Abs. 1, § 25a Abs. 2 Z 8, § 32 Abs. 1 Z 7, § 36 Abs. 1 lit. f und § 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 15 Abs. 6 zweiter und dritter Satz sowie § 15 Abs. 8 und 9 außer Kraft. § 49 Abs. 3 ist auch auf Anträge anzuwenden, die vor seinem Inkrafttreten gestellt wurden. § 4 Abs. 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 24 Abs. 4 und § 25 Abs. 5 treten mit Ablauf des 31. Dezember 2021, § 49 Abs. 3 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
