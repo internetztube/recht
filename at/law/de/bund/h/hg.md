@@ -181,7 +181,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 § 10. Die Pädagogischen Hochschulen haben hinsichtlich der Erfüllung ihrer Aufgaben untereinander und mit anderen Bildungs- und Forschungseinrichtungen, insbesondere mit in- und ausländischen Universitäten und Fachhochschulen zu kooperieren. Die Kooperation erstreckt sich neben der wissenschaftlich-berufsfeldbezogenen Forschung und Entwicklung auch auf die Evaluation und insbesondere auf die Erstellung der Curricula und auf die Studienangebote sowie deren Durchführung und soll die Durchlässigkeit von Bildungsangeboten im Sinne einer gegenseitigen Anrechenbarkeit von Studien und Studienteilen im Rahmen der bestehenden Möglichkeiten sicherstellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196553","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40232405","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **4. Abschnitt**
 **Organe**
@@ -194,6 +194,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 - 3. der Rektor oder die Rektorin im Sinne der Leitung der Pädagogischen Hochschule und Vertretung derselben nach außen die Aufgaben gemäß § 13 Abs. 1 und
 - 4. das Hochschulkollegium im Sinne des Zusammenwirkens der Vertreterinnen und Vertreter der Lehrenden und Studierenden sowie des Verwaltungspersonals die Aufgaben gemäß § 17 Abs. 1
 wahrzunehmen.
+(4) Die Nutzung von Mitteln der elektronischen Kommunikation für Sitzungen der Kollegialorgane, des Arbeitskreises für Gleichbehandlungsfragen sowie der Curricularkommission ist zulässig. Personen, die mit Mitteln der elektronischen Kommunikation an der Sitzung teilnehmen, gelten als persönlich anwesend. Näheres ist in der jeweiligen Geschäftsordnung zu regeln, wobei insbesondere die sichere Identifizierung der Mitglieder und zuverlässige Feststellung der Erfüllung von Beschlusserfordernissen sicherzustellen sind.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40224749","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
@@ -330,7 +331,7 @@ zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied f�
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40224767","since":"2021-04-01","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40232407","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Hochschulkollegium**
 § 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
@@ -355,6 +356,7 @@ zu enthalten. Die Bestellung erfolgt durch das zuständige Regierungsmitglied f�
 - 1. die Vertreter und Vertreterinnen des Lehrpersonals sind von allen Lehrpersonen gemäß § 18 Abs. 1 Z 1 und 2 zu wählen,
 - 2. die Vertreter und Vertreterinnen der Hochschülerinnen- und Hochschülerschaft oder der Hochschulvertretung sind durch die Hochschülerinnen- und Hochschülerschaft oder die Hochschulvertretung zu entsenden,
 - 3. die Vertreter und die Vertreterinnen des Verwaltungspersonals sind von allen Angehörigen des Verwaltungspersonals zu wählen.
+Die Wahlen gemäß Z 1 und 3 können als Briefwahl durchgeführt werden. Näheres ist in der Wahlordnung festzulegen.
 (5) Die Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 und 3 sind in gleicher, unmittelbarer, geheimer und persönlicher Verhältniswahl zu wählen. Gleichzeitig ist eine entsprechende Anzahl von Stellvertretern oder Stellvertreterinnen zu wählen. Das Wahlergebnis ist unverzüglich und auf geeignete Weise in der Pädagogischen Hochschule kundzumachen.
 (6) Die Wahl der Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 und 3 ist so rechtzeitig auszuschreiben, dass eine lückenlose Fortführung der Geschäfte durch das neu bestellte Hochschulkollegium gewährleistet ist. Nach Ablauf der Funktionsperiode oder nach allfälligem vorzeitigem Rücktritt aller gewählten Mitglieder des Hochschulkollegiums sowie deren Stellvertreter oder Stellvertreterinnen haben die bisherigen Mitglieder oder deren Stellvertreter oder Stellvertreterinnen die Geschäfte bis zur Konstituierung des neu bestellten Hochschulkollegiums fortzuführen.
 (7) Jedem Mitglied des Hochschulkollegiums kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Rektor oder die Rektorin und die Vizerektoren oder die Vizerektorinnen haben das Recht, an den Sitzungen des Hochschulkollegiums mit beratender Stimme teilzunehmen. Mit Mehrheitsbeschluss kann die Teilnahme der Mitglieder des Rektorats zu einzelnen Tagesordnungspunkten ausgeschlossen werden. Erforderlichenfalls können andere Personen als Fachleute mit beratender Stimme beigezogen und Kommissionen (insbesondere für die vorgesehenen Studienangebote) eingerichtet werden. Das Hochschulkollegium kann für die Besetzung der Kommissionen auch fachkundige Personen heranziehen, die keine Mitglieder des Hochschulkollegiums sind.
@@ -687,7 +689,7 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 (3) Absolventinnen und Absolventen eines sechssemestrigen Lehramtsstudiums können dieses Lehramtsstudium abweichend von Abs. 1 um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte, kohärente Fächerbündel oder Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) gemäß § 38c Abs. 2 erweitern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40196576","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40232415","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Hochschullehrgänge**
 § 39. (1) An den Pädagogischen Hochschulen sind Hochschullehrgänge zur Fort- und Weiterbildung
@@ -696,7 +698,7 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 einzurichten.
 (2) Es sind Hochschullehrgänge zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) sowie Hochschullehrgänge zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe) einzurichten, deren Arbeitsaufwand jeweils 60 ECTS-Anrechnungspunkte beträgt.
 (3) Es können Hochschullehrgänge zur wissenschaftlich-berufsfeldbezogenen Weiterbildung im Umfang von mindestens 90 und höchstens 120 ECTS-Anrechnungspunkten bedarfsgerecht und nach Prüfung über die Erfüllung der wissenschaftlichen und professionsorientierten Voraussetzungen im Sinne des § 74a Abs. 1 Z 3 nach Maßgabe der Schwerpunktsetzungen des zuständigen Regierungsmitgliedes im Rahmen des öffentlich-rechtlichen Bildungsauftrages eingerichtet werden.
-(4) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Hochschullehrgänge (insbesondere zur wissenschaftlichen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien ausgerichtet sind.
+(4) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Hochschullehrgänge (insbesondere zur wissenschaftlichen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien ausgerichtet sind. Die Hochschule für Agrar- und Umweltpädagogik Wien kann darüber hinaus auch Hochschullehrgänge in Berufsfeldern gemäß § 38 Abs. 4 einrichten, wenn diese auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien oder auf Berufsfelder des land- und forstwirtschaftlichen Beratungs- und Förderdienstes ausgerichtet sind.
 (5) Hochschullehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien und während der lehrveranstaltungsfreien Zeit angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit anderen Rechtsträgern durchgeführt werden.
 (6) Im Curriculum eines Hochschullehrgangs kann eine Höchststudiendauer vorgesehen werden, die mindestens die vorgesehene Studienzeit zuzüglich zwei Semestern umfasst.
 
@@ -766,6 +768,16 @@ einzurichten.
 (3) Lehrveranstaltungen können unter Einbeziehung von Fernstudienelementen und elektronischen Lernumgebungen angeboten werden. Dabei sind geeignete Lernmaterialien bereitzustellen. Die Studierenden sind vor Beginn der Lehrveranstaltung über das Konzept der Lehrveranstaltung, sowie über die Inhalte, die Methoden und die Beurteilungskriterien und die Beurteilungsmaßstäbe der Lehrveranstaltungsprüfungen zu informieren.
 (4) Für Prüfungen, die in Form eines einzigen Prüfungsvorganges durchgeführt werden, sind Prüfungstermine jedenfalls für den Anfang, für die Mitte und für das Ende jeden Semesters anzusetzen.
 
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40232439","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+
+**Sondervorschrift für die Durchführung von Prüfungen mit Mitteln der elektronischen Kommunikation**
+§ 42b. Bei Prüfungen mit Mitteln der elektronischen Kommunikation ist eine ordnungsgemäße Durchführung der Prüfung zu gewährleisten, wobei zusätzlich zu den allgemeinen Regelungen zu Prüfungen folgende Mindesterfordernisse einzuhalten sind:
+- 1. Bekanntgabe der Standards vor dem Beginn des Semesters, die die technischen Geräte der Studierenden erfüllen müssen, um an diesen Prüfungen teilnehmen zu können.
+- 2. Zur Gewährleistung der eigenständigen Erbringung der Prüfungsleistung durch die Studierende oder den Studierenden sind technische oder organisatorische Maßnahmen vorzusehen.
+- 3. Bei technischen Problemen, die ohne Verschulden der oder des Studierenden auftreten, ist die Prüfung abzubrechen und diese ist nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
+Näheres ist in der Satzung zu regeln.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40196580","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
 
@@ -786,14 +798,14 @@ einzurichten.
 (5) Die Festlegung von Fristen und die Verpflichtung zur Ablegung von Lehrveranstaltungsprüfungen als Voraussetzung für die Wiederholung von Prüfungen sind unzulässig.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40196581","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40232426","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Rechtsschutz bei Prüfungen**
 § 44. (1) Gegen die Beurteilung einer Prüfung ist kein Rechtsmittel zulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag der oder des Studierenden mit Bescheid aufzuheben. Die oder der Studierende hat den Antrag innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und den schweren Mangel glaubhaft zu machen. Der Antritt zu der Prüfung, die aufgehoben wurde, ist nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
-(2) Mündliche Prüfungen sind öffentlich. Die Prüferin oder der Prüfer oder die oder der Vorsitzende einer Prüfungskommission ist berechtigt, den Zutritt erforderlichenfalls auf eine den räumlichen Verhältnissen entsprechende Anzahl von Personen zu beschränken. Bei kommissionellen mündlichen Prüfungen hat jedes Mitglied der Prüfungskommission während der gesamten Prüfungszeit anwesend zu sein. Das Ergebnis einer mündlichen Prüfung ist unmittelbar nach der Prüfung der oder dem Studierenden bekannt zu geben. Wurde die Prüfung negativ beurteilt, sind die Gründe dafür der oder dem Studierenden zu erläutern.
+(2) Mündliche Prüfungen sind öffentlich. Die Prüferin oder der Prüfer oder die oder der Vorsitzende einer Prüfungskommission ist berechtigt, den Zutritt erforderlichenfalls auf eine den räumlichen Verhältnissen entsprechende Anzahl von Personen bzw. bei Durchführung mit Mitteln der elektronischen Kommunikation die Zuschaltung auf eine den technischen Verhältnissen entsprechende Anzahl von Personen zu beschränken. Bei kommissionellen mündlichen Prüfungen hat jedes Mitglied der Prüfungskommission während der gesamten Prüfung anwesend bzw. zugeschaltet zu sein. Das Ergebnis einer mündlichen Prüfung ist unmittelbar nach der Prüfung der oder dem Studierenden bekannt zu geben. Wurde die Prüfung negativ beurteilt, sind die Gründe dafür der oder dem Studierenden zu erläutern.
 (3) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (4) Die Prüferin oder der Prüfer oder die oder der Vorsitzende einer Prüfungskommission hat für den geordneten Ablauf der Prüfung zu sorgen und das Prüfungsprotokoll zu führen. In das Protokoll sind der Prüfungsgegenstand, der Ort und die Zeit der Prüfung, die Namen der Prüferin oder des Prüfers oder die Namen der Mitglieder der Prüfungskommission, die Namen der oder des Studierenden, die gestellten Fragen, die erteilten Beurteilungen, die Gründe für die negative Beurteilung sowie allfällige besondere Vorkommnisse aufzunehmen. Die Gründe für die negative Beurteilung sind der oder dem Studierenden auf Antrag schriftlich mitzuteilen. Das Prüfungsprotokoll ist mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufzubewahren.
-(5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die Beurteilungsunterlagen umfassen auch die bei der betreffenden Prüfung gestellten Prüfungsfragen. Die oder der Studierende ist berechtigt, diese Unterlagen zu vervielfältigen. Vom Recht auf Vervielfältigung ausgenommen sind Multiple-Choice-Fragen einschließlich der jeweiligen Antwortmöglichkeiten.
+(5) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung verlangt. Die Beurteilungsunterlagen umfassen auch die bei der betreffenden Prüfung gestellten Prüfungsfragen. Die oder der Studierende ist berechtigt, diese Unterlagen zu vervielfältigen. Vom Recht auf Vervielfältigung und einer Einsichtnahme auf elektronischem Weg ausgenommen sind Multiple Choice-Fragen inklusive der jeweiligen Antwortmöglichkeiten.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40196582","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1062,12 +1074,12 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 § 54. Den ordentlichen und außerordentlichen Studierenden ist durch die Ausstellung eines Studierendenausweises, der als Lichtbildausweis ausgestaltet sein kann, zu beurkunden, dass sie der Pädagogischen Hochschule (§ 72) angehören. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten. Der Studierendenausweis kann über ein Speichermedium mit weiteren Funktionalitäten ausgestattet sein.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40196593","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 55","id":"NOR40232435","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Meldung der Fortsetzung des Studiums**
 § 55. (1) Die Studierenden sind verpflichtet, innerhalb der allgemeinen Zulassungsfrist oder der Nachfrist jedes Semesters der Pädagogischen Hochschule, an der eine Zulassung zum Studium besteht, die Fortsetzung des Studiums zu melden.
 (2) Die Meldung der Fortsetzung des Studiums ist unwirksam, solange die Studierendenbeiträge samt allfälliger Sonderbeiträge nach den Bestimmungen des HSG 2014 und die allfälligen Studienbeiträge nicht eingelangt sind.
-(3) Die Wirkung der Meldung der Fortsetzung des Studiums für ein Semester erstreckt sich bis zum Ende der Nachfrist des unmittelbar darauf folgenden Semesters, sofern die Zulassung zum Studium noch nicht erloschen ist.
+(3) Die Wirkung der Meldung der Fortsetzung des Studiums für das Wintersemester erstreckt sich bis zum 31. März des unmittelbar darauffolgenden Sommersemesters und die Wirkung der Meldung der Fortsetzung des Studiums für das Sommersemester erstreckt sich bis zum 31. Oktober des unmittelbar darauffolgenden Wintersemesters, in beiden Fällen sofern die Zulassung zum Studium noch nicht erloschen ist.
 (4) Über die Meldung der Fortsetzung des Studiums hat die Pädagogische Hochschule den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 (5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 54) zu vermerken.
 
@@ -1107,7 +1119,7 @@ abgelegt wurden.
 (2) Positiv beurteilte wissenschaftliche und künstlerische Arbeiten, die Studierende in einem Studium verfasst haben, das sie aus rechtlichen Gründen nicht mehr erfolgreich abschließen können, sind auf Antrag der oder des Studierenden von dem für die studienrechtlichen Angelegenheiten zuständigen Organ bescheidmäßig anzuerkennen, wenn sie den im Curriculum des Studiums, für das die Arbeit anerkannt werden soll, festgelegten Anforderungen einer wissenschaftlichen oder künstlerischen Arbeit entsprechen. Die Anerkennung derartiger Arbeiten für mehr als ein Studium ist unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40196596","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40232437","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **3c. Abschnitt**
 **Beurlaubung, Beendigung des Studiums**
@@ -1117,7 +1129,8 @@ abgelegt wurden.
 - 2. Erkrankung, die nachweislich am Studienfortschritt hindert, oder
 - 3. Schwangerschaft oder
 - 4. Kinderbetreuungspflichten oder anderen gleichartigen Betreuungspflichten oder
-- 5. Ableistung eines freiwilligen sozialen Jahres
+- 5. Ableistung eines freiwilligen sozialen Jahres oder
+- 6. vorübergehende Beeinträchtigung im Zusammenhang mit einer Behinderung
 bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt werden.
 (2) Die Beurlaubung ist bis längstens zum Beginn des jeweiligen Semesters zu beantragen. Bei unvorhergesehenem und unabwendbarem Eintritt eines gesetzlichen Beurlaubungsgrundes kann die Beurlaubung bis längstens zum Ende der Nachfrist des jeweiligen Semesters beantragt werden.
 (3) Die Beurlaubung wirkt für alle Studien der Bildungseinrichtung, an welcher diese beantragt wurde und bei gemeinsam eingerichteten Studien für alle Studien der beteiligten Bildungseinrichtungen. Während der Beurlaubung bleibt die Zulassung zum Studium aufrecht. Die Teilnahme an Lehrveranstaltungen, die Ablegung von Prüfungen sowie die Einreichung und Beurteilung wissenschaftlicher sowie künstlerischer Arbeiten ist unzulässig.
@@ -1386,7 +1399,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40230934","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 80","id":"NOR40232452","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1438,6 +1451,15 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 - 5. § 20 Abs. 2 Z 4 tritt mit Ablauf des 31. März 2021 außer Kraft.
 (18) § 3 Abs. 1, 3 bis 5 und 7 bis 9 und § 7 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
 (19) § 53 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(20) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 93/2021 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. Das Inhaltsverzeichnis hinsichtlich der die §§ 42b, 65a und 70 sowie hinsichtlich der das Hauptstück 3a betreffenden Zeilen, § 11 Abs. 4, § 17 Abs. 4, § 39 Abs. 4, § 42b samt Überschrift, § 44 Abs. 2 und 5 sowie § 82f Abs. 2 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt in Kraft.
+- 2. Das Inhaltsverzeichnis hinsichtlich der die §§ 21, 46, 46a, 56, 63a, 63b betreffenden Zeilen sowie § 9 Abs. 6 Z 3a und 12, § 15 Abs. 3 Z 8a und 11, § 17 Abs. 1 Z 4, § 17 Abs. 4, § 21 samt Überschrift, § 31a Abs. 2, § 33 Abs. 2a, § 35 Z 30, 35 und 36 bis 40, § 36, § 38b Abs. 1, § 39a, § 39b Abs. 3, § 39b Abs. 7, § 41 Abs. 3 und 4, § 42 Abs. 1, 2, 3 und 5, § 42a, § 43a Abs. 2 und 4, § 44 Abs. 1 und 4, § 45 Abs. 1 Z 2, § 46a samt Überschrift, § 51, § 52 Abs. 6, § 52a Abs. 1 bis 2a, § 52b Abs. 1 und 2, § 52d Abs. 1, § 52h Abs. 1, 55 Abs. 1, § 56 samt Überschrift, § 58 Abs. 2, § 59 Abs. 1 Z 2a, 3 und 7, § 62 Abs. 1, 2 und 3, § 63 Abs. 5, § 63a samt Überschrift, § 63b samt Überschrift, § 65 Abs. 3a und 5, § 67, § 69 Abs. 1, § 71 Abs. 5 und 5a, die 3a. Hauptstückbezeichnung treten mit 1. Oktober 2021 in Kraft.
+- 3. § 38 Abs. 6, § 46 Abs. 6, § 52d Abs. 2 und 3, § 55 Abs. 3 sowie § 59 Abs. 1 Z 4 treten mit Ablauf des 30. September 2021 außer Kraft.
+- 4. Die §§ 42a sowie 44 Abs. 4 sind für Lehrveranstaltungen und Prüfungen ab dem Wintersemester 2021/22 anzuwenden. Die studienrechtlichen Bestimmungen, mit Ausnahme der §§ 39 Abs. 4, 42a, 42b und 44 Abs. 2, 4 und 5 sowie 62 Abs. 1 und 3, sind ab dem Studienjahr 2022/23 sowie hinsichtlich der dafür durchzuführenden Aufnahme-, Eignungs- und Zulassungsverfahren und hinsichtlich der Zulassungen für Studien für das Studienjahr 2022/23 anzuwenden. Bis dahin sind die studienrechtlichen Bestimmungen in der Fassung des Tages vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 93/2021 anzuwenden.
+- 5. § 52a Abs. 1 ist für Studierende anzuwenden, die ab dem Studienjahr 2022/2023 zum Masterstudium zugelassen werden.
+- 6. § 63a, § 63b Abs. 1 und 2 und § 59 Abs. 1 Z 2a sind für jene Studierenden anzuwenden, die ab dem Wintersemester 2022/23 zu einem Bachelorstudium zugelassen werden.
+- 7. Die zuständige Bundesministerin oder der zuständige Bundesminister hat die Auswirkungen der Mindeststudienleistung sowie der Unterstützungsleistungen seitens der Pädagogischen Hochschulen gemäß §§ 63a und 63b in Zusammenarbeit mit den Pädagogischen Hochschulen begleitend zu evaluieren und dem Nationalrat spätestens mit Dezember 2025 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Schwerpunkt der Evaluierung ist die Zusammensetzung der Studierenden in sozialer und kultureller Hinsicht sowie nach Geschlecht und Staatsangehörigkeit.
+- 8. Änderungen von Curricula, Satzungen und anderen Verordnungen und Regelungen, die aufgrund des Bundesgesetzes BGBl. I Nr. 93/2021 erforderlich sind, sind bis spätestens 1. Oktober 2022 zu verlautbaren.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
@@ -1481,11 +1503,11 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 § 82e. Erfolgreich abgelegte Studienberechtigungsprüfungen gemäß Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, gelten als Studienberechtigungsprüfungen im Sinne des § 52c.
 
 ## § 82f
-<!-- {"label":"§ 82f","id":"NOR40224772","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
+<!-- {"label":"§ 82f","id":"NOR40232453","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **Übergangsrecht zum Bundesgesetz BGBl. I Nr. 101/2020**
 § 82f. (1) Für am 31. März 2021 amtierende Rektorinnen und Rektoren gilt bis zum Ende ihrer jeweils laufenden Funktionsperiode § 13 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2020. Sie üben ihr Amt bis zum Ende ihrer jeweiligen Funktionsperiode aus.
-(2) Die am 31. März 2021 amtierenden Vizerektorinnen und Vizerektoren üben ihr Amt bis zum Zeitpunkt des Amtsantritts der auf Vorschlag der neuen Rektorin oder des neuen Rektors bestellten Vizerektorinnen und Vizerektoren aus.
+(2) Die am 31. März 2021 amtierenden Vizerektorinnen und Vizerektoren bleiben entsprechend der in ihren Sonderverträgen gemäß § 36 des Vertragsbedienstetengesetzes 1948 festgelegten Befristungen im Amt. § 13 Abs. 5 und § 14 Abs. 6 sind anwendbar.
 (3) Für am 31. März 2021 laufende Ausschreibungs- und Auswahlverfahren gemäß den §§ 13 und 14 gelten bis zum Abschluss dieser Verfahren und Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister die Regelungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2020.
 (4) Wahlordnungen für die Wahl des Mitglieds im Hochschulrat gemäß § 28 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden sowie in Kraft treten. Sie sind bis spätestens 31. Dezember 2020 zu erlassen und haben spätestens am 1. Jänner 2021 in Kraft zu treten. Vorbereitungshandlungen für die Wahl des Mitglieds im Hochschulrat, die Wahl des Mitglieds im Hochschulrat hinsichtlich der Funktionsperiode ab 1. April 2021 sowie die Mitteilung an die zuständige Bundesministerin oder den zuständigen Bundesminister gemäß § 17 Abs. 1 Z 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag durchgeführt werden und sind bis spätestens 31. März 2021 durchzuführen.
 
