@@ -116,11 +116,11 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163838","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40234481","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Verweise**
 § 11. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 648/2012 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Berichtigung der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 321 vom 30.11.2013 S. 6, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 648/2012 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 648/2012 über OTCDerivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 321 vom 30.11.2013 S. 6, zuletzt geändert durch die Verordnung (EU) 2019/2099, ABl. Nr. L 322 vom 12.12.2019 S. 1, anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40195764","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
