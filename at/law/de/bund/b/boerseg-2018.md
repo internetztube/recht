@@ -62,7 +62,7 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 § 2. Im Übrigen gelten, soweit in diesem Bundesgesetz nichts Anderes angeordnet ist, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des WAG 2018, der Verordnung (EU) Nr. 596/2014, der Verordnung (EU) Nr. 600/2014, der delegierten Verordnung (EU) 2017/565, der delegierten Verordnung (EU) 2017/567 und der Verordnung (EU) Nr. 575/2013.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40195525","since":"2018-01-03"} -->
+<!-- {"label":"§ 3","id":"NOR40234460","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **2. Abschnitt**
 **Geregelter Markt**
@@ -70,7 +70,7 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 **Allgemeines**
 **Konzessionserteilung**
 § 3. (1) Das Börseunternehmen hat zu gewährleisten, dass geregelte Märkte, die es leitet und verwaltet, und sonstige Wertpapierbörsen und allgemeine Warenbörsen, die es betreibt, stets die Anforderungen dieses Bundesgesetzes erfüllen. Insoweit ein Börseunternehmen nach diesem Bundesgesetz als beliehenes Unternehmen handelt, hat es die ihm übertragenen Aufgaben unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums zu besorgen.
-(2) Die Leitung und Verwaltung eines geregelten Markts oder einer sonstigen Wertpapierbörse bedarf der Konzession der FMA; der Betrieb einer allgemeinen Warenbörse bedarf jedoch der Konzession des Bundesministers für Wissenschaft, Forschung und Wirtschaft.
+(2) Die Leitung und Verwaltung eines geregelten Markts oder einer sonstigen Wertpapierbörse bedarf der Konzession der FMA; der Betrieb einer allgemeinen Warenbörse bedarf jedoch der Konzession der Bundesministerin für Digitalisierung und Wirtschaftsstandort.
 (3) Ein zur Leitung und Verwaltung eines geregelten Markts berechtigtes Börseunternehmen kann mit Bewilligung der FMA ein multilaterales Handelssystem (MTF) oder ein organisiertes Handelssystem (OTF) betreiben, ohne dass es dafür einer gesonderten Konzession nach § 3 WAG 2018 bedarf. Die Bewilligung ist zu erteilen, wenn § 75 dieses Bundesgesetzes sowie der Titel II der Verordnung (EU) Nr. 600/2014 und hinsichtlich des Betriebs eines MTF der § 77 dieses Bundesgesetzes sowie hinsichtlich des Betriebs eines OTF die §§ 78 und 79 dieses Bundesgesetzes eingehalten werden. Beim Betrieb eines MTF oder OTF durch ein Börseunternehmen gelten die organisatorischen Anforderungen gemäß den Art. 3, Art. 21 bis 34 der delegierten Verordnung (EU) 2017/565 vom 25.04.2016 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1 (delegierten Verordnung (EU) 2017/565), sowie den §§ 33 und 36 bis 46 WAG 2018 als erfüllt, wenn das Börseunternehmen § 21 erfüllt. Der Nachweis einer gesonderten Qualifikation für die Leitung eines MTF oder OTF ist nicht erforderlich, soweit die Leitung des MTF oder OTF durch die Geschäftsleiter erfolgt, die die in § 4 Abs. 1 genannten erforderlichen Voraussetzungen erfüllen.
 (4) Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden. Jeder Entzug der Konzession ist der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) mitzuteilen.
 (5) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession folgende Angaben und Unterlagen anzuschließen:
@@ -105,19 +105,21 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 (2) Ein Börseunternehmen darf als Firma nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch den Aufsichtsbehörden und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40195527","since":"2018-01-03"} -->
+<!-- {"label":"§ 5","id":"NOR40234461","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Konzessionsrücknahme**
 § 5. (1) Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesministers für Wissenschaft, Forschung und Wirtschaft, kann die Konzession zurücknehmen, wenn der Börsebetrieb, auf den sie sich bezieht,
 - 1. nicht innerhalb eines Jahres nach Konzessionserteilung aufgenommen wurde oder
 - 2. mehr als sechs Monate lang nicht ausgeübt worden ist.
-(2) Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesministers für Wissenschaft, Forschung und Wirtschaft, hat die Konzession zurückzunehmen, wenn
+(2) Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesministers für Wissenschaft, Forschung und Wirtschaft (Anm. 1), hat die Konzession zurückzunehmen, wenn
 - 1. sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonst wie erschlichen worden ist,
 - 2. das Unternehmen seine Verpflichtungen gegenüber seinen Gläubigern nicht erfüllt,
 - 3. eine Konzessionsvoraussetzung nach § 4 Abs. 1 nach Erteilung der Konzession nicht mehr vorliegt oder
 - 4. das Unternehmen den in der Leitung und Verwaltung einer Börse bestehenden Aufgaben nachhaltig nicht sachgerecht und vorschriftsgemäß nachkommt.
-(3) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt wie ein Auflösungsbeschluss des Unternehmens, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Leitung und Verwaltung einer Börse als Unternehmensgegenstand aufgegeben wird und die Firma in diese Richtung (§ 99 Abs. 1) geändert wird. Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesministers für Wissenschaft, Forschung und Wirtschaft, hat eine Ausfertigung dieses Bescheides dem Firmenbuchgericht zuzustellen; die Konzessionsrücknahme ist in das Firmenbuch einzutragen.
-(4) Das Gericht hat auf Antrag der Finanzprokuratur, die von der FMA, jedoch bei einer allgemeinen Warenbörse vom Bundesminister für Wissenschaft, Forschung und Wirtschaft, in Anspruch zu nehmen ist, Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA, jedoch bei einer allgemeinen Warenbörse der Bundesminister für Wissenschaft, Forschung und Wirtschaft, der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie im Wege der Finanzprokuratur bei dem für den Sitz des Börseunternehmens zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
+(3) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt wie ein Auflösungsbeschluss des Unternehmens, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Leitung und Verwaltung einer Börse als Unternehmensgegenstand aufgegeben wird und die Firma in diese Richtung (§ 99 Abs. 1) geändert wird. Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesministers für Wissenschaft, Forschung und Wirtschaft (Anm. 1), hat eine Ausfertigung dieses Bescheides dem Firmenbuchgericht zuzustellen; die Konzessionsrücknahme ist in das Firmenbuch einzutragen.
+(4) Das Gericht hat auf Antrag der Finanzprokuratur, die von der FMA, jedoch bei einer allgemeinen Warenbörse von der Bundesministerin für Digitalisierung und Wirtschaftsstandort, in Anspruch zu nehmen ist, Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA, jedoch bei einer allgemeinen Warenbörse die Bundesministerin für Digitalisierung und Wirtschaftsstandort, der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie im Wege der Finanzprokuratur bei dem für den Sitz des Börseunternehmens zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
+(__________________________
+Anm. 1: Art. 2 Z 4 der Novelle BGBl. I Nr. 98/2021 lautet: „In § 5 Abs. 2, 3 und 4, ... wird die Wortfolge „der Bundesminister für Wissenschaft, Forschung und Wirtschaft“ jeweils durch die Wortfolge „die Bundesministerin für Digitalisierung und Wirtschaftsstandort“ ersetzt.“. Die Anweisung konnte in Abs. 2 und 3 nicht durchgeführt werden.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40195528","since":"2018-01-03"} -->
@@ -211,10 +213,10 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 (3) Das Börseunternehmen muss über Vorkehrungen verfügen, um die Bereitstellung des direkten elektronischen Zugangs durch ein Börsemitglied für einen Kunden im Falle der Nichteinhaltung dieses Paragraphen auszusetzen oder einzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40195536","since":"2018-01-03"} -->
+<!-- {"label":"§ 14","id":"NOR40234462","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Tick-Größen**
-§ 14. Das Börseunternehmen ist verpflichtet, Regelungen für die Tick-Größen bei Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten sowie anderen Finanzinstrumenten zu erlassen. Das Börseunternehmen hat eine angemessene Größe der kleinstmöglichen Preisänderung bei den gehandelten Finanzinstrumenten festzulegen, um negative Auswirkungen auf die Marktintegrität und –liquidität zu verringern.
+§ 14. Das Börseunternehmen ist verpflichtet, Regelungen für die Tick-Größen bei Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten sowie anderen Finanzinstrumenten zu erlassen. Das Börseunternehmen hat eine angemessene Größe der kleinstmöglichen Preisänderung bei den gehandelten Finanzinstrumenten festzulegen, um negative Auswirkungen auf die Marktintegrität und –liquidität zu verringern. Die Anwendung von Tick-Größen darf das Börseunternehmen nicht daran hindern, Aufträge mit großem Volumen beim Mittelwert zwischen den aktuellen Geld- und Briefkursen zusammenzuführen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40195537","since":"2018-01-03"} -->
@@ -300,7 +302,7 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 (6) Die FMA kann durch Verordnung die ihr gegenüber bestehendenen Meldepflichten gemäß Abs. 1 und 2 für Positionen in bestimmten Warenderivaten, Emissionszertifikaten oder Derivaten davon aussetzen, wenn aufgrund des Emissionsvolumens ausgeschlossen ist, dass das Positionslimit überschritten wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40195543","since":"2018-01-03"} -->
+<!-- {"label":"§ 21","id":"NOR40234463","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **2. Unterabschnitt**
 **Organisatorische Anforderungen**
@@ -315,7 +317,7 @@ mindestens einmal täglich eine vollständige Aufschlüsselung ihrer Positionen 
 - 7. Maßnahmen festzulegen, die eine regelmäßige Überprüfung der Einhaltung der Zulassungsanforderungen gemäß den §§ 39 bis 41 für die von ihnen zum Handel zugelassenen Finanzinstrumente ermöglichen;
 - 8. über eine interne Revision im Sinne des Art. 24 delegierten Verordnung (EU) 2017/565 zu verfügen.
 (2) Ein Marktbetreiber hat die Ausführung von Kundenaufträgen unter Einsatz des Eigenkapitals oder auf die Zusammenführung sich deckender Kundenaufträge zurückzugreifen zu unterlassen.
-(3) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, unverzüglich jede Änderung in der Person eines Geschäftsleiters sowie jede sonstige Änderung der für die Konzessionserteilung gemäß § 4 maßgeblichen Umstände schriftlich anzuzeigen.
+(3) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, unverzüglich jede Änderung in der Person eines Geschäftsleiters sowie jede sonstige Änderung der für die Konzessionserteilung gemäß § 4 maßgeblichen Umstände schriftlich anzuzeigen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40195544","since":"2018-01-03"} -->
@@ -342,10 +344,10 @@ Sofern das Börseunternehmen und der Dritte demselben Konzern angehören, kann b
 (5) Auf Verlangen hat das Börseunternehmen der Aufsichtsbehörde alle Informationen zur Verfügung zu stellen, die notwendig sind, um zu überprüfen, ob die Aufforderungen dieses Bundesgesetzes betreffend die Auslagerung von Aufgaben eingehalten werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40195545","since":"2018-01-03"} -->
+<!-- {"label":"§ 23","id":"NOR40234464","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Allgemeine Geschäftsbedingungen**
-§ 23. (1) Das Börseunternehmen hat Allgemeine Geschäftsbedingungen aufzustellen, die, wie auch jede Änderung derselben, von der FMA, jedoch bei allgemeinen Warenbörsen vom Bundesminister für Wissenschaft, Forschung und Wirtschaft, zu bewilligen sind.
+§ 23. (1) Das Börseunternehmen hat Allgemeine Geschäftsbedingungen aufzustellen, die, wie auch jede Änderung derselben, von der FMA, jedoch bei allgemeinen Warenbörsen von der Bundesministerin für Digitalisierung und Wirtschaftsstandort, zu bewilligen sind.
 (2) Die Allgemeinen Geschäftsbedingungen haben insbesondere
 - 1. Regeln über die Börsemitgliedschaft,
 - 2. Regeln über die Börsezeit,
@@ -412,10 +414,10 @@ festzulegen sind.
 Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ressourcen zurückgreifen, die er für angemessen hält, einschließlich externer Berater.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40195549","since":"2018-01-03"} -->
+<!-- {"label":"§ 27","id":"NOR40234465","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Vorlage des Jahresabschlusses**
-§ 27. (1) Der geprüfte Jahresabschluss, der Lagebericht, der Konzernabschluss und der Konzernlagebericht sowie die Prüfungsberichte über den Jahresabschluss, den Lagebericht, den Konzernabschluss und den Konzernlagebericht sind vom Börseunternehmen längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, vorzulegen.
+§ 27. (1) Der geprüfte Jahresabschluss, der Lagebericht, der Konzernabschluss und der Konzernlagebericht sowie die Prüfungsberichte über den Jahresabschluss, den Lagebericht, den Konzernabschluss und den Konzernlagebericht sind vom Börseunternehmen längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, vorzulegen.
 (2) Der Abschlussprüfer hat den Jahresabschluss des Börseunternehmens, die Buchführung und die Funktionsfähigkeit des Systems der EDV dahingehend zu überprüfen, ob die technischen Einrichtungen eine ausreichende Überwachung im Sinne des § 7 Abs. 2 gewährleisten und insbesondere für die gemäß § 7 Abs. 2 erforderlichen Ermittlungen geeignet sind. Das Ergebnis der Prüfung ist vom Abschlussprüfer in seinen schriftlichen Bericht aufzunehmen.
 (3) Die Prüfung durch den Abschlussprüfer hat auch die Beachtung der Bestimmungen dieses Bundesgesetzes zu umfassen, und das Prüfungsergebnis ist in den Prüfungsbericht aufzunehmen. Auf den Abschlussprüfer des Börseunternehmens ist § 93 WAG 2018 anzuwenden.
 (4) Börseunternehmen gelten als Unternehmen von öffentlichem Interesse gemäß § 189a Z 1 UGB.
@@ -527,14 +529,14 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 (3) Die Bestimmungen des § 34 Abs. 1 bis 3 über Ausschließung und Ruhen gelten auch für Börsebesucher.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40195559","since":"2018-01-03"} -->
+<!-- {"label":"§ 37","id":"NOR40234466","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **3. Unterabschnitt**
 **Zulassung und Handel an der Wertpapierbörse**
 **Sonderbestimmungen für die Wiener Börse**
 § 37. (1) Die Wiener Börse ist zugleich Wertpapierbörse und allgemeine Warenbörse.
 (2) Die Konzession gemäß § 3 für die Leitung und Verwaltung der Wiener Börse ist von der FMA im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erteilen.
-(3) Für Anzeigen, Maßnahmen und Bewilligungen nach den §§ 48 und 58 betreffend das die Wiener Börse leitende und verwaltende Börseunternehmen ist die FMA im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zuständig.
+(3) Für Anzeigen, Maßnahmen und Bewilligungen nach den §§ 48 und 58 betreffend das die Wiener Börse leitende und verwaltende Börseunternehmen ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40195560","since":"2018-01-03"} -->
@@ -653,24 +655,24 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 § 46. Der Prospekt ist unbeschadet Art. 24 ff der Verordnung (EU) 2017/1129 gemäß den Bestimmungen der Verordnung (EU) 2017/1129 zu erstellen und von der FMA gemäß Art. 20 der Verordnung (EU) 2017/1129 zu billigen. Ein gemäß § 12 Abs. 3 erster Satz des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, erstellter und von der FMA gebilligter Prospekt berechtigt nicht zur Börsenzulassung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40195570","since":"2018-01-03"} -->
+<!-- {"label":"§ 48","id":"NOR40234468","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Beteiligungen**
-§ 48. (1) Jeder der beabsichtigt, eine qualifizierte Beteiligung an einem Börseunternehmen direkt oder indirekt zu halten, hat dies zuvor der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen. Dies gilt nicht für den Fall, dass die qualifizierte Beteiligung über ein Börseunternehmen gehalten werden soll, das der Bewilligungspflicht gemäß § 58 Abs. 1 Z 4 unterliegt.
-(2) Jeder der beabsichtigt, seine qualifizierte Beteiligung an einem Börseunternehmen derart zu erhöhen, dass die Grenzen von 20 vH, 33 vH oder 50 vH der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder dass das Börseunternehmen sein Tochterunternehmen wird, hat dies zuvor der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, schriftlich anzuzeigen.
-(3) Die FMA, jedoch bei allgemeinen Warenbörsen der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hat innerhalb von drei Monaten nach einer Anzeige gemäß Abs. 1 oder 2 die beabsichtigte Beteiligung zu untersagen, wenn die in § 4 Abs. 1 Z 3 bis 5 genannten Voraussetzungen nicht vorliegen. Wird die Beteiligung nicht untersagt, so kann die FMA, jedoch bei einer allgemeinen Warenbörse der Bundesminister für Wissenschaft, Forschung und Wirtschaft, einen Termin vorschreiben, bis zu dem die in Abs. 1 und 2 genannten Absichten verwirklicht werden müssen.
+§ 48. (1) Jeder der beabsichtigt, eine qualifizierte Beteiligung an einem Börseunternehmen direkt oder indirekt zu halten, hat dies zuvor der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen. Dies gilt nicht für den Fall, dass die qualifizierte Beteiligung über ein Börseunternehmen gehalten werden soll, das der Bewilligungspflicht gemäß § 58 Abs. 1 Z 4 unterliegt.
+(2) Jeder der beabsichtigt, seine qualifizierte Beteiligung an einem Börseunternehmen derart zu erhöhen, dass die Grenzen von 20 vH, 33 vH oder 50 vH der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder dass das Börseunternehmen sein Tochterunternehmen wird, hat dies zuvor der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, schriftlich anzuzeigen.
+(3) Die FMA, jedoch bei allgemeinen Warenbörsen die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hat innerhalb von drei Monaten nach einer Anzeige gemäß Abs. 1 oder 2 die beabsichtigte Beteiligung zu untersagen, wenn die in § 4 Abs. 1 Z 3 bis 5 genannten Voraussetzungen nicht vorliegen. Wird die Beteiligung nicht untersagt, so kann die FMA, jedoch bei einer allgemeinen Warenbörse die Bundesministerin für Digitalisierung und Wirtschaftsstandort, einen Termin vorschreiben, bis zu dem die in Abs. 1 und 2 genannten Absichten verwirklicht werden müssen.
 (4) Die Anzeigepflichten gemäß Abs. 1 und 2 gelten in gleicher Weise für die beabsichtigte Aufgabe einer qualifizierten Beteiligung oder Unterschreitung der in Abs. 2 genannten Grenzen für Beteiligungen an einem Börseunternehmen.
-(5) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, jeden Erwerb und jede Aufgabe von Anteilen sowie jedes Erreichen und jede Über- und Unterschreitung der Beteiligungsgrenzen im Sinne der Abs. 1, 2 und 4 unverzüglich schriftlich anzuzeigen, sobald sie davon Kenntnis erlangen. Weiters haben die Börseunternehmen der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, mindestens einmal jährlich die Namen und Anschriften der Aktionäre schriftlich anzuzeigen, die qualifizierte Beteiligungen halten, sowie deren Ausmaß, wie es sich insbesondere aus den anlässlich der jährlichen Hauptversammlung der Aktionäre oder aus den auf Grund der §§ 130 bis 136 erhaltenen Informationen ergibt. Die Börseunternehmen haben die gemäß diesem Absatz der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, anzuzeigenden Angaben auch in einem der Öffentlichkeit zugänglichen Medium zu veröffentlichen.
+(5) Die Börseunternehmen haben der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, jeden Erwerb und jede Aufgabe von Anteilen sowie jedes Erreichen und jede Über- und Unterschreitung der Beteiligungsgrenzen im Sinne der Abs. 1, 2 und 4 unverzüglich schriftlich anzuzeigen, sobald sie davon Kenntnis erlangen. Weiters haben die Börseunternehmen der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, mindestens einmal jährlich die Namen und Anschriften der Aktionäre schriftlich anzuzeigen, die qualifizierte Beteiligungen halten, sowie deren Ausmaß, wie es sich insbesondere aus den anlässlich der jährlichen Hauptversammlung der Aktionäre oder aus den auf Grund der §§ 130 bis 136 erhaltenen Informationen ergibt. Die Börseunternehmen haben die gemäß diesem Absatz der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, anzuzeigenden Angaben auch in einem der Öffentlichkeit zugänglichen Medium zu veröffentlichen.
 (6) Personen, die direkt oder indirekt wesentlichen Einfluss auf die Verwaltung des geregelten Marktes nehmen können, haben die dafür erforderliche Eignung zu besitzen.
-(7) Besteht die Gefahr, dass der durch qualifiziert beteiligte Eigentümer ausgeübte Einfluss den im Interesse einer soliden und umsichtigen Führung des Börseunternehmens zu stellenden Ansprüchen nicht genügt, so hat die FMA, jedoch bei allgemeinen Warenbörsen der Bundesminister für Wissenschaft, Forschung und Wirtschaft, die zur Abwehr dieser Gefahr oder zur Beendigung eines solchen Zustands erforderlichen Maßnahmen zu ergreifen. Solche Maßnahmen sind insbesondere:
+(7) Besteht die Gefahr, dass der durch qualifiziert beteiligte Eigentümer ausgeübte Einfluss den im Interesse einer soliden und umsichtigen Führung des Börseunternehmens zu stellenden Ansprüchen nicht genügt, so hat die FMA, jedoch bei allgemeinen Warenbörsen die Bundesministerin für Digitalisierung und Wirtschaftsstandort, die zur Abwehr dieser Gefahr oder zur Beendigung eines solchen Zustands erforderlichen Maßnahmen zu ergreifen. Solche Maßnahmen sind insbesondere:
 - 1. Maßnahmen im Sinne des § 93 Abs. 7 oder
 - 2. der Antrag bei dem für den Sitz des Börseunternehmens zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof auf Anordnung des Ruhens der Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden,
   - a) für die Dauer dieser Gefahr, wobei deren Ende vom Gerichtshof festzustellen ist, oder
   - b) bis zum Kauf dieser Aktien durch Dritte nach erfolgter Nichtuntersagung gemäß Abs. 3;
 der Gerichtshof entscheidet im Verfahren außer Streitsachen.
-(8) Die FMA, jedoch bei einer allgemeinen Warenbörse der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hat geeignete Maßnahmen gegen die in den Abs. 1 und 2 genannten Personen zu ergreifen, wenn sie ihren Verpflichtungen zur vorherigen Unterrichtung nicht nachkommen oder wenn sie eine Beteiligung entgegen einer Untersagung gemäß Abs. 3 oder ohne eine Bewilligung gemäß § 58 Abs. 1 erwerben. Die Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden, ruhen
-- 1. bis zur Feststellung der FMA, jedoch bei einer allgemeinen Warenbörse des Bundesministers für Wissenschaft, Forschung und Wirtschaft, dass der Erwerb der Beteiligung gemäß Abs. 3 nicht untersagt worden wäre oder
-- 2. bis zur Feststellung der FMA, jedoch bei einer allgemeinen Warenbörse des Bundesministers für Wissenschaft, Forschung und Wirtschaft, dass der Grund für die erfolgte Untersagung nicht mehr besteht.
+(8) Die FMA, jedoch bei einer allgemeinen Warenbörse die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hat geeignete Maßnahmen gegen die in den Abs. 1 und 2 genannten Personen zu ergreifen, wenn sie ihren Verpflichtungen zur vorherigen Unterrichtung nicht nachkommen oder wenn sie eine Beteiligung entgegen einer Untersagung gemäß Abs. 3 oder ohne eine Bewilligung gemäß § 58 Abs. 1 erwerben. Die Stimmrechte für jene Aktien, die von den betreffenden Aktionären gehalten werden, ruhen
+- 1. bis zur Feststellung der FMA, jedoch bei einer allgemeinen Warenbörse der Bundesministerin für Digitalisierung und Wirtschaftsstandort, dass der Erwerb der Beteiligung gemäß Abs. 3 nicht untersagt worden wäre oder
+- 2. bis zur Feststellung der FMA, jedoch bei einer allgemeinen Warenbörse der Bundesministerin für Digitalisierung und Wirtschaftsstandort, dass der Grund für die erfolgte Untersagung nicht mehr besteht.
 (9) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 7, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 4 Abs. 1 Z 3 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 8 hat die FMA, jedoch bei einer allgemeinen Warenbörse der Bundesminister für Wissenschaft, Forschung und Wirtschaft, beim gemäß Abs. 7 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihm bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Das Börseunternehmen und die betreffenden Aktionäre und sonstigen Anteilseigner haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt werden, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Rekursgerichtes findet ein weiterer Rechtszug nicht statt.
 (10) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 58 Abs. 1 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
@@ -733,18 +735,18 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 § 57. Aktien und andere Beteiligungspapiere einer Gesellschaft mit dem Sitz in einem Drittland gemäß § 2 Z 8 BWG, die weder in dem Sitzstaat noch in dem Staat der hauptsächlichen Verbreitung an einer Börse notiert sind, dürfen nur zugelassen oder gehandelt werden, wenn glaubhaft gemacht wird, dass die Notierung in diesen Staaten nicht aus Gründen des Anlegerschutzes unterblieben ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40203496","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40234469","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **4. Unterabschnitt**
 **Warenbörse und Börsesensale**
 **Bewilligungen**
-§ 58. (1) Eine besondere Bewilligung der FMA, jedoch bei allgemeinen Warenbörsen des Bundesministers für Wissenschaft, Forschung und Wirtschaft, ist erforderlich:
+§ 58. (1) Eine besondere Bewilligung der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, ist erforderlich:
 - 1. Für jede Verschmelzung von Börseunternehmen gemäß § 219 AktG, BGBl. Nr. 98/1965 oder Umwandlung gemäß § 2 des Umwandlungsgesetzes – UmwG, BGBl. Nr. 304/1996;
 - 2. für jede Spaltung von Börseunternehmen gemäß § 1 des Spaltungsgesetzes – SpaltG, BGBl. Nr. 304/1996;
 - 3. für jedes Erreichen, Überschreiten bzw. Unterschreiten der Grenzen von 10 vH (qualifizierte Beteiligung), 20 vH, 33 vH und 50 vH der Stimmrechte oder des Kapitals eines Börseunternehmens, sofern ein anderes Börseunternehmen diese Stimmrechte oder das Kapital direkt oder indirekt hält, erwirbt oder abgibt;
 - 4. für die Errichtung von Zweigstellen in einem Drittland.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten die §§ 3 bis 5. Wird der gesamte Börsebetrieb eines Börseunternehmens abgespalten, so gehen die Konzessionen sowie die für das abgespaltene Börseunternehmen erteilten Genehmigungen auf die übernehmende Aktiengesellschaft über.
-(3) Bewilligungen gemäß Abs. 1 Z 1 und 2 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch der FMA, jedoch bei allgemeinen Warenbörsen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, zuzustellen.
+(3) Bewilligungen gemäß Abs. 1 Z 1 und 2 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch der FMA, jedoch bei allgemeinen Warenbörsen der Bundesministerin für Digitalisierung und Wirtschaftsstandort, zuzustellen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40195581","since":"2018-01-03"} -->
@@ -1133,20 +1135,20 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 (4) Der ARM hat Systeme einzurichten, die effektiv imstande sind, Geschäftsmeldungen auf Vollständigkeit zu prüfen, durch die Wertpapierfirma verschuldete Lücken und offensichtliche Fehler zu erkennen und — sofern solche Fehler oder Lücken auftreten — der Wertpapierfirma genaue Angaben hierzu zu übermitteln sowie bei derlei fehlerhaften Meldungen eine Neuübermittlung anzufordern. Der ARM hat ferner Systeme einzurichten, die den ARM in die Lage versetzen, selbst verschuldete Fehler oder Lücken zu erkennen, diese zu berichtigen und der zuständigen Behörde korrigierte und vollständige Meldungen der Geschäfte zu übermitteln oder gegebenenfalls erneut zu übermitteln.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40195614","since":"2018-01-03"} -->
+<!-- {"label":"§ 92","id":"NOR40234470","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **6. Abschnitt**
 **Aufsichtsbefugnisse**
 **1. Unterabschnitt**
 **Aufsicht**
-§ 92. (1) Die Wertpapierbörsen und der dortige Handel sowie die von Börseunternehmen betriebenen MTF und OTF und der dortige Handel unterliegen der Aufsicht der FMA. Die FMA überwacht die Rechtmäßigkeit der Börseorganisation und der Beschlüsse der Organe des Börseunternehmens insbesondere im Wege des gemäß § 98 zu bestellenden Börsekommissärs. Die allgemeinen Warenbörsen und der dortige Handel unterliegen der Aufsicht des Bundesministers für Wissenschaft, Forschung und Wirtschaft. Die Aufsichtsbehörden haben die Einhaltung aller für Börsen geltenden Rechtsvorschriften zu überwachen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Verletzt das Börseunternehmen Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so haben die zuständigen Aufsichtsbehörden unbeschadet der bei Gefahr in Verzug gemäß § 93 Abs. 7 erforderlichen Maßnahmen dem Börseunternehmen unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
+§ 92. (1) Die Wertpapierbörsen und der dortige Handel sowie die von Börseunternehmen betriebenen MTF und OTF und der dortige Handel unterliegen der Aufsicht der FMA. Die FMA überwacht die Rechtmäßigkeit der Börseorganisation und der Beschlüsse der Organe des Börseunternehmens insbesondere im Wege des gemäß § 98 zu bestellenden Börsekommissärs. Die allgemeinen Warenbörsen und der dortige Handel unterliegen der Aufsicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort. Die Aufsichtsbehörden haben die Einhaltung aller für Börsen geltenden Rechtsvorschriften zu überwachen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Verletzt das Börseunternehmen Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so haben die zuständigen Aufsichtsbehörden unbeschadet der bei Gefahr in Verzug gemäß § 93 Abs. 7 erforderlichen Maßnahmen dem Börseunternehmen unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
 (2) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben im Rahmen ihrer Aufsicht gemäß Abs. 1 die Einhaltung der Bestimmungen dieses Bundesgesetzes sowie einer aufgrund dieses Bundesgesetzes erlassenen Verordnung, der Verordnung (EU) Nr. 600/2014 und, soweit anwendbar, der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) Nr. 1031/2010 sowie einer aufgrund einer dieser EU-Verordnungen oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung sowie eines für die Börseaufsicht relevanten technischen Standards im Sinne von Art. 10 bis 15 der Verordnung (EU) Nr. 1095/2010 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionierenden Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Bei Vollziehung der genannten Bestimmungen hat die FMA der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von ESMA beschlossenen Maßnahmen anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 (3) Die FMA hat ein Verzeichnis der inländischen geregelten Märkte zu führen und dieses der Europäischen Kommission, ESMA und den zuständigen Behörden der anderen Mitgliedstaaten zu übermitteln.
 (4) Die FMA kann als zuständige Behörde für den Titel II der Verordnung (EU) Nr. 600/2014 durch Verordnung Ausnahmen von der Vorhandelstransparenz gemäß Art. 4, 9 und Art. 18 Abs. 2 der Verordnung (EU) Nr. 600/2014 sowie Aufschub für die Nachhandelstransparenz gemäß Art. 7, 11, Art. 20 Abs. 2 und Art. 21 Abs. 4 der Verordnung (EU) Nr. 600/2014 gewähren.
-(5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zuständig.
+(5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40203497","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 93","id":"NOR40234471","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Überwachungsbefugnisse der FMA**
 § 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die erforderlich sind,
@@ -1176,7 +1178,7 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 - 20. ein vorübergehendes Verbot der Ausübung der Berufstätigkeit zu verhängen.
 (3) Dem gemäß § 98 bestellten Börsekommissär stehen die in Abs. 2 Z 1 und 2 genannten Befugnisse gegenüber den Geschäftsleitern, allen sonstigen Funktionären und Mitarbeitern des Börseunternehmens, den Abwicklungsstellen und den Börsesensalen zu.
 (4) Mit der Einsichtnahme nach Abs. 2 Z 1 kann auch ein beeideter Wirtschaftsprüfer beauftragt werden, der die Räumlichkeiten des Börseunternehmens, der Vermittler und der Abwicklungsstellen unter Vorlage des Prüfungsauftrags betreten darf.
-(5) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann im Rahmen der ihm gemäß § 92 Abs. 1 übertragenen Aufsicht über allgemeine Warenbörsen unbeschadet der ihm aufgrund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse die Befugnisse gemäß Abs. 2 Z 1 bis 3, 14, 17 und 19 ausüben.
+(5) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort kann im Rahmen der ihm gemäß § 92 Abs. 1 übertragenen Aufsicht über allgemeine Warenbörsen unbeschadet der ihm aufgrund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse die Befugnisse gemäß Abs. 2 Z 1 bis 3, 14, 17 und 19 ausüben.
 (6) Verletzt eine natürliche oder juristische Person eine der in § 92 Abs. 2 genannten Bestimmungen oder Bestimmungen eines auf Basis der vorgenannten Bestimmungen erlassenen Bescheides, so kann die FMA die in § 70 Abs. 4 Z 1 BWG genannte Maßnahme gegen die natürliche oder juristische Person ergreifen; gegenüber einem Rechtsträger gemäß § 26 Abs. 1 WAG 2018 kann die FMA auch die Maßnahme gemäß § 70 Abs. 4 Z 2 BWG ergreifen.
 (7) Erfolgt die Rechtsverletzung gemäß Abs. 6 durch das Börseunternehmen und besteht Gefahr im Verzug oder wird einem Auftrag gemäß Abs. 6 durch das Börseunternehmen nicht fristgerecht entsprochen, so haben die Aufsichtsbehörden zur Erfüllung ihrer Aufsichtspflicht und zur Hintanhaltung von Missständen
 - 1. bei Säumigkeit des Börseunternehmens die erforderlichen Entscheidungen und Maßnahmen gemäß diesem Bundesgesetz für die Dauer der Gefahr und Säumigkeit zu treffen,
@@ -1222,10 +1224,10 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 § 97. Bei Ausübung der Aufsichts- und Ermittlungsbefugnisse gemäß § 93 Abs. 2 sind die Bestimmungen der Verordnung (EU) 2016/679 einzuhalten.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40195620","since":"2018-01-03"} -->
+<!-- {"label":"§ 98","id":"NOR40234472","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Börsekommissäre**
-§ 98. (1) Der Bundesminister für Finanzen hat für jede Wertpapierbörse, der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat für jede allgemeine Warenbörse einen Börsekommissär und die erforderliche Anzahl von Stellvertretern zu bestellen. Der Börsekommissär und seine Stellvertreter müssen in einem privatrechtlichen oder in einem öffentlich-rechtlichen Dienstverhältnis des Aktivstandes zu einer Gebietskörperschaft stehen oder dem Berufsstand der Rechtsanwälte oder Wirtschaftsprüfer angehören. Sie sind in der Funktion als Börsekommissär an die Weisungen der zuständigen Aufsichtsbehörden gebunden. Die zuständigen Bundesminister können die Börsekommissäre und deren Stellvertreter jederzeit abberufen.
+§ 98. (1) Der Bundesminister für Finanzen hat für jede Wertpapierbörse, die Bundesministerin für Digitalisierung und Wirtschaftsstandort hat für jede allgemeine Warenbörse einen Börsekommissär und die erforderliche Anzahl von Stellvertretern zu bestellen. Der Börsekommissär und seine Stellvertreter müssen in einem privatrechtlichen oder in einem öffentlich-rechtlichen Dienstverhältnis des Aktivstandes zu einer Gebietskörperschaft stehen oder dem Berufsstand der Rechtsanwälte oder Wirtschaftsprüfer angehören. Sie sind in der Funktion als Börsekommissär an die Weisungen der zuständigen Aufsichtsbehörden gebunden. Die zuständigen Bundesminister können die Börsekommissäre und deren Stellvertreter jederzeit abberufen.
 (2) Die Börsekommissäre und ihre Stellvertreter sind vom Börseunternehmen zu allen seinen Hauptversammlungen, allen Sitzungen seines Aufsichtsrates, allen entscheidungsbefugten Sitzungen von Ausschüssen seines Aufsichtsrates sowie denjenigen Sitzungen seiner Geschäftsleiter, bei denen über die Zulassung als Börsemitglied, das Ruhen der Börsemitgliedschaft oder die Ausschließung von der Börsemitgliedschaft oder über die Zulassung oder den Widerruf der Zulassung von Verkehrsgegenständen zu den einzelnen Handelsarten entschieden wird, rechtzeitig einzuladen. Auf ihren Antrag ist ihnen jederzeit das Wort zu erteilen. Alle Protokolle über die Organsitzungen, zu denen sie einzuladen sind, sind ihnen unverzüglich zu übersenden. Die Börsekommissäre und ihre Stellvertreter haben jederzeit das Recht, die Börseversammlungen zu besuchen.
 (3) Die Börsekommissäre haben gegen Beschlüsse und Entscheidungen der Organe des Börseunternehmens, durch die sie Bundesgesetze, Verordnungen oder Bescheide der zuständigen Aufsichtsbehörden für verletzt erachten, unverzüglich Einspruch zu erheben. Im Einspruch hat der Börsekommissär anzugeben, welche Vorschriften der Beschluss nach seiner Ansicht verletzt. Durch den Einspruch wird die Wirksamkeit des Beschlusses bis zur aufsichtsbehördlichen Entscheidung aufgeschoben. Das betreffende Organ kann die Entscheidung der zuständigen Aufsichtsbehörde innerhalb einer Woche ab dem Einspruch beantragen. Wird der Einspruch bestätigt, ist die Vollziehung des Beschlusses unzulässig; der Einspruch tritt außer Kraft, wenn die zuständige Aufsichtsbehörde nicht innerhalb einer Woche ab Einlangen des Antrages des Organs über die Wirksamkeit entscheidet.
 (4) Beschlüsse und Entscheidungen der Organe des Börseunternehmens, die außerhalb einer Sitzung getroffen werden, sind dem Börsekommissär und seinen Stellvertretern unverzüglich mitzuteilen. In diesem Fall kann der Börsekommissär nur binnen zweier Börsetage nach Eröffnung des Beschlusses oder der Entscheidung Einspruch erheben.
@@ -1459,27 +1461,17 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 3 vor und ist
 § 113. Für die Verhängung von Verwaltungsstrafen gemäß den §§ 105 bis 109 ist in erster Instanz die FMA zuständig.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40195636","since":"2018-01-03"} -->
+<!-- {"label":"§ 114","id":"NOR40234473","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 § 114. Mit der Vollziehung
 - 1. der § 23 Abs. 2, § 50 und § 51 ist der Bundesminister für Justiz;
-- 2. der §§ 59 und 60 und der Aufsicht über Warenbörsen gemäß § 92 Abs. 1 sowie Art. 7 Abs. 1 lit. b der Verordnung (EU) Nr. 596/2014 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft;
+- 2. der §§ 59 und 60 und der Aufsicht über Warenbörsen gemäß § 92 Abs. 1 sowie Art. 7 Abs. 1 lit. b der Verordnung (EU) Nr. 596/2014 ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort;
 - 3. des § 74 zweiter Satz ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 4. der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Finanzen;
 betraut.
 
-## § 115
-<!-- {"label":"§ 115","id":"NOR40195637","since":"2018-01-03"} -->
-
-§ 115. Unbeschadet Art. XIII ff EGZPO treten, soweit in anderen Rechtsvorschriften auf das „Statut“ einer Börse Bezug genommen wird, an dessen Stelle die „Allgemeinen Geschäftsbedingungen“ des betreffenden Börseunternehmens.
-
-## § 116
-<!-- {"label":"§ 116","id":"NOR40195638","since":"2018-01-03"} -->
-
-§ 116. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
-
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40195639","since":"2018-01-03"} -->
+<!-- {"label":"§ 117","id":"NOR40234474","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **9. Abschnitt**
 **Übergangsbestimmungen**
@@ -1491,7 +1483,7 @@ Die Bestimmungen der §§ 61 bis 74 treten für die an einer österreichischen W
 - 4. Eine im Zeitpunkt der Auflösung der Wiener Börsekammer aufrechte Bestellung als Börsesensal ersetzt die Bestellung durch die FMA gemäß § 61 Abs. 2.
 - 5. Die Veröffentlichungsverordnung 2002, BGBl. II Nr. 112/2002 gilt als Verordnung der FMA weiter. Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 97/2001 aufrechte Berechtigungen gelten unabhängig von Konzessions- und Bewilligungserfordernissen nach diesem Bundesgesetz fort.
 - 6. (zu § 3)
-Eine Konzession zur Leitung und Verwaltung einer Wertpapierbörse, die vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 60/2007 erteilt wurde, gilt nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2007 als Konzession zum Betrieb geregelter Märkte. Die vom Börseunternehmen zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 60/2007 betriebenen Märkte des Amtlichen Handels und des Geregelten Freiverkehrs sind geregelte Märkte gemäß § 1 Z 2. Der ungeregelte dritte Markt gemäß § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2007 ist nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2007 ein multilaterales Handelssystem; eine Bewilligung der FMA gemäß § 3 Abs. 3 ist hierfür nicht erforderlich. Unbeschadet der vorstehenden Bestimmungen haben Börseunternehmen bei dem Betrieb geregelter Märkte und multilateraler Handelssysteme § 76 Abs. 2 Z 4, 5 und 6 einzuhalten.
+Eine Konzession zur Leitung und Verwaltung einer Wertpapierbörse, die vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 60/2007 erteilt wurde, gilt nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2007 als Konzession zum Betrieb geregelter Märkte. Die vom Börseunternehmen zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 60/2007 betriebenen Märkte des Amtlichen Handels und des Geregelten Freiverkehrs sind geregelte Märkte gemäß § 1 Z 2. Der ungeregelte dritte Markt gemäß § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2007 ist nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2007 ein multilaterales Handelssystem; eine Bewilligung der FMA gemäß § 3 Abs. 3 ist hierfür nicht erforderlich. Unbeschadet der vorstehenden Bestimmungen haben Börseunternehmen bei dem Betrieb geregelter Märkte und multilateraler Handelssysteme § 75 Abs. 2 Z 3, 4 und 5 einzuhalten.
 - 7. (zu § 15 BörseG in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2007)
 Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 60/2007 bestehende Börsemitgliedschaften berechtigen weiterhin zum Handel an vom Börseunternehmen betriebenen geregelten Märkten und multilateralen Handelssystemen.
 - 8. (zum Entfall von § 69 BörseG in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2007)
@@ -1540,7 +1532,7 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 - 3. für die Zwecke des Abs. 1 Z 10 eine indikative Liste der Hilfsmittel zu erstellen, die nicht als elektronische Hilfsmittel anzusehen sind, und dabei Anhang I der Richtlinie (EU) 2015/1535, ABl. Nr. L 241 vom 17.9.2015 S. 1, Rechnung zu tragen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40195641","since":"2018-01-03"} -->
+<!-- {"label":"§ 119","id":"NOR40234475","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Allgemeine Pflichten der Emittenten**
 § 119. (1) Jeder Emittent hat für neu ausgegebene Aktien derselben Gattung wie die Aktien, die bereits an der Börse amtlich notieren, innerhalb eines Jahres nach der Emission die Einbeziehung dieser neu ausgegebenen Aktien in den Börsehandel zu beantragen. Bei Aktien, die im Zeitpunkt der Emission im Sinne des § 39 Abs. 3 nicht uneingeschränkt handelbar sind, läuft diese Frist ab dem Zeitpunkt der uneingeschränkten Handelbarkeit.
@@ -1558,8 +1550,9 @@ Finanzinstrumente, die bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes B
 (10) Sind Tatsachen gemäß Abs. 9 zu veröffentlichen, ersetzt diese Veröffentlichung jene gemäß § 65 Abs. 1a zweiter Satz, § 95 Abs. 6, § 98 Abs. 3, § 153 Abs. 4, § 159 Abs. 2 Z 3, § 159 Abs. 3 und § 171 Abs. 1 letzter Satz AktG.
 (11) Jeder Emittent von Wertpapieren mit Stimmrecht mit Sitz in einem anderen Vertragsstaat des EWR hat, falls die erstmalige Zulassung der Wertpapiere zum Handel gleichzeitig im Inland sowie in einem anderen EWR-Mitgliedstaat erfolgte, der nicht gleichzeitig der Sitzstaat ist, am ersten Handelstag der FMA, dem Börseunternehmen und der Übernahmekommission mitzuteilen, welcher Vertragsstaat des EWR für die Beaufsichtigung von öffentlichen Angeboten zuständig sein soll (§ 27c Abs. 1 Z 3 ÜbG). Die Mitteilung ist durch Bekanntmachung im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 (12) Die Veröffentlichungs- und Mitteilungspflichten gemäß den §§ 119 bis 136, 138 und 139 gelten für Emittenten, bezüglich derer Österreich Aufnahmemitgliedstaat ist, sowie bezüglich Aktionären solcher Emittenten gemäß § 130 und diesen gleichzustellenden Personen gemäß § 133 jedoch nur insoweit, als sie nicht über das in der Richtlinie 2004/109/EG Geforderte hinausgehen.
-(13) Von den Veröffentlichungs- und Mitteilungspflichten gemäß den §§ 119 bis 136, 138 und 139 gelten für Anteile, die von Organismen für gemeinsame Anlagen eines anderen als des geschlossenen Typs gemäß der Richtlinie 85/611/EWG (OGAW´s) ausgegeben werden, sowie für Anteile, die im Rahmen derartiger Organismen erworben oder veräußert werden, lediglich die Bestimmungen der §§ 130 bis 136, 138 und 139.
+(13) Von den Veröffentlichungs- und Mitteilungspflichten gemäß den §§ 119 bis 136, 138 und 139 gelten für Anteile, die von Organismen für gemeinsame Anlagen eines anderen als des geschlossenen Typs gemäß der Richtlinie 2009/65/EU (OGAW´s) ausgegeben werden, sowie für Anteile, die im Rahmen derartiger Organismen erworben oder veräußert werden, lediglich die Bestimmungen der §§ 130 bis 136, 138 und 139.
 (14) Vom Bund oder den regionalen Gebietskörperschaften begebene Wertpapiere, die zum Handel an einem geregelten Markt zugelassen sind, sind von der Anwendung des § 121 Abs. 2 bis 5 ausgenommen.
+(15) Der Emittent, dessen Finanzinstrumente zum Handel an einem KMUWachstumsmarkt zugelassen sind, hat in seine Insiderliste alle in Art. 18 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 596/2014 genannten Personen nach den in Art. 18 Abs. 6 4. Unterabsatz der Verordnung (EU) Nr. 596/2014 genannten Standards aufzunehmen. Diese Liste ist der FMA auf Verlangen unverzüglich vorzulegen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40195642","since":"2018-01-03"} -->
@@ -1955,7 +1948,7 @@ Ab dem 1. Jänner 2020 sind alle Jahresfinanzberichte gemäß § 124 in einem ei
 § 152. Die FMA ist unbeschadet der Zuständigkeit der ordentlichen Gerichte die zuständige Behörde für die Zwecke der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1. Sie hat die Kommission, die ESMA und die anderen zuständigen Behörden der anderen Mitgliedstaaten hievon entsprechend in Kenntnis zu setzen. Die FMA hat die Anwendung der Bestimmungen dieser Verordnung im Inland, auf alle im Inland ausgeführten Handlungen und auf im Ausland ausgeführte Handlungen in Bezug auf Instrumente, die zum Handel an einem geregelten Markt zugelassen sind, für die eine Zulassung zum Handel auf einem solchen Markt beantragt wurde, die auf einer Versteigerungsplattform versteigert wurden oder die auf einem im Inland betriebenen multilateralen oder organisierten Handelssystem gehandelt werden oder für die eine Einbeziehung in den Handel auf einem multilateralen Handelssystem im Inland beantragt wurde, zu gewährleisten.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40195675","since":"2018-01-03"} -->
+<!-- {"label":"§ 153","id":"NOR40234476","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Befugnisse der zuständigen Behörde**
 § 153. (1) Zur Wahrnehmung ihrer Aufgaben gemäß der Verordnung (EU) Nr. 596/2014 hat die FMA unbeschadet ihrer Befugnisse nach den sonstigen Verfahrensbestimmungen folgende besonderen Aufsichts- und Ermittlungsbefugnisse zur Verfügung:
@@ -1979,6 +1972,7 @@ Ab dem 1. Jänner 2020 sind alle Jahresfinanzberichte gemäß § 124 in einem ei
 (8) Für die Erteilung einer Auskunft über Daten der Nachrichtenübermittlung (Abs. 3) gelten die Bestimmungen der §§ 137 Abs. 3, 138 Abs. 2 bis 4, 139 Abs. 1, 2 und 4 und 144 StPO sinngemäß, wobei an die Stelle der Staatsanwaltschaft die FMA tritt. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen. Nachdem die Auskunft erteilt wurde, hat die FMA die Bewilligung der Auskunft den davon Betroffenen unverzüglich zuzustellen. Die Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck dieses oder eines anderen Verfahrens gefährdet wäre und dies notwendig und verhältnismäßig ist. Als Beweismittel dürfen Daten der Nachrichtenübermittlung nur verwendet werden, wenn die Ermittlungsmaßnahme nach Abs. 3 rechtmäßig bewilligt wurde. Sie dürfen nur zum Nachweis der strafbaren Handlung, deretwegen die Ermittlungsmaßnahme bewilligt wurde, einer anderen Straftat nach den §§ 154, 155 Abs. 1 Z 2, 163 und 164 oder einer Straftat, deretwegen eine Ermittlungsmaßnahme nach § 135 Abs. 2 Z 3 oder 4 StPO hätte angeordnet werden können, verwendet werden.
 (9) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Durchsuchungen im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten. Im Rahmen einer Durchsuchung der FMA sind die hilfeleistenden Organe des öffentlichen Sicherheitsdienstes auch ermächtigt, die FMA durch die Sicherung von Unterlagen in elektronischer Form zu unterstützen.
 (10) Die Bestimmungen dieses Bundesgesetzes bleiben durch die Bestimmungen des 12. Abschnitts des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl. I Nr. 70/2003, unberührt.
+(11) Die FMA kann durch Verordnung eine zulässige Marktpraxis für den inländischen Markt gemäß Art. 13 Abs. 2 der Verordnung (EU) Nr. 596/2014 festlegen oder anerkennen.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR40195676","since":"2018-01-03"} -->
@@ -1994,7 +1988,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Im Falle der vorsätzlichen Begehung der in Abs. 1 Z 1 und 3 bezeichneten Tat ist der Versuch strafbar.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40195677","since":"2018-01-03"} -->
+<!-- {"label":"§ 155","id":"NOR40234482","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Andere Verwaltungsübertretungen**
 § 155. (1) Wer
@@ -2004,9 +1998,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 - 4. seine Verpflichtungen in Bezug auf Eigengeschäfte gemäß Art. 19 der Verordnung (EU) Nr. 596/2014 nicht erfüllt oder gegen daran anknüpfende Verpflichtungen gemäß der aufgrund Art. 19 Abs. 15 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards verstößt,
 - 5. entgegen Art. 20 Abs. 1 der Verordnung (EU) Nr. 596/2014 oder der aufgrund Art. 20 Abs. 3 der Verordnung (EU) Nr. 596/2014 erlassenen technischen Durchführungsstandards Anlageempfehlungen oder andere Informationen, durch die eine Anlagestrategie empfohlen oder vorgeschlagen wird, erstellt oder verbreitet,
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zum Dreifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt oder hinsichtlich der Z 1 und 2 mit einer Geldstrafe bis zu 1 Million Euro oder hinsichtlich der Z 3 bis 5 mit einer Geldstrafe bis zu 500 000 Euro zu bestrafen.
-(2) Die FMA hat von der Bestrafung gemäß Abs. 1 Z 4 des Emittenten abzusehen,
-- 1. wenn dieser nachweisen kann, dass die meldepflichtige Person gemäß Art. 19 Abs. 1 der Verordnung (EU) Nr. 596/2014 die Meldung gemäß Art. 19 UAbs. 1 der Verordnung (EU) Nr. 596/2014 so spät dem Emittenten übermittelt hat, dass es dem Emittenten nicht möglich war, die Meldung innerhalb der Frist gemäß Art. 19 UAbs. 2 der Verordnung (EU) Nr. 596/2014 bei der FMA vorzunehmen und
-- 2. wenn dieser die Veröffentlichung an dem dem Erhalt der Meldung nachfolgenden Geschäftstag vornimmt.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 15, BGBl. I Nr. 98/2021)
 (3) Die FMA ist ermächtigt, mit Verordnung den in Art. 19 Abs. 8 der Verordnung (EU) Nr. 596/2014 festgelegten Schwellenwert auf Basis der Ermächtigung in Art. 19 Abs. 9 der Verordnung (EU) Nr. 596/2014 auf 20 000 Euro anzuheben, wenn dies der Verwaltungsvereinfachung dient und dem Informationsbedürfnis der Anleger zweckmäßig ist.
 (4) Bei Aufschub der Veröffentlichung von Insiderinformationen gemäß Art. 17 Abs. 4 der Verordnung (EU) Nr. 569/2014 hat der Emittent die FMA unmittelbar nach Offenlegung der Insiderinformation über den Aufschub zu informieren und der FMA auf Verlangen schriftlich zu erläutern, inwieweit die Voraussetzungen für einen Aufschub erfüllt wurden.
 
@@ -2483,7 +2475,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40216689","since":"2019-07-21","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 190","id":"NOR40234478","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2521,14 +2513,14 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 9. Verordnung (EU) Nr. 236/2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps, ABl. Nr. L 86 vom 24.03.2012 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 909/2014, ABl. Nr. L 257 vom 28.08.2014 S. 1;
 - 10. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, zuletzt geändert durch die delegierte Verordnung (EU) 2017/610, ABl. Nr. L 86 vom 31.03.2017 S. 3;
 - 11. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 25.01.2017 S. 3;
-- 12. Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung), und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinie 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 348 vom 21.12.2016 S. 83;
+- 12. Richtlinie Richtlinie Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2019/2115, ABl. Nr. L 320 vom 11.12.2019 S. 1.
 - 13. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1;
 - 14. Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 349 vom 21.12.2016 S. 5;
 - 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1;
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
 - 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
-- 18. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1.
-- 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12.
+- 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12;
+- 19. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 191
@@ -2541,6 +2533,14 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
+## § 192a
+<!-- {"label":"§ 192a","id":"NOR40234480","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+
+**Umsetzungshinweis**
+§ 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 64/2019 wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1 umgesetzt.
+(3) Das Bundesgesetz BGBl. I Nr. 98/2021 dient dem Wirksamwerden der Verordnung (EU) 2019/2115 zur Änderung der Richtlinie 2014/65/EU und der Verordnungen (EU) Nr. 596/2014 und (EU) 2017/1129 zur Förderung der Nutzung von KMU-Wachstumsmärkten, ABl. Nr. L 320 vom 11.12.2019 S. 6.
+
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
 
@@ -2548,7 +2548,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40221851","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 194","id":"NOR40234479","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2558,6 +2558,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (5) §§ 179 bis 181 und § 189 Z 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2019 treten mit 3. September 2020 in Kraft
 (6) § 39 Abs. 5 Z 3, § 40 Abs. 1 Z 8, § 42 Abs. 3 Z 7, § 46, § 82 Abs. 2 Z 3, § 129 Abs. 1 und § 177 Abs. 5 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2017 (Anm.: offensichtliches Redaktionsversehen: gemeint 21.7.2019) in Kraft. § 47 und § 175 Z 1 treten mit Ablauf des 20. Juli 2019 außer Kraft.
 (7) § 164 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
+(8) § 179 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 3. September 2020 in Kraft.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
