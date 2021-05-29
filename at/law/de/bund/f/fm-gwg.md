@@ -332,7 +332,7 @@ Auf Dritte, die in Drittländern mit hohem Risiko niedergelassen sind, dürfen V
 § 15. Dieser Abschnitt gilt nicht für Auslagerungs- oder Vertretungsverhältnisse, bei denen auf der Grundlage eines Vertrages der Auslagerungsdienstleister oder Vertreter als Teil des Verpflichteten anzusehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40230837","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40234457","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **5. Abschnitt**
 **Meldepflichten**
@@ -355,6 +355,12 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 - 2. Szenarien, Parameter und Schwellenwerte, die im Rahmen der kontinuierlichen Überwachung von Geschäftsbeziehungen von Verpflichteten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung verwendet werden können und
 - 3. bei natürlichen Personen den Namen, das Geburtsdatum, den Geburtsort, die Staatsbürgerschaft, das Geschlecht und den Wohnsitz, bei juristischen Personen den Namen, den Sitz, das Stammregister und die Stammzahl oder bei Konten die internationale Kontonummer (International Bank Account Number, IBAN), soweit erforderlich die Internationale Bankleitzahl (Bank Identifier Code, BIC) oder die Kontonummer und die Bankleitzahl, wenn bei diesen der Verdacht besteht, dass diese in einem Zusammenhang mit einem Sachverhalt gemäß § 16 Abs. 1 stehen und die Übermittlung angemessen und unbedingt erforderlich ist, um Geldwäscherei oder Terrorismusfinanzierung zu verhindern.
 Wenn die Gründe für eine Übermittlung nach Z 1 und 3 nicht mehr vorliegen, so ist diese unverzüglich zu widerrufen. Die Daten und Kopien sind von der Geldwäschemeldestelle, soweit sie nicht mehr für Zwecke der Verhinderung der Geldwäscherei oder Terrorismusfinanzierung erforderlich sind, möglichst rasch, jedenfalls aber längstens nach fünf Jahren zu löschen. Die gemäß Z 2 übermittelten Szenarien, Parameter und Schwellenwerte dürfen keinen Rückschluss auf konkrete natürliche oder juristische Personen erlauben. Die von der Geldwäschemeldestelle gemäß diesem Absatz übermittelten Daten, Kopien, Szenarien, Parameter und Schwellenwerte dürfen von den Verpflichteten nur für die Zwecke der Verhinderung der Geldwäscherei oder Terrorismusfinanzierung verarbeitet werden, soweit dies angemessen und erforderlich ist.
+(7) Die Geldwäschemeldestelle hat mit
+- 1. der FMA,
+- 2. den zuständigen Behörden gemäß Art. 4 Abs. 1 Nr. 40 der Verordnung (EU) Nr. 575/2013,
+- 3. den Behörden, die im öffentlichen Auftrag mit der Beaufsichtigung der in Art. 2 Abs. 1 Nr. 1 und 2 der Richtlinie (EU) 2015/849 angeführten Verpflichteten bezüglich der Einhaltung der genannten Richtlinie betraut sind, und
+- 4. anderen zentralen Meldestellen
+eng zusammenzuarbeiten und diesen Informationen zur Verfügung zu stellen, die für ihre jeweiligen Aufgaben gemäß diesem Bundesgesetz, der Richtlinie 2013/36/EU, der Verordnung (EU) Nr. 575/2013 und der Richtlinie (EU) 2015/849 von Relevanz sind, sofern diese Zusammenarbeit und dieser Informationsaustausch keine laufenden Untersuchungen, Ermittlungen oder Verfahren nach dem österreichischen Straf- oder Verwaltungsrecht beeinträchtigen würden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40189678","since":"2017-01-01"} -->
@@ -574,7 +580,7 @@ gerichtet werden.
 § 32b. Die FMA hat die Tätigkeit von Dienstleistern gemäß § 2 Z 22 ohne Registrierung gemäß § 32a Abs. 1 zu untersagen. Zu diesem Zweck stehen der FMA die Befugnisse gemäß §§ 22b bis 22e FMABG zu.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40230843","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40234458","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Berufsgeheimnis und Zusammenarbeit zwischen der FMA und anderen Behörden im Rahmen der Bekämpfung der Geldwäscherei und Terrorismusfinanzierung**
 § 33. (1) Unbeschadet von § 14 Abs. 2 FMABG unterliegen alle Personen, die für die FMA tätig sind oder waren und von der FMA beauftragte Wirtschaftsprüfer und Sachverständige mit den Informationen, die sie in Ausübung ihrer Pflichten nach diesem Bundesgesetz erhalten haben, dem Berufsgeheimnis. Mit Ausnahme der vom Strafrecht erfassten Fälle dürfen vertrauliche Informationen, die die im ersten Satz genannten Personen in Ausübung ihrer Pflichten nach diesem Bundesgesetz erhalten, nur in zusammengefasster oder aggregierter Form weitergegeben werden, sodass einzelne Verpflichtete nicht identifiziert werden können.
@@ -592,8 +598,9 @@ gerichtet werden.
 - 4. der Notariatskammer im Rahmen der Aufsicht über Notare;
 - 5. der Kammer der Steuerberater und Wirtschaftsprüfer im Rahmen der Aufsicht über Steuerberater und Wirtschaftsprüfer;
 - 6. dem Präsident der Wirtschaftskammer Österreich im Rahmen der Aufsicht über Bilanzbuchhalter, Buchhalter und Personalverrechner gemäß § 1 BiBuG 2014;
-- 7. den Behörden gemäß § 333 GewO im Rahmen der Aufsicht über Verpflichtete gemäß § 365m1 Abs. 2 GewO.
-Ebenso ist ein Austausch von Informationen mit Behörden in anderen Mitgliedstaaten oder Drittländern, die mit den in Z 1 bis 7 genannten Behörden vergleichbare Aufgaben wahrnehmen, zulässig, wenn gewährleistet ist, dass diese Behörden Anforderungen an eine berufliche Geheimhaltungspflicht unterliegen, die jener gemäß Abs. 1 zumindest gleichwertig ist.
+- 7. den Behörden gemäß § 333 GewO im Rahmen der Aufsicht über Verpflichtete gemäß § 365m1 Abs. 2 GewO;
+- 8. der Geldwäschemeldestelle, wobei die FMA zu einer engen Zusammenarbeit mit der Geldwäschemeldestelle und einem Austausch von Informationen, die für die Geldwäschemeldestelle für ihre Aufgaben nach diesem Bundesgesetz von Relevanz sind, verpflichtet ist, sofern diese Zusammenarbeit und dieser Informationsaustausch keine laufenden Untersuchungen, Ermittlungen oder Verfahren im Einklang mit dem österreichischen Straf- oder Verwaltungsrecht beeinträchtigen würden.
+Ebenso ist ein Austausch von Informationen mit Behörden in anderen Mitgliedstaaten oder Drittländern, die mit den in Z 1 bis 8 genannten Behörden vergleichbare Aufgaben wahrnehmen, zulässig, wenn gewährleistet ist, dass diese Behörden Anforderungen an eine berufliche Geheimhaltungspflicht unterliegen, die jener gemäß Abs. 1 zumindest gleichwertig ist.
 (7) Ungeachtet des Abs. 1 und Abs. 3 kann die FMA Informationen mit Strafverfolgungsbehörden, den Staatsanwaltschaften und den Gerichten für strafrechtliche Zwecke und für die Zwecke der Verhinderung von Geldwäscherei und der Terrorismusfinanzierung austauschen. Gemäß diesem Absatz ausgetauschte vertrauliche Informationen dürfen aber nur der Erfüllung der gesetzlichen Aufgaben der betreffenden Behörden dienen. Personen, die Zugang zu diesen Informationen haben, müssen den Anforderungen an eine berufliche Geheimhaltungspflicht unterliegen, die den in Abs. 1 genannten Anforderungen mindestens gleichwertig sind.
 
 ## § 34
@@ -777,12 +784,12 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 45. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40230847","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 47","id":"NOR40234459","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Vollzugsklausel**
 § 47. Mit der Vollziehung dieses Bundesgesetzes ist betraut
 - 1. hinsichtlich § 19, der Bundesminister für Justiz;
-- 2. hinsichtlich § 16 Abs. 4 bis 6 und § 17 Abs. 4 und 5 der Bundesminister für Inneres;
+- 2. hinsichtlich § 16 Abs. 4 bis 7 und § 17 Abs. 4 und 5 der Bundesminister für Inneres;
 - 3. hinsichtlich § 16 Abs. 1 und 2, § 17 Abs. 1 bis 3 und § 22 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Inneres und
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
