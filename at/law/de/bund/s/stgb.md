@@ -615,14 +615,14 @@ wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe oder nur mit
 (4) Mit dem Eintritt der Verjährung werden auch der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40194041","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40234378","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Verlängerung der Verjährungsfrist**
 § 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
 (2) Begeht der Täter während der Verjährungsfrist neuerlich eine mit Strafe bedrohte Handlung, die auf der gleichen schädlichen Neigung beruht, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (3) In die Verjährungsfrist werden nicht eingerechnet:
 - 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz, BGBl. Nr. 1/1930, und Abs. 4 nichts anderes bestimmen;
-- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§ 93 Abs. 1, 105 Abs. 1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage und der rechtskräftigen Beendigung des Verfahrens;
+- 2. die Zeit zwischen der erstmaligen Vernehmung als Beschuldigter, der erstmaligen Androhung oder Ausübung von Zwang gegen den Täter wegen der Tat (§§ 93 Abs. 1, 105 Abs. 1 StPO), der ersten staatsanwaltlichen Anordnung oder Antragstellung auf Durchführung oder Bewilligung von im 8. Hauptstück der StPO geregelten Ermittlungsmaßnahmen und Beweisaufnahmen zur Aufklärung des gegen den Täter gerichteten Verdachts, der Anordnung der Fahndung oder Festnahme, des Antrags auf Verhängung der Untersuchungshaft oder der Einbringung der Anklage, einschließlich vergleichbarer Maßnahmen der Europäischen Staatsanwaltschaft, und der rechtskräftigen Beendigung des Verfahrens;
 - 3. die Zeit bis zur Vollendung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
 - 4. die Probezeit nach § 203 Abs. 1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß § 204 Abs. 3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§ 204 Abs. 4 StPO).
 (3a) Eine nach den vorstehenden Absätzen eingetretene Hemmung der Verjährung bleibt wirksam, auch wenn durch eine spätere Änderung des Gesetzes die Tat im Zeitpunkt der Hemmung nach dem neuen Recht bereits verjährt gewesen wäre.
@@ -676,7 +676,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40217847","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 64","id":"NOR40234379","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -685,7 +685,7 @@ in allen übrigen Fällen.
 - 2a. außer dem Fall der Z 2 strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen (§§ 302 bis 309), wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
-- 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
+- 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder nach der Verordnung (EU) 2017/1939 zur Durchführung einer Verstärkten Zusammenarbeit zur Errichtung der Europäischen Staatsanwaltschaft (EUStA), ABl. Nr. L 283 vom 31.10.2017 S. 1, sowie in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. Geldfälschung (§ 232), Weitergabe und Besitz nachgemachten oder verfälschten Geldes (§ 233), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
 - 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
@@ -1883,11 +1883,11 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 § 168b. (1) Wer bei einem Vergabeverfahren einen Teilnahmeantrag stellt, ein Angebot legt oder Verhandlungen führt, die auf einer rechtswidrigen Absprache beruhen, die darauf abzielt, den Auftraggeber zur Annahme eines bestimmten Angebots zu veranlassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass der Auftraggeber das Angebot annimmt oder dieser seine Leistung erbringt. Wird ohne Zutun des Täters das Angebot nicht angenommen oder die Leistung des Auftraggebers nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, die Annahme des Angebots oder das Erbringen der Leistung zu verhindern.
 
-## § 168c
-<!-- {"label":"§ 168c","id":"NOR40219969","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+## § 168f
+<!-- {"label":"§ 168f","id":"NOR40234380","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Ausgabenseitiger Betrug zum Nachteil der finanziellen Interessen der Europäischen Union**
-§ 168c. (1) Wer in Bezug auf Ausgaben, die nicht in Zusammenhang mit einer Auftragsvergabe (Abs. 5) stehen, Mittel oder Vermögenswerte aus dem Gesamthaushalt der Europäischen Union oder aus den Haushalten, die von der Europäischen Union oder in deren Auftrag verwaltet werden,
+§ 168f. (1) Wer in Bezug auf Ausgaben, die nicht in Zusammenhang mit einer Auftragsvergabe (Abs. 5) stehen, Mittel oder Vermögenswerte aus dem Gesamthaushalt der Europäischen Union oder aus den Haushalten, die von der Europäischen Union oder in deren Auftrag verwaltet werden,
 - 1. unter Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Erklärungen oder Unterlagen oder unter Verletzung einer spezifischen Informationspflicht unrechtmäßig erlangt oder zurückbehält, oder
 - 2. zu anderen Zwecken als jenen, für die sie ursprünglich gewährt wurden, missbräuchlich verwendet,
 ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
@@ -1896,11 +1896,11 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 (4) Wer durch die Tat (Abs. 1 oder 2) einen 100 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (5) Ausgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge sind alle Ausgaben in Verbindung mit öffentlichen Aufträgen im Sinne des Art. 101 Abs. 1 der Verordnung (EU, Euratom) Nr. 966/2012 über die Haushaltsordnung für den Gesamthaushaltsplan der Union und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates, ABl. L 298 vom 26.10.2012, S. 1.
 
-## § 168d
-<!-- {"label":"§ 168d","id":"NOR40219970","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+## § 168g
+<!-- {"label":"§ 168g","id":"NOR40234377","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Missbräuchliche Verwendung von Mitteln und Vermögenswerten zum Nachteil der finanziellen Interessen der Europäischen Union**
-§ 168d. (1) Wer als Amtsträger unmittelbar oder mittelbar Mittel oder Vermögenswerte verwaltet und diese Mittel entgegen ihrer Zweckbestimmung bindet oder ausbezahlt oder sonstige Vermögenswerte entgegen ihrer Zweckbestimmung zuweist oder verwendet und dadurch die finanziellen Interessen der Union schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 168g. (1) Wer als Amtsträger unmittelbar oder mittelbar Mittel oder Vermögenswerte verwaltet und diese Mittel entgegen ihrer Zweckbestimmung bindet oder ausbezahlt oder sonstige Vermögenswerte entgegen ihrer Zweckbestimmung zuweist oder verwendet und dadurch die finanziellen Interessen der Union schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer durch die Tat einen 5 000 Euro übersteigenden Schaden herbeiführt oder die Tat im Rahmen einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Wer durch die Tat einen 100 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
@@ -3159,7 +3159,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Der Täter ist nur auf Verlangen oder mit Ermächtigung zu verfolgen, wenn die im Rausch begangene mit Strafe bedrohte Handlung nur auf Verlangen, auf Antrag oder mit Ermächtigung zu verfolgen ist.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40166560","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 288","id":"NOR40234381","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Einundzwanzigster Abschnitt**
 **Strafbare Handlungen gegen die Rechtspflege**
@@ -3167,7 +3167,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 § 288. (1) Wer vor Gericht als Zeuge oder, soweit er nicht zugleich Partei ist, als Auskunftsperson bei seiner förmlichen Vernehmung zur Sache falsch aussagt oder als Sachverständiger einen falschen Befund oder ein falsches Gutachten erstattet, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer vor Gericht eine falsche Beweisaussage (Abs. 1) unter Eid ablegt oder mit einem Eid bekräftigt oder sonst einen in den Gesetzen vorgesehenen Eid vor Gericht falsch schwört, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Einem Eid steht die Berufung auf einen früher abgelegten Eid und bei Personen, die von der Pflicht zur Eidesleistung befreit sind, die anstelle des Eides vorgesehene Beteuerung gleich.
 (3) Nach den Abs. 1 und 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen im Verfahren vor einem Untersuchungsausschuss des Nationalrates oder einer Disziplinarbehörde des Bundes, eines Landes oder einer Gemeinde begeht.
-(4) Nach Abs. 1 ist auch zu bestrafen, wer als Zeuge oder Sachverständiger eine der dort genannten Handlungen in einem Ermittlungsverfahren nach der Strafprozessordnung vor Kriminalpolizei oder Staatsanwaltschaft begeht.
+(4) Nach Abs. 1 ist auch zu bestrafen, wer als Zeuge oder Sachverständiger eine der dort genannten Handlungen in einem Ermittlungsverfahren nach der Strafprozessordnung vor Kriminalpolizei, Staatsanwaltschaft oder Europäischer Staatsanwaltschaft begeht.
 
 ## § 289
 <!-- {"label":"§ 289","id":"NOR40173729","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -3220,11 +3220,11 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einem Mitbieter ohne dessen Andringen für eine Zusage im Sinne des Abs. 1 für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40173731","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 293","id":"NOR40234382","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Fälschung eines Beweismittels**
-§ 293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen, wenn die Tat nicht nach den §§ 223, 224, 225 oder 230 mit Strafe bedroht ist.
-(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht.
+§ 293. (1) Wer ein falsches Beweismittel herstellt oder ein echtes Beweismittel verfälscht, ist, wenn er mit dem Vorsatz handelt, daß das Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung, nach der Verordnung (EU) 2017/1939 oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen, wenn die Tat nicht nach den §§ 223, 224, 225 oder 230 mit Strafe bedroht ist.
+(2) Ebenso ist zu bestrafen, wer ein falsches oder verfälschtes Beweismittel in einem gerichtlichen oder verwaltungsbehördlichen Verfahren, in einem Ermittlungsverfahren nach der Strafprozessordnung, nach der Verordnung (EU) 2017/1939 oder im Verfahren vor einem Untersuchungsausschuss des Nationalrates gebraucht.
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR12029843","since":"1975-01-01"} -->
@@ -3234,16 +3234,16 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Besteht die Gefahr eines solchen Gebrauches nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40173732","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 295","id":"NOR40234383","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Unterdrückung eines Beweismittels**
-§ 295. Wer ein Beweismittel, das zur Verwendung in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung bestimmt ist und über das er nicht oder nicht allein verfügen darf, vernichtet, beschädigt oder unterdrückt, ist, wenn er mit dem Vorsatz handelt, zu verhindern, daß das Beweismittel im Verfahren gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen, wenn die Tat nicht nach den §§ 229 oder 230 mit Strafe bedroht ist.
+§ 295. Wer ein Beweismittel, das zur Verwendung in einem gerichtlichen oder verwaltungsbehördlichen Verfahren oder in einem Ermittlungsverfahren nach der Strafprozessordnung oder nach der Verordnung (EU) 2017/1939 bestimmt ist und über das er nicht oder nicht allein verfügen darf, vernichtet, beschädigt oder unterdrückt, ist, wenn er mit dem Vorsatz handelt, zu verhindern, daß das Beweismittel im Verfahren gebraucht werde, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen, wenn die Tat nicht nach den §§ 229 oder 230 mit Strafe bedroht ist.
 
 ## § 296
-<!-- {"label":"§ 296","id":"NOR40093015","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 296","id":"NOR40234384","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Tätige Reue**
-§ 296. Wegen Unterdrückung eines Beweismittels (§ 295) ist nicht zu bestrafen, wer freiwillig das Beweismittel dem Gericht, der Staatsanwaltschaft, der Verwaltungsbehörde oder der Kriminalpolizei (§ 18 StPO) zu einer Zeit vorlegt, da es bei der zu treffenden Entscheidung oder Verfügung noch berücksichtigt werden kann.
+§ 296. Wegen Unterdrückung eines Beweismittels (§ 295) ist nicht zu bestrafen, wer freiwillig das Beweismittel dem Gericht, der Staatsanwaltschaft, der Europäischen Staatsanwaltschaft, der Verwaltungsbehörde oder der Kriminalpolizei (§ 18 StPO) zu einer Zeit vorlegt, da es bei der zu treffenden Entscheidung oder Verfügung noch berücksichtigt werden kann.
 
 ## § 297
 <!-- {"label":"§ 297","id":"NOR40173733","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
