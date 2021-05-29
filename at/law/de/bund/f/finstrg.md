@@ -1969,12 +1969,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Mit der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH beauftragt. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
-<!-- {"label":"Art. 1 § 195","id":"NOR40202644","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 1 § 195","id":"NOR40234375","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **DRITTER UNTERABSCHNITT.**
 **Sonderbestimmungen für das Verfahren wegen gerichtlich strafbarer Finanzvergehen**
 **1. Allgemeines.**
-§ 195. (1) Soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, gelten für das Verfahren wegen gerichtlich strafbarer Finanzvergehen die Bestimmungen der Strafprozessordnung.
+§ 195. (1) Soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, gelten für das Verfahren wegen gerichtlich strafbarer Finanzvergehen die Bestimmungen der Strafprozessordnung. Bei Zuständigkeit der Europäischen Staatsanwaltschaft gelten die Verordnung (EU) 2017/1939 zur Durchführung einer Verstärkten Zusammenarbeit zur Errichtung der Europäischen Staatsanwaltschaft (EUStA), ABl. Nr. L 283 vom 31.10.2017 S. 1, in ihrer jeweils geltenden Fassung, sowie die Bestimmungen des Bundesgesetzes zur Durchführung der Europäischen Staatsanwaltschaft (EUStADG).
 (2) Die besonderen Vorschriften dieses Unterabschnittes gelten auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand eines Finanzvergehens und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 (3) Für Verfahren wegen Finanzvergehen gegen Verbände gelten, soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, die Bestimmungen des 3. Abschnittes des Verbandsverantwortlichkeitsgesetzes.
 (4) Soweit personenbezogene Daten durch die Finanzstrafbehörden, die für sie tätigen Organe oder durch den Bundesminister für Finanzen verarbeitet werden, sind die Bestimmungen der §§ 57a bis 57d über die Verarbeitung personenbezogener Daten sinngemäß anzuwenden.
