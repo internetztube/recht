@@ -5190,6 +5190,12 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 85/2021**
 § 388. Die §§ 380b Abs. 2 und 386 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2021 treten mit 1. Juni 2021 in Kraft.
 
+## § 389
+<!-- {"label":"§ 389","id":"NOR40234365","since":"2021-05-29","amended_by":"BGBl. I Nr. 99/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
+§ 389. § 384 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 tritt rückwirkend mit 19. Mai 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
