@@ -234,12 +234,12 @@ ist unzulässig.
 (4) Eine Ausfolgung ist jedenfalls unzulässig, wenn zu besorgen ist, daß durch sie die Verfolgung oder Verwirklichung der Rechte dritter Personen vereitelt oder unangemessen erschwert würde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40095025","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40234370","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **ZWEITER ABSCHNITT**
 **Zuständigkeit und Verfahren**
 **Sachliche und örtliche Zuständigkeit**
-§ 26. (1) Die Staatsanwaltschaft führt das Auslieferungsverfahren in sinngemäßer Anwendung der Bestimmungen des 1. und 2. Teils der StPO. Örtlich ist jene Staatsanwaltschaft zuständig, in deren Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat; fehlt es an einem solchen Ort, ist die Staatsanwaltschaft zuständig, in deren Sprengel die Person betreten wurde. Befindet sich die betroffene Person in gerichtlicher Haft, so ist der Haftort maßgebend. Ergibt sich nach diesen Bestimmungen keine Zuständigkeit einer bestimmten Staatsanwaltschaft, so ist die Staatsanwaltschaft Wien zuständig.
+§ 26. (1) Die Staatsanwaltschaft führt das Auslieferungsverfahren in sinngemäßer Anwendung der Bestimmungen des 1. und 2. Teils der StPO. Örtlich ist jene Staatsanwaltschaft zuständig, in deren Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat; fehlt es an einem solchen Ort, ist die Staatsanwaltschaft zuständig, in deren Sprengel die Person betreten wurde. Befindet sich die betroffene Person in gerichtlicher Haft, so ist der Haftort maßgebend. Ergibt sich nach diesen Bestimmungen keine Zuständigkeit einer bestimmten Staatsanwaltschaft, so ist die Staatsanwaltschaft Wien zuständig. Langen gegen dieselbe Person mehrere Ersuchen um Auslieferung oder um Zustimmung zur weiteren Strafverfolgung oder Strafvollstreckung (§ 40) ein, die in einem Spezialitätsverhältnis (§ 23) stehen, sind sie in einem gemeinsamen Auslieferungsverfahren zu führen.
 (2) Im Auslieferungsverfahren obliegen gerichtliche Entscheidungen dem Einzelrichter des Landesgerichts (§ 31 Abs. 1 StPO), an dessen Sitz sich die Staatsanwaltschaft befindet, die das Auslieferungsverfahren führt.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten auch für die Ausfolgung von Gegenständen im Zusammenhang mit einer Auslieferung (Sachauslieferung). Zur Prüfung eines gesonderten Ersuchens um Sachauslieferung ist die Staatsanwaltschaft zuständig, in deren Sprengel sich der auszuliefernde Gegenstand befindet.
 
@@ -275,11 +275,11 @@ ist unzulässig.
 § 30. Auslieferungsersuchen sind vom Bundesministerium für Justiz unmittelbar der zuständigen Staatsanwaltschaft unter gleichzeitiger Unterrichtung der Oberstaatsanwaltschaft zur weiteren Verfügung zuzuleiten. Liegen Umstände zutage, die einer Auslieferung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe entgegenstehen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40221807","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40234371","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Verfahren über die Zulässigkeit der Auslieferung**
 § 31. (1) Das Gericht hat die betroffene Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Ist die betroffene Person jugendlich, so ist dem gesetzlichen Vertreter (§ 38 Jugendgerichtsgesetz 1988) Gelegenheit zur Teilnahme an der Vernehmung und der Verhandlung zu geben, und es steht ihm das Recht der Äußerung zu. Über die Zulässigkeit der Auslieferung entscheidet das Gericht nach Maßgabe des § 33 mit Beschluss.
-(1a) Für den Fall, dass es sich bei der betroffenen Person um einen Unionsbürger handelt und sie der vereinfachten Auslieferung nicht zustimmt, hat das Gericht ihren Heimatmitgliedstaat über das Auslieferungsverfahren zu verständigen und diesem die ermittelnde Justizbehörde und das Aktenzeichen bekannt zu geben, zu dem das Strafverfahren geführt wird. Der Heimatmitgliedstaat ist um Mitteilung zu ersuchen, ob gegen die betroffene Person ein Europäischer Haftbefehl erlassen wird. Für die Erlassung eines solchen Haftbefehls ist eine angemessene Frist zu setzen.
+(1a) Für den Fall, dass es sich bei der betroffenen Person um einen Unionsbürger handelt und sie der vereinfachten Auslieferung nicht zustimmt, hat das Gericht ihren Heimatmitgliedstaat über das Auslieferungsverfahren zu verständigen und diesem eine Beschreibung der dem Auslieferungsersuchen zugrundeliegenden strafbaren Handlung, ihre rechtliche Würdigung, die ermittelnde Justizbehörde und das Aktenzeichen bekannt zu geben, zu dem das Strafverfahren geführt wird. Der Heimatmitgliedstaat ist um Mitteilung zu ersuchen, ob gegen die betroffene Person ein Europäischer Haftbefehl erlassen wird. Für die Erlassung eines solchen Haftbefehls ist eine angemessene Frist zu setzen.
 (2) Der Beschluss hat auf Grund öffentlicher mündlicher Verhandlung zu ergehen, wenn die betroffene Person oder die Staatsanwaltschaft eine solche beantragt oder das Gericht sie zur Prüfung der Zulässigkeit der Auslieferung für notwendig erachtet. Befindet sich die betroffene Person in Auslieferungshaft, so hat die Verhandlung über die Zulässigkeit der Auslieferung im Rahmen einer Haftverhandlung nach Maßgabe der Bestimmungen des Abs. 3 stattzufinden. Ungeachtet eines Antrags auf Durchführung einer Verhandlung kann das Gericht die Auslieferung stets ohne eine solche für unzulässig erklären. Entscheidet das Gericht ohne Verhandlung, so muss in jedem Fall der betroffenen Person und ihrem Verteidiger sowie der Staatsanwaltschaft Gelegenheit geboten worden sein, zum Auslieferungsersuchen Stellung zu nehmen.
 (3) Die betroffene Person muss in der Verhandlung durch einen Verteidiger vertreten sein (§ 61 Abs. 1 StPO). Ist die betroffene Person verhaftet, so ist ihre Vorführung zu veranlassen, es sei denn, sie hätte durch ihren Verteidiger auf die Anwesenheit ausdrücklich verzichtet. § 172 StPO ist sinngemäß anzuwenden.
 (4) Die Öffentlichkeit der Verhandlung kann außer in den in § 229 StPO angeführten Fällen ausgeschlossen werden, wenn zwischenstaatliche Beziehungen beeinträchtigt werden könnten. In der Verhandlung hat der Einzelrichter zunächst den Inhalt der bei Gericht eingelangten Unterlagen und den bisherigen Gang des Verfahrens zusammen zu fassen. Hierauf erhält der Staatsanwalt das Wort. Danach ist der betroffenen Person und ihrem Verteidiger Gelegenheit zu geben, zum Auslieferungsersuchen und zu den Ausführungen des Staatsanwaltes Stellung zu nehmen. Der betroffenen Person und ihrem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung.
@@ -605,7 +605,7 @@ ist unzulässig.
 (3) Der Bundesminister für Justiz hat dem ersuchenden Staat die Entscheidung über das Ersuchen um Übernahme der Überwachung auf dem vorgesehenen Weg mitzuteilen und ihn von den auf Grund dieses Ersuchens angeordneten Maßnahmen und deren Ergebnis zu verständigen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40154769","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40234372","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **DRITTER ABSCHNITT**
 **Vollstreckung ausländischer strafgerichtlicher Entscheidungen**
@@ -616,7 +616,10 @@ ist unzulässig.
 - 3. die Entscheidung nicht wegen einer der in den §§ 14 und 15 angeführten strafbaren Handlungen ergangen ist,
 - 4. nach österreichischem Recht noch keine Verjährung der Vollstreckbarkeit eingetreten wäre,
 - 5. der durch die Entscheidung des ausländischen Gerichtes Betroffene nicht wegen der Tat im Inland verfolgt wird, rechtskräftig verurteilt oder freigesprochen oder sonst außer Verfolgung gesetzt worden ist.
-(2) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme ausgesprochen worden ist, ist nur zulässig, wenn der Verurteilte österreichischer Staatsbürger ist, seinen Wohnsitz oder Aufenthalt im Inland hat und der inländischen Vollstreckung zugestimmt hat.
+(2) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme ausgesprochen worden ist, ist nur zulässig, wenn der Verurteilte
+- 1. österreichischer Staatsbürger ist,
+- 2. seinen Wohnsitz, Aufenthalt oder Bindungen im Inland hat, oder aufgrund bestimmter Umstände anzunehmen ist, dass die Vollstreckung im Inland der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, und
+- 3. der Vollstreckung im Inland zugestimmt hat.
 (3) Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen ist nur zulässig, wenn das österreichische Recht eine gleichartige Maßnahme vorsieht.
 (4) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der vermögensrechtliche Anordnungen getroffen werden, ist nur zulässig, soweit nach österreichischem Recht die Voraussetzungen für eine Geldstrafe oder eine vermögensrechtliche Anordnung vorliegen und eine entsprechende inländische Anordnung noch nicht ergangen ist.
 (5) Die Vollstreckung der Entscheidung eines ausländischen Gerichtes, mit der eine Geldstrafe oder Verfall ausgesprochen worden ist, ist überdies nur zulässig, wenn die Einbringung im Inland zu erwarten ist und der Betroffene gehört worden ist, sofern er erreichbar ist.
@@ -625,10 +628,10 @@ ist unzulässig.
 (8) „Vermögensrechtliche Anordnung“ bedeutet Konfiskation (§ 19a StGB), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40154770","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40234373","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Inländische Vollstreckungsentscheidung**
-§ 65. (1) Wird die Vollstreckung einer ausländischen gerichtlichen Entscheidung in Strafsachen übernommen, so ist unter Bedachtnahme auf die darin ausgesprochene Maßnahme nach österreichischem Recht die im Inland zu vollstreckende Strafe, mit Freiheitsentziehung verbundene vorbeugende Maßnahme oder vermögensrechtliche Anordnung zu bestimmen.
+§ 65. (1) Wird die Vollstreckung einer ausländischen gerichtlichen Entscheidung in Strafsachen übernommen, so ist unter Bedachtnahme auf die darin ausgesprochene Maßnahme nach österreichischem Recht die im Inland zu vollstreckende Strafe, mit Freiheitsentziehung verbundene vorbeugende Maßnahme oder vermögensrechtliche Anordnung zu bestimmen. Würde jedoch der Urteilsstaat unter diesen Voraussetzungen der Überstellung nicht zustimmen und den Verurteilten die weitere Vollstreckung der Haft im Urteilsstaat unverhältnismäßig hart treffen, so ist die Vollstreckung der gesamten noch zu vollstreckenden Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Inland zulässig.
 (2) Der von der Entscheidung Betroffene darf durch die Übernahme der Vollstreckung nicht ungünstiger gestellt werden als durch die Vollstreckung im anderen Staat.
 (3) Die §§ 38 und 66 des Strafgesetzbuches sind sinngemäß anzuwenden.
 
@@ -796,12 +799,13 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (Anm.: Abs. 4 jetzt § 78 Abs. 1)
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40221814","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 78","id":"NOR40234374","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2018**
 § 78. (1) § 9a samt Überschrift, § 58a samt Überschrift, § 59a und § 71a treten mit 25. Mai 2018 in Kraft.
 (2) § 9a findet keine Anwendung auf vor dem 6. Mai 2016 abgeschlossene und mit dem Unionsrecht vor diesem Zeitpunkt vereinbare völkerrechtliche Übereinkommen mit Drittstaaten oder internationalen Organisationen, die die Übermittlung personenbezogener Daten zum Gegenstand haben.
 (3) § 9 Abs. 2, § 9a Abs. 1, 2 und 4 Z 3, § 29 Abs. 1, Abs. 3 und 4, § 31 Abs. 1 und 1a, §§ 40 und 55 Abs. 4, § 58a, § 76 Abs. 1 und § 79 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
+(4) § 26 Abs. 1, § 31 Abs. 1a, § 64 Abs. 2 und § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40221812","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
