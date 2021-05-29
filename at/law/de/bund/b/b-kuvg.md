@@ -3218,6 +3218,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 85/2021**
 § 268. Die §§ 261b Abs. 2 und 265 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2021 treten mit 1. Juni 2021 in Kraft.
 
+## § 269
+<!-- {"label":"§ 269","id":"NOR40234369","since":"2021-05-29","amended_by":"BGBl. I Nr. 99/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
+§ 269. § 263 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 tritt rückwirkend mit 19. Mai 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
