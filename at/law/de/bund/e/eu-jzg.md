@@ -33,10 +33,10 @@ language_status: "official"
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40221759","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40234389","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Begriffsbestimmungen**
-§ 2. Im Sinne dieses Bundesgesetz bedeutet
+§ 2. (1) Im Sinne dieses Bundesgesetz bedeutet
 - 1. „Europäischer Haftbefehl“ eine Entscheidung einer Justizbehörde eines Mitgliedstaats, die auf die Festnahme und Übergabe einer Person durch die Justizbehörde eines anderen Mitgliedstaats zur Strafverfolgung oder zur Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme gerichtet ist;
 - 2. „Sicherstellungsentscheidung“ jede von einer zuständigen Justizbehörde eines Mitgliedstaats in einem Strafverfahren getroffene Maßnahme, mit der vorläufig jede Vernichtung, Veränderung, Verbringung, Übertragung oder Veräußerung von Vermögensgegenständen verhindert werden soll, die der Sicherung einer vermögensrechtlichen Anordnung dienen oder die ein Beweismittel darstellen könnten;
 - 3. „Ausstellungsstaat“ der Staat,
@@ -71,6 +71,7 @@ language_status: "official"
 - 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen;
 - 14. „Europäische Ermittlungsanordnung“ eine Entscheidung der ausstellenden Behörde (Z 4a), die auf die Durchführung einer Ermittlungsmaßnahme oder die Aufnahme von Beweisen in einem anderen Mitgliedstaat, Übermittlung von Ermittlungsergebnissen oder der Beweismitteln oder die Überstellung inhaftierter Personen gerichtet ist;
 - 15. „Rechtshilfe“ jede nicht von § 1 Abs. 1 erfasste Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird; sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
+(2) Im Anwendungsbereich der Verordnung (EU) 2018/1805 über die gegenseitige Anerkennung von Sicherstellungs- und Einziehungsentscheidungen, ABl. Nr. L 303 vom 28.11.2018 S. 1, richten sich die Begriffsbestimmungen nach Art. 2 der Verordnung (EU) 2018/1805.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40221760","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
@@ -111,10 +112,13 @@ language_status: "official"
 (6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 175 Abs. 2 Z 1 Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40166628","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 5a","id":"NOR40234390","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Vollstreckung eines Europäischen Haftbefehls gegen Unionsbürger**
-§ 5a. Nach § 5 Abs. 4 ist auch vorzugehen, wenn der europäische Haftbefehl gegen einen Unionsbürger ausgestellt ist, der nach fünf Jahren rechtmäßigem und ununterbrochenem Aufenthalt im Bundesgebiet das Recht auf Daueraufenthalt erworben (§ 53a Abs. 1 und 2 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) und dieses Recht nicht aus schwerwiegenden Gründen der öffentlichen Ordnung oder Sicherheit verwirkt hat. § 5 Abs. 6 ist anzuwenden.
+§ 5a. § 5 Abs. 4 bis 6 ist sinngemäß auf einen Unionsbürger, gegen den ein Europäischer Haftbefehl ausgestellt wurde, anzuwenden, wenn
+- 1. der Unionsbürger seinen Wohnsitz oder ständigen Aufenthalt im Inland hat,
+- 2. davon auszugehen ist, dass die Vollstreckung einer Freiheitsstrafe im Inland der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, und
+- 3. er sein Recht auf Aufenthalt nicht durch ein Verhalten verwirkt hat, das eine tatsächliche, gegenwärtige und erhebliche Gefahr für die öffentliche Ordnung oder Sicherheit darstellt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40051981","since":"2004-05-01"} -->
@@ -239,13 +243,21 @@ language_status: "official"
 (2) Für die Übergabehaft gelten die Bestimmungen über die Auslieferungshaft nach § 29 ARHG sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40221769","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40234391","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Prüfung des Europäischen Haftbefehls**
-§ 19. (1) Die Voraussetzungen für eine Übergabe sind an Hand des Inhalts des Europäischen Haftbefehls zu prüfen. Eine Verdachtsprüfung ist nur im Umfang des § 33 Abs. 2 ARHG vorzunehmen.
+§ 19. (1) Die Voraussetzungen für eine Übergabe (§§ 4 bis 13 sowie Abs. 4) sind an Hand des Inhalts des Europäischen Haftbefehls zu prüfen.
 (2) Ist das Gericht der Ansicht, dass der Inhalt des Europäischen Haftbefehls und die sonst von der ausstellenden Justizbehörde zur Verfügung gestellten Angaben nicht ausreichen, um über die Übergabe entscheiden zu können, so hat es von der ausstellenden Justizbehörde unverzüglich die erforderlichen zusätzlichen Angaben zu verlangen. Für das Einlangen der zusätzlichen Angaben ist eine angemessene Frist zu bestimmen. Die Entscheidungsfristen nach den §§ 20 und 21 bleiben dadurch unverändert.
 (3) Ist die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat das Gericht nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
 (4) Die Vollstreckung des Europäischen Haftbefehls ist auf Grund von Einwänden der betroffenen Person abzulehnen, wenn ihre Übergabe die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze verletzen würde oder objektive Anhaltspunkte dafür vorliegen, dass der Haftbefehl zum Zweck der Verfolgung oder Bestrafung der betroffenen Person aus Gründen ihres Geschlechts, ihrer Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache oder politischen Überzeugung oder sexuellen Ausrichtung erlassen worden ist oder die Stellung dieser Person aus einem dieser Gründe sonst beeinträchtigt würde. Eine Prüfung der Einwände kann unterbleiben, wenn die betroffene Person die Einwände vor den zuständigen Justizbehörden des Ausstellungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Union hätte geltend machen können.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40234413","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Vernehmung oder bedingte Übergabe vor Entscheidung über die Übergabe**
+§ 19a. Bis zur Entscheidung über die Übergabe ist auf Ersuchen der ausstellenden Justizbehörde die betroffene Person
+- 1. zu vernehmen, wobei die §§ 55h und 55k sinngemäß anzuwenden sind, oder
+- 2. vorübergehend zu überstellen, wenn ihre Anwesenheit bei der Verhandlung über die Zulässigkeit der Übergabe gewährleistet werden kann; § 26 ist sinngemäß anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40095344","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -257,11 +269,11 @@ language_status: "official"
 (4) Das Gericht hat die ausstellende Justizbehörde binnen 10 Tagen nach Einwilligung der betroffenen Person über den Verfahrensstand zu unterrichten oder ihr unverzüglich eine Ausfertigung des rechtskräftigen Beschlusses als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40189585","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40234392","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Entscheidung über die Übergabe**
 § 21. (1) Das Gericht hat über die Bewilligung oder Ablehnung der Übergabe der betroffenen Person binnen 30 Tagen nach deren Festnahme durch Beschluss zu entscheiden, der schriftlich auszufertigen ist. Die Verfahrensvorschriften über die Zulässigkeit der Auslieferung nach § 31 Abs. 1 erster Satz, Abs. 2 bis 5 und Abs. 6 erster bis dritter Satz ARHG gelten sinngemäß.
-(2) Wurde über die betroffene Person auf Grund eines Europäischen Haftbefehls die Übergabehaft nach § 18 verhängt, so ist über die Vollstreckung des Europäischen Haftbefehls binnen 60 Tagen rechtskräftig zu entscheiden. Kann diese Frist insbesondere auf Grund der besonderen Schwierigkeiten des Falles nicht eingehalten werden, so hat das Gericht die ausstellende Justizbehörde darüber vor Ablauf der Frist in Kenntnis zu setzen. In diesem Fall verlängert sich die Entscheidungsfrist um weitere 30 Tage.
+(2) Über die Vollstreckung des Europäischen Haftbefehls ist binnen 60 Tagen ab Festnahme rechtskräftig zu entscheiden. Kann diese Frist insbesondere auf Grund der besonderen Schwierigkeiten des Falles nicht eingehalten werden, so hat das Gericht die ausstellende Justizbehörde darüber vor Ablauf der Frist in Kenntnis zu setzen. In diesem Fall verlängert sich die Entscheidungsfrist um weitere 30 Tage.
 (2a) Die Fristen nach Abs. 1 und 2 werden durch das Recht der betroffenen Person nach § 16a Abs. 1 Z 5 nicht berührt.
 (3) Über die nach Abs. 2 letzter Satz verlängerte Frist hinaus darf die Übergabehaft nur aufrecht erhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Prüfung der Voraussetzungen einer Vollstreckung des Haftbefehls im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist. Die Fristen nach § 18 Abs. 2 bleiben unberührt.
 (4) Eine Ausfertigung des rechtskräftigen Beschlusses hat das Gericht der ausstellenden Justizbehörde unverzüglich als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
@@ -318,13 +330,6 @@ language_status: "official"
 - 6. eine Bestimmung, dass alle Kosten im Zusammenhang mit der bedingten Übergabe vom Ausstellungsstaat zu tragen sind.
 (4) Besteht Anlass eine bedingte Übergabe aus einem anderen Mitgliedstaat zu erwirken, hat das Gericht auf Antrag der Staatsanwaltschaft mit der vollstreckenden Justizbehörde eine schriftliche Vereinbarung nach Abs. 3 abzuschließen.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40095349","since":"2008-01-01"} -->
-
-**Wiederaufnahme des Übergabeverfahrens**
-§ 27. (1) Das Übergabeverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Übergabeverfahren wiederaufgenommen wird, gelten die Bestimmungen der §§ 19 und 21.
-(2) Wurde die betroffene Person bereits dem Ausstellungsstaat übergeben und wird im wiederaufgenommenen Verfahren eine zunächst bewilligte Übergabe abgelehnt, so sind die Akten dem Bundesministerium für Justiz vorzulegen. Der Bundesminister für Justiz hat den Ausstellungsstaat um die Rücküberstellung der betroffenen Person zu ersuchen.
-
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40221763","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
@@ -341,14 +346,17 @@ language_status: "official"
 § 28. Kosten, die durch die Vollstreckung des Europäischen Haftbefehls im Inland entstehen, hat die Republik Österreich zu tragen. Alle sonstigen Kosten, einschließlich der Kosten der bedingten Übergabe, gehen zu Lasten des Ausstellungsstaats.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40154865","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40234393","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Vierter Abschnitt**
 **Erwirkung der Vollstreckung eines Europäischen Haftbefehls**
 **Fahndung**
 § 29. (1) Die Staatsanwaltschaft ordnet die Festnahme mittels eines gerichtlich bewilligten Europäischen Haftbefehls an und veranlasst gegebenenfalls die Ausschreibung der gesuchten Person im Schengener Informationssystem gemäß Art. 95 SDÜ im Wege der zuständigen Sicherheitsbehörden, wenn Anlass für die Einleitung einer Personenfahndung zur Festnahme in zumindest einem Mitgliedstaat besteht. Kann durch eine Ausschreibung im Schengener Informationssystem die Fahndung nicht in allen Mitgliedstaaten erreicht werden, so sind auch die Dienste der Internationalen Kriminalpolizeilichen Organisation- INTERPOL in Anspruch zu nehmen.
-(2) Die Staatsanwaltschaft hat den Europäischen Haftbefehl unmittelbar der zuständigen vollstreckenden Justizbehörde zu übermitteln, wenn der Aufenthaltsort der gesuchten Person in einem Mitgliedstaat bekannt ist oder bestimmte Anhaltspunkte für einen solchen Aufenthaltsort bestehen.
+(2) Die Staatsanwaltschaft hat den Europäischen Haftbefehl samt der gerichtlichen Bewilligung unmittelbar der zuständigen vollstreckenden Justizbehörde zu übermitteln, wenn der Aufenthaltsort der gesuchten Person in einem Mitgliedstaat bekannt ist oder bestimmte Anhaltspunkte für einen solchen Aufenthaltsort bestehen.
 (2a) Nach Einbringung der Anklage ist die Festnahme mittels eines Europäischen Haftbefehls auf Antrag der Staatsanwaltschaft durch das Gericht anzuordnen. Die Übermittlung des Europäischen Haftbefehls an die zuständige vollstreckende Justizbehörde erfolgt in diesen Fällen ebenfalls durch das Gericht.
+(2b) Die Übermittlung des Europäischen Haftbefehls nach Abs. 2 und 2a kann mit dem Ersuchen verbunden werden, den Beschuldigten oder Angeklagten
+- 1. zu vernehmen, wobei darum ersucht werden kann, sinngemäß nach den §§ 55h und 55k vorzugehen, oder
+- 2. vorübergehend zu überstellen, wobei zuzusagen ist, dass seine Anwesenheit bei der Verhandlung über die Zulässigkeit der Übergabe gewährleistet werden wird.
 (3) Macht ein Mitgliedstaat die Vollstreckung eines Europäischen Haftbefehls, der von einer österreichischen Justizbehörde gegen eine Person erlassen wird, die Staatsangehörige dieses Mitgliedstaats ist oder ihren Wohnsitz oder ständigen Aufenthalt in diesem Mitgliedstaat hat, von der Zusicherung abhängig, dass die von der Übergabe betroffene Person nach ihrer Anhörung zum Vollzug einer vom österreichischen Gericht verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in diesen Mitgliedstaat rücküberstellt wird, so hat das Gericht auf Antrag der Staatsanwaltschaft diese Zusicherung abzugeben, wenn weiterhin Anlass besteht, den Europäischen Haftbefehl in diesem Mitgliedstaat zu vollstrecken. Diese Zusicherung ist für die österreichischen Justizbehörden bindend.
 
 ## § 30
@@ -368,7 +376,7 @@ language_status: "official"
 (3) Ist der Person ein Verfahrenshilfeverteidiger nach § 61 Abs. 2 StPO beigegeben, so umfasst dessen Tätigkeit erforderlichenfalls auch die Unterstützung ihres Verteidigers im Vollstreckungsstaat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40221773","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40234394","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Spezialität und weitere Übergabe oder Weiterlieferung**
 § 31. (1) Eine Person, die auf Grund eines von einer österreichischen Justizbehörde erlassenen Europäischen Haftbefehls an Österreich übergeben wurde, darf ohne die Zustimmung des Vollstreckungsstaats wegen einer vor ihrer Übergabe begangenen anderen Handlung, auf die sich der Europäische Haftbefehl nicht erstreckt hat, weder verfolgt noch verurteilt noch einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme unterworfen noch auf Grund eines weiteren Europäischen Haftbefehls an einen anderen Mitgliedstaat übergeben werden. Eine Weiterlieferung an einen Drittstaat bedarf immer der Zustimmung des Vollstreckungsstaats.
@@ -381,8 +389,8 @@ language_status: "official"
 - 6. die Person vor der vollstreckenden Justizbehörde ihrer Übergabe zugestimmt und ausdrücklich auf die Beachtung des Grundsatzes der Spezialität verzichtet hat, oder
 - 7. die vollstreckende Justizbehörde auf die Einhaltung des Grundsatzes der Spezialität verzichtet oder ihre Zustimmung zur Verfolgung wegen anderer vor der Übergabe begangener strafbarer Handlungen erteilt hat.
 (3) Der Verzicht auf die Beachtung des Grundsatzes der Spezialität oder die Zustimmung zur Verfolgung wegen bestimmter vor der Übergabe begangener strafbarer Handlungen nach Abs. 2 Z 5 ist nur wirksam, wenn die betroffene Person diese Erklärungen in einem von der Staatsanwaltschaft oder dem Gericht aufgenommenen Protokoll abgibt. Die betroffene Person ist über die Wirkungen des Verzichts und der Zustimmung zu belehren sowie darauf hinzuweisen, dass es ihr freistehe, sich zuvor mit einem Verteidiger zu verständigen.
-(4) Liegen Ausnahmen nach Abs. 2 nicht vor und besteht Anlass, die betroffene Person auch wegen Taten zu verfolgen oder gegen die betroffene Person eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme zu vollstrecken, auf die sich der Europäische Haftbefehl nicht erstreckt, so ist zwecks Ergänzung des bereits erlassenen Europäischen Haftbefehls mit Anordnung auf Grund gerichtlicher Bewilligung ein neuer Europäischer Haftbefehl zu erlassen, der die Angaben nach Anhang II zu enthalten hat; dieser ist der vollstreckenden Justizbehörde unter Anschluss eines von der Staatsanwaltschaft oder dem Gericht aufgenommenen Protokolls über die Erklärung der betroffenen Person mit dem Ersuchen um Erteilung der Zustimmung zu übermitteln. Das Ersuchen kann mit dem Hinweis versehen werden, dass eine Zustimmung als erteilt angenommen werden wird, wenn die vollstreckende Justizbehörde nicht binnen 30 Tagen nach Eingang des Ersuchens eine Entscheidung oder sonstige Antwort übermittelt. § 70 Abs. 3 und 4 ARHG gilt sinngemäß.
-(5) Liegen Ausnahmen nach Abs. 2 nicht vor und ersucht ein anderer Mitgliedstaat um die Vollstreckung eines Europäischen Haftbefehls, so ist dieser Haftbefehl der vollstreckenden Justizbehörde mit dem Ersuchen um Erteilung der Zustimmung zur weiteren Übergabe zu übermitteln. Das Ersuchen kann mit dem Hinweis versehen werden, dass eine Zustimmung als erteilt angenommen wird, wenn die vollstreckende Justizbehörde nicht binnen 30 Tagen nach Eingang des Ersuchens eine Entscheidung oder sonstige Antwort übermittelt.
+(4) Liegen Ausnahmen nach Abs. 2 nicht vor und besteht Anlass, die betroffene Person auch wegen Taten zu verfolgen oder gegen die betroffene Person eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme zu vollstrecken, auf die sich der Europäische Haftbefehl nicht erstreckt, so ist zwecks Ergänzung des bereits erlassenen Europäischen Haftbefehls mit Anordnung auf Grund gerichtlicher Bewilligung ein neuer Europäischer Haftbefehl zu erlassen, der die Angaben nach Anhang II zu enthalten hat; dieser ist der vollstreckenden Justizbehörde unter Anschluss eines von der Staatsanwaltschaft oder dem Gericht aufgenommenen Protokolls über die Erklärung der betroffenen Person mit dem Ersuchen um Erteilung der Zustimmung zu übermitteln. § 70 Abs. 3 und 4 ARHG gilt sinngemäß.
+(5) Liegen Ausnahmen nach Abs. 2 nicht vor und ersucht ein anderer Mitgliedstaat um die Vollstreckung eines Europäischen Haftbefehls, so ist dieser Haftbefehl der vollstreckenden Justizbehörde mit dem Ersuchen um Erteilung der Zustimmung zur weiteren Übergabe zu übermitteln.
 (6) Ersucht ein Drittstaat um die Auslieferung der übergebenen Person, so hat das Gericht auf Antrag der Staatsanwaltschaft die vollstreckende Justizbehörde immer um ihre Zustimmung zu dieser Weiterlieferung zu ersuchen, sofern die Zustimmung des Vollstreckungsstaats nicht nach Abs. 7 als erteilt gilt. Dieses Ersuchen hat das Gericht vor der Vorlage der Akten an den Bundesminister für Justiz nach § 32 Abs. 4 ARHG oder vor seiner Entscheidung nach § 31 ARHG zu stellen. Dem Ersuchen sind Ausfertigungen der Auslieferungsunterlagen des Drittstaats sowie ein mit der betroffenen Person aufgenommenes gerichtliches Protokoll über ihre Erklärungen zum Auslieferungsersuchen anzuschließen.
 (7) Der Bundesminister für Justiz hat durch Verordnung eine Liste jener Mitgliedstaaten zu verlautbaren, die dem Generalsekretär des Rates der Europäischen Union mitgeteilt haben, dass in ihren Beziehungen zu anderen Mitgliedstaaten, die eine gleiche Mitteilung gemacht haben, die Zustimmung zur weiteren Verfolgung, Verurteilung oder Vollstreckung einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme oder zur Übergabe an einen anderen Mitgliedstaat als erteilt gilt, sofern die vollstreckende Justizbehörde im Einzelfall in ihrer Übergabeentscheidung keine anders lautende Erklärung abgibt.
 (8) Wurde die betroffene Person zuvor von einem Drittstaat nach Österreich ausgeliefert und stehen der weiteren Übergabe die Bestimmungen der Spezialität oder Bedingungen entgegen, die der Drittstaat anlässlich der Auslieferung gestellt hat und die die Republik Österreich übernommen hat, so hat die Staatsanwaltschaft unverzüglich die ausstellende Justizbehörde unter Hinweis auf das der Übergabe entgegenstehende Hindernis um die Übermittlung der für die Erwirkung der Auslieferung erforderlichen Unterlagen unter Anschluss einer Übersetzung in eine vom Drittstaat akzeptierte Sprache zu ersuchen. Nach deren Einlangen sind diese der Bundesministerin für Justiz zur Erwirkung der Zustimmung des Drittstaats zur Übergabe vorzulegen. Die in den §§ 20 und 21 vorgesehenen Fristen beginnen erst an dem Tag zu laufen, an dem die Spezialität oder die gestellten Bedingungen der Übergabe nicht mehr entgegenstehen.
@@ -405,6 +413,15 @@ language_status: "official"
 § 33. (Verfassungsbestimmung) (1) Die Durchlieferung österreichischer Staatsbürger durch das Gebiet der Republik Österreich ist nur nach Maßgabe der Bestimmungen dieses Bundesgesetzes zulässig.
 (2) Die Durchlieferung österreichischer Staatsbürger zum Zweck der Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist unzulässig.
 (3) Die Durchlieferung österreichischer Staatsbürger hat immer unter der Bedingung zu erfolgen, dass der österreichische Staatsbürger nach Gewährung rechtlichen Gehörs zur Vollstreckung der vom Gericht des Ausstellungsstaats verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach Österreich rücküberstellt wird.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40234414","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Durchlieferung von Unionsbürgern**
+§ 33a. Nach § 33 Abs. 2 und 3 ist auch vorzugehen, wenn der Europäische Haftbefehl gegen einen Unionsbürger ausgestellt wurde und
+- 1. der Unionsbürger seinen Wohnsitz oder ständigen Aufenthalt im Inland hat,
+- 2. davon auszugehen ist, dass die Vollstreckung einer Freiheitsstrafe im Inland der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, und
+- 3. er sein Recht auf Aufenthalt nicht durch ein Verhalten verwirkt hat, das eine tatsächliche, gegenwärtige und erhebliche Gefahr für die öffentliche Ordnung oder Sicherheit darstellt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40052009","since":"2004-05-01"} -->
@@ -691,24 +708,47 @@ zu übermitteln.
 § 42g. (1) Besteht auf Grund eines von einem inländischen Gericht verhängten Urteils Anlass zur Durchbeförderung des Verurteilten durch einen anderen Mitgliedstaat, so hat das Bundesministerium für Justiz ein Ersuchen um Durchbeförderung, das auf die in § 14 Abs. 3 angeführte Weise übermittelt werden kann, unter Anschluss einer Kopie der Bescheinigung (Anhang VII) an die zuständige Behörde des betreffenden Mitgliedstaats zu übermitteln.
 (2) Über entsprechendes Ersuchen des um Bewilligung der Durchbeförderung ersuchten Mitgliedstaats ist diesem eine Übersetzung der Bescheinigung in eine der im Ersuchen anzugebenden Sprachen, die der um Bewilligung der Durchbeförderung ersuchte Mitgliedstaat akzeptiert, zu übermitteln.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40202761","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+## § 43
+<!-- {"label":"§ 43","id":"NOR40234415","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
-**Zweiter Abschnitt**
-**Vollstreckung von Sicherstellungsentscheidungen der Mitgliedstaaten**
+**Erster Unterabschnitt**
+**Durchführung der Verordnung (EU) 2018/1805**
+**Vollstreckung von Sicherstellungsentscheidungen**
+§ 43. (1) Eine Sicherstellungsentscheidung (Art. 2 Abs. 1 Verordnung (EU) 2018/1805) eines anderen Mitgliedstaats außer Dänemark oder Irland über Vermögensgegenstände (Art. 2 Abs. 3 Verordnung (EU) 2018/1805), die einer nachfolgenden Einziehungsentscheidung (Art. 2 Abs. 2 Verordnung (EU) 2018/1805) unterliegen könnten, ist nach den Bestimmungen der Verordnung (EU) 2018/1805 sowie den Bestimmungen dieses Unterabschnitts zu vollstrecken.
+(2) Die Staatsanwaltschaft hat ein Verfahren zur Vollstreckung einer Sicherstellungsentscheidung einzuleiten, wenn ein anderer Mitgliedstaat eine Bescheinigung (Art. 6 Verordnung (EU) 2018/1805) übermittelt oder aufgrund bestimmter Tatsachen anzunehmen ist, dass sich ein Vermögensgegenstand, der im Schengener Informationssystem zur Fahndung ausgeschrieben ist, im Inland befindet. Die Entscheidungsbehörde ist zur Vorlage einer Bescheinigung oder eines Rechtshilfeersuchens unter Setzung einer angemessenen Frist aufzufordern, wenn der Vermögensgegenstand im Inland aufgefunden wird.
+(3) Liegt der Sicherstellungsentscheidung keine der in Art. 3 Abs. 1 der Verordnung (EU) 2018/1805 genannten strafbaren Handlungen zugrunde, ist die beiderseitige Strafbarkeit zu prüfen (Art. 8 Abs. 1 lit. e Verordnung (EU) 2018/1805).
+(4) Für das Verfahren zur Vollstreckung einer Sicherstellungsentscheidung ist jene Staatsanwaltschaft als Vollstreckungsbehörde (Art. 2 Abs. 9 Verordnung (EU) 2018/1805) zuständig, in deren Sprengel sich der Vermögensgegenstand befindet oder der Betroffene über Vermögen verfügt, in das die Entscheidung vollstreckt werden kann. Kann danach die Zuständigkeit nicht festgestellt werden, so ist der Ort maßgebend, an dem der Betroffene seinen Wohnsitz oder Aufenthalt hat; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), auch der Ort, an dem dieser seinen Sitz, seinen Betrieb oder seine Niederlassung hat. Ist nach diesen Bestimmungen die Zuständigkeit nicht feststellbar, so ist die Staatsanwaltschaft Wien zuständig. Wird jedoch von der Entscheidungsbehörde unter einem auch eine Einziehungsentscheidung zur Anerkennung und Vollstreckung übermittelt, bestimmt sich die Zuständigkeit nach § 52 Abs. 3 und 4 EUJZG.
+(5) Wäre zur Vollstreckung der Sicherstellungsentscheidung in einem vergleichbaren innerstaatlichen Fall nach innerstaatlichen Rechtsvorschriften die Beschlagnahme zu beantragen, so hat die Staatsanwaltschaft die erforderlichen Anträge bei Gericht zu stellen. Soweit es das Gericht im Verfahren über einen Antrag der Staatsanwaltschaft oder nach Vollstreckung der Sicherstellungsentscheidung aus rechtlichen oder tatsächlichen Gründen für erforderlich erachtet, weitere Informationen von der Entscheidungsbehörde einzuholen oder ein Ersuchen nach Art. 12 Abs. 2 der Verordnung (EU) 2018/1805 an diese zu richten, hat es der Staatsanwaltschaft die erforderlichen Anordnungen zu erteilen.
+(6) Ist nicht nach Abs. 5 vorzugehen, so obliegt es der Staatsanwaltschaft, die Vollstreckung der Sicherstellungsentscheidung anzuordnen. Die Anordnung hat zu enthalten:
+- 1. die in § 102 Abs. 2 Z 1, 2 und 4 StPO genannten Angaben,
+- 2. eine Begründung, aus der sich die Zulässigkeit der Vollstreckung ergibt, und
+- 3. eine Ablichtung der Sicherstellungsbescheinigung.
+(7) Gegen die Anordnung der Staatsanwaltschaft, gegen den Beschluss des Gerichts sowie gegen Rechtsverletzungen im Rahmen der Durchführung der Sicherstellung stehen die nach innerstaatlichen Rechtsvorschriften vorgesehenen Rechtsbehelfe unbeschadet von Art. 33 Abs. 2 der Verordnung (EU) 2018/1805 zu.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40234416","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Erwirkung der Vollstreckung von Sicherstellungsentscheidungen**
+§ 44. Ist im Ermittlungsverfahren eine Sicherstellung in einem anderen Mitgliedstaat außer Dänemark und Irland zu erwirken, so hat die Staatsanwaltschaft die Beschlagnahme (§ 109 Z 2 StPO) bei Gericht zu beantragen. Die Sicherstellungsbescheinigung (Anhang I der Verordnung (EU) 2018/1805) ist sodann vom Gericht zu erlassen und zu übermitteln
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40234395","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Zweiter Unterabschnitt**
+**Vollstreckung von Sicherstellungsentscheidungen aus Dänemark und Irland**
 **Voraussetzungen**
 § 45. (1) Im Verhältnis zu Dänemark und Irland kann eine Sicherstellungsentscheidung über Beweismittel wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und, vorbehaltlich der Bestimmung des Abs. 3, nach dem Recht des Vollstreckungsstaats mit gerichtlicher Strafe bedroht sind.
-(2) Im Verhältnis zu allen Mitgliedstaaten der Europäischen Union kann eine Sicherstellungsentscheidung über Vermögensgegenstände, die einer nachfolgenden vermögensrechtlichen Anordnung unterliegen könnten, wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und des Vollstreckungsstaats gemäß Abs. 3 eine Sicherstellung ermöglichen.
+(2) Im Verhältnis zu Dänemark und Irland kann eine Sicherstellungsentscheidung über Vermögensgegenstände, die einer nachfolgenden vermögensrechtlichen Anordnung unterliegen könnten, wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und des Vollstreckungsstaats gemäß Abs. 3 eine Sicherstellung ermöglichen.
 (3) Für eine Entscheidung nach Abs. 1 und 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die der Sicherstellungsentscheidung zu Grunde liegende Straftat von der ausstellenden Justizbehörde einer der im Anhang I angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe bedroht ist, deren Obergrenze mindestens drei Jahre beträgt.
 (4) Die Sicherstellungsentscheidung wird nur vollstreckt, wenn sie von einer Bescheinigung in der im Anhang III bezeichneten Form begleitet ist. Ist die Bescheinigung unvollständig oder entspricht sie offensichtlich nicht der Sicherstellungsentscheidung, so kann der ausstellenden Justizbehörde eine Frist zur Vervollständigung oder Berichtigung gesetzt werden, sofern die vorhandenen Unterlagen für die Entscheidung über die Vollstreckung der Sicherstellungsentscheidung nicht ausreichend sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40095414","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 46","id":"NOR40234396","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Zuständigkeit und Verfahren**
-§ 46. (1) Über die Vollstreckung der Sicherstellungsentscheidung eines anderen Mitgliedstaats entscheidet das Landesgericht, in dessen Sprengel sich der Vermögensgegenstand oder das Beweismittel befindet. Die ausstellende Justizbehörde ist von der Einbringung einer Beschwerde sowie vom Ausgang des Beschwerdeverfahrens zu verständigen.
+§ 46. (1) § 43 Abs. 2 und 4 bis 7 gilt sinngemäß. Die ausstellende Justizbehörde ist von der Einbringung einer Beschwerde sowie vom Ausgang des Beschwerdeverfahrens zu verständigen.
 (2) Einem Ersuchen um Vollstreckung einer Sicherstellungsentscheidung, das ein vom österreichischen Strafverfahrensrecht abweichendes Vorgehen erfordert, ist zu entsprechen, wenn dies mit dem Strafverfahren und seinen Grundsätzen gemäß den Bestimmungen des 1. Hauptstückes der StPO vereinbar ist.
-(3) Das Gericht entscheidet so bald wie möglich über die Sicherstellungsentscheidung, nach Möglichkeit innerhalb von 24 Stunden nach deren Erhalt, und teilt seine Entscheidung der ausstellenden Justizbehörde mit.
+(3) Über die Vollstreckung einer Sicherstellungsentscheidung ist nach Möglichkeit innerhalb von 24 Stunden zu entscheiden. Die ausstellende Justizbehörde ist über die Entscheidung zu informieren.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40154871","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
@@ -735,10 +775,10 @@ zu übermitteln.
 § 49. Ist der Sicherstellungsentscheidung kein Ersuchen um Übergabe des Beweismittels oder um Vollstreckung einer Verfalls- oder Einziehungsentscheidung unter Anschluss der zu vollstreckenden Entscheidung angeschlossen, so ist die Beschlagnahme oder Sicherstellung bis zur Entscheidung über ein das Beweismittel oder den Vermögensgegenstand betreffendes Rechtshilfeersuchen des Ausstellungsstaats aufrecht zu erhalten, soweit die Voraussetzungen für die Beschlagnahme oder Sicherstellung nach diesem Abschnitt fortbestehen. Im Übrigen ist nach § 58 zweiter Satz ARHG vorzugehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40095416","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 50","id":"NOR40234397","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Verständigungspflicht**
-§ 50. Erweist sich die Vollstreckung einer Sicherstellungsentscheidung als unzulässig, tatsächlich unmöglich oder ist die Vollstreckung aufzuschieben, so hat das Gericht die ausstellende Justizbehörde davon unverzüglich zu verständigen. Gleiches gilt für die Erhebung eines Rechtsmittels gegen die Vollstreckung und für die vollzogene Vollstreckung der Sicherstellungsentscheidung.
+§ 50. Erweist sich die Vollstreckung einer Sicherstellungsentscheidung als unzulässig, tatsächlich unmöglich oder ist die Vollstreckung aufzuschieben, so hat die Staatsanwaltschaft die ausstellende Justizbehörde davon unverzüglich zu verständigen. Gleiches gilt für die Erhebung eines Rechtsmittels gegen die Vollstreckung und für die vollzogene Vollstreckung der Sicherstellungsentscheidung.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40052026","since":"2005-01-01"} -->
@@ -748,20 +788,38 @@ zu übermitteln.
 (2) Die Bescheinigung nach Anhang III zu Sicherstellungsentscheidungen inländischer Gerichte ist in die Amtssprache des Mitgliedstaats zu übersetzen, in dem die Sicherstellungsentscheidung vollstreckt werden soll, soweit dieser nicht die Erklärung abgegeben hat, eine Übersetzung in die deutsche oder eine andere Sprache zu akzeptieren.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40154872","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40234398","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Dritter Abschnitt**
 **Vollstreckung vermögensrechtlicher Anordnungen**
 **Erster Unterabschnitt**
-**Vollstreckung von Entscheidungen anderer Mitgliedstaaten**
-**Voraussetzungen**
-§ 52. Eine von einem Gericht eines anderen Mitgliedstaates rechtskräftig ausgesprochene vermögensrechtliche Anordnung (§ 2 Z 11) wird nach den Bestimmungen dieses Abschnitts vollstreckt.
+**Durchführung der Verordnung (EU) 2018/1805**
+**Vollstreckung von Einziehungsentscheidungen**
+§ 52. (1) Eine Einziehungsentscheidung (Art. 2 Abs. 2 Verordnung (EU) 2018/1805) eines anderen Mitgliedstaats außer Dänemark und Irland über Vermögensgegenstände (Art. 2 Abs. 3 Verordnung (EU) 2018/1805) ist nach den Bestimmungen der Verordnung (EU) 2018/1805 sowie den Bestimmungen dieses Unterabschnitts zu vollstrecken.
+(2) Liegt der Einziehungsentscheidung keine der in Art. 3 Abs. 1 der Verordnung (EU) 2018/1805 genannten strafbaren Handlungen zugrunde, so ist die beiderseitige Strafbarkeit zu prüfen (Art. 19 Abs. 1 lit. f Verordnung (EU) 2018/1805).
+(3) Zur Entscheidung über die Vollstreckung einer Einziehungsentscheidung ist der Einzelrichter des Landesgerichts zuständig.
+(4) Die örtliche Zuständigkeit richtet sich nach dem Ort, an dem sich der von der Einziehungsentscheidung erfasste Vermögensgegenstand befindet oder an dem der Betroffene über Vermögen verfügt, in das die Entscheidung vollstreckt werden kann. Kann danach die Zuständigkeit nicht festgestellt werden, so ist der Ort maßgebend, an dem der Betroffene seinen Wohnsitz oder Aufenthalt hat; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), auch der Ort, an dem dieser seinen Sitz, seinen Betrieb oder seine Niederlassung hat. Ist nach diesen Bestimmungen die Zuständigkeit eines bestimmten Gerichtes nicht feststellbar, so ist das Landesgericht für Strafsachen Wien zuständig.
+(5) Sind Vermögenswerte, die der Einziehung unterliegen, nicht sichergestellt, kann das Gericht auf Antrag der Staatsanwaltschaft deren Sicherstellung anordnen (Art. 18 Abs. 5 Verordnung (EU) 2018/1805), wenn dies zur Sicherung der Einziehung erforderlich scheint und nicht auf Grund bestimmter Tatsachen anzunehmen ist, dass die Einziehungsentscheidung abzulehnen sein wird.
+(6) Der betroffenen Person ist die Einziehungsentscheidung zuzustellen und sie ist zu den Voraussetzungen der Vollstreckung zu hören, sofern sie im Inland geladen werden kann.
+(7) Über die Vollstreckung der Einziehungsentscheidung ist mit Beschluss zu entscheiden. Der Beschluss hat die Bezeichnung der Behörde, deren Entscheidung vollstreckt wird, deren Aktenzeichen, eine kurze Darstellung des Sachverhalts einschließlich Ort und Zeit der Tat und der angeordneten Maßnahmen sowie die Bezeichnung der strafbaren Handlung zu enthalten.
+(8) Wird die Vollstreckung einer auf einen Geldbetrag lautenden Einziehungsentscheidung übernommen, so ist der im Inland zu vollstreckende Betrag in Höhe des Betrages festzusetzen, der in der zu vollsteckenden Entscheidung ausgesprochen ist. Ist dieser Betrag nicht in Euro angegeben, so hat die Umrechnung nach dem am Tag der Erlassung der zu vollstreckenden Entscheidung geltenden Wechselkurs zu erfolgen. Bereits geleistete Zahlungen und eingebrachte Beträge sind anzurechnen.
+(9) Gegen einen Beschluss nach Abs. 7 und 8 steht der Staatsanwaltschaft und der von der Entscheidung betroffenen Person die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen. Einer rechtzeitig erhobenen Beschwerde gegen die Vollstreckung einer Einziehungsentscheidung kommt aufschiebende Wirkung zu.
+(10) Nach Rechtskraft des Beschlusses ist nach § 408 Abs. 1 StPO vorzugehen.
+(11) Wird die Vollstreckung für unzulässig erklärt, so hat die Staatsanwaltschaft dem Bundesministerium für Justiz durch Übermittlung einer Beschlussausfertigung und einer Ablichtung der Einziehungsentscheidung zu berichten.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40221770","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 52a","id":"NOR40234417","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Zweiter Unterabschnitt**
+**Vollstreckung von Einziehungsentscheidungen der Mitgliedstaaten Dänemark und Irland**
+**Voraussetzungen**
+§ 52a. Eine von einem dänischen oder irischen Gericht rechtskräftig ausgesprochene vermögensrechtliche Anordnung (§ 2 Z 11) wird nach den Bestimmungen dieses Unterabschnitts vollstreckt.
+
+## § 52a1
+<!-- {"label":"§ 52a1","id":"NOR40234399","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Unzulässigkeit der Vollstreckung**
-§ 52a. (1) Die Vollstreckung der vermögensrechtlichen Anordnung eines anderen Mitgliedstaates durch ein österreichisches Gericht ist unzulässig,
+§ 52a1. (1) Die Vollstreckung der vermögensrechtlichen Anordnung durch ein österreichisches Gericht ist unzulässig,
 - 1. wenn die der vermögensrechtlichen Anordnung zu Grunde liegende Tat oder, sofern es sich bei dieser um Geldwäscherei nach § 165 StGB handelt, deren Vortat
   - a) im Inland oder an Bord eines österreichischen Schiffs oder Luftfahrzeugs begangen worden ist; oder
   - b) außerhalb des Hoheitsgebiets des Entscheidungsstaates begangen wurde, wenn nach österreichischem Recht außerhalb des Bundesgebietes begangene Taten dieser Art nicht dem Geltungsbereich der österreichischen Strafgesetze unterlägen;
@@ -783,15 +841,13 @@ vermögensrechtliche Anordnung im Inland oder eine endgültige, bereits vollstre
 (2) In Abgaben-, Steuer-, Zoll- und Währungsangelegenheiten darf die Vollstreckung der vermögensrechtlichen Anordnung nicht mit der Begründung abgelehnt werden, dass das österreichische Recht keine gleichartigen Abgaben oder Steuern vorschreibt oder keine gleichartigen Abgaben-, Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des Entscheidungsstaates.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40154874","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52b","id":"NOR40234400","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Zuständigkeit**
-§ 52b. (1) Zur Entscheidung über die Vollstreckung einer vermögensrechtlichen Anordnung ist das Landesgericht sachlich zuständig.
-(2) Die örtliche Zuständigkeit richtet sich nach dem Ort, an dem sich der von der vermögensrechtlichen Anordnung erfasste Vermögenswert oder Gegenstand befindet oder an dem der Betroffene über Vermögen verfügt, in das die Entscheidung vollstreckt werden kann. Können diese Orte nicht festgestellt werden, so ist der Ort maßgebend, an dem der Betroffene seinen Wohnsitz oder Aufenthalt hat; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), auch der Ort, an dem dieser seinen Sitz, seinen Betrieb oder seine Niederlassung hat. Ist nach diesen Bestimmungen die Zuständigkeit eines bestimmten Gerichtes nicht feststellbar, so ist das Landesgericht für Strafsachen Wien zuständig.
-(3) Ist das Gericht, das mit der Vollstreckung befasst worden ist, nicht zuständig, so tritt es die Sache an das zuständige Gericht ab.
+§ 52b. § 52 Abs. 3 und 4 ist anzuwenden. Ist das Gericht, das mit der Vollstreckung befasst worden ist, nicht zuständig, so tritt es die Sache an das zuständige Gericht ab.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40154875","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52c","id":"NOR40234401","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Verfahren**
 § 52c. (1) Die Vollstreckung setzt voraus, dass dem inländischen Gericht
@@ -800,29 +856,25 @@ vermögensrechtliche Anordnung im Inland oder eine endgültige, bereits vollstre
 übermittelt wird.
 (2) Wenn
 - 1. die Bescheinigung nicht übermittelt worden, in wesentlichen Teilen unvollständig ist oder der vermögensrechtlichen Anordnung offensichtlich widerspricht,
-- 2. Anhaltspunkte bestehen, dass einer der in § 52a Abs. 1 Z 1, 2 und 7 bis 10 angeführten Gründe für die Unzulässigkeit der Vollstreckung vorliegt,
+- 2. Anhaltspunkte bestehen, dass einer der in § 52a1 Abs. 1 Z 1, 2 und 7 bis 10 angeführten Gründe für die Unzulässigkeit der Vollstreckung vorliegt,
 - 3. die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft ist oder der Betroffene dagegen begründete Einwände erhoben hat, oder
 - 4. der Betroffene bescheinigt, dass der von der vermögensrechtlichen Anordnung erfasste Vermögenswert oder Gegenstand bereits eingezogen wurde, die auf einen Geldbetrag lautende vermögensrechtliche Anordnung bereits teilweise vollstreckt wurde oder er auf Grund einer solchen Entscheidung bereits einen Geldbetrag gezahlt hat,
 ist die Behörde des Entscheidungsstaates um Nachreichung, Vervollständigung oder ergänzende Information binnen einer festzusetzenden angemessenen Frist mit dem Hinweis zu ersuchen, dass bei fruchtlosem Ablauf der Frist die Vollstreckung zur Gänze oder zum Teil verweigert werden werde.
 (3) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
-(4) Zu den Voraussetzungen der Vollstreckung (§§ 52, 52a), zur Frage einer bereits erfolgten Einziehung des von der vermögensrechtlichen Anordnung erfassten Vermögenswertes oder Gegenstands und zur Höhe des zu vollstreckenden Betrages ist der von der Entscheidung Betroffene zu hören, sofern er im Inland geladen werden kann.
+(4) Zu den Voraussetzungen der Vollstreckung (§ 52a1), zur Frage einer bereits erfolgten Einziehung des von der vermögensrechtlichen Anordnung erfassten Vermögenswertes oder Gegenstands und zur Höhe des zu vollstreckenden Betrages ist der von der Entscheidung Betroffene zu hören, sofern er im Inland geladen werden kann.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40134708","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 52d","id":"NOR40234402","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Entscheidung**
-§ 52d. (1) Über die Vollstreckung ist mit Beschluss zu entscheiden. Der Beschluss hat die Bezeichnung der Behörde, deren Entscheidung vollstreckt wird, deren Aktenzeichen, eine kurze Darstellung des Sachverhalts einschließlich Ort und Zeit der Tat und der angeordneten Maßnahmen, die Bezeichnung der strafbaren Handlung sowie die angewendeten Rechtsvorschriften des Entscheidungsstaates zu enthalten.
-(2) Wird die Vollstreckung einer auf einen Geldbetrag lautenden vermögensrechtlichen Anordnung übernommen, so ist der im Inland zu vollstreckende Betrag in Höhe des Betrages festzusetzen, der in der zu vollsteckenden Entscheidung ausgesprochen ist. Ist dieser Betrag nicht in Euro angegeben, so hat die Umrechnung nach dem am Tag der Erlassung der zu vollstreckenden Entscheidung geltenden Wechselkurs zu erfolgen. Bereits geleistete Zahlungen und eingebrachte Beträge sind anzurechnen.
-(3) Gegen den Beschluss steht der Staatsanwaltschaft und dem von der Entscheidung Betroffenen die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen. Einer rechtzeitig erhobenen Beschwerde kommt aufschiebende Wirkung zu.
-(4) Nach Rechtskraft des Beschlusses ist nach § 408 StPO vorzugehen.
-(5) Wird die Vollstreckung aus einem der Gründe des § 52a Abs. 1 verweigert, so hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Beschlussausfertigung zu berichten.
+§ 52d. § 52 Abs. 5 und 7 bis 11 ist anzuwenden.
 
 ## § 52e
-<!-- {"label":"§ 52e","id":"NOR40154876","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52e","id":"NOR40234403","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Aufschub der Vollstreckung**
 § 52e. (1) Die Vollstreckung der vermögensrechtlichen Anordnung ist aufzuschieben,
-- 1. solange über eine zulässige Beschwerde (§ 52d Abs. 3) nicht rechtskräftig entschieden wurde;
+- 1. solange über eine zulässige Beschwerde nicht rechtskräftig entschieden wurde;
 - 2. wenn der Entscheidungsstaat auch andere Mitgliedstaaten mit der Vollstreckung der vermögensrechtlichen Anordnung befasst hat und der insgesamt vollstreckte Betrag den in der vermögensrechtlichen Anordnung festgelegten Betrag übersteigen könnte;
 - 3. solange der Vermögenswert oder Gegenstand Grundlage eines auf eine vermögensrechtliche Anordnung gerichteten Inlandsverfahrens ist;
 - 4. solange der Zweck laufender Ermittlungen durch sie gefährdet wäre;
@@ -855,12 +907,12 @@ ist die Behörde des Entscheidungsstaates um Nachreichung, Vervollständigung od
 § 52h. Teilt die zuständige Behörde des Entscheidungsstaates mit, dass die vermögensrechtliche Anordnung oder ihre Vollstreckbarkeit aufgehoben worden ist oder dass die Vollstreckung aus anderen Gründen nicht mehr begehrt werde, so ist die Vollstreckung einzustellen.
 
 ## § 52i
-<!-- {"label":"§ 52i","id":"NOR40154878","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52i","id":"NOR40234404","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Verständigung des Entscheidungsstaates**
 § 52i. Das Gericht hat die zuständige Behörde des Entscheidungsstaates unverzüglich davon in Kenntnis zu setzen, wenn
-- 1. es die Sache an das zuständige Gericht abgibt (§ 52b Abs. 3),
-- 2. der zu vollstreckende Betrag niedriger als mit dem in der vermögensrechtlichen Anordnung ausgesprochenen Betrag festgesetzt wird (§ 52d Abs. 2),
+- 1. es die Sache an das zuständige Gericht abgibt (§ 52b zweiter Satz),
+- 2. der zu vollstreckende Betrag niedriger als mit dem in der vermögensrechtlichen Anordnung ausgesprochenen Betrag festgesetzt wird (§§ 52d, 52 Abs. 8),
 - 3. die Vollstreckung aufgeschoben worden ist, unter Angabe der Gründe und nach Möglichkeit der voraussichtlichen Dauer des Aufschubs,
 - 4. die Entscheidung vollstreckt worden ist,
 - 5. die Vollstreckung zur Gänze oder zum Teil verweigert wird, unter Angabe der Gründe,
@@ -873,12 +925,13 @@ ist die Behörde des Entscheidungsstaates um Nachreichung, Vervollständigung od
 § 52j. Die durch die Vollstreckung einer ausländischen vermögensrechtlichen Anordnung entstandenen Kosten sind unbeschadet ihrer Einbringung beim Betroffenen vom Bund zu tragen. Sind durch die Vollstreckung erhebliche oder außergewöhnliche Kosten angefallen, so ist der Behörde des Entscheidungsstaates unter Anschluss einer detaillierten Kostenaufstellung eine Teilung der Kosten vorzuschlagen.
 
 ## § 52k
-<!-- {"label":"§ 52k","id":"NOR40088419","since":"2007-07-01","amended_by":"BGBl. I Nr. 38/2007"} -->
+<!-- {"label":"§ 52k","id":"NOR40234405","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
-**Zweiter Unterabschnitt**
+**Dritter Unterabschnitt**
 **Erwirkung der Vollstreckung in einem anderen Mitgliedstaat**
 **Befassung eines anderen Mitgliedstaates**
 § 52k. (1) Besteht Anlass, einen anderen Mitgliedstaat mit der Vollstreckung einer vermögensrechtlichen Anordnung zu befassen, so hat das Gericht, das in erster Instanz erkannt hat, zunächst der Staatsanwaltschaft Gelegenheit zur Äußerung zu geben und den Betroffenen zu hören, sofern dieser im Inland geladen werden kann.
+(1a) Im Verhältnis zu den Mitgliedstaaten mit Ausnahme von Dänemark und Irland ist nach der Verordnung (EU) 2018/1805 vorzugehen. Soll die Vollstreckung durch Dänemark oder Irland erwirkt werden, sind die weiteren Bestimmungen dieses Unterabschnitts anzuwenden.
 (2) Das Gericht hat der zuständigen Behörde des Vollstreckungsstaates
 - 1. die zu vollstreckende Entscheidung samt Übersetzung, sofern eine solche für den ausländischen Betroffenen im Inlandsverfahren bereits angefertigt wurde, sowie
 - 2. eine ausgefüllte und unterzeichnete Bescheinigung (Anhang V) und, sofern der Vollstreckungsstaat nicht erklärt hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des Vollstreckungsstaates oder in eine andere von diesem akzeptierte Sprache
@@ -1093,7 +1146,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Wird das Verfahren im Ausstellungsstaat nicht von einer Justizbehörde geführt, so kann eine Europäische Ermittlungsanordnung nur vollstreckt werden, wenn gegen die Entscheidung der ausstellenden Behörde ein Gericht angerufen werden kann und die Ermittlungsanordnung von einer Justizbehörde des Ausstellungsstaates genehmigt wurde.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40202782","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 55a","id":"NOR40234406","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Unzulässigkeit der Vollstreckung**
 § 55a. (1) Die Vollstreckung einer Europäischen Ermittlungsanordnung ist unzulässig, wenn:
@@ -1109,7 +1162,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 10. im Fall einer Europäischen Ermittlungsanordnung zur Überstellung einer inhaftierten Person die Überstellung aus dem Bundesgebiet geeignet ist, die Dauer der Anhaltung zu verlängern;
 - 11. der Beschuldigte der Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung im Fall einer darauf gerichteten Europäischen Ermittlungsanordnung nicht zugestimmt hat oder die Europäische Ermittlungsanordnung auf eine Vernehmung des Beschuldigten mittels Telefonkonferenz gerichtet ist;
 - 12. im Fall einer Europäischen Ermittlungsanordnung zur Durchführung einer kontrollierten Lieferung die Voraussetzungen des § 99 Abs. 4 StPO nicht vorliegen;
-- 13. im Fall einer Europäischen Ermittlungsanordnung zur Durchführung einer Überwachung von Nachrichten die Überwachung in einem vergleichbaren innerstaatlichen Fall nicht genehmigt würde.
+- 13. im Fall einer Europäischen Ermittlungsanordnung zur Durchführung einer Observation, einer Überwachung von Nachrichten oder einer optischen und akustischen Überwachung von Personen die Überwachung in einem vergleichbaren innerstaatlichen Fall nicht genehmigt würde.
 (2) Die beiderseitige Strafbarkeit nach Abs. 1 Z 1 ist nicht zu prüfen, wenn
 - 1. die der Europäischen Ermittlungsanordnung zugrundeliegende Tat von der ausstellenden Behörde einer der in Anhang I, Teil A angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaates mit Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder mit Freiheitsstrafe verbundenen vorbeugenden Maßnahmen in dieser Dauer bedroht ist, wobei die von der ausstellenden Behörde getroffene Zuordnung vorbehaltlich des § 55d Abs. 2 Z 2 bindend ist; oder
 - 2. es sich um eine in § 55b Abs. 2 genannte Maßnahme handelt.
@@ -1259,12 +1312,12 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 (3) Bestehen Anhaltspunkte dafür, dass die Kosten der Durchführung einer in der Europäischen Ermittlungsanordnung genannten Maßnahme ein außergewöhnlich hohes Ausmaß erreichen werden, so kann die ausstellende Behörde zum Zwecke der Teilung der Kosten konsultiert werden. Der ausstellenden Behörde ist der als außergewöhnlich hoch erachtete Teil der Kosten bekannt zu geben. Kann keine Einigung erzielt werden, ist die ausstellende Behörde unter Setzung einer angemessenen Frist aufzufordern, sich mit der Tragung des Teils der Kosten einverstanden zu erklären, widrigenfalls angenommen werden würde, dass die Europäische Ermittlungsanordnung im Hinblick auf diese Maßnahme zurückgezogen wird.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40202763","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40234407","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Zweiter Unterabschnitt**
 **Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung**
 **Befassung eines anderen Mitgliedstaates**
-§ 56. (1) Sind in einem Strafverfahren Ermittlungsmaßnahmen angeordnet worden, die in einem anderen Mitgliedstaat außer Dänemark oder Irland zu vollstrecken sind, sind Beweise dort aufzunehmen, ist die Übermittlung von Ermittlungsergebnissen oder die Überstellung einer inhaftierten Person zu erwirken, so ist eine Europäische Ermittlungsanordnung zu erlassen. § 55 Abs. 2 gilt sinngemäß.
+§ 56. (1) Sind in einem Strafverfahren Ermittlungsmaßnahmen angeordnet worden, die in einem anderen Mitgliedstaat außer Dänemark oder Irland zu vollstrecken sind, sind Beweise dort aufzunehmen, ist die Übermittlung von Ermittlungsergebnissen oder die Überstellung einer inhaftierten Person zu erwirken, so kann eine Europäische Ermittlungsanordnung erlassen werden. Dabei ist zu berücksichtigen, ob die Befassung eines anderen Mitgliedstaats in einem angemessenen Verhältnis zum Gewicht der Straftat, zur Schwere der Schuld, zu den Folgen der Tat, zum Grad des Verdachts und zum angestrebten Erfolg steht. § 55 Abs. 2 gilt sinngemäß.
 (2) Die Europäische Ermittlungsanordnung wird im Ermittlungsverfahren von der Staatsanwaltschaft erlassen und bedarf keiner gerichtlichen Bewilligung. Im Fall einer gerichtlichen Beweisaufnahme (§ 104 StPO) oder nach Einbringung der Anklage wird die Europäische Ermittlungsanordnung vom zuständigen Gericht erlassen.
 (3) Der vollstreckenden Behörde ist die ausgefüllte und unterzeichnete Bescheinigung (Anhang XVII) und, sofern der Vollstreckungsstaat nicht erklärt hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des Vollstreckungsstaates oder in eine andere von diesem akzeptierte Sprache zu übermitteln. Der Bundesminister für Verfassung, Reform, Deregulierung und Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten welche Amtssprachen akzeptieren.
 (4) Wird die Europäische Ermittlungsanordnung zur Überstellung einer im Inland inhaftierten Person ausgestellt, so hat der Einzelrichter des in § 16 StVG bezeichneten Gerichts, ansonsten das Gericht, auf dessen Anordnung die Haft beruht, mit der vollstreckenden Behörde eine schriftliche Vereinbarung nach § 55g Abs. 3 abzuschließen. Im Fall einer Überstellung einer in einem anderen Mitgliedstaat inhaftierten Person hat die Staatsanwaltschaft diese Vereinbarung abzuschließen. Der Europäischen Ermittlungsanordnung zur Überstellung einer im Inland inhaftierten Person ist die Zustimmung dieser Person und gegebenenfalls die Äußerung ihres gesetzlichen Vertreters anzuschließen. Nach Freilassung aus der Haft auf Ersuchen der Behörde des Vollstreckungsstaats kann eine Haft oder freiheitsentziehende Maßnahme im Inland wegen der in der Europäischen Ermittlungsanordnung genannten Handlung nur unter den in § 55g Abs. 6 Z 1 und 2 genannten Voraussetzungen oder mit Zustimmung der überstellten Person begründet werden. §§ 36 und 55g Abs. 4 bis 8 gelten sinngemäß.
@@ -1361,7 +1414,7 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Das Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe kann von jedem Mitgliedstaat gestellt werden und hat die im Formblatt Anhang IV angeführten Angaben zu enthalten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40202768","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 61","id":"NOR40234408","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Bildung einer gemeinsamen Ermittlungsgruppe im Inland**
 § 61. (1) Erweist sich in einem inländischen Strafverfahren die Bildung einer gemeinsamen Ermittlungsgruppe als erforderlich (§ 60 Abs. 2) und sollen im Inland Ermittlungen durchgeführt werden, an denen die Beteiligung von Beamten anderer Mitgliedstaaten zweckmäßig ist, so hat die Staatsanwaltschaft den in Betracht kommenden Justizbehörden der anderen Mitgliedstaaten im unmittelbaren Geschäftsverkehr die Bildung einer gemeinsamen Ermittlungsgruppe vorzuschlagen. Dieser Vorschlag hat auch an die zuständige österreichische Sicherheitsbehörde zu ergehen, die weitere Mitglieder vorschlagen kann, und ist dem Leiter der Staatsanwaltschaft und dem zu Eurojust entsandten nationalen Mitglied zur Kenntnis zu bringen.
@@ -1369,6 +1422,7 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Eine im Inland tätig werdende gemeinsame Ermittlungsgruppe ist von der Staatsanwaltschaft zu leiten und organisatorisch zu unterstützen. Ihre Befugnisse richten sich nach den im Inland geltenden Vorschriften über das Strafverfahren.
 (4) Personen, die nicht Vertreter der zuständigen Behörden eines Mitgliedstaats sind, ist die Teilnahme an einer gemeinsamen Ermittlungsgruppe im Inland zu gestatten, wenn alle Mitglieder der gemeinsamen Ermittlungsgruppe zustimmen und sonst die Voraussetzungen für eine Rechtshilfeleistung oder die Vollstreckung einer Europäischen Ermittlungsanordnung in Anwesenheit dieser Personen vorliegen. Der Leiter kann ausländische Beamte von der Anwesenheit bei bestimmten Ermittlungshandlungen ausschließen, wenn die Durchführung ansonsten erheblich erschwert oder der Erfolg gefährdet wäre.
 (5) Von Anordnungen auf Bildung einer gemeinsamen Ermittlungsgruppe im Inland und deren Ergebnis hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
+(6) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40202769","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1491,10 +1545,10 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40202774","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 75","id":"NOR40234418","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
-**Achter Unterabschnitt**
-**Erwirkung der Rechtshilfe**
+**Dritter Abschnitt**
+**Besondere Formen der Zusammenarbeit**
 **Erster Unterabschnitt**
 **Zustellung von Verfahrensurkunden**
 § 75. (1) Verfahrensurkunden und andere gerichtliche oder staatsanwaltschaftliche Schriftstücke sind an Personen, die sich im Hoheitsgebiet der Mitgliedstaaten befinden, unmittelbar durch die Post zuzustellen.
@@ -1507,13 +1561,14 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (4) Soweit dem zuzustellenden Schriftstück eine Rechtsbelehrung nicht angeschlossen ist, muss im Schriftstück oder in einem beigefügten Vermerk jene Stelle bezeichnet werden, die dem Zustellempfänger auf sein Verlangen Auskünfte über seine Rechte und Pflichten im Zusammenhang mit der Zustellung des Schriftstücks erteilen kann.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40134714","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 76","id":"NOR40234410","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Zweiter Unterabschnitt**
 **Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe**
 § 76. (1) Sind im Rahmen eines inländischen Strafverfahrens Ermittlungen in einem oder mehreren Mitgliedstaaten durchzuführen, die Anlass zur Bildung einer gemeinsamen Ermittlungsgruppe geben, so kann die Staatsanwaltschaft nach Maßgabe des § 60 Abs. 2 die zuständigen Justizbehörden dieser Mitgliedstaaten um die Bildung einer gemeinsamen Ermittlungsgruppe ersuchen.
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
 (3) Über das Ergebnis der Teilnahme hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
+(4) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40134738","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
@@ -1539,10 +1594,10 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (2) Art. 13 in Verbindung mit Art. 15 des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20.4.1959, BGBl Nr. 41/1969, bleibt unberührt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40134741","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 80","id":"NOR40234411","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Bedingungen für die Verwendung personenbezogener Daten**
-§ 80. Nach den Bestimmungen dieses Abschnitts erlangte personenbezogene Daten dürfen nur für die Zwecke des Strafverfahrens verwendet werden, für das sie erbeten wurden.
+§ 80. Nach den Bestimmungen dieses Unterabschnitts erlangte personenbezogene Daten dürfen nur für die Zwecke des Strafverfahrens verwendet werden, für das sie erbeten wurden.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40202775","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -2158,7 +2213,7 @@ vorliegen;
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40221793","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 140","id":"NOR40234412","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 140. (1) Die §§ 24 und 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
@@ -2185,6 +2240,7 @@ die Zustimmung des Verurteilten voraus.
 (16) §§ 1 Abs. 1 lit. h, 2 Z 3, 4a, 5a, 7 lit. a, 14, 15, §§ 45 Abs. 1 und 2, 55 bis 59a, 61 Abs. 4, 62 Abs. 1, 95 Abs. 1, 134 Abs. 1 und die Anhänge XVII bis XIX in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2018 treten mit 1. Juli 2018 in Kraft.
 (17) Die Einträge im Inhaltsverzeichnis zu §§ 16a, 27a, 38, 63, 65, 97a und zu den Anhängen, die § 2 Z 10 und 11, § 3 Abs. 4, § 16a Abs. 1 Z 3, Abs. 2 und 3 samt Überschrift, § 19 Abs. 4, § 27a samt Überschrift, § 30a Abs. 2 und 3, § 31 Abs. 8, §§ 36, 40 Z 2, § 42b Abs. 7a, § 42e Abs. 3, § 42f Abs. 1, § 52a Abs. 1 Z 10, § 53a Z 11, § 55c Abs. 3 und 5, § 57a Abs. 1, § 63 samt Überschrift, § 64 Abs. 1 bis 4, § 65 samt Überschrift, §§ 67, 68a Abs. 1 Z 3, § 97a samt Überschrift, § 120 Abs. 2 und die Änderung des Anhangs IV samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit mit 1. Juni 2020 in Kraft. Gleichzeitig treten § 38 samt Überschrift, § 64 Abs. 5 bis 7, § 68 samt Überschrift, § 68a Abs. 2 bis 4, § 140 Abs. 9 sowie Anhang XIV außer Kraft.
 (18) (Verfassungsbestimmung) § 5 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
+(19) Die Einträge im Inhaltsverzeichnis, § 2, § 5a, § 19 Abs. 1, § 19a samt Überschrift, § 21 Abs. 2, § 29 Abs. 2 und 2b, § 31 Abs. 4 und 5, § 33a samt Überschrift, der Erste Unterabschnitt des Zweiten Abschnitts des III. Hauptstücks, Bezeichnung und Überschrift des Zweiten Unterabschnitts des Zweiten Abschnitts des III. Hauptstücks, § 45 Abs. 2, § 46 Abs. 1 und 3, § 50, die Überschrift des Ersten Unterabschnitts des Dritten Abschnitts des III. Hauptstücks, § 52 samt Überschrift, die Bezeichnung des § 52a1, § 52b, § 52c Abs. 2 Z 2 und Abs. 4, § 52c, § 52e Abs. 1 Z 1, § 52i Z 1 und 2, die Bezeichnung des Dritten Unterabschnitts des Dritten Abschnitts des III. Hauptstücks, § 52k Abs. 1a, § 55a Abs. 1 Z 13, § 56 Abs. 1, § 61 Abs. 6, Bezeichnung und Überschrift des Dritten Abschnitts des IV. Hauptstücks, § 76 Abs. 4 und § 80 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. Der Eintrag zu § 27 im Inhaltsverzeichnis und § 27 samt Überschrift treten mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40221794","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
