@@ -2554,14 +2554,22 @@ Es beträgt:
 (5) Die zum Standesausweis zu nehmende Ausfertigung der Dienstbeschreibung (§ 55 Abs. 4) ist vom Vorsitzenden der Personalkommission eigenhändig zu unterschreiben.
 (6) Der Staatsanwalt, dessen Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet, ist mit der Rechtskraft der zweiten Feststellung entlassen.
 
-## § 204a
-<!-- {"label":"§ 204a","id":"NOR40125893","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+## § 204
+<!-- {"label":"§ 204","id":"NOR40234359","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
-**Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
-§ 204a. (1) Die WKStA gilt als Staatsanwaltschaft im Sprengel der Oberstaatsanwaltschaft Wien.
-(2) Abweichend von § 192 und von § 199 gebührt
-- 1. dem Leiter der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 5, in der Gehaltsgruppe II eine Dienstzulage gemäß § 199 Abs. 2 Z 4,
-- 2. dem Ersten Stellvertreter des Leiters der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß § 199 Abs. 5 Z 2.
+**Delegierte Europäische Staatsanwältinnen und Delegierte Europäische Staatsanwälte**
+§ 204. (1) Für die Dauer der Bestellung zur Delegierten Europäischen Staatsanwältin oder zum Delegierten Europäischen Staatsanwalt gemäß der Verordnung (EU) 2017/1939 zur Durchführung einer Verstärkten Zusammenarbeit zur Errichtung der Europäischen Staatsanwaltschaft (EUStA), ABl. Nr. L 283 vom 31.10.2017 S. 1, ist die nationale Staatsanwältin oder der nationale Staatsanwalt gegen Entfall der Bezüge beurlaubt, wobei der Anspruch auf Erholungsurlaub unberührt bleibt.
+(2) Abweichend von § 7 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes (BKUVG), BGBl. Nr. 200/1967, wird die Versicherung bei einer Beurlaubung nach Abs. 1 nicht unterbrochen. Beitragsgrundlage für die Bemessung der während eines Karenzurlaubs nach Abs. 1 weiterhin zu entrichtenden Sozialversicherungs- und Pensionsbeiträge der Delegierten Europäischen Staatsanwältinnen und Delegierten Europäischen Staatsanwälte ist jener volle Monatsbezug, der der Staatsanwältin oder dem Staatsanwalt gebühren würde, wenn sie oder er nicht karenziert worden wäre. Sämtliche Beitragsteile sind vom Dienstgeber zu tragen und abzuführen.
+(3) Die Zeit eines Karenzurlaubs nach Abs. 1 ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+
+## § 204a
+<!-- {"label":"§ 204a","id":"NOR40234360","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+
+**Disziplinar- und dienstrechtliche Sonderbestimmungen für Delegierte Europäische Staatsanwältinnen und Staatsanwälte**
+§ 204a. (1) Ein Disziplinarverfahren gegen eine Delegierte Europäische Staatsanwältin oder einen Delegierten Europäischen Staatsanwalt kann nur über Antrag der Dienstbehörde eingeleitet werden.
+(2) Beabsichtigt die Dienstbehörde, gegen eine nationale Staatsanwältin oder einen nationalen Staatsanwalt, die oder der zur Delegierten Europäischen Staatsanwältin oder zum Delegierten Europäischen Staatsanwalt bestellt wurde, aus Gründen, die nicht mit ihren oder seinen Pflichten nach der Verordnung (EU) 2017/1939 im Zusammenhang stehen, einen Antrag auf Einleitung des Disziplinarverfahrens zu stellen, so hat sie die Europäische Generalstaatsanwältin oder den Europäischen Generalstaatsanwalt vorab zu informieren.
+(3) Die Dienstbehörde darf gegen eine Delegierte Europäische Staatsanwältin oder einen Delegierten Europäischen Staatsanwalt nicht ohne Zustimmung der Europäischen Generalstaatsanwältin oder des Europäischen Generalstaatsanwalts aus Gründen, die im Zusammenhang mit ihren oder seinen Pflichten nach der Verordnung (EU) 2017/1939 stehen, einen Antrag auf Einleitung des Disziplinarverfahrens stellen. Erteilt die Europäische Generalstaatsanwältin oder der Europäische Generalstaatsanwalt ihre oder seine Zustimmung nicht, so kann die Dienstbehörde das Kollegium gemäß Art. 9 der Verordnung (EU) 2017/1939 um Überprüfung der Angelegenheit ersuchen.
+(4) Während einer aufrechten Beurlaubung gegen Entfall der Bezüge nach § 204 Abs. 1 hat eine Dienstbeschreibung einer Delegierten Europäischen Staatsanwältin oder eines Delegierten Europäischen Staatsanwalts zu unterbleiben. Dies gilt auch, wenn die Delegierte Europäische Staatsanwältin oder der Delegierte Europäische Staatsanwalt für das vorangegangene Kalenderjahr zu beschreiben wäre. In diesem Fall hat die nächste Dienstbeschreibung für das erste volle Kalenderjahr nach dem Ende des Karenzurlaubs zu erfolgen.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40230492","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -2640,7 +2648,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40230494","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 212","id":"NOR40234358","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2836,6 +2844,7 @@ anzuwenden und
 - 2. § 3 Abs. 2, § 9 Abs. 3 und 4, § 18 Abs. 1, § 20 Abs. 1, § 25 Abs. 4, § 26 Abs. 3, § 30 Abs. 2 und 3, § 31 Abs. 3, § 32 Abs. 1 bis 4 und 7, § 45 Abs. 2 Z 2 und 3, § 46a Abs. 8, § 49 Abs. 9, § 50 Abs. 4, § 70 Abs. 5, § 78, § 85 Abs. 3, § 91 Abs. 3, § 112 Abs. 4, § 175 Abs. 3, § 177 Abs. 2 und 3, § 178 Abs. 3, § 179 Abs. 2, § 180 Abs. 1 bis 4, § 181 Abs. 1, § 182 Abs. 2 und Abs. 6 Z 1, § 185 Abs. 1, § 186 Abs. 6, § 203 Abs. 2 Z 3 und Abs. 4, die Überschrift zu § 205, § 205 Abs. 1, 4 und 6, § 207 Abs. 2 und 3 sowie § 213 Abs. 1 und 2 mit 29. Jänner 2020,
 - 3. § 66 Abs. 1 und 12, § 67, § 68, § 75c Abs. 4 Z 2, § 75f Abs. 1, Abs. 2 in der Fassung des Art. 4 Z 17 und Abs. 3, § 88a Abs. 3, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2021,
 - 4. Artikel IIa samt Überschrift, Artikel III Abs. 2, § 33a samt Überschrift, § 36a Abs. 1 bis 4, § 39, § 46a Abs. 1, § 46b Abs. 1, § 69 Abs. 1, § 72 Abs. 2a, § 76d Abs. 1 Z 1, § 76f samt Überschrift, §§ 76g bis 76i, § 150, § 175 Abs. 2, § 180 Abs. 4 bis 8 sowie der Entfall des § 206 samt Überschrift mit dem der Kundmachung folgenden Tag.
+(75) Die §§ 204 und 204a samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
