@@ -22,65 +22,63 @@ language_status: "official"
 - 3. für Sicherheiten im Zusammenhang mit der Teilnahme an einem System und für Sicherheiten im Zusammenhang mit Maßnahmen der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank auf Grund ihrer besonderen Aufgabenstellung als Zentralbanken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171424","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40234445","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 2. (1) System im Sinne dieses Bundesgesetzes ist eine Vereinbarung über das Clearing, mit oder ohne Einschaltung einer zentralen Vertragspartei, oder die Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die
-- 1. von unbeschadet der Regelung in Abs. 3 zweiter Satz mindestens drei Teilnehmern geschlossen wird, ohne Mitrechnung des Betreibers des Systems, einer etwaigen Verrechnungsstelle, zentralen Vertragspartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers;
+§ 2. (1) System im Sinne dieses Bundesgesetzes ist eine Vereinbarung über das Clearing, mit oder ohne Einschaltung einer zentralen Gegenpartei, oder die Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die
+- 1. von unbeschadet der Regelung in Abs. 3 zweiter Satz mindestens drei Teilnehmern geschlossen wird, ohne Mitrechnung des Betreibers des Systems, einer etwaigen Verrechnungsstelle, zentralen Gegenpartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers;
 - 2. dem Recht eines von den Teilnehmern gewählten Vertragsstaates des EWR-Abkommens unterliegt. Die Teilnehmer haben sich für das Recht eines Vertragsstaates des EWR-Abkommens zu entscheiden, in dem einer der Teilnehmer seine Hauptverwaltung hat;
 - 3. der Europäischen Wertpapier- und Marktaufsichtsbehörde gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG von dem Vertragsstaat des EWR-Abkommens, dessen Recht gemäß Z 2 maßgeblich ist, als dem Art. 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, gemeldet worden ist.
 (2) Die Oesterreichische Nationalbank hat über Antrag der Teilnehmer eine dem inländischen Recht unterliegende Vereinbarung zur Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die den Voraussetzungen der Z 1 und 2 entspricht, durch Bescheid als System anzuerkennen, wenn die Regeln zweckdienlich sind. Sobald sie die Vereinbarung als System anerkannt hat, hat sie diese als dem Artikel 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, sowie den Systembetreiber in ihrer Eigenschaft als gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG zuständige Stelle der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) zu melden.
-(3) Zur Vermeidung allfälliger Systemrisiken kann eine Vereinbarung im Sinne des Abs. 1 Z 1 und 2 auch dann als System anerkannt werden, wenn neben Zahlungs- und Übertragungsaufträgen gemäß § 10 in beschränktem Umfang andere Anlageinstrumente betreffende Aufträge ausgeführt werden sollen. Weiters, jedoch nicht für den vorgenannten Fall, kann zur Vermeidung allfälliger Systemrisiken eine Vereinbarung im Sinne des Abs. 1 als System anerkannt werden, wenn es sich um eine Vereinbarung bloß zwischen zwei Teilnehmern handelt, ohne Mitrechnung einer etwaigen Verrechnungsstelle, zentralen Vertragspartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers.
+(3) Zur Vermeidung allfälliger Systemrisiken kann eine Vereinbarung im Sinne des Abs. 1 Z 1 und 2 auch dann als System anerkannt werden, wenn neben Zahlungs- und Übertragungsaufträgen gemäß § 10 in beschränktem Umfang andere Anlageinstrumente betreffende Aufträge ausgeführt werden sollen. Weiters, jedoch nicht für den vorgenannten Fall, kann zur Vermeidung allfälliger Systemrisiken eine Vereinbarung im Sinne des Abs. 1 als System anerkannt werden, wenn es sich um eine Vereinbarung bloß zwischen zwei Teilnehmern handelt, ohne Mitrechnung einer etwaigen Verrechnungsstelle, zentralen Gegenpartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers.
 (4) Als System gelten auch von den anderen Vertragsstaaten des EWR-Abkommens nach der Durchführung eines Verfahrens in der Art des Abs. 3 gemeldete Vereinbarungen. Ebenso hat die Oesterreichische Nationalbank Systeme, die sie gemäß Abs. 3 anerkannt hat, der Europäischen Kommission im Sinne des Abs. 2 zu melden.
 (5) Eine Vereinbarung zwischen interoperablen Systemen stellt kein System dar.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40122549","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40234446","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 § 3. (1) Institute sind:
-- 1. Österreichische Kreditinstitute und Kreditinstitute im Sinne des Art. 4 Z 1 der Richtlinie 2006/48/EG über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute einschließlich der in Art. 2 derselben Richtlinie bezeichneten Institute;
-- 2. Wertpapierfirmen im Sinne des Art. 4 Abs. 1 Z 1 der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, mit Ausnahme der in Art. 2 Abs. 1 derselben Richtlinie bezeichneten Institute;
+- 1. Österreichische Kreditinstitute und Kreditinstitute im Sinne des Art. 3 Z 1 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, einschließlich der in Art. 2 Abs. 5 derselben Richtlinie bezeichneten Institute;
+- 2. Wertpapierfirmen im Sinne des Art. 4 Abs. 1 Nr. 1 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, mit Ausnahme der in Art. 2 Abs. 1 derselben Richtlinie bezeichneten Institute;
 - 3. Körperschaften öffentlichen Rechts sowie Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind;
 - 4. Unternehmen mit Hauptverwaltung außerhalb der Gemeinschaft, deren Tätigkeit der eines Kreditinstituts oder einer Wertpapierfirma der Gemeinschaft im Sinne von Z 1 und 2 entspricht,
 die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpflichtungen auf Grund von Zahlungs- und Übertragungsaufträgen innerhalb dieses Systems haften.
 (2) Führt ein dem inländischen Recht unterliegendes System ausschließlich Übertragungsaufträge gemäß § 10 Abs. 1 Z 2 durch, können auch andere als in Abs. 1 genannte Unternehmen, die für die Erfüllung der finanziellen Verpflichtungen auf Grund von Zahlungs- bzw. Überweisungsaufträgen innerhalb des Systems haften, als Institute anerkannt werden. Dies ist jedoch nur möglich, wenn dem System sonst mindestens drei Teilnehmer angehören, die unter eine der in Abs. 1 genannten Kategorien fallen, und die Oesterreichische Nationalbank dies über den Antrag der Teilnehmer im Einzelfall unter dem Aspekt des Systemsrisikos bewilligt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12057948","since":"1999-12-10"} -->
+<!-- {"label":"§ 4","id":"NOR40234447","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 4. Die zentrale Vertragspartei ist eine Stelle, die in einem System zwischen den Instituten eingeschaltet ist und in bezug auf die Zahlungs- bzw. Überweisungsaufträge dieser Institute als deren ausschließliche Vertragspartei fungiert.
+§ 4. Die zentrale Gegenpartei ist eine Stelle, die in einem System zwischen den Instituten eingeschaltet ist und in bezug auf die Zahlungs- bzw. Überweisungsaufträge dieser Institute als deren ausschließliche Vertragspartei fungiert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12057949","since":"1999-12-10"} -->
+<!-- {"label":"§ 5","id":"NOR40234448","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 5. Die Verrechnungsstelle ist eine Stelle, die Instituten und/oder einer zentralen Vertragspartei, die Teilnehmer von Systemen sind, Konten, über die die Zahlungs- und Überweisungsaufträge innerhalb des Systems abgewickelt werden, zur Verfügung stellt und die diesen Instituten und/oder zentralen Vertragsparteien gegebenenfalls Kredit zum Zweck des Zahlungsausgleichs sowie des Ausgleichs von Verpflichtungen zur Lieferung von Wertpapieren gewährt.
+§ 5. Die Verrechnungsstelle ist eine Stelle, die Instituten und/oder einer zentralen Gegenpartei, die Teilnehmer von Systemen sind, Konten, über die die Zahlungs- und Überweisungsaufträge innerhalb des Systems abgewickelt werden, zur Verfügung stellt und die diesen Instituten und/oder zentralen Gegenparteien gegebenenfalls Kredit zum Zweck des Zahlungsausgleichs sowie des Ausgleichs von Verpflichtungen zur Lieferung von Wertpapieren gewährt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057950","since":"1999-12-10"} -->
+<!-- {"label":"§ 6","id":"NOR40234449","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 6. Die Clearingstelle ist eine Organisation, die für die Berechnung der Nettopositionen der Institute, einer etwaigen zentralen Vertragspartei und/oder einer etwaigen Verrechnungsstelle zuständig ist.
+§ 6. Die Clearingstelle ist eine Organisation, die für die Berechnung der Nettopositionen der Institute, einer etwaigen zentralen Gegenpartei und/oder einer etwaigen Verrechnungsstelle zuständig ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40122550","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40234450","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 7. (1) Teilnehmer ist ein Institut, eine zentrale Vertragspartei, eine Verrechnungsstelle, eine Clearingstelle oder ein Systembetreiber.
-(2) Je nach den Regeln des Systems kann ein und derselbe Teilnehmer als zentrale Vertragspartei, als Verrechnungsstelle oder als Clearingstelle auftreten oder alle diese Funktionen ganz oder teilweise ausüben.
-(3) Die Oesterreichische Nationalbank kann bei einem dem inländischen Recht unterliegenden System über Antrag eines Teilnehmers im Einzelfall bewilligen, dass ein indirekter Teilnehmer für Zwecke dieses Bundesgesetzes als Teilnehmer anzusehen ist, wenn dies unter dem Aspekt des Systemrisikos gerechtfertigt ist. Gilt ein indirekter Teilnehmer unter dem Gesichtspunkt des Systemrisikos als Teilnehmer, wird die Verantwortlichkeit des Teilnehmers, über den der indirekte Teilnehmer Zahlungs- bzw. Übertragungsaufträge in das System einbringt, hierdurch nicht eingeschränkt.
+§ 7. Teilnehmer ist ein Institut, eine zentrale Gegenpartei, eine Verrechnungsstelle, eine Clearingstelle, ein Systembetreiber oder ein Clearingmitglied einer zentralen Gegenpartei mit Zulassung gemäß Art. 17 der Verordnung (EU) Nr. 648/2012.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40122551","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40234451","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 8. Indirekter Teilnehmer ist ein Institut, eine zentrale Vertragspartei, eine Verrechnungsstelle, eine Clearingstelle oder ein Systembetreiber mit einer vertraglichen Beziehung zu einem Teilnehmer eines Systems zur Ausführung von Zahlungs- bzw. Übertragungsaufträgen, wodurch der indirekte Teilnehmer in die Lage versetzt wird, Zahlungs- bzw. Übertragungsaufträge in das System einzubringen, sofern der indirekte Teilnehmer dem Systembetreiber bekannt ist.
+§ 8. Indirekter Teilnehmer ist ein Institut, eine zentrale Gegenpartei, eine Verrechnungsstelle, eine Clearingstelle oder ein Systembetreiber mit einer vertraglichen Beziehung zu einem Teilnehmer eines Systems zur Ausführung von Zahlungs- bzw. Übertragungsaufträgen, wodurch der indirekte Teilnehmer in die Lage versetzt wird, Zahlungs- bzw. Übertragungsaufträge in das System einzubringen, sofern der indirekte Teilnehmer dem Systembetreiber bekannt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40122552","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40234452","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 9. Wertpapiere sind alle in Anhang I Abschnitt C der Richtlinie 2004/39/EG genannten Instrumente.
+§ 9. Wertpapiere sind alle in Anhang I Abschnitt C der Richtlinie 2014/65/EU genannten Instrumente.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40122553","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40234453","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 § 10. (1) Zahlungs- und Übertragungsaufträge sind,
-- 1. ein Auftrag eines Teilnehmers, einem Endbegünstigten einen bestimmten Geldbetrag mittels Verbuchung auf dem Konto eines Kreditinstituts, einer Zentralbank, einer zentralen Vertragspartei oder einer Verrechnungsstelle zur Verfügung zu stellen, oder ein Auftrag, der die Übernahme oder Erfüllung einer Zahlungsverpflichtung im Sinne der Regeln des Systems nach sich zieht (Zahlungsauftrag), oder
+- 1. ein Auftrag eines Teilnehmers, einem Endbegünstigten einen bestimmten Geldbetrag mittels Verbuchung auf dem Konto eines Kreditinstituts, einer Zentralbank, einer zentralen Gegenpartei oder einer Verrechnungsstelle zur Verfügung zu stellen, oder ein Auftrag, der die Übernahme oder Erfüllung einer Zahlungsverpflichtung im Sinne der Regeln des Systems nach sich zieht (Zahlungsauftrag), oder
 - 2. ein Auftrag eines Teilnehmers, der auf die Übertragung des Eigentums an Wertpapieren oder eines Anspruchs auf Übereignung von Wertpapieren im Wege der Verbuchung oder auf sonstige Weise gerichtet ist (Übertragungsauftrag).
 (2) Der Zeitpunkt des Einbringens eines Zahlungs- oder Übertragungsauftrags in ein System hat nach den Regeln des Systems bestimmt zu sein.
 
@@ -95,9 +93,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 12. Abrechnung (Netting) ist die Verrechnung von Forderungen und Verbindlichkeiten aus Zahlungs- und Übertragungsaufträgen, die ein oder mehrere Teilnehmer an einen oder mehrere Teilnehmer erteilt haben oder von einem oder mehreren Teilnehmern erhalten haben wenn auch gegebenenfalls getrennt nach Zahlungs- und Übertragungsaufträgen zu einer einzigen Nettoforderung oder -verbindlichkeit pro Teilnehmer mit der Folge, daß nur diese Nettoforderung oder -verbindlichkeit besteht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40122554","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40234454","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 13. Verrechnungskonto ist ein bei einer Zentralbank, einer Verrechnungsstelle oder einer zentralen Vertragspartei geführtes Konto für das Halten von Geldern oder Wertpapieren oder die Abwicklung von Geschäften zwischen den Teilnehmern eines Systems.
+§ 13. Verrechnungskonto ist ein bei einer Zentralbank, einer Verrechnungsstelle oder einer zentralen Gegenpartei geführtes Konto für das Halten von Geldern oder Wertpapieren oder die Abwicklung von Geschäften zwischen den Teilnehmern eines Systems.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40122555","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
@@ -115,9 +113,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 14b. Interoperable Systeme sind zwei oder mehr Systeme, deren Systembetreiber eine Vereinbarung untereinander geschlossen haben, die eine Ausführung von Zahlungs- bzw. Übertragungsaufträgen zwischen den betreffenden Systemen beinhaltet.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40122564","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 14c","id":"NOR40234455","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
 
-§ 14c. Systembetreiber ist die Stelle oder sind Stellen, die in rechtlicher Hinsicht für den Betrieb eines Systems verantwortlich sind. Ein Systembetreiber kann auch als Verrechnungsstelle, zentrale Vertragspartei oder Clearingstelle agieren.
+§ 14c. Systembetreiber ist die Stelle oder sind Stellen, die in rechtlicher Hinsicht für den Betrieb eines Systems verantwortlich sind. Ein Systembetreiber kann auch als Verrechnungsstelle, zentrale Gegenpartei oder Clearingstelle agieren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40122556","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
@@ -194,6 +192,12 @@ Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen ver
 <!-- {"label":"§ 24","id":"NOR40135011","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 15, 16, 17 und 18 der Bundesminister für Justiz, hinsichtlich der anderen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40234456","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+
+**Umsetzungshinweis**
+§ 25. Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40171425","since":"2015-06-19"} -->
