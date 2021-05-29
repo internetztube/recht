@@ -11901,6 +11901,14 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 754. (1) § 679 Abs. 3, die Überschrift zu § 742a sowie § 742a Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2021 treten mit 1. April 2021 in Kraft.
 (2) § 679 Abs. 2 und 3 tritt mit 1. Jänner 2022 außer Kraft.
 
+## § 755
+<!-- {"label":"§ 755","id":"NOR40234363","since":"2021-05-29","amended_by":"BGBl. I Nr. 99/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
+§ 755. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 in Kraft:
+- 1. rückwirkend mit 19. Mai 2021 § 747 Abs. 2b;
+- 2. rückwirkend mit 15. Februar 2021 § 747 Abs. 2a.
+
 ## § 756
 <!-- {"label":"§ 756","id":"NOR40233444","since":"2021-05-15","amended_by":"BGBl. I Nr. 85/2021"} -->
 
