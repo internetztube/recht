@@ -146,7 +146,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, einschließlich des Rechtsmittelverfahrens und des Exekutionsverfahrens, solange keine Änderung an der Gewährung der Verfahrenshilfe eintritt. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die sich im Laufe und aus Anlass des Exekutionsverfahrens ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40214120","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40243693","since":"2021-05-29","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Persönliche Gebührenfreiheit aus anderen Gründen**
 § 10. (1) Soweit Staatsverträge nicht entgegenstehen, sind in gesetzlichen Vorschriften vorgesehene persönliche Befreiungen von den Gerichts- und Justizverwaltungsgebühren unwirksam. Ausgenommen hievon sind die Befreiungen von den Gerichts- und Justizverwaltungsgebühren nach § 45 Bundesimmobiliengesetz, § 12 Abs. 2 Bundesforstegesetz 1996 und § 44 Abs. 4 ORF-Gesetz sowie die sich aus § 10 Bundesstatistikgesetz 2000 ergebende Gebührenbefreiung der Organe der Bundesstatistik für die Einsicht in die Register sowie die Abfrage und Datenübermittlung daraus.
@@ -155,7 +155,8 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 - 1. der Bund, soweit die Zahlung einer haushaltsführenden Stelle obliegen würde, die dem Wirkungsbereich des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz als haushaltsleitenden Organ zugeordnet ist;
 - 2. die Gerichtskommissäre, soweit sie Amtshandlungen nach § 1 Abs. 1 Gerichtskommissärsgesetz zu besorgen haben;
 - 3. die Sicherheitsbehörden und dienststellen im Rahmen der Erfüllung ihrer kriminal- und sicherheitspolizeilichen Aufgaben;
-- 4. die Justizbetreuungsagentur.
+- 4. die Justizbetreuungsagentur;
+- 5. die Europäische Staatsanwaltschaft.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12033547","since":"1985-01-01"} -->
