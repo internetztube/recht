@@ -5629,6 +5629,12 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 85/2021**
 § 382. Die §§ 374b Abs. 2 und 380 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2021 treten mit 1. Juni 2021 in Kraft.
 
+## § 383
+<!-- {"label":"§ 383","id":"NOR40234367","since":"2021-05-29","amended_by":"BGBl. I Nr. 99/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
+§ 383. § 378 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 tritt rückwirkend mit 10. Mai 2021 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
