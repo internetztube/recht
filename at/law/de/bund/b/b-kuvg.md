@@ -3157,11 +3157,11 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 261b
-<!-- {"label":"§ 261b","id":"NOR40231477","since":"2021-02-27","amended_by":"BGBl. I Nr. 36/2021"} -->
+<!-- {"label":"§ 261b","id":"NOR40233451","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
 
 **SARSCoV2-Antigentests zur Eigenanwendung**
 § 261b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARSCoV2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
 (3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19Krisenbewältigungsfonds zu ersetzen.
 (4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
@@ -3187,13 +3187,13 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 264. Die §§ 257, 258 Abs. 2a und 3, 259 Abs. 3 bis 5 und 263 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40231478","since":"2021-02-27","amended_by":"BGBl. I Nr. 36/2021"} -->
+<!-- {"label":"§ 265","id":"NOR40233452","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 36/2021**
 § 265. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 in Kraft:
 - 1. mit dem auf den Tag der Kundmachung folgenden Tag § 261b samt Überschrift;
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 261 und § 261a samt Überschrift.
-(2) Die §§ 261a und 261b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 30. Juni 2021 außer Kraft. Dauert die COVID19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(2) Die §§ 261a und 261b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 31. August 2021 außer Kraft. Dauert die COVID19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 261a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 261b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## § 266
