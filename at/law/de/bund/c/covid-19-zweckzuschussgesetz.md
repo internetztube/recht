@@ -54,12 +54,12 @@ language_status: "official"
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
 
 ## § 1d
-<!-- {"label":"§ 1d","id":"NOR40231993","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+<!-- {"label":"§ 1d","id":"NOR40235179","since":"2021-06-01","amended_by":"BGBl. I Nr. 113/2021"} -->
 
 **Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
 § 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
 (2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit die genannten Personen vor dem 1. Jänner 2006 geboren wurden und für diese nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
-(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
+(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu zehn Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
 
 ## § 1e
 <!-- {"label":"§ 1e","id":"NOR40231994","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
@@ -84,7 +84,7 @@ language_status: "official"
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40233117","since":"2021-05-15","amended_by":"BGBl. I Nr. 80/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40235180","since":"2021-06-01","amended_by":"BGBl. I Nr. 113/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -93,8 +93,8 @@ language_status: "official"
 (4) § 1a Z 5 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 tritt mit 1. April 2021 in Kraft; § 1a Z 5 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 tritt rückwirkend mit 1. Dezember 2020 in Kraft.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2021)
 (6) Die §§ 1c bis 1e in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 1c ist dabei auf Aufwendungen der öffentlichen Apotheken für COVID-19-Tests ab dem 8. Februar 2021, § 1d auf Aufwendungen der öffentlichen Apotheken für die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung ab dem 27. Februar 2021 und § 1e auf Aufwendungen der Rettungs und Krankentransportdienste ab dem 1. März 2020 anzuwenden.
-(7) Die §§ 1c und 1d samt Überschriften treten mit 30. Juni 2021 außer Kraft. Verschiebt der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch eine Verordnung nach § 751 Abs. 2 ASVG das Außerkrafttreten der §§ 742a und 742b ASVG, so treten die §§ 1c und 1d mit dem in dieser Verordnung für die §§ 742a und 742b ASVG genannten Datum für das Außerkrafttreten außer Kraft.
+(7) Die §§ 1c und 1d samt Überschriften treten mit 31. August 2021 außer Kraft. Verschiebt der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch eine Verordnung nach § 751 Abs. 2 ASVG das Außerkrafttreten der §§ 742a und 742b ASVG, so treten die §§ 1c und 1d mit dem in dieser Verordnung für die §§ 742a und 742b ASVG genannten Datum für das Außerkrafttreten außer Kraft.
 (8) In der Fassung des Bundesgesetzes BGBI. I Nr. 80/2021 treten in Kraft
 - 1. § 1 Abs. 1 mit Ablauf des Tages der Kundmachung und
 - 2. § 1a Z 5 erster Satz, § 1b Abs. 3 und § 1b Abs. 4 rückwirkend mit dem 1. Jänner 2021.
-Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, hat die Anrechnung auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe im Sinn des § 1a Z 5 zweiter Satz erst mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBI. I Nr. 80/2021 zu unterbleiben. § 1a Z 5 und § 1b Abs. 4 treten mit Ablauf des 30. Juni 2021 außer Kraft.
+Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, hat die Anrechnung auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe im Sinn des § 1a Z 5 zweiter Satz erst mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBI. I Nr. 80/2021 zu unterbleiben. § 1a Z 5 tritt mit Ablauf des 30. September 2021 und § 1b Abs. 4 mit Ablauf des 30. Juni 2021 außer Kraft.
