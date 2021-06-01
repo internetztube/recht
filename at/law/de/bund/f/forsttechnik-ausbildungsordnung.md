@@ -13,12 +13,11 @@ language_status: "official"
 # Forsttechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40181385","since":"2016-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40233305","since":"2021-06-01","amended_by":"BGBl. II Nr. 194/2021"} -->
 
 **Lehrberuf Forsttechnik**
-§ 1. (1) Der Lehrberuf Forsttechnik ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Forsttechnik kann bis zum Ablauf des 31. Mai 2022 eingetreten werden.
-(3) n den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Forsttechniker oder Forsttechnikerin) zu bezeichnen
+§ 1. (1) Der Lehrberuf Forsttechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Forsttechniker oder Forsttechnikerin) zu bezeichnen
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40181386","since":"2016-06-01"} -->
@@ -190,13 +189,8 @@ language_status: "official"
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40181397","since":"2016-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40233306","since":"2021-06-01","amended_by":"BGBl. II Nr. 194/2021"} -->
 
 **Evaluierung**
-§ 13. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Forsttechnik ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2021 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Forsttechnik in die Regelausbildung an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40181398","since":"2016-06-01"} -->
-
-**Inkrafttreten und Schlussbestimmungen**
-§ 14. Diese Verordnung tritt mit 1. Juni 2016 in Kraft.
+§ 13 (1) Diese Verordnung tritt mit 1. Juni 2016 in Kraft.
+(2) Die §§ 1, 13 und 14 in der Fassung der Verordnung BGBl. II Nr. 194/2021 treten mit 1. Juni 2021 in Kraft.
