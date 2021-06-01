@@ -11768,11 +11768,11 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742b
-<!-- {"label":"§ 742b","id":"NOR40231467","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 742b","id":"NOR40233442","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
 § 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
 (3) Der Krankenversicherungsträger hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
@@ -11866,7 +11866,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Dachverband ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 751
-<!-- {"label":"§ 751","id":"NOR40231469","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 751","id":"NOR40233443","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 35/2021**
 § 751. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2021 in Kraft:
@@ -11874,7 +11874,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 - 2. mit 1. April 2021 die §§ 733, 746 Abs. 4 und 750 samt Überschrift;
 - 3. rückwirkend mit 8. Februar 2021 die Überschrift zu § 742 und § 742a samt Überschrift;
 - 4. rückwirkend mit 1. Jänner 2021 § 748 Abs. 1.
-(2) Die §§ 742a und 742b samt Überschriften treten mit 30. Juni 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(2) Die §§ 742a und 742b samt Überschriften treten mit 31. August 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
 (3) § 742a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 742b ist auf jene SARS-CoV-2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## § 752
