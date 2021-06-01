@@ -24,7 +24,7 @@ language_status: "official"
 (3) Die Tierärztekammer ist berechtigt, das Bundeswappen mit der Umschrift „Österreichische Tierärztekammer“ zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40141819","since":"2012-08-15"} -->
+<!-- {"label":"§ 2","id":"NOR40233138","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Allgemeines und Begriffsbestimmungen**
 § 2. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -33,10 +33,10 @@ language_status: "official"
 - 2. Delegierte: die nach den Bestimmungen dieses Bundesgesetzes gewählten Mitglieder der Delegiertenversammlung;
 - 3. Funktionäre/Funktionärinnen: die nach den Bestimmungen dieses Bundesgesetzes gewählten Mitglieder der Organe gemäß Z 1 sowie deren Stellvertreterinnen und Stellvertreter;
 - 4. Personal: die in einem Beschäftigungsverhältnis zur Tierärztekammer stehenden Personen;
-- 5. öffentliche Daten der Kammermitglieder: die in § 5 Abs. 3 und 4 Tierärztegesetz, BGBl. Nr. 16/1975, genannten Daten der Kammermitglieder;
-- 6. persönliche, berufsbezogene Daten der Kammermitglieder: die in § 5 Abs. 2 Z 3 bis 7 sowie Z 16 bis 18 Tierärztegesetz genannten Daten der Kammermitglieder;
+- 5. öffentliche Daten der Kammermitglieder: die in § 8 Abs. 3 und 4 Tierärztegesetz (TÄG), BGBl I Nr. 171/2021 genannten Daten der Kammermitglieder;
+- 6. persönliche, berufsbezogene Daten der Kammermitglieder: die in § 8 Abs. 2 Z 3 bis 7 und Z 16 bis 18 TÄG genannten Daten der Kammermitglieder;
 - 7. schriftliche Mitteilung: persönlich gefertigtes Schreiben in Papierform, sowie telegraphisch, fernschriftlich, mit Telefax, im Wege elektronischer Datenübertragung oder in jeder anderen technisch möglichen Weise eingebrachtes Schreiben;
-- 8. Tierärztegesellschaft: Gesellschaft gemäß § 15a Tierärztegesetz.
+- 8. Tierärztegesellschaft: Gesellschaft gemäß § 18 TÄG.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40141820","since":"2012-08-15"} -->
@@ -47,7 +47,7 @@ language_status: "official"
 (3) Die Tierärztekammer ist vom jeweils zuständigen Bundesministerium über alle Vorhaben betreffend die Rechtssetzung im Rahmen der Europäischen Union, soweit dadurch Interessen berührt werden, deren Vertretung der Tierärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Richtlinien, Verordnungen oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40179658","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40233139","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Amtshilfe**
 § 4. (1) Die Organe von Behörden, anderen Kammern und sonstigen zur Berufsvertretung berufene Körperschaften öffentlichen Rechts sowie Trägern der Sozialversicherung haben innerhalb ihres Wirkungskreises der Tierärztekammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Zu gleichem Verhalten sind die Organe der Tierärztekammer gegenüber den vorgenannten Behörden, Körperschaften und sonstigen Einrichtungen verpflichtet.
@@ -55,7 +55,7 @@ language_status: "official"
 (3) Die Auskunftspflicht gemäß Abs. 2 umfasst Informationen betreffend Tierärztinnen und Tierärzte, die in Österreich
 - 1. in die Tierärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des tierärztlichen Berufes auswirken könnten, sowie
 - 2. den tierärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Tierärztin oder Tierarzt erbringen wollen, über die Rechtmäßigkeit der Ausübung des tierärztlichen Berufes in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
-(4) Die Tierärztekammer hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen und Ruhen der Berechtigung zur Berufsausübung (§§ 7, 10 Tierärztegesetz), den Verzicht auf die Ausübung der Berufsausübung (§ 8 Abs. 1 Tierärztegesetz), die Untersagung der Berufsausübung (§ 64 Abs. 1 Z 4), die zeitlich beschränkte Untersagung der Berufsausübung (§ 64 Abs. 1 Z 3) bzw. über die Wiederaufnahme der Berufsausübung (§ 8 Abs. 2, § 9 Tierärztegesetz) im Wege des IMI binnen drei Tagen nach Einlangen der rechtskräftigen Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Wurde die Entscheidung durch die Tierärztekammer selbst getroffen, hat die Weiterleitung binnen drei Tagen ab Kenntnis der Rechtskraft zu erfolgen. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(4) Die Tierärztekammer hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen und Ruhen der Berechtigung zur Berufsausübung (§§ 10 unsd 11 TÄG), den Verzicht auf die Ausübung der Berufsausübung (§ 11 TÄG), die Untersagung der Berufsausübung (§ 64 Abs. 1 Z 4), die zeitlich beschränkte Untersagung der Berufsausübung (§ 64 Abs. 1 Z 3) bzw. über die Wiederaufnahme der Berufsausübung (§ 11 Abs. 3 und 4 TÄG) im Wege des IMI binnen drei Tagen nach Einlangen der rechtskräftigen Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Wurde die Entscheidung durch die Tierärztekammer selbst getroffen, hat die Weiterleitung binnen drei Tagen ab Kenntnis der Rechtskraft zu erfolgen. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (5) Die Angaben gemäß Abs. 4 beschränken sich auf Folgendes:
 - 1. Identität des Berufsangehörigen,
 - 2. betroffener Beruf,
@@ -109,21 +109,21 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Auftragsverarbeiter gemäß Art. 4 Z 8 Datenschutz-Grundverordnung – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40150270","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40237568","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **2. Abschnitt**
 **Kammermitgliedschaft**
 **Kammermitglieder**
 § 9. (1) Ordentliche Mitglieder (Pflichtmitglieder) der Tierärztekammer sind alle Tierärztinnen und Tierärzte, die
 - 1. in die von der Tierärztekammer geführte Tierärzteliste eingetragen worden sind,
-- 2. den tierärztlichen Beruf (§ 12 Tierärztegesetz) ausüben,
+- 2. den tierärztlichen Beruf (§ 14 TÄG) ausüben,
 - 3. ihren Berufssitz oder Dienstort im Bereich der Tierärztekammer haben, und
 - 4. nicht gemäß Abs. 3 von der Mitgliedschaft ausgenommen sind.
 (2) Die ordentliche Mitgliedschaft zur Tierärztekammer endet, wenn die Tierärztin oder der Tierarzt
 - 1. die Berufseinstellung bei der Tierärztekammer erklärt hat, oder
 - 2. aus der Tierärzteliste gestrichen worden ist.
 Die Berufseinstellung nach Z 1 ist gegenüber der Tierärztekammer durch eine schriftliche Mitteilung zu erklären. Die Mitgliedschaft endet mit Ablauf des in der Erklärung genannten Tages, frühestens aber mit Ablauf des Tages der dem Tag folgt, an dem die Erklärung der Tierärztekammer nachweislich zugegangen ist. Tierärztinnen und Tierärzte, denen die Befugnis zur Berufsausübung auf Grund eines Erkenntnisses der Disziplinarkommission befristet entzogen wurde, bleiben Pflichtmitglieder, ebenso stellenlos gewordene Tierärztinnen und Tierärzte, die ihren Beruf bisher in einem Arbeitsverhältnis ausgeübt haben und als arbeitssuchend gemeldet sind, sowie Tierärztinnen und Tierärzte, die an der aktuellen Berufsausübung durch eine Kammerfunktion oder Ausübung eines öffentlichen Amtes oder Mandates verhindert sind.
-(3) Von der Pflichtmitgliedschaft sind Amtstierärztinnen bzw. Amtstierärzte (§ 2 Abs. 2 Tierärztegesetz) einschließlich der Grenztierärzte und Grenztierärztinnen sowie Militärtierärztinnen bzw. Militärtierärzte (§ 2 Abs. 3 Tierärztegesetz) ausgenommen. Übt eine Tierärztin bzw. ein Tierarzt im Sinne des ersten Satzes neben seiner behördlichen oder dienstlichen Tätigkeit eine weitere tierärztliche Tätigkeit aus, so ist er bzw. sie hinsichtlich dieser Tätigkeit ordentliches Mitglied der Tierärztekammer.
+(3) Von der Pflichtmitgliedschaft sind Amtstierärztinnen und Amtstierärzte, Grenztierärztinnen und Grenztierärzte sowie Militärtierärztinnen und Militärtierärzte (§ 3 Abs. 3 TÄG) ausgenommen. Übt eine Tierärztin bzw. ein Tierarzt im Sinne des ersten Satzes neben seiner behördlichen oder dienstlichen Tätigkeit eine weitere tierärztliche Tätigkeit aus, so ist er bzw. sie hinsichtlich dieser Tätigkeit ordentliches Mitglied der Tierärztekammer.
 (4) Tierärztinnen und Tierärzte, die nicht ordentliche Mitglieder sind, können der Tierärztekammer freiwillig durch Erklärung als außerordentliche Mitglieder beitreten, wenn sie in die Tierärzteliste eingetragen sind und ihren Wohnsitz im Bereich der Tierärztekammer haben. Die Mitgliedschaft kann diesfalls jederzeit durch Erklärung an die Tierärztekammer beendet werden.
 (5) Die Tierärztekammer gliedert sich hinsichtlich der ordentlichen Mitglieder in
 - 1. die Abteilung der freiberuflich selbständigen Tierärztinnen und Tierärzte (Abteilung der Selbständigen) und
@@ -133,7 +133,7 @@ Die Berufseinstellung nach Z 1 ist gegenüber der Tierärztekammer durch eine sc
 (8) Eine Person kann jeweils nur Mitglied einer Abteilung sein. Über Streitfälle hinsichtlich der Abteilungszugehörigkeit entscheidet der Vorstand. In solchen Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Gegen einen Bescheid kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40141827","since":"2012-08-15"} -->
+<!-- {"label":"§ 10","id":"NOR40233141","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Rechte und Pflichten der Kammermitglieder**
 § 10. (1) Die Kammermitglieder haben Anspruch auf die Wahrung ihrer beruflichen, wirtschaftlichen und sozialen Interessen sowie der Standesinteressen durch die Tierärztekammer und sind berechtigt, Leistungen aus bestehenden Einrichtungen der Tierärztekammer in Anspruch zu nehmen. Sie haben nach Maßgabe der Möglichkeiten der Tierärztekammer Anspruch auf berufsbezogene Beratung.
@@ -141,13 +141,13 @@ Die Berufseinstellung nach Z 1 ist gegenüber der Tierärztekammer durch eine sc
 (3) Außerordentliche Kammermitglieder sind berechtigt,
 - 1. das offizielle Publikationsorgan der Tierärztekammer zu beziehen und
 - 2. weiterhin ihren Tierärzteausweis zu führen.
-(4) Die Kammermitglieder haben alle für die Mitgliedschaft maßgebenden Sachverhalte, insbesondere die Daten nach § 5 Abs. 2 Z 1, 6, 8, 10. 14 und 16 Tierärztegesetz und deren Änderungen der Tierärztekammer binnen einer Woche durch schriftliche Mitteilung bekanntzugeben.
+(4) Die Kammermitglieder haben alle für die Mitgliedschaft maßgebenden Sachverhalte, insbesondere die Daten nach § 8 Abs. 2 Z 1, 6, 8, 10, 14 und 16 TÄG und deren Änderungen der Tierärztekammer binnen einer Woche durch schriftliche Mitteilung bekanntzugeben.
 (5) Die Kammermitglieder sind zur Leistung der Kammerumlage verpflichtet. Weiters sind sie verpflichtet,
 - 1. der Tierärztekammer die für die Verwaltung der Wohlfahrtsfonds erforderlichen Daten zu übermitteln und die erforderlichen Auskünfte zu erteilen, sowie
 - 2. die jeweils vorgeschriebenen Beiträge zu den Wohlfahrtsfonds zu leisten.
 Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Maßgabe des 4. Hauptstückes von der Mitgliedschaft zu den Wohlfahrtseinrichtungen ausgenommen oder befreit sind.
 (6) Die Kammermitglieder sind verpflichtet, die kammerrechtlichen Vorschriften einzuhalten und die von den Organen der Tierärztekammer im Rahmen ihres Wirkungsbereiches gefassten Beschlüsse zu beachten.
-(7) Die in § 2 Abs. 1 des Tierärztegesetzes genannten Tierärztinnen und Tierärzte, welche Kammermitglieder sind, sind nur insoweit verpflichtet den Anordnungen oder Weisungen der Tierärztekammer oder ihrer Organe Folge zu leisten, als diese nicht im Widerspruch zu ihren behördlichen oder dienstlichen Obliegenheiten stehen, oder sich ausschließlich auf allfällige tierärztliche Tätigkeiten außerhalb ihrer behördlichen oder dienstlichen Verpflichtungen beziehen.
+(7) Die in § 3 Abs. 3 TÄG genannten Tierärztinnen und Tierärzte, welche Kammermitglieder sind, sind nur insoweit verpflichtet den Anordnungen oder Weisungen der Tierärztekammer oder ihrer Organe Folge zu leisten, als diese nicht im Widerspruch zu ihren behördlichen oder dienstlichen Obliegenheiten stehen, oder sich ausschließlich auf allfällige tierärztliche Tätigkeiten außerhalb ihrer behördlichen oder dienstlichen Verpflichtungen beziehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40141828","since":"2012-08-15"} -->
@@ -196,7 +196,7 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 - 9. Beitragsordnung zu den Wohlfahrtseinrichtungen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40141830","since":"2012-08-15"} -->
+<!-- {"label":"§ 13","id":"NOR40233142","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Übertragener Wirkungsbereich**
 § 13. (1) Im übertragenen Wirkungsbereich hat die Tierärztekammer folgende Aufgaben wahrzunehmen:
@@ -209,12 +209,12 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 - 7. Bestätigung der Zusatzqualifikation zur Führung einer Hausapotheke;
 - 8. Führung einer Liste der hausapothekenführenden Tierärztinnen und Tierärzte;
 - 9. Ausstellung von Bescheinigungen gemäß Artikel 38 der Richtlinie 2005/36 EG;
-- 10. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des tierärztlichen Berufes in Österreich gemäß § 6 Abs. 7 Tierärztegesetz;
-- 11. Entgegennahme von Meldungen über die vorübergehende Erbringung von tierärztlichen Dienstleistungen gemäß § 4a Tierärztegesetz und Nachprüfung der Qualifikation;
-- 12. Gestaltung und Ausgabe von Ausweisformularen gemäß Artikel 8 Abs. 2 der Verordnung (EG) Nr. 998/2003 (Heimtierausweise);
+- 10. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des tierärztlichen Berufes in Österreich gemäß § 9 Abs. 7 TÄG;
+- 11. Entgegennahme von Meldungen über die vorübergehende Erbringung von tierärztlichen Dienstleistungen gemäß § 7 Abs. 4 TÄG und Nachprüfung der Qualifikation;
+- 12. Gestaltung und Ausgabe von Ausweisformularen gemäß Artikel 6 lit. d der Verordnung (EU) Nr. 576/2013 (Heimtierausweise);
 - 13. die Festlegung der veterinärmedizinischen Fachgebiete, für die Fachtierarzttitel vergeben werden können, sowie die Einrichtung der Fachtierarztprüfungskommissionen;
 - 14. Erlassung von Verordnungen über die Fachtierarztausbildung und die Fachtierarztprüfung;
-- 15. Festlegung von Gebieten der Weiterbildung gemäß § 14j Abs. 2 Z 3 Tierärztegesetz und Erlassung einer Verordnung über die Prüfung gemäß § 14k Tierärztegesetz.
+- 15. Erlassungen von sonstigen Verordnungen für die die Kammer durch Tierärztegesetz im übertragenen Wirkungsbereich ermächtigt wird.
 (2) Für die in Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das AVG anzuwenden und
 - 2. kann die Tierärztekammer kostendeckende Bearbeitungsgebühren, welche sich nach einer von ihr zu erlassenden und auf der Homepage der Tierärztekammer dauerhaft öffentlich zugänglichen Tarifordnung zu richten haben, einheben.
@@ -236,7 +236,7 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 - 7. das Kuratorium.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40141832","since":"2012-08-15"} -->
+<!-- {"label":"§ 15","id":"NOR40233143","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Delegiertenversammlung**
 § 15. (1) Die Delegiertenversammlung besteht aus 27 Delegierten. Davon sind neun Personen Landesdelegierte (jeweils eine Vertreterin oder ein Vertreter aller Tierärztinnen und Tierärzte eines Bundeslandes) sowie 18 Personen Abteilungsdelegierte (Vertreterinnen oder Vertreter der in § 9 Abs. 5 genannten Abteilungen im Verhältnis ihrer Mitgliederzahl). Die Delegiertenversammlung steht unter dem Vorsitz der Präsidentin oder des Präsidenten der Tierärztekammer.
@@ -258,7 +258,7 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 - 12. die Beschlussfassung über Anträge gemäß § 26 Abs. 1 und 2 sowie die Stellung des Antrages auf Verlust eines Mandates als Mitglied der Delegiertensammlung beim Verfassungsgerichtshof;
 - 13. die Ernennung sowie Abberufung der Kammeramtsdirektorin bzw. des Kammeramtsdirektors auf Vorschlag des Vorstandes;
 - 14. die Festlegung der veterinärmedizinischen Fachgebiete, für die Fachtierarzttitel vergeben werden können, sowie die Wahl der Mitglieder der Fachtierarztprüfungskommissionen;
-- 15. die Wahl der Mitglieder der Prüfungskommission gemäß § 14l Tierärztegesetz;
+- 15. die Wahl der Mitglieder der Prüfungskommission gemäß § 35 TÄG;
 - 16. die Einrichtung von Ausschüssen zur Vorbereitung von Verhandlungsgegenständen, wobei jedenfalls ein Ausschuss zur Behandlung der in § 12 Abs. 2 Z 4 und 5 genannten Angelegenheiten einzurichten ist, welchem zumindest drei vom Verband der Amtstierärztinnen und Amtstierärzte (ÖVA) nominierte Vertreterinnen bzw. Vertreter als externe Berater beizuziehen sind;
 - 17. die Beschlussfassung in allen Angelegenheiten, die der Delegiertenversammlung von einem anderen Organ vorgelegt werden, sofern sie nicht in den gesetzmäßig ausdrücklich festgelegten Wirkungsbereich eines anderen Organs fallen.
 (6) Die Delegiertenversammlung ist berechtigt, die Mitglieder des Vorstands sowie die Präsidentin bzw. den Präsidenten über alle Gegenstände der Amtsgebarung zu befragen und alle einschlägigen Auskünfte zu verlangen. Weiters ist jede bzw. jeder Delegierte berechtigt, in den Sitzungen der Delegiertenversammlung mündliche Anfragen an die Mitglieder des Vorstandes zu richten.
@@ -671,10 +671,10 @@ ist das Kuratorium.
 (4) Die Mindestbeitragsmonate sind durch die Delegiertenversammlung in der Satzung auf Grund von versicherungsmathematischen Berechnungen festzusetzen und dürfen nicht weniger als 360 und nicht mehr als 420 Monate betragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40141867","since":"2012-08-15"} -->
+<!-- {"label":"§ 50","id":"NOR40233150","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Altersunterstützung**
-§ 50. (1) Fondsmitglieder, die ihren Beruf nicht mehr ausüben, haben mit Vollendung des 65. Lebensjahres einen Anspruch auf Leistungen aus dem Versorgungsfonds; Fondsmitglieder, die weiterhin den Beruf ausüben, haben diesen Anspruch mit Vollendung des 68. Lebensjahres.
+§ 50. (1) Fondsmitglieder haben mit Vollendung des 65. Lebensjahres einen Anspruch auf Leistungen aus dem Versorgungsfonds.
 (2) Für weibliche Fondsmitglieder, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in Abs. 1 angeführten 65. Lebensjahres das jeweils in der rechten Tabellenspalte angeführte Lebensjahr:
 | bis zum 31.12.1963 | 60. Lebensjahr |
 | 1.1.1964 bis 31.12.1964 | 61. Lebensjahr |
@@ -682,7 +682,7 @@ ist das Kuratorium.
 | 1.1.1966 bis 31.12.1966 | 63. Lebensjahr |
 | 1.1.1967 bis 31.12.1967 | 64. Lebensjahr |
 (3) Weiblichen Fondsmitgliedern, welchen nach Vollendung des 55. Lebensjahres und männlichen Fondsmitgliedern, welchen nach Vollendung des 60. Lebensjahres aus einer gesetzlichen Pensionsversicherung eine Pension gewährt wird, haben Anspruch auf eine vorzeitige Altersunterstützung aus dem Versorgungsfonds. Diese Altersunterstützung beträgt 50 vH der jeweiligen Altersunterstützung, welche nach Erreichung des in Abs. 1 bzw. Abs. 2 festgelegten Alters gebühren würde. Eine Erhöhung dieses Hundertsatzes nach Erreichung des in Abs. 1 bzw. Abs. 2 festgelegten Alters erfolgt nicht.
-(4) Wird nach Zuerkennung einer Altersunterstützung nach Abs. 1 oder Abs. 2 wieder eine tierärztliche Tätigkeit aufgenommen, besteht für die Dauer dieser Tätigkeit bis zur Vollendung des 68. Lebensjahres kein Anspruch auf Altersunterstützung.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 11, BGBl. I Nr. 171/2021)
 (5) Die Altersunterstützung setzt sich aus einer Grundleistung und einer Zusatzleistung zusammen. Die Grundleistung für die volle Altersunterstützung beträgt 530 Euro vierzehnmal im Jahr. Der 13. Monatsbetrag ist im Juni und der 14. Monatsbetrag im November auszuzahlen.
 (6) Die Höhe der Zusatzleistung ist von der Delegiertenversammlung der Tierärztekammer spätestens alle drei Jahre gerundet auf volle Euro neu festzusetzen. Dabei ist die Zusatzleistung auf Grundlage versicherungsmathematischer Berechnungen und im Hinblick auf eine voraussichtlich ausgeglichene Gebarung festzusetzen.
 (7) Hat ein Mitglied weniger als die Mindestbeitragsmonate geleistet, vermindert sich der Anspruch gegenüber dem Versorgungsfonds entsprechend; das Ergebnis ist auf volle Euro aufzurunden. Hat ein Mitglied weniger als 120 Monatsbeiträge geleistet, kann die Satzung eine einmalige, nach versicherungsmathematischen Grundsätzen errechnete Kapitalabfindung vorsehen. Hat ein Mitglied weniger als 13 Beitragsmonate geleistet, so besteht kein Anspruch auf Kapitalabfindung oder aliquote Altersunterstützung.
@@ -782,7 +782,7 @@ ist das Kuratorium.
 (2) Eine Neuberechnung von Leistungen aus den Wohlfahrtseinrichtungen, die vor Inkrafttreten dieses Bundesgesetzes zuerkannt wurden, findet nicht statt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40141878","since":"2012-08-15"} -->
+<!-- {"label":"§ 61","id":"NOR40233151","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **5. Hauptstück**
 **1. Abschnitt**
@@ -794,7 +794,7 @@ ist das Kuratorium.
 (2) Ein Disziplinarvergehen nach Abs. 1 liegt insbesondere dann vor, wenn Kammermitglieder
 - 1. den tierärztlichen Beruf ausüben, obwohl über sie rechtskräftig die Disziplinarstrafe der befristeten Untersagung der Berufsausübung verhängt worden ist oder
 - 2. eine oder mehrere strafbare Handlungen vorsätzlich begangen haben und deswegen von einem in- oder ausländischen Gericht zu einer Freiheitsstrafe von mehr als sechs Monaten oder zu einer Geldstrafe von zumindest 360 Tagessätzen verurteilt worden sind.
-(3) Tierärztinnen und Tierärzte, die Staatsangehörige anderer Mitgliedstaaten der EU, einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind und im Inland vorübergehend tierärztliche Dienstleistungen erbringen, sowie Tierärztinnen und Tierärzte, die den tierärztlichen Beruf im Inland gemäß §§ 4 und 4a Tierärztegesetz ausüben, unterliegen – hinsichtlich der im Inland begangenen Disziplinarvergehen – den disziplinarrechtlichen Vorschriften nach diesem Bundesgesetz.
+(3) Tierärztinnen und Tierärzte, die Staatsangehörige anderer Mitgliedstaaten der EU, einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind und im Inland vorübergehend tierärztliche Dienstleistungen erbringen, sowie Tierärztinnen und Tierärzte, die den tierärztlichen Beruf im Inland gemäß §§ 5 Abs. 3 und 7 TÄG ausüben, unterliegen – hinsichtlich der im Inland begangenen Disziplinarvergehen – den disziplinarrechtlichen Vorschriften nach diesem Bundesgesetz.
 (4) Auf Kammermitglieder, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, sind die disziplinarrechtlichen Vorschriften dieses Bundesgesetzes hinsichtlich ihrer dienstlichen Tätigkeiten und der damit verbundenen Berufspflichten nicht anzuwenden.
 (5) Die disziplinäre Verfolgung wird nicht dadurch ausgeschlossen, dass der dem angelasteten Disziplinarvergehen zugrunde liegende Sachverhalt einen gerichtlichen Straftatbestand oder einen Verwaltungsstraftatbestand bildet.
 (6) Die disziplinäre Verfolgung ist jedoch ausgeschlossen, soweit das Kammermitglied bereits von einem anderen für ihn zuständigen Träger der Disziplinargewalt hinsichtlich derselben Tat disziplinär bestraft worden ist. Bis zur Erledigung eines vor diesem anhängig gemachten Verfahrens ist das Verfahren vor der Disziplinarkommission zu unterbrechen.
@@ -1085,7 +1085,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 85. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltende Vorschriften der Tierärztekammer, die nunmehr nach § 12 Abs. 3 zu erlassen sind, bleiben bis zur Erlassung entsprechender Vorschriften gemäß § 12 Abs. 3, längstens jedoch bis zum Ablauf des 31. Dezember 2013, in Kraft. Ihre Vollziehung hat durch die nunmehr in diesem Bundesgesetz vorgesehenen Organe zu erfolgen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40205204","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 86","id":"NOR40237569","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -1095,7 +1095,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 (3) Das Inhaltsverzeichnis, § 9 Abs. 8, § 35 Abs. 4, § 37 Abs. 7, § 38 Abs. 7, § 39 Abs. 8, § 42 Abs. 3, § 63 Abs. 5, § 66 Abs. 2, 4 und 5, § 67 Abs. 3 Z 3, § 68 Abs. 2, § 69 Abs. 1, 2 und 6, § 74 Abs. 3, § 75 Abs.3, § 76 Abs. 3 sowie § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 4 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 tritt mit 18. Jänner 2016 in Kraft.
 (5) § 5 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
-(3) Die §§ 6 Abs. 1 bis 3, 8 Abs. 4 und 19 Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(6) Die §§ 6 Abs. 1 bis 3, 8 Abs. 4 und 19 Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40150285","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
