@@ -13,7 +13,7 @@ language_status: "official"
 # Bundeseinigungsamts-Geschäftsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40139031","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40234317","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Abschnitt 1**
 **Allgemeine Bestimmungen**
@@ -22,11 +22,11 @@ language_status: "official"
 - 1. über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit gemäß § 5 ArbVG zu entscheiden;
 - 2. auf Ersuchen eines Gerichtes oder einer Verwaltungsbehörde (einschließlich der Sozialversicherungsträger und des Hauptverbandes der österreichischen Sozialversicherungsträger) ein Gutachten über die Auslegung eines Kollektivvertrages abzugeben;
 - 3. nach Maßgabe der Bestimmungen der §§ 18 bis 25 ArbVG Kollektivverträge zur Satzung zu erklären und Mindestlohntarife festzusetzen sowie diese abzuändern und aufzuheben;
-- 4. nach Maßgabe der Bestimmungen der §§ 26 bis 28 ArbVG Lehrlingsentschädigungen festzusetzen, abzuändern und aufzuheben;
+- 4. nach Maßgabe der Bestimmungen der §§ 26 bis 28 ArbVG Lehrlingseinkommen festzusetzen, abzuändern und aufzuheben;
 - 5. bei den Verhandlungen über den Abschluß oder die Änderung von Kollektivverträgen auf Antrag einer der beteiligten Vertragsparteien mitzuwirken (§ 153 ArbVG);
 - 6. bei Streitigkeiten über den Abschluß oder die Änderung von Kollektivverträgen auf Antrag einer der beteiligten Parteien Einigungsverhandlungen einzuleiten, zwischen den Streitteilen zu vermitteln und auf eine Vereinbarung der Streitteile zur Beilegung der Auseinandersetzung hinzuwirken (§ 154 ArbVG);
 - 7. bei Streitigkeiten nach Z 6 unter den Voraussetzungen des § 155 ArbVG einen Schiedsspruch zu fällen;
-- 8. Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingsentschädigungen zu führen.
+- 8. Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingseinkommen zu führen.
 (2) Das Bundeseinigungsamt ist weiters berufen
 - 1. zur Erledigung der im Zeitpunkt des Inkrafttretens des ASGG (1. Jänner 1987) bei den Einigungsämtern noch anhängigen Verfahren nach den Bestimmungen des Arbeitsverfassungsgesetzes, des Mutterschutzgesetzes 1979 und des Arbeitsplatz-Sicherungsgesetzes, die von den Einigungsämtern bis 31. Dezember 1987 nicht abgeschlossen werden oder die auf Grund von Entscheidungen des Verwaltungsgerichtshofes oder des Verfassungsgerichtshofes nach dem 31. Dezember 1987 neu durchzuführen sind (Art. VIII Abs. 3 Arbeits- und Sozialgerichts-Anpassungsgesetz, BGBl. Nr. 563/1986);
 - 2. zur Besorgung der sonstigen Angelegenheiten der Einigungsämter, die von diesen bis 31. Dezember 1986 nicht erledigt wurden und die gemäß Art. VIII Abs. 5 Arbeits- und Sozialgerichts-Anpassungsgesetz, BGBl. Nr. 563/1986, auf das Bundeseinigungsamt übergegangen sind.
@@ -82,25 +82,25 @@ language_status: "official"
 (10) Auf das Verfahren vor dem Bundeseinigungsamt ist, soweit das ArbVG nicht anderes bestimmt, das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139034","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40234318","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Register**
 § 7. (1) Alle beim Bundeseinigungsamt einlangenden Geschäftsfälle sind in ein allgemeines Register einzutragen.
-(2) Neben dem allgemeinen Register ist über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit ein Register nach Muster I, über die dem Kataster eingereihten Satzungen ein Register nach Muster II, über die dem Kataster eingereihten Mindestlohntarife ein Register nach Muster III, über die dem Kataster eingereihten Lehrlingsentschädigungen ein Register nach Muster IV und über die dem Kataster eingereihten Heimarbeitstarife ein Register nach Muster V zu führen. Im Bedarfsfalle kann der Vorsitzende des Bundeseinigungsamtes die Führung weiterer Register für bestimmte Gruppen von Geschäftsfällen anordnen.
+(2) Neben dem allgemeinen Register ist über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit ein Register nach Muster I, über die dem Kataster eingereihten Satzungen ein Register nach Muster II, über die dem Kataster eingereihten Mindestlohntarife ein Register nach Muster III, über die dem Kataster eingereihten Lehrlingseinkommen ein Register nach Muster IV und über die dem Kataster eingereihten Heimarbeitstarife ein Register nach Muster V zu führen. Im Bedarfsfalle kann der Vorsitzende des Bundeseinigungsamtes die Führung weiterer Register für bestimmte Gruppen von Geschäftsfällen anordnen.
 (3) Das allgemeine Register kann auch in Karteiform geführt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40139035","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40234319","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Kataster**
-§ 8. (1) Das Bundeseinigungsamt hat Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife, Lehrlingsentschädigungen und Heimarbeitstarife zu führen.
-(2) Die Kataster sind entsprechend der von der Bundesanstalt Statistik Austria erstellten Grundsystematik der Wirtschaftstätigkeiten nach Wirtschaftsabteilungen und Wirtschaftsklassen zu gliedern. Innerhalb dieser Gliederung ist jede Satzung, jeder Mindestlohntarif und jede Lehrlingsentschädigung in der Reihenfolge der Erlassung abzulegen und zu verwahren. Der Vorsitzende des Bundeseinigungsamtes kann eine andere zweckentsprechende Katastergliederung veranlassen.
+§ 8. (1) Das Bundeseinigungsamt hat Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife, Lehrlingseinkommen und Heimarbeitstarife zu führen.
+(2) Die Kataster sind entsprechend der von der Bundesanstalt Statistik Austria erstellten Grundsystematik der Wirtschaftstätigkeiten nach Wirtschaftsabteilungen und Wirtschaftsklassen zu gliedern. Innerhalb dieser Gliederung ist jede Satzung, jeder Mindestlohntarif und jedes Lehrlingseinkommen in der Reihenfolge der Erlassung abzulegen und zu verwahren. Der Vorsitzende des Bundeseinigungsamtes kann eine andere zweckentsprechende Katastergliederung veranlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40139036","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40234320","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Einsichtnahme**
-§ 9. Die vom Bundeseinigungsamt beschlossenen und in den Katastern abgelegten Mindestlohntarife, Satzungen, Lehrlingsentschädigungen und Heimarbeitstarife können während der Amtsstunden von jedem eingesehen werden.
+§ 9. Die vom Bundeseinigungsamt beschlossenen und in den Katastern abgelegten Mindestlohntarife, Satzungen, Lehrlingseinkommen und Heimarbeitstarife können während der Amtsstunden von jedem eingesehen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12102715","since":"1987-08-29"} -->
@@ -180,22 +180,22 @@ je eine Ausfertigung des beschlossenen Mindestlohntarifs unter Angabe der Nummer
 (4) Die Abs. 1 bis 3 sowie § 15 gelten sinngemäß für das Verfahren zur Abänderung oder Aufhebung eines Mindestlohntarifs.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40139040","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40234321","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Abschnitt 5**
-**Lehrlingsentschädigung**
-§ 17. (1) Das Verfahren zur Festsetzung einer Lehrlingsentschädigung ist auf Antrag einer kollektivvertragsfähigen Körperschaft einzuleiten. Der Antrag hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Lehrlingsentschädigung zu enthalten. Der Vorsitzende hat vorerst zu prüfen, ob der Antrag die in den §§ 26 Abs. 1 und 27 Abs. 1 ArbVG geforderten Voraussetzungen erfüllt, und allenfalls erforderliche Ergänzungen durch die antragstellende Partei zu veranlassen.
-(2) Vor Festsetzung einer Lehrlingsentschädigung ist den von ihr betroffenen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer eine Ausfertigung des Antrages zur Stellungnahme innerhalb einer angemessenen, zumindest jedoch dreiwöchigen Frist zu übermitteln. Dabei ist darauf hinzuweisen, daß Einverständnis mit dem Antrag angenommen wird, wenn innerhalb der gesetzten Frist keine Stellungnahme erfolgt.
+**Lehrlingseinkommen**
+§ 17. (1) Das Verfahren zur Festsetzung eines Lehrlingseinkommens ist auf Antrag einer kollektivvertragsfähigen Körperschaft einzuleiten. Der Antrag hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe des festzusetzenden Lehrlingseinkommens zu enthalten. Der Vorsitzende hat vorerst zu prüfen, ob der Antrag die in den §§ 26 Abs. 1 und 27 Abs. 1 ArbVG geforderten Voraussetzungen erfüllt, und allenfalls erforderliche Ergänzungen durch die antragstellende Partei zu veranlassen.
+(2) Vor Festsetzung eines Lehrlingseinkommens ist den von ihr betroffenen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer eine Ausfertigung des Antrages zur Stellungnahme innerhalb einer angemessenen, zumindest jedoch dreiwöchigen Frist zu übermitteln. Dabei ist darauf hinzuweisen, daß Einverständnis mit dem Antrag angenommen wird, wenn innerhalb der gesetzten Frist keine Stellungnahme erfolgt.
 (3) Nach Einlangen der Stellungnahmen oder nach Ablauf der zur Stellungnahme eingeräumten Frist oder nach Durchführung allenfalls erforderlicher weiterer Erhebungen ist ein Senat zur Verhandlung und Beschlußfassung über den Antrag einzuberufen.
-(4) Das Bundeseinigungsamt hat den Beschluss auf Festsetzung einer Lehrlingsentschädigung im Bundesgesetzblatt II kundzumachen.
-(5) Eine Ausfertigung der Festsetzung der Lehrlingsentschädigung ist dem Kataster der Festsetzungen der Lehrlingsentschädigungen (§ 8) einzureihen.
+(4) Das Bundeseinigungsamt hat den Beschluss auf Festsetzung eines Lehrlingseinkommens im Bundesgesetzblatt II kundzumachen.
+(5) Eine Ausfertigung der Festsetzung des Lehrlingseinkommens ist dem Kataster der Festsetzungen der Lehrlingseinkommen (§ 8) einzureihen.
 (6) Das Bundeseinigungsamt hat
 - 1. dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
 - 2. jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof,
 - 3. den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie
 - 4. der antragstellenden Partei
-je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe der Nummer und des Kundmachungsdatums im Bundesgesetzblatt II und der Zahlen, unter denen die Lehrlingsentschädigung im Register nach Muster IV eingetragen und im Kataster eingereiht ist, zu übermitteln.
-(7) Die Abs. 1 bis 6 gelten sinngemäß für die Änderung oder Aufhebung der festgesetzten Lehrlingsentschädigung.
+je eine Ausfertigung der Festsetzung des Lehrlingseinkommens unter Angabe der Nummer und des Kundmachungsdatums im Bundesgesetzblatt II und der Zahlen, unter denen das Lehrlingseinkommen im Register nach Muster IV eingetragen und im Kataster eingereiht ist, zu übermitteln.
+(7) Die Abs. 1 bis 6 gelten sinngemäß für die Änderung oder Aufhebung des festgesetzten Lehrlingseinkommens.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40139043","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
@@ -284,11 +284,11 @@ je eine Ausfertigung des Heimarbeitstarifes unter Angabe der Nummer und des Kund
 | Fortl. Zl. | Tag des Antrages | Antragsteller/in | Geltungsbereich des Mindest- lohntarifs | Tag des Beschlusses | Wirksam- keitsbeginn | Nummer der Verlautbarung im BGBl. II | Außerkraftsetzung des Mindestlohn- tarifs | Nummer des Katasters | Anmerkungen |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40139063","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"Anl. 4","id":"NOR40234322","since":"2021-06-01","amended_by":"BGBl. II Nr. 230/2021"} -->
 
 **Anlage 4**
 **Muster IV**
-**Register für Lehrlingsentschädigungen**
+**Register für Lehrlingseinkommen**
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | Fortl. Zl. | Tag des Antrages | Antragsteller/in | Geltungsbereich der Festsetzung der Lehrlings- entschädigung | Tag des Beschlusses | Tag des Wirksam- keitsbeginnes | Nummer der Verlautbarung im BGBl. II | Außerkraftsetzung der Lehrlings- entschädigung | Nummer des Katasters | Anmerkungen |
 
