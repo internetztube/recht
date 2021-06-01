@@ -129,10 +129,10 @@ Erstreckt sich der Wirkungsbereich eines Personalausschusses auf mehr als ein Bu
 § 11. Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes oder Krankheit am Wahltag (an den Wahltagen) an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, sind nach Maßgabe des § 29 zur brieflichen Stimmabgabe (§ 32) berechtigt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12115580","since":"1998-05-01"} -->
+<!-- {"label":"§ 12","id":"NOR40234324","since":"2021-06-01","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Aktives Wahlrecht**
-§ 12. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tag der Wahlausschreibung das 18. Lebensjahr vollendet haben und an diesem Tag und am Tag der Wahl im Betrieb beschäftigt sind.
+§ 12. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tag der Wahlausschreibung das 16. Lebensjahr vollendet haben und an diesem Tag und am Tag der Wahl im Betrieb beschäftigt sind.
 (2) Werden in einem Unternehmen mehrere Personalvertretungsorgane gemäß § 9 Abs. 1 Z 2 bis 4 PBVG gewählt, so ist für die Wahlberechtigung für die Wahl des Vertrauenspersonenausschusses (Personalausschusses, Zentralausschusses) erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung und am Tag der Wahl im jeweiligen Betrieb (Wirkungsbereich des Personalausschusses, Unternehmen) beschäftigt ist.
 
 ## § 13
@@ -242,11 +242,11 @@ Erstreckt sich der Wirkungsbereich eines Personalausschusses auf mehr als ein Bu
 (3) Dem Vertrauenspersonenwahlausschuß sind die zur Prüfung der Richtigkeit und Vollständigkeit der Angaben im Verzeichnis unbedingt notwendigen Einsichtnahmen in die Lohn- und Gehaltsunterlagen beziehungsweise Arbeitsverträge zu gewähren und die erforderlichen Auskünfte zu erteilen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12115591","since":"1998-05-01"} -->
+<!-- {"label":"§ 23","id":"NOR40234325","since":"2021-06-01","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Wählerliste**
 § 23. (1) Die Vertrauenspersonenwahlausschüsse haben an Hand des Verzeichnisses (§ 22) die Wahlberechtigten festzustellen, indem sie
-- 1. jene ausscheiden, die am Tag der Wahlausschreibung noch nicht das 18. Lebensjahr vollendet haben oder aus anderen Gründen vom Wahlrecht (§ 12) ausgeschlossen sind;
+- 1. jene ausscheiden, die am Tag der Wahlausschreibung noch nicht das 16. Lebensjahr vollendet haben oder aus anderen Gründen vom Wahlrecht (§ 12) ausgeschlossen sind;
 - 2. jene einfügen, die vom Betriebsinhaber zu Unrecht nicht in das Verzeichnis aufgenommen wurden.
 (2) Auf Grund der Feststellungen nach Abs. 1 haben die Vertrauenspersonenwahlausschüsse die Wählerliste zu erstellen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme für alle wahlberechtigten Arbeitnehmer im Betrieb aufzulegen.
 (3) Die Wählerliste ist spätestens vier Wochen vor dem (ersten) Wahltag aufzulegen. Gegen die Wählerliste kann jeder wahlberechtigte Arbeitnehmer während der Auflagefrist Einwendungen beim Vorsitzenden des Vertrauenspersonenwahlausschusses erheben. Einwendungen können sich gegen die Aufnahme vermeintlich Nichtwahlberechtigter oder gegen die Nichtaufnahme vermeintlich Wahlberechtigter richten. Verspätet eingebrachte Einwendungen sind nicht zu berücksichtigen.
@@ -533,13 +533,13 @@ sowie für je weitere 500 vertretene Arbeitnehmer je einen weiteren Delegierten.
 (6) § 41 Abs. 2 zweiter Satz ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Personal-, Zentral- und Konzernbehindertenvertrauenspersonen und deren Stellvertreter auch dem zuständigen Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12115620","since":"1998-05-01"} -->
+<!-- {"label":"§ 52","id":"NOR40234326","since":"2021-06-01","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Abschnitt 7**
 **Jugendvertretung**
 **Errichtung von Organen der Jugendvertretung**
 § 52. (1) In jedem dem II. Teil des Post-Betriebsverfassungsgesetzes (PBVG), BGBl. Nr. 326/1996, unterliegenden Betrieb (§ 4 PBVG), in dem dauernd mindestens fünf jugendliche Arbeitnehmer beschäftigt werden, ist ein Jugendvertrauensrat (§ 54 Abs. 1 Z 2 PBVG) zu wählen.
-(2) Ein Jugendvertrauensrat ist in solchen Betrieben auch dann zu wählen, wenn nur wegen der zu geringen Zahl von dauernd beschäftigten Arbeitnehmern, die das 18. Lebensjahr vollendet haben, kein Vertrauenspersonenausschuß zu errichten ist.
+(Anm.: Abs. 2 aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 231/2021)
 (3) Umfaßt ein Unternehmen mehrere Betriebe, so ist für jeden dieser Betriebe, der die Voraussetzungen des Abs. 1 erfüllt, ein Jugendvertrauensrat zu wählen.
 
 ## § 53
@@ -660,7 +660,7 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 § 66. Jedem Wahlausschuß (§§ 14, 61) sind zur ordnungsgemäßen Erfüllung seiner Aufgaben insbesondere Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse im angemessenen Ausmaß vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Zu den Sacherfordernissen zählen insbesondere der Aufwand für Wählerlisten, Stimmzettel, Wahlkuverts, Wahlkarten, Porto- und Reisekosten. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen. Soweit die Tätigkeit des Wahlausschusses dies erforderlich macht, ist der Betriebsinhaber überdies zur zeitweisen oder dauernden Beistellung von einem oder mehreren Mitarbeitern verpflichtet.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40161632","since":"2014-03-28","amended_by":"BGBl. II Nr. 67/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40234327","since":"2021-06-01","amended_by":"BGBl. II Nr. 231/2021"} -->
 
 **Fristenberechnung**
 § 67. (1) Bei der Berechnung der in dieser Verordnung festgesetzten Fristen, die nach Tagen bestimmt sind, wird der Tag nicht mitgerechnet, in den der Zeitpunkt oder die Ereignung fällt, wonach sich der Anfang der Frist richten soll.
@@ -668,7 +668,6 @@ für je weitere 500 jugendliche Arbeitnehmer um ein Mitglied mehr, wobei Bruchte
 (3) Der Beginn und der Lauf einer Frist wird durch Sonn- und Feiertage, einen Samstag oder den Karfreitag nicht behindert.
 (4) Fällt das Ende einer Frist auf einen Sonn- oder Feiertag, auf einen Samstag oder den Karfreitag, so endet die Frist am nächstfolgenden Werktag. Ist der betreffende Werktag ein Samstag, so endet die Frist am folgenden Montag.
 (5) Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
-(4) § 55, § 59 Abs. 1 sowie § 60 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 67/2014 treten mit 1. April 2014 in Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40234328","since":"2021-05-26","amended_by":"BGBl. II Nr. 231/2021"} -->
