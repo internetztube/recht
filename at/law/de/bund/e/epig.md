@@ -66,7 +66,7 @@ language_status: "official"
 § 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Bis zum Vorliegen des Testergebnisses der Nachtestung ist unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40234490","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40234501","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2, § 28c und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -106,43 +106,134 @@ language_status: "official"
 (6) Der für das Gesundheitswesen zuständige Bundesminister stattet die COVID-19-bezogenen Daten des Statistik-Registers mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) aus. Der Bundesanstalt „Statistik Österreich“ (Bundesanstalt) sind auf deren Anfrage binnen vier Wochen zum Zweck der statistischen Aufbereitung und wissenschaftliche Erforschung der COVID-19-Krisensituation die mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) versehenen COVID-19-bezogenen Daten des Statistik-Registers zu übermitteln. Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die mit dem vbPKAS versehenen COVID19-bezogenen Daten des Statistik-Registers zum Zweck der Erstellung von Statistiken im Zusammenhang mit der epidemiologischen Überwachung sowie dem Monitoring der Wirksamkeit der Maßnahmen in Bezug auf die Bekämpfung von COVID19 mit einem konkreten, näher zu bezeichnenden Auftrag an die Bundesanstalt zu übermitteln und die Bundesanstalt erstellt aus den ihr übermittelten Daten die Statistik (§ 4 in Verbindung mit § 23 Abs. 1 Z 1 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999).
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40232020","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 4b","id":"NOR40234493","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
 
-**EPI-Service**
-§ 4b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat als datenschutzrechtlich Verantwortlicher zum Zweck der Erstellung und Bereitstellung von Testnachweisen für SARS-CoV-2-Tests ein elektronisches Service („EPI-Service“) einzurichten und zu betreiben. Er kann sich dazu eines Auftragsverarbeiters bedienen.
-(2) Teststellen und Labore (Testzentren) haben alle Testergebnisse elektronisch in standardisierter Form an das EPI-Service zu übermitteln. Diese Meldungen haben folgende Daten zu enthalten:
-- 1. Nach- und Vorname/n
-- 2. Geburtsdatum
-- 3. Geschlecht
-- 4. Sozialversicherungsnummer
-- 5. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse)
-- 6. Testzentrum
-- 7. Datum und Uhrzeit der Probenabnahme
-- 8. Art des Tests
-- 9. Testergebnis
-- 10. Gültigkeitsdauer.
-(3) Das EPI-Service ergänzt ein gemeldetes Testergebnis im Wege einer ZPI- oder ZMR-Abfrage um das bPK-GH sowie um Berechnungen über die für die getestete Person festgelegte Gültigkeitsdauer des Testergebnisses und um einen QR-Code. Der QR-Code enthält folgende Daten:
-- 1. Initialen des Vornamens
-- 2. Initialen des Nachnamens
-- 3. Geburtsjahr
-- 4. Datum und Uhrzeit der Probenabnahme
-- 5. Gültigkeitsdauer.
-Diese Daten werden im EPI-Service sowie als Testnachweis im pdf-Format im Gesundheitsportal (§ 23 GTelG 2012) gespeichert und sind 14 Tage nach Ablauf der Gültigkeitsdauer des Testnachweises zu löschen. Für den Testnachweis ist auch eine Download-Möglichkeit vorzusehen.
-(4) Testzentren sind verpflichtet, der getesteten Person den Testnachweis in digitaler Form per Link zum Gesundheitsportal oder auf Verlangen der getesteten Person in gedruckter Form zugänglich zu machen. Zu diesem Zweck sind sie berechtigt, personenbezogen auf den Testnachweies im Gesundheitsportal zuzugreifen.
+**Zertifikate im Zusammenhang mit SARSCoV2**
+§ 4b. (1) Zum Nachweis der Durchführung eines Tests auf eine Infektion mit SARSCoV2, einer überstandenen Infektion mit SARSCoV2 und einer empfangenen Schutzimpfung gegen COVID19 können folgende Zertifikate herangezogen werden:
+- 1. ein Testzertifikat (§ 4c) über ein mittels NAAT- oder RATTest ermitteltes negatives SARSCoV2-Testergebnis oder
+- 2. ein Genesungszertifikat (§ 4d) über den Umstand, dass die Person von einer mittels NAATTest oder mittels einer gemäß § 4d Abs. 4 festgelegten Testmethode nachgewiesenen SARSCoV2-Infektion genesen ist oder
+- 3. ein Impfzertifikat (§ 4e) über eine erfolgte COVID19-Schutzimpfung.
+(2) Im Sinne des Abs. 1 Z 1 und 2 ist
+- 1. „NAATTest“ ein molekularer Nukleinsäure-Amplifikationstest, insbesondere Verfahren der Reverse-Transkriptase-Polymerase-Kettenreaktion (RTPCR), der schleifenvermittelten isothermalen Amplifikation (LAMP) und der transkriptionsvermittelten Amplifikation (TMA), die zum Nachweis des Vorhandenseins der SARSCoV2-Ribonukleinsäure (RNS) verwendet werden;
+- 2. „RATTest“ ein Antigen-Schnelltest, nämlich Verfahren, die auf dem Nachweis viraler Proteine (Antigene) unter Verwendung eines Immuntests mit Seitenstrom-Immunoassay beruhen und in weniger als 30 Minuten zu einem Ergebnis führen; der für das Gesundheitswesen zuständige Bundesminister hat die jeweils aktuelle Liste der anerkannten Testmethoden bzw. -produkte auf der Webseite des Ressorts zu veröffentlichen;
+- 3. „Antikörpertest“ ein laborgestützter Test, der an Blutproben (Serum, Plasma oder Vollblut) durchgeführt wird und darauf abzielt festzustellen, ob eine Person Antikörper gegen SARSCoV2 entwickelt hat, unabhängig davon, ob sie Symptome aufwies oder nicht; Der für das Gesundheitswesen zuständige Bundesminister hat die jeweils aktuelle Liste der anerkannten Testmethoden bzw. -produkte auf der Webseite des Ressorts zu veröffentlichen.
+(3) Zum Zweck der Ausstellung und der Bereitstellung von Zertifikaten gemäß Abs. 1 hat der für das Gesundheitswesen zuständige Bundesminister als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 DSGVO) ein elektronisches Service („EPIService“) einzurichten und zu betreiben. Er kann sich dazu eines Auftragsverarbeiters bedienen.
+(4) Die Ausstellung der Zertifikate hat nach Maßgabe der technischen Verfügbarkeit des EPIService und der dafür erforderlichen Daten in Form eines QRCodes zu erfolgen, der
+- 1. die jeweils notwendigen Daten nach den §§ 4c Abs. 1, 4d Abs. 1 oder 4e Abs. 1 enthält,
+- 2. mit den auf europäischer Ebene allenfalls festgelegten inhaltlichen und technischen Vorgaben interoperabel ist und
+- 3. die Überprüfung von Authentizität, Gültigkeit und Integrität des Zertifikats ermöglicht.
+(5) Die Bereitstellung der Zertifikate hat mittels QRCode und im PDFFormat zu erfolgen, wobei das PDFFormat neben dem QRCode alle Daten des QRCodes in menschenlesbarer Form zu enthalten hat. Die Feldbezeichnungen der Daten und allfällige Zusatzinformationen sind in deutscher und englischer Sprache anzugeben. Der für das Gesundheitswesen zuständige Bundesminister kann mit Verordnung Änderungen von Feldbezeichnungen vornehmen und nähere Vorgaben zur Gewährleistung der Barrierefreiheit festlegen.
+(6) Die Ausstellung der Zertifikate und die Bereitstellung hat für die sie betreffende Person oder für ihre Vertretung kostenlos zu erfolgen. Dies gilt auch für die Bereitstellung von gedruckten Zertifikaten durch berechtigte Stellen.
+(7) Der für das Gesundheitswesen zuständige Bundesminister hat:
+- 1. den Landeshauptleuten als datenschutzrechtlich Verantwortliche (Art. 4 Z 7 DSGVO) den Abruf von Zertifikaten oder von Verweisen auf Zertifikate aus dem EPIService zum Zweck der elektronischen Weitergabe an die betroffenen Personen zu ermöglichen, wobei Abrufe ausschließlich mittels bereichsspezifischem Personenkennzeichen Gesundheit (bPKGH) und über ein gesichertes Netzwerk erfolgen dürfen. Jede über das für die elektronische Weitergabe von Zertifikaten oder Verweisen an Betroffene unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten ist unzulässig.
+- 2. eine Portalverbundanwendung bereitzustellen, die es
+  - a) Gemeinden, Bezirksverwaltungsbehörden und der ELGA-Ombudsstelle als datenschutzrechtlich Verantwortliche (Art. 4 Z 7 DSGVO) ermöglicht, einer anfordernden Person Zertifikate (Abs. 1) ) sowie
+  - b) den Kundenservicestellen der Österreichischen Gesundheitskasse als datenschutzrechtlich Verantwortliche (Art. 4 Z 7 DSGVO) ermöglicht, einer anfordernden Person das Impfzertifikat (Abs. 1 Z 3)
+in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter Form und auf Anforderung auch an die Vertretung der betroffenen Person ausgefolgt werden. Jede über das für den Druck von Zertifikaten unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten ist unzulssig.
+- 3. für Bürgerinnen und Bürger die Möglichkeit zur Einsichtnahme, zum Druck und zum Download von Zertifikaten im Wege des Zugangsportals (§ 23 GTelG 2012) zu schaffen; Die Authentifizierung der Bürgerinnen und Bürger hat gemäß § 3 EGovG zu erfolgen.
+(8) Ein fehlerhaftes Genesungs- oder Impfzertifikat ist auf Grund einer Information der sie betreffenden Person von dem für das Gesundheitswesen zuständigen Bundesminister vor Ablauf seiner Gültigkeitsdauer zu widerrufen. Der für das Gesundheitswesen zuständige Bundesminister hat eine Stelle zu benennen, die Informationen über fehlerhafte Zertifikate entgegennimmt. Die benannte Stelle hat die Art des Fehlers zu erheben, für die Behebung des Fehlers zu sorgen und gegebenenfalls die Neuausstellung und Bereitstellung des Zertifikats binnen fünf Arbeitstagen an die betroffene Person zu veranlassen. Widerrufene Zertifikate sind unverzüglich im EPIService zu löschen.
+(9) Die Verarbeitung von Daten gemäß Abs. 1 durch den für das Gesundheitswesen zuständigen Bundesminister ist außer zu den in den §§ 4b bis 4f genannten Zwecken, ausschließlich zur Fehlersuche und Fehlerbehebung sowie für statistische Auswertungen zulässig.
+(10) Die für die Umsetzung der §§ 4b bis 4e erforderlichen Mittel sind den genannten Rechtsträgern aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
 
 ## § 4c
-<!-- {"label":"§ 4c","id":"NOR40232021","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 4c","id":"NOR40234494","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
 
-**GreenCheck**
-§ 4c. (1) Der für das Gesundheitswesen zuständige Bundesminister als datenschutzrechtlich Verantwortlicher hat zum Zweck der Vorlage und Überprüfung von Testnachweisen für SARS-CoV-2-Tests eine elektronische Anwendung („GreenCheck“) bereitzustellen. Er kann sich dazu eines Auftragsverarbeiters bedienen. Die Anwendung muss für zumindest zwei Smartphone- bzw. Tablet-Betriebssysteme mit der höchsten Marktdurchdringung geeignet sein.
-(2) Eine Authentifizierung des Überprüfenden (§ 1 Abs. 5c COVID-19-MG) hat zu unterbleiben.
-(3) Die Identifizierung der getesteten Person durch den Überprüfenden kann durch einen amtlichen Lichtbildausweis erfolgen. Die Prüfung der Echtheit bzw. Unverfälschtheit eines gedruckten Testnachweises erfolgt mittels des QR-Codes durch Abgleich der im EPI-Service verarbeiteten Daten mit den Daten des gedruckten Testnachweises.
-(4) Die Anwendung GreenCheck hat die vom EPI-Service bereitgestellten Testdaten für den Überprüfenden wie folgt darzustellen:
-- 1. „Gültig“ (grün hinterlegt), oder
-- 2. „Abgelaufen“ (rot hinterlegt), wobei abgelaufen ein positives Testergebnis, kein aktuelles Testergebnis oder kein verfügbares Testergebnis bedeuten kann.
-Weiters sind die Initialen des Getesteten, (bei mehreren Vornamen wird nur die Initiale des im Testergebnis ersterfassten Vornamens dargestellt) und das Geburtsjahr des Getesteten darzustellen.
-(5) Die Speicherung von Identifizierungsdaten, Testdaten inklusive QR-Code sowie allfälliger anderer Daten (Logdaten) auf dem Gerät des Überprüfenden ist unzulässig.
-(6) Der für das Gesundheitswesen zuständige Bundesminister kann mit Verordnung die Anforderungen für die Registrierung und Freischaltung vergleichbarer marktgängiger Anwendungen festlegen.
+**Testzertifikat**
+§ 4c. (1) Das Testzertifikat hat folgende Daten zu enthalten:
+- 1. Nachname(n) und Vorname(n) der getesteten Person, in dieser Reihenfolge,
+- 2. Geburtsdatum der getesteten Person,
+- 3. Zielkrankheit oder -erreger, auf die oder den die Person getestet wurde, ausschließlich lautend auf „COVID19“ (umfasst auch „SARSCoV2“ oder dessen Varianten),
+- 4. Art des Tests,
+- 5. Bezeichnung des Tests (optional bei NAATTests),
+- 6. Bezeichnung des Herstellers des Tests (optional bei NAATTests),
+- 7. Datum und Uhrzeit der Probenahme,
+- 8. Testergebnis,
+- 9. Bezeichnung des Testzentrums oder der testenden Einrichtung (optional bei RATTests),
+- 10. Bezeichnung des Staates, in dem der Test durchgeführt wurde,
+- 11. Bezeichnung des Ausstellers des Testzertifikats,
+- 12. eindeutige Kennung des Testzertifikats.
+(2) Die Daten gemäß Abs. 1 Z 1 bis 9 sowie – falls verfügbar – die Sozialversicherungsnummer der getesteten Person sind von den Einrichtungen, die SARSCoV2-Tests im Sinne des § 4b Abs. 2 auswerten, das sind insbesondere Teststellen und Labore, unter Einhaltung des § 6 GTelG 2012 elektronisch in standardisierter Form an den für das Gesundheitswesen zuständigen Bundesminister zu übermitteln. Dabei sind die in § 4 Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen. Der für das Gesundheitswesen zuständige Bundesminister ermittelt aus den übermittelten Daten im Wege der Abfrage des Patientenindex (§ 4 in Verbindung mit § 18 GTelG 2012) oder – im Falle des Fehlens der Sozialversicherungsnummer – im Wege der Stammzahlenregisterbehörde das bereichsspezifische Personenkennzeichen Gesundheit (bPKGH) und erstellt das Testzertifikat. Das Testzertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH sind im EPIService zu speichern. Teststellen dürfen das Testzertifikat für die getestete Person ausdrucken; zu diesem Zweck darf ihnen das Testzertifikat vom für das Gesundheitswesen zuständigen Bundesminister übermittelt werden. Die Teststellen sind berechtigt, das Testzertifikat zu diesem Zweck in personenbezogener Form zu verarbeiten.
+(3) Im Anwendungsbereich des § 4c sind der für das Gesundheitswesen zuständige Bundesminister und die übermittelnden Einrichtungen gemeinsam Verantwortliche im Sinne des Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO:
+- 1. Der für das Gesundheitswesen zuständige Bundesminister ist verantwortlich für die Einrichtung und den Betrieb des EPI-Service (§ 4b Abs. 3) und für die Ausstellung und Bereitstellung der Testzertifikate gemäß § 4b Abs. 1 Z 1. Ihm obliegen folgende aus der DSGVO resultierende Pflichten:
+  - a) Wahrnehmung von Anträgen gemäß Art. 15 DSGVO, sofern sie das EPIService betreffen;
+  - b) Sicherstellung der Datensicherheit hinsichtlich des EPIService;
+  - c) Wahrnehmung der Meldepflicht gemäß Art. 33 DSGVO sowie Benachrichtigung der betroffenen Personen gemäß Art. 34 DSGVO, sofern die Verletzung des Schutzes personenbezogener Daten im EPIService aufgetreten ist;
+  - d) Zurverfügungstellung des wesentlichen Inhalts der Pflichtenaufteilung in geeigneter Weise.
+- 2. Die Einrichtungen, die SARSCoV2-Tests im Sinne des § 4b Abs. 2 auswerten, sind verantwortlich für die Ermittlung und Übermittlung der Testergebnisse. Ihnen obliegen folgende aus der DSGVO resultierende Pflichten:
+  - a) Information der betroffenen Personen gemäß Art. 13 DSGVO in geeigneter Weise;
+  - b) Wahrnehmung von Anträgen auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO) hinsichtlich jener Daten, die von der jeweiligen Einrichtung verarbeitet werden;
+  - c) unverzügliche Benachrichtigung des für das Gesundheitswesen zuständigen Bundesministers über jede erfolgte Berichtigung oder Löschung oder Einschränkung der Verarbeitung (Art. 19 DSGVO) hinsichtlich jener Daten, die von der jeweiligen Einrichtung verarbeitet werden;
+  - d) Sicherstellung der Datensicherheit hinsichtlich der Ermittlung und Übermittlung der Daten, die die jeweilige Einrichtung verarbeitet;
+  - e) Wahrnehmung der Meldepflicht gemäß Art. 33 DSGVO sowie Benachrichtigung der betroffenen Personen gemäß Art. 34 DSGVO, sofern die Verletzung des Schutzes personenbezogener Daten bei der Ermittlung oder Übermittlung der Daten aufgetreten ist.
+- 3. Sowohl dem für das Gesundheitswesen zuständigen Bundesminister als auch den Einrichtungen, die SARSCoV2-Tests im Sinne des § 4b Abs. 2 auswerten, obliegen folgende aus der DSGVO resultierende Pflichten:
+  - a) Verweis an den zuständigen Verantwortlichen, wenn eine betroffene Person unter Nachweis ihrer Identität ein Recht nach der DSGVO gegenüber einem unzuständigen Verantwortlichen wahrnimmt, wobei die betroffene Person entsprechend anzuleiten ist;
+  - b) Information der betroffenen Personen gemäß Art. 12 Abs. 4 DSGVO, wenn aufgrund von deren Anträgen kein Tätigwerden erfolgt;
+  - c) Erstellung eines Verzeichnisses von Verarbeitungstätigkeiten gemäß Art. 30 Abs. 1 DSGVO sowie
+  - d) Zusammenarbeit mit der Aufsichtsbehörde gemäß Art. 31 DSGVO.
+(4) Der für das Gesundheitswesen zuständige Bundesminister kann auf Grund neuer wissenschaftlicher Erkenntnisse oder Festlegungen auf europäischer Ebene mit Verordnung die Gültigkeitsdauer von Testzertifikaten gemäß Abs. 1 sowie deren Berechnungsmethode festlegen oder ändern.
+(5) Sämtliche Daten im EPIService sind eine Woche ab dem Datum der Probenahme zu löschen.
+
+## § 4d
+<!-- {"label":"§ 4d","id":"NOR40234502","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+
+**Genesungszertifikat**
+§ 4d. (1) Das Genesungszertifikat hat folgende Daten zu enthalten:
+- 1. Nachname(n) und Vorname(n) der getesteten Person, in dieser Reihenfolge,
+- 2. Geburtsdatum der getesteten Person,
+- 3. Krankheit oder Erreger, von der oder dem die Person genesen ist, ausschließlich lautend auf „COVID19“ (umfasst auch „SARSCoV2“ oder dessen Varianten),
+- 4. Datum des ersten positiven NAATTestergebnisses,
+- 5. Bezeichnung des Staates, in dem der Test durchgeführt wurde,
+- 6. Bezeichnung des Ausstellers des Genesungszertifikats,
+- 7. Gültigkeitsbeginn des Genesungszertifikats,
+- 8. Gültigkeitsende des Genesungszertifikats,
+- 9. eindeutige Kennung des Genesungszertifikats.
+(2) Der für das Gesundheitswesen zuständige Bundesminister hat die Daten gemäß Abs. 1 Z 1 bis 4 sowie die Sozialversicherungsnummer aus dem Register gemäß § 4 und das bereichsspezifische Personenkennzeichen Gesundheit (bPKGH) im Wege der Abfrage des Patientenindex (§ 4 in Verbindung mit § 18 GTelG 2012) oder – im Falle des Fehlens der Sozialversicherung – im Wege der Stammzahlenregisterbehörde zu ermitteln. Die ELGA GmbH hat für den Fall, dass Antikörpertests als Grundlage für die Ausstellung von Genesungszertifikaten festgelegt werden (Abs. 4), die für die Ausstellung von Genesungszertifikaten erforderlichen Daten gemäß Abs. 1 Z 1 bis 3 und 5 sowie das bPKGH aus dem zentralen Impfregister (§ 24c GTelG 2012) zu ermitteln und dem für das Gesundheitswesen zuständigen Bundesminister unter Einhaltung des § 6 GTelG 2012 sowie der technisch-organisatorischen Vorgaben (Schnittstellendefinition) zu übermitteln. Genesungszertifikate sind vom für das Gesundheitswesen zuständigen Bundesminister auf Anforderung von Betroffenen auszustellen.
+(3) Das Genesungszertifikat darf frühestens am elften Tag ab dem Datum des ersten positiven NAAT-Testergebnisses ausgestellt werden, seine Gültigkeitsdauer darf 180 Tage, gerechnet ab dem Datum des ersten positiven NAATTestergebnisses, nicht übersteigen.
+(4) Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene bestimmen:
+- 1. abweichende Ausstellungsfristen bzw. Gültigkeitsdauern,
+- 2. dass, gegebenenfalls ab welchem Zeitpunkt und unter welchen Voraussetzungen weitere Testmethoden, insbesondere Antikörpertests, als Grundlage für die Ausstellung von Genesungszertifikaten verwendet werden dürfen.
+(5) Das Genesungszertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH sind im EPIService zu speichern.
+(6) Sämtliche Daten im EPIService sind eine Woche nach Gültigkeitsende des Genesungszertifikats zu löschen.
+
+## § 4e
+<!-- {"label":"§ 4e","id":"NOR40234503","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+
+**Impfzertifikat**
+§ 4e. (1) Das Impfzertifikat hat folgende Daten zu enthalten:
+- 1. Nachname(n) und Vorname(n) der geimpften Person in dieser Reihenfolge,
+- 2. Geburtsdatum der geimpften Person,
+- 3. Krankheit oder Erreger, gegen die oder den die Person geimpft ist, ausschließlich lautend auf „COVID19“ (umfasst auch „SARSCoV2“ oder dessen Varianten),
+- 4. Impfstoff/Prophylaxe (generische Beschreibung des Impfstoffs oder seiner Komponenten),
+- 5. Impfarzneimittel (Bezeichnung des Impfstoffs gemäß Zulassung),
+- 6. Zulassungsinhaber oder Hersteller des Impfstoffs,
+- 7. Nummer der Impfdosis und die Gesamtanzahl der Impfdosen einer Impfserie,
+- 8. Datum der letzten Impfung der Impfserie,
+- 9. Bezeichnung des Staates, in dem die Impfung durchgeführt wurde,
+- 10. Bezeichnung des Ausstellers des Impfzertifikats,
+- 11. eindeutige Kennung des Impfzertifikats.
+(2) Die ELGA GmbH hat die für die Ausstellung von Impfzertifikaten erforderlichen Daten gemäß Abs. 1 Z 1 bis 8, die Chargennummer des verabreichten Impfstoffs sowie das bPKGH aus dem zentralen Impfregister (§ 24c GTelG 2012) zu ermitteln und dem für das Gesundheitswesen zuständigen Bundesminister unter Einhaltung des § 6 GTelG 2012 sowie der technisch-organisatorischen Vorgaben (Schnittstellendefinition) zu übermitteln.
+(3) Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene einen abweichenden Ausstellungszeitpunkt oder die Gültigkeitsdauer und deren Berechnungsmethode für Impfzertifikate festlegen.
+(4) Das Impfzertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH werden im EPIService gespeichert. Impfstellen dürfen einer geimpften Person das Impfzertifikat ausdrucken, wofür ihnen das Impfzertifikat vom für das Gesundheitswesen zuständigen Bundesminister übermittelt werden darf. Zu diesem Zweck sind die Impfstellen berechtigt, das Impfzertifikat in personenbezogener Form zu verarbeiten.
+(5) Der für das Gesundheitswesen zuständige Bundesminister hat das Impfzertifikat im PDFFormat samt bPKGH der ELGA GmbH zur Speicherung im zentralen Impfregister zu übermitteln. Die ELGA GmbH hat das Impfzertifikat im zentralen Impfregister zu speichern und jenen Personen, bei denen zum Zeitpunkt des Inkrafttretens dieser Bestimmung die Impfserie abgeschlossen wurde, eine gedruckte Fassung des Impfzertifikats (PDFFormat) zur Verfügung zu stellen. Die ELGA GmbH hat eine für die Speicherung des Impfzertifikats im zentralen Impfregister sowie für den Druck und Versand von Impfzertifikaten beschränkte spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
+(6) Bürgerinnen und Bürger können auf das Impfzertifikat auch im Wege des § 24e Abs. 1 Z 1 GTelG 2012 zugreifen. Niedergelassene Ärztinnen und Ärzte im Sinne des § 24c Abs. 2 Z 1 GTelG 2012, sowie Apotheken gemäß § 1 Apothekengesetz, RGBl. Nr. 5/1907, dürfen die im zentralen Impfregister verfügbar gemachten Impfzertifikate für die Bürgerinnen und Bürger ausdrucken und haben hierfür eine spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
+(7) Sämtliche Daten im EPIService sind ein Jahr nach Übermittlung des Impfzertifikats an das zentrale Impfregister zu löschen.
+
+## § 4f
+<!-- {"label":"§ 4f","id":"NOR40234504","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+
+**Verarbeitung der Nachweise durch Überprüfende**
+§ 4f. (1) Überprüfende (§ 1 Abs. 5b Z 1 bis 3 des COVID19-Maßnahmengesetzes – COVID19MG, BGBl. I Nr. 12/2020) dürfen Zertifikate gemäß § 4b Abs. 1 zum Zweck ihrer Verifizierung verarbeiten. Die Authentifizierung der Überprüfenden hat zu unterbleiben.
+(2) Die Identifizierung einer Person durch Überprüfende hat anhand eines amtlichen Lichtbildausweises oder einer elektronischen Vorzeigemethode, die jedenfalls das kryptographisch gesicherte Bild aus einem amtlichen Lichtbildausweis der Person zu enthalten hat, zu erfolgen.
+(3) Die Verifizierung von Zertifikaten durch Überprüfende darf ausschließlich auf dem Endgerät des Überprüfenden („offline“) erfolgen und hat die Signaturprüfung, aus der die syntaktische und inhaltliche Korrektheit sowie die zeitliche Gültigkeit hervorzugehen hat, zu umfassen.
+(4) Elektronische Anwendungen zur Verifizierung von Zertifikaten gemäß §§ 4c bis 4e haben – ausgenommen bei ihrer Verwendung beim Grenzübertritt – die bereitgestellten Zertifikatsdaten für Überprüfende eingeschränkt darzustellen, nämlich mit Nachname(n), Vorname(n) und dem Geburtsdatum der Person, für die das Zertifikat ausgestellt wurde, sowie text- und farbcodiert entweder mit
+- 1. „gültig“ (grün hinterlegt), wenn ein zeitlich gültiges Test-, Genesungs- oder ein Impfzertifikat verfügbar ist, oder
+- 2. „ungültig“ (rot hinterlegt), wenn kein zeitlich gültiges oder kein verifizierbares Zertifikat verfügbar ist.
+(5) Elektronische Anwendungen zur Verifizierung von Zertifikaten dürfen folgende zusätzliche Informationen über die Ursache des Rückgabewerts „ungültig“ (rot hinterlegt) der/dem Überprüfenden bereitstellen:
+- 1. „Gültigkeitsdauer abgelaufen“,
+- 2. „QRCode fehlerhaft“,
+- 3. „Signaturprüfung fehlgeschlagen“.
+(6) Sofern eine elektronische Anwendung zur Verifizierung von Zertifikaten den quelloffenen Prüfmechanismus nicht unverändert verwendet, ist dem für das Gesundheitswesen zuständigen Bundesminister der geänderte Source Code offen zu legen. Vorgefundene Mängel sind unverzüglich zu beheben. Der für das Gesundheitswesen zuständige Bundesminister hat den Zugang zum quelloffenen Code für die Verifizierung von Zertifikaten auf geeignete Weise zu veröffentlichen.
+(7) Jede über das für die Verifizierung von Zertifikaten unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten durch Überprüfende ist unzulässig.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40234495","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
