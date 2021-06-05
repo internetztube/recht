@@ -33,7 +33,7 @@ soweit sie das Inverkehrbringen und die Zulassung von Pflanzenschutzmitteln betr
 (2) Koordinierende nationale Behörde im Sinne des Art. 75 Abs. 2 der Verordnung (EG) Nr. 1107/2009 und im Sinne der Verordnung (EU) 2017/625 ist die Bundesministerin für Landwirtschaft, Regionen und Tourismus.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40126806","since":"2011-06-14"} -->
+<!-- {"label":"§ 3","id":"NOR40234828","since":"2021-06-05","amended_by":"BGBl. I Nr. 104/2021"} -->
 
 **Voraussetzungen für das Inverkehrbringen**
 § 3. (1) Pflanzenschutzmittel und Zusatzstoffe dürfen nur dann zum Zwecke des Verkaufs oder der sonstigen Abgabe an andere gelagert oder vorrätig gehalten oder auf sonstige Weise in Verkehr gebracht oder beworben werden, wenn den Bestimmungen dieses Bundesgesetzes einschließlich der darauf beruhenden Verordnungen und den Rechtsvorschriften der Europäischen Union entsprochen wird.
@@ -42,6 +42,12 @@ soweit sie das Inverkehrbringen und die Zulassung von Pflanzenschutzmitteln betr
 - 2. die nachweislich zur Entsorgung oder Rückgabe an den Abgeber gelagert werden,
 sind unverzüglich so zu kennzeichnen, dass eindeutig der vorgesehene Bestimmungszweck daraus hervorgeht. Die Nachweise sind durch Dokumentation der maßgeblichen Unterlagen, insbesondere hinsichtlich der Herkunft und der Bestimmung der Pflanzenschutzmittel, zu erbringen.
 (3) Abnehmer sind berechtigt, Pflanzenschutzmittel, die nicht mehr in Verkehr gebracht werden dürfen, dem Abgeber zurückzugeben. Der Abgeber ist zu deren kostenlosen Rücknahme einschließlich ihrer Verpackungen verpflichtet, sofern die Rückgabe in den Originalverpackungen ohne Beigabe anderer Stoffe oder Zubereitungen erfolgt und der Abnehmer dem Abgeber über dessen Verlangen seine Identität nachgewiesen hat.
+(4) Verboten ist das Inverkehrbringen von Pflanzenschutzmitteln mit dem Wirkstoff Glyphosat
+- 1. hinsichtlich der Indikation Vorerntebehandlung, einschließlich „Sikkation“, sofern das Erntegut für Lebens- oder Futtermittelzwecke bestimmt ist,
+- 2. für den Anwendungsbereich auf Flächen, die von der Allgemeinheit oder von gefährdeten Personengruppen im Sinne von Art. 3 der Verordnung (EG) Nr. 1107/2009 genutzt werden. Das sind öffentlich zugängliche Sport- und Freizeitplätze, Schwimmbäder, Kinderbetreuungseinrichtungen, Bildungseinrichtungen, Kinderspielplätze, Park- und Gartenanlagen, Friedhöfe, Einrichtungen der Behindertenhilfe, Einrichtungen der Altenbetreuung, und Gesundheits- und Pflegeeinrichtungen;
+- 3. für den Haus- und Kleingartenbereich;
+- 4. für die nicht-berufliche Verwendung, sofern kein Sachkundenachweis vorliegt.
+Bestehende Zulassungen für Pflanzenschutzmittel, die den Wirkstoff Glyphosat enthalten, sind vom Bundesamt für Ernährungssicherheit von Amts wegen bis spätestens 2 Monate nach Inkrafttreten dieser Bestimmung anzupassen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40126807","since":"2011-06-14"} -->
@@ -181,7 +187,7 @@ sind unverzüglich so zu kennzeichnen, dass eindeutig der vorgesehene Bestimmung
 (3) Zur Wahrnehmung der mit der Vollziehung dieses Gesetzes und der in § 1 Abs. 1 genannten Rechtsvorschriften verbundenen Aufgaben, nämlich insbesondere zur Mitwirkung an der Genehmigung von Wirkstoffen gemäß der Verordnung (EG) Nr. 1107/2009, zur Durchführung von Verfahren zur Zulassung von Pflanzenschutzmitteln, zur Führung des Pflanzenschutzmittel- und des Betriebsregisters, zur Führung von Bescheinigungssystemen über sachkundige Personen sowie zur Sicherstellung der amtlichen Kontrollen, sind die Behörden ermächtigt, von natürlichen und juristischen Personen die erforderlichen Auskünfte einzuholen und die vorgelegten und ermittelten Daten zu verwenden und an andere Behörden, die diese Daten zur Vollziehung von Gesetzen benötigen, im dazu unbedingt erforderlichen Ausmaß zu übermitteln. Dabei ist für diese Datenkategorien, insbesondere soweit sie sich auf natürliche Personen beziehen, durch die Ergreifung der jeweils nach dem Stand der Technik gebotenen und verhältnismäßigen technischen und organisatorischen Maßnahmen sicherzustellen, dass den Anforderungen der Datenschutz-Grundverordnung, insbesondere auch in Bezug auf die Datensicherheit der verwendeten Daten, entsprochen wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40225280","since":"2020-07-25","amended_by":"BGBl. I Nr. 93/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40234829","since":"2021-06-05","amended_by":"BGBl. I Nr. 104/2021"} -->
 
 **4. Abschnitt**
 **Straf-, Schluss- und Übergangsbestimmungen**
@@ -201,7 +207,7 @@ sind unverzüglich so zu kennzeichnen, dass eindeutig der vorgesehene Bestimmung
   - k) Beistoffe entgegen Anhang III der Verordnung (EG) Nr. 1107/2009 in Verkehr bringt,
   - l) als Geschäfts- oder Betriebsinhaber oder als dessen Stellvertreter oder Beauftragter oder als Unternehmer im Sinne der Verordnung (EU) 2017/625, gegebenenfalls als Vertretungsbefugter des Unternehmers den in § 11 festgelegten Verpflichtungen nicht nachkommt,
   - m) Pflanzenschutzmittel entgegen § 12 einführt,
-  - n) Pflanzenschutzmittel entgegen § 18 Abs. 10, 11, 13, 14 oder 15 in Verkehr bringt,
+  - n) Pflanzenschutzmittel entgegen § 3 Abs. 4, § 18 Abs. 10, 11, 13, 14 oder 15 in Verkehr bringt,
 - 2. mit Geldstrafe bis zu 7 500 €, im Wiederholungsfall bis 15 000 €, wer
   - a) den Meldepflichten gemäß Art. 56 der Verordnung (EG) Nr. 1107/2009 nicht oder nicht rechtzeitig nachkommt,
   - b) Werbung betreibt, die nicht dem Art. 66 der Verordnung (EG) Nr. 1107/2009 entspricht,
@@ -242,7 +248,7 @@ Der Bundeskanzler hat den Eintritt der genannten Bedingung im Bundesgesetzblatt 
 (6) Die Änderungen dieses Bundesgesetzes durch das Bundesgesetz BGBl. I Nr. 93/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40225282","since":"2020-07-25","amended_by":"BGBl. I Nr. 93/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40234830","since":"2021-06-05","amended_by":"BGBl. I Nr. 104/2021"} -->
 
 **Übergangs- und sonstige Bestimmungen**
 § 18. (1) Die mit Inkrafttreten dieses Bundesgesetzes im Pflanzenschutzmittelregister gemäß § 22 PMG 1997 eingetragenen Pflanzenschutzmittel sind zugelassene oder genehmigte Pflanzenschutzmittel im Sinne dieses Bundesgesetzes.
@@ -262,6 +268,7 @@ Der Bundeskanzler hat den Eintritt der genannten Bedingung im Bundesgesetzblatt 
 (14) Die Aufbrauchfrist gem. Art. 46 der Verordnung (EG) Nr. 1107/2009 für Pflanzenschutzmittel, die nicht den Anforderungen des Abs. 10 entsprechen, wird mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag festgelegt.
 (15) Die Aufbrauchfrist gem. Art. 46 der Verordnung (EG) Nr. 1107/2009 für Pflanzenschutzmittel, die nicht den Anforderungen des Abs. 11 entsprechen, wird mit 1. Oktober 2013 festgelegt.
 (16) Zulassungen im Sinne des Art. 3 der Verordnung (EU) Nr. 485/2013 sind frühestens am 1. Oktober 2016 entsprechend einer neuerlichen Überprüfung durch die Europäische Kommission anzupassen.
+(17) Die Aufbrauchfrist gemäß Art. 46 der Verordnung (EG) Nr. 1107/2009 für Pflanzenschutzmittel, die nicht den Anforderungen des § 3 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2021 entsprechen, endet mit Ablauf des 15. Dezember 2021.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40225283","since":"2020-07-25","amended_by":"BGBl. I Nr. 93/2020"} -->
