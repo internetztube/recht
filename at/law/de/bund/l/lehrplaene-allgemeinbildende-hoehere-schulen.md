@@ -93,7 +93,7 @@ ___________________________
 3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40214197","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40234958","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -160,6 +160,9 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 2. Anlage D tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des 1. bis 3. Semesters mit 1. September 2018 und hinsichtlich der weiteren Semester jeweils mit 1. Februar bzw. mit 1. September der Folgejahre semesterweise aufsteigend in Kraft.
 (25) Anlage A, A/m1, A/m2, A/m3, A/sp, A/IF, B, B/m1 und B/m2, jeweils Vierter und Sechster Teil sowie Anlage A/w Vierter Teil und Anlage B/sp Vierter Teil in der Fassung der Verordnung BGBl. II Nr. 230/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (26) Art. III § 1a, Anlage A Dritter Teil Z 4 und Sechster Teil Z 2 lit. a), Anlage A/lF Sechster Teil Abschnitt A sowie Anlage D Sechster Teil Abschnitt A in der Fassung der Verordnung BGBl. II Nr. 107/2019 treten mit 1. September 2019 in Kraft.
+(27) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 250/2021 treten wie folgt in Kraft:
+- 1. Der Vierte Teil jeweils der Anlagen A, A/w, A/m1, A/m2, A/m3, A/sp, A/sl, A/lF, B, B/m1, B/m2, B/sp und C sowie der Sechste Teil der Anlage A treten hinsichtlich der 5. Klasse mit 1. September 2021 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft,
+- 2. der vierte und Sechste Teil der Anlage D treten hinsichtlich der 1. Semester mit 1. September 2021 und hinsichtlich der weiteren Semester mit 1. Februar bzw. 1. September der Folgenjahre semesterweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
