@@ -29,10 +29,11 @@ language_status: "official"
 § 2. Die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 des Bundeslehrer-Lehrverpflichtungsgesetzes (BLVG), BGBl. Nr. 244/1965, in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, erfasst sind, werden in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel des Lehrplanes angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 BLVG erfasst sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40197007","since":"2017-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40234954","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung und die Anlagen zu dieser Verordnung treten hinsichtlich des 1. Semesters mit 1. September 2017, hinsichtlich des 2. Semesters mit 1. Februar 2018 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar semesterweise aufsteigend in Kraft.
+§ 3. (1) Diese Verordnung und die Anlagen zu dieser Verordnung treten hinsichtlich des 1. Semesters mit 1. September 2017, hinsichtlich des 2. Semesters mit 1. Februar 2018 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar semesterweise aufsteigend in Kraft.
+(2) Die Abschnitte I und VII der Anlage 1, die Abschnitte I und VII der Anlage 2 und die Abschnitte I und VII der Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 250/2021 treten hinsichtlich der 1. Semester mit 1. September 2021, hinsichtlich der 2. Semester mit 1. Februar 2022 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40197074","since":"2016-09-01"} -->
