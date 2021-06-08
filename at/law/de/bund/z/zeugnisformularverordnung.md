@@ -289,7 +289,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40233477","since":"2021-05-08","amended_by":"BGBl. II Nr. 210/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40234865","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -330,6 +330,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 - 2. § 2 Abs. 6, § 3 Abs. 1 Z 1b (in der Fassung der Z 6), § 3 Abs. 1 Z 19 und 20, § 5 Abs. 2 sowie die Anlagen 2 und 15 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 8a, 8b, 8d, 8e und 8f außer Kraft.
 (22) § 3 Abs. 1 Z 19, 21 und 23 sowie die Anlagen 2 und 15 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 6a außer Kraft.
 (23) § 6 Abs. 4 Z 10 und 11, Anlagen 2, 9, 10, 11 sowie 12 in der Fassung der Verordnung BGBl. II Nr. 210/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(24) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 250/2021 tritt mit 1. September 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
