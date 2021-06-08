@@ -48,7 +48,7 @@ Aufbaulehrgang der Handelsakademie für Berufstätige (Anlage A4.1)
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40226496","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40234934","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -94,6 +94,11 @@ in Kraft.
 - 1. Art. I § 1, die Anlagenbezeichnung der Anlage A3 (in der Fassung der Z 3), die Anlagenbezeichnung und die Überschrift der der Anlage A4 (in der Fassung der Z 4), der I., IV. und V. Abschnitt der Anlage A4, die Anlagenbezeichnung und die Überschrift der Anlage A5 (in der Fassung der Z 10), der I. Abschnitt der Anlage A5, die Anlagenbezeichnung der Anlage A2 (in der Fassung der Z 13), die Anlagenbezeichnung und die Überschrift der Anlage A1.1 (in der Fassung der Z 14), der I., IV. und V. Abschnitt der Anlage A1.1, die Anlagenbezeichnung und die Überschrift der Anlage A6 (in der Fassung der Z 19) sowie der I. und VII. Abschnitt der Anlage A6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. die Anlagenbezeichnung der Anlage A1.2 (in der Fassung der Z 29), die Anlagenbezeichnung der Anlage A1.3 (in der Fassung der Z 30), die Anlagenbezeichnung der Anlage A1.4 (in der Fassung der Z 31) und die Anlagenbezeichnung der Anlage A1.5 (in der Fassung der Z 32) treten hinsichtlich des 1. Jahrganges mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des 2. Jahrganges mit 1. September 2021 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft,
 - 3. die Anlagen A2.1, A4.1, A5.1, A5.2, A6.1 und A6.2 (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten hinsichtlich der 1. Semester mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 2. Semester mit 1. Februar 2021 und hinsichtlich der 3. Semester mit 1. September 2021 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
+(14) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 250/2021 treten wie folgt in Kraft:
+- 1. Die Abschnitte IV und VII der Anlage A1, die Abschnitte IV und VII der Anlage A1.1, die Abschnitte IV und VII der Anlage A1.2, die Abschnitte IV und VII der Anlage A1.3 und die Abschnitte IV und VII der Anlage A1.4, die Abschnitte IV und VII der Anlage A3, die Abschnitte IV und VII der Anlage A4 sowie die Abschnitte IV und VII der Anlage B1 treten hinsichtlich des I. Jahrganges bzw. der 1. Klasse mit 1. September 2021 und hinsichtlich der weiteren Jahrgänge bzw. der weiteren Klassen jeweils mit 1. September der Folgejahre jahrgangsweise bzw. klassenweise aufsteigend in Kraft; (Anm. 1)
+- 2. die Abschnitte IV und VII der Anlage A2, die Abschnitte IV und VII der Anlage A2.1, die Abschnitte IV und VII der Anlage A4.1, die Abschnitte IV und VII der Anlage A5, die Abschnitte IV und VII der Anlage A5.1, die Abschnitte IV und VII der Anlage A5.2, die Abschnitte IV und VII der Anlage A6, die Abschnitte IV und VII der Anlage 6.1, die Abschnitte IV und VI der Anlage A6.2, die Abschnitte IV und VII der Anlage B1 sowie die Abschnitte I und V der Anlage B2B treten hinsichtlich des 1. Semesters mit 1. September 2021, hinsichtlich des 2. Semesters mit 1. September 2022 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
+(____________________
+Anm. 1: in der Aufzählung fehlen offensichtlich die Abschnitte IV und VII der Anlage A1.5)
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
