@@ -3149,11 +3149,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
 ## § 261a
-<!-- {"label":"§ 261a","id":"NOR40233136","since":"2021-04-01","amended_by":"BGBl. I Nr. 81/2021"} -->
+<!-- {"label":"§ 261a","id":"NOR40235437","since":"2021-06-08","amended_by":"BGBl. I Nr. 114/2021"} -->
 
-**COVID-19-Tests in öffentlichen Apotheken und ärztlichen Hausapotheken**
+**COVID19-Tests von asymptomatischen Personen**
 § 261a. (1) Die öffentlichen Apotheken und ärztlichen Hausapotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV2 (COVID19-Test) durchzuführen. Ein Test ist zulässig, sofern bei der betreffenden Person keine Symptome vorliegen, die eine Infektion mit SARSCoV2 vermuten lassen.
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID19-Tests nach Abs. 1 für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
+(2a) Für die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die Vertragsambulatorien gelten die Abs. 1 und 2 mit der Maßgabe, dass der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zunächst durch Verordnung nähere Bestimmungen über die konkreten Voraussetzungen, insbesondere hinsichtlich der elektronischen Meldung, festzulegen hat. Diese Verordnung darf rückwirkend in Kraft treten.
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 261b
