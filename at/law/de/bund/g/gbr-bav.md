@@ -13,12 +13,12 @@ language_status: "official"
 # GBR-Berufsausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40198786","since":"2018-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40234893","since":"2021-06-09","amended_by":"BGBl. II Nr. 251/2021"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung ist auf Berufsausweise für
-- 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
-- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+- 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
+- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
 die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 (2) Ausgenommen sind Personen, die eine vorübergehende Erbringung von Dienstleistungen in Österreich in einem in Abs. 1 angeführten Gesundheitsberuf nach den berufsrechtlichen Vorschriften gemeldet haben.
 
@@ -87,10 +87,13 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 § 5. Der Berufsausweis dient ausschließlich dem Nachweis der Berufsberechtigung. Dies ist am Berufsausweis zu vermerken.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40198791","since":"2018-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40234896","since":"2021-06-09","amended_by":"BGBl. II Nr. 251/2021"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Juli 2018 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Juli 2018 in Kraft.
+(2) Mit 1. Juli 2021 treten
+- 1. § 2 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 251/2021 in Kraft sowie
+- 2. § 3 Z 1 lit. d außer Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40198792","since":"2018-07-01"} -->
