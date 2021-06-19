@@ -100,7 +100,7 @@ Die Bildschirmkopien haben dabei jedenfalls von einer solchen Qualität zu sein,
 § 8. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40226707","since":"2020-09-30","amended_by":"BGBl. II Nr. 414/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40235129","since":"2021-06-19","amended_by":"BGBl. II Nr. 265/2021"} -->
 
 **In- und Außerkrafttreten**
-§ 9. § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
+§ 9. § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
