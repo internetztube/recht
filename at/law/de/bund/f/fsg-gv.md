@@ -411,7 +411,7 @@ darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Kla
 (6) Sachverständige Ärzte die bis zum 1. März 2018 ihre Sachverständigentätigkeit ausschließlich aufgrund der Benennung eines Wohnsitzes ausgeübt haben, dürfen diese Tätigkeit bis zum Ende des Bestellungszeitraumes weiterhin ausüben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40216797","since":"2019-07-30","amended_by":"BGBl. II Nr. 228/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40235149","since":"2021-06-22","amended_by":"BGBl. II Nr. 267/2021"} -->
 
 **Inkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -422,6 +422,7 @@ darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Kla
 (6) § 12b, § 18 Abs. 5 und 5a, § 19 Abs. 5, § 20 Abs. 1 und 5, § 21 Abs. 1 bis 3 und § 24 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 206/2016 treten am 1. September 2016 in Kraft; zugleich treten § 17 Abs. 3 Z 2, § 21 Abs. 4 bis 6 und § 24 Abs. 2 außer Kraft.
 (7) § 10 samt Überschrift, § 11 Abs. 4, § 12b Abs. 2 bis 4, § 18 Abs. 4, § 22 Abs. 6 und § 24 Abs. 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 64/2018 treten am 1. März 2018 in Kraft.
 (8) § 7 Abs. 2 und § 22 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 228/2019 treten am 1. September 2019 in Kraft.
+(9) § 23 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 267/2021 tritt am 1. Juli 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131386","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
