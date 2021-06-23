@@ -439,7 +439,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40231297","since":"2021-02-12","amended_by":"BGBl. II Nr. 66/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40235174","since":"2021-06-23","amended_by":"BGBl. II Nr. 269/2021"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -454,7 +454,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (10) Die Promulgationsklausel, die §§ 2 Abs. 2, 5 und 6, 8 Z 5 bis 11, 9 Abs. 7, 9a Z 6, 12 Abs. 6 sowie die Anlage G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, treten mit 1. September 2018 in Kraft.
 (11) Die Promulgationsklausel, der 3b. Abschnitt sowie die Anlage L in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 81/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (12) Die §§ 1, 2a Abs. 1, 3 bis 5, §§ 10a Abs. 2, 12 Abs. 7 bis 9 und 14 sowie die Anlagen A und D bis F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
-(13) §§ 2b Abs. 4a und 6 Abs. 2a in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 206/2020, treten mit Ablauf des 30. Juni 2021 außer Kraft.
+(13) §§ 2b Abs. 4a und 6 Abs. 2a in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 206/2020, treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (14) Die Promulgationsklausel, § 12 Abs. 10 und 11 sowie die Anlagen B, C, H und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, treten mit 1. März 2021 in Kraft. Der 4c. Abschnitt in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, tritt am 23. März 2021 in Kraft.
 
 ## § 14
