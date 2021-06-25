@@ -73,3 +73,8 @@ language_status: "official"
 <!-- {"label":"§ 8","id":"NOR40102716","since":"2008-11-25"} -->
 
 § 8. Der in Zusammenhang mit dem Liefern von Kraftfahrzeugen aus dem Inland gemäß § 5 Abs. 1 Z 2 und 3 zu stellende Antrag auf Sperre einer Fahrzeugidentifikationsnummer in der Genehmigungsdatenbank ist Teil des Buchnachweises im Sinne der Verordnung zu Art. 7 UStG, BGBl. Nr. 401/1996, und der Verordnung zu Art. 27 Abs. 2 UStG, BGBl. II Nr. 308/2003. Voraussetzung dafür ist eine rechtzeitige Antragstellung durch das liefernde Unternehmen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40235221","since":"2021-06-25","amended_by":"BGBl. II Nr. 272/2021"} -->
+
+§ 10. § 1, § 2, § 3, § 4, § 5, § 6, § 7, § 8 und § 9, jeweils in der Fassung BGBl. II Nr. 272/2021, treten mit 1. Juli 2021 in Kraft.
