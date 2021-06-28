@@ -159,7 +159,7 @@ das oder die von der FMA oder einer Behörde oder Stelle gemäß § 77 Abs. 5 Z 
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40234557","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40234616","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -1469,7 +1469,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 (6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 4 Z 28 ZaDiG 2018 erfüllt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40234582","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40234628","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **X. Sorgfaltspflichten und Informationsweitergabe zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -2037,7 +2037,7 @@ ___________________
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40234588","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 69","id":"NOR40234629","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA und aufsichtliches Überprüfungsverfahren**
@@ -2338,7 +2338,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 § 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 25 Abs. 5, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 1b, Abs. 2, Abs. 3, Abs. 4, Abs. 4a, Abs. 5 und Abs. 6 dieses Bundesgesetzes, gemäß § 12 Abs. 1 und § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40234593","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 74","id":"NOR40234633","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Meldungen**
 § 74. (1) Unbeschadet der Meldeverpflichtungen gemäß Art. 99, 100, 101, 394, 415 und 430 der Verordnung (EU) Nr. 575/2013 haben Kreditinstitute und übergeordnete Kreditinstitute unverzüglich nach Ablauf eines jeden Kalendervierteljahres Meldungen entsprechend der Verordnung gemäß Abs. 6 zu übermitteln. Übergeordnete Kreditinstitute haben die Meldungen gemäß diesem Absatz zusätzlich auch für die im geprüften Konzernabschluss gemäß § 59 und § 59a vollkonsolidierten ausländischen Kreditinstitute zu erstellen.
@@ -2588,11 +2588,11 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (Anm.: Abs. 8 und 9 aufgehoben durch Art. 4 Z 48, BGBl. I Nr. 118/2016)
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40203190","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 79","id":"NOR40234598","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
-(2) Soweit die Übermittlung nicht gemäß § 73a erfolgt, sind alle Anzeigen gemäß § 20 und 73, Unterlagen gemäß § 44 Abs. 1 und 5, Meldungen gemäß den §§ 74 und 74a sowie Meldungen gemäß Art. 99, 100, 101, 394, 415 und 430 der Verordnung (EU) Nr. 575/2013 binnen der dort genannten Fristen auch der Oesterreichischen Nationalbank zu übermitteln.
+(2) Soweit die Übermittlung nicht gemäß § 73a erfolgt, sind alle Anzeigen gemäß den §§ 20 und 73, Unterlagen gemäß § 44 Abs. 1 und 5, Meldungen gemäß den §§ 74 und 73 Abs. 6 sowie Meldungen gemäß Teil 7a der Verordnung (EU) Nr. 575/2013 binnen der dort genannten Fristen auch der Oesterreichischen Nationalbank zu übermitteln.
 (3) Die Oesterreichische Nationalbank hat eine gemeinsame Datenbank für bankaufsichtliche Analysen zu unterhalten und der FMA den jederzeitigen automationsunterstützten Zugriff auf folgende Daten zu ermöglichen:
 - 1. Daten gemäß Abs. 2;
 - 2. bankaufsichtsrelevante Daten auf Grund von Meldungen gemäß §§ 44 bis 44b Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984;
@@ -2881,7 +2881,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40234601","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 98","id":"NOR40234634","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
