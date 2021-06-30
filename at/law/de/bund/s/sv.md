@@ -603,7 +603,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40231014","since":"2021-01-08","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40235511","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -621,9 +621,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 30. Juni 2021 außer Kraft.
 (15) § 19 Abs. 1 Z 5, § 21 Abs. 6, § 23a Abs. 1, § 23d Abs. 1 Z 2, § 23e Abs. 2 und 5 sowie Abs. 6 Z 1 und die Anhänge I.1.b. und IV.1. treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 215/2020 in Kraft.
 (16) Die §§ 1 Abs. 5, 5 Abs. 1, 7 Abs. 1, 2, 2a, 2b, 2c, 2d und 3, 21 Abs. 7, 23g Abs. 1a Z 1, 23k sowie § 35 Abs. 14 und die Anhänge I.1.b., IV.1. sowie V.1. in der Fassung der Verordnung BGBl. II Nr. 9/2021 treten mit 1. Jänner 2021 in Kraft.
+(17) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 280/2021 tritt mit 1. Juli 2021 in Kraft. Die Anhänge I.1.b., IV.1. sowie V.2. in der Fassung der Verordnung BGBl. II Nr. 280/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40231013","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40235512","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -707,6 +708,7 @@ Hydromorphinol
 Hydromorphon
 Hydroxypethidin
 Isomethadon
+Isotonitazen
 Ketobemidon
 Levacetylmethadol
 Levomethorphan, ausgenommen Dextromethorphan
@@ -828,7 +830,7 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40231018","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40235513","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -839,8 +841,10 @@ ADB-FUBINACA
 AM-2201
 Amphetamin
 4-CMC, 4-Chloromethcathinon, Clephedron
+CUMYL-PeGACLONE
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+Diphenidin
 Ethylon
 Ethylphenidat
 5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA
@@ -857,7 +861,9 @@ JWH-018
 Levamfetamin
 Levomethamphetamin
 MDMB-CHMICA
+MDMB-4en-PINACA
 Mecloqualon
+3-MeO-PCP
 Methamphetamin
 Methamphetamin-Razemat
 Methaqualon
@@ -891,7 +897,7 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40231019","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40235514","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
 
 **Anhang V**
 **V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -940,6 +946,7 @@ ADB-CHMINACA
 2C-T-7
 Benzylpiperazin (BZP)
 CUMYL-4CN-BINACA
+4F-MDMB-BICA
 MBDB
 MDE
 4-Methylamphetamin
