@@ -44,29 +44,6 @@ language_status: "official"
 **Ausschluss von Konventionalstrafen**
 § 4. Soweit bei einem vor dem 1. April 2020 eingegangenen Vertragsverhältnis der Schuldner in Verzug gerät, weil er als Folge der COVID-19-Pandemie entweder in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist oder die Leistung wegen der Beschränkungen des Erwerbslebens nicht erbringen kann, ist er nicht verpflichtet, eine vereinbarte Konventionalstrafe im Sinn des § 1336 ABGB zu zahlen. Das gilt auch, wenn vereinbart wurde, dass die Konventionalstrafe unabhängig von einem Verschulden des Schuldners am Verzug zu entrichten ist.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40222510","since":"2020-04-05"} -->
-
-**II. Hauptstück**
-**Räumungsexekution**
-**Aufschiebung der Räumungsexekution**
-§ 6. (1) Eine Räumungsexekution nach § 349 EO ist auf Antrag des Verpflichteten ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn die Wohnung zur Befriedigung des dringenden Wohnbedürfnisses des Verpflichteten und der mit ihm im gemeinsamen Haushalt lebenden Personen unentbehrlich ist, es sei denn, die Räumung ist zur Abwendung schwerer persönlicher oder wirtschaftlicher Nachteile des betreibenden Gläubigers unerlässlich. Vor der Entscheidung über die Aufschiebung ist dem betreibenden Gläubiger Gelegenheit zur schriftlichen Äußerung zu geben; die Äußerungsfrist wird nicht nach § 1 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, unterbrochen.
-(2) Das Verfahren ist auf Antrag des Gläubigers fortzusetzen, sobald die zur Verhinderung der Verbreitung von COVID-19 getroffenen Maßnahmen, aufgrund derer die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, aufgehoben wurden, oder spätestens sechs Monate nach Bewilligung der Aufschiebung. Das Verfahren ist innerhalb von drei Monaten nach Bewilligung der Aufschiebung nur fortzusetzen, wenn die Voraussetzungen des Abs. 1 nicht mehr gegeben sind.
-(3) Es gibt keinen Kostenersatz zwischen den Parteien.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40222511","since":"2020-04-05"} -->
-
-**III. Hauptstück**
-**Insolvenzverfahren**
-**Fristen im Insolvenzverfahren**
-§ 7. (1) In Insolvenzverfahren ist § 1 1. COVID-19-JuBG, BGBl. I Nr. 16/2020 nicht anzuwenden. Durch diese Bestimmung bereits unterbrochene Fristen beginnen neu zu laufen; bei Berechnung einer Frist nach § 125 Abs. 1 ZPO wird der Tag nicht mitgerechnet, an dem das Bundesgesetzblatt, das die Verlautbarung dieses Bundesgesetzes enthält, herausgegeben und versendet wird.
-(2) Das Gericht kann verfahrensrechtliche Fristen in Insolvenzverfahren, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieses Bundesgesetzes fällt, von Amts wegen oder auf Antrag eines Beteiligten oder des Insolvenzverwalters mit Beschluss angemessen, höchstens um 90 Tage, verlängern.
-(3) Die Fristen des § 11 Abs. 2 und der §§ 25a und 26a IO können nach Abs. 2 nur dann verlängert werden, wenn die Verlängerung geeignet ist, aufgrund einer in Aussicht stehenden Verbesserung der wirtschaftlichen Situation den Abschluss eines Sanierungsplans zu erreichen, dessen Erfüllung voraussichtlich möglich ist und der dem gemeinsamen Interesse der Insolvenzgläubiger entspricht. Die Verlängerung der Frist des § 11 Abs. 2 IO setzt überdies voraus, dass die Voraussetzungen des § 11 Abs. 2 IO erfüllt sind.
-(4) Die Frist des § 170 Abs. 1 Z 3 IO beträgt 120 Tage.
-(5) Vor der Entscheidung nach Abs. 3 ist der Absonderungsgläubiger, Aussonderungsberechtigte oder Vertragspartner einzuvernehmen.
-(6) Ein Beschluss über die Verlängerung einer Frist ist in der Insolvenzdatei bekanntzumachen; er kann nicht angefochten werden.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40231655","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
 
@@ -81,16 +58,6 @@ language_status: "official"
 
 **Überbrückungskredite**
 § 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR40222515","since":"2020-04-05"} -->
-
-**Stundung der Zahlungsplanraten**
-§ 11. (1) Ändert sich die Einkommens- und Vermögenslage des Schuldners aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, sodass er fällige Verbindlichkeiten des Zahlungsplans nicht erfüllen kann, so kann er vor Erhalt einer Mahnung oder binnen 14 Tagen nach Mahnung die Stundung der Verbindlichkeiten um eine Frist, die neun Monate nicht übersteigen darf, begehren.
-(2) Das Gericht hat den wesentlichen Inhalt des Antrags in der Insolvenzdatei zu veröffentlichen und die Gläubiger zur Äußerung binnen 14 Tagen aufzufordern. Im Fall der Nichtäußerung ist Zustimmung anzunehmen. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
-(3) Die Stundung ist zu bewilligen, wenn die Mehrheit der stimmberechtigten Insolvenzgläubiger nach § 147 IO dem Antrag zustimmt oder wenn die Stundung nicht mit schweren persönlichen oder wirtschaftlichen Nachteilen eines der Stundung widersprechenden Gläubigers verbunden ist.
-(4) Wenn der Antrag spätestens binnen 14 Tagen nach Mahnung durch den Gläubiger gestellt wird, lebt die Forderung erst mit Eintritt der Rechtskraft des die Stundung abweisenden Beschlusses wieder auf.
-(5) Die Entscheidung über den Antrag ist in der Insolvenzdatei bekanntzumachen.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40229282","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
