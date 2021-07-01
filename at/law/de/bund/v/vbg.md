@@ -1021,13 +1021,17 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (8) Die Abs. 1 bis 7 sind abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29p
-<!-- {"label":"§ 29p","id":"NOR40223085","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+<!-- {"label":"§ 29p","id":"NOR40235478","since":"2021-07-01","amended_by":"BGBl. I Nr. 115/2021"} -->
 
 **Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
 § 29p. (1) Auf die Vertragsbedienstete oder den Vertragsbediensteten ist § 258 Abs. 1 bis 3 des Beamten-Kranken-und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
 (2) Soweit ein Dritter, dem die oder der Vertragsbedienstete zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
 (3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
 (4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem vertraglichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
+(5) Ab dem 1. Juli 2021 kann der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2021 festlegen, in denen eine Freistellung nach § 258 Abs. 3 B-KUVG möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. (Anm. 1)
+(6) COVID-19-Risikoatteste, die vor dem 1. Juli 2021 ausgestellt wurden, verlieren mit Ablauf des 30. Juni 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 5 erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Dienstleistung und Fortzahlung des Bezuges, sofern die oder der betroffene Vertragsbedienstete ihrem oder seinem Dienstgeber ein nach dem 30. Juni 2021 ausgestelltes COVID-19-Attest vorlegt und die Maßnahmen nach § 258 Abs. 3 Z 1 und 2 B-KUVG nicht möglich sind.
+(_________________
+Anm. 1: Freistellungen sind gemäß BGBl. II Nr. 476/2021 ab dem 22. November 2021 bis zum Ablauf des 14. Dezember 2021 und gemäß BGBl. II Nr. 536/2021 ab dem 14. Dezember 2021 bis zum Ablauf des 31. Dezember 2021 möglich.)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40212494","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -3567,7 +3571,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40230522","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90a","id":"NOR40230527","since":"2021-07-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207q BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -4265,7 +4269,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40230553","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 100","id":"NOR40235479","since":"2021-07-01","amended_by":"BGBl. I Nr. 115/2021"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4628,6 +4632,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 10. § 46e Abs. 1a, § 48n Abs. 2 Z 3, § 48p Abs. 5 und 5a, § 90o samt Überschrift in der Fassung des Art. 3 Z 48 und Anlage 2 zu § 38 Abs. 4a mit 1. September 2021,
 - 11. § 4b Abs. 1, § 5c Abs. 6, § 26 Abs. 2 Z 1a, § 29l, § 29o Abs. 8, § 37 Abs. 12, § 37a Abs. 2, § 39 Abs. 14, § 39a Abs. 4 Z 3, die Überschrift zu § 42a, § 42a Abs. 9 und 10, § 43a Abs. 3 und 5, § 48d Abs. 6, § 48e Abs. 7, § 48g Abs. 2 Z 3, die Überschrift zu § 48m, § 48m Abs. 1 und 2, § 90a Abs. 2, § 94b Abs. 8, § 94c Abs. 3 Z 3, § 94d Abs. 1 und 4, der den 6. Unterabschnitt samt Überschrift betreffende Eintrag im Inhaltsverzeichnis und der 6. Unterabschnitt samt Überschrift (§ 94e) sowie der Entfall des § 94d Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
 (95) § 48a Abs. 4 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
+(96) Der den § 29p betreffende Eintrag im Inhaltsverzeichnis und § 29p samt Überschrift treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2021 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
