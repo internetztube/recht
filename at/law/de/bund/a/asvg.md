@@ -669,7 +669,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Für Personen, denen Leistungen der beruflichen Ausbildung gewährt werden (§ 4 Abs. 1 Z 8), bleibt für die Dauer dieser Ausbildung jener Träger der Krankenversicherung sachlich zuständig, der die der Ausbildung zuletzt vorangegangene Krankenversicherung durchgeführt hat.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40211025","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40264332","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Land- und forstwirtschaftliche Betriebe**
 § 27. (1) Land- und forstwirtschaftliche Betriebe sind Betriebe im Sinne der Bestimmungen des Landarbeitsgesetzes 1984, BGBl. Nr. 287, mit Ausnahme der von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betriebenen Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, sofern diese dauernd mehr als fünf Dienstnehmer beschäftigen.
@@ -1195,10 +1195,11 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (4) Die Versicherten sind verpflichtet, zur Auskunftserteilung über die Beschäftigung bei einem rechtskräftig als Scheinunternehmen nach § 35a festgestellten Unternehmen binnen sechs Wochen nach schriftlicher Aufforderung persönlich beim Krankenversicherungsträger zu erscheinen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40034210","since":"2003-01-01","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 43a","id":"NOR40232072","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Auskunftspflicht der Versicherungsträger**
-§ 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
+§ 43a. (1) Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
+(2) Die Österreichische Gesundheitskasse hat der Landwirtschaftskammer Österreich auf ihre Anfrage zur Erfüllung der gesetzlichen Beobachtungspflicht der Arbeitgeberzusammenschlüsse nach § 415 des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, schriftlich längstens binnen 14 Tagen Auskunft zu geben über die Anzahl der Dienstnehmer/innen von Arbeitgeberzusammenschlüssen und die Summe der Beitragsgrundlagen aufgeschlüsselt nach Bundesländern.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40190876","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
@@ -1314,7 +1315,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40232067","since":"2021-01-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40235424","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1395,7 +1396,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 (3) Ist die Höhe des geldwerten Vorteils nicht mit Verordnung nach Abs. 2 festgelegt, so ist für MitarbeiterInnenrabatte der geldwerte Vorteil abweichend von Abs. 1 von jenem um übliche Preisnachlässe verminderten Endpreis zu bemessen, zu dem der Dienstgeber Waren oder Dienstleistungen fremden Letztverbraucher/inne/n im allgemeinen Geschäftsverkehr anbietet. Sind die AbnehmerInnen des Dienstgebers keine LetztverbraucherInnen (zum Beispiel Großhandel), so ist der übliche Endpreis des Abgabeortes anzusetzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40211650","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 51","id":"NOR40264336","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -3656,7 +3657,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40182328","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 176","id":"NOR40264349","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -6861,7 +6862,7 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 (2) Die Bezirksgerichte haben einem Ersuchen nach Abs. 1 zu entsprechen; sie haben dabei die sonst für sie geltenden Verfahrensvorschriften anzuwenden.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40178790","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 363","id":"NOR40264363","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Unfallmeldung**
 § 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck zu melden. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden. Im Falle einer Arbeitskräfteüberlassung obliegen diese Meldepflichten dem/der Beschäftiger/Beschäftigerin nach § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes.
@@ -6880,7 +6881,7 @@ Der Träger der Unfallversicherung hat die Daten nach den Abs. 1 und 2 sowie die
 § 364. Der Unfallversicherungsträger läßt nach Einlangen einer Unfallmeldung unverzüglich die Tatsachen feststellen, welche für die Ermittlung, ob und in welcher Höhe eine Entschädigung in Betracht kommt, erforderlich sind.
 
 ## § 365
-<!-- {"label":"§ 365","id":"NOR40137768","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 365","id":"NOR40264364","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Behördliche Erhebung von Arbeitsunfällen.**
 § 365. (1) Ein Arbeitsunfall ist behördlich zu erheben, wenn es der Träger der Unfallversicherung bei der nach dem Unfallorte zuständigen Bezirksverwaltungsbehörde, sofern es sich aber um Betriebe handelt, die der Aufsicht der Bergbehörde unterstehen, beim Bundesministerium für Wirtschaft und Arbeit beantragt.
@@ -11273,7 +11274,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 § 704. Die §§ 31 Abs. 5 Z 20, 100 Abs. 3, 222 Abs. 1 Z 2 lit. c und d sowie Abs. 2 Z 2 lit. c und d, 253e Abs. 1 und 7, 270a, 276e, 300 Abs. 1 und 3, 302 Abs. 1 Z 1b, 303, 307a Abs. 2 und 5, 354 Z 5 und 6, 366 Abs. 4 und 368a sowie die Überschriften zu den §§ 253e, 270a und 276e in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
 
 ## § 705
-<!-- {"label":"§ 705","id":"NOR40192728","since":"2017-04-25","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 705","id":"NOR40235425","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 49/2017**
 § 705. (1) Es treten in Kraft:
@@ -11641,7 +11642,7 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
-<!-- {"label":"§ 735","id":"NOR40231060","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 735","id":"NOR40235426","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **COVID-19-Risiko-Attest**
 § 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
@@ -11667,7 +11668,7 @@ gemäß BGBl. II Nr. 225/2021 bis zum Ablauf des 30.6.2021
 Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 736
-<!-- {"label":"§ 736","id":"NOR40231061","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 736","id":"NOR40235427","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 736. (1) § 733 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020 tritt rückwirkend mit Ablauf des 22. März 2020 außer Kraft.
@@ -11769,7 +11770,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742b
-<!-- {"label":"§ 742b","id":"NOR40233442","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 742b","id":"NOR40235429","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
 § 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
@@ -11835,7 +11836,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40234362","since":"2021-05-19","amended_by":"BGBl. I Nr. 99/2021"} -->
+<!-- {"label":"§ 747","id":"NOR40235430","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. September 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
@@ -11845,7 +11846,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
 
 ## § 748
-<!-- {"label":"§ 748","id":"NOR40231465","since":"2021-01-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 748","id":"NOR40235431","since":"2021-07-01"} -->
 
 **Übernahme der Kosten für die Softwareimplementierung des Elektronischen Impfpasses**
 § 748. (1) Jene Ärztinnen und Ärzte, Gruppenpraxen und selbstständigen Ambulatorien, die in einem Vertragsverhältnis zu einem Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz stehen, sowie Primärversorgungseinheiten erhalten die ausgewiesenen tatsächlichen Kosten, die für die Implementierung der für den Elektronischen Impfpass notwendigen Software sowie die Anschaffung eines Scanners angefallen sind, gegen entsprechenden Nachweis durch die Österreichische Gesundheitskasse ersetzt. Dies gilt auch für jene Wahlärztinnen und Wahlärzte bzw. Wahl-Gruppenpraxen, die am 31. Dezember 2020 an das e-card-System angebunden waren. Die ersetzbaren Kosten sind mit maximal 1 300 Euro begrenzt.
