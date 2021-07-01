@@ -107,7 +107,7 @@ language_status: "official"
 § 7. Das Entgelt, das den im Sinne dieses Bundesgesetzes beschäftigten begünstigten Behinderten gebührt, darf aus dem Grunde der Behinderung nicht gemindert werden.
 
 ## Art. 2 § 7a
-<!-- {"label":"Art. 2 § 7a","id":"NOR40151327","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"Art. 2 § 7a","id":"NOR40232281","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Schutz vor Diskriminierung in der Arbeitswelt – Geltungsbereich**
 § 7a. (1) Die Bestimmungen der §§ 7b bis 7q gelten für den Bereich der Arbeitswelt; dazu zählen
@@ -122,9 +122,7 @@ sofern dies in die Regelungskompetenz des Bundes fällt.
 - 3. Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist, und
 - 4. Beschäftigungsverhältnisse von Personen, die, ohne in einem Dienstverhältnis zu stehen, im Auftrag und für Rechnung bestimmter Personen Arbeit leisten und wegen wirtschaftlicher Unselbständigkeit als arbeitnehmerähnlich anzusehen sind.
 Für den Anwendungsbereich der §§ 7b bis 7q gelten die Beschäftigungsverhältnisse nach Z 2 bis 4 als Dienstverhältnisse.
-(3) Ausgenommen sind
-- 1. Dienstverhältnisse der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287, und
-- 2. Dienstverhältnisse einschließlich arbeitnehmerähnliche Beschäftigungsverhältnisse im Sinne des Abs. 2 Z 4 zu einem Land, einem Gemeindeverband oder einer Gemeinde.
+(3) Ausgenommen sind Dienstverhältnisse einschließlich arbeitnehmerähnlicher Beschäftigungsverhältnisse im Sinne des Abs. 2 Z 4 zu einem Land, einem Gemeindeverband oder einer Gemeinde.
 (4) Die Bestimmungen der §§ 7b bis 7q gelten auch für die Beschäftigung von Dienstnehmern, die von einem Dienstgeber ohne Sitz in Österreich
 - 1. im Rahmen einer Arbeitskräfteüberlassung oder
 - 2. zur fortgesetzten Arbeitsleistung
@@ -313,8 +311,15 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 2. soweit darin auf das Schlichtungsverfahren gemäß §§ 14 ff BGStG verwiesen wird, ein vergleichbares Verfahren durch landesgesetzliche Bestimmungen zu regeln ist, und
 - 3. soweit gemäß den §§ 7e bis 7h Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
+## Art. 2 § 7s
+<!-- {"label":"Art. 2 § 7s","id":"NOR40232286","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
+
+**Sonderbestimmungen für land- und forstwirtschaftliche Arbeiter**
+§ 7s. (1) Die §§ 7b bis 7q dieses Bundesgesetzes sind auch auf Dienstverhältnisse der land- und forstwirtschaftlichen Arbeiter und Angestellten im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, mit der Maßgabe anzuwenden, dass, soweit darin auf das Schlichtungsverfahren gemäß §§ 14ff BGStG verwiesen wird, ein vergleichbares Verfahren durch die nach den landesgesetzlichen Bestimmungen für vergleichbare Verfahren zur Geltendmachung von Ansprüchen aus einer Diskriminierung zuständigen Behörden oder Einrichtungen der Länder durchzuführen ist.
+(2) Macht eine betroffene Person sowohl eine Verletzung des Diskriminierungsverbots des § 7b Abs. 1 nach diesem Bundesgesetz als auch eine Verletzung des Gebots der Gleichbehandlung von Frauen und Männern in der Arbeitswelt bzw. des Gebots der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, geltend, so sind alle Diskriminierungstatbestände im Verfahren gemäß Abs. 1 abzuhandeln und können bei den ordentlichen Gerichten nur gemäß § 7k mit der Maßgabe geltend gemacht werden, dass an die Stelle des Schlichtungsverfahrens gemäß §§ 14ff BGStG das Verfahren nach Abs. 1 tritt.
+
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40124734","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40232282","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Kündigung**
 § 8. (1) Das Dienstverhältnis eines begünstigten Behinderten darf vom Dienstgeber, sofern keine längere Kündigungsfrist einzuhalten ist, nur unter Einhaltung einer Frist von vier Wochen gekündigt werden. Ein auf Probe vereinbartes Dienstverhältnis kann während des ersten Monates von beiden Teilen jederzeit gelöst werden.
@@ -326,9 +331,9 @@ Behinderten entfällt und der Dienstgeber nachweist, daß der begünstigte Behin
 - b) der begünstigte Behinderte unfähig wird, die im Dienstvertrag vereinbarte Arbeit zu leisten, sofern in absehbarer Zeit eine Wiederherstellung der Arbeitsfähigkeit nicht zu erwarten ist und der Dienstgeber nachweist, daß der begünstigte Behinderte trotz seiner Zustimmung an einem anderen geeigneten Arbeitsplatz ohne erheblichen Schaden nicht weiterbeschäftigt werden kann;
 - c) der begünstigte Behinderte die ihm auf Grund des Dienstverhältnisses obliegenden Pflichten beharrlich verletzt und der Weiterbeschäftigung Gründe der Arbeitsdisziplin entgegenstehen.
 (4a) Bei der Entscheidung über die Zustimmung zur Kündigung eines begünstigten Behinderten ist auch das Diskriminierungsverbot des § 7b Abs. 1 zu berücksichtigen.
-(5) Gesetzliche Bestimmungen, die die Beendigung des Dienstverhältnisses an zusätzliche Voraussetzungen knüpfen, bleiben unberührt. Finden auf die Kündigung eines begünstigten Behinderten die Abs. 2 bis 4 Anwendung, gelten die Bestimmungen des § 105 Abs. 2 bis 6 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, bzw. die in Ausführung der Bestimmungen des § 210 Abs. 3 bis 6 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, erlassenen landesrechtlichen Vorschriften nicht.
+(5) Gesetzliche Bestimmungen, die die Beendigung des Dienstverhältnisses an zusätzliche Voraussetzungen knüpfen, bleiben unberührt. Finden auf die Kündigung eines begünstigten Behinderten die Abs. 2 bis 4 Anwendung, gelten die Bestimmungen des § 105 Abs. 2 bis 6 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, bzw. die im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, für land- und forstwirtschaftliche Arbeiter und Angestellte erlassenen Vorschriften nicht.
 (6) Abs. 2 bis 4 finden auf das Dienstverhältnis keine Anwendung,
-- a) wenn dem Behinderten als Mitglied des Betriebsrates (Jugendvertrauensrates) bzw. als Personalvertreter der besondere Kündigungsschutz auf Grund der §§ 120 und 121 des Arbeitsverfassungsgesetzes bzw. der in Ausführung der §§ 223 und 224 des Landarbeitsgesetzes 1984 erlassenen landesrechtlichen Vorschriften oder des § 27 Abs. 2 des Bundes-Personalvertretungsgesetzes und ähnlicher landesrechtlicher Vorschriften zusteht;
+- a) wenn dem Behinderten als Mitglied des Betriebsrates (Jugendvertrauensrates) bzw. als Personalvertreter der besondere Kündigungsschutz auf Grund der §§ 120 und 121 des Arbeitsverfassungsgesetzes bzw. der im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, für land- und forstwirtschaftliche Arbeiter und Angestellte erlassenen Vorschriften oder des § 27 Abs. 2 des Bundes-Personalvertretungsgesetzes und ähnlicher landesrechtlicher Vorschriften zusteht;
 - b) wenn das Dienstverhältnis zum Zeitpunkt des Ausspruches der Kündigung noch nicht länger als vier Jahre bestanden hat, es sei denn die Feststellung der Begünstigteneigenschaft erfolgt innerhalb dieses Zeitraumes, wobei während der ersten sechs Monate nur die Feststellung der Begünstigteneigenschaft infolge eines Arbeitsunfalles diese Rechtsfolge auslöst, oder es erfolgt ein Arbeitsplatzwechsel innerhalb eines Konzerns.
 
 ## Art. 2 § 8a
@@ -681,7 +686,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 360/1982)
 
 ## Art. 2 § 22a
-<!-- {"label":"Art. 2 § 22a","id":"NOR40191759","since":"2017-01-01","amended_by":"BGBl. I Nr. 35/2017"} -->
+<!-- {"label":"Art. 2 § 22a","id":"NOR40232283","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Behindertenvertrauenspersonen**
 § 22a. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3) beschäftigt, so sind von diesen nach Maßgabe der nachfolgenden Bestimmungen Behindertenvertrauenspersonen (Stellvertreter) als Organ zu wählen. Sind in einem Betrieb dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für die Behindertenvertrauensperson zwei Stellvertreter zu wählen. Sind in einem Betrieb dauernd mindestens 40 begünstigte Behinderte beschäftigt, so sind für die Behindertenvertrauensperson drei Stellvertreter zu wählen. Die Stellvertreter können im Auftrag der Behindertenvertrauensperson Aufgaben im Sinne der Abs. 7 und 8 auch im Falle der Anwesenheit der Behindertenvertrauensperson wahrnehmen. Erforderlichenfalls kann eine Geschäftsordnung erlassen werden.
@@ -697,7 +702,7 @@ Die in Frage kommenden Datenarten sind:
 - c) Vorschläge in Fragen der Beschäftigung, der Aus- und Weiterbildung, beruflicher und medizinischer Rehabilitationsmaßnahmen zu erstatten und auf die besonderen Bedürfnisse von behinderten Arbeitnehmern hinzuweisen;
 - d) an allen Sitzungen des Betriebsrates und des Betriebsausschusses sowie von Ausschüssen des Betriebsrates nach § 69 Abs. 4 ArbVG mit beratender Stimme teilzunehmen, es sei denn ein Stellvertreter wurde mit der Wahrnehmung dieser Aufgabe betraut.
 (9) Der Betriebsinhaber ist verpflichtet, mit der Behindertenvertrauensperson (Stellvertreter) zu beraten und die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen, insbesondere hat er die Behindertenvertrauensperson über substanzielle, das Arbeitsverhältnis betreffende Angelegenheiten wie Beginn, Ende und Veränderung von Arbeitsverhältnissen behinderter Arbeitnehmer, über Arbeitsunfälle sowie über Krankmeldungen von mehr als sechs Wochen pro Kalenderjahr zu informieren.
-(10) Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson (Stellvertreter) sind die Bestimmungen des 4. Hauptstückes des II. Teiles des Arbeitsverfassungsgesetzes bzw. die in Ausführung der §§ 218 bis 225 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, ergangenen landesrechtlichen Vorschriften sinngemäß anzuwenden.
+(10) Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson (Stellvertreter) sind die Bestimmungen des 4. Hauptstückes des II. Teiles des Arbeitsverfassungsgesetzes bzw. die im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, für land- und forstwirtschaftliche Arbeiter und Angestellte erlassenen Vorschriften sinngemäß anzuwenden.
 (11) Besteht in einem Unternehmen ein Zentralbetriebsrat nach § 80 des Arbeitsverfassungsgesetzes, so sind von den Behindertenvertrauenspersonen und den Stellvertretern aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen eine Zentralbehindertenvertrauensperson und ein Stellvertreter zu wählen. Die Wahl ist gültig, wenn zumindest die Hälfte der Wahlberechtigten anwesend ist. Wurde im Unternehmen nur eine Behindertenvertrauensperson und ein Stellvertreter gewählt, so üben diese auch die Funktion der Zentralbehindertenvertrauensperson und des Stellvertreters aus. § 57 des Arbeitsverfassungsgesetzes ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Zentralbehindertenvertrauensperson und des Stellvertreters auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist. Die Zentralbehindertenvertrauensperson (Stellvertreter) ist berufen, im Zentralbetriebsrat unter Beachtung der Abs. 7 und 8 die Interessen der begünstigten Behinderten wahrzunehmen. Der Zentralbetriebsrat ist verpflichtet, der Zentralbehindertenvertrauensperson (Stellvertreter) bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen. Die Zentralbehindertenvertrauensperson (Stellvertreter) ist befugt, höchstens zweimal jährlich eine Versammlung aller Behindertenvertrauenspersonen des Unternehmens einzuberufen, um über ihre Tätigkeit zu berichten und Angelegenheiten, die für die begünstigten Behinderten des Unternehmens von Bedeutung sind, zu erörtern.
 (12) Die Tätigkeitsdauer der Zentralbehindertenvertrauensperson (ihres Stellvertreters) beträgt fünf Jahre; sie beginnt mit der Annahme der Wahl und endet vor Ablauf dieser Zeit, wenn
 - 1. im Unternehmen kein Zentralbetriebsrat mehr besteht;
@@ -785,14 +790,14 @@ Die in Frage kommenden Datenarten sind:
 (2) Durch die Bestimmungen des § 2 Abs. 1 Z 1 und 3 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, und die Richtlinie 2011/98/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, umgesetzt.
 
 ## Art. 3 § 26
-<!-- {"label":"Art. 3 § 26","id":"NOR40120868","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"Art. 3 § 26","id":"NOR40232285","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich der Bestimmungen des Art. I des Bundesgesetzes vom 27. September 1988, BGBl. Nr. 721 und des § 19a Abs. 1 (Verfassungsbestimmungen) die Bundesregierung;
 - b) hinsichtlich der Bestimmungen der §§ 7b bis 7k und 7o, soweit es Angelegenheiten des Bundesdienstes betrifft, die Bundesregierung;
 - c) hinsichtlich der Bestimmungen der §§ 7l bis 7n die Bundesregierung;
-- d) hinsichtlich des § 7r die Länder;
+- d) hinsichtlich des § 7r und des § 7s die Länder;
 - e) hinsichtlich der Bestimmungen des § 16 Abs. 3 und des § 23, soweit sie Verwaltungsabgaben betreffen, der Bundeskanzler;
 - f) hinsichtlich der Bestimmungen des § 18 Abs. 2 bis 4 der Bundesminister für Justiz;
 - g) hinsichtlich der Bestimmungen des § 23, soweit sie bundesgesetzlich geregelte Gebühren und Verkehrsteuern betreffen, der Bundesminister für Finanzen und
