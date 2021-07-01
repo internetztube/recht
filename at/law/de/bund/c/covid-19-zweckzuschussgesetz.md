@@ -37,7 +37,7 @@ language_status: "official"
 - 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20,- Euro je Stunde für medizinisch geschultes Personal und von bis zu 10,- Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 € im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieher/innen dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40233116","since":"2021-01-01","amended_by":"BGBl. I Nr. 80/2021"} -->
+<!-- {"label":"§ 1b","id":"NOR40235876","since":"2021-07-01","amended_by":"BGBl. I Nr. 144/2021"} -->
 
 **Sonderbestimmungen für Impfstellen für bevölkerungsweite Impfaktionen gegen COVID19**
 § 1b. (1) Der Bund ersetzt den Ländern die zusätzlich entstandenen Aufwendungen für Impfstellen im Zusammenhang mit der unentgeltlichen Verabreichung von Impfungen gegen COVID19. Diese Impfstellen müssen vom Land selbst, in dessen Auftrag oder mit dessen vorherigen Zustimmung eingerichtet werden. Auch wenn eine derartige Impfstelle von einer Gemeinde im Auftrag des Landes oder mit vorheriger Zustimmung des Landes eingerichtet wird, muss der Kostenersatz im Wege des Landes beim Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege des Landes ausbezahlt werden.
@@ -54,11 +54,11 @@ language_status: "official"
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
 
 ## § 1d
-<!-- {"label":"§ 1d","id":"NOR40235179","since":"2021-06-01","amended_by":"BGBl. I Nr. 113/2021"} -->
+<!-- {"label":"§ 1d","id":"NOR40238269","since":"2021-07-01","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
 § 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
-(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit die genannten Personen vor dem 1. Jänner 2006 geboren wurden und für diese nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
+(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit die genannten Personen vor dem 1. Jänner 2012 geboren wurden und für diese nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
 (3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu zehn Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
 
 ## § 1e
@@ -104,7 +104,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40235180","since":"2021-06-01","amended_by":"BGBl. I Nr. 113/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40235183","since":"2021-07-01","amended_by":"BGBl. I Nr. 113/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
