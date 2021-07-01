@@ -24,9 +24,10 @@ language_status: "official"
 (4) Für die Planstellen der Mitglieder des Verwaltungsgerichtshofes mit Ausnahme des Präsidenten und des Vizepräsidenten sind von der Vollversammlung Dreiervorschläge zu erstatten und vom Präsidenten dem Bundeskanzler vorzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40148043","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40228863","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
-§ 2. Die Mitglieder des Verwaltungsgerichtshofes sind Berufsrichter und in Ausübung ihres richterlichen Amtes unabhängig. Sie geloben vor Antritt ihres Amtes die unverbrüchliche Beobachtung der Gesetze der Republik Österreich und die gewissenhafte Erfüllung ihrer Amtspflichten. Der Präsident und der Vizepräsident leisten die Angelobung vor dem Bundespräsidenten, die sonstigen Mitglieder vor der Vollversammlung.
+§ 2. (1) Die Mitglieder des Verwaltungsgerichtshofes sind Berufsrichter/Berufsrichterinnen und in Ausübung ihres richterlichen Amtes unabhängig.
+(2) Die Mitglieder des Verwaltungsgerichtshofes geloben vor Antritt ihres Amtes die unverbrüchliche Beobachtung der Gesetze der Republik Österreich und die gewissenhafte Erfüllung ihrer Amtspflichten. Der Präsident/Die Präsidentin und der Vizepräsident/die Vizepräsidentin leisten die Angelobung vor dem Bundespräsidenten/der Bundespräsidentin, die sonstigen Mitglieder vor der Vollversammlung. Wenn die Vollversammlung im Fall außergewöhnlicher Verhältnisse nicht innerhalb angemessener Frist zusammentreten kann, leisten die sonstigen Mitglieder die Angelobung vor dem Präsidenten/der Präsidentin.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40222450","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
@@ -82,14 +83,11 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 9a. Die §§ 1 bis 14 und 15a bis 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40221561","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40228865","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Vollversammlung**
-§ 10. (1) Der Präsident, der Vizepräsident und die sonstigen Mitglieder des Gerichtshofes bilden die Vollversammlung. Zur Beschlussfähigkeit ist die Anwesenheit von wenigstens zwei Dritteln der Mitglieder erforderlich.
-(1a) Der Präsident/Die Präsidentin kann abweichend von § 15 die Beratung und Beschlussfassung der Vollversammlung durch Einholung einer Erklärung der Mitglieder im Umlaufweg ersetzen.
-(1b) Betrifft der Beschluss im Umlaufweg die Geschäftsverteilung, die Geschäftsordnung oder den Tätigkeitsbericht, so hat der Präsident/die Präsidentin als Grundlage einen Beschlussentwurf an die Mitglieder der Vollversammlung zu übermitteln.
-(1c) Betrifft der Beschluss im Umlaufweg Dreiervorschläge für die Ernennung von Mitgliedern, so hat der Präsident/die Präsidentin den Bericht der zur Vorbereitung der Beratung bestellten Berichter/Berichterinnen und der Mitberichter/Mitberichterinnen (§ 10 Abs. 2 erster Satz der Geschäftsordnung des Verwaltungsgerichtshofes, BGBl. II Nr. 1/2014, in der Fassung der Änderung der Geschäftsordnung des Verwaltungsgerichtshofes, BGBl. II Nr. 43/2018) an die Mitglieder der Vollversammlung zu übermitteln.
-(1d) Die Abgabe der Erklärung nach Abs. 1a hat schriftlich oder mit E-Mail an eine vom Präsidenten/von der Präsidentin bestimmte E-Mail-Adresse bis zu einem vom Präsidenten/von der Präsidentin zu bestimmenden Zeitpunkt zu erfolgen, wobei eine Erklärung gültig ist, wenn sie bis zu diesem Zeitpunkt einlangt. Der Beschlussentwurf, der Bericht und die Mitberichte sollen nach Möglichkeit zwei Wochen vor diesem Zeitpunkt an alle Mitglieder des Gerichtshofes übermittelt werden. Diese können schriftliche Berichte und Anträge verfassen und verteilen lassen. Ein Antrag gilt im Umlaufweg als beschlossen, wenn sich mehr als zwei Drittel der Mitglieder an der Beschlussfassung im Umlaufweg beteiligt haben und der Antrag mehr als die Hälfte der Stimmen auf sich vereinigt.
+§ 10. (1) Der Präsident, der Vizepräsident und die sonstigen Mitglieder des Gerichtshofes bilden die Vollversammlung. Zur Beschlussfähigkeit ist die Anwesenheit von wenigstens zwei Dritteln der Mitglieder erforderlich. Zur Beschlussfähigkeit in den Fällen des § 15 Abs. 7 müssen sich mehr als zwei Drittel der Mitglieder der Vollversammlung an der Beschlussfassung mit Mitteln der Telekommunikation oder im Umlaufweg beteiligen.
+(Anm.: Abs. 1a bis 1d mit Ablauf des 30.6.2021 außer Kraft getreten)
 (2) Der Vollversammlung obliegt, abgesehen von ihrer Tätigkeit als Disziplinargericht (§ 7 Abs. 2), die Beschlussfassung über
 - 1. die Dreiervorschläge für die Ernennung von Mitgliedern (Art. 134 Abs. 4 B-VG);
 - 2. die Geschäftsverteilung (§ 11);
@@ -106,7 +104,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (4) Die Vollversammlung kann für den Rest des Jahres, soweit dies für den ordnungsgemäßen Geschäftsgang notwendig ist, die Geschäftsverteilung ändern, wenn Veränderungen im Personalstand eingetreten sind oder dies wegen Überbelastung eines Senates oder einzelner Mitglieder notwendig ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40148116","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40228866","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 § 12. (1) Senate, die nur aus dem Vorsitzenden, dem Berichter und einem in der Geschäftsverteilung zu bestimmenden Mitglied des Fünfersenates bestehen (Dreiersenate), haben zu entscheiden
   - 1. a) über die Zurückweisung von Revisionen und Anträgen, die nicht durch den Berichter zu erledigen sind (§ 14 Abs. 2);
@@ -116,7 +114,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
   - e) über den Antrag auf Wiedereinsetzung in den vorigen Stand, wenn noch kein Verfahren anhängig war oder er ein Verfahren betrifft, das durch den Dreiersenat abgeschlossen wurde;
   - f) über den Antrag auf Aufwandersatz, der erst nach Abschluss des Verfahrens gestellt wird;
   - g) über Einwendungen gegen den Anspruch aus einem Erkenntnis oder Beschluss des Verwaltungsgerichtshofes, soweit sie auf den Anspruch aufhebenden oder hemmenden Tatsachen beruhen, die erst nach Entstehen des Exekutionstitels eingetreten sind;
-- 2. auf Antrag des Vorsitzenden oder des Berichters über Revisionen, in denen die Rechtsfrage besonders einfach oder durch die bisherige Rechtsprechung klargestellt ist.
+- 2. auf Antrag des Vorsitzenden/der Vorsitzenden oder des Berichters/der Berichterin über Revisionen und Anträge, in denen die Rechtsfrage besonders einfach oder durch die bisherige Rechtsprechung klargestellt ist.
 (2) Das Verfahren ist im Fünfersenat fortzusetzen, wenn es der Dreiersenat oder der Strafsenat beschließt.
 (3) Wurde über die Revision oder über den Antrag bereits im Fünfersenat beraten, so bleibt dieser zur Entscheidung auch in den Fällen des Abs. 1 und in Verwaltungsstrafsachen zuständig.
 
@@ -129,16 +127,17 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Eine Beschlussfassung auf Verstärkung des Senates im Sinne des Abs. 1 ist für Entscheidungen über den Aufwandersatz nicht zulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40148117","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40228867","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Berichter**
 § 14. (1) Der Präsident weist jede anfallende Rechtssache dem nach der Geschäftsverteilung zuständigen Senat zu und bestellt ein Mitglied desselben zum Berichter. Für die Beratungen der verstärkten Senate (§ 13) ist ein zweites, nötigenfalls ein drittes Mitglied als Mitberichter zu bestellen.
 (2) Verfahrensleitende Anordnungen im Vorverfahren, verfahrensleitende Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, sowie verfahrensleitende Anordnungen und Entscheidungen betreffend die Zuerkennung der aufschiebenden Wirkung und die Verfahrenshilfe (§ 61) trifft der Berichter ohne Senatsbeschluss.
 (3) Der Berichter kann sich der Mithilfe eines rechtskundigen Bediensteten bedienen.
 (4) Dem Berichter (Mitberichter) darf eine Rechtssache nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
+(5) Die näheren Regelungen über die Genehmigung der Anordnungen und Entscheidungen des Berichters/der Berichterin und über die Ausfertigung von schriftlichen Anordnungen und Entscheidungen des Berichters/der Berichterin werden in der Geschäftsordnung (§ 19) getroffen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40221562","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40235321","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Beratung und Abstimmung**
 § 15. (1) Die Beratungen und Abstimmungen der Vollversammlung und der Senate sind nicht öffentlich.
@@ -201,7 +200,7 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 (5) Die einem Rechtsanwalt (Steuerberater oder Wirtschaftsprüfer) für das Verfahren vor dem Verwaltungsgerichtshof erteilte Vollmacht ermächtigt ihn, wenn die Partei während des Verfahrens stirbt, deren Rechtsnachfolger zu vertreten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40148122","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40235322","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Schriftsätze**
 § 24. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die Schriftsätze beim Verwaltungsgericht einzubringen. Unmittelbar beim Verwaltungsgerichtshof sind insbesondere einzubringen:
@@ -297,7 +296,7 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40148125","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 30a","id":"NOR40235323","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Vorentscheidung durch das Verwaltungsgericht**
 § 30a. (1) Revisionen, die sich wegen Versäumung der Einbringungsfrist oder wegen Unzuständigkeit des Verwaltungsgerichtshofes nicht zur Behandlung eignen oder denen die Einwendung der entschiedenen Sache oder der Mangel der Berechtigung zu ihrer Erhebung entgegensteht, sind ohne weiteres Verfahren mit Beschluss zurückzuweisen.
@@ -312,12 +311,18 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (10) Hat das Verwaltungsgericht Verfahrensschritte gemäß den Abs. 2 und 4 bis 7 nicht oder nicht vollständig vorgenommen, kann der Verwaltungsgerichtshof dem Verwaltungsgericht die Revision samt Beilagen unter Anschluss der Akten des Verfahrens mit dem Auftrag zurückstellen, diese Verfahrensschritte binnen einer ihm zu setzenden kurzen Frist nachzuholen. Der Verwaltungsgerichtshof kann diese Verfahrensschritte auch selbst vornehmen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR40148126","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 30b","id":"NOR40235324","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Vorlageantrag**
 § 30b. (1) Soweit das Verwaltungsgericht die Revision bzw. den Fristsetzungsantrag als unzulässig zurückweist, kann jede Partei binnen zwei Wochen nach Zustellung des Beschlusses beim Verwaltungsgericht den Antrag stellen, dass die Revision bzw. der Fristsetzungsantrag dem Verwaltungsgerichtshof zur Entscheidung vorgelegt wird (Vorlageantrag).
 (2) Das Verwaltungsgericht hat dem Verwaltungsgerichtshof den Vorlageantrag und die Revision bzw. den Fristsetzungsantrag unter Anschluss der Akten des Verfahrens vorzulegen.
 (3) Verspätete und unzulässige Vorlageanträge sind vom Verwaltungsgericht mit Beschluss zurückzuweisen.
+
+## § 30c
+<!-- {"label":"§ 30c","id":"NOR40228880","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
+
+**Aktenvorlage**
+§ 30c. Das Verwaltungsgericht kann Vorlageanträge, Revisionen und Revisionsbeantwortungen samt Beilagen, Fristsetzungsanträge und Akten des Verfahrens im Original, als Ausdruck von elektronischen Dokumenten oder als Kopie vorlegen. Der Verwaltungsgerichtshof kann auch die Vorlage im Original oder eine Einsicht ins Original anordnen. Die Vorlage kann auch im elektronischen Weg erfolgen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40205002","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
@@ -337,28 +342,28 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 § 32. Der Verwaltungsgerichtshof nimmt seine Zuständigkeit in jeder Lage des Verfahrens von Amts wegen wahr.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40148128","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40228870","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Einstellung**
-§ 33. (1) Wenn in irgendeiner Lage des Verfahrens offenbar wird, dass der Revisionswerber klaglos gestellt wurde, ist die Revision nach Anhörung des Revisionswerbers in nichtöffentlicher Sitzung mit Beschluss als gegenstandslos geworden zu erklären und das Verfahren einzustellen. Dasselbe gilt, wenn die Revision zurückgezogen wurde.
+§ 33. (1) Wenn in irgendeiner Lage des Verfahrens offenbar wird, dass der Revisionswerber klaglos gestellt wurde, ist die Revision nach Anhörung des Revisionswerbers mit Beschluss als gegenstandslos geworden zu erklären und das Verfahren einzustellen. Dasselbe gilt, wenn die Revision zurückgezogen wurde.
 (2) Beruht die Revision auf einer Rechtsansicht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, so kann der Berichter den Revisionswerber mit Zustimmung des Vorsitzenden unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und unter Setzung einer angemessenen Frist auffordern, die Revision durch Angabe der Gründe zu ergänzen, aus denen er die der bisherigen Rechtsprechung zugrunde liegende Rechtsansicht für unrichtig hält; die Versäumung dieser Frist gilt als Zurückziehung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40148129","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40228871","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Zurückweisung**
-§ 34. (1) Revisionen, die sich wegen Versäumung der Einbringungsfrist, Unzuständigkeit des Verwaltungsgerichtshofes oder Nichtvorliegen der Voraussetzungen des Art. 133 Abs. 4 B-VG nicht zur Behandlung eignen oder denen die Einwendung der entschiedenen Sache oder der Mangel der Berechtigung zu ihrer Erhebung entgegensteht, sind ohne weiteres Verfahren in nichtöffentlicher Sitzung mit Beschluss zurückzuweisen.
+§ 34. (1) Revisionen, die sich wegen Versäumung der Einbringungsfrist, Unzuständigkeit des Verwaltungsgerichtshofes oder Nichtvorliegen der Voraussetzungen des Art. 133 Abs. 4 B-VG nicht zur Behandlung eignen oder denen die Einwendung der entschiedenen Sache oder der Mangel der Berechtigung zu ihrer Erhebung entgegensteht, sind ohne weiteres Verfahren mit Beschluss zurückzuweisen.
 (1a) Bei der Beurteilung der Zulässigkeit der Revision gemäß Art. 133 Abs. 4 B-VG ist der Verwaltungsgerichtshof an den Ausspruch des Verwaltungsgerichtes gemäß § 25a Abs. 1 nicht gebunden. Die Zulässigkeit einer außerordentlichen Revision gemäß Art. 133 Abs. 4 B-VG hat der Verwaltungsgerichtshof im Rahmen der dafür in der Revision vorgebrachten Gründe (§ 28 Abs. 3) zu überprüfen.
 (2) Revisionen, denen keiner der im Abs. 1 bezeichneten Umstände entgegensteht, bei denen jedoch die Vorschriften über die Form und den Inhalt (§§ 23, 24, 28, 29) nicht eingehalten wurden, sind zur Behebung der Mängel unter Setzung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung. Dem Revisionswerber steht es frei, einen neuen, dem Mängelbehebungsauftrag voll Rechnung tragenden Schriftsatz unter Wiedervorlage der zurückgestellten unverbesserten Revision einzubringen.
 (3) Ein Beschluss nach Abs. 1 ist in jeder Lage des Verfahrens zu fassen.
 (4) Auf Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand sind die Abs. 1, 2 und 3 sinngemäß anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40148130","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40228872","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
-**Abweisung und Aufhebung in nichtöffentlicher Sitzung**
-§ 35. (1) Revisionen, deren Inhalt erkennen lässt, dass die vom Revisionswerber behaupteten Rechtsverletzungen nicht vorliegen, sind ohne weiteres Verfahren in nichtöffentlicher Sitzung als unbegründet abzuweisen.
-(2) Das angefochtene Erkenntnis oder der angefochtene Beschluss ist ohne weiteres Verfahren in nichtöffentlicher Sitzung aufzuheben, wenn
+**Abweisung und Aufhebung ohne weiteres Verfahren**
+§ 35. (1) Revisionen, deren Inhalt erkennen lässt, dass die vom Revisionswerber behaupteten Rechtsverletzungen nicht vorliegen, sind ohne weiteres Verfahren als unbegründet abzuweisen.
+(2) Das angefochtene Erkenntnis oder der angefochtene Beschluss ist ohne weiteres Verfahren aufzuheben, wenn
 - 1. dem Verfahren keine Mitbeteiligten beizuziehen sind,
 - 2. sich schon aus dem Erkenntnis oder dem Beschluss ergibt, dass eine der in der Revision behaupteten Rechtsverletzungen vorliegt, und
 - 3. die Partei im Sinne des § 21 Abs. 1 Z 2 in einer Revisionsbeantwortung oder innerhalb einer ihr zu setzenden angemessenen Frist nichts vorgebracht hat, was geeignet ist, das Vorliegen dieser Rechtsverletzung als nicht gegeben erkennen zu lassen.
@@ -426,7 +431,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verwaltungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40148137","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40228873","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Verhandlungen**
 § 39. (1) Über die Revision ist nach Abschluss des Vorverfahrens eine Verhandlung vor dem Verwaltungsgerichtshof durchzuführen, wenn
@@ -434,6 +439,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. der Berichter oder der Vorsitzende die Durchführung der Verhandlung für zweckmäßig erachtet oder der Senat sie beschließt.
 (2) Der Verwaltungsgerichtshof kann ungeachtet eines Parteiantrages nach Abs. 1 Z 1 von einer Verhandlung absehen, wenn
 - 1. das Verfahren einzustellen (§ 33) oder die Revision zurückzuweisen ist (§ 34);
+- 1a. die Revision ohne weiteres Verfahren als unbegründet abzuweisen (§ 35 Abs. 1) oder das angefochtene Erkenntnis oder der angefochtene Beschluss ohne weiteres Verfahren aufzuheben ist (§ 35 Abs. 2);
 - 2. das angefochtene Erkenntnis oder der angefochtene Beschluss wegen Rechtswidrigkeit infolge Unzuständigkeit des Verwaltungsgerichtes aufzuheben ist (§ 42 Abs. 2 Z 2);
 - 3. das angefochtene Erkenntnis oder der angefochtene Beschluss wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften aufzuheben ist (§ 42 Abs. 2 Z 3);
 - 4. das angefochtene Erkenntnis oder der angefochtene Beschluss nach der ständigen Rechtsprechung des Verwaltungsgerichtshofes wegen Rechtswidrigkeit seines Inhalts aufzuheben ist;
@@ -442,7 +448,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (3) Hat eine Verhandlung vor dem Fünfersenat stattgefunden, so ist sie vor dem verstärkten Senat (§ 13) nur dann zu wiederholen, wenn der verstärkte Senat dies beschließt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40148132","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40228874","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 § 40. (1) Die Verhandlung ordnet der Vorsitzende an.
 (2) Zur Verhandlung sind alle Parteien zu laden. Das Ausbleiben von Parteien steht jedoch der Verhandlung und Entscheidung nicht entgegen.
@@ -453,6 +459,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (4c) Wenn die Öffentlichkeit von einer Verhandlung ausgeschlossen wurde, ist es so weit untersagt, daraus Umstände weiterzuverbreiten, als dies aus den in Abs. 4 angeführten Gründen geboten ist.
 (5) Der Vorsitzende eröffnet, leitet und schließt die Verhandlung und handhabt die Sitzungspolizei. Die Verhandlung beginnt mit dem Vortrag des Berichters. Der Vorsitzende hat von Amts wegen für die vollständige Erörterung der Rechtssache zu sorgen. Auch die sonstigen Mitglieder des Senates sind befugt, Fragen zu stellen.
 (6) Über Einwendungen gegen Anordnungen, die das Verfahren betreffen, sowie über Anträge, die im Laufe des Verfahrens gestellt werden, ist durch Beschluss zu entscheiden.
+(6a) Die Verhandlung kann mit Einverständnis der Parteien nach Maßgabe der technischen Möglichkeiten unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden, es sei denn, das persönliche Erscheinen vor dem Verwaltungsgerichtshof ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich. Die näheren Regelungen werden in der Geschäftsordnung (§ 19) getroffen. Das Einverständnis gilt als erteilt, soweit die Parteien nicht innerhalb einer vom Verwaltungsgerichtshof festgesetzten angemessenen Frist widersprechen.
 (7) Über jede Verhandlung ist eine Niederschrift anzufertigen. Diese hat die Namen der Mitglieder des Senates, des Schriftführers, der Parteien und ihrer Vertreter sowie die wesentlichen Vorkommnisse der Verhandlung, insbesondere Anträge der Parteien, zu enthalten und ist vom Vorsitzenden und vom Schriftführer zu unterfertigen.
 (8) Eine Verhandlung darf nur aus erheblichen Gründen vertagt werden; im Zuge einer Verhandlung beschließt die Vertagung der Senat, sonst verfügt sie der Vorsitzende.
 
@@ -483,17 +490,18 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 § 42a. Ist das Verwaltungsgericht seiner Entscheidungspflicht nicht nachgekommen, so hat ihm der Verwaltungsgerichtshof aufzutragen, das Erkenntnis oder den Beschluss innerhalb einer von ihm festzusetzenden angemessenen Frist nachzuholen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40148079","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40228875","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 § 43. (1) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
 (2) Jedes Erkenntnis ist zu begründen. Soweit die Rechtsfrage durch die bisherige Rechtsprechung klargestellt ist, genügt es, diese anzuführen.
-(3) Die Urschrift ist vom Vorsitzenden des Senates und vom Schriftführer zu unterfertigen. Die schriftlichen Ausfertigungen der Erkenntnisse beglaubigt die Kanzlei unter Wiedergabe der auf der Urschrift beigesetzten Unterschriften mit dem Vermerk „Für die Richtigkeit der Ausfertigung“. Ausfertigungen in Form von elektronischen Dokumenten müssen mit einer Amtssignatur (§ 19 E-GovG) versehen sein; Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen zu erfüllen.
-(4) Hat eine Verhandlung in Anwesenheit von Parteien stattgefunden, so hat in der Regel der Vorsitzende das Erkenntnis mit den wesentlichen Entscheidungsgründen sogleich zu verkünden.
-(5) Die Verkündung des Erkenntnisses entfällt, wenn sich die Parteien vorzeitig entfernt haben oder wenn die Beratung vertagt werden muss. In diesen Fällen wird das Erkenntnis den Parteien nur in schriftlicher Ausfertigung zugestellt.
+(3) Das Erkenntnis ist vom Vorsitzenden/von der Vorsitzenden des Senates und vom Schriftführer/von der Schriftführerin durch ihre Unterschriften zu beurkunden; wurde das Erkenntnis elektronisch erstellt, kann an die Stelle dieser Unterschriften ein Verfahren zum Nachweis der Identität (§ 2 Z 1 E-GovG) des Vorsitzenden/der Vorsitzenden des Senates und des Schriftführers/der Schriftführerin sowie der Authentizität (§ 2 Z 5 E-GovG) des Erkenntnisses treten. Die näheren Regelungen werden in der Geschäftsordnung (§ 19) getroffen.
+(3a) Die schriftlichen Ausfertigungen der Erkenntnisse beglaubigt die Kanzlei unter Wiedergabe des Namens des Vorsitzenden/der Vorsitzenden und des Schriftführers/der Schriftführerin mit dem Vermerk „Für die Richtigkeit der Ausfertigung“. Ausfertigungen in Form von elektronischen Dokumenten müssen mit einer Amtssignatur (§ 19 E-GovG) versehen sein; Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen zu erfüllen.
+(4) Hat eine Verhandlung stattgefunden, so hat in der Regel der Vorsitzende das Erkenntnis mit den wesentlichen Entscheidungsgründen sogleich zu verkünden.
+(5) Die Verkündung des Erkenntnisses entfällt, wenn sich die Parteien vorzeitig entfernt haben bzw. wenn sie sich an einer unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführten Verhandlung nicht mehr beteiligen oder wenn die Beratung vertagt werden muss. In diesen Fällen wird das Erkenntnis den Parteien nur in schriftlicher Ausfertigung zugestellt.
 (6) Eine schriftliche Ausfertigung des Erkenntnisses ist auch den Parteien zuzustellen, denen es verkündet wurde.
 (7) Schreib- oder Rechenfehler oder andere offenbar auf einem Versehen beruhende Unrichtigkeiten im Erkenntnis können jederzeit von Amts wegen berichtigt werden.
 (8) Zur Herstellung der für die Kenntnis durch jedermann bestimmten Ausdrucke (Speicherungen auf Datenträgern) sind personenbezogene Daten im Erkenntnis nur so weit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten (wie etwa Umstände des Privat- und Familienlebens, Steuergeheimnis), ohne hiedurch die Verständlichkeit des Erkenntnisses zu beeinträchtigen. Die Anordnungen hiefür hat der erkennende Senat, in Fällen des § 14 Abs. 2 der Berichter zu beschließen.
-(9) Die Abs. 2 bis 8 gelten entsprechend, wenn das Verfahren durch Beschluss beendet wird.
+(9) Die Abs. 2 bis 8 sind auf Beschlüsse sinngemäß anzuwenden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40148080","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -502,7 +510,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (2) Hat ein Verwaltungsgericht dem Verwaltungsgerichtshof gemäß § 34 Abs. 3 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, die Aussetzung eines Verfahrens mitgeteilt, ist eine Ausfertigung des Erkenntnisses oder Beschlusses in der vom Verwaltungsgericht bezeichneten Rechtssache auch dem Verwaltungsgericht zuzustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40148140","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40228876","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Wiederaufnahme des Verfahrens**
 § 45. (1) Die Wiederaufnahme eines durch Erkenntnis oder Beschluss abgeschlossenen Verfahrens ist auf Antrag einer Partei zu bewilligen, wenn
@@ -512,13 +520,13 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 4. im Verfahren vor dem Gerichtshof den Vorschriften über das Parteiengehör nicht entsprochen wurde und anzunehmen ist, dass sonst das Erkenntnis oder der Beschluss anders gelautet hätte oder
 - 5. das Verfahren vor dem Gerichtshof wegen Klaglosstellung oder wegen einer durch Klaglosstellung veranlassten Zurückziehung der Revision eingestellt wurde und der Grund für die Klaglosstellung nachträglich weggefallen ist.
 (2) Der Antrag ist beim Verwaltungsgerichtshof binnen zwei Wochen von dem Tag, an dem der Antragsteller von dem Wiederaufnahmegrund Kenntnis erlangt hat, jedoch spätestens binnen drei Jahren nach der Zustellung des Erkenntnisses oder des Beschlusses zu stellen.
-(3) Über den Antrag ist in nichtöffentlicher Sitzung mit Beschluss zu entscheiden.
+(3) Über den Antrag ist mit Beschluss zu entscheiden.
 (4) Wenn der Verwaltungsgerichtshof in der Sache selbst entschieden hatte, gilt für die Wiederaufnahme § 69 AVG sinngemäß.
 (5) Auf Beschlüsse der Verwaltungsgerichte gemäß den §§ 30a Abs. 1 und 30b Abs. 3 sind die Abs. 1 bis 4 mit der Maßgabe sinngemäß anzuwenden, dass der Antrag beim Verwaltungsgericht zu stellen und über ihn vom Verwaltungsgericht zu entscheiden ist.
 (6) In Verfahrenshilfesachen (§ 61) ist die Wiederaufnahme des Verfahrens nicht zulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40148141","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40235525","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Wiedereinsetzung in den vorigen Stand**
 § 46. (1) Wenn eine Partei durch ein unvorhergesehenes oder unabwendbares Ereignis – so dadurch, dass sie von einer Zustellung ohne ihr Verschulden keine Kenntnis erlangt hat – eine Frist versäumt und dadurch einen Rechtsnachteil erleidet, so ist dieser Partei auf Antrag die Wiedereinsetzung in den vorigen Stand zu bewilligen. Dass der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
@@ -713,10 +721,10 @@ fassen.
 § 69. Die Bewilligung der Verfahrenshilfe für den Rechtsstreit vor dem antragstellenden Gericht gilt auch für das Verfahren nach diesem Unterabschnitt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40148103","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40228878","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
 
 **Ergänzende Bestimmungen**
-§ 70. Soweit sich aus den §§ 64 bis 69 nicht anderes ergibt, sind die §§ 22 bis 25, § 29, § 31, § 32, § 33 Abs. 2, § 34, § 36, § 37, § 38b, § 40, § 41, § 43 Abs. 1 bis 5 und 7 bis 9 sowie die §§ 45, 46 und 62 Abs. 1 sinngemäß anzuwenden.
+§ 70. Soweit sich aus den §§ 64 bis 69 nicht anderes ergibt, sind die §§ 22 bis 25, § 29, § 30c, § 31, § 32, § 33 Abs. 2, § 34, § 36, § 37, § 38b, § 40, § 41, § 43 Abs. 1 bis 5 und 7 bis 9 sowie die §§ 45, 46 und 62 Abs. 1 sinngemäß anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40148104","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -781,7 +789,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40235325","since":"2021-05-15","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 79","id":"NOR40235327","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
