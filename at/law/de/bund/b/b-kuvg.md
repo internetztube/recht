@@ -3094,19 +3094,21 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40231074","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 258","id":"NOR40235435","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **COVID-19-Risiko-Attest**
 § 258. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Für die Definition dieser allgemeinen Risikogruppe gilt § 735 Abs. 1 ASVG.
-(2) Der die betroffene Person behandelnde Arzt hat nach Vorlage des Informationsschreibens auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (COVID-19-Risiko-Attest). Die Beurteilung der individuellen Risikosituation auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 und die damit zusammenhängende Ausstellung eines COVID-19-Risiko-Attests ist auch unabhängig davon zulässig, dass die betroffene Person ein Informationsschreiben durch den Dachverband nach Abs. 1 erhalten hat.
-(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50,00 € zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50,00 € übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 2) hinaus ist ausgeschlossen.
+(2) Der die betroffene Person behandelnde Arzt hat nach Vorlage des Informationsschreibens auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (COVID-19-Risiko-Attest). Die Beurteilung der individuellen Risikosituation auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 und die damit zusammenhängende Ausstellung eines COVID-19-Risiko-Attests ist auch unabhängig davon zulässig, dass die betroffene Person ein Informationsschreiben durch den Dachverband nach Abs. 1 erhalten hat. Bei der Beurteilung der individuellen Risikosituation ist der Impf- und Immunitätsstatus in Hinblick auf SARS-CoV-2 bzw. COVID-19 der betroffenen Person zu berücksichtigen.
+(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat diese ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist die Versicherungsanstalt berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2021 hinaus ist ausgeschlossen.
 (3) Legt eine betroffene Person ihrem Dienstgeber dieses COVID-19-Risiko-Attest vor, so hat sie Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, außer
 - 1. die betroffene Person kann ihre Arbeitsleistung in der Wohnung erbringen (Homeoffice) oder
 - 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
 Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19 Krisensituation über den 31. Mai 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum, in dem eine Freistellung möglich ist, zu verlängern, längstens jedoch bis zum 30. Juni 2021(Anm. 2). Eine Kündigung, die wegen der Inanspruchnahme der Dienstfreistellung ausgesprochen wird, kann bei Gericht angefochten werden. (Anm. 1)
+(3a) Ab dem 1. Juli 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2021 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist.
+(3b) COVID-19-Risikoatteste, die vor dem 1. Juli 2021 ausgestellt wurden, verlieren mit Ablauf des 30. Juni 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 3a erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, sofern die betroffene Person ihrem Dienstgeber ein nach dem 30. Juni 2021 ausgestelltes COVID-19-Risikoattest vorlegt und die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind.
 (4) Der Dienstgeber hat Anspruch auf Erstattung des an den Dienstnehmer, die geringfügig beschäftigte Person bzw. den Lehrling zu leistenden Entgelts, der für diesen Zeitraum abzuführenden Steuern und Abgaben sowie der zu entrichtenden Sozialversicherungsbeiträge, unabhängig davon, von welcher Stelle diese eingehoben wurden bzw. an welche Stelle diese abzuführen sind. Von diesem Erstattungsanspruch sind politische Parteien und sonstige juristische Personen öffentlichen Rechts, ausgenommen jene, die wesentliche Teile ihrer Kosten über Leistungsentgelte finanzieren und am Wirtschaftsleben teilnehmen, ausgeschlossen. Der Antrag auf Ersatz ist spätestens sechs Wochen nach dem Ende der Freistellung unter Vorlage der entsprechenden Nachweise bei der Versicherungsanstalt einzubringen. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (5) Die Abs. 1 bis 4 finden keine Anwendung auf Bedienstete der Länder, Gemeindeverbände und Gemeinden sowie auf Bedienstete, auf deren Dienstverhältnis § 29p VBG oder § 12k des Gehaltsgesetzes 1956, BGBl Nr. 54/1956, anzuwenden ist.
-(6) Mit der Vollziehung dieser Bestimmung ist in Bezug auf Abs. 3 die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Übrigen der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz alleine betraut. Der Dachverband und die Versicherungsanstalt sind im übertragenen Wirkungsbereich unter Bindung an die Weisungen dieser obersten Organe tätig.
+(6) Mit der Vollziehung dieser Bestimmung ist in Bezug auf Abs. 3 und 3a der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Übrigen der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz alleine betraut. Der Dachverband und die Versicherungsanstalt sind im übertragenen Wirkungsbereich unter Bindung an die Weisungen dieser obersten Organe tätig.
 (____________
 Anm. 1: Freistellung verlängert
 gemäß BGBl. II Nr. 230/2020 bis zum Ablauf des 30.6.2020
@@ -3116,17 +3118,18 @@ gemäß BGBl. II Nr. 375/2020 bis zum Ablauf des 31.12.2020
 gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021
 gemäß BGBl. II Nr. 127/2021 bis zum Ablauf des 31.5.2021
 gemäß BGBl. II Nr. 225/2021 bis zum Ablauf des 30.6.2021
+gemäß BGBl. II Nr. 474/2021 bis zum Ablauf des 14.12.2021
 Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 sowie 259 Abs. 3 bis 5 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR40231075","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 259","id":"NOR40235436","since":"2021-07-01"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 259. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach den Bestimmungen des ASVG mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Dasselbe gilt für die Weitergewährung von Rehabilitationsgeld. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
 (2) Die ausgewiesenen tatsächlichen Kosten für das Krankengeld nach Abs. 1, das nach der bis zur Kundmachung dieses Bundesgesetzes geltenden Rechtslage von der Versicherungsanstalt nicht zu gewähren wäre, sind der Versicherungsanstalt vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
 (3) Über die Bestimmung des § 55 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 30. Juni 2021(Anm. 2) verlängern. (Anm. 1)
 (4) Die auf Grund des Abs. 3 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 2) hinaus ist ausgeschlossen.
-(5) Abweichend von § 56 Abs. 3 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. Juni 2021(Anm. 2), die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(5) Abweichend von § 56 Abs. 3 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert
 Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 sowie 259 Abs. 3 bis 5 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
@@ -3158,11 +3161,11 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 261b
-<!-- {"label":"§ 261b","id":"NOR40233451","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 261b","id":"NOR40235438","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **SARSCoV2-Antigentests zur Eigenanwendung**
 § 261b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARSCoV2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2012 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
 (3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19Krisenbewältigungsfonds zu ersetzen.
 (4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
@@ -3173,10 +3176,10 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 262. § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40234368","since":"2021-05-19","amended_by":"BGBl. I Nr. 99/2021"} -->
+<!-- {"label":"§ 263","id":"NOR40235439","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. September 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.
+§ 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.
 (2) Die Versicherungsanstalt hat für die Durchführung der zweimal zu erfolgenden Impfung sowie für die jeweilige Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Versicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
@@ -3224,6 +3227,14 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
 § 269. § 263 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 tritt rückwirkend mit 19. Mai 2021 in Kraft.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR40235440","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 114/2021**
+§ 270. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2021 in Kraft:
+- 1. mit 1. Juli 2021 die §§ 258 Abs. 2, 2a, 3a, 3b sowie Abs. 6 erster Satz, 259 Abs. 5, 261b Abs. 2 und 263 Abs. 1;
+- 2. rückwirkend mit 8. Juni 2021 die Überschrift zu § 261a und Abs. 2a
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
