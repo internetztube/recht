@@ -495,20 +495,20 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (34) Verordnungen aufgrund dieses Bundesgesetzes dürfen bereits ab Kundmachung dieses Bundesgesetzes vorbereitet und erlassen werden, treten jedoch erst mit dem Zeitpunkt an dem die Grundlage für ihre Erlassung in Kraft tritt, in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40227919","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40235531","since":"2021-07-01","amended_by":"BGBl. I Nr. 122/2021"} -->
 
 **Vollzugsklausel**
 § 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung der §§ 6a, 6c, 6d, 6e, 8 Abs. 2 Z 1 bis 7, 12a, 13 bis 17 sowie 19, 23 und 30, § 8 Abs. 8, § 9 Abs. 3a und 3b, § 10 Abs. 2 zweiter Satz und Abs. 2a, § 10 Abs. 3 Z 1, § 11 Abs. 2, 3, 5 und 6, § 12a, § 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, § 13 Abs. 14 zweiter Satz, §§ 17a bis 17d, § 18 Abs. 1, 1a und § 19 Abs. 19, 20 und 31 bis 33 dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 (3) Mit der Vollziehung der §§ 6 – hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz –, 8 Abs. 2 Z 8 bis 12, 18, 20 und 21 sowie Abs. 2a, § 9 Abs. 3, 10 Abs. 2 dritter Satz, 10 Abs. 3 Z 2, 11 Abs. 4, 5 und 7, 13 Abs. 1 Z 1, 13 Abs. 2, 13 Abs. 3, 13 Abs. 4, 13 Abs. 5, 13 Abs. 6, 13 Abs. 8, 13 Abs. 9, 13 Abs. 10, 13 Abs. 11, 13 Abs. 14 erster Satz, 18 Abs. 2 und 19 Abs. 2 dieses Bundesgesetzes ist die Bundesministerin für Landwirtschaft, Regionen und Tourismus betraut.
-(4) Mit der Vollziehung der §§ 12 – ausgenommen § 12 Abs. 4a –,, 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+(4) Mit der Vollziehung der §§ 12 – ausgenommen § 12 Abs. 4a – 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 (5) Mit der Vollziehung des § 10 Abs. 3 Z 3 und § 12a Abs. 3 – soweit es die Auskunftspflicht des Bundesministers für Finanzen betrifft – ist der Bundesminister für Finanzen betraut.
 (6) Mit der Vollziehung des § 12a Abs. 3 – soweit es die Auskunftspflicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort betrifft – ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut.
 (7) Mit der Vollziehung des § 15a ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 (8) Mit der Vollziehung des § 12 Abs. 4a ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40227920","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40235532","since":"2021-07-01","amended_by":"BGBl. I Nr. 122/2021"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
@@ -516,6 +516,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (3) § 6 Abs. 1 Z 7 bis 9, § 6 Abs. 6 und § 20 Abs. 2 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit 1. Juli 2017 in Kraft.
 (4) Die §§ 9 Abs. 7 bis 9 und 19 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (5) Sofern im Folgenden nichts anderes bestimmt ist, treten folgende Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt BGBl. I Nr. 135/2020 in Kraft. § 1 Abs. 1, 4 und 5, § 6 Abs. 1 Z 7 und 8, § 6 Abs. 3, § 6e samt der Überschrift der Bezeichnung des Vierten Abschnittes im Zweiten Hauptstück, die Überschrift des Fünften Abschnittes im Zweiten Hauptstück, § 8 Abs. 2 Z 2, 17, 19, 23 und 30, § 8 Abs. 3 Z 4, 5 und 7, § 8 Abs. 3a, 4, § 8a Abs. 1 letzter Satz, § 9 Abs. 3 bis 3c, § 9 Abs. 7, 10 Abs. 1 letzter Satz, 2a, 4, § 11 Abs. 1, 3, 5, § 12 Abs. 1 und 4a, die Überschrift des Vierten Hauptstückes, § 19 Abs. 15, 27 bis 30, 33 und 34 treten in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 mit 1. Jänner 2021 in Kraft. Der Titel dieses Bundesgesetzes, die Überschrift des Titels des Zweiten Hauptstückes, § 6c samt Überschrift und Bezeichnung des Dritten Abschnittes, § 6d samt Überschrift, § 8 Abs. 2 Z 6b, 20, 24 bis 29, Abs. 2b, 7 und 9, § 9a samt Überschrift, §§ 17a bis 17d samt Überschriften, § 19 Abs. 31 und 32 in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 treten mit 1. Jänner 2022 in Kraft.
+(6) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2021 tritt mit 26. Mai 2021 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
