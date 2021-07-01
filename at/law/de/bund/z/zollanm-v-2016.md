@@ -59,11 +59,11 @@ Die technischen Spezifikationen für die im vorstehenden Unterabsatz vorgesehene
 (2) Die Bestimmungen der Zollanmeldungs-Verordnung 2005 vom 21. Oktober 2005 sowie der Zoll-Informatik-Verordnung 2010 vom 24. Juni 2010, jeweils in der geltenden Fassung, werden mit 1. Mai 2016 außer Kraft gesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181009","since":"2016-05-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40233093","since":"2021-07-01","amended_by":"BGBl. II Nr. 175/2021"} -->
 
 **Anhang 1 zu § 1 ZollAnm-V 2016**
 **ANGABEN IN DER ZOLLANMELDUNG**
-(Anm.: Anhang 1 ist als PDF dokumentiert.)
+(Anm.: Anhang 1 und die Änderung sind als PDF dokumentiert)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40181010","since":"2016-05-01"} -->
