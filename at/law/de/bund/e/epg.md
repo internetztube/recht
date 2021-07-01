@@ -364,14 +364,14 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 (4) Im Fall des Abs. 2 ist für den Unterhaltsanspruch nach § 21 Abs. 1 nicht ausschlaggebend, welcher eingetragene Partner die Nichtigkeitsklage erhoben hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40154956","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40233249","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **7. Abschnitt**
 **Sinngemäß anwendbares Bundesrecht**
 § 43. (1) Folgende, für Ehegatten, Ehesachen oder Eheangelegenheiten maßgebende Bestimmungen in der jeweils geltenden Fassung sind auf eingetragene Partner, Partnersachen oder Partnerangelegenheiten sinngemäß anzuwenden:
 - 1. §§ 2 und 4 der Anfechtungsordnung, RGBl. Nr. 337/1914;
 - 2. §§ 93 bis 98 und 99 Außerstreitgesetz, BGBl. I Nr. 111/2003;
-- 3. §§ 382 und 382b bis 382h Exekutionsordnung, RGBl. Nr. 79/1896;
+- 3. §§ 382 bis 382i Exekutionsordnung, RGBl. Nr. 79/1896;
 - 4. § 4 Firmenbuchgesetz, BGBl. Nr. 10/1991;
 - 5. § 26 Gerichtsorganisationsgesetz, RGBl. Nr. 217/1896;
 - 6. § 6a GmbH-Gesetz, RGBl. Nr. 58/1906;
