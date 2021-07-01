@@ -91,10 +91,10 @@ language_status: "official"
 § 9. Wird über das Vermögen eines Mitglieds das Konkursverfahren eröffnet, so scheidet dieses mit dem Zeitpunkt der Eröffnung des Konkursverfahrens aus der Vereinigung aus. Der Gründungsvertrag oder ein einstimmiger Beschluß der Mitglieder kann etwas anderes vorsehen.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40070302","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40233278","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Kündigung durch den Privatgläubiger**
-§ 10. Kündigt ein Privatgläubiger eines Mitglieds die Vereinigung nach § 135 UGB, so scheidet das Mitglied mit dem Ende des Geschäftsjahrs aus der Vereinigung aus.
+§ 10. Bei einer Kündigung nach § 339 Abs. 1 EO scheidet das Mitglied mit dem Ende des Geschäftsjahrs aus der Vereinigung aus.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12086710","since":"1995-10-01"} -->
