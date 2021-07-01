@@ -825,13 +825,13 @@ Die in den § 67 und 70 bezeichneten Verpflichtungen können weder ganz noch tei
 (4) Die Ausstellung von Dividendenscheinen, von deren Einlieferung die Auszahlung des jährlichen Gewinnes abhängig gemacht wird, ist verboten und wirkungslos.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12040505","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 76","id":"NOR40233217","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **§ 76.**
 (1) Die Geschäftsanteile sind übertragbar und vererblich.
 (2) Zur Übertragung von Geschäftsanteilen mittels Rechtsgeschäftes unter Lebenden bedarf es eines Notariatsaktes. Der gleichen Form bedürfen Vereinbarungen über die Verpflichtung eines Gesellschafters zur künftigen Abtretung eines Geschäftsanteiles. Im Gesellschaftsvertrag kann die Übertragung von weiteren Voraussetzungen, insbesondere von der Zustimmung der Gesellschaft abhängig gemacht werden.
 (3) Die Übertragungsbefugnis schließt auch die Befugnis zur vertragsmäßigen Verpfändung in sich. Zu letzterer ist ein Notariatsakt nicht erforderlich.
-(4) Wenn ein Geschäftsanteil, der nur mit Zustimmung der Gesellschaft übertragbar ist, im Exekutionsverfahren verkauft werden soll, hat das Exekutionsgericht den Schätzungswert des Geschäftsanteiles festzustellen und von der Bewilligung des Verkaufes auch die Gesellschaft sowie alle Gläubiger, die bis dahin die gerichtliche Pfändung des Geschäftsanteiles erwirkt haben, unter Bekanntgabe des festgestellten Schätzungswertes zu benachrichtigen. Die Schätzung kann unterbleiben, wenn zwischen dem betreibenden Gläubiger, dem Verpflichteten und der Gesellschaft eine Einigung über den Übernahmspreis zu stande kommt. Wird der Geschäftsanteil nicht innerhalb vierzehn Tagen nach Benachrichtigung der Gesellschaft durch einen von der Gesellschaft zugelassenen Käufer gegen Bezahlung eines den Schätzungswert (Übernahmspreis) erreichenden Kaufpreises übernommen, so geschieht der Verkauf nach den Bestimmungen der Exekutionsordnung, ohne daß zu dieser Übertragung des Geschäftsanteiles die Zustimmung der Gesellschaft erforderlich ist.
+(Anm.: Abs. 4 aufgehoben durch Art. 10 Z 1, BGBl. I Nr. 86/2021)
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12023076","since":"1906-06-15"} -->

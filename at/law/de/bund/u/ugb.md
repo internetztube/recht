@@ -220,12 +220,12 @@ language_status: "official"
 (2) Das gleiche gilt, wenn die Firma erlischt. Kann die Anmeldung des Erlöschens einer eingetragenen Firma durch die hierzu Verpflichteten nicht auf dem in § 24 FBG bezeichneten Wege innerhalb von zwei Monaten ab Rechtskraft der Verhängung der Zwangsstrafe herbeigeführt werden, so hat das Gericht das Erlöschen von Amts wegen einzutragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40069800","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40233271","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Insolvenzverfahren**
 § 31. (1) Die Insolvenzgesetze bestimmen, inwieweit im Insolvenzverfahren ergangene Entscheidungen einzutragen sind. § 10 und § 15 sind nicht anzuwenden.
 (2) Für die Zwangsverwaltung gilt § 342 EO.
-(3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+(3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen. Wird eine allgemeine Zeichnung der Unterschrift in beglaubigter Form in die Urkundensammlung des Firmenbuchs oder ein anderes Urkundenarchiv nach §§ 91c und 91d GOG eingestellt, so reicht der Hinweis auf diese Zeichnung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40205325","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
@@ -624,12 +624,6 @@ language_status: "official"
 **Gesellschaft auf Lebenszeit, Befristung**
 § 134. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablaufe der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinne der Vorschriften der §§ 132, 133 einer für unbestimmte Zeit eingegangenen Gesellschaft gleich.
 
-## § 135
-<!-- {"label":"§ 135","id":"NOR40165289","since":"2015-01-01"} -->
-
-**Kündigung durch den Privatgläubiger**
-§ 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht worden war, auf Grund eines nicht bloß vorläufig vollstreckbaren Exekutionstitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
-
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40069853","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
@@ -664,11 +658,11 @@ language_status: "official"
 (2) Für die Auseinandersetzung zwischen der Gesellschaft oder dem allein verbleibenden Gesellschafter (Abs. 1 letzter Satz) und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgebend, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40165291","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 141","id":"NOR40233272","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Fortsetzungsbeschluss**
 § 141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft eintritt (§ 144), deren Fortbestand beschließen. In den Fällen des § 131 Z 4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu. In diesen Fällen scheidet der Gesellschafter, in dessen Person der Auflösungsgrund eingetreten ist, infolge des Fortsetzungsbeschlusses aus der Gesellschaft aus.
-(2) Im Fall der Kündigung durch einen Privatgläubiger (§ 135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus, in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
+(2) Im Fall der Kündigung nach § 339 Abs. 1 EO scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus, in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
 (3) Im Fall der Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters ist Abs. 1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Schuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 142
@@ -694,20 +688,20 @@ language_status: "official"
 (2) Die Fortsetzung ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40120181","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 145","id":"NOR40233273","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Fünfter Titel.**
 **Liquidation der Gesellschaft.**
 **Notwendigkeit der Liquidation**
 § 145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet ist.
-(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
+(2) Ist die Gesellschaft durch Kündigung nach § 339 Abs. 1 EO oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Verwalters oder des Masseverwalters unterbleiben.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40120182","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 146","id":"NOR40233274","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Bestellung der Liquidatoren**
 § 146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
-(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des § 135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des § 338 Abs. 1 EO auch der Verwalter, durch den die Kündigung erfolgt ist.
 (3) Ist über das Vermögen eines Gesellschafters das Konkursverfahren eröffnet oder das Sanierungsverfahren eröffnet und dem Gesellschafter die Eigenverwaltung entzogen, so tritt der Insolvenzverwalter an die Stelle des Gesellschafters.
 
 ## § 147
@@ -843,10 +837,10 @@ language_status: "official"
 § 164. Die Kommanditisten sind von der Führung der Geschäfte der Gesellschaft ausgeschlossen; sie können einer Handlung der unbeschränkt haftenden Gesellschafter nicht widersprechen, es sei denn, daß die Handlung über den gewöhnlichen Betrieb des Unternehmens der Gesellschaft hinausgeht. Die Vorschriften des § 116 Abs. 3 bleiben unberührt.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40069905","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 165","id":"NOR40233275","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Wettbewerbsverbot**
-§ 165. Die §§ 112, 113 finden auf die Kommanditisten keine Anwendung.
+§ 165. § 112 Abs. 2 und 3 sowie § 113 finden auf die Kommanditisten keine Anwendung.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40069906","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -975,10 +969,10 @@ language_status: "official"
 (3) Auf Antrag des stillen Gesellschafters kann das Gericht, wenn wichtige Gründe vorliegen, die Mitteilung eines Status oder sonstiger Aufklärungen sowie die Vorlage der Bücher und Schriften jederzeit anordnen.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12021909","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 184","id":"NOR40233276","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Kündigung der Gesellschaft; Tod des stillen Gesellschafters**
-§ 184. (1) Auf die Kündigung der Gesellschaft durch einen der Gesellschafter oder durch einen Gläubiger des stillen Gesellschafters finden die Vorschriften der §§ 132, 134, 135 entsprechende Anwendung. Wenn ein wichtiger Grund vorliegt, kann jeder Gesellschafter die Gesellschaft, mag sie auch auf bestimmte Zeit eingegangen sein, ohne Einhaltung einer Frist jederzeit kündigen. Eine Vereinbarung, durch die dieses Kündigungsrecht ausgeschlossen oder beschränkt wird, ist nichtig.
+§ 184. (1) Auf die Kündigung der Gesellschaft durch einen Gesellschafter oder nach § 339 Abs. 1 EO finden die Vorschriften der §§ 132 und 134 entsprechende Anwendung. Wenn ein wichtiger Grund vorliegt, kann jeder Gesellschafter die Gesellschaft, mag sie auch auf bestimmte Zeit eingegangen sein, ohne Einhaltung einer Frist jederzeit kündigen. Eine Vereinbarung, durch die dieses Kündigungsrecht ausgeschlossen oder beschränkt wird, ist nichtig.
 (2) Durch den Tod des stillen Gesellschafters wird die Gesellschaft nicht aufgelöst.
 
 ## § 185

@@ -892,10 +892,10 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Der Kinder- und Jugendhilfeträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40217805","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 211","id":"NOR40233200","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 § 211. (1) Der Kinder- und Jugendhilfeträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Kinder- und Jugendhilfeträger vorläufig mit der Obsorge betraut.
-(2) Eine einstweilige Verfügung nach den §§ 382b, 382e und 382g EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
+(2) Eine einstweilige Verfügung nach den §§ 382b, 382c und 382d EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40193006","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -6793,12 +6793,6 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 **Gesellschaft auf Lebenszeit, Befristung**
 § 1211. Eine Gesellschaft, die für die Lebenszeit eines Gesellschafters eingegangen ist oder nach dem Ablauf der für ihre Dauer bestimmten Zeit stillschweigend fortgesetzt wird, steht im Sinn der §§ 1209 und 1210 einer für unbestimmte Zeit eingegangen Gesellschaft gleich.
 
-## § 1212
-<!-- {"label":"§ 1212","id":"NOR40165258","since":"2015-01-01"} -->
-
-**Kündigung durch einen Privatgläubiger**
-§ 1212. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht worden war, auf Grund eines nicht bloß vorläufig vollstreckbaren Exekutionstitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahres für diesen Zeitpunkt kündigen.
-
 ## § 1213
 <!-- {"label":"§ 1213","id":"NOR40165259","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
 
@@ -6807,11 +6801,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (2) Für die Auseinandersetzung zwischen den verbleibenden Gesellschaftern und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgeblich, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 1214
-<!-- {"label":"§ 1214","id":"NOR40165260","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 1214","id":"NOR40233201","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Fortsetzungsbeschluss**
-§ 1214. (1) Die Gesellschafter können bei Auflösung der Gesellschaft deren Fortsetzung beschließen. In den Fällen des § 1208 Z 3, 4 oder 5, der Kündigung der Gesellschaft durch einen Privatgläubiger (§ 1212) und der Auflösung der Gesellschaft durch das Gericht (§ 1210 Abs. 1) steht dieses Recht den übrigen Gesellschaftern zu. In diesen Fällen scheidet der Gesellschafter, in dessen Person der Auflösungsgrund eingetreten ist, infolge des Fortsetzungsbeschlusses aus der Gesellschaft aus.
-(2) Im Fall der Kündigung durch einen Privatgläubiger scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahres aus der Gesellschaft aus; in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
+§ 1214. (1) Die Gesellschafter können bei Auflösung der Gesellschaft deren Fortsetzung beschließen. In den Fällen des § 1208 Z 3, 4 oder 5, der Kündigung der Gesellschaft nach § 339 Abs. 1 EO und der Auflösung der Gesellschaft durch das Gericht (§ 1210 Abs. 1) steht dieses Recht den übrigen Gesellschaftern zu. In diesen Fällen scheidet der Gesellschafter, in dessen Person der Auflösungsgrund eingetreten ist, infolge des Fortsetzungsbeschlusses aus der Gesellschaft aus.
+(2) Im Fall der Kündigung nach § 339 Abs. 1 EO scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahres aus der Gesellschaft aus; in den übrigen Fällen mit dem Wirksamwerden des Beschlusses.
 (3) Im Fall der Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters ist Abs. 1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Schuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 1215
@@ -6828,20 +6822,20 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1216. Die Auflösung einer Außengesellschaft ist, soweit möglich, den Vertragspartnern, Gläubigern und Schuldnern mitzuteilen sowie auf verkehrsübliche Weise bekannt zu machen.
 
 ## § 1216a
-<!-- {"label":"§ 1216a","id":"NOR40165264","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 1216a","id":"NOR40233202","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **7. Abschnitt**
 **Liquidation**
 **Nachwirkung des Gesellschaftsvertrages**
 § 1216a. (1) Trotz Auflösung der Gesellschaft bestehen die gesellschaftsvertraglichen Rechte und Pflichten der Gesellschafter zueinander soweit fort, als dies für die Liquidation erforderlich ist und sich aus den folgenden Bestimmungen nichts anderes ergibt. Gesellschaftsbezogene Rechtsverhältnisse der Gesellschafter zu Dritten werden in ihrem Fortbestand durch die Auflösung und Liquidation der Gesellschaft nur dann berührt, wenn dies mit dem Dritten vereinbart wurde.
-(2) Die Gesellschafter können anstelle der Liquidation eine andere Art der Auseinandersetzung vereinbaren. Ist die Gesellschaft durch Kündigung eines Privatgläubigers eines Gesellschafters oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
+(2) Die Gesellschafter können anstelle der Liquidation eine andere Art der Auseinandersetzung vereinbaren. Ist die Gesellschaft durch Kündigung nach § 339 Abs. 1 EO oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Verwalters oder des Masseverwalters unterbleiben.
 
 ## § 1216b
-<!-- {"label":"§ 1216b","id":"NOR40165265","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 1216b","id":"NOR40233203","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Bestellung der Liquidatoren**
 § 1216b. (1) Nach der Auflösung der Gesellschaft haben, sofern der Gesellschaftsvertrag nicht anderes bestimmt, die Gesellschafter als Liquidatoren das Gesellschaftsvermögen abzuwickeln. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen. Ist über das Vermögen eines Gesellschafters das Konkursverfahren oder das Sanierungsverfahren eröffnet und dem Gesellschafter die Eigenverwaltung entzogen, so tritt der Insolvenzverwalter an die Stelle des Gesellschafters.
-(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel einer der Gesellschafter seinen Wohnsitz oder Sitz hat. Das Gericht kann in einem solchen Fall Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern auch der Gläubiger, durch den die Kündigung der Gesellschaft erfolgt ist.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel einer der Gesellschafter seinen Wohnsitz oder Sitz hat. Das Gericht kann in einem solchen Fall Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern auch der Verwalter, durch den die Kündigung der Gesellschaft erfolgt ist.
 (3) Die Abberufung von Liquidatoren geschieht durch einstimmigen Beschluss der Beteiligten; sie kann auf Antrag eines Beteiligten aus wichtigen Gründen auch durch das Gericht erfolgen.
 (4) Die Gesellschafter sind verpflichtet, die Liquidation und die Liquidatoren soweit möglich den Vertragspartnern, Gläubigern und Schuldnern mitzuteilen sowie auf ortsübliche Weise bekannt zu machen.
 
@@ -8339,7 +8333,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40233204","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 1503","id":"NOR40235361","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
