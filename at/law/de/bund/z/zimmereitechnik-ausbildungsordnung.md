@@ -13,12 +13,11 @@ language_status: "official"
 # Zimmereitechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40170665","since":"2015-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40233309","since":"2021-07-01","amended_by":"BGBl. II Nr. 197/2021"} -->
 
 **Lehrberuf Zimmereitechnik**
-§ 1. (1) Der Lehrberuf Zimmereitechnik ist mit einer Lehrzeit von vier Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Zimmereitechnik kann bis zum Ablauf des 30. Juni 2021 eingetreten werden.
-(3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Zimmereitechniker oder Zimmereitechnikerin) zu bezeichnen.
+§ 1.(1) Der Lehrberuf Zimmereitechnik ist mit einer Lehrzeit von vier Jahren eingerichtet.
+(2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Zimmereitechniker oder Zimmereitechnikerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40170666","since":"2015-06-01"} -->
@@ -239,13 +238,8 @@ Die einzelnen Schritte bei der Durchführung der Aufgabe sind händisch oder rec
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40170678","since":"2015-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40233310","since":"2021-07-01","amended_by":"BGBl. II Nr. 197/2021"} -->
 
 **Evaluierung**
-§ 14. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Zimmereitechnik ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2020 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Zimmereitechnik in die Regelausbildung an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40170679","since":"2015-06-01"} -->
-
-**Inkrafttreten und Schlussbestimmungen**
-§ 15. Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+§ 14. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+(2) Die §§ 1, 14 und 15 in der Fassung der Verordnung BGBl. II Nr. 197/2021 treten mit 1. Juli 2021 in Kraft.
