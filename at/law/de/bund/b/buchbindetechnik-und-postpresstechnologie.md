@@ -253,6 +253,100 @@ language_status: "official"
 § 4. (1) Die für den Umgang mit Hebe- und Transporteinrichtungen erforderliche Ausbildungen (Berufsbildposition 15 im Schwerpunkt Buchfertigungstechnik und Berufsbildposition 24 im Schwerpunkt Postpresstechnologie) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling, welchem der Schwerpunkt Buchfertigungstechnik oder Postpresstechnologie vermittelt wird, ist vom Lehrberechtigten spätestens im Laufe des 4. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40224142","since":"2021-07-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§ 5. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Technologie, Fachkunde und Angewandte Mathematik.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40224143","since":"2021-07-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40224144","since":"2021-07-01"} -->
+
+**Technologie**
+§ 7. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Roh-, Werk- und Hilfsstoffe,
+- 2. Arbeitsverfahren,
+- 3. Maschinen und Geräte,
+- 4. Binde- und Prägetechniken,
+- 5. Druckverfahren.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40224145","since":"2021-07-01"} -->
+
+**Fachkunde**
+§ 8. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Papierformate und Grammaturen,
+- 2. Grundlagen der Elektrotechnik, Pneumatik, Mess-, Steuer- und Regelungstechnik,
+- 3. Verpackung und Lagerung der Produkte,
+- 4. Arbeitssicherheit und Umweltschutz.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40224146","since":"2021-07-01"} -->
+
+**Angewandte Mathematik**
+§ 9. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Längen- und Flächenberechnung,
+- 2. Volums- und Masseberechnung,
+- 3. Prozent- und Proportionsberechnung,
+- 4. Materialbedarfsberechnung,
+- 5. Zuschnittsberechnung.
+(2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40224147","since":"2021-07-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§ 10. (1) Die Prüfarbeit basiert auf der Erledigung eines betrieblichen Arbeitsauftrages.
+(2) Der Arbeitsauftrag umfasst Kenntnisse und Fertigkeiten, die während der Ausbildung gemäß den im Lehrvertrag vereinbarten Schwerpunkten vermittelt wurden. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des absolvierten Schwerpunkts eine Prüfarbeit zu stellen, die in der Regel in sechs Stunden durchgeführt werden kann. Sofern ein weiterer Schwerpunkt vermittelt wurde, ist der Prüfarbeit eine Dauer von acht Stunden zu Grunde zu legen. Die verlängerte Prüfungszeit umfasst eine erweiterte Aufgabenstellung gemäß Abs. 4.
+(4) Die erweiterte Aufgabenstellung gemäß Abs. 3 während der verlängerten Prüfungszeit bei Absolvierung eines weiteren Schwerpunkts umfasst folgende Aufgabe: einen betrieblichen Arbeitsauftrag, der Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im weiteren Schwerpunkt vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des ersten Schwerpunkts integriert werden bzw. diesen ergänzen. Teil des Arbeits-auftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(5) Die Prüfarbeit ist nach acht Stunden, sofern ein weiterer Schwerpunkt vermittelt wurde, nach zehn Stunden zu beenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40224148","since":"2021-07-01"} -->
+
+**Fachgespräch**
+§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Beim Fachgespräch hat die Prüfungskommission dem Prüfungskandidaten /der Prüfungskandidatin Themenstellungen aus der betrieblichen Praxis gemäß den im Lehrvertrag vereinbarten Schwerpunkten erworbenen Kenntnissen und Fertigkeiten vorzugeben. Der Prüfungskandidat/die Prüfungskandidatin hat geeignete Lösungsvorschläge zu entwickeln. Zur Unterstützung können dafür Materialproben, Werkzeuge und sonstige Demonstrationsobjekte herangezogen werden. Themenstellungen zu einschlägigen Sicherheitsvorschriften, Schutzmaßnahmen und Maßnahmen zur Unfallverhütung sind mit einzubeziehen.
+(3) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten, bei der gleichzeitigen Prüfung über einen weiteren Schwerpunkt 30 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40224149","since":"2021-07-01"} -->
+
+**Wiederholungsprüfung**
+§ 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40224150","since":"2021-07-01"} -->
+
+**Zusatzprüfung**
+§ 13. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem Schwerpunkt des Lehrberufs Buchbindetechnik und Postpresstechnologie oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Buchbinder oder Buchbinder/Buchbinderin kann unter Berücksichtigung von Abs. 2 eine Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes in einem Schwerpunkt des Lehrberufs Buchbindetechnik und Postpresstechnologie abgelegt werden.
+(2) Eine Zusatzprüfung in dem Schwerpunkt dessen Bezeichnung gemäß § 14 geführt werden darf, ist nicht möglich.
+(3) Die Zusatzprüfung in einem Schwerpunkt hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten §§ 10, 11 und 12 sinngemäß.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40224151","since":"2020-07-01"} -->
 
