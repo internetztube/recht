@@ -54,7 +54,7 @@ Gestützt auf Artikel 2 Abs. 3 der AnaCredit-Verordnung haben Meldepflichtige ab
 Die Stammdaten zu Gegenparteien, die in Ausübung des Wahlrechts gemäß Anhang III der AnaCredit-Verordnung nicht zu melden sind, sind in Anlage 1 für die dort angeführten Rollen abhängig davon, ob die Gegenpartei in einem Berichtsmitgliedstaat ansässig ist, festgelegt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220740","since":"2020-03-30","amended_by":"BGBl. II Nr. 26/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40220742","since":"2021-07-01","amended_by":"BGBl. II Nr. 26/2020"} -->
 
 **Abschnitt 3: Meldefristen**
 **§ 7 Festlegung der Meldefristen**
@@ -62,9 +62,9 @@ Gemäß Artikel 13 Abs. 2 der AnaCredit-Verordnung werden die Meldefristen wie f
 (1) Meldung von Gegenpartei-Stammdaten
 Erstmeldungen und Änderungsmeldungen von Gegenpartei-Stammdaten haben bei Entstehen der Meldepflicht gem. § 3 Abs. 1 und 2 unverzüglich zu erfolgen.
 (2) Meldung von Instrumentendaten, Daten zu Gegenpartei-Instrument und Daten empfangener Sicherheiten
-Die Erstmeldung von Instrumentendaten, Daten zu Gegenpartei-Instrument und Daten empfangener Sicherheiten hat spätestens bis zum 20. Bankarbeitstag des auf den Meldestichtag folgenden Monats an die OeNB zu erfolgen. Eine Änderungsmeldung hat ebenfalls spätestens bis zum zum 20. Bankarbeitstag des auf den Meldestichtag, an oder vor dem die Änderung wirksam wurde, folgenden Monats an die OeNB zu erfolgen.
+Die Erstmeldung von Instrumentendaten, Daten zu Gegenpartei-Instrument und Daten empfangener Sicherheiten hat spätestens bis zum 16. Bankarbeitstag des auf den Meldestichtag folgenden Monats an die OeNB zu erfolgen. Eine Änderungsmeldung hat ebenfalls spätestens bis zum 16. Bankarbeitstag des auf den Meldestichtag, an oder vor dem die Änderung wirksam wurde, folgenden Monats an die OeNB zu erfolgen.
 (3) Monatliche Kreditdaten
-Auf Grund der AnaCredit-Verordnung monatlich zu meldende Daten sind bis spätestens zum zum 20. Bankarbeitstag des auf den Meldestichtag folgenden Monats an die OeNB zu melden.
+Auf Grund der AnaCredit-Verordnung monatlich zu meldende Daten sind bis spätestens zum 16. Bankarbeitstag des auf den Meldestichtag folgenden Monats an die OeNB zu melden.
 (4) Vierteljährliche Kreditdaten
 Auf Grund der AnaCredit-Verordnung vierteljährlich zu meldende Daten sind bis spätestens zum jeweils auf den Meldestichtag folgenden Quartalsmeldetermin an die Oesterreichische Nationalbank zu melden. Die Quartalsmeldetermine sind der 12. Mai, 11. August, 11. November und 11. Februar.
 
