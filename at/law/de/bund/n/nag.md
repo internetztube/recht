@@ -280,7 +280,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (12) Unbeschadet des § 24 VwGVG kann eine mündliche Verhandlung durch das Verwaltungsgericht des Landes unterbleiben, wenn der Sachverhalt abschließend feststeht und der Beschwerdeführer im Ausland aufhältig und nicht zur Einreise in das oder zum Aufenthalt im Bundesgebiet berechtigt ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205358","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40235261","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
 
 **Gültigkeitsdauer von Aufenthaltstiteln**
 § 20. (1) Befristete Aufenthaltstitel sind für die Dauer von zwölf Monaten oder für die in diesem Bundesgesetz bestimmte längere Dauer auszustellen, es sei denn, es wurde jeweils eine kürzere Dauer des Aufenthaltstitels beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
@@ -389,7 +389,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 26. Wenn der Fremde den Aufenthaltszweck während seines Aufenthalts in Österreich ändern will, hat er dies der Behörde im Inland unverzüglich bekannt zu geben. Eine Zweckänderung ist nur zulässig, wenn der Fremde die Voraussetzungen für den beantragten Aufenthaltstitel erfüllt und ein gegebenenfalls erforderlicher Quotenplatz zur Verfügung steht. Sind alle Voraussetzungen gegeben, hat der Fremde einen Rechtsanspruch auf Erteilung dieses Aufenthaltstitels. Liegen die Voraussetzungen nicht vor, ist der Antrag abzuweisen; die Abweisung hat keine Auswirkung auf das bestehende Aufenthaltsrecht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40141122","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40233263","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Niederlassungsrecht von Familienangehörigen**
 § 27. (1) Familienangehörige mit einem Aufenthaltstitel gemäß § 8 Abs. 1 Z 2, 4, 5 und 8 haben ein eigenständiges Niederlassungsrecht. Liegen die Voraussetzungen für den Familiennachzug nicht mehr vor, ist dem Familienangehörigen ein Aufenthaltstitel auszustellen, dessen Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 vorliegt und er die Erteilungsvoraussetzungen des § 11 Abs. 2 erfüllt.
@@ -399,7 +399,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 - 3. aus besonders berücksichtigungswürdigen Gründen.
 (3) Besonders berücksichtigungswürdige Gründe im Sinne des Abs. 2 Z 3 liegen insbesondere vor, wenn
 - 1. der Familienangehörige Opfer einer Zwangsehe oder Zwangspartnerschaft (§ 30a) ist;
-- 2. der Familienangehörige Opfer von Gewalt wurde und gegen den Zusammenführenden eine einstweilige Verfügung nach §§ 382b oder 382e EO erlassen wurde oder
+- 2. der Familienangehörige Opfer von Gewalt wurde und gegen den Zusammenführenden eine einstweilige Verfügung nach §§ 382b oder 382c EO erlassen wurde oder
 - 3. der Verlust des Aufenthaltstitels des Zusammenführenden die Folge einer Maßnahme nach dem FPG war, die auf Grund der rechtskräftigen Verurteilung des Zusammenführenden wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung gesetzt wurde.
 (4) Der Familienangehörige hat die Umstände nach Abs. 1 bis 3 der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben.
 
@@ -1218,7 +1218,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40233264","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 82","id":"NOR40235262","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
