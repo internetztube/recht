@@ -236,13 +236,13 @@ Anm. 3: ab 1.1.2016: 7,90 Euro
 ab 1.5.2023: 9,50 Euro)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40045483","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40233246","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Abgekürzte Verzeichnung der Kosten**
 **(Normalkostentarif)**
 § 24. (1) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung eine Berechnung der Entlohnung, die dem Rechtsanwalt für regelmäßig vorkommende Leistungen in einfachen und häufig wiederkehrenden Fällen gebührt, zusammenzustellen (Normalkostentarif). Dieser Tarif darf sich nur erstrecken
 - a) im Zivilprozeß auf Versäumungsurteile,
-- b) im Exekutionsverfahren auf Tagsatzungen zur Ablegung des Offenbarungseides,
+(Anm.: lit. b aufgehoben durch Art. 13 Z 1, BGBl. I Nr. 86/2021)
 - c) im Zivilprozeß und im Exekutionsverfahren auf Anträge, über die ohne mündliche Verhandlung vom Gericht entschieden wird, mit Ausnahme von Rechtsmitteln.
 (2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, dass der Ersatz der Kosten und Gebühren nach dem Normalkostentarif verlangt wird.
 
@@ -362,7 +362,7 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40229304","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40233248","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -390,12 +390,12 @@ IIa. im außerstreitigen Verfahren:
 - c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
 - d) Anträge auf Berichtigung von Beschlüssen;
 III. im Exekutionsverfahren:
-- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
+- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 249a Abs. 1 Z 4 EO;
 - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
-- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
+- c) Erklärungen betreffend die Übernahme der Schuld nach § 169 Z 2 EO und § 223 Abs. 1 EO;
 - d) Angabe des Entschädigungsbetrags nach § 211 EO;
 - e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
-- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 148 Z 2 EO;
 - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
 - h) Forderungsanmeldungen;
 IV. im Insolvenzverfahren:
@@ -416,7 +416,7 @@ bis einschließlich 40 Euro 2,70 Euro, (Anm. 1)
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
-um 2,70 Euro (Anm. 1) mehr,
+um um 2,70 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
 überdies vom Mehrbetrag
 über 36 340 Euro 0,1 vT,
@@ -459,7 +459,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 4. im Insolvenzverfahren:
-für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 17,60 Euro, (Anm. 2)
@@ -619,7 +619,7 @@ um 29,10 Euro (Anm. 1) mehr,
 jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgesetzten Entlohnung;
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
-für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
+für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 (___________
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
@@ -655,7 +655,7 @@ bis einschließlich 40 Euro 34,90 Euro, (Anm. 1)
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
-um 34,90 Euro (Anm. 1) mehr,
+um 34,90 Euro (Anm. 1 )mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
 überdies vom Mehrbetrag
 über 36 340 Euro 1,5 vT,
@@ -776,8 +776,7 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro, (Anm. 5)
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
-über 20 670 Euro bis einschließlich 21 800 Euro
-um 7,30 Euro (Anm. 6) mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro 7,30 Euro (Anm. 6) mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7) mehr,
 jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
