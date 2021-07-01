@@ -280,7 +280,7 @@ erfolgen.
 (3) Die Registrierungsbehörde hat den/die Berufsangehörige/n sowie den/die Dienstgeber vor Beginn der Toleranzfrist über das Auslaufen der Gültigkeit der Registrierung zu informieren.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40192687","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40231528","since":"2021-07-01","amended_by":"BGBl. I Nr. 49/2021"} -->
 
 **Berufsausweis**
 § 19. (1) Die Gesundheit Österreich GmbH hat Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die in das Gesundheitsberuferegister eingetragen sind, ausgenommen Personen gemäß § 7, einen mit ihrem Lichtbild versehenen Berufsausweis auszustellen.
@@ -288,7 +288,7 @@ erfolgen.
 - 1. den bzw. die akademischen Grad bzw. Grade,
 - 2. den bzw. die Vor- und Familiennamen,
 - 3. die Berufsbezeichnung,
-- 4. das Geschlecht,
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 49/2021)
 - 5. das Geburtsdatum,
 - 6. das Bild,
 - 7. die Unterschrift,
