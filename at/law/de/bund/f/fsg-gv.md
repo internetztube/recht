@@ -375,14 +375,14 @@ sind auf Antrag als sachverständige Ärzte gemäß § 34 FSG zu bestellen.
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40174992","since":"2015-10-01","amended_by":"BGBl. II Nr. 285/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40235148","since":"2021-07-01","amended_by":"BGBl. II Nr. 267/2021"} -->
 
 **Gebühren für ärztliche Gutachten und Kosten einer verkehrspsychologischen Untersuchung**
 § 23. (1) Für ein ärztliches Gutachten gemäß § 8 Abs. 1 FSG sind vom zu Untersuchenden dem sachverständigen Arzt zu zahlen:
 - 1. von einem Bewerber um eine Lenkberechtigung der Gruppe 1 35 Euro,
 - 2. von einem Bewerber um eine Lenkberechtigung der Gruppe 2 50 Euro,
 wobei in diesem Betrag die Untersuchung für die Gruppe 1 enthalten ist
-- 3. für Wiederholungsuntersuchungen 3 0 Euro,
+- 3. für Wiederholungsuntersuchungen 30 Euro,
 wobei dieses Gutachten auch für die Erteilung einer Lenkberechtigung für die Gruppe 1 verwendet werden kann.
 Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem sachverständigen Arzt nur 50 vH des oben angeführten Honorars.
 (2) Für ein amtsärztliches Gutachten auf Grund besonderer fachärztlicher oder verkehrspsychologischer Stellungnahmen, ärztlicher Nachuntersuchungen auf Grund einer Befristung oder eines Entzuges der Lenkberechtigung sind vom zu Untersuchenden vor der Zuweisung zum Amtsarzt an die Behörde folgende Beträge zu entrichten:
@@ -394,6 +394,7 @@ Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem 
 - 2. kraftfahrspezifische Leistungsfähigkeit 181 Euro
 - 3. volle verkehrspsychologische Untersuchung 363 Euro
 - 4. verkehrspsychologische Untersuchung gemäß § 18 Abs. 4a 181 Euro
+Diese Beträge verstehen sich exklusive Umsatzsteuer.
 (4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
