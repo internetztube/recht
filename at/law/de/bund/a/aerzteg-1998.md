@@ -433,7 +433,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40225249","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40237572","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -1065,7 +1065,7 @@ schriftlich erklärt hat, dass sie/er die Vergleichsverhandlungen als gescheiter
 (4) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung der ersatzpflichtigen Versicherungsnehmerin/des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40225254","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 59","id":"NOR40235491","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung aus der Ärzteliste**
 § 59. (1) Die Berechtigung zur Ausübung des ärztlichen Berufes erlischt:
@@ -1085,7 +1085,7 @@ keine Einstellung der Berufsausübung darstellen.
 (3) Die Präsidentin/Der Präsident der Österreichischen Ärztekammer hat
 - 1. in den Fällen des Abs. 1 Z 1 und 5 mit Bescheid festzustellen, dass die Berechtigung zur Ausübung des ärztlichen Berufs nicht besteht und die Streichung aus der Ärzteliste zu veranlassen;
 - 2. im Fall des Abs. 1 Z 2 mit Bescheid festzustellen, dass die Berechtigung zur Ausübung des ärztlichen Berufs nicht bestanden hat und die Streichung aus der Ärzteliste zu veranlassen;
-- 3. in den Fällen des Abs. 1 Z 3 und 6 die Streichung aus der Ärzteliste zu veranlassen und den Arzt von der Streichung zu verständigen;
+- 3. in den Fällen des Abs. 1 Z 3 und 6 die Streichung aus der Ärzteliste zu veranlassen und die Ärztin/den Arzt von der Streichung zu verständigen;
 - 4. im Fall des Abs. 1 Z 4, sofern die Berufsausübung für eine Frist von mehr als drei Monaten untersagt worden ist, mit Bescheid festzustellen, dass die Berechtigung zur Ausübung des ärztlichen Berufs nicht besteht und die Streichung aus der Ärzteliste zu veranlassen.
 (4) Sofern Verfahren gemäß Abs. 3 die Erfordernisse des Abs. 1 Z 1 und 2 betreffen, ist bei Ärzten für Allgemeinmedizin, approbierten Ärzten sowie Fachärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören.
 (5) Wer die Berechtigung zur Ausübung des ärztlichen Berufes nicht mehr besitzt, kann, sobald er die Erfordernisse gemäß § 4 neuerlich nachzuweisen in der Lage ist, die Wiederaufnahme der Berufsausübung unter Einhaltung des § 27 anmelden.
@@ -2067,7 +2067,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40225258","since":"2021-04-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 117c","id":"NOR40237573","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -2080,7 +2080,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
   - d) Führung eines Qualitätsregisters.
 Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen;
 - 5. Durchführung von Verfahren gemäß § 4 Abs. 3 Z 3 ÄsthOpG,
-- 6. Führung der Ärzteliste sowie Durchführung sämtlicher mit der Ärzteliste und der Berufsberechtigung im Zusammenhang stehender Verfahren einschließlich Besorgung diesbezüglicher Verwaltungsangelegenheiten gemäß den §§ 4 bis 5a, 14, 15, 27 bis 30, 34 bis 37, 47, 52c, 59, 62 und 63,
+- 6. Führung der Ärzteliste sowie Durchführung sämtlicher mit der Ärzteliste und der Berufsberechtigung im Zusammenhang stehender Verfahren einschließlich Besorgung diesbezüglicher Verwaltungsangelegenheiten gemäß den §§ 4 bis 5a, 14, 15, 27 bis 30, 34 bis 37, 39 Abs. 2, 47, 52c, 59, 62 und 63,
 - 7. laufende elektronische Übermittlung der gemäß dem Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, erforderlichen Daten aus der Ärzteliste an die Bundesministerin/den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie
 - 8. die Anerkennung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2) und Weiterbildungslehrgängen (§ 40a Abs. 1) sowie die Ausstellung und Einziehung von notärztlichen Diplomen (§ 40 Abs. 6 und § 40a Abs. 2 jeweils in Verbindung mit § 15 Abs. 1 und 5).
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
@@ -2324,13 +2324,14 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 (3) Für mit der Prüfung der Vertrauenswürdigkeit (§ 4 Abs. 2 Z 3 in Verbindung mit § 59) zusammenhängende Fragen kann vom Vorstand ein beratender Ausschuss (Ehrenrat) eingerichtet werden. Die Mitglieder und Ersatzmitglieder werden vom Vorstand nominiert. Nähere Vorschriften über die Struktur und Aufgaben des Ehrenrates sind durch die Satzung festzulegen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40225260","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 125","id":"NOR40235495","since":"2021-07-01","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Präsident und Vizepräsidenten**
 § 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
 (2) Der Präsident, ein Vizepräsident sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Ärztekammern in je einem Wahlgang für die Dauer von fünf Jahren gewählt. Hiebei sind der Präsident, ein Vizepräsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen zu wählen. Wird bei der ersten Wahl des Präsidenten, des zu wählenden Vizepräsidenten, des Finanzreferenten und dessen Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
 (3) Die Obmänner der Bundeskurien sind Vizepräsidenten.
-(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Er entscheidet mit Bescheid in den Verfahren gemäß § 117c Abs. 1 Z 6 sowie gemäß § 4 Abs. 3 Z 3 ÄsthOpG. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(4) (Anm. 1) Die Präsidentin/Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Sie/Er entscheidet mit Bescheid in den Verfahren gemäß § 117c Abs. 1 Z 6 sowie gemäß § 4 Abs. 3 Z 3 ÄsthOpG. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch die Präsidentin/den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei die Finanzreferentin/der Finanzreferent beratend beizuziehen ist. Sofern die Präsidentin/der Präsident und die Finanzreferentin/der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
 (5) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
 - 1. die Kurienkompetenzen übersteigt,
 - 2. rechtswidrig zustande gekommen ist oder
@@ -2348,6 +2349,8 @@ Im Falle der Verhinderung des Präsidenten und der Vizepräsidenten geht das Rec
 (12) Der Präsident kann an allen Sitzungen der Bundeskurien mit Antrags- aber ohne Stimmrecht teilnehmen. Der Präsident kann ferner Angelegenheiten auf die Tagesordnung der Bundeskurien setzen.
 (13) Der Präsident schließt und löst die Dienstverträge mit den Kammerangestellten nach Maßgabe der Beschlussfassung des Präsidiums.
 (14) Der Präsident beruft die Sitzungen der Vollversammlung, des Vorstandes und des Präsidiums ein und führt den Vorsitz.
+(___________
+Anm. 1: Z 29 der Novelle BGBl. I Nr. 172/2021 lautet: „In § 125 wird nach Abs. 3 folgender Abs. 4 eingefügt:…“. Aufgrund dieser Anweisung wurde Abs. 4 ein zweites Mal vergeben.)
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40165471","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
