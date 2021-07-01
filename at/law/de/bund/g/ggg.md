@@ -31,7 +31,7 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40204959","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40233211","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -56,10 +56,10 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
   - a) über Unterhaltsansprüche nach Tarifpost 7 Z I lit. a und b sowie in Rechtsmittelverfahren gegen solche Entscheidungen nach Tarifpost 7 Z II lit. a und b sowie Z III lit. a und b mit Rechtskraft der verfahrensbeendenden Entscheidung, im Falle eines Unterhaltsvergleichs aber mit der Beurkundung durch das Gericht;
   - b) in Pflegschaftssachen nach Tarifpost 7 Z I lit. c mit der Zustellung der Entscheidung an den gesetzlichen Vertreter;
 - 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen Bücher oder in das Schiffsregister mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) kann der Bundesminister für Justiz nach Maßgabe der technischen Möglichkeiten mit Verordnung (§ 26a Abs. 3) festsetzen, dass auch der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 zu dem für die Fälligkeit der Grunderwerbsteuer maßgebenden Zeitpunkt begründet wird;
-- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
+- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 91 bis 94 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
 - 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung, hinsichtlich der in der Tarifpost 11 lit. c angeführten Amtshandlungen zu den im NTG festgelegten Zeitpunkten;
 - 7. hinsichtlich der in Tarifpost 14 Z 2, 3, 8 bis 11 und 13 bis 15 sowie Anmerkung 3 zur Tarifpost 14 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste oder Zwangsverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
+- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
 - 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
 - 7c. hinsichtlich der in den Tarifposten 14 Z 6 und 12 angeführten Pauschalgebühren für die Bekanntmachungen in der Ediktsdatei mit der Bekanntmachung;
 - 8. bei Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung, Veranlassung beziehungsweise Herstellung durch die Partei;
@@ -413,7 +413,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40233213","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40233215","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
