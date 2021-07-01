@@ -107,8 +107,8 @@ Das Verbringen eines Gegenstandes des Unternehmens aus dem Inland in das übrige
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
 **Konsignationslagerregelung**
 (2) Das Verbringen eines Gegenstandes gemäß Abs. 1 im Rahmen einer Konsignationslagerregelung gilt nicht als Lieferung gegen Entgelt. Art. 1a ist sinngemäß anzuwenden.
-Versandhandel
-(3) Wird bei einer Lieferung der Gegenstand durch den Lieferer oder einen von ihm beauftragten Dritten aus dem Gebiet eines Mitgliedstaates in das Gebiet eines anderen Mitgliedstaates befördert oder versendet, so gilt die Lieferung nach Maßgabe der Abs. 4 bis 7 dort als ausgeführt, wo die Beförderung oder Versendung endet. Das gilt auch, wenn der Lieferer den Gegenstand in das Gemeinschaftsgebiet eingeführt hat.
+**Innergemeinschaftlicher Versandhandel**
+(3) Beim innergemeinschaftlichen Versandhandel gilt die Lieferung als dort ausgeführt, wo die Beförderung oder Versendung an den Abnehmer endet. Ein inngemeinschaftlicher Versandhandel liegt vor bei Lieferungen von Gegenständen, die durch den Lieferer oder für dessen Rechnung von einem anderen Mitgliedstaat als jenem, in dem die Beförderung oder Versendung (an den Abnehmer) endet, versandt oder befördert werden, einschließlich jene, an deren Beförderung oder Versendung der Lieferer indirekt beteiligt ist.
 (4) Abs. 3 ist anzuwenden, wenn der Abnehmer
 - 1. nicht zu den in Art. 1 Abs. 2 Z 2 genannten Personen gehört oder
   - 2. a) ein Unternehmer ist, der nur steuerfreie Umsätze ausführt, die zum Ausschluß vom Vorsteuerabzug führen, oder
@@ -116,10 +116,11 @@ Versandhandel
   - c) ein Unternehmer ist, der nach dem Recht des für die Besteuerung zuständigen Mitgliedstaates die Pauschalregelung für landwirtschaftliche Erzeuger anwendet, oder
   - d) eine juristische Person ist, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt,
 und als einer der in den lit. a bis d genannten Abnehmer weder die maßgebende Erwerbsschwelle (Art. 1 Abs. 4 Z 2) überschreitet noch auf ihre Anwendung verzichtet. Im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates ist die von diesem Mitgliedstaat festgesetzte Erwerbsschwelle maßgebend.
-(5) Abs. 3 ist anzuwenden, wenn der Gesamtbetrag der Entgelte, der den Lieferungen in den jeweiligen Mitgliedstaat zuzurechnen ist, bei dem Lieferer im vorangegangenen Kalenderjahr die maßgebliche Lieferschwelle überstiegen hat. Weiters ist Abs. 3 ab dem Entgelt für die Lieferung, mit dem im laufenden Kalenderjahr die Lieferschwelle überstiegen wird, anzuwenden. Maßgebende Lieferschwelle ist
-- 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 35 000 Euro,
-- 2. im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates der von diesem Mitgliedstaat festgesetzte Betrag.
-(6) Wird die maßgebliche Lieferschwelle nicht überschritten, gilt die Lieferung auch dann am Ort der Beendigung der Beförderung oder Versendung als ausgeführt, wenn der Lieferer auf die Anwendung des Abs. 5 verzichtet. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
+(5) Abs. 3 ist nicht anzuwenden, wenn
+  - a) der Unternehmer sein Unternehmen in einem Mitgliedstaat betreibt und außerhalb dieses Mitgliedstaates keine Betriebstätte hat,
+  - b) die Gegenstände in einen anderen Mitgliedstaat geliefert werden, und
+  - c) der Gesamtbetrag der Entgelte für diese Lieferungen und die sonstigen Leistungen gemäß Art. 3a Abs. 5 Z 1 den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
+(6) Der Unternehmer kann auf die Anwendung des Abs. 5 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (7) Die Abs. 3 bis 6 gelten nicht für die Lieferung neuer Fahrzeuge. Abs. 4 Z 2 und Abs. 5 gelten nicht für die Lieferung verbrauchsteuerpflichtiger Waren.
 Ort des innergemeinschaftlichen Erwerbs
 (8) Der innergemeinschaftliche Erwerb wird in dem Gebiet des Mitgliedstaates bewirkt, in dem sich der Gegenstand am Ende der Beförderung oder Versendung befindet. Verwendet der Erwerber gegenüber dem Lieferer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt der Erwerb solange in dem Gebiet dieses Mitgliedstaates als bewirkt, bis der Erwerber nachweist, daß der Erwerb durch den im ersten Satz bezeichneten Mitgliedstaat besteuert worden ist. Im Falle des Nachweises gilt § 16 sinngemäß.
@@ -161,7 +162,7 @@ Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schul
   - a) seine im Inland erteilte Umsatzsteuer-Identifikationsnummer oder die Umsatzsteuer-Identifikationsnummer seines Steuervertreters;
   - b) die in einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer des Abnehmers im Falle der innergemeinschaftlichen Lieferung nach Art. 7 Abs. 1 oder seine eigene Umsatzsteuer-Identifikationsnummer im Falle des der Lieferung gleichgestellten Verbringens nach Art. 7 Abs. 2;
   - c) den Nachweis, aus dem hervorgeht, dass die eingeführten Gegenstände dazu bestimmt sind, vom Inland in einen anderen Mitgliedstaat befördert oder versendet zu werden.
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 756/1996)
+(4) Steuerfrei ist die Lieferung an den Unternehmer, der gemäß § 3 Abs. 3a Z 2 behandelt wird, als ob er die Gegenstände selbst erhalten und geliefert hätte.
 (5) § 6 Abs. 1 Z 27 gilt nicht für die innergemeinschaftliche Lieferung neuer Fahrzeuge.
 
 ## Art. 7
