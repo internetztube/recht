@@ -13,7 +13,7 @@ language_status: "official"
 # Urkundenhinterlegungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099989","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40233251","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **I. ABSCHNITT**
 **Vorschriften für nichtverbücherte Liegenschaften und für Bauwerke**
@@ -25,7 +25,7 @@ language_status: "official"
   - d) Urkunden über den Erwerb von Wiederkaufsrechten und von Vorkaufsrechten (§§ 1070 und 1073 ABGB);
   - e) Urkunden über Belastungs- und Veräußerungsverbote (§ 364c ABGB);
 - 2. durch Einreihung
-  - a) Abschriften der Protokolle über die pfandweise Beschreibung nach den §§ 90 und 134 EO, Ausfertigungen des Beschlusses über die Erteilung des Zuschlags nach § 183 EO sowie Abschriften der Protokolle über die Pfändung und den Verkauf eines Bauwerks im Exekutionsverfahren;
+  - a) Abschriften der Protokolle über die pfandweise Beschreibung nach den §§ 91 und 134 EO, Ausfertigungen des Beschlusses über die Erteilung des Zuschlags nach § 183 EO sowie Abschriften der Protokolle über die Pfändung und den Verkauf eines Bauwerks im Exekutionsverfahren;
   - b) andere Urkunden über den Erwerb eines dinglichen Rechtes, sofern zum Rechtserwerb nicht die Hinterlegung erforderlich ist;
   - c) Urkunden, die das Erlöschen eines durch Hinterlegung oder Einreihung ausgewiesenen Rechtes bewirken oder sein Nichtbestehen feststellen;
   - d) Beschlüsse, mit denen ein Antrag auf Hinterlegung oder Einreihung abgewiesen wird;
@@ -111,9 +111,9 @@ language_status: "official"
 § 13. Auf die Sammlung der bei Gericht hinterlegten und eingereihten Urkunden, besonders auf die Aufnahme einer Abschrift, sind die Vorschriften über die Urkundensammlung des Grundbuches anzuwenden. Jene Sammlung und die Urkundensammlung (§ 6 GBG 1955) sind getrennt zu führen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12029959","since":"1974-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40233252","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
-§ 14. Wird eine bücherlich nicht eingetragene Liegenschaft pfandweise beschrieben oder im Lauf eines Versteigerungsverfahrens zugeschlagen (§§ 90, 134, 183 EO) oder wird ein Bauwerk gepfändet oder zwangsweise verkauft, so ist eine Abschrift des Protokolls über die Beschreibung, bzw. eine Ausfertigung des Beschlusses über die Erteilung des Zuschlags, bzw. eine Abschrift des Protokolls über die Pfändung oder den Verkauf dem Grundbuchsgericht zu übersenden. Die Abschrift des Protokolls (die Ausfertigung des Beschlusses) ist von Amts wegen in die Sammlung der gerichtlich hinterlegten und eingereihten Urkunden einzureihen.
+§ 14. Wird eine bücherlich nicht eingetragene Liegenschaft pfandweise beschrieben oder im Lauf eines Versteigerungsverfahrens zugeschlagen (§§ 91, 134 und 183 EO) oder wird ein Bauwerk gepfändet oder zwangsweise verkauft, so ist eine Abschrift des Protokolls über die Beschreibung, bzw. eine Ausfertigung des Beschlusses über die Erteilung des Zuschlags, bzw. eine Abschrift des Protokolls über die Pfändung oder den Verkauf dem Grundbuchsgericht zu übersenden. Die Abschrift des Protokolls (die Ausfertigung des Beschlusses) ist von Amts wegen in die Sammlung der gerichtlich hinterlegten und eingereihten Urkunden einzureihen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12029960","since":"1974-06-01"} -->
