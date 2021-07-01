@@ -23,7 +23,7 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 (2) Ausgenommen sind Personen, die eine vorübergehende Erbringung von Dienstleistungen in Österreich in einem in Abs. 1 angeführten Gesundheitsberuf nach den berufsrechtlichen Vorschriften gemeldet haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198787","since":"2018-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40234894","since":"2021-07-01","amended_by":"BGBl. II Nr. 251/2021"} -->
 
 **Form**
 § 2. (1) Die äußeren Merkmale des Trägermaterials des Berufsausweises haben der ISO/IEC-Norm 7810 zu entsprechen.
@@ -32,10 +32,10 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 - 1. Hologramm in Form des Bundeswappens
 - 2. Guillochenraster
 - 3. Mikroschrift auf der Rückseite
-(4) Der Berufsausweis darf nur von einem vom/von der Bundesminister/in für Gesundheit und Frauen bestimmten Dienstleister hergestellt werden.
+(4) Der Berufsausweis darf nur von einem vom/von der für Angelegenheiten des Gesundheitswesens zuständigen Bundesminister/in bestimmten Dienstleister hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40198788","since":"2018-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40234895","since":"2021-07-01","amended_by":"BGBl. II Nr. 251/2021"} -->
 
 **Inhalt**
 § 3. Der Berufsausweis hat folgende Daten zu enthalten:
@@ -43,7 +43,7 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
   - a) die Bezeichnung „Ausweis für Gesundheitsberufe“ und die englische Übersetzung „Health Professional Card“
   - b) den Familienname, Vorname(n) und den akademischen Grad bzw. die akademischen Grade
   - c) die ins Gesundheitsberuferegister eingetragene Berufsbezeichnung gemäß § 4 (Beruf)
-  - d) das Geschlecht des/der Berufsangehörigen
+(Anm.: lit d aufgehoben durch BGBl. II Nr. 251/2021
   - e) das Geburtsdatum des/der Berufsangehörigen
   - f) ein Lichtbild in der Größe 45 Millimeter x 35 Millimeter im Hochformat (Passbildformat), welches den/die Berufsangehörige/en zweifelsfrei erkennen lässt. Der Kopf der Person hat etwa 2/3 des Bildes einzunehmen. Das Lichtbild darf ausschließlich den/die Berufsangehörigen/e zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Für die Ausstellung des Berufsausweises dürfen nur farbige Lichtbilder verwendet werden.
   - g) die Unterschrift des/der Berufsangehörigen
@@ -105,7 +105,11 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40198793","since":"2018-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40234898","since":"2021-07-01","amended_by":"BGBl. II Nr. 251/2021"} -->
 
 **Anlage**
-/Dokumente/Bundesnormen/NOR40198793/image001.png
+Größe des Ausweises: 5,4 cm mal 8,5 cm
+**Musterabbildung der Vorderseite (Bildseite):**
+/Dokumente/Bundesnormen/NOR40234898/image001.png
+**Musterabbildung der Rückseite:**
+/Dokumente/Bundesnormen/NOR40234898/image002.png
