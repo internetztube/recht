@@ -437,7 +437,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 | II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 196 Euro je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge.
-2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen und wenn die Rechtssache in der ersten Verhandlung rechtswirksam verglichen wird, ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 1 an.
+2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen und wenn die Rechtssache in der ersten Verhandlung rechtswirksam verglichen wird, ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO fallen keine Gebühren nach Tarifpost 1 an.
 2a. Die Pauschalgebühr nach Tarifpost 1 ist auch für einen Vergleich zu entrichten, dessen Gegenstand – allein oder neben anderen Vergleichsinhalten – eine bei selbständiger Geltendmachung im streitigen Verfahren zu begehrende Leistung ist, der aber gemäß § 30 Abs. 1 AußStrG dennoch in einem Verfahren außer Streitsachen geschlossen wird; die für das Außerstreitverfahren entrichtete Pauschalgebühr ist dabei nicht einzurechnen.
 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag – ausgenommen den Fall einer Überweisung nach § 230a ZPO – von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 (Anm.: Z 4 bis 6 aufgehoben durch BGBl. I Nr. 156/2015)
@@ -461,7 +461,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 | über | 350 000 Euro | 1,8% vom jeweiligen Berufungsinteresse zuzüglich 6 071 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
-1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 2 an.
+1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO fallen keine Gebühren nach Tarifpost 2 an.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 2 500 Euro.
 6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 365 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
@@ -489,45 +489,34 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 **II. Exekutionsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 4 | I. Pauschalgebühren |
-| a) in Exekutionsverfahren mit Ausnahme der in lit. b angeführten Verfahren bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 19 Euro |
-| über | 150 Euro bis | 300 Euro | 43 Euro |
-| über | 300 Euro bis | 700 Euro | 48 Euro |
-| über | 700 Euro bis | 2 000 Euro | 67 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 90 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 114 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 164 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 199 Euro |
-| über | 70 000 Euro | 199 Euro zuzüglich 2,5 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
-| b) in Exekutionsverfahren auf das unbewegliche Vermögen bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 39 Euro |
-| über | 150 Euro bis | 300 Euro | 48 Euro |
-| über | 300 Euro bis | 700 Euro | 64 Euro |
-| über | 700 Euro bis | 2 000 Euro | 90 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 124 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 190 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 273 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 439 Euro |
-| über | 70 000 Euro | 439 Euro zuzüglich 2,8 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
-| c) für Anträge auf Bestätigung als Europäischer Vollstreckungstitel (§ 419 EO) | 15 Euro |
-| II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse gegen die Exekution bewilligende oder das Exekutionsverfahren beendende Entscheidungen |
-| a) in Exekutionsverfahren mit Ausnahme der in Z I lit. b angeführten bei einem Rekursinteresse nach den in Z I lit. a angeführten Gebührenstufen | 150% der in Z I lit. a angeführten Gebühren |
-| b) in Exekutionsverfahren auf das unbewegliche Vermögen bei einem Rekursinteresse nach den in Z I lit. b angeführten Gebührenstufen | 150% der in Z I lit. b angeführten Gebühren |
-| c) gegen Entscheidungen nach Z I lit. c | 31 Euro |
+| a) in Exekutionsverfahren bei einem Wert des Streitgegenstandes |
+| bis | 150 Euro | 28 Euro |
+| über | 150 Euro bis | 300 Euro | 50 Euro |
+| über | 300 Euro bis | 700 Euro | 60 Euro |
+| über | 700 Euro bis | 2 000 Euro | 80 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 100 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 150 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 200 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 300 Euro |
+| über | 70 000 Euro | 300 Euro zuzüglich 2,7 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
+| b) für Anträge auf Bestätigung als Europäischer Vollstreckungstitel (§ 419 EO) | 15 Euro |
+| II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse gegen Entscheidungen über Anträge auf Bewilligung der Exekution oder Entscheidungen, die das Exekutionsverfahren beenden |
+| a) in Exekutionsverfahren bei einem Rekursinteresse nach den in Z I lit. a angeführten Gebührenstufen | 150% der in Z I lit. a angeführten Gebühren |
+| b) gegen Entscheidungen nach Z I lit. b | 31 Euro |
 | III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse |
 | a) gegen Entscheidungen nach Z II lit. a bei einem Revisionsrekursinteresse nach den in Z I lit. a angeführten Gebührenstufen | 200% der in Z I lit. a angeführten Gebühren |
-| b) gegen Entscheidungen nach Z II lit. b bei einem Revisionsrekursinteresse nach den in Z I lit. b angeführten Gebührenstufen | 200% der in Z I lit. b angeführten Gebühren |
-| c) gegen Entscheidungen nach Z I lit. c | 46 Euro |
+| b) gegen Entscheidungen nach Z II lit. b | 46 Euro |
 **Anmerkungen**
-1. Der Pauschalgebühr nach Tarifpost 4 Z I lit. a unterliegen alle Anträge auf Exekutionsbewilligung mit Ausnahme der in Tarifpost 4 Z I lit. b angeführten Anträge. Unter die Gebührenpflicht nach Tarifpost 4 Z I lit. b fallen alle Anträge auf Bewilligung der zwangsweisen Pfandrechtsbegründung, der Zwangsverwaltung und Zwangsversteigerung, der Exekution auf bücherlich sichergestellte Forderungen und zur Sicherstellung durch Pfandrechtsvormerkung. Für Exekutionsanträge, die den Beitritt zu einem bereits anhängigen Exekutionsverfahren zum Gegenstand haben, ist gleichfalls die Pauschalgebühr nach Tarifpost 4 Z I zu entrichten.
-1a. Die in der Tarifpost 4 Z I angeführten Gebühren erhöhen sich um jeweils 7,90 Euro, wenn – allein oder gemeinsam mit anderen Exekutionsmitteln – Exekution auf bewegliche körperliche Sachen beantragt wird.
+1. Für Exekutionsanträge, die den Beitritt zu einem bereits anhängigen Exekutionsverfahren zum Gegenstand haben, ist gleichfalls die Pauschalgebühr nach Tarifpost 4 Z I zu entrichten.
+(Anm.: Z 1a aufgehoben durch Art. 5 Z 8, BGBl. I Nr. 86/2021)
 2. Wird vor Bewilligung des Exekutionsantrages der Antrag zurückgezogen, so ermäßigt sich die Pauschalgebühr nach Tarifpost 4 Z I auf die Hälfte. Das gleiche gilt auch, wenn der Antrag von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 3. In einem Exekutionsverfahren, in dem ein Antrag auf bücherliche Eintragung (gerichtliche Hinterlegung einer Urkunde, pfandweise Beschreibung, Einreihung) gestellt wird, ist außer der Pauschalgebühr nach Tarifpost 4 auch die Eintragungsgebühr nach Tarifpost 9 lit. b zu entrichten.
 4. Der Pauschalgebühr nach Tarifpost 4 Z II und III unterliegen insbesondere Rekurse und Revisionsrekurse gegen Entscheidungen über Anträge auf Bewilligung der Exekution, gegen Entscheidungen über den Einspruch gegen die Exekutionsbewilligung im vereinfachten Bewilligungsverfahren nach § 54c EO, gegen die Entscheidung über den Beitritt eines weiteren betreibenden Gläubigers zu einer Exekution, gegen Entscheidungen über die Einstellung der Exekution, selbst wenn sie nur einen beigetretenen Gläubiger oder eine von mehreren jeweils der Tarifpost 4 unterliegenden Exekutionen betrifft, gegen Verteilungsbeschlüsse bei Exekutionen wegen Geldforderungen, gegen Entscheidungen über die Teilung des gemeinsamen Vermögens bei Teilungsexekutionen nach § 351 EO und gegen Strafbeschlüsse zur Erwirkung unvertretbarer Handlungen, Duldungen und Unterlassungen. Der Pauschalgebühr nach Tarifpost 4 Z II und III unterliegen keine Rechtsmittel gegen Zwischenentscheidungen und Entscheidungen in Zwischenverfahren.
-5. Die Pauschalgebühren nach Tarifpost 4 Z I lit. b umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 208 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
-6. Wird in einem Exekutionsantrag neben einer Exekution auf das unbewegliche Vermögen auch die Anwendung anderer Exekutionsmittel beantragt (§ 14 EO), so unterliegt dieser Exekutionsantrag der – allenfalls nach Anmerkung 1a erhöhten – Pauschalgebühr nach Tarifpost 4 Z I lit. b.
-7. Gebührenfrei sind Exekutionsanträge, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 2 500 Euro.
+5. Die Pauschalgebühren nach Tarifpost 4 Z I lit. a umfassen auch die Anträge auf Einverleibung des Pfandrechtes im Range der Anmerkung der Einleitung des Versteigerungsverfahrens (§ 152 EO); die Eintragungsgebühren nach Tarifpost 9 lit. b sind jedoch zu entrichten.
+(Anm.: Z 6 aufgehoben durch Art. 5 Z 8, BGBl. I Nr. 86/2021)
+7. Gebührenfrei sind Exekutionsanträge und Rechtsmittel, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 2 500 Euro.
 8. In Unterhaltsexekutionsverfahren, die sich auch auf die Hereinbringung von Unterhaltsforderungen minderjähriger Kinder beziehen, ist die betreibende Partei von der Verpflichtung zur Entrichtung der Gerichtsgebühren nach der Tarifpost 4 befreit; die Zahlungspflicht trifft die verpflichtete Partei nach Maßgabe des § 21.
+9. In Verfahren zur Vollstreckung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO ist die gefährdete Partei von der Verpflichtung zur Entrichtung der Gerichtsgebühren nach der Tarifpost 4 befreit; die Zahlungspflicht trifft den Gegner der gefährdeten Partei nach Maßgabe des § 21.
 **III. Pauschalgebühren für Insolvenz- und Reorganisationsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 5 | I. Eingabengebühren: |
@@ -659,7 +648,7 @@ Zu b:
   - c) wenn im Zusammenhang mit dem Eigentumserwerb oder bei der Änderung von Miteigentumsanteilen bei einem bereits eingetragenen Pfandrecht im Lastenblatt eine Richtigstellung der Beschränkung (Verweis auf das Eigentumsblatt) vorgenommen wird.
 Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 10a. Wird ein Pfandrecht, für das bereits die Anmerkung der Rangordnung der beabsichtigen Verpfändung in einer Einlage eingetragen und die Gebühr nach lit. b Z 5 entrichtet wurde, anlässlich der nachträglichen Eintragung im angemerkten Rang in weiteren Einlagen im laufenden Rang als Simultanhypothek eingetragen, so ist dennoch nur einmal die Gebühr nach lit. b Z 6 zu entrichten, soweit der Wert des eingetragenen Rechts den Wert nicht übersteigt, für den die Gebühr nach lit. b Z 5 entrichtet wurde.
-11. Wird an einer nicht verbücherten Liegenschaft oder an einem Bauwerk das Eigentumsrecht oder ein Pfandrecht durch gerichtliche Hinterlegung der Urkunde über das Erwerbsgeschäft (§§ 434 bis 437, 451 Abs. 2 ABGB) oder ein Pfandrecht durch pfandweise Beschreibung (§§ 90 bis 95 EO) erworben, so ist für die gerichtliche Hinterlegung der Urkunde oder die pfandweise Beschreibung dieselbe Gebühr zu entrichten wie für die bücherliche Eintragung des Rechtes. Das gleiche gilt für die Einreihung der Protokollabschrift über den Zuschlag (§ 183 EO). Hingegen ist die Einreihung von Urkunden, aus der die Löschung solcher Rechte hervorgeht, gebührenfrei.
+11. Wird an einer nicht verbücherten Liegenschaft oder an einem Bauwerk das Eigentumsrecht oder ein Pfandrecht durch gerichtliche Hinterlegung der Urkunde über das Erwerbsgeschäft (§§ 434 bis 437, 451 Abs. 2 ABGB) oder ein Pfandrecht durch pfandweise Beschreibung (§§ 91 bis 94 EO) erworben, so ist für die gerichtliche Hinterlegung der Urkunde oder die pfandweise Beschreibung dieselbe Gebühr zu entrichten wie für die bücherliche Eintragung des Rechtes. Das gleiche gilt für die Einreihung der Protokollabschrift über den Zuschlag (§ 183 EO). Hingegen ist die Einreihung von Urkunden, aus der die Löschung solcher Rechte hervorgeht, gebührenfrei.
 12. Von der Eintragungsgebühr sind befreit:
 - a) Eintragungen von anderen als in Tarifpost 9 lit. b angeführten Rechten;
 - b) Eintragungen der Anmerkung der Rangordnung der beabsichtigten Verpfändung nach § 53 Abs. 1 letzter Satz GBG 1955;
@@ -918,9 +907,9 @@ Zu Z IV:
 | (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 1/2013) |
 | (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 59/2005) |
 | 6. für die Bekanntmachung der freiwilligen Feilbietung einer Liegenschaft, eines Superädifikats oder Baurechts (§§ 87a, 87b und 87e NO) in der Ediktsdatei | 131 Euro |
-| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO) oder Zwangsverwalterliste (§ 107a EO) |
+| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO) oder Verwalterliste in Exekutionssachen (§ 436 EO) |
 | a) für die Eintragung während des ersten Kalenderjahres ……… | 215 Euro |
-| b) für jede Verlängerung der Eintragung um ein Kalenderjahr … | 44 Euro |
+| b) für jede Verlängerung der Eintragung um ein Kalenderjahr | 44 Euro |
 | 8. für Anträge auf Eintragung in die Liste der Mediatoren (§§ 8 und 11 Abs. 1 des Zivilrechts-Mediations-Gesetzes), sowie für Anträge auf Aufrechterhaltung dieser Eintragung (§ 13 Abs. 2 des Zivilrechts-Mediations-Gesetzes) | 345 Euro |
 | 9. für Anträge auf Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 24 Abs. 1 des Zivilrechts-Mediations-Gesetzes) |
 | a) von Ausbildungseinrichtungen | 1 379 Euro |
@@ -941,7 +930,7 @@ Zu Z IV:
 4. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
-(Anm.: Z 7 aufgehoben durch Art. 4 Z 9, BGBl. I Nr. 38/2019)
+7. Abfragen des Schuldners durch seinen Vertreter (§ 427 Abs. 3 EO) sind von den Abfragegebühren nach Tarifpost 14 Z 17 befreit.
 8. Wird zur Abfrage nach Tarifpost 14 Z 17 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
