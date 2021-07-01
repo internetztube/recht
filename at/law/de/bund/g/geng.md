@@ -500,13 +500,6 @@ Die Privatgläubiger eines Genossenschafters sind nicht befugt, die zum Genossen
 **§. 58.**
 Eine Compensation zwischen Forderungen der Genossenschaft und Privatforderungen des Genossenschaftsschuldners gegen einen Genossenschafter findet während der Dauer der Genossenschaft weder ganz noch theilweise statt. Nach Auflösung der Genossenschaft ist sie zulässig, wenn und soweit die Genossenschaftsforderung dem Genossenschafter bei der Auseinandersetzung überwiesen ist.
 
-## § 59
-<!-- {"label":"§ 59","id":"NOR12019921","since":"1989-08-01"} -->
-
-**§. 59.**
-(1) Hat ein Privatgläubiger eines Genossenschafters nach fruchtlos vollstreckter Execution in dessen Privatvermögen die Execution in das demselben für den Fall seines Ausscheidens aus der Genossenschaft zukommende Guthaben erwirkt, so ist er berechtigt, die Genossenschaft mag auf bestimmte oder unbestimmte Zeit eingegangen sein, behufs seiner Befriedigung nach vorher von ihm geschehener Kündigung das Ausscheiden jenes Genossenschafters zu verlangen.
-(2) Die Kündigung muß mindestens sechs Monate vor Ablauf des Geschäftsjahres der Genossenschaft geschehen.
-
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12019922","since":"1989-08-01"} -->
 
