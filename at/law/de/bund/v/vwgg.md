@@ -29,11 +29,6 @@ language_status: "official"
 § 2. (1) Die Mitglieder des Verwaltungsgerichtshofes sind Berufsrichter/Berufsrichterinnen und in Ausübung ihres richterlichen Amtes unabhängig.
 (2) Die Mitglieder des Verwaltungsgerichtshofes geloben vor Antritt ihres Amtes die unverbrüchliche Beobachtung der Gesetze der Republik Österreich und die gewissenhafte Erfüllung ihrer Amtspflichten. Der Präsident/Die Präsidentin und der Vizepräsident/die Vizepräsidentin leisten die Angelobung vor dem Bundespräsidenten/der Bundespräsidentin, die sonstigen Mitglieder vor der Vollversammlung. Wenn die Vollversammlung im Fall außergewöhnlicher Verhältnisse nicht innerhalb angemessener Frist zusammentreten kann, leisten die sonstigen Mitglieder die Angelobung vor dem Präsidenten/der Präsidentin.
 
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40222450","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
-
-§ 2a. Wenn ein Zusammentritt der Vollversammlung nicht möglich oder nicht zweckmäßig ist, insbesondere um die Verbreitung von COVID-19 zu verhindern, hat die in § 2 vorgesehene Angelobung der Mitglieder des Verwaltungsgerichtshofes – mit Ausnahme der Angelobung des Präsidenten/der Präsidentin und der des Vizepräsidenten/der Vizepräsidentin – vor dem Präsidenten/vor der Präsidentin des Verwaltungsgerichtshofes zu erfolgen.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40148114","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
