@@ -652,6 +652,12 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (10) Fallen in ein Kalenderjahr auch Zeiten einer Bildungsteilzeit, gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (11) Im Übrigen sind Abs. 2, Abs. 4 und Abs. 6 auf die Bildungsteilzeit sinngemäß anzuwenden.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR40232678","since":"2021-07-01"} -->
+
+**Freistellung gegen Entfall des Arbeitsentgeltes**
+§ 59. Eine Freistellung gegen Entfall des Arbeitsentgeltes für die Dauer von mindestens sechs Monaten bis zu einem Jahr, für die eine Förderung aus Mitteln der Arbeitslosenversicherung oder des Arbeitsmarktservice in Anspruch genommen wird, ist zwischen Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber zu vereinbaren. Im Übrigen gilt § 58 Abs. 3, 4 und 6.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40232679","since":"2021-07-01"} -->
 
