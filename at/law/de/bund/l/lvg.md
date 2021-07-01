@@ -302,7 +302,7 @@ an Dienstleistung entfallen.
 (11) Bei einem aus Pflicht- und Bundesschulen bestehenden Schulcluster ist § 26f LDG 1984 sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40222678","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40222682","since":"2021-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Bestellung der Schulleitung**
 § 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter (§ 14 Abs. 1 erster Satz) bestellt, sind auf sie anstelle der §§ 26 und 26a LDG 1984 die nachstehenden Absätze anzuwenden.
@@ -310,7 +310,7 @@ an Dienstleistung entfallen.
 (3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Landesvertragslehrperson in der Funktion Schulleitung ist verpflichtet, binnen vier Jahren und sechs Monaten den Hochschullehrgang „Schulen professionell führen“ im Gesamtumfang von 60 ECTS erfolgreich zu absolvieren. Auf diesen Hochschullehrgang können Ausbildungen oder Lehrgänge angerechnet werden, soweit sie gleichwertig sind und dies im Hinblick auf die Ziele des Hochschullehrganges „Schulen professionell führen“ zweckmäßig ist; auch die gänzliche Anrechnung ist zulässig. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
 (4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 14 Abs. 1 erster Satz vorliegen.
 (5) Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung nach Befassung des zuständigen Personalvertretungsorganes gemäß § 9 Abs. 3 lit. a Bundes-Personalvertretungsgesetz (PVG), BGBl. Nr. 133/1967, von der Leitungsfunktion (vorzeitig) abberufen.
-(6) Kann die Verpflichtung zur Absolvierung des Hochschullehrgangs „Schulen professionell führen“ gemäß § 15 Abs. 3 zweiter Satz aufgrund von Maßnahmen zu COVID-19 nicht rechtzeitig erfüllt werden, hat die landesgesetzlich zuständige Personalstelle auf Antrag der Inhaberin oder des Inhabers der Leitungsfunktion die für die Absolvierung vorgesehene Frist um ein Jahr zu erstrecken. Diese Erstreckung bewirkt eine Verlängerung der Funktionsdauer gemäß § 15 Abs. 3 erster Satz um ein Jahr.
+(Anm.: Abs. 6 mit Ablauf des 30.06.2021 außer Kraft getreten)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40197217","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
