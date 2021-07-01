@@ -308,7 +308,7 @@ den Vertretungsbehörden.
 (4) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Personen, die vom Bundesgebiet aus unerlaubt in das Gebiet eines anderen Staates eingereist sind oder die dort die Voraussetzungen für die Einreise oder zum Aufenthalt nicht oder nicht mehr erfüllen, zur Wiedereinreise in das Bundesgebiet zugelassen werden (Rückübernahmeabkommen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40222625","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40222630","since":"2021-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **3. Abschnitt**
 **Bestimmungen zur Visumpflicht**
@@ -1658,7 +1658,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40229263","since":"2020-12-24","amended_by":"BGBl. I Nr. 146/2020"} -->
+<!-- {"label":"§ 125","id":"NOR40222642","since":"2021-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)
@@ -1708,7 +1708,7 @@ Die Z 1 bis 4 sind auf Drittstaatsangehörige, die straffällig geworden sind (�
 je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt mit der Maßgabe, dass an die Stelle der Hemmung der Frist für die freiwillige Ausreise der Aufschub der Abschiebung gemäß Abs. 31 tritt.
 (33) Die Mitteilung gemäß Abs. 31 Z 4 ist rechtzeitig, wenn sie dem Bundesamt spätestens bis zum Ablauf von drei Wochen ab Zuerkennung der aufschiebenden Wirkung gemäß § 30 Abs. 2 VwGG oder § 85 Abs. 2 VfGG zugeht. Wurde die aufschiebende Wirkung bereits vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zuerkannt, so ist die Mitteilung rechtzeitig, wenn sie dem Bundesamt bis zum Ablauf von drei Wochen nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zugeht. § 55a Abs. 4 erster und zweiter Satz ist sinngemäß anzuwenden.
 (34) Eine rechtzeitige und wirksame Mitteilung gemäß Abs. 33 hat bei Vorliegen der sonstigen Voraussetzungen des Abs. 31 neben dem Aufschub der Abschiebung zur Folge, dass die dem Drittstaatsangehörigen für das frühere Lehrverhältnis erteilte Beschäftigungsbewilligung abweichend von § 7 Abs. 6 Z 1 AuslBG nicht als erloschen gilt.
-(35) Visa gemäß § 20 Abs. 1 Z 8 und 9, die vor Ablauf des 30. Juni 2021 gemäß § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 weitergelten, behalten ihre Gültigkeit bis zu dem Ablauf der Gültigkeitsdauer, dem Widerruf oder dem Erlöschen der zugrundeliegenden Beschäftigungsbewilligung gemäß § 5 AuslBG.
+(Anm.: Abs. 35 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40231585","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
