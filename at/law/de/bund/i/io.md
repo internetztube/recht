@@ -50,13 +50,13 @@ language_status: "official"
 (2) Tritt er eine Erbschaft nicht an oder lehnt er ein Vermächtnis oder die Annahme einer unentgeltlichen Zuwendung unter Lebenden ab, so scheidet das Recht aus der Insolvenzmasse aus.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40118384","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40233183","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Unterhalt des Schuldners und seiner Familie**
 **§ 5.**
 (1) Der Schuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Schuldner durch eigene Tätigkeit erwirbt oder was ihm während des Insolvenzverfahrens unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
 (2) Soweit dem Schuldner nichts zu überlassen ist, hat der Insolvenzverwalter mit Zustimmung des Gläubigerausschusses ihm und seiner Familie das zu gewähren, was zu einer bescheidenen Lebensführung unerläßlich ist; jedoch ist der Schuldner aus der Masse nicht zu unterstützen, soweit er nach seinen Kräften zu einem Erwerb durch eigene Tätigkeit imstande ist.
-(3) Wohnt der Schuldner in einem zur Insolvenzmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Schuldners die Vorschriften des § 105 E. O. sinngemäß anzuwenden.
+(3) Wohnt der Schuldner in einem zur Insolvenzmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Schuldners die Vorschriften des § 105 EO sinngemäß anzuwenden.
 (4) Das Insolvenzgericht hat dem Schuldner die Miet- und sonstigen Nutzungsrechte an Wohnungen zur freien Verfügung zu überlassen, wenn sie Wohnräume betreffen, die für den Schuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen unentbehrlich sind.
 
 ## § 6
@@ -119,7 +119,7 @@ language_status: "official"
 (3) Das Exekutionsgericht hat auf Antrag des Insolvenzverwalters oder auf Ersuchen des Insolvenzgerichts ein Exekutionsverfahren wegen eines Aussonderungs- oder eines Absonderungsanspruchs, ausgenommen die Begründung eines richterlichen Pfand- oder Befriedigungsrechts, so weit und so lange aufzuschieben, als der Berechtigte Erfüllung nicht verlangen kann. Die Frist des § 256 Abs. 2 EO verlängert sich um die Zeit der Aufschiebung. Das aufgeschobene Exekutionsverfahren ist nach Ablauf der Aufschiebungsfrist nur auf Antrag des Berechtigten wieder aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40233281","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40233184","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **§ 12.**
 (1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Eröffnung des Insolvenzverfahrens; sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach § 208 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
@@ -1203,12 +1203,12 @@ Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführu
 (2) In das Vermögensverzeichnis hat der Schuldner eine Erklärung darüber beizufügen, ob innerhalb der letzten zwei Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zwei Jahre vor Stellung des Antrags zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie gemäß § 29 Z 1 der Anfechtung entzogen sind, außer Betracht.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40118484","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 101","id":"NOR40233185","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Maßregeln in Ansehung der Person des Schuldners.**
 **§ 101.**
 (1) Das Insolvenzgericht kann den Schuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Schuldner in Haft nehmen, wenn er die im § 99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Insolvenzgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
-(2) Die Haft ist nach den Bestimmungen der §§ 360 bis 366 E.O. zu vollziehen. Die Gesamtdauer der nach der Eröffnung des Insolvenzverfahrens verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Insolvenzverfahrens.
+(2) Die Haft ist nach den Bestimmungen der §§ 360 bis 366 EO zu vollziehen. Die Gesamtdauer der nach der Eröffnung des Insolvenzverfahrens verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Insolvenzverfahrens.
 (3) Vor der Beschlußfassung über die Haft oder deren Aufhebung ist, soweit dies tunlich ist, der Gläubigerausschuß zu vernehmen.
 
 ## § 102
@@ -1404,15 +1404,15 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Das Insolvenzgericht hat dem Schuldner, soweit dies rechtzeitig möglich und im Hinblick auf Abs. 1 noch geboten ist, Gelegenheit zur Äußerung (§ 259 Abs. 3) zu geben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40118494","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 119","id":"NOR40233186","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Gerichtliche Veräußerung.**
 **§ 119.**
 (1) Die zur Insolvenzmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Insolvenzverwalters vom Insolvenzgericht beschlossen wird.
 (2) Auf gerichtliche Veräußerungen sind die Vorschriften der Exekutionsordnung mit nachstehenden Abweichungen sinngemäß anzuwenden:
 - 1. dem Insolvenzverwalter kommt die Stellung eines betreibenden Gläubigers zu;
-- 2. § 200 Z 3 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach § 146 Abs. 2 EO und die Zweijahresfrist des § 151 Abs. 3 EO sind nicht anzuwenden;
-- 3. die Einhaltung der in § 140 Abs. 1 und § 169 Abs. 2 EO bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
+- 2. § 148 Z 2 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach § 146 Abs. 2 EO und die Zweijahresfrist des § 188 Abs. 4 EO sind nicht anzuwenden;
+- 3. die Einhaltung der in § 140 Abs. 1 und § 167 Abs. 2 EO bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
 - 4. der Kostenersatz des Insolvenzverwalters für die Veräußerung einer Sondermasse richtet sich nach § 82d.
 (3) Bei einer gerichtlichen Veräußerung hat das Exekutionsgericht die Veräußerung und die Verteilung des Erlöses unter die Absonderungsgläubiger vorzunehmen.
 (4) Der Insolvenzverwalter kann in jedes gegen den Schuldner im Zuge befindliche Zwangsvollstreckungsverfahren als betreibender Gläubiger eintreten.
@@ -2246,6 +2246,18 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 (3) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
 (4) Solange die Voraussetzungen nach Abs. 1 vorliegen, ist § 123a nicht anzuwenden.
 
+## § 183a
+<!-- {"label":"§ 183a","id":"NOR40233192","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Gläubigerantrag**
+§ 183a. Wenn es nach öffentlicher Bekanntmachung der offenkundigen Zahlungsunfähigkeit an einem zur Deckung der Kosten des Schuldenregulierungsverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Antrag eines Gläubigers auf Eröffnung des Verfahrens aus diesem Grund nicht abzuweisen.
+
+## § 183b
+<!-- {"label":"§ 183b","id":"NOR40233193","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Kostendeckendes Vermögen**
+§ 183b. § 71 ist im Schuldenregulierungsverfahren nur anzuwenden, wenn die Voraussetzungen zur Entziehung der Eigenverwaltung vorliegen.
+
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40194008","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
@@ -2256,6 +2268,14 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 - 2. im Abschöpfungsverfahren aus den Beträgen, die der Treuhänder durch Abtretung der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlangt, und aus sonstigen Leistungen des Schuldners oder Dritter, die der Treuhänder erhält,
 zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Der Schuldner ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, die vorläufig aus Amtsgeldern gezahlt und dem Bund noch nicht ersetzt wurden, soweit und sobald er ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Drei Jahre nach Beendigung oder Einstellung des Abschöpfungsverfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
+
+## § 184a
+<!-- {"label":"§ 184a","id":"NOR40233194","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Gesamtvollstreckung – Verträge und Insolvenzforderungen**
+§ 184a. (1) Das auf Antrag eines Gläubigers eröffnete Schuldenregulierungsverfahren ist im Insolvenzedikt auch als Gesamtvollstreckung zu bezeichnen. Die Gesamtvollstreckung ist zu beenden, sobald der Schuldner die Annahme eines Sanierungsplans oder Zahlungsplans oder die Einleitung eines Abschöpfungsverfahrens beantragt. Die Beendigung ist öffentlich bekannt zu machen; sie wird mit Ablauf des Tages der öffentlichen Bekanntmachung wirksam und ist nicht anfechtbar.
+(2) Während einer Gesamtvollstreckung können Vertragspartner des Schuldners mit dem Schuldner geschlossene Verträge nach § 5 Abs. 4 und die zur Benutzung einer solchen Wohnung notwendigen Verträge, insbesondere zur Energieversorgung, nur aus wichtigem Grund auflösen, solange der Schuldner die während des Verfahrens anfallenden Entgelte leistet. § 25a Abs. 1 zweiter Satz und Abs. 2 ist anzuwenden.
+(3) Forderungen von Gläubigern, denen vertragliche vermögensrechtliche Ansprüche an den Schuldner bei Beendigung der Gesamtvollstreckung zustehen, sind Insolvenzforderungen, wenn sie weder Masseforderungen sind noch aus Verträgen zur Deckung des dringenden Lebensbedarfs stammen, nicht jedoch die Zinsen für diese Forderungen. Diese Insolvenzgläubiger sind zur Anmeldung ihrer Forderungen aufzufordern.
 
 ## § 185
 <!-- {"label":"§ 185","id":"NOR40030211","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
@@ -2269,11 +2289,11 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Der Schuldner hat die Angaben nach Abs. 1, soweit zumutbar, zu belegen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40118510","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 186","id":"NOR40233187","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Eigenverwaltung**
 § 186. (1) Im Schuldenregulierungsverfahren steht dem Schuldner, sofern das Gericht nicht anderes bestimmt, die Verwaltung der Insolvenzmasse zu (Eigenverwaltung).
-(2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Insolvenzverwalter zu bestellen, wenn
+(2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen, wenn
 - 1. die Vermögensverhältnisse des Schuldners nicht überschaubar sind, insbesondere wegen der Zahl der Gläubiger und der Höhe der Verbindlichkeiten, oder
 - 2. Umstände bekannt sind, die erwarten lassen, daß die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird, oder
 - 3. der Schuldner nicht ein genaues Vermögensverzeichnis vorgelegt hat.
@@ -2292,11 +2312,12 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Die Zustimmung nach Abs. 1 Z 3 und 4 kann allgemein für bestimmte Arten von Rechtshandlungen erteilt werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40118512","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 188","id":"NOR40233188","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Feststellung der Forderungen**
 § 188. (1) Bei Eigenverwaltung hat der Schuldner in der Prüfungstagsatzung bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit abzugeben; Vorbehalte des Schuldners bei Abgabe dieser Erklärungen sind unzulässig. Die vom Schuldner abgegebenen Erklärungen hat das Gericht im Anmeldungsverzeichnis anzumerken. Gibt der Schuldner zu einer Forderung keine Erklärung ab, so gilt die Forderung als anerkannt.
 (2) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Schuldner anerkannt und von keinem hiezu berechtigten Insolvenzgläubiger bestritten worden ist.
+(3) Eine Forderung gilt vom Schuldner als anerkannt, wenn er diese in der Tagsatzung nicht ausdrücklich bestreitet. Nimmt er an der Tagsatzung nicht teil, so ist sie zu erstrecken. Nimmt er neuerlich nicht teil, so gilt die angemeldete Forderung als anerkannt. Auf diese Rechtsfolge ist der Schuldner in der neuerlichen Ladung hinzuweisen.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR40194009","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
@@ -2304,13 +2325,38 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 **Anfechtung**
 § 189. Zur Anfechtung von Rechtshandlungen nach den §§ 27 bis 43 ist jeder Insolvenzgläubiger berechtigt. Aus dem Erlangten sind dem Insolvenzgläubiger die ihm entstandenen Kosten vorweg zu erstatten. Hat die Gläubigerversammlung den Insolvenzgläubiger mit der Anfechtung beauftragt, so sind diesem die entstandenen Kosten, soweit sie nicht aus dem Erlangten gedeckt werden können, aus der Insolvenzmasse zu ersetzen.
 
+## § 189a
+<!-- {"label":"§ 189a","id":"NOR40233195","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Überprüfung der Vermögenslage**
+§ 189a. Ist ein Insolvenzverwalter nicht bestellt, so gilt Folgendes:
+- 1. Das Gericht hat alle sechs Monate eine Auskunft beim Dachverband der Sozialversicherungsträger einzuholen, bei einem Hinweis auf einen möglichen Drittschuldner auch früher.
+- 2. Das Gericht hat jährlich zu prüfen, ob der Schuldner Vermögen erworben hat, insbesondere durch Einsicht in das Grundbuch und eine Anfrage nach § 25b Abs. 2a EO.
+- 3. Der Schuldner hat jährlich sein Vermögensverzeichnis zu ergänzen und zu bekräftigen; § 48 Abs. 1 und 2 EO ist anzuwenden.
+- 4. Das Vollstreckungsorgan hat alle zwei Jahre an geeigneten Orten, insbesondere am Wohnort des Schuldners, zu prüfen, ob der Schuldner Vermögen erworben hat.
+- 5. Bei Hinweisen auf erworbenes Vermögen ist ein Inventar über das neu erworbene Vermögen zu errichten.
+
+## § 189b
+<!-- {"label":"§ 189b","id":"NOR40233196","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Arbeitseinkommen**
+§ 189b. (1) Das Insolvenzgericht hat auf Antrag oder von Amts wegen
+- 1. die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach § 292 EO zusammenzurechnen,
+- 2. den unpfändbaren Freibetrag nach § 292a EO zu erhöhen oder
+- 3. den unpfändbaren Freibetrag nach § 292b EO herabzusetzen.
+(2) Das Insolvenzgericht hat überdies auf Antrag nach freier Überzeugung im Sinn des § 273 ZPO zu entscheiden,
+- 1. ob bei der Berechnung des unpfändbaren Freibetrags Unterhaltspflichten zu berücksichtigen sind und
+- 2. ob und inwieweit ein Bezug oder Bezugsteil pfändbar ist, insbesondere auch, ob die Entschädigungen nach § 290 Abs. 1 Z 1 EO dem tatsächlich erwachsenden Mehraufwand entsprechen.
+(3) Die Entscheidungen des Exekutionsgerichts nach §§ 292, 292a, 292b und 292g EO bleiben bei Eröffnung des Insolvenzverfahrens über das Vermögen des Verpflichteten wirksam. Das Insolvenzgericht kann sie auf Antrag eines Gläubigers oder des Schuldners abändern, auf Antrag eines Gläubigers, in dessen Exekutionsverfahren die Entscheidung ergangen ist, oder des Schuldners nur bei Änderung der Umstände.
+(4) Ein Beschluss nach Abs. 1 bis 3 ist öffentlich bekanntzumachen und dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
+
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40118514","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 190","id":"NOR40233189","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Bestellung eines Insolvenzverwalters**
-§ 190. (1) Ein Insolvenzverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht.
+§ 190. (1) Ein Insolvenzverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht. Bei Eröffnung eines Schuldenregulierungsverfahrens auf Antrag eines Gläubigers nach öffentlicher Bekanntmachung der offenkundigen Zahlungsunfähigkeit ist ein Insolvenzverwalter nur zu bestellen, wenn der Antragsteller auf Anordnung des Gerichts einen von diesem zu bestimmenden Betrag zur Deckung der Entlohnung vorschussweise erlegt. Selbst wenn die Voraussetzungen zur Entziehung der Eigenverwaltung vorliegen und kein Insolvenzverwalter bestellt wird, ist § 187 Abs. 1 Z 2 anzuwenden.
 (2) Das Gericht kann für einzelne, mit besonderen Schwierigkeiten verbundene Tätigkeiten von Amts wegen oder auf Antrag eines Insolvenzgläubigers oder des Schuldners einen Insolvenzverwalter mit einem auf diese Tätigkeiten beschränkten Geschäftskreis bestellen.
-(3) Die nach diesem Gesetz dem Insolvenzverwalter zugewiesenen Obliegenheiten sind, soweit ein Insolvenzverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Insolvenzgericht eine unbewegliche Sache der Insolvenzmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des § 96 Abs. 1 Vollstreckungsorgane beauftragen.
+(3) Die nach diesem Gesetz dem Insolvenzverwalter zugewiesenen Obliegenheiten sind, soweit ein Insolvenzverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Insolvenzgericht eine unbewegliche Sache der Insolvenzmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des § 96 Abs. 1 Vollstreckungsorgane beauftragen. Die beweglichen Sachen sind vom Gerichtsvollzieher zu verwerten und Forderungen von ihm einzuziehen.
 
 ## § 191
 <!-- {"label":"§ 191","id":"NOR40194013","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
@@ -2324,6 +2370,18 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 
 **Vertretung des Schuldners durch eine anerkannte Schuldenberatungsstelle**
 § 192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
+
+## § 192a
+<!-- {"label":"§ 192a","id":"NOR40233197","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Verteilungen**
+§ 192a. Verteilungen an die Insolvenzgläubiger sind durchzuführen, sobald eine Quote von zumindest 10% verteilt werden kann, jedenfalls aber nach drei Jahren.
+
+## § 192b
+<!-- {"label":"§ 192b","id":"NOR40233198","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+
+**Aufhebung wegen dauerhaft fehlenden pfändbaren Bezugs**
+§ 192b. Das Schuldenregulierungsverfahren ist nach § 123a oder § 139 erst aufzuheben, wenn der Schuldner seit mehr als fünf Jahren keinen den unpfändbaren Freibetrag übersteigenden Bezug hatte und ein solcher nicht zu erwarten ist. Vor der Aufhebung sind der Schuldner und die Insolvenzgläubiger einzuvernehmen; der Schuldner ist überdies auf eine mögliche Beratung bei einer staatlich anerkannten Schuldenberatungsstelle hinzuweisen.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40194014","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
@@ -2397,7 +2455,7 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (4) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, in der Insolvenzdatei anzumerken. Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40194017","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 201","id":"NOR40233190","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Einleitungshindernisse**
 § 201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
@@ -2405,10 +2463,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 2. der Schuldner während des Insolvenzverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
 - 2a. der Schuldner während des Insolvenzverfahrens nicht eine angemessene Erwerbstätigkeit ausgeübt oder, wenn er ohne Beschäftigung war, sich nicht um eine solche bemüht oder eine zumutbare Tätigkeit abgelehnt hat oder
 - 2b. der Schuldner dem Vertretungsorgan einer juristischen Person oder Personengesellschaft angehört oder in den letzten fünf Jahren vor Eröffnung des Insolvenzverfahrens angehört hat und im Insolvenzverfahren der juristischen Person oder Personengesellschaft die Auskunfts- oder Mitwirkungspflicht nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
-- 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens vorsätzlich oder grob fahrlässig die Befriedigung der Insolvenzgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
+- 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Einleitung des Abschöpfungsverfahrens vorsätzlich oder grob fahrlässig die Befriedigung der Insolvenzgläubiger dadurch vereitelt oder geschmälert hat, dass er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
 - 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Insolvenzforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
 - 5. dem Zahlungsplan nach § 195 Z 3 die Bestätigung versagt wurde oder
-- 6. vor weniger als 20 Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens ein Abschöpfungsverfahren eingeleitet wurde.
+- 6. vor weniger als 20 Jahren vor dem Antrag auf Durchführung eines Abschöpfungsverfahrens bereits ein Abschöpfungsverfahren eingeleitet wurde.
 (2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Insolvenzgläubigers abzuweisen. Der Insolvenzgläubiger hat den Abweisungsgrund glaubhaft zu machen.
 
 ## § 202
@@ -2447,10 +2505,10 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 (2) §§ 82b und 82c sind anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Insolvenzgericht. § 125 ist anzuwenden.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40118525","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 205","id":"NOR40233191","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Änderung des unpfändbaren Betrags der Einkünfte aus einem Arbeitsverhältnis**
-§ 205. (1) Auf Antrag des Treuhänders, eines Insolvenzgläubigers oder des Schuldners hat das Insolvenzgericht die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach § 292 EO zusammenzurechnen, den unpfändbaren Freibetrag nach § 292a EO zu erhöhen oder nach § 292b EO herabzusetzen.
+§ 205. (1) Auf Antrag des Treuhänders, eines Insolvenzgläubigers oder des Schuldners hat das Insolvenzgericht die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach § 292 EO zusammenzurechnen, den unpfändbaren Freibetrag nach § 292a EO zu erhöhen oder nach § 292b EO herabzusetzen. Die im Insolvenzverfahren oder vom Exekutionsgericht getroffenen Entscheidungen nach §§ 292, 292a, 292b und 292g EO bleiben wirksam.
 (2) Der Beschluß nach Abs. 1 ist öffentlich bekanntzumachen und dem Treuhänder, dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
 
 ## § 206
