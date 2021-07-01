@@ -13,10 +13,10 @@ language_status: "official"
 # Erklärung von Verstößen gegen bestimmte einstweilige Verfügungen zum Schutz vor Gewalt und zum Schutz vor Eingriffen in die Privatsphäre zu Verwaltungsübertretungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40217869","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40233256","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **Strafbestimmung bei Zuwiderhandeln gegen einstweilige Verfügungen zum Schutz vor Gewalt und Eingriffen in die Privatsphäre sowie gegen Schutzmaßnahmen**
-§ 1. (1) Wer einer in einer einstweiligen Verfügung nach §§ 382b, 382e Abs. 1 Z 1 und Z 2 erster Fall und § 382g Abs. 1 Z 1, 3 und 8 des Gesetzes vom 27. Mai 1896 über das Exekutions- und Sicherungsverfahren (Exekutionsordnung – EO), RGBl. Nr. 79/1896, oder in einer nach § 420 EO angeordneten Vollstreckung einer ausländischen Schutzmaßnahme getroffenen Anordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, zu bestrafen.
+§ 1. (1) Wer einer in einer einstweiligen Verfügung nach §§ 382b, 382c Z 1, Z 2 erster Fall und Z 3 und § 382d Z 1, 3 und 8 des Gesetzes vom 27. Mai 1896 über das Exekutions- und Sicherungsverfahren (Exekutionsordnung – EO), RGBl. Nr. 79/1896, oder in einer nach § 420 EO angeordneten Vollstreckung einer ausländischen Schutzmaßnahme getroffenen Anordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, zu bestrafen.
 (2) Von der Verhängung einer Strafe ist abzusehen, wenn auf Grund des Verstoßes gegen eine Anordnung im Sinne des Abs. 1 vom Exekutionsgericht anlässlich der Bewilligung einer Exekution gemäß § 355 EO bereits eine Strafe verhängt wurde.
 
 ## § 2
