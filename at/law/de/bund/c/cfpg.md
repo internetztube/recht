@@ -137,6 +137,13 @@ die Richtigkeit der vom Zuschussempfänger zum Zwecke der Erlangung eines Zuschu
 § 12. (1) Zuständig für die Prüfung von Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 AMSG ist das für die Lohnsteuerprüfung (§ 86 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988) zuständige Finanzamt.
 (2) Das die Lohnsteuerprüfung durchführende Organ ist berechtigt, anlässlich der Durchführung einer Lohnsteuerprüfung die Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Auszahlung angegebenen Daten zu überprüfen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40235139","since":"2021-07-01"} -->
+
+**Überprüfung außerhalb der Lohnsteuerprüfung**
+§ 12a. (1) Das zuständige Finanzamt ist berechtigt, Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 und 9 AMSG mittels Durchführung von allgemeinen Aufsichtsmaßnahmen (§ 143, § 144 BAO) auch außerhalb einer Lohnsteuerprüfung zu überprüfen. Das zuständige Finanzamt darf um deren Durchführung das Amt für Betrugsbekämpfung sowie den Prüfdienst für Lohnabgaben und Beiträge ersuchen. Organe des Amtes für Betrugsbekämpfung sowie des Prüfdienstes für Lohnabgaben und Beiträge werden dabei als Organe des zuständigen Finanzamtes tätig.
+(2) Das die Aufsichtsmaßnahme durchführende Organ ist berechtigt, die Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 und 9 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Auszahlung angegebenen Daten zu überprüfen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40230802","since":"2021-01-08"} -->
 
