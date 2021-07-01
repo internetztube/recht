@@ -13,26 +13,26 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40177057","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40233205","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich, Allgemeines**
 **Gegenstand der Einbringung im Justizverwaltungsweg**
 § 1. Von Amts wegen sind folgende Beträge einzubringen:
-- 1. Gerichts- und Justizverwaltungsgebühren;
+- 1. Gerichts- und Justizverwaltungsgebühren einschließlich der Vollzugsgebühren;
 - 2. Geldstrafen und Geldbußen aller Art mit Ausnahme jener nach Z 3, Zwangsgelder, Zwangs- und Beugestrafen, die von ordentlichen Gerichten (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter) verhängt worden sind oder deren Einbringung nach besonderen Vorschriften den ordentlichen Gerichten obliegt, von ordentlichen Gerichten und Justizbehörden verhängte Ordnungs- und Mutwillensstrafen sowie die Kosten des elektronisch überwachten Hausarrests (§ 156b Abs. 3 StVG);
 - 3. von ordentlichen Gerichten in Strafsachen verhängte Geldstrafen aller Art, konfiszierte Ersatzwerte sowie für verfallen erklärte Geldbeträge;
 - 4. Kosten des Strafverfahrens und des Disziplinarverfahrens (ausgenommen in Disziplinarangelegenheiten der Rechtsanwälte und Rechtsanwaltsanwärter), die nicht bereits durch Einhebung gemäß § 32 Abs. 3 StVG hereingebrachten Beiträge zu den Kosten des Strafvollzugs und der Unterbringung nach § 21 Abs. 1 oder 2, § 22 oder § 23 StGB, sofern sie nicht für uneinbringlich erklärt worden sind, sowie die Kosten der Vollstreckung einer Haftstrafe, die von einem ordentlichen Gericht als Ordnungs-, Zwangs- oder Sicherungsmittel oder nach der Verordnung betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, verhängt worden ist;
 - 5. in bürgerlichen Rechtssachen alle Kosten, die aus Amtsgeldern berichtigt oder sonst vom Bund vorläufig getragen wurden, sofern sie von einer Partei zu ersetzen sind. Solche Kosten sind insbesondere
   - a) die Kosten von Amtshandlungen außerhalb des Gerichtes,
-  - b) die Vollzugsgebühren nach dem Vollzugsgebührengesetz,
+(Anm.: lit. b aufgehoben durch Art. 6 Z 2, BGBl. I Nr. 86/2021)
   - c) die Gebühren der Zeugen, Sachverständigen, Dolmetscher und Beisitzer; von Amts wegen einzubringen sind auch die diesen rechtskräftig auferlegten Rückzahlungen,
   - d) die Einschaltungskosten,
   - e) die anlässlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten mit Ausnahme der Belohnung eines gerichtlich bestellten Verwahrers (Z 6 lit. a),
   - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten und die notwendigen Barauslagen ihres Vertreters sowie die Kosten eines Kurators, die die Partei sonst zu bestreiten gehabt hätte,
   - g) die gemäß § 73b Abs. 2 ZPO bestimmten Kosten der psychosozialen Prozessbegleitung;
 - 6. die aus Anlass eines Verfahrens vor den ordentlichen Gerichten für dritte Personen oder Stellen auf deren Antrag einzubringenden Beträge, insbesondere
-  - a) die Entlohnung des Zwangsverwalters (§ 113 EO) und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
+  - a) die Entlohnung des Verwalters (§ 82 EO) und des Zwangsverwalters (§ 113 EO) sowie die Belohnung des gerichtlich bestellten Verwahrers,
   - b) die gerichtlich bestimmten Gebühren der Notare für ihre Amtshandlungen als Gerichtskommissäre,
   - c) die Kosten der durch einen gerichtlich bestellten Revisor vorgenommenen Revision von Erwerbs- und Wirtschaftsgenossenschaften,
   - d) die gerichtlich bestimmten Gebühren der Sachverständigen und Dolmetscher;
@@ -153,13 +153,13 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40187976","since":"2017-01-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40233206","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **3. Abschnitt**
 **Vollstreckung der im Vorschreibungsverfahren bestimmten Beträge**
 **Einbringungsstelle**
 § 11. (1) Ist der Zahlungspflichtige säumig, so sind die nach dem zweiten Abschnitt bestimmten Beträge samt der unberichtigten Verfahrenskosten im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
-(2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
+(2) Soll nicht nur Exekution auf bewegliche Sachen (§§ 249 bis 288 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
 (3) Das Exekutionsgericht hat die Exekution aufzuschieben,
 - 1. auf Antrag der Einbringungsstelle, wenn ein Antrag auf Stundung oder Nachlass gestellt wurde und die Einbringung aufgeschoben wird (§ 9 Abs. 3);
 - 2. auf Antrag der Einbringungsstelle und des Verpflichteten, wenn bei dem Gericht oder der Behörde des Grundverfahrens (§ 6 Abs. 1) ein Verfahren anhängig gemacht wurde, dessen Ergebnis zum Wegfall einer bereits rechtskräftig festgestellten Zahlungspflicht führen kann.
