@@ -961,11 +961,11 @@ zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. I
 (3) Von der Bekanntmachung in der Ediktsdatei sind der Eigentümer und der Vorkaufsberechtigte zu verständigen.
 
 ## § 87c
-<!-- {"label":"§ 87c","id":"NOR40097918","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 87c","id":"NOR40233225","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 § 87c. (1) Begehrt der Eigentümer die Versteigerung durch einen Rechtsanwalt oder einen hiezu befugten Gewerbetreibenden, so ist die Versteigerung durch diesen durchzuführen. Dieser muss zur Deckung der aus der Durchführung der Versteigerung gegen ihn entstehenden Schadenersatzansprüche über eine dem § 21a RAO entsprechende Haftpflichtversicherung verfügen. In diesem Fall hat der Notar die Versteigerung zu beurkunden. Andernfalls hat der Notar die Versteigerung selbst durchzuführen und zu beurkunden. Die Beurkundung des tatsächlichen Vorgangs der Versteigerung erfolgt in jedem Fall in sinngemäßer Anwendung des § 88 durch Aufnahme eines Protokolls, dem die unterfertigten Feilbietungsbedingungen als Beilage beizuheften sind.
 (2) Mit der Teilnahme an der Versteigerung unterwerfen sich die Bieter den Feilbietungsbedingungen. Der Eigentümer und die Bieter haben vor der Versteigerung die Feilbietungsbedingungen zu unterfertigen. Die Unterfertigung durch einen Machthaber des Eigentümers ist nur dann statthaft, wenn der Machtgeber eine auf dieses Geschäft lautende beglaubigte Vollmacht ausgestellt hat, die zum Versteigerungszeitpunkt nicht älter als einen Monat ist.
-(3) Für die Versteigerung sind, soweit nicht durch die Feilbietungsbedingungen anderes angeordnet ist, die Bestimmungen der Exekutionsordnung, insbesondere § 177 Abs. 4 und §§ 179, 180 und 181 EO, sinngemäß anzuwenden. Das Meistbot hat der Meistbieter beim Notar zu erlegen.
+(3) Für die Versteigerung sind, soweit nicht durch die Feilbietungsbedingungen anderes angeordnet ist, die Bestimmungen der Exekutionsordnung, insbesondere §§ 85 und 86, mit Ausnahme von § 85 Abs. 2 erster und zweiter Satz EO, sinngemäß anzuwenden. Das Meistbot hat der Meistbieter beim Notar zu erlegen.
 (4) Der Eigentümer kann seinen Auftrag zur Feilbietung zurückziehen, solange kein gültiges Gebot abgegeben wurde; später nur dann, wenn alle, die bereits geboten haben, ausdrücklich zustimmen oder der Eigentümer sich die Genehmigung des Verkaufs auf eine bestimmte Zeit vorbehalten hat, worauf in der Bekanntmachung in der Ediktsdatei hinzuweisen ist.
 
 ## § 87d
