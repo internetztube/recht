@@ -705,16 +705,16 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (3) Die Behörde hat den Grad der Integration des Drittstaatsangehörigen, insbesondere die Selbsterhaltungsfähigkeit, die schulische und berufliche Ausbildung, die Beschäftigung und die Kenntnisse der deutschen Sprache zu berücksichtigen. Der Nachweis einer oder mehrerer Voraussetzungen des § 60 Abs. 2 Z 1 bis 3 kann auch durch Vorlage einer einzigen Patenschaftserklärung (§ 2 Abs. 1 Z 26) erbracht werden. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40171184","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40233261","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
 **„Aufenthaltsberechtigung besonderer Schutz“**
 § 57. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist von Amts wegen oder auf begründeten Antrag eine „Aufenthaltsberechtigung besonderer Schutz“ zu erteilen:
 - 1. wenn der Aufenthalt des Drittstaatsangehörigen im Bundesgebiet gemäß § 46a Abs. 1 Z 1 oder Z 3 FPG seit mindestens einem Jahr geduldet ist und die Voraussetzungen dafür weiterhin vorliegen, es sei denn, der Drittstaatsangehörige stellt eine Gefahr für die Allgemeinheit oder Sicherheit der Republik Österreich dar oder wurde von einem inländischen Gericht wegen eines Verbrechens (§ 17 StGB) rechtskräftig verurteilt. Einer Verurteilung durch ein inländisches Gericht ist eine Verurteilung durch ein ausländisches Gericht gleichzuhalten, die den Voraussetzungen des § 73 StGB entspricht,
 - 2. zur Gewährleistung der Strafverfolgung von gerichtlich strafbaren Handlungen oder zur Geltendmachung und Durchsetzung von zivilrechtlichen Ansprüchen im Zusammenhang mit solchen strafbaren Handlungen, insbesondere an Zeugen oder Opfer von Menschenhandel oder grenzüberschreitendem Prostitutionshandel oder
-- 3. wenn der Drittstaatsangehörige, der im Bundesgebiet nicht rechtmäßig aufhältig oder nicht niedergelassen ist, Opfer von Gewalt wurde, eine einstweilige Verfügung nach §§ 382b oder 382e EO, RGBl. Nr. 79/1896, erlassen wurde oder erlassen hätte werden können und der Drittstaatsangehörige glaubhaft macht, dass die Erteilung der „Aufenthaltsberechtigung besonderer Schutz“ zum Schutz vor weiterer Gewalt erforderlich ist.
+- 3. wenn der Drittstaatsangehörige, der im Bundesgebiet nicht rechtmäßig aufhältig oder nicht niedergelassen ist, Opfer von Gewalt wurde, eine einstweilige Verfügung nach §§ 382b oder 382c EO, RGBl. Nr. 79/1896, erlassen wurde oder erlassen hätte werden können und der Drittstaatsangehörige glaubhaft macht, dass die Erteilung der „Aufenthaltsberechtigung besonderer Schutz“ zum Schutz vor weiterer Gewalt erforderlich ist.
 (2) Hinsichtlich des Vorliegens der Voraussetzungen nach Abs. 1 Z 2 und 3 hat das Bundesamt vor der Erteilung der „Aufenthaltsberechtigung besonderer Schutz“ eine begründete Stellungnahme der zuständigen Landespolizeidirektion einzuholen. Bis zum Einlangen dieser Stellungnahme bei der Behörde ist der Ablauf der Fristen gemäß Abs. 3 und § 73 AVG gehemmt.
 (3) Ein Antrag gemäß Abs. 1 Z 2 ist als unzulässig zurückzuweisen, wenn ein Strafverfahren nicht begonnen wurde oder zivilrechtliche Ansprüche nicht geltend gemacht wurden. Die Behörde hat binnen sechs Wochen über den Antrag zu entscheiden.
-(4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
+(4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382c EO nicht vorliegt oder nicht erlassen hätte werden können.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40231601","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
@@ -885,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40233262","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 73","id":"NOR40235265","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
