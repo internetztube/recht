@@ -3581,7 +3581,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 - 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
 - 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
 (5) Abs. 1 bis 4 ist auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
-(6) Kann die Verpflichtung zur Absolvierung des Schulmanagementkurses – Berufsbegleitender Weiterbildungslehrgang gemäß Abs. 1 in Verbindung mit § 207h Abs. 2 BDG 1979 aufgrund von Maßnahmen zu COVID-19 nicht rechtzeitig erfüllt werden, hat die Zentralstelle auf Antrag der Inhaberin oder des Inhabers der Leitungsfunktion die für die Absolvierung vorgesehene Frist um ein Jahr zu erstrecken. Diese Erstreckung bewirkt eine Verlängerung der Funktionsdauer im Sinne des § 207h Abs. 1 BDG 1979 um ein Jahr.
+(Anm.: Abs. 6 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 90b
 <!-- {"label":"§ 90b","id":"NOR40160551","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
