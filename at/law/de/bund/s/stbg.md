@@ -728,7 +728,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40231597","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 64a","id":"NOR40235249","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -765,7 +765,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (28) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 56/2018 anhängige Verfahren sind nach den Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2018 zu Ende zu führen.
 (29) Die §§ 11a Abs. 7, 15 Abs. 1 Z 4 und 64a Abs. 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. Die §§ 7a Abs. 3, 12 Abs. 1 Z 2, 21 Abs. 2, 27 Abs. 2, 28 Abs. 4 und 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft. § 11a Abs. 4 Z 1 tritt mit Ablauf des 31. August 2018 außer Kraft.
 (30) Der § 58c Abs. 1a und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2019 tritt mit 1. September 2020 in Kraft.
-(31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
+(31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (32) Die §§ 9 und 16 Abs. 1 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
 
 ## § 66
