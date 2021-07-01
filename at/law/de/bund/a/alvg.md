@@ -178,7 +178,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40231603","since":"2021-01-01","amended_by":"BGBl. I Nr. 41/2021"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40235316","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -186,7 +186,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 2. nicht mehr der Pflichtversicherung in der Pensionsversicherung unterliegt oder dieser ausschließlich auf Grund eines Einheitswertes, der kein Einkommen über der Geringfügigkeitsgrenze erwarten lässt, unterliegt oder auf Grund des Weiterbestehens der Pflichtversicherung für den Zeitraum, für den Kündigungsentschädigung gebührt oder eine Ersatzleistung für Urlaubsentgelt oder eine Urlaubsabfindung gewährt wird (§ 16 Abs. 1 lit. k und l), unterliegt und
 - 3. keine neue oder weitere (unselbständige oder selbständige) Erwerbstätigkeit (Beschäftigung) ausübt.
 (2) Ein selbständiger Pecher gilt in der Zeit der saisonmäßigen Erwerbsmöglichkeit, das ist vom dritten Montag im März bis einschließlich dritten Sonntag im November eines jeden Jahres, nicht als arbeitslos. In der übrigen Zeit des Jahres gilt der selbständige Pecher als arbeitslos, wenn er keine andere Beschäftigung gefunden hat.
-(2a) Für in der gewerblichen Wirtschaft selbständig Erwerbstätige, die ihre Erwerbstätigkeit eingestellt haben, schadet die Pflichtversicherung in der Pensionsversicherung in den Monaten März 2020 bis einschließlich Juni 2021 nicht.
+(2a) Für in der gewerblichen Wirtschaft selbständig Erwerbstätige, die ihre Erwerbstätigkeit eingestellt haben, schadet die Pflichtversicherung in der Pensionsversicherung in den Monaten März 2020 bis Ende Dezember 2021 nicht.
 (3) Als arbeitslos im Sinne der Abs. 1 und 2 gilt insbesondere nicht:
 - a) wer in einem Dienstverhältnis steht;
 - b) wer selbständig erwerbstätig ist;
@@ -1033,7 +1033,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40233166","since":"2021-05-15","amended_by":"BGBl. I Nr. 83/2021"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40235548","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1231,7 +1231,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40233167","since":"2021-04-01","amended_by":"BGBl. I Nr. 83/2021"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40235329","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1259,14 +1259,14 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (17) Abweichend von § 36 gebührt die für den Zeitraum 1. Jänner bis 30. Juni 2021 gewährte Notstandshilfe im Ausmaß des Arbeitslosengeldes, das der Berechnung der Notstandshilfe gemäß § 36 Abs. 1 zuletzt zu Grunde zu legen war.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40231607","since":"2021-01-01","amended_by":"BGBl. I Nr. 41/2021"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40235317","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (2) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2005 wirksam geworden ist, nicht entgegen. Bei später wirksam gewordenen Altersteilzeitvereinbarungen gilt das nur dann, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (3) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
-(5) Unterbrechungen des Dienstverhältnisses wie auch eine Reduzierung oder Anhebung der verkürzten Normalarbeitszeit von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis längstens 30. Juni 2021 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Die Einstellung einer Ersatzarbeitskraft ist im genannten Zeitraum nicht verpflichtend. Abweichungen in diesem Zeitraum führen zu keiner Änderung des ursprünglich gewählten Altersteilzeitmodells. Entgegenstehende Bestimmungen der §§ 27, 27a und 28 bleiben außer Betracht. Bei Neuanträgen auf Altersteilzeitgeld bleiben Unterbrechungen oder Reduzierungen der Normalarbeitszeit infolge der COVID-19-Maßnahmen im oben genannten Zeitraum unberücksichtigt; der in § 27 Abs. 2 Z 2 und 3 bestimmte Jahreszeitraum (oder kürzer bei Beschäftigung in einem neuen Betrieb) verlängert sich um den Zeitraum der unterbrochenen oder reduzierten Normalarbeitszeit. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
+(5) Unterbrechungen des Dienstverhältnisses wie auch eine Reduzierung oder Anhebung der verkürzten Normalarbeitszeit von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis längstens 31. Dezember 2021 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Die Einstellung einer Ersatzarbeitskraft ist im genannten Zeitraum nicht verpflichtend. Abweichungen in diesem Zeitraum führen zu keiner Änderung des ursprünglich gewählten Altersteilzeitmodells. Entgegenstehende Bestimmungen der §§ 27, 27a und 28 bleiben außer Betracht. Bei Neuanträgen auf Altersteilzeitgeld bleiben Unterbrechungen oder Reduzierungen der Normalarbeitszeit infolge der COVID-19-Maßnahmen im oben genannten Zeitraum unberücksichtigt; der in § 27 Abs. 2 Z 2 und 3 bestimmte Jahreszeitraum (oder kürzer bei Beschäftigung in einem neuen Betrieb) verlängert sich um den Zeitraum der unterbrochenen oder reduzierten Normalarbeitszeit. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
 
 ## Art. 7 § 83
 <!-- {"label":"Art. 7 § 83","id":"NOR40163672","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
