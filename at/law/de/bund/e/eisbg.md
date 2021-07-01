@@ -1024,12 +1024,12 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 - 8. vereinzelt stattfindende Fahrten mit Schienenfahrzeugen, deren Verfügungsberechtigte ihren Hauptwohnsitz (Sitz) in einem anderen Staat haben und diese Schienenfahrzeuge in diesem Staat behördlich zugelassen sind, zum Zwecke der Gleis-Instandhaltung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40228479","since":"2020-12-23","amended_by":"BGBl. I Nr. 143/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40228480","since":"2021-07-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **8. Hauptstück**
 **Sonstiges**
 **Verzeichnis eisenbahntechnischer Fachgebiete**
-§ 40. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat Personen, wenn sie die im Abs. 2 bezeichneten Erfordernisse erfüllen und hinsichtlich ihrer Verlässlichkeit und Eignung keine Bedenken bestehen, auf Antrag eines Eisenbahnunternehmens in einem nach eisenbahntechnischen Fachgebieten unterteilten Verzeichnis zu führen.
+§ 40. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat Personen, wenn sie die im Abs. 2 bezeichneten Erfordernisse erfüllen und hinsichtlich ihrer Verlässlichkeit und Eignung keine Bedenken bestehen, auf Antrag eines Eisenbahnunternehmens in einem nach eisenbahntechnischen Fachgebieten unterteilten Verzeichnis zu führen. Die Bundesministerin/Der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat das Verzeichnis im Internet bereitzustellen.
 (2) Im Abs. 1 angeführte Personen haben Eisenbahnbedienstete zu sein und folgende Erfordernisse zu erfüllen:
 - 1. die Vollendung des für das in Betracht kommende Fachgebiet vorgesehenen Studiums an einer Universität oder Fachhochschule;
 - 2. die praktische Betätigung im Eisenbahndienst bei einem inländischen Eisenbahnunternehmen, das zum Bau und zum Betrieb einer öffentlichen Eisenbahn oder zur Erbringung von Eisenbahnverkehrsdiensten auf öffentlichen Eisenbahnen berechtigt ist, in der Dauer von mindestens sieben Jahren, davon drei Jahre in dem Fachgebiet, in dem die Person verwendet werden soll, wobei einem inländischen Eisenbahnunternehmen solche mit Sitz in anderen Mitgliedstaaten der Europäischen Union, anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft und mit gleichwertigem Sicherheitsstandard gleichgehalten werden;
