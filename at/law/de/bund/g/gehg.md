@@ -325,13 +325,18 @@ Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei dem
 § 12j. Einer Beamtin oder einem Beamten, der oder dem eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 50f BDG 1979 (Wiedereingliederungsteilzeit) gewährt wurde, gebührt der Monatsbezug in jenem Ausmaß, das der Beamtin oder dem Beamten bei Anwendung des § 13c gebühren würde, mindestens jedoch im tatsächlichen Beschäftigungsausmaß.
 
 ## § 12k
-<!-- {"label":"§ 12k","id":"NOR40223081","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+<!-- {"label":"§ 12k","id":"NOR40235445","since":"2021-07-01","amended_by":"BGBl. I Nr. 115/2021"} -->
 
 **Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
 § 12k. (1) Auf die Beamtin oder den Beamten ist § 258 Abs. 1 bis 3 des Beamten-Kranken-und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
 (2) Soweit ein Dritter, dem die Beamtin oder der Beamte zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
 (3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
 (4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem öffentlich-rechtlichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
+(5) Ab dem 1. Juli 2021 kann der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2021 festlegen, in denen eine Freistellung nach § 258 Abs. 3 B-KUVG möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. (Anm. 1)
+(6) COVID-19-Risikoatteste, die vor dem 1. Juli 2021 ausgestellt wurden, verlieren mit Ablauf des 30. Juni 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 5 erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Dienstleistung und Fortzahlung des Bezuges, sofern die betroffene Beamtin oder der betroffene Beamte ihrem oder seinem Dienstgeber ein nach dem 30. Juni 2021 ausgestelltes COVID-19-Attest vorlegt und die Maßnahmen nach § 258 Abs. 3 Z 1 und 2 B-KUVG nicht möglich sind.
+(_________________
+Anm. 1: Freistellungen sind
+gemäß BGBl. II Nr. 476/2021 ab dem 22. November 2021 bis zum Ablauf des 14. Dezember 2021 und gemäß BGBl. II Nr. 536/2021 ab dem 14. Dezember 2021 bis zum Ablauf des 31. Dezember 2021 möglich.)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40031043","since":"2013-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -5824,7 +5829,7 @@ mit 1. Jänner 2021 um 1,45 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40230318","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 175","id":"NOR40235446","since":"2021-07-01","amended_by":"BGBl. I Nr. 115/2021"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6301,6 +6306,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 6. § 13d samt Überschrift mit 1. Jänner 2021; § 13d in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen anzuwenden, deren erstes Beschäftigungsverbot anlässlich der jeweiligen Schwangerschaft nach dem 31. Dezember 2020 eintritt,
 - 7. § 54d Abs. 5 und 5a sowie § 59c Abs. 4 mit 1. September 2021,
 - 8. § 12 Abs. 2 Z 1a, § 13e Abs. 10 Z 2, § 23b Abs. 1 Z 1, § 23c Abs. 1 Z 1 und Abs. 2, § 57 Abs. 9, § 59b Abs. 1 Z 1 und Z 2 jeweils in der Fassung des Art. 2 Z 17, § 113j samt Überschrift, § 169f Abs. 8, § 169g Abs. 3 Z 3 und § 169h Abs. 1 und 4 sowie der Entfall von § 169h Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
+(103) § 12k samt Überschrift tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2021 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
