@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsplatz-Sicherungsgesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12105888","since":"1992-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40232287","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **ABSCHNITT I**
 **Geltungsbereich**
@@ -23,15 +23,15 @@ language_status: "official"
 - 3. Bedienstete, deren Dienstrecht gemäß Art. 14 Abs. 2 oder Art. 14a Abs. 3 lit. b B-VG vom Bund gesetzlich zu regeln ist, und
 - 4. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
 (2) Ausgenommen sind Arbeitnehmer, die in einem Arbeitsverhältnis zu einem Land, einem Gemeindeverband oder einer Gemeinde stehen.
-(3) (Verfassungsbestimmung) Dieses Bundesgesetz gilt für Arbeiter einschließlich der Lehrlinge im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287.
+(3) (Verfassungsbestimmung) Dieses Bundesgesetz gilt für Arbeiter einschließlich der Lehrlinge im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021,.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12105889","since":"1992-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40232288","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **Sonderbestimmungen**
 § 2. Abschnitt II dieses Bundesgesetzes gilt
 - 1. für Bedienstete, die in einem in § 19 genannten Dienstverhältnis stehen, sinngemäß mit den im Abschnitt III vorgesehenen Abweichungen,
-- 2. für Arbeiter im Sinne des Landarbeitsgesetzes 1984 mit den im Abschnitt IV vorgesehenen Abweichungen.
+- 2. für Arbeiter im Sinne des Landarbeitsgesetzes 2021 mit den im Abschnitt IV vorgesehenen Abweichungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40065150","since":"2005-07-01","amended_by":"BGBl. I Nr. 56/2005"} -->
@@ -222,14 +222,12 @@ stehen.
 (2) Unbeschadet der in § 15 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß der Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die seine Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, ausgeschlossen hätte.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40149435","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40232289","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **ABSCHNITT IV**
-**Sonderbestimmungen für Arbeitnehmer im Sinne des Landarbeitsgesetzes 1984**
-§ 24. (1) Die §§ 6 Abs. 2, 11 Abs. 2, 12, 14, 15 und 16 gelten sinngemäß mit der Maßgabe, daß jeweils anstelle des Gerichts die gemäß § 226 des Landarbeitsgesetzes 1984 vorgesehenen Einigungskommissionen zuständig sind.
-(2) In Verfahren nach den §§ 6 Abs. 2, 14 und 15 kommt dem Dienstnehmer Parteistellung zu.
-(3) § 12 Abs. 7 gilt mit der Maßgabe, dass anstelle des Zitates „§§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974“, das Zitat „§§ 210 bis 212 des Landarbeitsgesetzes 1984“, anstelle des Zitates „§§ 120 bis 122 des Arbeitsverfassungsgesetzes“ das Zitat „§§ 223 bis 225 des Landarbeitsgesetzes 1984“, anstelle des Zitates „§§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221“ das Zitat „§§ 102 und 103 des Landarbeitsgesetzes 1984“ und anstelle des Zitates „§ 7 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989“ das Zitat „§ 26f des Landarbeitsgesetzes 1984“ treten.
-(4) § 6 Abs. 1 Z 2 gilt mit der Maßgabe, daß anstelle des Zitates „§ 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969“ „§ 125 Abs. 7 des Landarbeitsgesetzes 1984“ tritt.
+**Sonderbestimmungen für Arbeitnehmer im Sinne des Landarbeitsgesetzes 2021**
+§ 24. (1) § 12 Abs. 7 gilt mit der Maßgabe, dass an Stelle des Zitates „§§ 105 bis 107 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974“, das Zitat „§§ 354 bis 356 des Landarbeitsgesetzes 2021“, anstelle des Zitates „§§ 120 bis 122 des Arbeitsverfassungsgesetzes“ das Zitat „§§ 367 und 368 des Landarbeitsgesetzes 2021“, anstelle des Zitates „§§ 10 und 12 des Mutterschutzgesetzes 1979, BGBl. Nr. 221“ das Zitat „§§ 177 und 179 des Landarbeitsgesetzes 2021“ und anstelle des Zitates „§ 7 des Väter-Karenzgesetzes, BGBl. Nr. 651/1989“ das Zitat „§ 40 des Landarbeitsgesetzes 2021“ treten.
+(2) § 6 Abs. 1 Z 2 gilt mit der Maßgabe, dass anstelle des Zitates „§ 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969“ das Zitat „§ 266 Abs. 7 des Landarbeitsgesetzes 2021“ tritt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12105912","since":"1992-01-01"} -->
