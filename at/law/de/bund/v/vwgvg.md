@@ -89,12 +89,12 @@ language_status: "official"
 - 2. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40189052","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40235306","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Verfahrenshilfe**
 § 8a. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist einer Partei Verfahrenshilfe zu bewilligen, soweit dies auf Grund des Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, oder des Art. 47 der Charta der Grundrechte der Europäischen Union, ABl. Nr. C 83 vom 30.03.2010 S. 389, geboten ist, die Partei außerstande ist, die Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint. Juristischen Personen ist Verfahrenshilfe sinngemäß mit der Maßgabe zu bewilligen, dass an die Stelle des Bestreitens der Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts das Aufbringen der zur Führung des Verfahrens erforderlichen Mittel durch die Partei oder die an der Führung des Verfahrens wirtschaftlich Beteiligten tritt.
 (2) Soweit in diesem Paragraphen nicht anderes bestimmt ist, sind die Voraussetzungen und die Wirkungen der Bewilligung der Verfahrenshilfe nach den Vorschriften der Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895, zu beurteilen. Die Bewilligung der Verfahrenshilfe schließt das Recht ein, dass der Partei ohne weiteres Begehren zur Abfassung und Einbringung der Beschwerde, des Vorlageantrags, des Antrags auf Wiederaufnahme des Verfahrens oder des Antrags auf Wiedereinsetzung in den vorigen Stand oder zur Vertretung bei der Verhandlung ein Rechtsanwalt beigegeben wird.
-(3) Der Antrag auf Bewilligung der Verfahrenshilfe ist schriftlich zu stellen. Er ist bis zur Vorlage der Beschwerde bei der Behörde, ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen. Für Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 2 BVG ist der Antrag unmittelbar beim Verwaltungsgericht einzubringen.
+(3) Der Antrag auf Bewilligung der Verfahrenshilfe ist schriftlich zu stellen. Der Antrag ist bis zur Vorlage der Beschwerde bei der Behörde und ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen; ein ab Vorlage der Beschwerde vor Zustellung der Mitteilung über deren Vorlage an das Verwaltungsgericht bei der Behörde gestellter Antrag gilt als beim Verwaltungsgericht gestellt und ist diesem unverzüglich vorzulegen. Für Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 2 BVG ist der Antrag unmittelbar beim Verwaltungsgericht einzubringen.
 (4) Der Antrag auf Bewilligung der Verfahrenshilfe kann ab Erlassung des Bescheides bzw. ab dem Zeitpunkt, in dem der Betroffene Kenntnis von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt erlangt hat, gestellt werden. Wird die Bewilligung der Verfahrenshilfe zur Abfassung und Einbringung einer Säumnisbeschwerde beantragt, kann dieser Antrag erst nach Ablauf der Entscheidungsfrist gestellt werden. Sobald eine Partei Säumnisbeschwerde erhoben hat, kann der Antrag auf Bewilligung der Verfahrenshilfe auch von den anderen Parteien gestellt werden.
 (5) In dem Antrag auf Bewilligung der Verfahrenshilfe ist die Rechtssache bestimmt zu bezeichnen, für die die Bewilligung der Verfahrenshilfe begehrt wird.
 (6) Die Behörde hat dem Verwaltungsgericht den Antrag auf Bewilligung der Verfahrenshilfe und die Akten des Verfahrens unverzüglich vorzulegen. Hat das Verwaltungsgericht die Bewilligung der Verfahrenshilfe beschlossen, so hat es den Ausschuss der zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuss einen Rechtsanwalt zum Vertreter bestelle. Dabei hat der Ausschuss Wünschen der Partei zur Auswahl der Person des Vertreters im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
@@ -143,39 +143,39 @@ language_status: "official"
 § 12. Bis zur Vorlage der Beschwerde an das Verwaltungsgericht sind die Schriftsätze bei der belangten Behörde einzubringen. Dies gilt nicht in Rechtssachen gemäß Art. 130 Abs. 1 Z 2 B-VG.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196846","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40235307","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Aufschiebende Wirkung**
 § 13. (1) Eine rechtzeitig eingebrachte und zulässige Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG hat aufschiebende Wirkung.
 (2) Die Behörde kann die aufschiebende Wirkung mit Bescheid ausschließen, wenn nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien der vorzeitige Vollzug des angefochtenen Bescheides oder die Ausübung der durch den angefochtenen Bescheid eingeräumten Berechtigung wegen Gefahr im Verzug dringend geboten ist. Ein solcher Ausspruch ist tunlichst schon in den über die Hauptsache ergehenden Bescheid aufzunehmen.
 (3) Die Behörde kann Bescheide gemäß Abs. 2 von Amts wegen oder auf Antrag einer Partei aufheben oder abändern, wenn sich der maßgebliche Sachverhalt so geändert hat, dass seine neuerliche Beurteilung einen im Hauptinhalt des Spruchs anderslautenden Bescheid zur Folge hätte.
-(4) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
+(4) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Gleichzeitig hat die Behörde den Parteien eine Mitteilung über die Vorlage der Beschwerde an das Verwaltungsgericht zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Beschwerde an das Verwaltungsgericht unmittelbar bei diesem einzubringen sind. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40196847","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40235308","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Beschwerdevorentscheidung**
 § 14. (1) Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG steht es der Behörde frei, den angefochtenen Bescheid innerhalb von zwei Monaten aufzuheben, abzuändern oder die Beschwerde zurückzuweisen oder abzuweisen (Beschwerdevorentscheidung). § 27 ist sinngemäß anzuwenden.
-(2) Will die Behörde von der Erlassung einer Beschwerdevorentscheidung absehen, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
+(2) Will die Behörde von der Erlassung einer Beschwerdevorentscheidung absehen, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen. Gleichzeitig hat die Behörde den Parteien eine Mitteilung über die Vorlage der Beschwerde an das Verwaltungsgericht zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Beschwerde an das Verwaltungsgericht unmittelbar bei diesem einzubringen sind.
 (Anm.: Abs. 3 aufgehoben durch Art. 5 Z 11, BGBl. I Nr. 138/2017)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40153320","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40235309","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Vorlageantrag**
 § 15. (1) Jede Partei kann binnen zwei Wochen nach Zustellung der Beschwerdevorentscheidung bei der Behörde den Antrag stellen, dass die Beschwerde dem Verwaltungsgericht zur Entscheidung vorgelegt wird (Vorlageantrag). Wird der Vorlageantrag von einer anderen Partei als dem Beschwerdeführer gestellt, hat er die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt (§ 9 Abs. 1 Z 3), und ein Begehren (§ 9 Abs. 1 Z 4) zu enthalten.
 (2) Ein rechtzeitig eingebrachter und zulässiger Vorlageantrag hat aufschiebende Wirkung, wenn die Beschwerde
 - 1. von Gesetzes wegen aufschiebende Wirkung hatte und die Behörde diese nicht ausgeschlossen hat;
 - 2. von Gesetzes wegen keine aufschiebende Wirkung hatte, die Behörde diese jedoch zuerkannt hat.
-Die Behörde hat dem Verwaltungsgericht den Vorlageantrag und die Beschwerde unter Anschluss der Akten des Verfahrens vorzulegen und den sonstigen Parteien die Vorlage des Antrags mitzuteilen.
-(3) Verspätete und unzulässige Vorlageanträge sind von der Behörde mit Bescheid zurückzuweisen. Wird gegen einen solchen Bescheid Beschwerde erhoben, hat die Behörde dem Verwaltungsgericht unverzüglich die Akten des Verfahrens vorzulegen.
+Die Behörde hat dem Verwaltungsgericht den Vorlageantrag und die Beschwerde unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat die Behörde den Parteien eine Mitteilung über die Vorlage der Beschwerde an das Verwaltungsgericht zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Beschwerde an das Verwaltungsgericht unmittelbar bei diesem einzubringen sind.
+(3) Verspätete und unzulässige Vorlageanträge sind von der Behörde mit Bescheid zurückzuweisen. Wird gegen einen solchen Bescheid Beschwerde erhoben, hat die Behörde dem Verwaltungsgericht unverzüglich die Akten des Verfahrens vorzulegen. Gleichzeitig hat die Behörde den Parteien eine Mitteilung über die Vorlage der Beschwerde an das Verwaltungsgericht zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Beschwerde an das Verwaltungsgericht unmittelbar bei diesem einzubringen sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40147929","since":"2014-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40235310","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Nachholung des Bescheides**
 § 16. (1) Im Verfahren über Beschwerden wegen Verletzung der Entscheidungspflicht gemäß Art. 130 Abs. 1 Z 3 B-VG kann die Behörde innerhalb einer Frist von bis zu drei Monaten den Bescheid erlassen. Wird der Bescheid erlassen oder wurde er vor Einleitung des Verfahrens erlassen, ist das Verfahren einzustellen.
-(2) Holt die Behörde den Bescheid nicht nach, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
+(2) Holt die Behörde den Bescheid nicht nach, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen. Gleichzeitig hat die Behörde den Parteien eine Mitteilung über die Vorlage der Beschwerde an das Verwaltungsgericht zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Beschwerde an das Verwaltungsgericht unmittelbar bei diesem einzubringen sind.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40147930","since":"2014-01-01"} -->
@@ -342,12 +342,12 @@ und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 (5) Auf die Beschlüsse des Verwaltungsgerichtes sind die für seine Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40189044","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40235311","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Wiedereinsetzung in den vorigen Stand**
 § 33. (1) Wenn eine Partei glaubhaft macht, dass sie durch ein unvorhergesehenes oder unabwendbares Ereignis – so dadurch, dass sie von einer Zustellung ohne ihr Verschulden keine Kenntnis erlangt hat – eine Frist oder eine mündliche Verhandlung versäumt und dadurch einen Rechtsnachteil erleidet, so ist dieser Partei auf Antrag die Wiedereinsetzung in den vorigen Stand zu bewilligen. Dass der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Die Wiedereinsetzung in den vorigen Stand wegen Versäumung der Frist zur Stellung eines Vorlageantrags ist auch dann zu bewilligen, wenn die Frist versäumt wurde, weil die anzufechtende Beschwerdevorentscheidung fälschlich ein Rechtsmittel eingeräumt und die Partei das Rechtsmittel ergriffen hat oder die Beschwerdevorentscheidung keine Belehrung zur Stellung eines Vorlageantrags, keine Frist zur Stellung eines Vorlageantrags oder die Angabe enthält, dass kein Rechtsmittel zulässig sei.
-(3) Der Antrag auf Wiedereinsetzung ist in den Fällen des Abs. 1 bis zur Vorlage der Beschwerde bei der Behörde, ab Vorlage der Beschwerde beim Verwaltungsgericht binnen zwei Wochen nach dem Wegfall des Hindernisses zu stellen. In den Fällen des Abs. 2 ist der Antrag binnen zwei Wochen
+(3) In den Fällen des Abs. 1 ist der Antrag auf Wiedereinsetzung binnen zwei Wochen nach dem Wegfall des Hindernisses zu stellen und zwar bis zur Vorlage der Beschwerde bei der Behörde und ab Vorlage der Beschwerde beim Verwaltungsgericht; ein ab Vorlage der Beschwerde vor Zustellung der Mitteilung über deren Vorlage an das Verwaltungsgericht bei der Behörde gestellter Antrag gilt als beim Verwaltungsgericht gestellt und ist diesem unverzüglich vorzulegen. In den Fällen des Abs. 2 ist der Antrag binnen zwei Wochen
 - 1. nach Zustellung eines Bescheides oder einer gerichtlichen Entscheidung, der bzw. die das Rechtsmittel als unzulässig zurückgewiesen hat, bzw.
 - 2. nach dem Zeitpunkt, in dem die Partei von der Zulässigkeit der Stellung eines Antrags auf Vorlage Kenntnis erlangt hat,
 bei der Behörde zu stellen. Die versäumte Handlung ist gleichzeitig nachzuholen.
@@ -360,10 +360,10 @@ beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nac
 (6) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrags findet keine Wiedereinsetzung statt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40189045","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40235312","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Entscheidungspflicht**
-§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2a AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
+§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG beginnt die Entscheidungsfrist mit dem Einlangen der vorgelegten Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2a AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
 (2) In die Frist werden nicht eingerechnet:
 - 1. die Zeit, während deren das Verfahren bis zur rechtskräftigen Entscheidung einer Vorfrage ausgesetzt ist;
 - 2. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
@@ -373,7 +373,7 @@ beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nac
 Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen des Verfahrens unter Bezeichnung des beim Verwaltungsgerichtshof anhängigen Verfahrens mitzuteilen. Eine solche Mitteilung hat zu entfallen, wenn das Verwaltungsgericht in der Mitteilung ein Verfahren vor dem Verwaltungsgerichtshof zu bezeichnen hätte, das es in einer früheren Mitteilung schon einmal bezeichnet hat. Mit der Zustellung des Erkenntnisses oder Beschlusses des Verwaltungsgerichtshofes an das Verwaltungsgericht gemäß § 44 Abs. 2 des Verwaltungsgerichtshofgesetzes 1985 – VwGG, BGBl. Nr. 10/1985, ist das Verfahren fortzusetzen. Das Verwaltungsgericht hat den Parteien die Fortsetzung des Verfahrens mitzuteilen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40147948","since":"2014-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40235313","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **5. Abschnitt**
 **Kosten**
@@ -381,6 +381,7 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 § 35. (1) Die im Verfahren über Beschwerden wegen Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt (Art. 130 Abs. 1 Z 2 B-VG) obsiegende Partei hat Anspruch auf Ersatz ihrer Aufwendungen durch die unterlegene Partei.
 (2) Wenn die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt für rechtswidrig erklärt wird, dann ist der Beschwerdeführer die obsiegende und die Behörde die unterlegene Partei.
 (3) Wenn die Beschwerde zurückgewiesen oder abgewiesen wird oder vom Beschwerdeführer vor der Entscheidung durch das Verwaltungsgericht zurückgezogen wird, dann ist die Behörde die obsiegende und der Beschwerdeführer die unterlegene Partei.
+(3a) § 47 Abs. 5 VwGG ist sinngemäß anzuwenden.
 (4) Als Aufwendungen gemäß Abs. 1 gelten:
 - 1. die Kommissionsgebühren sowie die Barauslagen, für die der Beschwerdeführer aufzukommen hat,
 - 2. die Fahrtkosten, die mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem Verwaltungsgericht verbunden waren, sowie
@@ -595,12 +596,13 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 58. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung betraut.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40206169","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40235314","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **Inkrafttreten**
 § 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
 (2) Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
 (3) § 3 samt Überschrift, § 13 Abs. 4 und § 15 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 treten mit 1. Jänner 2014 in Kraft. Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
 (4) Das Inhaltsverzeichnis, § 8a samt Überschrift, § 13 Abs. 3, § 24 Abs. 2 Z 2 und 3 und Abs. 4, § 25 Abs. 6a, § 29 Abs. 2a, 2b und 5, § 30 Z 3 und 4, § 31 Abs. 3, § 33 Abs. 4a, § 34 Abs. 1, § 40 samt Überschrift, § 44 Abs. 4, § 45 Abs. 1, § 46 Abs. 1, § 47 Abs. 2 und § 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2017 treten mit 1. Jänner 2017 in Kraft.
-(5) § 3 Abs. 2, § 7 Abs. 4, § 9 Abs. 1 bis 3, § 13, § 24 Abs. 2 Z 1, § 27 und § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 14 Abs. 3 und § 28 Abs. 8 außer Kraft. Die mit Ablauf des 31. Dezember 2018 anhängigen Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 BVG (Weisungsbeschwerden) in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung gelten als eingestellt.
-(5) Das Inhaltsverzeichnis, § 25 Abs. 6a bis 6c, § 31 Abs. 3, § 38a samt Überschrift, § 47 Abs. 1 und 3, § 48, § 50 Abs. 3, § 52 Abs. 3, § 57 (neu) samt Überschrift und die Paragraphenbezeichnungen der §§ 58 und 59 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung in Kraft.
+(5) § 3 Abs. 2, § 7 Abs. 4, § 9 Abs. 1 bis 3, § 13, § 24 Abs. 2 Z 1, § 27 und § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 14 Abs. 3 und § 28 Abs. 8 außer Kraft. Die mit Ablauf des 31. Dezember 2018 anhängigen Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 BVG (Weisungsbeschwerden) in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung gelten als eingestellt. § 7 Abs. 4 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2021 tritt mit 1. Jänner 2019 in Kraft.
+(6) Das Inhaltsverzeichnis, § 25 Abs. 6a bis 6c, § 31 Abs. 3, § 38a samt Überschrift, § 47 Abs. 1 und 3, § 48, § 50 Abs. 3, § 52 Abs. 3, § 57 (neu) samt Überschrift und die Paragraphenbezeichnungen der §§ 58 und 59 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung in Kraft.
+(7) § 8a Abs. 3, § 13 Abs. 4, § 14 Abs. 2, § 15 Abs. 2 und 3, § 16 Abs. 2, § 33 Abs. 3, § 34 Abs. 1, § 35 Abs. 3a und § 59 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2021 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 109/2021 in Kraft.
