@@ -428,7 +428,7 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (3) Der Bürgermeister, die Mitglieder des Gemeindevorstands, die Ortsvorsteher und ein Vertreter jeder Gemeinderatspartei sind berechtigt an den Sitzungen der Ausschüsse, denen sie nicht als Mitglieder angehören, mit beratender Stimme teilzunehmen. Der Obmann hat von jeder Sitzung den Bürgermeister, die Mitglieder des Gemeindevorstands und die Ortsvorsteher zu verständigen. Die Bestimmungen dieses Absatzes gelten nicht für den Prüfungsausschuss (§ 78).
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40023330","since":"2021-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 35","id":"LBG40023926","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **5. Abschnitt**
 **Geschäftsführung**
@@ -882,7 +882,7 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 70 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40022504","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 72","id":"LBG40023331","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 72**
 **Aufnahme von Darlehen**
@@ -903,7 +903,7 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 (2) Die Gemeinde darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Gemeinde liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40022505","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 74","id":"LBG40023333","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 74**
 **Kassenkredite**
@@ -913,7 +913,7 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 (4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40022506","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 75","id":"LBG40022537","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 75**
 **Erstellung des Rechnungsabschlusses**
@@ -1222,7 +1222,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 § 12 zweiter Satz, § 15 Abs. 2 erster Satz und § 17 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40023334","since":"2021-02-19","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 99","id":"LBG40023927","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **§ 99**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1235,6 +1235,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (7) § 72 Abs. 5, § 74 Abs. 4 und § 75 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
 (8) § 35 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (9) § 35 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 72 Abs. 5 und § 74 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(10) § 35 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004097","since":"2003-08-13"} -->

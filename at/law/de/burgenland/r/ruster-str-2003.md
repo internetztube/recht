@@ -441,7 +441,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40023375","since":"2021-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 32","id":"LBG40023931","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -895,7 +895,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 67 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40022514","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 69","id":"LBG40023376","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 69**
 **Aufnahme von Darlehen**
@@ -916,7 +916,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40022515","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 71","id":"LBG40023377","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 71**
 **Kassenkredite**
@@ -926,7 +926,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40022516","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 72","id":"LBG40022545","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 72**
 **Erstellung des Rechnungsabschlusses**
@@ -1206,7 +1206,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen dieses Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40023378","since":"2021-02-19","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 95","id":"LBG40023932","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1219,6 +1219,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (7) § 69 Abs. 5, § 71 Abs. 4 und § 72 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
 (8) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (9) § 32 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 69 Abs. 5 und § 71 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(10) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->

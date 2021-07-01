@@ -442,7 +442,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40023371","since":"2021-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 32","id":"LBG40023929","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -902,7 +902,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 68 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40022509","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 70","id":"LBG40023372","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 70**
 **Aufnahme von Darlehen**
@@ -923,7 +923,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40022510","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 72","id":"LBG40023373","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 72**
 **Kassenkredite**
@@ -933,7 +933,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40022511","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
+<!-- {"label":"§ 73","id":"LBG40022541","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 73**
 **Erstellung des Rechnungsabschlusses**
@@ -1214,7 +1214,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen des Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40023374","since":"2021-02-19","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 96","id":"LBG40023930","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **§ 96**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1227,6 +1227,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (7) § 70 Abs. 5, § 72 Abs. 4 und § 73 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
 (8) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (9) § 32 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 70 Abs. 5 und § 72 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(10) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->
