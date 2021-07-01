@@ -303,7 +303,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 § 15a. Die Grenze für Spendenannahmen im Gesamtwert von 750 000 Euro pro Kalenderjahr beträgt für den Zeitraum ab dem Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des Kalenderjahres 2019 375 000 Euro. Spenden, die vor dem Inkrafttreten dieses Bundesgesetzes gewährt wurden, bleiben außer Betracht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40229944","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40235294","since":"2021-07-01","amended_by":"BGBl. I Nr. 108/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 16. (1) (Verfassungsbestimmung) Vorbehaltlich der in Abs. 3 getroffenen Anordnung treten § 1, § 3, § 6 Abs. 10, § 11 Abs. 1 und 6 sowie § 14 Abs. 1 mit 1. Juli 2012 in Kraft; gleichzeitig tritt das Parteiengesetz, BGBl. Nr. 404/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, mit Ausnahme seines § 4 außer Kraft. Soweit dies zur Anpassung an § 3 erforderlich ist, ist die Abänderung landesgesetzlicher Regelungen bis spätestens bis zum Ablauf des 31. Dezember 2012 vorzunehmen.
@@ -314,4 +314,4 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 (6) § 14 Abs. 3 in der Fassung des Bundesgesetzes 25/2018 (Anm.: BGBl. I Nr. 25/2018) tritt mit 1. Jänner 2018 in Kraft.
 (7) § 14 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2019 treten mit 1. Jänner 2019 in Kraft.
 (8) § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
-(9) § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 außer Kraft. § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(9) § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 außer Kraft. § 11 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
