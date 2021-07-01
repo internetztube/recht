@@ -123,7 +123,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 9. Die Überlassung von Arbeitskräften in Betriebe, die von Streik oder Aussperrung betroffen sind, ist verboten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40142948","since":"2014-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40235198","since":"2021-07-01","amended_by":"BGBl. I Nr. 132/2021"} -->
 
 **Abschnitt III**
 **Besondere Bestimmungen**
@@ -133,7 +133,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (2) Ist die Arbeitskraft nachweislich zur Leistung bereit und kann sie nicht oder nur unter dem vereinbarten Ausmaß beschäftigt werden, gebührt das Entgelt auf Basis der vereinbarten Arbeitszeit. War das tatsächliche Beschäftigungsausmaß der Arbeitskraft während der letzten 13 Wochen überwiegend höher als die vereinbarte Arbeitszeit, so gebührt durch 14 Tage Entgelt nach dem Durchschnitt der letzten 13 Wochen. Dies gilt nicht, wenn für die Dauer eines von vornherein mit einem bestimmten Kalendertag befristeten Beschäftigungsverhältnisses mit dem Arbeitnehmer eine längere als die ursprünglich vorgesehene Arbeitszeit vereinbart wird.
 (3) Während der Überlassung gelten für die überlassene Arbeitskraft die im Beschäftigerbetrieb für vergleichbare Arbeitnehmer gültigen gesetzlichen, kollektivvertraglichen sowie sonstigen im Beschäftigerbetrieb geltenden verbindlichen Bestimmungen allgemeiner Art, die sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen.
 (4) Die Vergleichbarkeit ist nach der Art der Tätigkeit und der Dauer der Beschäftigung im Betrieb des Beschäftigers sowie der Qualifikation der Arbeitskraft für diese Tätigkeit zu beurteilen.
-(5) Bei Kündigung des Vertrages zwischen Arbeitskraft und Überlasser ist eine Kündigungsfrist von 14 Tagen einzuhalten, sofern nicht durch Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag eine längere Frist festgesetzt ist.
+(5) Bei Kündigung des Vertrages zwischen Arbeitskraft und Überlasser ist eine Kündigungsfrist von 14 Tagen einzuhalten, sofern nicht durch Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag eine längere Frist festgesetzt ist. Durch Kollektivvertrag können von § 1159 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, abweichende Regelungen festgelegt werden.
 (6) Der Beschäftiger hat der überlassenen Arbeitskraft Zugang zu den Wohlfahrtseinrichtungen und -maßnahmen in seinem Betrieb unter den gleichen Bedingungen wie seinen eigenen Arbeitskräften zu gewähren, es sei denn, eine unterschiedliche Behandlung ist aus sachlichen Gründen gerechtfertigt. Zu den Wohlfahrtseinrichtungen und -maßnahmen zählen insbesondere Kinderbetreuungseinrichtungen, Gemeinschaftsverpflegung und Beförderungsmittel.
 
 ## § 11
