@@ -82,7 +82,7 @@ ausgedehnt werden.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40165328","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40234838","since":"2021-07-01","amended_by":"BGBl. I Nr. 168/2021"} -->
 
 **Verlängerter Dienst**
 § 4. (1) Werden Dienstnehmer/innen während der Arbeitszeit nicht durchgehend in Anspruch genommen, können durch Betriebsvereinbarung längere Arbeitszeiten zugelassen werden, wenn dies aus wichtigen organisatorischen Gründen unbedingt notwendig ist (verlängerte Dienste). Eine Verlängerung ist nur insoweit zulässig, als die zu erwartende Inanspruchnahme innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt 48 Stunden pro Woche nicht überschreitet.
@@ -100,7 +100,7 @@ nicht überschreiten.
 - 1. Ärzten/Ärztinnen,
 - 2. Apothekern/Apothekerinnen gemäß § 1 Abs. 2 Z 10
 bis zum 31. Dezember 2017 32 Stunden, bei einem verlängerten Dienst, der am Vormittag eines Samstages oder eines Tages vor einem Feiertag beginnt, 49 Stunden, und bis zum 31. Dezember 2020 für alle verlängerten Dienste 29 Stunden nicht überschreiten.
-(4b) Abweichend von Abs. 4 Z 2 kann durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung zugelassen werden, dass die durchschnittliche Wochenarbeitszeit bis zum 31. Dezember 2017 60 Stunden und bis zum 30. Juni 2021 55 Stunden betragen kann. Abs. 1b ist nicht anzuwenden. Eine solche Arbeitszeitverlängerung ist darüber hinaus nur zulässig, wenn auch der einzelne Dienstnehmer/die einzelne Dienstnehmerin im Vorhinein schriftlich zugestimmt hat.
+(4b) Abweichend von Abs. 4 Z 2 kann durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung zugelassen werden, dass die durchschnittliche Wochenarbeitszeit bis zum 30. Juni 2025 55 Stunden und bis zum 30. Juni 2028 52 Stunden betragen kann. Abs. 1b ist nicht anzuwenden. Eine solche Arbeitszeitverlängerung ist darüber hinaus nur zulässig, wenn auch der einzelne Dienstnehmer/die einzelne Dienstnehmerin im Vorhinein schriftlich zugestimmt hat.
 (5) Ab 1. Jänner 1998 dürfen innerhalb eines Durchrechnungszeitraumes von 17 Wochen im Durchschnitt höchstens zehn verlängerte Dienste pro Monat gemäß Abs. 1 geleistet werden. Diese Höchstanzahl vermindert sich
 - 1. ab dem 1. Jänner 2001 auf acht verlängerte Dienste und
 - 2. ab dem 1. Jänner 2004 auf sechs verlängerte Dienste. Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung kann festgelegt werden, dass bis zu acht verlängerte Dienste zulässig sind. Abs. 3 ist anzuwenden. Abs. 1b ist nicht anzuwenden.
