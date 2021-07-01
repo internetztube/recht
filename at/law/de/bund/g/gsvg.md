@@ -5069,14 +5069,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40231070","since":"2021-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 378","id":"NOR40235413","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 378. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum des Weiterbezuges bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
 (2) Die ausgewiesenen tatsächlichen Kosten für die Unterstützungsleistung bei lang andauernder Krankheit bzw. im Fall einer Zusatzversicherung für das Krankengeld nach Abs. 1, die/das nach der bis zur Kundmachung dieses Bundesgesetzes geltenden Rechtslage vom Krankenversicherungsträger nicht zu gewähren wäre, sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
 (3) Über die Bestimmung des § 82 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 30. Juni 2021(Anm. 2) verlängern.
 (4) Die auf Grund des Abs. 3 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 2) hinaus ist ausgeschlossen.
-(5) Abweichend von den §§ 83 Abs. 4 Z 1 und 128 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. Juni 2021(Anm. 2), die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(5) Abweichend von den §§ 83 Abs. 4 Z 1 und 128 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
 (6) Die Rahmenfrist von 240 Kalendermonaten nach § 298 Abs. 13a verlängert sich um die Monate der Kurzarbeit wegen der COVID19Pandemie, wenn diese Monate keine Schwerarbeitsmonate sind.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert
@@ -5107,11 +5107,11 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 380b
-<!-- {"label":"§ 380b","id":"NOR40233445","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 380b","id":"NOR40235415","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **SARSCoV2-Antigentests zur Eigenanwendung**
 § 380b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARSCoV2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2006 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
+(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2012 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
 (3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19Krisenbewältigungsfonds zu ersetzen.
 (4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
@@ -5153,10 +5153,10 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 (5) § 144a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 384
-<!-- {"label":"§ 384","id":"NOR40234364","since":"2021-05-19","amended_by":"BGBl. I Nr. 99/2021"} -->
+<!-- {"label":"§ 384","id":"NOR40235416","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. September 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
+§ 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
 (2) Die Sozialversicherungsanstalt hat für die Durchführung der zweimal zu erfolgenden Impfung sowie für die jeweilige Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Sozialversicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
@@ -5196,6 +5196,14 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 99/2021**
 § 389. § 384 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2021 tritt rückwirkend mit 19. Mai 2021 in Kraft.
+
+## § 390
+<!-- {"label":"§ 390","id":"NOR40235417","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 114/2021**
+§ 390. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2021 in Kraft:
+- 1. mit 1. Juli 2021 die §§ 378 Abs. 5, 380b Abs. 2 und 384 Abs. 1;
+- 2. rückwirkend mit 8. Juni 2021 die Überschrift zu § 380a und Abs. 2a.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
