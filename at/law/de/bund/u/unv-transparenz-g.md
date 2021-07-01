@@ -74,7 +74,7 @@ erteilt werden.
 (2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40153788","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40231908","since":"2021-07-01","amended_by":"BGBl. I Nr. 70/2021"} -->
 
 § 6. (Verfassungsbestimmung) (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatz der Verhältniswahl je einen eigenen Ausschuss (Unvereinbarkeitsausschuss), der, sofern gesetzlich nicht ausdrücklich anderes bestimmt ist, seine Beschlüsse mit einfacher Mehrheit fasst.
 (2) Die Mitglieder des Nationalrates oder Bundesrates haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper dem Präsidenten des Vertretungskörpers unter Angabe, ob aus dieser Tätigkeit Vermögensvorteile erzielt werden, folgende Tätigkeiten zu melden:
@@ -91,11 +91,11 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 (3) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im Abs. 2 Z 1 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
 (4) Die Mitglieder des Nationalrates oder Bundesrates haben bis zum 30. Juni des Folgejahres die durchschnittlichen monatlichen Bruttobezüge einschließlich von Sachbezügen eines Kalenderjahres aus den gemäß Abs. 2 Z 1 und Z 2 gemeldeten Tätigkeiten in der Form zu melden, dass sie angeben, in welche der in Abs. 5 angeführten Kategorien die Höhe der Einkommen gem. Abs. 2 Z 1 und Z 2 insgesamt fallen. Die Kategorie der durchschnittlichen monatlichen Einkommenshöhe ergibt sich beim Eintritt in den Vertretungskörper aus dem gesamten Einkommen jener Monate, die das Mitglied des Nationalrates oder Bundesrates im betreffenden Kalenderjahr zur Gänze dem jeweiligen Vertretungskörper angehört hat, geteilt durch die Anzahl dieser Monate und ist ebenfalls bis spätestens 30. Juni des Folgejahres anzugeben.
 (5) Bei Meldungen im Sinne des Abs. 4 ist die durchschnittliche monatliche Einkommenshöhe durch Angabe einer der folgenden Kategorien zu melden:
-- 1. von 1 bis 1 000 Euro (Kategorie 1);
-- 2. von 1 001 bis 3 500 Euro (Kategorie 2);
-- 3. von 3 501 bis 7 000 Euro (Kategorie 3);
-- 4. von 7 001 bis 10 000 Euro (Kategorie 4) und
-- 5. über 10 000 Euro (Kategorie 5).
+- 1. von 1 bis 1 150 Euro (Kategorie 1);
+- 2. von 1 151 bis 4 000 Euro (Kategorie 2);
+- 3. von 4 001 bis 8 000 Euro (Kategorie 3);
+- 4. von 8 001 bis 12 000 Euro (Kategorie 4) und
+- 5. über 12 000 Euro (Kategorie 5).
 (6) Über die Zulässigkeit der Ausübung der gemeldeten Tätigkeiten gemäß Abs. 2 Z 1 entscheidet der Unvereinbarkeitsausschuss (Abs. 1).
 (7) Die gemäß Abs. 2, 4 und 5 bestehenden Meldepflichten gelten für die Mitglieder der Landtage sinngemäß.
 
