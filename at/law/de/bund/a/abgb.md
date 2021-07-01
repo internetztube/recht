@@ -8400,6 +8400,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (16) § 17a, § 20 und § 1328a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. § 20 Abs. 2 und § 1328a Abs. 2 sind auf Fälle anzuwenden, in denen die verletzende Handlung nach dem 31. Dezember 2020 gesetzt wurde.
 (Anm.: Abs. 17 wurde nicht vergeben)
 (18) § 211, § 1214 Abs. 1 und 2, § 1216a Abs. 2 und § 1216b Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft. § 1212 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(19) Abweichend von Abs. 15 tritt § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, mit 1. Oktober 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Oktober 2021 ausgesprochen wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
