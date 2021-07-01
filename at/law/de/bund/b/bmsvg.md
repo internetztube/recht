@@ -13,7 +13,7 @@ language_status: "official"
 # Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094086","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40232291","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **1. Teil**
 **Mitarbeitervorsorge**
@@ -27,7 +27,7 @@ language_status: "official"
 - 3. für freie Dienstnehmer, welchen das Entgelt für längere Zeiträume als einen Monat gebührt, das monatliche Entgelt im Hinblick auf die Berechnung der fiktiven Bemessungsgrundlage nach § 7 Abs. 3 oder 4 nach § 44 Abs. 8 ASVG zu berechnen ist.
 (2) Ausgenommen sind Arbeitsverhältnisse und freie Dienstverhältnisse
 - 1. zu Ländern, Gemeinden und Gemeindeverbänden;
-- 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
+- 2. der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021; für diese ist der 2. Teil anzuwenden;
 - 3. zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, die den Inhalt der Arbeitsverhältnisse zwingend regeln;
 - 4. zu Stiftungen, Anstalten, Fonds oder sonstigen Einrichtungen, auf die das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG oder auf Grund sonstiger gesetzlicher Bestimmungen anzuwenden ist;
 - 5. die dem Kollektivvertrag gemäß § 13 Abs. 6 des Bundesforstegesetzes 1996, BGBl. Nr. 793, unterliegen.
@@ -66,7 +66,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40227691","since":"2020-10-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40232292","since":"2021-07-01","amended_by":"BGBl. I Nr. 78/2021"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
@@ -77,7 +77,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 (2) Für die Eintreibung nicht rechtzeitig entrichteter Beiträge und allfälliger Verzugszinsen sind die §§ 59, 62, 64 und 409 bis 417a ASVG anzuwenden. Weiters sind die §§ 65 bis 68 und 69 ASVG anzuwenden. Der zuständige Träger der Krankenversicherung hat die Einhaltung der Melde- und Beitragspflichten durch den Arbeitgeber im Zuge der Sozialversicherungsprüfung gemäß § 41a ASVG zu prüfen.
 (2a) Der/Die Arbeitgeber/in hat abweichend von Abs. 1 die Wahlmöglichkeit, die Abfertigungsbeiträge aus geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ASVG entweder monatlich oder jährlich zu überweisen. Eine Vereinbarung nach § 58 Abs. 8 ASVG gilt automatisch auch als Vereinbarung für die Beiträge zur Betrieblichen Vorsorge. Bei einer jährlichen Zahlungsweise sind zusätzlich 2,5 vH. vom zu leistenden Beitrag gleichzeitig mit diesem Betrag an den zuständigen Träger der Krankenversicherung zu überweisen. Die Fälligkeit der Beiträge ergibt sich aus § 58 ASVG. Abweichend davon sind bei einer jährlichen Zahlungsweise die Abfertigungsbeiträge bei einer Beendigung des Arbeitsverhältnisses bis zum 15. des Folgemonats zu entrichten, in den die Beendigung des Arbeitsverhältnisses fällt. Eine Änderung der Zahlungsweise ist nur zum Ende des Kalenderjahres zulässig. Der/Die Arbeitgeber/in hat eine Änderung der Zahlungsweise dem zuständigen Träger der Krankenversicherung vor dem Beitragszeitraum, für den die Änderung der Zahlungsweise vorgenommen wird, zu melden.
 (3) Sind nach einer Sozialversicherungsprüfung gemäß § 41a ASVG vom Arbeitgeber noch Beiträge zu leisten, sind diese Beiträge samt Verzugszinsen an die BV-Kasse weiterzuleiten, wobei § 63 ASVG mit der Maßgabe anzuwenden ist, dass an Stelle der Wortfolge „Träger der Unfall- und Pensionsversicherung“ der Begriff „BV-Kasse“ tritt. Sind vom Arbeitgeber (Bund) noch Beiträge nach dem BMSVG für bereits vergangene Beitragszeiträume samt Verzugszinsen aus einem bereits beendeten Arbeitsverhältnis aufgrund eines rechtskräftigen Gerichtsurteils oder eines gerichtlichen Vergleiches (§ 204 der Zivilprozessordnung, RGBl. Nr. 113/1895) zu leisten, sind diese Beiträge samt Verzugszinsen als Abfertigung direkt an den Arbeitnehmer auszuzahlen.
-(4) Für die Dauer der Inanspruchnahme der Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, der Teilpension nach § 27a AlVG, der Bildungsteilzeit nach § 11a des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, des Solidaritätsprämienmodells nach § 13 AVRAG, der Wiedereingliederungsteilzeit nach § 13a AVRAG, der Herabsetzung der Normalarbeitszeit nach den §§ 14a, 14b oder 14d AVRAG, sowie die Dauer einer Kurzarbeit oder einer Qualifizierungsmaßnahme nach den §§ 37b oder 37c des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, ist als Bemessungsgrundlage für den Beitrag des Arbeitgebers das monatliche Entgelt auf Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit heranzuziehen. Wenn und solange das monatliche Entgelt – einschließlich Kurzarbeitsunterstützung – während der Kurzarbeit höher ist als das monatliche Entgelt im Sinne des ersten Satzes, ist das monatliche Entgelt – einschließlich Kurzarbeitsunterstützung – während der Kurzarbeit als Bemessungsgrundlage für den Beitrag heranzuziehen. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz sowie dem Land- und Forstarbeiter-Dienstrechtsgesetz, BGBl. Nr. 280/1980, unterliegen, die am 1. Oktober 2020 in Kraft sind.
+(4) Für die Dauer der Inanspruchnahme der Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, der Teilpension nach § 27a AlVG, der Bildungsteilzeit nach § 11a des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, des Solidaritätsprämienmodells nach § 13 AVRAG, der Wiedereingliederungsteilzeit nach § 13a AVRAG, der Herabsetzung der Normalarbeitszeit nach den §§ 14a, 14b oder 14d AVRAG, sowie die Dauer einer Kurzarbeit oder einer Qualifizierungsmaßnahme nach den §§ 37b oder 37c des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, ist als Bemessungsgrundlage für den Beitrag des Arbeitgebers das monatliche Entgelt auf Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit heranzuziehen. Wenn und solange das monatliche Entgelt – einschließlich Kurzarbeitsunterstützung – während der Kurzarbeit höher ist als das monatliche Entgelt im Sinne des ersten Satzes, ist das monatliche Entgelt – einschließlich Kurzarbeitsunterstützung – während der Kurzarbeit als Bemessungsgrundlage für den Beitrag heranzuziehen.
 (5) Welche Leistungen als Entgelt im Sinne der Abs. 1 bis 4 anzusehen sind, bestimmt sich nach § 49 ASVG unter Außerachtlassung der Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG und der Höchstbeitragsgrundlage nach § 108 Abs. 3 ASVG.
 
 ## § 7
