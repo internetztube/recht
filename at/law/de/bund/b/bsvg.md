@@ -54,14 +54,14 @@ language_status: "official"
 **Pflichtversicherung**
 **Pflichtversicherung in der Krankenversicherung und in der Pensionsversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Krankenversicherung und in der Pensionsversicherung nach Maßgabe der folgenden Bestimmungen pflichtversichert:
-- 1. Personen, die auf ihre Rechnung und Gefahr einen land(forst)wirtschaftlichen Betrieb im Sinne der Bestimmungen des Landarbeitsgesetzes 1984, BGBl. Nr. 287, führen oder auf deren Rechnung und Gefahr ein solcher Betrieb geführt wird. Dabei wird vermutet, daß Grundstücke, die als forstwirtschaftliches Vermögen nach dem Bewertungsgesetz 1955, BGBl. Nr. 148, bewertet sind oder Teil einer als solches bewerteten wirtschaftlichen Einheit sind, in der einem forstwirtschaftlichen Betrieb entsprechenden Weise auf Rechnung und Gefahr der dazu im eigenen Namen Berechtigten bewirtschaftet werden. Der Gegenbeweis ist für Zeiten, die länger als einen Monat von der Meldung (§ 16) des der Vermutung widersprechenden Sachverhaltes zurückliegen, unzulässig. Die Pflichtversicherung erstreckt sich nach Maßgabe der Anlage 2 auch auf
+- 1. Personen, die auf ihre Rechnung und Gefahr einen land(forst)wirtschaftlichen Betrieb im Sinne der Bestimmungen des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, führen oder auf deren Rechnung und Gefahr ein solcher Betrieb geführt wird. Dabei wird vermutet, daß Grundstücke, die als forstwirtschaftliches Vermögen nach dem Bewertungsgesetz 1955, BGBl. Nr. 148, bewertet sind oder Teil einer als solches bewerteten wirtschaftlichen Einheit sind, in der einem forstwirtschaftlichen Betrieb entsprechenden Weise auf Rechnung und Gefahr der dazu im eigenen Namen Berechtigten bewirtschaftet werden. Der Gegenbeweis ist für Zeiten, die länger als einen Monat von der Meldung (§ 16) des der Vermutung widersprechenden Sachverhaltes zurückliegen, unzulässig. Die Pflichtversicherung erstreckt sich nach Maßgabe der Anlage 2 auch auf
   - a) land(forst)wirtschaftliche Nebengewerbe gemäß § 2 Abs. 1 Z 2 der Gewerbeordnung 1994, BGBl. Nr. 194,
   - b) den Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994,
   - c) Tätigkeiten gemäß § 2 Abs. 1 Z 7 bis 9 GewO 1994, die nach ihrer wirtschaftlichen Zweckbestimmung in einem sachlichen Naheverhältnis zum land(forst)wirtschaftlichen Betrieb erfolgen, und
-  - d) Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984,
+  - d) Tätigkeiten nach § 4 Abs. 5 Z 7 des Landarbeitsgesetzes 2021,
   - e) das Einstellen von Einstellpferden im Sinne des § 2 Abs. 3 Z. 4 GewO 1994
 soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung ausgeübt werden;
-- 1a. die GesellschafterInnen einer offenen Gesellschaft und die unbeschränkt haftenden GesellschafterInnen einer Kommanditgesellschaft, sofern die Führung eines land(forst)wirtschaftlichen Betriebes im Sinne des Landarbeitsgesetzes 1984 zum Unternehmensgegenstand der Gesellschaft zählt; Z 1 zweiter bis vierter Satz sind entsprechend anzuwenden;
+- 1a. die GesellschafterInnen einer offenen Gesellschaft und die unbeschränkt haftenden GesellschafterInnen einer Kommanditgesellschaft, sofern die Führung eines land(forst)wirtschaftlichen Betriebes im Sinne des Landarbeitsgesetzes 2021 zum Unternehmensgegenstand der Gesellschaft zählt; Z 1 zweiter bis vierter Satz sind entsprechend anzuwenden;
 - 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind (Abs. 7);
 - 3. der/die im land(forst)wirtschaftlichen Betrieb seiner Ehegattin/ihres Ehegatten oder seines eingetragenen Partners/ihrer eingetragenen Partnerin hauptberuflich beschäftigte Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin, sofern keine Betriebsführung auf gemeinsame Rechnung und Gefahr der Eheleute oder eingetragenen PartnerInnen vorliegt und er/sie nicht auf Grund dieser Beschäftigung nach § 4 ASVG pflichtversichert ist;
 - 4. die (der) nach erfolgter Übergabe im land-(forst-)wirtschaftlichen Betrieb des Betriebsführers verbleibenden (verbleibende) Eltern(teil), Großeltern(teil), Wahl-, Stief- und Schwiegereltern(teil), wenn sie (er) hauptberuflich in diesem Betrieb beschäftigt sind (ist) und nicht bereits auf Grund dieser oder einer anderen Tätigkeit der Pflichtversicherung in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz unterliegen (unterliegt); für Zwecke der Sozialversicherung nach diesem Bundesgesetz bleibt das Verhältnis der Schwägerschaft auch nach dem Tod jener Person, die dieses Verhältnis begründet hat, bestehen.
@@ -343,7 +343,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (6) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 (7) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 24b) maßgebenden Umstände Auskunft zu erteilen.
 (7a) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung der Beiträge in der Krankenversicherung von ausländischen Renten (§ 26a) maßgebenden Umstände Auskunft zu erteilen.
-(8) EigentümerInnen eines land(forst)wirtschaftlichen Betriebes oder einer land(forst)wirtschaftlichen Fläche im Sinne des Landarbeitsgesetzes 1984 haben auf Anfrage des Versicherungsträgers binnen zwei Wochen hinsichtlich dieser Betriebs- oder Flächenbewirtschaftung Folgendes mitzuteilen:
+(8) EigentümerInnen eines land(forst)wirtschaftlichen Betriebes oder einer land(forst)wirtschaftlichen Fläche im Sinne des Landarbeitsgesetzes 2021 haben auf Anfrage des Versicherungsträgers binnen zwei Wochen hinsichtlich dieser Betriebs- oder Flächenbewirtschaftung Folgendes mitzuteilen:
 - 1. das jeweilige Flächenausmaß und die jeweilige Kulturart;
 - 2. ob Eigenbewirtschaftung oder eine Überlassung an dritte Personen vorliegt;
 - 3. im Fall einer Überlassung nach Z 2 den Namen und die Anschrift der bewirtschaftenden Person sowie den Rechtstitel für die jeweilige Bewirtschaftung.
@@ -5894,7 +5894,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 **Anlage 2**
 **Beitragsrechtliche Zuordnung gemäß § 23 von Einkommen aus land- und forstwirtschaftlichen Unternehmertätigkeiten gemäß § 2 Abs. 1 Z 1**
 | Versicherungstatbestand | Beitragsgrundlage |
-| 1. | Land- und forstwirtschaftliche Urproduktion (§ 5 des Landarbeitsgesetzes 1984) | § 23 Abs. 1 Z 1 |
+| 1. | Land- und forstwirtschaftliche Urproduktion (§ 4 des Landarbeitsgesetzes 2021) | § 23 Abs. 1 Z 1 |
 | 1.1 | das Einstellen von höchstens 25 Einstellpferden, sofern höchstens 2 Einstellpferde pro ha landwirtschaftlich genutzter Fläche gehalten werden und diese Flächen sich in der Region befinden, gemäß § 2 Abs. 3 Z 4 GewO 1994 | § 23 Abs. 1 Z 3 |
 | 2. | Gewerbliche Nutztierhaltung und Pflanzenproduktion: |
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
@@ -5927,7 +5927,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | c) gemäß § 2 Abs. 1 Z 9 GewO 1994, wie sie üblicherweise in einem land(forst)wirtschaftlichen Betriebshaushalt anfallen, wenn dieser dem Betrieb wesentlich dient, auch wenn sie für dritte Personen erbracht werden (§ 148c Abs. 2 Z 10 lit.b), |
 | sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdrücklichen Auftrag durch im Betrieb hauptberuflich beschäftigte Personen erfolgen, die Erträge aus der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen und die Ausübung kein Dienstverhältnis begründet |
 | 9. | Tätigkeit als land- und forstwirtschaftlicher Sachverständiger beispielsweise nach dem Anerben-, Landpacht- oder Liegenschaftsbewertungsgesetz bei gleichzeitiger Betriebsführung | § 23 Abs. 1 Z 3 |
-| 10. | Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984 | § 23 Abs. 1 Z 3 |
+| 10. | Tätigkeiten nach § 4 Abs. 5 Z 7 des Landarbeitsgesetzes 2021 | § 23 Abs. 1 Z 3 |
 | 11. | Verarbeitung von Wein zu Sekt (Obstschaumwein), wenn dies durch eine/n gewerblich befugte/n SchaumweinerzeugerIn im Lohnverfahren erfolgt (§ 2 Abs. 4 Z 2 GewO 1994) | § 23 Abs. 1 Z 3 |
 | 12. | Abbau der eigenen Bodensubstanz (§ 2 Abs. 4 Z 3 GewO 1994) | § 23 Abs. 1 Z 3 |
 | 13. | Betrieb von Anlagen zur Erzeugung und Lieferung von Wärme aus Biomasse mit einer Brennstoffwärmeleistung bis einschließlich 4 Megawatt unter den Voraussetzungen des § 2 Abs. 4 Z 9 GewO 1994 | § 23 Abs. 1 Z 3 |
