@@ -442,57 +442,21 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40068172","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 25a","id":"NOR40235177","since":"2021-07-07","amended_by":"BGBl. I Nr. 131/2021"} -->
 
 § 25a. (1) Dem Zivildienstleistenden gebührt eine Pauschalvergütung (Grundvergütung und Zuschlag). (Anm. 1)
-(2) Die Höhe der monatlichen Pauschalvergütung (Grundvergütung und Zuschlag) bestimmt sich nach dem Gehalt einschließlich allfälliger Teuerungszulagen eines Beamten der Dienstklasse V, Gehaltsstufe 2, des Gehaltsgesetzes 1956, BGBl. Nr. 54, und beträgt
+(2) Die Höhe der monatlichen Pauschalvergütung (Grundvergütung und Zuschlag) bestimmt sich nach dem Referenzbetrag gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, und beträgt
 - 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 12,87 vH und
-- 2. für den Zuschlag zur Grundvergütung bei Einsätzen nach § 8a Abs. 6 und § 21 7,05 vH dieses Gehaltsansatzes.
+- 2. für den Zuschlag zur Grundvergütung bei Einsätzen
+  - a) nach § 8a Abs. 6 59,60 vH und
+  - b) nach § 21 Abs. 1 55,19 vH
+dieses Referenzbetrages
 (3) Erstreckt sich der Anspruch nach Abs. 2 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden für jeden Kalendertag mit je einem Dreißigstel dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 (_______________
 Anm. 1:
-ab 1.1.2020 gemäß BGBl. II Nr. 2/2020:
-Grundvergütung: € 346,70
-Zuschlag: € 189,90
-ab 1.1.2019 gemäß BGBl. II Nr. 16/2019:
-Grundvergütung: € 339,00
-Zuschlag: € 185,70
-ab 1.1.2018 gemäß BGBl. II Nr. 5/2018:
-Grundvergütung: € 328,70
-Zuschlag: € 180,10
-ab 1.1.2017 gemäß BGBl. II Nr. 32/2017:
-Grundvergütung: € 321,30
-Zuschlag: € 176,00
-ab 1.1.2016 gemäß BGBl. II Nr. 13/2016:
-Grundvergütung: € 317,10
-Zuschlag: € 173,70
-ab 1.3.2015 gemäß BGBl. II Nr. 42/2015:
-Grundvergütung:€ 313,00
-Zuschlag:€ 171,50
-ab 1.3.2014 gemäß BGBl. II Nr. 41/2014:
-Grundvergütung: € 307,50
-Zuschlag: € 168,50
-ab 1.2.2012 gemäß BGBl. II Nr. 29/2012:
-Grundvergütung: € 301,40
-Zuschlag: € 165,10
-ab 1.1.2011 gemäß BGBl. II Nr. 7/2011:
-Grundvergütung: € 292,50
-Zuschlag: € 160,20
-ab 1.1.2010 gemäß BGBl. II Nr. 8/2010:
-Grundvergütung: € 289,20
-Zuschlag: € 158,50
-ab 1.1.2009 gemäß BGBl. II Nr. 11/2009:
-Grundvergütung: € 286,10
-Zuschlag: € 156,80
-ab 1.1.2008 gemäß BGBl. II Nr. 20/2008:
-Grundvergütung: € 276,30
-Zuschlag: € 151,40
-ab 1.1.2007 gemäß BGBl. II Nr. 20/2007:
-Grundvergütung: € 269,10
-Zuschlag: € 147,40
-ab 1.1.2006 gemäß BGBl. II Nr. 9/2006:
-Grundvergütung: € 262,90
-Zuschlag: € 144,00)
+ab 1.1.2020 gemäß BGBl. II Nr. 2/2020: Grundvergütung: € 346,70 Zuschlag: € 189,90
+ab 1.1.2021 gemäß BGBl. II Nr. 26/2021: Grundvergütung: € 351,70, Zuschlag: € 192,70
+ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag nach Abs. 2 Z 2 lit. a: € 1.678,90, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.554,70)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40021220","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -998,10 +962,11 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40229506","since":"2021-01-01","amended_by":"BGBl. I Nr. 163/2020"} -->
+<!-- {"label":"§ 76a","id":"NOR40235178","since":"2021-07-07","amended_by":"BGBl. I Nr. 131/2021"} -->
 
 § 76a. (1) § 4 Abs. 1 letzter Satz, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
 (2) § 23a Abs. 6 und § 28 Abs. 6, Abs. 7 erster und dritter Satz, Abs. 8 erster Satz und Abs. 11 in der Fassung BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
+(3) § 25a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
