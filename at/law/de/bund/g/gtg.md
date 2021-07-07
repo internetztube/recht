@@ -449,7 +449,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 (2) Ist nach dem Stand von Wissenschaft und Technik bei einer Freisetzung bestimmter GVO ein Risiko für die Sicherheit (§ 1 Z 1) auszuschließen, so hat die Behörde auf Antrag eine Freisetzung dieser GVO zu genehmigen, auch wenn die Stufe gemäß Abs. 1 Z 1 nicht durchlaufen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40057795","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40235131","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
 
 **Genehmigungsantrag**
 § 37. (1) Jede Freisetzung bedarf der Genehmigung durch die Behörde.
@@ -463,6 +463,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
   - f) Ort(e) der Freisetzung;
   - g) eine Zusammenfassung dieser Informationen;
 - 2. die Sicherheitsbewertung, d.h. eine Darstellung und Bewertung der bei der vorgesehenen Freisetzung des oder der GVO oder der Kombination von GVO zu erwartenden Auswirkungen auf die Sicherheit (§ 1 Z 1). Bei der Sicherheitsbewertung sind Markergene in GVO, die Resistenzen gegen human- oder veterinärmedizinisch verwendete Antibiotika vermitteln und die schädliche Auswirkungen auf die Sicherheit (§ 1 Z 1) haben können, besonders zu berücksichtigen.
+(2a) Der Antrag gemäß Abs. 2 muss in Übereinstimmung mit den gemäß Artikel 39f der Verordnung (EG) Nr. 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 01.02.2002 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2019/1381, ABl Nr. L 231 vom 06.09.2019 S. 1 festgelegten Standarddatenformaten vorgelegt werden.
 (3) Im Antrag sind auch Daten oder Ergebnisse aus der Freisetzung der gleichen GVO oder GVO-Kombination mitzuteilen, die der Antragsteller früher innerhalb oder außerhalb Österreichs beantragt oder vorgenommen hat bzw. gegenwärtig beantragt oder vornimmt. Im Antrag sind auch die Fundstellen der literaturbekannten Ergebnisse von Freisetzungen diesbezüglich relevanter GVO anzuführen.
 (4) Der Antragsteller kann auch auf Daten oder Ergebnisse früherer Anträge durch andere Antragsteller Bezug nehmen, sofern diese hiezu ihre schriftliche Zustimmung erteilt haben.
 (5) Wird die Freisetzung in einer Weise geändert, die die Risken für die Sicherheit (§ 1 Z 1) erheblich verändern kann, oder werden dem Betreiber entweder während der Prüfung des Antrags durch die Behörde oder nach deren Genehmigung neue Informationen über solche Risken verfügbar, so ist der Antragsteller verpflichtet, unverzüglich
@@ -651,7 +652,7 @@ In diesen Fällen sind die §§ 55 bis 63 dieses Bundesgesetzes, ausgenommen § 
 (4) Unbeschadet § 60 stehen der Genehmigung zum In-Verkehr-Bringen durch die Behörde Genehmigungen zum In-Verkehr-Bringen gleich, die von Behörden eines anderen Mitgliedstaates der Europäischen Union oder des EWR in Anwendung der Richtlinie 90/220/EWG oder der Richtlinie 2001/18/EG erteilt worden sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40057812","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 55","id":"NOR40235132","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
 
 **Antragsteller und Antragsunterlagen**
 § 55. (1) Wer als Hersteller oder Importeur ein Erzeugnis im Sinne des § 54 Abs. 1 in Verkehr bringen will, hat zuvor einen Antrag auf Genehmigung des Inverkehrbringens zu stellen.
@@ -667,6 +668,7 @@ In diesen Fällen sind die §§ 55 bis 63 dieses Bundesgesetzes, ausgenommen § 
 - 9. einen Überwachungsplan einschließlich eines Vorschlags für den Zeitraum, für den der Überwachungsplan gelten soll; dieser Zeitraum kann ein anderer sein als die vorgeschlagene Geltungsdauer der Genehmigung,
 - 10. die Sicherheitsbewertung gemäß § 37 Abs. 2 Z 2,
 - 11. eine Zusammenfassung des Antrages.
+(2a) Der Antrag gemäß Abs. 2 muss in Übereinstimmung mit den gemäß Artikel 39f der Verordnung (EG) Nr. 178/2002 festgelegten Standarddatenformaten vorgelegt werden.
 (3) Im Antrag sind weiters Daten oder Ergebnisse aus der Freisetzung der gleichen GVO oder GVO-Kombination mitzuteilen, die der Antragsteller früher innerhalb oder außerhalb Österreichs beantragt oder vorgenommen hat bzw. gegenwärtig beantragt oder vornimmt. Im Antrag sind auch die Fundstellen der literaturbekannten Ergebnisse von Freisetzungen der diesbezüglich relevanten GVO anzuführen.
 (4) Der Antragsteller kann auch auf Daten oder Ergebnisse früherer Anträge durch andere Antragsteller Bezug nehmen, sofern diese hiezu ihre schriftliche Zustimmung erteilt haben.
 (5) Wenn nach dem Stand von Wissenschaft und Technik auf Grund der Ergebnisse einer Freisetzung oder auf Grund der Sicherheitsbewertung mit dem In-Verkehr-Bringen und der Verwendung des Erzeugnisses keine nachteiligen Auswirkungen auf die Sicherheit (§ 1 Z 1) zu erwarten sind, kann die Behörde in Übereinstimmung mit Anhang IV der Richtlinie 2001/18/EG über begründetes Verlangen des Antragstellers auf die Vorlage von spezifischen Informationen gemäß Abs. 2 Z 7 verzichten.
@@ -1461,7 +1463,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (2) Die Behörde kann auf Antrag die Frist gemäß Abs. 1 aus wichtigem Grund um insgesamt höchstens ein Jahr verlängern, wenn die Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik weiterhin gewährleistet ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40057857","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 105","id":"NOR40235133","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
 
 **X. ABSCHNITT**
 **Vertraulichkeit von Daten und Datenverkehr**
@@ -1475,7 +1477,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 - e) die Vertraulichkeit personenbezogener Daten oder Akten,
 - f) Unterlagen, die von einem Dritten übermittelt worden sind, der dazu nicht gesetzlich verpflichtet war,
 - g) Informationen, deren Bekanntgabe die Wahrscheinlichkeit einer Schädigung der Umwelt in dem betreffenden Bereich noch erhöhen würde,
-berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öffentlichkeit auch im Auflegungsverfahren nicht zugänglich gemacht werden sollen. In solchen Fällen ist eine nachprüfbare Begründung zu geben. Die Behörde entscheidet nach Anhörung des Anmelders oder Antragstellers darüber, welche Daten als vertraulich anerkannt werden.
+berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öffentlichkeit auch im Auflegungsverfahren nicht zugänglich gemacht werden sollen. In solchen Fällen ist eine nachprüfbare Begründung zu geben. Die Behörde entscheidet nach Anhörung des Anmelders oder Antragstellers darüber, welche Daten als vertraulich anerkannt werden. Bei Verfahren nach dem III. Abschnitt finden die lit. c bis g keine Anwendung.
 (3) Auf keinen Fall dürfen die folgenden Daten als vertraulich anerkannt werden:
 - 1. Allgemeine Beschreibung des GVO;
 - 2. Name und Anschrift des Anmelders oder Antragstellers;
@@ -1484,6 +1486,19 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 - 4. Methoden und Pläne zur Überwachung des GVO und für Notfallmaßnahmen;
 - 5. Beurteilung der vorhersehbaren Wirkungen, insbesondere der für die Sicherheit (§ 1 Z 1) nachteiligen Wirkungen.
 (4) Die Vorschriften gemäß Abs. 1 bis 3 über die Vertraulichkeit von Daten im Auflegungsverfahren gelten auch im Verhältnis zu den anderen am behördlichen Verfahren zur Genehmigung einer Freisetzung beteiligten Personen.
+
+## § 105a
+<!-- {"label":"§ 105a","id":"NOR40235135","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
+
+**Vertraulichkeit von Informationen**
+§ 105a. (1) Der Antragsteller kann unter Angabe nachprüfbarer Gründe die Behörde darum ersuchen, dass bestimmte Teile von im Rahmen eines Verfahrens nach dem III. Abschnitt übermittelten Informationen gemäß Abs. 2 vertraulich behandelt werden.
+(2) Auf Ersuchen des Antragstellers darf die Behörde eine vertrauliche Behandlung nur für die folgenden Informationen gewähren, wenn der Antragsteller unter Angabe nachprüfbarer Gründe darlegt, dass deren Offenlegung seinen Interessen erheblich schaden könnte:
+- 1. Informationen gemäß Artikel 39 Abs. 2 lit. a, b und c der Verordnung (EG) Nr. 178/2002,
+- 2. DNA-Sequenzinformationen, außer über Sequenzen, die für den Nachweis, die Identifizierung und die Quantifizierung des Transformationsereignisses verwendet werden, und
+- 3. Zuchtprofile und Zuchtstrategien.
+(3) Die Behörde hat nach vorheriger Anhörung des Antragstellers darüber zu entscheiden, welche Informationen vertraulich zu behandeln sind, und den Antragsteller über ihre Entscheidung zu unterrichten.
+(4) Unbeschadet der Abs. 2 und 3 hat die Behörde bei unmittelbar drohender Gefahr für die Gesundheit von Mensch oder Tier oder für die Umwelt die Informationen gemäß Abs. 2 offenzulegen, soweit die Offenlegung zum Schutz dieser Güter geeignet ist.
+(5) Wird ein Antrag gemäß § 37 Abs. 2 oder § 55 Abs. 1 zurückgezogen, so hat die Behörde die Vertraulichkeit über Informationen, um die nach den Abs. 1 bis 3 ersucht oder die gewährt wurde, zu wahren.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40203952","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -1633,10 +1648,10 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 - 17. im übrigen der Bundesminister für Gesundheit und Frauen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40172773","since":"2015-08-04","amended_by":"BGBl. I Nr. 92/2015"} -->
+<!-- {"label":"§ 112","id":"NOR40235134","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
 
 **Umsetzungshinweis**
-§ 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, sowie der Richtlinie (EU) 2015/412 zur Änderung der Richtlinie 2001/18/EG zu der den Mitgliedstaaten eingeräumten Möglichkeit, den Anbau von gentechnisch veränderten Organismen (GVO) in ihrem Hoheitsgebiet zu beschränken oder zu untersagen, ABl. Nr. L 68 vom 13.03. 2015, umgesetzt.
+§ 112. Durch dieses Bundesgesetz werden die Richtlinie 2001/18/EG über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG, ABl. Nr. L 106 vom 17.4.2001 S.1, zuletzt geändert durch die Verordnung (EU) Nr. 2019/1381 über die Transparenz und Nachhaltigkeit der EU-Risikobewertung im Bereich der Lebensmittelkette und zur Änderung der Verordnungen (EG) Nr. 178/2002, (EG) Nr. 1829/2003, (EG) Nr. 1831/2003, (EG) Nr. 2065/2003, (EG) Nr. 1935/2004, (EG) Nr. 1331/2008, (EG) Nr. 1107/2009, (EU) 2015/2283 und der Richtlinie 2001/18/EG, ABl. Nr. L 231 vom 6.9.2019 S.1, und die Richtlinie 2009/41/EG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen, ABl. L 125 vom 21.5.2009 S. 75, umgesetzt.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40143417","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
@@ -1663,6 +1678,11 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 <!-- {"label":"§ 113d","id":"NOR40205146","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 § 113d. § 69 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
+
+## § 113e
+<!-- {"label":"§ 113e","id":"NOR40235136","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
+
+§ 113e. Das Inhaltsverzeichnis, die §§ 37 Abs. 2a, 55 Abs. 2a, 105 Abs. 2, 105a samt Überschrift und 112 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2021 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
