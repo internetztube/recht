@@ -67,7 +67,7 @@ language_status: "official"
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40228364","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40235246","since":"2021-07-07","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **In-Kraft-Treten**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
@@ -76,6 +76,7 @@ language_status: "official"
 (4) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 (6) § 4 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 tritt mit 1. Februar 2021 in Kraft.
+(7) § 4 Abs. 2 Z 1 und 2 sowie Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 tritt mit 1. August 2021 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027534","since":"2002-01-01"} -->
