@@ -505,10 +505,10 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40233259","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 38a","id":"NOR40235792","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
 
 **Betretungs- und Annäherungsverbot zum Schutz vor Gewalt**
-§ 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit begehen werde (Gefährder), das Betreten einer Wohnung, in der ein Gefährdeter wohnt, samt einem Bereich im Umkreis von hundert Metern zu untersagen (Betretungsverbot). Mit dem Betretungsverbot verbunden ist das Verbot der Annäherung an den Gefährdeten im Umkreis von hundert Metern (Annäherungsverbot).
+§ 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit, insbesondere in einer Wohnung, in der ein Gefährdeter wohnt, begehen werde (Gefährder), das Betreten einer Wohnung, in der ein Gefährdeter wohnt, samt einem Bereich im Umkreis von hundert Metern zu untersagen (Betretungsverbot). Mit dem Betretungsverbot verbunden ist das Verbot der Annäherung an den Gefährdeten im Umkreis von hundert Metern (Annäherungsverbot).
 (2) Bei Anordnung eines Betretungs- und Annäherungsverbots haben die Organe des öffentlichen Sicherheitsdienstes
 - 1. dem Gefährder den Verbotsbereich nach Abs. 1 zur Kenntnis zu bringen;
 - 2. dem Gefährder alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung gemäß Abs. 1 abzunehmen und ihn zu diesem Zweck erforderlichenfalls zu durchsuchen; § 40 Abs. 3 und 4 gilt sinngemäß;
@@ -903,13 +903,13 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40229128","since":"2020-12-24","amended_by":"BGBl. I Nr. 144/2020"} -->
+<!-- {"label":"§ 56","id":"NOR40235184","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
 - 1. wenn der Betroffene in die Übermittlung – bei besonderen Kategorien personenbezogener Daten (§ 39 DSG) ausdrücklich – eingewilligt hat, wobei ein Widerruf jederzeit möglich ist und die Unzulässigkeit der weiteren Verarbeitung der Daten bewirkt;
 - 2. inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung einer ihm gesetzlich übertragenen Aufgabe bildet;
-- 3. an Interventionsstellen (§ 25 Abs. 3) sowie Beratungsstellen für Gewaltprävention (§ 25 Abs. 4), soweit dies zum Schutz gefährdeter Menschen oder zur Gewaltpräventionsberatung erforderlich ist, wobei nur die Dokumentation (§ 38a Abs. 6) und die darin enthaltenen personenbezogenen Daten zu übermitteln sind;
+- 3. an Interventionsstellen (§ 25 Abs. 3) sowie Beratungsstellen für Gewaltprävention (§ 25 Abs. 4), soweit dies zum Schutz gefährdeter Menschen oder zur Gewaltpräventionsberatung erforderlich ist, wobei im Falle der Anordnung eines Betretungs- und Annäherungsverbots (§ 38a) die Dokumentation (§ 38a Abs. 6) sowie ansonsten die dem Inhalt einer solchen Dokumentation entsprechenden personenbezogenen Daten zu übermitteln sind;
 - 3a. an den Österreichischen Fußballbund sowie die Österreichische Fußball-Bundesliga zur Prüfung und Veranlassung eines Sportstättenbetretungsverbotes, wenn der Betroffene einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB im Zusammenhang mit einer Fußballsportgroßveranstaltung begangen hat. Dazu sind ausschließlich Namen, Geburtsdatum, Wohnanschrift, Angaben zum Grund und die maßgeblichen Umstände des Einschreitens und gegebenenfalls Informationen über den Ausgang des Strafverfahrens sowie auf begründete Nachfrage vorhandene Bilddaten des Betroffenen zu übermitteln;
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern;
@@ -988,10 +988,10 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40217792","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 58c","id":"NOR40235185","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
 
 **Zentrale Gewaltschutzdatei**
-§ 58c. (1) Die Sicherheitsbehörden sind als gemeinsam Verantwortliche ermächtigt, für den Vollzug von § 38a hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder gemeinsam zu verarbeiten.
+§ 58c. (1) Die Sicherheitsbehörden sind als gemeinsam Verantwortliche ermächtigt, für den Vollzug von § 38a hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Namen, Erreichbarkeitsdaten, Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder gemeinsam zu verarbeiten.
 (2) Übermittlungen von Daten gemäß Abs. 1 sind an Sicherheitsbehörden für Zwecke des Vollzugs der §§ 8 und 12 Waffengesetz 1996, BGBl. I Nr. 12/1997, sowie an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege zulässig. Sofern besondere gesetzliche Regelungen dies vorsehen, ist darüber hinaus eine Übermittlung dieser Daten auch an Kinder- und Jugendhilfeträger in Angelegenheiten der Kinder- und Jugendhilfe zulässig.
 (3) Die Daten sind zu löschen, wenn ein Betretungs- und Annäherungsverbot gemäß § 38a Abs. 7 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeten drei Jahre nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen drei Jahre nach der letzten.
 
@@ -1423,7 +1423,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40233260","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 94","id":"NOR40235186","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1479,6 +1479,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (49) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2020 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Gewaltschutzgesetz 2019, BGBl. I Nr. 105/2019, erhalten würde.
 (50) Der Bundesminister für Inneres hat bis 30. August 2022 die durch das Gewaltschutzgesetz 2019 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2020 in diesem Bundesgesetz eingeführten Maßnahmen unter Einbeziehung der bestehenden Interventionsstellen, Gewaltschutzeinrichtungen und Beratungsstellen für Gewaltprävention zu evaluieren.
 (51) § 38a Abs. 4, 6, 10 und 11 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
+(51a) § 38a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2021 tritt mit 1. September 2021 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 124/2021 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 144/2020 erhalten würde.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
