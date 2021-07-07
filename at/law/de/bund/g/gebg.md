@@ -684,7 +684,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (9) Bestandverträge im Zusammenhang mit Veranstaltungen, deren Bestandzeitraum zur Gänze zwischen 1. März 2020 und 30. Juni 2022 liegt und deren Ausführung wegen der COVID19 Krisensituation gänzlich unterbleibt, sind von den Hundertsatzgebühren befreit. Wurde die Hundertsatzgebühr bereits festgesetzt, so ist auf Antrag der Abgabenbescheid vom Finanzamt Österreich mit Bescheid aufzuheben. Wurde die Hundertsatzgebühr bereits selbstberechnet, ist auf Antrag vom Finanzamt Österreich ein Bescheid zu erlassen, wonach die Hundertsatzgebühr nicht festgesetzt wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40231566","since":"2021-03-26","amended_by":"BGBl. I Nr. 52/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40235248","since":"2021-07-07","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -741,6 +741,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (41) § 35 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, tritt mit 1. März 2020 in Kraft und mit 30. Juni 2021 außer Kraft.
 (42) § 14 Tarifpost 6 Abs. 5 Z 4 und Z 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (43) § 3 Abs. 2 Z 2, § 11 Abs. 1 Z 1, § 14 Tarifpost 6 Abs. 3 lit. b und lit. c, § 14 Tarifpost 6 Abs. 5 Z 7, Z 28, Z 29 und Z 30, § 14 Tarifpost 8 Abs. 4b, § 14 Tarifpost 14 Abs. 2 Z 29 und Z 30, § 14 Tarifpost 14 Abs. 3 sowie § 35 Abs. 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
+(44) § 14 Tarifpost 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 tritt mit 15. Juli 2021 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
