@@ -63,7 +63,7 @@ aufzubringen. Die Aufteilung der von den Krankenversicherungsträgern, den Krank
 (4) Der Fonds hat ausgeglichen zu gebaren. Seine Mittel sind derart anzulegen, dass sie zur Deckung des Aufwands jederzeit herangezogen werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203408","since":"2018-10-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40235176","since":"2021-07-07","amended_by":"BGBl. I Nr. 129/2021"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Ein Anspruch auf Kostentragung nach § 2 Abs. 2 besteht
@@ -89,7 +89,7 @@ vorliegt und
 - 2. Staatsbürger/innen eines EWR-Vertragsstaates,
 - 3. Staatsbürger/innen der Schweizerischen Eidgenossenschaft,
 - 4. Personen, die als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 54 oder 54a Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
-- 5. Personen, die über Aufenthaltstitel gemäß § 8 Abs. 1 Z 1, 2, 3, 7 oder 8 Niederlassungs- und Aufenthaltsgesetz (NAG) verfügen,
+- 5. Personen, die über Aufenthaltstitel gemäß § 8 Abs. 1 Z 1, 2, 3, 7, 8 oder 13 Niederlassungs- und Aufenthaltsgesetz (NAG) verfügen,
 - 6. Personen, die über eine „Aufenthaltsberechtigung plus“ gemäß § 55 Abs. 1 und § 56 Abs. 1 Asylgesetz 2005, BGBl. I Nr. 100/2005, verfügen und
 - 7. Asylberechtigte gemäß § 3 Asylgesetz 2005, die über ein dauerndes Einreise- und Aufenthaltsrecht verfügen.
 (5) Die Kostentragung nach § 2 Abs. 2 und 2a setzt weiters voraus, dass der Träger der Krankenanstalt
