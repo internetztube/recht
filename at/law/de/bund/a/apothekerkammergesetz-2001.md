@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40215331","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40235266","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
@@ -48,9 +48,10 @@ language_status: "official"
 - 5. nähere Vorschriften über die Berufsausübung (Berufsordnung),
 - 6. nähere Vorschriften über die Wahrung des Standesansehens (Disziplinarordnung)
 - 7. Fortbildungsrichtlinien,
-- 8. Weiterbildungsordnung und
-- 9. Leitlinien zur Qualitätssicherung.
-(4) Zur Vertretung der Interessen des pharmazeutischen Berufs hat die Österreichische Apothekerkammer insbesondere folgende Aufgaben wahrzunehmen:
+- 8. Weiterbildungsordnung,
+- 9. Leitlinien zur Qualitätssicherung und
+- 10. nähere Vorschriften über die Einrichtung der Schlichtungskommission und das Verfahren vor der Schlichtungskommission.
+(4) Zur Vertretung der Interessen des Apothekerberufs hat die Österreichische Apothekerkammer insbesondere folgende Aufgaben wahrzunehmen:
 - 1. Stellungnahmen zu Gesetzes- und Verordnungsentwürfen abzugeben,
 - 2. den Behörden Berichte, Gutachten und Vorschläge betreffend das Gesundheitswesen, insbesondere die Arzneimittelversorgung und den Arzneimittelverkehr, die Ausbildung und Fortbildung der Apotheker, die Errichtung von Apotheken sowie die sonstigen das Apothekenwesen und die Pharmazie betreffenden Maßnahmen zu erstatten, sowie rechtliche Maßnahmen anzuregen,
 - 3. auf Ersuchen der gemäß § 11e Bundesgesetz über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957, vorgesehenen Patientenvertretungen in den Ländern Stellungnahmen abzugeben,
@@ -147,7 +148,7 @@ language_status: "official"
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahl- und Disziplinarverfahrens sind die Pflichten und Rechte gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40150110","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40235267","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Mitglieder**
 § 7. (1) Die Apothekerkammer gliedert sich in die Abteilung der selbständigen Apotheker und in die Abteilung der angestellten Apotheker.
@@ -160,7 +161,8 @@ language_status: "official"
 - 1. die in öffentlichen oder Anstaltsapotheken tätigen Apotheker oder Personen, die die fachliche Ausbildung für den Apothekerberuf in Apotheken absolvieren (Aspiranten), soweit für diese nicht die Voraussetzungen für die Mitgliedschaft in der Abteilung der selbständigen Apotheker gemäß Abs. 2 gegeben sind,
 - 2. Apotheker, die auf Grund eines Arbeitsvertrages zu einer öffentlichen Apotheke oder zum Rechtsträger einer Anstaltsapotheke im Auftrag dieser Apotheke in einer Krankenanstalt oder einer vergleichbaren Pflegeeinrichtung als Apotheker tätig sind,
 - 3. stellenlos gewordene Apotheker und Aspiranten, welche bei der Stellenvermittlung bei der Pharmazeutischen Gehaltskasse für Österreich gemeldet sowie bereit und in der Lage sind, eine zumutbare Stelle anzunehmen,
-- 4. Apotheker, die durch eine Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert sind.
+- 4. Apotheker, die durch eine Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert sind und
+- 5. Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 Apothekengesetz in der jeweils geltenden Fassung eine fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke absolvieren.
 (5) Die Mitgliedschaft endet mit dem Wegfall der Voraussetzungen gemäß Abs. 2 oder 4. Eine Person kann nur Mitglied einer Abteilung sein. Wird ein angestellter Apotheker zum selbständigen Apotheker oder umgekehrt, so wird er Mitglied der für ihn zuständigen Abteilung. Miteigentümer, die in ihrer und zusätzlich in einer anderen Apotheke als pharmazeutische Fachkraft tätig sind, gehören nur der Abteilung der selbständigen Apotheker an.
 (6) Die Abteilungen sind im Rahmen des Wirkungskreises der Apothekerkammer (§ 2) berufen, die besonderen Interessen ihrer Mitglieder wahrzunehmen. Insbesondere obliegt ihnen der Abschluss von Kollektivverträgen.
 (7) Streitigkeiten über die Zugehörigkeit zur Apothekerkammer oder zu einer Abteilung entscheidet das Präsidium.
@@ -182,7 +184,7 @@ language_status: "official"
 (5) Die Mitglieder haben alle für die Mitgliedschaft maßgebenden Sachverhalte und deren Änderungen binnen drei Tagen mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40150111","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40235268","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **2. Abschnitt**
 **Organe**
@@ -195,12 +197,13 @@ language_status: "official"
 - 6. der Präsident,
 - 7. die Obmänner der Abteilungen,
 - 8. die Landesgeschäftsstellen,
-- 9. der Kontrollausschuss, und
-- 10. der Disziplinarrat.
+- 9. der Kontrollausschuss,
+- 10. der Disziplinarrat, und
+- 11. die Schlichtungskommission.
 (2) Für die Geschäftsführung der Apothekerkammer sind nähere Bestimmungen durch eine Geschäftsordnung zu treffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40192336","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40235269","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Delegiertenversammlung**
 § 10. (1) Die Delegiertenversammlung besteht aus 72 Delegierten, welche je zur Hälfte von den beiden Abteilungen der Kammer zu wählen sind, sowie aus dem Präsidenten, den beiden Vizepräsidenten und den beiden Obmannstellvertretern.
@@ -227,7 +230,7 @@ language_status: "official"
 - 16. die Besorgung von sonstigen Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich der Delegiertenversammlung übertragen wurden.
 (3) Die Delegiertenversammlung ist vom Präsidenten nach Bedarf, mindestens aber einmal jährlich einzuberufen. Weiters ist die Delegiertenversammlung einzuberufen, wenn es mindestens ein Drittel der Delegierten schriftlich unter Angabe des Grundes oder wenn es der Kammervorstand verlangt.
 (4) Den Vorsitz führt der Präsident und im Falle seiner Verhinderung der erste Vizepräsident. Mitglieder können bei ihrer Verhinderung ein anderes Mitglied aus der Abteilung, der das verhinderte Mitglied als selbständiger oder angestellter Apotheker angehört, zur Vertretung bevollmächtigen. Einem Mitglied darf jeweils nur eine Vollmacht erteilt werden.
-(5) Die Delegiertenversammlung ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden, der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsversammlungen anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich anwesend sind.
+(5) Die Delegiertenversammlung ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden, der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsversammlungen persönlich oder virtuell anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich oder virtuell anwesend sind.
 (6) Die Delegiertenversammlung fasst ihre Beschlüsse, sofern im Abs. 7 nichts anderes bestimmt ist, mit einfacher Mehrheit. Der Präsident stimmt nicht mit. Die Vizepräsidenten und die Obmannstellvertreter nehmen, sofern sie nicht den Vorsitz führen, mit beratender Stimme teil.
 (7) Beschlüsse betreffend Abs. 2 Z 1 bis 11 werden mit Zweidrittelmehrheit gefasst.
 
@@ -239,7 +242,7 @@ language_status: "official"
 (2) Die Abteilungsversammlung ist von ihrem Obmann nach Bedarf, mindestens aber einmal jährlich einzuberufen. Die Geschäftsordnung kann die Anzahl der Abteilungsversammlungen begrenzen. Den Vorsitz führt der Obmann und im Falle seiner Verhinderung der Obmannstellvertreter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40192337","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40235270","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Kammervorstand**
 § 12. (1) Der Kammervorstand besteht aus dem Präsidenten, den Vizepräsidenten und jeweils 17 Mitgliedern aus der Abteilung der selbständigen Apotheker und der Abteilung der angestellten Apotheker.
@@ -258,12 +261,12 @@ language_status: "official"
 - 12. die Vergabe von Standesauszeichnungen und
 - 13. die Besorgung von Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich dem Kammervorstand übertragen wurden.
 (3) Der Kammervorstand wird vom Präsidenten nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Weiters ist der Kammervorstand einzuberufen, wenn mindestens ein Drittel der Mitglieder des Kammervorstandes dies schriftlich unter Angabe des Grundes verlangt. Den Vorsitz führt der Präsident, im Falle seiner Verhinderung ein Vizepräsident.
-(4) Der Kammervorstand ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden und der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsausschüsse anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich anwesend sind.
+(4) Der Kammervorstand ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden und der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsausschüsse persönlich oder virtuell anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich oder virtuell anwesend sind.
 (5) Mitglieder können bei ihrer Verhinderung ein anderes Mitglied aus der Abteilung, der das verhinderte Mitglied als selbständiger oder angestellter Apotheker angehört, zur Vertretung bevollmächtigen. Einem Mitglied darf jeweils nur eine einzige Vollmacht erteilt werden.
 (6) Der Kammervorstand fasst seine Beschlüsse mit einfacher Mehrheit, in den Angelegenheiten gemäß Abs. 2 Z 1 bis 5 jedoch mit Zweidrittelmehrheit. Der Präsident stimmt nicht mit.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40192338","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40235271","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Abteilungsausschüsse**
 § 13. (1) Die Mitglieder des Kammervorstandes einer Abteilung sowie der Obmann bilden den Abteilungsausschuss. Den Abteilungsausschüssen der selbständigen Apotheker und der angestellten Apotheker obliegt
@@ -275,7 +278,7 @@ language_status: "official"
 - 6. die Wahl und Abwahl von Mitgliedern des Kontrollausschusses,
 - 7. die Nominierung von Mitgliedern in ständige Arbeitsgruppen und Fachausschüsse und
 - 8. die Besorgung von Angelegenheiten, die den Abteilungsausschüssen ausdrücklich übertragen wurden.
-(2) Die Abteilungsausschüsse werden vom zuständigen Obmann nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Die Geschäftsordnung kann die Anzahl der Sitzungen der Abteilungsausschüsse begrenzen. Der Abteilungsausschuss ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten persönlich anwesend ist. § 12 Abs. 5 gilt sinngemäß.
+(2) Die Abteilungsausschüsse werden vom zuständigen Obmann nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Die Geschäftsordnung kann die Anzahl der Sitzungen der Abteilungsausschüsse begrenzen. Der Abteilungsausschuss ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder persönlich oder virtuell anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten persönlich oder virtuell anwesend ist. § 12 Abs. 5 gilt sinngemäß.
 (3) Der Obmann des Abteilungsausschusses leitet die Sitzung, im Falle seiner Verhinderung der Obmannstellvertreter. Beschlüsse werden mit einfacher Mehrheit, hinsichtlich der Abwahl der Obmänner und Obmannstellvertreter sowie der Abwahl von Mitgliedern des Kontrollausschusses mit Zweidrittelmehrheit gefasst.
 
 ## § 14
@@ -350,6 +353,15 @@ language_status: "official"
 (2) Dem Kontrollausschuss obliegt die Überprüfung der Rechtmäßigkeit, ziffernmäßigen Richtigkeit und Wirtschaftlichkeit der Gebarung der Apothekerkammer.
 (3) Der Kontrollausschuss ist vom Vorsitzenden mindestens zweimal jährlich einzuberufen.
 (4) Der Kontrollausschuss hat das Ergebnis seiner Überprüfung vor der Weiterleitung an die Delegiertenversammlung dem Kammervorstand zu Handen des Präsidenten schriftlich zur Stellungnahme vorzulegen.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40235287","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+
+**Schlichtungskommission**
+§ 18a. (1) Der Kammervorstand hat eine Schlichtungskommission einzurichten. Diese besteht aus vier Mitgliedern, die von den kollektivvertragsfähigen freiwilligen Interessenvertretungen der Apotheker zu nominieren und vom Kammervorstand für die Dauer seiner Funktionsperiode zu bestellen sind. Für jedes Mitglied sind zwei Ersatzmitglieder zu bestellen. Jeweils ein Mitglied und ein Ersatzmitglied sollten rechtskundig sein.
+(2) Die Schlichtungskommission hat aus ihrer Mitte mit Zweidrittelmehrheit der abgegebenen Stimmen den Vorsitzenden aus dem Kreis jener Mitglieder zu wählen, die von der Abteilung, die den ersten Vizepräsidenten stellt, nominiert wurden, und dessen Stellvertreter aus dem Kreis jener Mitglieder zu wählen, die von der Abteilung, die den Präsidenten stellt, nominiert wurden.
+(3) Die Schlichtungskommission hat Hinweise auf mögliche Disziplinarvergehen in potentiellem Zusammenhang mit kollektivvertraglichen oder arbeitsrechtlichen Fragen entgegenzunehmen und auf eine konsensuale Beseitigung allfälliger Missstände hinzuwirken.
+(4) Nähere Regelungen über die Arbeitsweise der Schlichtungskommission und die Durchführung der Verfahren sind in einer vom Kammervorstand zu beschließenden Geschäftsordnung der Schlichtungskommission zu treffen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40023338","since":"2001-09-01"} -->
@@ -438,13 +450,13 @@ zu enthalten.
 § 28. Massensendungen im Wege elektronischer Post an Kammermitglieder, die zur Erfüllung der Aufgaben der Apothekerkammer erfolgen, bedürfen keiner Zustimmung des Empfängers gemäß § 107 Telekommunikationsgesetz, BGBl. I Nr. 70/2003.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40023348","since":"2001-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR40235272","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **3. Abschnitt**
 **Wahlverfahren**
 § 29. (1) Die Mitglieder des Kammervorstandes und der Delegiertenversammlung sind durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren nach den Grundsätzen der Verhältniswahl, getrennt für den Wahlkörper der selbständigen Apotheker und den Wahlkörper der angestellten Apotheker, zu wählen. Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die briefliche Abgabe der Stimme auf dem Postweg ist zulässig.
 (2) Jedes Land bildet einen Wahlkreis. Aus Gründen der Einfachheit, Zweckmäßigkeit und Kostenersparnis können mehrere Länder zu einem Wahlkreis vereinigt werden. In jedem Wahlkreis ist je ein Wahlkörper der selbständigen und der angestellten Apotheker zu bilden.
-(3) Die Wahl hat innerhalb der letzten sechs Monate vor Ablauf der fünfjährigen Funktionsperiode des Kammervorstandes und der Delegiertenversammlung stattzufinden. Sie ist vom Kammervorstand durch Beschluss anzuordnen und in geeigneter Weise kundzumachen.
+(3) Die Wahl hat innerhalb der letzten sechs Monate vor Ablauf der fünfjährigen Funktionsperiode des Kammervorstandes und der Delegiertenversammlung stattzufinden. Sie ist vom Kammervorstand durch Beschluss anzuordnen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40098496","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
@@ -455,10 +467,10 @@ zu enthalten.
 (3) Die dem Kreis der selbständigen Apotheker angehörigen Mitglieder des Kammervorstandes und der Delegiertenversammlung sind nur von den selbständigen Apothekern, die dem Kreis der angestellten Apotheker angehörigen Mitglieder nur von den angestellten Apothekern zu wählen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40023350","since":"2001-09-01"} -->
+<!-- {"label":"§ 31","id":"NOR40235273","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Wahlkommissionen**
-§ 31. (1) Zur Durchführung und Leitung der Wahl ist am Sitz der Apothekerkammer eine Hauptwahlkommission für die beiden Wahlkörper sämtlicher Länder zu bestellen. Sie besteht aus dem Vorsitzenden und je drei Mitgliedern aus dem Kreis der selbständigen und aus dem Kreis der angestellten Apotheker. Der Vorsitzende muss ein rechtskundiger Beamter des Bundesministeriums für soziale Sicherheit und Generationen sein. Die Mitglieder der Hauptwahlkommission sind nach Anhören der Apothekerkammer durch den Bundesminister für soziale Sicherheit und Generationen zu bestellen.
+§ 31. (1) Zur Durchführung und Leitung der Wahl ist am Sitz der Apothekerkammer eine Hauptwahlkommission für die beiden Wahlkörper sämtlicher Länder zu bestellen. Sie besteht aus dem Vorsitzenden und je drei Mitgliedern aus dem Kreis der selbständigen und aus dem Kreis der angestellten Apotheker. Der Vorsitzende muss ein rechtskundiger Bediensteter des Bundesministeriums für soziale Sicherheit und Generationen sein. Die Mitglieder der Hauptwahlkommission sind nach Anhören der Apothekerkammer durch den Bundesminister für soziale Sicherheit und Generationen zu bestellen.
 (2) Für jedes Bundesland ist eine Kreiswahlkommission einzurichten. Diese besteht jeweils aus dem Vorsitzenden sowie jeweils drei Beisitzern aus der Abteilung der selbständigen Apotheker und der Abteilung der angestellten Apotheker. Werden über Anordnung des Kammervorstandes bei der Anordnung der Wahl (§ 29 Abs. 3) mehrere Länder zu einem Wahlkreis vereinigt, so ist die Kreiswahlkommission in dem Bundesland zu bestellen, das für den Zweck der Stimmenabgabe am günstigsten gelegen ist.
 (3) Jede wahlwerbende Gruppe, deren Wahlvorschlag veröffentlicht wurde, kann einen Vertrauensmann in die Wahlkommission entsenden.
 
@@ -487,20 +499,20 @@ zu enthalten.
 zu regeln.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40023353","since":"2001-09-01"} -->
+<!-- {"label":"§ 34","id":"NOR40235274","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Einberufung des Kammervorstandes und der Delegiertenversammlung**
-§ 34. (1) Der Kammervorstand und die Delegiertenversammlung sind vom bisherigen Präsidenten beziehungsweise bisherigen ersten Vizepräsidenten schriftlich zur konstituierenden Sitzung einzuberufen. Sie ist vom an Lebensjahren ältesten Mitglied des Kammervorstandes bis zur Wahl des neuen Präsidenten zu leiten.
+§ 34. (1) Der Kammervorstand und die Delegiertenversammlung sind vom Kammeramtsdirektor schriftlich zur konstituierenden Sitzung einzuberufen. Sie ist vom an Lebensjahren ältesten Mitglied des Kammervorstandes bis zur Wahl des neuen Präsidenten zu leiten.
 (2) In der gemeinsamen konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung wählen die Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie die Ersatzmitglieder in geheimer Wahl den Präsidenten, wobei die Ersatzdelegierten einer Abteilung nur insoweit wahlberechtigt sind, als ihre Zahl nicht jene der Ersatzdelegierten der anderen Abteilung übersteigt. Bei Verhinderung kann ein Mitglied ein anderes Mitglied aus der Abteilung, der das verhinderte Mitglied angehört, zur Vertretung bevollmächtigen. Einem Mitglied darf jeweils nur eine einzige Vollmacht erteilt werden.
-(3) Zum Präsidenten wählbar ist ein Mitglied des Kammervorstandes, welches die Voraussetzungen der persönlichen Eignung zur Leitung einer Apotheke erfüllt und bereits fünf Jahre Mitglied des Kammervorstandes war. Die zuletzt genannte Voraussetzung entfällt, falls diese Voraussetzung bei der Mehrheit der Mitglieder einer Abteilung nicht erfüllt ist.
+(3) Zum Präsidenten wählbar ist ein Mitglied des Kammervorstandes, welches die Voraussetzungen der persönlichen Eignung zur Leitung einer Apotheke erfüllt und bereits eine volle Funktionsperiode Mitglied des Kammervorstandes war. Die zuletzt genannte Voraussetzung entfällt, falls diese Voraussetzung bei der Mehrheit der Mitglieder einer Abteilung nicht erfüllt ist.
 (4) Zum Präsidenten gewählt ist, wer mehr als die Hälfte der abgegebenen gültigen Stimmen auf sich vereint. Kommt diese Stimmenmehrheit nicht zustande, so ist eine engere Wahl durchzuführen. Bei der engeren Wahl sind nur jene beiden Kandidaten wählbar, die bei der ersten Wahl die meisten Stimmen erhalten haben. Ergab die erste Abstimmung Stimmengleichheit, so entscheidet über die Frage, wer in die engere Wahl einzubeziehen ist, das Los. Bei Stimmengleichheit in der engeren Wahl ist der Wahlvorgang einmal, erforderlichenfalls ein zweites Mal zu wiederholen. Nach der zweiten Wiederholung entscheidet bei Stimmengleichheit das Los.
 (5) Für die Zeit, während der das zum Präsidenten gewählte Vorstandsmitglied diese Funktion ausübt, rückt als Vorstandsmitglied das erstgereihte Mitglied der Delegiertenversammlung des Wahlvorschlages, dem der Präsident angehört, nach. In der Folge rückt als Mitglied in die Delegiertenversammlung der erste Ersatzdelegierte des Wahlvorschlages, dem der Präsident angehört, nach.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40023354","since":"2001-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR40235275","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Einberufung der Abteilungsausschüsse und Abteilungsversammlungen**
-§ 35. (1) Die Abteilungsausschüsse und die Abteilungsversammlungen sind vom bisherigen Obmann beziehungsweise bisherigen Obmannstellvertreter schriftlich zur konstituierenden Sitzung am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung einzuberufen. Sie ist vom an Lebensjahren ältesten Mitglied des Abteilungsausschusses bis zur Wahl des neuen Abteilungsobmannes zu leiten.
+§ 35. (1) Die Abteilungsausschüsse und die Abteilungsversammlungen sind vom Kammeramtsdirektor schriftlich zur konstituierenden Sitzung am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung einzuberufen. Sie ist vom an Lebensjahren ältesten Mitglied des Abteilungsausschusses bis zur Wahl des neuen Abteilungsobmannes zu leiten.
 (2) In der konstituierenden Sitzung der Abteilungsausschüsse und der Abteilungsversammlungen wählen die Mitglieder der Abteilungsausschüsse und der Abteilungsversammlungen in geheimer Wahl jeweils den Abteilungsobmann und den Obmannstellvertreter. § 34 Abs. 2 zweiter und dritter Satz gelten sinngemäß.
 (3) Zum Obmann und Obmannstellvertreter wählbar sind Mitglieder der jeweiligen Abteilungsausschüsse. Die Wahl erfolgt unter sinngemäßer Anwendung der Bestimmung des § 34 Abs. 4.
 (4) Für die Zeit, während die zu Obmännern gewählten Mitglieder des Abteilungsausschusses bzw. Kammervorstandes diese Funktion ausüben, rückt als Mitglied des Kammervorstandes das erstgereihte Mitglied der Delegiertenversammlung des Wahlvorschlages, dem der Obmann angehört, nach; ebenso der erstgereihte Ersatzdelegierte des Wahlvorschlages, dem der Obmann angehört, in die Delegiertenversammlung.
@@ -513,10 +525,10 @@ zu regeln.
 § 36. Wird die Stelle des Präsidenten oder eines Vizepräsidenten während der Funktionsperiode frei, so ist die Neuwahl des Präsidenten oder eines Vizepräsidenten binnen sechs Wochen durchzuführen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40120718","since":"2011-01-01","amended_by":"BGBl. I Nr. 78/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40235276","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Wahl der Landesgeschäftsstellenpräsidenten**
-§ 37. (1) Der bisherige Präsident beziehungsweise Vizepräsident der Landesgeschäftsstelle beruft die Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle zur Wahl des Präsidenten und des Vizepräsidenten der Landesgeschäftsstelle am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung ein. Das an Lebensjahren älteste Mitglied des Kammervorstandes aus dem Bereich der Landesgeschäftsstelle leitet die Wahlsitzung.
+§ 37. (1) Der Kammeramtsdirektor beruft die Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle zur Wahl des Präsidenten und des Vizepräsidenten der Landesgeschäftsstelle am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung ein. Das an Lebensjahren älteste Mitglied des Kammervorstandes aus dem Bereich der Landesgeschäftsstelle leitet die Wahlsitzung.
 (2) Zum Präsidenten der Landesgeschäftsstelle ist nur ein Mitglied wählbar, welches die Voraussetzungen der persönlichen Eignung zur Leitung einer Apotheke erfüllt. Wählbar sind die Mitglieder des Kammervorstandes der jeweiligen Landesgeschäftsstelle. Die Voraussetzung der persönlichen Eignung zur Leitung einer Apotheke entfällt, sofern nicht mindestens ein Mitglied des Kammervorstandes jeder Abteilung diese Voraussetzung erfüllt. Wahlberechtigt sind die Mitglieder des Kammervorstandes, die Mitglieder der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle, wobei die Ersatzdelegierten einer Abteilung nur insoweit wahlberechtigt sind, als durch sie nicht die Anzahl der Kammervorstandsmitglieder, der Delegierten und Ersatzdelegierten der anderen Abteilung übertroffen wird. Präsident und Vizepräsident der Landesgeschäftsstelle müssen unterschiedlichen Abteilungen angehören.
 (3) Zum Präsidenten oder Vizepräsidenten gewählt ist, wer mehr als die Hälfte der abgegebenen gültigen Stimmen auf sich vereint. Kommt diese Stimmenmehrheit nicht zustande, so ist eine engere Wahl durchzuführen. Bei der engeren Wahl sind nur jene beiden Kandidaten wählbar, die bei der ersten Wahl die meisten Stimmen erhalten haben. Ergab die erste Abstimmung Stimmengleichheit, so entscheidet über die Frage, wer in die engere Wahl einzubeziehen ist, das Los. Bei Stimmengleichheit in der engeren Wahl ist der Wahlvorgang einmal, erforderlichenfalls ein zweites Mal zu wiederholen. Nach der zweiten Wiederholung entscheidet bei Stimmengleichheit das Los.
 (4) Wird die Stelle des Präsidenten oder eines Vizepräsidenten während der Funktionsperiode frei, so ist die Neuwahl des Präsidenten oder eines Vizepräsidenten am Sitz der Landesgeschäftsstelle binnen sechs Wochen durchzuführen.
@@ -575,12 +587,13 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (5) Wird eine bedingte Strafnachsicht nicht widerrufen, so gilt die Strafe mit Ablauf der Bewährungsfrist als endgültig nachgesehen. Die §§ 49, 55 und 56 StGB gelten sinngemäß. Zeiten, in denen der Apothekerberuf nicht ausgeübt worden ist, werden in die Bewährungsfrist nicht eingerechnet.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40023361","since":"2001-09-01"} -->
+<!-- {"label":"§ 42","id":"NOR40235277","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Disziplinarrat**
 § 42. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Apothekerkammer.
 (2) Der Disziplinarrat besteht aus einem rechtskundigen Vorsitzenden und zwei Beisitzern.
-(3) Der Vorsitzende des Disziplinarrates wird vom Kammervorstand bestellt. Die Abteilungsausschüsse bestellen je einen Beisitzer aus ihrer Abteilung. Ebenso ist für den Vorsitzenden und jeden Beisitzer je ein Stellvertreter zu bestellen. Mitglieder des Kammervorstandes dürfen dem Disziplinarrat nicht angehören.
+(2a) Die Mitglieder des Disziplinarrates und ihre Stellvertreter sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(3) Der Vorsitzende des Disziplinarrates wird vom Kammervorstand bestellt. Die Abteilungsausschüsse bestellen je einen Beisitzer aus ihrer Abteilung. Ebenso ist für den Vorsitzenden und jeden Beisitzer je ein Stellvertreter zu bestellen. Mitglieder des Kammervorstandes und der Schlichtungskommission dürfen dem Disziplinarrat nicht angehören.
 (4) Die Mitglieder des Disziplinarrates und ihre Stellvertreter werden für eine Funktionsperiode von fünf Jahren bestellt. Neuerliche Bestellungen sind zulässig.
 (5) Die Beisitzer des Disziplinarrates haben dem Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
 (6) Die Funktion als Mitglied (Stellvertreter) endet
@@ -629,31 +642,29 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (2) Die Staatsanwaltschaften sind verpflichtet, den Disziplinaranwalt von der Einleitung und Beendigung eines Ermittlungsverfahrens nach der StPO zu verständigen. Die Strafgerichte sind verpflichtet, den Disziplinaranwalt von der Beendigung des Hauptverfahrens zu verständigen. Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40150117","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40235278","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
-**Erhebungskommissär**
-§ 47. (1) Beantragt der Disziplinaranwalt die Bestellung eines Erhebungskommissärs, kann der Disziplinarrat einen Erhebungskommissär damit beauftragen, die zur vollständigen Aufklärung der Sache erforderlichen Umstände zu erheben. Im Zuge des Verfahrens kann der Disziplinarrat einen Erhebungskommissär damit beauftragen, bestimmte, vom Disziplinarrat zugelassene Beweismittel herbeizuschaffen, bestimmte Erhebungen zu pflegen und zu diesem Zwecke auch Zeugen zu vernehmen.
-(2) Die Auswahl des Erhebungskommissärs hat aus einer vom Kammervorstand zu bestellenden Liste zu erfolgen.
-(3) Der Beschuldigte und der Disziplinaranwalt können den Erhebungskommissär wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 45 Abs. 3 und 4 sind auf Erhebungskommissäre sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarrates. Gegen diese Entscheidung ist eine abgesonderte Beschwerde nicht zulässig.
-(4) Der Erhebungskommissär hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und einen Augenschein vornehmen.
-(5) Personen, die vom Erhebungskommissär als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich Vernehmung von Zeugen gelten die §§ 155 bis 159 StPO sinngemäß. Die Beeidigung von Zeugen und Sachverständigen durch den Erhebungskommissär ist unzulässig.
-(6) Der Erhebungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für die Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der StPO vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Apothekerkammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Erhebungskommissär, der Disziplinaranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der StPO zu.
-(7) Dem Beschuldigten, seinem Verteidiger und dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Erhebungskommissär kann bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch die sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet werde.
+**Durchführung von Erhebungen**
+§ 47. (1) Der Disziplinaranwalt hat die zur vollständigen Aufklärung der Sache erforderlichen Umstände zu erheben.
+(2) Personen, die vom Disziplinaranwalt als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich Vernehmung von Zeugen gelten die §§ 155 bis 159 StPO sinngemäß.
+(3) Der Disziplinaranwalt kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für die Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der StPO vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Apothekerkammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Disziplinaranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der StPO zu.
+(4) Werden dem Beschuldigten mehrere Disziplinarvergehen zur Last gelegt, kann der Disziplinaranwalt unter sinngemäßer Anwendung des § 192 Abs. 1 Z 1 StPO von der Verfolgung einzelner Disziplinarvergehen endgültig oder unter Vorbehalt späterer Verfolgung absehen und die Erhebungen insoweit einstellen, wenn dies voraussichtlich weder auf die Strafen noch auf sonstige Rechtsfolgen wesentlichen Einfluss hat.
+(5) Dem Beschuldigten und seinem Verteidiger steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Disziplinaranwalt kann bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch die sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet werde.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40150118","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40235279","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Einleitungsbeschluss**
-§ 48. (1) Nach Abschluss der Untersuchungen hat der Erhebungskommissär die Akten dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten. Der Disziplinaranwalt kann sodann beim Erhebungskommissär weitere Erhebungen beantragen oder beim Vorsitzenden des Disziplinarrates die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des Disziplinaranwaltes hat der Disziplinarrat durch Beschluss zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt (Einleitungsbeschluss).
+§ 48. (1) Nach Abschluss der Untersuchungen hat der Disziplinaranwalt beim Vorsitzenden des Disziplinarrates die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des Disziplinaranwaltes hat der Disziplinarrat durch Beschluss zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt (Einleitungsbeschluss).
 (2) Der Einleitungsbeschluss hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluss ist eine abgesonderte Beschwerde nicht zulässig. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie dem Disziplinarrat und der Apothekerkammer zuzustellen.
 (3) Der Einstellungsbeschluss ist dem Disziplinaranwalt zuzustellen, der dagegen Beschwerde an das Verwaltungsgericht des Landes erheben kann. Von der rechtskräftigen Einstellung ist die Apothekerkammer zu verständigen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40023368","since":"2001-09-01"} -->
+<!-- {"label":"§ 49","id":"NOR40235280","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Vorbereitung der mündlichen Verhandlung**
 § 49. (1) Wurde ein Einleitungsbeschluss gefasst, hat der Vorsitzende des Disziplinarrates die zur Durchführung der mündlichen Verhandlung erforderlichen Vorkehrungen zu treffen, den Beschuldigten, seinen Verteidiger und die Zeugen zu laden sowie den Disziplinaranwalt zu verständigen. Dem Beschuldigten sind 14 Tage Zeit zur Vorbereitung seiner Verteidigung zu gewähren.
-(2) Der Vorsitzende kann auch noch von Amts wegen oder auf Antrag des Beschuldigten, seines Verteidigers oder des Disziplinaranwaltes Ergänzungen der Erhebungen durch den Erhebungskommissär veranlassen.
+(2) Der Vorsitzende kann auch noch von Amts wegen oder auf Antrag des Beschuldigten, seines Verteidigers oder des Disziplinaranwaltes Ergänzungen der Erhebungen veranlassen.
 (3) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den im § 47 Abs. 7 genannten Aktenteilen die Entwürfe des Vorsitzenden für die Berichterstattung. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 50
@@ -669,16 +680,15 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (2) Bei der Beratung und Abstimmung des Disziplinarrates dürfen der Disziplinaranwalt, der Beschuldigte, sein Verteidiger und die Vertrauenspersonen nicht anwesend sein.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40023371","since":"2001-09-01"} -->
+<!-- {"label":"§ 52","id":"NOR40235281","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Mündliche Verhandlung**
 § 52. (1) Zu Beginn der mündlichen Verhandlung trägt der Vorsitzende des Disziplinarrates den Einleitungsbeschluss vor und begründet ihn, soweit dies zum Verständnis erforderlich ist. Der Disziplinaranwalt und der Beschuldigte oder sein Verteidiger haben das Recht, hierauf mit einer Gegenäußerung zu erwidern. Sodann werden die erforderlichen Beweise aufgenommen.
 (2) Mit Zustimmung des Beschuldigten und des Disziplinaranwaltes kann die Verhandlung auch auf Tathandlungen, die vom Einleitungsbeschluss nicht erfasst sind, ausgedehnt werden.
-(3) Sind weitere Erhebungen und Beweisaufnahmen außerhalb der Verhandlung notwendig, so hat der Disziplinarrat das Erforderliche vorzukehren. Er kann mit der Durchführung einzelner Erhebungen den Erhebungskommissär beauftragen oder den Akt zur ergänzenden Untersuchung an den Erhebungskommissär zurückleiten.
-(4) Die Bestimmungen über die Beweisaufnahme vor dem Erhebungskommissär gelten sinngemäß.
-(5) Nach Abschluss des Beweisverfahrens folgen die Schlussvorträge des Disziplinaranwaltes, des Verteidigers und des Beschuldigten. Das Schlusswort gebührt jedenfalls dem Beschuldigten.
-(6) Der Disziplinarrat hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; er entscheidet nach seiner freien, aus der gewissenhaften Prüfung aller Beweismittel gewonnenen Überzeugung.
-(7) Die Entscheidungen des Disziplinarrates werden mit einfacher Stimmenmehrheit gefasst. Stimmenthaltung ist nicht zulässig. Die Reihenfolge der Abstimmung bestimmt sich, beginnend bei dem an Lebensjahren ältesten Mitglied, nach dem Lebensalter der Mitglieder des Disziplinarrates. Der Vorsitzende stimmt zuletzt ab.
+(3) Sind weitere Erhebungen und Beweisaufnahmen außerhalb der Verhandlung notwendig, so hat der Disziplinarrat das Erforderliche vorzukehren. Er kann mit der Durchführung einzelner Erhebungen den Disziplinaranwalt beauftragen oder den Akt zur ergänzenden Untersuchung an den Disziplinaranwalt zurückleiten.
+(4) Nach Abschluss des Beweisverfahrens folgen die Schlussvorträge des Disziplinaranwaltes, des Verteidigers und des Beschuldigten. Das Schlusswort gebührt jedenfalls dem Beschuldigten.
+(5) Der Disziplinarrat hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; er entscheidet nach seiner freien, aus der gewissenhaften Prüfung aller Beweismittel gewonnenen Überzeugung.
+(6) Die Entscheidungen des Disziplinarrates werden mit einfacher Stimmenmehrheit gefasst. Stimmenthaltung ist nicht zulässig. Die Reihenfolge der Abstimmung bestimmt sich, beginnend bei dem an Lebensjahren ältesten Mitglied, nach dem Lebensalter der Mitglieder des Disziplinarrates. Der Vorsitzende stimmt zuletzt ab.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40023372","since":"2001-09-01"} -->
@@ -768,13 +778,14 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (3) Im Übrigen sind im Verfahren vor dem Disziplinarrat die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 68 Abs. 2 und 3 und 75 bis 80 insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Abschnittes dieses Bundesgesetzes nicht anderes ergibt und die Anwendung der Bestimmungen der Strafprozessordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40114591","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 71","id":"NOR40235282","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Mitteilungen an die Öffentlichkeit**
-§ 71. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidung sind, soweit das Verfahren nicht öffentlich ist (§ 61 Abs. 1) untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
+§ 71. (1) Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidung sind, soweit das Verfahren nicht öffentlich ist untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
+(2) Der Disziplinarrat hat die wesentlichen Inhalte der rechtskräftigen Verurteilungen des Disziplinarrates und der Rechtsmittelinstanzen in der „Österreichischen Apotheker-Zeitung“ und deren gesamten Wortlaut in anonymisierter Form auf der Website der Österreichischen Apothekerkammer zu veröffentlichen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40023391","since":"2001-09-01"} -->
+<!-- {"label":"§ 72","id":"NOR40235283","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **5. Abschnitt**
 **Kammeramt**
@@ -792,8 +803,10 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 - 10. die Führung des Disziplinarregisters,
 - 11. die Einbringung der Geldstrafen und Kosten der Disziplinarverfahren sowie der Ordnungsstrafen,
 - 12. die Erfüllung der dem Kammeramt von einem Organ nach der Geschäftsordnung zur eigenständigen Besorgung übertragenen Aufgaben,
-- 13. die Anlegung von Wählerlisten im Wahlverfahren und
-- 14. die Einbringung der Kammerumlagen.
+- 13. die Anlegung von Wählerlisten im Wahlverfahren,
+- 14. die Einbringung der Kammerumlagen und
+- 15. die Erlassung von Bescheiden gemäß § 2a Abs. 1.
+(3) Bei der Erfüllung der Aufgaben des Kammeramts ist die Verschwiegenheit gemäß § 21 zu wahren. Die Organe der Apothekerkammer und ihre Mitglieder haben in die vom Kammeramt wahrzunehmenden Aufgaben des übertragenen Wirkungsbereichs gemäß § 2a nur insoweit Einsicht, als dies durch eine gesetzliche Grundlage gerechtfertigt ist.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40163061","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
@@ -852,12 +865,12 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 § 79. Die Apothekerkammer ist im übertragenen Wirkungsbereich an die Weisungen des Bundesministers für Gesundheit gebunden.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40114597","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 79a","id":"NOR40235284","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Rechtsakte im übertragenen Wirkungsbereich**
 § 79a. (1) Bei der Erlassung von Vorschriften gemäß § 2a Abs. 4 sind die Organe der Apothekerkammer an die Weisungen des Bundesministers für Gesundheit gebunden.
 (2) Die Rechtsakte gemäß § 2a Abs. 4 sind vor Beschlussfassung dem Bundesminister für Gesundheit zur Prüfung vorzulegen und können vom Bundesminister für Gesundheit zur Verbesserung zurückgestellt werden, insbesondere wenn sie bestehenden Vorschriften widersprechen.
-(3) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer (Österreichische Apotheker-Zeitung) kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Gleichzeitig mit der Kundmachung im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer sind die beschlossenen Rechtsakte durch die Österreichische Apothekerkammer im Volltext einschließlich des Kundmachungszeitpunkts auch im Internet (auf der Homepage der Österreichischen Apothekerkammer) allgemein zugänglich zu veröffentlichen.
+(3) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung im Volltext auf der Website der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Zusätzlich zu der Verlautbarung im Internet kann auch eine Veröffentlichung in der „Österreichischen Apotheker-Zeitung“ erfolgen.
 
 ## § 79b
 <!-- {"label":"§ 79b","id":"NOR40150127","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -867,7 +880,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Beschlüsse der Organe der Apothekerkammer, mit Ausnahme der Beschlüsse des Disziplinarrates, die gegen bestehende Vorschriften verstoßen, sind vom Bundesminister für Gesundheit aufzuheben. Die Apothekerkammer hat auf Verlangen der Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen. Gegen Bescheide des Bundesministers für Gesundheit steht der Österreichischen Apothekerkammer das Recht der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 79c
-<!-- {"label":"§ 79c","id":"NOR40192344","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 79c","id":"NOR40235285","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 79c. (1) Die Apothekerkammer hat
@@ -880,15 +893,18 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 6. die Disziplinarordnung,
 - 7. die Fortbildungsrichtlinien,
 - 8. die Weiterbildungsordnung,
-- 9. die Leitlinien zur Qualitätssicherung und
-- 10. den Jahresvoranschlag und den Rechnungsabschluss
+- 9. die Leitlinien zur Qualitätssicherung,
+- 10. den Jahresvoranschlag und den Rechnungsabschluss und (Anm. 1)
+- 11. die Schlichtungsordnung.
 nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (2) Der Bundesminister für Gesundheit hat die Akte gemäß Abs. 1 Z 1 bis 9 innerhalb von vier Monaten nach Vorlage aufzuheben, wenn sie den Bestimmungen dieses Bundesgesetzes oder sonstigen Rechtsvorschriften widersprechen.
 (3) Der Bundesminister für Gesundheit hat den Jahresvoranschlag und den Rechnungsabschluss gemäß Abs. 1 Z 10 innerhalb von vier Monaten nach Vorlage zu genehmigen, bzw. die Genehmigung zu versagen, wenn sie den Bestimmungen dieses Bundesgesetzes oder sonstigen Rechtsvorschriften widersprechen.
 (4) Der Präsident der Apothekerkammer kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 Z 1 bis 9 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
-(5) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Gleichzeitig mit der Kundmachung im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer sind die beschlossenen Rechtsakte durch die Österreichische Apothekerkammer im Volltext einschließlich des Kundmachungszeitpunkts auch im Internet (auf der Homepage der Österreichischen Apothekerkammer) allgemein zugänglich zu veröffentlichen. Eine Aufhebung gemäß Abs. 2 ist ebenfalls im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer kundzumachen sowie gleichzeitig im Internet allgemein zugänglich zu veröffentlichen.
+(5) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung im Volltext auf der Website der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Zusätzlich zu der Verlautbarung im Internet kann auch eine Veröffentlichung in der „Österreichischen Apotheker-Zeitung“ erfolgen. Eine Aufhebung gemäß Abs. 2 ist ebenfalls allgemein zugänglich unter Angabe des Zeitpunktes der Verlautbarung auf der Website der Österreichischen Apothekerkammer kundzumachen.
 (6) Die Umlagenordnung gemäß Abs. 1 Z 4 wird mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen bzw. die Umlage festgesetzt wurde, wirksam, soweit sie bis spätestens 30. Juni des betroffenen Kalenderjahres kundgemacht wurde.
 (7) Die Bestellung des Disziplinaranwaltes und seines Stellvertreters bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+(__________________
+Anm. 1: Art. 1 Z 27 der Novelle BGBl. I Nr. 128/2021 lautet: „In § 79c Abs. 1 wird … der Punkt am Ende von Z 10 durch das Wort „und“ ersetzt …“. Da der Punkt am Ende der Z 10 fehlt, wurde das Wort „und“ angefügt.)
 
 ## § 79d
 <!-- {"label":"§ 79d","id":"NOR40192345","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
@@ -907,7 +923,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40203849","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 81","id":"NOR40235286","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -934,6 +950,8 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (17) § 32 Abs. 5 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 tritt mit 1. Dezember 2016 in Kraft.
 (18) Die § 2 Abs. 3 Z 4a, § 2a Abs. 1 Z 1, Z 1a bis 1g, Z 6d, Z 14 bis 16, § 2a Abs. 2, § 2a Abs. 4 Z 1, § 10 Abs. 2 Z 1a, Z 7 und Z 13, § 12 Abs. 4, § 13 Abs. 2, § 23 Abs. 2, § 27 Abs. 2, § 43 Abs. 1, § 56, § 79c Abs. 1 Z 4a, § 79d, § 81 Abs. 6, 9, 11 und 16 bis 18 sowie § 82 Abs. 2 lit. a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (19) § 2 Abs. 4 und § 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(20) Die laufende Funktionsperiode der nach diesem Bundesgesetz zum Zeitpunkt der Kundmachung der Änderungen dieses Bundesgesetzes durch BGBl. I Nr. 128/2021 gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 verkürzt sich und endet mit Ablauf des 31. März 2022. Die darauf folgende Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt mit 1. April 2022.
+(21) § 2 Abs. 3 und 4, § 7 Abs. 4, § 9 Abs. 1, § 10 Abs. 5, § 12 Abs. 4, § 13 Abs. 2, § 18a samt Überschrift, § 29 Abs. 3, § 31 Abs. 1, § 34 Abs. 1, § 35 Abs. 1, § 37 Abs. 1, § 42 Abs. 2a und 3, § 47 samt Überschrift, § 48 Abs. 1, § 49 Abs. 2, § 52 Abs. 3 und 4, § 71 Abs. 1 und 2, § 72 Abs. 2 und 3, § 79a Abs. 3 sowie § 79c Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
