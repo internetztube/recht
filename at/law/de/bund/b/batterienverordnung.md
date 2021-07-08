@@ -13,7 +13,7 @@ language_status: "official"
 # Batterienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098373","since":"2008-05-16"} -->
+<!-- {"label":"§ 1","id":"NOR40235801","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziele dieser Verordnung sind
 - 1. die Verbesserung der Umweltverträglichkeit von Batterien während ihres gesamten Lebenszyklus,
 - 2. die Vermeidung von Abfällen von Batterien und – sofern diese Abfälle nicht vermeidbar sind – die stoffliche Verwertung und andere Formen der Verwertung solcher Abfälle, um die zu beseitigende Abfallmenge im Sinne einer nachhaltigen Stoffstrombewirtschaftung und einer Verbesserung der Umweltsituation zu verringern; dies soll durch Einbeziehung aller in den Lebenskreislauf von Batterien Beteiligten, zB der Hersteller, der Vertreiber, der Verbraucher und der Abfallbehandler, erfolgen,
-- 3. die weitgehend getrennte Sammlung von Altbatterien und die Vermeidung der endgültigen Beseitigung als unsortierte Siedlungsabfälle, wobei als Mindestziel für Gerätealtbatterien bis 26. September 2012 zumindest 25% und bis 26. September 2016 zumindest 45% der jeweils im Jahr in Verkehr gesetzten Masse an Batterien (Sammelquote) erreicht werden soll,
+- 3. die weitgehend getrennte Sammlung von Altbatterien und die Vermeidung der endgültigen Beseitigung als unsortierte Abfälle, wobei zumindest 45% der Gerätealtbatterien je Kalenderjahr, bezogen auf den Durchschnitt der in Summe im betreffenden Kalenderjahr und den zwei vorangegangenen Kalenderjahren in Verkehr gesetzten Massen an Gerätebatterien (Sammelquote), getrennt gesammelt werden sollen,
 - 4. die Sicherstellung eines hohen Niveaus der stofflichen Verwertung von Altbatterien und
 - 5. die Beschränkung der Verwendung von gefährlichen Stoffen in Batterien, um einen Beitrag zum Schutz der Gesundheit der Menschen, zur Abwehr von Gefahren für die natürlichen Lebensbedingungen von Tieren oder Pflanzen oder für den Boden und zur umweltgerechten Verwertung und Beseitigung von Altbatterien zu leisten.
 
@@ -65,6 +65,18 @@ bei denen Gerätealtbatterien abgegeben werden können;
 - 17. „Sammelquote“ der Prozentsatz, den das Gewicht der Gerätealtbatterien, die in einem Mitgliedstaat in einem Kalenderjahr gemäß den §§ 5, 6, 7, 10 und 17 EAG-VO oder gemäß den §§ 9 ff gesammelt werden, im Verhältnis zu dem Gewicht der Gerätebatterien ausmacht, die die Hersteller im Jahresdurchschnitt des betreffenden Kalenderjahres und der vorangegangenen zwei Kalenderjahre in dem jeweiligen Mitgliedstaat entweder direkt an Letztverbraucher verkaufen oder Dritten liefern, damit sie an Letztverbraucher verkauft werden;
 - 18. „Massenanteil“ die in Verkehr gesetzte oder zum Eigengebrauch importierte und von einem Sammel- und Verwertungssystem gemeldete Masse an Gerätebatterien im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Gerätebatterien;
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40235811","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
+
+**Hersteller von Batterien und Akkumulatoren**
+§ 3a. Als Hersteller von Geräte- oder Fahrzeug- oder Industriebatterien oder -akkumulatoren gilt
+- 1. jede Person mit Sitz oder Niederlassung in Österreich, die unabhängig von der Verkaufsmethode, einschließlich des Fernabsatzes im Sinne des § 5a KSchG Batterien oder Akkumulatoren, einschließlich in Geräte oder Fahrzeuge eingebaute Batterien oder Akkumulatoren, erstmals in Österreich gewerblich in Verkehr bringt,
+- 2. jede Person, die
+  - a) gewerblich Geräte- oder Fahrzeug- oder Industriebatterien oder -akkumulatoren in Österreich an andere als Letztverbraucher vertreibt,
+  - b) ihren Wohnsitz bzw. Sitz in einem anderen Mitgliedstaat der Europäischen Union hat und
+  - c) einen Bevollmächtigten zur Erfüllung der Verpflichtungen gemäß § 25a bestellt hat, und
+- 3. jede Person, die gewerblich Geräte- oder Fahrzeug- oder Industriebatterien oder akkumulatoren in Österreich mit Hilfe der Fernkommunikationstechnik direkt an Letztverbraucher vertreibt und in einem anderen Mitgliedstaat oder in einem Drittland niedergelassen ist.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40170495","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
 
@@ -81,12 +93,12 @@ auf jeder Handelsstufe in Verkehr zu setzen. „In-Verkehr-Setzen“ im Sinne di
 (4) Batterien und Akkumulatoren, die dem Abs. 1 nicht entsprechen, jedoch vor dem jeweiligen Zeitpunkt der Geltung eines Verbotes zulässigerweise in der Europäischen Union erstmals in Verkehr gesetzt wurden, dürfen auch nach dem jeweiligen Zeitpunkt, ab dem das Verbot gilt, in Verkehr gesetzt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40098377","since":"2008-09-26"} -->
+<!-- {"label":"§ 5","id":"NOR40235802","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Behandlung von Altbatterien**
 § 5. (1) Hersteller haben für die zurückgenommenen Altbatterien nachweislich sicherzustellen, dass
 - 1. diese entsprechend dem Stand der Technik behandelt werden,
-- 2. die Anforderungen gemäß der Abfallbehandlungspflichtenverordnung, BGBl. II Nr. 459/2004, in der jeweils geltenden Fassung, eingehalten werden,
+- 2. die Anforderungen gemäß der Verordnung über Abfallbehandlungspflichten (AbfallBPV), BGBl. II Nr. 102/2017, in der jeweils geltenden Fassung, eingehalten werden,
 - 3. bis spätestens 26. September 2011 die in Anhang 1 genannten Mindesteffizienzen erreicht werden,
 - 4. im Hinblick auf die Berechnung der Zielvorgaben gemäß Z 3 laufend Aufzeichnungen über die Masse der Altbatterien geführt werden, die
   - a) einer Verwertungsanlage zugeführt werden oder
@@ -223,7 +235,7 @@ wodurch die entsprechenden Verpflichtungen auf den Betreiber des Systems überge
 (3) Hersteller und Eigenimporteure haben dem jeweiligen Sammel- und Verwertungssystem entsprechende Prüfrechte, insbesondere über die von ihnen in Verkehr gesetzten Massen an Batterien, einzuräumen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40170497","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40235804","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertungssystems**
 § 17. (1) Ein Sammel- und Verwertungssystem für Altbatterien kann zur Übernahme der Verpflichtungen gemäß § 16 Abs. 1 oder 2 nur gesamthaft für eine oder mehrere Sammel- und Behandlungskategorien errichtet und betrieben werden.
@@ -234,11 +246,7 @@ wodurch die entsprechenden Verpflichtungen auf den Betreiber des Systems überge
 - 2. Die Tarife sind aufgrund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die zu erwartenden Kosten für die im Kalenderjahr gesammelten (erfassten) Altbatterien einer Sammel- und Behandlungskategorie oder Altbatteriegruppe einschließlich deren Behandlungskosten sowie der Aufwendungen für die Koordinierungsstelle auf die insgesamt in demselben Kalenderjahr erwartete in Verkehr gebrachte Masse der entsprechenden Sammel- und Behandlungskategorie oder Altbatteriegruppe, hinsichtlich der eine Teilnahme an dem System erfolgt, umgelegt werden.
 - 3. Sammel- und Verwertungssysteme haben eine angemessene Mitwirkung der systemteilnehmenden Hersteller im Hinblick auf die Kontrolle der Mitteleinhebung, insbesondere eine vollständige Meldung der insgesamt im Kalenderquartal in Verkehr gesetzten Batterienmassen je Sammel- und Behandlungskategorie, für die am jeweiligen System teilgenommen wird, inklusive einer Zuordnung zu den jeweiligen Tarifen, vertraglich sicherzustellen.
 (5) Sammel- und Verwertungssysteme für Geräte- oder Fahrzeugaltbatterien haben die jeweilige firmenmäßig gezeichnete Vereinbarung gemäß § 29 Abs. 4 AWG 2002 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft als Antragsunterlage für die Genehmigung des Systems vorzulegen. Eine Änderung der Vereinbarung oder der Abschluss einer neuen Vereinbarung ist ebenfalls vorzulegen, bewirkt aber keine Änderungsgenehmigung gemäß § 29 Abs. 1 AWG 2002.
-(6) Sammel- und Verwertungssysteme haben als Voraussetzung für den Betrieb ihres Systems jährlich durch die Meldung gemäß § 19 Abs. 1 Z 1 – erstmals für das der Genehmigung folgende Kalenderjahr bis 10. April des zweiten der Genehmigung folgenden Kalenderjahres – nachzuweisen, dass entweder
-- 1. ein Massenanteil von mindestens 5% der jährlich insgesamt in Verkehr gesetzten Batterien der jeweiligen Sammel- und Behandlungskategorie oder
-- 2. ein Massenanteil von mindestens 8% an jährlich in Verkehr gesetzten Batterien, der sich durch Summierung der Massenanteile der einzelnen Sammel- und Behandlungskategorien, für die das Sammel- und Verwertungssystem genehmigt ist, ergibt,
-erreicht wird. Werden die Massenanteile auch nach Setzung einer angemessenen Nachfrist nicht erreicht, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß § 31 Abs. 2 Z 5 lit. b AWG 2002 die Genehmigung für den Betrieb des Sammel- und Verwertungssystems mit Ablauf des laufenden Kalenderquartals entsprechend einzuschränken oder zu entziehen.
-(7) Abs. 6 gilt nicht für genehmigte Sammel- und Verwertungssysteme für Elektroaltgeräte, die Batterien enthalten, oder für Altfahrzeuge.
+(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. II Nr. 311/2021)
 (8) Ein Sammel- und Verwertungssystem für Altbatterien kann seinen Betrieb nur zum Ende eines Kalenderquartals einstellen.
 (9) Sammel- und Verwertungssysteme haben für Hersteller und Eigenimporteure von Gerätebatterien, die sehr geringe Massen in Verkehr setzen, verhältnismäßige pauschale Lösungen anzubieten, die repräsentativen Massenanteilen zu entsprechen haben.
 
@@ -295,7 +303,7 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 (5) Die Vereinbarungen mit den Sammel- und Verwertungssystemen für Fahrzeugaltbatterien haben in Präzisierung des Inhalts des § 13b Abs. 1 Z 1 AWG 2002 zu umfassen, dass die Zustimmung des Systems zur Abwicklung der Abholungen insbesondere von Sammelstellen von Gemeinden (Gemeindeverbänden) durch die Koordinierungsstelle unter direkter Beauftragung eines beauftragten Übernehmers des Sammel- und Verwertungssystems auf Kosten des Systems erteilt wird, sofern eine Abholung durch das System nicht rechtzeitig erfolgt. Weiters ist in dieser Vereinbarung die Koordination der Information der Letztverbraucher, über die unentgeltliche Rücknahmepflicht und Rückgabemöglichkeiten, festzulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40170498","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40235805","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Meldung und Weiterleitung eines Abholbedarfs**
 § 21. (1) Sammel- und Verwertungssysteme für Gerätealtbatterien haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 4 Gerätealtbatterien von Sammelstellen gemäß § 3 Z 15 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Gerätealtbatterien elektronisch weiterleitet.
@@ -306,17 +314,18 @@ Die Weiterleitung des Abholbedarfs hat folgende Angaben zu enthalten:
 (2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers zu melden.
 (3) Der beauftragte Übernehmer hat vor der Übernahme von Gerätealtbatterien das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, der Koordinierungsstelle zu melden.
 (4) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse der Koordinierungsstelle zu melden.
-(5) Sammel- und Verwertungssysteme für Gerätealtbatterien können die Meldestrukturen gemäß Abs. 1 bis 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 311/2021)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40170499","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40235806","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **6. Abschnitt**
 **Registrierung und Meldeverpflichtungen**
 **Registrierung der Verpflichteten**
-§ 22. (1) Hersteller haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten bis spätestens 1. September 2008 zur Verfügung stehen:
+§ 22. (1) Hersteller haben folgende Daten elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren und sicherzustellen, dass diese Daten zur Verfügung stehen:
 - 1. Namen (inklusive der Handelsmarke, soweit bekannt), Anschriften (zB Sitz) des Herstellers und die für die Zustellung maßgebliche Geschäftsanschrift,
 - 2. gegebenenfalls Firmenbuchnummern, Vereinsregisternummern, Ergänzungsregisternummern oder bei natürlichen Personen die bereichsspezifische Personenkennzeichen,
+- 2a. Steuernummer,
 - 3. Branchenzuordnungen (vierstellig) gemäß der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1,
 - 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
 - 5. die in Verkehr gesetzten Batterien unter Angabe der Sammel- und Behandlungskategorie,
@@ -353,7 +362,7 @@ auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umw
 (2) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Gerätebatterien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers zu melden, womit die Meldepflicht der an diesem Sammel- und Verwertungssystem teilnehmenden Hersteller gemäß Abs. 1 erfüllt ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40098397","since":"2008-05-16"} -->
+<!-- {"label":"§ 25","id":"NOR40235807","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Meldungen über die Sammlung und Behandlung**
 § 25. (1) Hersteller von Geräte- oder Fahrzeugbatterien haben bis zum 10. April jedes Kalenderjahres für das vorangegangene Kalenderjahr der Koordinierungsstelle die Massen von Altbatterien getrennt nach Sammel- und Behandlungskategorien im Wege des Registers zu melden, die
@@ -363,8 +372,66 @@ auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umw
 - 4. in einen anderen Mitgliedstaat der Europäischen Union ausgeführt wurden oder
 - 5. aus der Europäischen Union ausgeführt wurden.
 (2) Jeder Abfallsammler (insbesondere Gemeinden und Gemeindeverbände), der Altbatterien von einem Letztverbraucher – ausgenommen von einem Eigenimporteur – übernimmt und diese nicht dem Hersteller zurückgibt, hat für diese Altbatterien die Meldung gemäß Abs. 1 an die Koordinierungsstelle im Wege des Registers zu erstatten.
-(3) Jeder Abfallbehandler, der Altbatterien behandelt, hat die Daten gemäß Abs. 1 Z 2 und 3 je Ziffer dem jeweiligen Meldeverpflichteten gemäß Abs. 1 und 2 im Wege des Registers zur Verfügung zu stellen.
+(3) Jeder Abfallbehandler, der Altbatterien behandelt, hat die Daten gemäß Abs. 1 Z 2 und 3 je Ziffer dem jeweiligen Meldeverpflichteten gemäß Abs. 1 und 2 und der Koordinierungsstelle im Wege des Registers zur Verfügung zu stellen.
+(3a) Jeder Abfallsammler und -behandler, der Gerätealtbatterien in einen anderen Mitgliedstaat der Europäischen Union oder aus der Europäischen Union ausführt, hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einmal jährlich bis zum 30. Juni des der Ausfuhr folgenden Kalenderjahres die exportierte Masse an Gerätealtbatterien aufgegliedert in Pb-Säure-, NiCd- und sonstige Gerätealtbatterien sowie die entsprechenden Recyclingeffizienzmeldungen der jeweiligen Verwertungs- oder sonstigen Behandlungsanlage zur Verfügung zu stellen.
 (4) Für das Jahr 2008 haben sich die Meldungen gemäß Abs. 1 und 2 auf die vom 26. September 2008 bis 31. Dezember 2008 gesammelten Altbatterien zu beziehen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40235812","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
+
+**6a. Abschnitt**
+**Bevollmächtigte**
+**Bevollmächtigter für ausländische Personen**
+§ 25a. (1) Wird gemäß § 3a Z 2 lit. c ein Bevollmächtigter bestellt, übernimmt dieser sämtliche Verpflichtungen eines Herstellers nach Maßgabe dieser Verordnung. Diese Möglichkeit besteht für ab dem 1. Jänner 2022 in Österreich in Verkehr gesetzte Batterien. Für die Registrierung als Bevollmächtigter müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung wie insbesondere die jeweilige Sammel- und Behandlungskategorie,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung des ihn bestellenden Herstellers wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(2) Ein Bevollmächtigter übernimmt sämtliche Verpflichtungen des Herstellers gemäß § 3a Z 2 für jene Geräte- oder Fahrzeug- oder Industriebatterien oder -akkumulatoren, die dieser in Österreich an andere als Letztverbraucher vertreibt. Den Bevollmächtigten treffen zur Erfüllung seiner Aufgaben insbesondere folgende weitere Verpflichtungen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe der Daten gemäß § 22 Abs. 1 Z 1 bis 7,
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jede ihn bevollmächtigende Person an das Register gemäß § 22 Abs. 1 AWG 2002,
+- 3. Information jedes betroffenen Herstellers gemäß § 3a Z 1, der Batterien importiert, über Art und Umfang einer Bevollmächtigung sowie über allfällige Änderungen derselben und über die jeweils ihn betreffenden Massen an Batterien, für die der bevollmächtigende Hersteller verantwortlich ist,
+- 4. Übermittlung einer Liste der betroffenen Hersteller gemäß § 3a Z 1, die Batterien importieren, an das Register gemäß § 22 Abs. 1 AWG 2002,
+- 5. Übermittlung der Meldung gemäß § 24 Abs. 1 sowie § 25 Abs. 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 6. Meldung einer etwaigen Einstellung der Tätigkeit der bevollmächtigenden Person oder des Bevollmächtigten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002.
+Die Daten gemäß Z 1 und 2 sind innerhalb eines Monats nach der Kennzeichnung als Bevollmächtigter gemäß Abs. 3 an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln. Änderungen der Daten gemäß Z 1, 2 und 4 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(3) Nur bei Vorliegen der Voraussetzungen des Abs. 1 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 1 oder bei Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(4) Zur Erfüllung der Verpflichtungen dieser Verordnung kann eine ausländische Person nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden.
+(5) Die Pflichten der Hersteller gemäß § 3a Z 1 entfallen nur für Batterien, für die die Verpflichtungen von einem Hersteller gemäß § 3a Z 2 übernommen und von diesem oder dessen Bevollmächtigten gemäß Abs. 1 ordnungsgemäß erfüllt worden sind.
+(6) Eine Bestellung eines Bevollmächtigten für ausländische Hersteller kann ab dem 1. Oktober 2021 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2022 Rechtswirkung.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40235813","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
+
+**Bevollmächtigter für ausländische Fernabsatzhändler**
+§ 25b. (1) Hersteller gemäß § 3a Z 3 haben für ab dem 1. Jänner 2022 in Österreich in Verkehr gesetzte Batterien einen Bevollmächtigten für ausländische Fernabsatzhändler zu bestellen. Dieser ist für die Erfüllung der Verpflichtungen des Herstellers für Batterien in Österreich verantwortlich. Ein Hersteller kann jeweils nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden. Fällt die Bevollmächtigung innerhalb eines Kalenderquartales weg, so hat der Hersteller eine lückenlose Fortsetzung der Erfüllung der Verpflichtungen durch einen neuen Bevollmächtigten sicherzustellen.
+(2) Für die Registrierung als Bevollmächtigter für ausländische Fernabsatzhändler müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung wie insbesondere die jeweilige Sammel- und Behandlungskategorie,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung des ihn bestellenden Herstellers wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(3) Ein Bevollmächtigter für ausländische Fernabsatzhändler übernimmt sämtliche Verpflichtungen eines Herstellers für Batterien und Akkumulatoren, die in Österreich an Letztverbraucher vertrieben werden. Weiters hat ein Bevollmächtigter für ausländische Fernabsatzhändler folgende Voraussetzungen zu erfüllen:
+- 1. Registrierung als Bevollmächtigter für ausländische Fernabsatzhändler im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe der Daten gemäß § 22 Abs. 1 Z 1 bis 7,
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002,
+- 3. Übermittlung der Meldung gemäß § 24 Abs. 1 sowie § 25 Abs. 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 4. Meldung einer etwaigen Einstellung der Tätigkeit der bevollmächtigenden Person oder des Bevollmächtigten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002.
+Die Daten gemäß Z 1 sind innerhalb eines Monats nach der Kennzeichnung als Bevollmächtigter gemäß Abs. 4 an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln. Änderungen der Daten gemäß Z 1 und 2 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(4) Nur bei Vorliegen der Voraussetzungen des Abs. 2 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 2 oder bei Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Fernabsatzhändler kann ab dem 1. Oktober 2021 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2022 Rechtswirkung.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR40235814","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
+
+**Bevollmächtigter in einem anderen Mitgliedstaat**
+§ 25c. Sofern in einem anderen Mitgliedstaat der Europäischen Union eine Verpflichtung zur Bestellung eines Bevollmächtigten für einen ausländischen Exporteur von Batterien an Letztverbraucher besteht, hat ein österreichischer Exporteur, der Batterien in diesem Mitgliedstaat in Verkehr bringt in diesem Mitgliedstaat einen Bevollmächtigten zu benennen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40098398","since":"2008-09-26"} -->
@@ -382,22 +449,25 @@ oder
 Die unentgeltliche Abgabe dieser Geräte- oder Fahrzeugaltbatterien gemäß § 9 Abs. 1 oder § 12 Abs. 1 ist nicht zulässig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40170500","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40235808","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Umsetzung von Unionsrecht**
 § 27. Mit dieser Verordnung werden
-- 1. die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1 und
-- 2. die Richtlinie 2013/56/EU zur Änderung der Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren hinsichtlich des Inverkehrbringens von Cadmium enthaltenden Gerätebatterien und –akkumulatoren, die zur Verwendung in schnurlosen Elektrowerkzeugen bestimmt sind, und von Knopfzellen mit geringem Quecksilbergehalt sowie zur Aufhebung der Entscheidung 2009/603/EG der Kommission, ABl. Nr. L 329 vom 10.12.2013 S. 5
+- 1. die Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. Nr. L 266 vom 26.09.2006 S. 1,
+- 2. die Richtlinie 2013/56/EU zur Änderung der Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren hinsichtlich des Inverkehrbringens von Cadmium enthaltenden Gerätebatterien und –akkumulatoren, die zur Verwendung in schnurlosen Elektrowerkzeugen bestimmt sind, und von Knopfzellen mit geringem Quecksilbergehalt sowie zur Aufhebung der Entscheidung 2009/603/EG der Kommission, ABl. Nr. L 329 vom 10.12.2013 S. 5, und
+- 3. die Richtlinie (EU) 2018/849 zur Änderung der Richtlinie 2000/53/EG über Altfahrzeuge, der Richtlinie 2006/66/EG über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren sowie der Richtlinie 2012/19/EU über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 150 vom 14.06.2018 S. 93,
 umgesetzt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40170501","since":"2015-05-23","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40235809","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 4 bis 21, 23 und 26 treten mit 26. September 2008 in Kraft.
-(2a) Die §§ 4, 8, 17, 21, 22 und 27 sowie der Anhang 4 in der Fassung des BGBl. II Nr. 109/2015 treten mit 1. Juli 2015 in Kraft.
 (3) Die Verordnung über die Rücknahme und Schadstoffbegrenzung von Batterien und Akkumulatoren, BGBl. Nr. 514/1990, in der Fassung der Verordnung BGBl. II Nr. 495/1999, und § 1 Z 7, § 26 sowie Anhang G Punkt 1 der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, in der Fassung der Verordnung BGBl. II Nr. 62/2007, treten mit Ablauf des 25. September 2008 außer Kraft.
+(4) Die §§ 4, 8, 17, 21, 22 und 27 sowie der Anhang 4 in der Fassung des BGBl. II Nr. 109/2015 treten mit 1. Juli 2015 in Kraft.
+(5) Die §§ 1, 3a samt Überschrift, 5, 17, 21, 22 und 25, der 6a. Abschnitt und § 27 sowie der Anhang 4 in der Fassung des BGBl. II Nr. 311/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 9 in der Fassung des BGBl. II Nr. 311/2021 tritt mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40098401","since":"2008-05-16"} -->
@@ -431,7 +501,7 @@ Die Symbole und Zeichen müssen so aufgedruckt werden, dass sie gut sichtbar, le
 | Industriealtbatterien | – |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40170502","since":"2015-07-01","amended_by":"BGBl. II Nr. 109/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40235810","since":"2021-07-08","amended_by":"BGBl. II Nr. 311/2021"} -->
 
 **Anhang 4**
 **Regeln für die Koordinierungsstelle gemäß § 20**
@@ -478,13 +548,13 @@ Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat im
 Der Zeitpunkt des Einlangens eines Abholbedarfs und das Ende der Frist für die Erklärung der freiwilligen Übernahme sind minutengenau festzustellen. Der Verpflichtungsanteil des zur Abholung verpflichteten Sammel- und Verwertungssystems ist vor der Bearbeitung eines neuen Abholbedarfs neu zu berechnen, wodurch sich eine Neureihung der Verpflichtungsanteile ergibt.
 Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beeinflusst bereits erfolgte Weiterleitungen nicht.
 **5. Jahresausgleich**
-Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme für Gerätealtbatterien zu vermeiden. Der Jahresausgleich ist bis zum Ende des zweiten Quartals des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
+Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme für Gerätealtbatterien zu vermeiden. Der Jahresausgleich ist bis zum 30. April des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
 - 5.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Gerätealtbatterien in den Sammelstellen gemäß § 3 Z 15 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
 - 5.2. Addition der Sammelleistungen des Sammel- und Verwertungssystems im Kalenderjahr (SLS). Ab 1. Jänner 2010, erstmals für die Jahresausgleichsrechnung des Jahres 2010 erfolgt die Berücksichtigung von Sammelleistungen nur bis zu 10% Übererfüllung der Masse, die das Sammel- und Verwertungssystem im jeweiligen Kalenderjahr aufgrund seines Verpflichtungsanteils sammeln musste.
 - 5.3. Berechnung des Massenanteils eines Systems für das gesamte Kalenderjahr auf Basis der vom System (von dessen Teilnehmenden) als im Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten und gemäß § 19 Abs. 1 Z 1 gemeldeten Masse an Gerätebatterien geteilt durch die Gesamtmasse aller von allen Systemen als im Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten und gemeldeten Massen an Gerätebatterien (MAS_Jahr).
 - 5.4. Ein Sammel- und Verwertungssystem hat seine Abholverpflichtungen für ein Kalenderjahr erfüllt, wenn folgende Bedingung erfüllt ist:
 SLS = SLgesamt x MAS_Jahr
 - 5.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich für dieses folgende Kalenderjahr als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
-- 5.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+- 5.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab 1. Mai des laufenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
 **6. Beendigung eines Systems**
 Für den Fall der Beendigung eines Sammel- und Verwertungssystems auf Basis eines rechtskräftigen Bescheides hat die Koordinierungsstelle für auf die der Beendigung folgenden Kalenderquartale eine Neuberechnung der Massenanteile auf Basis der gemeldeten Massen gemäß Punkt 1. der verbliebenen Sammel- und Verwertungssysteme durchzuführen und zu veröffentlichen. Vorangegangene Berechnungen der Massenanteile für die auf die Beendigung folgenden Kalenderquartale werden damit ungültig.
