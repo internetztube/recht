@@ -211,7 +211,7 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
 (3) Ebenso sind Ansprüche des Dienstnehmers wegen einer vom Dienstgeber verschuldeten vorzeitigen Beendigung des Dienstverhältnisses einschließlich einer allfälligen Abfertigung sowie Ansprüche wegen einer vom Dienstgeber verschuldeten Verzögerung des Dienstantrittes nur gegen den Dienstgeber geltend zu machen. Dies gilt auch für Ansprüche des Dienstnehmers auf eine allfällige Urlaubsersatzleistung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40179733","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40235288","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Anspruch auf Anrechnung von Dienstzeiten**
 § 19. (1) Den von der Gehaltskasse zu besoldenden Dienstnehmern sind ohne Ansuchen für die Vorrückung in höhere Bezüge anzurechnen:
@@ -223,6 +223,7 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
 - 1. Zeiten der Stellenlosigkeit, sofern der Dienstnehmer bei der Stellenvermittlung der Gehaltskasse als stellensuchend vorgemerkt sowie bereit und in der Lage war, eine für ihn zumutbare Stelle anzunehmen,
 - 2. Zeiten eines Karenzurlaubes nach dem Mutterschutzgesetz oder dem Väter-Karenzgesetz bis zum Höchstausmaß von zwei Jahren, sofern während diesem ein aufrechtes Dienstverhältnis zu einer Apotheke besteht bzw. bestand,
 - 3. nach Erlangung des Magisterdiploms an einer österreichischen Hochschule verbrachte Ausbildungszeiten bis zum Höchstausmaß von zwei Jahren, sofern der erfolgreiche Abschluss dieser Ausbildung nachgewiesen wird,
+- 3a. Zeiten einer Lehrtätigkeit an Berufsschulen oder im Rahmen von anderen Berufsausbildungen oder beruflichen Fort- und Weiterbildungen im Höchstausmaß von fünf Jahren, sofern die Lehrtätigkeit pharmazeutische Gegenstände zum Hauptinhalt hat,
 - 4. Zeiten
   - a) einer wissenschaftlichen, mit der pharmazeutischen Berufsausbildung zusammenhängenden Lehrtätigkeit an Instituten und Laboratorien der österreichischen Universitäten nach Abschluss des Doktoratstudiums im Höchstausmaß von fünf Jahren,
   - b) einer pharmazeutisch fachlichen Tätigkeit in behördlich autorisierten Untersuchungsanstalten, in der inländischen pharmazeutischen Industrie oder im inländischen pharmazeutischen Großhandel, bis zum Höchstausmaß von zwei Jahren,
@@ -241,11 +242,11 @@ notwendig sind, Stamm- und Verrechnungsdaten, Verordnungsdaten, zahlungspflichti
 - 2. Zeiten, während derer der Dienstnehmer aus anderen nicht in seiner Person gelegenen Gründen an der Ausübung des Apothekerberufes verhindert war.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40026035","since":"2002-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40235289","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Anrechnungsbetrag**
 § 21. (1) Für Anrechnungen nach § 19 Abs. 2 Z 1 bis 4 und 6 ist ein Anrechnungsbetrag für jeden angerechneten Monat zu entrichten. Die Höhe des Anrechnungsbetrages beträgt für jeden angerechneten Kalendermonat
-- 1. gemäß § 19 Abs. 2 Z 1 bis 3 0,5 vH und
+- 1. gemäß § 19 Abs. 2 Z 1 bis 3a 0,5 vH und
 - 2. gemäß § 19 Abs. 2 Z 4 und Z 6 10 vH
 der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Für angerechnete Teile eines Kalendermonats ist der aliquote Teil des Anrechnungsbetrages zu entrichten.
@@ -494,10 +495,10 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 - 3. wenn es vom Bundesminister für soziale Sicherheit und Generationen als Aufsichtsbehörde verlangt wird.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40026062","since":"2002-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40235290","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Beschlussfähigkeit der Delegiertenversammlung**
-§ 48. (1) Die Delegiertenversammlung ist beschlussfähig, wenn mindestens je achtzehn Mitglieder aus der Abteilung der Dienstnehmer und der der Dienstgeber anwesend oder gemäß der Bestimmung des Abs. 3 vertreten, mindestens jedoch zwölf Mitglieder aus jeder Abteilung persönlich anwesend sind.
+§ 48. (1) Die Delegiertenversammlung ist beschlussfähig, wenn mindestens je achtzehn Mitglieder aus der Abteilung der Dienstnehmer und der der Dienstgeber persönlich oder virtuell anwesend oder gemäß der Bestimmung des Abs. 3 vertreten, mindestens jedoch zwölf Mitglieder aus jeder Abteilung persönlich oder virtuell anwesend sind.
 (2) Im Falle der Beschlussunfähigkeit ist eine mit der gleichen Tagesordnung unter Einhaltung einer zweiwöchigen Frist einberufene Delegiertenversammlung ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig.
 (3) Die Mitglieder der Delegiertenversammlung können bei begründeter Verhinderung durch ein anderes Mitglied der Delegiertenversammlung aus der gleichen Abteilung mit Vollmacht vertreten werden. Ein Mitglied darf nur mit einer Vollmacht betraut werden.
 
@@ -558,10 +559,10 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 52. Der Vorstand tritt nach Bedarf zusammen. Er wird von den Obleuten einberufen. Er ist binnen drei Tagen einzuberufen, wenn dies von vier Vorstandsmitgliedern oder vom Bundesminister für soziale Sicherheit und Generationen als Aufsichtsbehörde verlangt wird.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40153671","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40235291","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **Beschlussfähigkeit des Vorstandes**
-§ 53. (1) Der Vorstand ist beschlussfähig, wenn mindestens je vier Mitglieder aus der Abteilung der Dienstnehmer und der der Dienstgeber anwesend sind. Im Falle der Beschlussunfähigkeit ist der Vorstand mit der gleichen Tagesordnung unter Einhaltung einer zweiwöchigen Frist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig.
+§ 53. (1) Der Vorstand ist beschlussfähig, wenn mindestens je vier Mitglieder aus der Abteilung der Dienstnehmer und der der Dienstgeber persönlich oder virtuell anwesend sind. Im Falle der Beschlussunfähigkeit ist der Vorstand mit der gleichen Tagesordnung unter Einhaltung einer zweiwöchigen Frist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig.
 (2) Die Mitglieder des Vorstandes können bei Verhinderung durch ein anderes Mitglied des Vorstandes aus der gleichen Abteilung mit Vollmacht vertreten werden. Ein Mitglied darf nur mit einer Vollmacht betraut werden.
 
 ## § 54
@@ -733,12 +734,12 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 70. Die Kundmachungen der Gehaltskasse haben im Internet auf der Homepage der Gehaltskasse unter Angabe des Kundmachungsdatums zu erfolgen. Weiters hat eine Einschaltung im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer (Österreichische Apotheker-Zeitung) zu erfolgen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40026085","since":"2002-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40235292","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 **5. Hauptstück**
 **Aufsicht des Bundes**
 § 71. (1) Die Gehaltskasse untersteht der Aufsicht des Bundesministers für soziale Sicherheit und Generationen.
-(2) Der Bundesminister für soziale Sicherheit und Generationen übt sein Aufsichtsrecht insbesondere durch einen Bundeskommissär aus, der rechtskundiger Beamter des Bundesministeriums für soziale Sicherheit und Generationen zu sein hat. Der Bundeskommissär ist berechtigt, an den Sitzungen des Vorstandes und der Delegiertenversammlung teilzunehmen. Für den Bundeskommissär ist ein Stellvertreter, der gleichfalls rechtskundiger Beamter des Bundesministeriums für soziale Sicherheit und Generationen zu sein hat, zu bestellen.
+(2) Der Bundesminister für soziale Sicherheit und Generationen übt sein Aufsichtsrecht insbesondere durch einen Bundeskommissär aus, der rechtskundiger Bediensteter des Bundesministeriums für soziale Sicherheit und Generationen zu sein hat. Der Bundeskommissär ist berechtigt, an den Sitzungen des Vorstandes und der Delegiertenversammlung teilzunehmen. Für den Bundeskommissär ist ein Stellvertreter, der gleichfalls rechtskundiger Bediensteter des Bundesministeriums für soziale Sicherheit und Generationen zu sein hat, zu bestellen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40026086","since":"2002-01-01"} -->
@@ -783,12 +784,13 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40203851","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 75a","id":"NOR40235293","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
 
 § 75a. (1) § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 (2) § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 1 Abs. 2 Z 1 und 3, § 2 Abs. 2, § 3a Abs. 1 und 2, § 5 Abs. 2, § 6 Abs. 2 Z 1 und 2, § 6 Abs. 3 Z 1, § 8 Abs. 5, § 11 Abs. 1, 3 und 4, § 12 Abs. 1, § 13 Abs. 1, § 14 Abs. 4, § 19 Abs. 2 Z 5 und 6, § 43 Abs. 1 und 2 sowie § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 (4) § 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(5) § 19 Abs. 2 Z 3a, § 21 Abs. 1 Z 1, § 48 Abs. 1, § 53 Abs. 1 sowie § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
