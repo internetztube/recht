@@ -50,7 +50,7 @@ language_status: "official"
 (2) Die Übermittlung der Meldungen, Berichte, Anträge und Anzeigen kann, sofern in den folgenden Bestimmungen keine speziellen Vorgaben für die Übermittlung festgelegt werden, schriftlich, auf elektronischem Weg per email, unter Verwendung der verfügbar gemachten Formulare durch Hochladen des ausgefüllten Formulars oder durch automationsunterstützte und strukturierte Datenübertragung unter Verwendung der vorgesehenen Online-Formulare erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40211292","since":"2018-12-28","amended_by":"BGBl. II Nr. 373/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40235908","since":"2021-07-09","amended_by":"BGBl. II Nr. 312/2021"} -->
 
 **Melde- und Mitteilungspflichten**
 § 4. (1) Erzeugerorganisationen oder Vereinigungen von Erzeugerorganisationen haben jährlich bis 28. Februar des Folgejahres der AMA einen Jahresbericht vorzulegen, der zu enthalten hat:
@@ -80,10 +80,7 @@ und
 - 3. die Darstellung allfälliger Änderungen betreffend die Anerkennungsvoraussetzungen gemäß § 15 und
 - 4. Nachweise, dass der jeweilige Wirtschaftszweig bzw. die Branche einen wesentlichen Anteil gemäß § 15 Abs. 1 Z 4 repräsentiert.
 (6) Anerkannte Erzeugerorganisationen oder anerkannte Vereinigungen von Erzeugerorganisationen haben Änderungen von Tatsachen, die als Anerkennungsvoraussetzungen zur Anerkennung geführt haben, unverzüglich schriftlich zu melden.
-(6a) Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und jene Erzeuger, die nicht in einer Erzeugerorganisation organisiert sind und mehr als zehn ha Fläche mit Erwerbsobst- und Gemüseanlagen bewirtschaften, haben der AMA
-  - a) wöchentlich, spätestens bis Mittwoch 10 Uhr, die Erzeugerpreise für die im Anhang VI der Verordnung (EU) 2017/891 aufgeführten Obstsorten bzw. Handelstypen bei Gemüse zu übermitteln und
-  - b) monatlich, spätestens am 15. des Monats, die Menge der eingelagerten Äpfel auf Basis des Einlagerungsgewichts mit Stichtag zum Monatsersten mitzuteilen.
-Die AMA ist berechtigt weitere Informationen im Sektor Obst und Gemüse, insbesondere zur Erfüllung rechtlicher Verpflichtungen, einzuholen.
+(Anm.: Abs. 6a mit Ablauf des 8.7.2021 außer Kraft getreten)
 (7) Die in den Abs. 1 bis 6 genannten Melde-, Berichts- und Mitteilungspflichten gelten für anerkannte Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und Branchenverbände, deren Mitglieder bzw. Erzeuger sowie sinngemäß für diejenigen Dritten und Tochtergesellschaften, welche die ausgelagerten Tätigkeiten gemäß § 8 übernommen haben.
 
 ## § 5
