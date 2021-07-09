@@ -124,11 +124,11 @@ language_status: "official"
 - 9. kleines Wiesel
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40019063","since":"2017-05-18"} -->
+<!-- {"label":"§ 3","id":"LBG40023763","since":"2021-07-09","amended_by":"LGBl. Nr. 48/2021"} -->
 
 **§ 3**
 **Ausnahmen**
-Soweit Maßnahmen, die der Wildstandregulierung in Naturschutzgebieten, Europaschutzgebieten, geschützten Landschaftsteilen und Nationalparken im Sinne des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 20/2016, dienen, betroffen sind, werden diese Maßnahmen durch diese Verordnung nicht berührt.
+Soweit Maßnahmen, die der Wildstandregulierung in Naturschutzgebieten, Europaschutzgebieten, geschützten Landschaftsteilen und Nationalparken im Sinne des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 70/2020, dienen, betroffen sind, werden diese Maßnahmen durch diese Verordnung nicht berührt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40019064","since":"2017-05-18"} -->
@@ -145,12 +145,11 @@ Soweit Maßnahmen, die der Wildstandregulierung in Naturschutzgebieten, Europasc
 (2) Als Aufzuchtzweck gilt die künstliche Nachzucht von Federwild für Bestandsaufstockung oder für wildbiologische Forschungsvorhaben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40019065","since":"2017-05-18"} -->
+<!-- {"label":"§ 5","id":"LBG40023764","since":"2021-07-09","amended_by":"LGBl. Nr. 48/2021"} -->
 
 **§ 5**
 **Aufzeichnungen**
-(1) Die Eigentümerin oder der Eigentümer des Federwildes hat über die Inverkehrsetzung von Eiern des Federwildes Aufzeichnungen zu führen und hierüber dem Burgenländischen Landesjagdverband jährlich Meldung zu erstatten.
-(2) Über Verlangen ist Organen der Bezirksverwaltungsbehörde Einsicht in die Aufzeichnungen zu gewähren.
+Die Eigentümerin oder der Eigentümer des Federwildes hat über die Inverkehrsetzung von Eiern des Federwildes Aufzeichnungen zu führen und hierüber der Bezirksverwaltungsbehörde jährlich Meldung zu erstatten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40019066","since":"2017-05-18"} -->
@@ -230,7 +229,7 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40021621","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
+<!-- {"label":"§ 12","id":"LBG40023766","since":"2021-07-09","amended_by":"LGBl. Nr. 48/2021"} -->
 
 **§ 12**
 **Inkrafttreten; Außerkrafttreten**
@@ -238,6 +237,8 @@ Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnu
 (2) Die §§ 76 bis 90 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
 (3) § 1 Abs. 1, § 8 Abs. 3, § 9 Abs. 1, § 10 und Anlage 2 in der Fassung der Verordnung LGBl. Nr. 32/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 79/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) §§ 3 und 5 in der Fassung der Verordnung LGBl. Nr. 48/2021, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Die Überschrift des § 10 in der Fassung der Verordnung LGBl. Nr. 48/2021 tritt am 1. Jänner 2023 in Kraft, gleichzeitig entfallen § 10 Abs. 3 bis 5.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
