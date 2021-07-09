@@ -68,260 +68,181 @@ festgelegt.
 Das Gehege ist jährlich mindestens einmal veterinärpolizeilich überprüfen zu lassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40005055","since":"2005-02-01"} -->
+<!-- {"label":"§ 8","id":"LBG40023737","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **2. Abschnitt**
 **Wahl des Jagdausschusses**
 **§ 8**
 **Wahlberechtigung**
-(1) Wahlberechtigt zur Wahl des Jagdausschusses sind alle Mitglieder der Jagdgenossenschaft, insofern auf ihren Grundstücken die Jagd gemäß § 21 Abs. 1 und 2 Bgld. Jagdgesetz 2004 nicht ruht.
-(2) Mitglieder der Jagdgenossenschaft sind die Eigentümerinnen und Eigentümer jener Grundstücke, welche zu einem Genossenschaftsgebiet gehören.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40005056","since":"2005-02-01"} -->
+<!-- {"label":"§ 9","id":"LBG40023738","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 9**
 **Wählbarkeit**
-Wählbar in den Jagdausschuss sind jene Mitglieder der Jagdgenossenschaft, die das 18. Lebensjahr vor dem 1. Jänner des Jahres, in dem die Jagdausschusswahl stattfindet, vollendet haben und die keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 18 Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, darstellen würden.
-Dies gilt auch bei nichteigenberechtigten Personen für deren gesetzliche Vertreterinnen und Vertreter, bei juristischen Personen, Personengesellschaften des Handelsrechtes sowie bei Miteigentümerinnen und Miteigentümern für deren bevollmächtigt Vertreterinnen und Vertreter.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40007603","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 10","id":"LBG40023739","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 10**
 **Wahlkommissionen**
-(1) Zur Durchführung der Wahl sind Wahlkommissionen berufen. Für jedes selbständige Genossenschaftsjagdgebiet ist eine Wahlkommission zu bilden, bestehend aus der Bürgermeisterin oder dem Bürgermeister als Vorsitzender oder Vorsitzendem und vier weiteren Mitgliedern, die zum Jagdausschuss wählbar sein müssen.
-(2) Die Wahlkommission für die Wahl des Jagdausschusses eines gemeinschaftlichen Genossenschaftsjagdgebiets (§ 16 Abs. 1 und 2 Bgld. Jagdgesetz 2004) besteht aus den Bürgermeisterinnen und Bürgermeistern jener Gemeinden, in deren Bereich die das Genossenschaftsjagdgebiet bildenden Grundstücke liegen, und aus vier weiteren Mitgliedern, die zum Jagdausschuss wählbar sein müssen. Die Bürgermeisterin oder der Bürgermeister jener Gemeinde, deren Grundstücke den größten Teil des gemeinschaftlichen Genossenschaftsjagdgebiets bilden, hat den Vorsitz zu führen.
-(3) Die Mitglieder der Wahlkommission, die nicht Kraft ihres Amts als Bürgermeisterin oder Bürgermeister Mitglieder sind, werden von der Bezirksverwaltungsbehörde (in Städten mit eigenem Statut von der Landesregierung) auf Vorschlag der bei der vorangegangenen Landwirtschaftskammerwahl wahlwerbenden Gruppen im Verhältnis der Stärke dieser Gruppe in der Gemeinde bestellt. Wenn nach dieser Berechnung zwei wahlwerbende Gruppen auf ein Mitglied den gleichen Anspruch haben, entscheidet das Los. Für die Vorsitzende oder den Vorsitzenden und die weiteren Mitglieder sind Ersatzmitglieder zu bestellen.
-(4) Die Bürgermeisterin oder der Bürgermeister (Abs. 1) oder die Bürgermeisterinnen oder Bürgermeister (Abs. 2) wird (werden) durch die Vizebürgermeisterin oder den Vizebürgermeister (die Vizebürgermeisterinnen oder Vizebürgermeister) vertreten.
-(5) Die Bildung der Wahlkommission hat spätestens vier Wochen nach erfolgter jeweiliger Feststellung des Jagdgebiets zu erfolgen. Die Tätigkeit der Wahlkommissionen endet im Zeitpunkt des ersten Zusammentretens der an ihre Stelle tretenden neu bestellten Wahlkommissionen.
-(6) Die Mitglieder der Wahlkommissionen haben vor Antritt ihres Amts in die Hand der oder des Vorsitzenden das Gelöbnis strenger Unparteilichkeit und gewissenhafter Erfüllung der mit ihrem Amt verbundenen Pflichten zu geloben.
-(7) Zur Gültigkeit eines Beschlusses der Wahlkommission ist es erforderlich, dass die Mitglieder der Kommission von der oder dem Vorsitzenden spätestens am dritten Tag vor der Sitzung gegen Nachweis schriftlich eingeladen wurden und außer der oder dem Vorsitzenden mindestens drei Mitglieder an der Beschlussfassung teilnahmen. Für den Wahltag selbst ist eine ausdrückliche Ladung nicht erforderlich. Zur Beschlussfassung ist die einfache Stimmenmehrheit erforderlich. Bei Stimmengleichheit gilt der Antrag als angenommen, dem die oder der Vorsitzende beitritt.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40005058","since":"2005-02-01"} -->
+<!-- {"label":"§ 11","id":"LBG40023740","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 11**
 **Aufgaben der Wahlkommission**
-Der Wahlkommission obliegt:
-- 1. die Prüfung der Wahlvorschläge sowie die Entscheidung über die Wählbarkeit der wahlwerbenden Personen und die Zulassung der Wahlvorschläge (§ 18),
-- 2. die Prüfung der Stimmzettel und die Entscheidung über deren Gültigkeit (§ 24 Abs. 2 bis 5, § 26 Abs. 2),
-- 3. die Feststellung des endgültigen Abstimmungsergebnisses (§ 26 Abs. 2),
-- 4. die Zuweisung der Mandate an die wahlwerbenden Gruppen (§ 26 Abs. 4 und 5),
-- 5. die Durchführung der im § 20 Abs. 5, § 23 Abs. 2 und 4, § 25, § 26 Abs. 1 und 2, und § 27 angeführten Amtshandlungen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40007604","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 12","id":"LBG40023741","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 12**
 **Wahlliste**
-(1) Zum Zwecke der Wahl des Jagdausschusses hat die Bürgermeisterin oder der Bürgermeister binnen vier Wochen nach erfolgter jeweiliger Feststellung des Jagdgebiets alle wahlberechtigten Mitglieder der Jagdgenossenschaft in einer Wahlliste zur Wahl des Jagdausschusses zu verzeichnen. In der Wahlliste ist ferner ein etwa vorliegendes Miteigentumsverhältnis und gegebenenfalls der Umstand, dass das Mitglied der Jagdgenossenschaft eine juristische Person ist, zu vermerken.
-(2) Die Wahlliste ist derart anzufertigen, dass die wahlberechtigten Mitglieder der Jagdgenossenschaft in alphabetischer Ordnung gereiht werden und neben jedem Namen die Größe der für das Wahlrecht maßgebenden Grundfläche nach Hektaren angeführt und die hienach entfallende Stimmenanzahl ersichtlich gemacht wird.
-(3) Die Stimmen sind nach dem Flächenausmaß der den einzelnen Mitgliedern der Jagdgenossenschaft gehörigen Grundstücke zu berechnen, und zwar derart, dass auf eine Grundfläche bis zu 2 ha eine Stimme, auf eine Grundfläche von mehr als 2 bis 5 ha zwei Stimmen, auf eine Grundfläche von mehr als 5 bis 10 ha vier Stimmen, auf eine Grundfläche von mehr als 10 bis 15 ha sechs Stimmen und so fort bis zu 50 ha auf je weitere 5 ha zwei Stimmen mehr entfallen. Kein Mitglied der Jagdgenossenschaft kann, auch wenn die ihm gehörige Grundfläche das Ausmaß von 50 ha übersteigt, mehr als zwanzig Stimmen auf sich vereinigen. Grundstücke, auf denen die Jagd gemäß § 21 Bgld. Jagdgesetz 2004 ruht, bleiben bei der Berechnung des für die Stimmenanzahl maßgebenden Flächenausmaßes außer Betracht.
-(4) Ist das im Bereich einer Gemeinde gelegene Genossenschaftsjagdgebiet in mehrere selbständige Genossenschaftsjagdgebiete gemäß § 16 Abs. 3 Bgld. Jagdgesetz 2004 zerlegt worden oder sind Teile dieses Genossenschaftsjagdgebiets mit einem benachbarten Genossenschaftsjagdgebiet gemäß § 16 Abs. 1 und 2 Bgld. Jagdgesetz 2004 vereinigt worden, so ist für jeden dieser Teile von der zuständigen Bürgermeisterin oder dem zuständigen Bürgermeister eine abgesonderte, den Bestimmungen der Abs. 2 und 3 entsprechende Wahlliste (Teilwahlliste) zu verfassen.
-(5) Die Teilwahllisten bei gemeinschaftlichen Genossenschaftsjagdgebieten sind unverzüglich an die Bürgermeisterin oder den Bürgermeister jener Gemeinde, deren Grundstücke den größten Teil des gemeinschaftlichen Genossenschaftsjagdgebiets bilden, weiterzuleiten. Die Bürgermeisterin oder der Bürgermeister hat die Teilwahllisten der anderen Gemeinden mit einer selbst angelegten Teilwahlliste zu einer Gesamtwahlliste, in der alle im gemeinschaftlichen Genossenschaftsjagdgebiet Wahlberechtigten enthalten sind, zu vereinigen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40005060","since":"2005-02-01"} -->
+<!-- {"label":"§ 13","id":"LBG40023742","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 13**
 **Auflage der Wahlliste**
-(1) Die nach den Bestimmungen des § 12 verfasste Wahlliste ist binnen einer Woche nach Ablauf der im § 12 Abs. 1 bestimmten Frist durch zwei Wochen während der Amtsstunden im Gemeindeamt der Gemeinde, deren Bürgermeisterin oder Bürgermeister für die Anlegung der Wahlliste (Teilwahlliste) zuständig war, aufzulegen. Die Auflegung der Wahlliste ist von der Bürgermeisterin oder dem Bürgermeister an der Amtstafel öffentlich kundzumachen. In dieser Kundmachung ist die Zeit der Auflegung der Wahlliste sowie die Frist, innerhalb welcher Einsprüche gegen dieselbe eingebracht werden können (§ 14 Abs. 2), kalendermäßig anzugeben und anzuführen, dass jedes wahlberechtigte Mitglied der Jagdgenossenschaft während der Zeit der Auflegung in die Wahlliste Einsicht nehmen und von ihr Abschriften sowie Vervielfältigungen herstellen kann.
-(2) Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet ist die Gesamtwahlliste in dem Gemeindeamt jener Gemeinde aufzulegen, deren Grundstücke den größten Teil dieses gemeinschaftlichen Genossenschaftsjagdgebiets bilden. Die Kundmachung der Auflegung der Gesamtwahlliste hat unter Einhaltung der diesbezüglichen Vorschriften des Abs. 1 in allen jenen Gemeinden zu erfolgen, deren Genossenschaftsjagdgebiete ganz oder teilweise zu dem gemeinschaftlichen Genossenschaftsjagdgebiet vereinigt wurden.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40005061","since":"2005-02-01"} -->
+<!-- {"label":"§ 14","id":"LBG40023743","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 14**
 **Einspruchsverfahren**
-(1) Vom ersten Tag der Auflegung der Wahlliste (Gesamtwahlliste) an dürfen Änderungen in derselben nur im Wege des Einspruchsverfahrens vorgenommen werden; ausgenommen hievon sind Formgebrechen, wie zB Schreibfehler.
-(2) Innerhalb der Auflagefrist können alle, die entweder in die Liste eingetragen sind oder für sich das Wahlrecht in die Jagdgenossenschaft in Anspruch nehmen, unter Angabe des Namens und der Wohnanschrift gegen die Wahlliste wegen Aufnahme vermeintlich nicht Wahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter sowie wegen unrichtiger Berechnung der auf das Flächenausmaß einer wahlberechtigten Person entfallenden Stimmenanzahl (§ 12 Abs. 3) schriftlich oder mündlich bei der Bürgermeisterin oder dem Bürgermeister jener Gemeinde, in deren Gemeindeamt die Wahlliste (Gesamtwahlliste) aufgelegt worden ist, Einspruch erheben.
-(3) Jeder Einspruch darf sich nur auf eine einzelne Person beziehen und ist zu begründen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40017653","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 15","id":"LBG40023744","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 15**
 **Entscheidung über Einsprüche; Abschluss der Wahlliste**
-(1) Die Einsprüche sind von der Bürgermeisterin oder dem Bürgermeister einzeln mit allen für die Entscheidung erforderlichen Belegen unverzüglich der Bezirksverwaltungsbehörde vorzulegen.
-(2) Personen, gegen deren Aufnahme in die Wahlliste (Gesamtwahlliste) Einspruch erhoben wurde, hat die Bürgermeisterin oder der Bürgermeister sofort von dem eingelangten Einspruch mit einer zu eigenen Handen zuzustellenden Aufforderung zu verständigen, allfällige Einwendungen gegen den Einspruch binnen einer Woche nach Erhalt dieser Verständigung schriftlich bei der Bezirksverwaltungsbehörde vorzubringen, widrigenfalls ohne Berücksichtigung später eingebrachter Einwendungen über den erhobenen Einspruch entschieden werden würde.
-(3) Über die Einsprüche hat die Bezirksverwaltungsbehörde nach Ablauf der im Abs. 2 festgesetzten Frist und nach beschleunigter Durchführung eines zum Zwecke der Feststellung des maßgebenden Sachverhaltes allfällig erforderlichen Ermittlungsverfahrens ungesäumt zu entscheiden. Diese Entscheidung ist derjenigen Person, die den Einspruch erhoben hat, sowie der vom Einspruch betroffenen Person schriftlich zuzustellen und von der Bürgermeisterin oder dem Bürgermeister sofort in der Wahlliste (Gesamtwahlliste) ersichtlich zu machen. Außerdem hat die Bürgermeisterin oder der Bürgermeister die Namen der durch die Entscheidung Betroffenen durch öffentlichen Anschlag kundzumachen.
-(4) Bei Städten mit eigenem Statut entscheidet über Einsprüche gegen die Wahlliste die Landesregierung.
-(5) Nach Abschluss des Einspruchsverfahrens hat die Bürgermeisterin oder der Bürgermeister die Wahlliste (Gesamtwahlliste) richtig zu stellen und abzuschließen, zu datieren, zu fertigen und mit dem Gemeindesiegel zu versehen.
-(6) An der Wahl dürfen nur Wahlberechtigte teilnehmen, deren Namen in der richtig gestellten und abgeschlossenen Wahlliste (Gesamtwahlliste) enthalten sind.
-(7) Die Bürgermeisterin oder der Bürgermeister hat auf Verlangen einer wahlwerbenden Gruppe, die sich an der Wahlwerbung beteiligen will, eine Ausfertigung der Wahlliste gegen Ersatz der Kosten auszufolgen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40005063","since":"2005-02-01"} -->
+<!-- {"label":"§ 16","id":"LBG40023745","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 16**
 **Wahlausschreibung**
-(1) Binnen einer Woche nach Abschluss der Wahlliste (Gesamtwahlliste) hat die Bürgermeisterin oder der Bürgermeister die Wahl des Jagdausschusses durch Kundmachung derart auszuschreiben, dass zwischen dem Tag der Ausschreibung der Wahl (das ist der Tag des Anschlages der Wahlkundmachung an der Gemeindeamtstafel) und dem Wahltag ein Zeitraum von mindestens vier Wochen gelegen ist. Die Verlautbarung der Wahlkundmachung hat durch Anschlag an der Amtstafel jener Gemeinde, deren Grundstücke das Genossenschaftsjagdgebiet bilden, bei einem gemeinschaftlichen Genossenschaftsjagdgebiet durch Anschlag an den Amtstafeln jener Gemeinden zu erfolgen, deren Genossenschaftsjagdgebiete ganz oder teilweise zu dem gemeinschaftlichen Genossenschaftsjagdgebiet vereinigt worden sind.
-(2) Die Wahlkundmachung hat zu enthalten:
-- 1. den Wahltag, der auf einen Sonntag oder einen anderen öffentlichen Ruhetag festzusetzen ist, und die für die Stimmabgabe bestimmten Tagesstunden (Wahlzeit);
-- 2. den Ort, an dem die Stimmabgabe zu erfolgen hat (Wahlort);
-- 3. die Anordnung, dass Wahlvorschläge schriftlich bei der Bürgermeisterin oder dem Bürgermeister spätestens am achten Tag vor dem Wahltag eingebracht sein müssen, widrigenfalls sie nicht berücksichtigt werden;
-- 4. die Angabe, wo und wann die zur Wahlhandlung zugelassenen Wahlvorschläge zur Einsicht aufgelegt werden;
-- 5. die Bestimmung, dass Stimmen nur für zugelassene Wahlvorschläge gültig abgegeben werden können;
-- 6. den Tag der Verlautbarung der Wahlkundmachung.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40005064","since":"2005-02-01"} -->
+<!-- {"label":"§ 17","id":"LBG40023746","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 17**
 **Wahlvorschläge**
-(1) Gruppen von Wählerinnen oder Wählern, die sich an der Wahlwerbung beteiligen, haben ihre Wahlvorschläge spätestens am achten Tag vor dem Wahltag schriftlich bei der Bürgermeisterin oder dem Bürgermeister einzureichen. Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet ist der Wahlvorschlag bei jener Bürgermeisterin oder jenem Bürgermeister einzubringen, die oder der die Wahl ausgeschrieben hat. Die Bürgermeisterin oder der Bürgermeister hat den Empfang des Wahlvorschlages unter Angabe der Zeit der Empfangnahme zu bestätigen. Im Falle der Verhinderung der Bürgermeisterin oder des Bürgermeisters hat ihre oder seine Stellvertretung oder eine von dieser oder diesem beauftragte Person einzuschreiten.
-(2) Der Wahlvorschlag muss enthalten:
-- 1. die unterscheidende Bezeichnung der wahlwerbenden Gruppe;
-- 2. ein Verzeichnis von höchstens zwölf wahlwerbenden Personen in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familien- und Vornamens, der Geburtsdaten und der Anschrift der wahlwerbenden Personen;
-- 3. die Zustimmung der wahlwerbenden Personen zur Aufnahme in den Wahlvorschlag und ihre Erklärung, sich nicht auf dem Wahlvorschlag einer anderen wahlwerbenden Gruppe um die Wahl in den Jagdausschuss zu bewerben;
-- 4. die Anführung einer zustellungsbevollmächtigten Vertretung, anderenfalls die im Wahlvorschlag an erster Stelle gereihte wahlwerbende Person als zustellungsbevollmächtigte Vertretung zu gelten hat.
-(3) Wahlvorschläge ohne ausdrückliche Bezeichnung der wahlwerbenden Gruppe oder Wahlvorschläge, die dieselben oder schwer unterscheidbare Bezeichnungen der wahlwerbenden Gruppen tragen, sind von der Wahlkommission nach der jeweils an erster Stelle vorgeschlagenen wahlwerbenden Person zu benennen.
-(4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40005065","since":"2005-02-01"} -->
+<!-- {"label":"§ 18","id":"LBG40023747","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 18**
 **Zulassung von Wahlvorschlägen**
-(1) Die Wahlkommission hat zu überprüfen, ob die Wahlvorschläge den Vorschriften des § 17 entsprechen und ob die vorgeschlagenen Bewerberinnen und Bewerber wählbar sind. Mangelhaft befundene Wahlvorschläge sind der jeweils zustellungsbevollmächtigten Vertretung unverzüglich zur Behebung der festgestellten Mängel, die binnen einer Frist von längstens drei Tagen zu erfolgen hat, zurückzustellen.
-(2) Nicht zuzulassen sind Wahlvorschläge, die verspätet oder vor Ausschreibung der Wahl überreicht wurden oder keine einzige wählbare wahlwerbende Person enthalten, wenn das Berichtigungsverfahren im Sinne des Abs. 1 erfolglos geblieben ist.
-(3) Wahlwerbende Personen, denen die Wählbarkeit fehlt, sind von der Wahlkommission aus dem zugelassenen Wahlvorschlag zu streichen, ebenso sind die Namen jener Personen zu streichen, die ungeachtet des nach Abs. 1 durchgeführten Berichtigungsverfahrens so unvollständig bezeichnet sind, dass über ihre Identität Zweifel bestehen. Erstattet die zustellungsbevollmächtigte Vertretung eines Wahlvorschlages keine Änderungsmeldung gemäß Abs. 5, so rücken die im Wahlvorschlag nachgereihten Personen an die Stelle der gestrichenen Personen vor.
-(4) Weisen mehrere Wahlvorschläge den Namen derselben wahlwerbenden Person auf, so ist diese Person von der Wahlkommission aufzufordern, binnen einer Frist von 48 Stunden bekannt zu geben, für welchen der Wahlvorschläge sie sich entscheidet. Entscheidet sich die wahlwerbende Person für einen der Wahlvorschläge, so ist sie auf allen anderen Wahlvorschlägen zu streichen. Entscheidet sie sich jedoch für keinen der Wahlvorschläge, so ist sie auf allen Wahlvorschlägen zu streichen.
-(5) Änderungen im Wahlvorschlag oder dessen Zurückziehung sind von der zustellungsbevollmächtigten Vertretung des Wahlvorschlages der oder dem Vorsitzenden der Wahlkommission spätestens bis zum Ablauf des vierten Tages vor dem Wahltag mitzuteilen.
-(6) Beschlüsse der Wahlkommission im Sinne der Abs. 1 bis 4 oder über die Zulassung von Wahlvorschlägen können nur im Wege der Anfechtung der ganzen Wahl angefochten werden.
-(7) Wurde nur ein Wahlvorschlag eingereicht, so sind die im Wahlvorschlag genannten Bewerberinnen und Bewerber in der darin angegebenen Reihenfolge als gewählt zu erklären, wenn mehr als 30 % der Gesamtstimmenanzahl des Genossenschaftsjagdgebiets abgegeben wurden.
-(8) Wurde kein Wahlvorschlag eingebracht, so hat die Wahl zu unterbleiben. In diesem Falle sowie dann, wenn für die Wahl des Jagdausschusses weniger als 30 % der Gesamtstimmenanzahl des Genossenschaftsjagdgebiets abgegeben wurde, haben die Mitglieder des Gemeinderates die Funktion des Jagdausschusses auszuüben. Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet haben in diesem Fall sämtliche Mitglieder der Gemeinderäte jener Gemeinden, die das gemeinschaftliche Genossenschaftsjagdgebiet bilden, die Funktion des Jagdausschusses auszuüben (§ 27 Abs. 4 Bgld. Jagdgesetz 2004).
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40005066","since":"2005-02-01"} -->
+<!-- {"label":"§ 19","id":"LBG40023748","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 19**
 **Wahlzeuginnen und Wahlzeugen**
-Jede wahlwerbende Gruppe, deren Wahlvorschlag zugelassen wurde, ist befugt, der Wahlkommission zwei Mitglieder der Jagdgenossenschaft als Wahlzeuginnen oder Wahlzeugen bekannt zu geben, denen das Recht zusteht, die Wahlhandlung zu überwachen. Sie haben sich jeglicher Einflussnahme auf den Gang der Wahlhandlung zu enthalten und sich insbesondere an den Abstimmungen der Wahlkommission nicht zu beteiligen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40005067","since":"2005-02-01"} -->
+<!-- {"label":"§ 20","id":"LBG40023749","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 20**
 **Wahlhandlung; Leitung der Wahl**
-(1) Die oder der Vorsitzende der Wahlkommission hat dafür Sorge zu tragen, dass bei der Wahlhandlung die Ruhe und Ordnung aufrechterhalten wird und die Bestimmungen dieser Wahlordnung eingehalten werden; ihren oder seinen Anordnungen hat jedermann unbedingt Folge zu leisten.
-(2) Die Wahlberechtigten haben, sofern sie nicht als Wahlzeuginnen oder Wahlzeugen in dem Wahllokal zu verbleiben berechtigt sind, das Wahllokal sofort nach Abgabe ihrer Stimme zu verlassen. Um Störungen der Wahl zu verhindern, kann die oder der Vorsitzende der Wahlkommission verfügen, dass die Wahlberechtigten nur einzeln in das Wahllokal eingelassen werden.
-(3) Die oder der Vorsitzende hat dafür Sorge zu tragen, dass eine, im Bedarfsfalle mehrere ausreichend beleuchtete Wahlzellen vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung im Wahllokal, die ein Beobachten der Wählerin oder des Wählers bei der Stimmabgabe verhindert. Die Wahlzelle ist mit einem Tisch und einem Stuhl oder einem Stehpult zu versehen sowie mit dem erforderlichen Material für das Ausfüllen des Stimmzettels auszustatten. In jeder Wahlzelle sind außerdem sämtliche zugelassenen Wahlvorschläge an gut sichtbarer Stelle anzuschlagen.
-(4) Die oder der Vorsitzende der Wahlkommission hat zur festgesetzten Stunde die Wahlhandlung zu eröffnen und der Wahlkommission die abgeschlossene Wahlliste, ein Abstimmungsverzeichnis, die leeren Wahlkuverts sowie einen entsprechenden Vorrat an leeren Stimmzetteln zu übergeben.
-(5) Unmittelbar vor Beginn der Stimmabgabe hat sich die Wahlkommission zu überzeugen, dass die Wahlurne leer ist.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40005068","since":"2005-02-01"} -->
+<!-- {"label":"§ 21","id":"LBG40023750","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 21**
 **Wahlkuverts; Stimmzettel**
-(1) Die Wahlkuverts haben aus undurchsichtigem Papier zu bestehen. Zur Stimmabgabe dürfen nur die der Wählerin oder dem Wähler von der Wahlkommission zur Verfügung gestellten amtlichen Wahlkuverts verwendet werden.
-(2) Der Stimmzettel muss bei sonstiger Ungültigkeit aus weichem, weißlichem Papier sein und ein Ausmaß von 14 bis 16 cm in der Breite und 20 bis 22 cm in der Länge aufweisen. Der Stimmzettel kann durch Handschrift, Druck, Maschinschrift oder durch sonstige Vervielfältigung beschriftet werden.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40005069","since":"2005-02-01"} -->
+<!-- {"label":"§ 22","id":"LBG40023751","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 22**
 **Ausübung des Wahlrechts**
-(1) Das Wahlrecht ist von jenen Mitgliedern der Jagdgenossenschaft, die spätestens am Tag vor der Jagdausschusswahl das 18. Lebensjahr vollendet haben, persönlich auszuüben. Mitglieder der Jagdgenossenschaft, welche diese Voraussetzungen nicht erfüllen, sowie solche, denen ein Sachwalter gemäß § 273 Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, zuletzt geändert mit Gesetz BGBl. I Nr. 77/2004, bestellt wurde, haben das Wahlrecht durch ihre gesetzliche Vertretung, juristische Personen und Personengesellschaften des Handelsrechtes durch mit schriftlicher Vollmacht ausgewiesene Bevollmächtigte auszuüben.
-(2) Miteigentumsgemeinschaften haben das Wahlrecht durch Bevollmächtigte auszuüben, die sich mit einer schriftlichen Vollmacht auszuweisen haben, sofern sie nicht zur gesetzlichen Vertretung der übrigen Miteigentümer befugt sind. Für die Bestellung von Bevollmächtigten genügt einfache Stimmenmehrheit, die nach Anteilen gezählt wird. Die Vollmacht kann auch mündlich vor der Wahlkommission abgegeben werden. Blinde, schwer sehbehinderte oder gebrechliche Wählerinnen und Wähler dürfen sich von einer Geleitperson, die sie sich selbst auswählen können, führen und sich von dieser bei der Wahlhandlung helfen lassen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40005070","since":"2005-02-01"} -->
+<!-- {"label":"§ 23","id":"LBG40023752","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 23**
 **Abstimmungsverfahren**
-(1) Zuerst haben die wahlberechtigten Mitglieder der Wahlkommission und die Wahlzeuginnen und Wahlzeugen und hierauf die Wählerinnen und Wähler in der Reihenfolge ihres Erscheinens die Stimme abzugeben.
-(2) Die Wählerin oder der Wähler hat vor der Wahlkommission ihren oder seinen Namen zu nennen und erforderlichenfalls durch eine Urkunde, eine sonstige amtliche Bescheinigung oder durch mindestens zwei Zeuginnen oder Zeugen ihre oder seine Identität nachzuweisen.
-(3) Als Urkunden oder amtliche Bescheinigungen zum Nachweis der Identität kommen insbesondere in Betracht: amtliche Legitimationen jeder Art, Personalausweise, Tauf-, Geburts- und Trauscheine, Heiratsurkunden, Heimatrollenauszüge, Staatsbürgerschaftsnachweise, Anstellungsdekrete, Pässe, Grenzkarten, Jagdkarten, Eisenbahn-, Straßenbahn- und Autobuspermanenzkarten, Gewerbescheine, Lizenzen, Diplome, Immatrikulierungsscheine, Meldungsbücher einer Hochschule, Hoch- und Mittelschulzeugnisse, Postausweiskarten u. dgl., überhaupt alle unter Beidruck eines Amtssiegels ausgefertigten Urkunden, die die Identität der Wählerin oder des Wählers erkennen lassen.
-(4) Das von der oder dem Vorsitzenden der Wahlkommission hiezu bestimmte Mitglied der Wahlkommission hat aus der Wahlliste die auf die Wählerin oder den Wähler entfallende Stimmenanzahl festzustellen. Die oder der Vorsitzende der Wahlkommission hat hierauf der Wählerin oder dem Wähler so viele leere Stimmzettel und Wahlkuverts zu übergeben, als nach der Wahlliste auf die Wählerin oder den Wähler Stimmen entfallen. Die Wählerin oder der Wähler hat sodann in der Wahlzelle - nach allfälliger handschriftlicher Ausfüllung der leeren Stimmzettel - in jedes der ihr oder ihm übergebenen Wahlkuverts je einen Stimmzettel zu legen und nach Verlassen der Wahlzelle das Wahlkuvert oder die Wahlkuverts der oder dem Vorsitzenden der Wahlkommission zu übergeben, die oder der sie ungeöffnet in die Wahlurne zu legen hat.
-(5) Der Name der Wählerin oder des Wählers, die oder der ihre oder seine Stimme (Stimmen) abgegeben hat, ist von einer Beisitzerin oder einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wahlverzeichnisses und der Anzahl der auf die Wählerin oder den Wähler entfallenden Stimmen einzutragen. Gleichzeitig wird ihr oder sein Name in der Wahlliste abgestrichen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40005071","since":"2005-02-01"} -->
+<!-- {"label":"§ 24","id":"LBG40023753","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 24**
 **Gültige und ungültige Stimmen**
-(1) Die Wählerin oder der Wähler kann eine Stimme gültig nur für einen der zugelassenen Wahlvorschläge abgeben, und zwar durch Angabe der Bezeichnung der wahlwerbenden Gruppe oder durch Angabe eines oder mehrerer wahlwerbender Personen des gleichen Wahlvorschlages.
-(2) Mehrere in einem Wahlkuvert enthaltene Stimmzettel zählen für einen gültigen Stimmzettel, wenn alle auf den gleichen Wahlvorschlag oder auf Wahlwerberinnen oder Wahlwerber des gleichen Wahlvorschlages lauten, im Übrigen aber den sonstigen Erfordernissen für einen gültigen Stimmzettel entsprechen.
-(3) Der Stimmzettel ist ungültig, wenn er nicht aus weichem, weißlichem Papier hergestellt ist oder ein kleineres oder größeres Ausmaß als das in § 21 Abs. 2 festgesetzte aufweist, wenn er auf verschiedene Wahlvorschläge lautet, wenn er nur andere als die in einem zugelassenen Wahlvorschlag angegebenen Wahlwerberinnen oder Wahlwerber enthält, wenn er derart unvollkommen ausgefüllt ist, dass nicht mit Sicherheit festgestellt werden kann, für welchen Wahlvorschlag sich die Wählerin oder der Wähler entschieden hat, oder wenn er leer ist. Leere Wahlkuverts zählen ebenfalls als ungültige Stimmzettel.
-(4) Enthält ein Wahlkuvert mehrere Stimmzettel, die auf verschiedene Wahlvorschläge oder auf Wahlwerberinnen oder Wahlwerber verschiedener Wahlvorschläge lauten, so zählen sie als ein ungültiger Stimmzettel, falls sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt.
-(5) Streichungen machen den Stimmzettel nicht ungültig, wenn wenigstens der Name einer Wahlwerberin oder eines Wahlwerbers oder ein Wahlvorschlag unzweideutig bezeichnet bleibt.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40005072","since":"2005-02-01"} -->
+<!-- {"label":"§ 25","id":"LBG40023754","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 25**
 **Unvorhergesehene Ereignisse**
-(1) Treten Umstände ein, welche den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung behindern, so kann die Wahlkommission die Wahlhandlung auf den nächsten Sonntag oder öffentlichen Ruhetag verschieben oder verlängern. Jede Verschiebung oder Verlängerung ist sofort ortsüblich zu verlautbaren.
-(2) Wurde die Abgabe der Stimmen bereits begonnen, so sind die Wahlakten und die Wahlurne mit den darin enthaltenen Stimmzetteln von der Wahlkommission bis zur Fortsetzung der Wahlhandlung zu versiegeln und sicher zu verwahren.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40006000","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
+<!-- {"label":"§ 26","id":"LBG40023755","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 26**
 **Ermittlungsverfahren**
-(1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal erschienenen Wählerinnen und Wähler ihre Stimme (Stimmen) abgegeben haben, hat die Wahlkommission die Stimmabgabe für beendet zu erklären. Das Wahllokal ist zu schließen. Außer den Mitgliedern der Wahlkommission und deren allfälligen Hilfsorganen dürfen nur die Wahlzeuginnen und Wahlzeugen im Wahllokal verbleiben.
-(2) Unmittelbar nach Beendigung der Stimmabgabe hat die Wahlkommission die in der Wahlurne befindlichen Wahlkuverts gründlich zu mischen, sodann die Wahlurne zu entleeren und die Übereinstimmung der Anzahl der abgegebenen Wahlkuverts mit der im Abstimmungsverzeichnis vermerkten Gesamtzahl der Stimmen, die den bei der Wahl erschienenen Wählerinnen und Wählern zustanden, festzustellen. Die Wahlkommission hat sodann die von den Wählern abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, die Gültigkeit derselben zu prüfen, die Anzahl der ungültigen Stimmzettel festzustellen, die ungültigen Stimmzettel mit fortlaufenden Zahlen zu versehen, die gültigen Stimmzettel nach den Wahlvorschlägen zu ordnen und die Zahl der für jeden zugelassenen Wahlvorschlag gültig abgegebenen Stimmen festzustellen.
-(3) Die Anzahl der auf die zugelassenen Wahlvorschläge entfallenden Mitglieder des Jagdausschusses ist auf Grund der Wahlzahl zu ermitteln. Die Wahlzahl ist folgendermaßen zu berechnen: Die Summen der für jeden Wahlvorschlag abgegebenen gültigen Stimmen werden nach ihrer Größe geordnet nebeneinander geschrieben, unter jeder dieser Summen wird ihre Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel und Sechstel geschrieben; als Wahlzahl gilt die sechstgrößte der angeschriebenen Zahlen.
-(4) Jedem Wahlvorschlag werden so viele Mitgliederstellen zugeteilt, als die Wahlzahl in der Summe der für ihn abgegebenen Stimmen enthalten ist. Wenn nach dieser Berechnung mehrere Wahlvorschläge auf eine Mitgliederstelle den gleichen Anspruch haben, so entscheidet zwischen ihnen das vom jüngsten Mitglied der Wahlkommission zu ziehende Los.
-(5) Den im Wahlvorschlag angegebenen Wahlwerberinnen und Wahlwerbern sind nach der Reihenfolge ihrer Nennung die auf den Wahlvorschlag entfallenden Mitgliederstellen im Jagdausschuss zuzuteilen.
-(6) Die auf einem Wahlvorschlag den gewählten Mitgliedern des Jagdausschusses folgenden Wahlwerberinnen oder Wahlwerber gelten als Ersatzmitglieder. An Stelle des ausgeschiedenen Mitgliedes hat die Bezirksverwaltungsbehörde auf Vorschlag der oder des Zustellbevollmächtigten der wahlwerbenden Gruppe, der das ausgeschiedene Mitglied angehörte, aus der Reihe der Ersatzmitglieder ein Mitglied zu berufen.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40005074","since":"2005-02-01"} -->
+<!-- {"label":"§ 27","id":"LBG40023756","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 27**
 **Niederschrift; Wahlakt**
-(1) Über die Wahlhandlung (Stimmabgabe) und die Stimmzählung (Feststellung des Wahlergebnisses) hat die Wahlkommission eine Niederschrift aufzunehmen, die von der oder dem Vorsitzenden und sämtlichen übrigen Mitgliedern der Wahlkommission zu unterfertigen ist. Wird die Niederschrift nicht von allen Mitgliedern der Wahlkommission unterfertigt, so ist der Grund hiefür anzugeben.
-(2) Die Wahlakten (Wahlkundmachung, Wählerliste, Abstimmungsverzeichnis, Stimmzettel, Vollmachten, Berechnung des Wahlergebnisses und Niederschrift) sind in einen Umschlag zu legen, der in Gegenwart der Wahlkommission zu versiegeln und sodann von der Bürgermeisterin oder dem Bürgermeister in Verwahrung zu nehmen ist.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40005075","since":"2005-02-01"} -->
+<!-- {"label":"§ 28","id":"LBG40023757","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 28**
 **Verlautbarung des Wahlergebnisses**
-(1) Die gewählten Mitglieder und Ersatzmitglieder des Jagdausschusses sind von der oder dem Vorsitzenden unmittelbar nach Feststellung des Wahlergebnisses durch die Wahlkommission von ihrer Wahl zu verständigen. Erklärt die gewählte Person nicht binnen drei Tagen, dass sie die Wahl ablehnt, so gilt sie als angenommen.
-(2) Lehnt die gewählte Person die Wahl ab, so tritt das nach der Vorschrift des § 26 Abs. 6 berufene Ersatzmitglied an ihre Stelle.
-(3) Das Wahlergebnis ist von der oder dem Vorsitzenden durch Anschlag an der Amtstafel der Gemeinde, in der das Genossenschaftsjagdgebiet liegt, bei einem gemeinschaftlichen Genossenschaftsjagdgebiet in jenen Gemeinden, auf deren Gebiet sich das gemeinschaftliche Genossenschaftsjagdgebiet erstreckt, zu verlautbaren.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40017654","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 29","id":"LBG40023758","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 29**
 **Anfechtung**
-(1) Das Wahlergebnis kann von den zustellungsbevollmächtigten Vertreterinnen oder Vertretern jedes Wahlvorschlages sowie von jedem wahlberechtigten Mitglied der Jagdgenossenschaft sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, angefochten werden.
-(2) Die Beschwerden sind innerhalb von zwei Wochen nach Verlautbarung des Wahlergebnisses bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen. Über die Beschwerde entscheidet die Bezirksverwaltungsbehörde, in den Städten mit eigenem Statut die Landesregierung.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40017655","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 30","id":"LBG40023759","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 30**
 **Ausschreibung einer neuen Wahl**
-(1) Binnen vier Wochen nach dem Eintritt der Rechtskraft des Bescheides, mit welchem die Wahl eines Jagdausschusses als ungültig erklärt wurde, hat die Bürgermeisterin oder der Bürgermeister eine neue Wahl des Jagdausschusses auszuschreiben.
-(2) Ist eine Person als Mitglied oder Ersatzmitglied des Jagdausschusses gewählt worden, die zur Zeit der Wahl nicht wählbar war, so hat die Bezirksverwaltungsbehörde die Wahl dieses Mitgliedes (Ersatzmitgliedes) auch dann, wenn diese nicht angefochten wurde, für ungültig zu erklären.
-(3) Betrifft der im Abs. 2 bezogene Fall die Wahl des Jagdausschusses für ein in dem Gebiet einer Stadt mit eigenem Statut gelegenes Genossenschaftsjagdgebiet, so stehen die in diesem Absatz bezeichneten amtswegigen Verfügungen der Landesregierung zu.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40017656","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 31","id":"LBG40023760","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 31**
 **Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung des Jagdausschusses**
-(1) Wurde ein Jagdausschuss rechtsgültig gewählt, so ist die erste Sitzung von der Bürgermeisterin oder dem Bürgermeister, bei gemeinschaftlichen Genossenschaftsjagdgebieten von der Bürgermeisterin oder dem Bürgermeister des größten Genossenschaftsjagdgebiets, binnen acht Tagen nach Ablauf der Anfechtungsfrist oder nach Einlangen der endgültigen Entscheidung gegen Nachweis schriftlich einzuberufen. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten. Bei der ersten Sitzung sind jedenfalls die Obfrau oder der Obmann und deren oder dessen Stellvertretung zu wählen.
-(2) Die Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung hat die Bürgermeisterin oder der Bürgermeister (Abs. 1) zu leiten. Die Wahl ist mit Stimmzetteln vorzunehmen. Leere Stimmzettel oder auf Namen von Personen lautende Stimmzettel, die nicht dem Jagdausschuss angehören, sind ungültig.
-(3) Zur Gültigkeit der Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung ist die Anwesenheit von wenigstens fünf Ausschussmitgliedern erforderlich. Sind weniger als fünf Ausschussmitglieder zur Wahl erschienen, so hat die Bürgermeisterin oder der Bürgermeister die Mitglieder des Jagdausschusses binnen vier Tagen neuerlich zur Wahl der Obfrau oder des Obmannes des Jagdausschusses und deren oder dessen Stellvertretung einzuberufen, welche sodann ohne Rücksicht auf die Zahl der Erschienenen gültig vollzogen wird. Zwischen dem Zeitpunkt der Einberufung und jenem der Sitzung darf jedoch ein Zeitraum von einer Woche nicht unterschritten werden.
-(4) Zuerst findet die Wahl der Obfrau oder des Obmannes des Jagdausschusses statt. Gewählt ist jenes Mitglied des Jagdausschusses, auf das die Mehrheit der abgegebenen gültigen Stimmen entfällt. Bei Stimmengleichheit entscheidet das Los. Das Los ist durch das an Jahren jüngste Mitglied des Jagdausschusses zu ziehen. Nach der Wahl der Obfrau oder des Obmannes des Jagdausschusses wird auf die gleiche Weise deren oder dessen Stellvertretung des Jagdausschusses gewählt.
-(5) Über Beschwerden gegen die Wahl der Obfrau oder des Obmannes des Jagdausschusses oder deren oder dessen Stellvertretung die binnen zwei Wochen nach der Wahl bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen sind, entscheidet die Bezirksverwaltungsbehörde. Die Anfechtung der Wahl hat keine aufschiebende Wirkung.
-(6) Werden Beschwerden gegen die Wahl der Obfrau oder des Obmannes eines Jagdausschusses oder deren oder dessen Stellvertretung für ein in dem Gebiet einer Stadt mit eigenem Statut gelegenes Genossenschaftsjagdgebiet eingebracht, so hat die Bürgermeisterin oder der Bürgermeister dieser Stadt die Beschwerden unter Anschluss aller gegenständlichen Amtsschriften der Landesregierung zur Entscheidung vorzulegen, die hierüber entscheidet.
-(7) Beschwerden gegen die Wahl der Obfrau oder des Obmannes eines Jagdausschusses oder deren oder dessen Stellvertretung sowie Beschwerden gegen den auf Grund einer solchen Beschwerde ergangenen Bescheid der Bezirksverwaltungsbehörde können nur von den Mitgliedern des Jagdausschusses eingebracht werden. Eine Anfechtung der Wahl ist sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblicher gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, zulässig.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40005079","since":"2005-02-01"} -->
+<!-- {"label":"§ 32","id":"LBG40023761","since":"2021-07-09","amended_by":"LGBl. Nr. 50/2021"} -->
 
 **§ 32**
 **Drucksorten**
-Bei Durchführung der Wahl des Jagdausschusses sind ausschließlich die im Anhang (Anlagen 1 bis 6) angeführten Drucksorten zu verwenden.
+(Anm.: entfallen mit LGBl. Nr. 50/2021)
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40005080","since":"2005-02-01"} -->
