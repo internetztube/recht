@@ -174,13 +174,11 @@ Für die Durchführung der Prüfung gilt § 7 sinngemäß.
 (2) Vor der Abnahme der Prüfung gemäß § 10 hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr von 40,50 Euro zu entrichten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40019243","since":"2017-06-10"} -->
+<!-- {"label":"§ 15","id":"LBG40023768","since":"2021-07-09","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 15**
 **Verwendung der Prüfungsgebühr**
-(1) Die Prüfungsgebühr ist für die Aufwandsentschädigung gemäß Abs. 2 und 3 zu verwenden.
-(2) Bei Prüfungen gemäß § 4 beträgt die Aufwandsentschädigung für die oder den Vorsitzenden 6 Euro und für jedes weitere Mitglied 4,50 Euro je geprüfter Person.
-(3) Bei Prüfungen gemäß § 10 beträgt die Aufwandsentschädigung für die oder den Vorsitzenden 12 Euro und für jedes weitere Mitglied 9,50 Euro je geprüfter Person.
+(Anm.: entfallen mit LGBl. Nr. 49/2021)
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40019244","since":"2017-06-10"} -->
@@ -240,18 +238,18 @@ Die Prüfung erstreckt sich auf die ausreichende Kenntnis der jagdrechtlichen Be
 (4) Die Wiederholungsprüfung hat den gesamten Prüfungsstoff gemäß § 18 zu umfassen, wenn die Prüfungswerberin oder der Prüfungswerber im mündlichen Teil der Prüfung nicht entsprochen hat. Hat die Prüfungswerberin oder der Prüfungswerber nur im praktischen Teil nicht entsprochen, hat sich die Wiederholungsprüfung nur auf diesen Teil zu beschränken, wenn die Prüfung innerhalb eines Jahres wiederholt wird. Andernfalls ist die gesamte Prüfung zu wiederholen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40019250","since":"2017-06-10"} -->
+<!-- {"label":"§ 22","id":"LBG40023769","since":"2021-07-09","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 22**
 **Prüfungsgebühr**
-Vor der Abnahme der Prüfung hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 18,50 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
+Vor der Abnahme der Prüfung hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 18,50 Euro zu entrichten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40019251","since":"2017-06-10"} -->
+<!-- {"label":"§ 23","id":"LBG40023770","since":"2021-07-09","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 23**
 **Aufwandsentschädigung für die Prüfungskommission**
-Den Mitgliedern der Prüfungskommission gebührt eine Aufwandsentschädigung. Die Höhe der Aufwandsentschädigung beträgt für die Vorsitzende oder den Vorsitzenden 7,50 Euro und für jedes weitere Mitglied der Prüfungskommission 5,50 Euro je geprüfter Person.
+(Anm.: entfallen mit LGBl. Nr. 49/2021)
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40019252","since":"2017-06-10"} -->
@@ -308,12 +306,16 @@ Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind
 (3) Die Finanzierung der Weiterbildungskurse hat gemäß § 169 Abs. 1 Z 4 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, durch die Mittel der Jagdabgabe zu erfolgen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40019259","since":"2017-06-10"} -->
+<!-- {"label":"§ 31","id":"LBG40023772","since":"2021-07-09","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 31**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung sowie die Anlagen 1 bis 11 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 36 bis 75 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
+(3) In der Fassung der Verordnung LGBl. Nr. 49/2021
+- 1. entfällt § 3 am 1. Oktober 2021;
+- 2. entfallen §§ 15, 22 letzter Satz und § 23 mit dem der Kundmachung folgenden Tag;
+- 3. tritt § 30 am 1. Februar 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019280","since":"2017-06-10"} -->
