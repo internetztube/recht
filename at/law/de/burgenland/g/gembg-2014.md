@@ -417,7 +417,7 @@ Im Sinne dieses Abschnittes ist:
 - 4. Wochendienstzeit: die Dienstzeit innerhalb eines Zeitraums von Montag bis einschließlich Sonntag.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40022417","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40023243","since":"2021-05-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 33**
 **Dienstplan**
@@ -1294,7 +1294,7 @@ Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sin
 (5) Bei Wegfall der Voraussetzungen für die Umrechnung des Erholungsurlaubs gemäß Abs. 1 ist ein noch ausstehender Urlaubsrest von Stunden auf Arbeitstage umzurechnen. Ergeben sich bei dieser Umrechnung Bruchteile eines Arbeitstags, so ist dieser Teil des Erholungsurlaubs weiterhin nach Stunden zu verbrauchen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40022418","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 95","id":"LBG40023244","since":"2021-05-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 95**
 **Verbrauch des Erholungsurlaubs**
@@ -1430,13 +1430,13 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40017451","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 107","id":"LBG40023845","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 107**
 **Frühkarenzurlaub**
-(1) Den Gemeindebediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 7 Abs. 1 und 2 Bgld. MVKG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 7 Abs. 1 und 2 Bgld. MVKG festgelegten Fristen sinngemäß.
-(2) Einem Beamten, der in einer eingetragenen Partnerschaft oder gleichgeschlechtlichen Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partner bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
-(3) Gemeindebediensteten, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben und mit dem Kind im gemeinsamen Haushalt leben, ist auf ihr Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu vier Wochen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
+(1) Den Gemeindebediensteten ist auf ihr oder sein Ansuchen für den Zeitraum von der Geburt eines Kindes oder, im Fall von Mehrlingsgeburten, mehrerer Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 7 Abs. 1 und 2 Bgld. MVKG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Frühkarenzurlaub) im Ausmaß von bis zu 31 Tagen zu gewähren, wenn sie oder er mit der Mutter in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft und der Mutter und dem Kind (den Kindern) im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden sind, gelten die im § 7 Abs. 1 und 2 Bgld. MVKG festgelegten Fristen sinngemäß.
+(2) Einem Beamten, der mit seinem Partner in einer Ehe, eingetragenen Partnerschaft oder Lebensgemeinschaft lebt, ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes (seiner Kinder) oder des Kindes (der Kinder) des Partner bis zur Vollendung des dritten Lebensmonats des Kindes (der Kinder) ein Frühkarenzurlaub im Ausmaß von bis zu 31 Tagen zu gewähren, wenn er mit dem Partner und dem Kind (den Kindern) im gemeinsamen Haushalt lebt.
+(3) Gemeindebediensteten, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, adoptiert oder in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben und mit dem Kind im gemeinsamen Haushalt leben, ist auf ihr Ansuchen ein Frühkarenzurlaub im Ausmaß von bis zu 31 Tagen zu gewähren. Der Frühkarenzurlaub beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege.
 (4) Die Gemeindebediensteten haben Beginn und Dauer des Frühkarenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt bzw. spätestens am Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
 (5) Der Frühkarenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter bzw. dem Partner, im Fall des Abs. 3 der gemeinsame Haushalt mit dem Kind, aufgehoben wird.
 (6) Die Zeit des Frühkarenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie eine Karenz nach dem Bgld. MVKG zu behandeln.
@@ -1532,7 +1532,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
   - b) zur ehrenamtlichen Mitarbeit in kulturellen und sportlichen Organisationen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"LBG40016472","since":"2015-01-01"} -->
+<!-- {"label":"§ 113","id":"LBG40023846","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 113**
 **Pflegefreistellung**
@@ -1544,7 +1544,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit der Gemeindebediensteten nach § 33 Abs. 2 und 6 nicht übersteigen. Sie vermindert sich entsprechend, wenn die Gemeindebediensteten teilbeschäftigt sind.
 (4) Darüber hinaus besteht - unbeschadet des § 112 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn die Gemeindebediensteten
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht haben und
-- 2. wegen der notwendigen Pflege ihres im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Personen, mit denen die Gemeindebediensteten in Lebensgemeinschaft oder eingetragener Partnerschaft leben), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert sind.
+- 2. wegen der notwendigen Pflege ihres im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Personen, mit denen die Gemeindebediensteten in Lebensgemeinschaft oder eingetragener Partnerschaft leben), das das zwölfte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichten die Gemeindebediensteten jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß der Gemeindebediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit der Gemeinde angetreten werden.
@@ -1576,7 +1576,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (2) Die Bezüge von Gemeindebediensteten, die gemäß § 114 Abs. 1 Z 3 gänzlich dienstfrei gestellt wurden, entfallen für die Dauer der Dienstfreistellung. Vom ersten Tag der Dienstfreistellung bis zum Tag des Wiederantritts des Dienstes ist für jeden Kalendertag der verhältnismäßige Teil der Dienstbezüge im Sinne des § 105 Abs. 4 (einschließlich der Geldleistungen für zeit- und mengenmäßige Mehrleistungen) abzuziehen. Umfasst ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Dienstbezüge. Bereits ausbezahlte nicht gebührende Bezüge sind hereinzubringen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"LBG40016475","since":"2015-01-01"} -->
+<!-- {"label":"§ 116","id":"LBG40023847","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 116**
 **Sabbatical**
@@ -1588,7 +1588,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (4) Während der übrigen Rahmenzeit (Dienstleistungszeit) haben die Gemeindebediensteten entsprechend demjenigen Beschäftigungsausmaß, das für sie ohne Sabbatical gelten würde, Dienst zu leisten.
 (5) Auf Ansuchen der Gemeindebediensteten kann das Sabbatical beendet werden, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 (6) Das Sabbatical endet bei
-- 1. Karenzurlaub oder Karenz,
+- 1. Karenzurlaub oder Karenz (mit Ausnahme des Frühkarenzurlaubes gemäß § 107),
 - 2. gänzlicher Dienstfreistellung oder Außerdienststellung,
 - 3. Präsenz-, Ausbildungs- oder Zivildienst,
 - 4. unentschuldigter Abwesenheit vom Dienst oder
@@ -1697,7 +1697,7 @@ nicht zu berücksichtigen.
 (7) Bei der Reduktion der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem Bgld. MVKG, nicht zu berücksichtigen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"LBG40016485","since":"2015-01-01"} -->
+<!-- {"label":"§ 126","id":"LBG40023848","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 126**
 **Vorzeitige Auflösung des Dienstverhältnisses (Entlassung)**
@@ -1717,9 +1717,10 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 1. bei Gemeindebediensteten in einer gemäß § 6 Abs. 2 Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
 - 2. bei anderen Gemeindebediensteten bei Wegfall der Erfüllung der Aufnahmeerfordernisse gemäß § 6 Abs. 1 Z 1 lit. b, wenn nicht die Nachsicht nach § 6 Abs. 4 vor dem Wegfall erteilt worden ist.
 (5) Ein wichtiger Grund, der die Gemeindebediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn die Gemeindebediensteten zur Dienstleistung unfähig werden oder die Dienstleistung ohne Schaden für ihre Gesundheit nicht mehr fortsetzen können.
+(6) Eine vorzeitige Auflösung kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40017428","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 127","id":"LBG40023849","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **§ 127**
 **Kündigung**
@@ -1739,6 +1740,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (3) Die Gemeinde kann das Dienstverhältnis der Gemeindebediensteten auch wegen einer Änderung des Arbeitsumfangs, der Organisation des Dienstes oder der Arbeitsbedingungen kündigen, wenn eine Weiterbeschäftigung in einer ihrer Einstufung entsprechenden Verwendung nicht möglich ist, es sei denn, die Kündigungsfrist würde in einem Zeitpunkt enden, in dem sie das 45. Lebensjahr vollendet und bereits fünfzehn Jahre in diesem Dienstverhältnis zugebracht haben.
 (4) Gemeindebedienstete dürfen nicht wegen Bedarfsmangels (Abs. 3) gekündigt werden, wenn sie im Rahmen ihrer Dienstverhältnisse mit einer zeitlich begrenzten Funktion betraut sind oder betraut waren.
 (5) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Gemeindebediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
+(6) Eine Kündigung nach Abs. 1 kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
 
 ## § 128
 <!-- {"label":"§ 128","id":"LBG40016487","since":"2015-01-01"} -->
@@ -2814,46 +2816,46 @@ verbessert und
 (2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40023296","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 158","id":"LBG40023858","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
 **§ 158**
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020,
+(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 61/2021,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2021,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
 - 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
-- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2020,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
 - 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 und der Kundmachung BGBl. I Nr. 161/2017,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2020,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 15. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020,
-- 17. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2019,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
-- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
-- 24. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
+- 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
+- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2020,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2021,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020 und der Kundmachung BGBl. I Nr. 154/2020,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020,
 - 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2019,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2019,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
 - 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
-- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 und der Kundmachung BGBl. I Nr. 42/2020.
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2020,
+- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
