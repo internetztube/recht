@@ -74,14 +74,14 @@ zu berücksichtigen.
 (6) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Pass-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Dienstzeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"LBG40023476","since":"2021-03-10","amended_by":"LGBl. Nr. 10/2021"} -->
+<!-- {"label":"§ 4a","id":"LBG40023762","since":"2021-07-10","amended_by":"LGBl. Nr. 57/2021"} -->
 
 **§ 4a**
 **Sonderfreistellung COVID-19**
-(1) Werdende Mütter dürfen bis 30. Juni 2021 ab Beginn der 14. Schwangerschaftswoche bis zum Beginn eines Beschäftigungsverbotes nach § 4 mit Arbeiten, bei denen ein physischer Körperkontakt mit anderen Personen erforderlich ist, nicht beschäftigt werden.
+(1) Werdende Mütter dürfen bis 31. Dezember 2021 ab Beginn der 14. Schwangerschaftswoche bis zum Beginn eines Beschäftigungsverbotes nach § 4 mit Arbeiten, bei denen ein physischer Körperkontakt mit anderen Personen erforderlich ist, nicht beschäftigt werden.
 (2) Wird eine werdende Mutter mit solchen Arbeiten beschäftigt, hat der Dienstgeber die Arbeitsbedingungen so zu ändern, dass kein physischer Körperkontakt erfolgt und der Mindestabstand eingehalten wird. Ist dies nicht möglich, ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen, an dem kein physischer Körperkontakt erforderlich ist und der Mindestabstand eingehalten werden kann. Dabei ist auch zu prüfen, ob die Dienstnehmerin ihre Tätigkeit in ihrer Wohnung ausüben kann (Telearbeit). In beiden Fällen hat die Dienstnehmerin Anspruch auf das bisherige Entgelt.
 (3) Ist eine Änderung der Arbeitsbedingungen oder die Beschäftigung an einem anderen Arbeitsplatz aus objektiven Gründen nicht möglich, hat die Dienstnehmerin Anspruch auf Freistellung und Fortzahlung des bisherigen Entgelts. Beschäftigungsverbote nach § 4 gehen jedoch der Sonderfreistellung vor.
-(4) Abs. 1 bis 3 treten mit dem der Kundmachung folgenden Tag in Kraft und treten mit Ablauf des 31. Juni 2021 außer Kraft. Sie sind jedoch weiterhin auf Freistellungen vor diesem Zeitpunkt anzuwenden.
+(4) Abs. 1 bis 3 treten mit dem der Kundmachung folgenden Tag in Kraft und treten mit Ablauf des 31. Dezember 2021 außer Kraft. Sie sind jedoch weiterhin auf Freistellungen vor diesem Zeitpunkt anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40006108","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
