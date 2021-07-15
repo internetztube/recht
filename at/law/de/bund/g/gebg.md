@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246231","since":"2021-01-08","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40246235","since":"2021-07-15","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -279,14 +279,31 @@ Tarifpost
 | c) | Bewilligung zum mehrmaligen Grenzübertritt im Ausflugsverkehr für mehrere Personen (Sammelausflugsschein) je Person ……………………. | 2 Euro. |
 (3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Reisedokumentes durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse das Reisedokument ausgestellt wird. Der Gebührenschuldner hat bei Überreichung des Antrages auf Ausstellung des Reisedokumentes eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Reisedokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
-(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-- – des Abs. 1 Z 1 53,03 Euro
-- – des Abs. 1 Z 2 79 Euro
-- – des Abs. 1 Z 2a 199 Euro
-- – des Abs. 1 Z 5 34,50 Euro
-- – des Abs. 1 Z 8 30,50 Euro
-- – des Abs. 2 Z 1 35 Euro
-In den Fällen des Abs. 1 Z 3, 4 und 4a sowie des Abs. 2 Z 1a und 2 steht der Gebietskörperschaft der gesamte Betrag zu.
+(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Reisedokument ein Pauschalbetrag zu.
+- 1. Der Pauschalbetrag beträgt, wenn der Antrag vor dem 2. August 2021 gestellt wird, in den Fällen
+  - – des Abs. 1 Z 1 53,03 Euro,
+  - – des Abs. 1 Z 2 79 Euro,
+  - – des Abs. 1 Z 2a 199 Euro,
+  - – des Abs. 1 Z 5 34,50 Euro,
+  - – des Abs. 1 Z 8 30,50 Euro,
+  - – des Abs. 2 Z 1 35 Euro.
+- 2. Abweichend von Z 1 beträgt der Pauschalbetrag, wenn der Antrag nach dem 1. August 2021 gestellt wird, in den Fällen
+  - – des Abs. 1 Z 1 53,03 Euro,
+  - – des Abs. 1 Z 2 79 Euro,
+  - – des Abs. 1 Z 2a 199 Euro,
+  - – des Abs. 1 Z 5 34,50 Euro,
+  - – des Abs. 1 Z 8 30,50 Euro,
+  - – des Abs. 2 Z 1 40,13 Euro.
+In den Fällen des Abs. 1 Z 1, 2 und 2a erhöht sich der Pauschalbetrag um 0,84 Euro, wenn der Reisepass mit einem zusätzlichen Sekundärlichtbild in der Personaldatenseite ausgestattet ist.
+- 3. Abweichend von Z 1 und Z 2 beträgt der Pauschalbetrag, wenn der Antrag ab dem 1. Juli 2023 gestellt wird, in den Fällen
+  - – des Abs. 1 Z 1 59,10 Euro,
+  - – des Abs. 1 Z 2 85,07 Euro,
+  - – des Abs. 1 Z 2a 205,07 Euro,
+  - – des Abs. 1 Z 5 34,50 Euro,
+  - – des Abs. 1 Z 8 30,50 Euro,
+  - – des Abs. 2 Z 1 40,13 Euro.
+Wird das Datum des 1. Juli 2023 gemäß § 25 Abs. 21 erster Satz Passgesetz 1992, in der Fassung BGBl. I Nr. 123/2021, durch eine Verordnung des Bundesministers für Inneres gemäß § 25 Abs. 21 zweiter Satz Passgesetz 1992, in der Fassung BGBl. I Nr. 123/2021, verschoben, sind die Pauschalbeträge für Anträge, die ab dem durch die Verordnung festgesetzten Zeitpunkt gestellt werden, anzuwenden.
+- 4. In den Fällen des Abs. 1 Z 3, 4 und 4a sowie des Abs. 2 Z 1a und 2 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 **10 Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten**
 (1)
