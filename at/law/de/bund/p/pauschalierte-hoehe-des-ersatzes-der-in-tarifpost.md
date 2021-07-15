@@ -23,6 +23,7 @@ language_status: "official"
 § 3. Der Auslagenersatz gemäß Tarifpost 6 Abs. 7 Z 1 und Z 2 ist nicht einzuheben, wenn der Reisepass oder Personalausweis gebührenfrei ausgestellt wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40127758","since":"2011-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40236227","since":"2021-07-15","amended_by":"BGBl. II Nr. 315/2021"} -->
 
-§ 4. Diese Verordnung tritt mit 1. April 2011 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. April 2011 in Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 315/2021 tritt mit 2. August 2021 in Kraft.
