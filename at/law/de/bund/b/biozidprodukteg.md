@@ -164,7 +164,7 @@ tätig wird, so hat der Antragsteller oder derjenige, der diese behördlichen T�
 (5) Biozidprodukte, die nicht für die Verwendung durch die breite Öffentlichkeit (Verbraucher) zugelassen sind (vgl. insbesondere Art. 19 Abs. 4, soweit keine Ausnahme nach Abs. 5 zutrifft, und Art. 37 Abs. 1 der Biozidprodukteverordnung), dürfen nicht an die breite Öffentlichkeit (Verbraucher) abgegeben werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40223600","since":"2020-07-18","amended_by":"BGBl. I Nr. 53/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40228372","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **4. Abschnitt:**
 **Überwachung**
@@ -172,7 +172,7 @@ tätig wird, so hat der Antragsteller oder derjenige, der diese behördlichen T�
 § 15. (1) Soweit dieses Bundesgesetz nicht anderes bestimmt, ist der Landeshauptmann zur behördlichen Überwachung der Einhaltung der Vorschriften der Biozidprodukteverordnung und dieses Bundesgesetzes sowie der darauf beruhenden Rechtsakte, wie insbesondere Durchführungsrechtsakte, die aufgrund der Biozidprodukteverordnung erlassen werden, zuständig.
 (2) Die Überwachung der Prüfstellen im Sinne des § 8 Abs. 1, die eine Meldung gemäß § 50 Z 3 ChemG 1996 erstattet haben, obliegt der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. § 52 ChemG 1996 ist anzuwenden.
 (3) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen und kann auch geeignete Sachverständige hinzuziehen oder beauftragen. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen, soweit dies im Hinblick auf die Sicherstellung eines für die Überwachungsaufgaben notwendigen Qualifikationsniveaus zweckmäßig ist.
-(4) Wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist, kann die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie durch Verordnung bestimmen, dass für bestimmte Bereiche der Überwachung einzelnen, besonders geschulten Organen der Zollbehörden in ihrem Wirkungsbereich die Befugnisse zukommen, die den gemäß Abs. 1 zur Überwachung befugten Organen durch dieses Bundesgesetz eingeräumt sind.
+(Anm.: Abs. 4 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 140/2020)
 (5) Der Landeshauptmann hat unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr einen Revisions- und Probenplan für die Überwachung der Einhaltung der Bestimmungen der Biozidprodukteverordnung und dieses Bundesgesetzes, insbesondere im Hinblick auf die Zulassungsbedingungen sowie auf die Einstufung, Kennzeichnung und Verpackung von Biozidprodukten festzulegen und der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie schriftlich zu übermitteln.
 (6) Ergibt sich bei den Überwachungsmaßnahmen der begründete Verdacht, dass Vorschriften der Biozidprodukteverordnung oder dieses Bundesgesetzes nicht eingehalten wurden und weitere Maßnahmen der Bundesministerin bzw. des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie erforderlich sind, so ist diesem unverzüglich schriftlich Mitteilung darüber zu machen.
 (7) Der Landeshauptmann hat der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum 31. März des jeweiligen Folgejahres über die im vorangegangenen Kalenderjahr durchgeführten Überwachungsmaßnahmen schriftlich zu berichten.
@@ -245,6 +245,14 @@ zu verfügen.
 (2) In Fällen unmittelbar drohender Gefahr können die Überwachungsorgane oder die Bezirksverwaltungsbehörde auch ohne ein vorausgegangenes Verfahren und vor Erlassung eines Bescheides solche Maßnahmen an Ort und Stelle treffen; die Bezirksverwaltungsbehörde hat von ihr getroffene Maßnahmen unverzüglich dem Landeshauptmann anzuzeigen. Über die getroffenen Maßnahmen ist binnen zwei Wochen ein schriftlicher Bescheid des Landeshauptmannes zu erlassen, widrigenfalls die Maßnahmen als aufgehoben gelten.
 (3) Bescheide gemäß Abs. 1 sind sofort vollstreckbar. Wenn sie nicht kürzer befristet sind, treten sie mit Ablauf von sechs Monaten ab dem Tag ihrer Rechtskraft außer Wirksamkeit.
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, dass der vom Bescheid Betroffene in Hinkunft die Vorschriften der Biozidprodukteverordnung und dieses Bundesgesetzes einhalten wird, hat der Landeshauptmann auf dessen Antrag hin die mit Bescheid getroffenen Maßnahmen zu widerrufen.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40228375","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
+
+**Marktüberwachungsbehörden**
+§ 20a. (1) Zuständige Behörde für die Marktüberwachung im Bereich der Verordnungen nach § 1 ist der Landeshauptmann. Bei Biozidprodukten und behandelten Waren aus Drittstaaten, die auf den Unionsmarkt gelangen, hat die Zollbehörde diesbezüglich – im Rahmen ihres Wirkungsbereiches – nach Maßgabe des Kapitels VII der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011, ABl. Nr. L 169 vom 25.06.2019 S. 1, mitzuwirken.
+(2) Unbeschadet der in § 16 festgelegten Überwachungsbefugnisse richtet sich der Umfang der Befugnisse des Landeshauptmannes und der Zollbehörde für die Überwachung der Einhaltung der Vorschriften der Biozidprodukteverordnung und dieses Bundesgesetzes und der darauf beruhenden Rechtsakte, wie insbesondere Durchführungsrechtsakte, die aufgrund der Biozidprodukteverordnung erlassen werden, nach den einschlägigen Bestimmungen der Verordnung (EU) 2019/1020.
+(3) Die Zollbehörde hat ferner die im Rahmen ihrer zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Durchführung des in § 1 Abs. 1 genannten Rechtsaktes sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, den mit der Vollziehung dieses Bundesgesetzes befassten Behörden mitzuteilen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40223603","since":"2020-07-18","amended_by":"BGBl. I Nr. 53/2020"} -->
@@ -336,9 +344,10 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500,- 
 - 4. mit 16. Juli 2021 außer Kraft: § 15 Abs. 4.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40223606","since":"2020-07-18","amended_by":"BGBl. I Nr. 53/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40228374","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Vollziehung**
 § 26. (1) Soweit im Folgenden nicht anderes bestimmt ist, ist mit der Vollziehung der Biozidprodukteverordnung und dieses Bundesgesetzes die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
 (2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Erlassung von Verordnungen gemäß § 2 Abs. 5, § 11 Abs. 1 und § 14 Abs. 1 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Digitalisierung und Wirtschaftsstandort herzustellen.
 (3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Erlassung von Verordnungen gemäß § 15 Abs. 4 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen herzustellen.
+(4) Mit der Vollziehung des § 20a ist, soweit es die Mitwirkung von Organen der Zollbehörde betrifft, die Bundesministerin bzw. der Bundesminister für Finanzen betraut.
