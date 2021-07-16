@@ -722,7 +722,17 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß an
 - 8. Verordnung (EU) 2019/1148 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, insoweit Verbote und Beschränkungen, die Unterrichtung der Lieferkette und die Genehmigung erfasst sind.
 (2) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen.
 (3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Bundesministerin bzw. den Bundesminister für Arbeit, Familie und Jugend von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
+(4) Zuständige Behörde für die Marktüberwachung im Bereich
+- 1. der Verordnung (EG) Nr. 648/2004 über Detergenzien,
+- 2. der POPV,
+- 3. der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Begrenzung der Emissionen flüchtiger organischer Verbindungen durch Beschränkungen des Inverkehrsetzens und der Verwendung organischer Lösungsmittel in bestimmten Farben und Lacken (Lösungsmittelverordnung 2005 – LMV 2005), BGBl. II Nr. 398/2005, zuletzt geändert durch die Verordnung BGBl. II Nr. 179/2018,
+- 4. der REACHV,
+- 5. der CLPV,
+- 6. der EUOzonV und
+- 7. der EUQuecksilberV
+ist der Landeshauptmann. Bei Stoffen, Gemischen und Erzeugnissen aus Drittstaaten, die auf den Unionsmarkt gelangen, hat die Zollbehörde diesbezüglich – im Rahmen ihres Wirkungsbereiches – nach Maßgabe des Kapitels VII der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011, ABl. Nr. L 169 vom 25.06.2019 S. 1, mitzuwirken.
+(5) Unbeschadet der §§ 58 bis 70 und 73 richtet sich der Umfang der Befugnisse des Landeshauptmannes und der Zollbehörde für die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte sowie insbesondere der im Abs. 4 zitierten Rechtsvorschriften der Europäischen Union nach den einschlägigen Bestimmungen der Verordnung (EU) 2019/1020.
+(6) Die Zollbehörde hat ferner die im Rahmen ihrer zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Durchführung der in Abs. 1 genannten Rechtsakte sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, den mit der Vollziehung dieses Bundesgesetzes befassten Behörden mitzuteilen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40228414","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
@@ -1020,7 +1030,7 @@ das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Digitalis
 - 7. gemäß § 45 Abs. 4
 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Arbeit, Familie und Jugend und der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz herzustellen.
 (2b) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Erlassung von Maßnahmen gemäß § 20 Abs. 2 dritter Satz das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus herzustellen.
-(3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und 2 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen herzustellen.
+(3) Mit der Vollziehung des § 20 Abs. 5, des § 57 und des § 64 ist, soweit es die Mitwirkung von Organen der Zollbehörde betrifft, die Bundesministerin bzw. der Bundesminister für Finanzen betraut.
 (3a) Das Bundesamt für Ernährungssicherheit hat bei Erlassung einer Verordnung gemäß § 66 Abs. 2 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesministerin bzw. dem Bundesminister für Finanzen herzustellen.
 (4) Mit der Vollziehung des § 20 Abs. 3 und 7, soweit es sich um Betriebsanlagen im Sinne des § 74 GewO 1994 handelt, ist der Bundesminister bzw. die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 20 Abs. 3, soweit es sich um Anlagen handelt, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 (5) Mit der Vollziehung des § 62 Abs. 2 und des § 67 Abs. 8 ist, soweit es die Mitwirkung von Organen des öffentlichen Sicherheitsdienstes betrifft, die Bundesministerin bzw. der Bundesminister für Inneres betraut.
