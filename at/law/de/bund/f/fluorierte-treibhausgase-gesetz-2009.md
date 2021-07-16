@@ -74,13 +74,12 @@ Personen, die in den vorgenannten Verordnungen geregelte Tätigkeiten ausüben, 
 § 6. Soweit dieses Bundesgesetz nichts anderes bestimmt, ist der Landeshauptmann zur behördlichen Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf basierenden Verordnungen, sowie der Verordnung (EU) Nr. 517/2014 und der dazu ergangenen Verordnungen zuständig und hat dabei sinngemäß den V. und VI. Abschnitt des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40194109","since":"2017-08-01","amended_by":"BGBl. I Nr. 118/2017"} -->
+<!-- {"label":"§ 6a","id":"NOR40228365","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
-**Mitwirkung der Zollbehörden**
-§ 6a. (1) Die Zollbehörden wirken bei der Vollziehung des in § 1 Z 1 genannten Rechtsaktes sowie dieses Bundesgesetzes bezüglich der Überführung von Erzeugnissen und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, in den zollrechtlich freien Verkehr mit.
-(2) Die Zollbehörden haben insbesondere
-- 1. die im Rahmen ihrer zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Durchführung des in § 1 genannten Rechtsaktes sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, den mit der Vollziehung dieses Bundesgesetzes befassten Behörden mitzuteilen, und
-- 2. hinsichtlich der teilfluorierten Kohlenwasserstoffe sowie der Erzeugnisse und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, Kontrollen nach Maßgabe des Art. 27 Abs. 1 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, durchzuführen und deren Freigabe zum freien Verkehr bei Vorliegen der Voraussetzungen des Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 auszusetzen.
+**Marktüberwachungsbehörden**
+§ 6a. (1) Zuständige Behörde für die Marktüberwachung im Bereich der Verordnungen nach § 2 ist der Landeshauptmann. Bei fluorierten Treibhausgasen und bei Erzeugnissen und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, die aus Drittstaaten auf den Unionsmarkt gelangen, hat die Zollbehörde diesbezüglich – im Rahmen ihres Wirkungsbereiches – nach Maßgabe des Kapitels VII der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011, ABl. Nr. L 169 vom 25.06.2019 S. 1, mitzuwirken.
+(2) Unbeschadet des § 6 richtet sich der Umfang der Befugnisse des Landeshauptmannes und der Zollbehörde für die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf beruhenden Verordnungen sowie der Verordnung (EU) Nr. 517/2014 und der dazu ergangenen Verordnungen nach den einschlägigen Bestimmungen der Verordnung (EU) 2019/1020.
+(3) Die Zollbehörde hat ferner die im Rahmen ihrer zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Durchführung des in § 1 genannten Rechtsaktes sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, den mit der Vollziehung dieses Bundesgesetzes befassten Behörden mitzuteilen.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40228369","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
@@ -117,11 +116,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 360 �
 (2) Wer der Verordnung (EU) Nr. 517/2014 oder einer der darauf beruhenden Durchführungsverordnungen oder diesen Verordnungen in Verbindung mit diesem Gesetz zuwiderhandelt, begeht, wenn die Tat nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 9 000 €, im Wiederholungsfall bis zu 18 000 € zu bestrafen. Der Versuch ist strafbar.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40194108","since":"2017-08-01","amended_by":"BGBl. I Nr. 118/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40228367","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Vollziehung**
 (Anm.: § 8.) (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit Abs. 2 und 3 nichts anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-(2) Mit der Vollziehung des § 6a ist der Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 6a ist, soweit es die Mitwirkung von Organen der Zollbehörde betrifft, die Bundesministerin bzw. der Bundesminister für Finanzen betraut.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 4 Abs. 2 und 7 das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen.
 
 ## § 9
