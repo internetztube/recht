@@ -706,7 +706,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß an
 § 56. Personen, denen Geschäfts- oder Betriebsgeheimnisse im Sinne des § 55 Abs. 1 ausschließlich aus ihrer beruflichen Tätigkeit bekannt geworden sind, sind zur Wahrung der Vertraulichkeit dieser Daten verpflichtet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40228472","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 57","id":"NOR40228477","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **V. Abschnitt**
 **Überwachung, besondere Verfahrensvorschriften**
@@ -739,12 +739,6 @@ Anm. 1: Art. 27 Z 1 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 58 Abs. 3 
 <!-- {"label":"§ 59","id":"NOR12141726","since":"1997-03-01"} -->
 
 § 59. Die Organe des Landeshauptmannes haben die Ergebnisse der Überwachung des III. Abschnitts dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte der zuständigen Bezirksverwaltungsbehörde zur Kenntnis zu bringen.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40228415","since":"2020-12-23"} -->
-
-§ 60. (1) Wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist, kann die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie durch Verordnung bestimmen, daß für bestimmte Bereiche der Überwachung einzelnen, besonders geschulten Organen der Zollbehörden in ihrem Wirkungsbereich die Befugnisse zukommen, die den gemäß § 58 zur Überwachung befugten Organen durch dieses Bundesgesetz eingeräumt sind.
-(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, mit Verordnung neben den in § 57 Abs. 2 genannten Organen auch die Zollorgane für die Kontrolle der Ein- und Ausfuhr der in Anhang I der PIC-V aufgeführten Chemikalien heranzuziehen, wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist. In dieser Verordnung können auch nähere Bestimmungen über die Kontrolle erlassen und es kann vorgesehen werden, dass die Zollorgane bei ihren Maßnahmen für fachliche Angelegenheiten die Organe gemäß § 57 Abs. 2 beiziehen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40228416","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
@@ -999,7 +993,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 �
 § 77a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits ab dem auf die Kundmachung der durchzuführenden Gesetzesbestimmung folgenden Tag erlassen werden; sie dürfen jedoch nicht früher als die betreffende Gesetzesbestimmung in Kraft treten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40228476","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 78","id":"NOR40228478","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Vollziehungsklausel**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, der REACHV, der CLPV und der sonstigen in § 5 Abs. 1 genannten Verordnungen (EG bzw. EU) sowie der zu diesen Verordnungen (EG bzw. EU) ergangenen Änderungsrechtsakte, delegierten Rechtsakte und Durchführungsrechtsakte der Europäischen Union ist, soweit Abs. 4, 5, 7, 8, 9 und 10 nicht anderes bestimmen, die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
