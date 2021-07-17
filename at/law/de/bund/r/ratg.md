@@ -27,10 +27,10 @@ language_status: "official"
 (2) Auch wenn eine Entlohnung nicht vereinbart wurde, kann der Rechtsanwalt einen durch besondere Umstände oder durch eine von seiner Partei veranlaßte besondere Inanspruchnahme gerechtfertigten höheren Anspruch als im Tarif vorgesehen gegen diese Partei geltend machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119974","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40237056","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Bemessungsgrundlage**
-§ 3. Der für die Anwendung eines bestimmten Tarifsatzes maßgebende Betrag (Bemessungsgrundlage) ist im Zivilprozeß nach dem Wert des Streitgegenstandes, im Exekutions(Sicherungs)verfahren nach dem Wert des Anspruches (§ 13), im Insolvenzverfahren für einen Gläubiger nach der Höhe der angemeldeten Forderung samt Nebengebühren, im außerstreitigen Verfahren nach dem Wert des Verfahrensgegenstandes zu berechnen.
+§ 3. Der für die Anwendung eines bestimmten Tarifsatzes maßgebende Betrag (Bemessungsgrundlage) ist im Zivilprozeß nach dem Wert des Streitgegenstandes, im Exekutions(Sicherungs)verfahren nach dem Wert des Anspruches (§ 13), im Insolvenz- und Restrukturierungsverfahren für einen Gläubiger nach der Höhe der angemeldeten Forderung samt Nebengebühren, im außerstreitigen Verfahren nach dem Wert des Verfahrensgegenstandes zu berechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40047100","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
@@ -362,7 +362,7 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40233248","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40237058","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -398,8 +398,9 @@ III. im Exekutionsverfahren:
 - f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 148 Z 2 EO;
 - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
 - h) Forderungsanmeldungen;
-IV. im Insolvenzverfahren:
-Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen:
+- IV. im Insolvenz- und Restrukturierungsverfahren:
+  - a) Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen;
+  - b) Forderungsanmeldungen im Restrukturierungsverfahren:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 2,70 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 3,80 Euro, (Anm. 2)
@@ -416,7 +417,7 @@ bis einschließlich 40 Euro 2,70 Euro, (Anm. 1)
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
-um um 2,70 Euro (Anm. 1) mehr,
+um 2,70 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
 überdies vom Mehrbetrag
 über 36 340 Euro 0,1 vT,
@@ -424,6 +425,8 @@ um um 2,70 Euro (Anm. 1) mehr,
 überdies vom Mehrbetrag
 über 363 360 Euro 0,05 vT,
 jedoch nie mehr als 208,20 Euro. (Anm. 13)
+Anmerkung zu Tarifpost 1:
+In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 (___________
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 Anm. 1: 3,50 Euro
@@ -439,8 +442,6 @@ Anm. 10: 17,90 Euro
 Anm. 11: 22,10 Euro
 Anm. 12: 29,20 Euro
 Anm. 13: 260,10 Euro)
-Anmerkung zu Tarifpost 1:
-In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 **Tarifpost 2**
 I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
@@ -458,8 +459,8 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - d) verfahrenseinleitende Anträge, sofern eine kurze Darstellung des Sachverhalts möglich ist;
   - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
-- 4. im Insolvenzverfahren:
-für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
+für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 17,60 Euro, (Anm. 2)
@@ -498,7 +499,7 @@ II. für folgende Tagsatzungen:
   - a) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
   - b) Tagsatzungen, die bloß einem Vergleichsabschluss dienen;
   - c) Tagsatzungen vor dem ersuchten oder beauftragten Richter, bei denen die Durchführung der Beweisaufnahme wegen Nichterscheinens der zu vernehmenden Personen unterblieben ist;
-- 4. im Insolvenzverfahren:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 039,70 Euro (Anm. 13), für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 520 Euro (Anm. 14).
 Anmerkungen zu Tarifpost 2:
@@ -538,7 +539,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
   - b) Äußerungen zu verfahrenseinleitenden Schriftsätzen, soweit sie nicht unter Tarifpost 2 fallen;
   - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
 - 4. im Insolvenzverfahren:
-  - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung;
+  - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung und auf Einleitung eines Restrukturierungsverfahrens;
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
 - 5. in allen Verfahren:
   - a) Anträge auf Erlassung einstweiliger Verfügungen, Äußerungen des Gegners der gefährdeten Partei zu solchen Anträgen und Widersprüche gegen die bewilligte einstweilige Verfügung;
@@ -655,7 +656,7 @@ bis einschließlich 40 Euro 34,90 Euro, (Anm. 1)
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
-um 34,90 Euro (Anm. 1 )mehr,
+um 34,90 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
 überdies vom Mehrbetrag
 über 36 340 Euro 1,5 vT,
@@ -776,7 +777,8 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro, (Anm. 5)
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
-über 20 670 Euro bis einschließlich 21 800 Euro 7,30 Euro (Anm. 6) mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro
+um 7,30 Euro (Anm. 6) mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7) mehr,
 jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
