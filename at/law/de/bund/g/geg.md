@@ -52,14 +52,6 @@ language_status: "official"
 **Kostenvorschuss**
 § 3. In bürgerlichen Rechtssachen soll das Gericht, soweit nicht besondere Vorschriften bestehen, die Vornahme jeder mit Kosten verbundenen Amtshandlung von dem Erlag eines Kostenvorschusses abhängig machen, wenn die Partei, welche die Amtshandlung beantragt oder in deren Interesse sie vorzunehmen ist, nicht die Verfahrenshilfe genießt. Die Höhe eines für Sachverständigengebühren erlegten Kostenvorschusses ist dem Sachverständigen vom Gericht mitzuteilen. Hat der Sachverständige darauf hingewiesen, daß zu erwarten ist, daß die tatsächlich entstehende Gebühr des Sachverständigen die Höhe des erlegten Kostenvorschusses übersteigen wird (§ 25 Abs. 1a GebAG), so soll das Gericht die Anordnung des Kostenvorschusses nachträglich ergänzen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40167961","since":"2015-07-01"} -->
-
-**Bestimmung der Pauschalgebühren nach der Tarifpost 6 GGG**
-§ 4. (1) Wenn entweder im Konkursverfahren vor dem Gerichtshof oder im Schuldenregulierungsverfahren vor dem Bezirksgericht bei Bestellung eines Masseverwalters alle sonstigen Voraussetzungen für die Aufhebung des Konkursverfahrens nach Schlussverteilung oder mit Einverständnis der Gläubiger erfüllt sind oder alle Voraussetzungen für die Bestätigung des Sanierungs- oder Zahlungsplans oder für die Einleitung des Abschöpfungsverfahrens vorliegen, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und den Masseverwalter zur Zahlung dieser Gebühr aufzufordern. Dies gilt ebenso, wenn in diesen Verfahren den Schuldner eine Zahlungspflicht trifft, doch hat in diesen Fällen eine Ausfertigung des Beschlusses auch an diesen – in Ermangelung eines Masseverwalters nur an den Schuldner – zu ergehen. In den Beschluss ist ein Hinweis auf die Rechtsfolgen aufzunehmen, die bei Nichtzahlung der Pauschalgebühr eintreten.
-(2) Wenn alle sonstigen Voraussetzungen für die gerichtliche Bestätigung des Sanierungsplans im Sanierungsverfahren vor dem Gerichtshof erfüllt sind, hat das Insolvenzgericht mit Beschluss die Pauschalgebühr nach Tarifpost 6 GGG zu bestimmen und im Falle der Eigenverwaltung den Schuldner, mangels Eigenverwaltung den Masseverwalter, zur Zahlung dieser Gebühr aufzufordern. Bei Eigenverwaltung des Schuldners ist eine Ausfertigung des Beschlusses auch an den Sanierungsverwalter zuzustellen.
-(3) Die Beschlüsse nach Abs. 1 und 2 sind nach den Bestimmungen der Insolvenzordnung zu fassen. Beschlüsse nach Abs. 1 können vom Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners auch von diesem mit Rekurs angefochten werden. Gegen Beschlüsse nach Abs. 2 können der Schuldner und der Sanierungsverwalter Rekurs erheben.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40167962","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
 
