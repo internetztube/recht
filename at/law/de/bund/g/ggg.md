@@ -31,7 +31,7 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40233211","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40237152","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -41,11 +41,9 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste
   - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für die in der Anmerkung 1a zur Tarifpost 2 und in der Anmerkung 1a zur Tarifpost 3 angeführten Verfahren mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 1/2013)
   - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach § 419 EO und für Einwendungen nach § 35 Abs. 2 und § 36 Abs. 2 EO in Verfahren außer Streitsachen gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen jeweils mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-  - f) für das Insolvenz- und Reorganisationsverfahren:
-    - aa) für das Konkursverfahren vor dem Gerichtshof mit der Zustellung des in § 4 Abs. 1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
-    - bb) für das Sanierungsverfahren vor dem Gerichtshof im Falle der Eigenverwaltung des Schuldners mit der Zustellung des in § 4 Abs. 2 GEG angeführten Beschlusses an den Schuldner, kommt dem Schuldner die Eigenverwaltung nicht zu, mit der Zustellung dieses Beschlusses an den Masseverwalter;
-    - cc) für das Schuldenregulierungsverfahren vor dem Bezirksgericht mit der Zustellung des im § 4 Abs. 1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
-    - dd) für das Reorganisationsverfahren mit der Zustellung des Aufhebungs- oder Einstellungsbeschlusses an den Schuldner (§§ 12 und 13 URG);
+  - f) für das Insolvenz-, Reorganisations- und Restrukturierungsverfahren erster Instanz:
+    - aa) für das Insolvenzverfahren mit der Verkündung, ohne Verkündung mit der Zustellung des in § 22 angeführten Beschlusses an den Zahlungspflichtigen;
+    - bb) für das Reorganisationsverfahren mit der Zustellung des Aufhebungsbeschlusses (§ 12 URG), für das (vereinfachte) Restrukturierungsverfahren mit der Verkündung, ohne Verkündung mit der Zustellung der Entscheidung über die Bestätigung des Restrukturierungsplans an den Antragsteller;
   - g) für Verfahren vor dem Verlassenschaftsgericht mit dem Zeitpunkt der Abgabe der Entscheidung erster Instanz an die Geschäftsstelle zur Ausfertigung;
   - h) für die in der Tarifpost 12 lit. a bis c, f und j angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
   - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren rechtskräftiger Beendigung, im Fall der Tarifpost 12 lit. d Anmerkung 4 mit Beendigung, spätestens ein Jahr nach dem letzten Verfahrensschritt, für das in Tarifpost 12 lit. h Z 2 angeführte Verfahren mit Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate; für das in Tarifpost 12 lit. i Z 2 angeführte Verfahren mit Ablauf von fünf Monaten ab Beauftragung der Familiengerichtshilfe beziehungsweise jeweils nach dem Ablauf der weiteren drei Monate;
@@ -269,15 +267,22 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beantragte Exekutionsverfahren entstehen, erhöhen sich um 9,40 Euro; sie gehören zu den Kosten des Exekutionsverfahrens.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40177053","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40237153","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **C. BESONDERE BESTIMMUNGEN FÜR SONSTIGE VERFAHRENSARTEN**
-**I. Zahlungspflicht im Insolvenz- und Reorganisationsverfahren**
-§ 22. (1) Im Falle der Beendigung des Konkursverfahrens vor dem Gerichtshof durch Schlussverteilung oder Bestätigung des Sanierungsplans ist der Masseverwalter verpflichtet, die Pauschalgebühr aus der Insolvenzmasse zu zahlen. Im Falle der Beendigung dieses Verfahrens mit Einverständnis der Gläubiger, Bestätigung des Zahlungsplans oder durch Einleitung des Abschöpfungsverfahrens obliegt die Zahlung der Pauschalgebühr dem Schuldner. Wird die Pauschalgebühr nach der Aufhebung des Konkursverfahrens erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Schuldner; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben.
-(2) Im Falle der Beendigung des Sanierungsverfahrens vor dem Gerichtshof mit Einverständnis der Gläubiger oder durch gerichtliche Bestätigung des Sanierungsplans ist der Schuldner zur Zahlung der Pauschalgebühr verpflichtet, wenn ihm die Eigenverwaltung zusteht; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben. Ist dem Schuldner hingegen die Eigenverwaltung entzogen, so obliegt die Zahlungspflicht dem Masseverwalter.
-(3) Ist dem Schuldner im Schuldenregulierungsverfahren vor dem Bezirksgericht die Eigenverwaltung entzogen, so ist im Falle der Beendigung des Verfahrens durch Schlussverteilung oder Bestätigung des Sanierungsplans der Masseverwalter verpflichtet, die Pauschalgebühr aus der Insolvenzmasse zu zahlen; im Falle der Beendigung mit Einverständnis der Gläubiger oder durch Bestätigung des Zahlungsplans oder durch Einleitung des Abschöpfungsverfahrens obliegt die Zahlung der Pauschalgebühr dem Schuldner. Wird die Pauschalgebühr nach der Aufhebung des Insolvenzverfahrens erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Schuldner; dafür sind weiters auch die Personen zahlungspflichtig, die die Haftung für die Verbindlichkeiten des Schuldners übernommen haben. Steht dem Schuldner hingegen im gesamten Verfahren die Eigenverwaltung zu, so ist für das Schuldenregulierungsverfahren in keiner Instanz eine Pauschalgebühr zu entrichten.
-(4) Für die Entrichtung der Pauschalgebühr für das Insolvenzverfahren ist nach rechtskräftiger Aufhebung des Konkurses weiters auch der Masseverwalter zahlungspflichtig, wenn ihm hinsichtlich dieser Gebühr ein Verschulden an einer Gebührenverkürzung zur Last fällt.
-(5) Im Falle der Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt hat (§ 1 Abs. 1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
+**I. Insolvenz-, Reorganisations- und Restrukturierungsverfahren**
+**Gebührenbestimmung und Zahlungspflicht im Insolvenzverfahren erster Instanz**
+§ 22. (1) Wenn alle sonstigen Voraussetzungen für die Aufhebung des Insolvenzverfahrens nach Schlussverteilung oder mit Einverständnis der Gläubiger erfüllt sind oder alle Voraussetzungen für die Bestätigung des Sanierungs- oder Zahlungsplans oder für die Einleitung des Abschöpfungsverfahrens vorliegen, hat das Insolvenzgericht mit Beschluss nach den Bestimmungen der Insolvenzordnung die Pauschalgebühr nach Tarifpost 6 Z I zu bestimmen und den Zahlungspflichtigen (Abs. 2) zur Zahlung dieser Gebühr aufzufordern.
+(2) In Verfahren, in denen ein Masseverwalter bestellt ist, ist dieser verpflichtet, die Pauschalgebühr aus der Insolvenzmasse zu bezahlen. In den übrigen Fällen und wenn die Gebühr nicht vollständig aus der Insolvenzmasse beglichen werden kann, sind dafür der Schuldner und jene Personen zahlungspflichtig, die die Haftung für seine Verbindlichkeiten übernommen haben.
+(3) Wird die Pauschalgebühr nach der Aufhebung des Insolvenzverfahrens erhöht, so obliegt die Zahlung des Erhöhungsbetrags dem Schuldner und jenen Personen, die die Haftung für seine Verbindlichkeiten übernommen haben.
+(4) Die Aufhebung des Insolvenzverfahrens ist davon abhängig, dass die Pauschalgebühr bezahlt wird; im Fall des Sanierungs- oder Zahlungsplans ist dessen Bestätigung davon abhängig, dass die Pauschalgebühr bezahlt oder sichergestellt wird. Im Beschluss nach Abs. 1 ist auf diese Rechtsfolge hinzuweisen.
+(5) Ist der Beschluss nach Abs. 1 irrtümlich nicht vor rechtskräftiger Aufhebung des Insolvenzverfahrens gefasst worden, so ist er auf Antrag des Revisors oder von Amts wegen nachzuholen. Fällt dem Masseverwalter ein Verschulden an der mangelnden Zahlung aus der Insolvenzmasse zur Last, ist auch er für den Fehlbetrag zahlungspflichtig.
+
+## Art. 1 § 23
+<!-- {"label":"Art. 1 § 23","id":"NOR40237157","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Zahlungspflicht im Reorganisations- und Restrukturierungsverfahren erster Instanz**
+§ 23. Für die Pauschalgebühr nach Tarifpost 6 Z I für Reorganisations- und Restrukturierungsverfahren erster Instanz ist der Antragsteller zahlungspflichtig.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR40173177","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -413,7 +418,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40233215","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40237155","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -517,30 +522,33 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 7. Gebührenfrei sind Exekutionsanträge und Rechtsmittel, wenn der Exekutionstitel aus einer Arbeitsrechtssache stammt, bei einem Wert des Streitgegenstandes bis 2 500 Euro.
 8. In Unterhaltsexekutionsverfahren, die sich auch auf die Hereinbringung von Unterhaltsforderungen minderjähriger Kinder beziehen, ist die betreibende Partei von der Verpflichtung zur Entrichtung der Gerichtsgebühren nach der Tarifpost 4 befreit; die Zahlungspflicht trifft die verpflichtete Partei nach Maßgabe des § 21.
 9. In Verfahren zur Vollstreckung einstweiliger Verfügungen nach den §§ 382b, 382c und 382d EO ist die gefährdete Partei von der Verpflichtung zur Entrichtung der Gerichtsgebühren nach der Tarifpost 4 befreit; die Zahlungspflicht trifft den Gegner der gefährdeten Partei nach Maßgabe des § 21.
-**III. Pauschalgebühren für Insolvenz- und Reorganisationsverfahren**
+**III. Pauschalgebühren für Insolvenz-, Reorganisations- und Restrukturierungsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 5 | I. Eingabengebühren: |
-| a) Anträge eines Gläubigers auf Eröffnung des Konkurses; | 47 Euro |
-| b) Forderungsanmeldungen | 25 Euro |
+| a) Anträge eines Gläubigers auf Eröffnung des Insolvenzverfahrens | 47 Euro |
+| b) Forderungsanmeldungen und Anträge gemäß § 197 Abs. 2 IO | je Gläubiger 25 Euro |
 | II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse von Gläubigern gegen Entscheidungen über Anträge nach Z I lit. a | 94 Euro |
 | III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse von Gläubigern gegen Entscheidungen nach Z II | 141 Euro |
 **Anmerkungen**
 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5 Z I.
-1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5 Z I lit. b. Für die Anmeldung einer Forderung nach § 220d Abs. 4 IO im Zuge einer Abstimmung über eine Zusicherung gemäß Art. 36 Abs. 5 EuInsVO ist keine Gebühr nach Z I lit. b zu entrichten.
-2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
+1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Soweit eine Forderung mehreren Gläubigern gemeinschaftlich zusteht, kommt es nicht zu einer Kumulierung der Gebühr wegen mehrerer Gläubiger. Für die Anmeldung einer Forderung nach § 220d Abs. 4 IO im Zuge einer Abstimmung über eine Zusicherung gemäß Art. 36 Abs. 5 EuInsVO ist keine Gebühr nach Z I lit. b zu entrichten.
+2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | I. Pauschalgebühr: |
 | a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 473 Euro |
-| b) für ein Reorganisationsverfahren im Falle seiner Aufhebung oder Einstellung (§§ 12 und 13 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 473 Euro |
-| II. Pauschalgebühren für Rekurse gegen Entscheidungen über die Beendigung des Insolvenzverfahrens durch Schlussverteilung, durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, durch Einleitung des Abschöpfungsverfahrens oder mit Einverständnis der Gläubiger oder die Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) | 948 Euro |
-| III. Pauschalgebühren für Revisionsrekurse gegen Entscheidungen in Rekursverfahren nach Z II | 1 421 Euro |
+| b) für ein Reorganisationsverfahren im Falle seiner Aufhebung (§ 12 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 473 Euro |
+| c) für das Restrukturierungsverfahren im Falle der Bestätigung des Restrukturierungsplans | 0,3 vH des zur Befriedigung der Gläubiger erforderlichen Betrags, jedoch mindestens 473 Euro und höchstens 30.000 Euro |
+| II. Pauschalgebühren für Rekurse gegen |
+| a) die Aufhebung des Insolvenzverfahrens nach Schlussverteilung (§ 139 IO), die Bestätigung des Sanierungs- oder Zahlungsplans oder die Einleitung des Abschöpfungsverfahrens | 350 Euro |
+| b) die Aufhebung des Reorganisationsverfahrens oder die Bestätigung des Restrukturierungsplans | 350 Euro |
+| III. Pauschalgebühren für Revisionsrekurse gegen Entscheidungen in Rekursverfahren nach Z II oder in Fällen, in denen die in Z II genannten Entscheidungen vom Rekursgericht getroffen werden | 1 421 Euro. |
 **Anmerkungen**
-1. Die Aufhebung des Konkurses ist davon abhängig, dass die Pauschalgebühr bezahlt wird; im Fall des Sanierungsplans ist dessen Bestätigung davon abhängig, dass die Pauschalgebühr bezahlt oder sichergestellt wird.
+1. Wird die Entlohnung des Insolvenzverwalters aufgrund einer Nachtragsverteilung erhöht, so ist die Gerichtsgebühr nach der Tarifpost 6 Z I lit. a neu zu bemessen und die bisher bezahlte Gebühr abzuziehen. Sollte ein Restbetrag verbleiben, so hat das Gericht dem Insolvenzverwalter die Zahlung aus der Nachverteilungsmasse aufzutragen.
 2. Die Pauschalgebühr für das Insolvenzverfahren ist wie eine Masseforderung zu behandeln.
-3. Bei Eigenverwaltung des Schuldners im Schuldenregulierungsverfahren ist keine Pauschalgebühr zu entrichten. In Schuldenregulierungsverfahren mit Insolvenzverwalter beträgt die Gebühr die Hälfte der nach Tarifpost 6 vorgesehenen Gebühren.
+3. Steht dem Schuldner im gesamten Schuldenregulierungsverfahren die Eigenverwaltung zu, so ist in keiner Instanz eine Pauschalgebühr zu entrichten. In Schuldenregulierungsverfahren mit Insolvenzverwalter beträgt die Gebühr die Hälfte der nach Tarifpost 6 vorgesehenen Gebühren.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 29/2010)
 5. Für die Bemessung der Pauschalgebühr nach Tarifpost 6 Z I hat die von der jeweiligen Entlohnung zu entrichtende Umsatzsteuer außer Betracht zu bleiben.
-6. Wenn ohne Berücksichtigung der Gebührenpflicht nach Tarifpost 6 Z I ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, so ist der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Konkursverfahrens durch Schlussverteilung gelten entsprechend.
+6. Wenn ohne Berücksichtigung der Gebührenpflicht nach Tarifpost 6 Z I ein Geldbetrag zur Verteilung an die Konkursgläubiger verbliebe, nicht aber nach Abzug der in lit. a dieser Tarifpost vorgesehenen Pauschalgebühr, so ist der verbleibende Geldbetrag als Pauschalgebühr zu bezahlen. Die Regelungen über die Entrichtung der Pauschalgebühr für den Fall der Beendigung des Insolvenzverfahrens durch Schlussverteilung gelten entsprechend.
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 156/2015
 **IV. Pauschalgebühren für Verfahren außer Streitsachen**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
@@ -907,8 +915,8 @@ Zu Z IV:
 | (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 1/2013) |
 | (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 59/2005) |
 | 6. für die Bekanntmachung der freiwilligen Feilbietung einer Liegenschaft, eines Superädifikats oder Baurechts (§§ 87a, 87b und 87e NO) in der Ediktsdatei | 131 Euro |
-| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO) oder Verwalterliste in Exekutionssachen (§ 436 EO) |
-| a) für die Eintragung während des ersten Kalenderjahres ……… | 215 Euro |
+| 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO), Verwalterliste in Exekutionssachen (§ 436 EO) oder Liste der Restrukturierungsbeauftragten (§ 46 ReO) |
+| a) für die Eintragung während des ersten Kalenderjahres | 215 Euro |
 | b) für jede Verlängerung der Eintragung um ein Kalenderjahr | 44 Euro |
 | 8. für Anträge auf Eintragung in die Liste der Mediatoren (§§ 8 und 11 Abs. 1 des Zivilrechts-Mediations-Gesetzes), sowie für Anträge auf Aufrechterhaltung dieser Eintragung (§ 13 Abs. 2 des Zivilrechts-Mediations-Gesetzes) | 345 Euro |
 | 9. für Anträge auf Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 24 Abs. 1 des Zivilrechts-Mediations-Gesetzes) |
@@ -997,7 +1005,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40233214","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"Art. 6","id":"NOR40237156","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1103,6 +1111,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 70. § 10 Abs. 3 und die Tarifpost 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit 1. Juni 2019 in Kraft und sind auf Sachverhalte anzuwenden, in denen sich die Gebührenpflicht nach dem 31. Mai 2019 verwirklicht. Die Tarifpost 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 tritt mit 1. Juli 2019 in Kraft.
 - 71. § 16 Abs. 1, die Tarifpost 12 lit. c Z 1 und die Tarifpost 13 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft. § 31a ist auf die mit diesem Bundesgesetz neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für März 2017 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 - 72. § 2 und die Tarifposten 1, 2, 4, 9 und 14 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft und sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 30. Juni 2021 abschließend verwirklicht wird. § 31a ist auf die mit diesem Bundesgesetz neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
+- 73. § 2 Z 1 lit. f, Abschnitt C Unterabschnitt I sowie die Tarifposten 5, 6 und 14 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2021 treten mit 17. Juli 2021 in Kraft und sind auf Sachverhalte anzuwenden, in denen sich die Gebührenpflicht nach dem 16. Juli 2021 verwirklicht. § 31a ist auf die mit diesem Bundesgesetz neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
