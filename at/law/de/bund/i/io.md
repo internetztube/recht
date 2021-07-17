@@ -276,7 +276,7 @@ Hat der Schuldner eine Sache in Bestand genommen, so kann der Insolvenzverwalter
 (2) Jede Veräußerung der Bestandsache im Insolvenzverfahren hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40117917","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40236896","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **d) Arbeitsverträge**
 § 25. (1) Ist der Schuldner Arbeitgeber, so übt der Insolvenzverwalter die Rechte und Pflichten des Arbeitgebers aus. Ist das Arbeitsverhältnis bereits angetreten worden, so kann es
@@ -284,7 +284,7 @@ Hat der Schuldner eine Sache in Bestand genommen, so kann der Insolvenzverwalter
 - 2. sonst innerhalb eines Monats nach
   - a) öffentlicher Bekanntmachung des Beschlusses, mit dem die Schließung des Unternehmens oder eines Unternehmensbereichs angeordnet, bewilligt oder festgestellt wird, oder
   - b) der Berichtstagsatzung, es sei denn, das Gericht hat dort die Fortführung des Unternehmens beschlossen, oder
-- 3. im vierten Monat nach Eröffnung des Insolvenzverfahrens, wenn bis dahin keine Berichtstagsatzung stattgefunden hat und die Fortführung des Unternehmens nicht in der Insolvenzdatei bekannt gemacht wurde,
+- 3. im vierten Monat nach Eröffnung des Insolvenzverfahrens, wenn bis dahin keine Berichtstagsatzung stattgefunden hat und die Fortführung des Unternehmens nicht öffentlich bekannt gemacht wurde,
 vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Eröffnung des Insolvenzverfahrens als wichtiger Grund gilt, und vom Insolvenzverwalter unter Einhaltung der gesetzlichen, kollektivvertraglichen oder der zulässigerweise vereinbarten kürzeren Kündigungsfrist unter Bedachtnahme auf die gesetzlichen Kündigungsbeschränkungen gelöst werden.
 (1a) Bei Arbeitnehmern mit besonderem gesetzlichem Kündigungsschutz ist die Frist des Abs. 1 gewahrt, wenn die Klage bzw. der Antrag auf Zustimmung zur Kündigung durch den Insolvenzverwalter fristgerecht eingebracht worden ist. Gleiches gilt auch für die Anzeigeverpflichtung nach § 45a AMFG.
 (1b) Wurde nicht die Schließung des gesamten Unternehmens, sondern nur eines Unternehmensbereichs angeordnet, bewilligt oder festgestellt, so stehen das Austrittsrecht und das Kündigungsrecht nach Abs. 1 nur den Arbeitnehmern bzw. nur in Bezug auf die Arbeitnehmer zu, die in dem betroffenen Unternehmensbereich beschäftigt sind. Hat das Gericht in der Berichtstagsatzung die Fortführung des Unternehmens beschlossen, so kann der Insolvenzverwalter nur Arbeitnehmer, die in einzuschränkenden Bereichen beschäftigt sind, innerhalb eines Monats nach der Berichtstagsatzung nach Abs. 1 kündigen. Dem gekündigten Arbeitnehmer steht ein Austrittsrecht nach Abs. 1 zu.
@@ -381,17 +381,6 @@ Anfechtbar sind folgende, in den letzten zwei Jahren vor der Eröffnung des Inso
 - 3. alle vom Schuldner mit anderen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein musste und der Eintritt eines Nachteils für die Insolvenzmasse objektiv vorhersehbar war. Eine solche objektive Vorhersehbarkeit liegt insbesondere dann vor, wenn ein Sanierungskonzept offensichtlich untauglich war.
 (2) Die Anfechtung ist ausgeschlossen, wenn die anfechtbaren Rechtshandlungen früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR40118424","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
-
-**§ 32.**
-(1) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Schuldner oder dessen Ehegatten in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl- und Pflegekinder sowie Personen, die mit dem Schuldner in außerehelicher Gemeinschaft leben. Außereheliche Verwandtschaft ist der ehelichen gleichzustellen.
-(2) Ist der Schuldner eine juristische Person, eine Personengesellschaft oder ein sonstiges parteifähiges Gebilde, so gelten
-- 1. die Mitglieder des Leitungs- oder Aufsichtsorgans,
-- 2. die unbeschränkt haftenden Gesellschafter sowie
-- 3. Gesellschafter im Sinne des § 5 EKEG
-als nahe Angehörige des Schuldners. Das Gleiche gilt für solche Personen, auf die dies im letzten Jahr vor der Eröffnung des Insolvenzverfahrens zugetroffen hat, sowie für die in Abs. 1 aufgezählten nahen Angehörigen aller dieser Personen.
-
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40118425","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
@@ -421,6 +410,21 @@ Die Anfechtung wird dadurch nicht ausgeschlossen, daß für die anzufechtende Ha
 **Anfechtung von Unterlassungen.**
 **§ 36.**
 Als Rechtshandlungen sind auch Unterlassungen des Schuldners anzusehen, durch die er ein Recht verliert oder durch die gegen ihn vermögensrechtliche Ansprüche begründet, erhalten oder gesichert werden. Das gleiche gilt für die Unterlassung der Antretung einer Erbschaft.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40237001","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Schutz für Finanzierungen im Zusammenhang mit einer Restrukturierung**
+§ 36a. (1) Neue Finanzierungen (Abs. 3) und Zwischenfinanzierungen nach § 18 Abs. 1 Restrukturierungsordnung (ReO) sind nach § 31 Abs. 1 Z 3 nicht anfechtbar, wenn dem Anfechtungsgegner die Zahlungsunfähigkeit nicht bekannt war.
+(2) Abs. 1 gilt nur für neue Finanzierungen, die in einem vom Gericht bestätigten Restrukturierungsplan enthalten sind, und nur für Zwischenfinanzierungen, die vom Gericht genehmigt wurden.
+(3) Eine neue Finanzierung im Zusammenhang mit einer Restrukturierung nach der ReO ist eine neue finanzielle Unterstützung, die von einem bestehenden oder einem neuen Gläubiger zur Umsetzung eines Restrukturierungsplans bereitgestellt wird und die in diesem Restrukturierungsplan enthalten ist.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40237002","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Schutz für Transaktionen im Zusammenhang mit einer Restrukturierung**
+§ 36b. (1) Transaktionen im Sinne des § 18 Abs. 2 und 3 ReO während des Restrukturierungsverfahrens sind nicht nach § 31 anfechtbar, wenn sie vom Gericht genehmigt wurden und dem Anfechtungsgegner die Zahlungsunfähigkeit nicht bekannt war; Transaktionen nach § 18 Abs. 3 Z 1 und 2 ReO auch dann nicht, wenn sie innerhalb von 14 Tagen vor dem Antrag auf Einleitung des Restrukturierungsverfahrens geleistet wurden.
+(2) Transaktionen nach § 18 Abs. 3 ReO, die angemessen und für die Umsetzung eines Restrukturierungsplans unmittelbar notwendig sind, sind nicht nach § 31 anfechtbar, wenn sie im Einklang mit dem vom Gericht bestätigten Restrukturierungsplan innerhalb von drei Monaten nach Eintritt der Rechtskraft der Bestätigung des Restrukturierungsplans durchgeführt werden und dem Anfechtungsgegner die Zahlungsunfähigkeit nicht bekannt war.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40117920","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -592,11 +596,12 @@ Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befri
 § 57. Gläubiger einer eingetragenen Personengesellschaft sind im Insolvenzverfahren gegen einen unbeschränkt haftenden Gesellschafter, wenn auch über das Vermögen der eingetragenen Personengesellschaft ein Insolvenzverfahren eröffnet ist, nur mit dem Betrag zu berücksichtigen, der durch die anderweitige Geltendmachung nicht befriedigt wird. Auf die Begünstigungen, die dem Gesellschafter aufgrund eines Sanierungsplans der Gesellschaft zustatten kommen, ist Bedacht zu nehmen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40118441","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 57a","id":"NOR40236922","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Nachrangige Forderungen**
 § 57a. (1) Nach den Insolvenzforderungen sind die Forderungen aus Eigenkapital ersetzenden Leistungen zu befriedigen.
 (2) Die nachrangigen Forderungen sind wie Insolvenzforderungen durchzusetzen. Sie sind jedoch nur anzumelden, wenn das Insolvenzgericht besonders zur Anmeldung dieser Forderungen auffordert. Das Insolvenzgericht hat eine solche Aufforderung zu erlassen, sobald zu erwarten ist, dass es zu einer wenn auch nur teilweisen Befriedigung nachrangiger Forderungen kommen wird. Die besondere Aufforderung ist öffentlich bekannt zu machen und den Gläubigern, die nachrangige Forderungen haben und deren Anschrift bekannt ist, zuzustellen. Bei der Anmeldung solcher Forderungen ist auf den Nachrang hinzuweisen. Die Rechte der Insolvenzgläubiger werden durch die Befugnisse der Gläubiger mit nachrangigen Forderungen nicht berührt.
+(3) Forderungen aufgrund von Finanzierungen, Zwischenfinanzierungen und Transaktionen nach §§ 36a und 36b sind nur dann nachrangige Forderungen, wenn die Nachrangigkeit vereinbart wurde.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40118442","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -916,7 +921,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (3) Erfüllt keine der in die Insolvenzverwalterliste aufgenommenen Personen diese Anforderungen oder ist keine bereit, die Insolvenzverwaltung zu übernehmen, oder ist eine besser geeignete, zur Übernahme bereite Person nicht in die Liste eingetragen, so kann das Insolvenzgericht eine nicht in die Insolvenzverwalterliste eingetragene Person auswählen.
 
 ## § 80b
-<!-- {"label":"§ 80b","id":"NOR40118462","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 80b","id":"NOR40236935","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Unabhängigkeit des Insolvenzverwalters**
 § 80b. (1) Der Insolvenzverwalter muss vom Schuldner und von den Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§ 32) und kein Konkurrent des Schuldners sein und auch nicht in einem vorangegangenen Reorganisationsverfahren Reorganisationsprüfer gewesen sein.
@@ -924,7 +929,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 - 1. den Schuldner, dessen nahe Angehörige (§ 32) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor Eröffnung des Insolvenzverfahrens getan hat,
 - 2. einen Gläubiger des Schuldners vertritt oder berät oder einen Gläubiger gegen den Schuldner innerhalb von drei Jahren vor Eröffnung des Insolvenzverfahrens vertreten oder beraten hat oder
 - 3. einen unmittelbaren Konkurrenten oder vom Verfahren wesentlich Betroffenen vertritt oder berät.
-(3) Ist der Insolvenzverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs. 2 Z 1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Insolvenzgericht bekannt zu geben.
+(3) Ist der Insolvenzverwalter eine juristische Person oder eine eingetragene Personengesellschaft, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs. 2 Z 1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person oder dieser eingetragenen Personengesellschaft beteiligten Personen dem Insolvenzgericht bekannt zu geben.
 (4) Die vom Insolvenzverwalter bekannt gegebenen Umstände sind in der ersten Gläubigerversammlung zu erörtern; bei späterer Bekanntgabe in einer zu diesem Zweck vom Gericht einberufenen Gläubigerversammlung.
 
 ## § 81
@@ -2299,16 +2304,16 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 3. der Schuldner nicht ein genaues Vermögensverzeichnis vorgelegt hat.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40118511","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 187","id":"NOR40236979","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Umfang der Eigenverwaltung Verfügungsrecht des Schuldners**
-§ 187. (1) Bei Eigenverwaltung des Schuldners gilt folgendes:
+§ 187. (1) Bei Eigenverwaltung des Schuldners ist dieser zur Verwaltung und Verwertung der Insolvenzmasse in folgendem Umfang befugt:
 - 1. Der Schuldner ist berechtigt, alle Sendungen nach § 78 Abs. 2 entgegenzunehmen.
 - 2. Die Vorschriften über die Erfüllung von Rechtsgeschäften gelten mit der Maßgabe, daß an die Stelle des Insolvenzverwalters der Schuldner tritt.
-- 3. Verfügungen des Schuldners über Gegenstände der Insolvenzmasse sind nur wirksam, wenn das Insolvenzgericht zustimmt. § 3 Abs. 1 gilt entsprechend.
-- 4. Verbindlichkeiten, die der Schuldner nach Eröffnung des Insolvenzverfahrens begründet, sind nur dann aus der Insolvenzmasse zu erfüllen, wenn das Insolvenzgericht der Begründung der Verbindlichkeit zustimmt. Dies gilt auch im Fall der Z 2.
+- 3. Verfügungen des Schuldners über die Insolvenzmasse sind nur wirksam, wenn das Insolvenzgericht zustimmt. § 3 Abs. 1 gilt entsprechend.
+- 4. Verbindlichkeiten, die der Schuldner nach Eröffnung des Insolvenzverfahrens begründet, sind nur dann Masseforderungen, wenn das Insolvenzgericht der Begründung der Verbindlichkeit zustimmt.
 - 5. Der Schuldner ist nicht zur Empfangnahme des pfändbaren Teils der Einkünfte aus einem Arbeitsverhältnis oder sonstiger wiederkehrender Leistungen mit Einkommensersatzfunktion berechtigt. Er darf darüber auch nicht verfügen.
-- 6. Dem Schuldner steht nicht das Recht zu, die Zwangsversteigerung oder die Zwangsverwaltung einer unbeweglichen Sache der Insolvenzmasse zu betreiben.
+- 6. Dem Schuldner steht nicht das Recht zu, die kridamäßige Verwertung der Insolvenzmasse zu beantragen.
 (2) Die Zustimmung nach Abs. 1 Z 3 und 4 kann allgemein für bestimmte Arten von Rechtshandlungen erteilt werden.
 
 ## § 188
@@ -2351,10 +2356,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (4) Ein Beschluss nach Abs. 1 bis 3 ist öffentlich bekanntzumachen und dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40233189","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 190","id":"NOR40236980","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Bestellung eines Insolvenzverwalters**
-§ 190. (1) Ein Insolvenzverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht. Bei Eröffnung eines Schuldenregulierungsverfahrens auf Antrag eines Gläubigers nach öffentlicher Bekanntmachung der offenkundigen Zahlungsunfähigkeit ist ein Insolvenzverwalter nur zu bestellen, wenn der Antragsteller auf Anordnung des Gerichts einen von diesem zu bestimmenden Betrag zur Deckung der Entlohnung vorschussweise erlegt. Selbst wenn die Voraussetzungen zur Entziehung der Eigenverwaltung vorliegen und kein Insolvenzverwalter bestellt wird, ist § 187 Abs. 1 Z 2 anzuwenden.
+§ 190. (1) Ein Insolvenzverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht. Bei Eröffnung eines Schuldenregulierungsverfahrens auf Antrag eines Gläubigers nach öffentlicher Bekanntmachung der offenkundigen Zahlungsunfähigkeit ist ein Insolvenzverwalter nur zu bestellen, wenn der Antragsteller auf Anordnung des Gerichts einen von diesem zu bestimmenden Betrag zur Deckung der Entlohnung vorschussweise erlegt. Selbst wenn die Voraussetzungen zur Entziehung der Eigenverwaltung vorliegen und kein Insolvenzverwalter bestellt wird, ist § 187 Abs. 1 Z 1 und 2 anzuwenden.
 (2) Das Gericht kann für einzelne, mit besonderen Schwierigkeiten verbundene Tätigkeiten von Amts wegen oder auf Antrag eines Insolvenzgläubigers oder des Schuldners einen Insolvenzverwalter mit einem auf diese Tätigkeiten beschränkten Geschäftskreis bestellen.
 (3) Die nach diesem Gesetz dem Insolvenzverwalter zugewiesenen Obliegenheiten sind, soweit ein Insolvenzverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Insolvenzgericht eine unbewegliche Sache der Insolvenzmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des § 96 Abs. 1 Vollstreckungsorgane beauftragen. Die beweglichen Sachen sind vom Gerichtsvollzieher zu verwerten und Forderungen von ihm einzuziehen.
 
@@ -2366,10 +2371,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt § 87a Abs. 1 Satz 1.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40118516","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 192","id":"NOR40237020","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Vertretung des Schuldners durch eine anerkannte Schuldenberatungsstelle**
-§ 192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
+§ 192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Revisionsrekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
 
 ## § 192a
 <!-- {"label":"§ 192a","id":"NOR40233197","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2393,10 +2398,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Die Tagsatzung zur Verhandlung und Beschlussfassung über den Zahlungsplan darf nicht vor Verwertung des Vermögens des Schuldners stattfinden. Die in § 250 Abs. 1 Z 2 EO genannten Gegenstände sind erst nach Nichtannahme oder Versagung der Bestätigung des Zahlungsplans zu verwerten. Die Tagsatzung kann mit der Verteilungstagsatzung verbunden werden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40194015","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 194","id":"NOR40236981","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Inhalt und Unzulässigkeit des Zahlungsplans**
-§ 194. (1) Der Schuldner muß den Insolvenzgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen. Bezieht der Schuldner in diesem Zeitraum voraussichtlich kein pfändbares Einkommen oder übersteigt dieses das Existenzminimum nur geringfügig, so braucht er keine Zahlungen anzubieten.
+§ 194. (1) Der Schuldner muß den Insolvenzgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden drei Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen. Bezieht der Schuldner in diesem Zeitraum voraussichtlich kein pfändbares Einkommen oder übersteigt dieses das Existenzminimum nur geringfügig, so braucht er keine Zahlungen anzubieten.
 (2) Der Antrag auf Annahme eines Zahlungsplans ist unzulässig, wenn
 - 1. der Schuldner flüchtig ist oder
 - 2. der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt oder vor dem Insolvenzgericht nicht unterfertigt hat oder
@@ -2420,30 +2425,30 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Zahlt der Schuldner die Masseforderungen nicht binnen einer vom Gericht angemessen festzusetzenden Frist, die drei Jahre nicht übersteigen darf, so ist der Zahlungsplan nichtig. Die Nichtigkeit des Zahlungsplans tritt erst dann ein, wenn der Schuldner die Masseforderungen trotz Aufforderung unter Einräumung einer mindestens vierwöchigen Nachfrist nicht gezahlt hat. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40118017","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 197","id":"NOR40236982","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen**
-§ 197. (1) Insolvenzgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. § 156 Abs. 4 bleibt unberührt.
+§ 197. (1) Insolvenzgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben,haben nur unter der Voraussetzung, dass sie nicht von der Eröffnung des Insolvenzverfahrens verständigt wurden, Anspruch auf die nach dem Zahlungsplan zu zahlende Quote, jedoch nur für die Restlaufzeit des Zahlungsplans, mindestens aber bis zum Ablauf von drei Jahren ab der Annahme des Zahlungsplans, selbst wenn die Laufzeit früher endet, und nur insoweit, als diese Quote der Einkommens- und Vermögenslage des Schuldners entspricht. § 156 Abs. 4 bleibt unberührt.
 (2) Ob die zu zahlende Quote der nachträglich hervorgekommenen Forderung der Einkommens- und Vermögenslage des Schuldners entspricht, hat das Insolvenzgericht auf Antrag vorläufig zu entscheiden (§ 156b).
 (3) Zu Gunsten eines Insolvenzgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs. 2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs. 2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40218030","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"§ 198","id":"NOR40236983","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Änderung des Zahlungsplans**
 § 198. (1) Ändert sich die Einkommens- und Vermögenslage des Schuldners ohne dessen Verschulden, sodaß er fällige Verbindlichkeiten des Zahlungsplans nicht erfüllen kann und ist im Zahlungsplan nicht darauf Bedacht genommen worden, so kann der Schuldner binnen 14 Tagen nach Mahnung durch den Gläubiger neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Hiebei gilt:
-- 1. Die in § 194 Abs. 1 vorgesehene Frist zur Beurteilung der Angemessenheit der Quote des Zahlungsplans ist um die Hälfte der Frist des Zahlungsplans, die abgelaufen ist, zu verkürzen;
-- 2. auf die Dauer des Abschöpfungsverfahrens ist die bisherige Frist des Zahlungsplans zur Hälfte anzurechnen.
+- 1. Die in § 194 Abs. 1 vorgesehene Frist zur Beurteilung der Angemessenheit der Quote des Zahlungsplans verkürzt sich um die Hälfte der Frist des Zahlungsplans, während derer Zahlungen geleistet wurden;
+- 2. auf die Dauer der Abtretungserklärung kann der Schuldner die Frist des Zahlungsplans, während derer Zahlungen geleistet wurden, zur Hälfte anrechnen.
 (2) Die Forderungen leben erst bei Versagung der Bestätigung des Zahlungsplans und Abweisung des Antrags auf Einleitung des Abschöpfungsverfahrens auf.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40194016","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 199","id":"NOR40236984","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Drittes Hauptstück**
 **Abschöpfungsverfahren mit Restschuldbefreiung**
 **Antrag des Schuldners**
-§ 199. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung beantragen.
-(2) Der Schuldner hat dem Antrag die Erklärung beizufügen, daß er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von fünf Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
+§ 199. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung eines Abschöpfungsverfahrens mit Tilgungsplan oder mit Abschöpfungsplan beantragen.
+(2) Der Schuldner hat in den Tilgungsplan die Erklärung aufzunehmen, dass er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von drei Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Bei einem Abschöpfungsplan hat der Schuldner die Erklärung nach dem ersten Satz mit einer Frist von fünf Jahren aufzunehmen. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
 
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40118521","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2455,7 +2460,7 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (4) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, in der Insolvenzdatei anzumerken. Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40233190","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 201","id":"NOR40236985","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Einleitungshindernisse**
 § 201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
@@ -2467,18 +2472,22 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Insolvenzforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
 - 5. dem Zahlungsplan nach § 195 Z 3 die Bestätigung versagt wurde oder
 - 6. vor weniger als 20 Jahren vor dem Antrag auf Durchführung eines Abschöpfungsverfahrens bereits ein Abschöpfungsverfahren eingeleitet wurde.
-(2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Insolvenzgläubigers abzuweisen. Der Insolvenzgläubiger hat den Abweisungsgrund glaubhaft zu machen.
+(2) Liegt dem Abschöpfungsverfahren ein Tilgungsplan zugrunde, so ist der Antrag auf Durchführung des Abschöpfungsverfahrens auch dann abzuweisen, wenn
+- 1. der Schuldner nicht längstens binnen 30 Tagen nach öffentlicher Bekanntmachung des Beschlusses über die Feststellung der offenkundigen Zahlungsunfähigkeit im Exekutionsverfahren die Eröffnung eines Insolvenzverfahrens beantragt oder
+- 2. der Tatbestand des Abs. 1 Z 3 innerhalb von fünf Jahren erfüllt wurde.
+(3) Hat der Schuldner bei dem der öffentlichen Bekanntmachung des Beschlusses über die Feststellung der offenkundigen Zahlungsunfähigkeit vorangegangenen Vollzug kein Unternehmen betrieben, so ist Abs. 2 Z 1 nicht erfüllt, wenn der Schuldner binnen 30 Tagen nach öffentlicher Bekanntmachung Maßnahmen zur Beseitigung der Zahlungsunfähigkeit oder zur Vorbereitung des Insolvenzverfahrens ergreift und ab der öffentlichen Bekanntmachung bis zur Eröffnung des Insolvenzverfahrens keine neuen Schulden eingeht, die er bei Fälligkeit nicht bezahlen kann.
+(4) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Insolvenzgläubigers abzuweisen. Der Insolvenzgläubiger hat den Abweisungsgrund glaubhaft zu machen.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40030221","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 202","id":"NOR40236986","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Einleitung des Abschöpfungsverfahrens**
 § 202. (1) Liegen keine Einleitungshindernisse vor und sind die Kosten des Abschöpfungsverfahrens durch die dem Treuhänder zukommenden Beträge voraussichtlich gedeckt, so leitet das Gericht das Abschöpfungsverfahren ein.
-(2) Zugleich bestimmt das Gericht für die Dauer des Abschöpfungsverfahrens einen Treuhänder, auf den der pfändbare Teil der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach Maßgabe der Abtretungserklärung (§ 199 Abs. 2) übergeht.
+(2) Zugleich bestimmt das Gericht für die Dauer des Abschöpfungsverfahrens einen Treuhänder, auf den der pfändbare Teil der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach Maßgabe der Abtretungserklärung (§ 199 Abs. 2) übergeht. Wenn der Schuldner keinen, einen unpfändbaren oder keinen den unpfändbaren Freibetrag übersteigenden Bezug hat und dies eine Verletzung der Obliegenheit nach § 210 Abs. 1 Z 1 sein kann, hat das Gericht bei Einleitung des Abschöpfungsverfahrens und anlässlich der Rechnungslegung des Treuhänders jeweils für das nächste Rechnungslegungsjahr dem Schuldner aufzutragen, zu festgelegten Zeitpunkten dem Gericht und dem Treuhänder Auskunft über seine Bemühungen um eine Erwerbstätigkeit zu erteilen.
 (3) Zum Treuhänder kann auch ein bevorrechteter Gläubigerschutzverband bestellt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40194018","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 203","id":"NOR40236987","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechtsstellung des Treuhänders**
 § 203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und nach Ablauf der Abtretungserklärung binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
@@ -2486,7 +2495,7 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 2. die Kosten des Abschöpfungsverfahrens und hierauf
 - 3. die Forderungen der Insolvenzgläubiger
 nach den für das Insolvenzverfahren geltenden Bestimmungen zu befriedigen. Verteilungen haben bereits vorher stattzufinden, wenn hinreichendes zu verteilendes Vermögen vorhanden ist, jedenfalls wenn eine Quote von zumindest 10% verteilt werden kann.
-(2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Insolvenzgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
+(2) Der Treuhänder hat das ihm vom Schuldner herausgegebene Vermögen zu verwerten; er kann stattdessen dem Schuldner die Verwertung auftragen; diese ist nur wirksam, wenn der Treuhänder zustimmt. Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Insolvenzgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
 (3) Der Treuhänder hat dem Gericht und auf Aufforderung des Schuldners auch diesem
 - 1. jährlich,
 - 2. nach Ablauf der Abtretungserklärung und
@@ -2495,14 +2504,14 @@ Rechnung zu legen.
 (4) §§ 84 und 87 gelten entsprechend, § 87 jedoch mit der Maßgabe, daß die Enthebung von jedem Insolvenzgläubiger beantragt werden kann.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40118524","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 204","id":"NOR40236988","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Vergütung des Treuhänders**
 | § 204. (1) Die Vergütung des Treuhänders beträgt in der Regel von den ersten 44 000 Euro der auf Grund der Abtretung oder von sonstigem erfassten Vermögen einlangenden Beträge ……... | 6%, |
 | von dem Mehrbetrag bis zu 100 000 Euro ........................................................................................... | 4% |
 | und von dem darüber hinausgehenden Betrag ..................................................................................... | 2%, |
-mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuhänder kann diese Vergütung von den nach § 203 Abs. 1 eingehenden Beträgen einbehalten.
-(2) §§ 82b und 82c sind anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Insolvenzgericht. § 125 ist anzuwenden.
+mindestens jedoch 15 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuhänder kann diese Vergütung von den nach § 203 Abs. 1 eingehenden Beträgen einbehalten. Auf Antrag des Treuhänders kann die Vergütung aus Amtsgeldern gezahlt werden.
+(2) Die Mindestvergütung kann nicht herabgesetzt werden; im Übrigen sind §§ 82b und 82c anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Insolvenzgericht. § 125 ist anzuwenden.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40233191","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2512,18 +2521,18 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 (2) Der Beschluß nach Abs. 1 ist öffentlich bekanntzumachen und dem Treuhänder, dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40118526","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 206","id":"NOR40236989","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Gleichbehandlung der Insolvenzgläubiger**
 § 206. (1) Exekutionen einzelner Insolvenzgläubiger in das Vermögen des Schuldners sind während des Abschöpfungsverfahrens nicht zulässig.
 (2) Eine Vereinbarung des Schuldners oder anderer Personen mit einem Insolvenzgläubiger, wodurch diesem besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren nach Beendigung oder Einstellung des Abschöpfungsverfahrens zurückgefordert werden.
-(3) Gegen die Forderung auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Insolvenzverfahrens nach §§ 19 und 20 zur Aufrechnung berechtigt wäre.
+(3) Gegen eine Forderung des Schuldners, insbesondere auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Insolvenzverfahrens nach §§ 19 und 20 zur Aufrechnung berechtigt wäre.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40118527","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 207","id":"NOR40236990","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen während des Abschöpfungsverfahrens**
-§ 207. (1) Insolvenzgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Insolvenzgläubiger dies dem Treuhänder angezeigt haben.
+§ 207. (1) Insolvenzgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn sie von der Eröffnung des Insolvenzverfahrens nicht verständigt wurden, ihre Forderungen feststehen und die Insolvenzgläubiger dies dem Treuhänder angezeigt haben.
 (2) Für die Forderungsprüfung nach Abs. 1 haben die Insolvenzgläubiger dem Treuhänder 50 Euro zuzüglich Umsatzsteuer zu ersetzen. Der Treuhänder kann diese Vergütung von den an den betreffenden Insolvenzgläubiger auszuzahlenden Beträgen einbehalten.
 
 ## § 208
@@ -2540,7 +2549,7 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 (2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Insolvenzgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach § 12a dem Insolvenzgläubiger und dem Treuhänder mitzuteilen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40194019","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 210","id":"NOR40236991","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Obliegenheiten des Schuldners**
 § 210. (1) Dem Schuldner obliegt es, während der Rechtswirksamkeit der Abtretungserklärung
@@ -2549,19 +2558,20 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 - 3. jeden Wechsel des Wohnsitzes oder des Drittschuldners unverzüglich dem Gericht und dem Treuhänder anzuzeigen;
 - 4. keine von der Abtretungserklärung erfaßten Bezüge und kein von Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
 - 5. dem Gericht und dem Treuhänder auf Verlangen Auskunft über seine Erwerbstätigkeit bzw. seine Bemühungen um eine solche sowie über seine Bezüge und sein Vermögen zu erteilen;
-- 5a. dem Gericht und dem Treuhänder zu den vom Gericht festgelegten Zeitpunkten, mindestens einmal im Jahr, Auskunft über seine Bemühungen um eine Erwerbstätigkeit zu erteilen, wenn er keinen, einen unpfändbaren oder keinen den unpfändbaren Freibetrag übersteigenden Bezug hat; unterbleibt die Auskunft, so hat das Gericht dem Schuldner eine Nachfrist von zwei Wochen einzuräumen, um die Auskunft zu erteilen;
+- 5a. dem Gericht und dem Treuhänder zu den vom Gericht nach § 202 Abs. 2 festgelegten Zeitpunkten Auskunft über seine Bemühungen um eine Erwerbstätigkeit zu erteilen; unterbleibt die Auskunft, so hat das Gericht dem Schuldner eine Nachfrist von zwei Wochen einzuräumen, um die Auskunft zu erteilen;
 - 6. Zahlungen zur Befriedigung der Gläubiger nur an den Treuhänder zu leisten;
 - 7. keinem Insolvenzgläubiger besondere Vorteile (§ 206 Abs. 2) einzuräumen und
 - 8. keine neuen Schulden einzugehen, die er bei Fälligkeit nicht bezahlen kann.
-(2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte.
+(2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte. Der Treuhänder hat einen Betrag zu bestimmen, den der Schuldner monatlich vorläufig an ihn zu bezahlen hat.
 
 ## § 210a
-<!-- {"label":"§ 210a","id":"NOR40214127","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"§ 210a","id":"NOR40236992","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Auskunftserteilung über die Erfüllung der Obliegenheiten**
 § 210a. (1) Der Treuhänder hat den Schuldner bei wesentlicher Verminderung der auf Grund der Abtretung einlangenden Beträge aufzufordern, über seine Arbeitssituation zu berichten.
 (2) Hat der Schuldner nicht nach Abs. 1 oder nach § 210 Abs. 1 Z 3, 5 und 5a dem Treuhänder auf sein Verlangen Auskunft erteilt, so hat das Gericht über Mitteilung des Treuhänders den Schuldner einzuvernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen.
 (3) Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren von Amts wegen unabhängig vom Vorliegen der Voraussetzungen nach § 211 Abs. 1 Z 2 vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten. Hat der Schuldner über die Erfüllung seiner Obliegenheiten Auskunft erteilt, so hat das Gericht dem Treuhänder eine Protokollsabschrift zu übermitteln.
+(4) Liegt nach dem Bericht oder der Auskunft des Schuldners über seine Erwerbstätigkeit oder seine Bemühungen um eine solche offenkundig eine Verletzung einer Obliegenheit vor, so hat der Treuhänder die Insolvenzgläubiger darüber zu informieren.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR40118531","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2583,10 +2593,10 @@ Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in d
 § 212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Insolvenzverfahren auf Antrag eines Insolvenzgläubigers wieder aufzunehmen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40194020","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 213","id":"NOR40236994","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Beendigung des Abschöpfungsverfahrens Entscheidung über die Restschuldbefreiung**
-§ 213. (1) Nach Ende der Laufzeit der Abtretungserklärung hat das Gericht das Abschöpfungsverfahren, das nicht eingestellt wurde, für beendet zu erklären und gleichzeitig auszusprechen, dass der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist (Restschuldbefreiung). Wenn ein Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung vorliegt, hat das Gericht die Entscheidung bis zum Eintritt der Rechtskraft dieses Beschlusses auszusetzen und erst dann zu treffen, wenn der Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung rechtskräftig abgewiesen wurde.
+§ 213. (1) Nach Ende der Laufzeit der Abtretungserklärung oder wenn die Insolvenzforderungen aller Gläubiger, die ihre Forderungen angemeldet haben, befriedigt wurden, hat das Gericht das Abschöpfungsverfahren, das nicht eingestellt wurde, für beendet zu erklären und gleichzeitig auszusprechen, dass der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist (Restschuldbefreiung). Wenn ein Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung vorliegt, hat das Gericht die Entscheidung bis zum Eintritt der Rechtskraft dieses Beschlusses auszusetzen und erst dann zu treffen, wenn der Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung rechtskräftig abgewiesen wurde.
 (2) Der Beschluss über die Beendigung des Abschöpfungsverfahrens und über die Restschuldbefreiung ist öffentlich bekannt zu machen.
 
 ## § 214
@@ -2607,10 +2617,10 @@ Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in d
 nicht berührt.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40118535","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 216","id":"NOR40236995","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Widerruf der Restschuldbefreiung**
-§ 216. (1) Auf Antrag eines Insolvenzgläubigers hat das Gericht die Erteilung der Restschuldbefreiung zu widerrufen, wenn sich nachträglich herausstellt, daß der Schuldner eine seiner Obliegenheiten vorsätzlich verletzt und dadurch die Befriedigung der Insolvenzgläubiger erheblich beeinträchtigt hat.
+§ 216. (1) Auf Antrag eines Insolvenzgläubigers hat das Gericht die Erteilung der Restschuldbefreiung zu widerrufen, wenn sich nachträglich herausstellt, daß der Schuldner eine seiner Obliegenheiten vorsätzlich verletzt und dadurch die Befriedigung der Insolvenzgläubiger erheblich beeinträchtigt hat oder bei einem Tilgungsplan der Schuldner wegen einer Straftat nach den §§ 156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt.
 (2) Der Antrag kann nur innerhalb von zwei Jahren nach Eintritt der Rechtskraft der Entscheidung über die Restschuldbefreiung gestellt werden. Er ist abzuweisen, wenn nicht glaubhaft gemacht wird, daß die Voraussetzungen des Abs. 1 vorliegen und daß der Insolvenzgläubiger bis zum Ende der Laufzeit der Abtretungserklärung keine Kenntnis von ihnen hatte.
 (3) Vor der Entscheidung über den Antrag sind der Treuhänder und der Schuldner zu vernehmen.
 (4) Die Entscheidung, mit der die Restschuldbefreiung widerrufen wird, ist öffentlich bekanntzumachen.
@@ -2922,14 +2932,14 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (5) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40194582","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 243","id":"NOR40236996","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Viertes Hauptstück**
 **Sonderbestimmungen für Kreditinstitute und Versicherungsunternehmen**
 **Erster Abschnitt**
 **Grenzüberschreitende österreichische Insolvenzverfahren**
 **Anwendungsbereich**
-§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 14 der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) (Neufassung), ABl. Nr. L 335 vom 17.12.2009 S. 1, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1, zugelassen wurden, anzuwenden. Unter den Begriff des Kreditinstitutes fallen auch die Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013 und deren in einem anderen Mitgliedstaat als ihrem Sitz-Mitgliedstaat errichteten Zweigstellen.
+§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 8 der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch Richtlinie 2019/878/EU, ABl. Nr. L 150 vom 07.06.2019 S. 253, zuletzt berichtigt durch ABl. Nr. L 212 vom 03.07.2020 S. 20, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 14 der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II), ABl. Nr. L 335 vom 17.12.2009 S. 1, zuletzt geändert durch Richtlinie 2018/843/EU, ABl. Nr. L 156 vom 19.6.2018 S. 43, in der Fassung der Berichtigung ABl. Nr. L 219 vom 25.07.2014 S. 66, zugelassen wurden, anzuwenden.
 (2) Auf Kreditinstitute und Versicherungsunternehmen mit Sitz außerhalb des EWR sind §§ 244 bis 251 dann anzuwenden, wenn in zumindest einem EWR-Staat eine Zweigstelle oder eine Zweigniederlassung besteht.
 
 ## § 244
@@ -3003,7 +3013,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach § 50 ASGG wäre.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40124530","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 254","id":"NOR40236997","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 § 254. (1) Nicht anzuwenden sind die Bestimmungen über
 - 1. die Prozesskosten,
@@ -3014,7 +3024,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 - 6. die Vertretung durch Rechtsanwälte, soweit § 253 Abs. 3 vierter Satz nichts anderes bestimmt.
 (2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§ 432 und 435 ZPO sind anzuwenden.
 (3) Für mündliche Verhandlungen gilt § 59 EO.
-(4) Die gerichtlichen Entscheidungen können, soweit dieses Bundesgesetz nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
+(4) Die gerichtlichen Entscheidungen können, soweit dieses Bundesgesetz nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen. Das Gericht hat jede Entscheidung mit Blick auf eine zügige Bearbeitung der Angelegenheit auf effiziente Weise zu treffen.
 (5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
 (6) Gerichtliche Verfügungen sind vollstreckbar.
 
@@ -3055,10 +3065,11 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (3) Werden Daten eines Verfahrens in die Insolvenzdatei aufgenommen, so sind die nach Abs. 1 in die Ediktsdatei aufgenommenen Daten zu löschen, sobald die Einsicht in die Insolvenzdatei nicht mehr zu gewähren ist; sonst nach einem Jahr nach deren Eintragung.
 
 ## § 258a
-<!-- {"label":"§ 258a","id":"NOR40194074","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 258a","id":"NOR40236998","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Gesellschaft ohne gesetzlichen Vertreter**
 § 258a. (1) Hat eine Kapitalgesellschaft keinen organschaftlichen Vertreter, so kann die Zustellung an die Gesellschaft ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Diese Bekanntmachung ist durch den Hinweis zu ergänzen, dass alle weiteren Zustellungen an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Die Zustellung an die Gesellschaft gilt vier Wochen nach Aufnahme in die Ediktsdatei als bewirkt.
+(1a) Alle weiteren Zustellungen an die Kapitalgesellschaft sind unbeschadet des § 257 Abs. 2 an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter vorzunehmen. Liegt an der zuletzt dem Gericht bekannten Anschrift eines Gesellschafters keine Abgabestelle vor, oder hat dieser selbst keinen organschaftlichen Vertreter, so ist an die Kapitalgesellschaft in sinngemäßer Anwendung von § 258 Abs. 1 zuzustellen; den übrigen Gesellschaftern ist eine Ausfertigung des Beschlusses zu übersenden.
 (2) Bei Aktiengesellschaften haben die Benachrichtigungen und Zustellungen statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und des Aufsichtsrats zu erfolgen. Hat die Aktiengesellschaft einen im Firmenbuch eingetragenen Alleinaktionär (§ 35 AktG), so ist dieser ebenfalls zu verständigen.
 
 ## § 259
@@ -3118,11 +3129,11 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 § 264. Einem Vorabentscheidungsersuchen kommt keine aufschiebende Wirkung zu.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40118057","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 265","id":"NOR40236999","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Geschäftsverteilung in Insolvenzsachen**
 § 265. (1) In jeweils einer einzigen Abteilung sind zu vereinigen:
-- 1. Sanierungsverfahren, Konkursverfahren, Anträge auf Eröffnung eines Insolvenzverfahrens und Reorganisationsverfahren nach dem URG;
+- 1. Sanierungsverfahren, Konkursverfahren, Schuldenregulierungsverfahren, Anträge auf Eröffnung eines Insolvenzverfahrens sowie Restrukturierungsverfahren nach der ReO und Reorganisationsverfahren nach dem URG;
 - 2. Rechtsstreitigkeiten, die vor das Insolvenzgericht gehören, oder vor dieses gemäß § 262 gebracht werden können.
 (2) Die in Abs. 1 bezeichneten Angelegenheiten sind nur dann jeweils mehr als einer Abteilung zuzuweisen, wenn diese mit solchen bereits ausgelastet ist; die zusätzliche Anzahl der Abteilungen soll so gering wie möglich sein. Müssen mehrere solche Abteilungen gebildet werden, so sind die Geschäfte unter ihnen so zu verteilen, dass
 - 1. nicht nach der Art des Insolvenzverfahrens (Abs. 1 Z 1) unterschieden wird; die Verteilung nach den Namen der Schuldner oder nach örtlich abgegrenzten Gebieten ist zulässig;
@@ -3170,7 +3181,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (3) Wer ein Schuldenberatungszeichen führt, ohne dazu berechtigt zu sein (Abs. 2), begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000 Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40214128","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"§ 269","id":"NOR40237000","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Insolvenzverwalterliste**
 § 269. (1) Die Insolvenzverwalterliste hat Textfelder für folgende Angaben zu enthalten:
@@ -3189,7 +3200,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
   - f) Haftpflichtversicherung als Insolvenzverwalter;
 - 8. Erfahrung als Insolvenzverwalter (insbesondere Anzahl der Bestellungen sowie Umsatz, Mitarbeiteranzahl und Fortbetriebsdauer der Unternehmen im Insolvenzverfahren);
 - 9. angestrebter örtlicher Tätigkeitsbereich;
-- 10. bei juristischen Personen
+- 10. bei juristischen Personen oder eingetragenen Personengesellschaften
   - a) Vertretung bei Ausübung der Insolvenzverwaltung samt Angaben nach Z 1 bis 6,
   - b) Gesellschafter und wirtschaftlich Beteiligte.
 (2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen. Eintragungen sind von Amts wegen zu löschen, wenn sie gegenstandslos sind oder wenn die Gebühr für die Veröffentlichung in der Insolvenzverwalterliste trotz Zahlungsauftrags samt Hinweis auf diese Rechtsfolge nicht innerhalb der im Zahlungsauftrag bestimmten Leistungsfrist entrichtet wurde.
