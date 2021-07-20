@@ -82,7 +82,7 @@ C. RECHNUNGSABGRENZUNGSPOSTEN
   - E. RECHNUNGSABGRENZUNGSPOSTEN
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40236419","since":"2021-07-01","amended_by":"BGBl. II Nr. 324/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40236427","since":"2021-07-20","amended_by":"BGBl. II Nr. 324/2021"} -->
 
 **Gliederung der Gewinn- und Verlustrechnung**
 § 3. In der Gewinn- und Verlustrechnung sind, unbeschadet einer weiteren Gliederung, die nachstehend angeführten Posten gesondert und in der folgenden Reihenfolge auszuweisen:
@@ -107,7 +107,7 @@ C. RECHNUNGSABGRENZUNGSPOSTEN
 - 6. Personalaufwand
   - a) Löhne und Gehälter
   - – davon Refundierungen an den Bund für der Universität zugewiesene Beamtinnen und Beamte
-  - b) Aufwendungen für externe Lehre
+  - b) Aufwendungen für Lehre gemäß den Verwendungskategorien 17 und 18 Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, in der jeweils geltenden Fassung
   - c) Aufwendungen für Abfertigungen und Leistungen an betriebliche Vorsorgekassen
   - – davon Refundierungen an den Bund für der Universität zugewiesene Beamtinnen und Beamte
   - d) Aufwendungen für Altersversorgung
