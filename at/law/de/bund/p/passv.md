@@ -72,7 +72,7 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 (3) Bis zum Verbrauch bestehender Vorräte, längstens jedoch bis zum 31. Dezember 2015, dürfen gewöhnliche Reisepässe für bestimmte Anlassfälle (§ 2) im Umfang von 24 Seiten ausgestellt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40161422","since":"2014-03-04","amended_by":"BGBl. II Nr. 42/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40236442","since":"2021-07-21","amended_by":"BGBl. II Nr. 326/2021"} -->
 
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
 (2) Die §§ 1, 2, 6, 6a und die Anlage A in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, in Kraft; die Anlagen D und E in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten mit 28. August 2006 in Kraft.
@@ -80,6 +80,7 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 (4) Die §§ 6c Abs. 2 und 7 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 444/2011 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (5) Die §§ 2 Abs. 1, 6a Abs. 2 Z 3 und 6c Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 450/2012 treten mit 1. Jänner 2013 in Kraft.
 (6) Die Anlage E in der Fassung der Verordnung BGBl. II Nr. 42/2014 tritt mit Ablauf des auf die Kundmachung folgenden Tages in Kraft. Bis zum Vorliegen der drucktechnischen Voraussetzungen, längstens jedoch bis zum 30. April 2014, dürfen Diplomatenpässe nach dem Muster der Anlage E in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 450/2012, ausgestellt werden.
+(7) § 5, § 6b sowie Anlage F in der Fassung der Verordnung BGBl. II Nr. 326/2021 treten mit 2. August 2021 in Kraft. § 2, § 6c Abs. 4 erster Satz sowie Anlage B in der Fassung der Verordnung BGBl. II Nr. 326/2021 treten mit 1. April 2022 in Kraft. § 1, § 3, § 4, § 6, § 6a Abs. 2, § 6c Abs. 4 zweiter Satz sowie Anlage A, D und E in der Fassung der Verordnung BGBl. II Nr. 326/2021 treten mit 1. Juli 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116036","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
