@@ -28,13 +28,14 @@ language_status: "official"
 § 3. In der Anlage 3 werden die Lehrberufe festgelegt, die außerhalb des Berufsausbildungsgesetzes auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind und die mit auf Grund des Berufsausbildungsgesetzes eingerichteten Lehrberufen verwandt sind. Weiters wird festgelegt, in welchem Ausmaß die in jenen Lehrberufen zurückgelegte Lehrzeit auf die Dauer eines gemäß dem Berufsausbildungsgesetz eingerichteten Lehrberuf angerechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40233311","since":"2021-05-01","amended_by":"BGBl. II Nr. 193/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40236585","since":"2021-07-24","amended_by":"BGBl. II Nr. 332/2021"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 14. Mai 1975, BGBl. Nr. 268/1975, mit der die Lehrberufsliste erlassen wird, zuletzt geändert durch die Verordnung BGBl. II Nr. 186/2019, außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
 (3) Die Bestimmungen in der Anlage 1 betreffend den Lehrberuf Maurer/Maurerin und die bezughabenden Regelungen in den verwandten Lehrberufen Betonbau, Betonfertigungstechnik, Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau, Betonbauspezialist/ Betonbauspezialistin – Stahlbetonhochbau, Bodenleger/Bodenlegerin, Brunnen- und Grundbau, Fertigteilhausbauer/Fertigteilhausbauerin, Gleisbautechnik, Hochbau, Hochbauspezialist/Hochbau-spezialistin – Neubau, Hochbauspezialist/Hochbauspezialistin – Sanierung, Straßenerhaltungsfachmann/Straßenerhaltungsfachfrau, Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin, Tiefbau, Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau, Tiefbauspezialist/Tiefbauspezialistin – Siedlungswasserbau, Tiefbauspezialist/Tiefbauspezialistin – Baumaschinenbetrieb und Transportbetontechnik sowie die Bestimmungen in der Anlage 2 betreffend den Ersatz der Lehrabschlussprüfung im Lehrberuf Maurer/Maurerin durch die erfolgreich abgelegte Lehrabschlussprüfung in den Lehrberufen Hochbauspezialist/Hochbauspezialistin – Neubau und Hochbauspezialist/Hochbauspezialistin – Sanierung treten mit Ablauf des 31. Dezember 2022 außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
 (4) Die Anlage 1 in der Fassung der Z 1 bis 5 der Verordnung BGBl. II Nr. 273/2020 tritt mit 1. Juli 2020 in Kraft.
 (5) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 193/2021 tritt mit 1. Mai 2021 in Kraft.
+(6) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 332/2021 tritt mit 1. August 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40233313","since":"2021-05-01","amended_by":"BGBl. II Nr. 193/2021"} -->
