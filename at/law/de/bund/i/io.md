@@ -25,64 +25,57 @@ language_status: "official"
 § 1. Bei Zahlungsunfähigkeit oder Überschuldung (§§ 66 und 67) ist auf Antrag ein Insolvenzverfahren zu eröffnen. Die Bestimmungen dieses Bundesgesetzes sind, soweit nichts anderes angegeben ist, auf Sanierungsverfahren und Konkursverfahren anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40117909","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40236873","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Beginn der Wirkung, Insolvenzmasse**
-**§ 2.**
-(1) Die Rechtswirkungen der Eröffnung des Insolvenzverfahrens treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Inhalts des Insolvenzedikts folgt.
+§ 2. (1) Die Rechtswirkungen der Eröffnung des Insolvenzverfahrens treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Inhalts des Insolvenzedikts folgt.
 (2) Durch Eröffnung des Insolvenzverfahrens wird das gesamte der Exekution unterworfene Vermögen, das dem Schuldner zu dieser Zeit gehört oder das er während des Insolvenzverfahrens erlangt (Insolvenzmasse), dessen freier Verfügung entzogen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 29/2010)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40118382","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40236874","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Rechtshandlungen des Schuldners.**
-**§ 3.**
-(1) Rechtshandlungen des Schuldners nach der Eröffnung des Insolvenzverfahrens, welche die Insolvenzmasse betreffen, sind den Insolvenzgläubigern gegenüber unwirksam. Dem anderen Teil ist die Gegenleistung zurückzustellen, soweit sich die Masse durch sie bereichern würde.
+**Rechtshandlungen des Schuldners**
+§ 3. (1) Rechtshandlungen des Schuldners nach der Eröffnung des Insolvenzverfahrens, welche die Insolvenzmasse betreffen, sind den Insolvenzgläubigern gegenüber unwirksam. Dem anderen Teil ist die Gegenleistung zurückzustellen, soweit sich die Masse durch sie bereichern würde.
 (2) Durch Zahlung einer Schuld an den Schuldner nach der Eröffnung des Insolvenzverfahrens wird der Verpflichtete nicht befreit, es sei denn, daß das Geleistete der Insolvenzmasse zugewendet worden ist oder daß dem Verpflichteten zur Zeit der Leistung die Eröffnung des Insolvenzverfahrens nicht bekannt war und daß die Unkenntnis nicht auf einer Außerachtlassung der gehörigen Sorgfalt beruht (bekannt sein mußte).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40118383","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40236875","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Erwerb durch Erbschaft, Vermächtnis oder Zuwendung unter Lebenden.**
-**§ 4.**
-(1) Der Insolvenzverwalter kann an Stelle des Schuldners Erbschaften mit dem Vorbehalte der Rechtswohltat des Inventars antreten.
+**Erwerb durch Erbschaft, Vermächtnis oder Zuwendung unter Lebenden**
+§ 4. (1) Der Insolvenzverwalter kann an Stelle des Schuldners Erbschaften mit dem Vorbehalte der Rechtswohltat des Inventars antreten.
 (2) Tritt er eine Erbschaft nicht an oder lehnt er ein Vermächtnis oder die Annahme einer unentgeltlichen Zuwendung unter Lebenden ab, so scheidet das Recht aus der Insolvenzmasse aus.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40233183","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40236876","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Unterhalt des Schuldners und seiner Familie**
-**§ 5.**
-(1) Der Schuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Schuldner durch eigene Tätigkeit erwirbt oder was ihm während des Insolvenzverfahrens unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
+§ 5. (1) Der Schuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Schuldner durch eigene Tätigkeit erwirbt oder was ihm während des Insolvenzverfahrens unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
 (2) Soweit dem Schuldner nichts zu überlassen ist, hat der Insolvenzverwalter mit Zustimmung des Gläubigerausschusses ihm und seiner Familie das zu gewähren, was zu einer bescheidenen Lebensführung unerläßlich ist; jedoch ist der Schuldner aus der Masse nicht zu unterstützen, soweit er nach seinen Kräften zu einem Erwerb durch eigene Tätigkeit imstande ist.
 (3) Wohnt der Schuldner in einem zur Insolvenzmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Schuldners die Vorschriften des § 105 EO sinngemäß anzuwenden.
 (4) Das Insolvenzgericht hat dem Schuldner die Miet- und sonstigen Nutzungsrechte an Wohnungen zur freien Verfügung zu überlassen, wenn sie Wohnräume betreffen, die für den Schuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen unentbehrlich sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40118385","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40236877","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Wirkung in Ansehung von Rechtsstreitigkeiten**
-**§ 6.**
-(1) Rechtsstreitigkeiten, welche die Geltendmachung oder Sicherstellung von Ansprüchen auf das zur Insolvenzmasse gehörige Vermögen bezwecken, können nach der Eröffnung des Insolvenzverfahrens gegen den Schuldner weder anhängig noch fortgesetzt werden.
+§ 6. (1) Rechtsstreitigkeiten, welche die Geltendmachung oder Sicherstellung von Ansprüchen auf das zur Insolvenzmasse gehörige Vermögen bezwecken, können nach der Eröffnung des Insolvenzverfahrens gegen den Schuldner weder anhängig noch fortgesetzt werden.
 (2) Rechtsstreitigkeiten über Absonderungsansprüche und über Ansprüche auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen können auch nach der Eröffnung des Insolvenzverfahrens, jedoch nur gegen den Insolvenzverwalter anhängig gemacht und fortgesetzt werden.
 (3) Rechtsstreitigkeiten über Ansprüche, die das zur Insolvenzmasse gehörige Vermögen überhaupt nicht betreffen, insbesondere über Ansprüche auf persönliche Leistungen des Schuldners, können auch während des Insolvenzverfahrens gegen den Schuldner oder von ihm anhängig gemacht und fortgesetzt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40118386","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40236878","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Unterbrechung und Wiederaufnahme in anhängigen Rechtsstreitigkeiten**
-**§ 7.**
-(1) Alle anhängigen Rechtsstreitigkeiten, in denen der Schuldner Kläger oder Beklagter ist, mit Ausnahme der in § 6, Absatz 3, bezeichneten Streitigkeiten, werden durch die Eröffnung des Insolvenzverfahrens unterbrochen. Auf Streitgenossen des Schuldners wirkt die Unterbrechung nur dann, wenn sie mit dem Schuldner eine einheitliche Streitpartei bilden (§ 14 Z P. O.).
+§ 7. (1) Alle anhängigen Rechtsstreitigkeiten, in denen der Schuldner Kläger oder Beklagter ist, mit Ausnahme der in § 6, Absatz 3, bezeichneten Streitigkeiten, werden durch die Eröffnung des Insolvenzverfahrens unterbrochen. Auf Streitgenossen des Schuldners wirkt die Unterbrechung nur dann, wenn sie mit dem Schuldner eine einheitliche Streitpartei bilden (§ 14 Z P. O.).
 (2) Das Verfahren kann vom Insolvenzverwalter, von den Streitgenossen des Schuldners und vom Gegner aufgenommen werden.
 (3) Bei Rechtsstreitigkeiten über Ansprüche, die der Anmeldung im Insolvenzverfahren unterliegen, kann das Verfahren vor Abschluß der Prüfungstagsatzung nicht aufgenommen werden. An Stelle des Insolvenzverwalters können auch Insolvenzgläubiger, die die Forderung bei der Prüfungstagsatzung bestritten haben, das Verfahren aufnehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40118387","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40236879","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Ablehnung des Eintrittes in den Rechtsstreit.**
-**§ 8.**
-(1) Lehnt der Insolvenzverwalter den Eintritt in einen Rechtsstreit ab, in dem der Schuldner Kläger ist oder in dem gegen den Schuldner der Anspruch auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen geltend gemacht wird, so scheiden der Anspruch oder die vom Aussonderungskläger beanspruchten Sachen aus der Insolvenzmasse aus.
+**Ablehnung des Eintrittes in den Rechtsstreit**
+§ 8. (1) Lehnt der Insolvenzverwalter den Eintritt in einen Rechtsstreit ab, in dem der Schuldner Kläger ist oder in dem gegen den Schuldner der Anspruch auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen geltend gemacht wird, so scheiden der Anspruch oder die vom Aussonderungskläger beanspruchten Sachen aus der Insolvenzmasse aus.
 (2) Es gilt als Ablehnung des Insolvenzverwalters, wenn er nicht binnen einer vom Prozeßgerichte bestimmten Frist erklärt, in den Rechtsstreit einzutreten.
 (3) Das Verfahren kann in diesem Falle vom Schuldner, von dessen Streitgenossen und vom Gegner aufgenommen werden.
 
@@ -93,36 +86,32 @@ language_status: "official"
 § 8a. Die Bestimmungen betreffend Rechtsstreitigkeiten im Sinne dieses Bundesgesetzes gelten sinngemäß für Außerstreitverfahren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40118389","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40236880","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verjährung**
-**§ 9.**
-(1) Durch die Anmeldung im Insolvenzverfahren wird die Verjährung der angemeldeten Forderung unterbrochen. Die Verjährung der Forderung gegen den Schuldner beginnt von neuem mit dem Ablauf des Tages, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
+§ 9. (1) Durch die Anmeldung im Insolvenzverfahren wird die Verjährung der angemeldeten Forderung unterbrochen. Die Verjährung der Forderung gegen den Schuldner beginnt von neuem mit dem Ablauf des Tages, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
 (2) Wird ein Anspruch bei der Prüfungstagsatzung bestritten, so gilt die Verjährung vom Tage der Anmeldung bis zum Ablauf der für die Geltendmachung des Anspruches bestimmten Frist als gehemmt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40118390","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40236881","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Absonderungsrechte und ihnen gleichgestellte Rechte.**
-**§ 10.**
-(1) Nach der Eröffnung des Insolvenzverfahrens kann wegen einer Forderung gegen den Schuldner an den zur Insolvenzmasse gehörigen Sachen kein richterliches Pfand- oder Befriedigungsrecht erworben werden.
+**Absonderungsrechte und ihnen gleichgestellte Rechte**
+§ 10. (1) Nach der Eröffnung des Insolvenzverfahrens kann wegen einer Forderung gegen den Schuldner an den zur Insolvenzmasse gehörigen Sachen kein richterliches Pfand- oder Befriedigungsrecht erworben werden.
 (2) Zurückbehaltungsrechte sind im Insolvenzverfahren wie Pfandrechte zu behandeln.
 (3) Soweit in der Insolvenzordnung nichts anderes bestimmt ist, gelten die für Absonderungsgläubiger getroffenen Bestimmungen auch für persönliche Gläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Schuldners, insbesondere Buchforderungen, erworben haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40117910","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40236882","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Wirkung der Eröffnung des Insolvenzverfahrens auf Absonderungs- und Aussonderungsrechte.**
-**§ 11.**
-(1) Absonderungsrechte sowie Rechte auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen werden durch die Eröffnung des Insolvenzverfahrens nicht berührt.
+**Wirkung der Eröffnung des Insolvenzverfahrens auf Absonderungs- und Aussonderungsrechte**
+§ 11. (1) Absonderungsrechte sowie Rechte auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen werden durch die Eröffnung des Insolvenzverfahrens nicht berührt.
 (2) Die Erfüllung eines Aussonderungsanspruchs, die die Fortführung des Unternehmens gefährden könnte, kann vor Ablauf von sechs Monaten ab der Eröffnung des Insolvenzverfahrens nicht gefordert werden; das gilt nicht, wenn die Erfüllung zur Abwendung schwerer persönlicher oder wirtschaftlicher Nachteile des Berechtigten unerläßlich ist und eine Zwangsvollstreckung in anderes Vermögen des Schuldners zu einer vollständigen Befriedigung des Gläubigers nicht geführt hat oder voraussichtlich nicht führen wird. Diese Bestimmungen sind auch auf Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen anzuwenden.
 (3) Das Exekutionsgericht hat auf Antrag des Insolvenzverwalters oder auf Ersuchen des Insolvenzgerichts ein Exekutionsverfahren wegen eines Aussonderungs- oder eines Absonderungsanspruchs, ausgenommen die Begründung eines richterlichen Pfand- oder Befriedigungsrechts, so weit und so lange aufzuschieben, als der Berechtigte Erfüllung nicht verlangen kann. Die Frist des § 256 Abs. 2 EO verlängert sich um die Zeit der Aufschiebung. Das aufgeschobene Exekutionsverfahren ist nach Ablauf der Aufschiebungsfrist nur auf Antrag des Berechtigten wieder aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40233184","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40236883","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 12.**
-(1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Eröffnung des Insolvenzverfahrens; sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach § 152 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
+§ 12. (1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Eröffnung des Insolvenzverfahrens; sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach § 152 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
 (2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Insolvenzgerichts oder auf Antrag des Insolvenzverwalters das Verwertungsverfahren einzustellen. Die in § 256 Abs. 2 EO für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
 (3) Ist bei einer vor oder nach der Eröffnung des Insolvenzverfahrens durchgeführten Verwertung ein Erlös erzielt worden, so ist der auf ein solches Absonderungsrecht entfallende Teil in die Insolvenzmasse einzubeziehen.
 
@@ -166,51 +155,45 @@ Wird die Forderung mit dem im Sanierungsplan festgesetzten Betrag rechtzeitig vo
 § 12d. Die Zwangsverwaltung eines Unternehmens, einer Liegenschaft, eines Superädifikats oder eines Liegenschaftsanteils erlischt mit Ablauf des zur Zeit der Eröffnung des Insolvenzverfahrens laufenden Kalendermonats. Wird das Insolvenzverfahren nach dem 15. Tag des Monats eröffnet, so erlischt die Zwangsverwaltung erst mit Ablauf des folgenden Kalendermonats.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40118391","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40236884","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Grundbücherliche Eintragungen.**
-**§ 13.**
-Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbewegliche Sachen können auch nach der Eröffnung des Insolvenzverfahrens bewilligt und vollzogen werden, wenn sich der Rang der Eintragung nach einem vor der Eröffnung des Insolvenzverfahrens liegenden Tage richtet.
+**Grundbücherliche Eintragungen**
+§ 13. Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbewegliche Sachen können auch nach der Eröffnung des Insolvenzverfahrens bewilligt und vollzogen werden, wenn sich der Rang der Eintragung nach einem vor der Eröffnung des Insolvenzverfahrens liegenden Tage richtet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40118392","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40236885","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Unbestimmte und betagte Forderungen.**
-**§ 14.**
-(1) Forderungen, die nicht auf eine Geldleistung gerichtet sind oder deren Geldbetrag unbestimmt oder nicht in inländischer Währung festgesetzt ist, sind nach ihrem Schätzwert in inländischer Währung zur Zeit der Eröffnung des Insolvenzverfahrens geltend zu machen.
+**Unbestimmte und betagte Forderungen**
+§ 14. (1) Forderungen, die nicht auf eine Geldleistung gerichtet sind oder deren Geldbetrag unbestimmt oder nicht in inländischer Währung festgesetzt ist, sind nach ihrem Schätzwert in inländischer Währung zur Zeit der Eröffnung des Insolvenzverfahrens geltend zu machen.
 (2) Betagte Forderungen gelten im Insolvenzverfahren als fällig.
 (3) Betagte unverzinsliche Forderungen können nur in dem Betrage geltend gemacht werden, der mit Hinzurechnung der gesetzlichen Zinsen für die Zeit von der Eröffnung des Insolvenzverfahrens bis zur Fälligkeit dem vollen Betrage der Forderung gleichkommt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40118393","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40236886","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Forderungen auf wiederkehrende Leistungen.**
-**§ 15.**
-(1) Forderungen auf Entrichtung von Renten, Ruhe- und Unterhaltsgeldern oder anderen wiederkehrenden Leistungen von bestimmter Dauer sind unter Abzug der in § 14 Abs. 3 bezeichneten Zwischenzinsen zusammenzurechnen.
+**Forderungen auf wiederkehrende Leistungen**
+§ 15. (1) Forderungen auf Entrichtung von Renten, Ruhe- und Unterhaltsgeldern oder anderen wiederkehrenden Leistungen von bestimmter Dauer sind unter Abzug der in § 14 Abs. 3 bezeichneten Zwischenzinsen zusammenzurechnen.
 (2) Forderungen der in Absatz 1 bezeichneten Art von unbestimmter Dauer sind nach ihrem Schätzwert zur Zeit der Eröffnung des Insolvenzverfahrens geltend zu machen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12023257","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 16","id":"NOR40236887","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Bedingte Forderungen.**
-**§ 16.**
-(1) Wer eine bedingte Forderung hat, kann das Begehren auf Sicherstellung der Zahlung für den Fall des Eintrittes der aufschiebenden oder des Nichteintrittes der auflösenden Bedingung, wenn aber die Bedingung auflösend ist und wenn er für den Fall, daß die Bedingung eintritt, Sicherheit leistet, das Begehren auf Zahlung stellen.
+**Bedingte Forderungen**
+§ 16. (1) Wer eine bedingte Forderung hat, kann das Begehren auf Sicherstellung der Zahlung für den Fall des Eintrittes der aufschiebenden oder des Nichteintrittes der auflösenden Bedingung, wenn aber die Bedingung auflösend ist und wenn er für den Fall, daß die Bedingung eintritt, Sicherheit leistet, das Begehren auf Zahlung stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40118394","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40236888","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechte der Mitschuldner und Bürgen gegen die Insolvenzmasse**
-**§ 17.**
-(1) Mitschuldner zur ungeteilten Hand und Bürgen des Schuldners können im Insolvenzverfahren das Begehren auf Ersatz der vor oder nach der Eröffnung des Insolvenzverfahrens von ihnen auf die Forderung geleisteten Zahlungen stellen, soweit ihnen ein Rückgriff gegen den Schuldner zusteht.
+§ 17. (1) Mitschuldner zur ungeteilten Hand und Bürgen des Schuldners können im Insolvenzverfahren das Begehren auf Ersatz der vor oder nach der Eröffnung des Insolvenzverfahrens von ihnen auf die Forderung geleisteten Zahlungen stellen, soweit ihnen ein Rückgriff gegen den Schuldner zusteht.
 (2) In Ansehung der Zahlungen, die sie infolge ihrer Haftung etwa künftig treffen könnten, bleibt ihnen vorbehalten, ihre Ansprüche im Insolvenzverfahren für den Fall anzumelden, daß die Forderung von dem Gläubiger im Insolvenzverfahren nicht geltend gemacht wird.
 (3) Nach der Eröffnung des Insolvenzverfahrens können Mitverpflichtete des Schuldners die Forderung vom Gläubiger oder von einem Nachmanne, der gegen sie Rückgriff nehmen kann, einlösen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40118395","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40236889","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechte der Gläubiger gegen Mitverpflichtete**
-**§ 18.**
-(1) Haften dem Gläubiger mehrere Personen für dieselbe Forderung zur ungeteilten Hand, so kann der Gläubiger bis zu seiner vollen Befriedigung gegen jeden Schuldner, der sich im Insolvenzverfahren befindet, den ganzen Betrag der zur Zeit der Eröffnung des Insolvenzverfahrens noch ausständigen Forderung geltend machen.
+§ 18. (1) Haften dem Gläubiger mehrere Personen für dieselbe Forderung zur ungeteilten Hand, so kann der Gläubiger bis zu seiner vollen Befriedigung gegen jeden Schuldner, der sich im Insolvenzverfahren befindet, den ganzen Betrag der zur Zeit der Eröffnung des Insolvenzverfahrens noch ausständigen Forderung geltend machen.
 (2) Wenn sich nach der vollen Befriedigung des Gläubigers ein Überschuß ergibt, so findet bis zur Höhe dieses Überschusses das Rückgriffsrecht nach den allgemeinen gesetzlichen Bestimmungen statt.
 
 ## § 18a
@@ -220,18 +203,16 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 § 18a. Liegen die Voraussetzungen des § 16 EKEG vor, so können Insolvenzgläubiger nur den Ausfall oder, solange dieser nicht endgültig feststeht, den mutmaßlichen Ausfall geltend machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40118397","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40236890","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Aufrechnung.**
-**§ 19.**
-(1) Forderungen, die zur Zeit der Eröffnung des Insolvenzverfahrens bereits aufrechenbar waren, brauchen im Insolvenzverfahren nicht geltend gemacht zu werden.
+**Aufrechnung**
+§ 19. (1) Forderungen, die zur Zeit der Eröffnung des Insolvenzverfahrens bereits aufrechenbar waren, brauchen im Insolvenzverfahren nicht geltend gemacht zu werden.
 (2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Schuldners zur Zeit der Eröffnung des Insolvenzverfahrens noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§ 14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40193969","since":"2018-01-03","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40236891","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 20.**
-(1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner, über dessen Vermögen das Insolvenzverfahren eröffnet wurde, erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner der Insolvenzmasse die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners, über dessen Vermögen in der Folge das Insolvenzverfahren eröffnet wurde, Kenntnis hatte oder Kenntnis haben musste.
+§ 20. (1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner, über dessen Vermögen das Insolvenzverfahren eröffnet wurde, erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner der Insolvenzmasse die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners, über dessen Vermögen in der Folge das Insolvenzverfahren eröffnet wurde, Kenntnis hatte oder Kenntnis haben musste.
 (2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Schuldners weder Kenntnis hatte noch Kenntnis haben mußte.
 (3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Eröffnung des Insolvenzverfahrens auf Grund der §§ 21 bis 25 entstehen oder nach § 41, Absatz 2, wieder aufleben.
 (4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Insolvenzverfahrens aufgelöst worden sind, über
@@ -243,36 +224,32 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Insolvenzverfahrens über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40117915","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40236892","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Erfüllung von zweiseitigen Rechtsgeschäften.**
-**a) im allgemeinen.**
-**§ 21.**
-(1) Ist ein zweiseitiger Vertrag von dem Schuldner und dem anderen Teil zur Zeit der Eröffnung des Insolvenzverfahrens noch nicht oder nicht vollständig erfüllt worden, so kann der Insolvenzverwalter entweder an Stelle des Schuldners den Vertrag erfüllen und vom anderen Teil Erfüllung verlangen oder vom Vertrag zurücktreten.
+**Erfüllung von zweiseitigen Rechtsgeschäften**
+**a) im allgemeinen**
+§ 21. (1) Ist ein zweiseitiger Vertrag von dem Schuldner und dem anderen Teil zur Zeit der Eröffnung des Insolvenzverfahrens noch nicht oder nicht vollständig erfüllt worden, so kann der Insolvenzverwalter entweder an Stelle des Schuldners den Vertrag erfüllen und vom anderen Teil Erfüllung verlangen oder vom Vertrag zurücktreten.
 (2) Der Insolvenzverwalter muß sich darüber spätestens binnen einer vom Insolvenzgericht auf Antrag des anderen Teiles zu bestimmenden Frist erklären, widrigens angenommen wird, daß der Insolvenzverwalter vom Geschäfte zurücktritt. Die vom Insolvenzgericht zu bestimmende Frist darf frühestens drei Tage nach der Berichtstagsatzung enden. Im Falle des Rücktrittes kann der andere Teil den Ersatz des ihm verursachten Schadens als Insolvenzgläubiger verlangen. Ist der Schuldner zu einer nicht in Geld bestehenden Leistung verpflichtet, mit deren Erfüllung er in Verzug ist, so muss sich der Insolvenzverwalter unverzüglich nach Einlangen des Ersuchens des Vertragspartners, längstens aber innerhalb von fünf Arbeitstagen erklären. Erklärt er sich nicht binnen dieser Frist, so wird angenommen, dass er vom Geschäft zurücktritt.
 (3) Ist der andere Teil zur Vorausleistung verpflichtet, so kann er seine Leistung bis zur Bewirkung oder Sicherstellung der Gegenleistung verweigern, wenn ihm zur Zeit des Vertragsabschlusses die schlechten Vermögensverhältnisse des Schuldners nicht bekannt sein mußten.
 (4) Sind die geschuldeten Leistungen teilbar und hat der Gläubiger die ihm obliegende Leistung zur Zeit der Eröffnung des Insolvenzverfahrens bereits teilweise erbracht, so ist er mit dem der Teilleistung entsprechenden Betrag seiner Forderung auf die Gegenleistung Insolvenzgläubiger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40118416","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40236893","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**b) Fixgeschäfte.**
-**§ 22.**
-(1) War die Ablieferung von Waren, die einen Markt- oder Börsenpreis haben, genau zu einer festbestimmten Zeit oder binnen einer fest bestimmten Frist bedungen und tritt die Zeit oder der Ablauf der Frist erst nach der Eröffnung des Insolvenzverfahrens ein, so kann nicht Erfüllung verlangt, sondern nur Schadenersatz wegen Nichterfüllung gefordert werden.
+**b) Fixgeschäfte**
+§ 22. (1) War die Ablieferung von Waren, die einen Markt- oder Börsenpreis haben, genau zu einer festbestimmten Zeit oder binnen einer fest bestimmten Frist bedungen und tritt die Zeit oder der Ablauf der Frist erst nach der Eröffnung des Insolvenzverfahrens ein, so kann nicht Erfüllung verlangt, sondern nur Schadenersatz wegen Nichterfüllung gefordert werden.
 (2) Der Betrag des Schadenersatzes besteht in dem Unterschied zwischen dem Kaufpreis und dem Markt- oder Börsenpreis, der an dem Erfüllungsort oder an dem für diesen maßgebenden Handelsplatz für die am zweiten Werktage nach der Eröffnung des Insolvenzverfahrens mit der bedungenen Erfüllungszeit geschlossenen Geschäfte besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40117916","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40236894","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**c) Bestandverträge.**
-**§ 23.**
-Hat der Schuldner eine Sache in Bestand genommen, so kann der Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, den Vertrag unter Einhaltung der gesetzlichen oder der vereinbarten kürzeren Kündigungsfrist kündigen.
+**c) Bestandverträge**
+§ 23. Hat der Schuldner eine Sache in Bestand genommen, so kann der Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, den Vertrag unter Einhaltung der gesetzlichen oder der vereinbarten kürzeren Kündigungsfrist kündigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40118417","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40236895","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 24.**
-(1) Hat der Schuldner eine Sache in Bestand gegeben, so tritt der Insolvenzverwalter in den Vertrag ein. Eine aus dem öffentlichen Buche nicht ersichtliche Vorauszahlung des Bestandzinses kann dem Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, nur für die Zeit eingewendet werden, bis zu der das Bestandverhältnis im Falle unverzüglicher Kündigung unter Einhaltung der vereinbarten oder, in Ermangelung einer solchen, der gesetzlichen Kündigungsfrist dauern würde.
+§ 24. (1) Hat der Schuldner eine Sache in Bestand gegeben, so tritt der Insolvenzverwalter in den Vertrag ein. Eine aus dem öffentlichen Buche nicht ersichtliche Vorauszahlung des Bestandzinses kann dem Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, nur für die Zeit eingewendet werden, bis zu der das Bestandverhältnis im Falle unverzüglicher Kündigung unter Einhaltung der vereinbarten oder, in Ermangelung einer solchen, der gesetzlichen Kündigungsfrist dauern würde.
 (2) Jede Veräußerung der Bestandsache im Insolvenzverfahren hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
 
 ## § 25
@@ -313,11 +290,10 @@ vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Eröffnung des Insolvenzv
 (2) Die Vereinbarung eines Rücktrittsrechts oder der Vertragsauflösung für den Fall der Eröffnung eines Insolvenzverfahrens ist unzulässig, außer bei Verträgen nach § 20 Abs. 4.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40118418","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40236898","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Aufträge und Anträge.**
-**§ 26.**
-(1) Ein vom Schuldner erteilter Auftrag erlischt mit der Eröffnung des Insolvenzverfahrens.
+**Aufträge und Anträge**
+§ 26. (1) Ein vom Schuldner erteilter Auftrag erlischt mit der Eröffnung des Insolvenzverfahrens.
 (2) Anträge, die vor der Eröffnung des Insolvenzverfahrens vom Schuldner noch nicht angenommen worden sind, bleiben aufrecht, sofern nicht ein anderer Wille des Antragstellers aus den Umständen hervorgeht.
 (3) An Anträge des Schuldners, die vor der Eröffnung des Insolvenzverfahrens noch nicht angenommen worden sind, ist der Insolvenzverwalter nicht gebunden.
 
@@ -328,21 +304,19 @@ vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Eröffnung des Insolvenzv
 § 26a. Wurde dem Schuldner von einem nach dem EKEG erfassten Gesellschafter eine Sache zum Gebrauch überlassen, so kann die Sache vor Ablauf von einem Jahr ab der Eröffnung des Insolvenzverfahrens nicht zurückgefordert werden, wenn dadurch die Fortführung des Unternehmens gefährdet wäre. § 11 Abs. 3 gilt sinngemäß.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40118420","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40236899","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Zweiter Abschnitt.**
-**Anfechtung der vor Eröffnung des Insolvenzverfahrens vorgenommenen Rechtshandlungen.**
-**Anfechtungsrecht.**
-**§ 27.**
-Rechtshandlungen, die vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind und das Vermögen des Schuldners betreffen, können nach den Bestimmungen dieses Abschnittes angefochten und den Insolvenzgläubigern gegenüber als unwirksam erklärt werden.
+**Zweiter Abschnitt**
+**Anfechtung der vor Eröffnung des Insolvenzverfahrens vorgenommenen Rechtshandlungen**
+**Anfechtungsrecht**
+§ 27. Rechtshandlungen, die vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind und das Vermögen des Schuldners betreffen, können nach den Bestimmungen dieses Abschnittes angefochten und den Insolvenzgläubigern gegenüber als unwirksam erklärt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40118421","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40236900","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtung.**
-**a) wegen Benachteiligungsabsicht.**
-**§ 28.**
-Anfechtbar sind:
+**Anfechtung**
+**a) wegen Benachteiligungsabsicht**
+§ 28. Anfechtbar sind:
 - 1. Alle Rechtshandlungen, die der Schuldner in der dem anderen Teile bekannten Absicht, seine Gläubiger zu benachteiligen, in den letzten zehn Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommen hat;
 - 2. alle Rechtshandlungen, durch welche die Gläubiger des Schuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommen hat, wenn dem anderen Teile die Benachteiligungsabsicht bekannt sein mußte;
 - 3. alle Rechtshandlungen, durch welche die Gläubiger des Schuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens gegenüber seinem Ehegatten vor oder während der Ehe oder gegenüber anderen nahen Angehörigen oder zugunsten der genannten Personen vorgenommen hat, es sei denn, daß dem anderen Teile zur Zeit der Vornahme der Rechtshandlung eine Benachteiligungsabsicht des Schuldners weder bekannt war noch bekannt sein mußte;
@@ -350,66 +324,69 @@ Anfechtbar sind:
 - 4. die im letzten Jahre vor der Eröffnung des Insolvenzverfahrens vom Schuldner eingegangenen Kauf-, Tausch- und Lieferungsverträge, sofern der andere Teil in dem Geschäfte eine die Gläubiger benachteiligende Vermögensverschleuderung erkannte oder erkennen mußte.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40118422","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40236901","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtung unentgeltlicher und ihnen gleichgestellter Verfügungen.**
-**§ 29.**
-Anfechtbar sind folgende, in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
+**Anfechtung unentgeltlicher und ihnen gleichgestellter Verfügungen**
+§ 29. Anfechtbar sind folgende, in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
 - 1. unentgeltliche Verfügungen des Schuldners, soweit es sich nicht um die Erfüllung einer gesetzlichen Verpflichtung, um gebräuchliche Gelegenheitsgeschenke oder um Verfügungen in angemessener Höhe handelt, die zu gemeinnützigen Zwecken gemacht wurden oder durch die einer sittlichen Pflicht oder Rücksichten des Anstandes entsprochen worden ist;
 - 2. der Erwerb von Sachen des Schuldners zufolge obrigkeitlicher Verfügung, wenn das Entgelt aus den Mitteln des Schuldners geleistet worden ist. Sind diese Sachen von nahen Angehörigen des Schuldners erworben worden, so wird vermutet, daß das Entgelt aus den Mitteln des Schuldners geleistet worden ist.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 75/2009)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40118423","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40236902","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtung wegen Begünstigung.**
-**§ 30.**
-(1) Anfechtbar ist eine nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens oder in den letzten sechzig Tagen vorher vorgenommene Sicherstellung oder Befriedigung eines Gläubigers:
+**Anfechtung wegen Begünstigung**
+§ 30. (1) Anfechtbar ist eine nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens oder in den letzten sechzig Tagen vorher vorgenommene Sicherstellung oder Befriedigung eines Gläubigers:
 - 1. wenn der Gläubiger eine Sicherstellung oder Befriedigung erlangt hat, die er nicht oder nicht in der Art oder nicht in der Zeit zu beanspruchen hatte, es sei denn, daß er durch diese Rechtshandlung vor den anderen Gläubigern nicht begünstigt worden ist;
 - 2. wenn die Sicherstellung oder Befriedigung zugunsten naher Angehöriger vorgenommen worden ist, es sei denn, daß diesen die Absicht des Schuldners, sie vor den anderen Gläubigern zu begünstigen, weder bekannt war noch bekannt sein mußte;
 - 3. wenn sie zugunsten anderer als der unter Z 2 genannten Personen vorgenommen worden ist und diesen die Absicht des Schuldners, sie vor den anderen Gläubigern zu begünstigen, bekannt war oder bekannt sein mußte.
 (2) Die Anfechtung ist ausgeschlossen, wenn die Begünstigung früher als ein Jahr vor der Eröffnung des Insolvenzverfahrens stattgefunden hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40117919","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40236903","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Anfechtung wegen Kenntnis der Zahlungsunfähigkeit**
-**§ 31.**
-(1) Anfechtbar sind folgende, nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
+§ 31. (1) Anfechtbar sind folgende, nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
 - 1. Rechtshandlungen, durch die ein naher Angehöriger des Schuldners für seine Insolvenzforderung Sicherstellung oder Befriedigung erlangt, und alle vom Schuldner mit diesen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, es sei denn, dass dem nahen Angehörigen bei der Sicherstellung oder Befriedigung oder bei einem unmittelbar nachteiligen Rechtsgeschäft die Zahlungsunfähigkeit oder der Eröffnungsantrag weder bekannt war noch bekannt sein musste und dass bei einem sonst nachteiligen Rechtsgeschäft zudem der Eintritt eines Nachteils objektiv nicht vorhersehbar war;
 - 2. Rechtshandlungen, durch die ein anderer Insolvenzgläubiger Sicherstellung oder Befriedigung erlangt, und alle vom Schuldner mit anderen Personen eingegangenen, für die Gläubiger unmittelbar nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein musste,
 - 3. alle vom Schuldner mit anderen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein musste und der Eintritt eines Nachteils für die Insolvenzmasse objektiv vorhersehbar war. Eine solche objektive Vorhersehbarkeit liegt insbesondere dann vor, wenn ein Sanierungskonzept offensichtlich untauglich war.
 (2) Die Anfechtung ist ausgeschlossen, wenn die anfechtbaren Rechtshandlungen früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR40118425","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+## § 32
+<!-- {"label":"§ 32","id":"NOR40236904","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Wechsel- und Scheckzahlungen.**
-**§ 33.**
-(1) Wechselzahlungen des Schuldners können auf Grund der §§ 30, Z 2 und 3, und 31, Absatz 1, nicht zurückgefordert werden, wenn nach Wechselrecht der Empfänger bei Verlust des Wechselanspruches gegen andere Wechselschuldner zur Annahme der Zahlung verpflichtet war.
+§ 32. (1) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Schuldner oder dessen Ehegatten in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl- und Pflegekinder sowie Personen, die mit dem Schuldner in außerehelicher Gemeinschaft leben. Außereheliche Verwandtschaft ist der ehelichen gleichzustellen.
+(2) Ist der Schuldner eine juristische Person, eine Personengesellschaft oder ein sonstiges parteifähiges Gebilde, so gelten
+- 1. die Mitglieder des Leitungs- oder Aufsichtsorgans,
+- 2. die unbeschränkt haftenden Gesellschafter sowie
+- 3. Gesellschafter im Sinne des EKEG
+als nahe Angehörige des Schuldners. Das Gleiche gilt für solche Personen, auf die dies im letzten Jahr vor der Eröffnung des Insolvenzverfahrens zugetroffen hat, sowie für die in Abs. 1 aufgezählten nahen Angehörigen aller dieser Personen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40236905","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Wechsel- und Scheckzahlungen**
+§ 33. (1) Wechselzahlungen des Schuldners können auf Grund der §§ 30, Z 2 und 3, und 31, Absatz 1, nicht zurückgefordert werden, wenn nach Wechselrecht der Empfänger bei Verlust des Wechselanspruches gegen andere Wechselschuldner zur Annahme der Zahlung verpflichtet war.
 (2) Doch kann der Anfechtungsberechtigte die Erstattung der gezahlten Wechselsumme vom letzten Rückgriffsverpflichteten oder, wenn dieser den Wechsel für Rechnung eines Dritten begeben hatte, von dem Dritten verlangen, wenn dem letzten Rückgriffsverpflichteten oder dem Dritten zur Zeit, als er den Wechsel begab oder begeben ließ, die Begünstigungsabsicht, die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein mußte.
 (3) Die vorstehenden Bestimmungen sind auf Scheckzahlungen sinngemäß anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40118426","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40236906","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Einzelverkäufe.**
-**§ 34.**
-Leistungen auf Grund von Einzelverkäufen beweglicher Sachen im gewerbemäßigen Betriebe des Schuldners können nur unter den Voraussetzungen des § 28, Z 1 bis 3, angefochten werden.
+**Einzelverkäufe**
+§ 34. Leistungen auf Grund von Einzelverkäufen beweglicher Sachen im gewerbemäßigen Betriebe des Schuldners können nur unter den Voraussetzungen des § 28, Z 1 bis 3, angefochten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40118427","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40236907","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Exekution und Anfechtung.**
-**§ 35.**
-Die Anfechtung wird dadurch nicht ausgeschlossen, daß für die anzufechtende Handlung ein Exekutionstitel erworben oder daß sie durch Exekution bewirkt worden ist. Wird die Rechtshandlung für unwirksam erklärt, so erlischt den Insolvenzgläubigern gegenüber auch die Wirksamkeit des Exekutionstitels.
+**Exekution und Anfechtung**
+§ 35. Die Anfechtung wird dadurch nicht ausgeschlossen, daß für die anzufechtende Handlung ein Exekutionstitel erworben oder daß sie durch Exekution bewirkt worden ist. Wird die Rechtshandlung für unwirksam erklärt, so erlischt den Insolvenzgläubigern gegenüber auch die Wirksamkeit des Exekutionstitels.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40118428","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40236908","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtung von Unterlassungen.**
-**§ 36.**
-Als Rechtshandlungen sind auch Unterlassungen des Schuldners anzusehen, durch die er ein Recht verliert oder durch die gegen ihn vermögensrechtliche Ansprüche begründet, erhalten oder gesichert werden. Das gleiche gilt für die Unterlassung der Antretung einer Erbschaft.
+**Anfechtung von Unterlassungen**
+§ 36. Als Rechtshandlungen sind auch Unterlassungen des Schuldners anzusehen, durch die er ein Recht verliert oder durch die gegen ihn vermögensrechtliche Ansprüche begründet, erhalten oder gesichert werden. Das gleiche gilt für die Unterlassung der Antretung einer Erbschaft.
 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR40237001","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
@@ -427,86 +404,77 @@ Als Rechtshandlungen sind auch Unterlassungen des Schuldners anzusehen, durch di
 (2) Transaktionen nach § 18 Abs. 3 ReO, die angemessen und für die Umsetzung eines Restrukturierungsplans unmittelbar notwendig sind, sind nicht nach § 31 anfechtbar, wenn sie im Einklang mit dem vom Gericht bestätigten Restrukturierungsplan innerhalb von drei Monaten nach Eintritt der Rechtskraft der Bestätigung des Restrukturierungsplans durchgeführt werden und dem Anfechtungsgegner die Zahlungsunfähigkeit nicht bekannt war.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40117920","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40236909","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtungsbefugnis.**
-**Anhängige Rechtsstreitigkeiten.**
-**§ 37.**
-(1) Das Anfechtungsrecht wird vom Insolvenzverwalter ausgeübt.
+**Anfechtungsbefugnis**
+**Anhängige Rechtsstreitigkeiten**
+§ 37. (1) Das Anfechtungsrecht wird vom Insolvenzverwalter ausgeübt.
 (2) Anfechtungsansprüche, die von Insolvenzgläubigern außerhalb des Insolvenzverfahrens erhoben worden sind, sowie Exekutionen auf Grund von Titeln, die von Insolvenzgläubigern für ihre Anfechtungsansprüche erwirkt worden sind, können während des Insolvenzverfahrens nur vom Insolvenzverwalter verfolgt werden. Aus dem, was infolge solcher Ansprüche in die Insolvenzmasse gelangt, sind dem Gläubiger die Prozeßkosten vorweg zu ersetzen.
 (3) Sind über Anfechtungsklagen von Gläubigern Rechtsstreitigkeiten noch anhängig, so werden sie durch die Eröffnung des Insolvenzverfahrens unterbrochen. Der Insolvenzverwalter kann an Stelle des Gläubigers in den Rechtsstreit eintreten oder den Eintritt ablehnen. Auf die Ablehnung findet die Bestimmung des § 8, Absatz 2, Anwendung.
 (4) Lehnt der Insolvenzverwalter den Eintritt in den Rechtsstreit ab, so kann das Verfahren von den Parteien nur in Ansehung der Prozeßkosten aufgenommen und fortgesetzt werden. Durch die Ablehnung wird das Recht des Insolvenzverwalters, nach den Bestimmungen dieses Bundesgesetzes anzufechten, nicht ausgeschlossen.
 (5) Die Bestimmungen der Absätze 1 bis 4 gelten nicht für Anfechtungsansprüche, die Absonderungsgläubigern nach der Anfechtungsordnung zur Wahrung ihres Rechtes auf abgesonderte Befriedigung und zur Bestreitung des Anspruches eines anderen Absonderungsgläubigers auf dieselbe Sache zustehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40118429","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40236910","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anfechtungsgegner.**
-**§ 38.**
-(1) Die gegen den Erblasser begründete Anfechtung ist auch gegen den Erben zulässig.
+**Anfechtungsgegner**
+§ 38. (1) Die gegen den Erblasser begründete Anfechtung ist auch gegen den Erben zulässig.
 (2) Gegen einen anderen Rechtsnachfolger oder Rechtsnehmer ist die gegen seinen Rechtsvorgänger begründete Anfechtung nur zulässig:
 - 1. wenn ihm zur Zeit seines Erwerbes Umstände bekannt waren oder bekannt sein mußten, die das Anfechtungsrecht gegen seinen Vorgänger begründen;
 - 2. wenn sein Erwerb auf einer unentgeltlichen Verfügung seines Vorgängers beruht;
 - 3. wenn er ein naher Angehöriger des Schuldners ist, es sei denn, daß ihm zur Zeit seines Erwerbes die Umstände, die das Anfechtungsrecht gegen seinen Vorgänger begründen, weder bekannt waren noch bekannt sein mußten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40118430","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40236911","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Inhalt des Anfechtungsanspruches.**
-**§ 39.**
-(1) Was durch die anfechtbare Handlung dem Vermögen des Schuldners entgangen oder daraus veräußert oder aufgegeben worden ist, muß zur Insolvenzmasse geleistet werden; ist dies nicht tunlich, so ist Ersatz zu leisten.
+**Inhalt des Anfechtungsanspruches**
+§ 39. (1) Was durch die anfechtbare Handlung dem Vermögen des Schuldners entgangen oder daraus veräußert oder aufgegeben worden ist, muß zur Insolvenzmasse geleistet werden; ist dies nicht tunlich, so ist Ersatz zu leisten.
 (2) Der zur Leistung Verpflichtete ist als unredlicher Besitzer anzusehen, dessen Erbe jedoch nur dann, wenn ihm die Umstände, die das Anfechtungsrecht gegen den Erblasser begründen, bekannt waren oder bekannt sein mußten.
 (3) Der gutgläubige Empfänger einer unentgeltlichen Leistung hat diese nur soweit zu erstatten, als er durch sie bereichert ist, es sei denn, daß sein Erwerb auch als entgeltlicher anfechtbar wäre.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40118431","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40236912","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 40.**
-Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte erworben, so ist derjenige, während dessen Besitz die Belastung stattgefunden hat, zum Ersatze des Schadens an die Insolvenzmasse verpflichtet, wenn sein Erwerb anfechtbar war. Die Bestimmung des § 39, Absatz 3, findet Anwendung.
+§ 40. Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte erworben, so ist derjenige, während dessen Besitz die Belastung stattgefunden hat, zum Ersatze des Schadens an die Insolvenzmasse verpflichtet, wenn sein Erwerb anfechtbar war. Die Bestimmung des § 39, Absatz 3, findet Anwendung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40118432","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40236913","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Ansprüche des Anfechtungsgegners.**
-**§ 41.**
-(1) Der Anfechtungsgegner kann die Zurückstellung seiner Gegenleistung aus der Insolvenzmasse verlangen, soweit sie in dieser noch unterscheidbar vorhanden ist oder soweit die Masse um ihren Wert bereichert ist.
+**Ansprüche des Anfechtungsgegners**
+§ 41. (1) Der Anfechtungsgegner kann die Zurückstellung seiner Gegenleistung aus der Insolvenzmasse verlangen, soweit sie in dieser noch unterscheidbar vorhanden ist oder soweit die Masse um ihren Wert bereichert ist.
 (2) Eine weitergehende Forderung auf Erstattung der Gegenleistung sowie die infolge Erstattung einer anfechtbaren Leistung an die Masse wieder auflebende Forderung können nur als Insolvenzforderungen geltend gemacht werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40118433","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40236914","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Unzulässigkeit der Aufrechnung.**
-**§ 42.**
-Gegen den Anfechtungsanspruch kann eine Forderung an den Schuldner nicht aufgerechnet werden.
+**Unzulässigkeit der Aufrechnung**
+§ 42. Gegen den Anfechtungsanspruch kann eine Forderung an den Schuldner nicht aufgerechnet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40193971","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40236915","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Geltendmachung des Anfechtungsrechtes.**
-**§ 43.**
-(1) Die Anfechtung kann durch Klage oder Einrede geltend gemacht werden.
+**Geltendmachung des Anfechtungsrechtes**
+§ 43. (1) Die Anfechtung kann durch Klage oder Einrede geltend gemacht werden.
 (2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Eröffnung des Insolvenzverfahrens geltend gemacht werden. Die Frist ist ab Annahme eines Sanierungsplanvorschlags bis zum Eintritt der Rechtskraft des Beschlusses, mit dem die Bestätigung versagt wird, gehemmt. Die Jahresfrist verlängert sich, wenn Insolvenzverwalter und Anfechtungsgegner dies vereinbaren. Die Verlängerung darf nur einmal vereinbart werden und darf drei Monate nicht übersteigen.
 (3) Der Anfechtungsberechtigte kann beim Prozeßgericht um die Anmerkung der Klage bei den bücherlichen Einlagen ansuchen, bei denen die Durchführung des Anfechtungsanspruches Eintragungen erfordert.
 (4) Diese Anmerkung hat zur Folge, daß das Urteil über die Anfechtungsklage auch gegen Personen wirkt, die nach der Anmerkung bücherliche Rechte erworben haben.
 (5) Soweit das Anfechtungsrecht vom Insolvenzverwalter oder von den Insolvenzgläubigern nach § 189 ausgeübt wird, ist das Insolvenzgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Insolvenzverwalter in einen anhängigen Rechtsstreit eintritt (§ 37 Abs. 3).
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40118435","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40236916","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Zweites Hauptstück.**
-**Ansprüche im Insolvenzverfahren.**
-**Aussonderungsansprüche.**
-**§ 44.**
-(1) Befinden sich in der Insolvenzmasse Sachen, die dem Schuldner ganz oder zum Teile nicht gehören, so ist das dingliche oder persönliche Recht auf Aussonderung nach den allgemeinen Rechtsgrundsätzen zu beurteilen.
+**Zweites Hauptstück**
+**Ansprüche im Insolvenzverfahren**
+**Aussonderungsansprüche**
+§ 44. (1) Befinden sich in der Insolvenzmasse Sachen, die dem Schuldner ganz oder zum Teile nicht gehören, so ist das dingliche oder persönliche Recht auf Aussonderung nach den allgemeinen Rechtsgrundsätzen zu beurteilen.
 (2) Ist eine solche Sache nach der Eröffnung des Insolvenzverfahrens veräußert worden, so kann der Berechtigte, unbeschadet weitergehender Ersatzansprüche, die Aussonderung des bereits geleisteten Entgeltes aus der Masse, wenn aber das Entgelt noch nicht geleistet worden ist, die Abtretung des Rechtes auf das ausstehende Entgelt verlangen.
 (3) Sind dem Schuldner oder dem Insolvenzverwalter Auslagen zu vergüten, die für die zurückzustellende Sache oder zur Erzielung des Entgeltes aufgewendet worden sind, so sind sie vom Aussonderungsberechtigten Zug um Zug zu ersetzen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40118436","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 45","id":"NOR40236917","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verfolgungsrecht**
-**§ 45.**
-Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Schuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Eröffnung des Insolvenzverfahrens am Ablieferungsorte angekommen und in die Gewahrsame des Schuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
+§ 45. Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Schuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Eröffnung des Insolvenzverfahrens am Ablieferungsorte angekommen und in die Gewahrsame des Schuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40117921","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -526,10 +494,9 @@ Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort 
 - 8. die Belohnung der bevorrechteten Gläubigerschutzverbände.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40193970","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 47","id":"NOR40236918","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 47.**
-(1) Aus der Insolvenzmasse sind vor allem die Masseforderungen, und zwar aus der Masse, auf die sie sich beziehen, zu berichtigen.
+§ 47. (1) Aus der Insolvenzmasse sind vor allem die Masseforderungen, und zwar aus der Masse, auf die sie sich beziehen, zu berichtigen.
 (2) Können die Masseforderungen nicht vollständig befriedigt werden, so sind sie nacheinander wie folgt zu zahlen:
 - 1. die unter § 46 Z 1 fallenden, vom Insolvenzverwalter vorschußweise bestrittenen Barauslagen,
 - 2. die übrigen Kosten des Verfahrens nach § 46 Z 1,
@@ -541,20 +508,18 @@ Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befri
 (3) Im Zweifel, ob sich Masseforderungen auf die gemeinschaftliche oder auf eine besondere Masse beziehen, gilt das erste. Darüber entscheidet das Insolvenzgericht nach Vornahme der erforderlichen Erhebungen (§ 254 Abs. 5) unter Ausschluß des Rechtsweges.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40117923","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40236919","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Absonderungsansprüche.**
-**§ 48.**
-(1) Gläubiger, die Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen des Schuldners haben (Absonderungsgläubiger), schließen, soweit ihre Forderungen reichen, die Insolvenzgläubiger von der Zahlung aus diesen Sachen (Sondermassen) aus. Während des Insolvenzverfahrens anfallende Zinsen können bis zum Ablauf von sechs Monaten ab der Verfahrenseröffnung nur in der für die vertragsgemäße Zahlung vereinbarten Höhe geltend gemacht werden. Sind für die vertragsgemäße Zahlung keine Zinsen vereinbart, sind die gesetzlichen Zinsen maßgebend. Die Beschränkung entfällt, wenn das Insolvenzverfahren nach § 123a aufgehoben wird.
+**Absonderungsansprüche**
+§ 48. (1) Gläubiger, die Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen des Schuldners haben (Absonderungsgläubiger), schließen, soweit ihre Forderungen reichen, die Insolvenzgläubiger von der Zahlung aus diesen Sachen (Sondermassen) aus. Während des Insolvenzverfahrens anfallende Zinsen können bis zum Ablauf von sechs Monaten ab der Verfahrenseröffnung nur in der für die vertragsgemäße Zahlung vereinbarten Höhe geltend gemacht werden. Sind für die vertragsgemäße Zahlung keine Zinsen vereinbart, sind die gesetzlichen Zinsen maßgebend. Die Beschränkung entfällt, wenn das Insolvenzverfahren nach § 123a aufgehoben wird.
 (2) Was nach Befriedigung der Absonderungsgläubiger von den Sondermassen übrig bleibt, fließt in die gemeinschaftliche Insolvenzmasse.
 (3) Absonderungsgläubiger, denen zugleich ein persönlicher Anspruch gegen den Schuldner zusteht, können ihre Forderung gleichzeitig als Insolvenzgläubiger geltend machen.
 (4) Das dem Bestandgeber nach § 1101 a. b. G. B. zustehende Pfandrecht kann in Ansehung des Bestandzinses für eine frühere Zeit als das letzte Jahr vor der Eröffnung des Insolvenzverfahrens nicht geltend gemacht werden. Diese Bestimmung findet auf das Pfandrecht des Verpächters landwirtschaftlicher Liegenschaften keine Anwendung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40118437","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40236920","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 49.**
-(1) Aus den Nutzungen sowie aus dem Erlös einer zur Sondermasse gehörigen Sache sind vor den Absonderungsgläubigern die Kosten der besonderen Verwaltung, Verwertung und Verteilung der Sondermasse zu berichtigen.
+§ 49. (1) Aus den Nutzungen sowie aus dem Erlös einer zur Sondermasse gehörigen Sache sind vor den Absonderungsgläubigern die Kosten der besonderen Verwaltung, Verwertung und Verteilung der Sondermasse zu berichtigen.
 (2) Für die Rangordnung der Ansprüche, die aus den Sondermassen zu befriedigen sind, gelten bei allen Veräußerungen im Insolvenzverfahren die Vorschriften der Exekutionsordnung.
 
 ## § 50
@@ -576,11 +541,10 @@ Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befri
   - c) wenn das Beschäftigungsverhältnis nach Eröffnung des Insolvenzverfahrens nicht nach § 25 vom Arbeitnehmer (arbeitnehmerähnliche Person) gelöst wird und dies nicht auf eine Rechtshandlung oder ein sonstiges Verhalten des Insolvenzverwalters zurückzuführen ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40118439","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40236921","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Nebengebühren und Ersatzforderungen.**
-**§ 54.**
-(1) Die bis zur Eröffnung des Insolvenzverfahrens entstandenen Nebengebühren stehen mit den Forderungen im gleichen Range.
+**Nebengebühren und Ersatzforderungen**
+§ 54. (1) Die bis zur Eröffnung des Insolvenzverfahrens entstandenen Nebengebühren stehen mit den Forderungen im gleichen Range.
 (2) Forderungen auf Ersatz einer für den Schuldner bezahlten Schuld genießen den Rang der bezahlten Forderung.
 
 ## § 56
@@ -604,30 +568,28 @@ Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befri
 (3) Forderungen aufgrund von Finanzierungen, Zwischenfinanzierungen und Transaktionen nach §§ 36a und 36b sind nur dann nachrangige Forderungen, wenn die Nachrangigkeit vereinbart wurde.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40118442","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40236923","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Ausgeschlossene Ansprüche.**
-**§ 58.**
-Als Insolvenzforderungen können nicht geltend gemacht werden:
+**Ausgeschlossene Ansprüche**
+§ 58. Als Insolvenzforderungen können nicht geltend gemacht werden:
 - 1. die seit der Eröffnung des Insolvenzverfahrens laufenden Zinsen von Insolvenzforderungen sowie Kosten, die den einzelnen Gläubigern aus ihrer Teilnahme am Verfahren erwachsen;
 - 2. Geldstrafen wegen strafbarer Handlungen jeder Art;
 - 3. Ansprüche aus Schenkungen und im Verlassenschaftsinsolvenzverfahren auch Ansprüche aus Vermächtnissen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40117926","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 59","id":"NOR40236924","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Drittes Hauptstück.**
-**Wirkungen der Aufhebung des Insolvenzverfahrens.**
+**Drittes Hauptstück**
+**Wirkungen der Aufhebung des Insolvenzverfahrens**
 **Rechte des Schuldners nach Aufhebung des Insolvenzverfahrens**
 § 59. Durch den rechtskräftigen Beschluss des Insolvenzgerichts, dass der Sanierungsplan oder der Zahlungsplan bestätigt, das Abschöpfungsverfahren eingeleitet oder aus sonstigen Gründen das Insolvenzverfahren aufgehoben wird, tritt der Schuldner wieder in das Recht, über sein Vermögen frei zu verfügen, soweit dieses Bundesgesetz nicht eine Einschränkung festlegt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40118443","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40236925","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechte der Gläubiger nach Aufhebung des Insolvenzverfahrens**
 **a) Klagerecht**
-**§ 60.**
-(1) Insolvenzgläubiger können, gleichviel ob sie ihre Forderungen im Insolvenzverfahren angemeldet haben oder nicht, ihre unberichtigten Forderungen auf das zur freien Verfügung bleibende oder nach der Aufhebung des Insolvenzverfahrens erworbene Vermögen des Schuldners geltend machen. Ist das Insolvenzverfahren infolge Bestätigung eines Sanierungsplans aufgehoben (§ 152b Abs. 2), so gilt dies auch für Massegläubiger.
+§ 60. (1) Insolvenzgläubiger können, gleichviel ob sie ihre Forderungen im Insolvenzverfahren angemeldet haben oder nicht, ihre unberichtigten Forderungen auf das zur freien Verfügung bleibende oder nach der Aufhebung des Insolvenzverfahrens erworbene Vermögen des Schuldners geltend machen. Ist das Insolvenzverfahren infolge Bestätigung eines Sanierungsplans aufgehoben (§ 152b Abs. 2), so gilt dies auch für Massegläubiger.
 (2) Wenn der Schuldner eine Insolvenzforderung nicht ausdrücklich bestritten hat, bindet ihre Feststellung die Gerichte und, wenn besondere Gesetze nichts anderes bestimmen, auch die Verwaltungsbehörden. Leistungsklagen über solche Forderungen bleiben zulässig; jedoch sind dem unterlegenen Beklagten die Prozeßkosten zu ersetzen, es sei denn, er hat die Abweisung des Klagebegehrens beantragt oder der Kläger benötigt das Urteil zur Zwangsvollstreckung in einem Staat, der Auszüge aus dem Anmeldungsverzeichnis eines österreichischen Gerichtes nicht als Exekutionstitel anerkennt.
 
 ## § 61
@@ -637,14 +599,13 @@ Als Insolvenzforderungen können nicht geltend gemacht werden:
 § 61. Wenn eine Forderung im Insolvenzverfahren festgestellt und vom Schuldner nicht ausdrücklich bestritten worden ist, kann wegen dieser Forderung auch auf Grund der Eintragung in das Anmeldungsverzeichnis auf das zur freien Verfügung bleibende oder nach der Aufhebung des Insolvenzverfahrens erworbene Vermögen des Schuldners Exekution geführt werden. Bestehen zugunsten derselben Forderung mehrere Exekutionstitel und ist auf Grund eines von ihnen die Exekution bewilligt worden, so ist während der Dauer des hierauf beruhenden Exekutionsverfahrens die Bewilligung der Exekution auf Grund eines anderen Exekutionstitels unzulässig; eine dennoch bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40118445","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 62","id":"NOR40236926","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Vorbehalt für den Sanierungsplan.**
-**§ 62.**
-Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufhebung des Insolvenzverfahrens durch Sanierungsplan nicht berührt.
+**Vorbehalt für den Sanierungsplan**
+§ 62. Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufhebung des Insolvenzverfahrens durch Sanierungsplan nicht berührt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40193972","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 63","id":"NOR40236927","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Zweiter Teil**
 **Insolvenzverfahren**
@@ -652,9 +613,8 @@ Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufh
 **Allgemeine Vorschriften**
 **Erster Abschnitt**
 **Gerichtsbarkeit im Insolvenzverfahren**
-**Zuständigkeit.**
-**§ 63.**
-(1) Für das Insolvenzverfahren ist der Gerichtshof erster Instanz (Insolvenzgericht) zuständig, in dessen Sprengel der Schuldner im Zeitpunkt der Antragstellung sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
+**Zuständigkeit**
+§ 63. (1) Für das Insolvenzverfahren ist der Gerichtshof erster Instanz (Insolvenzgericht) zuständig, in dessen Sprengel der Schuldner im Zeitpunkt der Antragstellung sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
 (2) Betreibt der Schuldner im Inland kein Unternehmen und hat er im Inland keinen gewöhnlichen Aufenthalt, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich eine Niederlassung, mangels einer solchen Vermögen des Schuldners befindet.
 (3) Sind mehrere Gerichte zuständig, so entscheidet das Zuvorkommen mit der Eröffnung des Insolvenzverfahrens.
 
@@ -670,30 +630,27 @@ Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufh
 § 64. Das Handelsgericht Wien ist Insolvenzgericht für den Bereich des Landesgerichts für Zivilrechtssachen Wien.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40118447","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 65","id":"NOR40236928","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 65.**
-Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen einer eingetragenen Personengesellschaft oder im Laufe eines solchen Insolvenzverfahrens das Insolvenzverfahren über das Privatvermögen eines unbeschränkt haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftsinsolvenzverfahren anhängig ist.
+§ 65. Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen einer eingetragenen Personengesellschaft oder im Laufe eines solchen Insolvenzverfahrens das Insolvenzverfahren über das Privatvermögen eines unbeschränkt haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftsinsolvenzverfahren anhängig ist.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40118448","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40236929","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Zweiter Abschnitt.**
-**Eröffnung des Insolvenzverfahrens.**
+**Zweiter Abschnitt**
+**Eröffnung des Insolvenzverfahrens**
 **Erster Unterabschnitt**
 **Allgemeine Voraussetzungen**
-**Zahlungsunfähigkeit.**
-**§ 66.**
-(1) Die Eröffnung des Insolvenzverfahrens setzt voraus, daß der Schuldner zahlungsunfähig ist.
+**Zahlungsunfähigkeit**
+§ 66. (1) Die Eröffnung des Insolvenzverfahrens setzt voraus, daß der Schuldner zahlungsunfähig ist.
 (2) Zahlungsunfähigkeit ist insbesondere anzunehmen, wenn der Schuldner seine Zahlungen einstellt.
 (3) Zahlungsunfähigkeit setzt nicht voraus, daß Gläubiger andrängen. Der Umstand, daß der Schuldner Forderungen einzelner Gläubiger ganz oder teilweise befriedigt hat oder noch befriedigen kann, begründet für sich allein nicht die Annahme, daß er zahlungsfähig ist.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40117928","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 67","id":"NOR40236930","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Überschuldung.**
-**§ 67.**
-(1) Die Eröffnung des Insolvenzverfahrens über eingetragene Personengesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
+**Überschuldung**
+§ 67. (1) Die Eröffnung des Insolvenzverfahrens über eingetragene Personengesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
 (2) Die auf die Zahlungsunfähigkeit sich beziehenden Vorschriften dieses Bundesgesetzes gelten in diesen Fällen sinngemäß auch für die Überschuldung.
 (3) Bei der Prüfung, ob rechnerische Überschuldung vorliegt, sind Verbindlichkeiten auch solche aus Eigenkapital ersetzenden Leistungen dann nicht zu berücksichtigen, wenn der Gläubiger erklärt, dass er Befriedigung erst nach Beseitigung eines negativen Eigenkapitals (§ 225 Abs. 1 HGB) oder im Fall der Liquidation nach Befriedigung aller Gläubiger begehrt und dass wegen dieser Verbindlichkeiten kein Insolvenzverfahren eröffnet zu werden braucht.
 
@@ -705,11 +662,10 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (2) Wird ein Insolvenzverfahren über das Vermögen einer aufgelösten juristischen Person oder eingetragenen Personengesellschaft nicht eröffnet, weil das Vermögen bereits verteilt wurde, so sind dieser Beschluss und der Eintritt der Rechtskraft dieses Beschlusses öffentlich bekanntzumachen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40221590","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 69","id":"NOR40236931","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Antrag des Schuldners**
-**§ 69.**
-(1) Auf Antrag des Schuldners ist das Insolvenzverfahren sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Insolvenzverfahrens ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
+§ 69. (1) Auf Antrag des Schuldners ist das Insolvenzverfahren sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Insolvenzverfahrens ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
 (2) Liegen die Voraussetzungen für die Eröffnung des Insolvenzverfahrens (§§ 66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung sorgfältig betrieben worden ist.
 (2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben Epidemie, Pandemie oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs. 2 auf 120 Tage.
 (3) Die Verpflichtung nach Abs. 2 trifft natürliche Personen, die unbeschränkt haftenden Gesellschafter und Liquidatoren einer eingetragenen Personengesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits eingetragene Personengesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
@@ -718,11 +674,10 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (5) Die Insolvenzgläubiger können Schadenersatzansprüche wegen einer Verschlechterung der Insolvenzquote infolge einer Verletzung der Verpflichtung nach Abs. 2 erst nach Rechtskraft der Aufhebung des Insolvenzverfahrens geltend machen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40124529","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40236932","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Antrag eines Gläubigers**
-**§ 70.**
-(1) Auf Antrag eines Gläubigers ist das Insolvenzverfahren unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine wenngleich nicht fällige Insolvenzforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist.
+§ 70. (1) Auf Antrag eines Gläubigers ist das Insolvenzverfahren unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine wenngleich nicht fällige Insolvenzforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist.
 (2) Der Antrag ist dem Schuldner zuzustellen. Eine Belehrung über die Eröffnung eines Sanierungsverfahrens bei rechtzeitiger Vorlage eines Sanierungsplans ist anzuschließen. Das Gericht hat den Schuldner und sonstige Auskunftspersonen (§ 254 Abs. 5) zu vernehmen, wenn es rechtzeitig möglich ist; jedoch ist der Antrag ohne Anhörung sofort abzuweisen, wenn er offenbar unbegründet ist, insbesondere, wenn die Glaubhaftmachung nicht erbracht ist, oder wenn er offenbar missbräuchlich gestellt ist. Zur Vernehmung bestimmte Tagsatzungen dürfen nur von Amts wegen und nicht zum Zwecke des Abschlusses von Ratenvereinbarungen erstreckt werden.
 (3) Ein vom Gläubiger zurückgezogener Antrag auf Eröffnung des Insolvenzverfahrens kann unter Berufung auf dieselbe Forderung nicht vor Ablauf von sechs Monaten erneuert werden.
 (4) Bei der Entscheidung über den Antrag auf Eröffnung eines Insolvenzverfahrens ist nicht zu berücksichtigen, daß der Gläubiger den Antrag auf Eröffnung eines Insolvenzverfahrens zurückgezogen hat oder daß die Forderung des Gläubigers nach dem Antrag auf Eröffnung eines Insolvenzverfahrens befriedigt worden ist. Wenn der Schuldner eine solche Befriedigung oder das Vorliegen einer Stundungsvereinbarung mit dem Gläubiger bescheinigt, so reicht dies allein nicht aus, um das Vorliegen der Zahlungsunfähigkeit zu entkräften. Weist das Gericht den Antrag auf Eröffnung eines Insolvenzverfahrens dennoch ab, so ist der Beschluß auch den bevorrechteten Gläubigerschutzverbänden zuzustellen.
@@ -819,11 +774,10 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (5) Über Rekurse gegen Beschlüsse, mit denen einstweilige Vorkehrungen angeordnet, geändert oder aufgehoben werden, entscheidet das Gericht zweiter Instanz endgültig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40193975","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40236933","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Bekanntmachung der Eröffnung des Insolvenzverfahrens.**
-**§ 74.**
-(1) Die Eröffnung des Insolvenzverfahrens ist durch ein Edikt öffentlich bekanntzumachen, wobei das Verfahren ausdrücklich entweder als Konkursverfahren oder als Sanierungsverfahren zu bezeichnen ist.
+**Bekanntmachung der Eröffnung des Insolvenzverfahrens**
+§ 74. (1) Die Eröffnung des Insolvenzverfahrens ist durch ein Edikt öffentlich bekanntzumachen, wobei das Verfahren ausdrücklich entweder als Konkursverfahren oder als Sanierungsverfahren zu bezeichnen ist.
 (2) Das Edikt hat zu enthalten:
 - 1. das Datum der Eröffnung des Insolvenzverfahrens,
 - 2. das Gericht, das das Insolvenzverfahren eröffnet hat, und das Aktenzeichen des Verfahrens,
@@ -854,11 +808,10 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 § 76. Die gesetzlichen Interessenvertretungen (§ 75 Abs. 2) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice können sich innerhalb dreier Wochen über die im § 81a Abs. 1 bezeichneten Umstände äußern. Die Äußerungen sind dem Insolvenzverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40118458","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 77","id":"NOR40236934","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anmerkung der Eröffnung des Insolvenzverfahrens.**
-**§ 77.**
-Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfahrens im öffentlichen Buche bei den Liegenschaften und Forderungen des Schuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Schuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Eröffnung des Insolvenzverfahrens angemerkt wird.
+**Anmerkung der Eröffnung des Insolvenzverfahrens**
+§ 77. Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfahrens im öffentlichen Buche bei den Liegenschaften und Forderungen des Schuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Schuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Eröffnung des Insolvenzverfahrens angemerkt wird.
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40117935","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -898,10 +851,10 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (3) Gleichzeitig ist zu veranlassen, daß die gemäß § 77 vollzogenen Anmerkungen der Eröffnung des Insolvenzverfahrens und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Schuldners beschränkenden Maßnahmen aufgehoben werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40222710","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 80","id":"NOR40237144","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Dritter Abschnitt.**
-**Organe des Insolvenzverfahrens.**
+**Dritter Abschnitt**
+**Organe des Insolvenzverfahrens**
 **Insolvenzverwalter**
 § 80. (1) Das Insolvenzgericht hat bei der Eröffnung des Verfahrens von Amts wegen einen Insolvenzverwalter zu bestellen. Lehnt der Bestellte die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Insolvenzverwalter zu bestellen; die Bestellung eines anderen Insolvenzverwalters ist öffentlich bekanntzumachen.
 (2) Zum Insolvenzverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Insolvenzwesen hat.
@@ -933,11 +886,10 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (4) Die vom Insolvenzverwalter bekannt gegebenen Umstände sind in der ersten Gläubigerversammlung zu erörtern; bei späterer Bekanntgabe in einer zu diesem Zweck vom Gericht einberufenen Gläubigerversammlung.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40118463","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 81","id":"NOR40236936","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Pflichten und Verantwortlichkeit des Insolvenzverwalters.**
-**§ 81.**
-(1) Der Insolvenzverwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§ 1299 ABGB) anzuwenden und über seine Verwaltung genaue Rechnung zu legen.
+**Pflichten und Verantwortlichkeit des Insolvenzverwalters**
+§ 81. (1) Der Insolvenzverwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§ 1299 ABGB) anzuwenden und über seine Verwaltung genaue Rechnung zu legen.
 (2) Gegenüber den Sonderinteressen einzelner Beteiligter hat er die gemeinsamen Interessen zu wahren.
 (3) Der Insolvenzverwalter ist allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht, verantwortlich.
 (4) Der Insolvenzverwalter hat die ihm zugewiesenen Tätigkeiten selbst auszuüben. Für einzelne Tätigkeiten, insbesondere die Prüfung der Bücher, die Schätzung des Anlage- und Umlaufvermögens und die vorausschauende Beurteilung der Erfolgsaussichten einer Unternehmensfortführung kann er Dritte mit Zustimmung des Gerichtes heranziehen. Diese darf nur erteilt werden, wenn die betreffende Tätigkeit besondere Schwierigkeiten bietet, der zu Betrauende zur Erfüllung der Aufgabe geeignet und verläßlich ist und eine wesentliche Schmälerung der Masse nicht zu gewärtigen ist. Unter diesen Voraussetzungen kann das Gericht auch von Amts wegen oder auf Antrag des Insolvenzverwalters oder des Gläubigerausschusses die Prüfung durch Sachverständige anordnen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig.
@@ -1020,11 +972,10 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 §§ 82b und 82c gelten sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40118468","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 83","id":"NOR40236937","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Befugnisse des Insolvenzverwalters.**
-**§ 83.**
-(1) Im Verhältnis zu Dritten ist der Insolvenzverwalter, außer in den Fällen des § 117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Insolvenzgericht im einzelnen Fall eine Beschränkung der Befugnisse des Insolvenzverwalters verfügt und dem Dritten bekannt gegeben hat.
+**Befugnisse des Insolvenzverwalters**
+§ 83. (1) Im Verhältnis zu Dritten ist der Insolvenzverwalter, außer in den Fällen des § 117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Insolvenzgericht im einzelnen Fall eine Beschränkung der Befugnisse des Insolvenzverwalters verfügt und dem Dritten bekannt gegeben hat.
 (2) Bedarf der Insolvenzverwalter eines besonderen Ausweises zur Vornahme eines Geschäftes oder einer Rechtshandlung, so ist ihm vom Insolvenzgericht von Fall zu Fall eine Ermächtigungsurkunde auszufertigen.
 
 ## § 84
@@ -1036,18 +987,16 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (3) Über Beschwerden eines Gläubigers, eines Mitglieds des Gläubigerausschusses oder des Schuldners gegen einzelne Maßnahmen oder das Verhalten des Insolvenzverwalters entscheidet das Insolvenzgericht. Gegen dessen Entscheidung ist kein Rechtsmittel zulässig.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40118470","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 85","id":"NOR40236938","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Stellvertreter des Insolvenzverwalters.**
-**§ 85.**
-Aus Zweckmäßigkeitsgründen kann ein Stellvertreter des Insolvenzverwalters bestellt werden, der ihn im Falle der Verhinderung zu vertreten hat. Auf den Stellvertreter sind die für den Insolvenzverwalter geltenden Bestimmungen anzuwenden.
+**Stellvertreter des Insolvenzverwalters**
+§ 85. Aus Zweckmäßigkeitsgründen kann ein Stellvertreter des Insolvenzverwalters bestellt werden, der ihn im Falle der Verhinderung zu vertreten hat. Auf den Stellvertreter sind die für den Insolvenzverwalter geltenden Bestimmungen anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40118471","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 86","id":"NOR40236939","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Besondere Verwalter.**
-**§ 86.**
-(1) Das Insolvenzgericht kann dem Insolvenzverwalter besondere Verwalter beigeben, wenn
+**Besondere Verwalter**
+§ 86. (1) Das Insolvenzgericht kann dem Insolvenzverwalter besondere Verwalter beigeben, wenn
 - 1. es der Umfang des Geschäfts erfordert,
   - a) für bestimmte Zweige der Verwaltung, insbesondere für die Verwaltung von unbeweglichem Vermögen,
   - b) für einzelne Tätigkeiten, insbesondere für solche, die besonderer Kenntnisse oder Fähigkeiten bedürfen,
@@ -1086,29 +1035,26 @@ Die Rechte und Pflichten solcher Verwalter richten sich innerhalb ihres Geschäf
 (4) Lehnt ein Mitglied des Gläubigerausschusses die Übernahme der Tätigkeit ab, wird es seines Amtes enthoben oder fällt es sonst weg, so hat das Gericht eine andere Person zum Mitglied des Gläubigerausschusses zu bestellen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40118475","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 89","id":"NOR40236940","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Pflichten, Verantwortlichkeit und Belohnung des Gläubigerausschusses.**
-**§ 89.**
-(1) Der Gläubigerausschuß hat die Pflicht, den Insolvenzverwalter zu überwachen und zu unterstützen. Er hat die Kasse des Insolvenzverwalters durch wenigstens zwei seiner Mitglieder von Zeit zu Zeit und jedesmal, wenn dies das Insolvenzgericht anordnet, prüfen zu lassen.
+**Pflichten, Verantwortlichkeit und Belohnung des Gläubigerausschusses**
+§ 89. (1) Der Gläubigerausschuß hat die Pflicht, den Insolvenzverwalter zu überwachen und zu unterstützen. Er hat die Kasse des Insolvenzverwalters durch wenigstens zwei seiner Mitglieder von Zeit zu Zeit und jedesmal, wenn dies das Insolvenzgericht anordnet, prüfen zu lassen.
 (2) Die Mitglieder des Gläubigerausschusses dürfen zur Insolvenzmasse gehörige Sachen selbst oder durch Dritte anders als durch Übernahmsantrag oder bei einer öffentlichen Versteigerung nur mit Genehmigung der Gläubigerversammlung an sich bringen. Sie sind allen Beteiligten für Vermögensnachteile, die sie durch Übertretung dieser Vorschrift oder sonst durch pflichtwidriges Verhalten verursachen, verantwortlich und können vom Insolvenzgericht durch Ordnungsstrafen zur Erfüllung ihrer Pflichten angehalten werden.
 (3) Der Gläubigerausschuss ist vom Insolvenzgericht oder vom Insolvenzverwalter schriftlich einzuberufen, wobei in den Fällen des § 117 auch der Schuldner mit dem Hinweis zu verständigen ist, dass ihm eine Teilnahme an der Sitzung freisteht. Die Einberufung kann jedes Mitglied des Gläubigerausschusses unter Darlegung der Gründe beantragen; der Gläubigerausschuß ist insbesondere einzuberufen, wenn es von der Mehrheit des Gläubigerausschusses beantragt wird. Zu einem Beschluß bedarf es so vieler Stimmen, als der Mehrheit aller Mitglieder des Gläubigerausschusses entspricht. Die Abstimmung kann auf schriftlichem Weg stattfinden. In eigener Sache kann niemand mitstimmen.
 (4) Jedes Mitglied des Gläubigerausschusses, das mit seiner Auffassung nicht durchdringt, kann einen Minderheitsbericht abfassen und dem Gericht vorlegen.
 (5) Den Mitgliedern des Gläubigerausschusses gebührt keine Belohnung, wohl aber der Ersatz ihrer notwendigen Auslagen. Werden ihnen jedoch durch Verfügung des Insolvenzgerichts oder Beschluß des Gläubigerausschusses besondere Geschäfte übertragen, so kann ihnen mit Genehmigung des Insolvenzgerichts eine besondere Vergütung gewährt werden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40118476","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 90","id":"NOR40236941","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechte des Insolvenzgerichtes beim Mangel eines Gläubigerausschusses**
-**§ 90.**
-Solange ein Gläubigerausschuß nicht bestellt ist, hat das Insolvenzgericht die dem Gläubigerausschuß zugewiesenen Obliegenheiten. Wenn die Zustimmung des Gläubigerausschusses vorgeschrieben ist, kann das Insolvenzgericht den Beschluß der Gläubigerversammlung einholen.
+§ 90. Solange ein Gläubigerausschuß nicht bestellt ist, hat das Insolvenzgericht die dem Gläubigerausschuß zugewiesenen Obliegenheiten. Wenn die Zustimmung des Gläubigerausschusses vorgeschrieben ist, kann das Insolvenzgericht den Beschluß der Gläubigerversammlung einholen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40118477","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40236942","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Gläubigerversammlung.**
-**§ 91.**
-(1) Die Gläubigerversammlung wird vom Insolvenzgericht einberufen und geleitet. Sie ist insbesondere einzuberufen, wenn es vom Insolvenzverwalter, vom Gläubigerausschuß oder von wenigstens zwei Insolvenzgläubigern, deren Forderungen nach Schätzung des Insolvenzgerichts den vierten Teil der Insolvenzforderungen erreichen, unter Angabe des Verhandlungsgegenstandes beantragt wird.
+**Gläubigerversammlung**
+§ 91. (1) Die Gläubigerversammlung wird vom Insolvenzgericht einberufen und geleitet. Sie ist insbesondere einzuberufen, wenn es vom Insolvenzverwalter, vom Gläubigerausschuß oder von wenigstens zwei Insolvenzgläubigern, deren Forderungen nach Schätzung des Insolvenzgerichts den vierten Teil der Insolvenzforderungen erreichen, unter Angabe des Verhandlungsgegenstandes beantragt wird.
 (2) Die Einberufung ist unter Angabe des Verhandlungsgegenstandes öffentlich bekanntzumachen. Die öffentliche Bekanntmachung kann entfallen, wenn in einer Gläubigerversammlung die Fortsetzung der Verhandlung unter Festsetzung von Ort, Tag und Stunde angeordnet wird.
 (3) Über Gegenstände, deren Verhandlung nicht in dieser Weise angekündigt worden ist, können Beschlüsse nicht gefaßt werden; hiervon ist jedoch der Beschluß über den Antrag auf Einberufung einer neuen Gläubigerversammlung ausgenommen.
 
@@ -1142,58 +1088,52 @@ Solange ein Gläubigerausschuß nicht bestellt ist, hat das Insolvenzgericht die
 § 94. Insolvenzgläubigern, die erst nach der Eröffnung des Insolvenzverfahrens die Forderung durch rechtsgeschäftliche Abtretung erworben haben, gebührt kein Stimmrecht, es sei denn, dass sie die Forderung aufgrund eines vor der Eröffnung des Insolvenzverfahrens eingegangenen Verpflichtungsverhältnisses übernommen haben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40118479","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 95","id":"NOR40236943","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Aufhebung von Beschlüssen**
-**§ 95.**
-(1) Die Beschlüsse des Gläubigerausschusses sind vom Insolvenzverwalter dem Insolvenzgericht unverzüglich mitzuteilen.
+§ 95. (1) Die Beschlüsse des Gläubigerausschusses sind vom Insolvenzverwalter dem Insolvenzgericht unverzüglich mitzuteilen.
 (2) Das Insolvenzgericht hat einen Beschluss des Gläubigerausschusses oder der Gläubigerversammlung von Amts wegen oder auf Antrag des Insolvenzverwalters oder jedes Mitglieds des Gläubigerausschusses binnen acht Tagen aufzuheben, wenn er dem gemeinsamen Interesse der Insolvenzgläubiger widerspricht oder andere gleich gewichtige Gründe vorliegen.
 (3) In dringenden Fällen kann das Gericht zur Unterbindung eines offenbaren Nachteils den Beschluß des Gläubigerausschusses oder der Gläubigerversammlung durch eine andere Verfügung ersetzen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40118480","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 96","id":"NOR40236944","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Vierter Abschnitt.**
-**Feststellung der Insolvenzmasse.**
-**Inventar und Schätzung.**
-**§ 96.**
-(1) Über die Masse ist, wenn möglich unter Zuziehung des Schuldners, vom Insolvenzverwalter unverzüglich ein Inventar zu errichten. Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen; es kann von Amts wegen oder auf Antrag des Insolvenzverwalters ein Vollstreckungsorgan mit der Errichtung des Inventars betrauen, sofern voraussichtlich Gegenstände zur Masse gehören, die nach Abs. 2 von diesem geschätzt werden können.
+**Vierter Abschnitt**
+**Feststellung der Insolvenzmasse**
+**Inventar und Schätzung**
+§ 96. (1) Über die Masse ist, wenn möglich unter Zuziehung des Schuldners, vom Insolvenzverwalter unverzüglich ein Inventar zu errichten. Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen; es kann von Amts wegen oder auf Antrag des Insolvenzverwalters ein Vollstreckungsorgan mit der Errichtung des Inventars betrauen, sofern voraussichtlich Gegenstände zur Masse gehören, die nach Abs. 2 von diesem geschätzt werden können.
 (2) Mit der Errichtung des Inventars ist in der Regel die Schätzung zu verbinden; sie kann jedoch aus Zweckmäßigkeitsgründen vom Insolvenzgericht aufgeschoben werden. Die Zuziehung eines Sachverständigen zum Zwecke der Schätzung genügt; auch diese Zuziehung kann entfallen, wenn Mitglieder des Gläubigerausschusses die Bewertung mit Genehmigung des Insolvenzgerichts selbst vornehmen. Wohnungseinrichtungsstücke und sonstige Gegenstände minderen und allgemein bekannten Werts können auch von dem mit der Inventarisierung betrauten Vollstreckungsorgan geschätzt werden.
 (3) Auf Schätzungen unbeweglicher Sachen sind die Vorschriften der Exekutionsordnung sinngemäß anzuwenden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 92/2003)
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40118481","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 97","id":"NOR40236945","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**a) bei fremden Sachen und Sachen in fremdem Gewahrsame.**
-**§ 97.**
-(1) Sachen, von denen es zweifelhaft ist, ob sie in die Masse gehören, sind in das Inventar aufzunehmen; die von dritten Personen erhobenen Ansprüche sind anzumerken.
+**a) bei fremden Sachen und Sachen in fremdem Gewahrsame**
+§ 97. (1) Sachen, von denen es zweifelhaft ist, ob sie in die Masse gehören, sind in das Inventar aufzunehmen; die von dritten Personen erhobenen Ansprüche sind anzumerken.
 (2) Wer Sachen, die zur Insolvenzmasse gehören, in seiner Gewahrsame hat, ist, sobald er von der Eröffnung des Insolvenzverfahrens Kenntnis erlangt, bei sonstiger Haftung für den durch sein Verschulden verursachten Schaden verpflichtet, dies dem Insolvenzverwalter anzuzeigen sowie die Verzeichnung und Abschätzung zu gestatten.
 (3) Wer im letzten Jahre vor der Eröffnung des Insolvenzverfahrens Buchforderungen des Schuldners erworben hat, ist verpflichtet, auf Verlangen des Insolvenzverwalters ein Verzeichnis dieser Forderungen zur Verfügung zu stellen sowie Abrechnungen über die jeweils darauf eingegangenen Beträge zu erteilen.
 (4) Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40193982","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 98","id":"NOR40236946","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**b) bei Erbschaften.**
-**§ 98.**
-(1) Ist dem Schuldner noch vor der Eröffnung des Insolvenzverfahrens eine Erbschaft angefallen und bis zum Tage der Eröffnung des Insolvenzverfahrens noch nicht eingeantwortet worden, so ist in das Inventar über die Insolvenzmasse nur dasjenige aufzunehmen, was dem Schuldner nach dem Ergebnisse der Verlassenschaftsabhandlung zukommt.
+**b) bei Erbschaften**
+§ 98. (1) Ist dem Schuldner noch vor der Eröffnung des Insolvenzverfahrens eine Erbschaft angefallen und bis zum Tage der Eröffnung des Insolvenzverfahrens noch nicht eingeantwortet worden, so ist in das Inventar über die Insolvenzmasse nur dasjenige aufzunehmen, was dem Schuldner nach dem Ergebnisse der Verlassenschaftsabhandlung zukommt.
 (2) Wird auch über die Erbschaft das Insolvenzverfahren eröffnet, so ist dieses als abgesondertes Insolvenzverfahren zu verhandeln.
 (3) Die vorstehenden Bestimmungen sind auch auf Erbschaften anzuwenden, die dem Schuldner erst während des Insolvenzverfahrens anfallen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40118483","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 99","id":"NOR40236947","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Verpflichtung des Schuldners.**
-**§ 99.**
-Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
+**Verpflichtung des Schuldners**
+§ 99. Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40117943","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 100","id":"NOR40236948","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Vermögensverzeichnis und Bilanz.**
-**§ 100.**
-(1) Das Insolvenzgericht hat einen Schuldner, der vor der Eröffnung des Insolvenzverfahrens ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§ 75) bewirkt, eine Abschrift dem Insolvenzverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
+**Vermögensverzeichnis und Bilanz**
+§ 100. (1) Das Insolvenzgericht hat einen Schuldner, der vor der Eröffnung des Insolvenzverfahrens ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§ 75) bewirkt, eine Abschrift dem Insolvenzverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 29/2010)
 (3) Hat der Schuldner eine Bilanz vorgelegt, so ist sie vom Insolvenzverwalter zu prüfen und zu berichtigen. Andernfalls kann das Insolvenzgericht dem Insolvenzverwalter auftragen, unter Beobachtung der Vorschriften des § 96, Absatz 2, selbst eine Bilanz aufzustellen.
 (4) Der Schuldner muß das Verzeichnis oder die von ihm vorgelegte Bilanz eigenhändig unterschreiben und sich zugleich bereiterklären, vor dem Insolvenzgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe.
@@ -1208,29 +1148,26 @@ Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführu
 (2) In das Vermögensverzeichnis hat der Schuldner eine Erklärung darüber beizufügen, ob innerhalb der letzten zwei Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zwei Jahre vor Stellung des Antrags zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie gemäß § 29 Z 1 der Anfechtung entzogen sind, außer Betracht.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40233185","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 101","id":"NOR40236949","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Maßregeln in Ansehung der Person des Schuldners.**
-**§ 101.**
-(1) Das Insolvenzgericht kann den Schuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Schuldner in Haft nehmen, wenn er die im § 99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Insolvenzgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
+**Maßregeln in Ansehung der Person des Schuldners**
+§ 101. (1) Das Insolvenzgericht kann den Schuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Schuldner in Haft nehmen, wenn er die im § 99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Insolvenzgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
 (2) Die Haft ist nach den Bestimmungen der §§ 360 bis 366 EO zu vollziehen. Die Gesamtdauer der nach der Eröffnung des Insolvenzverfahrens verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Insolvenzverfahrens.
 (3) Vor der Beschlußfassung über die Haft oder deren Aufhebung ist, soweit dies tunlich ist, der Gläubigerausschuß zu vernehmen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40117944","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 102","id":"NOR40236950","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Fünfter Abschnitt.**
-**Feststellung der Ansprüche.**
-**Geltendmachung der Forderungen.**
-**§ 102.**
-Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstreit anhängig ist, nach den folgenden Vorschriften im Insolvenzverfahren geltend zu machen.
+**Fünfter Abschnitt**
+**Feststellung der Ansprüche**
+**Geltendmachung der Forderungen**
+§ 102. Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstreit anhängig ist, nach den folgenden Vorschriften im Insolvenzverfahren geltend zu machen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40193983","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 103","id":"NOR40236951","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Inhalt der Anmeldung.**
-**§ 103.**
-(1) In der Anmeldung sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, sowie die in Anspruch genommene Rangordnung anzugeben und die Beweismittel zu bezeichnen, die zum Nachweise der behaupteten Forderung beigebracht werden können. Für die Anmeldung soll das auf der Website der Justiz kundgemachte Formblatt verwendet werden. Meldet ein Gläubiger seine Forderung auf anderem Wege als mithilfe des Formulars an, so muss seine Anmeldung die darin genannten Angaben enthalten.
+**Inhalt der Anmeldung**
+§ 103. (1) In der Anmeldung sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, sowie die in Anspruch genommene Rangordnung anzugeben und die Beweismittel zu bezeichnen, die zum Nachweise der behaupteten Forderung beigebracht werden können. Für die Anmeldung soll das auf der Website der Justiz kundgemachte Formblatt verwendet werden. Meldet ein Gläubiger seine Forderung auf anderem Wege als mithilfe des Formulars an, so muss seine Anmeldung die darin genannten Angaben enthalten.
 (2) Bei Forderungen, über die ein Rechtsstreit anhängig ist, hat die Anmeldung auch die Angabe des Prozeßgerichtes und des Aktenzeichens zu enthalten.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Insolvenzgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 (4) Der Gläubiger hat auch anzugeben,
@@ -1239,11 +1176,10 @@ Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstr
 (5) Der Gläubiger soll auch seine E-Mail-Adresse und seine Bankverbindung angeben.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40193992","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 104","id":"NOR40236952","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Einbringung und Behandlung der Anmeldungen.**
-**§ 104.**
-(1) Die Forderungen sind beim Insolvenzgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte Stück der Forderungsanmeldung ist anzuschließen.
+**Einbringung und Behandlung der Anmeldungen**
+§ 104. (1) Die Forderungen sind beim Insolvenzgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Insolvenzverfahren einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Insolvenzverfahren der Gesellschafter vereinigt werden.
 (3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Insolvenzverwalter zuzustellen.
@@ -1251,84 +1187,75 @@ Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstr
 (6) Der Insolvenzverwalter hat die Forderungen nach der beanspruchten Rangordnung in ein Verzeichnis einzutragen, das dem Insolvenzgerichte vorzulegen ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40118486","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40236953","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Prüfungsverhandlung.**
-**§ 105.**
-(1) Zur Prüfungstagsatzung haben der Insolvenzverwalter und der Schuldner zu erscheinen. Die Geschäftsbücher und Aufzeichnungen des Schuldners sind, soweit tunlich, mitzubringen.
+**Prüfungsverhandlung**
+§ 105. (1) Zur Prüfungstagsatzung haben der Insolvenzverwalter und der Schuldner zu erscheinen. Die Geschäftsbücher und Aufzeichnungen des Schuldners sind, soweit tunlich, mitzubringen.
 (2) Die angemeldeten Forderungen sind nach ihrer Rangordnung, bei gleicher Rangordnung nach der Reihenfolge der Anmeldung zu prüfen.
 (3) Der Insolvenzverwalter hat bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit und Rangordnung abzugeben; Vorbehalte des Insolvenzverwalters bei Abgabe dieser Erklärung sind unzulässig.
 (4) Der Schuldner kann die Richtigkeit, aber nicht die Rangordnung angemeldeter Forderungen bestreiten.
 (5) Insolvenzgläubiger, deren Forderung festgestellt oder deren Stimmrecht anerkannt wird, können die Richtigkeit und Rangordnung angemeldeter Forderungen bestreiten.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12023348","since":"1915-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR40236954","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 106.**
-(1) Solange die Prüfungsverhandlung nicht abgeschlossen ist, kann der Gläubiger für seine angemeldete Forderung einen anderen Rang in Anspruch nehmen.
+§ 106. (1) Solange die Prüfungsverhandlung nicht abgeschlossen ist, kann der Gläubiger für seine angemeldete Forderung einen anderen Rang in Anspruch nehmen.
 (2) Sonstige Anträge auf Ausdehnung oder Änderung der angemeldeten Forderung sind zuzulassen, wenn dadurch keine Erschwerung der Prüfungsverhandlung eintritt.
 (3) Nach Ablauf der Anmeldungsfrist angemeldete Forderungen sind, soweit tunlich, in die Verhandlung einzubeziehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40118487","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40236955","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Nachträgliche Anmeldungen.**
-**§ 107.**
-(1) Für Forderungen, die erst nach Ablauf der Anmeldungsfrist angemeldet und in der allgemeinen Prüfungstagsatzung nicht verhandelt worden sind, ist eine besondere Prüfungstagsatzung anzuordnen. § 105, Absatz 1, findet Anwendung. Forderungen, die später als 14 Tage vor der Tagsatzung zur Prüfung der Schlußrechnung angemeldet werden, sind nicht zu beachten.
+**Nachträgliche Anmeldungen**
+§ 107. (1) Für Forderungen, die erst nach Ablauf der Anmeldungsfrist angemeldet und in der allgemeinen Prüfungstagsatzung nicht verhandelt worden sind, ist eine besondere Prüfungstagsatzung anzuordnen. § 105, Absatz 1, findet Anwendung. Forderungen, die später als 14 Tage vor der Tagsatzung zur Prüfung der Schlußrechnung angemeldet werden, sind nicht zu beachten.
 (2) Das Insolvenzgericht hat die Gläubiger zu dieser besonderen Prüfungstagsatzung durch öffentliche Bekanntmachung oder besonders zu laden. Für die mit dieser Ladung und der Erklärung des Insolvenzverwalters verbundenen Kosten hat jeder Gläubiger, der die Anmeldefrist versäumt hat, dem Insolvenzverwalter 50 Euro zuzüglich Umsatzsteuer zu ersetzen, es sei denn, eine frühere Anmeldung war dem Gläubiger nicht möglich. Dies hat er in der Anmeldung zu behaupten und spätestens in der nachträglichen Prüfungstagsatzung zu bescheinigen.
 (3) Gläubiger, über deren Forderungen erst bei einer besonderen Prüfungstagsatzung verhandelt wird, können früher geprüfte Forderungen nicht bestreiten.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12023350","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 108","id":"NOR40236956","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anmeldungsverzeichnis.**
-**§ 108.**
-(1) Das Ergebnis der Prüfungsverhandlung ist in das Anmeldungsverzeichnis einzutragen.
+**Anmeldungsverzeichnis**
+§ 108. (1) Das Ergebnis der Prüfungsverhandlung ist in das Anmeldungsverzeichnis einzutragen.
 (2) Das Verzeichnis gilt als Bestandteil des bei der Prüfungstagsatzung aufzunehmenden Protokolles. Die Gläubiger können beglaubigte Auszüge verlangen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40117946","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 109","id":"NOR40236957","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Feststellung der Forderungen.**
-**§ 109.**
-(1) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Insolvenzverwalter anerkannt und von keinem hierzu berechtigten Insolvenzgläubiger bestritten worden ist.
+**Feststellung der Forderungen**
+§ 109. (1) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Insolvenzverwalter anerkannt und von keinem hierzu berechtigten Insolvenzgläubiger bestritten worden ist.
 (2) Eine vom Schuldner ausgehende Bestreitung ist in dem Anmeldungsverzeichnis anzumerken; sie hat jedoch für das Insolvenzverfahren keine rechtliche Wirkung.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 29/2010)
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40117947","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 110","id":"NOR40236958","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Bestrittene Forderungen.**
-**§ 110.**
-(1) Gläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind, können deren Feststellung, sofern der streitige Rechtsweg zulässig ist, mit Klage geltend machen, die gegen alle Bestreitenden zu richten ist (§ 14 ZPO). Das Klagebegehren kann nur auf den Grund, der in der Anmeldung und bei der Prüfungstagsatzung angegeben worden ist, gestützt und nicht auf einen höheren als den dort angegebenen Betrag gerichtet werden.
+**Bestrittene Forderungen**
+§ 110. (1) Gläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind, können deren Feststellung, sofern der streitige Rechtsweg zulässig ist, mit Klage geltend machen, die gegen alle Bestreitenden zu richten ist (§ 14 ZPO). Das Klagebegehren kann nur auf den Grund, der in der Anmeldung und bei der Prüfungstagsatzung angegeben worden ist, gestützt und nicht auf einen höheren als den dort angegebenen Betrag gerichtet werden.
 (2) Wird eine vollstreckbare Forderung bestritten, so hat der Bestreitende seinen Widerspruch mittels Klage geltend zu machen.
 (3) Gehört die Sache nicht auf den streitigen Rechtsweg, so hat über die Richtigkeit der Forderung das zuständige Gericht bzw. die zuständige Behörde zu entscheiden; über die Rangordnung entscheidet das Insolvenzgericht.
 (4) Das Insolvenzgericht hat die Fristen zu bestimmen, innerhalb deren der Anspruch geltend zu machen ist, und die Beteiligten auf die Folgen einer Versäumung dieser Frist (§ 123b Abs. 2, § 131 Abs. 3, § 134 Abs. 2) aufmerksam zu machen. Die Frist muß wenigstens einen Monat betragen.
 (5) Insolvenzgläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind und die bei der Prüfungstagsatzung nicht anwesend waren, sind vom Insolvenzgericht in Kenntnis zu setzen, in wie weit ihre Forderungen bestritten worden sind.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40118488","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 111","id":"NOR40236959","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Zuständigkeit für Klagen wegen bestrittener Forderungen.**
-**§ 111.**
-(1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Insolvenzforderungen ist ausschließlich das Insolvenzgericht zuständig. Dies gilt nicht für Arbeitsrechtssachen nach § 50 ASGG.
+**Zuständigkeit für Klagen wegen bestrittener Forderungen**
+§ 111. (1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Insolvenzforderungen ist ausschließlich das Insolvenzgericht zuständig. Dies gilt nicht für Arbeitsrechtssachen nach § 50 ASGG.
 (2) Die allgemeinen Vorschriften über die Zuständigkeit der Gerichte für Klagen wegen Ansprüche auf Aussonderung, Absonderung oder auf Grund von Masseforderungen werden nicht berührt.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40118489","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 112","id":"NOR40236960","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Wirkung der Entscheidung.**
-**§ 112.**
-(1) Rechtskräftige Entscheidungen über die Richtigkeit und Rangordnung der bestrittenen Ansprüche sind gegenüber allen Insolvenzgläubigern wirksam.
+**Wirkung der Entscheidung**
+§ 112. (1) Rechtskräftige Entscheidungen über die Richtigkeit und Rangordnung der bestrittenen Ansprüche sind gegenüber allen Insolvenzgläubigern wirksam.
 (2) Die Kosten des Rechtsstreites sind als Massekosten zu behandeln, insoweit der Insolvenzverwalter an der Bestreitung teilgenommen hat. Das Prozeßgericht kann jedoch dem Insolvenzverwalter den Rückersatz der Kosten des Rechtsstreites an die Insolvenzmasse auferlegen, wenn er mutwillig bestritten oder Prozeß geführt hat.
 (3) Hat der Insolvenzverwalter an dem Rechtsstreite nicht teilgenommen, so haben die bestreitenden Gläubiger auf die Vergütung der Kosten aus der Insolvenzmasse so weit Anspruch, als durch die Führung des Rechtsstreites der Insolvenzmasse ein Vorteil zugewendet worden ist.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40118490","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 113","id":"NOR40236961","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Anwendbarkeit der Vorschriften auf anhängige Rechtssachen.**
-**§ 113.**
-Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entscheidung der gegen den Schuldner vor der Eröffnung des Insolvenzverfahrens anhängig gewesenen und unterbrochenen Rechtsstreitigkeiten.
+**Anwendbarkeit der Vorschriften auf anhängige Rechtssachen**
+§ 113. Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entscheidung der gegen den Schuldner vor der Eröffnung des Insolvenzverfahrens anhängig gewesenen und unterbrochenen Rechtsstreitigkeiten.
 
 ## § 113a
 <!-- {"label":"§ 113a","id":"NOR40131987","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -1338,10 +1265,10 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Aussonderungs- und Absonderungsrechte an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlöschen, wenn sie nicht bis zur Abstimmung über einen Zahlungsplan geltend gemacht worden sind. Muss die Zahlungsplantagsatzung wegen der Geltendmachung eines solchen Rechts erstreckt werden, so gilt hinsichtlich der Kosten § 107 Abs. 2 sinngemäß.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40118491","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 114","id":"NOR40237145","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Sechster Abschnitt.**
-**Verfügungen über das Massevermögen und Rechnungslegung.**
+**Sechster Abschnitt**
+**Verfügungen über das Massevermögen und Rechnungslegung**
 **Geschäftsführung durch den Insolvenzverwalter**
 § 114. (1) Der Insolvenzverwalter hat das zur Insolvenzmasse gehörige Vermögen zu verwalten und zu verwerten. Geld, das zur Berichtigung der Masseforderungen nicht benötigt wird, hat der Insolvenzverwalter bis zur Verteilung unverzüglich sicher und bestmöglich fruchtbringend anzulegen. Er hat bei allen wichtigen Vorkehrungen die Äußerung des Gläubigerausschusses einzuholen, insbesondere, wenn es sich um die freiwillige Veräußerung beweglicher Sachen, die nicht durch die Fortführung des Unternehmens veranlaßt wird, um die gerichtliche Geltendmachung von Forderungen, deren Einbringlichkeit zweifelhaft ist, die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Eröffnung des Insolvenzverfahrens anhängig sind, oder um die Aufnahme von Darlehen und Krediten handelt. Der Schuldner ist zu vernehmen, wenn es rechtzeitig möglich ist.
 (2) In dringenden Fällen kann das Gericht gestatten, daß der Insolvenzverwalter solche Vorkehrungen ohne Vernehmung trifft.
@@ -1409,11 +1336,10 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Das Insolvenzgericht hat dem Schuldner, soweit dies rechtzeitig möglich und im Hinblick auf Abs. 1 noch geboten ist, Gelegenheit zur Äußerung (§ 259 Abs. 3) zu geben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40233186","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 119","id":"NOR40236962","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Gerichtliche Veräußerung.**
-**§ 119.**
-(1) Die zur Insolvenzmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Insolvenzverwalters vom Insolvenzgericht beschlossen wird.
+**Gerichtliche Veräußerung**
+§ 119. (1) Die zur Insolvenzmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Insolvenzverwalters vom Insolvenzgericht beschlossen wird.
 (2) Auf gerichtliche Veräußerungen sind die Vorschriften der Exekutionsordnung mit nachstehenden Abweichungen sinngemäß anzuwenden:
 - 1. dem Insolvenzverwalter kommt die Stellung eines betreibenden Gläubigers zu;
 - 2. § 148 Z 2 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach § 146 Abs. 2 EO und die Zweijahresfrist des § 188 Abs. 4 EO sind nicht anzuwenden;
@@ -1424,11 +1350,10 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (5) Der Gläubigerausschuß kann mit Genehmigung des Insolvenzgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Schuldner zur freien Verfügung überlassen werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40193993","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 120","id":"NOR40236963","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Veräußerung von Sachen, an denen ein Absonderungsrecht besteht.**
-**§ 120.**
-(1) Sind Sachen des Schuldners mit Pfandrecht belastet, so kann der Insolvenzverwalter sie jederzeit durch Bezahlung der Pfandschuld einlösen und bei unbeweglichen Sachen durch Bezahlung der Pfandschuld in das Pfandrecht eintreten. Diese Bestimmung findet sinngemäß auf andere Absonderungsrechte Anwendung.
+**Veräußerung von Sachen, an denen ein Absonderungsrecht besteht**
+§ 120. (1) Sind Sachen des Schuldners mit Pfandrecht belastet, so kann der Insolvenzverwalter sie jederzeit durch Bezahlung der Pfandschuld einlösen und bei unbeweglichen Sachen durch Bezahlung der Pfandschuld in das Pfandrecht eintreten. Diese Bestimmung findet sinngemäß auf andere Absonderungsrechte Anwendung.
 (2) Sachen, an denen ein Absonderungsrecht besteht, können anders als durch gerichtliche Veräußerung nur verwertet werden, wenn der Insolvenzverwalter den Absonderungsgläubiger von der beabsichtigten Veräußerung verständigt hat, und der Absonderungsgläubiger nicht innerhalb vierzehn Tagen wirksam Widerspruch erhoben hat. Der Widerspruch ist wirksam, wenn der Absonderungsgläubiger glaubhaft macht, daß die gerichtliche Veräußerung für ihn erheblich vorteilhafter wäre. Über den Widerspruch entscheidet das Insolvenzgericht. Bei der Anwendung dieser Bestimmungen steht die Veräußerung einer Sache, die einen Markt- oder Börsenpreis hat, der gerichtlichen Veräußerung gleich, wenn die Veräußerung zum laufenden Preis erfolgt. Der Insolvenzverwalter kann die Sache in dringenden Fällen, insbesondere wenn ihre Entwertung zu besorgen ist, mit Genehmigung des Insolvenzgerichts anders als durch gerichtliche Veräußerung verwerten. Gegen die nach diesen Bestimmungen ergehenden Beschlüsse ist kein Rechtsmittel zulässig.
 (3) Befinden sich solche Sachen in der Gewahrsame von Absonderungsgläubigern, deren Forderungen fällig sind, so kann das Insolvenzgericht auf Antrag des Insolvenzverwalters nach Einvernehmung der Absonderungsgläubiger eine angemessene Frist bestimmen, innerhalb deren sie die Sache verwerten müssen. Wird die Sache innerhalb dieser Frist nicht verwertet, so kann das Insolvenzgericht deren Herausgabe zur Verwertung anordnen. Ein Rechtsmittel gegen diesen Beschluß ist unzulässig.
 (4) Die Vorschriften des Absatzes 3 finden auch auf Gläubiger Anwendung, die befugt sind, sich aus dem Pfande ohne gerichtliche Dazwischenkunft zu befriedigen; Anstalten, denen diese Befugnis auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Satzungen zusteht, sind jedoch nur zur Erteilung der vom Insolvenzverwalter geforderten Auskünfte verpflichtet.
@@ -1441,11 +1366,10 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Das Exekutionsgericht hat bei Veräußerung der Sache das Exekutionsverfahren auf Ersuchen des Insolvenzgerichts einzustellen, sonst nach einem vom Insolvenzgericht als wirksam erkannten Widerspruch des Absonderungsgläubigers oder nach Ablauf von 90 Tagen ab Einlangen des Aufschiebungsantrags oder des Ersuchens des Insolvenzgerichts beim Exekutionsgericht auf Antrag des Absonderungsgläubigers fortzusetzen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40118497","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 121","id":"NOR40236964","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Rechnungslegung.**
-**§ 121.**
-(1) Der Insolvenzverwalter hat auf jedesmalige Anordnung des Insolvenzgerichts, spätestens aber bei Beendigung seiner Tätigkeit, diesem Rechnung zu legen und erforderlichen Falles einen die Rechnung erläuternden Bericht zu erstatten.
+**Rechnungslegung**
+§ 121. (1) Der Insolvenzverwalter hat auf jedesmalige Anordnung des Insolvenzgerichts, spätestens aber bei Beendigung seiner Tätigkeit, diesem Rechnung zu legen und erforderlichen Falles einen die Rechnung erläuternden Bericht zu erstatten.
 (2) Das Insolvenzgericht hat die Rechnung zu prüfen und erforderlichen Falles deren Richtigstellung oder Ergänzung durch den Insolvenzverwalter zu veranlassen. Es kann zur Prüfung Sachverständige oder einzelne Mitglieder des Gläubigerausschusses zuziehen.
 (3) Zur Verhandlung über die Rechnung ist eine Tagsatzung anzuordnen, die öffentlich bekanntzumachen ist und zu der der Insolvenzverwalter, dessen Nachfolger, die Mitglieder des Gläubigerausschusses, der Schuldner und sämtliche Insolvenzgläubiger mit dem Bemerken zu laden sind, daß sie in die Rechnung Einsicht nehmen und allfällige Bemängelungen bei der Tagsatzung oder vorher durch Schriftsatz vorbringen können.
 
@@ -1480,11 +1404,10 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Der ausdrücklichen Zustimmung eines Gläubigers bedarf es nicht, wenn seine Forderung befriedigt oder beim Insolvenzverwalter sichergestellt worden ist oder wenn bei bestrittenen Forderungen die Klagefrist abgelaufen und die Klage nicht spätestens an dem Tag, an dem die Aufhebung des Insolvenzverfahrens beantragt wird, angebracht worden ist.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40117955","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 124","id":"NOR40236965","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Befriedigung der Massegläubiger.**
-**§ 124.**
-(1) Die Massegläubiger sind ohne Rücksicht auf den Stand des Verfahrens zu befriedigen, sobald ihre Ansprüche feststehen und fällig sind.
+**Befriedigung der Massegläubiger**
+§ 124. (1) Die Massegläubiger sind ohne Rücksicht auf den Stand des Verfahrens zu befriedigen, sobald ihre Ansprüche feststehen und fällig sind.
 (2) Der Insolvenzverwalter hat dafür zu sorgen, daß die erforderlichen Beträge rechtzeitig verfügbar sind.
 (3) Bei Verweigerung oder Verzögerung der Leistung können die Massegläubiger sich an das Insolvenzgericht um Abhilfe wenden oder ihre Ansprüche mit Klage gegen den Insolvenzverwalter geltend machen.
 
@@ -1498,12 +1421,11 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (4) Können die Masseforderungen auf Grund geänderter Umstände wieder erfüllt werden, so hat der Insolvenzverwalter dies dem Insolvenzgericht unverzüglich anzuzeigen. Ab der vom Insolvenzgericht zu veranlassenden öffentlichen Bekanntmachung der Massezulänglichkeit hat der Insolvenzverwalter wieder nach § 124 Abs. 1 vorzugehen. Abs. 2 zweiter Satz ist nicht mehr anzuwenden.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40118498","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 125","id":"NOR40236966","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Insbesondere:**
-**a) Ansprüche des Insolvenzverwalters.**
-**§ 125.**
-(1) Der Insolvenzverwalter hat bei Beendigung seiner Tätigkeit, bei sonstigem Verluste spätestens in der Tagsatzung zur Prüfung der Schlussrechnung, seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Insolvenzgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Insolvenzgericht kann dem Insolvenzverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
+**a) Ansprüche des Insolvenzverwalters**
+§ 125. (1) Der Insolvenzverwalter hat bei Beendigung seiner Tätigkeit, bei sonstigem Verluste spätestens in der Tagsatzung zur Prüfung der Schlussrechnung, seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Insolvenzgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Insolvenzgericht kann dem Insolvenzverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
 (2) Über die Ansprüche des Insolvenzverwalters hat das Insolvenzgericht nach Einvernehmung des Gläubigerausschusses und des Schuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§ 82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Insolvenzverwalter, dem Schuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls ist den anderen Rekursberechtigten zuzustellen. Diese können binnen 14 Tagen ab Zustellung des Rekurses eine Rekursbeantwortung anbringen. Das Gericht zweiter Instanz entscheidet endgültig.
 (3) Auf die Ansprüche des Insolvenzverwalters können vom Insolvenzgericht nach Einvernehmung des Gläubigerausschusses Vorschüsse bewilligt werden.
 (4) Kosten des Insolvenzverwalters, die er anläßlich der gerichtlichen Veräußerung von Sachen und der Verteilung des Erlöses beim Exekutionsgerichte zu beanspruchen hat, sind von diesem festzusetzen.
@@ -1530,53 +1452,48 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Die Entscheidung ist dem Gläubigerschutzverband, dem Schuldner, dem Insolvenzverwalter und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40117957","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 128","id":"NOR40236967","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Zweites Hauptstück**
 **Verteilung**
-**Befriedigung der Insolvenzgläubiger.**
-**§ 128.**
-(1) Mit der Befriedigung der Insolvenzgläubiger kann erst nach der allgemeinen Prüfungstagsatzung begonnen werden.
+**Befriedigung der Insolvenzgläubiger**
+§ 128. (1) Mit der Befriedigung der Insolvenzgläubiger kann erst nach der allgemeinen Prüfungstagsatzung begonnen werden.
 (2) Verteilungen an die Insolvenzgläubiger haben so oft stattzufinden, als ein hinreichendes Massevermögen vorhanden ist.
 (2a) Hat ein Insolvenzgläubiger im Rahmen eines ausländischen Insolvenzverfahrens eine Quote seiner Forderung erlangt, so nimmt er an der Verteilung erst dann teil, wenn die anderen Insolvenzgläubiger die gleiche Quote erlangt haben.
 (3) Die Verteilung hat der Insolvenzverwalter nach Einvernehmung des Gläubigerausschusses und mit Zustimmung des Insolvenzgerichts vorzunehmen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40118502","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 129","id":"NOR40236968","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Formlose Verteilung und Verteilungsentwurf.**
-**§ 129.**
-(1) In einfachen Fällen kann das Insolvenzgericht die vom Insolvenzverwalter mit Zustimmung des Gläubigerausschusses vorgeschlagene Verteilung ohne vorhergehende Verständigung der Gläubiger genehmigen.
+**Formlose Verteilung und Verteilungsentwurf**
+§ 129. (1) In einfachen Fällen kann das Insolvenzgericht die vom Insolvenzverwalter mit Zustimmung des Gläubigerausschusses vorgeschlagene Verteilung ohne vorhergehende Verständigung der Gläubiger genehmigen.
 (2) Trägt das Insolvenzgericht Bedenken, einer solchen Verteilung zuzustimmen, oder handelt es sich um schwierigere Verteilungen, insbesondere um Berücksichtigung von Insolvenzgläubigern, die nur mit dem Ausfalle ihrer Forderungen zu befriedigen sind, so hat der Insolvenzverwalter einen vom Gläubigerausschuß genehmigten Verteilungsentwurf vorzulegen.
 (3) Im Verteilungsentwurfe sind sämtliche Forderungen in ihrer Rangordnung, ferner das zur Verteilung verfügbare Vermögen und die Beträge anzuführen, die auf jede einzelne Forderung entfallen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40117958","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 130","id":"NOR40236969","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Entscheidung über den Verteilungsentwurf.**
-**§ 130.**
-(1) Das Insolvenzgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung und die darin vorgesehene Verteilungsquote öffentlich bekannt zu machen und den Schuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Insolvenzverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
+**Entscheidung über den Verteilungsentwurf**
+§ 130. (1) Das Insolvenzgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung und die darin vorgesehene Verteilungsquote öffentlich bekannt zu machen und den Schuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Insolvenzverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
 (2) Der Verteilungsentwurf ist vom Insolvenzgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
 (3) Andernfalls entscheidet das Insolvenzgericht nach Vornahme der erforderlichen Erhebungen (§ 254 Abs. 5) unter Ausschluß des Rechtsweges.
 (4) Die Entscheidung ist öffentlich bekanntzumachen und dem Insolvenzverwalter sowie dem Schuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Erinnerungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Erinnerungen verworfen worden sind.
 (5) Beträge, deren Auszahlung von der Entscheidung über die Erinnerungen abhängig ist, sind bis zur Rechtskraft der Entscheidung bei Gericht zu erlegen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40118503","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 131","id":"NOR40236970","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Berücksichtigung bestrittener Forderungen bei der Verteilung.**
-**§ 131.**
-(1) Sind Forderungen bestritten, so können Verteilungen auf die im Range gleichstehenden Forderungen stattfinden, wenn der auf die bestrittene Forderung entfallende Betrag bei Gericht erlegt wird.
+**Berücksichtigung bestrittener Forderungen bei der Verteilung**
+§ 131. (1) Sind Forderungen bestritten, so können Verteilungen auf die im Range gleichstehenden Forderungen stattfinden, wenn der auf die bestrittene Forderung entfallende Betrag bei Gericht erlegt wird.
 (2) Ist der volle Betrag der bestrittenen Forderung erlegt worden, so können Verteilungen auf Forderungen stattfinden, die der bestrittenen Forderung im Range nachstehen.
 (3) Bestrittene Forderungen sind jedoch nur zu berücksichtigen, wenn die Frist zur Erhebung der Klage (§ 110, Absatz 4) noch offen oder wenn die Klage spätestens an dem Tage eingebracht worden ist, an dem der Insolvenzverwalter den Antrag auf Verteilung gestellt hat.
 (4) Vollstreckbare Forderungen gelten nur dann als bestritten, wenn der Bestreitende innerhalb der Frist seinen Widerspruch mit Klage geltend gemacht hat.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40117959","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 132","id":"NOR40236971","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Berücksichtigung der Absonderungs- und Ausfallsgläubiger bei der Verteilung.**
-**§ 132.**
-(1) Insolvenzgläubiger, die zugleich Absonderungsgläubiger sind, sind bei Verteilungen, die der Verteilung des Erlöses aus der Sondermasse vorhergehen, mit dem ganzen Betrage ihrer Forderungen zu berücksichtigen.
+**Berücksichtigung der Absonderungs- und Ausfallsgläubiger bei der Verteilung**
+§ 132. (1) Insolvenzgläubiger, die zugleich Absonderungsgläubiger sind, sind bei Verteilungen, die der Verteilung des Erlöses aus der Sondermasse vorhergehen, mit dem ganzen Betrage ihrer Forderungen zu berücksichtigen.
 (2) Stellt sich bei der nachfolgenden Verteilung des Erlöses aus der Sondermasse heraus, daß der Gläubiger bei der Verteilung mehr erhalten hat, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, so ist der Mehrbetrag unmittelbar aus der Sondermasse an die allgemeine Masse zurückzustellen.
 (3) Die vorstehenden Bestimmungen gelten sinngemäß auch für die Forderungen der Gläubiger einer im Insolvenzverfahren befindlichen eingetragenen Personengesellschaft, die ihre Forderungen zugleich im Insolvenzverfahren eines unbeschränkt haftenden Gesellschafters angemeldet haben.
 (4) Insolvenzgläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Schuldners, insbesondere Buchforderungen erworben haben oder denen für ihre Forderung ein Pfandrecht an einem nicht im Inlande gelegenen unbeweglichen Vermögen des Schuldners zusteht, sind nur mit dem Betrage des mutmaßlichen Ausfalles zu berücksichtigen. Die Höhe dieses Ausfalles ist von dem Insolvenzgläubiger bis zum Ablaufe der für die Anbringung von Erinnerungen festgesetzten Frist dem Insolvenzverwalter glaubhaft zu machen und vom Insolvenzgericht zu genehmigen.
@@ -1584,51 +1501,45 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (6) Bei der Berechnung des Ausfalls haben die nach Eröffnung des Insolvenzverfahrens anfallenden Zinsen und Kosten außer Betracht zu bleiben.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40118504","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 133","id":"NOR40236972","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Erlag bei Gericht.**
-**§ 133.**
-(1) Beträge, die auf bestrittene Forderungen sowie auf Forderungen entfallen, die nur auf Sicherheitsleistung gerichtet oder die gemäß § 132, Absatz 4, nur mit dem Ausfalle zu befriedigen sind, hat der Insolvenzverwalter bei Gericht zu erlegen.
+**Erlag bei Gericht**
+§ 133. (1) Beträge, die auf bestrittene Forderungen sowie auf Forderungen entfallen, die nur auf Sicherheitsleistung gerichtet oder die gemäß § 132, Absatz 4, nur mit dem Ausfalle zu befriedigen sind, hat der Insolvenzverwalter bei Gericht zu erlegen.
 (2) Das Gleiche gilt von Beträgen, die auf bedingte Forderungen entfallen, es sei denn, daß die Bedingung auflösend ist und daß der Gläubiger Sicherheit leistet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12023376","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 134","id":"NOR40236973","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Berücksichtigung verspätet angemeldeter Forderungen bei der Verteilung.**
-**§ 134.**
-(1) Gläubiger, deren Forderungen wegen verspäteter Anmeldung bei einer Verteilung nicht berücksichtigt werden konnten, können verlangen, daß sie bei der folgenden Verteilung einen Betrag voraus erhalten, der ihrer Gleichstellung mit den übrigen Gläubigern entspricht.
+**Berücksichtigung verspätet angemeldeter Forderungen bei der Verteilung**
+§ 134. (1) Gläubiger, deren Forderungen wegen verspäteter Anmeldung bei einer Verteilung nicht berücksichtigt werden konnten, können verlangen, daß sie bei der folgenden Verteilung einen Betrag voraus erhalten, der ihrer Gleichstellung mit den übrigen Gläubigern entspricht.
 (2) Ein solcher Anspruch steht den Gläubigern nicht zu, deren Forderungen wegen nicht rechtzeitiger Anbringung der Klage (§ 131, Absatz 3) bei der Verteilung unberücksichtigt geblieben sind.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40118505","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 135","id":"NOR40236974","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Vollzug der Verteilung.**
-**§ 135.**
-Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nachzuweisen.
+**Vollzug der Verteilung**
+§ 135. Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nachzuweisen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40118506","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 136","id":"NOR40236975","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Schlußverteilung.**
-**§ 136.**
-(1) Ist die Masse vollständig verwertet und über sämtliche bestrittenen Forderungen endgültig entschieden, so ist nach Feststellung der Ansprüche des Insolvenzverwalters und Genehmigung der Schlußrechnung die Schlußverteilung vorzunehmen.
+**Schlußverteilung**
+§ 136. (1) Ist die Masse vollständig verwertet und über sämtliche bestrittenen Forderungen endgültig entschieden, so ist nach Feststellung der Ansprüche des Insolvenzverwalters und Genehmigung der Schlußrechnung die Schlußverteilung vorzunehmen.
 (2) Die Schlußverteilung kann nur auf Grund eines Verteilungsentwurfes im Sinne des § 129, Absatz 2 und 3, stattfinden.
 (3) Auf die Schlußverteilung und das Verfahren sind die Vorschriften der §§ 130 bis 135 anzuwenden.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40117960","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 137","id":"NOR40236976","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**§ 137.**
-(1) Die Schlußverteilung darf nicht deshalb aufgeschoben werden, weil noch nicht feststeht, ob und inwieweit Sicherstellungsbeträge zur Deckung von Forderungen an die Masse zurückfallen werden.
+§ 137. (1) Die Schlußverteilung darf nicht deshalb aufgeschoben werden, weil noch nicht feststeht, ob und inwieweit Sicherstellungsbeträge zur Deckung von Forderungen an die Masse zurückfallen werden.
 (2) Ist der Eintritt einer Bedingung so unwahrscheinlich, dass die bedingte Forderung gegenwärtig keinen Vermögenswert hat, so ist der auf die Forderung entfallende Betrag nicht gerichtlich zu erlegen.
 (3) Gläubiger, die gemäß § 132, Absatz 4, nur mit dem Ausfalle ihrer Forderung zu befriedigen sind, werden bei der Schlußverteilung nur dann berücksichtigt, wenn die Höhe ihres Ausfalles dem Insolvenzverwalter vor Ablauf der für die Erinnerungen festgesetzten Frist nachgewiesen und vom Insolvenzgericht genehmigt worden ist.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40118507","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 138","id":"NOR40236977","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Insolvenzvermögen.**
-**§ 138.**
-(1) Wenn nach dem Vollzuge der Schlußverteilung Beträge, die bei Gericht erlegt worden sind, für die Masse frei werden oder wenn sonst bezahlte Beträge in die Masse zurückfließen, so sind sie auf Grund des Schlußverteilungsentwurfes vom Insolvenzverwalter mit Genehmigung des Insolvenzgerichts zu verteilen. Der Nachweis darüber ist dem Insolvenzgericht vorzulegen.
+**Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Insolvenzvermögen**
+§ 138. (1) Wenn nach dem Vollzuge der Schlußverteilung Beträge, die bei Gericht erlegt worden sind, für die Masse frei werden oder wenn sonst bezahlte Beträge in die Masse zurückfließen, so sind sie auf Grund des Schlußverteilungsentwurfes vom Insolvenzverwalter mit Genehmigung des Insolvenzgerichts zu verteilen. Der Nachweis darüber ist dem Insolvenzgericht vorzulegen.
 (2) Das Gleiche gilt, wenn nach der Schlußverteilung oder nach der Aufhebung des Insolvenzverfahrens Vermögensstücke ermittelt werden, die zur Insolvenzmasse gehören.
 (3) Das Insolvenzgericht kann von einer nachträglichen Verteilung nach allfälliger Einvernehmung des Insolvenzverwalters und des Gläubigerausschusses absehen und den zur Verfügung stehenden Betrag dem Schuldner überlassen, wenn dies mit Rücksicht auf die Geringfügigkeit des Betrages und die Kosten einer nachträglichen Verteilung entsprechend erscheint.
 (4) Insolvenzgläubiger, die weniger als 10 Euro erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Insolvenzgläubigern zukommenden Beträge.
@@ -1676,11 +1587,10 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 - 3. wenn ein Sanierungsplan von den Gläubigern abgelehnt oder vom Schuldner nach der öffentlichen Bekanntmachung der Sanierungsplantagsatzung zurückgezogen oder wenn der Sanierungsplan vom Gericht nicht bestätigt worden ist.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40193995","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 143","id":"NOR40236978","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Berechtigung zur Stimmführung.**
-**§ 143.**
-(1) Gläubigern, deren Rechte durch den Inhalt des Sanierungsplans keinen Abbruch erleiden, gebührt kein Stimmrecht.
+**Berechtigung zur Stimmführung**
+§ 143. (1) Gläubigern, deren Rechte durch den Inhalt des Sanierungsplans keinen Abbruch erleiden, gebührt kein Stimmrecht.
 (2) Im übrigen gelten die Vorschriften des § 93 über das Stimmrecht.
 
 ## § 144
@@ -3344,6 +3254,20 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 **Übergangsbestimmungen zur GREx**
 § 282. (1) § 5 Abs. 3, § 12 Abs. 1 und 3, § 101 Abs. 2, § 119 Abs. 2, §§ 183a, 183b, 184a, § 186 Abs. 2, § 188 Abs. 3, §§ 189a, 189b, § 190 Abs. 1 und 3, §§ 192a, 192b, § 201 Abs. 1 Z 3, 4 und 6 und § 205 Abs. 1 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
 (2) §§ 183a, 183b, 184a, § 186 Abs. 2, § 188 Abs. 3, §§ 189a, 189b, § 190 Abs. 1 und 3, §§ 192a, 192b, § 201 Abs. 1 und § 205 Abs. 1 in der Fassung GREx sind auf Insolvenzverfahren anzuwenden, die nach dem 30. Juni 2021 eröffnet werden.
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR40237003","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zum Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetz**
+§ 283. (1) § 25 Abs. 1 Z 3, § 32 Abs. 2 Z 3, §§ 36a, 36b, 57a Abs. 3, § 80b Abs. 3, § 187 Abs. 1, § 190 Abs. 1, § 192, § 194 Abs. 1, § 197 Abs. 1, § 198 Abs. 1, § 199, § 201 Abs. 2, 3 und 4, § 202 Abs. 2, § 203 Abs. 2, §§ 204, 206 Abs. 3, § 207 Abs. 1, § 210, § 210a Abs. 4, § 213 Abs. 1, § 216 Abs. 1, § 243 Abs. 1, § 254 Abs. 4, § 258a Abs. 1a, § 265 Abs. 1 Z 1 und § 269 Abs. 1 Z 10 in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 147/2021, treten mit 17. Juli 2021 in Kraft.
+(2) §§ 32, 57a, 187, 190 Abs. 1 und § 265 in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes sind auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren) anzuwenden, die nach dem 16. Juli 2021 eröffnet oder wiederaufgenommen (§ 158 Abs. 2) werden.
+(3) §§ 36a und 36b in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes sind auf Rechtshandlungen und Rechtsgeschäfte anzuwenden, die nach dem 16. Juli 2021 vorgenommen bzw. eingegangen werden.
+(4) §§ 194 und 197 in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes sind auf Zahlungspläne anzuwenden, wenn der Antrag auf Annahme nach dem 16. Juli 2021 bei Gericht einlangt.
+(5) § 198 in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes ist auf Zahlungspläne anzuwenden, wenn der Antrag auf neuerliche Abstimmung nach dem 16. Juli 2021 bei Gericht einlangt.
+(6) §§ 199, 201, 202, 203, 204 Abs. 1 dritter Satz, §§ 206, 207, 210, 210a, 213 und 216 in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes sind auf Abschöpfungsverfahren anzuwenden, wenn der Antrag auf die Einleitung nach dem 16. Juli 2021 bei Gericht einlangt.
+(7) § 204 Abs. 1 erster Satz und Abs. 2 erster Satz in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes ist auf Vergütungen für Tätigkeiten nach dem 1. August 2021 anzuwenden.
+(8) § 258a in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes ist anzuwenden, wenn der Antrag auf Eröffnung eines Insolvenzverfahrens nach dem 31. Juli 2021 bei Gericht einlangt.
+(9) Die Bestimmungen über den Tilgungsplan (§§ 199, 201 Abs. 2, § 216 Abs. 1) treten, soweit davon Verbraucher erfasst sind, mit Ablauf des 16. Juli 2026 außer Kraft; diese Bestimmungen bleiben anwendbar, wenn der Antrag auf Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung mit Tilgungsplan vor dem 17. Juli 2026 bei Gericht eingelangt ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
