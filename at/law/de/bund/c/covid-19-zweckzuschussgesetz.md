@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Zweckzuschussgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40233114","since":"2021-05-15","amended_by":"BGBl. I Nr. 80/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40235875","since":"2021-07-27","amended_by":"BGBl. I Nr. 144/2021"} -->
 
 **Zweckzuschuss**
 § 1. (1) Der Bund leistet aus Mitteln des COVID-19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in Höhe ihrer zusätzlich entstandenen Aufwendungen aufgrund der COVID-19-Krise
@@ -22,7 +22,7 @@ language_status: "official"
 - 3. für Barackenspitäler im Zeitraum März 2020 bis September 2021,
 - 4. durch Verzicht auf seine Ansprüche gegen die Länder gemäß § 1 Abs. 2 des Bundesgesetzes, mit dem eine Ermächtigung zur Verfügung über Bundesvermögen erteilt wird, BGBl. I Nr. 23/2020 in der Fassung BGBl. I Nr. 44/2020, auf Aufrechnung aus der Verteilung von medizinischen Produkten, die vom Bund zur Verhinderung der Ausbreitung von SARS-CoV-2 sowie zur Behandlung von COVID-19-Patienten im Zeitraum März 2020 bis September 2021 beschafft wurden,
 - 5. für alle im direkten Zusammenhang mit nach Z 2 entstandenen Kosten, wie Infrastrukturkosten sowie Recruiting- und Schulungskosten, im Zeitraum von März 2020 bis September2021 und
-- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis September 2021.
+- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis Oktober 2021.
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
@@ -104,7 +104,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40235183","since":"2021-07-01","amended_by":"BGBl. I Nr. 113/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40235877","since":"2021-07-27","amended_by":"BGBl. I Nr. 144/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -119,3 +119,4 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 - 2. § 1a Z 5 erster Satz, § 1b Abs. 3 und § 1b Abs. 4 rückwirkend mit dem 1. Jänner 2021.
 Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, hat die Anrechnung auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe im Sinn des § 1a Z 5 zweiter Satz erst mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBI. I Nr. 80/2021 zu unterbleiben. § 1a Z 5 tritt mit Ablauf des 30. September 2021 und § 1b Abs. 4 mit Ablauf des 30. Juni 2021 außer Kraft.
 (9) § 1d Abs. 3 erster Satz und § 4 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2021 treten mit 1. Juni 2021 in Kraft. § 1f in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(10) § 1 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 1b Abs. 4 in der Fassung des BGBl. I Nr. 144/2021 tritt rückwirkend am 1. Juli 2021 in Kraft und tritt mit Ablauf des 30. September 2021 außer Kraft.
