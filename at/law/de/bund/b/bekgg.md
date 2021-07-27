@@ -137,12 +137,19 @@ language_status: "official"
 - 5. mit der Anerkennung verbundene Pflichten trotz Aufforderung nicht erfüllt werden.
 (2) Nach der Kundmachung der Verordnung, mit welcher die Aufhebung der Anerkennung erfolgte, ist binnen drei Werktagen ein Feststellungsbescheid über die Gründe zu erlassen, der den Namen der Religionsgesellschaft und die zuletzt zur Außenvertretung befugten Organe zu enthalten hat und an diese zuzustellen ist.
 
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40235949","since":"2021-07-27","amended_by":"BGBl. I Nr. 146/2021"} -->
+
+**Koordinationsbestimmung**
+§ 11b. Die Bundesminister haben, soweit in ihrem Wirkungsbereich die Stellung oder die Rechte der Kirchen und Religionsgesellschaften oder die Rechtspersönlichkeit der religiösen Bekenntnisgemeinschaften berührt sind, den mit Angelegenheiten des Kultus betrauten Bundesminister zu informieren und anzuhören. Entgegenstehende Verschwiegenheitspflichten bleiben unberührt.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40150836","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40235948","since":"2021-07-27","amended_by":"BGBl. I Nr. 146/2021"} -->
 
 **Schlußbestimmungen**
 § 12. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
+(3) Der Titel sowie § 11b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12127750","since":"1998-01-10"} -->
