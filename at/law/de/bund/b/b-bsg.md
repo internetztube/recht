@@ -1291,10 +1291,10 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Die Überprüfung im Sinne des Abs. 1 obliegt in im Ausland gelegenen Dienststellen des Bundes jeweils dem gemäß § 4 Bundesministeriengesetz 1986, BGBl. Nr. 76, zur Wahrnehmung der Dienstaufsicht über die betreffende Dienststelle berufenen Bundesminister.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40048810","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 89","id":"NOR40236000","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Betreten und Besichtigen von Dienststellen**
-§ 89. (1) Der Arbeitsinspektor ist berechtigt, die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen mit allen Nebenräumen jederzeit zu betreten und zu besichtigen. Der Dienststellenleiter oder sein Bevollmächtigter hat dafür zu sorgen, daß die Räumlichkeiten dem Arbeitsinspektor jederzeit zugänglich sind und Arbeitsmittel auf Verlangen des Arbeitsinspektors in Betrieb gesetzt werden.
+§ 89. (1) Die Arbeitsinspektorin oder der Arbeitsinspektor ist berechtigt, die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen mit allen Nebenräumen jederzeit zu betreten und zu besichtigen. Die Dienststellenleiterin oder der Dienststellenleiter oder ihre oder seine bevollmächtigte Person hat dafür zu sorgen, dass die Räumlichkeiten der Arbeitsinspektorin oder dem Arbeitsinspektor jederzeit zugänglich sind und Arbeitsmittel auf Verlangen der Arbeitsinspektorin oder des Arbeitsinspektors in Betrieb gesetzt werden. Die Arbeitsinspektorin oder der Arbeitsinspektor ist zur Durchführung ihrer oder seiner Aufgaben nicht berechtigt, Wohnungen von Bediensteten im Homeoffice zu betreten.
 (2) Dem Dienststellenleiter oder seinem Bevollmächtigten, dem für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen Gebäudeverwalter sowie einem Vertreter des zuständigen Organs der Personalvertretung steht es frei, den Arbeitsinspektor bei der Überprüfung in der Dienststelle zu begleiten; auf Verlangen des Arbeitsinspektors sind die Vertreter des Dienstgebers hiezu verpflichtet.
 (3) Der Arbeitsinspektor kann den Besichtigungen die Sicherheitsvertrauenspersonen sowie nach Möglichkeit die Sicherheitsfachkräfte und Arbeitsmediziner in dem durch deren Tätigkeit gebotenen Umfang beiziehen. Auf deren Verlangen hat er sie den Besichtigungen jedenfalls beizuziehen. Diese Personen sind vom Dienstgeber von der Anwesenheit des Arbeitsinspektors in einer Dienststelle unverzüglich zu verständigen.
 (4) Der Arbeitsinspektor ist befugt, vom Dienststellenleiter oder von dessen Bevollmächtigten sowie von dem zuständigen Gebäudeverwalter und von den in der Dienststelle beschäftigten Bediensteten Auskunft über alle Umstände zu verlangen, die mit der Überprüfung im Zusammenhang stehen. Der Dienststellenleiter, sein Bevollmächtigter und die Bediensteten sind verpflichtet, dem Arbeitsinspektor die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen. Den Organen der Arbeitsinspektion ist auf ihr Verlangen Einsicht in alle Unterlagen zu gewähren, die mit dem Bedienstetenschutz im Zusammenhang stehen. Sie sind befugt Ablichtungen, Abschriften oder Auszüge von derartigen Unterlagen anzufertigen. Auf ihr Verlangen sind derartige Unterlagen dem Arbeitsinspektorat zu übermitteln.
@@ -1455,7 +1455,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40230433","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 107","id":"NOR40236001","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Inkrafttreten**
 § 107. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1483,6 +1483,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 (15) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
 - 1. § 63 Abs. 1 Z 2, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 92, § 101 Abs. 6 und § 108 Abs. 2 mit 29. Jänner 2020,
 - 2. der den § 30 betreffende Eintrag im Inhaltsverzeichnis und § 30 samt Überschrift mit dem der Kundmachung folgenden Tag.
+(16) § 89 Abs. 1 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40230434","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
