@@ -1668,7 +1668,7 @@ geendet hat.
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40218705","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 158","id":"NOR40236252","since":"2021-07-27","amended_by":"BGBl. I Nr. 140/2021"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1682,7 +1682,8 @@ geendet hat.
 - 5. in das automationsunterstützt geführte zentrale Vereinsregister;
 - 6. in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 – KFG 1967;
 - 7. in die automationsunterstützt geführten KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 KFG 1967. Die Einsichtnahme in die KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer);
-- 8. in das automationsunterstützt geführte Unternehmensregister (§ 25 des Bundesstatistikgesetzes 2000).
+- 8. in das automationsunterstützt geführte Unternehmensregister (§ 25 des Bundesstatistikgesetzes 2000);
+- 9. in die Transparenzdatenbank im Rahmen einer Transparenzportalabfrage gemäß § 32 Abs. 5 Transparenzdatenbankgesetz 2012, BGBl. I Nr. 99/2012.
 (4a) Der Bundesminister für Inneres ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die personenbezogenen Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser personenbezogenen Daten zu übermitteln. Die Stammzahlenregisterbehörde ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form
   - a) unverzüglich die Löschung einer Person aus dem Ergänzungsregister für natürliche Personen gemäß § 1 der Ergänzungsregisterverordnung 2009 – ERegV 2009, BGBl. II Nr. 331/2009, oder die Übernahme einer Person in das Melderegister gemäß § 14 des Meldegesetzes 1991, BGBl. Nr. 9/1992, sowie
   - b) vierteljährlich die geänderten personenbezogenen Daten gemäß § 3 der ERegV 2009, betreffend Personen, für die ein bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (bPK SA) gespeichert ist,
