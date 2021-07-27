@@ -1055,7 +1055,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40231534","since":"2021-03-25","amended_by":"BGBl. I Nr. 37/2021"} -->
+<!-- {"label":"§ 90","id":"NOR40235999","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1134,6 +1134,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 2. § 3 samt Überschrift, § 4 Abs. 1a, § 5 Abs. 2 und 4, § 7 Abs. 1a, § 10 Abs. 1 Z 2, § 20 Abs. 1, § 23 Abs. 1, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1, § 49 Abs. 5, § 83 Abs. 1 Z 3 und Abs. 6 sowie § 88a Abs. 1 in der Fassung des Art. 18 Z 11 und Abs. 3 mit 29. Jänner 2020,
 - 3. § 8 Z 3 und 4, § 34 Abs. 2 und 3 sowie § 88a Abs. 1 in der Fassung des Art. 18 Z 12 mit dem der Kundmachung folgenden Tag.
 (16) § 5 Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(17) § 5 Abs. 4, § 20 samt Überschrift und § 23 Abs. 1 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, treten mit 1. September 2021 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
