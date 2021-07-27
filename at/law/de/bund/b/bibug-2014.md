@@ -1129,7 +1129,7 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 (3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40229075","since":"2021-01-01","amended_by":"BGBl. I Nr. 141/2020"} -->
+<!-- {"label":"§ 75","id":"NOR40236100","since":"2021-07-27","amended_by":"BGBl. I Nr. 138/2021"} -->
 
 **Sonderregelungen – COVID-19**
 § 75. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort wird ermächtigt, durch Verordnung eine Hemmung der nachfolgenden Fristen vorzusehen, soweit dies erforderlich ist, Nachteilen aufgrund der COVID19-Pandemie entgegenzuwirken:
@@ -1142,6 +1142,8 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 - 7. die Frist betreffend die Bekanntgabe von Änderungen gemäß § 42 und
 - 8. die Frist von sechs Monaten betreffend die Beseitigung eines den Widerruf begründenden Umstands gemäß § 58 Abs. 2.
 (2) Die jährliche Fortbildungsverpflichtung gemäß § 33 Abs. 3 wird für das Kalenderjahr 2021 um die Hälfte reduziert.
+(3) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der Covid19-Krisensituation berechtigt.
+(4) Im Rahmen der Tätigkeiten gemäß Abs. 3 ist die Haftung des Berufsberechtigten auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 10, höchstens jedoch mit der Höhe des erlangten oder erhaltenen Vorteils oder abgewehrten Nachteils begrenzt, soweit nicht aufgrund ausdrücklicher gesetzlich zwingender Bestimmungen andere Haftungsbeschränkungen anzuwenden sind oder eine Haftungsbegrenzung ausdrücklich ausgeschlossen ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195156","since":"2017-07-27"} -->
