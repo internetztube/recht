@@ -1267,7 +1267,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40231653","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40235900","since":"2021-07-27","amended_by":"BGBl. I Nr. 153/2021"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1303,6 +1303,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (28) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, tritt rückwirkend am 14. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
 (29) § 14 Abs. 1, § 15a, § 39 Abs. 1a und § 44 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und finden erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises im Führerscheinregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt kundzumachen.
 (30) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und am 1. Oktober 2021 außer Kraft.
+(31) § 7 Abs. 3 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2021 tritt mit 1. August 2021 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40229709","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
