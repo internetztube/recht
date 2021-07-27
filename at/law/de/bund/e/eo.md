@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40233488","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40237063","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Erster Teil**
 **Exekution**
@@ -40,7 +40,7 @@ language_status: "official"
 - 15. Vergleiche, welche vor einem Gemeindevermittlungsamte oder vor anderen zur Aufnahme von Vergleichen berufenen öffentlichen Organen abgeschlossen wurden, falls denselben durch die bestehenden Vorschriften die Wirkung eines gerichtlichen Vergleiches beigelegt ist;
 - 16. die einer Anfechtung vor einer höheren schiedsgerichtlichen Instanz nicht mehr unterliegenden Sprüche von Schiedsrichtern und Schiedsgerichten und die vor diesen abgeschlossenen Vergleiche;
 - 17. die in § 3 NO bezeichneten Notariatsakt;
-(Anm.: Z 18 aufgehoben durch Art. V, Z 1, lit. c, BGBl. Nr. 135/1983)
+- 18. die im Restrukturierungsverfahren ergangenen rechtskräftigen Beschlüsse, mit denen dem Schuldner die Zahlung der Entlohnung des Restrukturierungsbeauftragten (§ 15 Abs. 3 ReO), der Belohnung der Gläubigerschutzverbände (§ 31 Abs. 2 ReO) oder eines Ausgleichs für finanzielle Verluste eines Gläubigers (§ 40 Abs. 5 ReO) aufgetragen wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40233489","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -232,10 +232,10 @@ language_status: "official"
 § 22. Ist ein Verwalter bestellt und wird auf Antrag eines weiteren betreibenden Gläubigers ein Vermögensobjekt gepfändet, das bereits vom Verwalter gepfändet worden ist, so wird der Verwalter hinsichtlich eines Mehrerlöses aus der Verwertung dieses Vermögensobjekts als Kurator für den weiteren betreibenden Gläubiger tätig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40233535","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40237064","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verbindung von Exekutionsverfahren auf mehrere Liegenschaften**
-§ 23. (1) Wenn ein Gläubiger wider denselben Verpflichteten auf mehrere Liegenschaften abgesonderte Exekutionen führt, deren Vollzug dem nämlichen Gerichte oder benachbarten Gerichten desselben Oberlandesgerichtssprengels obliegt, und die bewilligten Exekutionsmittel gleichartig sind oder doch eine Zusammenfassung des Exekutionsvollzugs ermöglichen, so kann eine Verbindung des Vollzuges dieser Exekutionen angeordnet werden, falls sich eine solche Maßregel zur Vereinfachung des Exekutionsverfahrens, zur vorteilhafteren Verwertung der Exekutionsobjekte oder zur Verminderung der Exekutionskosten geeignet darstellt.
+§ 23. (1) Wenn ein Gläubiger wider denselben Verpflichteten auf mehrere Liegenschaften abgesonderte Exekutionen führt, deren Vollzug dem nämlichen Gericht oder benachbarten Gerichten desselben Oberlandesgerichtssprengels obliegt, und die bewilligten Exekutionsmittel gleichartig sind oder doch eine Zusammenfassung des Exekutionsvollzugs ermöglichen, so kann eine Verbindung des Vollzuges dieser Exekutionen angeordnet werden, falls sich eine solche Maßregel zur Vereinfachung des Exekutionsverfahrens, zur vorteilhafteren Verwertung der Exekutionsobjekte oder zur Verminderung der Exekutionskosten geeignet darstellt.
 (2) Diese Anordnung kann das zum Vollzuge sämtlicher Exekutionen berufene Gericht von amtswegen oder auf Antrag treffen. Bei Beteiligung mehrerer Exekutionsgerichte kann die Verbindung nur von dem Oberlandesgericht, und zwar auf Anzeige eines der Exekutionsgerichte oder auf Antrag angeordnet werden; das Oberlandesgericht kann zugleich den gemeinsamen Exekutionsvollzug einem der Exekutionsgerichte ausschließlich übertragen.
 (3) Zur Antragstellung ist sowohl der betreibende Gläubiger wie der Verpflichtete befugt. Durch die Antragstellung wird der Fortgang des Exekutionsverfahrens nicht aufgehalten. Gegen die Anordnung des Oberlandesgerichtes findet ein Rekurs nicht statt. Das Oberlandesgericht kann vor seiner Entscheidung den in Frage kommenden Exekutionsgerichten oder einzelnen derselben eine Äußerung abfordern.
 
@@ -327,10 +327,10 @@ language_status: "official"
 (4) Ist ein Vorgehen nach Abs. 3 nicht möglich oder tunlich, so ist dies im Pfändungsprotokoll zu vermerken und der Verpflichtete aufzufordern, die nach Abs. 3 erforderlichen Vorkehrungen binnen 14 Tagen nachzuholen. Kommt der Verpflichtete dieser Aufforderung nicht nach, so ist vor der Verwertung ein Sachverständiger mit der Vornahme der Vorkehrungen zu beauftragen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40233543","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 28","id":"NOR40237065","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Exekution auf das Eigentum dem öffentlichen Verkehr dienender Anstalten**
-§ 28. In das Eigentum einer unter staatlicher Aufsicht stehenden, dem öffentlichen Verkehr dienenden Anstalt dürfen Executionsacte, welche geeignet wären, die Aufrechterhaltung des öffentlichen Verkehrs zu stören, nur im Einvernehmen mit der Aufsichtsbehörde und unter den von dieser Behörde im Interesse des öffentlichen Verkehrs für notwendig befundenen Einschränkungen vorgenommen werden.
+§ 28. In das Eigentum einer unter staatlicher Aufsicht stehenden, dem öffentlichen Verkehr dienenden Anstalt dürfen Exekutionsakte, welche geeignet wären, die Aufrechterhaltung des öffentlichen Verkehrs zu stören, nur im Einvernehmen mit der Aufsichtsbehörde und unter den von dieser Behörde im Interesse des öffentlichen Verkehrs für notwendig befundenen Einschränkungen vorgenommen werden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40233544","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -356,10 +356,10 @@ vornehmen.
 (2) In militärischen oder von Militär besetzten Gebäuden kann die Vornahme von Exekutionshandlungen erst nach vorgängiger Anzeige an den Commandanten des Gebäudes und unter Zuziehung einer von diesem beigegebenen Militärperson erfolgen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40233546","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 32","id":"NOR40237066","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Beteiligung am Vollzug**
-§ 32. (1) Alle an einer Exekutionshandlung Beteiligten können bei deren Vornahme anwesend sein. Personen, welche die Exekutionshandlung stören oder sich unangemessen betragen, können vom Vollstreckungsorgane entfernt werden.
+§ 32. (1) Alle an einer Exekutionshandlung Beteiligten können bei deren Vornahme anwesend sein. Personen, welche die Exekutionshandlung stören oder sich unangemessen betragen, können vom Vollstreckungsorgan entfernt werden.
 (2) Die Ladung zu einer vom Vollstreckungsorgan vorzunehmenden Amtshandlung obliegt diesem.
 (3) Beantragt der betreibende Gläubiger, dass der Vollzug unter seiner Beteiligung vorgenommen wird, so ist ihm Zeit und Ort des Vollzugs bekannt zu geben. Kommt der betreibende Gläubiger nicht zu diesem Termin, so wird in seiner Abwesenheit vollzogen. Der betreibende Gläubiger ist in diesem Fall von weiteren Vollzügen nur mehr auf neuerlichen Antrag zu benachrichtigen. Wird der betreibende Gläubiger trotz Antrags nicht vom Termin verständigt, so hat ein weiterer Termin von Amts wegen unter seiner Beteiligung stattzufinden.
 
@@ -373,10 +373,10 @@ vornehmen.
 (4) Wird die Exekution gegen mehr als einen Verpflichteten bewilligt, so sind die Verfahren nach der Exekutionsbewilligung zu trennen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40233548","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 34","id":"NOR40237067","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Tod des Verpflichteten**
-§ 34. (1) Stirbt der Verpflichtete nach Bewilligung der Exekution, so kann diese, sobald eine Erbantrittserklärung angebracht oder ein Verlassenschaftskurator ernannt ist, in Ansehung des hinterlassenen Vermögens ohne neuerliche Bewilligung in Vollzug gesetzt oder fortgeführt werden. Sonst muss der betreibende Gläubiger zu diesem Behufe die Bestellung eines einstweiligen Vertreters des Nachlasses beantragen. Der Antrag kann bei dem zur Abhandlung des Nachlasses oder bei dem zur Bewilligung der Exekution zuständigen Gerichte gestellt werden.
+§ 34. (1) Stirbt der Verpflichtete nach Bewilligung der Exekution, so kann diese, sobald eine Erbantrittserklärung angebracht oder ein Verlassenschaftskurator ernannt ist, in Ansehung des hinterlassenen Vermögens ohne neuerliche Bewilligung in Vollzug gesetzt oder fortgeführt werden. Sonst muss der betreibende Gläubiger zu diesem Behufe die Bestellung eines einstweiligen Vertreters des Nachlasses beantragen. Der Antrag kann bei dem zur Abhandlung des Nachlasses oder bei dem zur Bewilligung der Exekution zuständigen Gericht gestellt werden.
 (2) Eine bei Lebzeiten des Verpflichteten begonnene Exekution auf Liegenschaften kann ohne vorherige Bestellung eines einstweiligen Nachlassvertreters fortgeführt werden, wenn die zur Einleitung der Zwangsverwaltung oder Zwangsversteigerung notwendige bücherliche Anmerkung noch vor dem Tode des Verpflichteten erfolgt ist.
 
 ## § 35
@@ -403,11 +403,11 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Rekurs gegen 
 (3) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Exekution einzustellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40234034","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40237068","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Widerspruch Dritter**
 § 37. (1) Gegen die Exekution kann auch von einer dritten Person Widerspruch erhoben werden, wenn dieselbe an einem durch die Exekution betroffenen Gegenstande, an einem Teil eines solchen oder an einzelnen Gegenständen des Zubehöres einer in Exekution gezogenen Liegenschaft ein Recht behauptet, welches die Vornahme der Exekution unzulässig machen würde.
-(2) Ein solcher Widerspruch ist mittels Klage geltend zu machen; die Klage kann zugleich gegen den betreibenden Gläubiger und gegen den Verpflichteten gerichtet werden, welche in diesem Falle als Streitgenossen zu behandeln sind.
+(2) Ein solcher Widerspruch ist mittels Klage geltend zu machen; die Klage kann zugleich gegen den betreibenden Gläubiger und gegen den Verpflichteten gerichtet werden, welche in diesem Fall als Streitgenossen zu behandeln sind.
 (3) Für diese Klage ist, je nachdem sie vor oder nach Beginn des Exekutionsvollzugs angebracht wird, das Gericht, bei dem die Bewilligung der Exekution in erster Instanz beantragt wurde, oder das Exekutionsgericht zuständig.
 (4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Exekution einzustellen.
 
@@ -420,16 +420,16 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Rekurs gegen 
 (3) Der Abs. 2 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40233551","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40237069","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Einstellung, Einschränkung und Aufschiebung der Exekution**
-§ 39. (1) Außer den in den §§ 35, 36 und 37 angeführten Fällen ist die Exekution unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Executionsacte einzustellen:
+§ 39. (1) Außer den in den §§ 35, 36 und 37 angeführten Fällen ist die Exekution unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Exekutionsakte einzustellen:
 - 1. wenn der ihr zugrunde liegende Exekutionstitel durch rechtskräftige Entscheidung für ungültig erkannt, aufgehoben oder sonst für unwirksam erklärt wurde;
 - 2. wenn die Exekution auf Sachen, Rechte oder Forderungen geführt wird, die nach den geltenden Vorschriften der Exekution überhaupt oder einer abgesonderten Exekutionsführung entzogen sind;
 - 3. wenn die Exekution auf Grund von Urteilen oder Vergleichen, die gemäß § 2 der ZPO ohne Mitwirkung eines gesetzlichen Vertreters zustande gekommen sind, auf solches Vermögen eines Minderjährigen geführt wird, auf das sich seine freie Verfügung nicht erstreckt;
 - 4. wenn die Exekution gegen eine Gemeinde oder eine als öffentlich und gemeinnützig erklärte Anstalt gemäß § 15 für unzulässig erklärt wurde;
 - 5. wenn die Exekution aus anderen Gründen durch rechtskräftige Entscheidung für unzulässig erklärt wurde;
-- 6. wenn der Gläubiger das Executionsbegehren zurückgezogen hat, wenn er auf den Vollzug der bewilligten Exekution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, oder wenn er von der Fortsetzung des Exekutionsverfahrens abgestanden ist;
+- 6. wenn der Gläubiger das Exekutionsbegehren zurückgezogen hat, wenn er auf den Vollzug der bewilligten Exekution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, oder wenn er von der Fortsetzung des Exekutionsverfahrens abgestanden ist;
 - 7. wenn der Verpflichtete im Falle des § 12 nach Bewilligung der Exekution in Ausübung seines Wahlrechtes eine andere als diejenige Leistung bewirkt hat, auf welche die Exekution gerichtet ist;
 - 8. wenn sich nicht erwarten lässt, dass die Fortsetzung oder Durchführung der Exekution einen die Kosten dieser Exekution übersteigenden Ertrag ergeben wird;
 - 9. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde;
@@ -480,21 +480,21 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Rekurs gegen 
 (3) Die Anträge auf Aufhebung der Bestätigung der Vollstreckbarkeit und auf Aufschiebung der Exekution können miteinander verbunden werden. Ist das Gericht, bei dem die Anträge eingebracht wurden, nur für einen Antrag zuständig, so hat es den anderen Antrag an das dafür zuständige Gericht weiterzuleiten.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40233555","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 43","id":"NOR40237070","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Folgen der Aufschiebung**
-§ 43. (1) Bei Aufschiebung der Exekution bleiben, sofern das Gericht nicht etwas anderes anordnet, alle Executionsacte einstweilen bestehen, welche zur Zeit des Ansuchens um Aufschiebung bereits in Vollzug gesetzt waren.
-(2) Die Aufhebung bereits vollzogener Executionsacte kann das Gericht bei Aufschiebung der Exekution nur dann anordnen, wenn die Aufrechterhaltung dieser Akte demjenigen, der die Aufschiebung verlangt, einen schwer zu ersetzenden Nachtheil verursachen würde und er überdies für die volle Befriedigung des zu vollstreckenden Anspruches Sicherheit leistet.
+§ 43. (1) Bei Aufschiebung der Exekution bleiben, sofern das Gericht nicht etwas anderes anordnet, alle Exekutionsakte einstweilen bestehen, welche zur Zeit des Ansuchens um Aufschiebung bereits in Vollzug gesetzt waren.
+(2) Die Aufhebung bereits vollzogener Exekutionsakte kann das Gericht bei Aufschiebung der Exekution nur dann anordnen, wenn die Aufrechterhaltung dieser Akte demjenigen, der die Aufschiebung verlangt, einen schwer zu ersetzenden Nachteil verursachen würde und er überdies für die volle Befriedigung des zu vollstreckenden Anspruches Sicherheit leistet.
 (3) Wenn nur in Ansehung einzelner der in Exekution gezogenen Gegenstände oder eines Teils des Anspruches Gründe für die Aufschiebung der Exekution eintreten, ist die Exekution in dem einen Falle einstweilen nur hinsichtlich der übrigen Gegenstände, in dem anderen Falle aber nur wegen des durch den Aufschiebungsgrund nicht betroffenen Teils des Anspruches fortzuführen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40233556","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 44","id":"NOR40237071","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Sicherheitsleistung**
-§ 44. (1) Die Bewilligung der Executionsaufschiebung hat zu unterbleiben, wenn die Exekution begonnen oder fortgeführt werden kann, ohne dass dies für denjenigen, der die Aufschiebung verlangt, mit der Gefahr eines unersetzlichen oder schwer zu ersetzenden Vermögensnachtheiles verbunden wäre.
+§ 44. (1) Die Bewilligung der Exekutionsaufschiebung hat zu unterbleiben, wenn die Exekution begonnen oder fortgeführt werden kann, ohne dass dies für denjenigen, der die Aufschiebung verlangt, mit der Gefahr eines unersetzlichen oder schwer zu ersetzenden Vermögensnachteils verbunden wäre.
 (2) Die Aufschiebung der Exekution ist von einer entsprechenden Sicherheitsleistung des Antragstellers abhängig zu machen:
 - 1. wenn die Tatsachen, auf die sich die Einwendungen gegen den Anspruch oder gegen die Exekutionsbewilligung (§§ 35 und 36) stützen, nicht durch unbedenkliche Urkunden dargetan sind;
-- 2. wenn ein naher Angehöriger des Verpflichteten (§ 32 Insolvenzordnung) oder eine mit ihm in Hausgemeinschaft lebende Person später als 14 Tage nach dem Exekutionsvollzuge die Widerspruchsklage (§ 37) erhebt und der Kläger nicht bescheinigt, dass er von dem Vollzuge erst kurz vor oder nach Ablauf dieses Zeitraumes Kenntnis erlangen konnte und dass er die Klage ohne unnötigen Aufschub eingebracht hat;
+- 2. wenn ein naher Angehöriger des Verpflichteten (§ 32 Insolvenzordnung) oder eine mit ihm in Hausgemeinschaft lebende Person später als 14 Tage nach dem Exekutionsvollzuge die Widerspruchsklage (§ 37) erhebt und der Kläger nicht bescheinigt, dass er von dem Vollzug erst kurz vor oder nach Ablauf dieses Zeitraumes Kenntnis erlangen konnte und dass er die Klage ohne unnötigen Aufschub eingebracht hat;
 - 3. wenn die Aufschiebung der Exekution die Befriedigung des betreibenden Gläubigers zu gefährden geeignet ist. Treten erst nach Bewilligung der Aufschiebung Umstände ein, die eine solche Gefährdung wahrscheinlich machen, so kann demjenigen, auf dessen Ansuchen die Aufschiebung bewilligt wurde, auf Antrag aufgetragen werden, innerhalb einer bestimmten Frist Sicherheit zu leisten, widrigens die Exekution wieder aufgenommen werden würde.
 (3) Bei der Entscheidung über einen Aufschiebungsantrag nach § 42 Abs. 1 Z 2a sind die Erfolgsaussichten der außerordentlichen Revision nicht zu prüfen.
 (4) Bei Bewilligung der Aufschiebung hat das Gericht anzugeben, für wie lange die Exekution aufgeschoben sein soll.
@@ -578,10 +578,10 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 § 50. Die gesetzlichen Bestimmungen über die Beiziehung eines fachmännischen Laienrichters finden auf die Ausübung der Gerichtsbarkeit im Exekutionsverfahren keine Anwendung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40233567","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 51","id":"NOR40237072","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Ausschließliche Gerichtsstände**
-§ 51. Die im gegenwärtigen Gesetze angeordneten Gerichtsstände sind ausschließliche. Vereinbarungen der Parteien über die Zuständigkeit der Gerichte im Exekutionsverfahren sind wirkungslos.
+§ 51. Die im gegenwärtigen Gesetz angeordneten Gerichtsstände sind ausschließliche. Vereinbarungen der Parteien über die Zuständigkeit der Gerichte im Exekutionsverfahren sind wirkungslos.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40233568","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -590,15 +590,15 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 § 52. Im Exekutionsverfahren können die Parteien und sonstigen Beteiligten sowohl in Person, als durch Bevollmächtigte handeln. Die Vertretung durch Rechtsanwälte ist im Exekutionsverfahren weder vor den Bezirksgerichten noch vor den Gerichtshöfen erster Instanz geboten.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40233569","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 53","id":"NOR40237073","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Anträge**
-§ 53. (1) Die im Exekutionsverfahren vorkommenden Anträge können, falls in diesem Gesetz nichts anderes bestimmt ist, mittels Schriftsatzes angebracht oder mündlich zu gerichtlichem Protokoll erklärt werden. Wird ein Antrag mündlich vorgebracht, so hat das Gericht die zur Stellung eines dem Gesetze entsprechenden Antrages nötige Anleitung zu geben.
+§ 53. (1) Die im Exekutionsverfahren vorkommenden Anträge können, falls in diesem Gesetz nichts anderes bestimmt ist, mittels Schriftsatzes angebracht oder mündlich zu gerichtlichem Protokoll erklärt werden. Wird ein Antrag mündlich vorgebracht, so hat das Gericht die zur Stellung eines dem Gesetz entsprechenden Antrages nötige Anleitung zu geben.
 (2) Exekutionsanträge und andere Schriftsätze sind in einfacher Ausfertigung und ohne Beibringung von Halbschriften zu überreichen. Die Zustellung von Ausfertigungen von Schriftsätzen an die Gegner kann entfallen, wenn der Inhalt des Schriftsatzes in der Erledigung des Gerichts vollständig wiedergegeben wird. Abschriften der Beilagen des Schriftsatzes sind dem Gegner nicht zuzustellen.
-(3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurteilung der Gesetzmäßigkeit des gefassten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
+(3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mitteilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurteilung der Gesetzmäßigkeit des gefassten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40233570","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 54","id":"NOR40237074","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Antrag auf Exekutionsbewilligung**
 § 54. (1) Die Bewilligung der Exekution erfolgt auf Antrag des betreibenden Gläubigers. Über den Antrag auf Bewilligung der Exekution ist, sofern nichts anderes angeordnet ist, ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners Beschluss zu fassen.
@@ -609,7 +609,7 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
   - b) die beanspruchten Nebengebühren,
   - c) bei variablen Zinsen ein prozentmäßiger Zinssatz, soweit er feststeht, und
   - d) der Anspruch, der sich auf Grund einer Wertsicherungsklausel ergibt, anzugeben;
-- 3. die Bezeichnung der anzuwendenden Exekutionsmittel und bei Exekution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Exekution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Exekutionsgericht im Interesse der Exekutionsführung zu erlassenden Verfügungen von Wichtigkeit sind. Dieser Angaben bedarf es nicht, wenn der betreibende Gläubiger zur Hereinbringung einer Geldforderung Exekution auf die beweglichen Sachen, auf die Forderungen oder auf die Vermögensrechte des Verpflichteten, für deren Durchführung ein Verwalter zu bestellen ist, oder die Durchführung eines Exekutionspakets beantragt.
+- 3. die Bezeichnung der anzuwendenden Exekutionsmittel und bei Exekution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Exekution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gericht oder vom Exekutionsgericht im Interesse der Exekutionsführung zu erlassenden Verfügungen von Wichtigkeit sind. Dieser Angaben bedarf es nicht, wenn der betreibende Gläubiger zur Hereinbringung einer Geldforderung Exekution auf die beweglichen Sachen, auf die Forderungen oder auf die Vermögensrechte des Verpflichteten, für deren Durchführung ein Verwalter zu bestellen ist, oder die Durchführung eines Exekutionspakets beantragt.
 (3) Dem Exekutionsantrag ist eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit anzuschließen, bei einem rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel auch die Vollstreckbarerklärung samt Bestätigung der Rechtskraft dieser Entscheidung. Eine Bestätigung der Vollstreckbarkeit ist bei Beschlüssen, mit denen die Exekutionskosten bestimmt werden, bei Vergleichen und bei vollstreckbaren Notariatsakten nicht erforderlich. Hat der betreibende Gläubiger den Exekutionstitel selbst ausgestellt, so genügt es, den Inhalt des Exekutionstitels in den Exekutionsantrag aufzunehmen.
 (4) Ist die hereinzubringende Forderung eine Unterhaltsforderung oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruht, und liegen ihr mehrere Exekutionstitel zu Grunde, so genügt es, die hereinzubringende Forderung mit dem Gesamtbetrag anzuführen.
 
@@ -666,10 +666,10 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 § 54f. Auf Antrag des betreibenden Gläubigers ist während eines anhängigen Exekutionsverfahrens zur Hereinbringung einer Geldforderung die Exekution auf weitere Exekutionsmittel auf bewegliches Vermögen auszudehnen. Soweit die Exekution schon bewilligt wurde, ist der Antrag als Antrag auf neuerlichen Vollzug zu verstehen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40233575","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 55","id":"NOR40237075","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rechtliches Gehör**
-§ 55. (1) Die gerichtlichen Entscheidungen und Verfügungen im Exekutionsverfahren ergehen, soweit in diesem Gesetz nicht etwas anderes geboten ist, ohne vorherige mündliche Verhandlung. Eine vom Gesetze angeordnete Einvernehmung der Parteien oder sonstigen Beteiligten ist an die für mündliche Verhandlungen geltenden Vorschriften nicht gebunden. Sie kann mündlich oder durch das Abfordern schriftlicher Äußerungen und ersterenfalls ohne gleichzeitige Anwesenheit der übrigen einzuvernehmenden Personen und ohne Aufnahme eines Protokolles geschehen; es genügt ein kurzer schriftlicher Aktenvermerk über das Ergebnis der Einvernehmung. Ebensowenig erfordert die Einvernehmung, dass jeder der zu befragenden Personen Gelegenheit gegeben wird, sich über die von den übrigen Personen abgegebenen Erklärungen zu äußern. Jede Partei kann verlangen, dass außer ihrem Bevollmächtigten einer Person ihres Vertrauens die Anwesenheit bei ihrer mündlichen Einvernahme gestattet werde. Der Vertrauensperson kann die Anwesenheit untersagt werden, wenn begründete Besorgnis besteht, dass die Anwesenheit zur Störung der Einvernahme oder zur Erschwerung der Sachverhaltsfeststellung missbraucht werde.
+§ 55. (1) Die gerichtlichen Entscheidungen und Verfügungen im Exekutionsverfahren ergehen, soweit in diesem Gesetz nicht etwas anderes geboten ist, ohne vorherige mündliche Verhandlung. Eine vom Gesetz angeordnete Einvernehmung der Parteien oder sonstigen Beteiligten ist an die für mündliche Verhandlungen geltenden Vorschriften nicht gebunden. Sie kann mündlich oder durch das Abfordern schriftlicher Äußerungen und ersterenfalls ohne gleichzeitige Anwesenheit der übrigen einzuvernehmenden Personen und ohne Aufnahme eines Protokolles geschehen; es genügt ein kurzer schriftlicher Aktenvermerk über das Ergebnis der Einvernehmung. Ebensowenig erfordert die Einvernehmung, dass jeder der zu befragenden Personen Gelegenheit gegeben wird, sich über die von den übrigen Personen abgegebenen Erklärungen zu äußern. Jede Partei kann verlangen, dass außer ihrem Bevollmächtigten einer Person ihres Vertrauens die Anwesenheit bei ihrer mündlichen Einvernahme gestattet werde. Der Vertrauensperson kann die Anwesenheit untersagt werden, wenn begründete Besorgnis besteht, dass die Anwesenheit zur Störung der Einvernahme oder zur Erschwerung der Sachverhaltsfeststellung missbraucht werde.
 (2) Alle für eine beantragte richterliche Entscheidung oder Verfügung wesentlichen Umstände sind von dem Antragsteller zu beweisen. Ausgenommen den Antrag auf Bewilligung der Exekution, kann das Gericht auch vor Beschlussfassungen, für die es das Gesetz nicht verlangt, behufs Feststellung der erheblichen Tatsachen die mündliche oder schriftliche Einvernehmung einer oder beider Parteien oder sonstiger Beteiligter anordnen und diese zur Beibringung der nötigen Urkunden und anderen Beweise auffordern.
 (3) Das Gericht kann jedoch die ihm nötig scheinenden Aufklärungen auch ohne Vermittlung der Parteien oder sonstigen Beteiligten einholen und zu diesem Zwecke von amtswegen alle hiezu geeigneten Erhebungen pflegen und nach Maßgabe der Vorschriften der ZPO die erforderlichen Bescheinigungen oder Beweisaufnahmen anordnen.
 
@@ -680,10 +680,10 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 § 55a. Ist für eine Entscheidung des Gerichts die Kenntnis des Grundbuchsstands von Bedeutung, so hat es diesen von Amts wegen zu erheben. Bei unverbücherten Liegenschaften und Superädifikaten ist in die Liegenschafts- und Bauwerkskartei Einsicht zu nehmen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40233576","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40237076","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Säumnis**
-§ 56. (1) Wird nach den Vorschriften dieses Gesetzes eine mündliche Verhandlung anberaumt oder vom Gerichte die Einvernehmung von Parteien oder sonstigen Beteiligten angeordnet, so steht das Nichterscheinen der zur Verhandlung oder zur Einvernehmung gehörig geladenen Personen der Aufnahme und Fortsetzung der Verhandlung und der gerichtlichen Beschlussfassung nicht entgegen.
+§ 56. (1) Wird nach den Vorschriften dieses Gesetzes eine mündliche Verhandlung anberaumt oder vom Gericht die Einvernehmung von Parteien oder sonstigen Beteiligten angeordnet, so steht das Nichterscheinen der zur Verhandlung oder zur Einvernehmung gehörig geladenen Personen der Aufnahme und Fortsetzung der Verhandlung und der gerichtlichen Beschlussfassung nicht entgegen.
 (2) Wenn der Verhandlung oder Einvernehmung ein Antrag einer Partei oder ein von Amts wegen in Aussicht genommenes Vorgehen des Gerichts zugrunde liegt, so sind, falls das Gesetz nichts anderes bestimmt, diejenigen Personen, die trotz gehöriger Ladung nicht erscheinen, als diesem Antrag oder diesem Vorgehen zustimmend zu behandeln. Der wesentliche Inhalt des Antrags oder des von Amts wegen in Aussicht genommenen Vorgehens und die mit dem Nichterscheinen verbundenen Rechtsfolgen sind in der Ladung anzugeben.
 (3) Die vorstehenden Bestimmungen gelten auch für die Versäumung von Fristen, die für schriftliche Erklärungen oder Äußerungen der Parteien oder sonstigen Beteiligten gegeben werden.
 
@@ -695,35 +695,35 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 (2) Von der Erstreckung einer zur mündlichen Verhandlung, zur Einvernehmung von Parteien oder sonstigen Beteiligten, zur Anbringung von Anträgen, Erinnerungen und Einwendungen oder zur Erhebung eines Widerspruches bestimmten Tagsatzung sind die trotz gehöriger Ladung zur ersten Tagsatzung nicht erschienenen Personen nicht zu verständigen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40233578","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 58","id":"NOR40237077","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Fristen**
-§ 58. (1) Die im gegenwärtigen Gesetze bestimmten Fristen sind, wenn nicht bezüglich einzelner derselben etwas anderes angeordnet ist, unerstreckbar.
+§ 58. (1) Die im gegenwärtigen Gesetz bestimmten Fristen sind, wenn nicht bezüglich einzelner derselben etwas anderes angeordnet ist, unerstreckbar.
 (2) Eine Wiedereinsetzung in den vorigen Stand findet wegen Versäumens einer Frist oder einer Tagsatzung nicht statt; dies gilt jedoch nicht für die im Laufe eines Exekutionsverfahrens und aus Anlass desselben sich ergebenden Prozesses, die nach den Bestimmungen der ZPO zu verhandeln und zu entscheiden sind.
 (3) Beginnt eine Frist mit dem Einlangen eines Antrags bei Gericht und wird die mit dem Antrag verbundene Rechtsfolge auch bei einer Zustimmung zum Antrag des Antragsgegners vorgesehen, so beginnt in diesem Fall die Frist mit dem Einlangen der Zustimmung bei Gericht oder mangels einer solchen mit dem Ablauf der zur Äußerung festgelegten Frist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40233579","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 59","id":"NOR40237078","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Mündliche Verhandlung**
 § 59. (1) Die mündliche Verhandlung im Exekutionsverfahren ist nicht öffentlich.
 (2) Bei jeder solchen mündlichen Verhandlung ist durch den Richter oder einen Schriftführer ein Protokoll aufzunehmen.
-(3) Dasselbe hat die Namen der bei der Tagsatzung anwesenden Parteien und sonstigen Beteiligten, ferner eine kurze Angabe über den Gang und Inhalt der Verhandlung, über die während der Tagsatzung gestellten, nicht vor Beschlussfassung wieder zurückgezogenen Anträge und endlich die vom Gerichte verkündeten Entscheidungen und Verfügungen zu enthalten. Den Anwesenden steht es frei, zur Wahrung ihrer Rechte die protokollarische Feststellung einzelner Punkte oder einzelner bei der Tagsatzung von ihnen selbst oder von anderen abgegebenen Erklärungen zu verlangen.
-(4) Das Protokoll ist, sofern nichts anderes im gegenwärtigen Gesetze angeordnet ist, nur vom Richter und dem der Tagsatzung beigezogenen Schriftführer zu unterschreiben.
+(3) Dasselbe hat die Namen der bei der Tagsatzung anwesenden Parteien und sonstigen Beteiligten, ferner eine kurze Angabe über den Gang und Inhalt der Verhandlung, über die während der Tagsatzung gestellten, nicht vor Beschlussfassung wieder zurückgezogenen Anträge und endlich die vom Gericht verkündeten Entscheidungen und Verfügungen zu enthalten. Den Anwesenden steht es frei, zur Wahrung ihrer Rechte die protokollarische Feststellung einzelner Punkte oder einzelner bei der Tagsatzung von ihnen selbst oder von anderen abgegebenen Erklärungen zu verlangen.
+(4) Das Protokoll ist, sofern nichts anderes im gegenwärtigen Gesetz angeordnet ist, nur vom Richter und dem der Tagsatzung beigezogenen Schriftführer zu unterschreiben.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40233580","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 60","id":"NOR40237079","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Protokoll über Exekutionshandlungen**
 § 60. (1) Über die durch ein Vollstreckungsorgan vorgenommenen Exekutionshandlung ist von demselben ein kurzes Protokoll aufzunehmen.
-(2) Das Protokoll hat Ort und Zeit der Aufnahme, die Namen der bei der Exekutionshandlung anwesenden beteiligten Personen, den Gegenstand der Exekutionshandlung und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Exekutionshandlung vom Verpflichteten oder für denselben geleistete Zahlung im Protokolle zu beurkunden. Wenn sich nicht aus dem vom betreibenden Gläubiger unterfertigten Protokoll ergibt, dass die vom Vollstreckungsorgan übernommenen Beträge unmittelbar dem betreibenden Gläubiger übergeben wurden, hat der Gerichtsvollzieher dem Protokoll den entsprechenden Beleg anzuschließen. Das Protokoll ist vom Vollstreckungsorgane zu unterschreiben.
+(2) Das Protokoll hat Ort und Zeit der Aufnahme, die Namen der bei der Exekutionshandlung anwesenden beteiligten Personen, den Gegenstand der Exekutionshandlung und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Exekutionshandlung vom Verpflichteten oder für denselben geleistete Zahlung im Protokolle zu beurkunden. Wenn sich nicht aus dem vom betreibenden Gläubiger unterfertigten Protokoll ergibt, dass die vom Vollstreckungsorgan übernommenen Beträge unmittelbar dem betreibenden Gläubiger übergeben wurden, hat der Gerichtsvollzieher dem Protokoll den entsprechenden Beleg anzuschließen. Das Protokoll ist vom Vollstreckungsorgan zu unterschreiben.
 (3) Überdies hat das Vollstreckungsorgan die mit seiner Amtshandlung in Zusammenhang stehenden Anträge und Erklärungen der Parteien entgegenzunehmen und erforderlichenfalls zu beurkunden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40233581","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 61","id":"NOR40237080","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Weisungen an Vollstreckungsorgane**
-§ 61. Wenn eine Exekutionshandlung vom Vollstreckungsorgane nicht gesetzgemäß oder auftraggemäß ausgeführt wurde, hat das Gericht von amtswegen dem Vollstreckungsorgan die Weisungen zu erteilen, welche zur Behebung der unterlaufenen Fehler oder sonst zum richtigen Vollzug der Exekutionshandlung nötig sind.
+§ 61. Wenn eine Exekutionshandlung vom Vollstreckungsorgan nicht gesetzgemäß oder auftraggemäß ausgeführt wurde, hat das Gericht von amtswegen dem Vollstreckungsorgan die Weisungen zu erteilen, welche zur Behebung der unterlaufenen Fehler oder sonst zum richtigen Vollzug der Exekutionshandlung nötig sind.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40234041","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -757,10 +757,10 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 § 63b. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 100 Euro aufzuerlegen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40233583","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 64","id":"NOR40237081","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verkündung und Ausfertigung von Beschlüssen**
-§ 64. (1) Außerhalb einer Tagsatzung gefasste Beschlüsse sind den Parteien und allen sonst nach Vorschrift des Gesetzes von der Beschlussfassung zu verständigenden Personen, sofern nicht im einzelnen Falle eine andere Form der Mittheilung angeordnet ist, durch Zustellung einer schriftlichen Ausfertigung bekanntzugeben. Ein Beschluss, durch welchen ein Antrag ohne Verhandlung oder Einvernehmung des Gegners abgewiesen wird, ist letzterem nur auf Ansuchen des Antragstellers zuzustellen.
+§ 64. (1) Außerhalb einer Tagsatzung gefasste Beschlüsse sind den Parteien und allen sonst nach Vorschrift des Gesetzes von der Beschlussfassung zu verständigenden Personen, sofern nicht im einzelnen Falle eine andere Form der Mitteilung angeordnet ist, durch Zustellung einer schriftlichen Ausfertigung bekanntzugeben. Ein Beschluss, durch welchen ein Antrag ohne Verhandlung oder Einvernehmung des Gegners abgewiesen wird, ist letzterem nur auf Ansuchen des Antragstellers zuzustellen.
 (2) Alle während einer Tagsatzung oder bei einer Exekutionshandlung gefassten Beschlüsse sind zu verkünden. Diese Beschlüsse sind den bei der Verkündung anwesenden Parteien und sonstigen Beteiligten in schriftlicher Ausfertigung zuzustellen, insoweit diesen Personen ein abgesondertes Rechtsmittel gegen den Beschluss oder das Recht zur sofortigen Exekutionsführung auf Grund des Beschlusses zusteht. An Parteien und sonstige Beteiligter, welche bei der Verkündung nicht anwesend waren, ist in diesen Fällen und nebstdem in allen Fällen, in welchen die Leitung des Verfahrens es erfordert, die Zustellung einer schriftlichen Ausfertigung zu bewirken.
 (3) Wenn hienach die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, begründet die mündliche Verkündung die Wirkung der Zustellung.
 
@@ -790,11 +790,11 @@ ist ein abgesondertes Rechtsmittel nicht gestattet.
 (3) Gegen eine von Amts wegen angeordnete Überweisung des Exekutionsverfahrens ist kein Rekurs zulässig.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40233585","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 67","id":"NOR40237082","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Ausführung von Beschlüssen**
-§ 67. (1) Die gerichtlichen Beschlüsse im Exekutionsverfahren können, sofern das gegenwärtige Gesetz nichts anderes bestimmt, schon vor Ablauf der Recursfrist in Vollzug gesetzt werden.
-(2) Dem Rekurs kommt eine die Ausführung des angefochtenen Beschlusses hemmende Wirkung nur in den im Gesetze besonders bezeichneten Fällen zu.
+§ 67. (1) Die gerichtlichen Beschlüsse im Exekutionsverfahren können, sofern das gegenwärtige Gesetz nichts anderes bestimmt, schon vor Ablauf der Rekursfrist in Vollzug gesetzt werden.
+(2) Dem Rekurs kommt eine die Ausführung des angefochtenen Beschlusses hemmende Wirkung nur in den im Gesetz besonders bezeichneten Fällen zu.
 (3) Von der Erhebung des Rekurses gegen die Exekutionsbewilligung ist das Vollzugsgericht durch das ersuchende Gericht nur dann zu benachrichtigen, wenn letzteres infolge des Rekurses die Vollziehung des angefochtenen Beschlusses aufgeschoben hat. Die rechtskräftige Erledigung des Rekurses ist dem Vollzugsgericht nicht nur in diesem Fall, sondern jedes Mal zur Kenntnis zu bringen, wenn der die Exekution bewilligende Beschluss infolge des Rekurses aufgehoben oder abgeändert worden ist.
 (4) Das Vollzugsgericht hat sodann je nach dem Inhalt der ihm zukommenden Mitteilungen alle zur Fortsetzung oder zur Einstellung, Einschränkung oder Aufschiebung des Exekutionsvollzugs erforderlichen Anordnungen zu erlassen.
 
@@ -805,10 +805,10 @@ ist ein abgesondertes Rechtsmittel nicht gestattet.
 § 68. Wer sich durch einen Vorgang des Exekutionsvollzugs, insbesondere durch eine Amtshandlung des Vollstreckungsorgans oder des Verwalters oder durch die Verweigerung einer Exekutionshandlung, für beschwert erachtet, kann vom Exekutionsgericht Abhilfe verlangen. Die Vollzugsbeschwerde ist innerhalb von 14 Tagen nach Kenntnis vom Exekutionsvollzug oder von der Verweigerung der Exekutionshandlung einzubringen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40233587","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 69","id":"NOR40237083","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 Ersuchen an eine Behörde.
-§ 69. Das Exekutionsgericht hat mit der Erlassung der erforderlichen Ersuchschreiben von amtswegen vorzugehen, wenn sich im Laufe eines Exekutionsverfahrens die Notwendigkeit ergibt, behufs Vornahme einzelner, außerhalb des Sprengels des Exekutionsgerichts zu bewirkender Executionsmaßregeln oder überhaupt zur Erledigung eines anhängigen Exekutionsverfahrens die Mitwirkung eines anderen Gerichtes in Anspruch zu nehmen, oder wenn während eines Exekutionsverfahrens die Mitwirkung anderer Behörden notwendig wird.
+§ 69. Das Exekutionsgericht hat mit der Erlassung der erforderlichen Ersuchschreiben von amtswegen vorzugehen, wenn sich im Laufe eines Exekutionsverfahrens die Notwendigkeit ergibt, behufs Vornahme einzelner, außerhalb des Sprengels des Exekutionsgerichts zu bewirkender Exekutionsmaßregeln oder überhaupt zur Erledigung eines anhängigen Exekutionsverfahrens die Mitwirkung eines anderen Gerichtes in Anspruch zu nehmen, oder wenn während eines Exekutionsverfahrens die Mitwirkung anderer Behörden notwendig wird.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40233588","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -838,16 +838,16 @@ Ersuchen an eine Behörde.
 (3) Die übrigen Daten sind zu löschen, wenn seit der Aufnahme in die Ediktsdatei ein Monat vergangen ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40234043","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 72","id":"NOR40237084","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Aufforderungen und Mittheilungen bei einer Exekutionshandlung**
-§ 72. (1) Die bei einer Exekutionshandlung vorkommenden Aufforderungen und sonstigen Mittheilungen erfolgen, falls nicht im gegenwärtigen Gesetze etwas anderes bestimmt ist, mündlich.
-(2) Aufforderungen und Mittheilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind derselben schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist im Protokolle zu bemerken.
+**Aufforderungen und Mitteilungen bei einer Exekutionshandlung**
+§ 72. (1) Die bei einer Exekutionshandlung vorkommenden Aufforderungen und sonstigen Mitteilungen erfolgen, falls nicht im gegenwärtigen Gesetz etwas anderes bestimmt ist, mündlich.
+(2) Aufforderungen und Mitteilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind derselben schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist im Protokolle zu bemerken.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40234044","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 73","id":"NOR40237085","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Executionsacten**
+**Exekutionsakten**
 § 73. Die Parteien und alle sonstigen Beteiligten können Einsicht in die das Exekutionsverfahren betreffenden Akten begehren und auf ihre Kosten von einzelnen Aktenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benötigten Aktenstücke dem Vollstreckungsorgan nicht entzogen werden.
 
 ## § 74
@@ -1294,7 +1294,7 @@ anzuwenden.
 § 111. Die Bewilligung der Zwangsverwaltung ist auf die bei Anmerkung der Zwangsverwaltung im Grundbuch bestehenden Miet- und Pachtverträge ohne Einfluss. Der Verwalter kann jedoch solche Verträge unter den sonst hiefür maßgebenden Bedingungen kündigen, Klage wegen Räumung erheben und neue Mietverträge für die ortsübliche Dauer abschließen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40233679","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 112","id":"NOR40237086","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Genehmigungspflichtige Rechtsgeschäfte**
 § 112. (1) Der Verwalter bedarf der Zustimmung des Exekutionsgerichts bei Verfügungen, die nicht zur ordentlichen Verwaltung gehören, insbesondere
@@ -1302,7 +1302,7 @@ anzuwenden.
 - 2. zur Verpachtung der Liegenschaft oder einzelner Teile derselben und
 - 3. zur Verpachtung einzelner oder der gesamten Erträgnisse der Liegenschaft durch öffentliche Versteigerung; die Versteigerung obliegt dem Vollstreckungsorgan nach §§ 277 ff.
 (2) Soweit dies rechtzeitig möglich ist, hat der Erteilung dieser Zustimmung die Einvernehmung des betreibenden Gläubigers und des Verpflichteten vorauszugehen.
-(3) Wenn dem für einen Liegenschaftsanteil bestellten Verwalter auch von den übrigen Miteigenthümern die Verwaltung übertragen ist, so müssen vor der gerichtlichen Genehmigung von Verfügungen, die nicht innerhalb der ordentlichen Verwaltung gelegen sind, oder anderer Maßregeln von besonderer Wichtigkeit immer auch die von der Zwangsverwaltung nicht betroffenen Miteigenthümer über den Antrag des Verwalters einvernommen werden.
+(3) Wenn dem für einen Liegenschaftsanteil bestellten Verwalter auch von den übrigen Miteigentümern die Verwaltung übertragen ist, so müssen vor der gerichtlichen Genehmigung von Verfügungen, die nicht innerhalb der ordentlichen Verwaltung gelegen sind, oder anderer Maßregeln von besonderer Wichtigkeit immer auch die von der Zwangsverwaltung nicht betroffenen Miteigentümer über den Antrag des Verwalters einvernommen werden.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40233680","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -1387,10 +1387,10 @@ anzuwenden.
 - 3. soweit nicht gleichfalls schon deren Berichtigung gemäß § 120 Abs. 2 Z 5 erfolgt ist, die während der Zwangsverwaltung fällig werdenden oder aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen aus Forderungen und Rechten, die auf der Liegenschaft sichergestellt sind, einschließlich der im § 120 Abs. 2 Z 5 bezeichneten Kapitalsabschlagszahlungen, in der den Bezugsrechten selbst zukommenden Rangordnung, vorausgesetzt, dass diesen Bezugsrechten der Vorrang vor dem betreibenden Gläubiger gebührt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40234057","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 125","id":"NOR40237160","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Tilgung der betriebenen Forderung**
-§ 125. (1) Die nach Berichtigung dieser Zahlungen verbleibenden Summen sind zur Tilgung der Forderung zu verwenden, zu deren Hereinbringung die Zwangsverwaltung bewilligt worden ist. Beim Vorhandensein mehrerer durch Zwangsverwaltung Exekution führender Gläubiger entscheidet der im § 104 angegebene Zeitpunkt über die Reihenfolge der Tilgung ihrer Forderungen, sofern nicht einzelnen derselben auf Grund eines vorher erworbenen Pfandrechtes der Vorrang gebührt. Der hiernach zurückstehende Gläubiger gelangt zum Zuge, wenn sämtliche vorausgehende Forderungen der übrigen betreibenden Gläubiger mit den dreijährigen Zinsen und sonstigen Rückständen, Prozess- und Exekutionskosten getilgt sind.
+§ 125. (1) Die nach Berichtigung dieser Zahlungen verbleibenden Summen sind zur Tilgung der Forderung zu verwenden, zu deren Hereinbringung die Zwangsverwaltung bewilligt worden ist. Beim Vorhandensein mehrerer durch Zwangsverwaltung Exekution führender Gläubiger entscheidet der im § 104 angegebene Zeitpunkt über die Reihenfolge der Tilgung ihrer Forderungen, sofern nicht einzelnen derselben auf Grund eines vorher erworbenen Pfandrechtes der Vorrang gebührt. Der hiernach zurückstehende Gläubiger gelangt zum Zug, wenn sämtliche vorausgehende Forderungen der übrigen betreibenden Gläubiger mit den dreijährigen Zinsen und sonstigen Rückständen, Prozess- und Exekutionskosten getilgt sind.
 (2) Forderungen, die untereinander in gleicher Rangordnung stehen, sind nach Verhältnis ihrer Gesamtbeträge zu tilgen. Die Forderungen der betreibenden Gläubiger gehen in Bezug auf die Befriedigung aus den Ertragsüberschüssen den länger als drei Jahre rückständigen pfandrechtlich nicht sichergestellten Steuern, Gebühren und öffentlichen Abgaben voraus.
 
 ## § 126
@@ -1407,11 +1407,11 @@ anzuwenden.
 (2) In der Anmeldung ist der beanspruchte, aus den Ertragsüberschüssen zuzuweisende Betrag anzugeben. § 210 gilt sinngemäß.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40233689","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 128","id":"NOR40237161","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 § 128. (1) Bei der Tagsatzung ist über die erfolgten Anmeldungen und die von amtswegen zu beachtenden Ansprüche, sowie über die Reihenfolge und Art ihrer Befriedigung zu verhandeln.
 (2) Widersprüche, die hiebei gegen die Bezahlung einzelner angemeldeter oder von amtswegen zu berücksichtigender Forderungen oder ihrer Zinsen aus den Ertragsüberschüssen, gegen die beantragte Reihenfolge der Bezahlung, gegen die Höhe der auszufolgenden Beträge oder gegen die Berechtigung zur Empfangnahme der Zahlungen erhoben werden, sind nur dann auf den Rechtsweg zu verweisen, wenn die Entscheidung über den Widerspruch von der Ermittlung und Feststellung streitiger Tatsachen abhängt.
-(3) Zur Erhebung von Widersprüchen sind alle Gläubiger befugt, deren Ansprüche beim Ausfallen des bestrittenen Rechtes aus den Ertragsüberschüssen zum Zuge kommen könnten; die Befugnis zum Widerspruche steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Exekutionstitel nicht vorliegt.
+(3) Zur Erhebung von Widersprüchen sind alle Gläubiger befugt, deren Ansprüche beim Ausfallen des bestrittenen Rechtes aus den Ertragsüberschüssen zum Zug kommen könnten; die Befugnis zum Widerspruche steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Exekutionstitel nicht vorliegt.
 (4) Das weitere Verfahren bei Erhebung von Widersprüchen, die Rechtsfolgen der versäumten Klagsanbringung, die Erlassung des Verteilungsbeschlusses, die Ausfolgung der zugewiesenen Beträge an die Berechtigten und der Einfluss anhängiger Widerspruchsprozesse auf die Ausführung des Verteilungsbeschlusses bestimmen sich nach den für die Meistbotsverteilung aufgestellten Vorschriften. § 212 Abs. 2 und § 214 Abs. 2 erster Halbsatz gelten sinngemäß.
 
 ## § 129
@@ -1605,10 +1605,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Erfolgt die Einstellung des Versteigerungsverfahrens nur in Ansehung eines oder einzelner Gläubiger, so sind nur diejenigen bücherlichen Anmerkungen zu löschen, welche zu Gunsten des aus dem Versteigerungsverfahren ausscheidenden Gläubigers eingetragen sind.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40233740","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 152","id":"NOR40237087","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Pfandrechtseintragung**
-§ 152. (1) Innerhalb der in § 151 Abs. 1, angegebenen Frist können alle Gläubiger, zu deren Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§ 137), beim Exekutionsgericht den Antrag stellen, dass in der Rangordnung dieser Anmerkung für ihre vollstreckbare Forderung das Pfandrecht auf die in Exekution gezogene Liegenschaft einverleibt werde.
+§ 152. (1) Innerhalb der in § 151 Abs. 1, angegebenen Frist können alle Gläubiger, zu deren Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buch angemerkt wurde (§ 137), beim Exekutionsgericht den Antrag stellen, dass in der Rangordnung dieser Anmerkung für ihre vollstreckbare Forderung das Pfandrecht auf die in Exekution gezogene Liegenschaft einverleibt werde.
 (2) Für die Bewilligung und den Vollzug dieser Einverleibung gelten die Bestimmungen des GBG mit der Abweichung, dass die Rekursfrist 14 Tage beträgt. Einer solchen Einverleibung des Pfandrechtes steht nicht entgegen, dass die Liegenschaft inzwischen vom Verpflichteten veräußert wurde.
 (3) Dagegen kann einem nach Abs. 1 gestellten Antrag nicht Folge gegeben werden, wenn das Versteigerungsverfahren deshalb eingestellt wurde, weil ein Exekutionsverfahren zu Gunsten der bestimmten Forderung überhaupt unzulässig ist, weil der Exekutionstitel rechtskräftig aufgehoben oder unwirksam erklärt wurde oder weil der zu vollstreckende Anspruch berichtigt oder dem Gläubiger rechtskräftig aberkannt wurde.
 
@@ -1729,11 +1729,11 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 175. Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermin durch Prüfung der Urkunden, welche zum Beweise der Kundmachung und der Zustellung zu dienen haben, die Gewissheit zu verschaffen, dass die in Beziehung auf die Bekanntmachung und Zustellung des Versteigerungsedictes erteilten Anordnungen befolgt wurden. Bei wahrgenommenen Mängeln sind die erforderlichen Berichtigungen, Ergänzungen und Kuratorbestellungen in der Art zu verfügen, dass die Versteigerung in dem für sie bestimmten Termine ungehindert vorgenommen werden kann.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40233724","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 176","id":"NOR40237088","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Besichtigung der Liegenschaft**
 § 176. (1) Der Verpflichtete hat in der Zeit zwischen der Bekanntmachung und der Vornahme der Versteigerung Bietinteressenten die Besichtigung der Liegenschaft und ihres Zubehörs zu gestatten. Auch Dritte haben die Besichtigung zu dulden.
-(2) Für die Besichtigung sind vom Gerichte auf Antrag des betreibenden Gläubigers oder eines Bietinteressenten unter tunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist in die Ediktsdatei aufzunehmen. Sie ist dem Verpflichteten und Dritten mitzuteilen; bei Häusern mit mehr als zwei vermieteten Wohnungen kann dies durch Anschlag im Haus geschehen.
+(2) Für die Besichtigung sind vom Gericht auf Antrag des betreibenden Gläubigers oder eines Bietinteressenten unter tunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist in die Ediktsdatei aufzunehmen. Sie ist dem Verpflichteten und Dritten mitzuteilen; bei Häusern mit mehr als zwei vermieteten Wohnungen kann dies durch Anschlag im Haus geschehen.
 (3) Verschlossene Haus- und Wohnungstüren dürfen auch dann geöffnet werden, wenn die Liegenschaft von einem Dritten bewohnt wird und die Türen zum Zeitpunkt der Besichtigung, der dem Dritten bekannt gegebenen wurde, verschlossen sind. § 26 und § 26a Abs. 2 und 3 sind sinngemäß anzuwenden.
 
 ## § 177
@@ -1781,20 +1781,20 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Jede als Sicherheitsleistung des Erstehers bei Gericht verwahrte Sache haftet von der Zeit ihrer Übergabe als Pfand für alle aus der Versteigerung wider den Ersteher sich ergebenden Ansprüche.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40234074","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 182","id":"NOR40237089","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Widerspruchserhebung**
-§ 182. (1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, die öffentlichen Organe, welche zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind, sowie alle Anwesenden, die gemäß §§ 171 bis 173 vom Versteigerungstermin zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Erteilung des Zuschlags Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Erteilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermine selbst erhoben wird. Dasselbe gilt für das Vorbringen von Tatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
+§ 182. (1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, die öffentlichen Organe, welche zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind, sowie alle Anwesenden, die gemäß §§ 171 bis 173 vom Versteigerungstermin zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Erteilung des Zuschlags Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Erteilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermin selbst erhoben wird. Dasselbe gilt für das Vorbringen von Tatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
 (2) Auf Erklärungen, welche nach Schluss des Versteigerungsprotokolles erfolgen, auf Vorbehalte und unbestimmte Erklärungen, sowie auf einen Widerspruch, der sich auf Umstände stützt, durch welche das Recht des Widersprechenden nicht berührt wird, ist bei der Entscheidung über die Erteilung des Zuschlages kein Bedacht zu nehmen.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40233727","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 183","id":"NOR40237090","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Erteilung des Zuschlages**
-§ 183. (1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermine mittels Beschlusses zu erteilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermin in schriftlicher Ausfertigung zuzustellen. Bei Superädifikaten ist vom Zuschlag auch der Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu verständigen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so ist der Zuschlag unter Vorbehalt zu erteilen und bei Vorliegen der von dem jeweiligen Grundverkehrsgesetz festgelegten Voraussetzung für rechtswirksam zu erklären.
+§ 183. (1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermin mittels Beschlusses zu erteilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermin in schriftlicher Ausfertigung zuzustellen. Bei Superädifikaten ist vom Zuschlag auch der Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu verständigen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so ist der Zuschlag unter Vorbehalt zu erteilen und bei Vorliegen der von dem jeweiligen Grundverkehrsgesetz festgelegten Voraussetzung für rechtswirksam zu erklären.
 (2) In dieser Ausfertigung sind die versteigerte Liegenschaft, das auf den Ersteher übergehende Zubehör, der Ersteher, das Gebot, für welches, und die Bedingungen, unter welchen der Zuschlag erteilt wurde, zu bezeichnen. Die Angabe des Zubehörs kann durch Bezugnahme auf das Schätzungsgutachten, die Angabe der Bedingungen des Zuschlags durch Bezugnahme auf die Versteigerungsbedingungen geschehen.
 (3) Die Erteilung des Zuschlags ist innerhalb von acht Tagen nach dem Versteigerungstermin öffentlich bekannt zu machen und im Grundbuch anzumerken. In der Bekanntmachung der Zuschlagserteilung ist die Höhe des erzielten Meistbots anzugeben. Ist ein Überbot zulässig, so ist die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbots öffentlich bekannt zu machen. §§ 168 und 170 Abs 3 sind anzuwenden.
-(4) Wer vom Versteigerungstermine zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
+(4) Wer vom Versteigerungstermin zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
 (5) Die Bestimmungen der Abs. 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches erteilt wird.
 
 ## § 184
@@ -1813,28 +1813,28 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Die für den Widerspruch angeführten Gründe sind von amtswegen festzustellen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40234076","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 185","id":"NOR40237091","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Entscheidung über den Widerspruch**
-§ 185. (1) Über einen erhobenen Widerspruch ist in der Regel gleich im Versteigerungstermine mittels Beschlusses zu entscheiden.
-(2) Versagt der Richter infolge des Widerspruches den Zuschlag, so ist nach Anhörung derjenigen Anwesenden, die vom Versteigerungstermine zu verständigen waren, mit Rücksicht auf die Beschaffenheit des geltend gemachten Mangels darüber zu entscheiden, ob die Versteigerung, nötigenfalls nach vorheriger Behebung des Mangels, sogleich wieder aufgenommen und fortgesetzt werde, oder ob zur Durchführung der Versteigerung ein neuer Termin anzuordnen sei. Ersterenfalls sind, soweit nicht die Gründe des für berechtigt erkannten Widerspruches entgegenstehen, die Bieter, die bei der geschlossenen Versteigerung mitgewirkt haben, an ihre früher abgegebenen, nicht durch ein höheres Anbot entkräfteten Anbote gebunden.
-(3) Wenn über einen erhobenen Widerspruch nicht gleich im Versteigerungstermine entschieden werden kann, so ist der Beschluss, mittels dessen über den Widerspruch entschieden wird, innerhalb acht Tagen nach dem Versteigerungstermin dem Meistbietenden, dem betreibenden Gläubiger, dem Verpflichteten sowie allen sonst jeweils zum Rekurs berechtigten Personen in schriftlicher Ausfertigung (§ 183 Abs. 2) zuzustellen.
+§ 185. (1) Über einen erhobenen Widerspruch ist in der Regel gleich im Versteigerungstermin mittels Beschlusses zu entscheiden.
+(2) Versagt der Richter infolge des Widerspruches den Zuschlag, so ist nach Anhörung derjenigen Anwesenden, die vom Versteigerungstermin zu verständigen waren, mit Rücksicht auf die Beschaffenheit des geltend gemachten Mangels darüber zu entscheiden, ob die Versteigerung, nötigenfalls nach vorheriger Behebung des Mangels, sogleich wieder aufgenommen und fortgesetzt werde, oder ob zur Durchführung der Versteigerung ein neuer Termin anzuordnen sei. Ersterenfalls sind, soweit nicht die Gründe des für berechtigt erkannten Widerspruches entgegenstehen, die Bieter, die bei der geschlossenen Versteigerung mitgewirkt haben, an ihre früher abgegebenen, nicht durch ein höheres Anbot entkräfteten Anbote gebunden.
+(3) Wenn über einen erhobenen Widerspruch nicht gleich im Versteigerungstermin entschieden werden kann, so ist der Beschluss, mittels dessen über den Widerspruch entschieden wird, innerhalb acht Tagen nach dem Versteigerungstermin dem Meistbietenden, dem betreibenden Gläubiger, dem Verpflichteten sowie allen sonst jeweils zum Rekurs berechtigten Personen in schriftlicher Ausfertigung (§ 183 Abs. 2) zuzustellen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40234077","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 186","id":"NOR40237092","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Versagung des Zuschlags**
 § 186. (1) Der Zuschlag ist zu versagen, wenn ein begründeter Widerspruch erhoben wurde oder wenn das Vorhandensein der im § 184 Abs. 1 Z 2, 3, 4, 6 und 7 angegebenen Mängel auf eine andere Weise offenbar wurde.
-(2) Wegen des im § 184 Abs. 1 Z 3 angeführten Umstandes ist der Zuschlag nicht zu versagen, wenn die nicht geladenen Personen dessenungeachtet im Versteigerungstermine erschienen sind oder zu demselben einen Vertreter entsendet haben. Auf den Mangel eines gesetzmäßigen Vadiums, sowie auf das Fehlen des Nachweises der Vertretungsbefugnis oder Bevollmächtigung ist trotz Widerspruches nicht Rücksicht zu nehmen, wenn diese Mängel vor Entscheidung über den Zuschlag durch nachträglichen Erlag oder Ergänzung der Sicherheit oder durch nachträgliche Beibringung der im § 180 bezeichneten Urkunden beseitigt werden.
-(3) Die Versagung des Zuschlages ist im öffentlichen Buche anzumerken. Diese Anmerkung hat die Folge, dass im Falle der Aufhebung des Beschlusses in höherer Instanz die Rechtswirkungen der Anmerkung der Erteilung des Zuschlages (§ 72 GBG) auf den Zeitpunkt der Anmerkung der Zuschlagsversagung zurückbezogen werden.
+(2) Wegen des im § 184 Abs. 1 Z 3 angeführten Umstandes ist der Zuschlag nicht zu versagen, wenn die nicht geladenen Personen dessenungeachtet im Versteigerungstermin erschienen sind oder zu demselben einen Vertreter entsendet haben. Auf den Mangel eines gesetzmäßigen Vadiums, sowie auf das Fehlen des Nachweises der Vertretungsbefugnis oder Bevollmächtigung ist trotz Widerspruches nicht Rücksicht zu nehmen, wenn diese Mängel vor Entscheidung über den Zuschlag durch nachträglichen Erlag oder Ergänzung der Sicherheit oder durch nachträgliche Beibringung der im § 180 bezeichneten Urkunden beseitigt werden.
+(3) Die Versagung des Zuschlages ist im öffentlichen Buch anzumerken. Diese Anmerkung hat die Folge, dass im Falle der Aufhebung des Beschlusses in höherer Instanz die Rechtswirkungen der Anmerkung der Erteilung des Zuschlages (§ 72 GBG) auf den Zeitpunkt der Anmerkung der Zuschlagsversagung zurückbezogen werden.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40234078","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 187","id":"NOR40237093","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rekurs gegen Zuschlagserteilung oder -versagung**
-§ 187. (1) Der Beschluss, durch welchen der Zuschlag erteilt wird, kann nur von denjenigen Personen mittels Rekurs angefochten werden, welche im Versteigerungstermine anwesend und wegen Erhebung des Widerspruchs zu befragen waren. Die Anfechtung kann auf einen der im § 184 angeführten Umstände oder darauf gegründet werden, dass der Zuschlag mit dem Inhalt des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Akten nicht übereinstimmt, oder dass sich das Meistbot auf ein anderes Grundstück bezieht. Wegen der im § 184 angeführten Mängel Rekurs einzulegen, sind nur jene Personen befugt, welche wegen dieser Mängel im Versteigerungstermine erfolglos Widerspruch erhoben haben. Der in § 184 Abs. 1 Z 3, angeführte Mangel kann innerhalb einer Frist von 14 Tagen nach dem Versteigerungstermin von den gemäß § 171 erster Satz von der Versteigerung zu verständigenden Personen auch dann mit Rekurs geltend gemacht werden, wenn sie im Versteigerungstermine nicht anwesend waren.
-(2) Die vom Gerichte als Ersteher bezeichnete Person kann die Erteilung des Zuschlages auch dann anfechten, wenn ihr der Zuschlag nicht, oder unter anderen als den in der Ausfertigung des Zuschlagsbeschlusses angegebenen Bedingungen zu erteilen gewesen wäre.
-(3) Der Rekurs gegen die Versagung des Zuschlages kann nur darauf gestützt werden, dass die Versagung mit dem Inhalt des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Akten nicht übereinstimmt oder dass keiner der in diesem Gesetz angegebenen Versagungsgründe vorliegt. Zur Anbringung eines solchen Rekurses ist nicht berechtigt, wer im Versteigerungstermine gegen die Erteilung des Zuschlages Widerspruch erhoben hat.
+§ 187. (1) Der Beschluss, durch welchen der Zuschlag erteilt wird, kann nur von denjenigen Personen mittels Rekurs angefochten werden, welche im Versteigerungstermin anwesend und wegen Erhebung des Widerspruchs zu befragen waren. Die Anfechtung kann auf einen der im § 184 angeführten Umstände oder darauf gegründet werden, dass der Zuschlag mit dem Inhalt des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Akten nicht übereinstimmt, oder dass sich das Meistbot auf ein anderes Grundstück bezieht. Wegen der im § 184 angeführten Mängel Rekurs einzulegen, sind nur jene Personen befugt, welche wegen dieser Mängel im Versteigerungstermin erfolglos Widerspruch erhoben haben. Der in § 184 Abs. 1 Z 3, angeführte Mangel kann innerhalb einer Frist von 14 Tagen nach dem Versteigerungstermin von den gemäß § 171 erster Satz von der Versteigerung zu verständigenden Personen auch dann mit Rekurs geltend gemacht werden, wenn sie im Versteigerungstermin nicht anwesend waren.
+(2) Die vom Gericht als Ersteher bezeichnete Person kann die Erteilung des Zuschlages auch dann anfechten, wenn ihr der Zuschlag nicht, oder unter anderen als den in der Ausfertigung des Zuschlagsbeschlusses angegebenen Bedingungen zu erteilen gewesen wäre.
+(3) Der Rekurs gegen die Versagung des Zuschlages kann nur darauf gestützt werden, dass die Versagung mit dem Inhalt des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Akten nicht übereinstimmt oder dass keiner der in diesem Gesetz angegebenen Versagungsgründe vorliegt. Zur Anbringung eines solchen Rekurses ist nicht berechtigt, wer im Versteigerungstermin gegen die Erteilung des Zuschlages Widerspruch erhoben hat.
 (4) Von der Erledigung des Rekurses sind der Meistbietende, der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, wenngleich sie nicht Beschwerdeführer sind.
 (5) Die nach der Rekursentscheidung erforderlichen weiteren Verfügungen hat das Gericht erster Instanz von amtswegen zu treffen.
 
@@ -1894,18 +1894,18 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 192. Eine gemäß § 190 angeordnete Verwaltung hat, wenn der Zuschlag rechtskräftig aufgehoben wird oder wenn er infolge der Anordnung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbots seine Wirksamkeit verliert, bis zur Übergabe der Liegenschaft an den neuen Ersteher fortzudauern. Dem früheren Ersteher ist die Verwaltung abzunehmen. Wenn auf Grund landesgesetzlicher Grundverkehrsgesetze die erneute Versteigerung bewilligt wird, so ist dem Meistbietenden der ersten Versteigerung die einstweilige Verwaltung erst dann abzunehmen, wenn im neuerlichen Versteigerungstermin einem anderen Bieter der Zuschlag erteilt worden ist. Anstelle des früheren Verwalters kann unter den in § 191 Z 1 angegebenen Voraussetzungen der neue Ersteher auf seinen Antrag zum Verwalter ernannt werden.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40233718","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 193","id":"NOR40237094","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Übergang der Zwangsverwaltung in eine einstweilige Verwaltung**
 § 193. (1) Eine vor dem Versteigerungstermin zu Gunsten eines Gläubigers eingeleitete Zwangsverwaltung geht mit dem Tage des Zuschlages ohne Unterbrechung in eine Verwaltung zu Gunsten des Erstehers über (§§ 190 bis 192). Der Verwalter ist von der Erteilung des Zuschlages von amtswegen zu verständigen. An dessen Stelle kann unter den im § 190 Z 1 angegebenen Voraussetzungen auf Antrag der Ersteher zum Verwalter ernannt werden.
-(2) Die Verteilung der Erträgnisse, die auf die Zeit vor dem Tage des Zuschlages entfallen, hat nach den Vorschriften der §§ 122 bis 128 zu geschehen; wenn das Versteigerungsverfahren vor seinem Abschluss eingestellt wird, erfolgt die Verteilung der Erträgnisse ohne Rücksicht auf eine dazwischenliegende Verwaltung zu Gunsten des Erstehers.
+(2) Die Verteilung der Erträgnisse, die auf die Zeit vor dem Tag des Zuschlages entfallen, hat nach den Vorschriften der §§ 122 bis 128 zu geschehen; wenn das Versteigerungsverfahren vor seinem Abschluss eingestellt wird, erfolgt die Verteilung der Erträgnisse ohne Rücksicht auf eine dazwischenliegende Verwaltung zu Gunsten des Erstehers.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40234081","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 194","id":"NOR40237095","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Protokoll über den Versteigerungstermin**
 § 194. (1) Das über den Versteigerungstermin aufzunehmende Protokoll hat insbesondere anzugeben:
-- 1. die Namen des Richters, des Schriftführers und derjenigen anwesenden Personen, die vom Versteigerungstermine zu verständigen waren;
+- 1. die Namen des Richters, des Schriftführers und derjenigen anwesenden Personen, die vom Versteigerungstermin zu verständigen waren;
 - 2. die Zeit des Beginnes des Termins, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung;
 - 3. die Namen der Bieter und jeweils deren Geburtsdatum, Adresse und Staatsangehörigkeit sowie beim Ersteher zusätzlich die von ihm geleistete Sicherheit;
 - 4. alle bei der Versteigerung vorgekommenen, zugelassenen oder vom Richter zurückgewiesenen Anbote;
@@ -1961,10 +1961,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (3) Für bücherlich eingetragene Bestandrechte bleiben die Vorschriften des § 1121 des a. b. G. B. maßgebend.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40233707","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 201","id":"NOR40237162","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Berichtigung des Meistbotes**
-§ 201. (1) Das Meistbot ist binnen zwei Monaten ab Rechtskraft der Zuschlagserteilung bei Gericht zu erlegen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so beginnt die Frist mit der Rechtskraft des Beschlusses, womit der Zuschlag für wirksam erklärt wird. Der zu erlegende Betrag vermindert sich um jene Beträge, die auf Forderungen von Pfandgläubigern, die aus dem Meistbote voraussichtlich zum Zuge gelangen und mit der Übernahme der Schuld durch den Ersteher einverstanden sind oder auf pfandrechtlich sichergestellte Forderungen, Dienstbarkeiten, Ausgedinge und andere Reallasten, die vom Ersteher in Anrechnung auf das Meistbot übernommen werden müssen, entfallen. Rückständige Renten, Unterhaltsgelder und andere wiederkehrende Leistungen, rückständige Zinsen der zur Übernahme bestimmten Forderungen sowie Prozess- und Exekutionskosten dürfen bei dieser Berechnung nicht in Anschlag gebracht werden.
+§ 201. (1) Das Meistbot ist binnen zwei Monaten ab Rechtskraft der Zuschlagserteilung bei Gericht zu erlegen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so beginnt die Frist mit der Rechtskraft des Beschlusses, womit der Zuschlag für wirksam erklärt wird. Der zu erlegende Betrag vermindert sich um jene Beträge, die auf Forderungen von Pfandgläubigern, die aus dem Meistbote voraussichtlich zum Zug gelangen und mit der Übernahme der Schuld durch den Ersteher einverstanden sind oder auf pfandrechtlich sichergestellte Forderungen, Dienstbarkeiten, Ausgedinge und andere Reallasten, die vom Ersteher in Anrechnung auf das Meistbot übernommen werden müssen, entfallen. Rückständige Renten, Unterhaltsgelder und andere wiederkehrende Leistungen, rückständige Zinsen der zur Übernahme bestimmten Forderungen sowie Prozess- und Exekutionskosten dürfen bei dieser Berechnung nicht in Anschlag gebracht werden.
 (2) Auch das bei Gericht erlegte Vadium vermindert den zu erlegenden Betrag des Meistbots.
 (3) Wird das Meistbot nicht binnen 14 Tagen nach Erteilung des Zuschlags erlegt, so hat der Ersteher das Meistbot, soweit es nicht auf Forderungen und Lasten aufzurechnen ist, vom Tag der Erteilung des Zuschlags bis zum Erlag mit 4% zu verzinsen. Diese Zinsen sowie die Zinsen der bei Gericht erlegten Beträge des Meistbots fallen in die Verteilungsmasse.
 (4) Die für die Erwerbung der Liegenschaft zu entrichtenden Übertragungsgebühren dürfen nicht in das Meistbot eingerechnet werden.
@@ -1991,13 +1991,13 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 204. Bei Versteigerung eines Superädifikats tritt der Ersteher in das bestehende Nutzungsverhältnis ein. Der Eigentümer kann jedoch das Nutzungsverhältnis aus wichtigem Grund kündigen.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40233711","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 205","id":"NOR40237096","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Wiederversteigerung**
 § 205. (1) Wenn das Meistbot vom Ersteher nicht rechtzeitig und ordnungsgemäß berichtigt wird, findet auf Antrag oder von Amts wegen die Wiederversteigerung der Liegenschaft auf Kosten und Gefahr des säumigen Erstehers statt.
 (2) Die Wiederversteigerung unterbleibt, wenn der säumige Ersteher vor Ablauf der Frist zum Rekurs gegen die Anordnung der Wiederversteigerung den noch offenen Betrag des Meistbots samt Zinsen bei Gericht erlegt. Mit Rechtskraft der Anordnung der Wiederversteigerung verliert die erste Versteigerung ihre Wirksamkeit.
 (3) Die Wiederversteigerung ist unter entsprechender Anwendung der für die erste Versteigerung geltenden Vorschriften durchzuführen. Der säumige Ersteher ist vom Bieten nicht ausgeschlossen; er hat jedoch eine Sicherheitsleistung in der Höhe des geringsten Gebots vor dem Beginn des Bietens zu erlegen.
-(4) Von dem neuerlichen Versteigerungstermine sind auch jene Personen in Kenntnis zu setzen, für welche erst nach Anberaumung der ersten Versteigerung dingliche Rechte und Lasten begründet, oder Wiederkaufs- und Vorkaufsrechte eingetragen wurden.
+(4) Von dem neuerlichen Versteigerungstermin sind auch jene Personen in Kenntnis zu setzen, für welche erst nach Anberaumung der ersten Versteigerung dingliche Rechte und Lasten begründet, oder Wiederkaufs- und Vorkaufsrechte eingetragen wurden.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40233712","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2051,12 +2051,12 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (5) Bei einer Höchstbetragshypothek reicht zum Nachweis des zum Zeitpunkt der letzten vom Verpflichteten unwidersprochen gebliebenen Saldomitteilung offenen Betrags die Vorlage dieser Saldomitteilung aus.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40234089","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 212","id":"NOR40237097","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verhandlung über die Ansprüche**
-§ 212. (1) Bei der Tagsatzung haben die erschienenen Personen über die bei der Verteilung des Meistbotes zu berücksichtigenden Ansprüche und die Reihenfolge ihrer Befriedigung zu verhandeln. Der zur Tagsatzung erschienene Verpflichtete hat alle vom Gerichte oder von einem der Anwesenden geforderten Aufklärungen zu geben, welche für die Prüfung der Richtigkeit und Rangordnung der aus dem Meistbote zu berichtigenden Ansprüche nötig sind.
-(2) Ansprüche, welche selbst beim Ausfallen vorausgehender bestrittener Ansprüche aus dem Versteigerungserlöse nicht zum Zuge kommen würden, sind in die Verhandlung nicht einzubeziehen.
-(3) Kann die Verhandlung an einem Tage nicht beendet werden, so ist die Fortsetzung derselben für einen der nächsten Tage anzuordnen und dies den anwesenden Personen bei Unterbrechung der Verhandlung zu verkünden. Einer neuerlichen Ladung der im § 209 bezeichneten Personen bedarf es nicht.
+§ 212. (1) Bei der Tagsatzung haben die erschienenen Personen über die bei der Verteilung des Meistbotes zu berücksichtigenden Ansprüche und die Reihenfolge ihrer Befriedigung zu verhandeln. Der zur Tagsatzung erschienene Verpflichtete hat alle vom Gericht oder von einem der Anwesenden geforderten Aufklärungen zu geben, welche für die Prüfung der Richtigkeit und Rangordnung der aus dem Meistbote zu berichtigenden Ansprüche nötig sind.
+(2) Ansprüche, welche selbst beim Ausfallen vorausgehender bestrittener Ansprüche aus dem Versteigerungserlös nicht zum Zug kommen würden, sind in die Verhandlung nicht einzubeziehen.
+(3) Kann die Verhandlung an einem Tag nicht beendet werden, so ist die Fortsetzung derselben für einen der nächsten Tage anzuordnen und dies den anwesenden Personen bei Unterbrechung der Verhandlung zu verkünden. Einer neuerlichen Ladung der im § 209 bezeichneten Personen bedarf es nicht.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40234090","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2084,15 +2084,15 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 - 4. die vom Ersteher gemäß § 208 geleisteten Rückerstattungen und alle übrigen nach den Vorschriften dieses Gesetzes in die Verteilungsmasse fließenden Beträge.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40234092","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 216","id":"NOR40237098","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rangordnung der zu berichtigenden Ansprüche**
 § 216. (1) Aus der Verteilungsmasse sind in nachfolgender Rangordnung zu berichtigen:
 - 1. falls während des Versteigerungsverfahrens zu Gunsten der auf das Meistbot gewiesenen Personen eine Verwaltung stattgefunden hat, die im § 120 Abs. 2 Z 4 bezeichneten Auslagen und Vorschüsse;
-- 2. die aus den letzten drei Jahren vor dem Tage der Erteilung des Zuschlages rückständigen, von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfand- oder Vorzugsrecht genießen, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben, und zwar die Zuschläge in gleicher Rangordnung mit den Steuern und Abgaben, welche die Grundlage ihrer Bemessung bilden. Diese Ansprüche sind jedoch ohne Rücksicht auf das ihnen sonst zustehende Vorrecht erst nach voller Befriedigung des betreibenden Gläubigers aus der Verteilungsmasse zu berichtigen, wenn sie nicht spätestens im Versteigerungstermin vor Beginn der Versteigerung angemeldet wurden;
-- 3. die aus den letzten fünf Jahren vor dem Tage der Erteilung des Zuschlages rückständigen Forderungen gemäß § 27 des Wohnungseigentumsgesetzes 2002, wobei Ansprüche mehrerer Miteigentümer untereinander den gleichen Rang haben;
+- 2. die aus den letzten drei Jahren vor dem Tag der Erteilung des Zuschlages rückständigen, von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfand- oder Vorzugsrecht genießen, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben, und zwar die Zuschläge in gleicher Rangordnung mit den Steuern und Abgaben, welche die Grundlage ihrer Bemessung bilden. Diese Ansprüche sind jedoch ohne Rücksicht auf das ihnen sonst zustehende Vorrecht erst nach voller Befriedigung des betreibenden Gläubigers aus der Verteilungsmasse zu berichtigen, wenn sie nicht spätestens im Versteigerungstermin vor Beginn der Versteigerung angemeldet wurden;
+- 3. die aus den letzten fünf Jahren vor dem Tag der Erteilung des Zuschlages rückständigen Forderungen gemäß § 27 des Wohnungseigentumsgesetzes 2002, wobei Ansprüche mehrerer Miteigentümer untereinander den gleichen Rang haben;
 - 4. die auf der Liegenschaft pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuer- und Gebührenforderungen, die nicht pfandrechtlich sichergestellte Forderung des betreibenden Gläubigers, die Deckung für die vom Ersteher in Anrechnung auf das Meistbot zu übernehmenden Dienstbarkeiten, Ausgedinge und andere Reallasten und die Entschädigungsansprüche für einverleibte Bestandrechte sowie für andere vom Ersteher nach den Versteigerungsbedingungen und dem Ergebnis der Versteigerung nicht zu übernehmende Rechte und Lasten, sämtliche nach der Rangordnung der bezüglichen bücherlichen Eintragungen oder nach der Zeitfolge der pfandweisen Beschreibungen und der sonst nachgewiesenen Rechtsbegründungsakt.
-(2) Die gerichtlich bestimmten Prozess- und Exekutionskosten, die durch die Geltendmachung eines der in Abs. 1 Z 2 bis 4 angeführten Ansprüche entstanden sind, und die nicht länger als drei Jahre vor dem Tage der Erteilung des Zuschlages rückständigen, aus einem Vertrage oder aus dem Gesetze gebührenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen genießen gleiche Priorität mit dem Kapital oder Bezugsrechte. Eine gleiche Priorität wie dem Kapital kommt auch den Ansprüchen aus einem für den Fall der vorzeitigen Rückzahlung einer bücherlich sichergestellten Forderung geschlossenen Vertrage zu. Bei Unzulänglichkeit der Verteilungsmasse sind diese Nebengebühren vor dem Kapital zu berichtigen.
+(2) Die gerichtlich bestimmten Prozess- und Exekutionskosten, die durch die Geltendmachung eines der in Abs. 1 Z 2 bis 4 angeführten Ansprüche entstanden sind, und die nicht länger als drei Jahre vor dem Tag der Erteilung des Zuschlages rückständigen, aus einem Vertrag oder aus dem Gesetz gebührenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen genießen gleiche Priorität mit dem Kapital oder Bezugsrecht. Eine gleiche Priorität wie dem Kapital kommt auch den Ansprüchen aus einem für den Fall der vorzeitigen Rückzahlung einer bücherlich sichergestellten Forderung geschlossenen Vertrage zu. Bei Unzulänglichkeit der Verteilungsmasse sind diese Nebengebühren vor dem Kapital zu berichtigen.
 
 ## § 216a
 <!-- {"label":"§ 216a","id":"NOR40233702","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2101,61 +2101,61 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 216a. Im Fall einer nur relativ wirksamen Vorrangseinräumung im Sinne des § 30 Abs. 3 GBG ist bei der Meistbotsverteilung das vortretende Recht an seiner ursprünglichen Stelle zu berücksichtigen, wenn das Recht, das nach seinem ursprünglichen Rang vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen ist, zurücktritt und ein seiner Natur nach verschiedenes Recht vortritt.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40234093","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 217","id":"NOR40237099","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rest der Verteilungsmasse**
 § 217. (1) Sofern die Verteilungsmasse durch die bisher angeführten Leistungen nicht erschöpft ist, sind aus ihr zu berichtigen:
 - 1. die länger als drei Jahre rückständigen, von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren, und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfandrecht genießen;
-- 2. nach diesen die länger als drei Jahre rückständigen, aus einem Vertrage oder aus dem Gesetze gebührenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen, insoweit denselben ein Pfandrecht zukommt, nach der Priorität der Kapitalbeträge oder Bezugsrechte.
+- 2. nach diesen die länger als drei Jahre rückständigen, aus einem Vertrag oder aus dem Gesetz gebührenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen, insoweit denselben ein Pfandrecht zukommt, nach der Priorität der Kapitalbeträge oder Bezugsrechte.
 (2) Ein nach Berichtigung aller dieser Ansprüche erübrigender Rest der Verteilungsmasse ist dem Verpflichteten zuzuweisen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40234094","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 218","id":"NOR40237163","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Gleiche Rangordnung**
 § 218. (1) Bei Unzulänglichkeit der Verteilungsmasse sind die eine gleiche Rangordnung genießenden Ansprüche samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
-(2) Forderungen, zu deren Hereinbringung vor Einleitung des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft angeordnet wurde, gelangen in der gemäß § 104 dem Befriedigungsrecht des Gläubigers zukommenden Rangordnung aus der Verteilungsmasse zum Zuge, wenngleich dieser Gläubiger auf der Liegenschaft weder pfandrechtlich sichergestellt, noch dem Versteigerungsverfahren beigetreten ist.
+(2) Forderungen, zu deren Hereinbringung vor Einleitung des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft angeordnet wurde, gelangen in der gemäß § 104 dem Befriedigungsrecht des Gläubigers zukommenden Rangordnung aus der Verteilungsmasse zum Zug, wenngleich dieser Gläubiger auf der Liegenschaft weder pfandrechtlich sichergestellt, noch dem Versteigerungsverfahren beigetreten ist.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40234095","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 219","id":"NOR40237100","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Renten und wiederkehrende Leistungen**
-§ 219. (1) Pfandrechtlich sichergestellte Ansprüche auf jährliche Renten, Unterhaltsgelder und andere wiederkehrende Zahlungen werden aus der Verteilungsmasse in der Art berichtigt, dass zunächst die bis zum Tage der Erteilung des Zuschlages rückständigen Leistungen (§§ 216 und 217) bezahlt und sodann das Kapital, das erforderlich ist, um die vom Tage der Erteilung des Zuschlages an verfallenden Leistungen aus seinen Zinsen zu berichtigen, zinstragend angelegt wird.
-(2) Das durch Erlöschen des Bezugsrechtes frei werdende Kapital ist, soweit tunlich, schon im Voraus nach Maßgabe der Priorität ihrer Ansprüche den Berechtigten, deren Ansprüche aus der Verteilungsmasse nicht mehr voll zum Zuge gelangen, und in Ermanglung solcher dem Verpflichteten zu überweisen.
+§ 219. (1) Pfandrechtlich sichergestellte Ansprüche auf jährliche Renten, Unterhaltsgelder und andere wiederkehrende Zahlungen werden aus der Verteilungsmasse in der Art berichtigt, dass zunächst die bis zum Tag der Erteilung des Zuschlages rückständigen Leistungen (§§ 216 und 217) bezahlt und sodann das Kapital, das erforderlich ist, um die vom Tag der Erteilung des Zuschlages an verfallenden Leistungen aus seinen Zinsen zu berichtigen, zinstragend angelegt wird.
+(2) Das durch Erlöschen des Bezugsrechtes frei werdende Kapital ist, soweit tunlich, schon im Voraus nach Maßgabe der Priorität ihrer Ansprüche den Berechtigten, deren Ansprüche aus der Verteilungsmasse nicht mehr voll zum Zug gelangen, und in Ermanglung solcher dem Verpflichteten zu überweisen.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40234096","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 220","id":"NOR40237101","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Pfandrechtlich sichergestellte Forderungen unter auflösender Bedingung**
 § 220. (1) Pfandrechtlich sichergestellte Forderungen unter auflösender Bedingung sind durch Zuweisung des nach §§ 216 und 217 auf die Forderung entfallenden Barbetrages zu berichtigen; der Gläubiger hat die Rückleistung des Empfangenen für den Fall des Eintrittes der Bedingung sicherzustellen.
-(2) Wird die Sicherstellung verweigert, so ist der zur Berichtigung erforderliche Betrag für die Zeit, bis der Nichteintritt der Bedingung gewiss ist, zinstragend anzulegen. Die bis dahin laufenden Zinsen sind dem bedingt berechtigten Gläubiger als Ersatz der ihm vertragsmäßig gebührenden Zinsen, wenn aber die Forderung eine unverzinsliche ist, den aus der Verteilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder mangels solcher dem Verpflichteten zuzuweisen. Die Sicherstellung gilt als verweigert, wenn sich der Gläubiger nicht spätestens bei der letzten Verteilungstagsatzung zu deren Leistung bereit erklärt oder wenn er die rechtzeitig angebotene Sicherheit vor Rechtskraft des Verteilungsbeschlusses nicht leistet.
+(2) Wird die Sicherstellung verweigert, so ist der zur Berichtigung erforderliche Betrag für die Zeit, bis der Nichteintritt der Bedingung gewiss ist, zinstragend anzulegen. Die bis dahin laufenden Zinsen sind dem bedingt berechtigten Gläubiger als Ersatz der ihm vertragsmäßig gebührenden Zinsen, wenn aber die Forderung eine unverzinsliche ist, den aus der Verteilungsmasse nicht mehr voll zum Zug gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder mangels solcher dem Verpflichteten zuzuweisen. Die Sicherstellung gilt als verweigert, wenn sich der Gläubiger nicht spätestens bei der letzten Verteilungstagsatzung zu deren Leistung bereit erklärt oder wenn er die rechtzeitig angebotene Sicherheit vor Rechtskraft des Verteilungsbeschlusses nicht leistet.
 (3) In beiden Fällen ist bei der Verteilung auf das Eintreten der Bedingung im Sinne des § 219 Abs. 2, entsprechend Bedacht zu nehmen.
-(4) Forderungen, hinsichtlich deren im öffentlichen Buche eine Streitanmerkung oder die Anmerkung der Löschungsklage eingetragen ist, sind wie Forderungen unter auflösender Bedingung zu behandeln.
+(4) Forderungen, hinsichtlich deren im öffentlichen Buch eine Streitanmerkung oder die Anmerkung der Löschungsklage eingetragen ist, sind wie Forderungen unter auflösender Bedingung zu behandeln.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40234097","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 221","id":"NOR40237102","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung**
-§ 221. (1) Die Beträge, welche aus der Verteilungsmasse nach barer Berichtigung der dem Gläubiger nach §§ 216 und 217 zukommenden Nebengebühren auf pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung entfallen, sind für die Zeit bis zum Eintritte der Bedingung zinstragend anzulegen.
+§ 221. (1) Die Beträge, welche aus der Verteilungsmasse nach barer Berichtigung der dem Gläubiger nach §§ 216 und 217 zukommenden Nebengebühren auf pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung entfallen, sind für die Zeit bis zum Eintritt der Bedingung zinstragend anzulegen.
 (2) Die Zinsen sind dem bedingt berechtigten Gläubiger, wenn diesem aber der Zinsenbezug nicht gebührt, den im § 220 Abs. 2, genannten Personen zuzuweisen. Für die Verwendung des frei werdenden Kapitals gelten die Vorschriften des § 219 Abs. 2.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40234098","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 222","id":"NOR40237103","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Simultanhypothek**
 § 222. (1) Forderungen, für die eine Simultanhypothek bestellt ist, sind durch Barzahlung aus der Verteilungsmasse zu berichtigen (§§ 216 und 217).
 (2) Werden sämtliche für die Forderung ungeteilt haftenden Liegenschaften versteigert, so haben die einzelnen Verteilungsmassen zur Befriedigung der Forderung mit jener Teilsumme beizutragen, die sich zur Forderung einschließlich ihrer Nebengebühren verhält, wie der bei jeder einzelnen Liegenschaft nach Berichtigung der vorausgehenden Ansprüche erübrigende Rest der Verteilungsmasse zur Summe aller dieser Reste.
-(3) Fordert der Gläubiger die Bezahlung in einem anderen Verhältnisse, so können die nachstehenden Berechtigten, die infolge dessen weniger erhalten, als wenn der Gläubiger seine Befriedigung gemäß Abs. 2 aus allen versteigerten Liegenschaften genommen hätte, begehren, dass aus den einzelnen Verteilungsmassen der Betrag, welcher nach der in Abs. 2 vorgesehenen Verteilung auf die ungeteilt haftende Forderung entfallen wäre, insoweit an sie abgeführt werde, als dies zur Deckung ihres Ausfalles notwendig ist.
-(4) Wenn nicht sämtliche mitverhafteten Liegenschaften zur Versteigerung gelangen, sind der Berechnung des den nachstehenden Berechtigten gebührenden Ersatzes anstelle der Restbeträge der einzelnen Verteilungsmassen die Einheitswerte sämtlicher ungeteilt haftender Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet. Der Ersatzanspruch der nachstehenden Berechtigten ist in diesem Falle zu deren Gunsten auf den nicht versteigerten, mitverhafteten Liegenschaften in der Rangordnung der ganz oder teilweise getilgten und gleichzeitig zu löschenden Forderung des befriedigten Simultanpfandgläubigers einzuverleiben. Diese Einverleibung ist vom Gerichte auf Antrag zu verfügen.
+(3) Fordert der Gläubiger die Bezahlung in einem anderen Verhältnis, so können die nachstehenden Berechtigten, die infolge dessen weniger erhalten, als wenn der Gläubiger seine Befriedigung gemäß Abs. 2 aus allen versteigerten Liegenschaften genommen hätte, begehren, dass aus den einzelnen Verteilungsmassen der Betrag, welcher nach der in Abs. 2 vorgesehenen Verteilung auf die ungeteilt haftende Forderung entfallen wäre, insoweit an sie abgeführt werde, als dies zur Deckung ihres Ausfalles notwendig ist.
+(4) Wenn nicht sämtliche mitverhafteten Liegenschaften zur Versteigerung gelangen, sind der Berechnung des den nachstehenden Berechtigten gebührenden Ersatzes anstelle der Restbeträge der einzelnen Verteilungsmassen die Einheitswerte sämtlicher ungeteilt haftender Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet. Der Ersatzanspruch der nachstehenden Berechtigten ist in diesem Fall zu deren Gunsten auf den nicht versteigerten, mitverhafteten Liegenschaften in der Rangordnung der ganz oder teilweise getilgten und gleichzeitig zu löschenden Forderung des befriedigten Simultanpfandgläubigers einzuverleiben. Diese Einverleibung ist vom Gericht auf Antrag zu verfügen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40234099","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 223","id":"NOR40237104","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Andere pfandrechtlich sichergestellte Forderungen**
 § 223. (1) Auch alle anderen pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuern- und Gebührenforderungen sind durch Barzahlung zu berichtigen. Der Gläubiger kann sich aber noch in der Verteilungstagsatzung mit der Übernahme der Schuld in Anrechnung auf das Meistbot durch den Ersteher und der Befreiung des früheren Schuldners einverstanden erklären.
-(2) Bei Berichtigung von pfandrechtlich sichergestellten Forderungen durch Übernahme sind lediglich die bis zum Tage der Erteilung des Zuschlages rückständigen Zinsen, sowie die sonstigen Nebengebühren (§§ 216 und 217) durch Barzahlung aus der Verteilungsmasse zu berichtigen.
-(3) Bei Berichtigung von unverzinslichen betagten Forderungen durch Barzahlung ist der aus der Verteilungsmasse auf die Forderung entfallende Betrag für die Zeit bis zum Eintritt der Fälligkeit zinstragend anzulegen. Die bis zum Fälligkeitstage laufenden Zinsen sind den aus der Verteilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche, mangels solcher Berechtigter aber dem Verpflichteten zuzuweisen.
-(4) Für unverzinsliche betagte Forderungen, die in Anrechnung auf das Meistbot übernommen werden, hat der Ersteher vom Tage der Erteilung des Zuschlages bis zum Eintritte der Fälligkeit Zinsen in der Höhe der gesetzlichen Zinsen zu entrichten. Diese Zinsen sind nach den Bestimmungen des vorhergehenden Absatzes zu verwenden.
+(2) Bei Berichtigung von pfandrechtlich sichergestellten Forderungen durch Übernahme sind lediglich die bis zum Tag der Erteilung des Zuschlages rückständigen Zinsen, sowie die sonstigen Nebengebühren (§§ 216 und 217) durch Barzahlung aus der Verteilungsmasse zu berichtigen.
+(3) Bei Berichtigung von unverzinslichen betagten Forderungen durch Barzahlung ist der aus der Verteilungsmasse auf die Forderung entfallende Betrag für die Zeit bis zum Eintritt der Fälligkeit zinstragend anzulegen. Die bis zum Fälligkeitstag laufenden Zinsen sind den aus der Verteilungsmasse nicht mehr voll zum Zug gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche, mangels solcher Berechtigter aber dem Verpflichteten zuzuweisen.
+(4) Für unverzinsliche betagte Forderungen, die in Anrechnung auf das Meistbot übernommen werden, hat der Ersteher vom Tag der Erteilung des Zuschlages bis zum Eintritt der Fälligkeit Zinsen in der Höhe der gesetzlichen Zinsen zu entrichten. Diese Zinsen sind nach den Bestimmungen des vorhergehenden Absatzes zu verwenden.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40233746","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2164,10 +2164,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 224. Bei einer Höchstbetragshypothek sind die bis zur letzten Verteilungstagsatzung bereits entstandenen Forderungen des Gläubigers an Kapital und Nebengebühren in Gemäßheit der sonst für pfandrechtlich sichergestellte Forderungen der gleichen Art geltenden Vorschriften durch Barzahlung oder Übernahme zu berichtigen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40234100","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 225","id":"NOR40237105","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Dienstbarkeiten und Reallasten**
-§ 225. (1) Mit welchem Betrage Dienstbarkeiten und Reallasten von unbeschränkter Dauer zu bewerten sind, die der Ersteher nach den Versteigerungsbedingungen und dem Ergebnis der Versteigerung in Anrechnung auf das Meistbot zu übernehmen hat, ist vom Richter unter Berücksichtigung der Ergebnisse der Schätzung (§ 143) zu bestimmen. Bei Dienstbarkeiten und Reallasten, die zum Bezuge wiederkehrender Leistungen berechtigen, ist dieser Betrag dem Kapital gleich, das erforderlich ist, um die vom Tage der Erteilung des Zuschlages an verfallenden Leistungen oder deren Geldwert aus den Zinsen zu berichtigen. Der Betrag, der auf eine vom Ersteher übernommene Last entfällt, wird diesem ausgefolgt.
+§ 225. (1) Mit welchem Betrag Dienstbarkeiten und Reallasten von unbeschränkter Dauer zu bewerten sind, die der Ersteher nach den Versteigerungsbedingungen und dem Ergebnis der Versteigerung in Anrechnung auf das Meistbot zu übernehmen hat, ist vom Richter unter Berücksichtigung der Ergebnisse der Schätzung (§ 143) zu bestimmen. Bei Dienstbarkeiten und Reallasten, die zum Bezuge wiederkehrender Leistungen berechtigen, ist dieser Betrag dem Kapital gleich, das erforderlich ist, um die vom Tag der Erteilung des Zuschlages an verfallenden Leistungen oder deren Geldwert aus den Zinsen zu berichtigen. Der Betrag, der auf eine vom Ersteher übernommene Last entfällt, wird diesem ausgefolgt.
 (2) Bei Dienstbarkeiten und Reallasten von beschränkter Dauer, die der Ersteher in Anrechnung auf das Meistbot übernimmt, ist das Deckungskapital zinstragend anzulegen. Die Zinsen gebühren für die Dauer der fraglichen Last dem Ersteher. In Bezug auf das frei werdende Deckungskapital ist im Sinne des § 219 Abs. 2, zu verfahren.
 
 ## § 226
@@ -2192,11 +2192,11 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 228. Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens bei der letzten Verteilungstagsatzung nachgewiesen wird, dass das Verfahren zur Rechtfertigung der Vormerkung sich im Zuge befindet, oder wenn zu dieser Zeit die Frist für die Einleitung dieses Verfahrens noch nicht abgelaufen ist.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR40234104","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 229","id":"NOR40237106","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verteilungsbeschluss**
 § 229. (1) Im Verteilungsbeschluss ist zunächst der gesamte Betrag der Verteilungsmasse auszuweisen. Sodann sind die an die einzelnen Berechtigten abzuführenden oder für sie zu erlegenden Barbeträge, die vom Ersteher in Anrechnung auf das Meistbot übernommenen Lasten und Schulden samt Nebengebühren und die den übernommenen Lasten und Schulden entsprechenden Deckungsbeträge ziffernmäßig, nach der Rangordnung der hiedurch zu befriedigenden oder sicherzustellenden Rechte und Ansprüche aufzuführen.
-(2) Im Verteilungsbeschluss ist ferner anzugeben, wie die Zinsen fruchtbringend angelegter Beträge zu verwenden sind, wie mit frei werdenden Beträgen zu verfahren ist, welche Sicherheit bei barer Berichtigung von Forderungen unter auflösender Bedingung zu leisten ist, welche Berechtigte, mit welchem Betrage und in welcher Reihenfolge sie auf Ersatz im Sinne des § 222 Anspruch haben, und welcher Betrag der Masse zu Gunsten des Verpflichteten erübrigt.
+(2) Im Verteilungsbeschluss ist ferner anzugeben, wie die Zinsen fruchtbringend angelegter Beträge zu verwenden sind, wie mit frei werdenden Beträgen zu verfahren ist, welche Sicherheit bei barer Berichtigung von Forderungen unter auflösender Bedingung zu leisten ist, welche Berechtigte, mit welchem Betrag und in welcher Reihenfolge sie auf Ersatz im Sinne des § 222 Anspruch haben, und welcher Betrag der Masse zu Gunsten des Verpflichteten erübrigt.
 (3) Der Verteilungsbeschluss ist allen zur Tagsatzung geladenen Personen zuzustellen.
 
 ## § 230
@@ -2208,11 +2208,11 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (3) Die Daten über die Bestellung eines Kurators nach Abs. 1 sind in der Ediktsdatei zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde oder der Beschluss über die Nachtragsverteilung in Rechtskraft erwachsen ist oder die Kuratel sonst erloschen ist.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40234105","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 231","id":"NOR40237107","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Entscheidung über den Widerspruch**
 § 231. (1) Wenn die Entscheidung über einen bei der Verteilungstagsatzung erhobenen Widerspruch von der Ermittlung und Feststellung streitiger Tatumstände abhängt, so ist die Erledigung des Widerspruches im Verteilungsbeschluss auf den Rechtsweg zu verweisen; sonst ist über den Widerspruch sogleich im Verteilungsbeschluss zu entscheiden. Ansprüche, gegen welche sich ein auf den Rechtsweg verwiesener Widerspruch richtet, sind im Verteilungsbeschluss vorläufig so zu behandeln, als ob sie hinsichtlich des geforderten Betrages und der behaupteten Rangordnung unbestritten wären.
-(2) Wer infolge Widerspruches auf den Rechtsweg verwiesen ist, muss sich binnen einem Monate nach Zustellung des Verteilungsbeschlusses darüber ausweisen, dass er das zur Erledigung des Widerspruches notwendige Streitverfahren bereits anhängig gemacht habe, widrigens der Verteilungsbeschluss auf Antrag eines jeden durch den Widerspruch betroffenen Berechtigten ohne Rücksicht auf den Widerspruch ausgeführt wird. Dies ist im Verteilungsbeschluss bekanntzugeben.
+(2) Wer infolge Widerspruches auf den Rechtsweg verwiesen ist, muss sich binnen einem Monat nach Zustellung des Verteilungsbeschlusses darüber ausweisen, dass er das zur Erledigung des Widerspruches notwendige Streitverfahren bereits anhängig gemacht habe, widrigens der Verteilungsbeschluss auf Antrag eines jeden durch den Widerspruch betroffenen Berechtigten ohne Rücksicht auf den Widerspruch ausgeführt wird. Dies ist im Verteilungsbeschluss bekanntzugeben.
 (3) Die vorstehenden Bestimmungen sind sinngemäß anzuwenden, wenn die Erledigung des Widerspruches die Einleitung des Verfahrens bei der zuständigen Verwaltungsbehörde erheischt.
 (4) Die Befugnis desjenigen, der Widerspruch erhoben hat, gegen Personen, die auf Grund des Verteilungsbeschlusses Befriedigung erlangt haben, sein besseres Recht im Wege der Klage geltend zu machen, wird weder durch die Versäumung der für die Erhebung der Klage bestimmten Frist, noch durch die Ausführung des Verteilungsbeschlusses verwirkt.
 
@@ -2224,11 +2224,11 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Das Urteil, welches in dem Prozess über einen bei der Verteilungstagsatzung erhobenen Widerspruch erfließt, ist für und gegen sämtliche beteiligte Gläubiger und Berechtigte, sowie für und gegen den Verpflichteten (§ 14 der ZPO) wirksam.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR40234107","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 233","id":"NOR40237108","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Inhalt des Urteils**
 § 233. (1) In dem Urteil, durch welches einem erhobenen Widerspruche stattgegeben wird, ist, auch ohne ein darauf gerichtetes Begehren, auf Grund des Verteilungsbeschlusses und der Akten des Verteilungsverfahrens zu bestimmen, welchem Gläubiger und in welchem Betrage der streitige Teil der Masse auszuzahlen sei.
-(2) Stehen solcher Bestimmung nach Ermessen des Gerichtes erhebliche Schwierigkeiten entgegen, so ist im Urteil ein neuerliches Verteilungsverfahren anzuordnen und nach Rechtskraft des Urteils von amtswegen einzuleiten. Diese neuerliche Verteilung hat sich auf den durch den Widerspruch betroffenen Teil der Masse zu beschränken. Die durch Barzahlung, Schuldübernahme oder Deckungserlag aus dem Versteigerungserlöse bereits befriedigten Beteiligten sind diesem neuen Verfahren nicht beizuziehen.
+(2) Stehen solcher Bestimmung nach Ermessen des Gerichtes erhebliche Schwierigkeiten entgegen, so ist im Urteil ein neuerliches Verteilungsverfahren anzuordnen und nach Rechtskraft des Urteils von amtswegen einzuleiten. Diese neuerliche Verteilung hat sich auf den durch den Widerspruch betroffenen Teil der Masse zu beschränken. Die durch Barzahlung, Schuldübernahme oder Deckungserlag aus dem Versteigerungserlös bereits befriedigten Beteiligten sind diesem neuen Verfahren nicht beizuziehen.
 
 ## § 234
 <!-- {"label":"§ 234","id":"NOR40234108","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2238,12 +2238,12 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (2) Die Bestimmungen des § 233 sind auch auf die Entscheidung über den Rekurs anzuwenden.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40233748","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 235","id":"NOR40237109","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Meistbotsrest**
 § 235. (1) Wenn dem Widerspruch gegen die Anrechnung einer pfandrechtlich sichergestellten Forderung auf das Meistbot in dem Verteilungsbeschluss, in der Entscheidung über einen dagegen erhobenen Rekurs oder in dem über den Widerspruch ergangenen Urteil Folge gegeben wird, hat das Exekutionsgericht sofort nach Eintritt der Rechtskraft dem Ersteher den Auftrag zu erteilen, den Meistbotsrest, welcher dem nicht anrechenbaren Betrag der pfandrechtlich sichergestellten Forderung samt Nebengebühren gleichkommt, sowie dessen gesetzliche Zinsen vom Tag der Erteilung des Zuschlags an binnen der nächsten vierzehn Tage bei Gericht zu erlegen.
 (2) Auf Grund dieses Auftrages findet nach Ablauf der Frist auf Antrag zur Hereinbringung des restlichen Meistbotes samt Zinsen Exekution auf das Vermögen des Erstehers statt. Zur Antragstellung ist jede der zur Verteilungstagsatzung geladenen Personen berechtigt; der Antrag ist beim Exekutionsgericht zu stellen.
-(3) Mit dem eingezahlten Meistbotreste ist nach § 233 Abs. 2, zu verfahren.
+(3) Mit dem eingezahlten Meistbotrest ist nach § 233 Abs. 2, zu verfahren.
 
 ## § 236
 <!-- {"label":"§ 236","id":"NOR40234109","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2254,10 +2254,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (3) Soweit der Verteilungsbeschluss wegen eines anhängigen Rechtsstreites nicht ausgeführt werden kann, bleiben die entsprechenden Beträge bis zur rechtskräftigen Entscheidung in gerichtlicher Verwahrung.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40234110","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 237","id":"NOR40237110","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Bücherliche Einverleibungen und Löschungen.**
-§ 237. (1) Die bücherliche Einverleibung seines mit dem Zuschlage erworbenen Eigentumsrechts an der versteigerten Liegenschaft, die Übertragung der mit dem Eigentum an der Liegenschaft verbundenen bücherlichen Rechte, die Löschung der Anmerkung der Versteigerung, der Zuschlagserteilung und aller übrigen auf das Versteigerungsverfahren bezüglichen bücherlichen Anmerkungen kann vom Ersteher unter Nachweis der rechtzeitigen und ordnungsmäßigen Erfüllung aller Versteigerungsbedingungen schon vor Erledigung der Meistbotsverteilung beim Exekutionsgericht angesucht werden.
+§ 237. (1) Die bücherliche Einverleibung seines mit dem Zuschlag erworbenen Eigentumsrechts an der versteigerten Liegenschaft, die Übertragung der mit dem Eigentum an der Liegenschaft verbundenen bücherlichen Rechte, die Löschung der Anmerkung der Versteigerung, der Zuschlagserteilung und aller übrigen auf das Versteigerungsverfahren bezüglichen bücherlichen Anmerkungen kann vom Ersteher unter Nachweis der rechtzeitigen und ordnungsmäßigen Erfüllung aller Versteigerungsbedingungen schon vor Erledigung der Meistbotsverteilung beim Exekutionsgericht angesucht werden.
 (2) Das Gericht kann, falls es ihm zur Klarstellung und insbesondere zur Ergänzung der vorgelegten Beweise notwendig erscheint, vor Bewilligung des Ansuchens den betreibenden Gläubiger und die an der Liegenschaft dinglich Berechtigten oder einzelne dieser Personen einvernehmen; diese Einvernehmung geschieht auf Kosten des Erstehers. Wenn dies zur Wahrung der Rechte der genannten Personen zweckmäßiger ist, kann das Gericht statt deren Einvernehmung anordnen, dass sie von der Bewilligung des Ansuchens verständigt werden. Bei Bewilligung des Ansuchens hat das Gericht zugleich das Erforderliche wegen Vollzuges der bücherlichen Eintragungen zu verfügen.
 (3) Die Löschung der auf der versteigerten Liegenschaft eingetragenen, vom Ersteher nicht übernommenen Lasten und Rechte kann erst nach Rechtskraft des Verteilungsbeschlusses vom Exekutionsgericht auf Antrag des Erstehers bewilligt werden; mit diesem Antrag kann das im ersten Absatze bezeichnete Begehren verbunden werden.
 
@@ -2284,10 +2284,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR40233752","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 241","id":"NOR40237111","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Vierte Abteilung.**
-**Besondere Bestimmungen über die Exekution auf Gegenstände des Bergwerkseigenthums.**
+**Besondere Bestimmungen über die Exekution auf Gegenstände des Bergwerkseigentums.**
 **Zwangsverwaltung – unmittelbar zu berichtigende Auslagen**
 § 241. Zu den nach § 120 vom Verwalter aus den Erträgnissen unmittelbar zu berichtigenden Auslagen gehören insbesondere auch:
 - 1. die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahr vor Bewilligung der Zwangsverwaltung rückständigen Beträge an Revierstollengebühren und an jährlichen Leistungen an den Besitzer der Oberfläche;
@@ -2329,10 +2329,10 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 - 3. die Kosten der Schätzung der Bergwerksberechtigung oder eines anderen Gegenstandes des Bergwerkseigentums und der in § 146 MinroG genannten Gegenstände.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40233758","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 247","id":"NOR40237112","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Zustellung**
-§ 247. Mit Ausnahme des eine Exekution bewilligenden Beschlusses können alle Zustellungen an Bergbauunternehmer oder Bergbauberechtigte, welche im Laufe einer auf Gegenstände des Bergwerkseigenthums geführten Exekution vorkommen, an den zur Besorgung der Verwaltung des Bergbaues bestellten Bevollmächtigten bewirkt werden.
+§ 247. Mit Ausnahme des eine Exekution bewilligenden Beschlusses können alle Zustellungen an Bergbauunternehmer oder Bergbauberechtigte, welche im Laufe einer auf Gegenstände des Bergwerkseigentums geführten Exekution vorkommen, an den zur Besorgung der Verwaltung des Bergbaues bestellten Bevollmächtigten bewirkt werden.
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR40233759","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2452,13 +2452,13 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 - 3. die Voraussetzungen zur Aufnahme eines Vermögensverzeichnisses nach § 47 vorliegen.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR40234117","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 253","id":"NOR40237113","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Pfändung**
-§ 253. (1) Die Pfändung der in der Gewahrsame des Verpflichteten befindlichen körperlichen Sachen wird dadurch bewirkt, dass das Vollstreckungsorgan dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll). Das Vollstreckungsorgan hat auch den voraussichtlich erzielbaren Erlös anzugeben. Werden die Pfandstücke nicht verwahrt, so ist die Pfändung in einer für jedermann leicht erkennbaren Weise durch Aufkleben von Pfändungsmarken oder, wenn dies nicht möglich ist oder nicht genügen würde, durch Anbringen von Pfändungsanzeigen an geeigneter Stelle, in denen angegeben wurde, was gepfändet wurde, ersichtlich zu machen.
-(2) In das Protokoll ist die Erklärung aufzunehmen, dass die verzeichneten Gegenstände zu Gunsten der vollstreckbaren Forderung des zu benennenden Gläubigers in Pfändung genommen wurden. Die Forderung ist im Protokolle nach Kapital und Nebengebühren unter Bezugnahme auf den Exekutionstitel anzugeben. Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; ziffermäßige Angabe der vom Verpflichteten zu leistenden Nebengebühren ist nicht notwendig. Im Pfändungsprotokolle ist der Wohnort des Gläubigers und seines Vertreters anzugeben.
+§ 253. (1) Die Pfändung der in der Gewahrsame des Verpflichteten befindlichen körperlichen Sachen wird dadurch bewirkt, dass das Vollstreckungsorgan dieselben in einem Protokoll verzeichnet und beschreibt (Pfändungsprotokoll). Das Vollstreckungsorgan hat auch den voraussichtlich erzielbaren Erlös anzugeben. Werden die Pfandstücke nicht verwahrt, so ist die Pfändung in einer für jedermann leicht erkennbaren Weise durch Aufkleben von Pfändungsmarken oder, wenn dies nicht möglich ist oder nicht genügen würde, durch Anbringen von Pfändungsanzeigen an geeigneter Stelle, in denen angegeben wurde, was gepfändet wurde, ersichtlich zu machen.
+(2) In das Protokoll ist die Erklärung aufzunehmen, dass die verzeichneten Gegenstände zu Gunsten der vollstreckbaren Forderung des zu benennenden Gläubigers in Pfändung genommen wurden. Die Forderung ist im Protokolle nach Kapital und Nebengebühren unter Bezugnahme auf den Exekutionstitel anzugeben. Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; ziffermäßige Angabe der vom Verpflichteten zu leistenden Nebengebühren ist nicht notwendig. im Pfändungsprotokoll ist der Wohnort des Gläubigers und seines Vertreters anzugeben.
 (3) Behaupten dritte Personen oder der Verpflichtete bei der Pfändung an den im Protokoll verzeichneten Sachen solche Rechte, die die Vornahme der Exekution unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokoll anzumerken. Werden Name und genaue Anschrift des Dritten bekanntgegeben, so ist dieser vom Vollstreckungsorgan von der Pfändung zu verständigen.
-(4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, dass sie bei der Pfändung anwesend oder vertreten waren oder dass ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird. Eine Ablichtung des Pfändungsprotokolls ist dem betreibenden Gläubiger auf Antrag und gegen Kostenersatz zu übersenden.
+(4) Von dem Vollzug der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, dass sie bei der Pfändung anwesend oder vertreten waren oder dass ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird. Eine Ablichtung des Pfändungsprotokolls ist dem betreibenden Gläubiger auf Antrag und gegen Kostenersatz zu übersenden.
 
 ## § 253a
 <!-- {"label":"§ 253a","id":"NOR40233763","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2489,30 +2489,30 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 255. Auskünfte aus dem Pfändungsregister sind allen Personen zu erteilen, welche glaubhaft machen, dass sie diese Auskünfte behufs Einleitung eines Rechtsstreites oder einer Exekution, zur Geltendmachung von Einwendungen gegen eine bereits eingeleitete Exekution oder aus anderen wichtigen Gründen bedürfen.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR40234121","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 256","id":"NOR40237114","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Erwerb des Pfandrechts**
-§ 256. (1) Durch die Pfändung erwirbt der betreibende Gläubiger für seine vollstreckbare Forderung ein Pfandrecht an den im Pfändungsprotokolle verzeichneten und beschriebenen körperlichen Sachen.
+§ 256. (1) Durch die Pfändung erwirbt der betreibende Gläubiger für seine vollstreckbare Forderung ein Pfandrecht an den im Pfändungsprotokoll verzeichneten und beschriebenen körperlichen Sachen.
 (2) Das Pfandrecht erlischt nach zwei Jahren, wenn das Verkaufsverfahren nicht gehörig fortgesetzt wurde.
 (3) Erfolgt die Pfändung gleichzeitig zu Gunsten mehrerer Gläubiger, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Jedem dieser Gläubiger kommt die Stellung eines betreibenden Gläubigers zu.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40234122","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 257","id":"NOR40237115","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Nachpfändung**
-§ 257. (1) Die Pfändung von körperlichen Sachen, welche bereits zu Gunsten einer anderen vollstreckbaren Forderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokolle. In der Anmerkung ist der Name des betreibenden Gläubigers, auf dessen Antrag diese weitere Pfändung stattfindet, dessen und seines Vertreters Wohnort und die vollstreckbare Forderung (§ 253 Abs. 2) zu bezeichnen.
+§ 257. (1) Die Pfändung von körperlichen Sachen, welche bereits zu Gunsten einer anderen vollstreckbaren Forderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokoll. In der Anmerkung ist der Name des betreibenden Gläubigers, auf dessen Antrag diese weitere Pfändung stattfindet, dessen und seines Vertreters Wohnort und die vollstreckbare Forderung (§ 253 Abs. 2) zu bezeichnen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 519/1995)
 (3) Jedem Gläubiger, zu dessen Gunsten Pfändung stattfindet, kommt die Stellung eines betreibenden Gläubigers zu.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40233764","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 258","id":"NOR40237116","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Geltendmachung von Pfand- und Vorzugsrechten Dritter**
 § 258. (1) Der Pfändung kann ein Dritter, der sich nicht im Besitze der Sache befindet, wegen eines ihm zustehenden Pfand- oder Vorzugsrechtes nicht widersprechen. Er kann jedoch schon vor Fälligkeit der Forderung, für die das Pfand- oder Vorzugsrecht besteht, seinen Anspruch auf vorzugsweise Befriedigung aus dem Erlös der fraglichen Sache mittels Klage geltend machen. Zur Entscheidung über diese Klage ist das Exekutionsgericht zuständig. Im Falle der Erhebung der Klage wider den betreibenden Gläubiger und den Verpflichteten sind diese als Streitgenossen zu behandeln.
-(2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Executionszuge verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gerichte die einstweilige Hinterlegung des Erlöses angeordnet werden.
+(2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Exekutionszug verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gericht die einstweilige Hinterlegung des Erlöses angeordnet werden.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR40233765","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 259","id":"NOR40237117","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verwahrung**
 § 259. (1) Die Pfandstücke sind auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen, Gegenstände, die sich zum gerichtlichen Erlag eignen, können auch von Amts wegen verwahrt werden. Ist eine sofortige Verwahrung nicht möglich, so können zur Vorbereitung der Verwahrung auch Maßnahmen gesetzt werden, die eine Verbringung der Pfandsache oder Verfügungen hierüber verhindern.
@@ -2521,7 +2521,7 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 (3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§ 968 a. b. G. B.). Im letzteren Fall kann auch der betreibende Gläubiger oder – bei einer Mehrheit von solchen – einer derselben als Verwahrer bestellt werden. Ist der voraussichtlich erzielbare Erlös der Sache höher als die betriebene Forderung, so ist hiezu die Zustimmung des Verpflichteten erforderlich. Die Sachen können, soweit sie nicht nach § 274 Abs. 3 ausgeschlossen sind, auch in einer Auktionshalle verwahrt werden, wenn die vorhandenen Räume dies erlauben. Ob diese Voraussetzung zutrifft, entscheidet der Leiter der Auktionshalle. Diese Verwahrung gilt als Verwahrung in einer unter staatlicher Aufsicht stehenden Anstalt.
 (4) Die Kosten der Verwahrung sind einstweilen vom betreibenden Gläubiger und beim Vorhandensein mehrerer betreibender Gläubiger von allen nach Verhältnis ihrer vollstreckbaren Forderungen zu tragen.
 (5) Dem bei der Pfändungsvornahme gestellten Antrag auf Einleitung einer Verwahrung durch gerichtlichen Erlag oder durch Übergabe der Sachen an eine sich mit derlei Verwahrungen befassende Anstalt hat das Vollstreckungsorgan zu entsprechen, ohne vorher die Beschlussfassung des Gerichtes darüber einzuholen.
-(6) Die Einleitung der Verwahrung ist unter Angabe des Verwahrers im Pfändungsprotokolle ersichtlich zu machen.
+(6) Die Einleitung der Verwahrung ist unter Angabe des Verwahrers im Pfändungsprotokoll ersichtlich zu machen.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR40234123","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2530,13 +2530,13 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 260. Der Verwahrer wird vom Vollstreckungsorgan bestellt. Sofern der Verwahrer ohne Zustimmung des Verpflichteten und der betreibenden Gläubiger bestellt wurde, sind sie unter Bekanntgabe des Namens des Verwahrers von dessen Ernennung zu verständigen. Unter Darlegung geeigneter Gründe kann von ihnen jederzeit die Ernennung eines anderen Verwahrers beim Exekutionsgericht beantragt werden.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40234124","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 261","id":"NOR40237118","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Vorgefundenes Bargeld**
-§ 261. (1) Das Vollstreckungsorgan hat vorgefundenes Geld in Verwahrung zu nehmen, und wenn die Pfändung zu Gunsten eines einzigen Gläubigers stattfindet, nach Maßgabe des zu vollstreckenden Anspruches an diesen Gläubiger gegen Quittung abzuliefern. Die Wegnahme des Geldes durch das Vollstreckungsorgan gilt in diesem Falle als Zahlung des Verpflichteten.
+§ 261. (1) Das Vollstreckungsorgan hat vorgefundenes Geld in Verwahrung zu nehmen, und wenn die Pfändung zu Gunsten eines einzigen Gläubigers stattfindet, nach Maßgabe des zu vollstreckenden Anspruches an diesen Gläubiger gegen Quittung abzuliefern. Die Wegnahme des Geldes durch das Vollstreckungsorgan gilt in diesem Fall als Zahlung des Verpflichteten.
 (2) Ist das Vollstreckungsorgan über die Höhe des dem betreibenden Gläubiger gebührenden Betrages oder in Ansehung der dem Gläubiger bei Ausfolgung des Geldes abzufordernden Schuldurkunden oder der auf letzteren vorzunehmenden Abschreibungen im Zweifel, so hat es vor Ausfolgung des Geldes die Weisung des Exekutionsgerichtes einzuholen.
 (3) Für die Berechnung des Wertes von Münzen und ausländischen Geldzeichen ist der an der nächstgelegenen Börse amtlich notierte Kurs des Pfändungstages maßgebend.
-(4) Erfolgt die Pfändung zu Gunsten mehrerer Gläubiger (§ 256 Abs. 3), so ist das vorgefundene Geld vom Vollstreckungsorgane bei Gericht zu erlegen und vom Exekutionsgericht, nach Beschaffenheit des Falles, abgesondert oder zugleich mit dem Erlös der gepfändeten Sachen zu verteilen. Eine abgesonderte Verteilung ist nach den für die Verteilung des Verkaufserlöses geltenden Bestimmungen vorzunehmen.
+(4) Erfolgt die Pfändung zu Gunsten mehrerer Gläubiger (§ 256 Abs. 3), so ist das vorgefundene Geld vom Vollstreckungsorgan bei Gericht zu erlegen und vom Exekutionsgericht, nach Beschaffenheit des Falles, abgesondert oder zugleich mit dem Erlös der gepfändeten Sachen zu verteilen. Eine abgesonderte Verteilung ist nach den für die Verteilung des Verkaufserlöses geltenden Bestimmungen vorzunehmen.
 (5) Behauptet der Verpflichtete oder sonst eine bei der Pfändung anwesende Person, dass ein Umstand vorliegt, dessen Geltendmachung zur Aufschiebung der Exekution führen kann, so ist das vorgefundene Geld in jedem Falle zunächst gerichtlich zu erlegen und damit nach den vorstehenden Bestimmungen zu verfahren; es darf aber vor Ablauf von acht Tagen nicht ausgefolgt werden. Das Vollstreckungsorgan hat bei Vornahme der Pfändung die Anwesenden auf diese Frist aufmerksam zu machen.
 
 ## § 262
@@ -2564,17 +2564,17 @@ Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt u
 § 264a. Im Fall des § 252c kann das Vollstreckungsorgan für den Zeitraum von erfolgversprechenden Vollzügen, längstens aber für vier Monate, mit der Anordnung des Verkaufs der Pfandgegenstände innehalten. Dies ist dem betreibenden Gläubiger mitzuteilen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40234127","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 265","id":"NOR40237119","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Wertpapiere einer juristischen Person des öffentlichen Rechts**
-§ 265. (1) Der Verkauf von Wertpapieren, die zu Gunsten einer juristischen Person des öffentlichen Rechts als Caution vinkuliert oder in Verwahrung erlegt sind, darf erst bewilligt werden, wenn das betreffende Verpflichtungsverhältnis beendet ist und die etwaigen Ersatzansprüche im administrativen Wege festgestellt worden sind.
+§ 265. (1) Der Verkauf von Wertpapieren, die zu Gunsten einer juristischen Person des öffentlichen Rechts als Kaution vinkuliert oder in Verwahrung erlegt sind, darf erst bewilligt werden, wenn das betreffende Verpflichtungsverhältnis beendet ist und die etwaigen Ersatzansprüche im administrativen Wege festgestellt worden sind.
 (2) Von dieser Feststellung sind alle Personen zu verständigen, die an dem Wertpapier ein Pfandrecht erworben haben.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40234128","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 266","id":"NOR40237120","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verkauf vor Rechtskraft der Pfändungsbewilligung**
-§ 266. (1) Vor Eintritt der Rechtskraft der Pfändungsbewilligung darf nur dann zum Verkaufe geschritten werden, wenn Sachen gepfändet wurden, die ihrer Beschaffenheit nach bei längerer Aufbewahrung dem Verderben unterliegen, oder wenn die gepfändeten Sachen bei Aufschub des Verkaufes beträchtlich an Wert verlieren würden und der betreibende Gläubiger für alle dem Verpflichteten aus dem früheren Verkaufe entspringenden Nachtheile Sicherheit leistet.
+§ 266. (1) Vor Eintritt der Rechtskraft der Pfändungsbewilligung darf nur dann zum Verkauf geschritten werden, wenn Sachen gepfändet wurden, die ihrer Beschaffenheit nach bei längerer Aufbewahrung dem Verderben unterliegen, oder wenn die gepfändeten Sachen bei Aufschub des Verkaufes beträchtlich an Wert verlieren würden und der betreibende Gläubiger für alle dem Verpflichteten aus dem früheren Verkauf entspringenden Nachteile Sicherheit leistet.
 (2) Vor Leistung der vom Exekutionsgericht zu bestimmenden Sicherheit darf der Verkauf nicht stattfinden.
 
 ## § 267
@@ -2681,11 +2681,11 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 (2) Der betreibende Gläubiger kann auch die zur Überstellung erforderlichen Transportmittel und Arbeitskräfte bereitstellen. Dies hat er rechtzeitig dem Vollstreckungsorgan bekanntzugeben.
 
 ## § 274b
-<!-- {"label":"§ 274b","id":"NOR12038154","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 274b","id":"NOR40237121","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Transportkosten**
 § 274b. (1) Die Kosten der Überstellung zum Ort der Versteigerung sind einstweilen vom betreibenden Gläubiger zu tragen.
-(2) Diese Kosten sind aus dem vom betreibenden Gläubiger erlegten Kostenvorschuß, mangels eines solchen aus dem Verkaufserlös zu berichtigen.
+(2) Diese Kosten sind aus dem vom betreibenden Gläubiger erlegten Kostenvorschuss, mangels eines solchen aus dem Verkaufserlös zu berichtigen.
 
 ## § 274c
 <!-- {"label":"§ 274c","id":"NOR40096470","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
@@ -2723,10 +2723,10 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 § 274g. Das Gericht hat der zuständigen Abgabenbehörde oder dem Amt für Betrugsbekämpfung und der Vollstreckungsbehörde, die dem Gericht das Bestehen eines Pfandrechtes nach § 286a Abs. 2 mitgeteilt hat, das Versteigerungsedikt zuzustellen und diese Behörden von der beabsichtigten Verwertung nach §§ 268, 270 Abs. 2 und § 280 Abs. 1 zu verständigen.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40233774","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 275","id":"NOR40237122","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Schätzung**
-§ 275. (1) Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
+§ 275. (1) Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkauf bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
 (2) Kostbarkeiten, Warenlager und andere Gegenstände, deren Schätzung bei der Versteigerung selbst untunlich ist, sind schon vor der Versteigerung schätzen zu lassen. In allen anderen Fällen findet eine vorgängige Schätzung nur auf Begehren und Kosten eines Gläubigers statt; den Ersatz dieser Kosten kann der Gläubiger nur insoweit beanspruchen, als durch die vorgängige Schätzung die Aufwendung der Kosten für die Beiziehung eines Sachverständigen zur nachträglich erfolgenden Versteigerung entbehrlich wurde.
 (3) Gelangen lediglich Gegenstände zur Versteigerung, welche bereits im Sinne des vorstehenden Absatzes abgeschätzt sind, so ist die Versteigerung ohne Beiziehung eines Sachverständigen abzuhalten.
 (4) Die Person des Sachverständigen bestimmt
@@ -2800,11 +2800,11 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 § 278a. Nach Ablauf der Versteigerungsfrist ist der Zuschlag demjenigen zu erteilen, der bei Ablauf dieser Frist das höchste Anbot abgegeben hat. Der Ersteher ist von der Zuschlagserteilung zu verständigen.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40234140","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 279","id":"NOR40237123","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Schluss der Versteigerung**
 § 279. (1) Die Versteigerung wird geschlossen, sobald der erzielte Erlös zur Befriedigung der vollstreckbaren Forderungen sämtlicher mittels Verkaufes Exekution führender Gläubiger und zur Deckung aller Nebengebühren dieser Forderungen sowie der Kosten der Exekution hinreicht.
-(2) Für das im Versteigerungstermine aufzunehmende Protokoll haben die Bestimmungen des § 194 Abs. 1 Z 1 und 2 sinngemäß Anwendung zu finden. Außerdem sind im Protokolle nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
+(2) Für das im Versteigerungstermin aufzunehmende Protokoll haben die Bestimmungen des § 194 Abs. 1 Z 1 und 2 sinngemäß Anwendung zu finden. Außerdem sind im Protokolle nebst den Ausrufspreisen die erzielten Meistbote und die Käufer anzugeben.
 (Anm.: Abs. 3 aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
 
 ## § 279a
@@ -2866,28 +2866,28 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 (2) Ist die Berechnung der dem Versteigerungshaus zustehenden Kosten strittig, so hat hierüber das Exekutionsgericht auf Antrag eines Beteiligten zu entscheiden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40233787","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 283","id":"NOR40237124","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verwendung des Verkaufserlöses**
 § 283. (1) Aus dem bei der Versteigerung erzielten Erlöse, einschließlich des vom säumigen Meistbietenden gemäß § 278 geleisteten Ersatzes, hat das Vollstreckungsorgan, wenn die Exekution nur zu Gunsten desjenigen Gläubigers geführt wird, dem nach Inhalt der Pfändungsakten das alleinige Pfandrecht an den verkauften Gegenständen zusteht, diesem Gläubiger den nach Abzug der Versteigerungs- und Schätzungskosten erübrigenden, zur Befriedigung der vollstreckbaren Forderung samt Nebengebühren erforderlichen Betrag zu übergeben.
-(2) Bei verzinslichen Forderungen sind die Zinsen, soweit sie nicht verjährt sind, bis zum Versteigerungstermine zu berechnen.
+(2) Bei verzinslichen Forderungen sind die Zinsen, soweit sie nicht verjährt sind, bis zum Versteigerungstermin zu berechnen.
 (3) Die Ausfolgung dieser Beträge an den betreibenden Gläubiger gilt als Zahlung des Verpflichteten.
 (4) Ein etwa verbleibender Rest ist, sofern nicht ein nachfolgender Pfandgläubiger inzwischen darauf gegriffen hat, dem Verpflichteten auszufolgen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40234144","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 284","id":"NOR40237125","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Ersatz noch nicht gerichtlich festgestellter Exekutionskosten**
-§ 284. (1) Begehrt der betreibende Gläubiger den Ersatz von noch nicht gerichtlich festgestellten Exekutionskosten, so hat er gleichzeitig dem Vollstreckungsorgan das Verzeichnis dieser Kosten vorzulegen. Die bezüglichen Kosten sind in diesem Falle auf Anzeige des Vollstreckungsorganes durch das Exekutionsgericht zu bestimmen.
+§ 284. (1) Begehrt der betreibende Gläubiger den Ersatz von noch nicht gerichtlich festgestellten Exekutionskosten, so hat er gleichzeitig dem Vollstreckungsorgan das Verzeichnis dieser Kosten vorzulegen. Die bezüglichen Kosten sind in diesem Fall auf Anzeige des Vollstreckungsorganes durch das Exekutionsgericht zu bestimmen.
 (2) Den nach Angabe des Gläubigers zur Deckung der angesprochenen Kosten erforderlichen Betrag hat das Vollstreckungsorgan zurückzubehalten und bei Gericht zu erlegen. In gleicher Weise ist mit dem Betrage zu verfahren, der vom Vollstreckungsorgan zur Deckung der Versteigerungskosten, einschließlich der für die Abschätzung der versteigerten Gegenstände zu entrichtenden Sachverständigengebühren, zurückbehalten wird.
 (3) Werden die erlegten Summen durch die dem betreibenden Gläubiger gerichtlich zuerkannten Kosten oder durch die gerichtlich bestimmten Versteigerungs- und Schätzungskosten nicht erschöpft, so ist der Restbetrag zur ferneren Befriedigung des betreibenden Gläubigers oder nach voller Tilgung seiner Ansprüche im Sinne des § 283 Abs. 4 zu verwenden.
 (4) Das Begehren um Kostenersatz muss vom betreibenden Gläubiger bei sonstigem Ausschlusse vor Beendigung des Versteigerungstermines gestellt werden.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40233788","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 285","id":"NOR40237126","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verteilungstagsatzung**
-§ 285. (1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsakten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane bei Gericht zu erlegen und vom Exekutionsgericht zu verteilen.
+§ 285. (1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsakten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgan bei Gericht zu erlegen und vom Exekutionsgericht zu verteilen.
 (2) Wenn der Erlös bis zur Verteilung fruchtbringend angelegt wurde, sind die Zinsen zur Verteilungsmasse zu schlagen; desgleichen ist der vom säumigen Meistbietenden gemäß § 278 geleistete Ersatz in die Verteilungsmasse einzubeziehen.
 (3) Die Verteilungstagsatzung ist vom Exekutionsgericht von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsakten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß § 256 Abs. 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden. Sie haben dazu die zum Nachweis ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder Abschrift vorzulegen. Andernfalls werden ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt, als zu deren Gunsten bereits die Exekution durch Versteigerung bewilligt wurde. Eine nachträgliche Einstellung des Verkaufsverfahrens und die Aufschiebung der Exekution wegen einer Zahlungsvereinbarung nach § 45a hindern eine Berücksichtigung ebenso wie der Umstand, dass die gepfändeten Gegenstände vorerst nicht vorgefunden wurden und auf Antrag eines anderen betreibenden Gläubigers die Versteigerung der später vorgefundenen Gegenstände erfolgte oder dass für Gegenstände bei der Versteigerung das geringste Gebot vorerst nicht erzielt wurde und später auf Antrag eines anderen betreibenden Gläubigers die Gegenstände versteigert wurden. Darüber sind die Gläubiger in der Aufforderung zu belehren.
 
@@ -2905,14 +2905,14 @@ Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach d
 (4) In Ansehung der Berichtigung von Zinsen, wiederkehrenden Zahlungen, Prozess- und Exekutionskosten sind die in den §§ 216, 217, 218 Abs. 1, und 219 aufgestellten Grundsätze anzuwenden.
 
 ## § 286a
-<!-- {"label":"§ 286a","id":"NOR40233811","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 286a","id":"NOR40237127","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Abgabenbehördliche und verwaltungsbehördliche Pfandrechte**
 § 286a. (1) Auf Pfandrechte, die im Vollstreckungsverfahren einer Abgabenbehörde, des Amts für Betrugsbekämpfung oder einer Verwaltungsbehörde erworben wurden (§ 2 AbgEO und § 3 VVG), hat das Gericht bei Verwendung des Verkaufserlöses in dem durch die Pfändung begründeten Rang Bedacht zu nehmen.
 (2) Die Gerichte haben die ihnen von der Verwaltungsbehörde mitgeteilten Verwaltungspfandrechte im Pfändungsregister mit dem Namen der Vollstreckungsbehörde, der Zahl und dem Tag der Verwaltungspfändung und der Höhe der Forderung anzumerken und der Vollstreckungsbehörde Entstehungstag und Geschäftszahl gerichtlicher Pfandrechte mitzuteilen.
 (3) Bei abgabenbehördlichen Pfandrechten hat das Gericht zu jeder Verteilungstagsatzung die zuständige Abgabenbehörde oder das Amt für Betrugsbekämpfung zu laden. Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsakten das alleinige Pfandrecht zu (§ 285 Abs. 1), so hat das Gericht vor Ausfolgung des Erlöses durch Anfrage bei der Abgabenbehörde oder dem Amt für Betrugsbekämpfung zu erheben, ob ein abgabenbehördliches Pfandrecht besteht. Falls binnen 14 Tagen nach Zustellung eine Äußerung nicht einlangt, kann der Verkaufserlös ausgefolgt werden. Abgabenbehördliche Pfandrechte sind bei der Verteilung des Verkaufserlöses nur auf Anmelden zu berücksichtigen.
 (4) Bei verwaltungsbehördlichen Pfandrechten hat das Gericht zu jeder Verteilungstagsatzung die Vollstreckungsbehörde, die dem Gericht das Bestehen eines Pfandrechtes nach Abs. 2 mitgeteilt hat, zu laden. Verwaltungspfandrechte sind bei der Verteilung des Verkaufserlöses nur auf Anmelden zu berücksichtigen.
-(5) Ein im abgaben- oder verwaltungsbehördlichen Vollstreckungsverfahren erzielter Verkaufserlös ist bei Gericht zu erlegen, falls an dem verkauften Gegenstand ein gerichtliches Pfandrecht besteht, auch wenn ein gerichtliches Verwertungsverfahren nicht anhängig ist. Die Verteilung des Verkaufserlöses obliegt in diesem Falle dem Gericht. Die Gerichte haben Anfragen der Abgabenbehörden oder des Amts für Betrugsbekämpfung oder der Verwaltungsbehörde, ob gerichtliche Pfandrechte an den verkauften Gegenständen haften, längstens binnen 14 Tagen zu beantworten. Nach fruchtlosem Ablauf dieser Frist kann die Abgabenbehörde oder das Amt für Betrugsbekämpfung oder die Verwaltungsbehörde den Verkaufserlös verwenden.
+(5) Ein im abgaben- oder verwaltungsbehördlichen Vollstreckungsverfahren erzielter Verkaufserlös ist bei Gericht zu erlegen, falls an dem verkauften Gegenstand ein gerichtliches Pfandrecht besteht, auch wenn ein gerichtliches Verwertungsverfahren nicht anhängig ist. Die Verteilung des Verkaufserlöses obliegt in diesem Fall dem Gericht. Die Gerichte haben Anfragen der Abgabenbehörden oder des Amts für Betrugsbekämpfung oder der Verwaltungsbehörde, ob gerichtliche Pfandrechte an den verkauften Gegenständen haften, längstens binnen 14 Tagen zu beantworten. Nach fruchtlosem Ablauf dieser Frist kann die Abgabenbehörde oder das Amt für Betrugsbekämpfung oder die Verwaltungsbehörde den Verkaufserlös verwenden.
 
 ## § 287
 <!-- {"label":"§ 287","id":"NOR40234145","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -2921,10 +2921,10 @@ Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach d
 § 287. Im Verteilungsbeschluss sind die für den Erlös bezugsberechtigten Personen und die diesen auszufolgenden Beträge anzugeben. Diese Beträge sind nach Eintritt der Rechtskraft den bezugsberechtigten Personen auszufolgen. Diese Verfügungen können auch gesondert getroffen werden, insbesondere, wenn hinsichtlich einzelner Posten die Erledigung im Rechtsweg abgewartet werden muss.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40234146","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 288","id":"NOR40237128","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Erlös aus Freihandverkauf**
-§ 288. Die Bestimmungen der §§ 283 bis 287 haben für die Verwendung des Erlöses sinngemäß zu gelten, der bei einem Verkaufe aus freier Hand erzielt wurde. Das Begehren um Kostenersatz muss in diesem Falle vom betreibenden Gläubiger bei sonstigem Ausschlusse innerhalb der im § 74 Abs. 2, festgesetzten Frist gestellt werden. Vor Ablauf dieser Frist darf dem Verpflichteten von dem erzielten Erlöse nichts ausgefolgt werden.
+§ 288. Die Bestimmungen der §§ 283 bis 287 haben für die Verwendung des Erlöses sinngemäß zu gelten, der bei einem Verkaufe aus freier Hand erzielt wurde. Das Begehren um Kostenersatz muss in diesem Fall vom betreibenden Gläubiger bei sonstigem Ausschlusse innerhalb der im § 74 Abs. 2, festgesetzten Frist gestellt werden. Vor Ablauf dieser Frist darf dem Verpflichteten von dem erzielten Erlöse nichts ausgefolgt werden.
 
 ## § 289
 <!-- {"label":"§ 289","id":"NOR40233790","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -3298,10 +3298,10 @@ beantragt hat, im Exekutionsantrag das Geburtsdatum des Verpflichteten angegeben
 (4) Abs. 1 bis 3 gelten nicht für die Abfindung, die Abfertigung, die Urlaubsersatzleistung und das Überbrückungsgeld nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40233806","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 300","id":"NOR40237129","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Rang der Pfandrechte**
-§ 300. (1) Wird von mehreren Gläubigern zu verschiedenen Zeiten die Pfändung derselben Forderung erwirkt, so ist für die Beurteilung der Priorität der hiedurch erworbenen Rechte bei Forderungen aus den im § 321 bezeichneten Papieren der Zeitpunkt maßgebend, in dem das Papier vom Verwalter oder vom Vollstreckungsorgane in Verwahrung genommen oder die spätere Pfändung auf dem bereits vorhandenen Pfändungsprotokoll angemerkt wurde.
+§ 300. (1) Wird von mehreren Gläubigern zu verschiedenen Zeiten die Pfändung derselben Forderung erwirkt, so ist für die Beurteilung der Priorität der hiedurch erworbenen Rechte bei Forderungen aus den im § 321 bezeichneten Papieren der Zeitpunkt maßgebend, in dem das Papier vom Verwalter oder vom Vollstreckungsorgan in Verwahrung genommen oder die spätere Pfändung auf dem bereits vorhandenen Pfändungsprotokoll angemerkt wurde.
 (2) In allen übrigen Fällen richtet sich die Rangordnung der Pfandrechte nach dem Zeitpunkt, in welchem die zu Gunsten der einzelnen Gläubiger erlassenen Zahlungsverbote an den Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts an die Stelle gelangt sind, welche zur Anweisung der betreffenden Zahlung berufen ist.
 (3) Erfolgt die Besitznahme der im Abs. 1 bezeichneten Papiere gleichzeitig zu Gunsten mehrerer Gläubiger oder kommen mehrere Zahlungsverbote dem Drittschuldner oder bei Forderungen gegen eine juristische Person des öffentlichen Rechts der anweisenden Stelle am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruches sind sodann die zu vollstreckenden Forderungen samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
 
@@ -3417,11 +3417,11 @@ Ein Zahlungsbefehl darf bereits davor erlassen werden. Nach der Zustellung der S
 (4) Im Fall der Verzögerung der Betreibung ist auf Antrag des Verwalters, jedes nachrangigen Gläubigers, der auf dieselbe Forderung Exekution führt, oder der verpflichteten Partei die Überweisung der Forderung an den säumigen Gläubiger aufzuheben und zur Einziehung der gepfändeten Forderung vom Exekutionsgericht ein Kurator zu bestellen; ist ein Verwalter bestellt, so ist er zum Kurator zu bestellen. Vor der Entscheidung über einen solchen Antrag ist der betreibende Gläubiger einzuvernehmen, dem die Forderung überwiesen wurde.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR40234164","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 311","id":"NOR40237130","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Verzicht auf die Rechte aus der Überweisung**
 § 311. (1) Der Gläubiger kann auf die durch Überweisung zur Einziehung erworbenen Rechte, unbeschadet seines vollstreckbaren Anspruches und des zu Gunsten desselben an der Forderung des Verpflichteten erworbenen Pfandrechtes, verzichten.
-(2) Die Verzichtleistung erfolgt durch eine bezügliche Mittheilung an das Exekutionsgericht, welches hievon den Verpflichteten, den Drittschuldner und die übrigen Pfandgläubiger zu verständigen hat. Der Verzicht ist auf den vom Gläubiger zurückzustellenden Urkunden anzumerken.
+(2) Die Verzichtleistung erfolgt durch eine bezügliche Mitteilung an das Exekutionsgericht, welches hievon den Verpflichteten, den Drittschuldner und die übrigen Pfandgläubiger zu verständigen hat. Der Verzicht ist auf den vom Gläubiger zurückzustellenden Urkunden anzumerken.
 (3) Die gesamten durch die Überweisung und insbesondere die durch die Einklagung der überwiesenen Forderung entstandenen Kosten sind vom verzichtleistenden Gläubiger zu tragen.
 
 ## § 311a
@@ -3734,12 +3734,12 @@ so ist jedenfalls ein Verwalter zu bestellen.
 (2) In Betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gilt § 259 Abs. 2 letzter Satz.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR40233866","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 346","id":"NOR40237131","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Dritter Abschnitt**
 **Exekution zur Erwirkung von Handlungen, Duldungen oder Unterlassungen**
 **Herausgabe oder Leistung von beweglichen Sachen**
-§ 346. (1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Exekutionsgerichts vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen. Der Vollzugsauftrag erfasst auch die Aufnahme eines Vermögensverzeichnisses nach § 346a.
+§ 346. (1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Exekutionsgerichts vom Vollstreckungsorgan dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen. Der Vollzugsauftrag erfasst auch die Aufnahme eines Vermögensverzeichnisses nach § 346a.
 (2) Diese Vorschrift findet auch Anwendung, wenn der Verpflichtete Wertpapiere oder eine bestimmte Quantität von vertretbaren Sachen zu leisten hat.
 
 ## § 346a
@@ -3758,17 +3758,17 @@ so ist jedenfalls ein Verwalter zu bestellen.
 (2) Wird von dem Dritten die Herausgabe der Sachen verweigert, so kann der betreibende Gläubiger beim Exekutionsgericht beantragen, dass ihm der wider den Inhaber der Sachen bestehende Anspruch des Verpflichteten auf Herausgabe der Sachen überwiesen werde. Auf diese Überweisung haben die für die Überweisung von Geldforderungen zur Einziehung erlassenen Vorschriften entsprechend Anwendung zu finden.
 
 ## § 348
-<!-- {"label":"§ 348","id":"NOR40233868","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 348","id":"NOR40237132","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Herausgabe durch Zeichen**
 § 348. (1) Betreffs solcher Sachen, welche ihrer Beschaffenheit nach eine körperliche Übergabe nicht zulassen, hat das Vollstreckungsorgan nach Maßgabe der Bestimmungen des § 427 a. b. G. B. vorzugehen. Die hiernach dem betreibenden Gläubiger einzuhändigenden Urkunden und Werkzeuge hat das Vollstreckungsorgan dem Verpflichteten wegzunehmen.
-(2) Auf den im Sinne des § 427 a. b. G. B. dem betreibenden Gläubiger vom Vollstreckungsorgane zu übergebenden Urkunden hat letzteres anzumerken, dass die Übergabe behufs Vollstreckung des bestimmt zu bezeichnenden Anspruches erfolgt sei. Die nach Vorschrift des bürgerlichen Rechtes zum Zwecke der Übertragung sonst noch erforderlichen urkundlichen Erklärungen sind vom Exekutionsgericht oder auf Grund der Ermächtigung des Exekutionsgerichts vom Vollstreckungsorgane abzugeben.
+(2) Auf den im Sinne des § 427 a. b. G. B. dem betreibenden Gläubiger vom Vollstreckungsorgan zu übergebenden Urkunden hat letzteres anzumerken, dass die Übergabe behufs Vollstreckung des bestimmt zu bezeichnenden Anspruches erfolgt sei. Die nach Vorschrift des bürgerlichen Rechtes zum Zwecke der Übertragung sonst noch erforderlichen urkundlichen Erklärungen sind vom Exekutionsgericht oder auf Grund der Ermächtigung des Exekutionsgerichts vom Vollstreckungsorgan abzugeben.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40234167","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 349","id":"NOR40237133","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
-**Überlassung oder Räumung von unbeweglichen Sachen, Gegenständen des Bergwerkseigenthums und Schiffen**
-§ 349. (1) Ist eine Liegenschaft oder ein Teil derselben, ein Gegenstand des Bergwerkseigenthums oder ein Schiff zu überlassen oder zu räumen, so hat das Vollstreckungsorgan die zu diesem Zwecke erforderliche Entfernung von Personen und beweglichen Sachen vorzunehmen und den betreibenden Gläubiger in den Besitz des zu übergebenden Gegenstandes zu setzen. Ist bei Liegenschaften auch deren Zubehör zu übergeben, so finden die §§ 346 und 348 sinngemäße Anwendung. Die Räumung wird nur dann vollzogen, wenn der betreibende Gläubiger die zur Öffnung der Räumlichkeiten und zur Wegschaffung der zu entfernenden beweglichen Sachen erforderlichen Arbeitskräfte und Beförderungsmittel bereitstellt.
+**Überlassung oder Räumung von unbeweglichen Sachen, Gegenständen des Bergwerkseigentums und Schiffen**
+§ 349. (1) Ist eine Liegenschaft oder ein Teil derselben, ein Gegenstand des Bergwerkseigentums oder ein Schiff zu überlassen oder zu räumen, so hat das Vollstreckungsorgan die zu diesem Zwecke erforderliche Entfernung von Personen und beweglichen Sachen vorzunehmen und den betreibenden Gläubiger in den Besitz des zu übergebenden Gegenstandes zu setzen. Ist bei Liegenschaften auch deren Zubehör zu übergeben, so finden die §§ 346 und 348 sinngemäße Anwendung. Die Räumung wird nur dann vollzogen, wenn der betreibende Gläubiger die zur Öffnung der Räumlichkeiten und zur Wegschaffung der zu entfernenden beweglichen Sachen erforderlichen Arbeitskräfte und Beförderungsmittel bereitstellt.
 (2) Die wegzuschaffenden beweglichen Sachen, welche nicht den Gegenstand der Exekution bilden, sind durch das Vollstreckungsorgan dem Verpflichteten oder im Falle seiner Abwesenheit seinem Bevollmächtigten oder einer zur Familie des Verpflichteten gehörigen oder in dieser beschäftigten erwachsenen Person zu übergeben. In Ermangelung einer zur Übernahme befugten Person sind diese Sachen auf Kosten des Verpflichteten durch das Vollstreckungsorgan anderweitig in Verwahrung zu bringen, die dem Gericht bekannten Personen, für welche die Sachen gepfändet sind oder welche sonst Anspruch darauf erheben können, hievon zu verständigen und endlich, wenn der Verpflichtete die Rückforderung der Sachen verzögert oder mit der Berichtigung der Verwahrungskosten säumig ist und auch von niemandem Recht an den Sachen geltend gemacht werden, auf Verfügung des Exekutionsgerichtes nach vorgängiger Androhung für Rechnung des Verpflichteten zu verkaufen; diese Androhung darf frühestens mit der Festsetzung des Räumungstermins vorgenommen werden. Diese Verfügung zu veranlassen, ist das Vollstreckungsorgan und jeder Beteiligte berechtigt. Der Anspruch des betreibenden Gläubigers auf Ersatz seiner Aufwendungen (§ 74) sowie der ihm im Lauf der Verwahrung entstehenden Kosten bleibt unberührt, ohne Rücksicht darauf, ob die Verwahrung vom Vollstreckungsorgan angeordnet worden ist.
 (3) Der nach Deckung der Verwahrungs- und Veräußerungskosten erübrigende Erlös ist für den Verpflichteten gerichtlich zu hinterlegen.
 
@@ -3926,11 +3926,11 @@ so ist jedenfalls ein Verwalter zu bestellen.
 (2) Insofern die Verpflichtung zur Abgabe der Willenserklärung von einer Gegenleistung abhängig ist, tritt die im Abs. 1 bezeichnete Rechtsfolge erst mit Bewirkung der Gegenleistung seitens des betreibenden Gläubigers ein.
 
 ## § 368
-<!-- {"label":"§ 368","id":"NOR40234175","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 368","id":"NOR40237134","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Interesse**
 § 368. (1) Durch die Bestimmungen dieses Abschnittes wird der Anspruch des betreibenden Gläubigers auf Leistung des Interesses wegen Nichterfüllung der dem Verpflichteten obliegenden Verbindlichkeit oder auf Ersatz des dadurch verursachten Schadens nicht berührt.
-(2) Diese Ansprüche können jederzeit unter Verzicht auf die Fortsetzung des eingeleiteten Exekutionsverfahrens oder nach fruchtloser Durchführung desselben, nach Wahl des betreibenden Gläubigers bei dem sonst hiefür zuständigen Gerichte oder bei dem Exekutionsgericht mittels Klage geltend gemacht werden.
+(2) Diese Ansprüche können jederzeit unter Verzicht auf die Fortsetzung des eingeleiteten Exekutionsverfahrens oder nach fruchtloser Durchführung desselben, nach Wahl des betreibenden Gläubigers bei dem sonst hiefür zuständigen Gericht oder bei dem Exekutionsgericht mittels Klage geltend gemacht werden.
 
 ## § 369
 <!-- {"label":"§ 369","id":"NOR40234176","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -3960,10 +3960,10 @@ so ist jedenfalls ein Verwalter zu bestellen.
 - 4. auf Grund von strafgerichtlichen Entscheidungen über privatrechtliche Ansprüche, wenn die Wiederaufnahme des Strafverfahrens bewilligt wurde.
 
 ## § 371a
-<!-- {"label":"§ 371a","id":"NOR40233884","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 371a","id":"NOR40237135","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Leistung einer Sicherheit für drohenden Schaden**
-§ 371a. Auf Grund von Endurteilen erster oder zweiter Instanz, wider die Berufung oder Revision erhoben wurde, sind Exekutionshandlungen zur Sicherung von Geldforderungen ohne die im § 370 geforderte Bescheinigung auch dann zulässig, wenn der betreibende Gläubiger eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden (§ 376 Abs. 2) leistet. Vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit darf mit dem Vollzuge der Exekutionshandlungen nicht begonnen werden.
+§ 371a. Auf Grund von Endurteilen erster oder zweiter Instanz, wider die Berufung oder Revision erhoben wurde, sind Exekutionshandlungen zur Sicherung von Geldforderungen ohne die im § 370 geforderte Bescheinigung auch dann zulässig, wenn der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden (§ 376 Abs. 2) leistet. Vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit darf mit dem Vollzuge der Exekutionshandlungen nicht begonnen werden.
 
 ## § 372
 <!-- {"label":"§ 372","id":"NOR40233885","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -4066,7 +4066,7 @@ so ist jedenfalls ein Verwalter zu bestellen.
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nötig erscheinen.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR40233894","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 382","id":"NOR40237136","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Sicherungsmittel**
 § 382. Sicherungsmittel, die das Gericht je nach Beschaffenheit des im einzelnen Falle zu erreichenden Zweckes auf Antrag anordnen kann, sind insbesondere:
@@ -4074,7 +4074,7 @@ so ist jedenfalls ein Verwalter zu bestellen.
 - 2. die Verwaltung der in Z 1 bezeichneten beweglichen Sachen oder derjenigen unbeweglichen Sachen oder Rechte, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
 - 3. die Ermächtigung der gefährdeten Partei, in ihrer Gewahrsame befindliche Sachen des Gegners, auf welche sich ein von ihr behaupteter oder ihr bereits zuerkannter Anspruch bezieht, bis zur rechtskräftigen Entscheidung über diesen Anspruch zurückbehalten zu dürfen;
 - 4. das an den Gegner der gefährdeten Partei gerichtete Gebot, einzelne Handlungen vorzunehmen, die zur Erhaltung der in Z 1 und 2 bezeichneten Sachen oder zur Erhaltung des gegenwärtigen Zustandes notwendig erscheinen;
-- 5. das an den Gegner der gefährdeten Partei gerichtete Verbot einzelner nachtheiliger Handlungen oder der Vornahme bestimmter oder aller Veränderungen an den in Z 1 und 2 bezeichneten Sachen;
+- 5. das an den Gegner der gefährdeten Partei gerichtete Verbot einzelner nachteiliger Handlungen oder der Vornahme bestimmter oder aller Veränderungen an den in Z 1 und 2 bezeichneten Sachen;
 - 6. das gerichtliche Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften oder Rechten, die in einem öffentlichen Buche eingetragen sind und auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
 - 7. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person einen Anspruch auf Leistung oder Herausgabe von Sachen zu stellen hat, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über seinen Anspruch wider den Dritten und insbesondere die Empfangnahme jener Sachen untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung die dem Gegner der gefährdeten Partei gebührenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Exekutionsführung darauf vereiteln oder erheblich erschweren könnte;
   - 8. a) die Bestimmung eines einstweilen von einem Ehegatten oder einem geschiedenen Ehegatten dem anderen oder von einem Elternteil seinem Kind zu leistenden Unterhalts, jeweils im Zusammenhang mit einem Verfahren auf Leistung des Unterhalts; handelt es sich um die Unterhaltspflicht des Vaters eines unehelichen Kindes, so gilt dies nur, wenn die Vaterschaft festgestellt ist; im Fall des Unterhalts des Ehegatten oder eines ehelichen Kindes genügt der Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe;
@@ -4199,11 +4199,11 @@ unverzüglich zu verständigen.
 (3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als die von ihr geltend gemachte Geldforderung oder der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
 
 ## § 385
-<!-- {"label":"§ 385","id":"NOR40233905","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 385","id":"NOR40237137","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Drittverbot**
 § 385. (1) Das in § 382 Z 7 bezeichnete Verbot wird dem Inhaber der Sachen gegenüber mit Zustellung an ihn wirksam.
-(2) Er haftet von da an für allen durch die Nichtbefolgung des gerichtlichen Verbotes entstandenen Schaden, kann sich jedoch von dieser Haftung durch gerichtlichen Erlag der durch das Verbot betroffenen Sachen oder durch deren Übergabe an einen auf seinen Antrag vom Gerichte zu bestellenden Verwahrer oder Verwalter befreien.
+(2) Er haftet von da an für allen durch die Nichtbefolgung des gerichtlichen Verbotes entstandenen Schaden, kann sich jedoch von dieser Haftung durch gerichtlichen Erlag der durch das Verbot betroffenen Sachen oder durch deren Übergabe an einen auf seinen Antrag vom Gericht zu bestellenden Verwahrer oder Verwalter befreien.
 (3) Diese Bestimmungen gelten in gleicher Weise für den Drittschuldner oder den Inhaber der Sachen, wenn das gerichtliche Verbot gemäß § 379 Abs. 3 Z 3 erlassen wurde.
 (4) Das Gericht hat dem Drittschuldner auf Antrag der gefährdeten Partei gleichzeitig mit dem Drittverbot aufzutragen, binnen vier Wochen eine Erklärung nach § 301 abzugeben. Für die mit der Abgabe dieser Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz 25 Euro zu. Das Gericht hat auf Antrag des Drittschuldners der gefährdeten Partei den Ersatz der Kosten an den Drittschuldner aufzuerlegen.
 
@@ -4250,10 +4250,10 @@ unverzüglich zu verständigen.
 - 3. ein solcher Beschluss widerrufen oder abgeändert wurde.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR40233908","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 390","id":"NOR40237138","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Sicherheitsleistung**
-§ 390. (1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachtheile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
+§ 390. (1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachteile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
 (2) Das Gericht kann die Bewilligung einer einstweiligen Verfügung nach Lage der Umstände von einer solchen Sicherheitsleistung abhängig machen, wenngleich die antragstellende Partei die ihr obliegenden Bescheinigungen in genügender Art beigebracht hat.
 (3) In diesen Fällen darf mit dem Vollzuge der Verfügung nicht vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit begonnen werden.
 (4) Die Bewilligung einer einstweiligen Verfügung zum Schutz vor Gewalt (§§ 382b, 382c), zum Schutz vor Eingriffen in die Privatsphäre (§ 382d), nach § 382 Z 8 lit. a oder § 382a kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
@@ -4281,11 +4281,13 @@ unverzüglich zu verständigen.
 (3) Bei Bewilligung einer einstweiligen Verfügung kann der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im Vorhinein gerichtlich zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394
-<!-- {"label":"§ 394","id":"NOR40233912","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 394","id":"NOR40237139","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Schadenersatz und Mutwillensstrafe**
-§ 394. (1) Wenn der gefährdeten Partei der behauptete Anspruch, für welchen die einstweilige Verfügung bewilligt wurde, rechtskräftig aberkannt wird, wenn ihr Ansuchen sich sonst als ungerechtfertigt erweist, oder wenn sie die zur Erhebung der Klage oder Einleitung der Exekution bestimmte Frist versäumt, so hat die Partei, auf deren Antrag die einstweilige Verfügung bewilligt wurde, ihrem Gegner für alle ihm durch die einstweilige Verfügung verursachten Vermögensnachtheile Ersatz zu leisten. Die Höhe des Ersatzes hat das Gericht auf Antrag nach freier Überzeugung (§ 273 der ZPO) durch Beschluss festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen der Partei statt, welche die einstweilige Verfügung beantragt hat.
+§ 394. (1) Wenn der gefährdeten Partei der behauptete Anspruch, für welchen die einstweilige Verfügung bewilligt wurde, rechtskräftig aberkannt wird, wenn ihr Ansuchen sich sonst als ungerechtfertigt erweist, oder wenn sie die zur Erhebung der Klage oder Einleitung der Exekution bestimmte Frist versäumt, so hat die Partei, auf deren Antrag die einstweilige Verfügung bewilligt wurde, ihrem Gegner für alle ihm durch die einstweilige Verfügung verursachten Vermögensnachtheile(Anm.1) Ersatz zu leisten. Die Höhe des Ersatzes hat das Gericht auf Antrag nach freier Überzeugung (§ 273 der ZPO) durch Beschluss festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen der Partei statt, welche die einstweilige Verfügung beantragt hat.
 (2) Wurde die einstweilige Verfügung offenbar mutwillig erwirkt, so ist der Partei überdies auf Antrag ihres Gegners eine vom Gericht mit Rücksicht auf die besonderen Umstände des einzelnen Falles zu bemessende Mutwillensstrafe aufzuerlegen.
+(__________
+Anm. 1: Art. 6 Z 4 der Novelle BGBl. I Nr. 147/2021 lautet: „Folgende Begriffe werden in der Exekutionsordnung (auch in den Überschriften) in der grammatikalisch jeweils richtigen Form und dem dazu passenden bestimmten oder unbestimmten Artikel unter Berücksichtigung der Klein- und Großschreibung ersetzt:…………..10. „Vermögensachtheile“ durch „Vermögensnachteile“. Richtig wäre der Begriff „Vermögensnachtheile“ durch „Vermögensnachteile“.)
 
 ## § 395
 <!-- {"label":"§ 395","id":"NOR40233913","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -4362,10 +4364,10 @@ unverzüglich zu verständigen.
 § 400. Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdeten Partei erlegte Sicherheit (§§ 390 und 398) darf ihr erst nach Ablauf von vierzehn Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, durch welchen die einstweilige Verfügung aufgehoben wird.
 
 ## § 401
-<!-- {"label":"§ 401","id":"NOR40233940","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 401","id":"NOR40237140","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Anordnungen über verwahrte Sachen**
-§ 401. (1) Sind zur Abwendung einer beträchtlichen Wertverringerung, unverhältnismäßiger Kosten oder anderer Nachtheile oder zur Erzielung eines Vorteiles bei in Verwahrung genommenen Sachen irgendwelche Verfügungen notwendig oder nützlich, so können diese von dem im § 399 Abs. 2, bezeichneten Gerichte auf Antrag bewilligt werden. Falls nicht beide Parteien über die zu treffende Verfügung einig sind, hat das Gericht mit tunlichster Berücksichtigung der Rechte des Eigentümers das nach Beschaffenheit des Falles Erforderliche anzuordnen.
+§ 401. (1) Sind zur Abwendung einer beträchtlichen Wertverringerung, unverhältnismäßiger Kosten oder anderer Nachteile oder zur Erzielung eines Vorteiles bei in Verwahrung genommenen Sachen irgendwelche Verfügungen notwendig oder nützlich, so können diese von dem im § 399 Abs. 2, bezeichneten Gericht auf Antrag bewilligt werden. Falls nicht beide Parteien über die zu treffende Verfügung einig sind, hat das Gericht mit tunlichster Berücksichtigung der Rechte des Eigentümers das nach Beschaffenheit des Falles Erforderliche anzuordnen.
 (2) In besonders dringenden Fällen kann eine solche Anordnung ohne vorgängige Vernehmung des Gegners erlassen werden. Dies gilt insbesondere für die Handlungen, die zur Erhaltung oder Ausübung der Rechte aus den im § 321 bezeichneten Papieren erforderlich sind.
 
 ## § 402
@@ -4414,11 +4416,11 @@ unverzüglich zu verständigen.
 § 406. Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
 
 ## § 407
-<!-- {"label":"§ 407","id":"NOR40234189","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 407","id":"NOR40237141","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 § 407. Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausländischen Gerichts oder einer sonstigen Behörde, auf einen vor diesen geschlossenen Vergleich oder auf eine ausländische öffentliche Urkunde gründet, ist überdies nur dann stattzugeben:
 - 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
-- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Exekution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande nach den für die Zustellung von Klagen geltenden Vorschriften zugestellt wurde;
+- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gericht oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Exekution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande nach den für die Zustellung von Klagen geltenden Vorschriften zugestellt wurde;
 - 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
 
 ## § 408
@@ -5059,6 +5061,12 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 **Sonstige Bedienstete**
 § 483. Die Bestimmungen dieses Teils gelten auch für sonstige Bedienstete der Gerichte, die die im zweiten Abschnitt genannten Amtshandlungen außerhalb des Gerichts vornehmen.
 
+## § 483a
+<!-- {"label":"§ 483a","id":"NOR40237143","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
+
+**Vollziehung**
+§ 483a. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+
 ## § 484
 <!-- {"label":"§ 484","id":"NOR40233934","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
 
@@ -5228,13 +5236,13 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 § 501. § 382b Abs. 2, § 382c Abs. 1, 3 und 4, § 382d Abs. 2, 4 und 5, § 382e Abs. 1 bis 3, § 382g Abs. 1 bis 3, § 391 Abs. 2, § 395 Abs. 3, §§ 399 und 399c in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, treten mit 01.01.2020 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung oder – im Fall des § 399c – auf Anpassung der einstweiligen Verfügung nach dem 01.01.2020 bei Gericht einlangt.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40234014","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 502","id":"NOR40237142","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zur GREx**
 § 502. (1) Das Bundesgesetz Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit 1. Juli 2021 in Kraft. Es ist, soweit im Folgenden nicht anderes bestimmt ist, auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 30. Juni 2021 bei Gericht eingelangt ist.
 (2) § 33 Abs. 1 in der Fassung der GREx ist auch auf Exekutionsverfahren, die beim selben Gericht anhängig sind, anzuwenden, in denen der Exekutionsantrag vor dem 1. Juli 2021 bei Gericht eingelangt ist.
 (3) §§ 292f und 292g in der Fassung der GREx sind auch auf Exekutionsverfahrens anzuwenden, die am 1. Juli 2021 bereits anhängig sind.
-(4) Ist in einem Exekutionsverfahren auf bewegliche Sachen der Exekutionsantrag vor dem 1. Juli 2021 bei Gericht eingelangt, so ist bei einem Antrag auf Fortsetzung oder neuerlichen Vollzug das Verfahren an das nach den §§ 4a ff in der Fassung der GREx zuständige Bezirksgericht zu überweisen, wenn bei diesem ein Exekutionsverfahren auf bewegliche Sachen anhängig ist. § 33 Abs. 1 in der Fassung der GREx ist anzuwenden.
+(4) Ist in einem Exekutionsverfahren auf bewegliche Sachen der Exekutionsantrag vor dem 1. Juli 2021 bei Gericht eingelangt, so ist bei einem Antrag auf Fortsetzung oder neuerlichen Vollzug das Verfahren an das nach den §§ 4 ff in der Fassung der GREx zuständige Bezirksgericht zu überweisen, wenn bei diesem ein Exekutionsverfahren auf bewegliche Sachen anhängig ist. § 33 Abs. 1 in der Fassung der GREx ist anzuwenden.
 (5) Tritt der betreibende Gläubiger einem anhängigen Zwangsversteigerungsverfahren bei, so ist dieses Bundesgesetz nur anzuwenden, wenn der Exekutionsantrag des führenden betreibenden Gläubigers nach dem 30. Juni 2021 bei Gericht eingelangt ist.
 (6) §§ 435 bis 437 treten mit 1. Juli 2021 in Kraft. Eintragungen in die Zwangsverwalterliste sind in die Verwalterliste in Exekutionssachen zu übernehmen.
 (7) Die Bestimmungen des Zweiten Abschnitts des Zweiten Teils (einstweilige Verfügungen) sind in der Fassung der GREx auf Verfahren anzuwenden, in denen der Antrag nach dem 30. Juni 2021 bei Gericht eingelangt ist; mit 1. Juli 2021 wird das Hofdekret JGS Nr. 1621/1819 aufgehoben.
