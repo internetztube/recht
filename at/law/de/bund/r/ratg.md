@@ -429,20 +429,32 @@ jedoch nie mehr als 208,20 Euro. (Anm. 13)
 Anmerkung zu Tarifpost 1:
 In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 3,50 Euro
-Anm. 2: 4,90 Euro
-Anm. 3: 6,20 Euro
-Anm. 4: 7,00 Euro
-Anm. 5: 7,60 Euro
-Anm. 6: 9,20 Euro
-Anm. 7: 12,30 Euro
-Anm. 8: 13,40 Euro
-Anm. 9: 14,90 Euro
-Anm. 10: 17,90 Euro
-Anm. 11: 22,10 Euro
-Anm. 12: 29,20 Euro
-Anm. 13: 260,10 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 4,20 Euro
+Anm. 2: ab 1.1.2016: 4,90 Euro
+ab 1.5.2023: 5,90 Euro
+Anm. 3: ab 1.1.2016: 6,20 Euro
+ab 1.5.2023: 7,50 Euro
+Anm. 4: ab 1.1.2016: 7,00 Euro
+ab 1.5.2023: 8,40 Euro
+Anm. 5: ab 1.1.2016: 7,60 Euro
+ab 1.5.2023: 9,20 Euro
+Anm. 6: ab 1.1.2016: 9,20 Euro
+ab 1.5.2023: 11,10 Euro
+Anm. 7: ab 1.1.2016: 12,30 Euro
+ab 1.5.2023: 14,80 Euro
+Anm. 8: ab 1.1.2016: 13,40 Euro
+ab 1.5.2023: 16,10 Euro
+Anm. 9: ab 1.1.2016: 14,90 Euro
+ab 1.5.2023: 17,90 Euro
+Anm. 10: ab 1.1.2016: 17,90 Euro
+ab 1.5.2023: 21,50 Euro
+Anm. 11: ab 1.1.2016: 22,10 Euro
+ab 1.5.2023: 26,60 Euro
+Anm. 12: ab 1.1.2016: 29,20 Euro
+ab 1.5.2023: 35,10 Euro
+Anm. 13: ab 1.1.2016: 260,10 Euro
+ab 1.5.2023: 312,20 Euro)
 **Tarifpost 2**
 I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
@@ -461,7 +473,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 4. im Insolvenz- und Restrukturierungsverfahren:
-für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 über 40 Euro bis einschließlich 70 Euro 17,60 Euro, (Anm. 2)
@@ -508,22 +520,36 @@ Anmerkungen zu Tarifpost 2:
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro (Anm. 15) für die halbe Stunde.
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro (Anm. 1).
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 14,90 Euro
-Anm. 2: 22,10 Euro
-Anm. 3: 29,20 Euro
-Anm. 4: 32,20 Euro
-Anm. 5: 36,40 Euro
-Anm. 6: 43,70 Euro
-Anm. 7: 58,10 Euro
-Anm. 8: 65,50 Euro
-Anm. 9: 72,50 Euro
-Anm. 10: 87,10 Euro
-Anm. 11: 108,50 Euro
-Anm. 12: 144,80 Euro
-Anm. 13: 1 298,50 Euro
-Anm. 14: 649,40 Euro
-Anm. 15: 7,60 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 17,90 Euro
+Anm. 2: ab 1.1.2016: 22,10 Euro
+ab 1.5.2023: 26,60 Euro
+Anm. 3: ab 1.1.2016: 29,20 Euro
+ab 1.5.2023: 35,10 Euro
+Anm. 4: ab 1.1.2016: 32,20 Euro
+ab 1.5.2023: 38,70 Euro
+Anm. 5: ab 1.1.2016: 36,40 Euro
+ab 1.5.2023: 43,70 Euro
+Anm. 6: ab 1.1.2016: 43,70 Euro
+ab 1.5.2023: 52,50 Euro
+Anm. 7: ab 1.1.2016: 58,10 Euro
+ab 1.5.2023: 69,80 Euro
+Anm. 8: ab 1.1.2016: 65,50 Euro
+ab 1.5.2023: 78,60 Euro
+Anm. 9: ab 1.1.2016: 72,50 Euro
+ab 1.5.2023: 87,00 Euro
+Anm. 10: ab 1.1.2016: 87,10 Euro
+ab 1.5.2023: 104,60 Euro
+Anm. 11: ab 1.1.2016: 108,50 Euro
+ab 1.5.2023: 130,20 Euro
+Anm. 12: ab 1.1.2016: 144,80 Euro
+ab 1.5.2023: 173,80 Euro
+Anm. 13: ab 1.1.2016: 1 298,50 Euro
+ab 1.5.2023: 1 558,20 Euro
+Anm. 14: ab 1.1.2016: 649,40 Euro
+ab 1.5.2023: 779,30 Euro
+Anm. 15: ab 1.1.2016: 7,60 Euro
+ab 1.5.2023: 9,20 Euro)
 **Tarifpost 3**
 **A**
 I. Für folgende Schriftsätze:
@@ -539,7 +565,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
   - a) verfahrenseinleitende Schriftsätze, soweit sie nicht unter Tarifpost 2 fallen;
   - b) Äußerungen zu verfahrenseinleitenden Schriftsätzen, soweit sie nicht unter Tarifpost 2 fallen;
   - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
-- 4. im Insolvenzverfahren:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
   - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung und auf Einleitung eines Restrukturierungsverfahrens;
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
 - 5. in allen Verfahren:
@@ -578,21 +604,34 @@ für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro (Anm. 13), für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro (Anm. 14).
 III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in allen Verfahren die im Abschnitt II festgesetzte Entlohnung, sofern die Beiziehung der Parteienvertreter über ausdrücklichen Auftrag des Gerichts erfolgt.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 29,20 Euro
-Anm. 2: 43,70 Euro
-Anm. 3: 58,10 Euro
-Anm. 4: 64,00 Euro
-Anm. 5: 72,50 Euro
-Anm. 6: 87,10 Euro
-Anm. 7: 115,90 Euro
-Anm. 8: 130,10 Euro
-Anm. 9: 144,80 Euro
-Anm. 10: 173,50 Euro
-Anm. 11: 216,80 Euro
-Anm. 12: 288,80 Euro
-Anm. 13: 17 308,80 Euro
-Anm. 14: 8 654,50 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 35,10 Euro
+Anm. 2: ab 1.1.2016: 43,70 Euro
+ab 1.5.2023: 52,50 Euro
+Anm. 3: ab 1.1.2016: 58,10 Euro
+ab 1.5.2023: 69,80 Euro
+Anm. 4: ab 1.1.2016: 64,00 Euro
+ab 1.5.2023: 76,80 Euro
+Anm. 5: ab 1.1.2016: 72,50 Euro
+ab 1.5.2023: 87,00 Euro
+Anm. 6: ab 1.1.2016: 87,10 Euro
+ab 1.5.2023: 104,60 Euro
+Anm. 7: ab 1.1.2016: 115,90 Euro
+ab 1.5.2023: 139,10 Euro
+Anm. 8: ab 1.1.2016: 130,10 Euro
+ab 1.5.2023: 156,20 Euro
+Anm. 9: ab 1.1.2016: 144,80 Euro
+ab 1.5.2023: 173,80 Euro
+Anm. 10: ab 1.1.2016: 173,50 Euro
+ab 1.5.2023: 208,20 Euro
+Anm. 11: ab 1.1.2016: 216,80 Euro
+ab 1.5.2023: 260,20 Euro
+Anm. 12: ab 1.1.2016: 288,80 Euro
+ab 1.5.2023: 346,60 Euro
+Anm. 13: ab 1.1.2016: 17 308,80 Euro
+ab 1.5.2023: 20 770,60 Euro
+Anm. 14: ab 1.1.2016: 8 654,50 Euro
+ab 1.5.2023: 10 385,40 Euro)
 **B**
 I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Teil A oder C fallen, sowie Beschwerden:
 bei einer Bemessungsgrundlage
@@ -624,21 +663,34 @@ II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 36,40 Euro
-Anm. 2: 54,50 Euro
-Anm. 3: 72,50 Euro
-Anm. 4: 80,00 Euro
-Anm. 5: 90,50 Euro
-Anm. 6: 108,50 Euro
-Anm. 7: 144,80 Euro
-Anm. 8: 162,60 Euro
-Anm. 9: 180,70 Euro
-Anm. 10: 216,80 Euro
-Anm. 11: 270,80 Euro
-Anm. 12: 361,00 Euro
-Anm. 13: 21 636,00 Euro
-Anm. 14: 10 818,10 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 36,40 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 43,70 Euro
+Anm. 2: ab 1.1.2016: 54,50 Euro
+ab 1.5.2023: 65,40 Euro
+Anm. 3: ab 1.1.2016: 72,50 Euro
+ab 1.5.2023: 87,00 Euro
+Anm. 4: ab 1.1.2016: 80,00 Euro
+ab 1.5.2023: 96,00 Euro
+Anm. 5: ab 1.1.2016: 90,50 Euro
+ab 1.5.2023: 108,60 Euro
+Anm. 6: ab 1.1.2016: 108,50 Euro
+ab 1.5.2023: 130,20 Euro
+Anm. 7: ab 1.1.2016: 144,80 Euro
+ab 1.5.2023: 173,80 Euro
+Anm. 8: ab 1.1.2016: 162,60 Euro
+ab 1.5.2023: 195,20 Euro
+Anm. 9: ab 1.1.2016: 180,70 Euro
+ab 1.5.2023: 216,90 Euro
+Anm. 10: ab 1.1.2016: 216,80 Euro
+ab 1.5.2023: 260,20 Euro
+Anm. 11: ab 1.1.2016: 270,80 Euro
+ab 1.5.2023: 325,00 Euro
+Anm. 12: ab 1.1.2016: 361,00 Euro
+ab 1.5.2023: 433,20 Euro
+Anm. 13: ab 1.1.2016: 21 636,00 Euro
+ab 1.5.2023: 25 963,20 Euro
+Anm. 14: ab 1.1.2016: 10 818,10 Euro
+ab 1.5.2023: 12 981,80 Euro)
 **C**
 I. Für Revisionen, Revisionsbeantwortungen, Revisionsrekurse, Revisionsrekursbeantwortungen sowie Rekurse und Rekursbeantwortungen an den Obersten Gerichtshof:
 bei einer Bemessungsgrundlage
@@ -677,25 +729,40 @@ Anmerkungen zu Tarifpost 3:
 - 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage, mit einem verfahrenseinleitenden Antrag oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 43,70 Euro
-Anm. 2: 65,50 Euro
-Anm. 3: 87,10 Euro
-Anm. 4: 95,80 Euro
-Anm. 5: 108,50 Euro
-Anm. 6: 130,10 Euro
-Anm. 7: 173,50 Euro
-Anm. 8: 195,30 Euro
-Anm. 9: 216,80 Euro
-Anm. 10: 260,10 Euro
-Anm. 11: 325,00 Euro
-Anm. 12: 433,00 Euro
-Anm. 13: 25 963,10 Euro
-Anm. 14: 12 981,60 Euro
-Anm. 15: 14,90 Euro
-Anm. 16: 29,20 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 43,70 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 52,50 Euro
+Anm. 2: ab 1.1.2016: 65,50 Euro
+ab 1.5.2023: 78,60 Euro
+Anm. 3: ab 1.1.2016: 87,10 Euro
+ab 1.5.2023: 104,60 Euro
+Anm. 4: ab 1.1.2016: 95,80 Euro
+ab 1.5.2023: 115,00 Euro
+Anm. 5: ab 1.1.2016: 108,50 Euro
+ab 1.5.2023: 130,20 Euro
+Anm. 6: ab 1.1.2016: 130,10 Euro
+ab 1.5.2023: 156,20 Euro
+Anm. 7: ab 1.1.2016: 173,50 Euro
+ab 1.5.2023: 208,20 Euro
+Anm. 8: ab 1.1.2016: 195,30 Euro
+ab 1.5.2023: 234,40 Euro
+Anm. 9: ab 1.1.2016: 216,80 Euro
+ab 1.5.2023: 260,20 Euro
+Anm. 10: ab 1.1.2016: 260,10 Euro
+ab 1.5.2023: 312,20 Euro
+Anm. 11: ab 1.1.2016: 325,00 Euro
+ab 1.5.2023: 390,00 Euro
+Anm. 12: ab 1.1.2016: 433,00 Euro
+ab 1.5.2023: 519,60 Euro
+Anm. 13: ab 1.1.2016: 25 963,10 Euro
+ab 1.5.2023: 31 155,80 Euro
+Anm. 14: ab 1.1.2016: 12 981,60 Euro
+ab 1.5.2023: 15 578,00 Euro
+Anm. 15: ab 1.1.2016: 14,90 Euro
+ab 1.5.2023: 17,90 Euro
+Anm. 16: ab 1.1.2016: 29,20 Euro
+ab 1.5.2023: 35,10 Euro)
 **Tarifpost 4**
-I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
+I. ) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
 - 1. für Anklagen
   - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen 123,10 Euro; (Anm. 1)
   - b) wegen sonstiger Vergehen 205,20 Euro; (Anm. 2)
@@ -714,7 +781,7 @@ die in Tarifpost 2 festgesetzte Entlohnung, jedoch nie mehr als die für Anklage
 für die erste halbe Stunde die für Anklagen (Anträge nach Z 2) festgesetzte Entlohnung, für jede weitere, wenn auch nur begonnene halbe Stunde die Hälfte dieser Entlohnung;
 - 6. für Verhandlungen zweiter Instanz:
 für die erste halbe Stunde das Eineinhalbfache der für Anklagen (Anträge nach Z 2) festgesetzten Entlohnung, für jede weitere, wenn auch nur begonnene halbe Stunde die Hälfte dieser Entlohnung;
-II.) für die Vertretung von Privatbeteiligten:
+II. ) für die Vertretung von Privatbeteiligten:
 - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 die Hälfte der im Abschnitt I Z 1 lit. a und Z 3 bis 6 festgesetzten Entlohnung;
 - b) bei anderen Vergehen und bei Verbrechen:
@@ -725,12 +792,16 @@ Anmerkungen zu Tarifpost 4:
 - 2. Ist der Rechtsanwalt zu einer Verhandlung oder sonstigen Amtshandlung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 11,90 Euro (Anm. 4) und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 23,30 Euro. (Anm. 5)
 - 3. Wird ein wegen eines Verbrechens oder eines nicht in die Zuständigkeit der Bezirksgerichte fallenden Vergehens Angeklagter nur eines Vergehens, das in die Zuständigkeit der Bezirksgerichte fällt, für schuldig erkannt, so gebührt im Kostenersatzverfahren nur eine Entlohnung nach Abschnitt I Z 1 lit. a dieser Tarifpost.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 153,80 Euro
-Anm. 2: 256,30 Euro
-Anm. 3: 7,60 Euro
-Anm. 4: 14,90 Euro
-Anm. 5: 29,20 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 153,80 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 184,60 Euro
+Anm. 2: ab 1.1.2016: 256,30 Euro
+ab 1.5.2023: 307,60 Euro
+Anm. 3: ab 1.1.2016: 7,60 Euro
+ab 1.5.2023: 9,20 Euro
+Anm. 4: ab 1.1.2016: 14,90 Euro
+ab 1.5.2023: 17,90 Euro
+Anm. 5: ab 1.1.2016: 29,20 Euro
+ab 1.5.2023: 35,10 Euro)
 **Tarifpost 5**
 Für die Verfassung und Abfertigung von einfachen Schreiben (Mahnschreiben, kurze Berichte und andere kurze Mitteilungen, Einladungen, Empfangsbestätigungen u. dgl.):
 bei einer Bemessungsgrundlage
@@ -744,30 +815,39 @@ bis einschließlich 70 Euro 2,70 Euro, (Anm. 1)
 für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7) mehr,
 jedoch nie mehr als 69,60 Euro. (Anm. 8)
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 3,50 Euro
-Anm. 2: 4,60 Euro
-Anm. 3: 5,20 Euro
-Anm. 4: 6,20 Euro
-Anm. 5: 7,60 Euro
-Anm. 6: 9,00 Euro
-Anm. 7: 2,70 Euro
-Anm. 8: 87,10 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 4,20 Euro
+Anm. 2: ab 1.1.2016: 4,60 Euro
+ab 1.5.2023: 5,60 Euro
+Anm. 3: ab 1.1.2016: 5,20 Euro
+ab 1.5.2023: 6,30 Euro
+Anm. 4: ab 1.1.2016: 6,20 Euro
+ab 1.5.2023: 7,50 Euro
+Anm. 5: ab 1.1.2016: 7,60 Euro
+ab 1.5.2023: 9,20 Euro
+Anm. 6: ab 1.1.2016: 9,00 Euro
+ab 1.5.2023: 10,80 Euro
+Anm. 7: ab 1.1.2016: 2,70 Euro
+ab 1.5.2023: 3,30 Euro
+Anm. 8: ab 1.1.2016: 87,10 Euro
+ab 1.5.2023: 104,60 Euro)
 **Tarifpost 6**
 Für die Verfassung und Abfertigung von Briefen anderer Art, mit Ausnahme solcher, die sich als Rechtsgutachten oder Vertragsurkunden darstellen:
 das Doppelte der in Tarifpost 5 festgesetzten Entlohnung, jedoch nie mehr als 138,90 Euro. (Anm. 1)
 Anmerkung zu den Tarifposten 5 und 6:
 Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt überdies die Hälfte der Entlohnung nach diesen Tarifposten.
 (___________
-Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 208,20 Euro)
 **Tarifpost 7**
 (1) Für die Vornahme von Geschäften außerhalb der Rechtsanwaltskanzlei, die – wie beispielsweise Erhebungen bei Gericht oder einer anderen Behörde – in der Regel von einem Rechtsanwaltsgehilfen besorgt werden, gebührt für jede, wenn auch nur begonnene halbe Stunde die gleiche Entlohnung wie nach Tarifpost 6, jedoch nie mehr als 138,90 Euro (Anm. 1) für die halbe Stunde sowie Entschädigung für Zeitversäumnis nach TP 9 Z 4; außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmittels berechnet werden. Wurde ein solches Geschäft durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter verrichtet, so gebührt das Doppelte der Entlohnung nach Tarifpost 6, höchstens jedoch ein Betrag von 277,50 Euro (Anm. 2) für die halbe Stunde, sofern die Vornahme des Geschäftes durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter erforderlich war.
 (2) Für die Beteiligung beim Vollzug von Exekutions-(Sicherungs)handlungen, die im Regelfall von einem Rechtsanwalt oder Rechtsanwaltsanwärter verrichtet wird, gebührt eine Entlohnung nach Abs. 1 letzter Satz, es sei denn, die Beteiligung durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter war aus besonderen Gründen nicht erforderlich.
 (3) Nach Abs. 1 letzter Satz sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 173,50 Euro
-Anm. 2: 346,70 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 208,20 Euro
+Anm. 2: ab 1.1.2016: 346,70 Euro
+ab 1.5.2023: 416,10 Euro)
 **Tarifpost 8**
 (1) Für Besprechungen aller Art, auch im Fernsprechwege, gebührt für jede, wenn auch nur begonnene halbe Stunde:
 bei einer Bemessungsgrundlage
@@ -787,16 +867,24 @@ jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
 Anmerkung zu Tarifpost 8:
 Sehr kurze Mitteilungen im Fernsprechwege, mit Ausschluß von Rechtsbelehrungen, sind nach Tarifpost 5 zu entlohnen.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 12,30 Euro
-Anm. 2: 17,90 Euro
-Anm. 3: 23,70 Euro
-Anm. 4: 29,20 Euro
-Anm. 5: 43,70 Euro
-Anm. 6: 9,20 Euro
-Anm. 7: 4,90 Euro
-Anm. 8: 577,40 Euro
-Anm. 9: 231,10 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 12,30 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 14,80 Euro
+Anm. 2: ab 1.1.2016: 17,90 Euro
+ab 1.5.2023: 21,50 Euro
+Anm. 3: ab 1.1.2016: 23,70 Euro
+ab 1.5.2023: 28,50 Euro
+Anm. 4: ab 1.1.2016: 29,20 Euro
+ab 1.5.2023: 35,10 Euro
+Anm. 5: ab 1.1.2016: 43,70 Euro
+ab 1.5.2023: 52,50 Euro
+Anm. 6: ab 1.1.2016: 9,20 Euro
+ab 1.5.2023: 11,10 Euro
+Anm. 7: ab 1.1.2016: 4,90 Euro
+ab 1.5.2023: 5,90 Euro
+Anm. 8: ab 1.1.2016: 577,40 Euro
+ab 1.5.2023: 692,90 Euro
+Anm. 9: ab 1.1.2016: 231,10 Euro
+ab 1.5.2023: 277,40 Euro)
 **Tarifpost 9**
 Bei Vornahme von Geschäften in gerichtlichen Verfahren außerhalb des Ortes, an dem sich die Kanzlei des Rechtsanwaltes befindet, gebühren außer der Entlohnung für die Vornahme des Geschäftes folgende Reisekosten und Entschädigung für Zeitversäumnis, wenn der Ort der Geschäftsvornahme vom Ort, an dem sich die Kanzlei des Rechtsanwaltes befindet, mehr als zwei Kilometer entfernt ist:
 - 1. als Reisekosten
@@ -810,6 +898,7 @@ Anmerkungen zu Tarifpost 9:
 - 1. In Orten, in welchen eine Straßenbahn oder ein Autobus die einzelnen Ortsteile verbindet, ist der Fahrpreis für diese Massenbeförderungsmittel auch bei Vornahme von Geschäften innerhalb des Ortes, an dem sich die Kanzlei des Rechtsanwaltes befindet, ohne Rücksicht auf die Entfernung vom Ort der Geschäftsvornahme zu vergüten.
 - 2. Bei Benützung eines eigenen Kraftfahrzeuges (Wagens) gebührt die gleiche Vergütung wie nach Z 1 dieser Tarifpost.
 (___________
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
-Anm. 1: 14,90 Euro
-Anm. 2: 28,20 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 17,90 Euro
+Anm. 2: ab 1.1.2016: 28,20 Euro
+ab 1.5.2023: 33,90 Euro)
