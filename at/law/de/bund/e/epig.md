@@ -200,7 +200,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (6) Sämtliche Daten im EPIService sind eine Woche nach Gültigkeitsende des Genesungszertifikats zu löschen.
 
 ## § 4e
-<!-- {"label":"§ 4e","id":"NOR40235151","since":"2021-06-29","amended_by":"BGBl. I Nr. 105/2021"} -->
+<!-- {"label":"§ 4e","id":"NOR40235878","since":"2021-07-27","amended_by":"BGBl. I Nr. 143/2021"} -->
 
 **Impfzertifikat**
 § 4e. (1) Das Impfzertifikat hat folgende Daten zu enthalten:
@@ -215,6 +215,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 - 9. Bezeichnung des Staates, in dem die Impfung durchgeführt wurde,
 - 10. Bezeichnung des Ausstellers des Impfzertifikats,
 - 11. eindeutige Kennung des Impfzertifikats.
+(1a) Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die Daten gemäß § 4d Abs. 1 Z 3 und 4 sowie das bereichsspezifische Personenkennzeichen Gesundheit (bPK-GH) der erkrankten Personen aus dem Register gemäß § 4 der ELGA GmbH zu übermitteln. Die ELGA GmbH hat vor der Übermittlung an das EPI Service gemäß Abs. 2 die Gesamtanzahl der Impfdosen einer Impfserie gemäß Abs 1 Z 7 dem Genesungs-Status entsprechend zu ändern. Hierzu darf Sie die Daten gemäß § 4d Abs. 1 Z 3 und 4 verarbeiten. Eine Weiterverarbeitung über die Zwecke des Abs. 1a hinaus ist nicht zulässig. Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene bestimmen, ob und innerhalb welcher Fristen zwischen dem Datum der Erkrankung und der Impfung eine Änderung der Daten gemäß Abs. 1 Z 7 notwendig ist.
 (2) Die ELGA GmbH hat die für die Ausstellung von Impfzertifikaten erforderlichen Daten gemäß Abs. 1 Z 1 bis 8, die Chargennummer des verabreichten Impfstoffs sowie das bPKGH aus dem zentralen Impfregister (§ 24c GTelG 2012) zu ermitteln und dem für das Gesundheitswesen zuständigen Bundesminister unter Einhaltung des § 6 GTelG 2012 sowie der technisch-organisatorischen Vorgaben (Schnittstellendefinition) zu übermitteln.
 (3) Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene einen abweichenden Ausstellungszeitpunkt oder die Gültigkeitsdauer und deren Berechnungsmethode für Impfzertifikate festlegen.
 (4) Das Impfzertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH werden im EPIService gespeichert. Impfstellen dürfen einer geimpften Person das Impfzertifikat ausdrucken, wofür ihnen das Impfzertifikat vom für das Gesundheitswesen zuständigen Bundesminister übermittelt werden darf. Zu diesem Zweck sind die Impfstellen berechtigt, das Impfzertifikat in personenbezogener Form zu verarbeiten.
@@ -861,7 +862,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40235153","since":"2021-06-29","amended_by":"BGBl. I Nr. 105/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40235879","since":"2021-07-27","amended_by":"BGBl. I Nr. 143/2021"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -888,6 +889,8 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (21) § 4 Abs. 18, 19 und 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 5a Abs. 2 und 7, § 5c Abs. 1 Z 8, § 5c Abs. 2, § 7 Abs. 1a, § 15 Abs. 2 Z 5, § 15 Abs. 4, § 24 samt Überschrift, § 25 samt Überschrift, § 25a Abs. 1, § 25a Abs. 2 Z 8, § 32 Abs. 1 Z 7, § 36 Abs. 1 lit. f und § 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 15 Abs. 6 zweiter und dritter Satz sowie § 15 Abs. 8 und 9 außer Kraft. § 49 Abs. 3 ist auch auf Anträge anzuwenden, die vor seinem Inkrafttreten gestellt wurden. § 4 Abs. 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 24 Abs. 4 und § 25 Abs. 5 treten mit Ablauf des 31. Dezember 2021, § 49 Abs. 3 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (22) Die §§ 4e Abs. 5 zweiter Satz, 5c Abs. 1 und 50 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (23) Die Überschrift zu § 2, § 4 Abs. 1, Abs. 4 Z 3, Abs. 6 und Abs. 7, § 4a Abs. 1 und Abs. 6, § 5 Abs. 4, § 5a Abs. 1, Abs. 2 Z 1, Abs. 7 und Abs. 8, § 25a Abs. 2 Z 3 und Z 10, § 28a Abs. 1 sowie § 28d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 4 Abs. 18 bis 24 außer Kraft. § 4 Abs. 3a sowie §§ 4b bis 4f samt Überschriften treten mit 4. Juni 2021 in Kraft. §§ 4b bis 4f samt Überschriften treten mit Ablauf des 30. Juni 2022 außer Kraft.
+(24) § 50 Abs. 20 tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(25) § 4e Abs. 1a und § 50 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
