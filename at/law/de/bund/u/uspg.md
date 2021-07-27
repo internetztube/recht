@@ -13,17 +13,19 @@ language_status: "official"
 # Unternehmensserviceportalgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40106267","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40236228","since":"2021-07-27","amended_by":"BGBl. I Nr. 142/2021"} -->
 
 **Regelungsgegenstand**
 § 1. (1) Dieses Bundesgesetz regelt die Einrichtung und den Betrieb eines zentralen Internetserviceportals für Unternehmen (Unternehmensserviceportal) zur Unterstützung beim elektronischen Austausch von Informationen zwischen Teilnehmern (Transaktionen) und bei der Bereitstellung von Informationen. Das Unternehmensserviceportal hat folgende Funktionen zu erfüllen:
 - 1. Transaktionsfunktion: Unterstützung bei Transaktionen;
 - 2. Informationsfunktion: Bereitstellung von Basisinformation, Fachinformationen und Änderungsinformationen zu Informationsverpflichtungen.
 (2) Dieses Bundesgesetz regelt den Betrieb eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal), das Informationen bereit hält und bei der Erledigung von Amtswegen Unterstützung leistet.
-(3) Dieses Bundesgesetz regelt weiters die Einrichtung einer Anwendung, die Beschreibungen zu Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen enthält und sicherstellen soll, dass keine über das unbedingt notwendige Ausmaß hinausgehenden Verwaltungslasten aus Informationsverpflichtungen für Bürgerinnen und Bürger und Unternehmen verursacht werden.
+(3) Dieses Bundesgesetz regelt weiters die Einrichtung einer Once-Only-Plattform, die das Ziel verfolgt, dass keine über das unbedingt notwendige Ausmaß hinausgehenden Verwaltungslasten aus Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen verursacht und die technischen Rahmenbedingungen für den behördenübergreifenden Informationsaustausch vereinfacht werden. Diese besteht aus folgenden Teilen:
+- 1. Informationsverpflichtungsdatenbank,
+- 2. Register- und Systemverbund.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192175","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40236229","since":"2021-07-27","amended_by":"BGBl. I Nr. 142/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet:
@@ -31,7 +33,7 @@ language_status: "official"
 - 2. Unternehmen: Unternehmen gemäß § 3 Z 20 des Bundesgesetzes über die Bundesstatistik (Bundesstatistikgesetz 2000), BGBl. I Nr. 193/1999.
 - 3. Benutzerin oder Benutzer: natürliche Person, die im Unternehmensserviceportal Rollen und Rechte erhalten hat, um in diesem Umfang für einen Teilnehmer gemäß § 5 Abs. 1 Z 1 und 2 zu handeln.
 - 4. Transaktion: eine automationsunterstützte Datenübermittlung zwischen Teilnehmern (§ 5) des Unternehmensserviceportals.
-- 5. Informationsverpflichtungsdatenbank: eine Datenbank, die Beschreibungen zu Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen enthält.
+- 5. Once-Only-Plattform: eine Infrastruktur zur Umsetzung des Prinzips der einmaligen Datenerfassung, die aus einer Datenbank, die nicht personenbezogene Beschreibungen zu Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen enthält (Informationsverpflichtungsdatenbank), und einem Register- und Systemverbund zum behördenübergreifenden Austausch von strukturierten elektronischen Informationen, die in einer Datenbank oder einem Register bei einer Behörde oder anderen Institution (Z 1) vorhanden sind, besteht.
 - 6. Anwendung: Unterstützung des elektronischen Datenverkehrs zwischen Teilnehmern; Anwendungen können Online-Anwendungen oder Webservices darstellen.
 - 7. USP-Administratorin/USP-Administrator: eine von einem Teilnehmer gemäß § 5 Abs. 1 Z 1 und 2 bevollmächtigte natürliche Person, die Rollen und Rechte für die Benutzerinnen/Benutzer und Webservicekonten dieses Teilnehmers verwaltet, andere USP-Administratorinnen/USP-Administratoren anlegen, ihnen alle oder Teile ihrer/seiner Aufgaben übertragen und selbst in den Anwendungen für den Teilnehmer tätig werden kann.
 - 8. Vertretungsmanagement: eine Funktion des Unternehmensserviceportals, die es Teilnehmern gemäß § 5 Abs. 1 technisch ermöglicht, für andere Teilnehmer gemäß § 5 Abs. 1 im Unternehmensserviceportal und nach Maßgabe der für die jeweilige Anwendung anzuwendenden Rechtsvorschriften in den im Unternehmensserviceportal eingebundenen Anwendungen und anderen Anwendungen für die der Zugang zu den hinterlegten Vollmachten ermöglicht wird, tätig zu werden.
@@ -76,21 +78,26 @@ language_status: "official"
 können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40211672","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40236230","since":"2021-07-27","amended_by":"BGBl. I Nr. 142/2021"} -->
 
-**Errichtung einer Informationsverpflichtungsdatenbank**
-§ 6. (1) Die Bundesanstalt Statistik Österreich hat eine Informationsverpflichtungsdatenbank einzurichten und zu führen.
-(2) Die Bundesministerinnen/Bundesminister und Leiterinnen/Leiter anderer Institutionen (§ 2 Z 1), in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen bestehen, sind verpflichtet, diese nach einheitlichen Vorgaben an den Betreiber der Informationsverpflichtungsdatenbank zu melden.
-(3) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort kann durch Verordnung die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise regeln.
+**Errichtung einer Once-Only-Plattform**
+§ 6. (1) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort hat die Bundesrechenzentrum GmbH mit der Errichtung, einschließlich der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Umsetzung der Weiterentwicklung einer Once-Only-Plattform nach den Vorgaben der Verantwortlichen/des Verantwortlichen zu beauftragen. Die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
+(2) Soweit die Gesetze den behördenübergreifenden Austausch von bei einer Behörde oder anderen Institution (§ 2 Z 1) vorhandenen Informationen mittels Verwendung der Once-Only-Plattform vorsehen, hat die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort den behördenübergreifenden Austausch dieser Informationen nach Maßgabe der Gesetze zu ermöglichen.Informationen im Sinne dieser Bestimmung umfassen nicht personenbezogene und personenbezogene Daten sowie entsprechende Metadaten. Die Übermittlung dieser Informationen über die Once-Only-Plattform ist nur soweit zulässig, als dafür eine ausreichende datenschutzrechtliche Grundlage besteht.
+(3) Die Bundesrechenzentrum GmbH als Betreiberin der Once-Only-Plattform gemäß Abs. 1 ist hinsichtlich der Verarbeitung von bei einer Behörde oder anderen Institution (§ 2 Z 1) vorhandenen Informationen im Rahmen der Once-Only-Plattform gesetzliche Auftragsverarbeiterin im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35 und des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999 für die jeweilige Behörde oder andere Institution. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist sie berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(4) Die Bundesministerinnen/Bundesminister und Leiterinnen/Leiter anderer Institutionen (§ 2 Z 1), in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen bestehen, sind verpflichtet, diese nach einheitlichen Vorgaben an die Bundesrechenzentrum GmbH zu melden.
+(5) Die Verfügbarkeit der Informationsverpflichtungsdatenbank ist von der Bundesministerin/dem Bundesminister für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt II kundzumachen.(Anm. 1)
+(6) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort kann durch Verordnung die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise insbesondere zur Festlegung von Schnittstellenspezifikationen und zur Festlegung standardisierter Übermittlungsformate sowie einheitlicher Vorgaben wie insbesondere eine Frist für Meldungen gemäß Abs. 4 regeln.
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 120/2023: Verfügbarkeit der Informationsverpflichtungsdatenbank ab 1. Jänner 2024)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40106273","since":"2010-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40236231","since":"2021-07-27","amended_by":"BGBl. I Nr. 142/2021"} -->
 
 **Neue rechtsetzende Maßnahmen**
-§ 7. Bei der Ausarbeitung von Entwürfen für ein Gesetz, eine Verordnung oder eine Maßnahme grundsätzlicher Art, welche eine Informationsverpflichtung für Bürgerinnen und Bürger oder Unternehmen enthalten soll, ist von der jeweils zuständigen Bundesministerin/vom jeweils zuständigen Bundesminister beim Betreiber der Informationsverpflichtungsdatenbank anzufragen, ob eine diesbezügliche oder ähnliche Informationsverpflichtung bereits von einem bestehenden Gesetz, von einer bestehenden Verordnung oder von einer bestehenden Maßnahme grundsätzlicher Art begründet wird. Diesfalls hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister zu prüfen, ob eine gemeinsame Nutzung der Informationsverpflichtung möglich ist und gegebenenfalls dies ihrem/seinem Entwurf zugrunde zu legen. Ist eine gemeinsame Nutzung nicht möglich, so ist zu prüfen, ob die für seinen Entwurf erforderliche Informationsverpflichtung auf die bereits bestehende abgestimmt werden kann.
+§ 7. Bei der Ausarbeitung von Entwürfen für ein Gesetz, eine Verordnung oder eine Maßnahme grundsätzlicher Art, welche eine Informationsverpflichtung für Bürgerinnen und Bürger oder Unternehmen enthalten soll, ist von der jeweils zuständigen Bundesministerin/vom jeweils zuständigen Bundesminister im Wege der Once-Only-Plattform anzufragen, ob eine diesbezügliche Informationsverpflichtung bereits von einem bestehenden Gesetz, von einer bestehenden Verordnung oder von einer bestehenden Maßnahme grundsätzlicher Art begründet wird. Diesfalls hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister nach Maßgabe der technischen Möglichkeiten und unter Einhaltung der datenschutzrechtlichen Vorgaben eine Nutzung dieser vorhandenen Daten ihrem/seinem Entwurf zugrunde zu legen. Liegt eine diesbezügliche Informationsverpflichtung nicht vor, so hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister zu prüfen, ob die für ihren/seinen Entwurf erforderliche Informationsverpflichtung auf eine bereits bestehende ähnliche Informationsverpflichtung abgestimmt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211673","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40236232","since":"2021-07-27","amended_by":"BGBl. I Nr. 142/2021"} -->
 
 **Verweisungen und Inkrafttreten**
 § 8. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
@@ -100,6 +107,7 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 (5) § 2 Z 9, § 3 Abs. 1 letzter Satz und § 4 Abs. 3 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Überschrift zu § 4 und § 4 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 3 Abs. 1, 2, 4 und 5, § 4 Abs. 1, § 6 Abs. 3 und § 9 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten am 8. Jänner 2018 in Kraft.
+(8) § 1 Abs. 3, § 2 Z 5, § 6 samt Überschrift und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 4 und § 7 finden erst ab dem Zeitpunkt Anwendung, den die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort gemäß § 6 Abs. 5 im Bundesgesetzblatt kundmacht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40211674","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
