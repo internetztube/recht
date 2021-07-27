@@ -198,27 +198,30 @@ Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesvert
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadenbereinigende Maßnahmen entfallen.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40230187","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 5c","id":"NOR40235994","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Telearbeit**
-§ 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einem Vertragsbediensteten vereinbart werden, dass er regelmäßig bestimmte dienstliche Aufgaben in seiner Wohnung oder einer von ihm selbst gewählten, nicht zu seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet (Telearbeit), wenn
-- 1. sich der Vertragsbedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
-- 2. die Erreichung des vom Vertragsbediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
-- 3. der Vertragsbedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+§ 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einer oder einem Vertragsbediensteten als Telearbeit vereinbart werden, dass sie oder er regelmäßig bestimmte dienstliche Aufgaben in der Wohnung (Homeoffice) oder einer von ihr oder ihm selbst gewählten, nicht zu ihrer oder seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet, wenn
+- 1. sich die oder der Vertragsbedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
+- 2. die Erreichung des von der oder dem Vertragsbediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
+- 3. die oder der Vertragsbedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Verschwiegenheitspflichten und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
 (2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
-- 1. Art, Umfang und Qualität der in Form von Telearbeit zu erledigenden dienstlichen Aufgaben,
-- 2. die dienstlichen Abläufe und die Formen der Kommunikation zwischen Vorgesetzten und Mitarbeitern der Dienststelle und dem Telearbeit verrichtenden Vertragsbediensteten,
-- 3. die Zeiten, in denen der Telearbeit verrichtende Vertragsbedienstete sich dienstlich erreichbar zu halten hat und
-- 4. die Anlassfälle und Zeiten, in denen der Telearbeit verrichtende Vertragsbedienstete verpflichtet ist, an der Dienststelle anwesend zu sein.
+- 1. der Arbeitserfolg (Art, Umfang und Qualität) der in Form von Telearbeit zu erledigenden dienstlichen Aufgaben,
+- 2. die dienstlichen Abläufe und die Formen der Kommunikation zwischen Vorgesetzten und Mitarbeiterinnen und Mitarbeitern der Dienststelle und der oder dem Telearbeit verrichtenden Vertragsbediensteten,
+- 3. die Zeiten, in denen die oder der Telearbeit verrichtende Vertragsbedienstete sich dienstlich erreichbar zu halten hat,
+- 4. die Anlassfälle und Zeiten, in denen die oder der Telearbeit verrichtende Vertragsbedienstete verpflichtet ist, an der Dienststelle anwesend zu sein und
+- 5. die Zurverfügungstellung und der Umfang der zur Verrichtung von Telearbeit erforderlichen technischen Ausstattung sowie der dafür notwendigen Arbeitsmittel.
 (3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
-(4) Die Vereinbarung von Telearbeit endet
+(4) Die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel sind der oder dem Vertragsbediensteten vom Bund zur Verfügung zu stellen. Davon kann für die Dauer der vereinbarten Telearbeit durch Vereinbarung mit der oder dem Vertragsbediensteten abgewichen werden, soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen.
+(5) Im Falle einer Abweichung gemäß Abs. 4 zweiter Satz gebührt der oder dem Vertragsbediensteten für die zur Verrichtung von Telearbeit zur Verfügung gestellte erforderliche technische Ausstattung eine Aufwandsentschädigung nach § 22 Abs. 1 in Verbindung mit § 20 GehG.
+(6) Die Vereinbarung von Telearbeit endet
 - 1. durch Erklärung des Dienstgebers, wenn
-  - a) eine der Voraussetzungen nach Abs. 1 entfällt,
-  - b) der Vertragsbedienstete einer sich aus Abs. 1 Z 3 oder Abs. 2 Z 2 bis 4 ergebenden Verpflichtung wiederholt nicht nachkommt oder
-  - c) der Vertragsbedienstete wiederholt den in der regelmäßigen Wochendienstzeit zu erwartenden Arbeitserfolg nicht erbringt oder
-- 2. durch Erklärung des Vertragsbediensteten.
-(5) Vom Bund sind dem Vertragsbediensteten die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel zur Verfügung zu stellen.
-(6) Telearbeit kann auch anlassbezogen, für bestimmte dienstliche Aufgaben und tageweise vereinbart werden, wobei von der in Abs. 1 genannten Voraussetzung der Regelmäßigkeit abgewichen werden kann.
+  - a) das Vorliegen einer der Voraussetzungen nach Abs. 1 nicht mehr besteht,
+  - b) die oder der Vertragsbedienstete einer sich aus Abs. 1 Z 3 oder Abs. 2 Z 2 bis 5 ergebenden Verpflichtung wiederholt nicht nachkommt,
+  - c) die oder der Vertragsbedienstete wiederholt den in der regelmäßigen Wochendienstzeit zu erwartenden Arbeitserfolg nicht erbringt oder
+  - d) die oder der Vertragsbedienstete durch Erklärung von der Vereinbarung gemäß Abs. 4 zweiter Satz zurücktritt oder
+- 2. durch Erklärung der oder des Vertragsbediensteten.
+(7) Telearbeit kann auch anlassbezogen, für bestimmte dienstliche Aufgaben und tageweise vereinbart werden, wobei von der in Abs. 1 genannten Voraussetzung der Regelmäßigkeit abgewichen werden kann.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12116807","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -4269,7 +4272,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40235479","since":"2021-07-01","amended_by":"BGBl. I Nr. 115/2021"} -->
+<!-- {"label":"§ 100","id":"NOR40235995","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4633,6 +4636,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 11. § 4b Abs. 1, § 5c Abs. 6, § 26 Abs. 2 Z 1a, § 29l, § 29o Abs. 8, § 37 Abs. 12, § 37a Abs. 2, § 39 Abs. 14, § 39a Abs. 4 Z 3, die Überschrift zu § 42a, § 42a Abs. 9 und 10, § 43a Abs. 3 und 5, § 48d Abs. 6, § 48e Abs. 7, § 48g Abs. 2 Z 3, die Überschrift zu § 48m, § 48m Abs. 1 und 2, § 90a Abs. 2, § 94b Abs. 8, § 94c Abs. 3 Z 3, § 94d Abs. 1 und 4, der den 6. Unterabschnitt samt Überschrift betreffende Eintrag im Inhaltsverzeichnis und der 6. Unterabschnitt samt Überschrift (§ 94e) sowie der Entfall des § 94d Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
 (95) § 48a Abs. 4 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
 (96) Der den § 29p betreffende Eintrag im Inhaltsverzeichnis und § 29p samt Überschrift treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2021 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(96) § 5c Abs. 1, 2 und 4 bis 7 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
