@@ -266,13 +266,14 @@ ab 1.5.2023: 9,50 Euro)
 (6) § 10 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft und ist auf Anträge anzuwenden, die nach dem 28. Februar 2014 bei Gericht eingebracht werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40233247","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 26a","id":"NOR40237057","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
 § 26a. (1) §§ 10 und 23 Abs. 5 sowie die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. Die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Leistungen anzuwenden, die nach dem 31. Dezember 2016 erbracht werden.
 (2) § 10, § 12, § 14 und die Tarifpost 3 B in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft. § 10, § 12 und § 14 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 sind auf Leistungen der Rechtsanwälte anzuwenden, die nach dem 31. März 2020 bewirkt werden.
 (3) § 10, Tarifpost 2 Abschnitt I Z 1 lit. b und c, Tarifpost 3 A Abschnitt I Z 1 lit. b und Tarifpost 4 Abschnitt I Z 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft.
 (4) § 24 Abs. 1 und Tarifpost 1 Abschnitt III in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
+(5) § 3, Tarifpost 1 Abschnitt IV, Tarifpost 2 Abschnitt I Z 4 und Abschnitt II Z 4 sowie Tarifpost 3 A Abschnitt I Z 4 lit. a in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes, BGBl. I Nr. 147/2021, treten mit 17. Juli 2021 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
@@ -362,7 +363,7 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40237058","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40237059","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **Tarif**
 **Tarifpost 1**
