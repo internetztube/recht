@@ -106,7 +106,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216920","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40236286","since":"2021-07-27","amended_by":"BGBl. I Nr. 140/2021"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
@@ -119,6 +119,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (2g) Der Einleitungssatz des § 3, § 3 Z 1 letzter Satz und § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2007 treten mit 1. Jänner 2008 in Kraft.
 (2h) § 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2013 treten mit 1. August 2013 in Kraft.
 (2i) § 3 Z 3 lit. b, § 3a, § 5 Abs. 2 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft und sind erstmals auf Schadensereignisse ab diesem Zeitpunkt anzuwenden. § 5 Abs. 3 tritt mit Ablauf des 31. August 2019 außer Kraft. Die Anwendung des § 3 Z 3 lit. b in der Fassung dieses Bundesgesetzes und die zugrundeliegende Praxis bei Großschadensereignissen und Bergrettungseinsätzen ist innerhalb von drei Jahren nach Inkrafttreten zu evaluieren.
+(2j) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2021 tritt mit 1. Jänner 2022 in Kraft.
 (3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
