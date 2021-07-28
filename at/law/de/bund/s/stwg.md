@@ -28,13 +28,16 @@ language_status: "official"
 (3) Starkstrom im Sinne dieses Bundesgesetzes ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12090719","since":"1999-02-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40236759","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 3. Bewilligung elektrischer Leitungsanlagen**
 (1) Die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen bedarf nach Maßgabe der folgenden Bestimmungen der Bewilligung durch die Behörde. Das gleiche gilt für Änderungen und Erweiterungen elektrischer Leitungsanlagen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1 000 V und, unabhängig von der Betriebsspannung,
-- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hierfür keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden;
-- 2. Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 31 Abs. 3 Elektrizitätswirtschafts- und organisationsgesetz, BGBl. I Nr. 143/1998, erzeugten Elektrizität dienen.
+(2) Sofern keine Zwangsrechte gemäß § 11 oder § 18 in Anspruch genommen werden, sind von der Bewilligungspflicht folgende Leitungsanlagen ausgenommen:
+- 1. elektrische Leitungsanlagen bis 45 000 Volt, nicht jedoch Freileitungen über 1 000 Volt;
+- 2. unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen;
+- 3. Kabelauf- und -abführungen sowie dazugehörige Freileitungstragwerke einschließlich jener Freileitungen bis 45 000 Volt, die für die Anbindung eines Freileitungstragwerkes mit Kabelauf- oder -abführungen notwendig sind und ausschließlich dem Zweck der Anbindung dienen.
+(3) Falls bei Leitungsanlagen nach Abs. 2 die Einräumung von Zwangsrechten gemäß § 11 oder § 18 erforderlich ist, besteht ein Antragsrecht des Projektwerbers auf Einleitung, Durchführung und Entscheidung des Bewilligungsverfahrens.
+(4) Die vom Netzbetreiber evident zu haltende Leitungsdokumentation von bestehenden elektrischen Leitungsanlagen unterliegt den Auskunfts- und Einsichtsrechten nach § 10 ElWOG 2010.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12069355","since":"1968-03-01"} -->
@@ -195,6 +198,13 @@ Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung 
 - g) Vom Erlöschen der elektrizitätsrechtlichen Bewilligung einer elektrischen Leitungsanlage (§ 10) ist der Eigentümer des belasteten Gutes zu verständigen. Er kann die ausdrückliche Aufhebung der für diese Leitungsanlage im Wege der Enteignung eingeräumten Dienstbarkeiten bei der Behörde beantragen. Die Behörde hat über seinen Antrag die für die elektrische Leitungsanlage im Enteignungswege eingeräumten Dienstbarkeiten unter Vorschreibung einer der geleisteten Entschädigung angemessenen Rückvergütung durch Bescheid aufzuheben.
 - h) Hat zufolge eines Enteignungsbescheides die Übertragung des Eigentums an einem Grundstück für Zwecke einer elektrischen Leitungsanlage stattgefunden, so hat die Behörde über binnen einem Jahr ab Abtragung der elektrischen Leitungsanlage gestellten Antrag des früheren Eigentümers oder seines Rechtsnachfolgers zu dessen Gunsten die Rückübereignung gegen angemessene Entschädigung auszusprechen. Für die Feststellung dieser Entschädigung gilt lit. c.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40236764","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**§ 20a. Sachverständige und Verfahrenskosten**
+(1) Die Beiziehung von nicht amtlichen Sachverständigen in Verfahren nach diesem Bundesgesetz ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(2) Kosten, die der Behörde bei der Durchführung der Verfahren nach diesem Bundesgesetz erwachsen, wie beispielsweise Gebühren oder Honorare für Sachverständige, sind vom Projektwerber zu tragen. Die Behörde kann dem Projektwerber durch Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde direkt zu bezahlen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12069372","since":"1968-03-01"} -->
 
@@ -217,16 +227,16 @@ Der zur Vornahme von Vorarbeiten Berechtigte (§ 5) sowie der zum Bau und zum Be
 (2) Die auf Grund dieses Bundesgesetzes vorgenommenen Beurkundungen (Abs. 1) und erlassenen Bescheide sind Urkunden im Sinne des § 33 Abs. 1 lit. d des Allgemeinen Grundbuchgesetzes 1955, BGBl. Nr. 39. Hängt nach einem solchen Bescheid die Erwerbung oder die Belastung, Beschränkung oder Aufhebung eines bücherlichen Rechtes von dem Eintritt bestimmter Voraussetzungen ab, so hat die Behörde auf Antrag auszusprechen, ob diese Voraussetzungen gegeben sind. Der Ausspruch ist für das Gericht bindend.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12090720","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40236760","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 24. Behörde**
-Behörde im Sinne dieses Bundesgesetzes ist soweit § 25 nichts anderes bestimmt der Bundesminister für wirtschaftliche Angelegenheiten.
+Behörde im Sinne dieses Bundesgesetzes ist soweit § 25 nichts anderes bestimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12090721","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40236761","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 25. Delegierung**
-Der Bundesminister für wirtschaftliche Angelegenheiten kann im Einzelfall die örtlich zuständigen Landeshauptmänner zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, ganz oder zum Teil ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner treten für den betreffenden Fall vollständig an die Stelle des Bundesministers für wirtschaftliche Angelegenheiten.
+Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einzelfall die örtlich zuständigen Landeshauptmänner zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, ganz oder zum Teil ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner treten für den betreffenden Fall vollständig an die Stelle der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40023560","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
@@ -243,13 +253,14 @@ Der Bundesminister für wirtschaftliche Angelegenheiten kann im Einzelfall die �
 Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Bestimmungen dieses Bundesgesetzes übertreten hat, von der Behörde zu verhalten, den gesetzmäßigen Zustand binnen angemessener Frist wiederherzustellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12069379","since":"1968-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR40236762","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 28. Übergangsbestimmungen**
 (1) Nach den bisher geltenden gesetzlichen Bestimmungen rechtmäßig bestehende elektrische Leitungsanlagen werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (2) Die nach den früheren gesetzlichen Bestimmungen erworbenen Rechte für diese Leitungsanlagen bleiben ebenso wie die damit verbundenen Verpflichtungen aufrecht.
 (3) Am Tage des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren sind nach den bisher geltenden Bestimmungen zu beenden.
 (4) § 22 gilt auch für bei Inkrafttreten dieses Bundesgesetzes bereits bestehende elektrische Leitungsanlagen und bereits eingeräumte Leitungsrechte und verbücherte Dienstbarkeiten.
+(5) Am Tage des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 150/2021 anhängige Verfahren sind nach den bisher geltenden Bestimmungen zu beenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40023561","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
@@ -269,12 +280,12 @@ soweit sie elektrische Leitungsanlagen für Starkstrom betreffen.
 (4) § 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12090723","since":"1999-02-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 30","id":"NOR40236763","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 30. Vollzugsklausel**
 § 30. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 5 Abs. 4, § 17, § 20 lit. c und d, § 21, § 23 Abs. 2 sowie § 29 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz;
-- 2. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
+- 1. hinsichtlich des § 5 Abs. 4, § 17, § 20 lit. c und d, § 21, § 23 Abs. 2 sowie § 29 Abs. 2 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Justiz;
+- 2. im übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40048278","since":"2005-01-01"} -->

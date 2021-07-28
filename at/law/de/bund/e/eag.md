@@ -1,0 +1,967 @@
+---
+title: "Erneuerbaren-Ausbau-Gesetz"
+short: "EAG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 150/2021"
+source_id: "20011619"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Erneuerbaren-Ausbau-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40236652","since":"2021-07-28"} -->
+
+**1. Teil**
+**Allgemeine Bestimmungen**
+**Kompetenzgrundlage und Vollziehung**
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40236653","since":"2021-07-28"} -->
+
+**Geltungsbereich**
+§ 2. (1) Dieses Bundesgesetz regelt
+- 1. die Voraussetzungen für und die Förderung der Erzeugung von Strom aus erneuerbaren Quellen;
+- 2. die Organisation und Funktionsweise von Erneuerbare-Energie-Gemeinschaften sowie deren Teilhabe an den Förderregelungen;
+- 3. die Voraussetzungen für und die Förderung der Erzeugung und Gewinnung von Gas aus erneuerbaren Quellen;
+- 4. die Voraussetzungen für und die Förderung der Erzeugung von Wasserstoff, der aus Energie aus erneuerbaren Energieträgern gewonnen wird;
+- 5. Herkunftsnachweise für Energie aus erneuerbaren Quellen sowie die Anerkennung von Herkunftsnachweisen aus einem anderen EUMitgliedstaat, einem EWRVertragsstaat oder einem Drittstaat;
+- 6. Grünzertifikate für Gas aus erneuerbaren Quellen;
+- 7. die Erstellung eines integrierten österreichischen Netzinfrastrukturplans.
+(2) Gegenstand der Förderung sind insbesondere folgende Bereiche:
+- 1. die Erzeugung von Strom aus bestimmten erneuerbaren Quellen durch Marktprämie;
+- 2. die Errichtung und Erweiterung von bestimmten Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen durch Investitionszuschüsse;
+- 3. die Umrüstung von bestehenden Biogasanlagen zur Erzeugung und Aufbereitung von erneuerbarem Gas entsprechend den Anforderungen der anwendbaren Regeln der Technik gemäß § 7 Abs. 1 Z 53 des Gaswirtschaftsgesetzes 2011 (GWG 2011), BGBl. I Nr. 107/2011, durch Investitionszuschüsse;
+- 4. die Errichtung von Anlagen zur Erzeugung von erneuerbarem Gas und erneuerbarem Wasserstoff durch Investitionszuschüsse.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40236654","since":"2021-07-28"} -->
+
+**Umsetzung und Durchführung von Unionsrecht**
+§ 3. (1) Dieses Gesetz dient der Umsetzung folgender Richtlinien:
+- 1. Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. Nr. L 328 vom 21.12.2018 S. 82, in der Fassung der Berichtigung ABl. Nr. L 311 vom 25.09.2020 S. 11;
+- 2. Richtlinie (EU) 2019/944 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (Neufassung), ABl. Nr. L 158 vom 14.06.2019 S. 125, in der Fassung der Berichtigung ABl. Nr. L 15 vom 20.01.2020 S. 8.
+(2) Zudem werden mit diesem Gesetz folgende Verordnungen durchgeführt:
+- 1. Verordnung (EU) 2018/1999 über das Governance-System für die Energieunion und für den Klimaschutz, zur Änderung der Verordnungen (EG) Nr. 663/2009 und (EG) Nr. 715/2009, der Richtlinien 94/22/EG, 98/70/EG, 2009/31/EG, 2009/73/EG, 2010/31/EU, 2012/27/EU und 2013/30/EU, der Richtlinien 2009/119/EG und (EU) 2015/652 und zur Aufhebung der Verordnung (EU) Nr. 525/2013, ABl. Nr. L 328 vom 21.12.2018 S. 1;
+- 2. Verordnung (EU) 2019/943 über den Elektrizitätsbinnenmarkt (Neufassung), ABl. Nr. L 158 vom 14.06.2019 S. 54.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40236655","since":"2021-07-28"} -->
+
+**Ziele**
+§ 4. (1) Als Beitrag zur Verwirklichung der Ziele des Pariser Klimaschutzabkommens 2015 und des Ziels der Europäischen Union, den Bruttoendenergieverbrauch der Union bis 2030 zu einem Anteil von mindestens 32% durch erneuerbare Energie zu decken, sowie im Bestreben, die Klimaneutralität Österreichs bis 2040 zur erreichen, ist es das Ziel dieses Bundesgesetzes,
+- 1. die Erzeugung von Strom und Gas aus erneuerbaren Quellen gemäß den Grundsätzen des Unionsrechts zu fördern;
+- 2. die Erzeugung von Strom aus erneuerbaren Quellen anteils- und mengenmäßig entsprechend den in Abs. 2 und 4 angegebenen Zielwerten zu erhöhen;
+- 3. die energieeffiziente, ressourcenschonende, marktkonforme und wettbewerbsfähige Erzeugung von Strom und Gas aus erneuerbaren Quellen sicherzustellen und die Mittel zur Förderung von Strom und Gas aus erneuerbaren Quellen effizient einzusetzen;
+- 4. die Marktintegration und die Systemverantwortung von erneuerbaren Energien zu steigern;
+- 5. die Investitionssicherheit für bestehende und zukünftige Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen zu gewährleisten;
+- 6. die Investitionssicherheit für bestehende und zukünftige Anlagen zur Erzeugung von erneuerbarem Gas zu gewährleisten;
+- 7. den Anteil von national produziertem erneuerbarem Gas am österreichischen Gasabsatz bis 2030 auf 5 TWh zu erhöhen;
+- 8. den Zusammenschluss von Bürgerinnen und Bürgern mit lokalen Behörden, kleinen und mittleren Unternehmen zu Erneuerbare-Energie-Gemeinschaften zu ermöglichen und die gemeinsame Nutzung der in der Gemeinschaft produzierten Energie zu fördern;
+- 9. die Errichtung und Modernisierung der erforderlichen Infrastruktur durch integrierte Planung zu unterstützen;
+- 10. die Anwendung von erneuerbarem Wasserstoff als Schlüsselelement zur Sektorkopplung und –integration zu forcieren.
+(2) Die Neuerrichtung, Erweiterung und Revitalisierung von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen sind in einem solchen Ausmaß zu unterstützen, dass der Gesamtstromverbrauch ab dem Jahr 2030 zu 100% national bilanziell aus erneuerbaren Energiequellen gedeckt wird.
+(3) Zur Erreichung des Ziels gemäß Abs. 2 sind ausreichende und jederzeit abrufbare Ausgleichs- und Regelenergiekapazitäten sowie, unter Berücksichtigung ökonomischer und ökologischer Möglichkeiten, netzbetriebsnotwendige Flexibilität anzustreben.
+(4) Zur Erreichung des in Abs. 2 angegebenen Zielwertes für das Jahr 2030 ist ausgehend von der Produktion im Jahr 2020 die jährliche Stromerzeugung aus erneuerbaren Quellen bis zum Jahr 2030 mengenwirksam um 27 TWh zu steigern. Davon sollen 11 TWh auf Photovoltaik, 10 TWh auf Wind, 5 TWh auf Wasserkraft und 1 TWh auf Biomasse entfallen. Der Beitrag der Photovoltaik soll insbesondere durch das Ziel, eine Million Dächer mit Photovoltaik auszustatten, erreicht werden.
+(5) Die für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem Ökostromgesetz 2012 (ÖSG 2012), BGBl. I Nr. 75/2011, erforderlichen jährlichen finanziellen Mittel sollen im dreijährigen Mittel eine Milliarde Euro nicht übersteigen.
+(6) Maßnahmen dieses Bundesgesetzes dienen der Einhaltung des durch die Referenzwerte gemäß Art. 29 Abs. 2 der Verordnung (EU) 2018/1999 beschriebenen indikativen Zielpfads der Union.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40236656","since":"2021-07-28"} -->
+
+**Begriffsbestimmungen**
+§ 5. (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
+- 1. „Abwärme und -kälte“ unvermeidbare Wärme oder Kälte, die als Nebenprodukt in einer Industrieanlage, in einer Stromerzeugungsanlage oder im tertiären Sektor anfällt und die ungenutzt in Luft oder Wasser abgeleitet werden würde, wo kein Zugang zu einem Fernwärmesystem oder einem Fernkältesystem besteht, in dem ein KraftWärmeKopplungsprozess genutzt wird, genutzt werden wird oder in dem Kraft-Wärme-Kopplung nicht möglich ist;
+- 2. „Agri-PV-Flächen“ Grundflächen, die gleichzeitig zur Stromproduktion mittels Photovoltaik und zur landwirtschaftlichen Produktion genutzt werden;
+- 3. „Anlage“ Einrichtungen, die dem Zweck der Erzeugung oder Speicherung von Energie aus erneuerbaren Quellen dienen und in einem technisch-funktionalen Zusammenhang stehen; sofern nicht anders bestimmt, ist bei Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen der technisch-funktionale Zusammenhang durch den Zählpunkt gegeben; nutzen mehrere Anlagen zur Produktion von erneuerbaren Gasen eine Aufbereitungsanlage, so ist jede Produktionseinheit des Rohgases als eigene Anlage anzusehen;
+- 4. „anzulegender Wert“ jenen Wert, der im Rahmen einer Ausschreibung ermittelt oder administrativ festgelegt wird und Grundlage für die Berechnung der Marktprämie ist;
+- 5. „Ausschreibung“ ein diskriminierungsfreies und transparentes wettbewerbliches Verfahren zur Bestimmung der Empfänger einer Marktprämie und der Höhe des für die Berechnung der Marktprämie anzulegenden Wertes;
+- 6. „Ausschreibungsvolumen“ die Summe der zu installierenden Leistung, für die eine Förderung durch Marktprämie zu einem Gebotstermin ausgeschrieben wird;
+- 7. „Biogas“ gasförmige Kraft- und Brennstoffe, die durch Vergärung von Biomasse hergestellt werden;
+- 8. „Biomasse“ den biologisch abbaubaren Teil von Produkten, Abfällen und Reststoffen biologischen Ursprungs der Landwirtschaft, einschließlich pflanzlicher und tierischer Stoffe, der Forstwirtschaft und damit verbundener Wirtschaftszweige, einschließlich der Fischerei und der Aquakultur, sowie den biologisch abbaubaren Teil von Abfällen, darunter auch Industrie- und Haushaltsabfälle biologischen Ursprungs;
+- 9. „Biomasse-Brennstoffe“ gasförmige und feste Kraft- und Brennstoffe, die aus Biomasse hergestellt werden;
+- 10. „Brennstoffnutzungsgrad“ die Summe aus Stromerzeugung und genutzter Wärmeerzeugung, geteilt durch den Energieinhalt der eingesetzten Energieträger bezogen auf ein Kalenderjahr;
+- 11. „einheitliche Day-Ahead-Marktkopplung“ das in der Verordnung (EU) 2015/1222 zur Festlegung einer Leitlinie für die Kapazitätsvergabe und das Engpassmanagement, ABl. Nr. L 197 vom 25.07.2015 S. 24, definierte Auktionsverfahren;
+- 12. „Eigenversorgungsanteil“ den Anteil an erzeugter Energie aus erneuerbaren Quellen, der für die Deckung des eigenen Bedarfes verwendet und nicht in das öffentliche Netz eingespeist wird;
+- 13. „Energie aus erneuerbaren Quellen“, „Energie aus erneuerbaren Energieträgern“ oder „erneuerbare Energie“ Energie aus erneuerbaren, nichtfossilen Energiequellen, das heißt Wind, Sonne (Solarthermie und Photovoltaik), geothermische Energie, Umgebungsenergie, Gezeiten-, Wellen- und sonstige Meeresenergie, Wasserkraft und Energie aus Biomasse, Deponiegas, Klärgas, Biogas und erneuerbarem Gas;
+- 14. „Engpassleistung“ im Bereich der Erzeugung von Strom aus erneuerbaren Quellen die durch den leistungsschwächsten Teil begrenzte, höchstmögliche elektrische Dauerleistung der gesamten Anlage mit allen Komponenten im 24Stunden-Mittel; bei Photovoltaikanlagen gilt die Modulspitzenleistung (Leistung in kWpeak) als Engpassleistung;
+- 15. „Erneuerbaren-Förderbeitrag“ jenen Beitrag, der von allen an das öffentliche Elektrizitätsnetz angeschlossenen Endverbrauchern, mit Ausnahme von Pumpspeicherkraftwerken, Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, sofern die Anlage eine Mindestleistung von 1 MW aufweist, ausschließlich erneuerbare Elektrizität bezieht und nicht in das Gasnetz einspeist, und den Endverbrauchern gemäß § 72, zu leisten ist und der anteiligen Aufbringung der Fördermittel gemäß § 71 dient;
+- 16. „Erneuerbaren-Förderpauschale“ jenen Beitrag in Euro pro Zählpunkt, der von allen an das öffentliche Elektrizitätsnetz angeschlossenen Endverbrauchern, mit Ausnahme von Endverbrauchern, die gemäß den §§ 23b bis 23d des Elektrizitätswirtschafts- und organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, Netzreserve erbringen, sowie Pumpspeicherkraftwerken und Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, sofern die Anlage eine Mindestleistung von 1 MW aufweist, ausschließlich erneuerbare Elektrizität bezieht und nicht in das Gasnetz einspeist, und den Endverbrauchern gemäß § 72, zu leisten ist und der anteiligen Aufbringung der Fördermittel gemäß § 71 dient;
+- 17. „erneuerbarer Strom“ elektrische Energie, die ausschließlich aus erneuerbaren Quellen erzeugt wird;
+- 18. „Erweiterung“ die Erhöhung der Engpassleistung durch eine Änderung des ursprünglichen Anlagenbestandes, sofern es sich um keine Revitalisierung handelt;
+- 19. „Feinstaub“ Partikel, die einen größenselektierenden Lufteinlass passieren, der für einen aerodynamischen Durchmesser von 10 µm eine Abscheidewirksamkeit von 50% aufweist;
+- 20. „flüssige Biobrennstoffe“ flüssige Brennstoffe, die aus Biomasse hergestellt werden und für den Einsatz zu energetischen Zwecken, mit Ausnahme des Transports, einschließlich Elektrizität, Wärme und Kälte, bestimmt sind;
+- 21. „Gebotsmenge“ die zu installierende Leistung in kW, für die der Bieter ein Gebot abgibt;
+- 22. „Gebotstermin“ den Kalendertag, an dem die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft;
+- 23. „Gebotswert“ den anzulegenden Wert in Cent pro kWh, den der Bieter in seinem Gebot angibt;
+- 24. „Gebotszone“ das in der Verordnung (EU) 2019/943 definierte Gebiet;
+- 25. „geothermische Energie“ Energie, die in Form von Wärme unter der festen Erdoberfläche gespeichert ist;
+- 26. „Grüngas-Förderbeitrag“ jenen Beitrag, der von allen an das öffentliche Gasnetz angeschlossenen Endverbrauchern, mit Ausnahme der Endverbraucher gemäß § 72, zu leisten ist und der anteiligen Aufbringung der Fördermittel für Förderungen nach dem 3. Teil dieses Bundesgesetzes sowie der Abdeckung der Aufwendungen der Servicestelle für erneuerbare Gase dient;
+- 27. „Grüngassiegel“ den Nachweis von erneuerbarer Energie, die auf das nationale Erneuerbaren-Referenzziel der Republik Österreich gemäß Art. 3 Abs. 2 der Richtlinie (EU) 2018/2001 angerechnet werden kann und dem Nachweis der Erreichung der GrünGasQuote dient;
+- 28. „Grünland“ Grundstücke, die nach dem auf sie anwendbaren Flächenwidmungsplan die Widmung oder Nutzungsart Grünland, Grünfläche, Freiland, Freifläche oder Bauerwartungsfläche aufweisen;
+- 29. „Grünzertifikat für Gas“ ein Dokument, das die Produktion für nicht in das öffentliche Netz eingespeiste erneuerbare Gase nachweist;
+- 30. „Herkunftsnachweis“ ein elektronisches Dokument, das ausschließlich als Nachweis gegenüber einem Endkunden dafür dient, dass ein bestimmter Anteil oder eine bestimmte Menge an Energie aus erneuerbaren Quellen produziert wird;
+- 31. „öffentliches Elektrizitätsnetz“ ein Elektrizitätsnetz mit 50 Hz-Nennfrequenz, zu dem Netzzugang gemäß den landesrechtlichen Ausführungsgesetzen zu § 15 ElWOG 2010 zu gewähren ist;
+- 32. „Referenzmarktpreis“ den für die Bemessung der Höhe der Marktprämie heranzuziehenden Mittelwert der Stundenpreise eines gegebenen Zeitraums in einer Gebotszone in Cent pro kWh;
+- 33. „Referenzmarktwert“ den für die Bemessung der Höhe der Marktprämie heranzuziehenden erzeugungsmengengewichteten Mittelwert der Stundenpreise einer Technologie eines gegebenen Zeitraums in einer Gebotszone in Cent pro kWh;
+- 34. „Regelarbeitsvermögen“ die sich aus der Wassermengendauerlinie für das Regeljahr ergebende Stromerzeugungsmenge unter Berücksichtigung der technischen Randbedingungen (tatsächliche durchschnittliche Produktion der letzten fünf Betriebsjahre);
+- 35. „Repowering“ die Investition in die Modernisierung von Kraftwerken, die erneuerbare Energie produzieren, einschließlich des vollständigen oder teilweisen Austausches von Anlagen oder Betriebssystemen und –geräten zum Austausch von Kapazität oder zur Steigerung der Effizienz oder der Kapazität der Anlage;
+- 36. „Reststoff“ einen Stoff, der kein Endprodukt ist, dessen Produktion durch den Produktionsprozess unmittelbar angestrebt wird; er stellt nicht das primäre Ziel des Produktionsprozesses dar und der Prozess wurde nicht absichtlich geändert, um ihn zu produzieren;
+- 37. „Reststoffe aus Landwirtschaft, Aquakultur, Fischerei und Forstwirtschaft“ Reststoffe, die unmittelbar in der Landwirtschaft, Aquakultur, Fischerei und Forstwirtschaft entstanden sind; sie umfassen keine Reststoffe aus damit verbundenen Wirtschaftszweigen oder aus der Verarbeitung;
+- 38. „Revitalisierung“ das Repowering von Wasserkraftanlagen, welches ohne Einrechnung wasserrechtlich bewilligter Maßnahmen zum Erhalt oder zur Verbesserung des Gewässerzustandes zu einer Erhöhung der Engpassleistung oder zu einer Erhöhung des Regelarbeitsvermögens führt, wobei die Erhöhung der Engpassleistung oder des Regelarbeitsvermögens bei Wasserkraftanlagen mit einer Engpassleistung bis 1 MW (vor Revitalisierung) zumindest 5% und bei Wasserkraftanlagen mit einer Engpassleistung über 1 MW (vor Revitalisierung) zumindest 3% betragen muss. Unter Einrechnung wasserrechtlich bewilligter Maßnahmen zum Erhalt oder zur Verbesserung des Gewässerzustandes dürfen die Engpassleistung oder das Regelarbeitsvermögen nach durchgeführter Revitalisierung nicht unter den vor der Revitalisierung erreichten Werten liegen; eine Revitalisierung ist nur dann gegeben, wenn mindestens zwei der wesentlichen Anlagenteile, wie Turbine, Wasserfassung, Druckleitung, Triebwasserkanal, Krafthaus, Fischwanderhilfe oder Staumauer bzw. Wehranlagen, welche vor Baubeginn bereits bestanden haben, weiter verwendet werden;
+- 39. „Stand der Technik“ den auf den einschlägigen wissenschaftlichen Erkenntnissen beruhenden Entwicklungsstand fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen oder Betriebsweisen heranzuziehen, welche am effizientesten zur Erreichung der in § 4 enthaltenen Ziele sind;
+- 40. „Umgebungsenergie“ natürlich vorkommende thermische Energie und in der Umwelt innerhalb eines begrenzten Gebietes angesammelte Energie, die in der Umgebungsluft, mit Ausnahme von Abluft, oder in Oberflächengewässern oder Abwässern gespeichert sein kann;
+- 41. „Vergabevolumen“ die Summe der zu installierenden Leistung, für die eine Förderung durch Marktprämie auf Antrag gewährt wird;
+- 42. „Volllaststunden“ den Quotienten aus erwarteter jährlicher Stromerzeugung dividiert durch die Engpassleistung einer Anlage zur Erzeugung von Strom aus erneuerbaren Quellen;
+- 43. „Wirtschaftsdünger“ die Summe der festen und flüssigen tierischen Ausscheidungen. Wirtschaftsdünger kann auch untergeordnete Mengen an zusätzlichen Produkten, die von den Ausscheidungen nicht ohne großen wirtschaftlichen Aufwand getrennt werden können, enthalten;
+- 44. „Zuschlagswert“ den anzulegenden Wert, zu dem ein Zuschlag in einer Ausschreibung erteilt wird; er entspricht dem Gebotswert, sofern nicht anders bestimmt.
+(2) Im Übrigen gelten die Begriffsbestimmungen des ElWOG 2010 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2021 und des GWG 2011 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2021.
+(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+(4) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+(5) Soweit nicht anderes bestimmt ist, ist Regulierungsbehörde im Sinne dieses Bundesgesetzes die gemäß § 2 Abs. 1 des Energie-Control-Gesetzes, BGBl. I Nr. 110/2010, eingerichtete Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (EControl).
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40236657","since":"2021-07-28"} -->
+
+**Nachhaltigkeitskriterien und Kriterien für Treibhausgaseinsparungen für flüssige Biobrennstoffe und Biomasse-Brennstoffe**
+§ 6. (1) Energie in Form von flüssigen Biobrennstoffen oder Biomasse-Brennstoffen wird für die in Z 1 und 2 genannten Zwecke nur dann berücksichtigt, wenn sie die Nachhaltigkeitsanforderungen und die Kriterien für Treibhausgaseinsparungen gemäß Abs. 2 und 3 erfüllt:
+- 1. Anrechnung auf den Beitrag der Republik Österreich gemäß Art. 3 Abs. 2 der Richtlinie (EU) 2018/2001;
+- 2. Erhalt von Förderungen nach diesem Bundesgesetz für Anlagen auf Basis von Biomasse mit einer Gesamtfeuerungswärmeleistung von 20 MW und mehr und für Anlagen auf Basis von Biogas mit einer Gesamtfeuerungswärmeleistung von 2 MW und mehr.
+(2) Bei Verwendung landwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die Anforderungen der Nachhaltige landwirtschaftliche Ausgangsstoffe-Verordnung, BGBl. II Nr. 124/2018, in der Fassung BGBl. II Nr. xx/2020. Bei Verwendung forstwirtschaftlicher Ausgangsstoffe für die Produktion von flüssigen Biobrennstoffen und Biomasse-Brennstoffen gelten die einschlägigen Rechtsvorschriften über forstwirtschaftliche Ausgangsstoffe. Bei Verwendung von biologisch abbaubaren Teilen von Reststoffen und Abfällen, darunter auch Industrie- und Haushaltsabfälle biologischen Ursprungs, gelten die Anforderungen des Abfallwirtschaftsgesetzes 2002, BGBl I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2021, und der darauf beruhenden Verordnungen.
+(3) Nähere Bestimmungen zu den Nachhaltigkeitskriterien und zu Kriterien für Treibhausgaseinsparungen von flüssigen Biobrennstoffen und Biomasse-Brennstoffen, die zur Erzeugung von erneuerbarem Strom, Wärme und Kälte oder erneuerbarem Gas eingesetzt werden, sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus festzulegen. Dabei ist auf die in Abs. 2 genannten Verordnungen Bedacht zu nehmen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung von Nachhaltigkeitskriterien und Treibhausgaseinsparungen vorsehen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40236658","since":"2021-07-28"} -->
+
+**Ökosoziale Kriterien**
+§ 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards sowie zur Erhöhung regionaler Wertschöpfung festlegen, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
+(2) Zu den Kriterien gemäß Abs. 1 zählen beispielsweise:
+- 1. Umsetzung von Maßnahmen zur Förderung der Chancengleichheit, Gleichstellung und Gleichbehandlung unter der Belegschaft;
+- 2. Bereitstellung von besonderen arbeitsplatzbezogenen Qualitätssicherungsmaßnahmen hinsichtlich Sicherheit oder Gesundheit;
+- 3. arbeitsrechtliche Bedingungen einschließlich kollektivvertraglicher Einstufungen;
+- 4. regionale (europäische) Wertschöpfung bei Komponenten.
+(3) Nachweise über die Einhaltung der gemäß Abs. 1 bestimmten Kriterien sind dem Gebot gemäß § 20 sowie den Anträgen gemäß den §§ 45, 54, 55 und 59 anzuschließen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40236659","since":"2021-07-28"} -->
+
+**Anpassung der Fördermittel**
+§ 7. (1) Übersteigen die für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 erforderlichen jährlichen finanziellen Mittel im arithmetischen Mittel drei aufeinanderfolgender Kalenderjahre, wobei die Berechnung der erforderlichen finanziellen Mittel für das dritte Jahr jeweils auf einer Prognose nach dem EAGMonitoringbericht gemäß § 90 beruht, den Betrag von einer Milliarde Euro, sind die jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel jeder Technologie und Förderart nach dem 2. Teil dieses Bundesgesetzes bis zum Jahr 2030 in Summe um jenen Prozentsatz zu kürzen, um den das arithmetische Mittel eine Milliarde Euro übersteigt. Die Kürzung ist zu gleichen Teilen auf die Folgejahre bis 2030 zu verteilen. Beim Ausmaß der Kürzung sind Verschiebungen gemäß Abs. 2, § 31 Abs. 3, § 36 Abs. 3, § 41 Abs. 3, § 46 Abs. 4, § 56 Abs. 13, § 56a Abs. 6, § 57 Abs. 7, § 57a Abs. 7 und Kürzungen gemäß Abs. 3 entsprechend zu berücksichtigen.
+(2) Wird eine Technologie nach diesem Bundesgesetz sowohl über die Gewährung von Marktprämien als auch über die Gewährung von Investitionszuschüssen gefördert, kann das jährliche Ausschreibungs- bzw. Vergabevolumen für diese Technologie im Ausmaß von maximal 30% reduziert werden, wenn die jährlich für Investitionszuschüsse zur Verfügung stehenden Fördermittel derselben Technologie im selben Ausmaß erhöht werden und umgekehrt.
+(3) Wird für eine Technologie der Zielwert gemäß § 4 Abs. 4 erreicht, können für diese Technologie im Folgejahr die im 2. Teil dieses Bundesgesetzes festgelegten jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel reduziert werden.
+(4) Für die Berechnung der Kürzung und Erhöhung der Ausschreibungs- bzw. Vergabevolumen ist für Betriebsförderungen nach dem 2. Teil, 1. Hauptstück von folgenden durchschnittlichen jährlichen Volllaststunden auszugehen:
+- 1. Anlagen auf Basis von Biomasse 6 850 Volllaststunden;
+- 2. Wasserkraftanlagen bis 1 MW Engpassleistung 4 000 Volllaststunden;
+- 3. Wasserkraftanlagen über 1 MW Engpassleistung 5 000 Volllaststunden;
+- 4. Windkraftanlagen 2 500 Volllaststunden;
+- 5. Photovoltaikanlagen 1 000 Volllaststunden;
+- 6. Anlagen auf Basis von Biogas 7 000 Volllaststunden.
+Die durchschnittlichen jährlichen Volllaststunden können unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90 mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort angepasst werden.
+(5) (Verfassungsbestimmung) Wenn die Kürzungen gemäß Abs. 1 die Erreichung der Ziele gemäß § 4 Abs. 4 gefährden, hat die Bundesregierung dem Nationalrat unverzüglich eine Gesetzesvorlage zuzuleiten, mit der unter Berücksichtigung der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit die Zielerreichung gemäß § 4 Abs. 1 sichergestellt werden kann. Darüber hinaus hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Wege des Ministerrats dem Nationalrat unverzüglich einen Bericht zu übermitteln, in dem die Kürzungen gemäß Abs. 1 samt Auswirkungen auf die Zielerreichung gemäß § 4 Abs. 4 dargestellt sind. Der Bericht hat alle relevanten Berechnungen und Prognosen sowie alle diesen zugrundeliegenden Daten und Werte zu umfassen.
+(6) Verschiebungen gemäß Abs. 2 und Kürzungen gemäß Abs. 3 sind für das betreffende Kalenderjahr bis zum 22. Jänner durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort festzulegen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40236660","since":"2021-07-28"} -->
+
+**Auskunftspflicht**
+§ 8. Empfänger von Förderungen nach diesem Bundesgesetz, Elektrizitätsunternehmen und Erdgasunternehmen sind verpflichtet, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie sonstigen zuständigen Behörden jederzeit Einsicht in alle Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle den jeweiligen Vollzugsbereich betreffende Sachverhalte zur Erfüllung der Aufgaben nach diesem Bundesgesetz, insbesondere der Ermittlung der Höhe der Marktprämien und der Erstellung des integrierten Netzinfrastrukturplans, zu erteilen. Diese Pflicht zur Duldung der Einsichtnahme und Erteilung der Auskunft besteht ohne konkreten Anlassfall auch dann, wenn diese Unterlagen oder Auskünfte zur Klärung oder zur Vorbereitung der Klärung entscheidungsrelevanter Sachverhalte in künftig durchzuführenden Verfahren erforderlich sind.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40236664","since":"2021-07-28"} -->
+
+**Referenzmarktpreis**
+§ 12. (1) Für die Ermittlung des Referenzmarktpreises ist das Handelsergebnis für den Stundenpreis der einheitlichen Day-Ahead-Marktkopplung für die für Österreich relevante Gebotszone heranzuziehen. Liegt kein Ergebnis der einheitlichen DayAhead-Marktkopplung vor, werden stattdessen die ersatzweise veröffentlichten DayAhead-Stundenpreise desjenigen nominierten Strommarktbetreibers herangezogen, der für den betroffenen Tag den höchsten Handelsumsatz in der für Österreich relevanten Gebotszone ausweist.
+(2) Der Referenzmarktpreis in Cent pro kWh ermittelt sich aus dem arithmetischen Mittelwert aller Stundenpreise gemäß Abs. 1 eines Kalenderjahres.
+(3) Die Regulierungsbehörde hat am Beginn eines jeden Kalenderjahres den Referenzmarktpreis des vergangenen Jahres zu berechnen und zu veröffentlichen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40236706","since":"2021-07-28"} -->
+
+**2. Hauptstück**
+**Investitionszuschüsse für die Neuerrichtung, Revitalisierung und Erweiterung von Anlagen**
+**Allgemeine Bestimmungen**
+§ 55. (1) Auf Antrag können Anlagen gemäß den §§ 56, 56a, 57 und 57a, die an das öffentliche Elektrizitätsnetz oder Bahnstromnetz angeschlossen und mit einem Lastprofilzähler oder unterhalb der Grenze des § 17 Abs. 2 ElWOG 2010 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 ElWOG 2010 ausgestattet sind, in Form eines Investitionszuschusses gefördert werden. Von dem Erfordernis des Netzanschlusses kann für bestimmte Arten von Anlagen mit Verordnung gemäß § 58 abgesehen werden.
+(2) Anträge auf Gewährung von Investitionszuschüssen sind vor dem Beginn der Arbeiten für die zu fördernde Maßnahme nach Aufforderung zur Einreichung innerhalb eines befristeten Zeitfensters (Fördercall) bei der EAGFörderabwicklungsstelle über die von der EAGFörderabwicklungsstelle bereitzustellende elektronische Anwendung einzubringen.
+(3) Dem Antrag sind die in der Verordnung gemäß § 58 vorgesehenen Unterlagen anzuschließen.
+(4) Nach Ablauf der jeweiligen Einreichfrist hat die EAGFörderabwicklungsstelle die eingelangten Anträge zu prüfen und nach den in den §§ 56 Abs. 6, 56a Abs. 5, 57 Abs. 5 und 57a Abs. 5 vorgesehenen Kriterien zu reihen.
+(5) Investitionszuschüsse werden nach Maßgabe der jeweiligen Reihung und unter Voraussetzung der vorhandenen Fördermittel gewährt und ausbezahlt. Jener Antrag, der die maximalen Fördermittel eines Fördercalls, sofern die Fördermittel in Kategorien vergeben werden, einer Kategorie, erstmals überschreitet, ist in diesem Fördercall noch zu berücksichtigen, sofern noch zumindest 50% der zur Bedeckung des Antrags erforderlichen Mittel vorhanden sind. In diesem Fall sind die Fördermittel des nachfolgenden Fördercalls entsprechend zu reduzieren. Anträge, die im Rahmen eines Fördercalls nicht bedeckt werden können, gelten als zurückgezogen.
+(6) Über die Gewährung des Investitionszuschusses entscheidet die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, sofern die Förderhöhe je Förderempfänger insgesamt 100 000 Euro überschreitet, unter Bedachtnahme auf die Empfehlung des Energiebeirates (§ 20 des EnergieControl-Gesetzes). Der Abschluss eines Vertrages erfolgt durch die EAGFörderabwicklungsstelle im Namen der Bundesministerin. Ein Rechtsanspruch auf Förderung besteht nicht.
+(7) Der Investitionszuschuss ist mit der Inbetriebnahme der Anlage und der erfolgten Prüfung der entsprechenden Endabrechnungsunterlagen über die Investitionshöhe durch die EAGFörderabwicklungsstelle auszubezahlen. Vor Auszahlung sind der EAGFörderabwicklungsstelle die Inbetriebnahme und die Registrierung in der Herkunftsnachweisdatenbank gemäß § 81 nachzuweisen. Akontierungszahlungen sind bei Vorliegen von Sicherstellungen (z. B. Bankgarantien) zulässig.
+(8) Wird die Anlage nicht innerhalb der in den §§ 56 Abs. 14, 56a Abs. 7, 57 Abs. 8 und 57a Abs. 8 jeweils vorgesehenen Frist in Betrieb genommen, gilt der Antrag auf Investitionszuschuss als zurückgezogen und der Fördervertrag als aufgelöst. Die dadurch freiwerdenden Fördermittel sind dem nachfolgenden Fördercall entsprechend zuzuschlagen. Die Frist kann von der EAGFörderabwicklungsstelle, sofern nicht anders bestimmt, einmal um bis zu sechs Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+(9) Bei der Gewährung des Investitionszuschusses ist sicherzustellen, dass die unionsrechtlichen Beihilfebestimmungen eingehalten werden. Wird für die zu fördernde Maßnahme eine Betriebsförderung nach dem 1. Hauptstück gewährt, ist die Gewährung eines Investitionszuschusses ausgeschlossen. Ob und welche sonstigen Förderungen aus öffentlichen Mitteln einschließlich EUMitteln den Bezug eines Investitionszuschusses ausschließen, ist durch Verordnung gemäß § 58 zu bestimmen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40236707","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für Photovoltaikanlagen und Stromspeicher**
+§ 56. (1) Die Neuerrichtung und die Erweiterung einer Photovoltaikanlage können bis zu 1 000 kWpeak Engpassleistung einer Anlage durch Investitionszuschuss gefördert werden.
+(2) Verfügt die Anlage gemäß Abs. 1 über einen Stromspeicher von mindestens 0,5 kWh pro kWpeak installierter Engpassleistung, kann bis zu einer Speicherkapazität von 50 kWh pro Anlage zusätzlich ein Investitionszuschuss gewährt werden.
+(3) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 und 2 betragen mindestens 60 Millionen Euro, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 55 Abs. 5, und werden getrennt nach folgenden Kategorien vergeben:
+- 1. Kategorie A: Förderung bis 10 kWpeak mit und ohne Stromspeicher,
+- 2. Kategorie B: Förderung 10 kWpeak bis 20 kWpeak mit und ohne Stromspeicher,
+- 3. Kategorie C: Förderung 20 kWpeak bis 100 kWpeak mit und ohne Stromspeicher,
+- 4. Kategorie D: Förderung 100 kWpeak bis 1 000 kWpeak mit und ohne Stromspeicher.
+(4) Für die Kategorien B, C und D sind mit Verordnung gemäß § 58 höchstzulässige Fördersätze pro kWpeak festzulegen. Für Speicher und die Kategorie A sind durch Verordnung gemäß § 58 fixe Fördersätze pro kWh bzw. kWpeak zu bestimmen.
+(5) Fördercalls haben zumindest zweimal jährlich zu erfolgen. Sie sind unter Angabe der je Kategorie und Fördercall zur Verfügung stehenden Mittel mit Verordnung gemäß § 58 festzulegen und auf der Internetseite der EAGFörderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf zwei Wochen nicht unterschreiten.
+(6) In der Kategorie A werden die Förderanträge, die innerhalb der Einreichfrist eines Fördercalls bei der EAGFörderabwicklungsstelle einlangen, nach dem Zeitpunkt ihres Einlangens bei der EAGFörderabwicklungsstelle gereiht. In den übrigen Kategorien hat der Förderwerber im Förderantrag den Förderbedarf in Euro pro kWpeak anzugeben. Diese Förderanträge werden, sofern sie innerhalb der Einreichfrist eines Fördercalls bei der EAGFörderabwicklungsstelle einlangen, je Kategorie nach der Höhe des bei der Antragstellung angegebenen Förderbedarfs, beginnend mit dem niedrigsten Förderbedarf pro kWpeak, gereiht. Bei gleichem Förderbedarf pro kWpeak wird jener Antrag vorgereiht, der zuerst bei der EAGFörderabwicklungsstelle eingelangt ist. Übersteigt der im Antrag angegebene Förderbedarf pro kWpeak den höchstzulässigen Fördersatz, ist der Antrag auszuscheiden.
+(7) Die Höhe des Investitionszuschusses bestimmt sich für Photovoltaikanlagen der Kategorien B, C und D aus dem angegebenen Förderbedarf pro kWpeak und für Stromspeicher und Photovoltaikanlagen der Kategorie A aus dem durch Verordnung festgelegten fixen Fördersatz und ist mit maximal 30% des unmittelbar für die Errichtung oder Erweiterung erforderlichen Investitionsvolumens (exklusive Grundstückskosten) begrenzt.
+(8) Für Photovoltaikanlagen, die auf einer landwirtschaftlich genutzten Fläche oder einer Fläche im Grünland errichtet werden, verringert sich der Investitionszuschuss um einen Abschlag von 25%.
+(9) Die Höhe des Abschlags gemäß Abs. 8 kann im Hinblick auf die Erreichung der Ausbauziele für Photovoltaik gemäß § 4 Abs. 4 und im Hinblick auf die Vermeidung der Verdrängung landwirtschaftlicher Flächen oder Grünflächen mit Verordnung gemäß § 58 geändert werden.
+(10) Der Abschlag gemäß Abs. 8 entfällt zur Gänze oder teilweise für Anlagen, die
+- 1. auf einer Agri-PV-Fläche errichtet werden und durch die Errichtung die hauptsächliche landwirtschaftliche Nutzung nicht oder nur geringfügig beeinträchtigt wird, oder
+- 2. auf oder an einem Gebäude oder einer baulichen Anlage, das oder die zu einem anderen Zweck als der Erzeugung von Strom aus Photovoltaikanlagen zumindest drei Jahre vor Antragstellung auf Förderung fertiggestellt wurde, errichtet werden, oder
+- 3. auf einem durch bauliche Eingriffe geschaffenen Wasserkörper errichtet werden, oder
+- 4. auf einer geschlossenen oder genehmigten Deponiefläche oder einer Altlast errichtet werden, oder
+- 5. auf einem Bergbau- oder Infrastrukturstandort errichtet werden, oder
+- 6. auf militärischen Flächen, mit Ausnahme von militärischen Übungsgeländen, errichtet werden.
+(11) Die Höhe des Abschlags für Anlagen gemäß Abs. 10 ist mit Verordnung gemäß § 58 festzulegen. Es sind auch die technischen, ökonomischen und ökologischen Anforderungen festzulegen. Eine Differenzierung zwischen Anlagentypen ist zulässig.
+(12) Für innovative Photovoltaikanlagen kann mit Verordnung gemäß § 58 ein Zuschlag von bis zu 30% vorgesehen werden. Eine Differenzierung zwischen Anlagentypen ist zulässig. In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2020/972, ABl. Nr. L 215 vom 07.07.2020 S. 3.
+(13) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel in einer Kategorie nicht ausgeschöpft, sind die verbleibenden Mittel zur Bedeckung der Förderanträge in den übrigen Kategorien, beginnend mit dem niedrigsten Förderbedarf pro kWpeak, zu verwenden. Bei gleichem Förderbedarf pro kWpeak entscheidet der Zeitpunkt des Einlangens im Sinne des Abs. 6 dritter Satz. Hiernach verbleibende Mittel sind den Fördermitteln der jeweiligen Kategorie im nachfolgenden Fördercall desselben Jahres zuzuschlagen. Nicht ausgeschöpfte Mittel am Ende eines Kalenderjahres sind den Fördermitteln des Folgejahres entsprechend zuzuschlagen, soweit keine Verschiebung der Fördermittel zugunsten des Ausschreibungsvolumens für Betriebsförderungen oder eine Kürzung der Fördermittel nach § 7 erfolgt. Werden die Fördermittel in drei aufeinanderfolgenden Jahren nicht ausgeschöpft, können die nicht ausgeschöpften Mittel unter Berücksichtigung der Ergebnisse des EAG-Monitoringberichts gemäß § 90 durch Verordnung gemäß § 58 anderen Technologien und Förderarten zugeschlagen werden.
+(14) Die Anlage, sofern eine Erweiterung erfolgt, die erweiterte Anlage, ist
+- 1. bei einer Engpassleistung bis 100 kWpeak oder Erweiterungen um eine Engpassleistung von bis zu 100 kWpeak innerhalb von sechs Monaten,
+- 2. bei einer Engpassleistung von mehr als 100 kWpeak oder Erweiterungen um eine Engpassleistung von mehr als 100 kWpeak innerhalb von zwölf Monaten
+nach Abschluss des Fördervertrages in Betrieb zu nehmen. Die Frist gemäß Z 1 kann abweichend von § 55 Abs. 8 einmal um bis zu drei Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40236708","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für Wasserkraftanlagen**
+§ 56a. (1) Die Neuerrichtung und Revitalisierung einer Wasserkraftanlage mit einer Engpassleistung bis 2 MW (nach Revitalisierung) kann durch Investitionszuschuss gefördert werden, mit Ausnahme von
+- 1. Neubauten und Revitalisierungen, die in ökologisch wertvollen Gewässerstrecken mit sehr gutem ökologischen Zustand liegen, sowie Neubauten und Revitalisierungen, die in ökologisch wertvollen Gewässerstrecken liegen, die auf einer durchgehenden Länge von mindestens einem Kilometer einen sehr guten hydromorphologischen Zustand aufweisen;
+- 2. Neubauten und Revitalisierungen, die den Erhaltungszustand von Schutzgütern der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (Fauna-Flora-Habitat-Richtlinie), ABl. Nr. L 206 vom 22.07.1992 S. 7, zuletzt geändert durch die Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193, in der Fassung der Berichtigung ABl. Nr. L 95 vom 29.03.2014 S. 70, oder der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten (Vogelschutzrichtlinie), ABl. Nr. L 20 vom 26.01.2010 S. 7, zuletzt geändert durch die Verordnung (EU) 2019/2010, ABl. Nr. L 170 vom 25.06.2019 S. 115, verschlechtern und in Schutzgebieten (Natura 2000, Nationalpark) liegen.
+Z 2 gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Vorverfahren gemäß § 4 UVP G 2000 oder ein Genehmigungsverfahren gemäß § 5 UVP G 2000 anhängig ist, wenn die Wasserkraftanlage eine bestehende Wasserkraftanlage in einer Gewässerstrecke mit mehreren bestehenden Wasserkraftanlagen ersetzt und zu einer Reduktion der Anzahl von energetisch genutzten Querbauwerken in dieser Gewässerstrecke sowie einer Verbesserung des Erhaltungszustandes anderer Schutzgüter im Sinne der Z 2 im betroffenen Schutzgebiet führt und ein Verlust von prioritären Lebensräumen und anderen Lebensräumen gemäß Anhang I der Fauna-Flora-Habitat-Richtlinie doppelt kompensiert wird.
+(2) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 betragen insgesamt mindestens 5 Millionen Euro, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 55 Abs. 5, und werden getrennt nach folgenden Kategorien vergeben:
+- 1. Kategorie A: Neuerrichtung,
+- 2. Kategorie B: Revitalisierung.
+Sofern die jährlichen Fördermittel von mindestens 5 Millionen Euro aufgrund von Kürzungen gemäß § 7 oder § 55 Abs. 5 nicht unterschritten werden, sind für Z 1 (Kategorie A) mindestens 2 Millionen Euro und für Z 2 (Kategorie B) mindestens 3 Millionen Euro bereitzustellen. Diese Aufteilung der Fördermittel kann durch Verordnung gemäß § 58 abgeändert werden.
+(3) Die Höhe des Investitionszuschusses ist durch Verordnung gemäß § 58 in Fördersätzen pro kW je Kategorie festzulegen, wobei die Förderhöhe mit 30% des unmittelbar für die Neuerrichtung oder Revitalisierung der Anlage erforderlichen Investitionsvolumens (exklusive Grundstück) begrenzt ist. In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(4) Fördercalls haben einmal jährlich zu erfolgen. Sie sind unter Angabe der je Kategorie und Fördercall zur Verfügung stehenden Mittel mit Verordnung gemäß § 58 festzulegen und auf der Internetseite der EAG-Förderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf zwei Wochen nicht unterschreiten.
+(5) Anträge, die innerhalb der Einreichfrist eines Fördercalls bei der EAG-Förderabwicklungsstelle einlangen, werden nach dem Zeitpunkt ihres Einlangens bei der EAG-Förderabwicklungsstelle gereiht.
+(6) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel in einer Kategorie nicht ausgeschöpft, sind die verbleibenden Mittel zur Bedeckung der Förderanträge in der anderen Kategorie zu verwenden. Hiernach verbleibende Fördermittel sind den Fördermitteln der jeweiligen Kategorie im nachfolgenden Fördercall desselben Jahres zuzuschlagen. Nicht ausgeschöpfte Mittel am Ende eines Kalenderjahres sind den Fördermitteln des Folgejahres entsprechend zuzuschlagen, soweit keine Verschiebung der Fördermittel zugunsten des Vergabevolumens für Betriebsförderungen oder eine Kürzung der Fördermittel nach § 7 erfolgt. Werden die Fördermittel in drei aufeinanderfolgenden Jahren nicht ausgeschöpft, können die nicht ausgeschöpften Mittel unter Berücksichtigung der Ergebnisse des EAG-Monitoringberichts gemäß § 90 durch Verordnung gemäß § 58 anderen Technologien und Förderarten zugeschlagen werden.
+(7) Die Anlage ist innerhalb von 36 Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen. Diese Frist kann abweichend von § 55 Abs. 8 einmal um bis zu zwölf Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40236709","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für Windkraftanlagen**
+§ 57. (1) Die Neuerrichtung einer Windkraftanlage mit einer Engpassleistung von 20 kW bis 1 MW kann durch Investitionszuschuss gefördert werden.
+(2) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 betragen mindestens eine Million Euro, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 55 Abs. 5.
+(3) Mit Verordnung gemäß § 58 sind höchstzulässige Fördersätze pro kW festzulegen.
+(4) Fördercalls haben zumindest einmal jährlich zu erfolgen. Sie sind unter Angabe der zur Verfügung stehenden Mittel mit Verordnung gemäß § 58 festzulegen und auf der Internetseite der EAGFörderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf zwei Wochen nicht unterschreiten.
+(5) Der Förderwerber hat im Förderantrag den Förderbedarf in Euro pro kW anzugeben. Förderanträge, die innerhalb der Einreichfrist eines Fördercalls bei der EAGFörderabwicklungsstelle einlangen, werden nach der Höhe des bei der Antragstellung angegebenen Förderbedarfs gereiht, beginnend mit dem niedrigsten Förderbedarf pro kW. Bei gleichem Förderbedarf pro kW wird jener Antrag vorgereiht, der zuerst bei der EAGFörderabwicklungsstelle eingelangt ist. Übersteigt der im Antrag angegebene Förderbedarf pro kW den höchstzulässigen Fördersatz, ist der Antrag auszuscheiden.
+(6) Die Höhe des Investitionszuschusses bestimmt sich aus dem angegebenen Förderbedarf pro kW und ist mit maximal 30% des unmittelbar für die Errichtung erforderlichen Investitionsvolumens (exklusive Grundstückskosten) begrenzt. In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(7) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel nicht ausgeschöpft, sind die verbleibenden Mittel den Fördermitteln im nachfolgenden Fördercall desselben Jahres zuzuschlagen. Nicht ausgeschöpfte Mittel am Ende eines Kalenderjahres sind den Fördermitteln des Folgejahres zuzuschlagen, soweit keine Verschiebung der Fördermittel zugunsten des Vergabe- oder Ausschreibungsvolumens für Betriebsförderungen oder eine Kürzung der Fördermittel nach § 7 erfolgt. Werden die Fördermittel in drei aufeinanderfolgenden Jahren nicht ausgeschöpft, können die nicht ausgeschöpften Mittel unter Berücksichtigung der Ergebnisse des EAG-Monitoringberichts gemäß § 90 durch Verordnung gemäß § 58 anderen Technologien und Förderarten zugeschlagen werden.
+(8) Die Anlage ist innerhalb von zwölf Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40236710","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für Anlagen auf Basis von Biomasse**
+§ 57a. (1) Die Neuerrichtung einer Anlage auf Basis von Biomasse mit einer Engpassleistung bis 50 kWel kann durch Investitionszuschuss gefördert werden, wenn die Anlage
+- 1. einen Brennstoffnutzungsgrad von mindestens 60% erreicht,
+- 2. dem Stand der Technik entsprechende Maßnahmen zur Vermeidung von Feinstaub aufweist,
+- 3. über einen dem Stand der Technik entsprechenden Wärmezähler verfügt und
+- 4. über ein Konzept der Rohstoffversorgung zumindest für die ersten fünf Betriebsjahre verfügt.
+(2) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 betragen mindestens vier Millionen Euro, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 55 Abs. 5.
+(3) Mit Verordnung gemäß § 58 sind höchstzulässige Fördersätze pro kWel festzulegen.
+(4) Fördercalls haben zumindest einmal jährlich zu erfolgen. Sie sind unter Angabe der zur Verfügung stehenden Mittel mit Verordnung gemäß § 58 festzulegen und auf der Internetseite der EAG-Förderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf zwei Wochen nicht unterschreiten.
+(5) Der Förderwerber hat im Förderantrag den Förderbedarf in Euro pro kWel anzugeben. Förderanträge, die innerhalb der Einreichfrist eines Fördercalls bei der EAG-Förderabwicklungsstelle einlangen, werden nach der Höhe des bei der Antragstellung angegebenen Förderbedarfs gereiht, beginnend mit dem niedrigsten Förderbedarf pro kWel. Bei gleichem Förderbedarf pro kWel wird jener Antrag vorgereiht, der zuerst bei der EAG-Förderabwicklungsstelle eingelangt ist. Übersteigt der im Antrag angegebene Förderbedarf pro kWel den höchstzulässigen Fördersatz, ist der Antrag auszuscheiden.
+(6) Die Höhe des Investitionszuschusses bestimmt sich aus dem angegebenen Förderbedarf pro kWel und ist mit maximal 30% des unmittelbar für die Errichtung erforderlichen Investitionsvolumens (exklusive Grundstückskosten) begrenzt. In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(7) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel nicht ausgeschöpft, sind die verbleibenden Mittel den Fördermitteln im nachfolgenden Fördercall desselben Jahres zuzuschlagen. Nicht ausgeschöpfte Mittel am Ende eines Kalenderjahres sind den Fördermitteln des Folgejahres zuzuschlagen, soweit keine Verschiebung der Fördermittel zugunsten des Vergabe- oder Ausschreibungsvolumens für Betriebsförderungen oder eine Kürzung der Fördermittel nach § 7 erfolgt. Werden die Fördermittel in drei aufeinanderfolgenden Jahren nicht ausgeschöpft, können die nicht ausgeschöpften Mittel unter Berücksichtigung der Ergebnisse des EAG-Monitoringberichts gemäß § 90 durch Verordnung gemäß § 58 anderen Technologien und Förderarten zugeschlagen werden.
+(8) Die Anlage ist innerhalb von zwölf Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40236711","since":"2021-07-28"} -->
+
+**Verordnung für die Gewährung von Investitionszuschüssen**
+§ 58. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus in Übereinstimmung mit den Zielen und Grundsätzen dieses Bundesgesetzes mit Verordnung nähere Bestimmungen zur Durchführung und Abwicklung der Investitionsförderung festzulegen, einschließlich Bestimmungen betreffend
+- 1. Fördercalls und das Verfahren der Förderungsvergabe,
+- 2. Fördersätze und Abschläge,
+- 3. förderbare Investitionskosten und Ausschluss der Förderbarkeit durch den Bezug anderer staatlicher Förderungen,
+- 4. Rechte und Pflichten der Fördernehmer,
+- 5. persönliche und sachliche Voraussetzungen für das Erlangen von Investitionszuschüssen,
+- 6. Auszahlung, Kontrolle, Einstellung und Rückzahlung der Förderung und
+- 7. den Inhalt der Förderverträge.
+(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird bei der Erstellung der Verordnung vom Energiebeirat (§ 20 des EnergieControl-Gesetzes) beraten.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40236712","since":"2021-07-28"} -->
+
+**3. Teil**
+**Erneuerbares Gas**
+**1. Hauptstück**
+**Investitionszuschüsse für die Errichtung oder Umrüstung von Anlagen**
+**Allgemeine Bestimmungen**
+§ 59. (1) Auf Antrag können Anlagen gemäß § 60, die an das öffentliche Gasnetz angeschlossen sind, und Anlagen gemäß § 61 und § 62 in Form eines Investitionszuschusses gefördert werden.
+(2) Anträge auf Gewährung von Investitionszuschüssen sind vor dem Beginn der Arbeiten für die zu fördernde Maßnahme nach Aufforderung zur Einreichung innerhalb eines befristeten Zeitfensters (Fördercall) bei der EAGFörderabwicklungsstelle über die von der EAGFörderabwicklungsstelle bereitzustellende elektronische Anwendung einzubringen.
+(3) Dem Antrag sind die in der Verordnung gemäß § 63 vorgesehenen Unterlagen anzuschließen.
+(4) Anträge auf Gewährung von Investitionszuschüssen sind, sofern nicht anders bestimmt, nach dem Zeitpunkt ihres Einlangens bei der EAGFörderabwicklungsstelle zu reihen und in der Reihenfolge ihres Einlangens zu behandeln.
+(5) Investitionszuschüsse sind nach Maßgabe und unter der Voraussetzung der vorhandenen Fördermittel zu gewähren und auszubezahlen. Jener Antrag, der die maximalen Fördermittel eines Fördercalls erstmals überschreitet, ist in diesem Fördercall noch zu berücksichtigen, sofern noch zumindest 50% der zur Bedeckung des Antrags erforderlichen Mittel vorhanden sind. In diesem Fall sind die Fördermittel des nachfolgenden Fördercalls entsprechend zu reduzieren. Anträge, die im Rahmen eines Fördercalls nicht bedeckt werden können, gelten als zurückgezogen.
+(6) Über die Gewährung des Investitionszuschusses entscheidet die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, sofern die Förderhöhe je Förderempfänger insgesamt 100 000 Euro überschreitet unter Bedachtnahme auf die Empfehlung des Energiebeirates (§ 20 des Energie-Control-Gesetzes). Der Abschluss eines Vertrages erfolgt durch die EAGFörderabwicklungsstelle im Namen der Bundesministerin. Ein Rechtsanspruch auf Förderung besteht nicht.
+(7) Der Investitionszuschuss ist mit der Inbetriebnahme der Anlage und der erfolgten Prüfung der entsprechenden Endabrechnungsunterlagen über die Investitionshöhe durch die EAGFörderabwicklungsstelle auszubezahlen. Vor Auszahlung ist der EAGFörderabwicklungsstelle die Inbetriebnahme und die Registrierung in der Herkunftsnachweisdatenbank gemäß § 81 nachzuweisen. Akontierungszahlungen sind bei Vorliegen von Sicherheiten zulässig.
+(8) Wird die Anlage nicht innerhalb der in den §§ 60 Abs. 7, 61 Abs. 8 und 62 Abs. 9 jeweils vorgesehenen Frist in Betrieb genommen, gilt der Antrag auf Investitionszuschuss als zurückgezogen und der Fördervertrag als aufgelöst. Die dadurch freiwerdenden Fördermittel sind dem nachfolgenden Fördercall entsprechend zuzuschlagen. Die Frist kann von der EAGFörderabwicklungsstelle, sofern in den nachfolgenden Bestimmungen nicht anders bestimmt, einmal um bis zu sechs Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+(9) Bei der Gewährung des Investitionszuschusses ist sicherzustellen, dass die unionsrechtlichen Beihilfebestimmungen eingehalten werden. Ob und welche staatlichen Förderungen den Bezug eines Investitionszuschusses nach diesem Teil ausschließen, ist durch Verordnung gemäß § 63 zu bestimmen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40236713","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für die Umrüstung bestehender Biogasanlagen**
+§ 60. (1) Die Umrüstung einer bestehenden Biogasanlage zur Erzeugung und Aufbereitung von erneuerbarem Gas entsprechend den Anforderungen der anwendbaren Regeln der Technik gemäß § 7 Abs. 1 Z 53 GWG 2011 kann durch Investitionszuschuss gefördert werden, wenn
+- 1. die eingesetzten Brennstoffe höchstens zu 50% aus den Kulturarten Getreide und Mais bestehen und
+- 2. ein Konzept über die Rohstoffversorgung sowie zur Verwertung der anfallenden Biogasgülle (Gärrest) zumindest für die ersten fünf Betriebsjahre vorliegt.
+Ein Investitionszuschuss ist ausschließlich für die Errichtung der Gasaufbereitungsanlage, für die Umrüstung der Anlage im Zusammenhang mit geändertem Rohstoffeinsatz sowie für eine allfällige Leistungserweiterung der Erzeugung im Zuge der Umrüstung zu gewähren.
+(2) Förderwerber, die nach dem 31. Dezember 2024 einen Förderantrag bei der EAGFörderabwicklungsstelle einbringen, haben abweichend von Abs. 1 Z 1 nachzuweisen, dass die eingesetzten Brennstoffe höchstens zu 30% aus der Kulturart Getreide und anderen Kulturpflanzen mit hohem Stärkegehalt, Zuckerpflanzen und Ölpflanzen bestehen. Förderwerber, die nach dem 31. Dezember 2026 einen Förderantrag bei der EAGFörderabwicklungsstelle einbringen, haben abweichend von Abs. 1 Z 1 nachzuweisen, dass die eingesetzten Brennstoffe höchstens zu 15% aus der Kulturart Getreide und anderen Kulturpflanzen mit hohem Stärkegehalt, Zuckerpflanzen und Ölpflanzen bestehen.
+(3) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 und 2 betragen 15 Millionen Euro, vorbehaltlich allfälliger Anpassungen gemäß § 59 Abs. 5. Abweichend von § 59 Abs. 5 letzter Satz bleiben Anträge, die die maximalen Fördermittel eines Fördercalls überschreiten, nach Prüfung der Fördervoraussetzungen für nachfolgende Fördercalls gereiht (Warteliste). Förderungen für eine Leistungserweiterung der Erzeugung im Zuge der Umrüstung dürfen im Ausmaß von maximal 30% der jährlich zur Verfügung stehenden Fördermittel vergeben werden.
+(4) Die Höhe des Investitionszuschusses ist durch Verordnung gemäß § 63 in Fördersätzen bis zu 45% des unmittelbar für die Errichtung der Gasaufbereitungsanlage, für die Umrüstung der Anlage im Zusammenhang mit geändertem Rohstoffeinsatz sowie für eine allfällige Leistungserweiterung der Erzeugung im Zuge der Umrüstung erforderlichen Investitionsvolumens (exklusive Grundstückskosten) festzulegen. In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(5) Fördercalls haben zumindest zweimal jährlich zu erfolgen. Sie sind unter Angabe der für einen Fördercall jeweils zur Verfügung stehenden Mittel mit Verordnung gemäß § 63 festzulegen und auf der Internetseite der EAGFörderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf acht Wochen nicht unterschreiten.
+(6) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel nicht ausgeschöpft, können die übrigbleibenden Mittel in den darauffolgenden Fördercall übertragen werden.
+(7) Die umgerüstete Anlage ist innerhalb von 24 Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen. Diese Frist kann von der EAGFörderabwicklungsstelle einmal um bis zu 24 Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40236714","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für zu errichtende Anlagen zur Erzeugung von erneuerbarem Gas**
+§ 61. (1) Die Neuerrichtung einer Anlage zur Erzeugung und Aufbereitung von erneuerbarem Gas kann durch Investitionszuschuss gefördert werden, wenn die Anlage keine Anlage zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas ist und das erneuerbare Gas ins Gasnetz eingespeist oder direkt im Endverbrauch angewendet wird und bei Einsatz von Biomasse
+- 1. die eingesetzten Brennstoffe höchstens zu 25% aus den Kulturarten Getreide und Mais bestehen und
+- 2. ein Konzept über die Rohstoffversorgung sowie bei anfallender Biogasgülle ein zusätzliches Konzept für deren Verwertung zumindest über die ersten fünf Betriebsjahre vorliegt.
+(2) Förderwerber, die nach dem 31. Dezember 2024 einen Förderantrag bei der EAGFörderabwicklungsstelle einbringen, haben abweichend von Abs. 1 Z 1 nachzuweisen, dass die eingesetzten Brennstoffe ausschließlich aus Biomasse in Form von biologisch abbaubaren Abfällen und/oder Reststoffen bestehen.
+(3) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 und 2 betragen 25 Millionen Euro, vorbehaltlich allfälliger Anpassungen gemäß § 59 Abs. 5.
+(4) Die Höhe des Investitionszuschusses ist durch Verordnung gemäß § 63 in Fördersätzen bis zu 30% des unmittelbar für die Errichtung der Anlage erforderlichen Investitionsvolumens (exklusive Grundstück) festzulegen.
+(5) In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(6) Fördercalls zur Einreichung der Förderanträge haben zumindest zweimal jährlich zu erfolgen. Sie sind unter Angabe der für einen Fördercall jeweils zur Verfügung stehenden Mittel durch Verordnung gemäß § 63 festzulegen und auf der Internetseite der EAGFörderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf acht Wochen nicht unterschreiten.
+(7) Werden die für einen Fördercall zur Verfügung stehenden Fördermittel nicht ausgeschöpft, können die übrigbleibenden Mittel in den darauffolgenden Fördercall übertragen werden
+(8) Die Anlage ist innerhalb von 36 Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen. Diese Frist kann von der EAGFörderabwicklungsstelle einmal um bis zu 12 Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR40236715","since":"2021-07-28"} -->
+
+**Investitionszuschüsse für Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas**
+§ 62. (1) Die Errichtung einer Anlage zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas mit einer Mindestleistung von 1 MW kann durch einen Investitionszuschuss gefördert werden, wenn die Anlage ausschließlich zur Produktion von erneuerbaren Gasen genutzt wird und ausschließlich erneuerbare Elektrizität bezieht. Eine Förderung von Anlagen, die gemäß § 22a ElWOG 2010 von Netzbetreibern errichtet und betrieben werden oder Wasserstoff zu Erdgas im öffentlichen Gasnetz beimengen, ist ausgeschlossen.
+(2) Die jährlichen Fördermittel für Investitionszuschüsse gemäß Abs. 1 und 5 betragen 40 Millionen Euro, vorbehaltlich allfälliger Anpassungen gemäß Abs. 8 oder § 59 Abs. 5.
+(3) Abweichend von § 59 Abs. 4 kann mit Verordnung gemäß § 63 eine Reihung der Anträge anhand von Kriterien in Bezug auf den Einsatzzweck des Gases oder die Höhe der Treibhausgaseinsparungen festgelegt werden. Die Höhe des Investitionszuschusses ist durch Verordnung gemäß § 63 in Fördersätzen bis zu 45% des unmittelbar für die Errichtung der Anlage erforderlichen Investitionsvolumens (exklusive Grundstück) festzulegen. Für Anlagen, die netzdienlich betrieben werden, kann in der Verordnung ein besonderer Investitionszuschuss gewährt werden.
+(4) Für Anlagen gemäß Abs. 1 ist ein Investitionszuschuss durch Verordnung gemäß § 63 in Fördersätzen bis zu 45% des unmittelbar für die Errichtung der Anlage erforderlichen Investitionsvolumens (exklusive Grundstück) festzulegen. Für Anlagen, die netzdienlich betrieben werden, kann in der Verordnung ein besonderer Investitionszuschuss gewährt werden.
+(5) Für Anlagen mit einer Mindestleistung von 0,5 MW und einer Höchstleistung von unter 1 MW ist ein Investitionszuschuss durch Verordnung gemäß § 63 in Fördersätzen bis zu 20% des unmittelbar für die Errichtung der Anlage erforderlichen Investitionsvolumens (exklusive Grundstück) festzulegen.
+(6) In allen Fällen darf die Höhe des Investitionszuschusses nicht mehr als 45% der umweltrelevanten Mehrkosten betragen. Davon unberührt bleiben allfällige Zuschläge gemäß der Verordnung (EU) Nr. 651/2014.
+(7) Fördercalls zur Einreichung der Förderanträge haben zumindest einmal jährlich zu erfolgen. Sie sind unter Angabe der für einen Fördercall jeweils zur Verfügung stehenden Mittel durch Verordnung gemäß § 63 festzulegen und auf der Internetseite der EAGFörderabwicklungsstelle bekanntzumachen. Die Frist zur Einreichung der Anträge darf acht Wochen nicht unterschreiten.
+(8) Sind für die Förderung einer Anlage mehr als 30% der im jeweiligen Jahr zur Verfügung stehenden Fördermittel erforderlich, können zur Bedeckung des Antrags bis zu 30% der jährlichen Fördermittel der Folgejahre herangezogen werden. In diesem Fall sind die jährlichen Fördermittel der Folgejahre entsprechend zu reduzieren. Werden die für einen Fördercall zur Verfügung stehenden Fördermittel nicht ausgeschöpft, sind die übrigbleibenden Mittel in den darauffolgenden Fördercall zu übertragen.
+(9) Die Anlage ist innerhalb von 36 Monaten nach Abschluss des Fördervertrages in Betrieb zu nehmen. Diese Frist kann von der EAGFörderabwicklungsstelle einmal um bis zu einem Jahr verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR40236716","since":"2021-07-28"} -->
+
+**Verordnung für die Gewährung von Investitionszuschüssen**
+§ 63. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus in Übereinstimmung mit den Zielen und Grundsätzen dieses Bundesgesetzes mit Verordnung nähere Bestimmungen zur Durchführung und Abwicklung der Investitionsförderung festzulegen, einschließlich Bestimmungen betreffend
+- 1. Fördercalls und das Verfahren der Förderungsvergabe
+- 2. Fördersätze (gegebenenfalls unter Berücksichtigung eines systemdienlichen Betriebs)
+- 3. förderbare Investitionskosten und Ausschluss der Förderbarkeit durch den Bezug anderer staatlicher Förderungen,
+- 4. Recht und Pflichten der Fördernehmer,
+- 5. persönliche und sachliche Voraussetzungen für das Erlangen von Investitionszuschüssen,
+- 6. Auszahlung, Kontrolle, Einstellung und Rückzahlung der Förderung,
+- 7. den Inhalt der Förderverträge.
+(2) Die Bundesministerin wird bei der Erstellung der Verordnung vom Energiebeirat (§ 20 des Energie-Control-Gesetzes) beraten.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40236717","since":"2021-07-28"} -->
+
+**2. Hauptstück**
+**Servicestelle für erneuerbare Gase**
+**Betrauung**
+§ 64. (1) Um die Rahmenbedingungen für den Ausbau von erneuerbarem Gas zu schaffen, wird eine Servicestelle für erneuerbare Gase eingerichtet. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat zur Besorgung der Aufgaben der Servicestelle (§ 65) mittels Vertrag eine geeignete Stelle zu betrauen.
+(2) Der Vertrag mit der Servicestelle für erneuerbare Gase hat insbesondere folgende Regelungen zu enthalten:
+- 1. die Verpflichtung der Servicestelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und den auf Grundlage dieses Bundesgesetzes erlassenen Verordnungen und Richtlinien durchzuführen;
+- 2. Detailregelungen zu den Einfluss-, Einsichts- und Aufsichtsrechten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
+- 4. ein angemessenes Entgelt, wobei dieses unter Berücksichtigung des tatsächlichen Aufwandes festzusetzen ist;
+- 5. die Vertragsauflösungsgründe;
+- 6. den Gerichtsstand.
+(3) Der Vertrag gemäß Abs. 2 ist befristet auf eine Dauer von fünf Jahren abzuschließen. Eine einmalige Verlängerung des Vertrages durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie um bis zu fünf Jahre ist zulässig. Die Verlängerung ist dem Auftragnehmer spätestens sechs Monate vor Ablauf des Vertrages mitzuteilen.
+(4) Die Servicestelle für erneuerbare Gase hat ihre Aufgaben gemäß § 65 unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit wahrzunehmen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40236718","since":"2021-07-28"} -->
+
+**Aufgaben und Kontrolle**
+§ 65. (1) Zu den Aufgaben der Servicestelle zählen insbesondere:
+- 1. das Anbieten von Informationen und das Beraten von Produzenten bzw. Erzeugern erneuerbarer Gase;
+- 2. das Einrichten einer elektronischen Plattform, die den Austausch von Angebot und Nachfrage nach Finanzdienstleistungen zwischen Produzenten bzw. Erzeugern von erneuerbaren Gasen sowie Anbietern von Finanzdienstleistungen fördert;
+- 3. das Aufbereiten von Kriterien für Musterverträge, die den Produzenten bzw. Erzeugern von erneuerbaren Gasen für ihre Verträge über die Abnahme des erneuerbaren Gases mit den Versorgern sowie mit den Anbietern von Finanzdienstleistungen zur Verfügung zu stellen oder zugänglich zu machen sind;
+- 4. die Beobachtung des Marktes für erneuerbare Gase und die Erarbeitung eines Marktberichtes samt Vorschlägen zur weiteren Entwicklung, welcher einmal jährlich der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie vorzulegen ist;
+- 5. das Aufzeigen von Standorten, die für weitere Investitionen im Bereich erneuerbares Gas technisch und ökonomisch geeignet sind;
+- 6. Führung, Aktualisierung und Veröffentlichung einer Liste von verpflichteten Versorgern bei Einführung einer Grün-Gas-Quote;
+- 7. Führung, Aktualisierung und Veröffentlichung einer Liste von den Produzenten bzw. Erzeugern von erneuerbaren Gasen.
+(2) Die Regulierungsbehörde und der Verteilergebietsmanager gemäß § 17 GWG 2011 sind verpflichtet, der Servicestelle die zur Erfüllung ihrer Aufgaben gemäß Abs. 1 Z 5, 6 und 7 erforderlichen Daten auf Anfrage zu übermitteln.
+(3) Das Entgelt für die Tätigkeit der Servicestelle wird aus den Mitteln gemäß § 71 Abs. 2 gedeckt.
+(4) Für die Prüfung der Tätigkeit der Servicestelle nach diesem Bundesgesetz hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach den unternehmensrechtlichen Bestimmungen zu bestellenden Abschlussprüfer identisch ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie umgehend vorzulegen.
+(5) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie obliegt die Aufsicht über die Servicestelle. Sie ist befugt, ihr Anordnungen zu erteilen. Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist jederzeit Einsicht in die Unterlagen zu gewähren und von der Servicestelle Auskünfte über ihre Tätigkeiten zu erteilen sowie auf Verlangen entsprechende Berichte zu übermitteln.
+(6) Die Servicestelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich einen Bericht über ihre Geschäftstätigkeit zu übermitteln und zu veröffentlichen.
+(7) Die Servicestelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Bundesgesetz der Kontrolle durch den Rechnungshof.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40236719","since":"2021-07-28"} -->
+
+**4. Teil**
+**EAGFörderabwicklungsstelle**
+**Abwicklungsvertrag**
+§ 66. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat zur Besorgung der in § 67 Abs. 1 genannten Aufgaben mittels Vertrag eine Abwicklungsstelle (EAGFörderabwicklungsstelle) zu betrauen.
+(2) Der Vertrag mit der EAGFörderabwicklungsstelle hat insbesondere folgende Regelungen zu enthalten:
+- 1. die Verpflichtung der Abwicklungsstelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und den auf Grundlage dieses Bundesgesetzes erlassenen Verordnungen und Richtlinien durchzuführen;
+- 2. die Verpflichtung der Abwicklungsstelle, für die Abwicklung der Förderungen einen gesonderten Rechnungskreis zu führen;
+- 3. Detailregelungen zu den Einfluss-, Einsicht- und Aufsichtsrechten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
+- 4. ein angemessenes Entgelt zur Abdeckung der Aufwendungen gemäß § 69 Abs. 1;
+- 5. die Vertragsauflösungsgründe;
+- 6. den Gerichtsstand.
+(3) Die EAGFörderabwicklungsstelle hat die ihr übertragenen Aufgaben mit der Sorgfalt eines ordentlichen Kaufmannes sparsam, wirtschaftlich und zweckmäßig zu erfüllen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40236720","since":"2021-07-28"} -->
+
+**Aufgaben der EAGFörderabwicklungsstelle**
+§ 67. (1) Die Aufgaben der EAGFörderabwicklungsstelle sind jedenfalls:
+- 1. die Vergabe, Abwicklung und Kontrolle von Förderungen nach diesem Bundesgesetz;
+- 2. die Veröffentlichung der jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel für jede Technologie und Förderart auf ihrer Internetseite bis zum 22. Jänner jeden Jahres;
+- 3. die Führung der EAGFörderdatenbank gemäß § 68.
+(2) Die EAGFörderabwicklungsstelle ist im Rahmen ihrer Möglichkeiten verpflichtet, alle Maßnahmen zur Beschaffung der erforderlichen Finanzmittel zu ergreifen, einschließlich Fremdmittel aufzunehmen. Die Aufnahme von Fremdmitteln erfordert die ausdrückliche Zustimmung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
+(3) Die EAGFörderabwicklungsstelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie der Regulierungsbehörde alle für die Erfüllung ihrer Verpflichtungen nach diesem Bundesgesetz erforderlichen Daten zur Verfügung zu stellen.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR40236721","since":"2021-07-28"} -->
+
+**EAGFörderdatenbank**
+§ 68. (1) Die EAGFörderabwicklungsstelle ist verpflichtet, für sämtliche Anlagen, die mit der EAGFörderabwicklungsstelle über einen Fördervertrag nach diesem Bundesgesetz verfügen oder verfügt haben, mittels automationsunterstützter Datenverarbeitung eine Datenbank zu führen (EAGFörderdatenbank). In die EAGFörderdatenbank sind pro Anlage mindestens folgende Daten aufzunehmen:
+- 1. Anlagenbezeichnung und Anlagenbetreiber;
+- 2. Art der Anlage und Engpassleistung und gegebenenfalls Speicherkapazität;
+- 3. Art und Umfang der nach diesem Bundesgesetz erhaltenen Förderungen;
+- 4. bei Betriebsförderungen von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen die in das öffentliche Elektrizitätsnetz abgegebenen Mengen an elektrischer Energie in kWh;
+- 5. Art und Umfang etwaiger weiterer Förderungen;
+- 6. Datum der Inbetriebnahme der Anlage;
+- 7. Datum der Außerbetriebnahme der Anlage;
+- 8. bei Rohstoffeinsatz der Anlage: Art der eingesetzten Rohstoffe.
+(2) Die Anlagenbetreiber sind verpflichtet, der EAGFörderabwicklungsstelle jede Änderung der Daten gemäß Abs. 1 Z 1 bis Z 8 unaufgefordert binnen 14 Tagen nach Änderung schriftlich oder in elektronischer Form mitzuteilen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40236722","since":"2021-07-28"} -->
+
+**Abgeltung der Aufwendungen der EAGFörderabwicklungsstelle**
+§ 69. (1) Der EAGFörderabwicklungsstelle sind folgende Aufwendungen abzugelten:
+- 1. die Aufwendungen für die Gewährung von Marktprämien und Investitionszuschüssen nach dem 2. Teil dieses Bundesgesetzes;
+- 2. die Aufwendungen für die Gewährung von Investitionszuschüssen nach dem 3. Teil dieses Bundesgesetzes;
+- 3. die Aufwendungen für die Technologiefördermittel der Länder gemäß § 78;
+- 4. die mit der Erfüllung der Aufgaben der EAGFörderabwicklungsstelle gemäß Z 1 verbundenen administrativen und finanziellen Aufwendungen;
+- 5. die mit der Erfüllung der Aufgaben der EAGFörderabwicklungsstelle gemäß Z 2 verbundenen administrativen und finanziellen Aufwendungen;
+- 6. das der Servicestelle für erneuerbare Gase zu überweisende Entgelt;
+- 7. die abzugeltenden Kosten für die Evaluierung gemäß § 91.
+(2) Die Aufwendungen gemäß Abs. 1 Z 1, 3, 4 und 7 sind aus den Fördermitteln gemäß § 71 Abs. 1 zu decken. Die EAGFörderabwicklungsstelle ist berechtigt, der Ökostromabwicklungsstelle (§§ 31 ff ÖSG 2012) nach Vorlage entsprechender Unterlagen die Differenzbeträge zwischen den in der jeweiligen Periode anfallenden Aufwendungen gemäß Abs. 1 Z 1, 3, 4 und 7 und Eingängen gemäß § 71 Abs. 1 Z 3 bis 7 sowie die zur Bedeckung von Aufwendungen gemäß § 71 Abs. 2 Z 2 benötigten Beträge vierteljährlich vorzuschreiben, erfolgswirksam abzugrenzen und als Forderung oder im Fall von Überdeckung als Verbindlichkeit in die Bilanz einzustellen. Die Ökostromabwicklungsstelle hat diese Differenzbeträge der EAGFörderabwicklungsstelle nach Vorlage der entsprechenden Unterlagen vierteljährlich bis zum Ablauf des darauffolgenden Quartals zu bevorschussen. Innerhalb der ersten fünf Monate des Folgejahres ist eine Jahresendabrechnung für die vergangene Periode vorzunehmen und ehestmöglich auszugleichen.
+(3) Die Aufwendungen gemäß Abs. 1 Z 2, 5 und 6 sind aus den Fördermitteln gemäß § 71 Abs. 2 zu decken. Allfällige Differenzbeträge, die sich in einem Kalenderjahr zwischen den Fördermitteln gemäß § 71 Abs. 2 und den Aufwendungen gemäß Abs. 1 Z 2, 5 und 6 ergeben, sind bilanztechnisch erfolgswirksam abzugrenzen und im nächsten Kalenderjahr durch eine Anpassung des Grüngas-Förderbeitrags auszugleichen. Ein ausgeglichenes Ergebnis zwischen den im Folgejahr zu erwartenden Aufwendungen sowie den in diesem Zeitraum prognostizierten Einnahmen ist anzustreben. Der verbleibende, nicht durch Einnahmen gedeckte Teil der Aufwendungen eines Geschäftsjahres ist im Jahresabschluss der EAGFörderabwicklungsstelle als Aktivposten anzusetzen und mit den im künftigen Grüngas-Förderbeitrag abgegoltenen Mehreinnahmen zu verrechnen. Übersteigen die Einnahmen die Aufwendungen eines Kalenderjahres, so sind diese Überschüsse als Verrechnungsverbindlichkeiten in die Bilanz der EAGFörderabwicklungsstelle einzustellen und mit den im künftigen Grüngas-Förderbeitrag in Abzug gebrachten Mehreinnahmen zu verrechnen.
+(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Rahmen ihrer Aufsichtsfunktion die Aufwendungen der EAGFörderabwicklungsstelle zu prüfen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR40236723","since":"2021-07-28"} -->
+
+**Aufsicht und Kontrolle**
+§ 70. (1) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie obliegt die Aufsicht über die EAGFörderabwicklungsstelle.
+(2) Zur Ausübung des Aufsichtsrechts ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu den Sitzungen des Aufsichtsrats oder dem sonst nach Gesetz oder Satzung einzurichtenden Aufsichtsorgan der EAGFörderabwicklungsstelle einzuladen. Sie kann sich durch Bedienstete ihres Bundesministeriums vertreten lassen. Die Bundesministerin oder die sie vertretenden Bediensteten nehmen an den Sitzungen des Aufsichtsorgans mit beratender Stimme teil.
+(3) Die EAGFörderabwicklungsstelle unterliegt, unabhängig von ihren Eigentumsverhältnissen, der Kontrolle des Rechnungshofes.
+(4) Die EAGFörderabwicklungsstelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für jedes abgelaufene Kalenderjahr einen mit dem Prüfbericht und Bestätigungsvermerk eines Wirtschaftsprüfers versehenen Jahresabschluss samt Lagebericht bis zum 30. Juni des Folgejahres vorzulegen.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40236724","since":"2021-07-28"} -->
+
+**5. Teil**
+**Aufbringung und Verwaltung der Fördermittel**
+**Aufbringung der Fördermittel**
+§ 71. (1) Die Fördermittel für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 werden aufgebracht:
+- 1. aus der Erneuerbaren-Förderpauschale gemäß § 73, abzüglich jenes Anteils, der für Förderungen nach dem 3. Teil dieses Bundesgesetzes zu verwenden ist;
+- 2. für Förderungen gemäß § 62 in einem Ausmaß von 50% aus der Erneuerbaren-Förderpauschale gemäß § 73 und dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag;
+- 3. aus allfälligen Bundesmitteln und Unionsmitteln;
+- 2. aus dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag, abzüglich jenes Anteils, der für Förderungen nach dem 3. Teil dieses Bundesgesetzes zu verwenden ist;
+- 3. aus den vereinnahmten Beträgen der gemäß § 28 zu leistenden Pönalen;
+- 4. aus den vereinnahmten Beträgen der gemäß § 98 und § 55 ÖSG 2012 verhängten Verwaltungsstrafen;
+- 5. aus verfallenen Anzahlungen gemäß § 20 ElWOG 2010;
+- 6. aus Zinsen der veranlagten Mittel nach diesem Absatz;
+- 7. durch sonstige Zuwendungen.
+(2) Die Fördermittel für Förderungen nach dem 3. Teil dieses Bundesgesetzes werden aufgebracht:
+- 1. aus dem gemäß § 76 festgelegten Grüngas-Förderbeitrag;
+- 4. aus Zinsen der veranlagten Mittel nach diesem Absatz.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40236725","since":"2021-07-28"} -->
+
+**Kostenbefreiung für einkommensschwache Haushalte**
+§ 72. (1) Für den Hauptwohnsitz einer Person, die gemäß § 3 Abs. 5 des Rundfunkgebührengesetzes (RGG), BGBl. I Nr. 159/1999, zum anspruchsberechtigten Personenkreis gehört, sind die Erneuerbaren-Förderpauschale, der Erneuerbaren-Förderbeitrag und der Grüngas-Förderbeitrag nicht zu entrichten.
+(2) Für das Verfahren, die Befristung der Befreiung, die Auskunfts-, Vorlage- und Meldepflicht und das Ende der Befreiung gelten die §§ 47 bis 50, § 51 Abs. 1 bis 3 und § 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, sinngemäß, wobei die GIS Gebühren Info Service GmbH der Regulierungsbehörde sowie dem jeweiligen Netzbetreiber auf Verlangen jederzeit Auskünfte zu den Umständen der Anspruchsberechtigung sowie den Antragstellern zu geben hat.
+(3) Die Regulierungsbehörde kann durch Verordnung nähere Regelungen erlassen, insbesondere über
+- 1. das zur Feststellung des Befreiungstatbestandes einzuhaltende Verfahren sowie die Geltendmachung der Befreiung durch den Begünstigten;
+- 2. die Frist, innerhalb der die Erneuerbaren-Förderpauschale, der Erneuerbaren-Förderbeitrag und der Grüngas-Förderbeitrag gegenüber den Begünstigten nicht mehr in Rechnung gestellt werden darf und innerhalb derer der nach Eintritt des Befreiungstatbestandes bezahlte Erneuerbaren-Förderbeitrag, die nach Eintritt des Befreiungstatbestandes bezahlte Erneuerbaren-Förderpauschale bzw. der nach Eintritt des Befreiungstatbestandes bezahlte Grüngas-Förderbeitrag von den Netzbetreibern an die Begünstigten rückzuerstatten bzw. gutzuschreiben ist;
+- 3. die Verpflichtung der Begünstigten, eine Änderung der Einkommensverhältnisse unverzüglich bekannt zu geben sowie einen ausdrücklichen Hinweis auf diese Verpflichtung der Begünstigten;
+- 4. die bei der Antragstellung vorzulegenden und in den Formularen für die Kostenbefreiung nach dieser Bestimmung abzufragenden Daten und die Weitergabe von Daten im erforderlichen Ausmaß;
+- 5. die Art und Weise der Veröffentlichung der Informationen und Formulare zur Kostenbefreiung nach dieser Bestimmung auf der Internetseite der GIS Gebühren Info Service GmbH;
+- Z 6. eine angemessene Abgeltung der Leistungen der GIS Gebühren Info Service GmbH durch die Ökostromabwicklungsstelle.
+Die Verordnung hat eine rasche, einfache und verwaltungsökonomische Abwicklung der Aufgaben der GIS Gebühren Info Service GmbH zu gewährleisten.
+(4) Die Datenübermittlung der GIS Gebühren Info Service GmbH an die Regulierungsbehörde und die Netzbetreiber sowie die Datenübermittlung der Netzbetreiber an die GIS Gebühren Info Service GmbH zum Zweck dieser Bestimmung unter Inanspruchnahme von bestehenden Datenverarbeitungsprozessen (§ 19a ElWOG 2010) ist zulässig. Nähere Vorgaben hierzu können von der Regulierungsbehörde in der Verordnung gemäß Abs. 3 festgelegt werden.
+(5) Der Anspruch auf eine Befreiung gemäß Abs. 1 erlischt bei Wegfall von zumindest einer der Voraussetzungen sowie bei Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten gemäß § 51 Abs. 3 Fernmeldegebührenordnung. Die GIS Gebühren Info Service GmbH hat diesen Zeitpunkt den betroffenen Personen sowie dem Netzbetreiber mitzuteilen. Zu Unrecht erlangte Vermögensvorteile sind von der GIS Gebühren Info Service GmbH zurückzufordern und, sofern es Vermögensvorteile aus dem Erneuerbaren-Förderbeitrag und der Erneuerbaren-Förderpauschale sind, an die Ökostromabwicklungsstelle abzuführen. Zu Unrecht erlange Vermögensvorteile aus dem Grüngas-Förderbeitrag sind von der GIS Gebühren Info Service GmbH an die EAGFörderabwicklungsstelle abzuführen.
+(6) Die GIS Gebühren Info Service GmbH ist verpflichtet, nach Inkrafttreten dieser Bestimmung mit einem postalischen oder elektronischen Schreiben über die Möglichkeit der Kostenbefreiung nach dieser Bestimmung jene Personen zu informieren, die gemäß § 3 Abs. 5 RGG von der Pflicht zur Entrichtung der Rundfunkgebühren befreit, nicht jedoch gemäß § 46 Abs. 1 ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung vor der Novelle BGBl. I Nr. 150/2021, von der Pflicht zur Entrichtung der Ökostrompauschale oder gemäß § 49 Abs. 1 ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung vor der Novelle BGBl. I Nr. 150/2021, von der Pflicht zur Entrichtung des Ökostromförderbeitrags befreit wurden. Dem Schreiben ist das Formular für die Beantragung der Kostenbefreiung nach dieser Bestimmung beizulegen. Die Regulierungsbehörde hat in der Verordnung gemäß Abs. 3 eine angemessene Frist festzulegen, innerhalb derer die GIS Gebühren Info Service GmbH dieser Verpflichtung nachzukommen hat.
+(7) Auf die Möglichkeit der Kostenbefreiung nach dieser Bestimmung ist auf den Rechnungen für die Netznutzung gesondert hinzuweisen.
+(8) In Streitigkeiten zwischen der GIS Gebühren Info Service GmbH und den betroffenen Personen entscheiden die ordentlichen Gerichte.
+
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR40236726","since":"2021-07-28"} -->
+
+**Kostendeckelung für Haushalte**
+§ 72a. (1) Für den Hauptwohnsitz einer Person, deren Haushalts-Nettoeinkommen den gemäß § 48 Abs. 1 Fernmeldegebührenordnung festgesetzten Befreiungsrichtsatz nicht überschreitet, dürfen die Gesamtkosten für die ErneuerbarenFörderpauschale und den ErneuerbarenFörderbeitrag einen Betrag von 75 Euro jährlich nicht übersteigen. Bei der Berechnung des Nettoeinkommens sind § 48 Abs. 1, 3, 4 und 5 der Fernmeldegebührenordnung anzuwenden.
+(2) Für das Verfahren, die Befristung der Kostendeckelung, die Auskunfts-, Vorlage- und Meldepflicht und das Ende der Kostendeckelung gelten § 49 Z 1 bis 4 erster Satz, § 50 Abs. 2 bis 6, § 51 Abs. 1, Abs. 2 erster Satz und Abs. 3 sowie § 53 der Fernmeldegebührenordnung sinngemäß, wobei die GIS Gebühren Info Service GmbH der Regulierungsbehörde sowie dem jeweiligen Netzbetreiber auf Verlangen jederzeit Auskünfte zu den Umständen der Anspruchsberechtigung sowie den Antragstellern zu geben hat.
+(3) Auf die Möglichkeit der Kostendeckelung nach dieser Bestimmung ist auf den Rechnungen für die Netznutzung gesondert hinzuweisen. Im Übrigen gelten die Bestimmungen des § 72 Abs. 3, 4, 5 und 8 sinngemäß.
+(4) Kosten gemäß Abs. 1, die den Betrag von 75 Euro übersteigen, sind bis zu einem Betrag von 100 Euro auf die übrigen Endverbraucher, die an die Netzebene gemäß § 63 Z 7 ElWOG 2010 angeschlossen und Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG sind, zu verteilen. Die Netzbetreiber haben alle an diese Netzebene angeschlossenen Endverbraucher in einem gesonderten Schreiben über diese Bestimmung mit dem Hinweis zu informieren, dass Endverbraucher, die Unternehmen im Sinne des § 1 Abs. 2 KSchG sind, von dieser Regelung ausgenommen sind. Zum Nachweis der Unternehmenseigenschaft sind betroffene Endverbraucher mit dem Schreiben aufzufordern, entsprechende Belege vorzulegen. Nach Vorlage der Nachweise sind die erhöhten Kosten von den Netzbetreibern nicht mehr in Rechnung zu stellen. Auf diese Bestimmung ist auf den Rechnungen für die Netznutzung und auf der Internetseite der Netzbetreiber gesondert hinzuweisen. Kosten gemäß Abs. 1, die den Betrag von 100 Euro übersteigen, sind auf alle an das öffentliche Netz angeschlossenen Endverbraucher zu verteilen.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40236727","since":"2021-07-28"} -->
+
+**Erneuerbaren-Förderpauschale**
+§ 73. (1) Von allen an das öffentliche Elektrizitätsnetz angeschlossenen Endverbrauchern ist eine Erneuerbaren-Förderpauschale in Euro pro Zählpunkt zu leisten, die von den Netzbetreibern in Rechnung zu stellen und gemeinsam mit dem jeweiligen Netznutzungsentgelt von den an ihren Netzen angeschlossenen Endverbrauchern einzuheben ist. Die ausschließliche Entnahme von elektrischer Energie zur Aufrechterhaltung der Funktionsfähigkeit von Stromerzeugungsanlagen gilt nicht als Endverbrauch im Sinne dieser Bestimmung. Von der Pflicht zur Leistung der Erneuerbaren-Förderpauschale ausgenommen sind Endverbraucher, die gemäß den §§ 23b bis 23d ElWOG 2010 Netzreserve erbringen, sowie Pumpspeicherkraftwerke und Betreiber von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, sofern die Anlage eine Mindestleistung von 1 MW aufweist, ausschließlich erneuerbare Elektrizität bezieht und nicht in das Gasnetz einspeist.
+(2) Die Erneuerbaren-Förderpauschale beträgt bis einschließlich 2023 pro Kalenderjahr:
+- 1. für die an den Netzebenen 1 bis 3 angeschlossenen Netznutzer 114 438,65 Euro;
+- 2. für die an den Netzebenen 4 angeschlossenen Netznutzer 114 438,65 Euro;
+- 3. für die an die Netzebene 5 angeschlossenen Netznutzer 17 002,31 Euro;
+- 4. für die an der Netzebene 6 angeschlossenen Netznutzer 1 046,30 Euro;
+- 5. für die an der Netzebene 7 angeschlossenen Netznutzer 35,97 Euro.
+(3) Divergieren Einspeise- und Bezugsleistung an einem Zählpunkt in dem Maße, dass bei alleiniger Betrachtung der Bezugsleistung der Anschluss an eine andere Netzebene als an die tatsächlich angeschlossene Netzebene erfolgen würde, ist für die Höhe der Erneuerbaren-Förderpauschale die fiktive Netzebene der Bezugsleistung ausschlaggebend.
+(4) Bei einer Nutzung des Netzes von weniger als einem Kalenderjahr ist pro angefangenem Kalendermonat ein Zwölftel der jeweiligen Erneuerbaren-Förderpauschale gemäß Abs. 2 und 3 zu entrichten.
+(5) Reduziert sich bei Endverbrauchern, die auf der Netzebene 5 oder 6 angeschlossen sind, die bezogene Strommenge für zumindest drei aufeinanderfolgende Monate eines Kalenderjahres um mehr als 80% der in den vergangenen sechs Monaten vor Beginn des reduzierten Bezugszeitraums durchschnittlich bezogenen Strommenge, ist der die Monate des reduzierten Strombezugs, maximal jedoch neun Monate betreffende Anteil der Erneuerbaren-Förderpauschale auf Antrag in einem Ausmaß von 80% rückzuvergüten. Der Anspruch auf Rückvergütung besteht nur, wenn die Anlage ferngesteuert regelbar ist und mit einem Lastprofilzähler oder unterhalb der Grenze des § 17 Abs. 2 ElWOG 2010 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 ElWOG 2010 ausgestattet ist. Der Antrag auf Rückvergütung ist nach Ablauf des betreffenden Kalenderjahres bis zum 31. März des Folgejahres beim Netzbetreiber einzubringen, der hiefür auf ein Antragsformular auf seiner Internetseite bereitzustellen hat. Der Netzbetreiber hat den Antrag zu prüfen und bei Vorliegen der Voraussetzungen die Rückvergütung durch die Ökostromabwicklungsstelle zu veranlassen.
+(6) Bei Schließungen von Betriebsstätten gemäß § 20 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, oder gemäß einer auf Grundlage des § 3 COVID19-Maßnahmengesetzes, BGBl. I Nr. 12/2020, erlassenen Verordnung, ist für den Zeitraum der Schließung keine Erneuerbaren-Förderpauschale zu entrichten. Der Beginn und das Ende der Betriebsschließung sind dem Netzbetreiber anzuzeigen.
+(7) Für die dem Kalenderjahr 2023 folgenden Jahre hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort die für die einzelnen Netzebenen geltenden Erneuerbaren-Förderpauschalen alle drei Jahre mit Verordnung neu festzusetzen. Dabei sind die in Abs. 2 ausgewiesenen Erneuerbaren-Förderpauschalen im gleichen Verhältnis derart anzupassen, dass 38% der für Förderungen nach diesem Bundesgesetz und dem ÖSG 2012 sowie des gemäß § 71 Abs. 2 Z 2 festgelegten Anteils für Förderungen nach dem 3. Teil dieses Bundesgesetzes erforderlichen Mittel durch die aus der Verrechnung der Erneuerbaren-Förderpauschale vereinnahmten Mittel abgedeckt werden.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR40236728","since":"2021-07-28"} -->
+
+**Einhebung der Erneuerbaren-Förderpauschale**
+§ 74. (1) Die Erneuerbaren-Förderpauschale ist von den Netzbetreibern den Endverbrauchern in Rechnung zu stellen und vierteljährlich an die Ökostromabwicklungsstelle abzuführen. Die Ökostromabwicklungsstelle ist berechtigt, die Erneuerbaren-Förderpauschale vorab zu pauschalieren und vierteljährlich gegen nachträgliche Abrechnung einzuheben. Die Netzbetreiber und die mit der Verrechnung betraute Stelle haben der Ökostromabwicklungsstelle sämtliche für die Bemessung und Pauschalierung der Erneuerbaren-Förderpauschale erforderlichen Daten und sonstigen Informationen zur Verfügung zu stellen.
+(2) Die Erneuerbaren-Förderpauschale ist auf den Rechnungen für die Netznutzung gesondert auszuweisen bzw. gesondert zu verrechnen.
+(3) Bei Nichtbezahlung der Erneuerbaren-Förderpauschale durch Endverbraucher sind die Netzbetreiber verpflichtet, die erforderlichen Maßnahmen zur außergerichtlichen oder gerichtlichen Einbringung der Erneuerbaren-Förderpauschale zu ergreifen. In Streitigkeiten zwischen Netzbetreibern und Endverbrauchern sowie der Ökostromabwicklungsstelle und Netzbetreibern, insbesondere auf Leistung der Erneuerbaren-Förderpauschale, entscheiden die ordentlichen Gerichte.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40236729","since":"2021-07-28"} -->
+
+**Erneuerbaren-Förderbeitrag**
+§ 75. (1) Zur Abdeckung der für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 sowie der anteiligen Abdeckung der für Förderungen nach dem 3. Teil dieses Bundesgesetzes erforderlichen Mittel, abzüglich der durch die Erneuerbaren-Förderpauschale vereinnahmten Mittel, ist von allen an das öffentliche Elektrizitätsnetz angeschlossenen Endverbrauchern ein Erneuerbaren-Förderbeitrag im Verhältnis zu den jeweilig zu entrichtenden Netznutzungs- und Netzverlustentgelten zu leisten. Die ausschließliche Entnahme von elektrischer Energie zur Aufrechterhaltung der Funktionsfähigkeit von Stromerzeugungsanlagen gilt nicht als Endverbrauch im Sinne dieser Bestimmung. Von der Pflicht zur Leistung des Erneuerbaren-Förderbeitrags ausgenommen sind Pumpspeicherkraftwerke und Betreiber von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, sofern die Anlage eine Mindestleistung von 1 MW aufweist, ausschließlich erneuerbare Elektrizität bezieht und nicht in das Gasnetz einspeist.
+(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort jährlich im Vorhinein durch Verordnung einen Erneuerbaren-Förderbeitrag festzulegen. Auf eine bundesweit gleichförmige Belastung der Endkunden je Netzebene ist bei der Berechnung der Zuschläge Bedacht zu nehmen. Unterjährige Anpassungen sind zulässig.
+(3) Der Erneuerbaren-Förderbeitrag ist von den Netzbetreibern in Rechnung zu stellen und gemeinsam mit dem jeweiligen Systemnutzungsentgelt von den an ihre Netze angeschlossenen Endverbrauchern einzuheben. Die Mittel sind in der von der Verordnung gemäß Abs. 2 festgesetzten Höhe von den Netzbetreibern monatlich an die Ökostromabwicklungsstelle abzuführen. Die Ökostromabwicklungsstelle ist berechtigt, den Erneuerbaren-Förderbeitrag vorab zu pauschalieren und monatlich gegen nachträgliche Abrechnung einzuheben. Die Netzbetreiber und die mit der Verrechnung betraute Stelle haben der Ökostromabwicklungsstelle sämtliche für die Bemessung des Erneuerbaren-Förderbeitrags erforderlichen Daten und sonstigen Informationen zur Verfügung zu stellen.
+(4) Der Erneuerbaren-Förderbeitrag ist auf den Rechnungen für die Netznutzung gesondert auszuweisen bzw. gesondert zu verrechnen.
+(5) Bei der Ermittlung des vom Endverbraucher zu zahlenden Erneuerbaren-Förderbeitrags bleiben innerhalb einer Erneuerbare-Energie-Gemeinschaft erzeugte und verbrauchte Mengen außer Betracht.
+(6) Bei Nichtbezahlung des Erneuerbaren-Förderbeitrags durch Endverbraucher sind die Netzbetreiber verpflichtet, die erforderlichen Maßnahmen zur außergerichtlichen oder gerichtlichen Einbringung des Erneuerbaren-Förderbeitrags zu ergreifen. In Streitigkeiten zwischen Netzbetreibern und Endverbrauchern sowie der Ökostromabwicklungsstelle und Netzbetreibern, insbesondere auf Leistung des Erneuerbaren-Förderbeitrags, entscheiden die ordentlichen Gerichte.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR40236730","since":"2021-07-28"} -->
+
+**Grüngas-Förderbeitrag**
+§ 76. (1) Zur anteiligen Abdeckung der Aufwendungen der Servicestelle für erneuerbare Gase und der für Förderungen nach dem 3. Teil dieses Bundesgesetzes erforderlichen Mittel ist von allen an das öffentliche Gas-Verteilernetz angeschlossenen Endverbrauchern ein Grüngas-Förderbeitrag im Verhältnis zum jeweilig zu entrichtenden Netznutzungsentgelt zu leisten. Auch Beiträge aus Bundesmitteln können zur Abdeckung der Aufwendungen herangezogen werden und sind bei der Bemessung des Grüngas-Förderbeitrags zu berücksichtigen. Zusätzlich können auch Unionsmittel, insbesondere auf Grundlage der Verordnung (EU) 2021/241 zur Einrichtung der Aufbau- und Resilienzfazilität, ABl. Nr. L 57 vom 18.02.2021 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 06.05.2021 S. 25, herangezogen werden; diese sind bei der Bemessung des Grüngas-Förderbeitrags nicht zu berücksichtigen.
+(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort jährlich im Vorhinein durch Verordnung einen Grüngas-Förderbeitrag festzulegen. Auf eine bundesweit gleichförmige Belastung der Endverbraucher je Netzebene ist bei der Berechnung der Zuschläge Bedacht zu nehmen. Unterjährige Anpassungen sind zulässig.
+(3) Der Grüngas-Förderbeitrag ist von den Netzbetreibern in Rechnung zu stellen und gemeinsam mit dem jeweiligen Systemnutzungsentgelt von den an ihren Netzen angeschlossenen Endverbrauchern einzuheben. Die Mittel sind in der von der Verordnung gemäß Abs. 2 festgesetzten Höhe von den Netzbetreibern monatlich an die EAGFörderabwicklungsstelle abzuführen. Die EAGFörderabwicklungsstelle ist berechtigt, den Grüngas-Förderbeitrag vorab zu pauschalieren und monatlich gegen nachträgliche Abrechnung einzuheben. Die Netzbetreiber und die mit der Verrechnung betraute Stelle haben der EAGFörderabwicklungsstelle sämtliche für die Bemessung des Grüngas-Förderbeitrags erforderlichen Daten und sonstigen Informationen zur Verfügung zu stellen.
+(4) Der Grüngas-Förderbeitrag ist auf den Rechnungen für die Netznutzung gesondert auszuweisen bzw. gesondert zu verrechnen.
+(5) Bei der Ermittlung des vom Endverbraucher zu zahlenden Grüngas-Förderbeitrags bleiben innerhalb einer Erneuerbare-Energie-Gemeinschaft erzeugte und verbrauchte Mengen außer Betracht.
+(6) Bei Nichtbezahlung des Grüngas-Förderbeitrags durch Endverbraucher sind die Netzbetreiber verpflichtet, die erforderlichen Maßnahmen zur außergerichtlichen oder gerichtlichen Einbringung des Grüngas-Förderbeitrags zu ergreifen. In Streitigkeiten zwischen Netzbetreibern und Endverbrauchern sowie der EAGFörderabwicklungsstelle und Netzbetreibern, insbesondere auf Leistung des Grüngas-Förderbeitrags, entscheiden die ordentlichen Gerichte.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40236731","since":"2021-07-28"} -->
+
+**Fördermittelkonto**
+§ 77. (1) Zur Verwaltung der Fördermittel für Förderungen nach diesem Bundesgesetz hat die EAGFörderabwicklungsstelle ein Konto einzurichten. Dabei sind für Fördermittel nach dem 2. Teil und nach dem 3. Teil dieses Bundesgesetzes jeweils getrennte Rechnungskreise zu führen.
+(2) Die EAGFörderabwicklungsstelle hat die Mittel zinsbringend zu veranlagen. Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, der Regulierungsbehörde sowie den herangezogenen Sachverständigen ist jederzeit Einsicht in sämtliche Unterlagen zu gewähren.
+(3) Die EAGFörderabwicklungsstelle hat die Mittel für Tätigkeiten gemäß § 65 vierteljährlich an die Servicestelle für erneuerbare Gase zu überweisen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR40236732","since":"2021-07-28"} -->
+
+**Zuweisung von Technologiefördermitteln an die Länder**
+§ 78. (1) Den Ländern ist zur Förderung der Erzeugung von Energie aus erneuerbaren Quellen ein Betrag von acht Millionen Euro jährlich zur Verfügung zu stellen. Davon sind vier Millionen Euro nach dem Verhältnis der Abgabe von elektrischer Energie aus öffentlichen Netzen an Endverbraucher im jeweiligen Land in einem Kalenderjahr und vier Millionen Euro im Verhältnis des jährlichen Zubaus an Erzeugungsleistung von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen gegenüber dem jährlichen Gesamtzubau zu bemessen.
+(2) Die Mittel gemäß Abs. 1 sind zusätzlich zu den Förderungen nach diesem Bundesgesetz so einzusetzen, dass sie zur Erreichung der Ziele gemäß § 4 beitragen. Eine weitere Eingrenzung des Verwendungszwecks kann bei mangelhafter Erreichung der Ziele gemäß § 4 durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort erfolgen.
+(3) Über den Einsatz dieser Mittel ist von jedem Land getrennt an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie an die Regulierungsbehörde bis spätestens 30. Juni des Folgejahres ein schriftlicher Bericht vorzulegen und zu veröffentlichen. In diesem Bericht sind jedenfalls die unterstützten Projekte mit ihrer Leistung, Technologie und jährlichen Erzeugungsmenge und Treibhausgaseinsparungen jeweils mit Angabe des Unterstützungsausmaßes anzugeben. Die Treibhausgaseinsparungen sind vorab von einer nach dem Akkreditierungsgesetz 2012 (AkkG 2012), BGBl. I Nr. 28/2012, für relevante Fachgebiete zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle zu bestätigen. Bei unvollständiger oder mangelhafter Berichterstattung hat die Auszahlung weiterer Technologiefördermittel bis zur Vorlage eines ordnungsgemäßen Berichts zu unterbleiben.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40236733","since":"2021-07-28"} -->
+
+**6. Teil**
+**Erneuerbare-Energie-Gemeinschaften**
+**Allgemeine Bestimmungen**
+§ 79. (1) Eine Erneuerbare-Energie-Gemeinschaft darf Energie aus erneuerbaren Quellen erzeugen, die eigenerzeugte Energie verbrauchen, speichern oder verkaufen. Weiters darf sie im Bereich der Aggregierung tätig sein und andere Energiedienstleistungen erbringen. Die für die jeweilige Tätigkeit geltenden Bestimmungen sind zu beachten. Die Rechte und Pflichten der teilnehmenden Netzbenutzer, insbesondere die freie Lieferantenwahl, bleiben dadurch unberührt.
+(2) Mitglieder oder Gesellschafter einer Erneuerbare-Energie-Gemeinschaft dürfen natürliche Personen, Gemeinden, Rechtsträger von Behörden in Bezug auf lokale Dienststellen und sonstige juristische Personen des öffentlichen Rechts oder kleine und mittlere Unternehmen sein. Eine Erneuerbare-Energie-Gemeinschaft hat aus zwei oder mehreren Mitgliedern oder Gesellschaftern zu bestehen und ist als Verein, Genossenschaft, Personen- oder Kapitalgesellschaft oder ähnliche Vereinigung mit Rechtspersönlichkeit zu organisieren. Ihr Hauptzweck darf nicht im finanziellen Gewinn liegen; dies ist, soweit es sich nicht schon aus der Gesellschaftsform ergibt, in der Satzung festzuhalten. Die Erneuerbare-Energie-Gemeinschaft hat ihren Mitgliedern oder den Gebieten, in denen sie tätig ist, vorrangig ökologische, wirtschaftliche oder sozialgemeinschaftliche Vorteile zu bringen. Die Teilnahme an einer ErneuerbareEnergieGemeinschaft ist freiwillig und offen, im Fall von Privatunternehmen darf die Teilnahme nicht deren gewerbliche oder berufliche Haupttätigkeit sein.
+(3) Die Regulierungsbehörde hat bis zum Ende des ersten Quartals 2024 eine Kosten-Nutzen-Analyse zu veröffentlichen, die auf Basis nachvollziehbarer Daten unter Berücksichtigung der Evaluierung gemäß § 91 Abs. 3 Aufschluss darüber zu geben hat, ob eine angemessene und ausgewogene Beteiligung der Erneuerbare-Energie-Gemeinschaften sowie Bürgerenergiegemeinschaften gemäß § 16b ElWOG 2010 an den Systemkosten sichergestellt ist. Dies schließt insbesondere die Kosten für Ausgleichsenergie ein, für welche die Regulierungsbehörde gegebenenfalls Vorschläge zur verursachergerechten Aufteilung zu unterbreiten hat. Netzbetreiber, Erneuerbare-Energie-Gemeinschaften und Bürgerenergiegemeinschaften gemäß § 16b ElWOG 2010 haben der Regulierungsbehörde die zu diesem Zweck notwendigen Daten zu übermitteln.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40236734","since":"2021-07-28"} -->
+
+**Förderungen für Erneuerbare-Energie-Gemeinschaften**
+§ 80. (1) Anlagen von ErneuerbareEnergieGemeinschaften können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 2. Hauptstücks des 2. Teils und dem 3. Teil gefördert werden. Die ErneuerbareEnergieGemeinschaft hat für jede von ihr betriebene Anlage, gegebenenfalls samt Stromspeicher, jeweils einen Antrag gemäß § 55 in Verbindung mit § 56, § 56a, § 57 oder § 57a bzw. gemäß § 59 in Verbindung mit § 60, § 61 oder § 62 einzubringen.
+(2) Innerhalb einer ErneuerbareEnergieGemeinschaft erzeugte, jedoch nicht verbrauchte Strommengen können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 1. Hauptstücks des 2. Teils bis zu einem Ausmaß von maximal 50% der innerhalb einer ErneuerbareEnergieGemeinschaft insgesamt erzeugten Strommenge durch Marktprämie gefördert werden. Die Berechnung der Marktprämie erfolgt auf Basis der von einer ErneuerbareEnergieGemeinschaft vermarkteten und in das öffentliche Elektrizitätsnetz eingespeisten Strommenge. Für die von den Mitgliedern oder Gesellschaftern verbrauchten oder diesen zugeordneten Erzeugungsmengen gebührt keine Marktprämie.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR40236735","since":"2021-07-28"} -->
+
+**7. Teil**
+**Herkunftsnachweise für erneuerbare Energie**
+**1. Hauptstück**
+**Allgemeine Bestimmungen**
+**Herkunftsnachweisdatenbank**
+§ 81. (1) Für die Ausstellung, die Überwachung der Übertragung und Entwertung der Herkunftsnachweise wird die Regulierungsbehörde als zuständige Stelle benannt. Die Regulierungsbehörde hat für die Zwecke dieser Bestimmung eine automationsunterstützte Datenbank (Herkunftsnachweisdatenbank) einzurichten.
+(2) Ans öffentliche Netz angeschlossene Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen sind vom Anlagenbetreiber, einem Anlagenbevollmächtigten oder durch einen vom Anlagenbetreiber beauftragten Dritten bis zur Inbetriebnahme der Anlage in der Herkunftsnachweisdatenbank der Regulierungsbehörde gemäß Abs. 1 zu registrieren. Bei bestehenden Anlagen ist die Registrierung binnen drei Monaten ab Inkrafttreten dieses Bundesgesetzes vorzunehmen. Bei der Registrierung sind folgende Mindestangaben erforderlich:
+- 1. Anlagenbetreiber und Anlagenbezeichnung;
+- 2. Standort der Anlage;
+- 3. die Art und Engpassleistung der Anlage;
+- 4. die Zählpunktnummer;
+- 5. Bezeichnung des Netzbetreibers, an dessen Netz die Anlage angeschlossen ist;
+- 6. die Menge der erzeugten Energie;
+- 7. die eingesetzten Energieträger;
+- 8. Art und Umfang von Investitionsbeihilfen;
+- 9. Art und Umfang etwaiger weiterer Förderungen;
+- 10. Datum der Inbetriebnahme der Anlage;
+- 11. Datum der Außerbetriebnahme der Anlage.
+Die Angaben sind durch den abgeschlossenen Netzzugangsvertrag sowie weitere geeignete Nachweise zu belegen. Die Regulierungsbehörde ist berechtigt, zur Überprüfung der übermittelten Informationen entsprechende Unterlagen nachzufordern; hierzu zählen insbesondere Anlagenaudits und Anlagenbescheide. Eine indirekte Übermittlung von Daten und Informationen für Anlagen, die erneuerbares Gas produzieren, durch den Bilanzgruppenkoordinator oder durch sonstige vom Anlagenbetreiber beauftragte Dritte, ist zulässig.
+(3) Der Bilanzgruppenkoordinator oder die Netzbetreiber, an deren Netze Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen angeschlossen sind, haben auf Verlangen des Anlagenbetreibers durch monatliche Eingabe der in das öffentliche Netz eingespeisten Nettoerzeugungsmengen in der Herkunftsnachweisdatenbank die Ausstellung von Herkunftsnachweisen durch die Regulierungsbehörde anzufordern.
+(4) Die Netzbetreiber haben Anlagenbetreiber beim Netzzutritt über deren Registrierungspflicht in der Herkunftsnachweisdatenbank zu informieren. Fehlende oder mangelhafte Eintragungen sind vom Netzbetreiber an die Regulierungsbehörde zu melden.
+(5) Vorgaben für technische Spezifikationen können von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung festgelegt werden.
+(6) Die Anlagenbetreiber haften für die Richtigkeit ihrer Angaben über die eingesetzten Energieträger.
+(7) Die EAGFörderabwicklungsstelle, die Länder, die Netzbetreiber, der Bilanzgruppenkoordinator, die Erzeuger und die Händler sind verpflichtet, der Regulierungsbehörde die für die Administration und Abwicklung der Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen notwendigen Daten, wie insbesondere Anlagen- und Betreiberdaten sowie Einspeisemengen, auf Verlangen zur Verfügung zu stellen. Diese Datenbekanntgaben können mittels automationsunterstützter Datenverarbeitung und -übermittlung erfolgen.
+(8) Die Regulierungsbehörde stellt eine ordnungsgemäße Abwicklung der Datentransfers zwischen der Herkunftsnachweisdatenbank sowie der von der Umweltbundesamt GmbH betriebenen elektronischen Datenerfassung sämtlicher nachhaltiger Biokraftstoffe gemäß der Kraftstoffverordnung 2012, BGBl. II Nr. 398/2012, in der Fassung BGBl. II Nr. 630/2020, und des Bilanzgruppenkoordinators gemäß § 85 GWG 2011 sicher, um Doppelzählungen auszuschließen.
+(9) Die in der Herkunftsnachweisdatenbank der Regulierungsbehörde registrierten Betreiber einer Erzeugungsanlage werden von der Regulierungsbehörde in einem Anlagenregister veröffentlicht. Dabei werden folgende Daten öffentlich zugänglich gemacht:
+- 1. zum Einsatz kommende Energiequellen;
+- 2. installierte Leistung der Anlage;
+- 3. Jahreserzeugung;
+- 4. technische Eigenschaften der Anlage und
+- 5. Postleitzahl des Standortes der Anlage, sofern durch die Angabe der Postleitzahl die Identifizierung des Anlagenbetreibers nicht möglich ist; andernfalls ist das Bundesland anzugeben.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40236736","since":"2021-07-28"} -->
+
+**Eigenversorgung und die Erzeugung von Energie außerhalb des öffentlichen Netzes**
+§ 82. (1) Betreiber von Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen, die Energie für die Eigenversorgung erzeugen oder die erzeugte Energie nicht oder nur teilweise in das öffentliche Netz einspeisen, haben ihre Anlagen in der Herkunftsnachweisdatenbank der Regulierungsbehörde gemäß § 81 Abs. 1 zu registrieren. Hinsichtlich der Registrierung gelten die Bestimmungen des § 81 Abs. 2.
+(2) Der Eigenversorgungsanteil ist bei Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen mit einer Engpassleistung von mehr als 100 kW mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 ElWOG 2010 zu messen. Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen, deren Engpassleistung in Summe weniger als 0,8 kW pro Anlage eines Netzbenutzers beträgt (Kleinsterzeugungsanlagen), und Notstromaggregate sind von der Registrierungspflicht nach Abs. 1 nicht erfasst.
+(3) Bei Anlagen zur Erzeugung von Gas aus erneuerbaren Quellen, das nicht in das öffentliche Netz eingespeist wird (Inselanlagen), erfolgt die Messung mittels intelligenter Messgeräte gemäß § 7 Abs. 1 Z 26 GWG 2011, Lastprofilzähler gemäß § 7 Abs. 1 Z 35 GWG 2011 oder Verbrauchsaufzeichnungsmessgeräte gemäß § 2 Z 10 Lastprofilverordnung 2018, BGBl. II Nr. 338/2018.
+(4) Sind bestehende Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen nicht mit einem intelligenten Messgerät oder Anlagen zur Erzeugung von Gas aus erneuerbaren Quellen nicht mit einem intelligenten Messgerät, Lastprofilzähler oder Verbrauchsaufzeichnungsmessgerät (Abs. 3) ausgestattet, sind diese binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes zu installieren. Der Zählerstand der in einem Kalenderjahr erzeugten und verbrauchten Energiemenge ist vom Anlagenbetreiber oder von einem vom Anlagenbetreiber beauftragten Dienstleister einmal jährlich an die Regulierungsbehörde zu melden.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40236737","since":"2021-07-28"} -->
+
+**Herkunftsnachweise**
+§ 83. (1) Für jede Einheit erzeugte Energie darf nur ein Herkunftsnachweis ausgestellt werden. Ein Herkunftsnachweis gilt standardmäßig für 1 MWh, wobei eine Untergliederung bis zur dritten Nachkommastelle zulässig ist.
+(2) Herkunftsnachweise gelten zwölf Monate ab der Erzeugung der betreffenden Energieeinheit. Ein Herkunftsnachweis ist nach seiner Verwendung zu entwerten. Herkunftsnachweise, die nicht entwertet wurden, werden spätestens 18 Monate nach der Erzeugung der entsprechenden Energieeinheit in der Nachweisdatenbank mit dem Status „verfallen“ versehen.
+(3) Der Herkunftsnachweis gemäß Abs. 1 hat folgende Angaben zu umfassen:
+- 1. die Menge der erzeugten Energie;
+- 2. Angaben, ob ein Herkunftsnachweis Elektrizität oder Gas, einschließlich Wasserstoff, betrifft;
+- 3. die Art und die Engpassleistung der Anlage;
+- 4. den Zeitraum und den Ort der Erzeugung;
+- 5. die eingesetzten Energieträger;
+- 6. Art von Investitionsbeihilfen;
+- 7. Art etwaiger weiterer Förderungen;
+- 8. Datum der Inbetriebnahme der Anlage;
+- 9. Ausstellungsdatum, ausstellendes Land und eindeutige Kennnummer.
+(4) Die Betreiber einer Anlage zur Erzeugung von Energie aus erneuerbaren Quellen sowie Händler, die erneuerbare Energie einem anderen Händler veräußern, sind über Verlangen des Käufers verpflichtet, die der verkauften Menge entsprechenden Herkunftsnachweise (mittels automationsunterstützter Datenverarbeitung) nachweislich diesem Käufer zu überlassen.
+(5) Bei automationsunterstützter Ausstellung der Herkunftsnachweise ist monatlich eine Bescheinigung auf Basis des ersten Clearings auszustellen und an die Anlagenbetreiber zu übermitteln.
+(6) Bei Anlagen, die erneuerbares Gas auf Basis von erneuerbarem Strom erzeugen, sind durch den Anlagenbetreiber Herkunftsnachweise und Umweltauswirkungen der Stromerzeugung auf die Gaserzeugung zu übertragen. Dazu sind die der Stromerzeugung zugrundeliegenden Herkunftsnachweise und Umweltauswirkungen reduziert um die bei der Gaserzeugung entstehenden Umwandlungsverluste anzuführen und im Strom-Nachweissystem als Energieeinsatz für die Gaskennzeichnung zu klassifizieren. Die Umwandlungsverluste gelten als Verbrauch des Sektors Energie. Diese Bestimmung gilt sinngemäß für Anlagen, die erneuerbaren Strom auf Basis von erneuerbarem Gas erzeugen.
+(7) Die Betreiber von Anlagen zur Erzeugung von Energie aus erneuerbaren Quellen, die eine Förderung nach dem 2. oder 3. Teil dieses Bundesgesetzes in Anspruch nehmen, haben die für die erneuerbare Energie generierten Herkunftsnachweise ausschließlich für die Belieferung von Kunden im Inland zu verwenden.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40236738","since":"2021-07-28"} -->
+
+**Anerkennung von Herkunftsnachweisen aus anderen Staaten**
+§ 84. (1) Herkunftsnachweise für Energie aus erneuerbaren Quellen aus Anlagen mit Standort in einem anderen EUMitgliedstaat oder einem EWRVertragsstaat gelten als Herkunftsnachweise im Sinne dieses Bundesgesetzes, wenn sie zumindest den Anforderungen des § 83 Abs. 3 entsprechen. Herkunftsnachweise für Energie aus erneuerbaren Quellen aus Anlagen mit Standort in einem Drittstaat gelten als Herkunftsnachweise im Sinne dieses Bundesgesetzes, wenn die Europäische Union mit diesem Drittstaat ein Abkommen über die gegenseitige Anerkennung von in der Union ausgestellten Herkunftsnachweisen und in diesem Drittstaat eingerichteten kompatiblen Herkunftsnachweissystemen geschlossen hat und Energie direkt ein- oder ausgeführt wird.
+(2) Im Zweifelsfall hat die Regulierungsbehörde über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung gemäß Abs. 1 vorliegen.
+(3) Die Regulierungsbehörde kann durch Verordnung Staaten benennen, in denen Herkunftsnachweise für Energie aus erneuerbaren Quellen die Voraussetzungen gemäß Abs. 1 erfüllen.
+(4) Betreffend die Anerkennbarkeit von Herkunftsnachweisen für die Zwecke der Stromkennzeichnung sind die Bedingungen in der Verordnung gemäß § 79 Abs. 11 ElWOG 2010 festzulegen. Für die Zwecke der Gaskennzeichnung sind die Bedingungen in der Verordnung gemäß § 130 Abs. 8 GWG 2011 festzulegen.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40236739","since":"2021-07-28"} -->
+
+**2. Hauptstück**
+**Besondere Bestimmungen für erneuerbares Gas**
+**Grüngassiegel**
+§ 85. (1) Grüngassiegel dienen dem Nachweis der Erreichung der Grün-Gas-Quote gemäß § 87.
+(2) Herkunftsnachweise für erneuerbares Gas und Grünzertifikate für Gas gemäß § 86 können mit einem Grüngassiegel versehen werden. Die Ausstellung der Grüngassiegel erfolgt durch die Regulierungsbehörde.
+(3) Ein Grüngassiegel ist auszustellen, wenn erneuerbares Gas aus erneuerbarer Energie hergestellt wird, die auf das nationale Erneuerbare-Referenzziel der Republik Österreich gemäß Art. 3 Abs. 2 der Richtlinie (EU) 2018/2001 angerechnet werden kann. Wird Gas aus Energie in Form von Biomasse-Brennstoffen hergestellt, so hat sie außerdem den Nachhaltigkeitsanforderungen und den Kriterien für Treibhausgaseinsparungen gemäß § 6 Abs. 2 und 3 zu entsprechen.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40236740","since":"2021-07-28"} -->
+
+**Grünzertifikate für Gas, das nicht in das öffentliche Netz eingespeist wird**
+§ 86. (1) Grünzertifikate für Gas dienen dem Nachweis der Produktion von nicht in das öffentliche Netz eingespeistem erneuerbarem Gas, welches im Endverbrauch eingesetzt oder stofflich genutzt wird.
+(2) Grünzertifikate für Gas werden in der Herkunftsnachweisdatenbank der Regulierungsbehörde generiert und gelistet. Die Ausstellung eines Grünzertifikates für Gas schließt die Ausstellung eines Herkunftsnachweises nach dem 1. Hauptstück dieses Teils aus.
+(3) Grünzertifikate für Gas mit Grüngassiegel können auf die Grün-Gas-Quote gemäß § 87 angerechnet werden. Sie sind ausschließlich für den Zweck der Anrechnung auf die Grün-Gas-Quote unter den Verpflichteten handelbar.
+(4) Für jede erzeugte Einheit erneuerbares Gas, die nicht in das öffentliche Netz eingespeist wurde, darf nur ein Grünzertifikat für Gas ausgestellt werden. Ein Grünzertifikat für Gas gilt standardmäßig für 1 MWh, wobei eine Untergliederung bis zur dritten Nachkommastelle zulässig ist.
+(5) Grünzertifikate gelten zwölf Monate ab der Erzeugung der betreffenden Energieeinheit. Ein Grünzertifikat ist nach seiner Verwendung zu entwerten. Grünzertifikate für Gas, die nicht entwertet wurden, werden spätestens 18 Monate nach Erzeugung der entsprechenden Energieeinheit mit dem Status „verfallen“ versehen.
+(6) Das Grünzertifikat für Gas hat folgende Angaben zu umfassen:
+- 1. die erzeugte Menge in MWh;
+- 2. die Art und die Engpassleistung der Anlage;
+- 3. den Zeitraum und den Ort der Erzeugung;
+- 4. die eingesetzten Energieträger;
+- 5. Art von Investitionsbeihilfen;
+- 6. Art etwaiger weiterer Förderungen;
+- 7. Datum der Inbetriebnahme der Anlage;
+- 8. Ausstellungsdatum und eindeutige Kennnummer;
+- 9. ausstellende Stelle und Land der Ausstellung;
+- 10. etwaiges Grüngassiegel.
+(7) Zusätzlich kann das Grünzertifikat für Gas noch weitere Angaben enthalten, um den Anforderungen für weitere Verwendungszwecke zu entsprechen.
+(8) Bei automationsunterstützter Ausstellung der Grünzertifikate für Gas ist monatlich eine Bescheinigung auf Basis der abgelesenen Zählerstände auszustellen und an die Anlagenbetreiber zu übermitteln.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40236741","since":"2021-07-28"} -->
+
+**Anrechnung und Nachweis der Grün-Gas-Quote**
+§ 87. (1) Sofern Versorger verpflichtet werden, einen bestimmten Anteil an verkauften Gasmengen durch erneuerbares Gas zu substituieren (Grün-Gas-Quote), ist die von den Versorgern zur Erreichung der Grün-Gas-Quote beschaffte Energiemenge an erneuerbarem Gas durch Herkunftsnachweise mit Grüngassiegel oder durch Grünzertifikate für Gas mit Grüngassiegel nachzuweisen.
+(2) Grünzertifikate für Gas mit Grüngassiegel können von jenen Versorgern auf die Grün-Gas-Quote gemäß Abs. 1 angerechnet werden, die
+- 1. selbst eine Produktionsstätte für erneuerbares Gas betreiben oder
+- 2. die Kontrolle im Sinne des § 7 Abs. 1 Z 30 GWG 2011 über den Betreiber einer Anlage für erneuerbares Gas haben oder
+- 3. ein Grünzertifikat für Gas mit Grüngassiegel von einem Versorger nach Z 1 oder Z 2 erworben haben.
+(3) Auf die Grün-Gas-Quote sind nicht anzurechnen:
+- 1. Grünzertifikate für Gas aus Anlagen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bereits in Betrieb sind;
+- 2. Grünzertifikate für Gas aus Anlagen, die Biomasse in Form von biologisch abbaubaren Abfällen und/oder Reststoffen einsetzen, die am selben Standort bei anderen industriellen Produktionsprozessen angefallen sind.
+(4) Unbeschadet des Abs. 2 Z 3 sind Grünzertifikate für Gas nicht auf Dritte übertragbar.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR40236742","since":"2021-07-28"} -->
+
+**3. Hauptstück**
+**Besondere Bestimmungen für erneuerbare Fernwärme und Fernkälte**
+**Nachweis über den Anteil erneuerbarer Energie**
+§ 88. (1) Betreiber von Fernwärme- oder Fernkälteanlagen mit mehr als 250 Kunden oder 3 GWh Wärmeabsatz pro Jahr je zusammenhängendem Fernwärme- oder Fernkältenetz sind verpflichtet, am Ende jedes Geschäftsjahres eine Aufschlüsselung über die Art der von ihnen in Heizwerken und KWKAnlagen eingesetzten Brennstoffe sowie den Anteil der in das Netz eingespeisten Abwärme oder kälte auf ihrer Internetseite zu veröffentlichen. Die Aufschlüsselung hat zumindest in Form einer prozentmäßigen Aufschlüsselung der Primärenergieträger in erneuerbare Energie, Abwärme und -kälte, fossile Energie oder sonstige Energieträger zu erfolgen.
+(2) Die Informationen gemäß Abs. 1 müssen den Kunden einmal jährlich auf oder als Anhang zur Jahresabrechnung zur Verfügung gestellt werden.
+(3) Die Informationen gemäß Abs. 1 sind vorab von der nach dem AkkG 2012 für relevante Fachgebiete zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle zu bestätigen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR40236743","since":"2021-07-28"} -->
+
+**Preistransparenz**
+§ 89. (1) Abgeber im Sinne des § 2 Z 3 des Heiz- und Kältekostenabrechnungsgesetzes (HeizKG), BGBl. Nr. 827/1992, mit mehr als 30 Abnehmern gemäß § 2 Z 4 HeizKG sind verpflichtet, die gegenüber Verbrauchern im Sinne des § 1 Abs. 1 Z 2 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, und Kleinunternehmen für die Lieferung von Wärme und/oder Kälte zur Anwendung kommenden Tarife einmal jährlich an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden. Dabei sind die in den Tarifen enthaltenen Preiskomponenten (Arbeitspreis, Grundpreis und Messpreis), einmalige Gebühren für den Anschluss oder die Montage, für die Abschaltung und Wiederinbetriebnahme, Kosten der Verbrauchserfassung und der Erstellung von Abrechnungen sowie Mahnspesen getrennt darzustellen. Zur Anwendung kommende Preisgleitklauseln und darin bezogene Indizes sind ebenso getrennt auszuweisen.
+(2) Die Datenerhebung und Datenübertragung kann in einem gängigen elektronischen Format erfolgen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist berechtigt, zur Überprüfung der übermittelten Informationen entsprechende Unterlagen nachzufordern.
+(3) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Informationen gemäß Abs. 1 getrennt für jeden Abgeber im Sinne des § 2 Z 3 HeizKG auf ihrer Internetseite zu veröffentlichen und zumindest einmal jährlich zu aktualisieren.
+(4) Zur Erfüllung der Aufgaben nach dieser Bestimmung kann sich die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eines Dritten, mit Ausnahme der Regulierungsbehörde, bedienen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40236744","since":"2021-07-28"} -->
+
+**8. Teil**
+**Monitoring, Berichte und Transparenz**
+**EAGMonitoringbericht**
+§ 90. (1) Die Regulierungsbehörde hat die Erreichung der Ziele gemäß § 4 laufend zu überwachen und Entwicklungen aufzuzeigen, welche der Erreichung der Ziele hinderlich sind.
+(2) Die Regulierungsbehörde hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, dem Nationalrat sowie dem Energiebeirat jährlich bis zum 30. September einen Bericht über die Erreichung der Ziele dieses Gesetzes und damit zusammenhängende wesentliche Aspekte vorzulegen. Der Bericht hat insbesondere zu enthalten:
+- 1. detaillierte Informationen über die Entwicklung und den Stand des Ausbaus der erneuerbaren Energien unter Angabe des jährlichen Brutto- und Netto-Zubaus, der in das öffentliche Netz eingespeisten Strom- und Gasmenge sowie der nicht in das öffentliche Netz eingespeisten Strom- und Gasmenge, jeweils gesamt und getrennt nach Technologie und Bundesland;
+- 2. eine Darstellung und Analyse der Strom- und Gasverbrauchsentwicklung;
+- 3. detaillierte Angaben zu den Aufwendungen für Förderungen nach diesem Bundesgesetz und dem ÖSG 2012 getrennt nach Technologie und Förderart sowie Angaben zu den Kosten für Endverbraucher;
+- 4. Angaben zum Grad der Zielerreichung gemäß § 4 Abs. 2;
+- 5. Angaben zum Grad der Zielerreichung gemäß § 4 Abs. 1 Z 7;
+- 6. Informationen zum physikalischen Strom- und Gasaustausch mit dem benachbarten Ausland (Importe und Exporte) getrennt nach Nachbarstaaten und sonstiger wesentlicher Daten aus der Betriebs- und Bestandsstatistik sowie der Statistik über erneuerbare Energieträger.
+Der Bericht ist im Anschluss von der Regulierungsbehörde in geeigneter Weise zu veröffentlichen.
+(3) Die Länder, die EAGFörderabwicklungsstelle und die Servicestelle für erneuerbare Gase sind verpflichtet, der Regulierungsbehörde die für die Erstellung des Berichts erforderlichen Daten auf Verlangen zu übermitteln.
+(4) Die Regulierungsbehörde hat bis zum Ende des ersten Quartals 2024 eine Kosten-Nutzen-Analyse zu § 73 Abs. 1 und 5, §§ 52 Abs. 2a, 54 Abs. 3, 4 und 6, 55 und 58a ElWOG 2010 sowie §§ 75 und 78a GWG 2011 zu veröffentlichen. Diese Analyse ist auf Basis nachvollziehbarer Daten zu erstellen und hat insbesondere Aufschluss darüber zu geben, ob die jeweiligen Ausnahmebestimmungen der Erreichung der Ziele dieses Bundesgesetzes gemäß § 4 dienlich sind. Dazu sind auch die Kosten der einzelnen Maßnahmen sowie die finanziellen Auswirkungen auf andere Netzbenutzer zu quantifizieren und zu bewerten.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40236745","since":"2021-07-28"} -->
+
+**Evaluierung**
+§ 91. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat das mit diesem Bundesgesetz geschaffene Fördersystem für den Ausbau erneuerbarer Energien unter Heranziehung externer Fachexperten zwei Jahre nach dessen Inkrafttreten zu evaluieren und dem Nationalrat spätestens im Dezember 2023 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Nach der erstmaligen Evaluierung hat eine Evaluierung und Berichterstattung über die Ergebnisse alle fünf Jahre zu erfolgen. Der Bericht über die Ergebnisse der Evaluierung ist von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in geeigneter Weise zu veröffentlichen.
+(2) Ausgehend von einer umfassenden Analyse der bisherigen Erfahrungen mit dem neuen Fördersystem hat die Evaluierung jedenfalls Aufschluss über folgende Aspekte zu geben:
+- 1. Stand und Entwicklung der Zielerreichung;
+- 2. Analyse der Wettbewerbsintensität, Akteursvielfalt, regionalen Verteilung der geförderten Anlagen sowie Grad der Potenzialerschließung;
+- 3. Angemessenheit der Ausschreibungsvolumen und Mittelverteilung, Höchstpreise, Fördersätze sowie Anzahl der Ausschreibungen und Fördercalls;
+- 4. Bieterverhalten;
+- 5. Auswirkungen der Befreiungsregelung gemäß § 73 Abs. 5;
+- 6. Verbesserungspotential und Anpassungsbedarf.
+(3) Die Evaluierung hat auch Erneuerbare-Energie-Gemeinschaften, Bürgerenergiegemeinschaften nach § 16b ElWOG 2010 sowie gemeinschaftliche Erzeugungsanlagen nach § 16a ElWOG 2010 abzudecken. Aus der Evaluierung hat für jede der genannten Gemeinschaftsformen insbesondere hervorzugehen:
+- 1. Stand und Entwicklung;
+- 2. Identifizierung ungerechtfertigter Hindernisse oder Einschränkungen bei der Weiterentwicklung;
+- 3. Verbesserungsvorschläge und Anpassungsbedarf. insbesondere im Hinblick auf die Praxistauglichkeit der gesetzlichen Vorgaben zum finanziellen Gewinn gemäß § 79 Abs. 2 und § 16b Abs. 2 ElWOG 2010.
+Die Netzbetreiber, die Regulierungsbehörde, Betreiber oder teilnehmende Berechtigte einer gemeinschaftlichen Erzeugungsanlage gemäß § 16a ElWOG 2010, Bürgerenergiegemeinschaften gemäß § 16b ElWOG 2010 und Erneuerbare-Energie-Gemeinschaften haben den von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie beauftragten Fachexperten die zu diesem Zweck notwendigen Daten zu übermitteln.
+(4) In der Evaluierung sind auch rechtliche und administrative Hindernisse für langfristige Verträge über den Bezug von erneuerbarem Strom zu bewerten.
+(5) Die Kosten für die Evaluierung werden aus den Mitteln gemäß § 71 Abs. 1 gedeckt und sind von der EAGFörderabwicklungsstelle nach Rechnungslegung auf das vom Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bekanntgegebene Konto zu überweisen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40236746","since":"2021-07-28"} -->
+
+**Bericht über Ausschreibung, Antragstellung und Fördercall**
+§ 92. (1) Die EAGFörderabwicklungsstelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zeitnah nach Durchführung einer jeden Ausschreibung und eines jeden Fördercalls schriftlich darüber zu berichten. Ebenso hat die EAGFörderabwicklungsstelle am Ende eines Kalenderjahres über Anträge auf Förderung durch Marktprämie nach dem 2. Teil, 1. Hauptstück, 3. Abschnitt zu berichten.
+(2) Im Bericht zu einer Ausschreibung sind jedenfalls der Gebotstermin, die jeweilige Technologie, das Ausschreibungsvolumen, der zulässige Höchstwert, die Anzahl der eingereichten Gebote, die insgesamt eingereichte Gebotsmenge, die Anzahl der Zuschläge, die insgesamt bezuschlagte Menge, die Gebotsausschlüsse und die Gründe dafür, der niedrigste und der höchste eingereichte Gebotswert, der niedrigste und der höchste Zuschlagswert, der durchschnittliche mengengewichtete Gebotswert und Zuschlagswert sowie die bezuschlagten Gebote im Einzelnen anzuführen.
+(3) Im Bericht zu einem Fördercall sind jedenfalls die Einreichfrist, die jeweilige Technologie, die ausgeschriebenen Fördermittel, die Anzahl der eingereichten Förderanträge je Kategorie, die Fördersätze und falls zutreffend die höchstzulässigen Fördersätze sowie der höchste und niedrigste angegebene Förderbedarf, der durchschnittliche mengengewichtete Förderbedarf, der höchste und niedrigste gewährte Fördersatz, der durchschnittliche mengengewichtete gewährte Fördersatz, die Ausschlüsse von Anträgen und Gründe dafür, die Anzahl der bedeckten Förderanträge insgesamt und je Kategorie, die insgesamt bedeckte Engpassleistung bzw. Speicherkapazität sowie die bedeckten Förderanträge im Einzelnen anzuführen.
+(4) Im Bericht zu Anträgen auf Förderung durch Marktprämie sind jedenfalls die jeweilige Technologie, das jährliche Vergabevolumen, der anzulegende Wert, die Anzahl der eingereichten Anträge, die insgesamt bedeckte Leistung sowie die bedeckten Anträge im Einzelnen anzuführen.
+(5) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat den Energiebeirat (§ 20 des Energie-Control-Gesetzes) mindestens einmal jährlich zusammengefasst über die eingelangten Berichte gemäß Abs. 1 zu informieren.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR40236747","since":"2021-07-28"} -->
+
+**Transparenz und Veröffentlichung gewährter Förderungen**
+§ 93. Die EAGFörderabwicklungsstelle hat dieses Bundesgesetz, alle auf Grundlage dieses Bundesgesetzes erlassenen, die Gewährung von Förderungen betreffenden Verordnungen, sowie alle gemäß diesem Bundesgesetz gewährten Förderungen, die in ihrer Gesamtheit pro Förderempfänger über 100 000 Euro liegen, unter Anführung folgender Informationen auf ihrer Internetseite zu veröffentlichen:
+- 1. den Namen des Anlagenbetreibers,
+- 2. das Land, in dem sich die Anlage befindet,
+- 3. die Form der Förderung,
+- 4. die Höhe der Förderung in ihrer Gesamtheit,
+- 5. das Datum des Vertragsabschlusses,
+- 6. das Ziel der Förderung,
+- 7. die Bewilligungsbehörde,
+- 8. soweit es sich bei dem Anlagenbetreiber um ein Unternehmen handelt, die Art des Unternehmens und dessen Hauptwirtschaftszweig sowie
+- 9. die Rechtsgrundlage, aufgrund derer die Förderung gewährt wurde.
+Die EAGFörderabwicklungsstelle hat die genannten Informationen in einem Tabellenkalkulationsformat zu veröffentlichen, das es ermöglicht, Daten zu suchen, zu extrahieren und problemlos im Internet zu veröffentlichen. Sie hat die veröffentlichten Informationen mindestens zehn Jahre ohne Einschränkungen öffentlich zugänglich und einsehbar zu halten.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR40236748","since":"2021-07-28"} -->
+
+**9. Teil**
+**Integrierter österreichischer Netzinfrastrukturplan**
+**Integrierter Netzinfrastrukturplan (NIP)**
+§ 94. (1) Zur Verwirklichung der Zieldimensionen der Energieunion hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einen integrierten Netzinfrastrukturplan zu erstellen, der als begleitende Maßnahme nach der Verordnung (EU) 2018/1999 auszurichten und einer strategischen Umweltprüfung gemäß §§ 95 und 96 zu unterziehen ist.
+(2) Der integrierte Netzinfrastrukturplan soll – unbeschadet der Kompetenzen der Länder – vor allem nach Maßgabe folgender Grundsätze ausgestaltet werden:
+- 1. Für den langfristigen und kontinuierlichen Erhalt der Versorgungssicherheit ist eine frühzeitige und laufende Modernisierung der Energieinfrastruktur, vornehmlich durch eine verbesserte Koordinierung des Netzausbaus mit dem Ausbau von Anlagen zur Erzeugung und Speicherung von Strom und Gas aus erneuerbaren Quellen, anzustreben.
+- 2. Durch zusammenschauende Betrachtung sollen bei der Planung, Errichtung und dem Betrieb von Infrastruktur spezifische Wechselwirkungen und Synergien zwischen Energieträgern, Erzeugungs- und Verbrauchssektoren genutzt werden.
+- 3. Im Zuge der Planung der erforderlichen Energieinfrastruktur sollen die Umweltprüfung gemäß § 95 durchgeführt und insbesondere Aspekte des Boden-, Gewässer- und Naturschutzes, der Raumordnung und des Verkehrs verstärkt berücksichtigt werden.
+- 4. Im Sinne der Leistbarkeit und Wettbewerbsfähigkeit für Haushalte und Unternehmen sollen die Kosten der Energieinfrastruktur in einem angemessenen Verhältnis zu ihrem Nutzen stehen.
+- 5. Um die Akzeptanz von Maßnahmen zur Errichtung der erforderlichen Energieinfrastruktur zu erhöhen, sollen alle interessierten Personen frühzeitig in die Planung eingebunden werden und entsprechende Informationen erhalten.
+(3) Der integrierte Netzinfrastrukturplan hat – unbeschadet der den Ländern zustehenden Planungsbefugnisse – mindestens folgende Inhalte und Maßnahmen zu umfassen:
+- 1. eine Bestandsaufnahme der Energieinfrastruktur unter Aufschlüsselung der Beiträge erneuerbarer Energieträger und –technologien;
+- 2. eine auf Z 1 aufbauende Abschätzung zukünftiger Entwicklungen der Energieinfrastruktur sowie der Energienachfrage, einschließlich erforderlicher Maßnahmen im Lichte der weitergehenden Dekarbonisierung des Energiesystems sowie der saisonalen Flexibilisierung und Speicherung von Strom aus erneuerbaren Energieträgern; die Bereitstellung der benötigten erneuerbaren Energie für die gesamte Volkswirtschaft in der entsprechenden Qualität und Form ist ein wesentliches Element der Planung;
+- 3. eine Abschätzung der zukünftigen Netzentwicklung elektrischer Leitungsanlagen auf Ebene der Übertragungsnetze, wobei auf eine Abstimmung mit anderen Fachplanungen zur Vermeidung oder Verringerung von Nutzungskonflikten und auf den aktuellen Forschungs- und Entwicklungsstand technologischer Varianten, einschließlich Erdverkabelungen gemäß §§ 40 Abs. 1a und 40a ElWOG 2010, zu achten ist.
+- 4. Informationen in Bezug auf Wechselwirkungen und Synergien zwischen den relevanten Energieträgern, Erzeugungs- und Verbrauchssektoren;
+- 5. eine Darstellung von Regionen, die aus energiewirtschaftlicher Sicht ein hohes Potenzial für die Errichtung von Anlageninfrastruktur zur Erzeugung, Speicherung und Konversion sowie zum Transport von Energieträgern aufweisen.
+Maßnahmen im Sinne dieses Absatzes sind insbesondere im Elektrizitätsbereich der Ausbau der Übertragungsnetzinfrastruktur sowie im Gasbereich der Ausbau der Fernleitungsnetzinfrastruktur und der Netzinfrastruktur der Netzebenen 1 bis 2.
+(4) Inhalte und Maßnahmen, die in den Zuständigkeitsbereich der Länder oder Gemeinden fallen, können nach entsprechender Akkordierung in den integrierten Netzinfrastrukturplan aufgenommen werden. Inhalte von sonstigen Plänen und Programmen, welche gemäß der Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S. 30, einer Umweltprüfung unterzogen werden müssen, dürfen nur dann in den integrierten Netzinfrastrukturplan aufgenommen werden, wenn die Umweltprüfung bereits auf Gemeinde-, Landes- oder Bundesebene von der zuständigen Behörde durchgeführt wurde. Diese Inhalte sind keiner Umweltprüfung nach § 95 zu unterziehen.
+(5) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei Erstellung des integrierten Netzinfrastrukturplans den gemäß § 37 ElWOG 2010 erstellten Netzentwicklungsplan, den gemäß § 63 GWG 2011 erstellten koordinierten Netzentwicklungsplan und die gemäß § 22 GWG 2011 erstellte langfristige und integrierte Planung sowie die Daten über potentielle Einspeisepunkte bzw. Eignungszonen für erneuerbare Gase gemäß § 18 Abs. 1 Z 12a GWG 2011 zu berücksichtigen.
+(6) Soweit dies zur Erstellung des integrierten Netzinfrastrukturplans erforderlich ist, sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß § 8 Einsicht in alle relevanten Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle einschlägigen Sachverhalte zu erteilen. Die Bundesministerin kann außerdem auf alle bei den Landesregierungen vorhandenen Daten zurückgreifen, soweit diese zur Erstellung des integrierten Netzinfrastrukturplans erforderlich sind. Dies gilt auch für Daten, die bei mit behördlichen Aufgaben beliehenen Unternehmen und Institutionen auf Grund gesetzlich vorgesehener Erhebungen vorhanden sind. Personenbezogene Daten können im integrierten Netzinfrastrukturplan und zum Zweck der durchzuführenden Umweltprüfung, Öffentlichkeitsbeteiligung und Konsultation nach §§ 95 und 96 im Einklang mit den datenschutzrechtlichen Bestimmungen verarbeitet und veröffentlicht werden.
+(7) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann nach den Grundsätzen der Zweckmäßigkeit und Sparsamkeit zur Erfüllung der Aufgaben gemäß §§ 94 bis 96 Sachverständige beiziehen und sich sonstiger Experten, beliehener Unternehmen und Institutionen bedienen.
+(8) Der integrierte Netzinfrastrukturplan ist auf einen Planungszeitraum von zehn Jahren auszulegen, bis zum 30. Juni 2023 zu veröffentlichen, danach alle fünf Jahre zu aktualisieren und auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
+(9) Anhängige Genehmigungsverfahren bleiben von diesem Bundesgesetz unberührt, wenn zum Zeitpunkt des Inkrafttretens dieser Bestimmung bereits ein Vorverfahren gemäß § 4 UVPG 2000 oder ein Genehmigungsverfahren gemäß §§ 5 ff UVPG 2000 eingeleitet wurde und eine strategische Umweltprüfung – unter unmittelbarer Anwendung der Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S 30, hinsichtlich der anzuwendenden Planungsinhalte – durchgeführt wurde oder wird.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR40236749","since":"2021-07-28"} -->
+
+**Strategische Umweltprüfung und Öffentlichkeitsbeteiligung**
+§ 95. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat eine Prüfung der erheblichen Umweltauswirkungen der geplanten Maßnahmen des integrierten Netzinfrastrukturplans durchzuführen und nach Konsultation der Umweltstellen gemäß Abs. 3 einen Umweltbericht nach Anlage 1, Teil 2 zu erstellen. In diesem Bericht werden die voraussichtlichen erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans auf die Umwelt und mögliche Alternativen, welche die Ziele und den geografischen Anwendungsbereich des integrierten Netzinfrastrukturplans berücksichtigen, ermittelt, beschrieben und bewertet.
+(2) Der Umweltbericht enthält Angaben gemäß Anlage 1, Teil 2, die vernünftigerweise verlangt werden können, und berücksichtigt den gegenwärtigen Wissensstand und aktuelle Prüfmethoden, den Inhalt und den Detaillierungsgrad des integrierten Netzinfrastrukturplans, dessen Stellung im Entscheidungsprozess sowie das Ausmaß, in dem bestimmte Aspekte zur Vermeidung von Mehrfachprüfungen auf den unterschiedlichen Ebenen dieses Prozesses am besten geprüft werden können. Vor Erstellung des Umweltberichts ist zu prüfen, welche Behörden und Stellen auf Bundes- und Landesebene in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen sind. Dazu gehören jedenfalls die gemäß Abs. 3 genannten Umweltstellen. Zur Festlegung des Umfangs und des Detaillierungsgrades des Umweltberichts zum integrierten Netzinfrastrukturplan sowie zur Identifizierung der zu berücksichtigenden Pläne für die Prüfung kumulativer Effekte wird den betroffenen Behörden und Stellen die Möglichkeit zur Abgabe einer Stellungnahme eingeräumt, wobei eine Frist von vier Wochen vorzusehen ist.
+(3) Umweltstellen kommen im Zuge der Prüfung der erheblichen Umweltauswirkungen besondere Beteiligungsrechte zu und umfassen die Behörden, die in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen sind, die Umweltanwälte der betroffenen Länder gemäß § 2 Abs. 4 UVPG 2000, anerkannte Umweltorganisationen gemäß § 19 Abs. 1 Z 7 UVPG 2000 sowie die Standortanwälte gemäß § 2 Abs. 6 UVPG 2000.
+(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat den Entwurf des integrierten Netzinfrastrukturplans und den Umweltbericht auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen; dies ist in geeigneter Form und auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bekannt zu machen. In der Bekanntmachung ist darauf hinzuweisen, dass jede Behörde, die in ihrem umweltbezogenen Aufgabenbereich von den durch die Durchführung des integrierten Netzinfrastrukturplans verursachten Umweltauswirkungen betroffen ist, jede sonstige Umweltstelle gemäß Abs. 3 sowie jede interessierte Person innerhalb von acht Wochen ab dem Zeitpunkt der Bekanntmachung beim Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine schriftliche Stellungnahme abgeben kann. Dem Energiebeirat (§ 20 des Energie-Control-Gesetzes) sind der Entwurf des integrierten Netzinfrastrukturplans und der Umweltbericht zur Stellungnahme zu übermitteln. Der Umweltbericht und die eingelangten Stellungnahmen sind bei der Erarbeitung des integrierten Netzinfrastrukturplans zu berücksichtigen.
+(5) Nach der durchgeführten strategischen Umweltprüfung hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine zusammenfassende Erklärung über die Prüfung der erheblichen Umweltauswirkungen sowie den Umweltbericht gemeinsam mit dem integrierten Netzinfrastrukturplan auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen. In der zusammenfassenden Erklärung ist darzulegen,
+- 1. wie die Umwelterwägungen in den Plan einbezogen wurden,
+- 2. wie der Umweltbericht, die eingelangten Stellungnahmen und gegebenenfalls die Ergebnisse grenzüberschreitender Konsultationen gemäß § 96 berücksichtigt wurden,
+- 3. aus welchen Gründen und nach Abwägung welcher geprüften Alternativen die Erstellung des Plans erfolgt ist und
+- 4. welche Maßnahmen zur Überwachung der erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans auf die Umwelt vorgesehen sind.
+(6) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf Grundlage der Angaben im Umweltbericht erforderliche Überwachungsmaßnahmen im Hinblick auf die erheblichen Auswirkungen der Umsetzung des integrierten Netzinfrastrukturplans festzulegen, um unter anderem frühzeitig unvorhergesehene negative Auswirkungen ermitteln zu können und erforderlichenfalls geeignete Abhilfemaßnahmen zu ergreifen. Die Ergebnisse der Überwachung sind bei der Aktualisierung des integrierten Netzinfrastrukturplans zu berücksichtigen.
+(7) Werden nur geringfügige Änderungen des integrierten Netzinfrastrukturplans vorgenommen, hat unter Berücksichtigung der Kriterien der Anlage 1, Teil 1 eine Prüfung zu erfolgen, ob die Umsetzung dieser Änderungen voraussichtlich erhebliche Umweltauswirkungen haben wird. Sofern die Umsetzung der Änderungen voraussichtlich erhebliche Umweltauswirkungen hat, ist neuerlich eine strategische Umweltprüfung durchzuführen.
+(8) Wenn keine Umweltprüfung durchgeführt wird, hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Ergebnisse der Prüfung gemäß Abs. 7 einschließlich der Gründe für die Entscheidung, keine Umweltprüfung durchzuführen, auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
+(9) Für nach Abs. 1 bis 8 erbrachte Aufwendungen gebührt kein Kostenersatz.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR40236750","since":"2021-07-28"} -->
+
+**Grenzüberschreitende Konsultationen bei einer strategischen Umweltprüfung**
+§ 96. (1) Wenn
+- 1. die Umsetzung eines integrierten Netzinfrastrukturplans voraussichtlich erhebliche Auswirkungen (nach Anlage 1, Teil 1) auf die Umwelt eines anderen Staates haben wird oder
+- 2. ein von den Auswirkungen der Durchführung eines integrierten Netzinfrastrukturplans voraussichtlich erheblich betroffener Staat ein diesbezügliches Ersuchen stellt,
+hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie diesem Staat spätestens zum jeweiligen Zeitpunkt der Bekanntmachung den Umweltbericht und den Entwurf des integrierten Netzinfrastrukturplans zu übermitteln. Dem anderen Staat ist bei der Übermittlung des Umweltberichts eine angemessene Frist für die Mitteilung, ob er an der Umweltprüfung teilnehmen will, einzuräumen.
+(2) Dem anderen Staat ist eine angemessene Frist einzuräumen, damit er den in ihrem umweltbezogenen Aufgabenbereich betroffenen Behörden und der Öffentlichkeit Gelegenheit zur Stellungnahme einräumen kann. Erforderlichenfalls sind Konsultationen über die voraussichtlichen grenzüberschreitenden Auswirkungen auf die Umwelt, welche die Durchführung des integrierten Netzinfrastrukturplans hat, und über die geplanten Maßnahmen zur Verminderung oder Vermeidung solcher Auswirkungen durchzuführen. Für die Konsultationen ist ein angemessener Zeitrahmen mit dem anderen Staat zu vereinbaren. Dem anderen Staat sind der veröffentlichte integrierte Netzinfrastrukturplan und die Erklärung gemäß § 95 Abs. 5 zu übermitteln.
+(3) Wird im Rahmen der Erstellung eines Plans oder Programms im Bereich der Energiewirtschaft in einem anderen Staat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie der Umweltbericht oder der Entwurf des Plans oder Programms übermittelt, so sind die Landeshauptmänner jener Bundesländer zu informieren, auf deren Umwelt die Durchführung des Plans bzw. Programms erhebliche Auswirkungen (nach Anlage 1, Teil 1) haben könnte. Die für die Vollziehung zuständigen Behörden haben die betroffene Öffentlichkeit im Auflageverfahren im Sinne des § 95 Abs. 4 einzubeziehen. Die eingelangten Stellungnahmen sind dem anderen Staat zu übermitteln; erforderlichenfalls sind Konsultationen mit dem anderen Staat zu führen.
+(4) Unter Staat im Sinne der Abs. 1 bis 3 ist ein Mitgliedstaat der Europäischen Union oder eine Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zu verstehen.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR40236751","since":"2021-07-28"} -->
+
+**10. Teil**
+**Sonstige Bestimmungen**
+**Zuweisung im Bedarfsfall für Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen**
+§ 97. (1) Betreiber von Anlagen zur Erzeugung von Strom aus erneuerbaren Quellen, die
+- 1. nachweisen können, dass drei Stromhändler, die diese Tätigkeit im Inland ausüben dürfen, den Abschluss eines Abnahmevertrags für Strom aus einer nach diesem Bundesgesetz geförderten Anlage zu marktüblichen Bedingungen abgelehnt haben, oder
+- 2. eine Anlage mit einer Engpassleistung unter 500 kW betreiben,
+haben gegenüber der Regulierungsbehörde den Anspruch, dass ihnen für diese Anlage ein Stromhändler zugewiesen wird.
+(2) Stromhändler, die den Abschluss eines Abnahmevertrags ablehnen, haben darüber eine schriftliche Bestätigung auszustellen.
+(3) Als Stromhändler darf nur ein Unternehmen zugewiesen werden, das entsprechend den einschlägigen bundes- und landesrechtlichen Bestimmungen zulässigerweise im Inland betrieben wird.
+(4) Die Regulierungsbehörde hat einen Stromhändler binnen einer Woche nach sachlichen, objektiven, nichtdiskriminierenden und transparenten Kriterien auszuwählen. Nähere Bestimmungen sind in den Allgemeinen Bedingungen des Bilanzgruppenkoordinators festzulegen.
+(5) Der Stromhändler, der dem Anlagenbetreiber zugewiesen wurde, ist verpflichtet, für die betreffende Anlage einen Abnahmevertrag zum Referenzmarktpreis gemäß § 12 abzuschließen.
+(6) Die Laufzeit des Abnahmevertrages gemäß Abs. 5 ist auf ein Jahr beschränkt und darf pro Anlage nur einmal abgeschlossen werden.
+(7) Solange ein Abnahmevertrag gemäß Abs. 5 besteht, darf derselbe Stromhändler keinem weiteren Anlagenbetreiber nach dieser Bestimmung zugewiesen werden.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR40236791","since":"2021-07-28"} -->
+
+**Strafbestimmungen**
+§ 98. (1) Wer seiner Verpflichtung zur Auskunft und Gewährung der Einsichtnahme gemäß § 8 nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 20 000 Euro zu bestrafen, sofern die Tat nach anderen Verwaltungsstrafbestimmungen nicht mit strengerer Strafe bedroht ist.
+(2) Wer seinen Verpflichtungen gemäß § 74 Abs. 1 und 3, § 75 Abs. 3 und 6 sowie § 76 Abs. 3 und 6 nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 75 000 Euro zu bestrafen, sofern die Tat nach anderen Verwaltungsstrafbestimmungen nicht mit strengerer Strafe bedroht ist.
+(3) Wer
+(Anm.: Z 1 tritt mit dem der Genehmigung oder Nichtuntersagung durch die Europäische Kommission gemäß Art. 108 Abs. 3 AEUV folgenden Monatsersten in Kraft)
+- 2. nach vorangegangener Mahnung durch die Regulierungsbehörde der Verpflichtung zur Registrierung in der Herkunftsnachweisdatenbank gemäß § 81 und § 82 nicht nachkommt;
+- 3. der Verpflichtung zur Anforderung der Ausstellung von Herkunftsnachweisen gemäß § 81 Abs. 3 nicht nachkommt;
+- 4. der Meldepflicht nach § 82 Abs. 4 nicht nachkommt;
+- 5. seiner Verpflichtung gemäß § 89 nicht nachkommt;
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen, sofern die Tat nach anderen Verwaltungsstrafbestimmungen nicht mit strengerer Strafe bedroht ist.
+(4) Geldstrafen, die auf Grund dieses Bundesgesetzes verhängt werden, fließen dem im Rahmen der EAGFörderabwicklungsstelle eingerichteten Konto gemäß § 77 zu.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR40236753","since":"2021-07-28"} -->
+
+**Austragung von Streitigkeiten**
+§ 99. In Streitigkeiten zwischen der EAGFörderabwicklungsstelle und Fördernehmern, Bietern und Förderwerbern entscheiden die ordentlichen Gerichte.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR40236754","since":"2021-07-28"} -->
+
+**10. Teil**
+**Übergangsbestimmungen und Inkrafttreten**
+**Allgemeine Übergangsbestimmungen**
+§ 100. (1) Anträge auf Kontrahierung zu festgelegten Einspeisetarifen für Windkraftanlagen, Wasserkraftanlagen, Anlagen auf Basis von Biomasse mit einer Engpassleistung unter 0,5 MWel sowie Anlagen auf Basis von Biogas, die auf Grundlage des ÖSG 2012 gestellt wurden und zum Zeitpunkt des Inkrafttretens des 1. Hauptstückes des 2. Teils dieses Bundesgesetzes bei der Ökostromabwicklungsstelle gereiht sind, gelten als Anträge nach dem 2. Teil, 1. Hauptstück, 3. Abschnitt dieses Bundesgesetzes.
+(2) Antragsteller von Anträgen gemäß Abs. 1 haben nach Aufforderung der EAG-Förderabwicklungsstelle die nach diesem Bundesgesetz erforderlichen Unterlagen innerhalb von zwei Monaten nachzureichen, widrigenfalls der Antrag als zurückgezogen gilt.
+(3) Anträge, mit Ausnahme von Anträgen auf Kontrahierung zu festgelegten Einspeisetarifen für Windkraftanlagen, Wasserkraftanlagen, Anlagen auf Basis von Biomasse mit einer Engpassleistung unter 0,5 MWel sowie Anlagen auf Basis von Biogas und Anträge auf Förderung durch Investitionszuschuss gemäß § 24 iVm § 25, § 26, § 27 oder § 27a ÖSG 2012, die zum Zeitpunkt des Inkrafttretens der nicht unter § 103 Abs. 2 fallenden Bestimmungen dieses Bundesgesetzes bei der Ökostromabwicklungsstelle gereiht sind, gelten als zurückgezogen. Anträge auf Förderung durch Investitionszuschuss gemäß § 24 iVm § 25, § 26, § 27 oder § 27a ÖSG 2012, die zum Zeitpunkt des Inkrafttretens der nicht unter § 103 Abs. 2 fallenden Bestimmungen dieses Bundesgesetzes bei der Ökostromabwicklungsstelle gereiht sind, gelten spätestens mit Ablauf des 31. Dezember 2023 als zurückgezogen.
+(4) Bis zum Ablauf des 31. Dezember 2021 gilt die Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie über die Bestimmung des Ökostromförderbeitrags für das Kalenderjahr 2021, BGBl. II Nr. 623/2020, als Verordnung auf Grund des § 75 Abs. 2 weiter. Für eine Anpassung der Verordnung sind die Bestimmungen dieses Bundesgesetzes maßgeblich.
+(5) Im Jahr des Inkrafttretens der unter § 103 Abs. 2 fallenden Bestimmungen reduzieren sich die jährlichen Ausschreibungsvolumen und Vergabevolumen je abgelaufenem Quartal um ein Viertel; Ausschreibungen für Photovoltaikanlagen sind abweichend von § 31 Abs. 2 zumindest einmal jährlich durchzuführen.
+(6) Im Jahr des Inkrafttretens der nicht unter § 103 Abs. 2 fallenden Bestimmungen dieses Bundesgesetzes reduzieren sich die jährlichen Fördermittel je abgelaufenem Quartal um ein Viertel; Fördercalls für Photovoltaikanlagen, die Umrüstung bestehender Biogasanlagen und die Errichtung von Anlagen zur Erzeugung von erneuerbarem Gas sind abweichend von den §§ 56 Abs. 5, 60 Abs. 5 und 61 Abs. 6 zumindest einmal jährlich durchzuführen.
+(7) Personen, die auf Grundlage des § 46 Abs. 1 ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung vor der Novelle BGBl. I Nr. 150/2021, von der Pflicht zur Entrichtung der Ökostrompauschale oder gemäß § 49 Abs. 1 ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung vor der Novelle BGBl. I Nr. 150/2021, von der Pflicht zur Entrichtung des Ökostromförderbeitrags befreit wurden, sind für den Zeitraum der zuletzt genehmigten Befreiung von der Entrichtung der Erneuerbaren-Förderpauschale, des Erneuerbaren-Förderbeitrags und des Grüngas-Förderbeitrags befreit. Die Bestimmungen des § 72 Abs. 2 bis 5 und 8 sind auf diese Personen sinngemäß anzuwenden.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR40236755","since":"2021-07-28"} -->
+
+**Vollziehung**
+§ 102. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. (Verfassungsbestimmung) Hinsichtlich § 1 und § 103 die Bundesregierung;
+- 2. hinsichtlich § 6 Abs. 3, § 33, § 36 Abs. 2 und 3, § 43, § 46 Abs. 4, § 54 Abs. 4, § 58 Abs. 1 und § 63 Abs. 1 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus;
+- 3. hinsichtlich § 6a, § 7 Abs. 4 und 6, § 31 Abs. 2 und 3, § 41 Abs. 2 und 3, § 73 Abs. 7, § 75 Abs. 2, § 76 Abs. 2, § 78 Abs. 2 und § 81 Abs. 5 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort;
+- 4. hinsichtlich § 18 Abs. 1, § 38 und § 47 Abs. 1 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der Bundesministerin für Digitalisierung und Wirtschaftsstandort und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
+- 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR40236756","since":"2021-07-28"} -->
+
+**Inkrafttreten**
+§ 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Bestimmungen des 1. Hauptstückes des 2. Teils dieses Bundesgesetzes, mit Ausnahme des § 12, sowie § 98 Abs. 3 Z 1 treten mit dem der Genehmigung oder Nichtuntersagung durch die Europäische Kommission gemäß Art. 108 Abs. 3 AEUV folgenden Monatsersten in Kraft (Anm. 1). Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
+(_________________
+Anm. 1: Nichtuntersagung erfolgte am 20.12.2021)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40236757","since":"2021-07-28"} -->
+
+**Anlage 1**
+**Strategische Umweltprüfung**
+**Teil 1, Erheblichkeit von Umweltauswirkungen**
+Kriterien für die Bestimmung der voraussichtlichen Erheblichkeit von Umweltauswirkungen sind:
+- 1. Merkmale der Pläne und Programme, insbesondere in Bezug auf
+  - a) das Ausmaß, in dem der Plan oder das Programm für Projekte und andere Tätigkeiten in Bezug auf Standort, Art, Größe und Betriebsbedingungen oder durch die Inanspruchnahme von Ressourcen einen Rahmen setzt;
+  - b) das Ausmaß, in dem der Plan oder das Programm andere Pläne und Programme — einschließlich solcher in einer Planungs- oder Programmhierarchie — beeinflusst;
+  - c) die Bedeutung des Plans oder des Programms für die Einbeziehung der Umwelterwägungen, insbesondere im Hinblick auf die Förderung der nachhaltigen Entwicklung;
+  - d) die für den Plan oder das Programm relevanten Umweltprobleme;
+  - e) die Bedeutung des Plans oder Programms für die Durchführung der Umweltvorschriften der Gemeinschaft (z. B. Pläne und Programme betreffend die Abfallwirtschaft oder den Gewässerschutz);
+- 2. Merkmale der Auswirkungen und der voraussichtlich betroffenen Gebiete, insbesondere in Bezug auf
+  - a) die Wahrscheinlichkeit, Dauer, Häufigkeit und Umkehrbarkeit der Auswirkungen;
+  - b) den kumulativen Charakter der Auswirkungen;
+  - c) den grenzüberschreitenden Charakter der Auswirkungen;
+  - d) die Risiken für die menschliche Gesundheit oder die Umwelt (z. B. bei Unfällen);
+  - e) den Umfang und die räumliche Ausdehnung der Auswirkungen (geographisches Gebiet und Anzahl der voraussichtlich betroffenen Personen);
+  - f) die Bedeutung und die Sensibilität des voraussichtlich betroffenen Gebiets aufgrund folgender Faktoren:
+    - aa) besondere natürliche Merkmale oder kulturelles Erbe,
+    - bb) Überschreitung der Umweltqualitätsnormen oder der Grenzwerte,
+    - cc) intensive Bodennutzung;
+  - g) die Auswirkungen auf Gebiete oder Landschaften, deren Status als national, unionsrechtlich oder international geschützt anerkannt ist.
+**Teil 2, Umweltbericht**
+In den Umweltbericht nach § 95 sind folgende Informationen aufzunehmen:
+- 1. eine Kurzdarstellung des Inhalts und der wichtigsten Ziele des integrierten Netzinfrastrukturplans sowie der Beziehung zu anderen relevanten Plänen und Programmen;
+- 2. die relevanten Aspekte des derzeitigen Umweltzustands und dessen voraussichtliche Entwicklung bei Nichtdurchführung des Plans;
+- 3. die Umweltmerkmale der Gebiete, die voraussichtlich erheblich beeinflusst werden;
+- 4. sämtliche derzeitigen für den Plan relevanten Umweltprobleme unter besonderer Berücksichtigung der Probleme, die sich auf Gebiete mit einer speziellen Umweltrelevanz beziehen, wie etwa die gemäß der Richtlinie 2009/147/EG oder der Richtlinie 92/43/EWG ausgewiesenen Gebiete;
+- 5. die auf internationaler Ebene oder Unionsebene oder auf der Ebene der Mitgliedstaaten festgelegten Ziele des Umweltschutzes, die für den Plan von Bedeutung sind, und die Art, wie diese Ziele und alle Umwelterwägungen bei der Ausarbeitung des Plans berücksichtigt wurden;
+- 6. die voraussichtlichen erheblichen Umweltauswirkungen, einschließlich der Auswirkungen auf Aspekte wie die biologische Vielfalt, die Bevölkerung, die Siedlungsentwicklung, die Gesundheit des Menschen, Fauna, Flora, Boden, Wasser, Luft, klimatische Faktoren, Sachwerte, das kulturelle Erbe einschließlich der architektonisch wertvollen Bauten und der archäologischen Schätze, die Landschaft und die Wechselbeziehung zwischen den genannten Faktoren;
+- 7. die Maßnahmen, die geplant sind, um erhebliche negative Umweltauswirkungen auf Grund der Durchführung des Plans zu verhindern, zu verringern und soweit wie möglich auszugleichen;
+- 8. eine Kurzdarstellung der Gründe für die Wahl der geprüften Alternativen und eine Beschreibung, wie die Umweltprüfung vorgenommen wurde, einschließlich etwaiger Schwierigkeiten bei der Zusammenstellung der erforderlichen Informationen (zum Beispiel technische Lücken oder fehlende Kenntnisse);
+- 9. eine Beschreibung der geplanten Maßnahmen zur Überwachung der Durchführung des Plans;
+- 10. eine nichttechnische Zusammenfassung der oben beschriebenen Informationen;
+- 11. eine Beschreibung und Bewertung der vernünftigen Alternativen und ihrer Umweltauswirkungen, insbesondere ein Trendszenario und mindestens zwei ebenso plausible Kontrastszenarien für die künftige Energieerzeugung, auf deren Grundlage alternative Planelemente entwickelt und geprüft werden können.

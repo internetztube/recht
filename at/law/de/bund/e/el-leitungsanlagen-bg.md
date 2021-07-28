@@ -29,13 +29,16 @@ language_status: "official"
 (2) Starkstrom im Sinne dieses Bundesgesetzes ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12090724","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40236765","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 3. Bewilligung elektrischer Leitungsanlagen**
 (1) Die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen bedarf der Bewilligung durch die Behörde. Das gleiche gilt für Änderungen und Erweiterungen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1 000 V und, unabhängig von der Betriebsspannung,
-- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hiefür keine Zwangsrechte gemäß §§ 9 oder 10 in Anspruch genommen werden;
-- 2. Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 31 Abs. 3 Elektrizitätswirtschafts- und organisationsgesetz, BGBl. I Nr. 143/1998, erzeugten Elektrizität dienen.
+(2) Sofern keine Zwangsrechte gemäß § 9 oder § 10 in Anspruch genommen werden, sind von der Bewilligungspflicht folgende Leitungsanlagen ausgenommen:
+- 1. elektrische Leitungsanlagen bis 45 000 Volt, nicht jedoch Freileitungen über 1 000 Volt;
+- 2. unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen;
+- 3. Kabelauf- und -abführungen sowie dazugehörige Freileitungstragwerke einschließlich jener Freileitungen bis 45 000 Volt, die für die Anbindung eines Freileitungstragwerkes mit Kabelauf- oder -abführungen notwendig sind und ausschließlich dem Zweck der Anbindung dienen.
+(3) Falls bei Leitungsanlagen nach Abs. 2 die Einräumung von Zwangsrechten gemäß § 9 oder § 10 erforderlich ist, besteht ein Antragsrecht des Projektwerbers auf Einleitung, Durchführung und Entscheidung des Bewilligungsverfahrens.
+(4) Die vom Netzbetreiber evident zu haltende Leitungsdokumentation von bestehenden elektrischen Leitungsanlagen unterliegt den Auskunfts- und Einsichtsrechten nach § 10 ElWOG 2010.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12069171","since":"1968-03-01"} -->
@@ -110,6 +113,13 @@ Zur Sicherung des aus zwingenden technischen Gründen oder mit Rücksicht auf di
 - g) Hat zufolge eines Enteignungsbescheides die Übertragung des Eigentums an einem Grundstück für Zwecke einer elektrischen Leitungsanlage stattgefunden, so hat die Behörde über binnen einem Jahr ab Abtragung der elektrischen Leitungsanlage gestellten Antrag des früheren Eigentümers oder seines Rechtsnachfolgers zu dessen Gunsten die Rückübereignung gegen angemessene Entschädigung auszusprechen. Für die Feststellung dieser Entschädigung gilt lit. c.
 (2) Die Einleitung und die Einstellung eines Enteignungsverfahrens, das sich auf verbücherte Liegenschaften oder verbücherte Rechte bezieht, sind durch die Behörde dem Grundbuchsgericht bekanntzugeben.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40236769","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**§ 12a. Sachverständige und Verfahrenskosten**
+(1) Die Ausführungsgesetze können vorsehen, dass die Beiziehung von nicht amtlichen Sachverständigen in Verfahren nach diesem Bundesgesetz auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig ist. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(2) Die Ausführungsgesetze können außerdem vorsehen, dass Kosten, die der Behörde bei der Durchführung der Verfahren erwachsen, wie beispielsweise Gebühren oder Honorare für Sachverständige, vom Projektwerber zu tragen sind. Die Behörde kann dem Projektwerber durch Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde direkt zu bezahlen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12069180","since":"1968-03-01"} -->
 
@@ -165,19 +175,20 @@ Die Verjährung und Ersitzung von Leitungsrechten ist ausgeschlossen.
 (3) Leitungsrechte und verbücherte Dienstbarkeiten sind im Falle einer Zwangsversteigerung des belasteten Gutes vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12090725","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 21","id":"NOR40236766","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **TEIL III**
 **Schlußbestimmungen**
 **§ 21. Erlassung der Ausführungsgesetze**
 (1) Die Ausführungsgesetze der Bundesländer sind innerhalb eines Jahres ab Inkrafttreten dieses Bundesgesetzes zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
 (2) Die Länder haben die Ausführungsgesetze zu § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/1998 innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes an zu erlassen und spätestens mit 19. Februar 1999 in Kraft zu setzen. Diese Ausführungsgesetze finden auf Anlagen, die vor Inkrafttreten der jeweiligen Ausführungsgesetze der Länder bereits bestanden haben, keine Anwendung.
+(3) Die Länder haben die Ausführungsgesetze zu § 3 Abs. 2 bis 4 und § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2021 innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes zu erlassen. Diese Ausführungsgesetze finden auf Verfahren, die vor Inkrafttreten der jeweiligen Ausführungsgesetze anhängig waren, keine Anwendung; diese Verfahren sind nach den bis dahin geltenden Vorschriften zu beenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12090726","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 22","id":"NOR40236767","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 22. Wahrnehmung der Rechte des Bundes**
-§ 22. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich der im Teil I dieses Bundesgesetzes enthaltenen Grundsatzbestimmungen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
+§ 22. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich der im Teil I dieses Bundesgesetzes enthaltenen Grundsatzbestimmungen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12069190","since":"1968-03-01"} -->
@@ -186,12 +197,12 @@ Die Verjährung und Ersitzung von Leitungsrechten ist ausgeschlossen.
 Soweit § 1a des Reichshaftpflichtgesetzes vom 7. Juli 1871 (deutsches) RGBl. S. 207, in der Fassung des Eisenbahn- und Kraftfahrzeughaftpflichtgesetzes, BGBl. Nr. 48/1959, die Haftung anders als § 17 regelt, gelten die Bestimmungen des Reichshaftpflichtgesetzes.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12090727","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40236768","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **§ 24. Vollzugsklausel.**
 § 24. Mit der Vollziehung sind betraut:
-- 1. hinsichtlich der §§ 17, 18, 19, 20 und 23 der Bundesminister für Justiz;
-- 2. hinsichtlich des § 22 der Bundesminister für wirtschaftliche Angelegenheiten.
+- 1. hinsichtlich der §§ 17, 18, 19, 20 und 23 die Bundesministerin für Justiz;
+- 2. hinsichtlich des § 22 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40048280","since":"2005-01-01"} -->

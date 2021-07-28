@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230556","since":"2021-01-08","amended_by":"BGBl. I Nr. 17/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40236255","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **1. Teil**
 **Grundsätze**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a, § 18a, § 19, § 22 Abs. 1, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 77a bis § 79a, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
@@ -75,7 +75,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 § 6. (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass Elektrizitätsunternehmen als kunden- und wettbewerbsorientierte Anbieter von Energiedienstleistungen nach den Grundsätzen einer sicheren, kostengünstigen, umweltverträglichen und effizienten Bereitstellung der nachgefragten Dienstleistungen sowie eines wettbewerbsorientierten und wettbewerbsfähigen Elektrizitätsmarktes agieren. Diese Grundsätze sind als Unternehmensziele zu verankern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40230557","since":"2021-01-08","amended_by":"BGBl. I Nr. 17/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40236256","since":"2021-07-28"} -->
 
 **Begriffsbestimmungen**
 § 7. (Grundsatzbestimmung) (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
@@ -86,7 +86,9 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 4. „Bilanzgruppe“ die Zusammenfassung von Lieferanten und Kunden zu einer virtuellen Gruppe, innerhalb derer ein Ausgleich zwischen Aufbringung (Bezugsfahrpläne, Einspeisungen) und Abgabe (Lieferfahrpläne, Ausspeisungen) erfolgt;
 - 5. „Bilanzgruppenkoordinator“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die eine Verrechnungsstelle betreibt;
 - 6. „Bilanzgruppenverantwortlicher“ eine gegenüber anderen Marktteilnehmern und dem Bilanzgruppenkoordinator zuständige Stelle einer Bilanzgruppe, welche die Bilanzgruppe vertritt;
+- 6a. „Bürgerenergiegemeinschaft“ eine Rechtsperson, die elektrische Energie erzeugt, verbraucht, speichert oder verkauft, im Bereich der Aggregierung tätig ist oder Energiedienstleistungen für ihre Mitglieder erbringt und von Mitgliedern bzw. Gesellschaftern gemäß § 16b Abs. 3 kontrolliert wird;
 - 7. „dezentrale Erzeugungsanlage“ eine Erzeugungsanlage, die an ein öffentliches Mittel- oder Niederspannungs-Verteilernetz (Bezugspunkt Übergabestelle) angeschlossen ist und somit Verbrauchernähe aufweist oder eine Erzeugungsanlage, die der Eigenversorgung dient;
+- 7a. „Demonstrationsprojekt“ ein Vorhaben, das eine in der Union völlig neue Technologie („first of its kind“) demonstriert, die eine wesentliche, weit über den Stand der Technik hinausgehende Innovation darstellt;
 - 8. „Direktleitung“ entweder eine Leitung, die einen einzelnen Produktionsstandort mit einem einzelnen Kunden verbindet oder eine Leitung, die einen Elektrizitätserzeuger und ein Elektrizitätsversorgungsunternehmen zum Zwecke der direkten Versorgung mit ihrer eigenen Betriebsstätte, Tochterunternehmen und zugelassenen Kunden verbindet; Leitungen innerhalb von Wohnhausanlagen gelten nicht als Direktleitungen;
 - 9. „Drittstaaten“ Staaten, die nicht dem Abkommen über den Europäischen Wirtschaftsraum beigetreten oder nicht Mitglied der Europäischen Union sind;
 - 10. „Einspeiser“ einen Erzeuger oder ein Elektrizitätsunternehmen, der oder das elektrische Energie in ein Netz abgibt;
@@ -97,6 +99,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 13a. „Engpassmanagement“ die Gesamtheit von kurz-, mittel- und langfristigen Maßnahmen, welche nach Maßgabe der systemtechnischen Anforderungen ergriffen werden können, um unter Berücksichtigung der Netz- und Versorgungssicherheit Engpässe im Übertragungsnetz zu vermeiden oder zu beseitigen;
 - 14. „Entnehmer“ einen Endverbraucher oder einen Netzbetreiber, der elektrische Energie aus einem Übertragungs- oder Verteilernetz entnimmt;
 - 15. „ENTSO (Strom)“ der Europäische Verbund der Übertragungsnetzbetreiber für Strom gemäß Art. 5 der Verordnung 2009/714/EG;
+- 15a. „Erneuerbare-Energie-Gemeinschaft“ eine Rechtsperson, die es ermöglicht, die innerhalb der Gemeinschaft erzeugte Energie gemeinsam zu nutzen; deren Mitglieder oder Gesellschafter müssen im Nahebereich gemäß § 16c Abs. 2 angesiedelt sein;
 - 16. „erneuerbare Energiequelle“ eine erneuerbare, nichtfossile Energiequelle (Wind, Sonne, Erdwärme, Wellen- und Gezeitenenergie, Wasserkraft, Biomasse, Deponiegas, Klärgas und Biogas);
 - 17. „Erzeuger“ eine juristische oder natürliche Person oder eine eingetragene Personengesellschaft, die Elektrizität erzeugt;
 - 18. „Erzeugung“ die Produktion von Elektrizität;
@@ -136,10 +139,10 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 42. „KWK-Kleinstanlage“ eine KWK-Anlage mit einer Kapazität von höchstens 50 kW;
 - 43. „KWK-Kleinanlagen“ KWK-Blöcke mit einer installierten Kapazität unter 1 MW;
 - 44. „Lastprofil“ eine in Zeitintervallen dargestellte Bezugsmenge oder Liefermenge eines Einspeisers oder Entnehmers;
-- 45. „Lieferant“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität anderen natürlichen oder juristischen Personen zur Verfügung stellt;
+- 45. „Lieferant“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität anderen natürlichen oder juristischen Personen zur Verfügung stellt. Soweit Energie von einer gemeinschaftlichen Erzeugungsanlage und innerhalb einer Bürgerenergiegemeinschaft sowie einer Erneuerbare-Energie-Gemeinschaft den Mitgliedern bzw. den teilnehmenden Berechtigten zur Verfügung gestellt wird, begründet dieser Vorgang keine Lieferanteneigenschaft;
 - 46. „Marktregeln“ die Summe alle Vorschriften, Regelungen und Bestimmungen auf gesetzlicher oder vertraglicher Basis, die Marktteilnehmer im Elektrizitätsmarkt einzuhalten haben, um ein geordnetes Funktionieren dieses Marktes zu ermöglichen und zu gewährleisten;
-- 47. „Marktteilnehmer“ Bilanzgruppenverantwortliche, Versorger, Stromhändler, Erzeuger, Lieferanten, Netzbenutzer, Kunden, Endverbraucher, Bilanzgruppenkoordinatoren, Strombörsen, Übertragungsnetzbetreiber, Verteilernetzbetreiber und Regelzonenführer;
-- 47a. „Nachweis“ eine Bestätigung, die den Primärenergieträger, aus dem eine bestimmte Einheit elektrischer Energie erzeugt wurde, belegt. Hierunter fallen insbesondere Nachweise für Strom aus fossilen Energiequellen, Herkunftsnachweise für Strom aus hocheffizienter KWK sowie Herkunftsnachweise gemäß § 10 ÖSG 2012;
+- 47. „Marktteilnehmer“ Bilanzgruppenverantwortliche, Versorger, Stromhändler, Erzeuger, Lieferanten, Netzbenutzer, Kunden, Endverbraucher, Erneuerbare-Energie-Gemeinschaften, Bürgerenergiegemeinschaften, Bilanzgruppenkoordinatoren, Strombörsen, Übertragungsnetzbetreiber, Verteilernetzbetreiber und Regelzonenführer;
+- 47a. „Herkunftsnachweis“ eine Bestätigung, die den Primärenergieträger, aus dem eine bestimmte Einheit elektrischer Energie erzeugt wurde, belegt. Hierunter fallen insbesondere Herkunftsnachweise für Strom aus fossilen Energiequellen, Herkunftsnachweise für Strom aus hocheffizienter KWK sowie Herkunftsnachweise gemäß § 10 ÖSG 2012 und § 83 Erneuerbaren-Ausbau-Gesetz (EAG);
 - 48. „Netzanschluss“ die physische Verbindung der Anlage eines Kunden oder Erzeugers von elektrischer Energie mit dem Netzsystem;
 - 49. „Netzbenutzer“ jede natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität in ein Netz einspeist oder aus einem Netz entnimmt;
 - 50. „Netzbereich“ jener Teil eines Netzes, für dessen Benutzung dieselben Preisansätze gelten;
@@ -184,7 +187,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 80. „Wirkungsgrad-Referenzwerte für die getrennte Erzeugung“ die Wirkungsgrade einer alternativen getrennten Erzeugung von Wärme und Strom, die durch KWK ersetzt werden soll;
 - 81. „wirtschaftlich vertretbarer Bedarf“ den Bedarf, der die benötigte Wärme- oder Kühlungsleistung nicht überschreitet und der sonst durch andere Energieproduktionsprozesse als KWK zu Marktbedingungen gedeckt würde;
 - 82. „wirtschaftlicher Vorrang“ die Rangfolge der Elektrizitätsquellen nach wirtschaftlichen Gesichtspunkten;
-- 83. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Strommenge messtechnisch erfasst und registriert wird. Dabei sind in einem Netzbereich liegende Zählpunkte eines Netzbenutzers zusammenzufassen, wenn sie der Anspeisung von kundenseitig galvanisch oder transformatorisch verbundenen Anlagen, die der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, in der Fassung der Kundmachung BGBl. II Nr. 310/2002, unterliegen, dienen; im Übrigen ist eine Zusammenfassung mehrerer Zählpunkte nicht zulässig;
+- 83. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Strommenge messtechnisch erfasst und registriert wird. Dabei sind in einem Netzbereich liegende Zählpunkte eines Netzbenutzers zusammenzufassen, wenn sie der Anspeisung von kundenseitig galvanisch oder transformatorisch verbundenen Anlagen, die der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, in der Fassung BGBl. II Nr. 127/2018, unterliegen, dienen; im Übrigen ist eine Zusammenfassung mehrerer Zählpunkte nicht zulässig;
 - 83a. „Zeitreihe“ der zeitliche Verlauf der entnommenen oder eingespeisten Energie in Viertelstundenwerten über eine zeitliche Periode;
 - 84. „Zusatzstrom“ den Strom, der über das Elektrizitätsnetz in den Fällen geliefert wird, in denen die Stromnachfrage die elektrische Erzeugung des KWK-Prozesses übersteigt.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder auf unmittelbar anwendbares Unionsrecht verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
@@ -303,6 +306,62 @@ Die verbleibende Energieeinspeisung pro Viertelstunde, welche nicht den teilnehm
 - 2. der Messwert des Energieverbrauchs pro Viertelstunde am Zählpunkt der Anlage des teilnehmenden Berechtigten ist um die zugeordnete erzeugte Energie zu reduzieren;
 - 3. der Messwert der Energieeinspeisung in die Hauptleitung pro Viertelstunde am Zählpunkt der gemeinschaftlichen Erzeugungsanlage ist um die Summe der zugeordneten Energie zu vermindern.
 
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40236276","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**Bürgerenergiegemeinschaften**
+§ 16b. (1) Die Bürgerenergiegemeinschaft darf elektrische Energie erzeugen und die eigenerzeugte Energie verbrauchen, speichern oder verkaufen. Weiters darf sie im Bereich der Aggregierung tätig sein und für ihre Mitglieder Energiedienstleistungen, wie etwa Energieeffizienzdienstleistungen oder Ladedienstleistungen für Elektrofahrzeuge, erbringen. Die für die jeweilige Tätigkeit geltenden Bestimmungen sind dabei zu beachten. Die Rechte und Pflichten der teilnehmenden Netzbenutzer, insbesondere die freie Lieferantenwahl, bleiben dadurch unberührt.
+(2) Mitglieder oder Gesellschafter einer Bürgerenergiegemeinschaft dürfen natürliche sowie juristische Personen und Gebietskörperschaften sein. Eine Bürgerenergiegemeinschaft hat aus zwei oder mehreren Mitgliedern oder Gesellschaftern zu bestehen und ist als Verein, Genossenschaft, Personen- oder Kapitalgesellschaft oder eine ähnliche Vereinigung mit Rechtspersönlichkeit zu organisieren. Ihr Hauptzweck darf nicht im finanziellen Gewinn liegen; dies ist, soweit es sich nicht schon aus der Gesellschaftsform ergibt, in der Satzung festzuhalten. Die Bürgerenergiegemeinschaft hat ihren Mitgliedern oder den Gebieten, in denen sie tätig ist, vorrangig ökologische, wirtschaftliche oder sozialgemeinschaftliche Vorteile zu bringen. Die Teilnahme an einer Bürgerenergiegemeinschaft ist freiwillig und offen.
+(3) Die Kontrolle innerhalb einer Bürgerenergiegemeinschaft ist auf folgende Mitglieder bzw. Gesellschafter beschränkt:
+- 1. natürliche Personen,
+- 2. Gebietskörperschaften und
+- 3. kleine Unternehmen, sofern diese nicht die Funktion eines Elektrizitätsunternehmens im Sinne des § 7 Abs. 1 Z 11 wahrnehmen.
+Kontrolle im Sinne dieses Absatzes ist jedenfalls dann gegeben, wenn die für die gewählte Gesellschaftsform vorgesehene satzungsändernde Mehrheit bei den Mitgliedern bzw. Gesellschaftern nach Z 1 bis 3 liegt.
+(4) Anlagen von Bürgerenergiegemeinschaften können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 2. Hauptstücks des 2. Teils EAG gefördert werden. Die Bürgerenergiegemeinschaft hat für jede von ihr betriebene Anlage, gegebenenfalls samt Stromspeicher, jeweils einen Antrag gemäß § 55 EAG in Verbindung mit § 56, § 56a, 57 oder § 57a EAG einzubringen.
+(5) Innerhalb einer Bürgerenergiegemeinschaft erzeugte, jedoch nicht verbrauchte Strommengen aus erneuerbaren Quellen können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 1. Hauptstücks des 2. Teils EAG bis zu einem Ausmaß von maximal 50% der innerhalb einer Bürgerenergiegemeinschaft insgesamt erzeugten Strommenge durch Marktprämie gefördert werden. Die Berechnung der Marktprämie erfolgt auf Basis der von einer Bürgerenergiegemeinschaft vermarkteten und in das öffentliche Elektrizitätsnetz eingespeisten Strommenge. Für die von den Mitgliedern oder Gesellschaftern verbrauchten oder diesen zugeordneten Erzeugungsmengen gebührt keine Marktprämie.
+
+## § 16c
+<!-- {"label":"§ 16c","id":"NOR40236277","since":"2021-07-28"} -->
+
+**Erneuerbare-Energie-Gemeinschaften**
+§ 16c. (1) Für Erneuerbare-Energie-Gemeinschaften gelten die Bestimmungen des § 79 Abs. 1 und 2 EAG. § 79 Abs. 2 letzter Satz EAG gilt mit der Maßgabe, dass Erzeuger, die elektrische Energie in ein Netz im Lokal- oder Regionalbereich gemäß Abs. 2 abgeben, an einer Erneuerbare-Energie-Gemeinschaft teilnehmen dürfen, sofern sie nicht von einem Versorger, Lieferanten oder Stromhändler im Sinne dieses Bundesgesetzes kontrolliert werden.
+(2) Innerhalb einer Erneuerbare-Energie-Gemeinschaft müssen die Verbrauchsanlagen der Mitglieder oder Gesellschafter mit den Erzeugungsanlagen über ein Niederspannungs-Verteilernetz und den Niederspannungsteil der Transformatorstation (Lokalbereich) oder über das Mittelspannungsnetz und die Mittelspannungs-Sammelschiene im Umspannwerk (Regionalbereich) im Konzessionsgebiet eines Netzbetreibers verbunden sein. Die Durchleitung von Energie aus Erzeugungsanlagen oder Speichern zu Verbrauchsanlagen unter Inanspruchnahme der Netzebenen 1 bis 4, ausgenommen die Mittelspannungs-Sammelschiene im Umspannwerk, oder durch Netze anderer Netzbetreiber ist unzulässig.
+(3) Netzbenutzer gemäß Abs. 1 letzter Satz und § 79 Abs. 2 EAG haben binnen 14 Tagen Auskunft darüber zu bekommen, an welchen Teil des Verteilernetzes ihre Verbrauchs- bzw. Erzeugungsanlagen angeschlossen sind.
+
+## § 16d
+<!-- {"label":"§ 16d","id":"NOR40236278","since":"2021-07-28"} -->
+
+**Gemeinsame Bestimmungen für Energiegemeinschaften**
+§ 16d. (1) Netzbenutzer gemäß § 16b Abs. 2, § 16c Abs. 1 letzter Satz sowie § 79 Abs. 2 EAG haben einen Rechtsanspruch gegenüber Netzbetreibern, an einer Energiegemeinschaft gemäß § 16b oder § 16c teilzunehmen.
+(2) Die betroffenen Netzbetreiber sind über die Gründung einer Energiegemeinschaft sowie folgende Inhalte und allfällige Änderungen dieser Inhalte zu informieren:
+- 1. Beschreibung der Funktionsweise der Erzeugungsanlagen (allenfalls Speicheranlagen) unter Angabe der Zählpunktnummern;
+- 2. Verbrauchsanlagen der teilnehmenden Netzbenutzer unter Angabe der Zählpunktnummern;
+- 3. jeweiliger ideeller Anteil der teilnehmenden Netzbenutzer an der Erzeugungsanlage sowie die Aufteilung der erzeugten Energie;
+- 4. Zuordnung der nicht von den teilnehmenden Netzbenutzern verbrauchten Energieeinspeisung pro Viertelstunde;
+- 5. Aufnahme und Ausscheiden von teilnehmenden Netzbenutzern;
+- 6. Beendigung oder Auflösung der ErneuerbareEnergieGemeinschaft sowie die Demontage der Erzeugungsanlagen.
+Die Netzbetreiber sind verpflichtet, die Inhalte gemäß Z 1 bis 6 der Regulierungsbehörde unverzüglich für die in Abs. 4 genannten Zwecke zur Verfügung zu stellen.
+(3) Die Energiegemeinschaft hat darüber hinaus Vereinbarungen zu treffen, die zumindest folgende Inhalte umfassen:
+- 1. Datenverwaltung und Datenbearbeitung der Energiedaten der Erzeugungsanlagen und der Verbrauchsanlagen der teilnehmenden Netzbenutzer durch den Netzbetreiber;
+- 2. Betrieb, Erhaltung und Wartung der Erzeugungsanlagen sowie die Kostentragung;
+- 3. Haftung;
+- 4. allfällige Versicherungen.
+(4) Zum Zweck der stichprobenartigen oder anlassfallbezogenen Überprüfung der Einhaltung der gesetzlichen Vorgaben durch die Regulierungsbehörde hat die Energiegemeinschaft der Regulierungsbehörde die über Abs. 2 hinaus erforderlichen Daten und Informationen auf Verlangen zu übermitteln. Bei Nichteinhaltung der gesetzlichen Vorgaben kann die Regulierungsbehörde mit Bescheid gemäß § 24 E-ControlG die Herstellung des rechtmäßigen Zustandes auftragen. Die Regulierungsbehörde hat jährlich einen Bericht über in Österreich gegründete Energiegemeinschaften, insbesondere über die Anzahl und regionale Verteilung von Energiegemeinschaften, zu veröffentlichen.
+(5) Die Betriebs- und Verfügungsgewalt über die Erzeugungsanlagen liegt bei der Energiegemeinschaft. Hinsichtlich der Betriebsführung und Wartung ihrer Erzeugungsanlagen kann sich die Energiegemeinschaft eines Dritten bedienen.
+(6) Die Energiegemeinschaft hat sich eines konzessionierten Netzbetreibers zu bedienen.
+
+## § 16e
+<!-- {"label":"§ 16e","id":"NOR40236279","since":"2021-07-28"} -->
+
+**Messung und Verrechnung bei Energiegemeinschaften**
+§ 16e. (1) Der Netzbetreiber hat
+- 1. den Bezug der Verbrauchsanlagen der teilnehmenden Netzbenutzer sowie die Einspeisung und den Bezug der Erzeugungsanlagen mit einem Lastprofilzähler oder unterhalb der Grenzen des § 17 Abs. 2 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 zu messen. Sind die Verbrauchsanlagen nicht mit einem intelligenten Messgerät ausgestattet, so hat der Netzbetreiber diese binnen zwei Monaten zu installieren. Bei Verwendung von intelligenten Messgeräten müssen die Energiewerte pro Viertelstunde gemessen, ausgelesen und reduziert um die zugeordnete erzeugte Energie für das Clearing gemäß § 23 Abs. 5 verwendet werden.
+- 2. die gemessenen Viertelstundenwerte der Erzeugungsanlagen und der Verbrauchsanlagen der teilnehmenden Netzbenutzer nach Maßgabe der Marktregeln ehestmöglich, spätestens am Folgetag, den Lieferanten sowie der Energiegemeinschaft zur Verfügung zu stellen. Bei Bürgerenergiegemeinschaften hat dies unter Berücksichtigung des Datenaustausches gemäß Abs. 2 zu erfolgen. Diese Werte sind der Energiegemeinschaft und ihren Teilnehmern außerdem über ein kundenfreundliches Web-Portal in einem maschinenlesbaren Format kostenlos zur Verfügung zu stellen. Dazu haben die Netzbetreiber Vorkehrungen für eine sichere Identifizierung und Authentifizierung der Energiegemeinschaft auf dem Web-Portal sowie für eine verschlüsselte Übermittlung der Daten nach dem Stand der Technik zu treffen. In den sonstigen Marktregeln können Fristen zur Umsetzung dieser Bestimmung vorgesehen werden.
+(2) Für Bürgerenergiegemeinschaften gilt außerdem, dass die Daten, Zähl- und Messwerte der Verbrauchsanlagen der teilnehmenden Netzbenutzer sowie der Erzeugungsanlagen allen anderen Netzbetreibern zur Verfügung zu stellen sind, in deren Konzessionsgebiet ebenfalls Erzeugungsanlagen der jeweiligen Bürgerenergiegemeinschaft und/oder Verbrauchsanlagen teilnehmender Netzbenutzer angeschlossen sind. Die Netzbetreiber sind – soweit dies technisch möglich ist – verpflichtet, sich zu diesem Zweck bestehender automationsunterstützter Datenverarbeitungsprozesse (Plattformen) zu bedienen. Die gemessenen sowie die gemäß diesem Absatz berechneten Zähl- und Messwerte sind dem Lieferanten nach Maßgabe der Marktregeln ehestmöglich, spätestens am Folgetag, zu übermitteln. In den sonstigen Marktregeln können Fristen zur Umsetzung dieser Bestimmung vorgesehen werden.
+(3) Der Netzbetreiber hat den zwischen den teilnehmenden Netzbenutzern vereinbarten statischen oder dynamischen Anteil an der erzeugten Energie den jeweiligen Anlagen der teilnehmenden Netzbenutzer zuzuordnen. Bei Bürgerenergiegemeinschaften hat dies unter Berücksichtigung des Datenaustausches gemäß Abs. 2 zu erfolgen. Bei Verwendung dynamischer Anteile können diese zwischen den teilnehmenden Netzbenutzern viertelstündlich neu zugeordnet werden. Die Ermittlung der Werte erfolgt nach Maßgabe folgender Regelungen:
+- 1. die Zuordnung hat pro Viertelstunde zu erfolgen und ist mit dem Energieverbrauch der jeweiligen Anlage des teilnehmenden Netzbenutzers in der jeweiligen Viertelstunde begrenzt;
+- 2. der dem Zählpunkt der Anlage des teilnehmenden Netzbenutzers zugeordnete statische oder dynamische Anteil an der erzeugten Energie ist gesondert zu erfassen und auf der Rechnung darzustellen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40123925","since":"2011-03-03"} -->
 
@@ -329,6 +388,25 @@ Die verbleibende Energieeinspeisung pro Viertelstunde, welche nicht den teilnehm
 In den Allgemeinen Verteilernetzbedingungen können auch Normen und Regelwerke der Technik (Regeln der Technik) in ihrer jeweils geltenden Fassung für verbindlich erklärt werden.
 (4) Die Ausführungsgesetze haben vorzusehen, dass die Netzbetreiber die Kunden vor Vertragsabschluss über die wesentlichen Inhalte der Allgemeinen Bedingungen zu informieren haben. Zu diesem Zweck ist dem Kunden ein Informationsblatt auszuhändigen. Die Ausführungsgesetze haben weiters sicher zu stellen, dass die im Anhang I der Richtlinie 2009/72/EG festgelegten Maßnahmen zum Schutz der Kunden eingehalten werden. Die Allgemeinen Netzbedingungen sind den Kunden über Verlangen auszufolgen.
 (5) Die Ausführungsgesetze haben vorzusehen, dass Netzbenutzer transparente Informationen über geltende Preise und Tarife sowie über die Allgemeinen Bedingungen erhalten.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40236280","since":"2021-07-28"} -->
+
+**Vereinfachter Netzzutritt und Netzzugang für kleine Anlagen auf Basis erneuerbarer Energieträger**
+§ 17a. (1) Erzeugungsanlagen oder Erzeugungseinheiten auf Basis erneuerbarer Energieträger und Demonstrationsprojekte im Bereich erneuerbarer Energie mit einer Engpassleistung bis 20 kW sind auf entsprechende Anzeige an den Verteilernetzbetreiber hin an das Verteilernetz anzuschließen.
+(2) Eine vollständige Anzeige nach Abs. 1 hat zumindest folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Netzbenutzers und Anschrift der anzuschließenden Anlage;
+- 2. bei neu zu errichtenden Anlagen: Lageplan;
+- 3. gewünschter Beginn der Einspeisung;
+- 4. Höchstleistung der Anlage in kW, die den tatsächlichen Kapazitätsbedürfnissen des Netzbenutzers entspricht;
+- 5. Anzahl und Lage der Zählerplätze;
+- 6. Anlagen- und Betriebsart (wie zB Photovoltaikanlage, Kleinwasserkraftwerk, Voll- oder Überschusseinspeisung);
+- 7. prognostizierte Jahresmenge in kWh;
+- 8. bei gemeinschaftlichen Erzeugungsanlagen die in § 16a genannten Informationen.
+(3) Eine Anlage gemäß Abs. 1 ist anzuschließen, wenn der Verteilernetzbetreiber dem Netzbenutzer den Anschluss im Sinne des Abs. 5 schriftlich bestätigt oder nach Ablauf von 4 Wochen ab vollständiger Anzeige durch den Netzbenutzer keine Entscheidung des Verteilernetzbetreibers erfolgt ist. Sind die Angaben des Antragstellers für die Bestätigung durch den Verteilernetzbetreiber nicht ausreichend, hat dieser die benötigten weiteren Angaben umgehend schriftlich vom Netzbenutzer anzufordern.
+(4) Der Verteilernetzbetreiber kann binnen 4 Wochen nach vollständiger Anzeige durch den Netzbenutzer den Netzzutritt wegen begründeter Sicherheitsbedenken oder technischer Inkompatibilität der Systemkomponenten verweigern und einen anderen Netzanschlusspunkt vorschlagen. Die Verweigerungsgründe sind in den Marktregeln näher zu definieren. Die Verweigerung ist dem Netzbenutzer gegenüber nachvollziehbar zu begründen.
+(5) Sofern keine Verweigerungsgründe gemäß Abs. 4 vorliegen, hat der Verteilernetzbetreiber innerhalb einer Frist von 4 Wochen nach vollständiger Anzeige durch den Netzbenutzer mit einer Anschlussbestätigung zu reagieren. In dieser Bestätigung hat der Verteilernetzbetreiber den jeweiligen Netzbenutzer über die wesentlichen Inhalte der Allgemeinen Bedingungen für den Netzzugang zu informieren sowie transparente Informationen über geltende Preise und Tarife zur Verfügung zu stellen.
+(6) Photovoltaikanlagen mit einer Engpassleistung bis 20 kW, die über einen bestehenden Anschluss als Entnehmer an das Netz angeschlossen werden, sind zu 100% des vereinbarten Ausmaßes der Netznutzung an das Verteilernetz anzuschließen, ohne dass hiefür ein zusätzliches Netzzutrittsentgelt anfällt. Diese Anlagen haben – unbeschadet der geltenden Marktregeln – ein Recht auf Einspeisung der eigenerzeugten Energie in das Netz im Ausmaß von bis zu 100% des vereinbarten Ausmaßes der Netznutzung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40123926","since":"2011-03-03"} -->
@@ -358,21 +436,28 @@ In den Allgemeinen Verteilernetzbedingungen können auch Normen und Regelwerke d
 (3) Auf die in der Verordnung festzulegenden Standards für Netzbetreiber ist in deren Allgemeinen Bedingungen zu verweisen, insoweit sie die Rechte und Pflichten des Netzbetreibers gegenüber den Netzzugangsberechtigten betreffen.
 (4) Die Netzbetreiber haben die in der Verordnung festgelegten Kennzahlen jährlich der Regulierungsbehörde zu übermitteln und zu veröffentlichen.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR40123928","since":"2011-03-03"} -->
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40236281","since":"2021-07-28"} -->
 
-**Netzzugang bei nicht ausreichenden Kapazitäten**
-§ 20. (Grundsatzbestimmung) Reichen die vorhandenen Leitungskapazitäten nicht aus, um allen Anträgen auf Nutzung eines Systems zu entsprechen, so haben die Ausführungsgesetze vorzusehen, dass – unbeschadet der Verpflichtung zur Einhaltung der Bestimmungen der Verordnung 2009/714/EG sowie der auf Basis dieser Verordnung erlassenen Leitlinien – Transporte zur Belieferung von Kunden mit elektrischer Energie aus erneuerbaren Energieträgern und KWK-Anlagen Vorrang haben.
+**Datenaustausch durch Netzbetreiber**
+§ 19a. Die Netzbetreiber haben die Erfüllung der in den §§ 40 und 45 angeführten Pflichten auf der Grundlage einer gemeinsamen Datenkommunikation derart sicherzustellen, dass ein effizienter und sicherer Datenzugang und -austausch sowie Datenschutz und -sicherheit gewährleistet werden. Die zu übermittelnden Daten werden den Endkunden und berechtigten Parteien auf diskriminierungsfreie Weise zur Verfügung gestellt. Zur Gewährleistung der Interoperabilität und der Koordinierung der gemeinsamen Datenkommunikation sind die Netzbetreiber berechtigt, gemeinsam eine dritte Person mit der Datenverwaltung, insbesondere dem Aufbau, der Weiterentwicklung, der Prozesskoordination und der Betreuung der Infrastruktur für den Datenaustausch sowie den niederschwelligen Zugang zu dieser, zu beauftragen. Die von der Regulierungsbehörde veröffentlichten sonstigen Marktregeln in Bezug auf die technischen Dokumentationen von Geschäftsprozessen, Datenformaten und der Datenübertragung sind einzuhalten. In den sonstigen Marktregeln können Fristen zur Umsetzung dieser Bestimmung vorgesehen werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40236257","since":"2021-07-28"} -->
+
+**Transparenz bei nicht ausreichenden Kapazitäten**
+§ 20. (1) Die Netzbetreiber haben verfügbare und gebuchte Kapazitäten je Umspannwerk (Netzebene 4) zu veröffentlichen und mindestens quartalsweise zu aktualisieren. Auf die tatsächliche Verfügbarkeit der veröffentlichten Kapazitäten besteht kein Rechtsanspruch.
+(2) Die begehrte Kapazität kann innerhalb eines Monats ab Beantwortung des Netzzutrittsantrags durch den Netzbetreiber durch Leistung einer Anzahlung (Reugeld) auf das (voraussichtliche) Netzzutrittsentgelt reserviert werden. Weitere Festlegungen zur Anzahlung können in den Allgemeinen Bedingungen gemäß § 17 erfolgen. Die Reservierung erlischt und die Anzahlung verfällt, wenn die begehrte Kapazität nicht innerhalb von zwölf Monaten ab Reservierung in Anspruch genommen wird, es sei denn, der Netzzugangsberechtigte kann glaubhaft machen, dass die Ursache für die Nichtinanspruchnahme außerhalb seines Einflussbereichs liegt und das Vorhaben innerhalb angemessener Frist abgeschlossen werden kann. Anzahlungen, die auf Grund dieser Bestimmung verfallen, fließen dem im Rahmen der EAGFörderabwicklungsstelle eingerichteten Fördermittelkonto gemäß § 77 EAG zu.
+(3) Die Methode für die Berechnung der verfügbaren Kapazitäten ist bundesweit einheitlich auszugestalten. Die Netzbetreiber haben einen Vorschlag für die Methode zu erstellen und der Regulierungsbehörde vorzulegen. Die Regulierungsbehörde kann eine Verordnung erlassen, in der die Methode für die Berechnung der verfügbaren Kapazitäten festgesetzt wird, wobei die Regulierungsbehörde diesbezüglich nicht an den Vorschlag der Netzbetreiber gebunden ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40123929","since":"2011-03-03"} -->
+<!-- {"label":"§ 21","id":"NOR40236258","since":"2021-07-28"} -->
 
 **Verweigerung des Netzzuganges**
 § 21. (1) (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass Netzzugangsberechtigten der Netzzugang aus nachstehenden Gründen verweigert werden kann:
-- 1. außergewöhnliche Netzzustände (Störfälle);
-- 2. mangelnde Netzkapazitäten;
-- 3. wenn der Netzzugang für Stromlieferungen für einen Kunden abgelehnt wird, der in dem System, aus dem die Belieferung erfolgt oder erfolgen soll, nicht als zugelassener Kunde gilt;
-- 4. wenn ansonsten Elektrizität aus fernwärmeorientierten, umwelt- und ressourcenschonenden sowie technisch-wirtschaftlich sinnvollen KWK-Anlagen oder aus Anlagen zur Nutzung erneuerbarer Energien trotz Eingehens auf die aktuellen Marktpreise verdrängt würde, wobei Möglichkeiten zum Verkauf dieser elektrischen Energie an Dritte zu nutzen sind.
+- 1. außergewöhnliche Netzzustände (Störfälle) sowie
+- 2. mangelnde Netzkapazitäten.
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 150/2021)
 Die Verweigerung ist gegenüber dem Netzzugangsberechtigten zu begründen.
 (2) (Verfassungsbestimmung) Die Regulierungsbehörde hat über Antrag desjenigen, der behauptet, durch die Verweigerung des Netzzuganges in seinem gesetzlich eingeräumten Recht auf Gewährung des Netzzuganges verletzt worden zu sein, innerhalb eines Monats festzustellen, ob die Voraussetzungen für die Verweigerung eines Netzzuganges gemäß Abs. 1 vorliegen. Der Netzbetreiber hat das Vorliegen der Verweigerungstatbestände (Abs. 1) nachzuweisen. Die Regulierungsbehörde hat in jeder Lage des Verfahrens auf eine gütliche Einigung zwischen Netzzugangsberechtigtem und Netzbetreiber hinzuwirken.
 (3) (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass für die Beurteilung der Netzzugangsberechtigung diejenigen Rechtsvorschriften Anwendung zu finden haben, die in jenem Land gelten, in dem derjenige, der einen Antrag gemäß Abs. 2 stellt, seinen Sitz (Hauptwohnsitz) hat. Bezüglich der Beurteilung der Netzzugangsverweigerungsgründe haben die Ausführungsgesetze die Anwendung jener Rechtsvorschriften vorzusehen, die am Sitz des Netzbetreibers, der den Netzzugang verweigert hat, gelten.
@@ -389,6 +474,25 @@ Die Verweigerung ist gegenüber dem Netzzugangsberechtigten zu begründen.
 - 4. sowie in Angelegenheiten der Abrechnung der Ausgleichsenergie
 entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 sowie eine Klage gemäß Z 2 bis 4 kann erst nach Zustellung des Bescheides der Regulierungsbehörde im Streitschlichtungsverfahren innerhalb der in § 12 Abs. 4 E-ControlG vorgesehenen Frist eingebracht werden. Falls ein Verfahren gemäß Z 1 bei der Regulierungsbehörde anhängig ist, kann bis zu dessen Abschluss in gleicher Sache kein Gerichtsverfahren anhängig gemacht werden.
 (3) Unbeschadet der Bestimmung des Abs. 2 kann eine Klage wegen Ansprüchen, die sich auf eine Verweigerung des Netzzuganges gründen, erst nach Rechtskraft der Entscheidung der Regulierungsbehörde über die Rechtmäßigkeit der Verweigerung des Netzzuganges eingebracht werden; bildet eine solche Entscheidung eine Vorfrage für das gerichtliche Verfahren, so ist dieses bis zur Rechtskraft der Entscheidung der Regulierungsbehörde zu unterbrechen.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40236282","since":"2021-07-28"} -->
+
+**Betrieb von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas**
+§ 22a. (1) Verteiler- und Übertragungsnetzbetreiber können Eigentümer von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas sein oder diese Anlagen errichten, verwalten oder betreiben, wenn
+- 1. die Anlage eine Leistung von höchstens 50 MW aufweist,
+- 2. bei der Planung einer solchen Anlage sichergestellt wird, dass bei der Standortwahl der Aspekt der Sektorkopplung und Sektorintegration berücksichtigt wird und die Anlage in der Lage ist, den produzierten Wasserstoff oder das produzierte synthetische Gas ebenso in Reinform abzugeben, und
+- 3. es sich um eine vollständig integrierte Netzkomponente handelt und eine Genehmigung der Regulierungsbehörde gemäß Abs. 2 vorliegt oder die Bedingungen des Abs. 3 erfüllt sind.
+(2) Die Regulierungsbehörde hat eine Genehmigung gemäß Abs. 1 Z 3 erster Fall zu erteilen, sofern die Anlage zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas
+- 1. in das Übertragungs- oder Verteilernetz integriert ist,
+- 2. nicht dem Regelenergie- und/oder Engpassmanagement dient und
+- 3. zur Aufrechterhaltung eines leistungsfähigen, zuverlässigen und sicheren Netzbetriebs beiträgt und insofern ein technischer Bedarf gegeben ist.
+(3) Die Errichtung von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas und die Verwaltung sowie der Betrieb solcher Anlagen ist gemäß Abs. 1 Z 3 zweiter Fall zulässig, wenn folgende Bedingungen erfüllt sind:
+- 1. Nach Durchführung eines Ausschreibungsverfahrens des Netzbetreibers ist keinem Teilnehmer eines solchen Verfahrens das Recht eingeräumt worden, Eigentümer solcher Anlagen zu sein oder diese Anlagen zu errichten, zu verwalten oder zu betreiben. Dem ist gleichzuhalten, wenn die ausgeschriebene Leistung durch keinen Teilnehmer zu angemessenen Kosten oder rechtzeitig erbracht werden könnte. Das Ausschreibungsverfahren hat offen, transparent und diskriminierungsfrei zu sein.
+- 2. Solche Anlagen sind notwendig, damit die Netzbetreiber ihre Verpflichtungen zur Aufrechterhaltung eines leistungsfähigen, zuverlässigen und sicheren Netzbetriebs erfüllen können und werden nicht verwendet, um Energie auf Energiemärkten zu kaufen oder zu verkaufen.
+- 3. Die Regulierungsbehörde hat das Ausschreibungsverfahren einschließlich seiner Bedingungen zu bewerten und zu überprüfen sowie ihre Genehmigung zu erteilen. Die Regulierungsbehörde kann Leitlinien oder Auftragsvergabeklauseln für das Ausschreibungsverfahren ausarbeiten.
+In den Fällen des Abs. 1 Z 3 zweiter Fall führt die Regulierungsbehörde mindestens alle fünf Jahre eine öffentliche Konsultation zu den vorhandenen Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas durch, um zu prüfen, ob ein Potential für und Interesse an Investitionen in solche Anlagen besteht. Deutet die öffentliche Konsultation – gemäß der Bewertung durch die Regulierungsbehörde – darauf hin, dass Dritte in kosteneffizienter Weise in der Lage sind, Eigentümer solcher Anlagen zu sein bzw. solche Anlagen zu errichten, zu betreiben oder zu verwalten, so stellt die Regulierungsbehörde sicher, dass die darauf gerichteten Tätigkeiten der Verteiler- und Übertragungsnetzbetreiber binnen 18 Monaten schrittweise eingestellt werden. Als Teil der Bedingungen dieses Verfahrens kann die Regulierungsbehörde vorsehen, dass die Verteiler- und Übertragungsnetzbetreiber einen angemessenen Ausgleich für den Restwert ihrer Investitionen erhalten.
+(4) Die mit dem Betrieb von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas verbundenen, angemessenen Kosten sind bei der Festsetzung der Systemnutzungsentgelte gemäß den Bestimmungen des 5. Teils anzuerkennen. Allfällige Erlöse der Netzbetreiber aus dem Betrieb solcher Anlagen sind bei der Entgeltbestimmung zugrunde zu legen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40230558","since":"2021-01-08"} -->
@@ -745,12 +849,12 @@ Der Übertragungsnetzbetreiber hat seinen Eingaben an die Regulierungsbehörde s
 § 36. Der gleichzeitige Betrieb eines Übertragungsnetzes und eines Verteilernetzes ist durch die Regulierungsbehörde zu genehmigen, sofern die in den § 24 bis § 33 vorgesehenen Kriterien erfüllt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40123945","since":"2011-03-03"} -->
+<!-- {"label":"§ 37","id":"NOR40236259","since":"2021-07-28"} -->
 
 **5. Hauptstück**
 **Betrieb von Übertragungsnetzen**
 **Netzentwicklungsplan**
-§ 37. (1) (Grundsatzbestimmung) Die Landesgesetze haben unter Berücksichtigung der Abs. 2 bis 6 vorzusehen, dass die Übertragungsnetzbetreiber der Regulierungsbehörde jedes Jahr einen zehnjährigen Netzentwicklungsplan für das Übertragungsnetz zur Genehmigung vorlegen, der sich auf die aktuelle Lage und die Prognosen im Bereich von Angebot und Nachfrage stützt.
+§ 37. (1) (Grundsatzbestimmung) Die Landesgesetze haben unter Berücksichtigung der Abs. 2 bis 6 vorzusehen, dass die Übertragungsnetzbetreiber der Regulierungsbehörde alle zwei Jahre einen zehnjährigen Netzentwicklungsplan für das Übertragungsnetz zur Genehmigung vorlegen, der sich auf die aktuelle Lage und die Prognosen im Bereich von Angebot und Nachfrage stützt.
 (2) (Grundsatzbestimmung) Zweck des Netzentwicklungsplans ist es insbesondere,
 - 1. den Marktteilnehmern Angaben darüber zu liefern, welche wichtigen Übertragungsinfrastrukturen in den nächsten zehn Jahren errichtet oder ausgebaut werden müssen,
 - 2. alle bereits beschlossenen Investitionen aufzulisten und die neuen Investitionen zu bestimmen, die in den nächsten drei Jahren durchgeführt werden müssen, und
@@ -761,18 +865,18 @@ Der Übertragungsnetzbetreiber hat seinen Eingaben an die Regulierungsbehörde s
 - 3. der Nachfrage nach Leitungskapazitäten zur Erreichung eines europäischen Binnenmarktes
 nachzukommen.
 (4) (Grundsatzbestimmung) Bei der Erarbeitung des Netzentwicklungsplans legt der Übertragungsnetzbetreiber angemessene Annahmen über die Entwicklung der Erzeugung, der Versorgung, des Verbrauchs und des Stromaustauschs mit anderen Ländern unter Berücksichtigung der Investitionspläne für regionale Netze gemäß Art. 12 Abs. 1 der Verordnung 2009/714/EG und für gemeinschaftsweite Netze gemäß Art. 8 Abs. 3 lit. b der Verordnung 2009/714/EG zugrunde. Der Netzentwicklungsplan hat wirksame Maßnahmen zur Gewährleistung der Angemessenheit des Netzes und der Erzielung eines hohen Maßes an Verfügbarkeit der Leitungskapazität (Versorgungssicherheit der Infrastruktur) zu enthalten.
-(5) (Grundsatzbestimmung) Der Übertragungsnetzbetreiber hat bei der Erstellung des Netzentwicklungsplans die technischen und wirtschaftlichen Zweckmäßigkeiten, die Interessen aller Marktteilnehmer sowie die Kohärenz mit dem gemeinschaftsweiten Netzentwicklungsplan zu berücksichtigen. Vor Einbringung des Antrages auf Genehmigung des Netzentwicklungsplans hat der Übertragungsnetzbetreiber alle relevanten Marktteilnehmer zu konsultieren.
+(5) (Grundsatzbestimmung) Der Übertragungsnetzbetreiber hat bei der Erstellung des Netzentwicklungsplans die technischen und wirtschaftlichen Zweckmäßigkeiten, die Interessen aller Marktteilnehmer sowie die Kohärenz mit dem integrierten Netzinfrastrukturplan gemäß § 94 EAG und dem gemeinschaftsweiten Netzentwicklungsplan zu berücksichtigen. Überdies hat er den koordinierten Netzentwicklungsplan gemäß § 63 GWG 2011 und die langfristige und integrierte Planung gemäß § 22 GWG 2011 zu berücksichtigen. Vor Einbringung des Antrages auf Genehmigung des Netzentwicklungsplans hat der Übertragungsnetzbetreiber alle relevanten Marktteilnehmer zu konsultieren.
 (6) (Grundsatzbestimmung) In der Begründung des Antrages auf Genehmigung des Netzentwicklungsplans haben die Übertragungsnetzbetreiber, insbesondere bei konkurrierenden Vorhaben zur Errichtung, Erweiterung, Änderung oder dem Betrieb von Leitungsanlagen, die technischen und wirtschaftlichen Gründe für die Befürwortung oder Ablehnung einzelner Vorhaben darzustellen und die Beseitigung von Netzengpässen anzustreben.
 (7) Alle Marktteilnehmer haben dem Übertragungsnetzbetreiber auf dessen schriftliches Verlangen die für die Erstellung des Netzentwicklungsplans erforderlichen Daten, insbesondere Grundlagendaten, Verbrauchsprognosen, Änderungen der Netzkonfiguration, Messwerte und technische sowie sonstige relevante Projektunterlagen zu geplanten Anlagen, die errichtet, erweitert, geändert oder betrieben werden sollen, innerhalb angemessener Frist zur Verfügung zu stellen. Der Übertragungsnetzbetreiber kann unabhängig davon zusätzlich andere Daten heranziehen, die für den Netzentwicklungsplan zweckmäßig sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40123946","since":"2011-03-03"} -->
+<!-- {"label":"§ 38","id":"NOR40236260","since":"2021-07-28"} -->
 
 **Genehmigung des Netzentwicklungsplans**
 § 38. (1) Die Regulierungsbehörde genehmigt den Netzentwicklungsplan durch Bescheid. Voraussetzung für die Genehmigung ist der Nachweis der technischen Notwendigkeit, Angemessenheit und Wirtschaftlichkeit der Investitionen durch den Übertragungsnetzbetreiber. Die Genehmigung kann unter Vorschreibung von Auflagen und Bedingungen erteilt werden, soweit diese zur Erfüllung der Zielsetzungen dieses Gesetzes erforderlich sind.
 (2) Die Regulierungsbehörde hat vor Bescheiderlassung Konsultationen zum Netzentwicklungsplan mit den Interessenvertretungen der Netzbenutzer durchzuführen. Sie hat das Ergebnis der Konsultationen zu veröffentlichen und insbesondere auf etwaigen Investitionsbedarf zu verweisen.
-(3) Die Regulierungsbehörde hat insbesondere zu prüfen, ob der Netzentwicklungsplan den gesamten im Zuge der Konsultationen ermittelten Investitionsbedarf erfasst und ob die Kohärenz mit dem gemeinschaftsweiten Netzentwicklungsplan gemäß Art. 8 Abs. 3 lit. b der Verordnung 2009/714/EG gewahrt ist. Bestehen Zweifel an der Kohärenz mit dem gemeinschaftsweiten Netzentwicklungsplan, so hat die Regulierungsbehörde die Agentur zu konsultieren.
-(4) Die mit der Umsetzung von Maßnahmen, die im Netzentwicklungsplan vorgesehen sind, verbundenen angemessenen Kosten sind, inklusive Vorfinanzierungskosten, bei der Bestimmung der Systemnutzungsentgelte gemäß §§ 51 ff anzuerkennen.
+(3) Die Regulierungsbehörde hat insbesondere zu prüfen, ob der Netzentwicklungsplan den gesamten im Zuge der Konsultationen ermittelten Investitionsbedarf erfasst und ob die Kohärenz mit dem integrierten Netzinfrastrukturplan gemäß § 94 EAG, dem gemeinschaftsweiten Netzentwicklungsplan gemäß Art. 8 Abs. 3 lit. b der Verordnung 2009/714/EG, dem koordinierten Netzentwicklungsplan gemäß § 63 GWG 2011 sowie der langfristigen und integrierten Planung gemäß § 22 GWG 2011, gewahrt ist. Bestehen Zweifel an der Kohärenz mit dem gemeinschaftsweiten Netzentwicklungsplan, so hat die Regulierungsbehörde die Agentur zu konsultieren.
+(4) Die mit der Umsetzung von Maßnahmen, die im Netzentwicklungsplan vorgesehen sind, verbundenen angemessenen Kosten sind, inklusive Vorfinanzierungskosten, bei der Festsetzung der Systemnutzungsentgelte gemäß den Bestimmungen des 5. Teils anzuerkennen.
 (5) Die Regulierungsbehörde kann vom Übertragungsnetzbetreiber zu jedem Zeitpunkt die Änderung seines bereits vorgelegten und noch nicht genehmigten Netzentwicklungsplans verlangen. Anträge auf Änderung des zuletzt genehmigten Netzentwicklungsplans sind zulässig, sofern wesentliche Änderungen der Planungsgrundlagen eine neue Beurteilung notwendig machen.
 
 ## § 39
@@ -793,7 +897,7 @@ nachzukommen.
 (5) Macht die Regulierungsbehörde von ihren Befugnissen gemäß Abs. 2 Z 1 bis 3 Gebrauch, so werden die Kosten der Investitionen durch die jeweiligen Tarife gedeckt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40123948","since":"2011-03-03"} -->
+<!-- {"label":"§ 40","id":"NOR40236261","since":"2021-07-28"} -->
 
 **Pflichten der Betreiber von Übertragungsnetzen**
 § 40. (Grundsatzbestimmung) (1) Die Ausführungsgesetze haben Betreiber von Übertragungsnetzen zu verpflichten,
@@ -818,7 +922,15 @@ nachzukommen.
 - 19. Unterstützung der ENTSO (Strom) bei der Erstellung des gemeinschaftsweiten Netzentwicklungsplans;
 - 20. zur Einrichtung einer besonderen Bilanzgruppe für die Ermittlung der Netzverluste, die nur die dafür notwendigen Kriterien einer Bilanzgruppe zu erfüllen hat;
 - 21. Energie, die zur Deckung von Energieverlusten und Kapazitätsreserven im Übertragungsnetz verwendet wird, nach transparenten, nichtdiskriminierenden und marktorientierten Verfahren zu beschaffen.
+(1a) Betreiber von Übertragungsnetzen mit einer Nennspannung ab 380 kV sind zur Forschung und Entwicklung im Bereich alternativer Leitungstechnologien (etwa 380 kV Wechselspannung-Erdkabel) in großtechnischer Anwendung verpflichtet. Die Ergebnisse dieser Forschung und Entwicklung sind im Rahmen von Variantenuntersuchungen unter Bedachtnahme einer besonderen wirtschaftlichen Bewertung für neue Netzverbindungen zu berücksichtigen. Ihre Anwendbarkeit ist in ausgewählten Pilotprojekten gemäß § 40a, die im Netzentwicklungsplan zu kennzeichnen sind, zu erproben.
 (2) Wirkt ein Übertragungsnetzbetreiber, der Teil eines vertikal integrierten Elektrizitätsunternehmens ist, an einem zur Umsetzung der regionalen Zusammenarbeit geschaffenen gemeinsamen Unternehmen mit, verpflichten die Ausführungsgesetze dieses gemeinsame Unternehmen ein Gleichbehandlungsprogramm aufzustellen und es durchzuführen. Darin sind die Maßnahmen aufgeführt, mit denen sichergestellt wird, dass diskriminierende und wettbewerbswidrige Verhaltensweisen ausgeschlossen werden. In diesem Gleichbehandlungsprogramm ist festgelegt, welche besonderen Pflichten die Mitarbeiter im Hinblick auf die Erreichung des Ziels der Vermeidung diskriminierenden und wettbewerbswidrigen Verhaltens haben. Das Programm bedarf der Genehmigung durch die Agentur. Die Einhaltung des Programms wird durch die Gleichbehandlungsbeauftragten des Übertragungsnetzbetreibers kontrolliert.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40236283","since":"2021-07-28"} -->
+
+**Pilotprojekte für Erdkabel**
+§ 40a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Übertragungsnetzbetreiber aufzufordern, über die Ergebnisse der Forschung und Entwicklung sowie die dazu durchgeführten Pilotprojekte gemäß § 40 Abs. 1a regelmäßig zu berichten. Ein solcher Bericht ist jedenfalls innerhalb von fünf Jahren zu erstatten.
+(2) Erweist sich nach sachverständiger Beurteilung der gemäß Abs. 1 bekanntgegebene Forschungs- und Entwicklungsstand als ungenügend, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einen fachlich geeigneten Dritten mit der Ausarbeitung eines Pilotprojektes nach vorheriger Ankündigung und unter Setzung einer angemessenen Nachfrist beauftragen. Dieses Pilotprojekt ist in den Netzentwicklungsplan aufzunehmen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40123949","since":"2011-03-03"} -->
@@ -865,12 +977,12 @@ nachzukommen.
 (2) Vom Recht gemäß Abs. 1 sind jedenfalls jene Kunden auszunehmen, denen elektrische Energie mit einer Nennspannung von über 110 kV übergeben wird.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40123953","since":"2011-03-03"} -->
+<!-- {"label":"§ 45","id":"NOR40236262","since":"2021-07-28"} -->
 
 **Pflichten der Verteilernetzbetreiber**
 § 45. (Grundsatzbestimmung) Die Ausführungsgesetze haben Betreiber von Verteilernetzen zu verpflichten:
-- 1. die zur Durchführung der Berechnung und Zuordnung der Ausgleichsenergie erforderlichen Daten zur Verfügung zu stellen, wobei insbesondere jene Zählwerte zu übermitteln sind, die für die Berechnung der Fahrplanabweichungen und der Abweichung vom Lastprofil jeder Bilanzgruppe benötigt werden;
-- 2. Allgemeine Bedingungen zu veröffentlichen und zu diesen Bedingungen mit Endverbrauchern und Erzeugern privatrechtliche Verträge über den Anschluss abzuschließen (Allgemeine Anschlusspflicht);
+- 1. ihre Verteilernetze vorausschauend und im Sinne der nationalen und europäischen Klima- und Energieziele weiterzuentwickeln;
+- 2. die zur Durchführung der Berechnung und Zuordnung der Ausgleichsenergie erforderlichen Daten zur Verfügung zu stellen, wobei insbesondere jene Zählwerte zu übermitteln sind, die für die Berechnung der Fahrplanabweichungen und der Abweichung vom Lastprofil jeder Bilanzgruppe benötigt werden;
 - 3. Netzzugangsberechtigten zu den genehmigten Allgemeinen Bedingungen und bestimmten Systemnutzungsentgelten den Zugang zu ihrem System zu gewähren;
 - 4. die für den Netzzugang genehmigten Allgemeinen Bedingungen und bestimmten Systemnutzungsentgelte zu veröffentlichen;
 - 5. die zur Durchführung der Verrechnung und Datenübermittlung gemäß Z 1 erforderlichen vertraglichen Maßnahmen vorzusehen;
@@ -890,14 +1002,19 @@ nachzukommen.
 - 19. Verträge über den Datenaustausch mit anderen Netzbetreibern, den Bilanzgruppenverantwortlichen sowie den Bilanzgruppenkoordinatoren und anderen Marktteilnehmern entsprechend den Marktregeln abzuschließen;
 - 20. sich jeglicher Diskriminierung von Netzbenutzern oder Kategorien von Netzbenutzern, insbesondere zugunsten der mit ihm verbundenen Unternehmen, zu enthalten;
 - 21. den Netzbenutzern die Informationen zur Verfügung zu stellen, die sie für einen effizienten Netzzugang benötigen;
-- 22. bei der Planung des Verteilernetzausbaus Energieeffizienz-, Nachfragesteuerungsmaßnahmen oder dezentrale Erzeugungsanlagen, durch die sich die Notwendigkeit einer Nachrüstung oder eines Kapazitätsersatzes erübrigen könnte, zu berücksichtigen.
-- 23. den Übertragungsnetzbetreiber zum Zeitpunkt der Feststellung des technisch geeigneten Anschlusspunktes über die geplante Errichtung von Erzeugungsanlagen mit einer Leistung von über 50 MW zu informieren.
+- 22. bei der Planung des Verteilernetzausbaus Energieeffizienz-, Nachfragesteuerungsmaßnahmen oder dezentrale Erzeugungsanlagen, durch die sich die Notwendigkeit einer Nachrüstung oder eines Kapazitätsersatzes erübrigen könnte, zu berücksichtigen;
+- 23. den Übertragungsnetzbetreiber zum Zeitpunkt der Feststellung des technisch geeigneten Anschlusspunktes über die geplante Errichtung von Erzeugungsanlagen mit einer Leistung von über 50 MW zu informieren;
+- 24. Optionen zur Einbindung von ab- oder zuschaltbaren Lasten für den Netzbetrieb in ihrem Netzgebiet zu prüfen und bei Bedarf im Zuge des integrierten Netzinfrastrukturplans gemäß § 94 EAG an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und an die Regulierungsbehörde zu melden;
+- 25. der Regulierungsbehörde Auskunft über Netzzutrittsanträge und Netzzutrittsanzeigen zu geben. Das betrifft insbesondere auch Informationen über die Anschlussleistung sowie über abgeschlossene Netzzutritts- und Netzzugangsverträge samt allfälliger Fristen für bevorstehende Anschlüsse.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40123954","since":"2011-03-03"} -->
+<!-- {"label":"§ 46","id":"NOR40236263","since":"2021-07-28"} -->
 
-**Ausnahmen von der Allgemeinen Anschlusspflicht**
-§ 46. (Grundsatzbestimmung) Die Ausführungsgesetze können Ausnahmen von der Allgemeinen Anschlusspflicht vorsehen.
+**Allgemeine Anschlusspflicht**
+§ 46. (Grundsatzbestimmung) (1) Die Ausführungsgesetze haben Betreiber von Verteilernetzen zu verpflichten, Allgemeine Bedingungen zu veröffentlichen und zu diesen Bedingungen mit Endverbrauchern und Erzeugern privatrechtliche Verträge über den Anschluss abzuschließen (Allgemeine Anschlusspflicht).
+(2) Die Ausführungsgesetze haben vorzusehen, dass die Allgemeine Anschlusspflicht auch dann besteht, wenn eine Einspeisung oder Abnahme von elektrischer Energie erst durch die Optimierung, Verstärkung oder den Ausbau des Verteilernetzes möglich wird.
+(3) Die Ausführungsgesetze können wegen begründeter Sicherheitsbedenken oder wegen technischer Inkompatibilität Ausnahmen von der Allgemeinen Anschlusspflicht vorsehen. Die Gründe für die Ausnahme von der Allgemeinen Anschlusspflicht sind in den Marktregeln näher zu definieren.
+(4) Die Ausführungsgesetze haben Betreiber von Verteilernetzen zu verpflichten, im Netzzugangsvertrag einen Zeitpunkt der Inbetriebnahme der Anlage des Netzzugangsberechtigten zu bestimmen, der den tatsächlichen und vorhersehbaren zeitlichen Erfordernissen für die Errichtung oder Ertüchtigung der Anschlussanlage oder für notwendige Verstärkungen oder Ausbauten des vorgelagerten Verteilernetzes entspricht. Dieser Zeitpunkt darf spätestens ein Jahr nach Abschluss des Netzzugangsvertrags für die Netzebenen 7 bis 5 und spätestens drei Jahre nach Abschluss des Netzzugangsvertrags für die Netzebenen 4 und 3 liegen. Sofern für die beabsichtigten Maßnahmen behördliche Genehmigungen oder Verfahren benötigt werden, ist die Verfahrensdauer nicht in diese Frist einzurechnen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40123955","since":"2011-03-03"} -->
@@ -958,11 +1075,12 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (3) Die Regulierungsbehörde hat jedenfalls Systemnutzungsentgelte für Entnehmer und Einspeiser von elektrischer Energie durch Verordnung zu bestimmen, die auf den Netzbereich sowie die Netzebene zu beziehen sind, an der die Anlage angeschlossen ist. Vorgaben hinsichtlich der Netzebenenzuordnung der Anlagen, der Verrechnungsmodalitäten sowie besondere Vorschriften für temporäre Anschlüsse sind in dieser Verordnung festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40123960","since":"2011-03-03"} -->
+<!-- {"label":"§ 52","id":"NOR40236264","since":"2021-07-28"} -->
 
 **Netznutzungsentgelt**
 § 52. (1) Durch das Netznutzungsentgelt werden dem Netzbetreiber die Kosten für die Errichtung, den Ausbau, die Instandhaltung und den Betrieb des Netzsystems abgegolten. Das Netznutzungsentgelt ist von Entnehmern pro Zählpunkt zu entrichten. Es ist entweder arbeitsbezogen oder arbeits- und leistungsbezogen festzulegen und regelmäßig in Rechnung zu stellen. Der leistungsbezogene Anteil des Netznutzungsentgeltes ist grundsätzlich auf einen Zeitraum eines Jahres zu beziehen. Die Regulierungsbehörde kann Netznutzungsentgelte unter Berücksichtigung einheitlicher Tarifstrukturen zeitvariabel und/oder lastvariabel gestalten. Zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgeltes ist das arithmetische Mittel der im Abrechnungszeitraum monatlich gemessenen höchsten viertelstündlichen Leistung heranzuziehen. In den Netzebenen gemäß § 63 Z 1 und 2 kann das 3-Spitzenmittel herangezogen werden. Für eine kürzere Inanspruchnahme als ein Jahr sowie bei gänzlicher oder teilweiser nicht durchgehender Inanspruchnahme des Netzsystems können abweichende Netznutzungsentgelte verordnet werden.
 (2) Pauschalierte leistungsbezogene Netznutzungsentgelte sind auf einen Zeitraum von einem Jahr zu beziehen. Ist der Abrechnungszeitraum kürzer oder länger als ein Jahr, dann ist der für den leistungsbezogenen Netznutzungstarif verordnete Pauschalbetrag tageweise zu aliquotieren.
+(2a) Das Netznutzungsentgelt ist für teilnehmende Netzbenutzer einer ErneuerbareEnergieGemeinschaft gemäß § 16c, bezogen auf jenen Verbrauch, der durch zugeordnete eingespeiste Energie einer Erzeugungsanlage gemäß § 16c abgedeckt ist, gesondert festzulegen. Bei der Festlegung des Entgelts sind die Kosten gemäß § 52 Abs. 1 erster Satz der Netzebene 7 (Lokalbereich) oder, wenn von der Erneuerbare-Energie-Gemeinschaft auch die Netzebene 5 in Anspruch genommen wird, die Kosten gemäß § 52 Abs. 1 erster Satz der Netzebenen 5, 6 und 7 (Regionalbereich) heranzuziehen, wobei die gewälzten Kosten gemäß § 62 der jeweils überlagerten Netzebenen nicht zu berücksichtigen sind. Diese Entgelte sind als prozentuelle Abschläge auf die verordneten Netznutzungsentgelte nur für den arbeitsbezogenen Anteil des jeweils anzuwendenden Netznutzungsentgeltes zu bestimmen. Die Regulierungsbehörde hat dabei für den Lokal- und Regionalbereich jeweils einen bundesweit einheitlichen Wert auf Basis einer Durchschnittsbetrachtung der gewälzten Kosten zu bestimmen. Nach erstmaliger Festsetzung ist nur bei wesentlichen Änderungen der zu Grunde liegenden Basisdaten eine Aktualisierung der Werte durchzuführen. Für den leistungsbezogenen Anteil des Netznutzungsentgelts ist für die Viertelstunden-Leistungswerte gemäß § 52 Abs. 1 die am Zählpunkt aus dem öffentlichen Netz bezogene Leistung verringert um die Leistung in der jeweiligen Viertelstunde, die aus der Erneuerbare-Energie-Gemeinschaft bezogen wird, maßgeblich.
 (3) Nicht im Netznutzungsentgelt berücksichtigt ist eine Blindleistungsbereitstellung, die gesonderte Maßnahmen erfordert, individuell zuordenbar ist und innerhalb eines definierten Zeitraums für Entnehmer mit einem Leistungsfaktor (cos φ), dessen Absolutbetrag kleiner als 0,9 ist, erfolgt. Die Aufwendungen dafür sind den Netzbenutzern gesondert zu verrechnen.
 (4) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
 
@@ -975,14 +1093,25 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (3) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40123962","since":"2011-03-03"} -->
+<!-- {"label":"§ 54","id":"NOR40236265","since":"2021-07-28"} -->
 
 **Netzzutrittsentgelt**
 § 54. (1) Durch das Netzzutrittsentgelt werden dem Netzbetreiber alle angemessenen und den marktüblichen Preisen entsprechenden Aufwendungen abgegolten, die mit der erstmaligen Herstellung eines Anschlusses an ein Netz oder der Abänderung eines Anschlusses infolge Erhöhung der Anschlussleistung eines Netzbenutzers unmittelbar verbunden sind. Das Netzzutrittsentgelt ist einmalig zu entrichten und dem Netzbenutzer auf transparente und nachvollziehbare Weise darzulegen. Sofern die Kosten für den Netzanschluss vom Netzbenutzer selbst getragen werden, ist die Höhe des Netzzutrittsentgelts entsprechend zu vermindern.
 (2) Das Netzzutrittsentgelt ist aufwandsorientiert zu verrechnen, wobei der Netzbetreiber eine Pauschalierung für vergleichbare Netzbenutzer einer Netzebene vorsehen kann.
+(3) Für den Anschluss von Erzeugungsanlagen auf Basis erneuerbarer Energieträger auf den Netzebenen 3 bis 7 ist ein nach der Engpassleistung gestaffeltes, pauschales Netzzutrittsentgelt nach Maßgabe des Abs. 4 zu verrechnen.
+(4) Das pauschale Netzzutrittsentgelt für Erzeugungsanlagen gemäß Abs. 3 beträgt:
+| Anlagengröße | Entgelt |
+| 0 bis 20 kW | 10 Euro pro kW |
+| 21 bis 250 kW | 15 Euro pro kW |
+| 251 bis 1.000 kW | 35 Euro pro kW |
+| 1.001 bis 20.000 kW | 50 Euro pro kW |
+| mehr als 20.000 kW | 70 Euro pro kW |
+Sollten die tatsächlichen Kosten für den Anschluss der Erzeugungsanlage mehr als 175 Euro pro kW betragen, können die diesen Betrag überschreitenden Kosten dem Netzbenutzer gesondert in Rechnung gestellt werden. Der Netzbetreiber hat in diesem Fall dem Netzbenutzer mit der Rechnung eine detaillierte Kostenaufstellung vorzulegen und darin auch zu begründen, warum ein Anschluss zu geringeren Kosten nicht möglich ist. Das pauschale Netzzutrittsentgelt nach diesem Absatz wird bis zum 31. Dezember 2025 und sodann alle fünf Jahre durch die Regulierungsbehörde evaluiert. Die Regulierungsbehörde hat das Ergebnis der Evaluierung dem Tätigkeitsbericht gemäß § 28 Abs. 1 EControlG beizulegen.
+(5) Für Erzeugungsanlagen gemäß Abs. 3 mit einer Engpassleistung bis 250 kW kann im Netzzugangsvertrag vorgesehen werden, dass die Einspeiseleistung am Zählpunkt der betreffenden Anlage zeitweise oder generell auf einen vereinbarten Maximalwert eingeschränkt werden kann, sofern dies für einen sicheren und effizienten Netzbetrieb notwendig ist. Die vereinbarte Einschränkung darf ein Ausmaß von 1% der Maximalkapazität am Netzanschlusspunkt nicht überschreiten.
+(6) Für Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, die eine Mindestleistung von 1 MW aufweisen ist bis zu einem Netzanschlussquotienten von 200 lfm/MWel vereinbarter Leistung kein Netzzutrittsentgelt zu entrichten, sofern diese ausschließlich erneuerbare elektrische Energie beziehen und nicht in das Gasnetz einspeisen. Überschreitet der Netzanschlussquotient 200 lfm/MWel vereinbarter Leistung, sind für die darüber hinausgehenden Leitungslängen 50% der Kosten vom Betreiber der Anlage zu tragen. Die beim Netzbetreiber daraus anfallenden Kosten sind bei der Festsetzung der Systemnutzungsentgelte gemäß den Bestimmungen des 5. Teils anzuerkennen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40123963","since":"2011-03-03"} -->
+<!-- {"label":"§ 55","id":"NOR40236266","since":"2021-07-28"} -->
 
 **Netzbereitstellungsentgelt**
 § 55. (1) Das Netzbereitstellungsentgelt wird Entnehmern bei Erstellung des Netzanschlusses oder bei Überschreitung des vereinbarten Ausmaßes der Netznutzung als leistungsbezogener Pauschalbetrag für den bereits erfolgten sowie notwendigen Ausbau des Netzes zur Ermöglichung des Anschlusses verrechnet. Es bemisst sich nach dem vereinbarten Ausmaß der Netznutzung. Wurde kein Ausmaß der Netznutzung vereinbart oder wurde das vereinbarte Ausmaß der Netznutzung überschritten, bemisst sich das Netzbereitstellungsentgelt am tatsächlich in Anspruch genommenen Ausmaß der Netznutzung. Jedenfalls ist das Netzbereitstellungsentgelt in Höhe der Mindestleistung gemäß Abs. 7 zu verrechnen.
@@ -999,6 +1128,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 - 5. 200 MW für die Netzebenen 1 und 2.
 (8) Ausgenommen von der Entrichtung des Netzbereitstellungsentgelts aus Anlass des erstmaligen Abschlusses des Netzzugangsvertrages sind Betreiber jener Anlagen auf Netzebene 1 und Netzebene 2, für die bis zum 31. Dezember 2008 alle für die Errichtung der Anlage notwendigen behördlichen Genehmigungen in erster Instanz vorliegen. Als bis zum 1. Jänner 2009 bereits erworbenes Ausmaß der Netznutzung gilt, sofern vertraglich nichts anderes vereinbart, der höhere der folgenden Werte: Das vor dem 19. Februar 1999 erworbene Ausmaß der Netznutzung in kW oder der arithmetische Mittelwert der höchsten einviertelstündlichen monatlichen Durchschnittsbelastung von Oktober 2007 bis September 2008 in kW.
 (9) Für Entnehmer in den Netzbereichen Steiermark und Graz gilt: Als bis zum 30. Juni 2009 bereits erworbenes Ausmaß der Netznutzung gilt für leistungsgemessene Kunden, sofern vertraglich nichts anderes vereinbart, der höhere der folgenden Werte: Das vor dem 19. Februar 1999 erworbene Ausmaß der Netznutzung in kW oder der arithmetische Mittelwert der höchsten einviertelstündlichen monatlichen Durchschnittsbelastung von Oktober 2007 bis September 2008 in kW. Für nicht leistungsgemessene Kunden gilt, sofern vertraglich bis 31. Dezember 2008 nicht anders vereinbart, eine Leistung von 4 kW als erworben. Bei temporären Anschlüssen und Baustromanschlüssen, bei denen die gesamte Anschlussanlage oder ein überwiegender Teil der Anschlussanlage bereits im Zuge des temporären Anschlusses im Hinblick auf den späteren Anschluss bis zum 30. Juni 2009 dauerhaft ausgeführt wurde, gilt, sofern vertraglich bis 30. Juni 2009 nicht anders vereinbart, eine Leistung von 4 kW als erworben.
+(10) Betreiber von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas haben für eine solche Anlage kein Netzbereitstellungsentgelt zu entrichten, sofern diese ausschließlich erneuerbare elektrische Energie bezieht, nicht in das Gasnetz einspeist und eine Mindestleistung von 1 MW aufweist.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40123964","since":"2011-03-03"} -->
@@ -1019,10 +1149,40 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (4) Eine Ab- bzw. Auslesung der Zähleinrichtung hat – mit Ausnahme von Lastprofilzählern, die vom Netzbetreiber jedenfalls zumindest monatlich ausgelesen werden, sowie intelligenten Messgeräten, die gemäß § 84 Abs. 1 ausgelesen werden, – zumindest einmal jährlich zu erfolgen. Dabei hat mindestens alle drei Jahre eine Ab- bzw. Auslesung durch den Netzbetreiber selbst zu erfolgen. Werden die Ablesung und die Übermittlung der Messdaten durch den Netzbenutzer erledigt, so ist der Netzbetreiber zur Durchführung einer Plausibilitätskontrolle der übermittelten Daten verpflichtet. Eine rechnerische Ermittlung der Messwerte ist nur in jenen Fällen zulässig, in denen der Netzbenutzer von der ihm angebotenen Möglichkeit zur Selbstablesung und Übermittlung der Daten an den Netzbetreiber keinen Gebrauch gemacht hat und ein Ableseversuch durch den Netzbetreiber, aus einem Grund, der dem Verantwortungsbereich des Netzbenutzers zuzuordnen ist, erfolglos blieb.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40123966","since":"2011-03-03"} -->
+<!-- {"label":"§ 58","id":"NOR40236267","since":"2021-07-28"} -->
 
 **Entgelt für sonstige Leistungen**
-§ 58. Die Netzbetreiber sind berechtigt, Netzbenutzern für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 51 Abs. 2 Z 1 bis 6 und 8 abgegolten sind, und vom Netzbenutzer unmittelbar verursacht werden, ein gesondertes Entgelt zu verrechnen. Die Entgelte für sonstige Leistungen sind von der Regulierungsbehörde durch Verordnung in angemessener Höhe festzulegen, wobei über die in Abs. 1 festgelegten Grundsätze hinausgehend auf die soziale Verträglichkeit Bedacht zu nehmen ist. Entgelte für sonstige Leistungen sind insbesondere für Mahnspesen, sowie die vom Netzbenutzer veranlassten Änderungen der Messeinrichtung festzusetzen. Das für die Abschaltung gemäß § 82 Abs. 3 und Wiederherstellung des Netzzuganges zu entrichtende Entgelt darf insgesamt 30 Euro nicht übersteigen.
+§ 58. Die Netzbetreiber sind berechtigt, Netzbenutzern für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 51 Abs. 2 Z 1 bis 6 und 8 abgegolten sind, und vom Netzbenutzer unmittelbar verursacht werden, ein gesondertes Entgelt zu verrechnen. Hiervon ausgenommen sind die sonstigen Leistungen der Netzbetreiber, die diese im Zusammenhang mit § 16a Abs. 5 und 7, § 16c Abs. 3 sowie § 16e erbringen. Die Entgelte für sonstige Leistungen sind von der Regulierungsbehörde durch Verordnung in angemessener Höhe festzulegen, wobei über die in Abs. 1 festgelegten Grundsätze hinausgehend auf die soziale Verträglichkeit Bedacht zu nehmen ist. Entgelte für sonstige Leistungen sind insbesondere für Mahnspesen, sowie die vom Netzbenutzer veranlassten Änderungen der Messeinrichtung festzusetzen. Das für die Abschaltung gemäß § 82 Abs. 3 und Wiederherstellung des Netzzuganges zu entrichtende Entgelt darf insgesamt 30 Euro nicht übersteigen.
+
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR40236284","since":"2021-07-28"} -->
+
+**Ausnahmen von Systemnutzungsentgelten für Forschungs-und Demonstrationsprojekte**
+§ 58a. (1) Die Regulierungsbehörde kann für bestimmte Forschungs- und Demonstrationsprojekte, die die Voraussetzungen der nachstehenden Absätze erfüllen, mit Bescheid Systemnutzungsentgelte festlegen, die von den Bestimmungen des 5. Teils oder einer Verordnung gemäß den §§ 49 und 51 abweichen (Ausnahmebescheid).
+(2) Forschungs- und Demonstrationsprojekte im Sinne dieser Bestimmung sind Projekte, die mindestens zwei der folgenden Ziele verfolgen
+- 1. Systemintegration von erneuerbaren Energietechnologien sowie von Speicher- und Energieeffizienztechnologien, etwa durch den Einsatz neuer und innovativer Geschäftsmodelle;
+- 2. Ausbau und verstärkte Nutzung von erneuerbaren Energieträgern, insbesondere auch im Zuge von dezentralen und regionalen Versorgungskonzepten;
+- 3. Digitalisierung des Energiesystems und intelligente Nutzung von Energie;
+- 4. Stärkung der gesellschaftlichen Akzeptanz der Energiewende und der hiefür notwendigen Transformationsprozesse;
+- 5. Verbesserung der Umwandlung oder Speicherung von elektrischer Energie sowie Umsetzung von Sektorkopplung und Sektorintegration durch Realisierung der dafür erforderlichen Konversionsanlagen und -prozesse;
+- 6. Anhebung von markt- oder netzseitigen Flexibilitätspotenzialen;
+- 7. Steigerung der Effizienz oder Sicherheit des Netzbetriebs oder der Versorgung mit elektrischer Energie, insbesondere durch Erbringung von Flexibilitätsdienstleistungen;
+- 8. Vereinfachung bzw. Beschleunigung des künftigen Netzausbaus sowie Reduktion des Netzausbaubedarfs auf Verteilernetzebene.
+(3) Anträge auf Erteilung einer Ausnahme nach Abs. 1 können nur Forschungs- und Demonstrationsprojekte stellen, die über eine Förderungsentscheidung gemäß § 16 Forschungs- und Technologieförderungsgesetz, BGBl. Nr. 434/1982, oder über eine Förderungsentscheidung im Rahmen eines äquivalenten Förderprogramms verfügen.
+(4) Die Äquivalenz eines Förderprogramms liegt vor, wenn das betreffende Förderprogramm in seiner Zielsetzung zumindest zwei der unter Abs. 2 genannten Ziele adressiert und denselben Standards und Anforderungen unterliegt, wie dies im Rahmen des Forschungs- und Technologieförderungsgesetzes und der darauf basierenden Förderrichtlinien für nationale Programme festgelegt ist. Dies gilt insbesondere für Anforderungen hinsichtlich
+- 1. Innovationsgehalt, Eignung der Projektbeteiligten und Qualität des Vorhabens,
+- 2. Transparenz (inklusive Informationsübermittlung) und Monitoring sowie
+- 3. Bewertungsverfahren.
+(5) Der Antrag auf Erteilung einer Ausnahme nach Abs. 1 muss zumindest folgende Angaben und Unterlagen enthalten:
+- 1. Name, Anschrift, Telefonnummer und EMail-Adresse des Projektwerbers bzw. Projektwerber-Konsortiums; bei Personengesellschaften und juristischen Personen zusätzlich den Sitz und die Firmenbuchnummer sowie den Namen einer vertretungsbefugten natürlichen Person;
+- 2. Beschreibung des Projekts im Hinblick auf den Beitrag zur Zielerreichung nach Abs. 2;
+- 3. Beschreibung der am Projekt beteiligten Erzeugungs- und Verbrauchsanlagen unter Angabe der jeweiligen Zählpunktnummern;
+- 4. Art und Umfang der beantragten Ausnahme nach Abs. 1;
+- 5. Nachweis über die erfolgte Förderungsentscheidung gemäß § 16 des Forschungs- und Technologieförderungsgesetzes oder über die erfolgte Förderungsentscheidung im Rahmen eines äquivalenten Förderprogramms samt der hiefür erforderlichen Unterlagen.
+Die Regulierungsbehörde hat spätestens binnen drei Monaten nach Einlangen eines vollständigen und formgültigen Antrags einen Ausnahmebescheid nach Abs. 1 zu erlassen.
+(6) Die Regulierungsbehörde kann einen Ausnahmebescheid nach Abs. 1 unter Vorschreibung von Auflagen, Bedingungen oder Befristungen erlassen, sofern dies zur Erfüllung der Ziele nach dieser Bestimmung erforderlich ist. Der Ausnahmebescheid ist den Netzbetreibern zu Kenntnis zu bringen, in deren Konzessionsgebieten das von der Ausnahme erfasste Forschungs- oder Demonstrationsprojekt durchgeführt wird. Sofern von einem Forschungs- oder Demonstrationsprojekt Systemdienstleistungsentgelte zu entrichten sind, ist der Ausnahmebescheid auch dem Regelzonenführer zu Kenntnis zu bringen.
+(7) Die Regulierungsbehörde kann von den in Abs. 1 genannten Bestimmungen hinsichtlich der Entgeltstruktur, der Bemessungsgrundlage oder des abrechnungsrelevanten Zeitraums abweichen oder auch eine betragsmäßige Reduktion bis hin zu einer vollständigen Befreiung von Systemnutzungsentgelten vorsehen. Dabei hat die Regulierungsbehörde die Förderungsentscheidung gemäß Abs. 3 und den Antrag gemäß Abs. 5 entsprechend zu berücksichtigen. Eine Ausnahme nach Abs. 1 gilt nur für die am Projekt beteiligten Netzbenutzer im Rahmen der Durchführung des Projekts und wird für höchstens drei Jahre sowie ausschließlich für jene Zeiträume gewährt, in denen die Voraussetzungen der Abs. 2 und 3 gegeben sind.
+(8) Ausnahmen gemäß Abs. 1 werden unter den Voraussetzungen der Verordnung (EU) Nr. 1407/2013 über die Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union auf De-minimis-Beihilfen, ABl. Nr. L 352 vom 24.12.2013 S. 1, als deminimis-Förderungen gewährt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40155015","since":"2013-08-07"} -->
@@ -1173,21 +1333,37 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 113 A
 § 70. (Grundsatzbestimmung) Die Ausführungsgesetze haben die Möglichkeit zur Errichtung und zum Betrieb von Direktleitungen vorzusehen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40154978","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40236268","since":"2021-07-28"} -->
 
 **8. Teil**
-**Nachweise für Strom aus fossilen Energiequellen**
-**Besondere Bestimmungen über Nachweise für Strom aus hocheffizienter KWK**
+**Herkunftsnachweise für Strom aus fossilen Energiequellen**
+**Besondere Bestimmungen über Herkunftsnachweise für Strom aus hocheffizienter KWK**
 § 71. (Grundsatzbestimmung) (1) Zur Bestimmung der Effizienz der KWK nach Anlage IV können die Ausführungsgesetze die Behörde ermächtigen, Wirkungsgrad-Referenzwerte für die getrennte Erzeugung von Strom und Wärme festzulegen. Diese Wirkungsgrad-Referenzwerte haben aus einer Matrix von Werten, aufgeschlüsselt nach relevanten Faktoren wie Baujahr und Brennstofftypen zu bestehen, und müssen sich auf eine ausführlich dokumentierte Analyse stützen, bei der unter anderem die Betriebsdaten bei realen Betriebsbedingungen, der grenzüberschreitende Stromhandel, der Energieträgermix, die klimatischen Bedingungen und die angewandten KWK-Technologien gemäß den Grundsätzen in Anlage IV zu berücksichtigen sind.
 (2) Bei der Bestimmung der Wirkungsgrad-Referenzwerte gemäß Abs. 1 sind die von der Europäischen Kommission gemäß Art. 4 der KWK-Richtlinie in der Entscheidung 2007/74/EG festgelegten harmonisierten Wirkungsgrad-Referenzwerte zu berücksichtigen.
-(3) Die Landesregierung hat auf Grundlage der harmonisierten Wirkungsgrad-Referenzwerte gemäß Abs. 2 auf Antrag mit Bescheid jene KWK-Anlagen zu benennen, für die vom Netzbetreiber, an dessen Netz die Anlage angeschlossen ist, Nachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung gemäß § 7 Abs. 1 Z 27, entsprechend der Menge an erzeugter Energie aus hocheffizienter KWK gemäß Anlage III und gemäß der Entscheidung 2008/952/EG der Europäischen Kommission, auf Basis der Vorgaben gemäß § 72 Abs. 2 ausgestellt werden dürfen. Die erfolgten Benennungen von Anlagen sind der Regulierungsbehörde unverzüglich mitzuteilen.
+(3) Die Landesregierung hat auf Grundlage der harmonisierten Wirkungsgrad-Referenzwerte gemäß Abs. 2 auf Antrag mit Bescheid jene KWK-Anlagen zu benennen, für die vom Netzbetreiber, an dessen Netz die Anlage angeschlossen ist, Herkunftsnachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung gemäß § 7 Abs. 1 Z 27, entsprechend der Menge an erzeugter Energie aus hocheffizienter KWK gemäß Anlage III und gemäß der Entscheidung 2008/952/EG der Europäischen Kommission, auf Basis der Vorgaben gemäß § 72 Abs. 2 ausgestellt werden dürfen. Die erfolgten Benennungen von Anlagen sind der Regulierungsbehörde unverzüglich mitzuteilen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40154979","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 72","id":"NOR40236269","since":"2021-07-28"} -->
 
-**Nachweis für Strom aus fossilen Energiequellen**
-§ 72. (1) Die Netzbetreiber, an deren Netzen Einspeiser von Strom aus fossilen Energiequellen von mehr als 100 kW Engpassleistung angeschlossen sind, haben über die aus diesen Anlagen in ihr Netz eingespeisten Mengen an elektrischer Energie dem Anlagenbetreiber durch Eingabe der in das öffentliche Netz eingespeisten Nettostromerzeugungsmengen in der automationsunterstützten Registerdatenbank für Nachweise bzw. Herkunftsnachweise gemäß § 71 auszustellen. Alle Einspeiser, für deren Anlage kein Bescheid gemäß § 71 Abs. 3 erlassen wurde, haben zu diesem Zweck eine Zertifizierung ihrer Anlage vorzunehmen. Die Zertifizierung ist von einer nach dem Akkreditierungsgesetz zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle vorzunehmen. § 3 Akkreditierungsgesetz gilt sinngemäß.
-(2) Der vom Netzbetreiber gemäß Abs. 1 ausgestellte Nachweis hat zu umfassen:
+**Herkunftsnachweise für Strom aus fossilen Energiequellen**
+§ 72. (1) Für die Ausstellung, die Überwachung der Übertragung und Entwertung der Herkunftsnachweise wird die Regulierungsbehörde als zuständige Stelle benannt. Die Regulierungsbehörde hat für die Zwecke dieser Bestimmung eine automationsunterstützte Datenbank (Herkunftsnachweisdatenbank) einzurichten.
+(2) An das öffentliche Netz angeschlossene Einspeiser von Strom aus fossilen Energiequellen sind vom Anlagenbetreiber, einem Anlagenbevollmächtigten oder durch einen vom Anlagenbetreiber beauftragten Dritten bis zur Inbetriebnahme der Anlage in der Herkunftsnachweisdatenbank gemäß Abs. 1 zu registrieren. Bei bestehenden Anlagen ist die Registrierung binnen drei Monaten ab Inkrafttreten dieser Bestimmung vorzunehmen. Bei der Registrierung sind folgende Mindestangaben erforderlich:
+- 1. Anlagenbetreiber und Anlagenbezeichnung;
+- 2. Standort der Anlage;
+- 3. die Art und Engpassleistung der Anlage;
+- 4. die Zählpunktnummer;
+- 5. Bezeichnung des Netzbetreibers, an dessen Netz die Anlage angeschlossen ist;
+- 6. die Menge der erzeugten Energie;
+- 7. die eingesetzten Energieträger;
+- 8. Art und Umfang von Investitionsbeihilfen;
+- 9. Art und Umfang etwaiger weiterer Förderungen;
+- 10. Datum der Inbetriebnahme der Anlage;
+- 11. Datum der Außerbetriebnahme der Anlage.
+Die Angaben sind durch den abgeschlossenen Netzzugangsvertrag sowie weitere geeignete Nachweise zu belegen. Die Regulierungsbehörde ist berechtigt, zur Überprüfung der übermittelten Informationen entsprechende Unterlagen nachzufordern; hierzu zählen insbesondere Anlagenaudits und Anlagenbescheide.
+(3) Betreiber von Anlagen zur Erzeugung von Energie aus fossilen Quellen, die Energie für die Eigenversorgung erzeugen und die erzeugte Elektrizität nicht oder nur teilweise in das öffentliche Netz einspeisen, haben ihre Anlagen in der Herkunftsnachweisdatenbank der Regulierungsbehörde gemäß Abs. 1 zu registrieren. Hinsichtlich der Registrierung gelten die Bestimmungen des Abs. 2 sinngemäß. Der Eigenversorgungsanteil ist bei Erzeugungsanlagen mit einer Engpassleistung von mehr als 100 kW mit einem intelligenten Messgerät zu messen. Sind bestehende Erzeugungsanlagen nicht mit einem intelligenten Messgerät ausgestattet, sind diese binnen sechs Monaten ab Inkrafttreten dieser Bestimmung zu installieren. Der jeweilige Zählerstand ist vom Anlagenbetreiber oder von einem vom Anlagenbetreiber beauftragten Dienstleister einmal jährlich an die Regulierungsbehörde zu melden.
+(4) Die Netzbetreiber haben Anlagenbetreiber beim Netzzutritt über deren Registrierungspflicht in der Herkunftsnachweisdatenbank zu informieren. Fehlende oder mangelhafte Eintragungen sind vom Netzbetreiber an die Regulierungsbehörde zu melden.
+(5) Von Einspeisern beauftragte, nach dem Akkreditierungsgesetz 2012, BGBl. I Nr. 28/2012, zugelassene Überwachungs-, Prüf- oder Zertifizierungsstellen oder die Netzbetreiber, an deren Netze Einspeiser von Strom aus fossilen Energiequellen angeschlossen sind, haben über die aus diesen Anlagen in ihr Netz eingespeisten Mengen an elektrischer Energie auf Verlangen des Anlagenbetreibers durch Eingabe der in das öffentliche Netz eingespeisten Nettostromerzeugungsmengen in der Herkunftsnachweisdatenbank die Ausstellung von Herkunftsnachweisen bzw. Herkunftsnachweisen gemäß § 71 durch die Regulierungsbehörde anzufordern. Alle Einspeiser, für deren Anlage kein Bescheid gemäß § 71 Abs. 3 erlassen wurde, haben zu diesem Zweck eine Zertifizierung ihrer Anlage vorzunehmen. Die Zertifizierung ist von einer nach dem Akkreditierungsgesetz 2012 zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle vorzunehmen.
+(6) Der Herkunftsnachweis gemäß Abs. 5 hat zu umfassen:
 - 1. die Menge an erzeugter Energie;
 - 2. die Bezeichnung, Art und Engpassleistung der Erzeugungsanlage;
 - 3. den Zeitraum und den Ort der Erzeugung;
@@ -1195,24 +1371,30 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 113 A
 - 5. das Datum der Inbetriebnahme der Anlage;
 - 6. die Bezeichnung der ausstellenden Behörde und des ausstellenden Staates;
 - 7. das Ausstellungsdatum und eine eindeutige Kennnummer.
-(3) Zusätzlich zu den Angaben des Abs. 2 haben Nachweise gemäß § 71 Abs. 3 folgende Informationen zu enthalten:
+(7) Zusätzlich zu den Angaben des Abs. 6 haben Nachweise gemäß § 71 Abs. 3 folgende Informationen zu enthalten:
 - 1. den unteren Heizwert des Primärenergieträgers;
 - 2. die Nutzung der zusammen mit dem Strom erzeugten Wärme;
 - 3. die Primärenergieeinsparungen, die gemäß Anlage IV auf der Grundlage der in § 71 Abs. 2 genannten, von der Europäischen Kommission festgelegten harmonisierten Wirkungsgrad-Referenzwerte berechnet worden sind;
 - 4. genaue Angaben über allenfalls erhaltene Förderungen und die Art der Förderregelung.
-(4) Für die Überwachung der Ausstellung, der Übertragung und der Entwertung der Nachweise wird die E-Control als zuständige Stelle benannt. Dies hat mittels automationsunterstützter Registerdatenbank zu erfolgen.
-(5) Ein Nachweis muss spätestens in dem der Erzeugung der entsprechenden Energieeinheit folgenden Kalenderjahr verwendet werden. Ein Nachweis ist nach seiner Verwendung zu entwerten.
-(6) Für jede Einheit erzeugte Energie darf nur ein Nachweis ausgestellt werden. Ein Nachweis gilt standardmäßig für 1 MWh, wobei eine Untergliederung bis zur dritten Nachkommastelle zulässig ist. Mit der Ausstellung von Nachweisen ist kein Recht auf Inanspruchnahme von Fördermechanismen verbunden.
-(7) Bei automationsunterstützter Ausstellung der Nachweise ist monatlich eine Bescheinigung auf Basis des ersten Clearings auszustellen und an die Einspeiser zu übermitteln.
-(8) Die Einspeiser haften für die Richtigkeit ihrer Angaben über die eingesetzten Energieträger.
+(8) Herkunftsnachweise gelten zwölf Monate ab der Erzeugung der betreffenden Energieeinheit. Ein Herkunftsnachweis ist nach seiner Verwendung zu entwerten. Herkunftsnachweise, die nicht entwertet wurden, werden spätestens 18 Monate nach der Erzeugung der entsprechenden Energieeinheit in der Nachweisdatenbank mit dem Status „verfallen“ versehen.
+(9) Für jede Einheit erzeugte Energie darf nur ein Herkunftsnachweis ausgestellt werden. Ein Herkunftsnachweis gilt standardmäßig für 1 MWh, wobei eine Untergliederung bis zur dritten Nachkommastelle zulässig ist. Mit der Ausstellung von Herkunftsnachweisen ist kein Recht auf Inanspruchnahme von Fördermechanismen verbunden.
+(10) Bei der Rückverstromung von erneuerbaren Gasen sind die damit verbundenen Herkunftsnachweise vorzuweisen, um für die erzeugte elektrische Energie Herkunftsnachweise mit der entsprechenden Technologie und den Umweltauswirkungen ausstellen zu können. Die Abwicklung und Vorgehensweise dazu erfolgt gemäß § 78 Abs. 7 in der Herkunftsnachweisdatenbank der Regulierungsbehörde.
+(11) Bei automationsunterstützter Ausstellung der Herkunftsnachweise ist monatlich eine Bescheinigung auf Basis des ersten Clearings auszustellen und an die Einspeiser zu übermitteln.
+(12) Die Einspeiser haften für die Richtigkeit ihrer Angaben über die eingesetzten Energieträger.
+(13) Die in der Herkunftsnachweisdatenbank der Regulierungsbehörde registrierten Betreiber einer Erzeugungsanlage werden von der Regulierungsbehörde in einem Anlagenregister veröffentlicht. Dabei werden folgende Daten öffentlich zugänglich gemacht:
+- 1. zum Einsatz kommende Energiequellen;
+- 2. installierte Leistung der Anlage;
+- 3. Jahreserzeugung;
+- 4. technische Eigenschaften der Anlage und
+- 5. Postleitzahl des Standortes der Anlage, sofern durch die Angabe der Postleitzahl die Identifizierung eines Anlagenbetreibers nicht möglich ist; andernfalls ist das Bundesland anzugeben.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40154980","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40236270","since":"2021-07-28"} -->
 
-**Anerkennung von Nachweisen aus anderen Staaten**
-§ 73. (1) (Grundsatzbestimmung) Nachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung aus Anlagen mit Standort in einem anderen EU-Mitgliedstaat oder EWR-Vertragsstaat gelten als Herkunftsnachweis im Sinne dieses Gesetzes, wenn sie zumindest den Anforderungen des Art. 5 Abs. 5 der Richtlinie 2004/8/EG entsprechen. Im Zweifelsfall hat die Landesregierung über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen.
-(2) Nachweise aus Anlagen mit Standort in einem anderen EU-Mitgliedstaat, einem EWR-Vertragsstaat oder in einem Drittstaat gelten als Nachweise im Sinne dieses Bundesgesetzes, wenn sie zumindest den Anforderungen des § 72 Abs. 2 und 3 entsprechen. Im Zweifelsfalle hat die E-Control über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen. Sie kann durch Verordnung Staaten benennen, in denen Nachweise für Strom aus fossilen Energiequellen die Voraussetzungen gemäß Satz 1 erfüllen.
-(3) Betreffend die Anerkennung von Nachweisen für die Zwecke der Stromkennzeichnung sind die Bedingungen in der Verordnung gemäß § 79 Abs. 11 ElWOG 2010 festzulegen.
+**Anerkennung von Herkunftsnachweisen aus anderen Staaten**
+§ 73. (1) (Grundsatzbestimmung) Herkunftsnachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung aus Anlagen mit Standort in einem anderen EUMitgliedstaat oder EWRVertragsstaat gelten als Herkunftsnachweis im Sinne dieses Gesetzes, wenn sie zumindest den Anforderungen des Anhangs X der Richtlinie 2012/27/EU entsprechen. Im Zweifelsfall hat die Regulierungsbehörde über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen.
+(2) Herkunftsnachweise aus Anlagen mit Standort in einem anderen EUMitgliedstaat oder einem EWRVertragsstaat gelten als Herkunftsnachweise im Sinne dieses Bundesgesetzes, wenn sie zumindest den Anforderungen des § 72 Abs. 6 und 7 entsprechen. Herkunftsnachweise aus Anlagen mit Standort in einem Drittstaat gelten als Herkunftsnachweise im Sinne dieses Bundesgesetzes, wenn die Europäische Union mit diesem Drittland ein Abkommen über die gegenseitige Anerkennung von in der Union ausgestellten Herkunftsnachweisen und in diesem Drittland eingerichteten kompatiblen Herkunftsnachweissystemen geschlossen hat und Energie direkt ein- oder ausgeführt wird. Im Zweifelsfalle hat die Regulierungsbehörde über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen. Sie kann durch Verordnung Staaten benennen, in denen Herkunftsnachweise für Strom aus fossilen Energiequellen die Voraussetzungen gemäß Satz 1 erfüllen.
+(3) Betreffend die Anerkennung von Herkunftsnachweisen für die Zwecke der Stromkennzeichnung sind die Bedingungen in der Verordnung gemäß § 79 Abs. 8 ElWOG 2010 festzulegen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40230563","since":"2021-01-08"} -->
@@ -1269,35 +1451,35 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 113 A
 (9) Alle betroffenen Marktteilnehmer haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die lückenlose Versorgung der betroffenen Kunden sicherzustellen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40154984","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 78","id":"NOR40236271","since":"2021-07-28"} -->
 
-**Ausweisung der Herkunft (Labeling)**
-§ 78. (1) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, einmal jährlich auf oder als Anhang zu ihrer Stromrechnung sowie auf relevantem Informationsmaterial für Endverbraucher den Versorgermix auszuweisen, der die gesamte Stromaufbringung des Stromhändlers für Endverbraucher berücksichtigt. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten kennzeichnungspflichtigen Werbematerials (§ 7 Abs. 1 Z 32). Die Ausweisung hat auf Basis der gesamten vom Versorger an Endverbraucher verkauften elektrischen Energie (Versorgermix) zu erfolgen.
-(2) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, einmal jährlich auf oder als Anhang zu ihrer Stromrechnung für Endverbraucher die Umweltauswirkungen, zumindest über CO2-Emissionen und radioaktiven Abfall aus der durch den Versorgermix erzeugten Elektrizität, auszuweisen. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten Werbematerials.
-(3) Die Überwachung der Richtigkeit der Angaben der Unternehmen hat durch die Regulierungsbehörde zu erfolgen. Bei unrichtigen Angaben ist der betroffene Stromhändler mit Bescheid aufzufordern, die Angaben richtig zu stellen.
+**Verpflichtende Ausweisung der Herkunft (Labeling)**
+§ 78. (1) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, einmal jährlich auf ihrer Stromrechnung sowie auf relevantem Informationsmaterial und ihrer Internetseite für Endverbraucher den Versorgermix auszuweisen, der die gesamte Stromaufbringung des Stromhändlers für Endverbraucher berücksichtigt. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten kennzeichnungspflichtigen Werbematerials. Die Ausweisung hat auf Basis der gesamten, im vorangegangenen Kalenderjahr vom Versorger an Endverbraucher verkauften, elektrischen Energie (Versorgermix) zu erfolgen.
+(2) Die in Abs. 1 bestimmte Ausweisung des Versorgermixes hat auf Basis folgender Kategorien zu erfolgen:
+- 1. Technologie,
+- 2. Ursprungsland der Herkunftsnachweise und
+- 3. Ausmaß des gemeinsamen Handels von Strom und Herkunftsnachweisen.
+Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der Herkunftsnachweisdatenbank der Regulierungsbehörde generiert und in geeigneter und elektronisch verwertbarer Form zur Verfügung gestellt.
+(3) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind darüber hinaus verpflichtet, auf ihrer Internetseite bzw. auf Wunsch per Zusendung einmal jährlich eine vollumfassende Kennzeichnung auszuweisen. Die Kennzeichnung hat nach einer prozentmäßigen Aufschlüsselung, auf Basis der an Endverbraucher gelieferten elektrischen Energie (kWh), der Primärenergieträger in feste oder flüssige Biomasse, erneuerbare Gase, geothermische Energie, Wind- und Sonnenenergie, Wasserkraft, Erdgas, Erdöl und dessen Produkte zu erfolgen. Eine vollumfassende Kennzeichnung umfasst auch die Ausweisung der Umweltauswirkungen, zumindest über CO2Emissionen und radioaktiven Abfall aus der durch den Versorgermix erzeugten Elektrizität.
+(4) Sofern ein Versorger im Rahmen des Verkaufs an Endverbraucher eine ergänzende Produktdifferenzierung mit unterschiedlichem Energiemix vornimmt, muss der Produktmix dem Kunden, der ihn bezieht, dargestellt werden. Für die Produkte gelten die Abs. 1 bis 3.
+(5) Die Überwachung der Richtigkeit der Angaben der Unternehmen hat durch die Regulierungsbehörde zu erfolgen. Bei unrichtigen Angaben ist der betroffene Stromhändler mit Bescheid aufzufordern, die Angaben richtig zu stellen.
+(6) Lieferanten, mit weniger als 500 Zählpunkten, die ausschließlich Strom aus eigenen Kraftwerken liefern, müssen für ihre Stromkennzeichnung keine Herkunftsnachweise als Grundlage einsetzen.
+(7) In Abweichung von Abs. 1 bis 6 und § 79 gilt, dass für jene Strommengen, die an Pumpspeicherkraftwerke, Stromspeicher und Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, sofern diese Energieträger nicht ins Gasnetz eingespeist werden, geliefert werden, Herkunftsnachweise durch den Stromhändler bzw. sonstigen Lieferanten dem Betreiber dieser Kraftwerke in der Herkunftsnachweisdatenbank zu übertragen sind. Dabei sind je nach Wirkungsgrad der Anlagen die Herkunftsnachweise entsprechend zu löschen. Hiefür müssen auf Verlangen der Regulierungsbehörde entsprechende Gutachten vorgelegt werden, die den Wirkungsgrad belegen. Die Pumpspeicherkraftwerke, Stromspeicher und Betreiber von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas haben bei der Erzeugung der elektrischen Energie die abgenommenen Strommengen durch den Stromhändler bzw. sonstigen Lieferanten mit den übertragenen Herkunftsnachweisen in der Stromkennzeichnung zu belegen.
+(8) Stromspeicher mit einer Speicherkapazität von unter 250 kWh sind von den Bestimmungen gemäß Abs. 1 bis 7 und § 79 ausgenommen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40154985","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 79","id":"NOR40236272","since":"2021-07-28"} -->
 
 **Besondere Bestimmungen zum Labeling**
-§ 79. (1) Die Kennzeichnung gemäß § 78 hat nach einer prozentmäßigen Aufschlüsselung, auf Basis der an Endverbraucher gelieferten elektrischen Energie (kWh), der Primärenergieträger in feste oder flüssige Biomasse, Biogas, Deponie- und Klärgas, geothermische Energie, Wind- und Sonnenenergie, Wasserkraft, Erdgas, Erdöl und dessen Produkte, Kohle, Nuklearenergie sowie sonstige zu erfolgen.
-(2) Der Kennzeichnung der Primärenergieträger auf der Stromrechnung sind die gesamten im vorangegangenen Kalender- oder Wirtschaftsjahr abgegebenen Mengen an Endverbraucher zugrunde zu legen.
-(3) Die Anteile an den verschiedenen Primärenergieträgern gemäß Abs. 1 sind als einheitlicher Versorgermix auszuweisen, der die gesamte Stromaufbringung des Stromhändlers an Endverbraucher berücksichtigt. Sind die Primärenergieträger nicht eindeutig ermittelbar, etwa bei Einkauf über Strombörsen, hat eine rechnerische Zuordnung dieser Mengen auf der Grundlage der aktuellen europaweiten Gesamtaufbringung nach ENTSO (Strom) abzüglich deren Aufbringung auf Basis erneuerbarer Energieträger zu erfolgen.
-(4) Die Kennzeichnung hat deutlich lesbar zu erfolgen. Andere Vermerke und Hinweise auf der Stromrechnung dürfen nicht geeignet sein, zur Verwechslung mit der Kennzeichnung zu führen.
-(5) Stromhändler haben die Grundlagen zur Kennzeichnung zu dokumentieren. In der Dokumentation muss die Aufbringung der von ihnen an Endverbraucher gelieferten Mengen, gegliedert nach den Primärenergieträgern schlüssig dargestellt werden.
-(6) Die Dokumentation muss, sofern der Stromhändler eine Gesamtabgabe an Endverbraucher von 100 GWh nicht unterschreitet, von einem Wirtschaftsprüfer oder einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen aus dem Gebiet der Elektrotechnik geprüft sein. Das Ergebnis ist in übersichtlicher Form und vom Prüforgan bestätigt in einem Anhang zum Geschäftsbericht des Stromhändlers zu veröffentlichen.
-(7) Ab 1. Jänner 2015 sind den an Endverbraucher in einem Kalenderjahr gelieferten Mengen Nachweise für Strom, der in diesem Kalenderjahr erzeugt wurde, zuzuordnen. Als Nachweise für die Dokumentation gemäß Abs. 6 können ausschließlich Nachweise, die gemäß § 10 Ökostromgesetz 2012, § 71 oder gemäß § 72 ausgestellt bzw. gemäß § 11 Ökostromgesetz 2012 oder gemäß § 73 anerkannt wurden, verwendet werden.
-(8) Das Ergebnis der Dokumentation, die spätestens vier Monate nach Ablauf des Kalender- oder Wirtschaftsjahres oder des tatsächlichen Lieferzeitraumes erstellt sein muss, ist auf die Dauer von drei Jahren zur Einsicht durch Endverbraucher am Sitz (Hauptwohnsitz) des Stromhändlers oder – liegt dieser im Ausland – am Sitz des inländischen Zustellungsbevollmächtigten bereitzuhalten.
-(9) Stromhändler haben auf Verlangen der Regulierungsbehörde innerhalb einer angemessenen Frist die Nachweise gemäß Abs. 5 bis 7 und alle notwendigen Unterlagen vorzulegen, die erforderlich sind, um die Richtigkeit der Angaben überprüfen zu können.
-(10) Stromhändler oder sonstige Lieferanten haben, sofern eine Pflicht zur Veröffentlichung von Jahresabschlüssen gemäß § 8 Abs. 1 besteht, in diesen Jahresabschlüssen den Versorgermix gemäß Abs. 3, unter Angabe der jeweilig verkauften oder abgegebenen Mengen an elektrischer Energie, anzugeben.
-(11) Die Regulierungsbehörde hat durch Verordnung nähere Bestimmungen über die Stromkennzeichnung zu erlassen. Dabei sind insbesondere der Umfang der gemäß § 78 Abs. 1 und Abs. 2 bestehenden Verpflichtungen sowie die Vorgaben für Ausgestaltung der Nachweise zu den verschiedenen Primärenergieträgern und der Stromkennzeichnung gemäß dieser Rechtsvorschrift näher zu bestimmen.
-
-## § 79a
-<!-- {"label":"§ 79a","id":"NOR40155007","since":"2013-08-07"} -->
-
-**Verpflichtende Stromkennzeichnung**
-§ 79a. (1) Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, die gesamte an ihre Kunden zum Zwecke des Endverbrauchs gelieferten Strommengen mit Nachweisen zu belegen, wobei Lieferungen von elektrischer Energie an Kunden, die keine Haushaltskunden sind, ab 1. Jänner 2015 vollständig mit Nachweisen zu belegen sind.
-(2) In Abweichung von Abs. 1, § 78 und § 79 gilt, dass für jene Strommengen, die an Pumpspeicherkraftwerke geliefert werden, Nachweise durch den Stromhändler bzw. sonstigen Lieferanten dem Betreiber dieser Kraftwerke in der automationsunterstützten Registerdatenbank zu übertragen sind. Dabei sind im Verhältnis zur Herkunft des Stroms 25% der Nachweise zu löschen. Die Pumpspeicherkraftwerke haben bei der Erzeugung der elektrischen Energie die abgenommenen Strommengen durch den Stromhändler bzw. sonstigen Lieferanten mit den übertragenen Nachweisen in der Stromkennzeichnung zu belegen.
+§ 79. (1) Die Kennzeichnung gemäß § 78 hat deutlich lesbar zu erfolgen. Andere Vermerke und Hinweise dürfen nicht geeignet sein, zur Verwechslung mit der Kennzeichnung zu führen.
+(2) Stromhändler haben die Grundlagen zur Kennzeichnung zu dokumentieren. In der Dokumentation muss die Aufbringung der von ihnen an Endverbraucher gelieferten Mengen, gegliedert nach den Primärenergieträgern, schlüssig dargestellt werden.
+(3) Die Dokumentation muss, sofern der Stromhändler eine Gesamtabgabe an Endverbraucher von 100 GWh nicht unterschreitet, von einem Wirtschaftsprüfer, einem Ingenieurkonsulenten oder Zivilingenieur für Elektrotechnik, oder einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen aus dem Gebiet der Elektrotechnik geprüft sein. Das Ergebnis ist in übersichtlicher Form und vom Prüforgan bestätigt in einem Anhang zum Geschäftsbericht des Stromhändlers zu veröffentlichen.
+(4) Ab 1. Jänner 2015 sind den an Endverbraucher in einem Kalenderjahr gelieferten Mengen Herkunftsnachweise für Strom, der in diesem Kalenderjahr erzeugt wurde, zuzuordnen. Als Herkunftsnachweise für die Dokumentation gemäß Abs. 3 können ausschließlich Herkunftsnachweise, die gemäß § 83 EAG, § 10 Ökostromgesetz 2012, § 71 oder gemäß § 72 ausgestellt bzw. gemäß § 84 EAG, § 11 Ökostromgesetz 2012 oder gemäß § 73 anerkannt wurden, verwendet werden.
+(5) Das Ergebnis der Dokumentation, die spätestens drei Monate nach Ablauf des Kalenderjahres oder des tatsächlichen Lieferzeitraumes erstellt sein muss, ist auf die Dauer von drei Jahren zur Einsicht durch Endverbraucher am Sitz bzw. Hauptwohnsitz des Stromhändlers oder – liegt dieser im Ausland – am Sitz des inländischen Zustellungsbevollmächtigten bereitzuhalten.
+(6) Stromhändler haben auf Verlangen der Regulierungsbehörde innerhalb einer angemessenen Frist die Nachweise gemäß Abs. 2 bis 4 und alle notwendigen Unterlagen vorzulegen, die erforderlich sind, um die Richtigkeit der Angaben überprüfen zu können.
+(7) Stromhändler oder sonstige Lieferanten haben, sofern eine Pflicht zur Veröffentlichung von Jahresabschlüssen gemäß § 8 Abs. 1 besteht, in diesen Jahresabschlüssen den Versorgermix gemäß § 78 Abs. 1, unter Angabe der jeweilig verkauften oder abgegebenen Mengen an elektrischer Energie, anzugeben.
+(8) Die Regulierungsbehörde hat durch Verordnung nähere Bestimmungen über die Stromkennzeichnung zu erlassen. Dabei sind insbesondere der Umfang der gemäß § 78 Abs. 1 bis 3 bestehenden Verpflichtungen sowie die Vorgaben für die Ausgestaltung der Herkunftsnachweise zu den verschiedenen Primärenergieträgern und der Stromkennzeichnung gemäß dieser Rechtsvorschrift näher zu bestimmen.
+(9) Die Regulierungsbehörde veröffentlicht jährlich einen Bericht zu den Ergebnissen der Prüfung der Stromkennzeichnungsdokumentationen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40123988","since":"2011-03-03"} -->
@@ -1497,6 +1679,31 @@ laufend zu beobachten.
 - 2. von den jeweils die Ausschreibung im Zusammenhang mit dem Bezug von Ausgleichsenergie (dh. Primär-, Sekundär- und Tertiärregelung, ungewollten Austausch) vornehmenden Personen: Je Gebot angegebener Leistungspreis (Euro/MW), Arbeitspreis (Euro/MWh), angebotene Leistung (MW), Erteilung des Zuschlags und Regelzonenanbindung.
 (Anm.: Aufgrund der Novellierungsanweisung Art. 2 Z 25, BGBl. I Nr. 108/2017 würden die Z 1 und 2 des bisherigen 2. Satzes entfallen. Aber vergleiche dazu Textgegenüberstellung Seite 38 in den Parlamentarischen Materialien.)
 
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR40236285","since":"2021-07-28"} -->
+
+**11a. Teil**
+**Versorgungssicherheitsstrategie**
+**Versorgungssicherheitsstrategie**
+§ 88a. (1) Zur Sicherstellung der wirksamen Gestaltung der Stromversorgungssicherheit und der Prävention von Stromversorgungskrisen hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in Abstimmung mit der Regulierungsbehörde und dem Regelzonenführer eine Versorgungssicherheitsstrategie im Elektrizitätsbereich zu erstellen.
+(2) Die Versorgungssicherheitsstrategie gemäß Abs. 1 berücksichtigt insbesondere
+- 1. das Verhältnis zwischen voraussichtlichem Angebot und voraussichtlicher Nachfrage im ENTSO-E Raum, einschließlich Österreich unter Anwendung angemessener und üblicher Szenarien;
+- 2. die voraussichtliche Nachfrageentwicklung und das verfügbare Angebot;
+- 3. die in der Planung und im Bau befindlichen zusätzlichen Erzeugungsanlagen, Energiespeicheranlagen und Netze unter Berücksichtigung des Zeitraums der nächsten fünf Jahre;
+- 4. die Qualität und den Umfang der Netzwartung sowie der geplanten bzw. in Bau befindlichen Netzinfrastruktur;
+- 5. Maßnahmen zur Bedienung von Nachfragespitzen und zur Bewältigung von Ausfällen eines oder mehrerer Betriebsmittel sowie Erzeugungsanlagen bzw. Versorger;
+- 6. die Verfügbarkeit sowie Nichtverfügbarkeiten von Erzeugungsanlagen, Energiespeicheranlagen und Netzinfrastruktur;
+- 7. die Erkenntnisse aus dem durch die Regulierungsbehörde gemäß § 15 Abs. 2 Energielenkungsgesetz 2012 durchzuführenden Monitoring der Versorgungssicherheit im Elektrizitätsbereich;
+- 8. den gemäß Art. 10 VO (EU) 2019/941 zu erstellenden Risikovorsorgeplan;
+- 9. den integrierten österreichischen Netzinfrastrukturplan gemäß § 94 EAG;
+- 10. den Netzentwicklungsplan gemäß § 37 sowie
+- 11. die Erkenntnisse aus dem Bericht der Regulierungsbehörde über die Situation am österreichischen Strommarkt in Bezug auf die Erbringung einer Netzreserveleistung gemäß § 23b Abs. 10.
+(3) Die Erstellung der Versorgungssicherheitsstrategie erfolgt unter Annahme von
+- 1. Indikatoren, die zur Bewertung der Versorgungssicherheit an den europäischen Elektrizitätsmärkten mit Auswirkungen auf das Gebiet der Republik Österreich als Teil des Elektrizitätsbinnenmarktes geeignet sind;
+- 2. Schwellenwerten, bei deren Überschreiten oder Unterschreiten eine Prüfung und bei Bedarf die Ausarbeitung angemessener Maßnahmen zur Gewährleistung der Versorgungssicherheit erfolgt.
+(4) Marktteilnehmer, insbesondere die Regelzonenführer, Verteilernetzbetreiber, Bilanzgruppenkoordinatoren, Bilanzgruppenverantwortliche, Betreiber von Erzeugungsanlagen, Energiespeicheranlagen, Erneuerbaren-Energie-Gemeinschaften sowie Stromhändler haben auf Verlangen der Regulierungsbehörde sowie der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die zur Beobachtung und Bewertung der Versorgungssicherheit notwendigen Daten zu übermitteln. Die Regulierungsbehörde hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen die zur Beobachtung und Bewertung der Versorgungssicherheit notwendigen Daten zu übermitteln.
+(5) Die Versorgungssicherheitsstrategie ist bis zum 30. Juni 2023 zu erstellen und in geeigneter Weise auf der Internetseite des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen. Sie ist danach alle fünf Jahre zu aktualisieren.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40154991","since":"2014-01-01"} -->
 
@@ -1587,13 +1794,14 @@ laufend zu beobachten.
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40230568","since":"2021-01-08","amended_by":"BGBl. I Nr. 17/2021"} -->
+<!-- {"label":"§ 99","id":"NOR40236273","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
 **Allgemeine Strafbestimmungen**
 § 99. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer
-- 1. den in § 17 Abs. 4, 5 oder 6 oder § 18 festgelegten Verpflichtungen nicht nachkommt;
+- 1. seinen Verpflichtungen als Netzbetreiber gemäß § 16a Abs. 5 oder 7 oder § 16e Abs. 1, 2 oder 3 nicht nachkommt;
+- 1a. den in § 17 Abs. 4, 5 oder 6 oder § 18 festgelegten Verpflichtungen nicht nachkommt;
 - 2. den im § 27 Abs. 2 Z 3 festgelegten Verpflichtungen nicht nachkommt;
 - 3. den in § 32 Abs. 1 festgelegten Verpflichtungen nicht nachkommt;
 - 4. bewirkt, dass die in § 76 Abs. 2 vorgesehene Wechselfrist nicht eingehalten wird;
@@ -1643,7 +1851,10 @@ laufend zu beobachten.
 (5) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
 - 1. seinen Verpflichtungen zur Mitteilung von Insider-Informationen gemäß § 10a nicht nachkommt;
 - 2. den auf Grund einer Verordnung gemäß § 25a Abs. 2 E-ControlG angeordneten Datenübermittlungen nicht nachkommt;
-- 3. seinen Informations- und Kooperationsverpflichtungen gemäß § 25a Abs. 3 E-ControlG nicht nachkommt.
+- 3. seinen Informations- und Kooperationsverpflichtungen gemäß § 25a Abs. 3 E-ControlG nicht nachkommt;
+- 4. nach vorangegangener Mahnung durch die Regulierungsbehörde der Verpflichtung zur Registrierung in der Herkunftsnachweisdatenbank gemäß § 72 nicht nachkommt;
+- 5. der Verpflichtung zur Anforderung der Ausstellung von Herkunftsnachweisen gemäß § 72 nicht nachkommt;
+- 6. der Meldepflicht gemäß § 72 Abs. 3 nicht nachkommt.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40124008","since":"2011-03-03"} -->
@@ -1743,7 +1954,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40194938","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
+<!-- {"label":"§ 109","id":"NOR40236274","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
@@ -1754,7 +1965,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) § 2 Z 5 und 6 samt Schlussteil, § 10a, § 99 Abs. 1 Z 7 bis Z 16, § 99 Abs. 4 und 5 und § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 48 Abs. 2, § 50 Abs. 4 und § 89 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft
 (5) Das Inhaltsverzeichnis, § 16a, § 18a Abs. 1 und 2 samt Überschrift, § 19 Abs. 3, § 28 Abs. 4, § 64, § 88 Abs. 2 und Abs. 8, § 99 Abs. 2 und § 104 Abs. 1 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich treten § 30 Abs. 1 Z 2 letzter Satz, § 31 Abs. 2 zweiter Satz, § 99 Abs. 3, § 108 samt Überschrift und § 109 Abs. 3 außer Kraft.
 (6) § 92 Abs. 1 tritt am 1. Jänner 2018 in Kraft.
-(7) § 16a ist bis zum 31. Dezember 2024 im Sinne des § 18 BHG 2013 zu evaluieren und tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 150/2021)
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
@@ -1766,17 +1977,19 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die als Grundsatzbestimmungen bezeichneten Bestimmungen des Bundesgesetzes BGBl. I Nr. 108/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40230569","since":"2021-01-08","amended_by":"BGBl. I Nr. 17/2021"} -->
+<!-- {"label":"§ 111","id":"NOR40236275","since":"2021-07-28"} -->
 
 **Übergangsbestimmungen**
 § 111. (1) Die auf Grund des Elektrizitätswirtschafts- und –organisationsgesetzes, BGBl. I Nr. 143/1998, vor Inkrafttreten dieses Bundesgesetzes erlassenen Verordnungen bleiben bis zur Neuregelung der entsprechenden Sachgebiete durch Verordnungen auf Grund dieses Bundesgesetzes in Geltung. Die aufgrund von Rechtsvorschriften dieses Bundesgesetzes erlassenen Verordnungen bleiben im Fall der Novelle dieses Bundesgesetzes weiterhin in Geltung.
 (2) Auf Verfahren betreffend Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, finden weiterhin die Bestimmungen des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1998, in der zum Zeitpunkt der Begehung der Tat anwendbaren Fassung Anwendung.
-(3) Pumpspeicherkraftwerke und Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Erdgas, die erstmals nach Inkrafttreten dieser Bestimmung bis Ende 2020 in Betrieb genommen werden, haben keine der für den Bezug elektrischer Energie bis Ende 2020 verordneten Netznutzungsentgelte und Netzverlustentgelte zu entrichten.
+(3) Pumpspeicherkraftwerke und Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas haben ab Inbetriebnahme für 15 Jahre keine der für den Bezug von erneuerbarer elektrischer Energie verordneten Netznutzungsentgelte und Netzverlustentgelte zu entrichten, sofern die jeweilige Anlage eine Mindestleistung von 1 MW aufweist.
 (4) Stilllegungen von Erzeugungsanlagen oder von Teilkapazitäten von Anlagen gemäß § 23a Abs. 1 für den Zeitraum ab 1. Oktober 2021 sind dem Regelzonenführer erstmals bis 31. Jänner 2021 verbindlich anzuzeigen. Die Systemanalyse gemäß § 23a Abs. 2 ist erstmals bis 28. Februar 2021 fertigzustellen.
 (5) Das Ausschreibungsverfahren zur Beschaffung der Netzreserve gemäß § 23b ist erstmals 2021 durchzuführen. Dabei gilt Folgendes:
 - 1. die technischen Eignungskriterien für die Netzreserve sind in der ersten Ausschreibung, abweichend von § 23b Abs. 2, bis 31. März 2021 festzulegen;
 - 2. in der ersten Ausschreibung ist eine Überschreitung des Referenzwertes um 100 % signifikant im Sinne von § 23b Abs. 5.
 (6) Der Bericht über die Situation am österreichischen Strommarkt in Bezug auf die Erbringung einer Netzreserveleistung gemäß § 23b Abs. 10 ist von der Regulierungsbehörde erstmals bis 31. Dezember 2021 zu erstellen.
+(7) Die Kennzeichnung auf Grundlage des Kalenderjahres gemäß § 78 Abs. 1 hat erstmals für das Jahr 2022 zu erfolgen. Die Kennzeichnung gemäß § 78 Abs. 1 in Verbindung mit Abs. 2 Z 3 hat erstmals ab dem 1. Juli 2024 zu erfolgen. Die Regulierungsbehörde gibt auf ihrer Internetseite die Vorgehensweise zur Umstellung vom Wirtschaftsjahr auf das Kalenderjahr gemäß § 79 Abs. 5 bekannt.
+(8) Ab dem 1. Jänner 2024 ist die Mitgliedschaft mit einer Verbrauchs- oder Erzeugungsanlage an mehr als einer gemeinschaftlichen Erzeugungsanlage, Bürgerenergiegemeinschaft oder Erneuerbare-Energie-Gemeinschaft zulässig.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40124594","since":"2011-03-03"} -->
