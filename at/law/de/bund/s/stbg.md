@@ -100,7 +100,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen (§ 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021) gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40154242","since":"2014-01-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40235969","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft darf einem Fremden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nur verliehen werden, wenn
@@ -127,7 +127,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 - 2. auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
 (4) Von der Voraussetzung des Abs. 1 Z 1, dem Verleihungshindernis nach Abs. 2 Z 2 sowie in den Fällen der Z 2 auch des Abs. 3 ist abzusehen.
 - 1. bei einem Fremden mit Aufenthalt im Bundesgebiet, der durch mindestens zehn Jahre die Staatsbürgerschaft ununterbrochen besessen und diese auf andere Weise als durch Entziehung (§§ 32 bis 34) verloren hat;
-- 2. bei einem Fremden, der vor dem 9. Mai 1945 die Staatsangehörigkeit eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie hatte oder staatenlos war, seinen Hauptwohnsitz im Bundesgebiet hatte und sich damals deshalb in das Ausland begeben hat, weil er Verfolgung durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Einsatzes für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche mit Grund zu befürchten hatte.
+- 2. bei einem Fremden, der vor dem 9. Mai 1945 die Staatsangehörigkeit eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie hatte oder staatenlos war, seinen Hauptwohnsitz im Bundesgebiet hatte und sich damals deshalb in das Ausland begeben hat, weil er Verfolgung durch Organe der NSDAP oder der Behörden des Deutschen Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Einsatzes für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche mit Grund zu befürchten hatte.
 (5) Der Lebensunterhalt (Abs. 1 Z 7) ist dann hinreichend gesichert, wenn feste und regelmäßige eigene Einkünfte aus Erwerb, Einkommen, gesetzlichen Unterhaltsansprüchen oder Versicherungsleistungen zum Entscheidungszeitpunkt im Durchschnitt von 36 Monaten aus den letzten sechs Jahren vor dem Antragszeitpunkt vom Fremden nachgewiesen werden, wobei jedenfalls die letzten geltend gemachten sechs Monate unmittelbar vor dem Antragszeitpunkt liegen müssen. Im geltend gemachten Zeitraum müssen die eigenen Einkünfte des Fremden ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach dem Durchschnitt der Richtsätze des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, der letzten drei Jahre entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und durch Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen. Wird in den letzten geltend gemachten sechs Monaten unmittelbar vor dem Antragszeitpunkt Kinderbetreuungsgeld gemäß den Bestimmungen des Kinderbetreuungsgeldgesetzes – KBGG, BGBl. I Nr. 103/2001, bezogen, so gilt in dem Zeitraum in dem Kinderbetreuungsgeld bezogen wird, der Lebensunterhalt jedenfalls als hinreichend gesichert.
 (6) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 3 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten und von ihm noch zu erwartenden außerordentlichen Leistungen im besonderen Interesse der Republik liegt.
 (7) Die Bundesregierung kann über Vorschlag des Bundesministers für Inneres eine Verordnung erlassen, mit der nähere Bestimmungen über das Verfahren zur Erlangung einer Bestätigung der Bundesregierung in Verfahren gemäß Abs. 6 festgelegt werden.
@@ -392,11 +392,12 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 § 32. Einem Staatsbürger, der freiwillig in den Militärdienst eines fremden Staates tritt, ist die Staatsbürgerschaft zu entziehen. § 27 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40166524","since":"2015-01-01","amended_by":"BGBl. I Nr. 104/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40235970","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Entziehung**
 § 33. (1) Einem Staatsbürger, der im Dienst eines fremden Staates steht, ist, sofern nicht schon § 32 anzuwenden ist, die Staatsbürgerschaft zu entziehen, wenn er durch sein Verhalten die Interessen oder das Ansehen der Republik erheblich schädigt.
 (2) Einem Staatsbürger, der freiwillig für eine organisierte bewaffnete Gruppe aktiv an Kampfhandlungen im Ausland im Rahmen eines bewaffneten Konfliktes teilnimmt, ist die Staatsbürgerschaft zu entziehen, wenn er dadurch nicht staatenlos wird.
+(3) Einem Staatsbürger kann die Staatsbürgerschaft ferner entzogen werden, wenn er wegen einer gerichtlich strafbaren Handlung nach den §§ 278b, 278c, 278d, 278e, 278f, 278g oder 282a StGB zu einer unbedingten oder teilbedingt nachgesehenen Freiheitsstrafe rechtskräftig verurteilt worden ist, sofern er dadurch nicht staatenlos wird. Einer Verurteilung durch ein inländisches Gericht ist eine Verurteilung durch ein ausländisches Gericht gleichzuhalten, wenn sie in einem den Grundsätzen des Art. 6 EMRK entsprechenden Verfahren ergangen ist und den Täter wegen einer Tat schuldig spricht, die auch nach einem im ersten Satz genannten Tatbestand gerichtlich strafbar wäre.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12066957","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
@@ -450,7 +451,7 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren Hauptwohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§ 49 Abs. 2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40202995","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 39a","id":"NOR40235971","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 § 39a. (1) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
 (2) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
@@ -466,6 +467,7 @@ notwendig und verhältnismäßig ist.
 (6) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden treten.
 (7) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 (8) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice, sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Staatsbürgerschaftsbehörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung oder dem Verlust der Staatsbürgerschaft benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+(8a) Wird ein Staatsbürger wegen einer in § 33 Abs. 3 genannten gerichtlich strafbaren Handlung zu einer unbedingten oder teilbedingt nachgesehenen Freiheitsstrafe rechtskräftig verurteilt, so ist das Strafgericht verpflichtet, die Staatsbürgerschaftsbehörde hiervon unter Anschluss der das Strafverfahren abschließenden Entscheidung in Kenntnis zu setzen. Eine solche Mitteilung kann unterbleiben, wenn feststeht, dass der Betroffene ausschließlich österreichischer Staatsbürger ist. Nach Maßgabe der technischen Möglichkeiten hat die Mitteilung durch elektronische Übermittlung dieser Daten an die Staatsbürgerschaftsbehörde zu erfolgen (§ 15b Abs. 1 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969).
 (9) Die Behörden nach diesem Bundesgesetz sind verpflichtet, personenbezogene Daten dem Bundesminister für Inneres im Einzelfall auf begründete Anfrage zur Verfügung zu stellen, soweit diese zur Erfüllung der ihm übertragenen Aufgaben erforderlich sind.
 (10) Erkennungsdienstliche Daten (§ 5 Abs. 3) sind von Amts wegen zu löschen, wenn
 - 1. der Tod des Betroffenen bekannt wird, oder
@@ -499,11 +501,11 @@ notwendig und verhältnismäßig ist.
 (3) Eine Bestätigung darf nicht ausgestellt werden, wenn begründete Zweifel daran bestehen, ob sie der Sach- und Rechtslage entspricht. (BGBl. Nr. 170/1983, Art. I Z 34)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40146975","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40235972","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 § 44. (1) Bestätigungen, dass eine bestimmte Person die Staatsbürgerschaft besitzt (Staatsbürgerschaftsnachweise), sowie staatsbürgerschaftsrechtliche Bestätigungen sind Auszüge aus dem Zentralen Staatsbürgerschaftsregister – ZSR (§ 56a).
 (2) Auf Antrag ist ein Staatsbürgerschaftsnachweis mit bestimmten förmlichen Gestaltungsmerkmalen auszustellen, dessen Erscheinungsbild durch Verordnung des Bundesministers für Inneres festzulegen ist.
-(3) Nach Maßgabe der technischen Möglichkeiten kann ein Staatsbürgerschaftsnachweis auch im Datenfernverkehr aus dem ZSR nach § 56a Abs. 1 unter Verwendung der Funktion Bürgerkarte (§§ 4 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) beantragt und ausgestellt werden.
+(3) Nach Maßgabe der technischen Möglichkeiten kann ein Staatsbürgerschaftsnachweis auch im Datenfernverkehr aus dem ZSR nach § 56a Abs. 1 unter Verwendung der Funktion des Elektronischen Identitätsnachweises (EID) gemäß §§ 4 ff des EGovernment-Gesetzes (EGovG), BGBl. I Nr. 10/2004, beantragt und ausgestellt werden.
 (4) Staatsbürgerschaftsnachweise sind mit der Amtssignatur des Betreibers des ZSR zu versehen.
 
 ## § 46
@@ -656,9 +658,9 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 (5) Anzeigen und Bescheide gemäß Abs. 1 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40217460","since":"2020-09-01","amended_by":"BGBl. I Nr. 96/2019"} -->
+<!-- {"label":"§ 58c","id":"NOR40235973","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
-§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger oder Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 15. Mai 1955 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
+§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger oder Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 15. Mai 1955 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
 (1a) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt und durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachweist, dass er Nachkomme in direkter absteigender Linie einer Person ist, die gemäß Abs. 1 die Staatsbürgerschaft erworben hat oder erwerben hätte können. Die Abs. 2 und 3 gelten sinngemäß.
 (1b) Als Nachkommen gemäß Abs. 1a gelten auch Wahlkinder, die als Minderjährige an Kindesstatt angenommen wurden.
 (2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) wiedererworben hat.
@@ -728,7 +730,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40235249","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
+<!-- {"label":"§ 64a","id":"NOR40235974","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -767,6 +769,9 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (30) Der § 58c Abs. 1a und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2019 tritt mit 1. September 2020 in Kraft.
 (31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (32) Die §§ 9 und 16 Abs. 1 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
+(33) Die §§ 10 Abs. 4 Z 2, 33 Abs. 3, 39a Abs. 8a und 58c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG im Bundesgesetzblatt kundmacht (Anm. 1).
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
