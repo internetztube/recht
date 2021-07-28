@@ -13,10 +13,16 @@ language_status: "official"
 # Festlegung einheitlicher Standards beim Infrastrukturaufbau für alternative Kraftstoffe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204857","since":"2018-07-13"} -->
+<!-- {"label":"§ 1","id":"NOR40236489","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**Kompetenzgrundlage und Vollziehung**
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 3 Abs. 5, § 4a und § 5 Abs. 2 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40236485","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Umsetzung von Unionsrecht**
-§ 1. Durch dieses Bundesgesetz wird die Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1, umgesetzt.
+§ 1a. Durch dieses Bundesgesetz wird die Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1, umgesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40204858","since":"2018-07-13"} -->
@@ -39,16 +45,18 @@ language_status: "official"
 - 8. „LNG-Tankstelle“: eine Tankanlage für die Abgabe von LNG, die aus einer ortsfesten oder mobilen Anlage, einer Offshore-Anlage oder einem anderen System besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40204859","since":"2018-07-13"} -->
+<!-- {"label":"§ 3","id":"NOR40236486","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Rechte und Pflichten von Betreibern von Ladepunkten**
 § 3. (1) Die Betreiber von Ladepunkten dürfen den Kunden Leistungen zum Aufladen von Elektrofahrzeugen auch im Namen und Auftrag anderer Dienstleister erbringen.
 (2) Ein Ladepunkt ist insbesondere dann als öffentlich zugänglich zu betreiben, wenn
 - 1. er sich auf öffentlichem Grund oder einer öffentlichen Verkehrsfläche befindet,
-- 2. er sich an einem Standort befindet, der die kombinierte Nutzung öffentlicher Verkehrsmittel und umweltfreundlicher Fahrzeuge ermöglicht, insbesondere an Haltestationen oder Parkplätzen der öffentlichen Verkehrsmittel, an Bahnhöfen oder an Flughäfen oder
-- 3. er sich an einer Raststätte im hochrangigen Straßennetz befindet.
+- 2. er sich an einem Standort befindet, der die kombinierte Nutzung öffentlicher Verkehrsmittel und umweltfreundlicher Fahrzeuge ermöglicht, insbesondere an Haltestationen der öffentlichen Verkehrsmittel oder Parkplätzen, an Bahnhöfen oder an Flughäfen oder
+- 3. er sich an einer Rastanlage im hochrangigen Straßennetz befindet oder
+- 4. er sich an einer Tankstelle oder auf einem Tankstellenareal befindet.
 (3) Abs. 2 gilt nicht für Ladepunkte, bei denen eine Einschränkung des Nutzerkreises aufgrund zwingender betrieblicher Erfordernisse nötig ist.
-(4) Betreiber von öffentlich zugänglichen Ladepunkten müssen Nutzern von Elektrofahrzeugen auch das punktuelle Aufladen ermöglichen, ohne dass ein Dauerschuldverhältnis mit dem Betreiber abgeschlossen werden muss.
+(4) Betreiber von öffentlich zugänglichen Ladepunkten müssen Nutzern von Elektrofahrzeugen auch das punktuelle Aufladen ermöglichen, ohne dass ein Dauerschuldverhältnis mit dem Betreiber abgeschlossen werden muss, und gängige Zahlungsarten anbieten.
+(5) Betreiber von öffentlich zugänglichen Ladepunkten haben Angaben zu ihren öffentlich zugänglichen Ladepunkten in das Ladestellenverzeichnis gemäß § 4a Abs. 1 und 3 einzutragen und diese laufend aktuell zu halten. Die Einstellung des Betriebes eines öffentlich zugänglichen Ladepunktes ist innerhalb von zwei Wochen über das Ladestellenverzeichnis an die EControl zu melden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40204860","since":"2018-07-13"} -->
@@ -59,11 +67,27 @@ language_status: "official"
 (3) Öffentlich zugängliche CNG-Tankstellen für Kraftfahrzeuge, die seit 18. November 2017 errichtet oder erneuert worden sind, müssen den technischen Spezifikationen gemäß Anhang II Nummer 3.4 der Richtlinie 2014/94/EU entsprechen.
 (4) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort hat mit Verordnung die technischen Spezifikationen für öffentlich zugängliche Normalladepunkte und Schnellladepunkte, für öffentlich zugängliche Wasserstofftankstellen sowie für öffentlich zugängliche CNG-Tankstellen für den Verkehr unter Berücksichtigung der technischen Vorgaben des Anhanges II der Richtlinie 2014/94/EU festzulegen.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40236490","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**Ladestellenverzeichnis**
+§ 4a. (1) Die EControl hat ein öffentliches Ladestellenverzeichnis zu führen, das Angaben über öffentlich zugängliche Ladepunkte enthält und allen Nutzern in offener und nichtdiskriminierender Weise zugänglich zu machen ist.
+(2) Zur eindeutigen Identifikation kann die EControl an Betreiber von öffentlich zugänglichen Ladepunkten und andere Dienstleister, die Ladeleistungen von Elektrofahrzeugen an diesen erbringen, alphanumerische Identifikationszeichen vergeben und diese in das Ladestellenverzeichnis gemäß Abs. 1 aufnehmen.
+(3) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die von Betreibern öffentlich zugänglicher Ladepunkte zu meldenden Angaben gemäß Abs. 1 sowie Form und Umfang der Meldungen durch Verordnung näher festzulegen. Die Verordnung hat insbesondere die Bekanntgabe von Ortsangaben, Angaben zur technischen Ausstattung von öffentlich zugänglichen Ladepunkten und die Bekanntgabe des verrechneten Preises für das punktuelle Aufladen eines Elektrofahrzeuges gemäß § 3 Abs. 4 und weitere für die Nutzung des Ladestellenverzeichnisses relevante Informationen zu regeln. Die Verordnung kann zudem Vorgaben für die Ermittlung von Daten in Echtzeit treffen sowie nähere Anforderungen an das Datenformat und die Art der Übermittlung definieren.
+(4) Die EControl hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie über die in das Ladestellenverzeichnis eingemeldeten Daten sowie ihre Tätigkeiten nach Abs. 2 in einem vierteljährlichen Bericht zu informieren und diesen zu veröffentlichen.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40236491","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+
+**Maßnahmen zur Verbesserung der Transparenz**
+§ 4b. Die EControl hat wirksame Maßnahmen zur Verbesserung der Vergleichbarkeit der Preise, die an öffentlich zugänglichen Ladepunkten für Elektrofahrzeuge verrechnet werden, zu ergreifen, um die Transparenz und Nutzerfreundlichkeit der Ladepunkte zu erhöhen. Dazu kann die EControl auch gemäß § 4a Abs. 3 erhobene Daten heranziehen.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40204861","since":"2018-07-13"} -->
+<!-- {"label":"§ 5","id":"NOR40236487","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Verwaltungsstrafbestimmungen**
-§ 5. Wer die Pflichten gemäß § 3 und die technischen Spezifikationen gemäß § 4 nicht erfüllt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 € zu bestrafen.
+§ 5. (1) Wer die Pflichten gemäß § 3 Abs. 2 bis 4 und die technischen Spezifikationen gemäß § 4 nicht erfüllt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
+(2) Wer die Pflichten gemäß § 3 Abs. 5 nicht erfüllt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40204862","since":"2018-07-13"} -->
@@ -72,9 +96,9 @@ language_status: "official"
 § 6. Die technischen Spezifikationen gemäß § 4 gelten für Anlagen, die zwischen dem 18. November 2017 und dem Inkrafttreten dieses Bundesgesetzes errichtet oder erneuert worden sind, erst nach Ablauf einer Übergangsfrist von sechs Monaten ab Inkrafttreten der jeweiligen Verordnung gemäß § 4 Abs. 4.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40204863","since":"2018-07-13"} -->
+<!-- {"label":"§ 7","id":"NOR40236488","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Vollziehung**
 § 7. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 3 und des § 4 die Bundesministerin für Digitalisierung und Wirtschaftsstandort,
-- 2. im Übrigen die Bundesministerin für Nachhaltigkeit und Tourismus.
+- 1. hinsichtlich des § 3 Abs. 1 bis 4 und des § 4 die Bundesministerin für Digitalisierung und Wirtschaftsstandort,
+- 2. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
