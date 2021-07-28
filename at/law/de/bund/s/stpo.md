@@ -4589,7 +4589,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40235966","since":"2021-07-27","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 514","id":"NOR40236632","since":"2021-07-28","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4656,6 +4656,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (45) § 294 Abs. 5 und § 296 Abs. 3 in der Fassung BGBl. I Nr. 24/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (46) Der Eintrag des Titels von § 66b im Inhaltsverzeichnis sowie § 30 Abs. 1 Z 3a, § 31 Abs. 1, § 49, § 66b, § 67 Abs. 7, § 70 Abs. 2, § 71, § 76a Abs. 1, § 381 Abs. 1 Z 9, § 390 Abs. 1a, § 393a Abs. 4a (Anm.: offensichtlich gemeint § 393 Abs. 4a), § 395 Abs. 1 und § 516a Abs. 12 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; gleichzeitig entfallen § 66 Abs. 2 und 4. § 390 Abs. 1a und § 393 Abs. 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 31. Dezember 2023 wieder außer Kraft.
 (47) § 112a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 tritt am 1. Dezember 2021 in Kraft.
+(47) § 30 Abs. 1 Z 9b und 9c, § 31 Abs. 4 Z 2, § 100 Abs. 2 Z 1 und § 496 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 treten mit 1. September 2021 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

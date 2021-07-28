@@ -3679,20 +3679,21 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 Artikel 1 Z 1 bis 3 und 6 bis 11 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2017/541/EU des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 31.03.2017 S 6.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40219971","since":"2019-12-28"} -->
+<!-- {"label":"Art. 5","id":"NOR40235990","since":"2021-07-28"} -->
 
 **Artikel 5**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 111/2019, zu den §§ 74, 153b, 168c, 168d, 304, 305, 307 und 307a, BGBl. Nr. 60/1974)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.07.2017 S 29, in der Fassung der Berichtigung ABl. Nr. L 350 vom 29.12.2017 S. 50.
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 159/2021 zu den §§ 52b und 53, BGBl. Nr. 60/1974)**
+(1) Art. 1 Z 1 bis 5 sowie Z 8 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 tritt mit 1. September 2021 in Kraft, Art. I Z 6 und 7 mit 1. Jänner 2022.
+(2) Die §§ 52b und 53 Abs. 5 des Strafgesetzbuches in der Fassung dieses Bundesgesetzes sind auch auf vor dem 1. Jänner 2022 begangene Taten anzuwenden, sofern die bedingte Entlassung nach dem 31. Dezember 2021 ausgesprochen wird.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40093019","since":"2007-12-05"} -->
+<!-- {"label":"Art. 6","id":"NOR40235986","since":"2021-07-28"} -->
 
-**Artikel VI**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 93/2007, zu den §§ 58, 64, 107a, 117, 118, 195, 196, 218, 287, 288, 289, 290, 292, 293, 295, 296, 299, 301 und 318, BGBl. Nr. 60/1974)**
-Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**Artikel 6**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 159/2021, zu den §§ 33 und 165, BGBl. Nr. 60/1974)**
+Artikel 1 Z 4 und 8 dieses Bundesgesetzes dient der Umsetzung der Richtlinie (EU) 2018/1673 über die strafrechtliche Bekämpfung der Geldwäsche, ABl. Nr. L 284 vom 12.11.2018 S 22.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40093665","since":"2008-01-01"} -->
