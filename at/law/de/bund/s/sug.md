@@ -169,7 +169,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40210886","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 5","id":"NOR40235909","since":"2021-07-28","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Artikel V**
 **Wirksamkeitsbeginn**
@@ -212,3 +212,5 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (26) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 tritt rückwirkend mit 1. Jänner 2013 in Kraft und mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 (27) § 8 Abs. 2 (hinsichtlich der Änderung durch Z 4), § 12 Abs. 1 (hinsichtlich der Änderung durch Z 5) und § 20 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 8. Jänner 2018 in Kraft. Artikel VI entfällt mit Ablauf des 7. Dezember 2018.
 (28) §§ 7 Abs. 1, 8 Abs. 1 und Abs. 2, 9 Abs. 1, 10 Abs. 1, 11, 12 Abs. 1 und Abs. 2, 18 Abs. 3 und Abs. 4 sowie § 12 Abs. 1 letzter Satz (hinsichtlich der Änderung durch Z 6) in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(29) Art. I § 1a sowie Art. V Abs. 7 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2021 treten mit 1. Jänner 2023 in Kraft.
+(30) Dieses Bundesgesetz ist nur auf Dienstnehmer anzuwenden, die ihren Anspruch auf Sonderunterstützung vor dem 1. Jänner 2036 geltend machen.
