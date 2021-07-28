@@ -13,16 +13,17 @@ language_status: "official"
 # Bundesschatzscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40228027","since":"2020-12-02","amended_by":"BGBl. I Nr. 121/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40236609","since":"2021-07-28","amended_by":"BGBl. I Nr. 149/2021"} -->
 
-§ 1. (1) Die Bundesministerin oder der Bundesminister für Finanzen wird ermächtigt, zum Zwecke des Erlages der österreichischen Quoten zum Kapital bei internationalen Finanzinstitutionen, bei denen Österreich Mitglied ist, namens der Republik Österreich Bundesschatzscheine zu begeben.
+§ 1. (1) Die Bundesministerin oder der Bundesminister für Finanzen wird ermächtigt, zum Zwecke des Erlages der österreichischen Quoten zum Kapital bei internationalen Finanzinstitutionen, bei denen Österreich Mitglied ist, namens der Republik Österreich Bundesschatzscheine in elektronischer Form zu begeben.
 (2) Der jeweilige Stand der gemäß Abs. 1 begebenen und noch nicht eingelösten Bundesschatzscheine darf den Betrag von 800 000 000 EUR nicht übersteigen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40142971","since":"2012-10-31","amended_by":"BGBl. I Nr. 91/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40236610","since":"2021-07-28","amended_by":"BGBl. I Nr. 149/2021"} -->
 
 § 2. (1) Die Bundesschatzscheine dürfen auf Euro, Sonderziehungsrechte des Internationalen Währungsfonds (SZR) oder auf die einzelnen Währungen aus dem derzeitigen SZR-Korb lauten.
 (2) Die Bundesschatzscheine sind unverzinslich und bei Sicht zur Zahlung fällig.
+(3) Sämtliche Bundesschatzscheine, die vor dem Inkrafttreten dieser Änderung in Papierform ausgestellt wurden und noch nicht zur Gänze eingelöst sind, werden digitalisiert und behalten ihre Gültigkeit. Die physische Ausfertigung ist sodann zu vernichten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051065","since":"1991-04-10"} -->
