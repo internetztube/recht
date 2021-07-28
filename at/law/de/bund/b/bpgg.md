@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40231645","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
+<!-- {"label":"§ 21b","id":"NOR40235868","since":"2021-07-28","amended_by":"BGBl. I Nr. 164/2021"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -472,7 +472,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
   - a) Namen,
   - b) Pflegegeldstufe und Änderungen der Pflegegeldstufe,
   - c) Vorliegen, Wegfall und Änderung des Erschwerniszuschlages,
-  - d) Vorliegen und Wegfall der Mobilitätshilfe im weiteren Sinn,
+  - d) Vorliegen und Wegfall der Mobilitätshilfe im engeren Sinn,
   - e) Vorliegen und Wegfall einer Legalzession gemäß § 13 BPGG,
   - f) Krankenhausaufenthalte des Pflegegeldbeziehers, die eine Dauer von drei Monaten übersteigen,
   - g) Sozialversicherungsnummer,
@@ -756,14 +756,15 @@ Die Entscheidungsträger und der Dachverband der Sozialversicherungsträger habe
 (3) Wenn die im Abs. 1 genannten Personen ihren Verpflichtungen gemäß Abs. 2 nicht oder nicht ausreichend nachkommen, kann das Pflegegeld für die Dauer der Weigerung gemindert, entzogen oder durch Sachleistungen ersetzt werden (§ 20).
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40019296","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 33c","id":"NOR40235869","since":"2021-07-28","amended_by":"BGBl. I Nr. 164/2021"} -->
 
 **Förderung von Projekten der Pflegevorsorge**
-§ 33c. (1) Der Bundesminister für soziale Sicherheit und Generationen kann Projekte gemeinnütziger Organisationen der freien Wohlfahrtspflege auf Ansuchen fördern, wenn diese Belange der Pflegevorsorge beinhalten und von überregionaler Bedeutung sind.
+§ 33c. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann Projekte von gemeinnützigen Organisationen der freien Wohlfahrtspflege, von Gebietskörperschaften oder von Sozialhilfeverbänden auf Ansuchen fördern, wenn diese Belange der Pflegevorsorge beinhalten und von überregionaler Bedeutung sind.
 Solche Projekte sind insbesondere:
 - 1. Maßnahmen zur Qualitätssicherung;
 - 2. Öffentlichkeitsarbeit zur Bewusstseinsbildung für Probleme pflegebedürftiger Menschen;
-- 3. Herausgabe fachspezifischer Informationen.
+- 3. Herausgabe fachspezifischer Informationen;
+- 4. innovative Projekte.
 (2) Auf die Gewährung von Förderungen gemäß Abs. 1 besteht kein Rechtsanspruch. Sie erfolgen in Form von Zuschüssen im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel.
 (3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
 
@@ -971,7 +972,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (4) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist anzuwenden, wenn der Antrag auf Zuerkennung des Pflegegeldes ab dem 1. Jänner 2015 einlangt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40231649","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40235870","since":"2021-07-28","amended_by":"BGBl. I Nr. 164/2021"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1014,6 +1015,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (28) Die §§ 5 und 44 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2019 treten mit 1. Jänner 2020 in Kraft.
 (29) § 9a und § 9b in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (30) § 33 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(31) § 21b Abs. 7 Z 1 lit. d und § 33c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
