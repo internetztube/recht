@@ -918,12 +918,6 @@ zu übermitteln.
 (2) Für Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 keine Anwendung fand, zählen als Beschäftigungszeiten im Sinne des § 4 alle Beschäftigungszeiten, die sie in gleichartigen Betrieben (Unternehmungen) seit dem 26. Mai 1946 verbracht hatten. Die gleiche Regelung gilt auch für Arbeitnehmer in Betrieben (Unternehmungen), die auf Grund einer Verordnung gemäß § 2 Abs. 3 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 (3) Für Arbeitnehmer, auf die dieses Bundesgesetz nur infolge ihrer Tätigkeit in Mischbetrieben gemäß § 3 Anwendung findet, zählen als Beschäftigungszeiten im Sinne des § 4 jene Zeiten, die sie ununterbrochen in diesem Betrieb verbracht hatten. Unterbrechungen des Arbeitsverhältnisses, die kürzer als 60 Tage sind, bleiben hiebei außer Betracht. Die gleiche Regelung findet auch Anwendung auf Arbeitnehmer, die auf Grund einer Verordnung gemäß § 3 Abs. 5 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR40068676","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
-
-**Übergangsbestimmung zur Umstellung des Zuschlagszeitraums**
-§ 35. Die Arbeitnehmerinformation gemäß § 24 hat erstmals zum 30. Juni 2006 zu erfolgen.
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40040307","since":"1973-01-01"} -->
 
@@ -954,7 +948,7 @@ zu übermitteln.
 (3) Abweichend von § 7 Abs. 6 verfallen Urlaubsansprüche, die in den Jahren 2017 und 2018 erworben wurden, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. Mai des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Urlaubsansprüche, die in den Jahren 2019 und 2020 erworben werden, verfallen bis zum 30. April des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40232206","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
+<!-- {"label":"§ 40","id":"NOR40235889","since":"2021-07-28","amended_by":"BGBl. I Nr. 157/2021"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1018,6 +1012,7 @@ zu übermitteln.
 (44) § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft.
 (45) § 17a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 (46) § 39a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 22. März 2020 in Kraft. Die §§ 3c, 10 Abs. 1 lit. b, 13c Abs. 8, 13l Abs. 1, 2, 2a, 5, 6 und 7, 13m samt Überschrift, 13n Abs. 3a, 4 und 5, 13o Abs. 2, 18a, 19 Abs. 4, 21 Abs. 3, 23 Abs. 2, 23a Abs. 1 und 3, 23b Abs. 2, 3, und 4, 24 Z 3, 29 Abs. 1 lit. a und b, 31 Abs. 1, 1a und 4, 31a Abs. 1, 2, 4 und 5, 32 Abs. 4, die Überschrift zu Abschnitt VIb, §§ 33d Abs. 2, 33g Abs. 2 und 3, die Überschrift zu § 33h, §§ 33h Abs. 1 und 2b, 33j samt Überschrift und 33k samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 treten mit 1. April 2021 in Kraft. § 13o Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 71/2021 tritt mit Ablauf des 31. März 2021 außer Kraft. § 17a samt Überschrift tritt mit 31. Dezember 2021 außer Kraft. § 13l Abs. 1, 2, 2a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 ist auf Antragstellungen nach dem Ablauf des 31. März 2021 anzuwenden. § 33j in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 ist auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. März 2021 begonnen haben. § 33k in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 ist hinsichtlich der Sachbereiche Winterfeiertagsvergütung und Abfertigung für Arbeitsverhältnisse, die bereits zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehen, mit der Maßgabe anzuwenden, dass die Verpflichtung zur Zuschlagsentrichtung mit 1. April 2021 beginnt. Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betreffend die Überbrückungsabgeltung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG-Überbrückungsabgeltungsverordnung), BGBl. II Nr. 289/2019, tritt mit Ablauf des 31. März 2021 außer Kraft.
+(47) Die §§ 20, 33g Abs. 1 und 33j, die Abschnittsbezeichnung vor § 34 sowie die §§ 34 bis 34d und 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2021 treten mit 1. August 2021 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
