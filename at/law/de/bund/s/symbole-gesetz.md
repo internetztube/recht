@@ -13,7 +13,7 @@ language_status: "official"
 # Symbole-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40211284","since":"2019-03-01","amended_by":"BGBl. I Nr. 2/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40235975","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt das Verbot der Verwendung von Symbolen
@@ -23,17 +23,22 @@ language_status: "official"
 - 4. der Gruppierung Graue Wölfe;
 - 5. der Gruppierung Kurdische Arbeiterpartei (PKK);
 - 6. der Gruppierung Hamas;
-- 7. des militärischen Teils der Gruppierung Hisbollah;
+- 7. der Gruppierung Hisbollah;
 - 8. von sonstigen Gruppierungen, die in Rechtsakten der Europäischen Union als terroristische Vereinigungen, Körperschaften oder sonstige Organisationen angeführt werden;
 - 9. der Gruppierung Ustascha;
-- 10. von Gruppierungen, die Teil- oder Nachfolgeorganisationen der in Z 1 bis 9 genannten Gruppierungen oder diesen zuzurechnen sind.
+- 10. der Gruppierung Identitäre Bewegung Österreich (IBÖ);
+- 11. der Gruppierung Die Österreicher (DO5);
+- 12. der Gruppierung Hizb ut-Tahrir (HuT);
+- 13. der Gruppierung Kaukasus-Emirat;
+- 14. der Gruppierung Revolutionäre Volksbefreiungspartei/-front (DHKPC);
+- 15. von Gruppierungen, die Teil- oder Nachfolgeorganisationen der in Z 1 bis 14 genannten Gruppierungen oder diesen zuzurechnen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211285","since":"2019-03-01","amended_by":"BGBl. I Nr. 2/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40235976","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Verwendungsverbot**
 § 2. (1) Es ist verboten, Symbole einer in § 1 genannten Gruppierung in der Öffentlichkeit einschließlich unter Zuhilfenahme elektronischer Kommunikationsmittel darzustellen, zur Schau zu stellen, zu tragen oder zu verbreiten. Als Symbole sind auch Abzeichen, Embleme und Gesten anzusehen.
-(2) Die Benennung von Gruppierungen nach § 1 Z 8 und 10 erfolgt durch Verordnung der Bundesregierung. Der Bundesminister für Inneres bezeichnet durch Verordnung die Symbole im Sinne des Abs. 1.
+(2) Die Benennung von Gruppierungen nach § 1 Z 8 und 15 erfolgt durch Verordnung der Bundesregierung. Der Bundesminister für Inneres bezeichnet durch Verordnung die Symbole im Sinne des Abs. 1, wobei auch grafisch veränderte Darstellungen von bezeichneten Symbolen, wie insbesondere farbliche Abweichungen, vom Verwendungsverbot umfasst sind.
 (3) Die Verbote des Abs. 1 sind nicht anzuwenden auf
 - 1. Druckwerke und periodische Medien,
 - 2. Gesten und bildliche Darstellungen,
@@ -57,9 +62,10 @@ wenn nicht das Ideengut einer in § 1 genannten Gruppierung gutgeheißen oder pr
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 2 Abs. 2 erster Satz die Bundesregierung betraut.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40211286","since":"2019-01-10","amended_by":"BGBl. I Nr. 2/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40235977","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Inkrafttreten**
 § 5. (1) Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten jedoch frühestens gemeinsam mit diesem Bundesgesetz in Kraft.
 (3) § 1 und § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2019 treten mit 1. März 2019 in Kraft.
+(4) § 1 Z 7 und Z 10 bis 15 und § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
