@@ -1033,7 +1033,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40235548","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40235907","since":"2021-07-28","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1210,6 +1210,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (172) § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2021 tritt mit 1. April 2021 in Kraft und mit Ende Juni 2021 außer Kraft. § 81 Abs. 17 in der Fassung des BGBl. I Nr. 83/2021 ist auf die Bezüge der Notstandshilfe für die Monate April bis Juni 2021 anzuwenden. § 67 ist auf die Bezüge der Monate April bis Juni 2021 nicht anzuwenden.
 (173) § 12 Abs. 2a und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 treten mit 1. Juli 2021 in Kraft und mit Ende Dezember 2021 außer Kraft.
 (174) § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2021 tritt mit 1. Juli 2021 in Kraft und mit Ende September 2021 außer Kraft. § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2021 ist auf die Bezüge der Notstandshilfe für die Monate Juli bis September 2021 anzuwenden. § 67 ist auf die Bezüge der Monate Juli bis September 2021 nicht anzuwenden.
+(175) § 20 Abs. 7 und § 36c Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2021 treten mit 1. Oktober 2021 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
