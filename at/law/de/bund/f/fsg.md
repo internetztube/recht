@@ -861,7 +861,7 @@ Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a und sofern es sich nic
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens 3 Monaten festzusetzen. Sind für die Person, der die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit zu entziehen ist, zum Zeitpunkt der Entziehung im Vormerksystem (§ 30a) Delikte vorgemerkt, so ist für jede dieser im Zeitpunkt der Entziehung bereits eingetragenen Vormerkungen die Entziehungsdauer um zwei Wochen zu verlängern; davon ausgenommen sind Entziehungen auf Grund des § 7 Abs. 3 Z 14 und 15.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40188566","since":"2017-09-01","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40236431","since":"2021-07-28","amended_by":"BGBl. I Nr. 154/2021"} -->
 
 **Sonderfälle der Entziehung**
 § 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen. Wenn jedoch
@@ -877,7 +877,7 @@ Wenn jedoch eine der in § 7 Abs. 3 Z 3 genannten Übertretungen vorliegt, so ha
 - 5. ein Delikt gemäß § 99 Abs. 1 StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens zehn Monate zu entziehen,
 - 6. ein Delikt gemäß § 99 Abs. 1a StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens acht Monate zu entziehen,
 - 7. ein Delikt gemäß § 99 Abs. 1b StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens sechs Monate zu entziehen. § 25 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
-(2a) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 3 genannten Übertretung hat die Entziehungsdauer mindestens sechs Monate zu betragen, sofern nicht gemäß Abs. 2 eine längere Entziehungsdauer auszusprechen ist. Eine nach Ablauf von zwei Jahren seit der letzten Übertretung begangene derartige Übertretung gilt als erstmalig begangen.
+(2a) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 3 genannten Übertretung hat die Entziehungsdauer mindestens sechs Monate zu betragen, sofern nicht gemäß Abs. 2 eine längere Entziehungsdauer auszusprechen ist. Eine nach Ablauf von vier Jahren seit der letzten Übertretung begangene derartige Übertretung gilt als erstmalig begangen.
 (3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung – sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1 oder 2 vorliegt – hat die Entziehungsdauer
 - 1. zwei Wochen,
 - 2. wenn die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 60 km/h oder außerhalb des Ortsgebiets um mehr als 70 km/h überschritten worden ist, sechs Wochen,
@@ -1267,7 +1267,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40235900","since":"2021-07-27","amended_by":"BGBl. I Nr. 153/2021"} -->
+<!-- {"label":"§ 43","id":"NOR40236618","since":"2021-07-28","amended_by":"BGBl. I Nr. 154/2021"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1304,6 +1304,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (29) § 14 Abs. 1, § 15a, § 39 Abs. 1a und § 44 Abs. 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und finden erst Anwendung, wenn die technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises im Führerscheinregister vorliegen. Dieser Zeitpunkt ist von der Bundesministerin für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt kundzumachen.
 (30) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und am 1. Oktober 2021 außer Kraft.
 (31) § 7 Abs. 3 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2021 tritt mit 1. August 2021 in Kraft.
+(32) § 7 Abs. 3, § 24 Abs. 3, § 26 Abs. 3 und § 41 Abs. 14 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2021 treten mit 1. September 2021 in Kraft. § 2 Abs. 1a und § 41 Abs. 14 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2021 treten mit 1. März 2022 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40229709","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
