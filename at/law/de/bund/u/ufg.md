@@ -54,7 +54,7 @@ language_status: "official"
 - 3. Haftungen für Energie-Contracting-Projekte gemäß § 6 Abs. 5 eingegangen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40226685","since":"2020-10-15","amended_by":"BGBl. I Nr. 114/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40235916","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
@@ -94,7 +94,8 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 1a. weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 jeweils einem Barwert von maximal 110,238 Millionen Euro entsprechen, wobei Förderungen hiezu auch in den Folgejahren zugesagt und ausbezahlt werden können, sofern das Ansuchen im Jahr 2021 bzw. 2022 gestellt ist;
 - 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 650 Millionen Euro entsprechen;
 - 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen in den Jahren 2021 und 2022 den Ländern insgesamt einen Barwert von maximal 100 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen;
-- 2. in Bezug auf das Energieeffizienzförderungsprogramm, das im Rahmen der Umweltförderung im Inland (§§ 23 ff) abgewickelt wird, im Einvernehmen mit dem Bundesminister für Finanzen in den Jahren 2016 bis 2021 einen jährlichen Zusagerahmen festlegen, zu dessen Lasten die Aufwendungen des Energieeffizienzmonitorings sowie in der Folge, die von ihm zu vergebenden Förderungen und Aufträge, einschließlich deren Abwicklung, abzudecken sind. Soweit für die Bedeckung der Aufwendungen und des Entgeltes der Montoringstelle gemäß § 24 EEffG die Einzahlungen aus Ausgleichszahlungen nicht ausreichen, ist die Bedeckung aus Mitteln des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sicherzustellen. Bei der Vergabe der Förderungen im Rahmen des Energieeffizienzförderungsprogramms ist weiters sicherzustellen, dass aus den Einzahlungen aus Ausgleichsbeträgen der Energielieferanten gemäß § 21 EEffG zumindest 40vH für solche Energieeffizienzmaßnahmen verwendet werden, die bei Haushalten wirksam werden, und zumindest 34vH für Energieeffizienzmaßnahmen im Bereich der erneuerbaren Energien eingesetzt werden.
+- 2. in Bezug auf das Energieeffizienzförderungsprogramm, das im Rahmen der Umweltförderung im Inland (§§ 23 ff) abgewickelt wird, im Einvernehmen mit dem Bundesminister für Finanzen in den Jahren 2016 bis 2021 einen jährlichen Zusagerahmen festlegen, zu dessen Lasten die Aufwendungen des Energieeffizienzmonitorings sowie in der Folge, die von ihm zu vergebenden Förderungen und Aufträge, einschließlich deren Abwicklung, abzudecken sind. Soweit für die Bedeckung der Aufwendungen und des Entgeltes der Montoringstelle gemäß § 24 EEffG die Einzahlungen aus Ausgleichszahlungen nicht ausreichen, ist die Bedeckung aus Mitteln des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sicherzustellen. Bei der Vergabe der Förderungen im Rahmen des Energieeffizienzförderungsprogramms ist weiters sicherzustellen, dass aus den Einzahlungen aus Ausgleichsbeträgen der Energielieferanten gemäß § 21 EEffG zumindest 40vH für solche Energieeffizienzmaßnahmen verwendet werden, die bei Haushalten wirksam werden, und zumindest 34vH für Energieeffizienzmaßnahmen im Bereich der erneuerbaren Energien eingesetzt werden;
+- 3. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden.
 Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
 (2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
@@ -333,7 +334,7 @@ herzustellen.
 (Anm.: Abs. 4 aufgehoben durch Art. 8 Z 31, BGBl. I Nr. 98/2020)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40226688","since":"2020-10-15","amended_by":"BGBl. I Nr. 114/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40235917","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **3. Abschnitt**
 **UMWELTFÖRDERUNG IM INLAND**
@@ -341,19 +342,28 @@ herzustellen.
 § 23. (1) Ziele der Umweltförderung im Inland sind
 - 1. die Verwirklichung von Umweltschutzmaßnahmen, deren Erfolg die gemeinschaftsrechtlich vorgegebenen umweltrelevanten Verpflichtungen erheblich übersteigt (zB Vorzieheffekt);
 - 2. die Sicherstellung einer größtmöglichen Verminderung von Emissionen;
-- 3. die Bedachtnahme auf den Grundsatz „Vermeiden vor Verwerten vor Entsorgen“.
+- 3. die Bedachtnahme auf den Grundsatz „Vermeiden vor Verwerten vor Entsorgen“;
+- 4. den Ausbau und die Dekarbonisierung von Fernwärme- und Fernkältesystemen voranzutreiben und damit – unter Einrechnung von Abwärme im Sinne von § 5 Abs. 1 Z 1 EAG, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2021 – einen Beitrag zur Steigerung des jährlichen Anteils des Einsatzes der erneuerbaren Energieträger in der Fernwärme und –kälte im Ausmaß von mindestens 1,5 vH zu leisten sowie zur Erreichung der Klimaneutralität bis 2040 beizutragen.
 Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielsetzung der Klimaneutralität ein Beitrag zur nachhaltigen Dekarbonisierung des Wirtschaftssystems („Transformation der Wirtschaft“) geleistet werden.
 (2) Das im Rahmen der Umweltförderung im Inland abzuwickelnde Energieeffizienzförderungsprogramm zielt insbesondere auf die Zielsetzungen gemäß §§ 4 und 7 EEffG ab. Zu diesem Zwecke sollen die im Energieeffizienzförderungsprogramm zu gewährenden Förderungen bestmöglich auf diese Zielsetzungen für einen effizienten und effektiven Mitteleinsatz ausgerichtet werden. Zudem ist es Ziel des Energieeffizienzförderungsprogramms, dass mit den aus diesen Mitteln geförderten Maßnahmen gemäß § 24 Abs. 2 Energieeffizienzsteigerungen erzielt werden, die insgesamt dem Ausmaß der gemäß den Verpflichtungen gemäß §§ 10 und 11 EEffG nicht umgesetzten Energieeinsparungen entsprechen. Hiebei gilt folgendes:
 - 1. Die Vergabe von Förderungen hat im Rahmen von Jahresprogrammen zu erfolgen, die auf Basis von Förderungsrichtlinien gemäß § 13 Abs. 2 von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie nach vorheriger Befassung der gemäß § 28 Abs. 2 eingerichteten Kommission zu erstellen sind.
 - 2. Bei der Erstellung von Programmen, die konkrete Projekte mit einschlägigen Sozialeinrichtungen und Schuldenberatungsstellen zur Bekämpfung von Energiearmut durch Energieeffizienzmaßnahmen beinhalten, ist darüber hinaus in der Programmerstellung der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu befassen.
 - 3. Die im Rahmen des Energieeffizienzförderungsprogramms zu vergebenden Förderungen folgen dem allgemeinen Verfahren in der Umweltförderung im Inland.
+(3) Im Hinblick auf die Zielsetzungen gemäß Abs. 1 Z 4 sind die Förderbedingungen in geeigneter Weise festzulegen, dass
+- 1. die Förderung in Abstimmung mit der Förderung von Fernwärme- oder Fernkältesystemen auf Basis erneuerbarer Energieträger ausgerichtet sowie die Erreichung der langfristigen Zielsetzungen angestrebt wird;
+- 2. unter Berücksichtigung der Versorgungssicherheit bestehende Energieeinsparpotentiale sowie der Potenziale zur Reduktion des Primärenergieträgereinsatzes zur Fernwärme- oder Fernkälteversorgung genutzt werden;
+- 3. durch die Errichtung von Kältenetzen der Stromverbrauchszuwachs für Klimatisierung gedämpft wird;
+- 4. die Emission von Luftschadstoffen, insbesondere in Sanierungsgebieten gemäß § 2 Abs. 8 Immissionsschutzgesetz-Luft (IG-L), BGBl. I Nr. 115/1997, in der jeweils geltenden Fassung, verringert werden;
+- 5. der Ausbau von Fernwärme- und Fernkältesystemen in den Ballungszentren beschleunigt wird.
+Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Rahmen der Evaluierung gemäß § 14 darzulegen, in welchem Umfang zur Zielerreichung durch diese Förderungen beigetragen wird. Soweit keine für die Zielsetzungen dieser Förderungen angemessenen Beiträge erzielt werden, sind die inhaltlichen Förderbedingungen in geeigneter Weise anzupassen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189275","since":"2017-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40235918","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Förderungsgegenstand**
 § 24. (1) Es können gefördert werden
 - 1. Investitionen sowie betriebliche Mobilitäts- und Verkehrsmaßnahmen zur Vermeidung oder Verringerung der Umweltbelastungen durch klimarelevante Schadstoffe, insbesondere durch Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase;
+- 1a. Investitionen zum Ausbau von Fernwärmeleitungs- und Fernkälteleitungssystemen einschließlich der damit verbundenen Infrastrukturanlagen und –leitungen, die – unter Einrechnung von industrieller Abwärme – einen Anteil von weniger als 80 vH an Fernwärme oder Fernkälte aus erneuerbaren Energien aufweisen, Kältemaschinen auf Basis erneuerbarer Energieträger oder von Abwärme im Sinne des § 23 Abs. 1 Z 4, wobei bei Kompressionskälteanlagen mindestens 50 vH der bei diesen Anlagen anfallenden Abwärme genutzt und in das Fernwärmenetz eingespeist werden, sowie Gebäudeanschlüsse;
 - 2. unbeschadet Z 1 Investitionen
   - a) zur Vermeidung oder Verringerung der Luftbelastungen durch Staubemissionen, soweit Anlagen, Arbeits- und Zugmaschinen im Sinne des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267/1967, in der jeweils geltenden Fassung, sowie Baumaschinen und Baustellengeräte mit Selbstzündungsmotoren im Sinne der Verordnung über Maßnahmen zur Bekämpfung der Emissionen von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte (MOT-V), BGBl. II Nr. 136/2005 in der jeweils geltenden Fassung, verbessert oder ersetzt werden;
   - b) zur Vermeidung oder Verringerung der Umweltbelastungen durch sonstige Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
@@ -367,11 +377,16 @@ Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielse
 (2) Im Rahmen der Umweltförderung im Inland können auch Investitionen in Energieeffizienzmaßnahmen (Energieeffizienzförderungsprogramm) gefördert werden, die zu einer Einsparung von Energie oder zu einer Steigerung der Energieeffizienz führen. Gegenstand des Energieeffizienzförderungsprogramms können auch immaterielle Leistungen sein, die im Zusammenhang mit diesen Investitionen notwendig sind oder mit diesen Investitionen im Zusammenhang stehen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40223665","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40235919","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
 - 1. durch die zu fördernde Maßnahme eine wesentliche Entlastung der Umwelt insgesamt bzw. bezüglich des Energieeffizienzförderungsprogramms eine Energieeinsparung oder eine Steigerung der Energieeffizienz erfolgt, wobei Raumordnung, Rohstoff- und Energieersparnis sowie mögliche Verlagerungen von Umweltbelastungen zu beachten sind;
+- 1a. - soweit eine Investition gemäß § 24 Abs. 1 Z 1a gefördert werden soll –
+  - a) das Förderungsansuchen ab dem Inkrafttreten des BGBl. I Nr. 161/2021 bei der Abwicklungsstelle eingereicht wird,
+  - b) dem Förderungsansuchen ein Umstellungsplan (Dekarbonisierungspfad) beigelegt ist, aus dem hervorgeht, wie bei bestehenden Verteilnetzen bis 2030 – unter Einrechnung von Abwärme im Sinne des § 23 Abs. 1 Z 4 – ein Anteil von 60 vH und bis 2035 ein Anteil von 80 vH erneuerbarer Energie in der Fernwärme- oder Fernkältebereitstellung erreicht werden soll. Der Umstellungsplan hat jedenfalls Angaben zum Zielzustand des Netzes und zur Mindestreduktion der eingespeisten Wärme aus fossilen Energieträgern und des Primärenergieeinsatzes zu enthalten und
+  - c) ab dem Zeitpunkt der Inbetriebnahmen des Investitionsvorhabens im Fernwärme- oder Fernkälteleitungssystem mindestens 50 vH erneuerbare Energien, 50 vH Abwärme, 75 vH Wärme aus Kraft-Wärme-Kopplungsanlagen oder 50 vH einer Kombination dieser Energien zur Versorgung mit Wärme oder Kälte genutzt werden oder durch das Investitionsvorhaben ein Anschluss an ein Fernwärme- oder Fernkälteleitungssystem erfolgt, das diese Kriterien erfüllt;
+  - d) durch das Projekt zumindest ein Endverbraucher mit Fernwärme oder Fernkälte versorgt wird, der nicht mit dem Fernwärmeunternehmen konzernmäßig im Sinne des § 189a Z 8 UGB, dRGBl. S 219/1897, in der jeweils geltenden Fassung, verbunden ist;
 - 2. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Regionalstudien, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen oder Unternehmen erstellt werden;
 - 3. – soweit im Rahmen des Energieeffizienzförderungsprogramms eine Förderung vergeben werden soll –
   - a) keine geltende Vorschrift des Unionsrechts, des nationalen Rechts oder einer Selbstverpflichtung gemäß § 11 EEffG zum Setzen oder Nachweisen dieser konkreten Maßnahme verpflichtet und
@@ -390,10 +405,11 @@ Die eingesparte Energiemenge ist durch Messung und/oder Schätzung des Verbrauch
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2013)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40151551","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40235920","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Förderungsausmaß**
-§ 27. Die Höhe der Förderung kann nach dem Wirkungs- und lnnovationsgrad der Investition festgelegt werden und darf in den Fällen gemäß § 24 Z 1 bis Z 5 50 vH der umweltrelevanten Investitionskosten, bei Pilotanlagen die förderbaren Kosten nicht übersteigen.
+§ 27. (1) Die Höhe der Förderung kann nach dem Wirkungs- und lnnovationsgrad der Investition festgelegt werden und darf in den Fällen gemäß § 24 Abs. 1 Z 1, 2, 4 und 5 50 vH der umweltrelevanten Investitionskosten, bei Pilotanlagen die förderbaren Kosten nicht übersteigen.
+(2) Das Förderungsausmaß für Förderungen gemäß § 24 Abs. 1 Z 1a beträgt 20 vH der umweltrelevanten Kosten der Investition. Bei Anlagen mit einer hohen Steigerung des Anteils an eingesetzten erneuerbarer Energieträgern kann das Förderungsausmaß bis zu 25 vH der umweltrelevanten Investitionskosten betragen. Wird dadurch die beihilfenrechtliche Höchstgrenze überschritten, ist das Förderungsausmaß entsprechend zu kürzen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40151552","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
@@ -706,7 +722,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40226690","since":"2020-10-15","amended_by":"BGBl. I Nr. 114/2020"} -->
+<!-- {"label":"§ 53","id":"NOR40235921","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -738,3 +754,4 @@ mit Ablauf des 31. Dezember 2021 außer Kraft.
 (21) § 6 Abs. 2e und § 51 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (22) § 6 Abs. 1 Z 2 lit. a, Abs. 1a Z 2 lit. a, Abs. 2, 2a, 2b, 2d, 2e, 2f, 2g und 4, § 7, § 8 Abs. 1 und 3, § 9 Abs. 1 und 3, § 10 Abs. 1, § 11 Abs. 1, Abs. 3 Z 2, 3, 5, 6, 7 und 8, Abs. 5, 7, 8 und 9, § 12 Abs. 1, 4, 5, 8 und 9, § 13 Abs. 1, 5 und 6, § 14, § 16a, § 17 Abs. 1 Z 6, § 17a Z 5 und 6, § 20 Abs. 4, § 21 samt Überschrift, § 22, § 22a Abs. 1, 2 und 3, § 23 Abs. 2, § 25 Abs. 1 Z 3 und Abs. 2, § 28 Abs. 1 Z 1 bis 3 und Abs. 2, § 34 Abs. 1 Z 1 lit. a, d und e sowie Abs. 2, § 37 Abs. 2, § 38, § 39 Abs. 1, 3, 4 und 5, § 43 Abs. 1 und 2, § 45 Z 1 und Z 2 lit. c, § 46 Abs. 1 und 2, § 47, § 48b, § 48c, § 49, die Überschrift zu § 51 sowie § 51 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2c, § 22a Abs. 4, § 28 Abs. 3, § 45 Z 2 lit. e und § 50 samt Überschrift außer Kraft.
 (23) § 5 Z 2 und 3, § 6 Abs. 2f, § 6 Abs. 4 und 5, § 11 Abs. 1, § 13 Abs. 5 Z 2, § 23 Abs. 1 und § 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(24) § 6 Abs. 2f Z 3, § 23 Abs. 1 Z 4, § 23 Abs. 3, § 24 Abs. 1 Z 1a, § 25 Abs, 1 Z 1a und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
