@@ -37,11 +37,11 @@ Dabei soll auf Basis von Investitionsförderungen insbesondere
 - 2. Projekte die im Rahmen des Umweltförderungsgesetzes gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40164165","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40236544","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
-- 1. „Abwärme“ der bei der Kraft- oder Wärmeerzeugung oder bei chemischen Prozessen anfallende Anteil an Wärmeenergie;
+- 1. „Abwärme“ Abwärme im Sinne von § 5 Abs. 1 Z 1 des Erneuerbaren-Ausbau-Gesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2021.
 - 2. „Fernwärme“ thermische Energie in Form von Dampf, heißem Wasser, die in einem wärmegedämmten Rohrsystem von zumindest einer zentralen Wärmequelle zu Endverbrauchern transportiert wird;
 - 2a. „Fernkälte“ thermische Energie mit niedrigem Temperaturniveau zur Klimatisierung von Gebäuden und Kühlung von Anlagen, die in einem thermisch isolierten Rohrsystem von zumindest einer zentralen Kältequelle zu Endverbrauchern transportiert wird;
 - 3. „Fernwärmeausbauprojekt“ die Summe von geplanten Investitionen in die zu einem System gehörenden Fernwärmeleitungen oder Fernwärmeverteilanlagen, die zur Ausschöpfung des in einem Versorgungsgebiet wirtschaftlich ausbaubaren Fernwärmeversorgungspotentials führen, oder ein Teil dieser Investitionen innerhalb eines bestimmten Zeitabschnittes, der eine wirtschaftlich und technisch sinnvolle Einheit bildet. Umfasst sind hiervon insbesondere Infrastrukturanlagen (Z 7);
@@ -57,10 +57,11 @@ Dabei soll auf Basis von Investitionsförderungen insbesondere
 (2) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40164166","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40236545","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Förderungsvoraussetzungen**
 § 4. (1) Ein Fernwärmeausbauprojekt darf nur gefördert werden, wenn seine Durchführbarkeit unter Berücksichtigung der Förderung finanziell gesichert ist.
+(1a) Für die Gewährung einer Förderung nach diesem Bundesgesetz muss dem Förderansuchen ein Umstellungsplan (Dekarbonisierungspfad) beigelegt werden, aus welchem hervorgeht, wie bei bestehenden Verteilernetzen eine durchschnittliche jährliche Steigerung des Anteils erneuerbarer Energie und Abwärme um 1,5% sowie bis 2030 ein Anteil von 60% und bis 2035 ein Anteil von 80% erneuerbarer Energie und Abwärme in der Fernwärme- oder Fernkältebereitstellung erreicht werden soll. Der Umstellungsplan hat jedenfalls Angaben zum Zielzustand des Netzes und zur Mindestreduktion der eingespeisten Wärme aus fossilen Energieträgern und des Primärenergieeinsatzes zu enthalten. Weitere Inhalte sowie Vorgaben zur Überwachung der Einhaltung des Umstellungsplans sind in den Förderrichtlinien gemäß § 10 Abs. 4 festzulegen.
 (2) Weitere Voraussetzung für die Gewährung einer Förderung ist, dass
   - 1. a) durch das Projekt zumindest ein Endverbraucher mit Fernwärme oder Fernkälte versorgt wird, der nicht mit dem Fernwärmeunternehmen konzernmäßig im Sinne des § 228 Abs. 3 UGB, dRGBl. S 219/1897 in der jeweils geltenden Fassung, verbunden ist und
   - b) der für energieeffiziente Fernwärme geltende Gemeinschaftsrahmen eingehalten wird: energieeffiziente Fernwärme ist Fernwärme, die in Bezug auf die Erzeugung entweder die Kriterien für hocheffiziente Kraft-Wärme-Kopplung erfüllt oder die bei ausschließlich wärmeerzeugenden Kesselanlagen den Referenzwerten für die getrennte Wärmeerzeugung gemäß der Entscheidung 2007/74/EG entspricht oder
@@ -69,7 +70,7 @@ Dabei soll auf Basis von Investitionsförderungen insbesondere
 Sofern nicht sämtliche Erzeugungsanlagen in einem Fernwärmesystem den Anforderungen von Z 1 lit. b entsprechen, wird die Förderung nur in jenem Ausmaß gewährt, das dem Anteil der Jahreserzeugung der Anlagen entspricht, die das Erfordernis der Z 1 lit. b erfüllen.
 (3) Kälteprojekte, bei denen die Kältearbeit zu mehr als 50 vH durch Kompressoren erzeugt wird, sind nach diesem Bundesgesetz nicht förderfähig.
 (4) Werden für ein Fernwärmeausbauprojekt auch aus anderen Förderquellen Förderungen gewährt, dürfen die in diesem Bundesgesetz vorgesehenen Fördergrenzen durch die gewährten Förderungen insgesamt nicht überschritten werden. Dies gilt nicht für Infrastrukturanlagen und Infrastrukturprojekte.
-(5) Durch Verordnung kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft bestimmen, dass die Gewährung einer Förderung daran geknüpft ist, dass das Gebiet in dem das Vorhaben zum Tragen kommt als Fernwärmeanschlussgebiet ausgewiesen ist. Als solche gelten jedenfalls Sanierungsgebiete gemäß § 2 Abs. 8 IG-L.
+(5) Durch Verordnung kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bestimmen, dass die Gewährung einer Förderung daran geknüpft ist, dass das Gebiet in dem das Vorhaben zum Tragen kommt als Fernwärmeanschlussgebiet ausgewiesen ist. Als solche gelten jedenfalls Sanierungsgebiete gemäß § 2 Abs. 8 IG-L.
 (6) Das Fernwärmeprojekt hat nachweislich dazu zu führen, dass der Primärenergieträgereinsatz reduziert wird sowie die CO2-Emissionen vermindert werden (Vergleich der für die Wärme- bzw. Kälteerzeugung erforderlichen zusätzlichen Primärenergieträger sowie CO2-Emissionen mit den bei den Endabnehmern ersetzten Primärenergieträgern sowie CO2-Emissionen).
 
 ## § 5
@@ -105,46 +106,46 @@ Projekte, die der Anbindung von geothermischen Quellen dienen, sind Infrastruktu
 (6) Förderfähige Investitionskosten sind materielle und immaterielle Vermögenswerte. Materiell sind Investitionen in Grundstücke, Gebäude, Anlagen und Ausrüstungsgüter sowie Investitionen in die Anpassung von bestehenden Anlagen. Kosten für die Planung und Projektierung sind ebenfalls förderfähig. Investitionen in immaterielle Vermögenswerte wie Technologietransfer in Form von Patenten, Nutzungslizenzen oder Know How sind förderfähig, wenn diese abschreibungsfähige Vermögenswerte darstellen, zu Marktbedingungen von Unternehmen erworben worden sind, über die der Bewerber weder eine direkte noch eine indirekte Kontrolle ausübt, und sie müssen von den Unternehmen auf der Aktivseite bilanziert werden und mindestens fünf Jahre im Betrieb des Förderungsempfängers verbleiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40164169","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40236546","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Bedeckung der Förderung**
 § 7. (1) Aus Bundesmitteln sind bis zu 60 Millionen Euro jährlich für Förderungen nach diesem Gesetz zur Verfügung zu stellen. Werden die Finanzmittel in einem Kalenderjahr nicht ausgeschöpft, sind diese zusätzlich zweckgebunden für Förderungen im Folgejahr zu verwenden.
-(2) Zusätzlich zu den Bundesmitteln gemäß Abs. 1 sind von dem von der Abwicklungsstelle für Investitionszuschüsse gemäß § 29 ÖSG 2012 verwalteten Sondervermögen, das für die Errichtung von KWK-Anlagen auf Basis von Ablauge gemäß § 12 ÖSG 2012, BGBl. I Nr. 75/2011, eingerichtet ist, zum 1. Jänner 2015 alle nicht durch gestellte Anträge zweckgebundenen Mittel innerhalb einer Frist von zwei Wochen an das Bundesministerium für Wissenschaft, Forschung und Wirtschaft zu überweisen. Der Bundeminister für Wissenschaft, Forschung und Wirtschaft hat im Falle der Einnahme von Geldern dafür Sorge zu tragen, dass aus dem Budget des Ministeriums diese Mittel oder eine gleiche Summe für Zwecke der Förderung des Leitungsausbaus gemäß den Bestimmungen des Wärme- und Kälteleitungsausbaugesetzes eingesetzt werden.
+(2) Zusätzlich zu den Bundesmitteln gemäß Abs. 1 sind von dem von der Abwicklungsstelle für Investitionszuschüsse gemäß § 29 ÖSG 2012 verwalteten Sondervermögen, das für die Errichtung von KWK-Anlagen auf Basis von Ablauge gemäß § 12 ÖSG 2012, BGBl. I Nr. 75/2011, eingerichtet ist, zum 1. Jänner 2015 alle nicht durch gestellte Anträge zweckgebundenen Mittel innerhalb einer Frist von zwei Wochen an das Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu überweisen. Der Bundeminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Falle der Einnahme von Geldern dafür Sorge zu tragen, dass aus dem Budget des Ministeriums diese Mittel oder eine gleiche Summe für Zwecke der Förderung des Leitungsausbaus gemäß den Bestimmungen des Wärme- und Kälteleitungsausbaugesetzes eingesetzt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40164170","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40236547","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Gewährung von Förderungen**
-§ 8. (1) Über die Gewährung von Förderungen nach diesem Bundesgesetz entscheidet der Bundesminister für Wissenschaft, Forschung und Wirtschaft unter Bedachtnahme der Empfehlungen des Beirates gemäß § 14. Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
+§ 8. (1) Über die Gewährung von Förderungen nach diesem Bundesgesetz entscheidet die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unter Bedachtnahme der Empfehlungen des Beirates gemäß § 14. Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (2) Ein Bauvorhaben ist spätestens 12 Monate nach Förderzusage zu beginnen und spätestens 36 Monate danach abzuschließen. Sofern Projekte diese Fristen nicht erfüllen, sind sie von einer Förderung ausgeschlossen und die Fördermittel fließen weiterhin zweckgebunden den Förderungen im Folgejahr zusätzlich zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40164171","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40236548","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Abwicklung durch eine Abwicklungsstelle**
-§ 9. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat eine Abwicklungsstelle mit der Abwicklung der Gewährung sowie der Auszahlung der Förderungen nach diesem Bundesgesetz zu beauftragen. Der Beauftragung hat eine Ausschreibung nach den Bestimmungen des Bundesvergabegesetzes voranzugehen. Die Vergabe (Zuschlag) hat unter Anwendung der Bestimmungen für Dienstleistungskonzessionen an den Bestbieter zu erfolgen. Die Beauftragung hat durch Vertrag zu erfolgen. Dieser Vertrag hat auch die inhaltliche Ausgestaltung der Abwicklung zu regeln und bedarf des Einvernehmens mit dem Bundesminister für Finanzen.
+§ 9. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat eine Abwicklungsstelle mit der Abwicklung der Gewährung sowie der Auszahlung der Förderungen nach diesem Bundesgesetz zu beauftragen. Der Beauftragung hat eine Ausschreibung nach den Bestimmungen des Bundesvergabegesetzes voranzugehen. Die Vergabe (Zuschlag) hat unter Anwendung der Bestimmungen für Dienstleistungskonzessionen an den Bestbieter zu erfolgen. Die Beauftragung hat durch Vertrag zu erfolgen. Dieser Vertrag hat auch die inhaltliche Ausgestaltung der Abwicklung zu regeln und bedarf des Einvernehmens mit dem Bundesminister für Finanzen.
 (2) Der Vertrag hat insbesondere zu regeln:
 - 1. die Aufbereitung und Prüfung der Förderungsansuchen gemäß den Bestimmungen dieses Gesetzes;
-- 2. den Abschluss der Verträge im Namen des Bundesministers für Wissenschaft, Forschung und Wirtschaft mit den Förderungswerbern, die Abrechnung und die Auszahlung der Förderungsmittel sowie die Kontrolle der Einhaltung der Förderungsbedingungen;
+- 2. den Abschluss der Verträge im Namen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit den Förderungswerbern, die Abrechnung und die Auszahlung der Förderungsmittel sowie die Kontrolle der Einhaltung der Förderungsbedingungen;
 - 3. die Rückforderung von gewährten Förderungen;
-- 4. die Vorlage von Tätigkeitsberichten an den Bundesminister für Wissenschaft, Forschung und Wirtschaft;
-- 5. die Aufsichtsrechte des Bundesministers für Wissenschaft, Forschung und Wirtschaft;
+- 4. die Vorlage von Tätigkeitsberichten an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
+- 5. die Aufsichtsrechte der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
 - 6. den Anspruch auf ein angemessenes Entgelt für die Abwicklung, wobei dieses unter Berücksichtigung des tatsächlichen Aufwandes und der Kosten für die Abwicklung vergleichbarer Förderungen festzusetzen ist;
 - 7. Vertragsauflösungsgründe;
 - 8. den Gerichtsstand.
 (3) Die Geschäfte sind von der Abwicklungsstelle mit der Sorgfalt eines ordentlichen Unternehmers zu führen. Für die Abwicklung der Förderung ist ein gesonderter Rechnungskreis zu führen.
 (4) Die Abwicklungsstelle hat auf Ersuchen eines Förderungswerbers diesem mitzuteilen, welcher Betrag an Fördermitteln unter Berücksichtigung der bereits eingelangten Anträge in dem Quartal, auf das sich die Anfrage bezieht, noch zur Verfügung stehen.
-(5) Dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ist jederzeit Einsicht in alle Unterlagen, insbesondere in die Förderungsansuchen und in die deren Abwicklung betreffende Unterlagen zu gewähren.
-(6) Dem Bundesminister für Wissenschaft, Forschung und Wirtschaft sind von der Abwicklungsstelle Auskünfte über Förderungsansuchen und deren Abwicklung zu erteilen und auf Verlangen entsprechende Berichte zu übermitteln.
-(7) Für die Prüfung der Tätigkeit der Abwicklungsstelle nach diesem Bundesgesetz hat der Bundesminister für Wissenschaft, Forschung und Wirtschaft einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach handelsrechtlichen Bestimmungen zu bestellenden Abschlussprüfer identisch ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung dem Bundesminister für Wissenschaft, Forschung und Wirtschaft umgehend vorzulegen.
+(5) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist jederzeit Einsicht in alle Unterlagen, insbesondere in die Förderungsansuchen und in die deren Abwicklung betreffende Unterlagen zu gewähren.
+(6) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sind von der Abwicklungsstelle Auskünfte über Förderungsansuchen und deren Abwicklung zu erteilen und auf Verlangen entsprechende Berichte zu übermitteln.
+(7) Für die Prüfung der Tätigkeit der Abwicklungsstelle nach diesem Bundesgesetz hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einen Wirtschaftsprüfer zu bestellen, der nicht mit dem nach handelsrechtlichen Bestimmungen zu bestellenden Abschlussprüfer identisch ist. Der Wirtschaftsprüfer hat auch die Angemessenheit des jährlich festzustellenden Entgelts und die Kosten zu prüfen. Der Wirtschaftsprüfer hat das Ergebnis der Prüfung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie umgehend vorzulegen.
 (8) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Gesetz der Kontrolle durch den Rechnungshof.
 (9) Die Förderzusage erfolgt zeitlich vor der Auszahlung, deshalb sind die Fördermittel entsprechend zu veranlagen und die Zinsen des abgelaufenen Jahres zusätzlich dem Fördertopf zuzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40164172","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40236549","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Abwicklung der Förderung**
-§ 10. (1) Ansuchen auf Gewährung von Förderungen sind entsprechend zu begründen und mit Unterlagen zu versehen, die auch Auskunft über die Ertrags- und Vermögenslage des Antragstellers geben. Nach Tunlichkeit haben sich die im Ansuchen enthaltenen Angaben auch auf regionale Energiekonzepte oder ähnliche Arbeiten zu stützen. Die Ansuchen sind im Bundesministerium für Wissenschaft, Forschung und Wirtschaft einzubringen.
+§ 10. (1) Ansuchen auf Gewährung von Förderungen sind entsprechend zu begründen und mit Unterlagen zu versehen, die auch Auskunft über die Ertrags- und Vermögenslage des Antragstellers geben. Nach Tunlichkeit haben sich die im Ansuchen enthaltenen Angaben auch auf regionale Energiekonzepte oder ähnliche Arbeiten zu stützen. Die Ansuchen sind im Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einzubringen.
 (2) Ansuchen haben insbesondere zu enthalten:
 - 1. Angaben über den Bestand an Fernwärmeversorgungsanlagen und die Tätigkeit des Unternehmens im Bereich der Wärmeversorgung in den letzten drei Jahren;
 - 2. Angaben über die Möglichkeiten des weiteren Fernwärmeausbaues innerhalb des bestehenden Versorgungsgebietes oder über die Möglichkeiten der Erweiterung des Versorgungsgebietes sowie über die Koordination der geplanten Fernwärmeversorgung mit der Versorgung durch andere Energieträger;
@@ -168,27 +169,27 @@ Projekte, die der Anbindung von geothermischen Quellen dienen, sind Infrastruktu
 (3) Nähere Richtlinien über Form und Inhalt der Ansuchen kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft nach Anhörung des Beirates (§ 14) festlegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164173","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40236550","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Verfahren**
-§ 11. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat die Ansuchen gemäß § 10 Abs. 1 an die Abwicklungsstelle zur Bearbeitung weiter zu leiten und dem Beirat gemäß § 14 zur Beratung vorzulegen.
+§ 11. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Ansuchen gemäß § 10 Abs. 1 an die Abwicklungsstelle zur Bearbeitung weiter zu leiten und dem Beirat gemäß § 14 zur Beratung vorzulegen.
 (2) Die Gewährung der Förderung hat der Bundesminister für Wissenschaft, Forschung und Wirtschaft schriftlich auszusprechen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40164174","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40236551","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Bedingungen und Auflagen**
 § 12. (1) Die Gewährung von Förderungen kann an Bedingungen und Auflagen, wie etwa die Vorlage von Unterlagen und Gutachten oder die Ausschreibung von Arbeiten, geknüpft werden, die zur Gewährleistung der widmungsgemäßen Verwendung der Förderungen notwendig sind und sicherstellen, dass Bundesmittel nur in dem zur Erreichung des angestrebten Erfolges unumgänglich notwendigen Umfang eingesetzt werden. Sie haben insbesondere der Wahrung volkswirtschaftlicher und regionalpolitischer Interessen Rechnung zu tragen.
 (2) Der Förderungswerber (Förderungsempfänger) ist zu verpflichten, Organen des Bundes die Überprüfung der Notwendigkeit und Verwendung der Beihilfen durch Einsicht in die diesbezüglichen Unterlagen sowie durch örtliche Erhebungen zu gestatten, ihnen die erforderlichen Auskünfte zu erteilen und über die Durchführung des Vorhabens innerhalb einer festzusetzenden Frist zu berichten. Aus dem Bericht müssen die Verwendung der aus Bundesmitteln gewährten Beihilfe sowie der erzielte Erfolg und eine durch Belege nachweisbare Aufgliederung der Einnahmen und Ausgaben zu entnehmen sein. Hat der Förderungsempfänger für den gleichen Verwendungszweck auch eigene Mittel eingesetzt oder zu einem früheren Zeitpunkt von einem anderen Organ des Bundes oder von einem anderen Rechtsträger Mittel erhalten, so haben sich die Darlegungen im Bericht und im zahlenmäßigen Nachweis auf alle mit dem geförderten Vorhaben zusammenhängenden Einnahmen und Ausgaben des Förderungswerbers zu erstrecken.
-(3) Der Förderungsempfänger ist überdies zu verpflichten, alle Ereignisse, welche die Durchführung des geförderten Vorhabens verzögern oder unmöglich machen oder dessen Abänderung erfordern, unverzüglich dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft anzuzeigen.
+(3) Der Förderungsempfänger ist überdies zu verpflichten, alle Ereignisse, welche die Durchführung des geförderten Vorhabens verzögern oder unmöglich machen oder dessen Abänderung erfordern, unverzüglich dem Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie anzuzeigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40164175","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40236552","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Förderungsvertrag**
 § 13. (1) Über die Förderungen ist nach einer positiven Entscheidung über das Förderansuchen ein Fördervertrag abzuschließen. Ein Anspruch auf die Förderung entsteht erst mit Abschluss eines Fördervertrages.
 (2) Vor Gewährung einer Förderung ist vorbehaltlich gesetzlicher Rückforderungsansprüche auszubedingen, dass der gewährte Förderungsbetrag rückzuerstatten und vom Tag der Auszahlung an mit 5 vH über dem jeweils geltenden Leitzinssatz der Europäischen Zentralbank pro Jahr zu verzinsen ist, wenn
-- 1. das Bundesministerium für Wissenschaft, Forschung und Wirtschaft über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist oder
+- 1. das Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist oder
 - 2. das geförderte Vorhaben durch ein Verschulden des Förderungsempfängers nicht oder nicht rechtzeitig durchgeführt werden kann oder durchgeführt worden ist oder
 - 3. der Förderungsempfänger die unverzügliche Anzeige von Ereignissen, welche die Durchführung des geförderten Vorhabens verzögern oder unmöglich machen oder dessen Abänderung erfordern, unterlassen hat oder
 - 4. die Förderung widmungswidrig verwendet wurde oder den Erfolg des geförderten Vorhabens sichernde Bedingungen oder Auflagen aus Verschulden des Förderungsempfängers nicht eingehalten oder vorgesehene Berichte nicht erstattet oder Nachweise nicht beigebracht worden sind, sofern in den beiden letztgenannten Fällen eine zweimalige, den ausdrücklichen Hinweis auf die Rechtsfolge der Nichtbefolgung enthaltende Mahnung ohne Erfolg geblieben ist oder
@@ -196,23 +197,26 @@ Projekte, die der Anbindung von geothermischen Quellen dienen, sind Infrastruktu
 (3) Im Falle einer negativen Entscheidung über das Förderansuchen ist der Förderungswerber unter kurzer Angabe der für die Entscheidung maßgeblichen Gründe von der Abwicklungsstelle schriftlich zu verständigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40164176","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40236553","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Beirat**
-§ 14. Die Beratung des Bundesministers für Wissenschaft, Forschung und Wirtschaft bei der Erstellung der Richtlinien gemäß § 10 Abs. 3 sowie im Verfahren gemäß § 11 erfolgt durch den gemäß § 20 Energie-Control-Gesetz (E-ControlG), BGBl. I Nr. 110/2010, in der jeweils geltenden Fassung, eingerichteten Energiebeirat.
+§ 14. Die Beratung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bei der Erstellung der Richtlinien gemäß § 10 Abs. 3 sowie im Verfahren gemäß § 11 erfolgt durch den gemäß § 20 Energie-Control-Gesetz (E-ControlG), BGBl. I Nr. 110/2010, in der jeweils geltenden Fassung, eingerichteten Energiebeirat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40164177","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40236554","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Übergangs- und Inkrafttretensbestimmungen**
 § 15. (1) Projekte, für die eine Förderung nach dem Umweltförderungsgesetz, BGBl. Nr. 30/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 34/2008, in der Zeit von 1. Jänner 2007 bis zum Inkrafttreten dieses Bundesgesetzes, BGBl. I Nr. 113/2008, beantragt wurde und die den Fördervoraussetzungen gemäß den §§ 4 und 6 dieses Gesetzes entsprechen, sind nach diesem Gesetz unter den Voraussetzungen förderfähig,
 - 1. dass der Förderungswerber dies bis längstens zwei Monate nach Inkrafttreten dieses Bundesgesetzes beantragt;
 - 2. die bauliche Verwirklichung des Projekts noch nicht abgeschlossen ist;
 - 3. noch kein Fördervertrag nach dem Umweltförderungsgesetz geschlossen ist und Förderungen noch nicht ausbezahlt wurden.
-(2) Die Bestimmungen dieses Bundesgesetzes treten nach der Entscheidung der Europäischen Kommission gemäß Art. 88 Abs. 3 EGV in Kraft. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
+(2) Die Bestimmungen dieses Bundesgesetzes treten nach der Entscheidung der Europäischen Kommission gemäß Art. 88 Abs. 3 EGV in Kraft. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
+(3) Förderansuchen, für die innerhalb von zwölf Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 150/2021 kein Umstellungsplan gemäß § 4 Abs. 1a vorgelegt wird, gelten als zurückgezogen.
+(4) § 13 Abs. 1 ist ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 150/2021 mit der Maßgabe anzuwenden, dass Förderverträge nur über Förderansuchen abgeschlossen werden, die bis zum 31. Dezember 2020 eingereicht wurden. Für Förderansuchen, die nach diesem Zeitpunkt eingereicht wurden, werden keine Fördermittel nach diesem Bundesgesetz zur Verfügung gestellt.
+(5) Für Förderansuchen, die bis zum 31. Dezember 2020 eingereicht wurden, ist eine ausreichende Dotierung sicherzustellen. Die benötigten Mittel sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum 31. Dezember 2021 bereitzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40164178","since":"2014-08-12","amended_by":"BGBl. I Nr. 72/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40236555","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes, soweit nichts anderes bestimmt wird, ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
+§ 16. Mit der Vollziehung dieses Bundesgesetzes, soweit nichts anderes bestimmt wird, ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
