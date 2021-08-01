@@ -522,13 +522,14 @@ deren Bonität als zweifelsfrei vorhanden erachtet wird. Für die Beurteilung de
 (9) Bei Vorliegen einer Vereinbarung nach Abs. 8 ist für die Berechnung der Abfertigung nach § 13d die Normalarbeitszeit vor der Herabsetzung heranzuziehen. Die Überbrückungsabgeltung nach § 13m Abs. 1 und 2 ist um jenes Ausmaß zu reduzieren, das dem Ausmaß der Herabsetzung der Normalarbeitszeit entspricht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40130015","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40235885","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
 
 **Gebarungsüberschuß**
 § 20. (1) Ergibt sich in einem Geschäftsjahr für den Sachbereich der Urlaubsregelung ein Gebarungsüberschuss, so kann der Ausschuss beschließen, aus diesem Überschuss
 - 1. Maßnahmen zur Verbesserung der Arbeitssicherheit und des Gesundheitsschutzes für diesem Bundesgesetz unterliegende Personen oder
 - 2. soziale Einrichtungen für diesem Bundesgesetz unterliegende Personen oder
 - 3. Einrichtungen, die der Aus- und Weiterbildung für diesem Bundesgesetz unterliegende Personen dienen,
+- 4. die Kosten der Ausstellung der BauID Karte für Arbeitnehmer, die diesem Bundesgesetz unterliegen,
 zu fördern.
 (2) Der Beschluß nach Abs. 1 hat auf Grund von Vorschlägen der Gruppen der Arbeitnehmer und Arbeitgeber im Ausschuß zu erfolgen, wobei das Vorschlagsrecht jeder Gruppe für die Hälfte des Gebarungsüberschusses zusteht. Die Gruppen können die Verwendungsmöglichkeiten des Abs. 1 im Rahmen des ihnen zustehenden Anteiles am Gebarungsüberschuß auch wahlweise oder gemeinsam in Anspruch nehmen. Über die Vorschläge der Gruppen ist ein gemeinsamer Beschluß zu fassen.
 
@@ -843,14 +844,14 @@ nach Österreich entsandt werden. Ein Beschäftiger mit Sitz außerhalb Österre
 - 3. Anzahl der damit finanzierten Urlaubstage.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40232203","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
+<!-- {"label":"§ 33g","id":"NOR40235886","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
 
 **Meldepflicht**
 § 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 und 2a hat zu umfassen:
 - 1. Name, Anschrift und Gewerbebefugnis oder Unternehmensgegenstand des Arbeitgebers, Umsatzsteueridentifikationsnummer,
 - 2. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung Name und Anschrift des Beschäftigers,
 - 3. Name und Anschrift des mit der Ausübung des Weisungsrechts des Arbeitgebers gegenüber den entsandten Arbeitnehmern Beauftragten,
-- 4. Name und Anschrift des inländischen Auftraggebers (Generalunternehmers),
+- 4. Name und Anschrift des Auftraggebers (Generalunternehmers),
 - 5. Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und zuständige Sozialversicherungsträger sowie Staatsangehörigkeit der nach Österreich entsandten Arbeitnehmer,
 - 6. Zeitraum der Entsendung insgesamt, Beginn und voraussichtliche Dauer der Beschäftigung der einzelnen Arbeitnehmer in Österreich sowie Dauer und Lage der vereinbarten Normalarbeitszeit der einzelnen Arbeitnehmer,
 - 7. tatsächliche Beendigung der Beschäftigung in Österreich,
@@ -895,10 +896,10 @@ zu übermitteln.
 (4) Liegt keine Vereinbarung gemäß Abs. 1 vor, so unterliegen ein Arbeitgeber und dessen nach Österreich entsandter Arbeitnehmer nicht den Bestimmungen der §§ 33f Abs. 2 bis 6 und 33h, wenn der Arbeitgeber und dessen nach Österreich entsandter Arbeitnehmer im Staat des Sitzes des Arbeitgebers einem vergleichbaren Sozial- oder Urlaubskassensystem unterliegen, das einen im Wesentlichen gleichwertigen Jahresurlaubsanspruch gewährleistet. Abs. 1 Z 1 bis 4 gelten sinngemäß.
 
 ## § 33j
-<!-- {"label":"§ 33j","id":"NOR40232207","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
+<!-- {"label":"§ 33j","id":"NOR40235887","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
 
 **Langfristige Entsendungen**
-§ 33j. Überschreitet die tatsächliche Entsendung oder Überlassung eines Arbeitnehmers die Dauer von zwölf Monaten, finden auf solche Arbeitsverhältnisse ab diesem Zeitpunkt die durch Kollektivvertrag festgelegten Arbeitsrechtsnormen zur Gänze Anwendung, soweit diese Normen günstiger sind, als die entsprechenden Normen des Entsendestaates. Dabei ist jener Kollektivvertrag heranzuziehen, der am Arbeitsort für vergleichbare Arbeitnehmer von vergleichbaren Arbeitgebern gilt. Ausgenommen davon sind die Verfahren, Formalitäten und Bedingungen für den Abschluss und die Beendigung des Arbeitsvertrages einschließlich von Wettbewerbsverboten. Legt der Arbeitgeber eine mit einer Begründung versehene Mitteilung in deutscher oder englischer Sprache vor, verlängert sich der Zeitraum nach dem ersten Satz dieser Bestimmung auf 18 Monate. Bei der Berechnung der Entsendungsdauer ist die Dauer einer Entsendung eines ersetzten Arbeitnehmers zu berücksichtigen. Die Mitteilung ist gegebenenfalls mit einer Meldung gemäß § 22 Abs. 2 bis 3 zu übermitteln
+§ 33j. Überschreitet die tatsächliche Entsendung oder Überlassung eines Arbeitnehmers die Dauer von zwölf Monaten, finden auf solche Arbeitsverhältnisse ab diesem Zeitpunkt die durch Kollektivvertrag festgelegten Arbeitsrechtsnormen zur Gänze Anwendung, soweit diese Normen günstiger sind, als die entsprechenden Normen des Entsendestaates. Dabei ist jener Kollektivvertrag heranzuziehen, der am Arbeitsort für vergleichbare Arbeitnehmer von vergleichbaren Arbeitgebern gilt. Ausgenommen davon sind die Verfahren, Formalitäten und Bedingungen für den Abschluss und die Beendigung des Arbeitsvertrages einschließlich von Wettbewerbsverboten. Legt der Arbeitgeber eine mit einer Begründung versehene Mitteilung in deutscher oder englischer Sprache vor, verlängert sich der Zeitraum nach dem ersten Satz dieser Bestimmung auf 18 Monate. Bei der Berechnung der Entsendungsdauer ist die Dauer einer Entsendung eines ersetzten Arbeitnehmers zu berücksichtigen. Die Mitteilung ist gegebenenfalls mit einer Meldung gemäß § 22 Abs. 2 bis 3 oder einer Änderungsmeldung im Sinne des § 19 LSDBG zu übermitteln.
 
 ## § 33k
 <!-- {"label":"§ 33k","id":"NOR40232208","since":"2021-04-01","amended_by":"BGBl. I Nr. 71/2021"} -->
@@ -909,12 +910,64 @@ zu übermitteln.
 (3) Erweckt ein Arbeitgeber fälschlicherweise oder in betrügerischer Absicht den Eindruck, dass er einen Arbeitnehmer nach Österreich entsendet, so darf dieser Arbeitnehmer nicht schlechter gestellt werden als in einem Entsendungsfall. Die sich aus der Rechtsordnung des Herkunftsstaates ergebenden Ansprüche stehen dem Arbeitnehmer gegenüber seinem Arbeitgeber zu.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40040305","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 34","id":"NOR40235890","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
+
+**Abschnitt VIc**
+**BauID System**
+**Einrichtung und Betrieb eines Informationssystems**
+§ 34. (1) Die Urlaubs- und Abfertigungskasse ist zur Einrichtung und zum Betrieb eines Informationssystems (ITSystems)
+- 1. zur Unterstützung der auf einer Baustelle tätigen Arbeitgeber bei ihren Prüf- und Dokumentationspflichten, wobei dieses ITSystem auch Arbeitgebern angeboten werden darf, die nicht § 2 Abs. 1 unterliegen,
+- 2. zur Unterstützung der Einsichtsmöglichkeit von Arbeitnehmern in die für sie insbesondere bei der Urlaubs- und Abfertigungskasse gespeicherten Daten und
+- 3. zur Unterstützung der Urlaubs- und Abfertigungskasse bei der Vollziehung der ihr zur Bekämpfung des Lohn- und Sozialdumpings und des Sozialbetrugs übertragenen gesetzlichen Aufgaben, insbesondere durch Verbesserung der Kontrollabläufe
+berechtigt. Die Urlaubs- und Abfertigungskasse hat sich einer GmbH im Sinne des § 18a (BauID GmbH) zu bedienen.
+(2) Die Teilnahme am ITSystem zu den in Abs. 1 genannten Zwecken beruht für Arbeitnehmer und Arbeitgeber jeweils auf einer vertraglichen Vereinbarung mit der BauID GmbH.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40235891","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
+
+**Bau-ID Karte**
+§ 34a. (1) Der Arbeitnehmer kann die Ausstellung einer BauID Karte zur Teilnahme am ITSystem zu den in § 34 Abs. 1 genannten Zwecken mit der BauID GmbH vereinbaren, sofern der Arbeitnehmer gegenüber der BauID GmbH seine Identität hinreichend nachweist. Dies gilt auch für Arbeitnehmer, die nicht diesem Bundesgesetz unterliegen, sofern sie Tätigkeiten auf Baustellen verrichten.
+(2) Im ITSystem werden zu den in § 34 Abs. 1 genannten Zwecken folgende Daten verarbeitet: Name, Geschlecht, Lichtbild, Wohnadresse oder Zustelladresse, Kontaktdaten, Sozialversicherungsnummer, Arbeitnehmerkennzeichen, Beginn und das Ende des Beschäftigungsverhältnisses, den Ort bzw. die Orte der Beschäftigung, die Art der Tätigkeit und die Verwendung, die kollektivvertragliche Einstufung, Ausbildungs- und Qualifizierungsnachweise, die vereinbarte wöchentliche Normalarbeitszeit, bei Teilzeit das Ausmaß und die Lage der Arbeitszeit, die Baustellenbezeichnung und –adresse sowie bei entsandten und überlassenen Arbeitnehmern zusätzlich die Baustellenidentifikationsnummer, den zuständigen Sozialversicherungsträger und die Staatsangehörigkeit.
+(3) Auf Ersuchen eines diesem Bundesgesetz unterliegenden Arbeitnehmers ist die Urlaubs- und Abfertigungskasse ermächtigt, zum Zweck der Kartenausstellung der BauID GmbH die in Abs. 1 genannten Daten, soweit sie in der Arbeitnehmer- und Betriebsauskunft der Urlaubs- und Abfertigungskasse vorhanden sind, automationsunterstützt über eine Schnittstelle zu übermitteln.
+(4) Die BauID Karte ist mit einer technisch geeigneten Funktion zum Datenaustausch auszustatten und hat den Namen und ein Lichtbild des Arbeitnehmers sowie eine Kartennummer zu enthalten.
+(5) Der Arbeitnehmer kann mittels der BauID Karte seine bei der Urlaubs- und Abfertigungskasse im Zeitpunkt der Abfrage erfassten Ansprüche gemäß den Abschnitten II, III, VIb sowie die Daten nach § 34c Abs. 1 Z 4 einsehen und im ITSystem der BauID GmbH das Abfrageprotokoll seiner BauID Karte abrufen.
+
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR40235892","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
+
+**Verarbeitung von Betriebsdaten**
+§ 34b. Soll auf Grund eines Dienstleistungsvertrages zwischen Arbeitgeber und BauID GmbH eine Registrierung des Arbeitgebers im ITSystem der BauID GmbH erfolgen, sind folgende Betriebsdaten zu verarbeiten: Firmenname und -adresse, Firmenbuchnummer, Dienstgeberkontonummer, Umsatzsteueridentifikationsnummer, Kennziffer Unternehmensregister (KUR), Betriebssitz, Gewerbeberechtigung oder Unternehmensgegenstand sowie das Betriebskennzeichen. Auf Ersuchen eines diesem Bundesgesetz unterliegenden Arbeitgebers ist die Urlaubs- und Abfertigungskasse ermächtigt, der BauID GmbH diese Daten, soweit sie in der Arbeitnehmer- und Betriebsauskunft der Urlaubs- und Abfertigungskasse vorhanden sind, automationsunterstützt über eine Schnittstelle zu übermitteln.
+
+## § 34c
+<!-- {"label":"§ 34c","id":"NOR40235893","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
+
+**Datenverarbeitung bei Verwendung der Bau-ID Karte auf der Baustelle**
+§ 34c. (1) Im Zuge der Datenabfrage mittels BauID Karte auf der Baustelle, ist die Urlaubs- und Abfertigungskasse ermächtigt, der BauID GmbH zu den in § 34 Z 1 und 3 genannten Zwecken folgende zum Zeitpunkt der Datenabfrage vorhandene Daten automationsunterstützt unter Nutzung einer technisch geeigneten Schnittstelle zur Verarbeitung zu übermitteln:
+- 1. die durch die Urlaubs- und Abfertigungskasse beim Träger der Krankenversicherung nach § 31 Abs. 1 zu erhebenden Daten hinsichtlich des Zeitpunktes der Anmeldung und gegebenenfalls der Abmeldung des Beschäftigten, der Bezeichnung des Dienstgebers und der Dienstgeberkontonummer;
+- 2. bei entsandten und überlassenen Arbeitnehmern die Angabe, ob eine Meldung nach § 19 LSDBG vorliegt, sowie die Transaktionsnummer ZKO, den Ort bzw. die Orte der Beschäftigung, die Art der Tätigkeit und Verwendung des Arbeitnehmers;
+- 3. bei ausländischen Arbeitnehmern die im Arbeitsmarktservice für die konkrete Beschäftigung auf der Baustelle dokumentierte Genehmigung, Bestätigung oder Aufenthaltsberechtigung gemäß § 3 Abs. 1 des Ausländerbeschäftigungsgesetzes – AuslBG, BGBl. Nr. 218/1975;
+- 4. die in der Arbeitnehmer- und Betriebsauskunft der Urlaubs- und Abfertigungskasse enthaltenen Daten zum Status des Beschäftigungsverhältnisses, den Namen des Arbeitgebers, das Betriebskennzeichen, den Beginn und das Ende des Beschäftigungsverhältnisses, die kollektivvertragliche Einstufung, die vereinbarte wöchentliche Normalarbeitszeit, bei Teilzeit das Ausmaß und die Lage der Arbeitszeit, die Baustellenbezeichnung und –adresse sowie bei entsandten und überlassenen Arbeitnehmern zusätzlich die Baustellenidentifikationsnummer, den zuständigen Sozialversicherungsträger und die Staatsangehörigkeit.
+Um die Datenabfrage vornehmen zu können, hat die BauID GmbH der Urlaubs- und Abfertigungskasse das Arbeitnehmerkennzeichen, den Namen oder die Sozialversicherungsnummer des betreffenden Arbeitnehmers zu übermitteln.
+(2) Die Ermächtigung der Urlaubs- und Abfertigungskasse gemäß Abs. 1 gilt auch für die Datenabfrage von Arbeitnehmern, die nicht in einem Betrieb (Unternehmen) gemäß § 2 Abs. 1 beschäftigt sind. Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse die in Abs. 1 Z 1, die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Lohn- und Sozialdumping-Bekämpfungsgesetz des Amtes für Betrugsbekämpfung die in Abs. 1 Z 2 genannten Daten von Arbeitnehmern, die nicht in einem Betrieb (Unternehmen) gemäß § 2 Abs. 1 beschäftigt sind, automationsunterstützt in einer für die Urlaubs- und Abfertigungskasse technisch geeigneten Form unter Nutzung bereits eingerichteter Schnittstellen zu übermitteln. Das Arbeitmarktservice hat der Urlaubs- und Abfertigungskasse die in Abs. 1 Z 3 genannten Daten, soweit vorhanden, automationsunterstützt in einer für die Urlaubs- und Abfertigungskasse technisch geeigneten Form unter Nutzung bereits eingerichteter Schnittstellen (§ 27a AuslBG) zur Verfügung zu stellen.
+(3) Die BauID GmbH hat bei der Datenabfrage nach Abs. 1 dafür zu sorgen, dass
+- 1. der Baustellenverantwortliche zum Zweck der leichteren Überprüfung der erforderlichen Meldungen für den Arbeitnehmer auf die Daten hinsichtlich des Vorliegens einer Anmeldung zur Sozialversicherung und des Vorliegens einer Meldung nach § 22, den Namen des Arbeitgebers, die vereinbarte wöchentliche Normalarbeitszeit, bei Teilzeit das Ausmaß und die Lage der Arbeitszeit sowie zusätzlich bei entsandten und überlassenen Arbeitnehmern auf die Angabe, ob eine Meldung nach § 19 LSDBG vorliegt und bei ausländischen Arbeitnehmern auf die in Abs. 1 Z 3 genannten Daten zugreifen kann;
+- 2. die für Baustellenkontrollen zuständigen Bediensteten der Urlaubs- und Abfertigungskasse sowie des Amtes für Betrugsbekämpfung zum Zweck der Bekämpfung von Lohn- und Sozialdumping und Sozialbetrug zwecks Baustellenkontrolle auf die in Abs. 1 Z 1 bis 4 genannten Daten und auf das Abfrageprotokoll der BauID Karte des Arbeitnehmers sowie auf die GPS-Koordinaten des Abfrageortes zugreifen können.
+(4) Die Urlaubs- und Abfertigungskasse ist ihrerseits berechtigt, folgende im Zuge der Datenabfrage auf der Baustelle von der BauID GmbH an die Urlaubs- und Abfertigungskasse zu übermittelnden Daten zu Kontrollzwecken zu verarbeiten: Datum und Uhrzeit der Abfrage, Name des Arbeitgebers, Baustellenbezeichnung bzw. Baustellen-ID, Sozialversicherungsnummer der Arbeitnehmer und gegebenenfalls die Arbeitnehmerkennzahl. Diese Daten sind nach Ablauf des fünften Kalenderjahres zu löschen.
+
+## § 34d
+<!-- {"label":"§ 34d","id":"NOR40235894","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
+
+**Verantwortlichkeiten und Datensicherheitsmaßnahmen**
+§ 34d. (1) Die Urlaubs- und Abfertigungskasse ist Verantwortliche im Sinne des Art. 4 Z 7 DSGVO für die von ihr nach den §§ 34 bis 34c übermittelten und von ihr verarbeiteten Daten, die BauID GmbH für die Datenverarbeitung im IT-System.
+(2) Die BauID GmbH hat ein sicheres Verfahren zur Datenabfrage mittels der BauID Karte sicherzustellen und den Zugriff auf die von ihr verarbeiteten Daten mittels der BauID Karte zu dokumentieren. Die Protokolldaten sind zu löschen, sobald sie nicht mehr benötigt werden, jedenfalls nach Ablauf von drei Jahren nach Ende des mit einem Arbeitgeber abgeschlossenen Dienstleistungsvertrages. Innerhalb der Organisation der BauID GmbH sind die Zugangsberechtigungen und Zugriffsrechte auf die in den §§ 34a bis 34c genannten personenbezogenen Daten zu regeln. Von der BauID GmbH erfasste und verarbeitete personenbezogenen Daten sind zu löschen, sobald sie nicht mehr benötigt werden, jedenfalls nach Ablauf von fünf Jahren nach ihrer letzten Verwendung. Die BauID GmbH hat auf Basis eines IT-Sicherheitskonzeptes alle getroffenen Datensicherheitsmaßnahmen zu dokumentieren. Aus dieser Dokumentation muss hervorgehen, ob sowohl der Zugriff als auch die Weitergabe der Daten ordnungsgemäß erfolgt und die Daten Unbefugten nicht zugänglich sind.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40235888","since":"2021-08-01","amended_by":"BGBl. I Nr. 157/2021"} -->
 
 **ABSCHNITT VII**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 **Anrechnung von Beschäftigungszeiten**
-§ 34. (1) Bei Ermittlung der für die Urlaubsdauer gemäß § 4 maßgebenden Beschäftigungszeiten sind alle Beschäftigungszeiten nach dem Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, einschließlich solcher Zeiten, die gemäß § 4 Abs. 3 des Bauarbeiter-Urlaubsgesetzes 1957 bereits angerechnet wurden, zu berücksichtigen.
+§ 35. (1) Bei Ermittlung der für die Urlaubsdauer gemäß § 4 maßgebenden Beschäftigungszeiten sind alle Beschäftigungszeiten nach dem Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, einschließlich solcher Zeiten, die gemäß § 4 Abs. 3 des Bauarbeiter-Urlaubsgesetzes 1957 bereits angerechnet wurden, zu berücksichtigen.
 (2) Für Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 keine Anwendung fand, zählen als Beschäftigungszeiten im Sinne des § 4 alle Beschäftigungszeiten, die sie in gleichartigen Betrieben (Unternehmungen) seit dem 26. Mai 1946 verbracht hatten. Die gleiche Regelung gilt auch für Arbeitnehmer in Betrieben (Unternehmungen), die auf Grund einer Verordnung gemäß § 2 Abs. 3 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 (3) Für Arbeitnehmer, auf die dieses Bundesgesetz nur infolge ihrer Tätigkeit in Mischbetrieben gemäß § 3 Anwendung findet, zählen als Beschäftigungszeiten im Sinne des § 4 jene Zeiten, die sie ununterbrochen in diesem Betrieb verbracht hatten. Unterbrechungen des Arbeitsverhältnisses, die kürzer als 60 Tage sind, bleiben hiebei außer Betracht. Die gleiche Regelung findet auch Anwendung auf Arbeitnehmer, die auf Grund einer Verordnung gemäß § 3 Abs. 5 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 
