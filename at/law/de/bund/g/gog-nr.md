@@ -295,6 +295,12 @@ Schriftliche begründete Einsprüche gegen die Festsetzung eines Ordnungsgeldes 
 (2) Soweit in der Geschäftsordnung eine Herausgabe in gedruckter Form vorgesehen ist, ist auch eine elektronische Form zulässig.
 (3) Die im Abs. 1 erwähnten Dokumente gelten im Sinne der Geschäftsordnung als elektronisch vervielfältigt und verteilt, wenn sie den Abgeordneten elektronisch übermittelt wurden.
 
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40232234","since":"2021-08-01","amended_by":"BGBl. I Nr. 63/2021"} -->
+
+§ 23b. (1) Vorlagen der Bundesregierung sowie Selbständige Anträge von Abgeordneten oder Ausschüssen auf Erlassung von Gesetzen, Gesetzesanträge des Bundesrates und Volksbegehren sind auf der Website des Parlaments zu veröffentlichen. Während des parlamentarischen Gesetzgebungsverfahrens können dazu Stellungnahmen abgegeben werden. Die einlangenden Stellungnahmen sind zu veröffentlichen, jene von Privatpersonen allerdings nur mit deren Einwilligung.
+(2) Abs. 1 gilt für Petitionen und Bürgerinitiativen mit der Maßgabe, dass Stellungnahmen dazu während ihrer parlamentarischen Behandlung abgegeben werden können.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12017123","since":"1998-10-23","amended_by":"BGBl. I Nr. 163/1998"} -->
 
