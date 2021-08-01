@@ -274,7 +274,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216160","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40235899","since":"2021-08-01","amended_by":"BGBl. I Nr. 153/2021"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -293,7 +293,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 - 7. wiederholt in einem die Zurechnungsfähigkeit ausschließenden Rauschzustand eine strafbare Handlung begangen hat (§ 287 StGB und § 83 SPG), unbeschadet der Z 1;
 - 8. eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung gemäß den §§ 201 bis 207 oder 217 StGB begangen hat;
 - 9. eine strafbare Handlung gegen Leib und Leben gemäß den §§ 75, 76, 84 bis 87 StGB oder wiederholt gemäß dem § 83 StGB begangen hat;
-- 10. eine strafbare Handlung gemäß den §§ 102 (erpresserische Entführung), 131 (räuberischer Diebstahl), 142 und 143 (Raub und schwerer Raub) StGB begangen hat;
+- 10. eine strafbare Handlung gemäß § 102, § 131, § 142, § 143 oder den §§ 278b bis 278g StGB begangen hat;
 - 11. eine strafbare Handlung gemäß § 28a oder § 31a Abs. 2 bis 4 Suchtmittelgesetz – SMG, BGBl. I Nr. 112/1997 in Fassung BGBl. I Nr. 111/2010 begangen hat;
 - 12. die Auflage ärztlicher Kontrolluntersuchungen als Lenker eines Kraftfahrzeuges nicht eingehalten hat;
 - 13. sonstige vorgeschriebene Auflagen als Lenker eines Kraftfahrzeuges wiederholt nicht eingehalten hat;
