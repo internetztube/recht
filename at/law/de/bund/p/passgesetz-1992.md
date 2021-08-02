@@ -26,7 +26,7 @@ language_status: "official"
 (2) Sofern die Bundesregierung zum Abschluß von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zur Erleichterung des Reiseverkehrs zwischenstaatliche Vereinbarungen abschließen, durch die die Staatsbürger berechtigt werden, auch auf Grund anderer als der in Abs. 1 erwähnten Dokumente nach anderen Staaten auszureisen und in das Bundesgebiet einzureisen. In solchen Vereinbarungen kann, wenn sie der Erleichterung des Reiseverkehrs in grenznahe Gebiete von Nachbarstaaten der Republik Österreich dienen, festgelegt werden, daß diese Erleichterung nur für Staatsbürger gilt, die in grenznahen Gebieten der Republik ihren Wohnsitz oder Aufenthalt haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202663","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40235250","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Ausstellung von Reisepässen und Personalausweisen**
 § 3. (1) Reisepässe werden ausgestellt als
@@ -34,12 +34,14 @@ language_status: "official"
 - 2. Dienstpässe,
 - 3. Diplomatenpässe.
 (2) Die Gestaltung der Reisepässe und Personalausweise wird entsprechend den international üblichen Anforderungen an Reisedokumente durch Verordnung des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates bestimmt. Für Diplomatenpässe ist dabei das Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten herzustellen.
-(2a) Die Verordnung gemäß Abs. 2 hat auf die Handhabbarkeit, Fälschungssicherheit und Maschinenlesbarkeit Bedacht zu nehmen sowie jedenfalls Angaben über das Format, den Einband und die Anzahl der Seiten zu enthalten. An identitätsbezogenen Daten dürfen Namen, Geschlecht, akademischer Grad, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Größe, besondere Kennzeichen, Lichtbild und die Unterschrift des Dokumenteninhabers vorgesehen werden, wobei in der maschinenlesbaren Zone nur die Namen, das Geschlecht, die Staatsbürgerschaft und das Geburtsdatum erkennbar sein dürfen, sowie der ausstellende Staat, die Dokumentenart, Dokumentennummer und Gültigkeitsdauer des Reisepasses oder Personalausweises enthalten sein muss.
+(2a) Die Verordnung gemäß Abs. 2 hat auf die Handhabbarkeit, Fälschungssicherheit und Maschinenlesbarkeit Bedacht zu nehmen sowie jedenfalls Angaben über das Format, den Einband und die Anzahl der Seiten zu enthalten. An identitätsbezogenen Daten sind Namen, Geschlecht, akademische Grade und Qualifikationsbezeichnungen, die auf Grund des Gesetzes in amtlichen Urkunden eingetragen werden können, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Größe, besondere Kennzeichen, Lichtbild, die Unterschrift des Dokumenteninhabers, eine sechsstellige Zugangsnummer sowie nach Maßgabe der technischen Möglichkeiten ein Barcode vorzusehen.
+(2b) Die maschinenlesbare Zone hat die Namen, das Geschlecht, die Staatsbürgerschaft, das Geburtsdatum, den ausstellenden Staat, die Dokumentenart, die Pass- oder Personalausweisnummer und die Gültigkeitsdauer des Reisepasses oder Personalausweises zu enthalten. Der Barcode im Sinne des Abs. 2a hat diese Daten sowie – außer bei Reisepässen gemäß § 4a – das Lichtbild zu enthalten.
+(2c) Akademische Grade und Qualifikationsbezeichnungen im Sinne des Abs. 2a sind nur in abgekürzter Form einzutragen. Dies gilt nach Maßgabe der technischen Möglichkeiten auch für hochgestellte geschlechtsspezifische Zusätze.
 (3) Sofern die Ausstellung von Reisepässen und Personalausweisen automationsunterstützt erfolgt, bedürfen sie weder einer Unterschrift noch einer Anführung des Namens des Genehmigenden (§ 18 Abs. 4 AVG).
-(4) Personalausweise dürfen mit einem Datenträger versehen werden, auf dem der Inhaber automationsunterstützt ihn betreffende personenbezogene Daten für seinen persönlichen Gebrauch im Rechtsverkehr verarbeiten darf. Eine Verknüpfung dieser Daten mit Daten der Verordnung nach Abs. 2 darf nicht erfolgen.
-(5) Reisepässe sind mit einem aus kurzer Distanz kontaktlos auslesbaren elektronischen Datenträger zu versehen, auf dem Namen, Geburtsdaten, Geschlecht, Lichtbild, Papillarlinienabdrücke von zwei Fingern, Staatsbürgerschaft, ausstellende Behörde, Art des Dokuments, Ausstellungsdatum, Gültigkeitsdatum, Passnummer und die Seriennummer des Datenträgers gespeichert werden. Die Daten sind durch technische Verfahren gegen unrechtmäßige Veränderung und Ermittlung zu sichern. Die Authentizität, Integrität und Vertraulichkeit der gespeicherten Daten ist vom Bundesminister für Inneres durch kryptographische Maßnahmen elektronisch sicherzustellen. Das technische Verfahren zur Auslesung der Daten aus dem elektronischen Datenträger ist insbesondere so zu gestalten, dass ein erfolgreicher Auslesevorgang einen optischen Zugriff auf die Datenseite des Reisepasses voraussetzt. Der Austausch von Daten zwischen Passlesegerät und dem im Reisepass enthaltenen elektronischen Datenträger darf nur in verschlüsselter Form erfolgen. Darüber hinaus ist sicher zu stellen, dass die Papillarlinienabdrücke nur durch Inhaber eines eigens dafür vorgesehenen, nach internationalen Standards erstellten Zertifikates ausgelesen werden können.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 7, BGBl. I Nr. 123/2021)
+(5) Reisepässe sind mit einem aus kurzer Distanz kontaktlos auslesbaren elektronischen Datenträger zu versehen, auf dem Namen, Geburtsdaten, Geschlecht, Lichtbild, Papillarlinienabdrücke von zwei Fingern, Staatsbürgerschaft, ausstellende Behörde, Art des Dokuments, Ausstellungsdatum, Gültigkeitsdatum, Passnummer und die Seriennummer des Datenträgers gespeichert werden. Die Daten sind durch technische Verfahren gegen unrechtmäßige Veränderung und Ermittlung zu sichern. Die Authentizität, Integrität und Vertraulichkeit der gespeicherten Daten ist vom Bundesminister für Inneres durch kryptographische Maßnahmen sicherzustellen. Das technische Verfahren zur Auslesung der Daten aus dem elektronischen Datenträger ist insbesondere so zu gestalten, dass ein erfolgreicher Auslesevorgang einen optischen Zugriff auf die maschinenlesbare Zone oder die sechsstellige Zugangsnummer voraussetzt. Der Austausch von Daten zwischen Passlesegerät und dem im Reisepass enthaltenen elektronischen Datenträger darf nur in verschlüsselter Form erfolgen. Darüber hinaus ist sicher zu stellen, dass die Papillarlinienabdrücke nur durch Inhaber eines eigens dafür vorgesehenen, nach internationalen Standards erstellten Zertifikates ausgelesen werden können.
 (5a) Papillarlinienabdrücke werden nur elektronisch abgenommen; die konkrete Vorgangsweise dafür wird durch Verordnung des Bundesministers für Inneres festgelegt. Zur Abnahme der Papillarlinienabdrücke dürfen nur geeignete und besonders geschulte Bedienstete, die der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die Abnahme der Papillarlinienabdrücke hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
-(6) Für die drucktechnische und elektronische Einbringung dieser Daten in die Dokumente bedienen sich die Passbehörden eines gemeinsamen Auftragsverarbeiters. Dieser hat die beim Verarbeitungsvorgang neu entstehenden Daten den Passbehörden zu übermitteln; diese Daten, sowie alle ihm für seine Aufgabe übermittelten Daten hat der Auftragsverarbeiter zu löschen, sobald er diese nicht mehr benötigt, spätestens jedoch nach Ablauf von vier Monaten nach Versendung des Dokuments. Passnummer und Seriennummer des Chips dürfen jedoch zum Zwecke der Bearbeitung von Reklamationen für die Dauer der Gültigkeit des Reisepasses gespeichert werden.
+(6) Für die drucktechnische und elektronische Einbringung dieser Daten in die Dokumente bedienen sich die Passbehörden eines gemeinsamen Auftragsverarbeiters. Dieser hat die beim Verarbeitungsvorgang neu entstehenden Daten den Passbehörden zu übermitteln; diese Daten, sowie alle ihm für seine Aufgabe übermittelten Daten hat der Auftragsverarbeiter zu löschen, sobald er diese nicht mehr benötigt, spätestens jedoch nach 90 Tagen ab Ausstellung des Dokuments. Passnummer und Seriennummer des Chips dürfen jedoch zum Zwecke der Bearbeitung von Reklamationen für die Dauer der Gültigkeit des Reisepasses gespeichert werden.
 (7) Beim Einbringen der Daten in die Reisepässe ist zu gewährleisten, dass dies in einer sicheren Umgebung erfolgt. Es ist insbesondere sicherzustellen, dass
 - 1. die Daten nicht mehr Personen als unbedingt erforderlich zugänglich gemacht werden;
 - 2. durch organisatorische und technische Vorkehrungen der Zutritt zu Räumen, in denen sich Zugriffsmöglichkeiten auf die Daten befinden, grundsätzlich nur von im Vorhinein bestimmten Personen, die sich mit einem besonderen Ausweis vor jedem Zutritt identifizieren müssen, möglich ist;
@@ -120,20 +122,6 @@ language_status: "official"
 (4) Bestehen hinsichtlich der gesetzlichen Vertretung begründete Zweifel, so ist diese von demjenigen nachzuweisen, der behauptet, gesetzlicher Vertreter zu sein. In den Fällen des Abs. 2 Z 2 ist der Nachweis des Rechts zur Pflege und Erziehung von der widersprechenden Person zu erbringen.
 (5) Für Minderjährige bis zur Vollendung des 12. Lebensjahres sind Reisepässe ohne Papillarlinienabdrücke auszustellen.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40105905","since":"2009-06-15"} -->
-
-**Miteingetragene Minderjährige**
-§ 9. (Anm.: Abs. 1 bis Abs. 4 aufgehoben durch BGBl. I Nr. 48/2009)
-(5) In Reisepässen, deren Gültigkeitsdauer nicht länger als fünf Jahre abgelaufen ist, ist die Miteintragung für ungültig zu erklären, wenn
-- 1. für einen miteingetragenen Minderjährigen ein eigener Reisepaß, ausgenommen solche gemäß § 4a, ausgestellt wird,
-- 2. Tatsachen die Annahme rechtfertigen, daß durch einen Auslandsaufenthalt das Wohl des Minderjährigen beeinträchtigt wäre und ein Beschluß des Pflegschaftsgerichtes wegen Gefahr im Verzug nicht rechtzeitig erwirkt werden kann, oder
-- 3. ein diesbezüglicher Beschluß des Pflegschaftsgerichtes vorliegt,
-- 4. anläßlich einer paßbehördlichen Amtshandlung festgestellt wird, daß der Minderjährige das zwölfte Lebensjahr vollendet hat oder die Miteintragung nicht mehr seine Identität wiedergibt,
-- 5. die Zustimmung des gesetzlichen Vertreters gemäß Abs. 3 gegenüber der Behörde zurückgezogen wurde.
-(6) In den in Abs. 5 genannten Fällen bedarf es keines Bescheides, wenn der Reisepaß vom Paßinhaber ohne weiteres zur Streichung oder Änderung der Miteintragung vorgelegt wird.
-(7) Miteingetragene Minderjährige dürfen nur in Begleitung der Person, in deren Reisepaß sie miteingetragen sind, ausreisen und einreisen.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40076272","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
 
@@ -175,18 +163,17 @@ language_status: "official"
 (2) Auf die Ausstellung von Dienstpässen und Diplomatenpässen sind überdies die Bestimmungen des § 11 sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40076276","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40235252","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Geltungsbereich**
-§ 13. (1) Gewöhnliche Reisepässe, Dienstpässe und Diplomatenpässe sind mit einem Geltungsbereich für alle Staaten der Welt auszustellen, es sei denn, daß
+§ 13. Gewöhnliche Reisepässe, Dienstpässe und Diplomatenpässe sind mit einem Geltungsbereich für alle Staaten der Welt auszustellen, es sei denn, daß
 - 1. der Paßwerber die Ausstellung eines Reisepasses mit eingeschränktem Geltungsbereich beantragt oder
 - 2. die Zustimmung des gesetzlichen Vertreters (§ 8 Abs. 1) nur für einen eingeschränkten Geltungsbereich erteilt wird oder
 - 3. der Reisepaß als weiterer Reisepaß (§ 10) ausgestellt wird und bei Bedachtnahme auf den Reisegrund ein eingeschränkter Geltungsbereich ausreichend ist oder
-- 4. der Reisepaß von Amts wegen ausgestellt wird und bei Bedachtnahme auf den Reisegrund ein eingeschränkter Geltungsbereich geboten ist.
-(2) Auf die Erweiterung des eingeschränkten Geltungsbereiches von Reisepässen, in denen Kinder miteingetragen sind, sind die Bestimmungen des § 8 Abs. 1 und 2 sinngemäß anzuwenden.
+- 4. der Reisepaß von Amts wegen ausgestellt wird und bei Bedachtnahme auf den Reisegrund ein eingeschränkter Geltungsbereich geboten ist.)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40104178","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40235253","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Paßversagung**
 § 14. (1) Die Ausstellung, die Erweiterung des Geltungsbereiches und die Änderung eines Reisepasses sind zu versagen, wenn
@@ -200,10 +187,9 @@ language_status: "official"
   - e) Personen der gewerbsmäßigen Unzucht in einem anderen Staat als in dem, dessen Staatsangehörigkeit sie besitzen oder in dem sie ihren gewöhnlichen Aufenthalt haben, zuzuführen oder sie hiefür anzuwerben, oder
   - f) entgegen den bestehenden Vorschriften Suchtgift in einer großen Menge zu erzeugen, einzuführen, auszuführen oder in Verkehr zu setzen, oder
 - 4. Tatsachen die Annahme rechtfertigen, daß durch den Aufenthalt des Paßwerbers im Ausland die innere oder äußere Sicherheit der Republik Österreich gefährdet würde, oder
-- 5. Tatsachen die Annahme rechtfertigen, der Passwerber könnte als Mitglied einer kriminellen Organisation oder kriminellen oder terroristischen Vereinigung im Sinne der §§ 278 bis 278b StGB durch den Aufenthalt im Ausland die innere oder äußere Sicherheit der Republik Österreich gefährden.
+- 5. Tatsachen die Annahme rechtfertigen, der Passwerber könnte als Mitglied einer kriminellen Organisation oder kriminellen oder terroristischen Vereinigung im Sinne der §§ 278 bis 278b des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, durch den Aufenthalt im Ausland die innere oder äußere Sicherheit der Republik Österreich gefährden.
 (2) Von den Bestimmungen des Abs. 1 ist eine Ausnahme nur gemäß § 4a Abs. 1 Z 3 zulässig.
-(3) Liegen den in Abs. 1 Z 3 lit. b bis f und Z 4 und 5 angeführten Tatsachen gerichtlich strafbare Handlungen zugrunde, ist bis zum Ablauf von drei Jahren nach der Tat jedenfalls von einem Versagungsgrund auszugehen, wobei Haftzeiten und Zeiten einer Unterbringung nach den §§ 21 bis 23 StGB außer Betracht zu bleiben haben.
-(4) Allein das Vorliegen eines voraussichtlich länger als drei Monate dauernden Hinderungsgrundes für die Abnahme von Papillarlinienabdrücken der Finger einer oder beider Hände steht der Ausstellung eines gewöhnlichen Reisepasses oder eines Dienst- oder Diplomatenpasses nicht entgegen.
+(3) Allein das Vorliegen eines voraussichtlich länger als drei Monate dauernden Hinderungsgrundes für die Abnahme von Papillarlinienabdrücken der Finger einer oder beider Hände steht der Ausstellung eines gewöhnlichen Reisepasses oder eines Dienst- oder Diplomatenpasses nicht entgegen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40140383","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
@@ -263,14 +249,14 @@ oder
 (2) Der Bundesminister für Inneres kann überdies durch Verordnung amtlich ausgestellte Ausweise, aus denen die Identität und die Staatsbürgerschaft des Inhabers zu ersehen sind, als Paßersatz anerkennen, wenn gewährleistet ist, daß bei der Ausstellung die Bestimmungen der §§ 8 und 14 sinngemäß angewendet werden und der Ausweis entzogen wird, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ausstellung des Ausweises gerechtfertigt hätten oder rechtfertigen würden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40138833","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40235254","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Personalausweise**
 § 19. (1) Der Besitz eines Reisepasses schließt die Ausstellung eines Personalausweises, der Besitz eines Personalausweises die Ausstellung eines Reisepasses nicht aus.
-(2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich der §§ 9 Abs. 7 und 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren auf gültige Personalausweise beschränkt sind.
-(3) In einer Verordnung gemäß § 3 Abs. 2 ist vorzusehen, dass sich Personalausweise für Minderjährige, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet haben, farblich von anderen Personalausweisen unterscheiden.
+(2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich des § 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren auf gültige Personalausweise beschränkt sind.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 16, BGBl. I Nr. 123/2021)
 (4) Der Geltungsbereich der Personalausweise erstreckt sich auf jene Staaten, die Staatsbürgern die Einreise mit dem Personalausweis gestatten. Diese Staaten werden, wenn die Aufhebung der Paßpflicht auf einer zwischenstaatlichen Vereinbarung beruht, mit der Verlautbarung der zwischenstaatlichen Vereinbarung im Bundesgesetzblatt, in allen anderen Fällen durch Verlautbarung des Bundesministers für Inneres in der „Wiener Zeitung” bekanntgegeben.
-(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, dem Bürgermeister; die Ausstellung, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
+(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, dem Bürgermeister; die Ausstellung, die Entziehung und die Einschränkung der Gültigkeitsdauer auch den Vertretungsbehörden.
 (6) Für die örtliche Zuständigkeit gelten die Regelungen des § 16 Abs. 2 bis 4.
 (Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 6/2009)
 
@@ -293,13 +279,13 @@ oder
 (2) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40229646","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+<!-- {"label":"§ 22a","id":"NOR40235255","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Verarbeitung personenbezogener Daten anlässlich der Antragstellung und in lokalen Anwendungen**
 § 22a. (1) Die Passbehörden sind ermächtigt, bei Antragstellung auf Ausstellung eines Reisepasses oder Personalausweises
 - a) Namen,
 - b) Geschlecht,
-- c) akademischen Grad,
+- c) akademische Grade und Qualifikationsbezeichnungen, die auf Grund des Gesetzes in amtlichen Urkunden eingetragen werden können,
 - d) Geburtsdatum,
 - e) Geburtsort,
 - f) Staatsbürgerschaft,
@@ -309,18 +295,18 @@ oder
 - j) Lichtbild,
 - k) die Papillarlinienabdrücke zweier Finger,
 - l) Unterschrift sowie
-- m) das bereichsspezifische Personenkennzeichen (bPK) gemäß § 9 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004, und
-- n) Namen, Geschlecht und Geburtsdaten miteingetragener Kinder
+- m) das bereichsspezifische Personenkennzeichen (bPK) gemäß § 9 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004,
+(Anm.: lit. n aufgehoben durch Art. 1 Z 21, BGBl. I Nr. 123/2021)
 des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder Personalausweis zu verarbeiten und diese Daten hiefür dem Auftragsverarbeiter gemäß § 3 Abs. 6 zu übermitteln.
 (2) Die örtlich zuständige Passbehörde ist ermächtigt, weitere für das Ausstellungsverfahren und sonstige Verfahren nach diesem Bundesgesetz erforderliche personenbezogene Daten (Verfahrensdaten) zu ermitteln und gemeinsam mit den darauf Bezug habenden Daten nach Abs. 1 sowie die weiteren Daten nach § 22b Abs. 1 automationsunterstützt zu verarbeiten.
-(3) Für eine Ermittlung der Daten nach Abs. 2 dürfen als Auswahlkriterium nur Namen, Geburtsdaten, Reisepass- oder Personalausweisnummer, eine Verfahrenszahl oder das bereichsspezifische Personenkennzeichen (bPK, § 9 EGovernment-Gesetz) verarbeitet werden. Die Beauskunftung des Lichtbildes und des Unterschriftsbildes ist nur zulässig, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt. Gemäß Abs. 1 lit. k verarbeitete Papillarlinienabdrücke dürfen ausschließlich für die Identifizierung des Passinhabers und die Prüfung der Authentizität des Dokuments in Vollziehung dieses Gesetzes verarbeitet werden.
+(3) Für eine Ermittlung der Daten nach Abs. 2 dürfen als Auswahlkriterium nur Namen, Geburtsdaten, Reisepass- oder Personalausweisnummer, eine Verfahrenszahl oder das bereichsspezifische Personenkennzeichen (bPK, § 9 E-GovG) verarbeitet werden. Die Beauskunftung des Lichtbildes und des Unterschriftsbildes ist nur zulässig, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt. Gemäß Abs. 1 lit. k verarbeitete Papillarlinienabdrücke dürfen ausschließlich für die Identifizierung des Passinhabers und die Prüfung der Authentizität des Dokuments in Vollziehung dieses Gesetzes verarbeitet werden.
 (4) Gemäß Abs. 2 verarbeitete Daten dürfen – soweit darüber hinaus nicht eine gesonderte ausdrückliche gesetzliche Ermächtigung besteht – nur zur Vollziehung dieses Bundesgesetzes verarbeitet werden. Verfahrensdaten dürfen jedoch ausschließlich durch die jeweils zuständige örtliche Passbehörde verarbeitet werden.
 (5) Die Verfahrensdaten nach Abs. 2 sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens aber zehn Jahre nach Eintritt der Rechtskraft der Entscheidung oder nach Ausstellung des Reisepasses. Daten über Urkunden, die in Verfahren nach diesem Bundesgesetz zum Beweis vorzulegen sind, und Daten über behördliche Entscheidungen, die in solchen Verfahren zu berücksichtigen sind, sind ein Jahr nach Entwertung des Reisepasses oder Personalausweises, bei Reisepässen spätestens sechs Jahre nach Ablauf der Gültigkeitsdauer zu löschen.
-(5a) Die Daten nach Abs. 1 lit. k sind spätestens zwei Monate nach Versendung des Dokuments (§ 3 Abs. 6), und spätestens vier Monate nach Versendung des Dokuments unter Einbindung des Bundesministeriums für europäische und internationale Angelegenheiten, zu löschen, sonst mit wirksamer Zurückziehung oder rechtskräftiger Zurück- oder Abweisung des Antrages.
+(5a) Die Daten nach Abs. 1 lit. k sind spätestens 90 Tage ab Ausstellung des Dokuments (§ 3 Abs. 6) zu löschen, sonst mit wirksamer Zurückziehung oder rechtskräftiger Zurück- oder Abweisung des Antrages.
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen sind drei Jahre lang aufzubewahren.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40229647","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+<!-- {"label":"§ 22b","id":"NOR40235256","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Verarbeitung personenbezogener Daten im Rahmen der zentralen Evidenz**
 § 22b. (1) Die Passbehörden sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die für die Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten nach § 22a Abs. 1 mit Ausnahme der lit. k sowie ab dem Zeitpunkt der Ausstellung
@@ -329,13 +315,13 @@ des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder
 - c) die Pass- oder Personalausweisnummer,
 - d) die Gültigkeitsdauer,
 - e) den Geltungsbereich,
-- f) das bereichsspezifische Personenkennzeichen (bPK, § 9 des EGovernment-Gesetzes),
+- f) das bereichsspezifische Personenkennzeichen (bPK, § 9 E-GovG),
 - g) besondere für das Ausstellungsverfahren notwendige Informationen sowie
 - h) einen Vermerk über ein laufendes Verfahren nach diesem Bundesgesetz
 gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden. Zweck dieser Verarbeitung ist es, eine Behörde gemäß Abs. 4 über die erfolgte Ausstellung eines Reisepasses oder Personalausweises oder über ein Verfahren nach diesem Bundesgesetz in Kenntnis zu setzen.
 (1a) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
 (1b) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. In dieser Funktion hat er datenqualitätssichernde Maßnahmen zu setzen, wie insbesondere Hinweise auf eine mögliche Identität zweier ähnlicher Datensätze oder die Schreibweise von Adressen zu geben. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
-(2) Die Passbehörden dürfen weiters Namen, Geschlecht, akademischen Grad, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Wohnsitze oder Kontaktstelle (§ 15a MeldeG), Lichtbild, das bereichsspezifische Personenkennzeichen (bPK, § 9 EGovernment-Gesetz), Namen der Eltern einer Person und Aliasdaten einer Person ermitteln und im Rahmen einer zentralen Evidenz samt dem für die Speicherung maßgebenden Grund sowie die Ausstellungsbehörde, das Ausstellungsdatum, die Passnummer und die Gültigkeitsdauer des Reisepasses oder Passersatzes verarbeiten, wenn
+(2) Die Passbehörden dürfen weiters Namen, Geschlecht, akademische Grade und Qualifikationsbezeichnungen, die auf Grund des Gesetzes in amtlichen Urkunden eingetragen werden können, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Wohnsitze oder Kontaktstelle (§ 15a MeldeG), Lichtbild, das bereichsspezifische Personenkennzeichen (bPK, § 9 E-GovG), Namen der Eltern einer Person und Aliasdaten einer Person ermitteln und im Rahmen einer zentralen Evidenz samt dem für die Speicherung maßgebenden Grund sowie die Ausstellungsbehörde, das Ausstellungsdatum, die Pass- oder Personalausweisnummer und die Gültigkeitsdauer des Reisepasses oder Passersatzes verarbeiten, wenn
 - 1. ein Reisepass oder Passersatz der betroffenen Person als verloren oder entfremdet gemeldet ist,
 - 2. der betroffenen Person ein Reisepass oder Passersatz gemäß §§ 14 oder 15 versagt oder entzogen worden ist oder
 - 3. die Passbehörde über die Anordnung zur Abnahme eines Reisedokuments nach § 107 des Bundesgesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen (Außerstreitgesetz – AußStrG), BGBl. I Nr. 111/2003, oder den Widerruf einer solchen Maßnahme unterrichtet wird.
@@ -369,6 +355,14 @@ zu verarbeiten. Ein Abruf der personenbezogenen Daten ist nur anhand der in § 2
 § 22d. (1) Der Bundesminister für Inneres ist ermächtigt, den Sicherheitsbehörden zur Prüfung der Authentizität des Reisepasses und zur Überprüfung der Identität des Passinhabers sowie - im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten - den Behörden anderer Staaten das Auslesen der auf den Datenträgern in den Reisepässen gespeicherten Papillarlinienabdrücke durch die Zurverfügungstellung entsprechender Zertifikate zu ermöglichen.
 (2) Zertifikate dürfen an Behörden der Mitgliedstaaten der Europäischen Union zur Verfügung gestellt werden, wenn die dafür auf Unionsebene festgelegten Rahmenbedingungen vom betreffenden Mitgliedstaat eingehalten werden. Anderen Staaten dürfen sie nur übermittelt werden, wenn der Staat angemessene Datenschutzstandards einhält, sich den unionsrechtlichen Rahmenbedingungen vergleichbaren Regelungen unterwirft und verpflichtet, diese personenbezogenen Daten nur für Zwecke der Grenzkontrolle zu verarbeiten.
 
+## § 22e
+<!-- {"label":"§ 22e","id":"NOR40235260","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
+
+**Übermittlung personenbezogener Daten**
+§ 22e. (1) Kriminalpolizei, Staatsanwaltschaft und Gerichte sind ermächtigt, den Passbehörden nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, insbesondere auch durch Ermittlungsmaßnahmen nach dem 4. bis 6. Abschnitt des 8. Hauptstücks, ermittelte personenbezogene Daten zu übermitteln, soweit eine Weiterverarbeitung dieser Daten durch die Passbehörden in Verfahren betreffend die Ausstellung und Entziehung von Reisedokumenten erforderlich ist. Im Rahmen eines Rechtsmittelverfahrens obliegt die Übermittlung dieser Daten an das zuständige Verwaltungsgericht der jeweiligen Passbehörde.
+(2) Die Ermächtigung gemäß Abs. 1 umfasst auch die Übermittlung besonderer Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO. Eine Weiterverarbeitung durch die Passbehörden in den Anwendungen gemäß § 22a und § 22b ist unzulässig.
+(3) Eine Übermittlung gemäß Abs. 1 und 2 hat zu unterbleiben, sofern es sich um personenbezogene Daten handelt, die durch eine körperliche oder molekulargenetische Untersuchung gemäß §§ 123 und 124 StPO ermittelt worden sind
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12063615","since":"1993-01-01"} -->
 
@@ -376,12 +370,12 @@ zu verarbeiten. Ein Abruf der personenbezogenen Daten ist nur anhand der in § 2
 § 23. Für die Ausstellung von Dienstpässen und Diplomatenpässen werden keine Bundes-Verwaltungsabgaben eingehoben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40142326","since":"2012-09-01","amended_by":"BGBl. I Nr. 60/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40235257","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer
 - 1. rechtswidrig ein- oder ausreist (§ 2),
-- 2. seinen als verloren oder entfremdet gemeldeten Reisepaß zum Grenzübertritt verwendet oder
+- 2. sein als verloren oder entfremdet gemeldetes Reisedokument zum Grenzübertritt verwendet oder
 - 3. trotz Aufforderung der Behörde der Verpflichtung gemäß § 5 Abs. 3 oder § 6 Abs. 2, den Pass zur Entwertung zurückzustellen, nicht nachkommt,
 begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Wiederholungsfall sind bei Vorliegen erschwerender Umstände Geldstrafe und Freiheitsstrafe nebeneinander zu verhängen.
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion.
@@ -432,10 +426,10 @@ Anm. 3: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 § 25b. Die beim Bundesminister für Inneres zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren sind bis zum rechtskräftigen Abschluß fortzusetzen.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40076288","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 25c","id":"NOR40235259","since":"2021-08-02","amended_by":"BGBl. I Nr. 123/2021"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 25c. Soweit in diesem Gesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 25c. Soweit in diesem Gesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40104187","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
