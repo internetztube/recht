@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 Z 1 zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 30 pro Reisepass festgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40127757","since":"2011-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40236226","since":"2021-08-02"} -->
 
-§ 3. Der Auslagenersatz gemäß Tarifpost 6 Abs. 7 Z 1 und Z 2 ist nicht einzuheben, wenn der Reisepass oder Personalausweis gebührenfrei ausgestellt wird.
+§ 2. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 Z 2 zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 30 pro Personalausweis festgesetzt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40236227","since":"2021-07-15","amended_by":"BGBl. II Nr. 315/2021"} -->
