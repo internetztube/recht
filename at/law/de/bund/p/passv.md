@@ -35,10 +35,10 @@ language_status: "official"
 Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedrucken der Seite 2 (Personaldaten und maschinenlesbare Zone) mit dieser verschweißt wird. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116007","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40236437","since":"2021-08-02","amended_by":"BGBl. II Nr. 326/2021"} -->
 
-§ 5. (1) Personalausweise werden als Karte auf Kunststoffbasis nach Wahl des Antragstellers mit oder ohne Datenträger (§ 3 Abs. 4 Passgesetz 1992) nach den Mustern der Anlage F ausgestellt. Für die Herstellung des Dokumentes sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen sind.
-(2) Auf der Rückseite des Personalausweises dürfen über der maschinenlesbaren Zone in einem Feld im Hochformat mit einer Breite von 4 mm und einer Höhe von 3 cm Angaben zum Hersteller und die Chargennummer aufgebracht werden.
+§ 5. (1) Personalausweise werden als Karte auf Kunststoffbasis nach den Mustern der Anlage F ausgestellt. Für die Herstellung des Dokumentes sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen sind.
+(2) Auf der Rückseite des Personalausweises dürfen über der maschinenlesbaren Zone in einem Feld im Hochformat Angaben zum Hersteller und die Chargennummer aufgebracht werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40116008","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
@@ -60,9 +60,9 @@ Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedru
 Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument eingebracht werden.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40116011","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+<!-- {"label":"§ 6b","id":"NOR40236440","since":"2021-08-02","amended_by":"BGBl. II Nr. 326/2021"} -->
 
-§ 6b. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 6b. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 6c
 <!-- {"label":"§ 6c","id":"NOR40145571","since":"2013-01-01","amended_by":"BGBl. II Nr. 450/2012"} -->
@@ -113,7 +113,7 @@ Die Novellierungsanweisung Z 1 der Novelle BGBl. II Nr. 42/2014 konnte nicht ein
 1. In der Anlage E wird auf Seite 2 des Einbandes die Wortfolge „Bundesministerium für europäische und internationale Angelegenheiten“ durch die Wortfolge „BUNDESMINISTERIUM FÜR EUROPA, INTEGRATION UND ÄUSSERES“, die Wortfolge „MINISTERE FEDERAL DES AFFAIRES ETRANGERES“ durch die Wortfolge „MINISTERE FEDERAL DE L’EUROPE, DE L’INTEGRATION ET DES AFFAIRES ETRANGERES“ und die Wortfolge „FEDERAL MINISTRY FOR FOREIGN AFFAIRS“ durch die Wortfolge „FEDERAL MINISTRY FOR EUROPE, INTEGRATION AND FOREIGN AFFAIRS“ ersetzt.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40116039","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+<!-- {"label":"Anl. 6","id":"NOR40236446","since":"2021-08-02","amended_by":"BGBl. II Nr. 326/2021"} -->
 
 **Anlage F**
-/Dokumente/Bundesnormen/NOR40116039/image001.png
+/Dokumente/Bundesnormen/NOR40236446/image001.png
