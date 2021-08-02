@@ -37,22 +37,22 @@ language_status: "official"
 (2) Hatte der Passwerber in den letzten fünf Jahren seinen Hauptwohnsitz, in Ermangelung eines solchen, seinen dauernden Aufenthalt im Ausland, so hat die mit dem Passantrag befasste inländische Behörde eine Nachfrage an die zuständige Vertretungsbehörde zu richten, um festzustellen, ob ein Verlusttatbestand nach § 26 StbG, insbesondere nach Z 1, besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40125466","since":"2011-01-01","amended_by":"BGBl. II Nr. 480/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40236412","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
 **Erforderliche Unterlagen**
-§ 3. (1) Die für die Passausstellung erforderlichen Urkunden sind im Original oder als beglaubigte Abschrift notwendig. Für die Ausstellung eines Reisepasses ist ein Lichtbild, das den Anforderungen des § 4 entspricht, beizubringen. Für Reisepässe gemäß § 4a Passgesetz 1992 sind zwei Lichtbilder erforderlich.
+§ 3. (1) Die für die Passausstellung erforderlichen Urkunden sind im Original oder als beglaubigte Abschrift notwendig. Für die Ausstellung eines Reisepasses hat das Lichtbild den Anforderungen des § 4 zu entsprechen. Für Reisepässe gemäß § 4a Passgesetz 1992 sind zwei Lichtbilder erforderlich.
 (2) Wurde der Reisepass gestohlen, ist eine Anzeigebestätigung vorzulegen. Ein Verlust ist der Passbehörde bekannt zu geben. Wurde der Reisepass im Ausland gestohlen, so ist bei einer inländischen Polizeidienststelle eine Anzeige zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40125467","since":"2011-01-01","amended_by":"BGBl. II Nr. 480/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40236413","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
 **Lichtbild**
 § 4. (1) Bei der Ausstellung des Reisepasses dürfen nur farbige Lichtbilder verwendet werden, die den Anforderungen der Verordnung (EG) 2252/2004 des Rates vom 13.12.2004 über Normen für Sicherheitsmerkmale und biometrische Daten in von Mitgliedstaaten ausgestellten Pässen und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen und die Identität des Passwerbers wiedergeben.
-(2) Das vorgelegte Lichtbild darf nicht älter als sechs Monate sein und muss seine Person zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
+(2) Das Lichtbild darf nicht älter als sechs Monate sein und muss seine Person zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat beizubringen. Wird ein Lichtbild vorgelegt, darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
 (3) Das Lichtbild darf ausschließlich die Person des Passwerbers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa 2/3 des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
 (5) Das Gesicht muss gleichmäßig ausgeleuchtet und in allen Bereichen scharf abgebildet, kontrastreich und klar sein. Schattenbildung im Gesicht und Reflexionen sind zu vermeiden. Bei Brillenträgern müssen die Augen klar und deutlich erkennbar sein.
-(6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 4 zulässig.
+(6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 3 und 4 zulässig.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40104530","since":"2009-03-30","amended_by":"BGBl. II Nr. 79/2009"} -->
@@ -68,10 +68,15 @@ language_status: "official"
 (8) Wird für Minderjährige, die das zwölfte Lebensjahr noch nicht vollendet haben, ein Reisepass beantragt, ist von der Abnahme von Papillarlinien Abstand zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40206274","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40236414","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
 **Nachweis der Obsorge**
-§ 5. (1) Bei unehelichen Minderjährigen hat der Vater die gemeinsame Obsorge durch einen mit einem Rechtskraftvermerk versehenen Obsorgebeschluss nachzuweisen.
+§ 5. (1) Bei außerhalb aufrechter Ehe geborenen Minderjährigen hat der Vater die gemeinsame Obsorge durch
+- 1. einen mit einem Rechtskraftvermerk versehenen Obsorgebeschluss,
+- 2. eine mit einem Rechtswirksamkeitsvermerk versehene schriftliche Vereinbarung,
+- 3. einen mit einem Rechtswirksamkeitsvermerk versehenen schriftlichen Vergleich oder
+- 4. eine beurkundete Obsorgeerklärung nach § 67 Abs. 5 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018,
+nachzuweisen.
 (2) Bei geschiedenen Ehen oder nach einer Übertragung der Obsorge an sonstige Personen bedarf es zum Nachweis der Obsorge
 - 1. eines mit einem Rechtskraftvermerk versehenen Obsorgebeschlusses;
 - 2. eines mit einem Rechtskraftvermerk versehenen Nachweises über die pflegschaftsgerichtlich genehmigte Vereinbarung oder den Vergleich der gemeinsamen Obsorge;
@@ -80,11 +85,11 @@ language_status: "official"
 (3) Rechtfertigen Tatsachen die Annahme, dass die vorgelegten Urkunden nicht den tatsächlichen Verhältnissen entsprechen, so hat der Passwerber eine aktuelle Amtsbestätigung des Pflegschaftsgerichts über die Obsorge beizubringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40104531","since":"2009-03-30","amended_by":"BGBl. II Nr. 79/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40236415","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
-**Akademische Grade, Standesbezeichnungen, Amts-, Berufs-, Ehrentitel und Künstlernamen**
-§ 6. (1) Personen, denen von einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder von einer anerkannten postsekundären Einrichtung einer anderen Vertragspartei des EU-Beitrittsvertrages oder des Abkommens über den Europäischen Wirtschaftsraum ein akademischer Grad verliehen wurde, können die Eintragung des akademischen Grades in abgekürzter Form in den Pass beantragen. Andere Standesbezeichnungen dürfen in den Pass nur dann eingetragen werden, wenn dafür eine gesonderte gesetzliche Grundlage besteht.
-(2) Amts-, Berufs- und Ehrentitel werden in gewöhnlichen Reisepässen nicht eingetragen; hinsichtlich der Dienst- und Diplomatenpässe gilt dies nur für die Seite 2. Die Eintragung von Künstlernamen in Reisepässen ist unzulässig.
+**Akademische Grade, Amts-, Berufs-, Ehrentitel und Künstlernamen**
+§ 6. (1) Die Eintragung von akademischen Graden ist bei Vorliegen der Voraussetzungen gemäß § 88 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021, zulässig.
+(2) Amts-, Berufs- und Ehrentitel werden in gewöhnlichen Reisepässen nicht eingetragen; hinsichtlich der Dienst- und Diplomatenpässe gilt dies nur für die Personaldatenseite. Die Eintragung von Künstlernamen in Reisepässen ist unzulässig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40079182","since":"2006-06-16"} -->
@@ -140,16 +145,16 @@ language_status: "official"
 (5) Der Zeitpunkt gemäß § 25 Abs. 11 in Verbindung mit § 3 Abs. 8 Passgesetz 1992, BGBl. Nr. 839, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2009, wird mit 30. März 2009 festgelegt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40079190","since":"2006-06-16"} -->
+<!-- {"label":"§ 15","id":"NOR40236416","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
 **Personalausweis**
-§ 15. Die Bestimmungen dieser Verordnung gelten mit Ausnahme der §§ 11 bis 14 für Personalausweise mit der Maßgabe, dass auch ein nicht färbiges Lichtbild verwendet werden kann, sinngemäß.
+§ 15. Die Bestimmungen dieser Verordnung gelten mit Ausnahme der § 4a Abs. 5 und §§ 11, 13 und 14 für Personalausweise sinngemäß.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40079191","since":"2006-06-16"} -->
+<!-- {"label":"§ 16","id":"NOR40236417","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 16. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 16. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40236418","since":"2021-07-21","amended_by":"BGBl. II Nr. 325/2021"} -->
