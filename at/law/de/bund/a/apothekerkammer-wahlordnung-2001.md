@@ -85,7 +85,7 @@ language_status: "official"
 (3) Jeder Wahlberechtigte hat nur eine Stimme; er darf auch nur ein Mal in einem Wählerverzeichnis eingetragen sein.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40190217","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40237148","since":"2021-08-04","amended_by":"BGBl. II Nr. 350/2021"} -->
 
 **Wahlkommissionen**
 § 9. (1) Zur Durchführung und Leitung der Wahl ist bei der Apothekerkammer eine gemeinsame Hauptwahlkommission für die beiden Wahlkörper sämtlicher Wahlkreise zu bestellen. Die Hauptwahlkommission besteht aus dem Vorsitzenden und je drei Mitgliedern aus der Abteilung der selbständigen und der Abteilung der angestellten Apotheker. Der Vorsitzende und sein Stellvertreter sind von der Bundesministerin für Gesundheit und Frauen aus dem Kreis der rechtskundigen Beamten des Bundesministeriums für Gesundheit und Frauen zu ernennen. Die Mitglieder der Hauptwahlkommission und je ein Ersatzmitglied werden nach Anhörung der Abteilungsausschüsse der selbständigen und angestellten Apotheker durch die Bundesministerin für Gesundheit und Frauen bestellt. Den Sitzungen der Hauptwahlkommissionen ist der Kammeramtsdirektor oder sein Stellvertreter oder ein rechtskundiger Mitarbeiter des Kammeramtes mit beratender Stimme beizuziehen.
@@ -93,7 +93,7 @@ language_status: "official"
 (3) Das Amt eines Mitglieds (Ersatzmitglieds) einer Wahlkommission ist ein öffentliches Ehrenamt. Die Mitglieder der Apothekerkammer sind verpflichtet, die Ernennung anzunehmen. Jedes Mitglied (Ersatzmitglied) einer Wahlkommission sowie jeder Vorsitzende (stellvertretende Vorsitzende) einer Wahlkommission ist zu strenger Unparteilichkeit und gewissenhafter Erfüllung der Aufgaben verpflichtet.
 (4) Den Mitgliedern (Ersatzmitgliedern) der Wahlkommissionen, den Vorsitzenden der Wahlkommissionen und ihren Stellvertretern gebührt für ihre Tätigkeit nach Maßgabe ihrer tatsächlichen Inanspruchnahme eine von der Apothekerkammer zu tragende Aufwandsentschädigung (Taggeld, allfällige Nächtigungsgebühren und Reisekostenvergütungen), deren Höhe vom Kammervorstand bestimmt wird.
 (5) Die Wahlkommissionen sind von ihren Vorsitzenden schriftlich einzuberufen. Die Sitzungen der Wahlkommissionen sind nicht öffentlich.
-(6) Die Wahlkommissionen sind beschlussfähig, wenn wenigstens die Hälfte ihrer Mitglieder (Ersatzmitglieder) anwesend ist. Die Ersatzmitglieder dürfen bei den Sitzungen anwesend sein. Ein Ersatzmitglied verfügt jedoch nur dann über ein Stimmrecht, wenn das Mitglied, das es vertritt, abwesend ist. Die Wahlkommission fasst ihre Beschlüsse mit absoluter Stimmenmehrheit der abgegebenen Stimmen. Eine Stimmenthaltung ist nicht zulässig. Der Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gilt jedoch jene Anschauung als zum Beschluss erhoben, der er beitritt. Ist die Wahlkommission trotz ordnungsgemäßer Einberufung nicht beschlussfähig, so trifft der Vorsitzende die notwendigen Entscheidungen.
+(6) Die Wahlkommissionen sind beschlussfähig, wenn wenigstens die Hälfte ihrer Mitglieder (Ersatzmitglieder) persönlich oder virtuell anwesend ist. Sitzungen der Kreiswahlkommissionen, die der Durchführung der Wahlen, der Stimmenzählung und der Feststellung des Wahlergebnisses (§ 11 Abs. 2 Z 3 bis 5) dienen, bedürfen der persönlichen Anwesenheit von mindestens der Hälfte der Mitglieder (Ersatzmitglieder) der Kreiswahlkommission. Die Ersatzmitglieder dürfen bei den Sitzungen anwesend sein. Ein Ersatzmitglied verfügt jedoch nur dann über ein Stimmrecht, wenn das Mitglied, das es vertritt, weder persönlich noch virtuell anwesend ist. Die Wahlkommission fasst ihre Beschlüsse mit absoluter Stimmenmehrheit der abgegebenen Stimmen. Eine Stimmenthaltung ist nicht zulässig. Der Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gilt jedoch jene Anschauung als zum Beschluss erhoben, der er beitritt. Ist die Wahlkommission trotz ordnungsgemäßer Einberufung nicht beschlussfähig, so trifft der Vorsitzende die notwendigen Entscheidungen.
 (7) Geschäftsstelle der Hauptwahlkommission ist das Kammeramt der Apothekerkammer. Geschäftsstellen der Kreiswahlkommissionen sind die Kanzleien der jeweiligen Landesgeschäftsstellen. Das Kammeramt und die Landesgeschäftsstellen haben die Wahlkommissionen bei der Durchführung der Wahlen zu unterstützen und die erforderlichen Auskünfte zu erteilen.
 (8) Die Funktionsperiode der Wahlkommissionen dauert fünf Jahre, jedenfalls aber bis zur Bestellung der jeweiligen neuen Wahlkommission.
 
@@ -296,16 +296,16 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 (9) Amtliche Rückkuverts, welche nach 12.00 Uhr am Wahltag einlangen, sind ungeöffnet mit dem Vermerk „zu spät eingelangt“ zu den Wahlakten zu legen. Der Vorgang ist in der Niederschrift zu vermerken. Amtliche Rückkuverts, die nach dem Wahltag einlangen, sind ungeöffnet zu vernichten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40190231","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40237149","since":"2021-08-04","amended_by":"BGBl. II Nr. 350/2021"} -->
 
 **Stimmenzählung**
 § 26. (1) Wenn alle bei der Kreiswahlkommission vorliegenden amtlichen Rückkuverts gemäß § 25 behandelt worden sind, erklärt der Vorsitzende die Stimmabgabe durch Briefwahl für abgeschlossen.
 (2) Die Kreiswahlkommission mischt sodann gründlich die in den Wahlurnen befindlichen Wahlkuverts, entleert die Wahlurnen und stellt für jeden Wahlkörper gesondert fest:
 - 1. die Zahl der aus der Wahlurne entleerten Wahlkuverts,
 - 2. die Zahl der von der Stimmabgabe ausgeschlossenen Wahlkuverts,
-- 3. die Zahl der im zugehörigen Abstimmungsverzeichnis eingetragenen Wahlberechtigten und
-- 4. die Zahl der im zugehörigen Abstimmungsverzeichnis eingetragenen Wahlberechtigten, von welchen kein Wahlkuvert in die Wahlurne eingeworfen werden konnte,
-- 5. gegebenenfalls den mutmaßlichen Grund, falls die Zahl zu Z 1 mit der Summe der Zahlen zu Z 3 und 4 nicht übereinstimmt.
+- 3. die Zahl der im zugehörigen Abstimmungsverzeichnis eingetragenen Wahlberechtigten,
+- 4. die Zahl der im zugehörigen Abstimmungsverzeichnis eingetragenen Wahlberechtigten, von welchen kein Wahlkuvert in die Wahlurne eingeworfen werden konnte, und
+- 5. gegebenenfalls den mutmaßlichen Grund, falls die Zahl zu Z 1 mit der Differenz der Zahlen zu Z 3 und 4 nicht übereinstimmt.
 (3) Die Kreiswahlkommission öffnet hierauf die abgegebenen Wahlkuverts, entnimmt die Stimmzettel, überprüft deren Gültigkeit, versieht die ungültigen Stimmzettel mit fortlaufenden Nummern und stellt fest:
 - 1. die Gesamtzahl der abgegebenen gültigen und ungültigen Stimmen,
 - 2. die Summe der gültigen Stimmen und
@@ -353,7 +353,7 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 (6) Der Wahlakt der Kreiswahlkommission ist unverzüglich, spätestens jedoch drei Werktage nach dem Wahltag, der Hauptwahlkommission zu übermitteln. Hiemit endet die Tätigkeit der Kreiswahlkommission.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40190233","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40237150","since":"2021-08-04","amended_by":"BGBl. II Nr. 350/2021"} -->
 
 **Ermittlungsverfahren**
 § 29. (1) Die Hauptwahlkommission hat auf Grund der ihr von den Kreiswahlkommissionen übermittelten Wahlakten die Wahlergebnisse in den Wahlkreisen zu überprüfen, etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu berichtigen und die auf die einzelnen Wahlvorschläge entfallenden Mandate zu ermitteln.
@@ -362,7 +362,7 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 (4) Jede wahlwerbende Gruppe erhält so viele Mandate, als die Wahlzahl in ihrer Stimmensumme enthalten ist. Wenn nach dieser Berechnung zwei oder mehrere wahlwerbende Gruppen den gleichen Anspruch haben, entscheidet das Los. Die auf eine wahlwerbende Gruppe entfallenden Mandate sind den einzelnen Wahlwerbern nach der Reihenfolge der Nennung im Wahlvorschlag zuzuweisen.
 (4a) In einem Wahlkreis, in dem für einen Wahlkörper nur ein zugelassener Wahlvorschlag vorlag, sind so viele Bewerber als Mitglieder des Kammervorstandes und der Delegiertenversammlung in der Reihenfolge des Wahlvorschlages gewählt, als Mandate zu vergeben sind.
 (5) Die in einem Wahlvorschlag den in den Kammervorstand und in die Delegiertenversammlung gewählten Mandataren folgenden Wahlwerber sind in der im Wahlvorschlag angeführten Reihenfolge Ersatzdelegierte für den Fall, dass ein Mandat im selben Wahlvorschlag frei wird.
-(6) Die Hauptwahlkommission hat hierauf die gemäß Abs. 4 und Abs. 4a ermittelten Bewerber als gewählt zu erklären. Die Namen der gewählten Mitglieder des Kammervorstands und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 des Apothekerkammergesetzes 2001 bei der Wahl des Präsidenten der Apothekerkammer wahlberechtigten Ersatzdelegierten sind gemäß § 3 zu verlautbaren. Ebenso sind die Namen der gemäß § 34 Abs. 2 Apothekerkammergesetz wahlberechtigten Ersatzdelegierten kundzumachen.
+(6) Die Hauptwahlkommission hat hierauf die gemäß Abs. 4 und Abs. 4a ermittelten Bewerber als gewählt zu erklären. Die Namen der gewählten Mitglieder des Kammervorstands und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 des Apothekerkammergesetzes 2001 bei der Wahl des Präsidenten der Apothekerkammer wahlberechtigten Ersatzdelegierten sind gemäß § 3 zu verlautbaren.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40190234","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
@@ -491,11 +491,12 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 § 41. Die in dieser Verordnung vorgesehenen Fristen sind gemäß den §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zu berechnen, sofern Abs. 2 nichts anderes bestimmt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40190244","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40237151","since":"2021-08-04","amended_by":"BGBl. II Nr. 350/2021"} -->
 
 § 42. (1) Mit dem In-Kraft-Treten dieser Verordnung tritt die Apothekerkammer-Wahlordnung, BGBl. Nr. 16/1982, in der geltenden Fassung BGBl. Nr. 306/1991 außer Kraft.
 (2) Die §§ 2 und 39 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 392/2010 treten mit 1. Jänner 2011 in Kraft.
 (3) § 3, § 4a samt Überschrift, der Entfall des § 6 Abs. 3, § 7 Abs. 4, § 9 Abs. 1 bis 3 und 5 bis 8, § 10 Abs. 1, § 11 Abs. 1 Z 2 und Z 6a, § 11 Abs. 2, § 12 Abs. 2 Z 1, 2, und 5, § 13 Abs. 2, § 14 Abs. 1, 3 und 4a, § 15 Abs. 1 und 3, § 16 Abs. 1 und 7, § 19 Abs. 2, § 20 Abs. 3 und 4, § 21 samt Überschrift, § 23 Abs. 3, § 24 Abs. 2, 3 und 5, die Überschrift zu § 25, § § 25 Abs. 1 und 2 sowie 4 bis 9, § 26 Abs. 1 und 2, § 28 Abs. 3 Z 5, § 29 Abs. 6, § 30 samt Überschrift, § 31, § 31a, § 31b, § 32 Abs. 3, § 34 Abs. 2, § 35 Abs. 2, § 36 Abs. 1und 2 sowie der Entfall von § 36 Abs. 4, § 37 Abs. 1 und 2, § 38 Abs. 1 und Abs. 3 bis 5, § 39 Abs. 2, 2a, 5 und 7, § 41, § 42 Abs. 3 sowie die Anlage 1 sowie der Entfall von Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 12/2017 treten mit 1. Dezember 2016 in Kraft.
+(4) § 9 Abs. 6 und § 26 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 350/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig entfällt § 29 Abs. 6 dritter Satz.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190245","since":"2016-12-01","amended_by":"BGBl. II Nr. 12/2017"} -->
