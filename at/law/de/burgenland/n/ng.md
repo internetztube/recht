@@ -64,7 +64,7 @@ Diesem Gesetz unterliegen nicht
 (3) Unbeschadet der in diesem Gesetz festgelegten hoheitlichen Maßnahmen kann die Landesregierung zur Erreichung der in diesem Gesetz angestrebten Schutzziele Vereinbarungen abschließen und Förderungen gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40022997","since":"2020-11-04","amended_by":"LGBl. Nr. 70/2020"} -->
+<!-- {"label":"§ 5","id":"LBG40023040","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 5**
 **Bewilligungspflichtige Vorhaben zum Schutz der freien Natur und Landschaft**
@@ -909,7 +909,7 @@ eine Beschwerde beim Landesverwaltungsgericht zu erheben, um einen möglichen Ve
 (3) Die in Abs. 1 genannten Unterlagen können frühestens sechs Wochen nach der Bereitstellung aus dem elektronischen Informationssystem entfernt werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40021027","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 53","id":"LBG40023009","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 53**
 **Erlöschen von Bewilligungen**
@@ -918,8 +918,8 @@ eine Beschwerde beim Landesverwaltungsgericht zu erheben, um einen möglichen Ve
 - b) Unterlassung der tatsächlichen Inangriffnahme des Vorhabens binnen zwei Jahren ab Rechtskraft der Bewilligung;
 - c) Unterlassung der dem Bescheid entsprechenden Fertigstellung des Vorhabens innerhalb der im Bewilligungsbescheid bestimmten Frist; ist eine derartige Frist nicht bestimmt, innerhalb von fünf Jahren ab Rechtskraft der Bewilligung. Im Falle des § 51 Abs. 3 erlischt die Bewilligung für jene baulichen Anlagen, für die die Voraussetzungen nach Abs. 1 lit. b nicht gegeben sind;
 - d) den Wegfall der Voraussetzungen (§ 6), die Grundlagen einer Bewilligung nach naturschutzrechtlichen Vorschriften gewesen sind, und seit diesem Zeitpunkt nicht mehr als fünf Jahre vergangen sind. Die Nachweise sind von der Bewilligungswerberin oder dem Bewilligungswerber zu erbringen.
-(2) Die Bewilligung für eine Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c erlischt unbeschadet des Abs. 1, wenn
-- 1. die Betreiberin oder der Betreiber dreimal wegen einer Verwaltungsübertretung nach § 78a Abs. 1 Z 1 bis 3 und Abs. 2 oder einer im Zusammenhang mit dieser Anlage stehenden Zuwiderhandlung gemäß § 78 Abs. 1 und 2 rechtskräftig bestraft wurde, wobei für diese Rechtsfolge lediglich Verwaltungsstrafen, die nach den verwaltungsstrafrechtlichen Bestimmungen noch nicht getilgt sind, maßgeblich sind, oder
+(2) Die Bewilligung für eine Anlage zur Entnahme mineralischer Rohstoffe (wie etwa Steine, Lehm, Sand, Kies, Schotter) oder von Torf gemäß § 5 Abs. 2 Z 1 lit. c erlischt unbeschadet des Abs. 1, wenn
+- 1. die Betreiberin oder der Betreiber dreimal wegen einer Verwaltungsübertretung nach § 75f Abs. 1 Z 1 bis 5 und Abs. 2 oder einer im Zusammenhang mit dieser Anlage stehenden Zuwiderhandlung gemäß § 78 Abs. 1 und 2 rechtskräftig bestraft wurde, wobei für diese Rechtsfolge lediglich Verwaltungsstrafen, die nach den verwaltungsstrafrechtlichen Bestimmungen noch nicht getilgt sind, maßgeblich sind, oder
 - 2. der Abbau eines Abschnitts nicht innerhalb der im Bewilligungsbescheid festgelegten Frist oder sonst nicht innerhalb von fünf Jahren nach seiner Öffnung abgeschlossen oder ein abgebauter Abschnitt nicht innerhalb der im Bewilligungsbescheid oder in der Verordnung gemäß § 51 Abs. 1 bestimmten Frist rekultiviert wird.
 (3) Die in Abs. 1 und Abs. 2 Z 2 genannten Fristen können aus triftigen Gründen verlängert werden, wenn darum vor Ablauf der Frist angesucht wird und dies mit den Interessen des Schutzes und der Pflege der Natur und Landschaft vereinbar ist.
 
@@ -1121,8 +1121,10 @@ Alle mit Agenden des Naturschutzes befaßten Personen (§ 4 Abs. 1, §§ 56, 60,
 Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet, geschützte Lebensräume, Europaschutzgebiete, Landschaftsschutzgebiet, Geschützter Landschaftsteil, Nationalpark, Naturpark, Naturdenkmal, Geschützte Naturhöhle für Gebiete oder Naturgebilde, die nicht auf Grund dieses Gesetzes zu solchen erklärt wurden, ist verboten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40004587","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 75","id":"LBG40023015","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
+**XIV. Abschnitt**
+**Landschaftspflegefonds, Landschaftsschutzabgabe**
 **§ 75**
 **Landschaftspflegefonds**
 (1) Zur Förderung und Finanzierung von Maßnahmen zur Erreichung der Ziele dieses Gesetzes sowie zur Förderung von Maßnahmen im Bereich des Umweltschutzes wird ein Landschaftspflegefonds eingerichtet.
@@ -1145,7 +1147,7 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (8) Dem Landschaftspflegefonds können durch Gesetz weitere, die Erhaltung, Verbesserung oder Wiederherstellung der Lebensbedingungen für Menschen, Tiere und Pflanzen betreffende über dieses Gesetz hinausgehende Maßnahmen zur Förderung zugewiesen werden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"LBG40017805","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 75a","id":"LBG40023016","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 75a**
 **Landschaftsschutzabgabe**
@@ -1153,39 +1155,96 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (2) Die Landschaftsschutzabgabe fällt zu 60% dem Land Burgenland und zu 40% der jeweiligen Gemeinde, in deren Gebiet der Bodenabbau erfolgt, zu. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen.
 (3) Die Landschaftsschutzabgabe ist eine Abgabe im Sinne des § 75 Abs. 2 lit. d und ist für Angelegenheiten des Natur- und Landschaftsschutzes sowie der Landschafts- und Ortsbildpflege, zur Verbesserung der ökologischen Infrastruktur, die Umweltbildung und Umwelterziehung sowie sonstige Maßnahmen im Bereich des Umweltschutzes zu verwenden.
 (4) Die der Gemeinde zufallenden Mittel sind für Angelegenheiten des Natur- und Landschaftsschutzes sowie der Landschafts- und Ortsbildpflege, zur Verbesserung der ökologischen Infrastruktur, für naturnahe Erholungsformen in der Gemeinde, die Umweltbildung oder die Umwelterziehung zu verwenden.
+(5) Abgabenbehörde, und damit für die Einhebung und zwangsweise Einbringung sowie die übrigen Aufgaben der Abgabenbehörde zuständig, ist die Landesregierung. Alle übrigen Aufgaben obliegen der nach § 56 zuständigen Behörde.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"LBG40021031","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 75b","id":"LBG40023017","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 75b**
-**Abgabenschuldnerin/Abgabenschuldner, Ausmaß**
-(1) Zur Entrichtung der Landschaftsschutzabgabe ist nach Maßgabe des Abs. 2 die Inhaberin oder der Inhaber einer Bewilligung zum Betrieb einer Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c verpflichtet.
-(2) Die Landschaftsschutzabgabe beträgt 0,43 Euro pro m³ der im Bewilligungsbescheid zum Abbau freigegebenen Kubatur. Das oberflächige Bodenaushubmaterial (humoser Oberboden und Zwischenboden) der Anlage ist in die Bemessungsgrundlage nicht einzurechnen. Über dieses Volumen hat die oder der Abgabepflichtige der Abgabenbehörde eine entsprechende Bestätigung durch eine einschlägig ausgebildete und hiezu befugte Fachkraft beizubringen.
-(3) Die Landesregierung hat durch Verordnung den in Abs. 2 genannten Abgabensatz neu festzusetzen, wenn sich der von der Statistik Austria verlautbarte Verbraucherpreisindex 2010 seit der letzten Festsetzung bis Juli des Vorjahres um mindestens 10% geändert hat. Dabei sind die Kommastellen auf einen ganzen Centbetrag abzurunden. Grundlage für die erstmalige Neufestsetzung ist der für den Jänner 2016 von der Statistik Austria verlautbarte Verbraucherpreisindex 2010.
+**Begriffsbestimmungen im Zusammenhang mit der Landschaftsschutzabgabe**
+Im Sinne des Abschnitts XIV. dieses Gesetzes ist:
+- 1. „Gewinnen“: das Lösen oder Freisetzen (Abbau) von mineralischen Rohstoffen sowie von Torf und die damit zusammenhängenden vorbereitenden, begleitenden und nachfolgenden Tätigkeiten;
+- 2. „Anlage“: Anlage zur Entnahme mineralischer Rohstoffe (wie etwa Steine, Lehm, Sand, Kies, Schotter) oder von Torf, welche gemäß § 5 Abs. 2 Z 1 lit. c bewilligungspflichtig ist oder bewilligt wurde oder für welche gemäß § 81 Abs. 18 die Bewilligung als erteilt gilt;
+- 3. „mineralischer Rohstoff“: jedes Mineral, Mineralgemenge oder Gestein (Fest- und Lockergestein), wenn es natürlicher Herkunft ist;
+- 4. „verwertetes Material“: gewonnene mineralische Rohstoffe sowie Torf, welche aus der Anlage verbracht und an Dritte oder betriebsintern zur Weiterverarbeitung übergeben werden.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"LBG40021032","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 75c","id":"LBG40023018","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 75c**
-**Abgabenschuld, Fälligkeit, Neufestsetzung und Abrechnung der Abgabe**
-(1) Der Abgabenanspruch entsteht mit dem Eintritt der Rechtskraft des Bewilligungsbescheides.
-(2) Die Höhe der Abgabe und die Höhe der kalendervierteljährlich zu entrichtenden Abgabenteilbeträge sind mit Bescheid festzusetzen. Die Abgabe ist in gleich hohen Teilbeträgen zu entrichten. Die Höhe der Gesamtabgabe geteilt durch 80 ergibt den Teilbetrag für ein Kalendervierteljahr bei Bewilligungen, die für einen Zeitraum von mindestens 20 Jahren oder ohne Befristung erteilt werden (§ 51 Abs. 1). Die Höhe der Gesamtabgabe geteilt durch die Anzahl der Kalendervierteljahre (einschließlich der nicht vollen Kalendervierteljahre), die innerhalb der Laufzeit der Bewilligung (§ 51 Abs. 1) liegen, ergibt den Teilbetrag für ein Kalendervierteljahr bei Bewilligungen, die für einen Zeitraum von weniger als 20 Jahren erteilt werden.
-(3) Die Abgabe wird an dem der Rechtskraft des Festsetzungsbescheides folgenden 15. Februar, 15. Mai, 15. August und 15. November jeweils im Ausmaß des für das (allenfalls nicht volle) Kalendervierteljahr vorgesehenen Teilbetrags fällig. Sofern die Rechtskraft des Festsetzungsbescheides nach dem Fälligkeitstag dieses Kalendervierteljahres eintritt, ist der für dieses (allenfalls nicht volle) Kalendervierteljahr zu entrichtende Teilbetrag spätestens einen Monat nach Rechtskraft des Festsetzungsbescheides zu entrichten. Mit dem ersten Fälligkeitstag nach Rechtskraft des Festsetzungsbescheides sind auch Teilbeträge in einer solchen Anzahl fällig und zu entrichten, wie (allenfalls nicht volle) Kalendervierteljahre zwischen dem Tag der Rechtskraft des Bewilligungsbescheides und dem ersten Fälligkeitstag liegen.
-(4) Der oder die Abgabepflichtige hat den Teilbetrag der Abgabe spätestens am Fälligkeitstag an das Land zu entrichten.
-(5) Wird der Abgabensatz gemäß § 75b Abs. 2 aufgrund einer Verordnung gemäß § 75b Abs. 3 neu festgesetzt, ist die Abgabe für jene Teile der festgesetzten Landschaftsschutzabgabe, die bis zur Neufestsetzung des Abgabensatzes noch nicht fällig geworden sind, unter Heranziehung des neuen Abgabensatzes neu festzusetzen.
-(6) Erlischt die Bewilligung für die Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c vor dem Ende der im Bewilligungsbescheid festgelegten Abbaulaufzeit oder wurde das gemäß dem Bewilligungsbescheid zum Abbau freigegebene Volumen nicht vollständig ausgeschöpft, so hat die oder der Abgabepflichtige der Behörde jene Unterlagen vorzulegen, aus denen sich ergibt, in welchem Umfang ein Abbau bis zu diesem Zeitpunkt erfolgt ist. Die oder der Abgabepflichtige hat den Umfang des Abbaus durch eine einschlägig ausgebildete und hiezu befugte Fachkraft bestätigen zu lassen. Die Behörde stellt mit Bescheid fest, ob bzw. in welchem Umfang die entrichtete Abgabe von jenem Betrag abweicht, der sich aus der Multiplikation der tatsächlich abgebauten Kubatur mit dem geltenden Abgabesatz pro m³ ergäbe. Ein sich daraus ergebender Überschuss ist der oder dem Abgabepflichtigen über Antrag zu erstatten und ein Fehlbetrag von der oder dem Abgabepflichtigen innerhalb eines Monats nach Rechtskraft dieses Bescheides an die Abgabebehörde zu entrichten.
+**Abgabenpflichtige oder Abgabenpflichtiger, Meldepflicht, Höhe der Abgabe**
+(1) Abgabenpflichtige oder Abgabenpflichtiger ist die oder der Bergbauberechtigte im Sinne des § 1 Z 20 Mineralrohstoffgesetz - MinroG, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, sowie die Inhaberin oder der Inhaber einer Anlage zur Gewinnung von Torf.
+(2) Jeder Wechsel der oder des Abgabenpflichtigen einer Anlage ist der Behörde von der oder vom bisherigen Abgabenpflichtigen unverzüglich zu melden.
+(3) Kommt die oder der bisherige Abgabenpflichtige der Verpflichtung nach Abs. 2 nicht nach, so haftet sie oder er für die im Zeitraum bis zur Information der Behörde anfallenden Abgaben mit der oder dem nunmehrigen Abgabenpflichtigen zur ungeteilten Hand.
+(4) Die Höhe der Landschaftsschutzabgabe beträgt 0,43 Euro pro m3 des verwerteten Materials.
+(5) Die Landesregierung hat durch Verordnung den in Abs. 4 genannten Abgabensatz entsprechend den Änderungen der Verbraucherpreise zu Beginn eines Jahres neu festzusetzen, wenn die Änderung der Verbraucherpreise bis Juli des Vorjahres seit der letzten Festsetzung mehr als 10% beträgt. Dabei sind die Kommastellen auf einen ganzen Centbetrag abzurunden. Grundlage für die erstmalige Neufestsetzung ist der für den März 2020 von der Statistik Austria verlautbarte Verbraucherpreisindex 2015.
 
 ## § 75d
-<!-- {"label":"§ 75d","id":"LBG40021033","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 75d","id":"LBG40023019","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 75d**
-**Abgabebehörden**
-Die erstmalige Festsetzung der Abgabe obliegt jener Behörde, die gemäß § 52 für die Bewilligung der Errichtung und Erweiterung der Anlage gemäß § 5 Abs. 2 Z 1 lit. c zuständig ist oder zuständig wäre. Die Einhebung und zwangsweise Einbringung sowie die Neufestsetzung der Abgabe gemäß § 75c Abs. 4 und die übrigen Aufgaben der Abgabenbehörde obliegen der Landesregierung.
+**Anzeigepflicht, Abgabenschuld, Selbstbemessung, Fälligkeit**
+(1) Die oder der Abgabenpflichtige hat den Beginn und das Ende eines abgabenpflichtigen Gewinnens mineralischer Rohstoffe und von Torf binnen vier Wochen der Behörde anzuzeigen.
+(2) Die Abgabenschuld entsteht mit Ablauf des Kalendervierteljahres, in dem das gewonnene Material verwertet wird.
+(3) Die oder der Abgabenpflichtige hat die in einem Kalendervierteljahr entstandene Abgabenschuld selbst zu bemessen.
+(4) Die Abgabenerklärung ist nach Gemeinden und Anlagen aufzugliedern und zu folgenden Terminen bei der Abgabenbehörde einzureichen:
+| Anmeldungszeitraum | Fälligkeitstag |
+| Jänner bis März | 15. Mai |
+| April bis Juni | 15. August |
+| Juli bis September | 15. November |
+| Oktober bis Dezember | 15. Februar |
+Die Abgabe ist jeweils bis zum selben Termin an das Land zu entrichten.
+(5) Sofern im jeweiligen Anmeldungszeitraum mangels Verwertung keine Abgabenerklärung einzureichen ist, ist dies der Abgabenbehörde bis zu denselben Terminen mitzuteilen.
+(6) Die Übermittlung der Erklärungen nach Abs. 4 oder 5 hat elektronisch im Wege des Unternehmensserviceportals (USP) zu erfolgen. Ist der oder dem Abgabenpflichtigen die elektronische Übermittlung mangels technischer Voraussetzungen unzumutbar, ist der Abgabenbehörde die Beitragserklärung in einer anderen geeigneten Art zu übermitteln.
+
+## § 75e
+<!-- {"label":"§ 75e","id":"LBG40023025","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
+
+**§ 75e**
+**Aufzeichnungspflicht, Kontrollmaßnahmen**
+(1) Die oder der Abgabenpflichtige hat zur Feststellung des Volumens des verwerteten Materials geeignete Aufzeichnungen zu führen. Als Aufzeichnungen in diesem Sinne gelten auch Wiegescheine und Lieferscheine. Die Aufzeichnungen sind nach Gemeinden und Anlagen aufzugliedern und haben jedenfalls das verwertete Material in m3 auszuweisen.
+(2) Im Fall der Gewinnung von mineralischen Rohstoffen hat die oder der Abgabenpflichtige innerhalb von drei Monaten, nachdem ein Tagbaugrundriss (§ 38 Abs. 1 Z 1 der Markscheideverordnung 2013, BGBl. II Nr. 437/2012) erstellt oder nachgetragen wurde, diesen der Behörde in schriftlicher oder, soweit vorhanden, in elektronisch lesbarer Form vorzulegen. Gleichzeitig mit diesem Kartenwerk sind vorzulegen:
+- 1. die Aufzeichnungen nach Abs. 1,
+- 2. allfällige schnittrissliche Darstellungen des Tagbaugeländes (§ 38 Abs. 1 Z 2 der Markscheideverordnung 2013, BGBl. II Nr. 437/2012),
+- 3. sofern in einem Gewinnungsbetriebsplan, in einem Abschlussbetriebsplan oder in einem Bescheid, mit dem eine Abfallentsorgungsanlage (§ 119a MinroG, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019) bewilligt oder Sicherungsmaßnahmen gemäß § 178 oder § 179 MinroG, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, aufgetragen wurden, eine Verfüllung vorgesehen oder aufgetragen ist, nähere Angaben zur Verfüllung, nach Gemeinden und Anlagen aufgegliedert, und
+- 4. eine von einer befugten, fachkundigen Person (wie zum Beispiel einer befugten Ziviltechnikerin oder einem befugten Ziviltechniker bzw. einer Markscheiderin oder einem Markscheider) unterfertigte Bestätigung, aus welcher hervorgeht, dass das der Behörde gemeldete verwertete Material dem Volumen der aus der Anlage verbrachten und an Dritte oder betriebsintern zur Weiterverarbeitung übergebenen mineralischen Rohstoffe entspricht (Plausibilitätsprüfung). Die Prüfung ist auf Grundlage des Tagbaugrundrisses und der nach Z 1 bis 3 vorzulegenden Unterlagen durchzuführen.
+(3) Die Behörde ist berechtigt, die gemäß Abs. 2 vorgelegten Unterlagen von einer fachlich geeigneten Person prüfen zu lassen. Sofern sich auf Grund dieser Kontrolle eine Abgabennachforderung ergibt, die den durchschnittlichen selbstbemessenen Jahresabgabenbetrag im Zeitraum, auf den sich die in Abs. 2 genannten Unterlagen beziehen, um mehr als 10% übersteigt, hat die oder der Abgabenpflichtige der Behörde unbeschadet des § 75f die Barauslagen, die für notwendige oder zweckmäßige Kontrolltätigkeiten entstanden sind, zu ersetzen.
+(4) Kommt die oder der Abgabenpflichtige der Verpflichtung nach Abs. 2 auch nach Setzung einer Nachfrist von mindestens drei Monaten nicht nach, ist die Behörde berechtigt, auf Kosten des oder der Abgabenpflichtigen entsprechende Unterlagen durch fachlich geeignete Personen anfertigen zu lassen. Sofern die Anfertigung der Unterlagen nicht möglich oder tunlich ist oder mit einem unverhältnismäßig hohen Aufwand verbunden ist, kann die Abgabenbehörde stattdessen eine Schätzung nach § 184 Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2020, vornehmen.
+(5) Die Absätze 2 bis 4 sind sinngemäß auf Anlagen zum Abbau von Torf anzuwenden.
+
+## § 75f
+<!-- {"label":"§ 75f","id":"LBG40023026","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
+
+**§ 75f**
+**Strafbestimmungen im Zusammenhang mit der Landschaftsschutzabgabe**
+(1) Eine Verwaltungsübertretung begeht wer
+- 1. durch Handlungen und Unterlassungen die Landschaftsschutzabgabe hinterzieht oder verkürzt, oder
+- 2. die Anzeige gemäß § 75d Abs. 1 nicht oder nicht rechtzeitig erstattet, oder
+- 3. die Abgabenerklärung nach § 75d Abs. 4 nicht, mangelhaft oder verspätet einreicht, oder
+- 4. die Aufzeichnungen nach § 75e Abs. 1 nicht oder nicht vollständig führt, oder
+- 5. der Behörde die Unterlagen gemäß § 75e Abs. 2 nicht oder nicht rechtzeitig vorlegt.
+(2) Der Versuch der Abgabenhinterziehung ist strafbar.
+(3) Verwaltungsübertretungen nach Abs. 1 Z 1 sind mit einer Geldstrafe bis zu 30 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, und Verwaltungsübertretungen nach Abs. 1 Z 2 bis 5 sind jeweils mit einer Geldstrafe bis zu 3 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche, zu bestrafen.
+(4) Die Geldstrafen fließen dem Land zu und sind gemäß § 75 Abs. 2 lit. e dem Landschaftspflegefonds zuzuleiten.
+
+## § 75g
+<!-- {"label":"§ 75g","id":"LBG40023027","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
+
+**§ 75g**
+**Abrechnung der Abgabe, Übergangsbestimmungen im Zusammenhang mit der Landschaftsschutzabgabe**
+(1) Die auf Grund der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 geltenden Rechtslage erlassenen Bescheide zur Feststellung der Restkubatur bleiben samt einem in diesem Zusammenhang gegebenenfalls erklärten Verzicht auf Teile der Bewilligung aufrecht.
+(2) Die oder der nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 Abgabenpflichtige kann der Behörde bis zum Ablauf von sechs Monaten nach Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 jene Unterlagen vorlegen, aus denen sich ergibt, in welchem Umfang (Kubikmeter) ein Abbau nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 erfolgt ist. Gleichzeitig ist eine von einer befugten, fachkundigen Person (wie zum Beispiel einer befugten Ziviltechnikerin oder einem befugten Ziviltechniker bzw. einer Markscheiderin oder einem Markscheider) unterfertigte Bestätigung über die Plausibilität der Angaben vorzulegen.
+(3) Die Behörde stellt die Höhe der zwischen Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 und Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 tatsächlich abgebauten Kubatur mit Bescheid fest. Gleichzeitig ermittelt sie, ob bzw. in welchem Umfang die für diesen Zeitraum vorgeschriebene Abgabe von jenem Betrag abweicht, der sich aus der Multiplikation der tatsächlich abgebauten Kubatur mit dem Abgabesatz von 0,43 Euro ergibt (Abrechnungsbescheid). Sofern
+- 1. die oder der nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 Abgabenpflichtige mit der oder dem nach den Bestimmungen des Gesetzes LGBl. Nr. 70/2020 Abgabenpflichtigen ident ist, ist ein sich ergebender Überschuss von der oder dem Abgabenpflichtigen bei der ersten Abgabenerklärung nach § 75d nach Rechtskraft des Abrechnungsbescheides von der damit bemessenen Abgabenschuld in Abzug zu bringen. Übersteigt der Überschuss die in dieser Abgabenerklärung ausgewiesene Abgabenschuld, so ist der Überschuss mit den folgenden Abgabenerklärungen solange gegenzurechnen, bis der Überschuss vollständig verrechnet ist. Ein sich ergebender Fehlbetrag ist mit der ersten fälligen Abgabe nach Rechtskraft des Abrechnungsbescheides fällig;
+- 2. keine Identität der oder des Abgabenpflichtigen nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 und den Bestimmungen des Gesetzes LGBl. Nr. 70/2020 vorliegt, ist ein sich ergebender Überschuss an die oder den nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 Abgabenpflichtigen binnen sechs Monaten auszuzahlen, ein sich ergebender Fehlbetrag von der oder dem nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 Abgabenpflichtigen binnen sechs Monaten nachzuzahlen.
+(4) Ein sich aus dem Abrechnungsbescheid nach Abs. 3 ergebender Überschuss oder Fehlbetrag ist mit den nach Rechtskraft des Abrechnungsbescheides anfallenden Ertragsanteilen der Gemeinden gemäß § 75a Abs. 2 solange gegenzurechnen, bis der Betrag vollständig verrechnet ist.
+(5) Sofern die oder der nach den Bestimmungen des Gesetzes LGBl. Nr. 20/2016 Abgabenpflichtige die Unterlagen nach Abs. 2 innerhalb der dort festgelegten Frist nicht vorlegt oder mitteilt, die Möglichkeit der Endabrechnung des Zeitraums zwischen Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 und Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 nicht in Anspruch nehmen zu wollen, bleibt die für den genannten Zeitraum bescheidmäßig vorgeschriebene Höhe der Abgabe unabhängig vom tatsächlichen Abbaufortschritt aufrecht. Dies ist seitens der Behörde mittels Bescheid festzustellen.
+(6) Gemeinsam mit der erstmaligen Vorlage der Unterlagen gemäß § 75e Abs. 2 nach Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 ist eine von einer befugten, fachkundigen Person (wie zum Beispiel einer befugten Ziviltechnikerin oder einem befugten Ziviltechniker bzw. einer Markscheiderin oder einem Markscheider) unterfertigte Bestätigung, aus der hervorgeht, dass das der Behörde für den Zeitraum seit Inkrafttreten des Gesetzes LGBl. Nr. 70/2020 verwertete Material dem Volumen der bzw. des aus der Anlage verbrachten und an Dritte oder betriebsintern zur Weiterverarbeitung übergebenen mineralischen Rohstoffe bzw. Torfs entspricht (Plausibilitätsprüfung), vorzulegen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG12003994","since":"1991-03-01"} -->
+<!-- {"label":"§ 76","id":"LBG40023020","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
-**XIV. Abschnitt**
+**XV. Abschnitt**
 **Schlußbestimmungen**
 **§ 76**
 **Mitwirkung bei der Vollziehung**
@@ -1233,18 +1292,10 @@ Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die 
 (6) In einem Straferkenntnis kann neben einer Geldstrafe auch der Entzug von Bewilligungen nach diesem Gesetz ausgesprochen werden, wenn diese die Begehung der Verwaltungsübertretung erleichtert haben oder künftiger Mißbrauch der Bewilligung zu erwarten ist.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"LBG40017818","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 78a","id":"LBG40023021","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 78a**
-**Strafbestimmungen im Zusammenhang mit der Landschaftsschutzabgabe**
-(1) Eine Verwaltungsübertretung begeht, wer
-- 1. durch Handlungen und Unterlassungen die Landschaftsschutzabgabe hinterzieht oder verkürzt,
-- 2. die gemäß § 75c Abs. 3 fällige Abgabe trotz Mahnung nicht spätestens an dem in der Mahnung festgelegten Termin entrichtet,
-- 3. es trotz Mahnung unterlässt, gemäß § 81 Abs. 18 rechtzeitig jene Unterlagen vorzulegen, aus denen sich der Umfang der Bewilligung ergibt,
-- 4. es trotz Mahnung unterlässt, gemäß § 81a Z 1 rechtzeitig jene Unterlagen vorzulegen, aus denen sich der Umfang der Bewilligung und der Umfang des bereits erfolgen Abbaus ergibt.
-(2) Der Versuch der Abgabenhinterziehung ist strafbar.
-(3) Verwaltungsübertretungen nach Abs. 1 Z 1 und 2 sind jeweils mit einer Geldstrafe bis zu 30 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, und Verwaltungsübertretungen nach Abs. 1 Z 3 und 4 sind jeweils mit einer Geldstrafe bis 3 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu einer Woche, zu bestrafen.
-(4) Die Geldstrafen fließen dem Land zu und sind gemäß § 75 Abs. 2 lit. e dem Landschaftspflegefonds zuzuleiten.
+(Anm.: entfallen mit LGBl. Nr. 70/2020)
 
 ## § 79
 <!-- {"label":"§ 79","id":"LBG12003996","since":"1991-03-01"} -->
@@ -1281,7 +1332,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (12) Das Inhaltsverzeichnis, die Abschnittsbezeichnung samt Überschrift zum XIV. Abschnitt, die Abschnittsbezeichnung zum XV. Abschnitt, § 5 Abs. 2 Z 1 lit. c, § 53 Abs. 2, § 75a Abs. 5, §§ 75b bis 75g und § 81 Abs. 18, 19, 20 in der Fassung des Gesetzes LGBl. Nr. 70/2020 treten mit 15. August 2021 in Kraft; gleichzeitig entfallen die §§ 78a und 81a.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40023023","since":"2020-11-04","amended_by":"LGBl. Nr. 70/2020"} -->
+<!-- {"label":"§ 81","id":"LBG40023041","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
@@ -1314,14 +1365,10 @@ Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde un
 (22) Umweltorganisationen im Sinne des § 52a Abs. 1 haben das Recht gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, gemäß § 52b Abs. 1 Beschwerde an das Landesverwaltungsgericht zu erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 52b Abs. 2 und 3 gilt sinngemäß.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"LBG40021037","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 81a","id":"LBG40023024","since":"2021-08-15","amended_by":"LGBl. Nr. 70/2020"} -->
 
 **§ 81a**
-**Festsetzung der Landschaftsschutzabgabe für bestehende Anlagen**
-Für bestehende Anlagen zur Entnahme mineralischer Rohstoffe gemäß § 81 Abs. 15 und auf bereits erteilte Bewilligungen nach § 5 Abs. 2 Z 1 lit. c finden die §§ 75b und 75c mit folgender Maßgabe Anwendung:
-- 1. Bis zum Ablauf von sechs Monaten nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 haben die Inhaber bestehender Anlagen bzw. aufrechter Bewilligungen der Behörde jene Unterlagen vorzulegen, denen sich der Bewilligungsumfang entnehmen lässt, sowie Unterlagen, aus denen sich ergibt, in welchem Umfang ein Abbau bis zum Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 bereits erfolgt ist. Anlässlich der Vorlage dieser Unterlagen kann die Bewilligungsinhaberin oder der Bewilligungsinhaber gegenüber der Behörde erklären, auf welche Teile ihrer oder seiner Bewilligung sie oder er verzichten möchte. Die Behörde stellt mit Bescheid den Umfang der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 noch nicht konsumierten und nicht verzichteten Bewilligung fest. Mit der Rechtskraft dieses Bescheides erlischt die Bewilligung im verzichteten Ausmaß.
-- 2. Für Zwecke der Erhebung der Landschaftsschutzabgabe gilt der Bescheid über die Feststellung des ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 noch zu konsumierenden Bewilligungsausmaßes als Bewilligungsbescheid gemäß § 75c Abs. 1.
-- 3. Die Höhe der Gesamtabgabe geteilt durch 80 ergibt den Teilbetrag für ein Kalendervierteljahr bei Anlagen, deren Laufzeit der Bewilligung nicht befristet ist oder deren Laufzeit für einen Zeitraum von mindestens 20 Jahren, gerechnet ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016, erteilt wurde. Bei Anlagen, deren Laufzeit der Bewilligung vor Ablauf von 20 Jahren ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 endet, ergibt die Höhe der Gesamtabgabe geteilt durch die Anzahl der Kalendervierteljahre (einschließlich der nicht vollen Kalendervierteljahre), die innerhalb der Laufzeit der Bewilligung liegen, den Teilbetrag für ein Kalendervierteljahr. Die Abgabe wird an dem der Rechtskraft des Festsetzungsbescheides folgenden 15. Februar, 15. Mai, 15. August und 15. November im Ausmaß des für das jeweilige Kalendervierteljahr der Laufzeit vorgesehenen Teilbetrags fällig. Mit dem ersten Fälligkeitstag nach Rechtskraft des Festsetzungsbescheides sind auch jene Teilbeträge in einer solchen Anzahl fällig und zu entrichten, wie (allenfalls nicht volle) Kalendervierteljahre seit dem Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 vergangen sind. Sofern die Rechtskraft des Festsetzungsbescheides nach dem Fälligkeitstag dieses Kalendervierteljahres eintritt, ist der für dieses (allenfalls nicht volle) Kalendervierteljahr zu entrichtende Teilbetrag spätestens einen Monat nach Rechtskraft des Festsetzungsbescheides zu entrichten.
+(Anm.: entfallen mit LGBl. Nr. 70/2020)
 
 ## § 82
 <!-- {"label":"§ 82","id":"LBG40017813","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
