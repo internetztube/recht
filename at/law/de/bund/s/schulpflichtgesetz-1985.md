@@ -293,10 +293,10 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 § 28a. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40222303","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 28b","id":"NOR40235381","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 28b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 28b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
 - 2. ein gerechtfertigtes Fernbleiben und die Einbringung der dadurch entfallenen Unterrichtszeit für Lehrlinge bestimmter Lehrberufe in Betrieben, die zur Aufrechterhaltung der kritischen Infrastruktur beitragen, regeln und
 - 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, Unterricht und Leistungsfeststellung und beurteilung einschließlich des Nachweises des zureichenden Erfolges regeln.
@@ -322,7 +322,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40230930","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 30","id":"NOR40235382","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -398,6 +398,9 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (25) § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (26) § 28b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 (27) § 6 Abs. 1a sowie § 16 Abs. 1 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(28) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten wie folgt in Kraft:
+- 1. § 16 Abs. 1 und Abs. 7 tritt mit 1. September 2021 in Kraft
+- 2. § 28b samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
