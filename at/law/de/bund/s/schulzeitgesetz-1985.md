@@ -200,7 +200,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40222287","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 16a","id":"NOR40235661","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -249,6 +249,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 4. (Grundsatzbestimmung) § 8 Abs. 4, 5 letzter Satz, 7 und 8 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze können mit 1. September 2019 in Kraft gesetzt werden;
 - 5. im Schuljahr 2019/20 kann die zuständige Schulbehörde für die Schulen gemäß § 1 Abs. 1 durch Verordnung die Tage vom 28. Oktober bis einschließlich 31. Oktober für schulfrei erklären (Herbstferien), wobei dies auch nur für einzelne Schulen oder Schularten erfolgen kann. Wird dies festgelegt, sind der Dienstag nach Ostern und der Dienstag nach Pfingsten Schultage und beträgt die Zahl der schulfrei erklärbaren Tage gemäß § 2 Abs. 5 Z 2 drei.
 (15) § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
+(16) § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -269,10 +270,10 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 § 16d. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 16e
-<!-- {"label":"§ 16e","id":"NOR40222288","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 16e","id":"NOR40235662","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 16e. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 16e. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen einschließlich der in den Grundsatzbestimmungen des Abschnittes II genannten, verkürzen, verlängern oder verlegen und
 - 2. Schulfreierklärungen gemäß § 10 Abs. 5a aussetzen oder aufheben, sowie die Zahl der Unterrichtsstunden je Tag in § 10 Abs. 8 auf höchstens 10 erhöhen.
 Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
