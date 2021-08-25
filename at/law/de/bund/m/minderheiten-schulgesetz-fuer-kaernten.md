@@ -58,7 +58,7 @@ language_status: "official"
 § 8. Der Erteilung des Unterrichtes in slowenischer Unterrichtssprache steht nicht entgegen, daß die deutsche Sprache als Staatssprache der Republik Österreich (Artikel 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929) als Pflichtgegenstand vorzusehen ist.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161637","since":"1990-07-14"} -->
+<!-- {"label":"Art. 2","id":"NOR40235663","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 420/1990 zu BGBl. Nr. 101/1959)**
@@ -67,6 +67,7 @@ language_status: "official"
 (3) An der zweisprachigen Handelsakademie ist der Unterricht in allen Klassen in etwa gleichem Ausmaß in slowenischer und deutscher Unterrichtssprache zu erteilen.
 (4) Im sprachlichen Bereich sind als Pflichtgegenstände Deutsch, Slowenisch, Englisch und eine weitere lebende Fremdsprache vorzusehen.
 (5) In die zweisprachige Handelsakademie sind nur Schüler aufzunehmen, die nachzuweisen vermögen, daß ihre Kenntnisse in der slowenischen Sprache für den weiteren Schulfortgang ausreichend sind.
+(6) In Kärnten können insbesondere für österreichische Staatsbürger der slowenischen Minderheit zweisprachige berufsbildende mittlere und höhere Schulen für wirtschaftliche Berufe geführt werden. Für solche Schulen gelten die Abs. 2 bis 5 sinngemäß.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12118251","since":"1959-04-15"} -->
@@ -95,11 +96,11 @@ language_status: "official"
 (2) Für Schulen gemäß Abs. 1 sind Berechtigungssprengel so festzulegen, daß der gesamte über das durch § 10 Abs. 1 umschriebene Gebiet hinausgehende Bereich Kärntens durch diese Berechtigungssprengel erfaßt wird, wobei Berechtigungssprengel auch auf Schulen gemäß § 10 Abs. 1 bezogen werden können, an denen tatsächlich zweisprachiger Unterricht erteilt wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40196889","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 3","id":"NOR40235665","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 420/1990, zu § 12, BGBl. Nr. 101/1959)**
-(1) An den im § 12 des Minderheiten-Schulgesetzes für Kärnten genannten Volks- und Hauptschulen (Klassen und Abteilungen), am Bundesgymnasium für Slowenen in Klagenfurt sowie an der zweisprachigen Handelsakademie ist bei der Anmeldung der Antrag zu stellen, ob die Jahreszeugnisse bzw. die Semester- und Jahresinformationen in Deutsch und Slowenisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
+(1) An den im § 12 des Minderheiten-Schulgesetzes für Kärnten genannten Volks- und Hauptschulen (Klassen und Abteilungen), am Bundesgymnasium für Slowenen in Klagenfurt, der zweisprachigen berufsbildenden mittleren und höheren Schulen für wirtschaftliche Berufe sowie an der zweisprachigen Handelsakademie ist bei der Anmeldung der Antrag zu stellen, ob die Jahreszeugnisse bzw. die Semester- und Jahresinformationen in Deutsch und Slowenisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
 (2) Abs. 1 gilt sinngemäß für Schulnachrichten gemäß § 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung sowie für Schulbesuchsbestätigungen im Sinne dieses Bundesgesetzes.
 
 ## Art. 3 § 12
@@ -130,11 +131,11 @@ language_status: "official"
 § 15. An den Volks- und Hauptschulen mit slowenischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in slowenischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen.
 
 ## Art. 3 § 16
-<!-- {"label":"Art. 3 § 16","id":"NOR40019363","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
+<!-- {"label":"Art. 3 § 16","id":"NOR40235666","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 § 16. (1) An den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) ist der gesamte Unterricht auf der Vorschulstufe sowie auf den ersten vier Schulstufen in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen; von der 5. Schulstufe an ist der Unterricht – unbeschadet des Abs. 2 – in deutscher Sprache zu erteilen, doch ist die slowenische Sprache mit vier Wochenstunden als Pflichtgegenstand zu führen. In Volksschulklassen mit deutschsprachigen und zweisprachigen Abteilungen ist der deutschsprachige Unterricht soweit wie möglich für alle Schüler der betreffenden Schulstufen gemeinsam zu erteilen.
 (2) Der Religionsunterricht ist auf allen Schulstufen der zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) für die gemäß § 13 zum zweisprachigen Unterricht angemeldeten Schüler in deutscher und in slowenischer Sprache zu erteilen.
-(2a) Im Jahreszeugnis der 4. Klasse der zweisprachigen Volksschulen ist im Pflichtgegenstand „Deutsch, Slowenisch, Lesen“ im Hinblick auf § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zusätzlich die Beurteilung in „Deutsch, Lesen“ gesondert auszuweisen.
+(Anm.: Abs. 2a aufgehoben durch Art. 7 Z 1, BGBl. I Nr. 170/2021)
 (3) An den in Hauptschulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in slowenischer Sprache ist die slowenische Sprache auf allen Schulstufen mit vier Wochenstunden als Pflichtgegenstand zu führen.
 
 ## Art. 3 § 16a
@@ -237,14 +238,14 @@ language_status: "official"
 (3) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf den durch dieses Bundesgesetz geregelten Gebieten ist der Bundesminister für Unterricht, Kunst und Sport betraut.
 
 ## Art. 6 § 31
-<!-- {"label":"Art. 6 § 31","id":"NOR40196886","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 6 § 31","id":"NOR40235667","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Artikel VI.**
 **Schulaufsicht.**
 § 31. Bei der Bildungsdirektion für Kärnten ist eine Abteilung für die Angelegenheiten
 - a) der Volks- und Hauptschulen mit slowenischer Unterrichtssprache,
 - b) des Unterrichtes in slowenischer Sprache an den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) und an den slowenischsprachigen Hauptschulabteilungen, sowie
-- c) der Bundesmittelschule mit slowenischer Unterrichtssprache und der zweisprachigen Handelsakademie
+- c) der Bundesmittelschule mit slowenischer Unterrichtssprache, der zweisprachigen berufsbildenden mittleren und höheren Schulen für wirtschaftliche Berufe und der zweisprachigen Handelsakademie
 einzurichten.
 
 ## Art. 6 § 32
@@ -265,7 +266,7 @@ einzurichten.
 § 33a. (Grundsatzbestimmung) Die Bestimmungen dieses Bundesgesetzes, in welchen auf die Hauptschule verwiesen wird, finden sinngemäß auf Neue Mittelschulen gemäß dem II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt (§§ 21a bis h) des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, Anwendung.
 
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR40196887","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR40235668","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
@@ -284,10 +285,13 @@ einzurichten.
 - 1. § 36 Abs. 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. (Verfassungsbestimmung) § 14 Abs. 1 tritt mit 1. September 2018 in Kraft;
 - 3. § 19, § 23, § 29 und § 31 treten mit 1. Jänner 2019 in Kraft.
+(2f) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 170/2021 geänderten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmung sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 31 lit. c sowie § 36 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 16 Abs. 2a außer Kraft;
+- 2. § 16 Abs. 2a in der Fassung vor der Novelle BGBl. I Nr. 170/2021 ist weiterhin auf Jahreszeugnisse der 4. Klasse der zweisprachigen Volksschulen, für die der Pflichtgegenstand „Deutsch, Slowenisch, Lesen“ lehrplanmäßig vorgesehen ist, anzuwenden.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
 
 ## Art. 7 § 36
-<!-- {"label":"Art. 7 § 36","id":"NOR40196888","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 7 § 36","id":"NOR40235669","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 § 36. (1) (Verfassungsbestimmung.) Mit der Vollziehung des Artikels I und des § 34 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
+(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
