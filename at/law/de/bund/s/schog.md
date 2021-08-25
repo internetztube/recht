@@ -90,7 +90,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203725","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40235362","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Lehrpläne**
 § 6. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich Deutschförderpläne für die 1. bis 4. Schulstufe und für die Sekundarstufe I sowie Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Bildungsdirektionen sind vor Erlassung solcher Verordnungen zu hören. In den Lehrplänen kann bei Bedarf vorgesehen werden, dass die Bildungsdirektionen zusätzliche Lehrplanbestimmungen zu erlassen haben; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten sowie für den Fall der Aufhebung schulautonomer Lehrplanbestimmungen erfolgen.
@@ -103,7 +103,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 - d) die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie die Übertrittsmöglichkeiten erforderlich ist und
 - e) die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel),
 - f) soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
-An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe die Bildungs- und Lehraufgaben sowie den Lehrstoff der einzelnen Unterrichtsgegenstände, erforderlichenfalls auch die didaktischen Grundsätze, als Kompetenzmodule festzulegen und deren Aufteilung auf die jeweiligen Semester der betreffenden Schulstufe zu enthalten. Schulstufen, hinsichtlich derer die im Winter- und im Sommersemester erbrachten Leistungen am Ende des Unterrichtsjahres als Jahresleistungen zu beurteilen sind, sowie jedenfalls die letzte Schulstufe der genannten Schularten bilden jeweils ein Kompetenzmodul.
+Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindest dreijährigen mittleren und höheren Schulen müssen, alle anderen Lehrpläne können, jeweils kumulativ oder alternativ Kompetenzen, Kompetenzmodelle und Kompetenzmodule enthalten. Die Semester der letzten Schulstufe der semestrierten Oberstufe bilden ein Kompetenzmodul.
 (3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der zuständigen Schulbehörde zur Kenntnis zu bringen. Die zuständige Schulbehörde hat die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1b) entsprechen oder über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind. Schulautonome Lehrplanbestimmungen, die gegenüber dem verordneten Lehrplan zusätzliche personelle oder ausstattungsmäßige Ressourcen erfordern, bedürfen der Genehmigung der zuständigen Schulbehörde. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist. Weiters können auf Grund der Aufgaben der einzelnen Schularten sowie der österreichischen Schule (§ 2) durch schulautonome Lehrplanbestimmungen im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den im II. Hauptstück genannten Unterrichtsgegenständen weitere Pflichtgegenstände und verbindliche Übungen festgelegt werden.
 (4a) Betreuungspläne sind für die Lernzeiten sowie für den Freizeitteil ganztägiger Schulformen festzusetzen. Hiebei ist festzulegen, dass die Lernzeiten jedenfalls der Bearbeitung von Hausübungen, der Festigung und Förderung der Unterrichtsarbeit im Unterrichtsteil und der individuellen Förderung der Kinder dienen, nicht jedoch der Erarbeitung neuer Lehrinhalte. Im Freizeitteil sind jedenfalls kreative, künstlerische, musische und sportliche Begabungen sowie die Aneignung von sozialen Kompetenzen und die Persönlichkeitsentfaltung zu fördern. Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen. Die Festlegung der Zeiteinheiten für Lernzeiten und Freizeit hat so zu erfolgen, dass in der Freizeit unter Hinzuziehung der im Unterrichtsteil vorgesehenen Wochenstunden im Pflichtgegenstand „Bewegung und Sport“ fünf Bewegungseinheiten, die nach Möglichkeit gleichmäßig auf die Woche zu verteilen sind, gewährleistet sind. Die Bestimmungen über schulautonome Lehrplanbestimmungen finden Anwendung.
@@ -135,7 +135,7 @@ An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne d
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40212185","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40237215","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -160,8 +160,9 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - m) unter Erziehern für die Lernhilfe Personen, die über die allgemeine Universitätsreife verfügen und den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten erfolgreich abgelegt haben;
 - n) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006;
 - o) unter leistungsdifferenzierten Pflichtgegenständen die Unterrichtsgegenstände mit lehrplanmäßig vorgesehener Differenzierung;
-- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken sowie Lernfortschritte des Schülers, die ihm gemeinsam mit der Schulnachricht und dem Zeugnis auszustellen ist;
-- q) unter Schulleiter der Leiter des Schulclusters, wenn mehrere Schulen im organisatorischen Verbund mit anderen Schulen geführt werden. Dieser kann bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern der am Schulcluster beteiligten Schulen übertragen.
+- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken sowie Lernfortschritte des Schülers, die ihm gemeinsam mit der Schulnachricht (8. Schulstufe) und dem Zeugnis auszustellen ist;
+- q) unter Schulleiter der Leiter des Schulclusters, wenn mehrere Schulen im organisatorischen Verbund mit anderen Schulen geführt werden. Dieser kann bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern der am Schulcluster beteiligten Schulen übertragen;
+- r) unter Kompetenzen im Sinne der Ziele und Aufgaben der österreichischen Schule gemäß Art. 14 Abs. 5a B-VG und § 2 längerfristig verfügbare kognitive Fähigkeiten und Fertigkeiten, die von Schülerinnen und Schülern entwickelt werden und die sie befähigen, Aufgaben in variablen Situationen erfolgreich und verantwortungsbewusst zu lösen und die damit verbundene motivationale und soziale Bereitschaft zu zeigen.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40212149","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1223,10 +1224,10 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 130b
-<!-- {"label":"§ 130b","id":"NOR40197676","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 130b","id":"NOR40235370","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Übergangsbestimmung betreffend Schulversuche**
-§ 130b. Schulversuche auf der Grundlage des § 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 7 Abs. 4 ist anzuwenden.
+§ 130b. Schulversuche auf der Grundlage des § 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2027. § 7 Abs. 4 ist anzuwenden.
 
 ## § 130c
 <!-- {"label":"§ 130c","id":"NOR40212177","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1242,7 +1243,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40230602","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 131","id":"NOR40235371","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1422,6 +1423,11 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 2. § 79 Abs. 1 Z 1a tritt mit 1. September 2021 in Kraft.
 (43) § 8 lit. h, § 39 Abs. 1, § 43 Abs. 3, § 55a Abs. 1, § 57, § 68a Abs. 1 und § 71in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2020 treten mit 1. September 2021 klassen- und schulstufenweise aufsteigend in Kraft.
 (44) § 128c Abs. 5, § 128d samt Überschrift und § 128e in der Fassung BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
+(45) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten wie folgt in Kraft:
+- 1. § 6 Abs. 2, § 8 lit. p, q und r, § 130b und § 132c samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 79 Abs. 2 tritt mit 1. September 2021 in Kraft;
+- 3. § 79 Abs. 1 Z 1b tritt mit 1. September 2022 in Kraft;
+- 4. § 10 Abs. 1, 2 und 3, § 21b Abs. 1, § 28 Abs. 1 sowie § 39 Abs. 1 und Abs. 1a treten mit 1. September 2023 in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1450,10 +1456,10 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 § 132b. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 132c
-<!-- {"label":"§ 132c","id":"NOR40222279","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 132c","id":"NOR40235372","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 132c. (1) In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 132c. (1) In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2021/22 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
 - 2. die Schulleitung ermächtigen oder verpflichten, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes in den Lehrplänen auf die einzelnen Schulstufen oder Semester abzuweichen, Förderunterricht verpflichtend anzuordnen, den Besuch der gegenstandsbezogenen Lernzeit verpflichtend anzuordnen oder Ergänzungsunterricht vorzusehen,
 - 3. den Einsatz von elektronischer Kommunikation für Unterricht, Leistungsfeststellung und beurteilung regeln,
