@@ -54,7 +54,7 @@ language_status: "official"
 (4) Die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203747","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40235375","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Lehrpläne für höhere land- und forstwirtschaftliche Lehranstalten**
 § 5. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten Lehrpläne durch Verordnung festzusetzen.
@@ -66,7 +66,7 @@ language_status: "official"
 - 3. den Lehrstoff,
 - 4. die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Fachrichtung sowie die Übertrittsmöglichkeiten erforderlich ist und
 - 5. die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel).
-Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben. Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe haben die Bildungs- und Lehraufgaben sowie den Lehrstoff der einzelnen Unterrichtsgegenstände, erforderlichenfalls auch die didaktischen Grundsätze, als Kompetenzmodule festzulegen und deren Aufteilung auf die jeweiligen Semester der betreffenden Schulstufe zu enthalten. Schulstufen, hinsichtlich derer die im Winter- und im Sommersemester erbrachten Leistungen am Ende des Unterrichtsjahres als Jahresleistungen zu beurteilen sind, sowie jedenfalls die letzte Schulstufe bilden jeweils ein Kompetenzmodul.
+Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben. Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindest dreijährigen mittleren und höheren Schulen müssen, alle anderen Lehrpläne können, jeweils kumulativ oder alternativ, Kompetenzen, Kompetenzmodelle und Kompetenzmodule enthalten. Die Semester der letzten Schulstufe der semestrierten Oberstufe bilden ein Kompetenzmodul.
 (3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulgemeinschaftsausschuss (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem zuständigen Bundesminister zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1b) entsprechen oder über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind. Schulautonome Lehrplanbestimmungen, die gegenüber dem verordneten Lehrplan zusätzliche personelle oder ausstattungsmäßige Ressourcen erfordern, bedürfen der Genehmigung des zuständigen Bundesministers. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück festgesetzt. Im Lehrplan kann bestimmt werden, dass zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefasste Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
@@ -85,7 +85,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (8) Jeder Schulversuch ist vom Bundesministerium für Bildung, Wissenschaft und Forschung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40182213","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40237217","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Begriffsbestimmungen**
 § 7. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -99,7 +99,8 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 - 6. unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - 7. unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - 8. unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage;
-- 9. unter Erhaltung einer Schule die Beistellung der erforderlichen Lehrer und Schulärzte sowie des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften notwendigen Personals (Schulwart, Reinigungspersonal, Heizer, Wirtschaftspersonal u. dgl.) sowie die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Errichtung, Beleuchtung und Beheizung, der Lehrmittel sowie die Deckung des sonstigen Sachaufwandes.
+- 9. unter Erhaltung einer Schule die Beistellung der erforderlichen Lehrer und Schulärzte sowie des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften notwendigen Personals (Schulwart, Reinigungspersonal, Heizer, Wirtschaftspersonal u. dgl.) sowie die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Errichtung, Beleuchtung und Beheizung, der Lehrmittel sowie die Deckung des sonstigen Sachaufwandes;
+- 10. unter Kompetenzen im Sinne der Ziele und Aufgaben der österreichischen Schule gemäß Art. 14 Abs. 5a B-VG und § 2 längerfristig verfügbare kognitive Fähigkeiten und Fertigkeiten, die von Schülerinnen und Schülern entwickelt werden und die sie befähigen, Aufgaben in variablen Situationen erfolgreich und verantwortungsbewusst zu lösen und die damit verbundene motivationale und soziale Bereitschaft zu zeigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12118756","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
@@ -247,6 +248,12 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (1) Höhere land- und forstwirtschaftliche Lehranstalten können nach Maßgabe des Bedarfes durch Verordnung errichtet werden, wenn die räumlichen, sachlichen und personellen Voraussetzungen sichergestellt sind.
 (2) Ein Bedarf ist anzunehmen, wenn mit einem hohen Grad der Wahrscheinlichkeit für mehrere Jahre mit einer Schülerzahl von 30 je Klasse gerechnet werden kann.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40235379","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+
+**Qualitätsmanagement und Bildungscontrolling**
+§ 21. Zur Sicherstellung der qualitätsvollen Erfüllung der Aufgabe der höheren land- und forstwirtschaftlichen Lehranstalten ist ein Bildungscontrolling (Qualitätsmanagement, Bildungsmonitoring und Ressourcencontrolling) einzurichten. Das Qualitätsmanagement hat nach den für berufsbildende höhere Schulen anzuwendenden Regelungen zu erfolgen. Das Bildungsmonitoring hat im Einvernehmen mit der sachlich zuständigen Schulbehörde gemäß § 32 Abs. 2 zu erfolgen. Das Ressourcencontrolling obliegt der sachlich zuständigen Schulbehörde gemäß § 32 Abs. 2.
+
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40182217","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
@@ -332,7 +339,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40230644","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40235376","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -402,6 +409,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 2. § 4 Abs. 3 und 4, § 6 Abs. 5, § 8a Abs. 2, § 31c Abs. 4, § 32 Abs. 1 und 2, § 36 sowie § 41 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 7 Abs. 1, § 16 Abs. 3 und § 17 Abs. 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2020 treten mit 1. September 2021 klassen- und schulstufenweise aufsteigend in Kraft.
 (18) § 31c Abs. 5 und § 31d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
+(19) § 5 Abs. 2, § 7 Z 9 und Z 10, § 21 samt Überschrift, § 40 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
@@ -423,10 +431,10 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 § 38. In den Schuljahren 2013/14 bis 2016/17 können die Bestimmungen zur neuen Oberstufe (§§ 8a, 15) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 6 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40197255","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40235377","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Übergangsbestimmung betreffend Schulversuche**
-§ 40. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 6 Abs. 4 ist anzuwenden.
+§ 40. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2027. § 6 Abs. 4 ist anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40225199","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
@@ -435,10 +443,10 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 § 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40222301","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 42","id":"NOR40235378","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen und
 - 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen in den Lehrplänen abzuweichen,
 - 3. den Einsatz von elektronischer Kommunikation für Unterricht und Leistungsfeststellung und beurteilung regeln und
