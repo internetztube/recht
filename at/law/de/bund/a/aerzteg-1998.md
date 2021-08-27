@@ -438,7 +438,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 <!-- {"label":"§ 27","id":"NOR40237574","since":"2021-08-27","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Ärzteliste und Eintragungsverfahren**
-§ 27. (1) Die Österreichische Ärztekammer hat die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
+§ 27. (1) Die Österreichische Ärztekammer als Verantwortliche gemäß Art. 4 Z 7 DSGVO hat die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
 - 1. Eintragungsnummer,
 - 2. Vorname(-n) und Zuname, gegebenenfalls Geburtsname,
 - 3. Datum und Ort der Geburt,
@@ -473,7 +473,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 (10) Erfüllt die Eintragungswerberin/der Eintragungswerber die für die Art der Berufsausübung vorgeschriebenen Erfordernisse nicht, so hat die Präsidentin/der Präsident der Österreichischen Ärztekammer dies mit Bescheid festzustellen.
 (11) Ist gemäß § 5a Abs. 2 die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Eignungsprüfung zu knüpfen, so ist der Antragsteller berechtigt, darüber einen Teilbescheid des Präsidenten der Österreichischen Ärztekammer zu verlangen. Die Österreichische Ärztekammer hat das Verfahren vom Amts wegen zum Zweck der Absolvierung der Eignungsprüfung durch den Antragsteller auszusetzen. Das Verfahren ist auf seinen Antrag hin fortzusetzen. Wenn das Verfahren länger als sechs Monate ausgesetzt und danach auf Antrag fortgesetzt worden ist, hat der Antragsteller die Nachweise der Vertrauenswürdigkeit und der gesundheitlichen Eignung erneut vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, so darf die Österreichische Ärztekammer nach Ablauf eines Jahres ab dem Zeitpunkt der Aussetzung das Eintragungsverfahren von Amts wegen ohne weitere Verfahrensschritte formlos einstellen.
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
-(13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 Allgemeines Sozialversicherungsgesetz [ASVG], BGBl. Nr. 189/1955, § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben. Die Österreichische Ärztekammer hat der Bundesministerin für Gesundheit laufend elektronisch die in § 10 Abs. 1 Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, genannten Daten aus der Ärzteliste gemäß § 27 zu übermitteln.
+(13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 Allgemeines Sozialversicherungsgesetz [ASVG], BGBl. Nr. 189/1955, § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40235500","since":"2021-08-27","amended_by":"BGBl. I Nr. 172/2021"} -->
@@ -2106,8 +2106,9 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
-- 1. Durchführung von Verfahren betreffend ärztliche Ausbildungsstätten und Lehrambulatorien gemäß §§ 6a Abs. 3 Z 2, 9, 13 und 13a,
-(Anm.: Z 2 und 3 aufgehoben durch Z 17, BGBl. I Nr. 86/2020)
+- 1. Durchführung von Verfahren und Besorgung von Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 11, 11a, 12, 12a, 13 und 13a einschließlich der Führung der Ausbildungsstättenverzeichnisse und der Ausbildungsstellenverwaltung,
+- 2. elektronische Zurverfügungstellung der in § 27a aufgelisteten Daten aus der Ärzteliste und der Ausbildungsstellenverwaltung für die Landesregierungen und Landesgesundheitsfonds,
+(Anm.: Z 3 aufgehoben durch Z 17, BGBl. I Nr. 86/2020)
 - 4. Qualitätssicherung der ärztlichen Berufsausübung ausgenommen im Bereich der Fortbildung, im Hinblick auf überwiegende Interessen der Allgemeinheit durch
   - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität, insbesondere zur Wahrnehmung der Ergebnisqualitätsmessung und sicherung im niedergelassenen Bereich gemäß § 7 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 81/2013,
   - b) Qualitätsevaluierung mit Ausnahme der Selbstevaluierung gemäß § 49 Abs. 2a,
@@ -2118,8 +2119,10 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 6. Führung der Ärzteliste sowie Durchführung sämtlicher mit der Ärzteliste und der Berufsberechtigung im Zusammenhang stehender Verfahren einschließlich Besorgung diesbezüglicher Verwaltungsangelegenheiten gemäß den §§ 4 bis 5a, 14, 15, 27 bis 30, 34 bis 37, 39 Abs. 2, 47, 52c, 59, 62 und 63,
 - 7. laufende elektronische Übermittlung der gemäß dem Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, erforderlichen Daten aus der Ärzteliste an die Bundesministerin/den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie
 - 8. die Anerkennung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2) und Weiterbildungslehrgängen (§ 40a Abs. 1) sowie die Ausstellung und Einziehung von notärztlichen Diplomen (§ 40 Abs. 6 und § 40a Abs. 2 jeweils in Verbindung mit § 15 Abs. 1 und 5).
+(1a) Über Beschwerden gegen Bescheide in den Verfahren gemäß Abs. 1 entscheidet das Bundesverwaltungsgericht.
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
-- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 13, 13a, 35, 37, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
+- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 35, 37, 39 Abs. 2, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
+- 1a. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß § 6a Abs. 3 Z 2 und §§ 9, 10, 11a, 12, 12a, 13 und 13a unter Berücksichtigung von § 128a Abs. 5 Z 3,
 - 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
 - 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
 - 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
