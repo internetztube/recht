@@ -119,10 +119,11 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 - 2. den tierärztlichen Beruf (§ 14 TÄG) ausüben,
 - 3. ihren Berufssitz oder Dienstort im Bereich der Tierärztekammer haben, und
 - 4. nicht gemäß Abs. 3 von der Mitgliedschaft ausgenommen sind.
+Weiters Tierärztinnen und Tierärzte, die Gesellschafter einer Tierärztegesellschaft gemäß § 18 Abs. 2 sind, welche eine Ordination oder private Tierklinik im Bereich der Tierärztekammer betreibt.
 (2) Die ordentliche Mitgliedschaft zur Tierärztekammer endet, wenn die Tierärztin oder der Tierarzt
-- 1. die Berufseinstellung bei der Tierärztekammer erklärt hat, oder
+- 1. die Berufseinstellung oder – im Falle von Gesellschaftern einer Tierärztegesellschaft – die Beendigung des Gesellschaftsverhältnisses der Tierärztekammer erklärt hat, oder
 - 2. aus der Tierärzteliste gestrichen worden ist.
-Die Berufseinstellung nach Z 1 ist gegenüber der Tierärztekammer durch eine schriftliche Mitteilung zu erklären. Die Mitgliedschaft endet mit Ablauf des in der Erklärung genannten Tages, frühestens aber mit Ablauf des Tages der dem Tag folgt, an dem die Erklärung der Tierärztekammer nachweislich zugegangen ist. Tierärztinnen und Tierärzte, denen die Befugnis zur Berufsausübung auf Grund eines Erkenntnisses der Disziplinarkommission befristet entzogen wurde, bleiben Pflichtmitglieder, ebenso stellenlos gewordene Tierärztinnen und Tierärzte, die ihren Beruf bisher in einem Arbeitsverhältnis ausgeübt haben und als arbeitssuchend gemeldet sind, sowie Tierärztinnen und Tierärzte, die an der aktuellen Berufsausübung durch eine Kammerfunktion oder Ausübung eines öffentlichen Amtes oder Mandates verhindert sind.
+Die Berufseinstellung oder Beendigung des Gesellschaftsverhältnisses nach Z 1 ist gegenüber der Tierärztekammer durch eine schriftliche Mitteilung zu erklären. Die Mitgliedschaft endet mit Ablauf des in der Erklärung genannten Tages, frühestens aber mit Ablauf des Tages der dem Tag folgt, an dem die Erklärung der Tierärztekammer nachweislich zugegangen ist. Tierärztinnen und Tierärzte, denen die Befugnis zur Berufsausübung auf Grund eines Erkenntnisses der Disziplinarkommission befristet entzogen wurde, bleiben Pflichtmitglieder, ebenso stellenlos gewordene Tierärztinnen und Tierärzte, die ihren Beruf bisher in einem Arbeitsverhältnis ausgeübt haben und als arbeitssuchend gemeldet sind, sowie Tierärztinnen und Tierärzte, die an der aktuellen Berufsausübung durch eine Kammerfunktion oder Ausübung eines öffentlichen Amtes oder Mandates verhindert sind.
 (3) Von der Pflichtmitgliedschaft sind Amtstierärztinnen und Amtstierärzte, Grenztierärztinnen und Grenztierärzte sowie Militärtierärztinnen und Militärtierärzte (§ 3 Abs. 3 TÄG) ausgenommen. Übt eine Tierärztin bzw. ein Tierarzt im Sinne des ersten Satzes neben seiner behördlichen oder dienstlichen Tätigkeit eine weitere tierärztliche Tätigkeit aus, so ist er bzw. sie hinsichtlich dieser Tätigkeit ordentliches Mitglied der Tierärztekammer.
 (4) Tierärztinnen und Tierärzte, die nicht ordentliche Mitglieder sind, können der Tierärztekammer freiwillig durch Erklärung als außerordentliche Mitglieder beitreten, wenn sie in die Tierärzteliste eingetragen sind und ihren Wohnsitz im Bereich der Tierärztekammer haben. Die Mitgliedschaft kann diesfalls jederzeit durch Erklärung an die Tierärztekammer beendet werden.
 (5) Die Tierärztekammer gliedert sich hinsichtlich der ordentlichen Mitglieder in
@@ -1096,6 +1097,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 (4) § 4 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 tritt mit 18. Jänner 2016 in Kraft.
 (5) § 5 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (6) Die §§ 6 Abs. 1 bis 3, 8 Abs. 4 und 19 Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 2 Abs. 2 Z 5 bis 8, § 4 Abs. 4, § 9 Abs. 1 Z 2 und Abs. 3, § 10 Abs. 4 und 7, § 13, § 15 Abs. 5 Z 15, § 50 Abs. 1 und 4 sowie § 61 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2021 treten mit 1. Juni 2021 in Kraft.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40233159","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
