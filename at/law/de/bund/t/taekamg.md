@@ -109,7 +109,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Auftragsverarbeiter gemäß Art. 4 Z 8 Datenschutz-Grundverordnung – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40237568","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40237570","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **2. Abschnitt**
 **Kammermitgliedschaft**
@@ -297,12 +297,12 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 (4) Alle Organe der Tierärztekammer und das Kammeramt haben dem Kontrollausschuss alle erforderlichen Auskünfte zu erteilen und Einschau in die Originalunterlagen zu ermöglichen. Die Delegiertenversammlung kann den Kontrollausschuss durch Beschluss ersuchen, eine Sonderprüfung von bestimmten Teilen der Gebarung vorzunehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40203862","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40233144","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **2. Abschnitt**
 **Wahl der Delegierten und des Vorstandes**
 **Wahl der Delegierten**
-§ 19. (1) Zur Durchführung und Leitung der Wahl ist am Sitz der Tierärztekammer eine Wahlkommission zu bestellen. Sie besteht aus zwei rechtskundigen Mitgliedern – eines aus dem Dienststand des Bundesministeriums für Gesundheit und eines aus dem Kreis der Bediensteten des Kammeramtes – sowie je einem Mitglied aus jeder Abteilung der Tierärztekammer sowie drei, von den Landesdelegierten bestimmten Mitgliedern als Vertreter der Bundesländer. Die Wahlkommission wählt aus ihrer Mitte die Vorsitzende bzw. den Vorsitzenden, wobei die zur Wahl stehende Person rechtskundig sein muss. Die Mitglieder der Wahlkommission sind nach Anhörung der Tierärztekammer durch die Bundesministerin oder den Bundesminister für Gesundheit zu bestellen. Jede wahlwerbende Gruppe (Liste), deren Wahlvorschlag veröffentlicht wurde, kann eine Vertrauensperson als Beobachterin bzw. Beobachter in die Wahlkommission entsenden.
+§ 19. (1) Zur Durchführung und Leitung der Wahl ist am Sitz der Tierärztekammer eine Wahlkommission zu bestellen. Sie besteht aus zwei rechtskundigen Mitgliedern – eines aus dem Dienststand des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz und eines aus dem Kreis der Bediensteten des Kammeramtes – sowie je einem Mitglied aus jeder Abteilung der Tierärztekammer sowie drei, von den Landesdelegierten bestimmten Mitgliedern als Vertreter der Bundesländer. Die Wahlkommission wählt aus ihrer Mitte die Vorsitzende bzw. den Vorsitzenden, wobei die zur Wahl stehende Person rechtskundig sein muss. Die Mitglieder der Wahlkommission sind nach Anhörung der Tierärztekammer durch die Bundesministerin oder den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestellen. Jede wahlwerbende Gruppe (Liste), deren Wahlvorschlag veröffentlicht wurde, kann eine Vertrauensperson als Beobachterin bzw. Beobachter in die Wahlkommission entsenden.
 (2) Die Delegierten werden nach den Grundsätzen des Verhältniswahlrechtes in einer allgemeinen, geheimen und gleichen Wahl gewählt. Für jedes Mitglied einer wahlwerbenden Liste ist dabei eine Stellvertreterin bzw. ein Stellvertreter vorzusehen, welche bzw. welcher im Verhinderungsfall das gewählte Mitglied der Delegiertenversammlung in den Sitzungen der Delegiertenversammlung zu vertreten hat.
 (3) Die Zahl der den Abteilungen in der Delegiertenversammlung jeweils zustehenden Vertreterinnen bzw. Vertreter ist im Verhältnis zur Zahl ihrer Mitglieder durch die Wahlkommission nach den Mitgliederzahlen am Stichtag (§ 20 Abs. 2) nach dem System d´Hondt zu ermitteln und festzulegen.
 (4) Das Wahlrecht ist mittels amtlicher Stimmzettel durch Übersendung des die amtlichen Stimmzettel enthaltenden Wahlkuverts an die Wahlkommission auszuüben (Briefwahl). Die Wahlkuverts dürfen von der Wahlkommission erst am Wahltag geöffnet werden; anschließend sind die Stimmen getrennt nach Bundesländern und Abteilungen auszuzählen.
@@ -347,15 +347,15 @@ aktiv wahlberechtigt.
 (5) Ein Mitglied des Vorstandes kann nicht Mitglied eines in § 14 Z 1 sowie Z 4 bis 7 genannten Organs sein. Wird ein Mitglied eines solchen Organs in den Vorstand gewählt, so tritt mit Annahme der Wahl ein Ruhen seiner bisherigen Funktion ein und das jeweils nächste Mitglied der wahlwerbenden Liste, welcher das nunmehrige Vorstandsmitglied angehört, rückt nach. Entfällt der Grund des Ruhens (Ausscheiden aus dem Vorstand) wird die bisherige Funktion wieder eingenommen und die Funktionärin bzw. der Funktionär, die bzw. der das Mandat vertretungsweise innegehabt hat, tritt wieder an seine ursprüngliche Stelle der Liste.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40141841","since":"2012-08-15"} -->
+<!-- {"label":"§ 24","id":"NOR40233145","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Wahlordnung und Angelobung**
-§ 24. (1) Die näheren Bestimmungen über das Wahlverfahren, insbesondere über die Zusammensetzung der Wahlkommission, die Ausschreibung der Wahlen, die Erfassung und die Eintragung der Wahlberechtigten, die Wahlwerbung, die amtlichen Stimmzettel sowie das Abstimmungs- und Ermittlungsverfahren bei den Wahlen sind von der Bundesministerin oder dem Bundesminister für Gesundheit durch Verordnung (Tierärztekammer-Wahlordnung) festzulegen.
-(2) Die Mitglieder des Vorstandes haben vor ihrem Amtsantritt durch Handschlag der Bundesministerin oder dem Bundesminister für Gesundheit ein Gelöbnis auf die Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen.
+§ 24. (1) Die näheren Bestimmungen über das Wahlverfahren, insbesondere über die Zusammensetzung der Wahlkommission, die Ausschreibung der Wahlen, die Erfassung und die Eintragung der Wahlberechtigten, die Wahlwerbung, die amtlichen Stimmzettel sowie das Abstimmungs- und Ermittlungsverfahren bei den Wahlen sind von der Bundesministerin oder dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung (Tierärztekammer-Wahlordnung) festzulegen.
+(2) Die Mitglieder des Vorstandes haben vor ihrem Amtsantritt durch Handschlag der Bundesministerin oder dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ein Gelöbnis auf die Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen.
 (3) Die gewählten Mitglieder der Delegiertenversammlung sowie deren Stellvertreterinnen und Stellvertreter haben vor ihrem Amtsantritt durch Handschlag der Präsidentin oder dem Präsidenten der Tierärztekammer ein Gelöbnis auf die Einhaltung der Gesetze und die getreue Erfüllung ihrer Obliegenheiten abzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40141842","since":"2012-08-15"} -->
+<!-- {"label":"§ 25","id":"NOR40233146","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **3. Abschnitt**
 **Ende der Funktion**
@@ -366,7 +366,7 @@ aktiv wahlberechtigt.
 - 2. als Landesdelegierte das passive Wahlrecht für das jeweilige Bundesland oder
 - 3. als Abteilungsdelegierte das passive Wahlrecht für die betreffende Abteilung
 verlieren, scheiden mit sofortiger Wirkung aus ihrem Amt.
-(3) Mitglieder der Delegiertenversammlung, deren Stellvertreter bzw. Stellvertreterinnen, Mitglieder des Kontrollausschusses oder deren Stellvertreter bzw. Stellvertreterinnen, sowie Mitglieder des Kuratoriums oder deren Stellvertreter bzw. Stellvertreterinnen, die während der Funktionsperiode des Organs auf ihr Mandat verzichten (zurücktreten), haben dies gegenüber der Präsidentin bzw. dem Präsidenten schriftlich zu erklären. Tritt die Präsidentin bzw. der Präsident oder eine Vizepräsidentin bzw. ein Vizepräsident zurück, so ist der Rücktritt schriftlich gegenüber der Bundesministerin bzw. dem Bundesminister für Gesundheit zu erklären.
+(3) Mitglieder der Delegiertenversammlung, deren Stellvertreter bzw. Stellvertreterinnen, Mitglieder des Kontrollausschusses oder deren Stellvertreter bzw. Stellvertreterinnen, sowie Mitglieder des Kuratoriums oder deren Stellvertreter bzw. Stellvertreterinnen, die während der Funktionsperiode des Organs auf ihr Mandat verzichten (zurücktreten), haben dies gegenüber der Präsidentin bzw. dem Präsidenten schriftlich zu erklären. Tritt die Präsidentin bzw. der Präsident oder eine Vizepräsidentin bzw. ein Vizepräsident zurück, so ist der Rücktritt schriftlich gegenüber der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu erklären.
 (4) Bei Ausscheiden einer Mandatarin bzw. eines Mandatars gemäß Abs. 2 oder 3 sowie bei Tod eines Mitglieds hat die Präsidentin bzw. der Präsident das Erlöschen der Funktion auszusprechen und das jeweils nächste Mitglied der wahlwerbenden Liste, welcher das ausscheidende oder verstorbene Mitglied angehört hat, rückt nach. Betrifft das Ausscheiden die Präsidentin bzw. den Präsidenten, ist das Erlöschen ihrer bzw. seiner Funktion durch den Vorstand auszusprechen.
 (5) Die Abs. 1 bis 4 sind auf Ersatzmitglieder sinngemäß anzuwenden.
 (6) Ist ein Mitglied des Vorstandes voraussichtlich dauerhaft (länger als ein Jahr) verhindert, hat die Präsidentin bzw. der Präsident das Erlöschen der Funktion auszusprechen. Betrifft das Ausscheiden den Präsidenten, ist das Erlöschen seiner Funktion durch den Vorstand auszusprechen. In der Folge ist gemäß Abs. 4 vorzugehen.
@@ -381,11 +381,11 @@ verlieren, scheiden mit sofortiger Wirkung aus ihrem Amt.
 (4) Scheiden einzelne Mandatare oder Funktionsträger auf Grund eines Verfassungsgerichtshoferkenntnisses, eines Misstrauensvotums oder einer Abberufung aus, so ist gemäß § 25 Abs. 4 vorzugehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40141844","since":"2012-08-15"} -->
+<!-- {"label":"§ 27","id":"NOR40233147","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Ergänzungswahlen und Fortführung der Geschäfte**
 § 27. (1) Kann die Nachbesetzung von Funktionen nach § 25 nicht erfolgen, weil kein gewähltes Ersatzmitglied mehr zur Verfügung steht, so sind für die entsprechenden Funktionen Ergänzungswahlen durchzuführen. Die Bestimmungen des 2. Abschnittes finden dabei sinngemäß Anwendung, wobei die Funktion der auf diese Weise gewählten Mitglieder von Organen mit dem Ende der Funktionsperiode des Organs endet.
-(2) Ist im Fall des Abs. 1 die Fortführung der Geschäfte bis zur Angelobung eines neuen Vorstandes oder einer neuen Präsidentin bzw. eines neuen Präsidenten durch das ausscheidende Organ nicht möglich, hat die Bundesministerin bzw. der Bundesminister für Gesundheit für die Tierärztekammer eine Regierungskommissärin bzw. einen Regierungskommissär zu ernennen, der die notwendigen Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Die Regierungskommissärin bzw. der Regierungskommissär ist aus dem Kreis der Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Ihr bzw. ihm ist ein zweigliedriger Beirat aus dem Kreis der Organwalter der Tierärztekammer zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs dem Bund erwachsenden Kosten sind von der Tierärztekammer zu tragen.
+(2) Ist im Fall des Abs. 1 die Fortführung der Geschäfte bis zur Angelobung eines neuen Vorstandes oder einer neuen Präsidentin bzw. eines neuen Präsidenten durch das ausscheidende Organ nicht möglich, hat die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für die Tierärztekammer eine Regierungskommissärin bzw. einen Regierungskommissär zu ernennen, der die notwendigen Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Die Regierungskommissärin bzw. der Regierungskommissär ist aus dem Kreis der Bediensteten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestellen. Ihr bzw. ihm ist ein zweigliedriger Beirat aus dem Kreis der Organwalter der Tierärztekammer zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs dem Bund erwachsenden Kosten sind von der Tierärztekammer zu tragen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40141845","since":"2012-08-15"} -->
@@ -503,34 +503,34 @@ der Kammermitglieder Bedacht zu nehmen, wobei die Höhe der Umlagen betragsmäß
 (4) Aufwandsentschädigungen gelten nicht als Einkünfte aus tierärztlicher Tätigkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40150272","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40233148","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **3. Abschnitt**
 **Weisungs- und Aufsichtsrecht**
 **Weisungsrecht**
-§ 37. (1) Die Tierärztekammer ist im übertragenen Wirkungsbereich an die Weisungen des Bundesministers bzw. der Bundesministerin für Gesundheit gebunden.
-(2) Die Aufhebung weisungswidriger Beschlüsse obliegt der Bundesministerin bzw. dem Bundesminister für Gesundheit.
+§ 37. (1) Die Tierärztekammer ist im übertragenen Wirkungsbereich an die Weisungen des Bundesministers bzw. der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz gebunden.
+(2) Die Aufhebung weisungswidriger Beschlüsse obliegt der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz.
 (3) Die Tierärztekammer hat bei der Erlassung von Verordnungen im übertragenen Wirkungsbereich im Hinblick auf die gebotene Rechtssprache, Rechtstechnik und formelle Gestaltung die Grundsätze, die in der Bundesgesetzgebung zur Anwendung kommen, zu berücksichtigen.
 (4) Die Tierärztekammer hat sämtliche Entwürfe von Verordnungen im übertragenen Wirkungsbereich
-- 1. einem Begutachtungsverfahren zu unterziehen, wobei die entsprechenden Begutachtungsstellen von der Bundesministerin bzw. vom Bundesminister für Gesundheit zu bestimmen sind,
+- 1. einem Begutachtungsverfahren zu unterziehen, wobei die entsprechenden Begutachtungsstellen von der Bundesministerin bzw. vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestimmen sind,
 - 2. eine detaillierte Auswertung der Begutachtungsstellungnahmen vorzunehmen und
-- 3. gemeinsam mit der Auswertung gemäß Z 2 der Bundesministerin bzw. dem Bundesminister für Gesundheit so rechtzeitig vor Beschlussfassung vorzulegen, dass diese bzw. dieser die Entwürfe zur Verbesserung zurückstellen kann, insbesondere wenn sie gegen bestehende Vorschriften verstoßen.
+- 3. gemeinsam mit der Auswertung gemäß Z 2 der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz so rechtzeitig vor Beschlussfassung vorzulegen, dass diese bzw. dieser die Entwürfe zur Verbesserung zurückstellen kann, insbesondere wenn sie gegen bestehende Vorschriften verstoßen.
 (5) Die Tierärztekammer hat Verordnungen im übertragenen Wirkungsbereich unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren. Diese Vorschriften treten, sofern diese keinen anderen Inkrafttretens-Zeitpunkt vorsehen, mit Ablauf des Tages der Freigabe zur Abfrage im Internet in Kraft.
-(6) Die Organe der Tierärztekammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie Weisungen im übertragenen Wirkungsbereich nicht befolgen, und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Gesundheit ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
+(6) Die Organe der Tierärztekammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie Weisungen im übertragenen Wirkungsbereich nicht befolgen, und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
 (7) Gegen Bescheide gemäß Abs. 2 und 6 kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40150273","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40233149","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Aufsicht über die Tierärztekammer**
-§ 38. (1) Die Tierärztekammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers bzw. der Bundesministerin für Gesundheit (Aufsichtsbehörde).
+§ 38. (1) Die Tierärztekammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers bzw. der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz (Aufsichtsbehörde).
 (2) Die Tierärztekammer ist verpflichtet, der Aufsichtsbehörde die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen.
 (3) Die Aufsichtsbehörde kann im Einzelfall von der Tierärztekammer gefasste Beschlüsse zur Vorlage anfordern. Die Tierärztekammer ist verpflichtet, diese Beschlüsse der Aufsichtsbehörde vorzulegen.
 (4) Die Aufsichtsbehörde hat die gemäß Abs. 3 vorgelegten Beschlüsse aufzuheben, sofern sie gegen bestehende Vorschriften verstoßen. Für die Aufhebung von Beschlüssen über Vorschriften gemäß § 12 Abs. 3 ist § 39 anzuwenden.
 (5) Die Organe der Tierärztekammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie
 - 1. ihre Aufgaben vernachlässigen oder
 - 2. beschlussunfähig werden
-und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Gesundheit ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
+und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
 (6) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 5 Z 2 ist gemäß § 27 Abs. 2 vorzugehen.
 (7) Gegen Bescheide gemäß Abs. 4 und 5 kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
@@ -858,7 +858,7 @@ ist das Kuratorium.
 (5) Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40150277","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 66","id":"NOR40233152","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **2. Abschnitt**
 **Organisatorische Bestimmungen**
@@ -866,14 +866,14 @@ ist das Kuratorium.
 § 66. (1) Zur Durchführung des Disziplinarverfahrens wird die Disziplinarkommission bei der Tierärztekammer, im Folgenden als Disziplinarkommission bezeichnet, eingerichtet.
 (2) Die Mitglieder der Disziplinarkommission sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 (3) Die Disziplinarkommission besteht aus einer bzw. einem Vorsitzenden, deren bzw. dessen Stellvertreterin bzw. Stellvertreter sowie der erforderlichen Anzahl weiterer Mitglieder.
-(4) Die bzw. der Vorsitzende und ihre bzw. sein Stellvertreter oder ihre bzw. seine Stellvertreterin ist aus dem Stand der rechtskundigen Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Weiters ist die ausreichende Anzahl von Mitgliedern aus dem Kreise der ordentlichen Kammermitglieder, wobei jeweils die Abteilungen gemäß § 9 Abs. 5 zu berücksichtigen sind, zu bestellen.
-(5) Die bzw. der Vorsitzende sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter werden auf Vorschlag des Vorstandes der Tierärztekammer von der Bundesministerin bzw. dem Bundesminister für Gesundheit, die übrigen Mitglieder vom Vorstand der Tierärztekammer über Vorschlag der Abteilungsausschüsse bestellt.
+(4) Die bzw. der Vorsitzende und ihre bzw. sein Stellvertreter oder ihre bzw. seine Stellvertreterin ist aus dem Stand der rechtskundigen Bediensteten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestellen. Weiters ist die ausreichende Anzahl von Mitgliedern aus dem Kreise der ordentlichen Kammermitglieder, wobei jeweils die Abteilungen gemäß § 9 Abs. 5 zu berücksichtigen sind, zu bestellen.
+(5) Die bzw. der Vorsitzende sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter werden auf Vorschlag des Vorstandes der Tierärztekammer von der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, die übrigen Mitglieder vom Vorstand der Tierärztekammer über Vorschlag der Abteilungsausschüsse bestellt.
 (6) Mitglieder von Organen der Tierärztekammer dürfen der Disziplinarkommission nicht angehören.
 (7) Die Mitglieder der Disziplinarkommission haben Anspruch auf Ersatz der notwendigen Reisekosten und Barauslagen. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Entschädigung, die von der Delegiertenversammlung der Tierärztekammer festzusetzen ist.
 (8) Der Personal- und Sachaufwand der Disziplinarkommission ist von der Tierärztekammer zu tragen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40150278","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 67","id":"NOR40233153","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Funktionsdauer der Disziplinarkommission**
 § 67. (1) Die Mitglieder der Disziplinarkommission sind für eine Funktionsperiode von vier Jahren zu bestellen. Erforderlichenfalls können unter Anwendung von § 66 Abs. 3 bis zum Ablauf der Funktionsperiode weitere Mitglieder bestellt werden.
@@ -882,18 +882,18 @@ ist das Kuratorium.
 - 2. bei Kammermitgliedern auch vom Zeitpunkt der Einleitung eines Disziplinarverfahrens nach diesem Bundesgesetz bis zu dessen Einstellung oder rechtskräftigem Abschluss.
 (3) Die Mitgliedschaft zur Disziplinarkommission endet
 - 1. mit dem Ablauf der Bestellungsdauer oder
-- 2. bei den Bediensteten des Bundesministeriums für Gesundheit durch Übertritt in den Ruhestand sowie bei Ausscheiden aus dem Ressort oder
-- 3. auf begründeten Wunsch der Amtsinhaberin bzw. des Amtsinhabers durch Enthebung, und zwar bei den Mitgliedern, die von der Bundesministerin bzw. den Bundesminister für Gesundheit bestellt wurden, durch diese bzw. diesen, bei den übrigen Mitgliedern durch den Vorstand der Tierärztekammer, oder
+- 2. bei den Bediensteten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Übertritt in den Ruhestand sowie bei Ausscheiden aus dem Ressort oder
+- 3. auf begründeten Wunsch der Amtsinhaberin bzw. des Amtsinhabers durch Enthebung, und zwar bei den Mitgliedern, die von der Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz bestellt wurden, durch diese bzw. diesen, bei den übrigen Mitgliedern durch den Vorstand der Tierärztekammer, oder
 - 4. mit der rechtskräftigen gerichtlichen Verurteilung wegen einer von Amts wegen zu verfolgenden, mit Vorsatz begangene strafbaren Handlung durch ein inländisches Gericht, oder
 - 5. bei Kammermitgliedern auch durch Annahme der Wahl in ein Organ der Tierärztekammer oder rechtskräftige Verhängung einer Disziplinarstrafe nach diesem Bundesgesetz.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40150279","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 68","id":"NOR40233154","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Disziplinarsenate**
 § 68. (1) Die Disziplinarkommission entscheidet in Senaten.
 (2) Die Senate bestehen jeweils aus
-- 1. einer oder einem rechtskundigen Bediensteten des Bundesministeriums für Gesundheit als Vorsitzende oder Vorsitzendem,
+- 1. einer oder einem rechtskundigen Bediensteten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz als Vorsitzende oder Vorsitzendem,
 - 2. einem Mitglied aus dem Kreis der ordentlichen Kammermitglieder, das der Abteilung der Selbständigen angehört, sowie
 - 3. einem Mitglied aus dem Kreis der ordentlichen Kammermitglieder, das der Abteilung der Angestellten angehört.
 (3) Der Senat hat mit Stimmenmehrheit zu entscheiden. Die Disziplinarstrafe der Streichung aus der Tierärzteliste darf nur einstimmig verhängt werden. Eine Stimmenthaltung ist unzulässig. Die bzw. der Senatsvorsitzende hat seine Stimme zuletzt abzugeben.
@@ -950,15 +950,15 @@ ist das Kuratorium.
 (8) Die Gerichte und Verwaltungsbehörden sind verpflichtet, der Disziplinarkommission und der Disziplinaranwältin bzw. dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40141890","since":"2012-08-15"} -->
+<!-- {"label":"§ 73","id":"NOR40233155","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Entscheidung über die Verfolgung**
 § 73. (1) Alle bei der Disziplinarkommission oder bei der Tierärztekammer einlangenden Anzeigen wegen eines Disziplinarvergehens sind zunächst der Disziplinaranwältin bzw. dem Disziplinaranwalt zuzuleiten.
 (2) Ist die Disziplinaranwältin bzw. der Disziplinaranwalt der Ansicht, dass
 - 1. weder eine Beeinträchtigung des Standesansehens noch eine Berufspflichtverletzung vorliegt oder
 - 2. eine Verfolgung wegen Verjährung, mangelnder Strafwürdigkeit oder aus anderen Gründen ausgeschlossen ist,
-so hat sie bzw. er die Anzeige zurückzulegen und hievon die Bundesministerin bzw. den Bundesminister für Gesundheit sowie die Präsidentin bzw. den Präsidenten der Tierärztekammer zu verständigen.
-(3) Ist die Disziplinaranwältin bzw. der Disziplinaranwalt der Ansicht, dass die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihr bzw. ihm diese von der Bundesministerin bzw. dem Bundesminister für Gesundheit aufgetragen, so hat sie bzw. er unter Vorlage der Akten bei der bzw. bei dem Vorsitzenden der Disziplinarkommission die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen. Der Antrag ist der bzw. dem Senatsvorsitzen des zuständigen Disziplinarsenats zuzuweisen.
+so hat sie bzw. er die Anzeige zurückzulegen und hievon die Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie die Präsidentin bzw. den Präsidenten der Tierärztekammer zu verständigen.
+(3) Ist die Disziplinaranwältin bzw. der Disziplinaranwalt der Ansicht, dass die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihr bzw. ihm diese von der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz aufgetragen, so hat sie bzw. er unter Vorlage der Akten bei der bzw. bei dem Vorsitzenden der Disziplinarkommission die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen. Der Antrag ist der bzw. dem Senatsvorsitzen des zuständigen Disziplinarsenats zuzuweisen.
 (4) Sofern der Inhalt der Anzeige oder die bekanntgewordenen Verdachtsgründe keine ausreichende Beurteilung zulassen, kann die Disziplinaranwältin bzw. der Disziplinaranwalt vorweg eine ergänzende Äußerung der Anzeigerin bzw. des Anzeigers sowie eine Äußerung der bzw. des Angezeigten einholen und Akten beischaffen.
 (5) Solange die bzw. der Angezeigte keine Äußerung erstattet hat, kann die Disziplinaranwältin bzw. der Disziplinaranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 (6) Tritt die bzw. der Senatsvorsitzende dem Antrag der Disziplinaranwältin bzw. des Disziplinaranwalts auf Durchführung von Erhebungen bei, so hat sie bzw. er die Untersuchungsführerin bzw. den Untersuchungsführer mit der Durchführung der von ihr bzw. ihm für erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge der Disziplinaranwältin bzw. des Disziplinaranwalts ist die bzw. der Senatsvorsitzende hiebei nicht gebunden.
@@ -966,7 +966,7 @@ so hat sie bzw. er die Anzeige zurückzulegen und hievon die Bundesministerin bz
 (8) Von dem Rücklegungsbeschluss sind
 - 1. die Disziplinaranwältin bzw. der Disziplinaranwalt,
 - 2. die Tierärztekammer, sowie
-- 3. die Bundesministerin bzw. der Bundesminister für Gesundheit
+- 3. die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz
 zu verständigen.
 
 ## § 74
@@ -982,13 +982,13 @@ zu verständigen.
 (5) Der bzw. dem Beschuldigten sowie deren bzw. dessen Verteidigerin bzw. Verteidiger, der Disziplinaranwältin bzw. dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Die Untersuchungsführerin bzw. der Untersuchungsführer kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch die Beschuldigte bzw. den Beschuldigten und deren bzw. dessen Verteidigerin bzw. Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40150282","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 75","id":"NOR40233156","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Abschluss des Vorverfahrens**
 § 75. (1) Nach Abschluss der Untersuchung hat die Untersuchungsführerin bzw. der Untersuchungsführer die Akten der Disziplinaranwältin bzw. dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten.
 (2) Die Disziplinaranwältin bzw. der Disziplinaranwalt kann sodann bei der Untersuchungsführerin bzw. dem Untersuchungsführer weitere Erhebungen beantragen oder bei der bzw. dem Vorsitzenden des Disziplinarsenats entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag hat der Disziplinarsenat durch Beschluss zu erkennen, ob Grund zu einer mündlichen Disziplinarverhandlung vorliegt.
 (3) Der Beschluss, dass Grund zu einer mündlichen Disziplinarverhandlung vorliegt (Einleitungsbeschluss), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Eine Ausfertigung des Beschlusses ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen.
-(4) Der Beschluss, dass kein Grund zur weiteren Durchführung eines Disziplinarverfahrens vorliegt (Einstellungsbeschluss), ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen. Unter Einem ist davon das Bundesministerium für Gesundheit zu verständigen.
+(4) Der Beschluss, dass kein Grund zur weiteren Durchführung eines Disziplinarverfahrens vorliegt (Einstellungsbeschluss), ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen. Unter Einem ist davon das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu verständigen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40150283","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -1019,14 +1019,14 @@ zu verständigen.
 § 78. Die Beratungen und Abstimmungen des Disziplinarsenats erfolgen in geheimer Sitzung. Bei der Beratung und Abstimmung dürfen nur die Mitglieder des Disziplinarsenats anwesend sein.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40141896","since":"2012-08-15"} -->
+<!-- {"label":"§ 79","id":"NOR40233157","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Erkenntnis**
 § 79. (1) Mit dem Erkenntnis ist die bzw. der Beschuldigte freizusprechen oder des ihr bzw. ihm zur Last gelegten Disziplinarvergehens schuldig zu erkennen.
 (2) Wird die bzw. der Beschuldigte eines Disziplinarvergehens schuldig erkannt, so ist im Erkenntnis ausdrücklich auszusprechen,
 - 1. welche Rechtspflichten sie bzw. er verletzt oder welche Beeinträchtigung des Standesansehens sie bzw. er durch ihr bzw. sein Verhalten begangen hat und
 - 2. welche Disziplinarstrafe verhängt wird.
-(3) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt, der Tierärztekammer und dem Bundesministerium für Gesundheit zuzustellen.
+(3) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt, der Tierärztekammer und dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zuzustellen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40141897","since":"2012-08-15"} -->
@@ -1085,7 +1085,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 85. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltende Vorschriften der Tierärztekammer, die nunmehr nach § 12 Abs. 3 zu erlassen sind, bleiben bis zur Erlassung entsprechender Vorschriften gemäß § 12 Abs. 3, längstens jedoch bis zum Ablauf des 31. Dezember 2013, in Kraft. Ihre Vollziehung hat durch die nunmehr in diesem Bundesgesetz vorgesehenen Organe zu erfolgen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40237569","since":"2021-06-01","amended_by":"BGBl. I Nr. 171/2021"} -->
+<!-- {"label":"§ 86","id":"NOR40237571","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -1098,7 +1098,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 (6) Die §§ 6 Abs. 1 bis 3, 8 Abs. 4 und 19 Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40150285","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 87","id":"NOR40233159","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
 
 **Vollziehung**
-§ 87. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit betraut.
+§ 87. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
