@@ -191,13 +191,13 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40236382","since":"2021-07-28","amended_by":"BGBl. I Nr. 155/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40237810","since":"2021-08-31","amended_by":"BGBl. II Nr. 155/2021"} -->
 
 **Ausnahmen und Erleichterungen**
 § 13. (1) Der Bundesminister für Verkehr, Innovation und Technologie (Anm. 1) kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung Fahrzeuge, deren Verwendung im öffentlichen Interesse gelegen ist, von der Pflicht zur Entrichtung der zeitabhängigen Maut ausnehmen, sofern die Wirtschaftlichkeit und die zuverlässige Abwicklung der Mauteinhebung nicht beeinträchtigt werden.
 (1a) Von der Pflicht zur Entrichtung der zeitabhängigen Maut werden ausgenommen
 - 1. die Mautstrecke A 1 Westautobahn zwischen der Staatsgrenze am Walserberg und der Anschlussstelle Salzburg Nord,
-- 2. die zu errichtenden Bypassbrücken auf der Mautstrecke A 7 Mühlkreis Autobahn zwischen der Anschlussstelle Hafenstraße und der Anschlussstelle Urfahr,
+(Anm.: Z 2 ist nach Ablauf des Tages der Verkehrsfreigabe der Neuen Donaubrücke Linz außer Kraft getreten, vgl. § 33 Abs. 14)
 - 3. die Mautstrecke A 12 Inntalautobahn zwischen der Staatsgrenze bei Kufstein und der Anschlussstelle Kufstein-Süd,
 - 4. die Mautstrecke A 14 Rheintal/Walgau Autobahn zwischen der Staatsgrenze bei Hörbranz und der Anschlussstelle Hohenems und
 - 5. die Mautstrecke A 26 Linzer Autobahn.
