@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Zweck dieses Bundesgesetzes ist es, den Unterricht aller Schülerinnen und Schüler ab der 5. Schulstufe in allen Schularten (Schulformen und Fachrichtungen) mit gesetzlich geregelter Schulartbezeichnung Informations- und Kommunikationstechnologie-gestützt durchführen zu können (IKT-gestützter Unterricht). Ziel ist die Schaffung der pädagogischen didaktischen und technischen Voraussetzungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229756","since":"2021-01-08"} -->
+<!-- {"label":"§ 2","id":"NOR40243211","since":"2021-09-01","amended_by":"BGBl. I Nr. 52/2022"} -->
 
 **Maßnahmen**
 § 2. (1) Maßnahmen zur Erreichung des Zwecks sind die Unterstützung des Einsatzes digitaler Endgeräte in IKT-gestütztem Unterricht und IKT-gestützter Lehr- und Lernprozesse an Schulen mit gesetzlich geregelter Schulartbezeichnung, die über ein standortspezifisches Digitalisierungskonzept verfügen, und zwar durch
@@ -30,7 +30,7 @@ language_status: "official"
   - a) organisatorischer Aufgaben im Zusammenhang mit der Ausstattung von Begünstigten und Lehrpersonen mit digitalen Endgeräten und
   - b) der Betreuung und Wartung der digitalen Endgeräte gemäß Z 1.
 (2) Ein Digitalisierungskonzept ist ein Entwicklungs- und Umsetzungsplan zur Nutzung digitaler Technologien und Medien im Rahmen des IKT-gestützten Unterrichts sowie der Schul-, Personal- und Unterrichtsentwicklung. Er umfasst kurz-, mittel- und langfristige Entwicklungsziele und Maßnahmen.
-(3) Den Ländern als Dienstgeber der Landeslehrpersonen werden in den Schuljahren 2021/22 und 2022/23 drei Endgeräte je erstmals teilnehmender Klasse an Schulen gemäß Abs. 1 für Landeslehrpersonen zur Verfügung gestellt. Die zur Verfügung gestellten Endgeräte gehen in das Eigentum des Landes über. Die Anzahl der Schulen, die über ein Digitalisierungskonzept verfügen, der Schülerinnen und Schüler sowie der Lehrpersonen je Schule ist durch die Schulbehörde bis zum 15. März eines Jahres für das nächstfolgende Schuljahr bekannt zu geben. Die Aufgaben der Schulerhalter bleiben davon unberührt.
+(3) Den Ländern als Dienstgeber der Landeslehrpersonen werden in den Schuljahren 2021/22 und 2022/23 drei Endgeräte je erstmals teilnehmender Klasse an Schulen gemäß Abs. 1 für Landeslehrpersonen zur Verfügung gestellt. Die zur Verfügung gestellten Endgeräte gehen in das Eigentum des Landes über. Die Anzahl der Schulen, die über ein Digitalisierungskonzept verfügen, der Schülerinnen und Schüler sowie der Lehrpersonen je Schule ist durch die Schulbehörde bis zum 15. April eines Jahres für das nächstfolgende Schuljahr bekannt zu geben. Die Aufgaben der Schulerhalter bleiben davon unberührt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40229757","since":"2021-01-08"} -->
@@ -53,18 +53,19 @@ an Begünstigte gemäß § 4 oder Länder zu verfügen. Die Verfügung hat gegen
 als außerordentliche Schüler geführt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40229759","since":"2021-01-08"} -->
+<!-- {"label":"§ 5","id":"NOR40243213","since":"2021-09-01","amended_by":"BGBl. I Nr. 52/2022"} -->
 
 **Eigentumsübergang und Eigenanteil**
 § 5. (1) Der Übergang des Eigentums von der Republik Österreich an die Begünstigten erfolgt mit einer nachweislichen Übergabe des digitalen Endgerätes an die Schülerin oder den Schüler durch die Schulleitung oder eine von dieser beauftragte Person.
 (2) Die Erziehungsberechtigten haben einen Eigenanteil in Höhe von 25 vH des vom Bund zu bezahlenden Preises des digitalen Endgerätes zu leisten.
 (3) Erziehungsberechtigte von Schülerinnen und Schülern sind auf Antrag von der Zahlung gemäß Abs. 2 zu befreien,
-- 1. wenn ein Geschwisterkind, mit welchem die Schülerin oder der Schüler im gleichen Haushalt lebt, im vorangegangenen Schuljahr eine Beihilfe gemäß der §§ 9 oder 11 des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455/1983 oder § 1 des Studienförderungsgesetzes 1992, BGBl. Nr. 305/1992, bezogen hat, oder
+- 1. wenn ein Geschwisterkind, mit welchem die Schülerin oder der Schüler im gleichen Haushalt lebt, im vorangegangenen Schuljahr eine Beihilfe gemäß der §§ 9, 11 oder 20a des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455/1983 oder § 1 des Studienförderungsgesetzes 1992, BGBl. Nr. 305/1992, bezogen hat, oder
 - 2. wenn die Schülerin oder der Schüler in einem Haushalt mit einem Bezug
-  - a) von Mindestsicherung, Sozialhilfe oder einer Ausgleichszulage gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 18/1956, § 149 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 140 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978,
-  - b) von Notstandshilfe gemäß § 33 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977, lebt oder
-- 3. eine Befreiung von Gebühren gemäß § 3 Abs. 5 Rundfunkgebührengesetz, BGBl I 159/1999,
-vorliegt.
+  - a) von Mindestsicherung, Sozialhilfe oder einer Ausgleichszulage gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 18/1956, § 149 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 140 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder
+  - b) von Notstandshilfe gemäß § 33 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977,
+lebt oder
+- 3. eine Befreiung von Gebühren gemäß § 3 Abs. 5 Rundfunkgebührengesetz, BGBl. I Nr. 159/1999, oder der Ökostrompauschale des Ökostromgesetzes 2012, BGBl. I Nr. 75/2011, eine Anwendung des § 72a des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021 oder eine Zuerkennung eines Zuschusses zu Fernsprechentgelten des Fernsprechentgeltzuschussgesetzes, BGBl. I Nr. 142/2000 vorliegt oder
+- 4. eine volle Erziehung im Sinne der Kinder- und Jugendhilfegesetze der Bundesländer gewährt worden ist.
 Die Erziehungsberechtigen haben das Vorliegen von Tatsachen gemäß Z 1 bis Z 3 durch Vorlage eines amtlichen, insbesondere auf elektronischem Wege einzubringenden, Dokumentes, insbesondere eines Bescheides, den Bezug der Beihilfe, Mindestsicherung oder Sozialhilfe, Ausgleichszulage oder Notstandshilfe der mit der Abwicklung betrauten Stelle nachzuweisen.
 
 ## § 6
