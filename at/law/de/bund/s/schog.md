@@ -135,7 +135,7 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237215","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40237216","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -295,7 +295,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40212150","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40212192","since":"2021-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
@@ -598,11 +598,11 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40212169","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40228130","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der im § 36 genannten Formen der allgemein bildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
-Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Werken (alternativ Technisches Werken oder Textiles Werken) – ausgenommen am Oberstufenrealgymnasium, Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36).
+Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
 Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schule und der Mittelschule darf den Übertritt von Schülerinnen und Schülern der Mittelschule in die allgemeinbildende höhere Schule (§ 40 Abs. 2 bis 3) nicht erschweren. § 21b Abs. 2 zweiter Satz ist anzuwenden.
@@ -644,11 +644,12 @@ ist berechtigt, in die 5. Klasse einer allgemeinbildenden höheren Schule überz
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40197647","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40228131","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **Klassenschülerzahl**
 § 43. (1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 (2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden, die auch klassen-, schulstufen- oder schulübergreifend geführt werden können. Abs. 1 ist anzuwenden.
+(3) Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40074657","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -765,10 +766,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40182169","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 55a","id":"NOR40228132","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **Lehrpläne**
-§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Bewegung und Sport, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
+§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Bewegung und Sport, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Für Schüler mit sonderpädagogischem Förderbedarf, die integrativ in einer einjährigen Fachschule für wirtschaftliche Berufe unterrichtet werden, findet der Lehrplan der einjährigen Fachschule für wirtschaftliche Berufe insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
@@ -782,10 +783,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können in berufsbildenden mittleren Schulen bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40197654","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 57","id":"NOR40228133","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **Klassenschülerzahl**
-§ 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
+§ 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden. Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12126518","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -947,10 +948,10 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (2) An berufsbildenden höheren Schulen mit besonderen Anforderungen in künstlerischer oder pädagogischer Hinsicht ist durch eine Eignungsprüfung festzustellen, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer bzw. pädagogischer Hinsicht entspricht.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40150848","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 68a","id":"NOR40228134","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **Lehrpläne**
-§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
+§ 68a. (1) In den Lehrplänen (§ 6) der berufsbildenden höheren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport, ferner die für die einzelnen Arten der berufsbildenden höheren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden höheren Schule Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes das Auslangen gefunden wird.
 
 ## § 69
@@ -970,10 +971,10 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (3) Die Bestimmungen des § 42 Abs. 3 und des § 56 Abs. 3 finden Anwendung.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40197656","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40228135","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **Klassenschülerzahl**
-§ 71. Die Klassenschülerzahl an einer berufsbildenden höheren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
+§ 71. Die Klassenschülerzahl an einer berufsbildenden höheren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden. Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12126530","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -1052,7 +1053,7 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (4) In den Lehrplänen (§ 6) der Bildungsanstalt für Elementarpädagogik sind neben den in § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, praktischen, musisch-kreativen, bewegungserziehlichen und rechtskundlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40182187","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 79","id":"NOR40235368","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Sonderformen der Bildungsanstalt für Elementarpädagogik**
 § 79. (1) Als Sonderformen der Bildungsanstalt für Elementarpädagogik können geführt werden:
