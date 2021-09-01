@@ -173,7 +173,7 @@ geben.
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40212044","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40235393","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Freigegenstände, unverbindliche Übungen und Förderunterricht**
 § 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
@@ -440,7 +440,7 @@ geben.
 zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und insoweit die Schülerin oder der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40136251","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 22a","id":"NOR40235411","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Semesterzeugnis**
 § 22a. (1) Ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen ist für jeden Schüler am Ende jedes Semesters ein Semesterzeugnis auszustellen.
@@ -489,26 +489,25 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40185180","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 23a","id":"NOR40230640","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Semesterprüfung**
-§ 23a. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, die in einem oder in mehreren Pflichtgegenständen oder Freigegenständen in einem Semester nicht oder mit „Nicht genügend“ beurteilt wurden, sind berechtigt, in diesen Unterrichtsgegenständen eine Semesterprüfung abzulegen. Im Falle der Wiederholung von Schulstufen sind Semesterprüfungen über besuchte Unterrichtsgegenstände nicht zulässig; bereits absolvierte Semesterprüfungen schränken die Zahl der Wiederholungsmöglichkeiten (Abs. 7) allfälliger Semesterprüfungen im betreffenden Unterrichtsgegenstand nicht ein.
-(2) Prüfer der Semesterprüfung sowie der erstmaligen Wiederholung derselben ist der den Unterrichtsgegenstand zuletzt unterrichtende Lehrer oder ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer. Die Bestellung fachkundiger Lehrer als Prüfer für allenfalls weitere Wiederholungen von Semesterprüfungen hat auf Vorschlag des Schülers zu erfolgen; dem Vorschlag ist zu entsprechen, sofern zwingende Gründe nicht entgegenstehen.
-(3) Semesterprüfungen und deren beiden Wiederholungen sind
-- 1. hinsichtlich des Wintersemesters im darauffolgenden Sommer- und Wintersemester und
-- 2. hinsichtlich des Sommersemesters im darauffolgenden Winter- und Sommersemester
-abzuhalten. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verlängert den Zeitraum für die Ablegung der im betreffenden Semester oder in den betreffenden Semestern durchzuführenden Semesterprüfungen oder deren beiden Wiederholungen. In höchstens drei Pflichtgegenständen der 10. bis einschließlich der vorletzten Schulstufe ist über die Zeiträume gemäß Z 1 und 2 hinaus je höchstens eine Semesterprüfung (bis zu dritte Wiederholung) über nicht oder mit „Nicht genügend“ beurteilte Semesterbeurteilungen zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen zulässig. Semesterprüfungen sowie Wiederholungen von Semesterprüfungen sind auf Antrag des Schülers anzuberaumen, wobei Wiederholungen zumindest vier Wochen nach der zuletzt abgelegten Prüfung anzuberaumen sind. Semesterprüfungen (einschließlich deren Wiederholungen) können auch an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abgehalten werden und sind der vorangegangenen Schulstufe zuzurechnen. Semesterprüfungen über das Sommersemester der letzten Schulstufe einer Ausbildung sind zwischen der Beurteilungskonferenz (§ 20 Abs. 6) und dem Beginn der Klausurprüfung abzuhalten; eine einmalige Wiederholung dieser Semesterprüfung kann an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abgehalten werden. Die konkreten Prüfungstermine für Semesterprüfungen (einschließlich der Wiederholungen) sind vom Prüfer anzuberaumen.
-(4) Die Aufgabenstellungen sowie die Prüfungsformen sind durch den Prüfer festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur im Fall lehrplanmäßig vorgesehener Schularbeiten zulässig ist. Mündliche und graphische Prüfungen haben zwischen 15 und 30 Minuten, praktische Prüfungen bis zu 300 Minuten zu dauern. Schriftliche Prüfungen haben höchstens 50 Minuten, im Fall lehrplanmäßig vorgesehener Schularbeiten mindestens 50 Minuten, jedoch nicht länger als die längste Schularbeit zu dauern.
-(5) Die Semesterprüfung hat im betreffenden Unterrichtsgegenstand jene Bildungs- und Lehraufgaben sowie Lehrstoffe zu umfassen, die am Beiblatt zum Semesterzeugnis benannt wurden.
-(6) Die Beurteilung der Leistungen des Schülers bei der Semesterprüfung erfolgt durch den Prüfer. Sie ist sodann unter Einbeziehung der im Semester in allen Kompetenzbereichen erbrachten Leistungen höchstens mit „Befriedigend“ als Leistungsbeurteilung für das betreffende Semester festzusetzen; diese Einschränkung gilt nicht für Semesterprüfungen nach unverschuldet nicht absolvierten Nachtragsprüfungen. § 18 Abs. 2 bis 8, Abs. 10 sowie Abs. 12 mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt, findet Anwendung. Bei positiver Beurteilung verliert das betreffende Semesterzeugnis seine Gültigkeit; es ist einzuziehen und ein neues Semesterzeugnis auszustellen.
-(7) Wegen vorgetäuschter Leistungen nicht beurteilte oder mit „Nicht genügend“ beurteilte Semesterprüfungen dürfen zwei Mal, in höchstens drei Pflichtgegenständen drei Mal, Semesterprüfungen hinsichtlich des Sommersemesters der letzten Schulstufe jedoch nur ein Mal, wiederholt werden. Die vorstehenden Abs. finden Anwendung. Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zu Terminverlust.
-(8) Der Prüfer hat Aufzeichnungen über den Verlauf der Semesterprüfung, insbesondere über die gestellten Fragen und die Beurteilung einschließlich der zur Beurteilung führenden Erwägungen zu führen.
+§ 23a. (1) Schülerinnen und Schüler der semestrierten Oberstufe, die ab der 10. Schulstufe in einem oder in mehreren Pflichtgegenständen oder Freigegenständen in einem Semester nicht oder mit „Nicht genügend“ beurteilt wurden, sind berechtigt, in diesen Unterrichtsgegenständen eine Semesterprüfung abzulegen. Eine einen Pflichtgegenstand betreffende Semesterprüfung, die nicht oder mit „Nicht genügend“ beurteilt wurde, darf ein Mal wiederholt werden. Eine einen Freigegenstand betreffende Semesterprüfung darf nicht wiederholt werden, es gilt § 12 Abs. 4 sinngemäß.
+(2) Prüferin oder Prüfer der Semesterprüfung sowie der Wiederholung derselben ist die den Unterrichtsgegenstand zuletzt unterrichtende Lehrperson oder eine von der Schulleitung (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellende fachkundige Lehrperson.
+(3) Semesterprüfungen sowie deren einmalige Wiederholung sind auf Antrag der Schülerin oder des Schülers anzuberaumen. Die Prüfungstermine für die Semesterprüfungen (einschließlich deren Wiederholung) sind von der Prüferin oder vom Prüfer festzulegen. Semesterprüfungen sind spätestens an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen des jeweiligen Schuljahres, deren Wiederholung bis spätestens vier Wochen nach dem letzten Tag der Wiederholungsprüfungen abzulegen, wobei Wiederholungen frühestens zwei Wochen nach der zuletzt abgelegten Prüfung anzuberaumen sind. Die Schülerin oder der Schüler darf bis zur Ablegung der Semesterprüfung am Unterricht der höheren Schulstufe teilnehmen.
+(4) Semesterprüfungen in der semestrierten Oberstufe (einschließlich deren Wiederholung) sind dem die Semesterprüfung betreffenden Semester zuzurechnen. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verlängert den Zeitraum für die Ablegung der im betreffenden Semester oder in den betreffenden Semestern durchzuführenden Semesterprüfungen oder deren Wiederholung.
+(5) In der letzten Schulstufe sind Semesterprüfungen sowie deren einmalige Wiederholung über das Wintersemester bis zur Beurteilungskonferenz (§ 20 Abs. 6), Semesterprüfungen hinsichtlich des Sommersemesters im Zeitraum zwischen der Beurteilungskonferenz und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abzulegen; eine einmalige Wiederholung der Semesterprüfungen über das Sommersemester kann an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abgehalten werden.
+(6) Die Aufgabenstellungen sowie die Prüfungsformen sind durch die Prüferin oder den Prüfer festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur im Fall lehrplanmäßig vorgesehener Schularbeiten zulässig ist. Mündliche und graphische Prüfungen haben so lange zu dauern, wie für die Gewinnung einer sicheren Beurteilung erforderlich ist, höchstens jedoch 30 Minuten. Praktische Prüfungen haben bis zu 300 Minuten zu dauern. Schriftliche Prüfungen haben höchstens 50 Minuten, im Fall lehrplanmäßig vorgesehener Schularbeiten mindestens 50 Minuten, jedoch nicht länger als die längste Schularbeit zu dauern.
+(7) Die Semesterprüfung hat im betreffenden Unterrichtsgegenstand jene Bildungs- und Lehraufgaben sowie Lehrstoffe zu umfassen, die am Beiblatt zum Semesterzeugnis benannt wurden.
+(8) Die Beurteilung der Leistungen der Schülerin oder des Schülers bei der Semesterprüfung erfolgt durch die Prüferin oder den Prüfer. Sie ist sodann unter Einbeziehung der im Semester in allen Kompetenzbereichen erbrachten Leistungen höchstens mit „Befriedigend“ als Leistungsbeurteilung für das betreffende Semester festzusetzen; diese Einschränkung gilt nicht für Semesterprüfungen nach unverschuldet nicht absolvierten Nachtragsprüfungen oder für Semesterprüfungen über praktische Unterrichtsgegenstände bei unverschuldetem Versäumen der Stundenzahl gemäß § 20 Abs. 4. § 18 Abs. 2 bis 8, 10 und 12 ist anzuwenden, und zwar Abs. 12 dritter Satz mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt.. Bei positiver Beurteilung verliert das betreffende Semesterzeugnis seine Gültigkeit; es ist einzuziehen und ein neues Semesterzeugnis auszustellen.
+(9) Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zu Terminverlust.
+(10) Die Prüferin oder der Prüfer hat Aufzeichnungen über den Verlauf der Semesterprüfung, insbesondere über die gestellten Fragen und die Beurteilung einschließlich der zur Beurteilung führenden Erwägungen zu führen.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40169447","since":"2017-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 23b","id":"NOR40230621","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
-**Begabungsförderung – Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
-§ 23b. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen sind auf Antrag berechtigt, über einzelne Pflichtgegenstände (ausgenommen der Pflichtgegenstand „Bewegung und Sport“) der beiden folgenden Semester Semesterprüfungen zu absolvieren.
+**Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
+§ 23b. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen sind auf Antrag berechtigt, über einzelne Pflichtgegenstände (ausgenommen der Pflichtgegenstand „Bewegung und Sport“) der beiden folgenden Semester Semesterprüfungen zu absolvieren (Begabungsförderung).
 (2) Prüfer ist ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer.
 (3) Die Prüfungstermine sind auf Antrag des Schülers vom Prüfer anzuberaumen.
 (4) Die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände hat sämtliche Bildungs- und Lehraufgaben sowie Lehrstoffe des betreffenden Unterrichtsgegenstandes zu umfassen.
@@ -523,7 +522,7 @@ abzuhalten. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verl
 - 7. die Beurteilung der Leistungen bei der Prüfung sowie
 - 8. Ort und Datum der Ausstellung, Unterschrift des Prüfers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
 (7) Wegen vorgetäuschter Leistungen nicht oder mit „Nicht genügend“ beurteilte Semesterprüfungen über noch nicht besuchte Unterrichtsgegenstände dürfen nicht wiederholt werden. Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zum Verlust des Rechts auf Ablegung der Semesterprüfung.
-(8) § 18 Abs. 2 bis 8, Abs. 10 sowie Abs. 12 mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt, sowie § 23a Abs. 4 und 8 findet Anwendung.
+(8) § 18 Abs. 2 bis 8, Abs. 10 sowie Abs. 12 mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt, sowie § 23a Abs. 6 und 10 findet Anwendung.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40196948","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -533,7 +532,7 @@ abzuhalten. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verl
 (2) Wenn nicht schulpflichtige außerordentliche Schülerinnen oder Schüler innerhalb der ersten beiden Monate beantragen, dass ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden oder dass, falls eine entsprechende Festlegung gemäß § 18a Abs. 1 erster Satz getroffen wurde, eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, sind die §§ 17 bis 21 und § 23 anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen bzw. die Information über die Lern- und Entwicklungssituation zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40212061","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40235412","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -582,7 +581,7 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 (3) Entscheidungen über Ansuchen auf Grund der Abs. 1 und 2 sind den Schülern unverzüglich unter Angabe der Gründe und, sofern dem Ansuchen nicht vollinhaltlich stattgegeben wurde, der Belehrung über die Widerspruchsmöglichkeit bekannt zu geben.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40136255","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 26b","id":"NOR40230622","since":"2021-09-01"} -->
 
 **Begabungsförderung – Überspringen einzelner Unterrichtsgegenstände**
 § 26b. (1) Schüler der 10. oder einer höheren Schulstufe an zumindest dreijährigen mittleren oder höheren Schulen, die über einen oder mehrere Unterrichtsgegenstände Semesterprüfungen gemäß § 23b erfolgreich abgelegt haben, sind nach Maßgabe der organisatorischen Möglichkeiten auf Ansuchen berechtigt, im folgenden Semester den oder die betreffenden Unterrichtsgegenstände im entsprechend höheren Semester zu besuchen.
@@ -598,7 +597,7 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 - 8. Ort und Datum der Ausstellung, Unterschrift des Lehrers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR40136256","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 26c","id":"NOR40230623","since":"2021-09-01"} -->
 
 **Begabungsförderung – Zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester**
 § 26c. (1) Nach Maßgabe der organisatorischen Möglichkeiten kann für Schüler der 10. oder einer höheren Schulstufe von zumindest dreijährigen mittleren oder höheren Schulen die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester auf Ansuchen ermöglicht werden.
@@ -651,8 +650,22 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (7) Für die Aufnahme in eine Sonderschule nach dem Besuch einer Volksschule oder einer Mittelschule und für die Aufnahme in die Volksschule oder die 2. bis 4. Stufe der Mittelschule nach dem Besuch einer Sonderschule mit eigenem Lehrplan hat die Schulbehörde im Verfahren nach § 8 bzw. § 8a des Schulpflichtgesetzes 1985 auf Grund der Leistungen des Schülers festzustellen, welche Stufe der aufnehmenden Schulart zu besuchen ist. Zeugnisse von Sonderschulen, in denen der Lehrplan der Volksschule, der Mittelschule oder der Polytechnischen Schule angewendet wird, sind für den Übertritt in eine andere Schulart wie Zeugnisse der Volksschule, der Mittelschule oder der Polytechnischen Schule zu werten.
 (8) Der Übertritt in die Polytechnische Schule aus einer mittleren oder höheren Schule ist während des Schuljahres nur bis zum 31. Dezember zulässig.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40230637","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
+
+**Wechsel von der semestrierten Oberstufe**
+§ 30. (1) Wechselt eine Schülerin oder ein Schüler einer Schule (Schulart, Schulform oder Fachrichtung), einer Klasse oder eines Jahrganges, in der oder dem die semestrierte Oberstufe geführt wird, aufgrund einer Wiederholung, eines Schulwechsels oder eines Übertrittes (§§ 29, 31) in eine Schule (Schulart, Schulform oder Fachrichtung), eine Klasse oder einen Jahrgang, in der die semestrierte Oberstufe nicht geführt wird, sind für diese Schülerin oder diesen Schüler an der aufnehmenden Schule die Bestimmungen über die semestrierte Oberstufe nicht anzuwenden und erfolgt dieser Wechsel nach Maßgabe der folgenden Absätze.
+(2) Ist eine Schülerin oder ein Schüler berechtigt, über einen oder mehrere Pflichtgegenstände Semesterprüfungen abzulegen oder diese zu wiederholen (§ 23a Abs. 1), kann die Schülerin oder der Schüler im Fall eines Schulwechsels oder eines Übertrittes (§§ 29, 31) an der aufnehmenden Schule bis zum 30. November desselben Kalenderjahres eine Prüfung nach den auf die Semesterprüfung anzuwendenden Grundsätzen über den Ablauf der Prüfung (§ 23a Abs. 6, 7, 9 und 10) über diesen Pflichtgegenstand ablegen (Ausgleichsprüfung). Für den Schulwechsel oder den Übertritt in eine höhere Schulstufe gilt § 29 Abs. 2 sinngemäß mit der Maßgabe, dass die Schülerin oder der Schüler bis zur Ablegung der Ausgleichsprüfung am Unterricht der höheren Schulstufe teilnehmen darf.
+(3) Wurde in der semestrierten Oberstufe noch keine Semesterprüfung über den betreffenden Pflichtgegenstand abgelegt, darf die Ausgleichsprüfung in der ganzjährigen Oberstufe einmal wiederholt werden. Prüferin oder Prüfer der Ausgleichsprüfung und der Wiederholung derselben ist eine oder ein von der Schulleitung zu bestimmende den betreffenden Unterrichtsgegenstand unterrichtende Lehrerin oder unterrichtender Lehrer.
+(4) Im Fall eines Schulwechsels oder eines Übertrittes in der letzten Schulstufe innerhalb des Unterrichtsjahres ist die Ausgleichsprüfung spätestens zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung abzulegen, wobei eine nicht oder mit „Nicht genügend“ beurteilte Ausgleichsprüfung in den für die Wiederholungsprüfung (§ 23) vorgesehenen Tagen des darauffolgenden Schuljahres einmal wiederholt werden kann.
+(5) Im Falle eines Schulwechsels oder Übertritts (§§ 29, 31) innerhalb eines Unterrichtsjahres ist § 22a Abs. 7 anzuwenden. Die in dieser Schulbesuchsbestätigung oder im Semesterzeugnis über das Wintersemester ausgewiesenen Leistungen sind an der aufnehmenden Schule im Rahmen der Leistungsbeurteilung gemäß § 20 Abs. 1 zu berücksichtigen, eine allfällige Wiederholungsprüfung über die betreffende Schulstufe hat jedoch den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu umfassen (§ 23 Abs. 5). Hat eine Schülerin oder ein Schüler über einzelne Pflichtgegenstände gemäß § 23b bereits Semesterprüfungen abgelegt, gilt § 11 Abs. 6a sinngemäß.
+(6) Semesterprüfungen nach § 23a Abs. 3 dritter Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, die nach dieser Bestimmung zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abzulegen wären, werden zu Ausgleichsprüfungen, die nicht wiederholt werden können. Diese sind
+- 1. im Fall eines Wiederholens einer Schulstufe an derselben Schule innerhalb des zu wiederholenden Schuljahres abzulegen,
+- 2. im Fall eines Schulwechsels oder eines Übertrittes (§§ 29, 31) innerhalb des Unterrichtsjahres im selben oder im darauffolgenden Unterrichtsjahr, im Falle eines Schulwechsels oder Übertrittes am Ende des Unterrichtsjahres jedenfalls aber im auf den Schulwechsel oder auf den Übertritt folgenden Unterrichtsjahr abzulegen. Die Ausgleichsprüfung kann im Falle eines Schulwechsels am Ende eines Unterrichtsjahres auch an den für die Wiederholungsprüfung (§ 23) vorgesehenen Tagen des nächstfolgenden Unterrichtsjahres abgelegt werden.
+Erfolgt ein Schulwechsel oder ein Übertritt in der letzten Schulstufe, ist die Ausgleichsprüfung spätestens zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung abzulegen, Im Fall eines Schulwechsels oder Übertrittes ist die Ausgleichsprüfung jedenfalls an der aufnehmenden Schule abzulegen.
+
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12121773","since":"1989-06-03"} -->
+<!-- {"label":"§ 30a","id":"NOR40235398","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Übertritt von Schülern allgemeinbildender höherer Schulen in eine andere Form**
 § 30a. Für den Übertritt von Schülern allgemeinbildender höherer Schulen in die nächsthöhere Stufe einer anderen Form gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind und eine Aufnahmsprüfung in Werkerziehung (einschließlich Technisches Werken und Textiles Werken) dann entfällt, wenn keiner dieser Pflichtgegenstände in einer höheren Stufe der angestrebten Form als Pflichtgegenstand zu besuchen ist.
@@ -730,7 +743,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40212103","since":"2019-01-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40230624","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -741,7 +754,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 - d) mit dem Zeitpunkt, in dem feststeht, daß ein Schüler im Falle des Weiterbesuches die gemäß § 32 zulässige Höchstdauer des Schulbesuches überschreitet;
 - e) mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 49) oder eines Widerrufes der vorzeitigen Aufnahme in die Volksschule bzw. der Abmeldung vom Besuch der 1. Schulstufe (§ 7 Abs. 8 des Schulpflichtgesetzes 1985);
 - f) wenn er die 1. Stufe einer berufsbildenden mittleren oder höheren Schule mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat;
-- g) wenn er als Schüler einer zumindest dreijährigen mittleren oder höheren Schule in mehr als drei Pflichtgegenständen der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a Abs. 3 dritter Satz eine Semesterprüfung (bis zu dritte Wiederholung) zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abzulegen hätte.
+- g) wenn eine Ausgleichsprüfung gemäß § 30 Abs. 6 nicht innerhalb der festgesetzten Fristen abgelegt wird oder die letztmögliche Wiederholung der Ausgleichsprüfung gemäß § 30 Abs. 6 nicht oder mit „Nicht genügend“ beurteilt wird.
 (3) Der Zeitpunkt und der Grund der Beendigung des Schulbesuches sind auf dem Jahreszeugnis (§ 22 Abs. 1) oder dem Semesterzeugnis (§ 22a Abs. 1), wenn jedoch das Ende des Schulbesuches nicht mit dem Abschluß einer Schulstufe zusammenfällt, auf der Schulbesuchsbestätigung (§ 22 Abs. 10) ersichtlich zu machen.
 (4) Wenn ein Schüler den Besuch einer allgemeinbildenden höheren Schule gemäß Abs. 2 lit. d beendet, darf er in eine andere allgemeinbildende höhere Schule nicht aufgenommen werden, ausgenommen in ein Aufbaugymnasium oder realgymnasium. Die erwähnte Ausnahme findet jedoch auf Schüler, die die zulässige Höchstdauer des Schulbesuches in einem Aufbaugymnasium oder realgymnasium überschreiten, keine Anwendung.
 (5) Wenn ein Schüler den Besuch einer berufsbildenden mittleren oder höheren Schule gemäß Abs. 2 lit. d und f beendet, darf er in eine Schule gleicher Fachrichtung nicht aufgenommen werden.
@@ -821,7 +834,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Ein nicht gerechtfertigtes Fernbleiben von einer Vorprüfung, einem Prüfungsgebiet der Klausurprüfung oder einer oder mehrerer Teilprüfungen der mündlichen Prüfung oder der Wiederholung der Vorprüfung, einer Klausurprüfung oder einer Teilprüfung der mündlichen Prüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zum Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) für das betreffende Prüfungsgebiet oder die betreffende Teilprüfung bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40225179","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40235400","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -837,7 +850,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40230628","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40235401","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
 § 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Teilprüfungen sowie der Prüfungsgebiete der Vorprüfung sind auf Grund von begründeten Anträgen der Prüfer von der jeweiligen Prüfungskommission der Vorprüfung (§ 35 Abs. 1 und 3) zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie Beurteilung der Prüfungsgebiete der Vorprüfung).
@@ -1294,7 +1307,7 @@ Das Schulforum von Schulen, die an einem Schulcluster beteiligt sind, kann besch
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40203774","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40235404","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Schulgemeinschaftsausschuss**
 § 64. (1) In den Polytechnischen Schulen, in den Sonderschulen, die nach dem Lehrplan der Polytechnischen Schule geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1492,7 +1505,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 (4) Zu Zwecken der Kommunikation und Beratung, der Unterrichtsgestaltung, einschließlich der individuellen Lernbegleitung, der Leistungsfeststellung und Leistungsbeurteilung, für Beratungen schulpartnerschaftlicher Gremien und zur Information von Schülerinnen und Schülern, Studierenden und Erziehungsberechtigten dürfen Schulverwaltung, Schulleitungen und Lehrpersonen private Kontaktdaten von Schülerinnen und Schülern und Erziehungsberechtigten verarbeiten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40212117","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 71","id":"NOR40230631","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
@@ -1504,7 +1517,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - e) dass der Schüler auf der nächsten Schulstufe gemäß einem anderen Leistungsniveau unterrichtet wird (§ 31b Abs. 7),
 - f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
 - g) dass dem Ansuchen gemäß § 26a nicht vollinhaltlich stattgegeben wurde,
-- h) dass die letztmögliche Wiederholung einer Semesterprüfung (§ 23a) nicht bestanden worden ist,
+- h) dass der letztmögliche Antritt zu einer Ausgleichsprüfung gemäß § 30 Abs. 6 nicht bestanden worden ist,
 ist ein Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit EMail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat den Widerspruch unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der zuständigen Schulbehörde vorzulegen.
 (2a) Mit Einbringen des Widerspruches tritt die (provisoriale) Entscheidung der Organe in den Angelegenheiten des § 70 Abs. 1 und des § 71 Abs. 2 außer Kraft. In diesen Fällen hat die zuständige Schulbehörde das Verwaltungsverfahren einzuleiten und die Entscheidung mit Bescheid zu treffen.
 (3) Die Frist für die Einbringung des Widerspruchs beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
@@ -1849,7 +1862,7 @@ Anwendung.
 § 82d. Auf Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen (einschließlich allfälliger Zusatzprüfungen), hinsichtlich derer die Zulassung zum Haupttermin 2015 oder zu einem der nachfolgenden Termine bis einschließlich dem gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2017 erfolgt, sind abweichend von § 42 die am 31. August 2010 für abschließende Prüfungen geltenden Bestimmungen dieses Bundesgesetzes sowie die zu diesem Zeitpunkt geltenden Verordnungen anzuwenden.
 
 ## § 82e
-<!-- {"label":"§ 82e","id":"NOR40230633","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 82e","id":"NOR40235406","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Übergangsrecht betreffend die neue Oberstufe**
 § 82e. (1) Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 82 Abs. 5s die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
