@@ -505,7 +505,7 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40235792","since":"2021-07-07","amended_by":"BGBl. I Nr. 124/2021"} -->
+<!-- {"label":"§ 38a","id":"NOR40235793","since":"2021-09-01","amended_by":"BGBl. I Nr. 124/2021"} -->
 
 **Betretungs- und Annäherungsverbot zum Schutz vor Gewalt**
 § 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit, insbesondere in einer Wohnung, in der ein Gefährdeter wohnt, begehen werde (Gefährder), das Betreten einer Wohnung, in der ein Gefährdeter wohnt, samt einem Bereich im Umkreis von hundert Metern zu untersagen (Betretungsverbot). Mit dem Betretungsverbot verbunden ist das Verbot der Annäherung an den Gefährdeten im Umkreis von hundert Metern (Annäherungsverbot).
@@ -1268,7 +1268,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40217793","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 84","id":"NOR40229129","since":"2021-09-01","amended_by":"BGBl. I Nr. 144/2020"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
@@ -1285,7 +1285,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (1b) Ein Gefährder (§ 38a), der
 - 1. den vom Betretungsverbot gemäß § 38a umfassten Bereich betritt,
 - 2. sich sonst trotz Annäherungsverbots gemäß § 38a einem Gefährdeten annähert,
-(Anm.: Z 3 tritt mit 1.9.2021 in Kraft)
+- 3. einer Verpflichtung gemäß § 38a Abs. 8 zur Kontaktaufnahme mit einer Beratungsstelle für Gewaltprävention oder zur (aktiven) Teilnahme an einer Gewaltpräventionsberatung nicht nachkommt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 5 000 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 oder 1b auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
