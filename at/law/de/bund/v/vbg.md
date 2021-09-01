@@ -1707,7 +1707,7 @@ an Dienstleistung entfallen.
 § 46d. Der mit Leitungsaufgaben teilbetrauten Vertragslehrperson (§ 45b Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 46a Abs. 10 oder § 46b und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 46e
-<!-- {"label":"§ 46e","id":"NOR40230383","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 46e","id":"NOR40230384","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fächervergütung**
 § 46e. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -1938,20 +1938,20 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40206304","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 48n","id":"NOR40230396","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
 (2) Auf die Vertragshochschullehrperson sind mit folgenden Maßgaben anzuwenden:
 - 1. § 5 Abs. 1 in Verbindung mit den §§ 45a und 45b BDG 1979 (Mitarbeitergespräch, Teamarbeitsbesprechung) mit der Maßgabe, dass als Vorgesetzte oder Vorgesetzter je nach organisatorischer Zuordnung neben der Institutsleiterin oder dem Institutsleiter auch die Vizerektorin, der Vizerektor, die Rektorin oder der Rektor in Betracht kommt;
 - 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist;
-- 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; der Verbrauch der Urlaubsstunden ist nur in ganzen Tagen zulässig, einem Urlaubstag entsprechen dabei acht Stunden;
+- 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; einem Urlaubstag entsprechen dabei acht Stunden;
 - 4. § 20 mit der Maßgabe, dass § 47a, § 48 Abs. 1, Abs. 2 dritter Satz, Abs. 2a erster und zweiter Satz und Abs. 3 bis 6, die §§ 48a bis 48e und § 49 BDG 1979 nicht anzuwenden sind;
 - 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 91d vorgesehen sind.
 (3) Auf Vertragshochschullehrpersonen ist § 83 Abs. 3 (Lehrervermittlungs- und Austauschprogramm) anzuwenden.
 (4) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die überwiegend in der Fortbildung eingesetzt sind, darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn dies aus Gründen, die in der fachlichen Spezialisierung in Verbindung mit dem Bedarf gelegen sind, erforderlich ist.
 (5) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen der Entlohnungsgruppen ph 2 und ph 3 darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn die Vertragshochschullehrperson überwiegend für die Begleitung von Schulentwicklungsprozessen verwendet wird.
-(6) Für Zeiträume, die vor dem 1. September 2021 liegen, darf bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die vor dem 1. September 2012 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) aus besonderen fachlichen oder organisatorischen Gründen unterschritten werden.
+(Anm.: Abs. 6 tritt mit Ablauf des 31.8.2021 außer Kraft)
 (7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
 ## § 48o
@@ -1977,7 +1977,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 
 ## § 48p
-<!-- {"label":"§ 48p","id":"NOR40230397","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48p","id":"NOR40230398","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Lehrvergütung**
 § 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
@@ -3812,7 +3812,7 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 (2) § 90d Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 90o
-<!-- {"label":"§ 90o","id":"NOR40230544","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90o","id":"NOR40230545","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Jahresentlohnung des Entlohnungsschemas II L**
 § 90o. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -4778,7 +4778,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40212540","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40230554","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Anlage 2 zu § 38**
 (1) Das Lehramtsstudium im Bereich der Allgemeinbildung hat einen Arbeitsaufwand von zumindest 300 ECTS-Anrechnungspunkte zu umfassen. Davon abweichend hat das Lehramtsstudium im Bereich der Berufsbildung in den dafür festgelegten Einsatzbereichen zumindest 240 ECTS-Anrechnungspunkte zu umfassen.
@@ -4793,6 +4793,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 - 2. pro Unterrichtsgegenstand im Ausmaß von 95 bis 115 ECTS-Anrechnungspunkten für unterrichtsgegenstandsbezogene Fachwissenschaften und Fachdidaktik bzw. für mehr als zwei sich gegenseitig inhaltlich überschneidende Unterrichtsgegenstände (kohärentes Fächerbündel) im Ausmaß von 190 bis 230 ECTS-Anrechnungspunkten, wobei der Anteil der Fachdidaktik vom Gesamtausmaß der unterrichtsgegenstandsbezogenen Fachwissenschaften und Fachdidaktik zumindest 20 % zu umfassen hat, oder
 - 3. statt des zweiten Unterrichtsgegenstandes eine pädagogische Spezialisierung im Umfang von 95 bis 115 ECTS-Anrechnungspunkte sowie
 - 4. die Absolvierung von pädagogisch-praktischen Studienanteilen im Gesamtstudium im Ausmaß von zumindest 40 ECTS-Anrechnungspunkten.
+(4a) Bei einem Wechsel der Hochschule oder der Universität während eines Studiums können die in Abs. 3 Z 1 bis 4 oder Abs. 4 Z 1 bis 4 festgelegten ECTS-Anrechnungspunkte um bis zu 10 ECTS-Anrechnungspunkte unterschritten werden. Das Gesamtausmaß der für die Absolvierung des Lehramtsstudiums vorgesehenen ECTS-Anrechnungspunkte ändert sich dadurch nicht.
 (5) Im Rahmen der allgemeinen bildungswissenschaftlichen Grundlagen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind nachweislich angemessene Kenntnisse über jedenfalls folgende Wissensgebiete zu erwerben:
 - 1. Erziehungs- und bildungswissenschaftliche Grundlagen,
 - 2. Bildung in Österreich und ihre Organisation (Schule und andere Bildungsorganisationen),
