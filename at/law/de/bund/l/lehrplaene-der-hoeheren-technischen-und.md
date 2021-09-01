@@ -304,6 +304,135 @@ Siehe die Bekanntmachung BGBl. Nr. 467/1988.
 Siehe die Bekanntmachung BGBl. II Nr. 194/2014.
 **VI. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände**
+**ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen, und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen, fächerübergreifende Projekte sind erwünscht.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung
 **DEUTSCH**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -1727,7 +1856,7 @@ Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befä
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie2, Geschichte und Politische Bildung | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -1833,6 +1962,7 @@ ______________________
 9 Mit Übungen in elektronischer Datenverarbeitung im I. und II. Jahrgang jeweils vier Wochenstunden, im III. und V. Jahrgang jeweils drei Wochenstunden und im IV. Jahrgang zwei Wochenstunden. Mit Übungen im Laboratorium im III. bis V. Jahrgang jeweils drei Wochenstunden.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -2022,7 +2152,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -4901,7 +5031,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik13 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -4999,6 +5129,7 @@ __________________
 10 Mit Übungen im V. Jahrgang im Ausmaß der in Klammern beigefügten Wochenstunden, davon Übungen im Laboratorium im Ausmaß von einer Wochenstunde.
 11 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 12 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+13 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -5197,7 +5328,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -7302,7 +7433,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -7363,6 +7494,7 @@ ______________________________
 9 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß von vier Wochenstunden im II. Jahrgang.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -7462,7 +7594,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -9393,7 +9525,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung1 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -9509,6 +9641,7 @@ ___________________________________
 9 Mit Übungen im Laboratorium der in Klammern angeführten Wochenstunden.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -9668,7 +9801,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -11064,7 +11197,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -11110,6 +11243,7 @@ __________________________
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -11179,7 +11313,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -13352,7 +13486,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 3 | 3 | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -13407,6 +13541,7 @@ _________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der im Abschnitt A. und B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -13471,7 +13606,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **3. ENGLISCH1**
 Siehe Anlage 1 mit dem Hinweis, dass im Bereich der Bildungs- und Lehraufgaben sowie des Lehrstoffes insbesondere auf Themen und Anforderungen der Flugtechnik und des Flugverkehrs einzugehen ist.
@@ -14539,7 +14674,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -14589,6 +14724,7 @@ ________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -14664,7 +14800,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, „Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, „Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -15777,7 +15913,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -15824,6 +15960,7 @@ _________________________
 9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -15890,7 +16027,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -17311,7 +17448,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -17380,6 +17517,7 @@ ________________________
 8 Mit Übungen im Laboratorium im Ausmaß von je drei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -17522,7 +17660,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -18727,7 +18865,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -18795,6 +18933,7 @@ _________________________
 8 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 bis B.2 angeführten Pflichtgegenständen.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -18911,7 +19050,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -20381,7 +20520,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -20432,6 +20571,7 @@ ________________________
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der Wochenstundenzahlen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -20492,7 +20632,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, “Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, “Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -21467,7 +21607,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -21517,6 +21657,7 @@ ____________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -21573,7 +21714,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -22606,7 +22747,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -22655,6 +22796,7 @@ __________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -22711,7 +22853,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -23653,7 +23795,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik13 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -23788,6 +23930,7 @@ ________________________
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der angeführten Wochenstunden.
 12 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+13 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -23982,7 +24125,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, “Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“.
+„Deutsch“, “Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -27385,7 +27528,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -27446,6 +27589,7 @@ ________________________________
 8 Im Rahmen der schulautonomen Vertiefung sind bis zu zwei Pflichtgegenstände auszuwählen, wobei das Höchstausmaß von vier Stunden nicht überschritten werden darf. Mit Übungen im Ausmaß der in Klammern angeführten Wochenstunden.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -27514,7 +27658,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -28727,7 +28871,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -28811,6 +28955,7 @@ _____________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A., B. bzw. B.1 bis B.5 angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -28864,7 +29009,7 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -30579,7 +30724,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -30627,6 +30772,7 @@ __________________________
 9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -30687,7 +30833,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, Wirtschaft und Recht“, „Naturwissenschaften“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, Wirtschaft und Recht“, „Naturwissenschaften“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -31952,7 +32098,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 3 | 3 | 2 | 2 | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -32001,6 +32147,7 @@ ___________________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 6 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -32055,7 +32202,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Bewegung und Sport“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Bewegung und Sport“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -33968,7 +34115,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik14 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -34028,6 +34175,7 @@ __________________________
 11 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 12 Gemäß Stundentafel gemäß Z 1.
 13 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel gemäß Z 1.
+14 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -34088,7 +34236,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -36234,7 +36382,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -36283,6 +36431,7 @@ _________________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Religion | 2 | (III) |
@@ -36354,7 +36503,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -37339,7 +37488,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -37387,6 +37536,7 @@ __________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. und B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -37465,7 +37615,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -38545,7 +38695,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -38594,6 +38744,7 @@ _________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -38669,7 +38820,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -39660,7 +39811,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang | Summe |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -39708,6 +39859,7 @@ _________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -39773,7 +39925,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -40719,7 +40871,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -40768,6 +40920,7 @@ ___________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der im Abschnitt A. und B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -40839,7 +40992,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -43000,7 +43153,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik15 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -43059,6 +43212,7 @@ ______________________
 12 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 13 Gemäß Stundentafel gemäß Z 1.
 14 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel gemäß Z 1.
+15 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **I. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -43120,7 +43274,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -44146,7 +44300,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik14 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -44205,6 +44359,7 @@ _____________________
 11 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 12 Gemäß Stundentafel gemaß Z 1.
 13 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel gemäß Z 1.
+14 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -44267,7 +44422,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 in der geltenden Fassung.
@@ -45388,7 +45543,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik15 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -45447,6 +45602,7 @@ ______________________
 12 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 13 Gemäß Stundentafel gemäß Z 1.
 14 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel gemäß Z 1.
+15 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -45491,7 +45647,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übungen**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“:
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe Anlage 1 mit den folgenden Ergänzungen:
