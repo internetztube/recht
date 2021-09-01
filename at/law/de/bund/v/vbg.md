@@ -1714,6 +1714,7 @@ an Dienstleistung entfallen.
 - 1. in der Sekundarstufe 1 in Unterrichtsgegenständen verwendet werden, die gemäß BLVG in die Lehrverpflichtungsgruppe I oder II eingereiht sind sowie an der Berufsschule für Uhrmacher in Karlstein in den Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache verwendet werden (Fächervergütung C),
 - 2. in der Sekundarstufe 2 in Unterrichtsgegenständen verwendet werden, die gemäß BLVG in die Lehrverpflichtungsgruppe I oder II eingereiht sind (Fächervergütung A) oder
 - 3. in der Sekundarstufe 2 in Unterrichtsgegenständen verwendet werden, die gemäß BLVG in die Lehrverpflichtungsgruppe III eingereiht sind (Fächervergütung B).
+(1a) Abweichend von Abs. 1 gebührt Vertragsbediensteten im Pädagogischen Dienst an einer der Pädagogischen Hochschule eingegliederten Praxisschule eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung in der Sekundarstufe 1 in den Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache verwendet werden (Fächervergütung C).
 (2) Die Vergütung beträgt je gemäß Lehrfächerverteilung regelmäßig zu erbringender Wochenstunde
 - 1. als Fächervergütung C: 27,9 €,
 - 2. als Fächervergütung A: 35,8 €,
@@ -1987,7 +1988,8 @@ bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochs
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
 (4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
-(5) Bei Vertragshochschullehrpersonen der Entlohnungsgruppen ph 1 und ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 48h Abs. 3 wahrzunehmen haben, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(5) Bei Vertragshochschullehrpersonen der Entlohnungsgruppen ph 1 und ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 48h Abs. 3 wahrzunehmen haben sowie bei Vertragshochschullehrpersonen, die überwiegend in der Fortbildung gemäß § 48n Abs. 4 eingesetzt sind oder die überwiegend für die Begleitung von Schulentwicklungsprozessen gemäß § 48n Abs. 5 verwendet werden, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(5a) Endet ein Dienstverhältnis einer Vertragshochschullehrperson während eines Studienjahres und hat diese Vertragshochschullehrperson danach Anspruch auf eine Alterspension, reduzieren sich die in Abs. 1, 4 und 5 genannten Zahlen von Lehrveranstaltungsstunden um 8,33 vH je gesamtes Monat, in dem sich die Vertragshochschullehrperson nicht mehr im Dienststand befindet.
 (6) Auf Vertragshochschullehrpersonen mit herabgesetzter Wochendienstzeit, in Teilbeschäftigung oder Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
 (7) Lehrveranstaltungsstunden an der Praxisschule (§ 48n Abs. 6) sind für den Anspruch auf die Lehrvergütung nicht zu berücksichtigen.
 
@@ -3815,16 +3817,10 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 <!-- {"label":"§ 90o","id":"NOR40230545","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Jahresentlohnung des Entlohnungsschemas II L**
-§ 90o. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
-| in der Entlohnungs- gruppe | für Unterrichtsgegenstände der Lehrverpflichtungsgruppe | für jede Jahreswochenstunde Euro |
+§ 90o. (1) Die Jahresentlohnung der Vertragslehrpersonen des Entlohnungsschemas II L in der Entlohnungsgruppe l 1 beträgt für jede Jahreswerteinheit 62,59 % des Referenzbetrages gemäß § 3 Abs. 4 GehG.
+(2) Die Jahresentlohnung der Vertragslehrpersonen des Entlohnungsschemas II L in den übrigen Entlohnungsgruppen beträgt:
+| in der Entlohnungs- gruppe | für jede Jahreswochenstunde Euro |
 | l ph | 2 600,4 |
-| I | 1 995,6 |
-| II | 1 888,8 |
-| III | 1 795,2 |
-| l 1 | IV | 1 561,2 |
-| IV a | 1 633,2 |
-| IV b | 1 670,4 |
-| V | 1 496,4 |
 | l 2a 2 | 1 321,2 |
 | l 2a 1 | 1 237,2 |
 | l 2b 1 | 1 094,4 |
