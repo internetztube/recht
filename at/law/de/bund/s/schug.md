@@ -587,8 +587,8 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR40230622","since":"2021-09-01"} -->
 
-**Begabungsförderung – Überspringen einzelner Unterrichtsgegenstände**
-§ 26b. (1) Schüler der 10. oder einer höheren Schulstufe an zumindest dreijährigen mittleren oder höheren Schulen, die über einen oder mehrere Unterrichtsgegenstände Semesterprüfungen gemäß § 23b erfolgreich abgelegt haben, sind nach Maßgabe der organisatorischen Möglichkeiten auf Ansuchen berechtigt, im folgenden Semester den oder die betreffenden Unterrichtsgegenstände im entsprechend höheren Semester zu besuchen.
+**Überspringen einzelner Unterrichtsgegenstände**
+§ 26b. (1) Schüler der 10. oder einer höheren Schulstufe an zumindest dreijährigen mittleren oder höheren Schulen, die über einen oder mehrere Unterrichtsgegenstände Semesterprüfungen gemäß § 23b erfolgreich abgelegt haben, sind nach Maßgabe der organisatorischen Möglichkeiten auf Ansuchen berechtigt, im folgenden Semester den oder die betreffenden Unterrichtsgegenstände im entsprechend höheren Semester zu besuchen (Begabungsförderung).
 (2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
 (3) Die im Rahmen des Unterrichtsbesuches erbrachten Leistungen sind vom unterrichtenden Lehrer zu beurteilen. Die Beurteilung gilt als Beurteilung für das betreffende Semester.
 (4) Dem Schüler ist ein Zeugnis über den Besuch des Unterrichtsgegenstandes oder der Unterrichtsgegenstände im betreffenden (höheren) Semester auszustellen, welches insbesondere zu enthalten hat:
@@ -603,8 +603,8 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 ## § 26c
 <!-- {"label":"§ 26c","id":"NOR40230623","since":"2021-09-01"} -->
 
-**Begabungsförderung – Zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester**
-§ 26c. (1) Nach Maßgabe der organisatorischen Möglichkeiten kann für Schüler der 10. oder einer höheren Schulstufe von zumindest dreijährigen mittleren oder höheren Schulen die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester auf Ansuchen ermöglicht werden.
+**Zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester**
+§ 26c. (1) Nach Maßgabe der organisatorischen Möglichkeiten kann für Schüler der 10. oder einer höheren Schulstufe von zumindest dreijährigen mittleren oder höheren Schulen die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester auf Ansuchen ermöglicht werden (Begabungsförderung).
 (2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
 (3) Die zeitweise Teilnahme am Unterricht in einem höheren Semester dient der Vorbereitung auf die gemäß § 23b abzulegende Semesterprüfung. Die im Rahmen dieses Unterrichtsbesuches erbrachten Leistungen sind nicht zu beurteilen.
 
