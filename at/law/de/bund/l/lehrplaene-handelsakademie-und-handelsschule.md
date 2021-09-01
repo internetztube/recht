@@ -115,7 +115,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR40219854","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR40234935","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1**
 **Lehrplan der Handelsakademie**
@@ -236,7 +236,7 @@ Diese Unterrichtsprinzipien sind insbesondere
 | I. | II. | III. | IV. | V. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 23 |
-| 1.1 | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1.1 | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 1.2 | Persönlichkeitsbildung und soziale Kompetenz | 2 | – | – | – | – | 2 | III |
 | 1.3 | Business Behaviour | – | 1 | 1 | 1 | – | 3 | II |
 | 1.4 | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
@@ -283,6 +283,7 @@ ___________________
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 10 Arbeitsstunden zu je 60 Minuten.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -356,9 +357,138 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung
 **1.2 Persönlichkeitsbildung und soziale Kompetenz**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -5619,7 +5749,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind sowohl die
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/01.1
-<!-- {"label":"Anl. 1/01.1","id":"NOR40226501","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/01.1","id":"NOR40234936","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1.1**
 **Lehrplan der Handelsakademie – Digital Business**
@@ -5748,7 +5878,7 @@ Diese Unterrichtsprinzipien sind insbesondere
 | I. | II. | III. | IV. | V. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 22 |
-| 1.1 | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1.1 | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 1.2 | Persönlichkeitsbildung und soziale Kompetenz | 2 | - | - | - | - | 2 | III |
 | 1.3 | Business Behaviour | - | 1 | - | 1 | - | 2 | II |
 | 1.4 | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
@@ -5790,6 +5920,7 @@ ____________________
 4 Arbeitsstunden zu je 60 Minuten.
 5 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 6 Siehe V. Abschnitt Schulautonome Lehrplanbestimmungen.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -5843,9 +5974,138 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Allgemeines Bildungsziel des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung
 **1.2 Persönlichkeitsbildung und soziale Kompetenz**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -9020,43 +9280,587 @@ Für die weiteren Pflichtgegenstände sind sowohl die Bildungs- und Lehraufgabe 
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/01.2
-<!-- {"label":"Anl. 1/01.2","id":"NOR40226502","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/01.2","id":"NOR40234937","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1.2**
 **Lehrplan der Handelsakademie – European and International Business**
-(Anm.: Anlage A1EIB, jetzt Anlage A1.2, als PDF dokumentiert.
+(Anm.: Anlage A1EIB, jetzt Anlage A1.2, als PDF dokumentiert, nachstehende Änderungen können daher nicht eingearbeitet werden und lauten:
 Art. 1 Z 29 der Novelle BGBl. II Nr. 393/2020 lautet:
-„Die Anlage A1EIB (Lehrplan der Handelsakademie – European and International Business) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.2“.“. Die Anweisung konnte nicht eingearbeitet werden.)
+„Die Anlage A1EIB (Lehrplan der Handelsakademie – European and International Business) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.2“.“
+Art. 3 Z 10 bis 13 der Novelle BGBl. II Nr. 250/2021 lauten:
+„10. In Anlage A1.2 (Lehrplan der Handelsakademie – European and International Business) Abschnitt IV (Stundentafel) wird in Abschnitt A.1 der Stundentafel (Stammbereich) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1.1 | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+11. In Anlage A1.2 Abschnitt IV wird nach der Fußnote 11 folgende Fußnote 12 eingefügt:
+„12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+12. In Anlage A1.2 Abschnitt VII (Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände) Unterabschnitt A.1 (Stammbereich) wird im Unterabschnitt über die Bildungsziele des Clusters Persönlichkeit und Bildungskarriere nach der Wendung „„Religion“,“ die Wendung „„Ethik“,“ eingefügt.
+13. In Anlage A1.2 Abschnitt VII Unterabschnitt A.1 wird nach dem den Unterrichtsgegenstand Religion betreffenden Unterabschnitt 1.1 folgender Unterabschnitt eingefügt:
+**„1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 1/01.3
-<!-- {"label":"Anl. 1/01.3","id":"NOR40226504","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/01.3","id":"NOR40234938","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1.3**
 **Lehrplan der Handelsakademie – Kommunikation und Medieninformatik**
-(Anm.: Anlage A1KM, jetzt Anlage A1.3, als PDF dokumentiert.
+(Anm.: Anlage A1KM, jetzt Anlage A1.3, als PDF dokumentiert, nachstehende Änderungen können nicht eingearbeitet werden und lauten:
 Art. 1 Z 30 der Novelle BGBl. II Nr. 393/2020 lautet:
-„Die Anlage A1KM (Lehrplan der Handelsakademie – Kommunikation und Medieninformatik) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.3“.“. Die Anweisung konnte nicht eingearbeitet werden.)
+„Die Anlage A1KM (Lehrplan der Handelsakademie – Kommunikation und Medieninformatik) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.3“.
+Art. 3 Z 14 bis 17 der Novelle BGBl. II Nr. 250/2021 lauten:
+„14. In Anlage A1.3 (Lehrplan der Handelsakademie – Kommunikation und Medieninformatik) Abschnitt IV (Stundentafel) wird in Abschnitt A.1 der Stundentafel (Stammbereich) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1.1 | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+15. In Anlage A1.3 Abschnitt IV wird nach der Fußnote 9 folgende Fußnote 10 eingefügt:
+„10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+16. In Anlage A1.3 Abschnitt VII (Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände) Unterabschnitt A.1 (Stammbereich) wird im Unterabschnitt über die Bildungsziele des Clusters Persönlichkeit und Bildungskarriere nach der Wendung „„Religion“,“ die Wendung „„Ethik“,“ eingefügt.
+17. In Anlage A1.3 Abschnitt VII Unterabschnitt A.1 wird nach dem den Unterrichtsgegenstand Religion betreffenden Unterabschnitt 1.1 folgender Unterabschnitt eingefügt:
+**„1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 1/01.4
-<!-- {"label":"Anl. 1/01.4","id":"NOR40226503","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/01.4","id":"NOR40234939","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1.4**
 **Lehrplan der Handelsakademie – Industrial Business**
-(Anm.: Anlage A1IB, jetzt Anlage 1.4, als PDF dokumentiert.
+(Anm.: Anlage A1IB, jetzt Anlage 1.4, als PDF dokumentiert, nachstehende Änderungen können nicht eingearbeitet werden und lauten:
 Art. 1 Z 31 der Novelle BGBl. II Nr. 393/2020 lautet:
-„Die Anlage A1IB (Lehrplan der Handelsakademie – Industrial Business) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.4“.“. Die Anweisung konnte nicht eingearbeitet werden.)
+„Die Anlage A1IB (Lehrplan der Handelsakademie – Industrial Business) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.4“.“.
+Art. 3 Z 18 bis 21 der Novelle BGBl. II Nr. 250/2021 lauten:
+„18. In Anlage A1.4 (Lehrplan der Handelsakademie – Industrial Business) Abschnitt IV (Stundentafel) wird in Abschnitt A.1 der Stundentafel (Stammbereich) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1.1 | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+19. In Anlage A1.4 Abschnitt IV wird nach der Fußnote 10 folgende Fußnote 11 eingefügt:
+„11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+20. In Anlage A1.4 Abschnitt VII (Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände) Unterabschnitt A.1 (Stammbereich) wird im Unterabschnitt über die Bildungsziele des Clusters Persönlichkeit und Bildungskarriere nach der Wendung „„Religion“,“ die Wendung „„Ethik“,“ eingefügt.
+21. In Anlage A1.4 Abschnitt VII Unterabschnitt A.1 wird nach dem den Unterrichtsgegenstand Religion betreffenden Unterabschnitt 1.1 folgender Unterabschnitt eingefügt:
+**„1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 1/01.5
-<!-- {"label":"Anl. 1/01.5","id":"NOR40226505","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/01.5","id":"NOR40234940","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1.5**
 **Lehrplan der Handelsakademie – Wirtschaft und Recht**
-(Anm.: Anlage A1WR, jetzt Anlage A1.5, als PDF dokumentiert
+(Anm.: Anlage A1WR, jetzt Anlage A1.5, als PDF dokumentiert, nachstehende Änderungen können nicht eingearbeitet werden und lauten:
 Art. 1 Z 32 der Novelle BGBl. II Nr. 393/2020 lautet:
-„Die Anlage A1WR (Lehrplan der Handelsakademie – Wirtschaft und Recht) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.5“.“. Die Anweisung konnte nicht eingearbeitet werden.)
+„Die Anlage A1WR (Lehrplan der Handelsakademie – Wirtschaft und Recht) in der Fassung BGBl. II Nr. 191/2020 erhält die Anlagenbezeichnung „Anlage A1.5“.“.
+Art. 3 Z 22 bis 25 der Novelle BGBl. II Nr. 250/2021 lauten:
+„22. In Anlage A1.5 (Lehrplan der Handelsakademie – Wirtschaft und Recht) Abschnitt IV (Stundentafel) wird in Abschnitt A.1 der Stundentafel (Stammbereich) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1.1 | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+23. In Anlage A1.5 Abschnitt IV wird nach der Fußnote 9 folgende Fußnote 10 eingefügt:
+„10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+24. In Anlage A1.5 Abschnitt VII (Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände) Unterabschnitt A.1 (Stammbereich) wird im Unterabschnitt über die Bildungsziele des Clusters Persönlichkeit und Bildungskarriere nach der Wendung „„Religion“,“ die Wendung „„Ethik“,“ eingefügt.
+25. In Anlage A1.5 Abschnitt VII Unterabschnitt A.1 wird nach dem den Unterrichtsgegenstand Religion betreffenden Unterabschnitt 1.1 folgender Unterabschnitt eingefügt:
+**„1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 1/02
-<!-- {"label":"Anl. 1/02","id":"NOR40226500","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/02","id":"NOR40234941","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A2**
 **Lehrplan der Handelsakademie für Berufstätige**
@@ -9076,7 +9880,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 11 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III) |
+| 1.1 | Religion/Ethik10 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 | 1.2 | Persönlichkeitsbildung und soziale Kompetenz | 1 | - | - | - | - | - | - | - | 1 | III |
 | 1.3 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | - | - | 1 | - | - | - | 2 | II |
 | 2. | Sprachen und Kommunikation | 62 |
@@ -9118,6 +9922,7 @@ _______________________
 7 In Amtsschriften ist der schulautonom festgelegte Ausbildungsschwerpunkt bzw. sind die schulautonom festgelegten Ausbildungsschwerpunkte anzuführen.
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
+10 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie (Anlage A 1).
@@ -9171,25 +9976,131 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Persönlichkeitsbildung und soziale Kompetenz“, „Kundenorientierung und Verkauf, Business Behaviour“ sowie „Bewegung und Sport“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“ „Persönlichkeitsbildung und soziale Kompetenz“, „Kundenorientierung und Verkauf, Business Behaviour“ sowie „Bewegung und Sport“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+1. Semester – Kompetenzmodul 1
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung; Grundrechte, Soziale Beziehungen
+Formen von Familie, Partnerschaft und Freundschaft; Autoritäten und Vorbilder
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+2. Semester – Kompetenzmodul 2
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Mensch**
+Umweltmodelle, globale und lokale Umweltthemen, Nachhaltigkeit, Klima
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+3. Semester – Kompetenzmodul 3
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Umgang mit Tieren**
+moralischer Status von Tieren, Tierrechte, Tierschutz
+4. Semester – Kompetenzmodul 4
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+5. Semester – Kompetenzmodul 5
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation; Umgang mit dem Fremden, Diversität und Transkulturalität
+**Krankheit und Gesundheit, Ende des Lebens**
+ärztliches und pflegerisches Berufsethos, Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6
+**Identität und Moralentwicklung**
+Konzepte der Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien
+7. Semester – Kompetenzmodul 7
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht
+**Moral und Recht**
+Naturrecht und Positives Recht, ethische Dimensionen des Strafrechts, Recht auf Widerstand, Zivilcourage
+8. Semester – Kompetenzmodul 8
+**Religions- und Moralkritik, Humanismus**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; säkulare Gesellschaft, humanistische Lebensgestaltung
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
 **1.2 Persönlichkeitsbildung und soziale Kompetenz**
 1. Semester – Kompetenzmodul 1:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können
-- - ihre Stärken und Schwächen einschätzen, mit diesen umgehen und die daraus gewonnenen Erkenntnisse zur individuellen Weiterentwicklung einsetzen,
-- - die Bedeutung von Regeln erkennen, sich an deren Erstellung und Umsetzung aktiv beteiligen sowie deren Einhaltung reflektieren,
-- - eigene Lernprozesse organisieren, strukturieren und dokumentieren sowie ihre Lernfähigkeit weiterentwickeln,
-- - an sie gestellte Arbeitsaufträge erfassen, planen, durchführen und das Ergebnis evaluieren,
-- - die Entwicklungsphasen von Gruppen feststellen sowie unterschiedliche Rollen und Funktionen einnehmen,
-- - Konflikte identifizieren, ansprechen und Strategien der Konfliktlösung anwenden,
-- - mit anderen, persönlich und in digitalen Netzwerken, lösungsorientiert und wertschätzend kommunizieren,
-- - mit einer Gruppe und mit Menschen unterschiedlicher Charaktere adäquat in Beziehung treten und einen kooperativen Umgang pflegen,
-- - sich selbst in der Öffentlichkeit positiv darstellen,
-- - bei individuellen Schwierigkeiten geeignete Beratungsstellen in Anspruch nehmen,
-- - gesellschaftliche Werte beschreiben und reflektieren,
-- - verschiedene Arbeitstechniken zum Kompetenzerwerb einsetzen und selbstständig weitere Lernschritte setzen,
+- – ihre Stärken und Schwächen einschätzen, mit diesen umgehen und die daraus gewonnenen Erkenntnisse zur individuellen Weiterentwicklung einsetzen,
+- – die Bedeutung von Regeln erkennen, sich an deren Erstellung und Umsetzung aktiv beteiligen sowie deren Einhaltung reflektieren,
+- – eigene Lernprozesse organisieren, strukturieren und dokumentieren sowie ihre Lernfähigkeit weiterentwickeln,
+- – an sie gestellte Arbeitsaufträge erfassen, planen, durchführen und das Ergebnis evaluieren,
+- – die Entwicklungsphasen von Gruppen feststellen sowie unterschiedliche Rollen und Funktionen einnehmen,
+- – Konflikte identifizieren, ansprechen und Strategien der Konfliktlösung anwenden,
+- – mit anderen, persönlich und in digitalen Netzwerken, lösungsorientiert und wertschätzend kommunizieren,
+- – mit einer Gruppe und mit Menschen unterschiedlicher Charaktere adäquat in Beziehung treten und einen kooperativen Umgang pflegen,
+- – sich selbst in der Öffentlichkeit positiv darstellen,
+- – bei individuellen Schwierigkeiten geeignete Beratungsstellen in Anspruch nehmen,
+- – gesellschaftliche Werte beschreiben und reflektieren,
+- – verschiedene Arbeitstechniken zum Kompetenzerwerb einsetzen und selbstständig weitere Lernschritte setzen,
 - - eigenverantwortlich Aufgaben übernehmen.
 **Lehrstoff:**
 Personale Kompetenz:
@@ -9204,25 +10115,25 @@ Gesellschaftliche Unterschiede, kulturelle Vielfalt, Respekt und Akzeptanz, Wert
 2. Semester – Kompetenzmodul 2:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können
-- - die Charakteristika von Unternehmen und Branchen einschätzen,
-- - die für ein Unternehmen typischen Verhaltensweisen, Kommunikationsformen und Erscheinungsmerkmale einschätzen und gestalten,
-- - die Angemessenheit ihres Verhaltens in unterschiedlichen Situationen des Berufslebens einschätzen,
-- - Besprechungen vorbereiten, leiten und dokumentieren,
-- - Verkaufs- und Verhandlungstechniken anwenden,
-- - Produkte in verschiedenen Verkaufssituationen präsentieren.
+- – die Charakteristika von Unternehmen und Branchen einschätzen,
+- – die für ein Unternehmen typischen Verhaltensweisen, Kommunikationsformen und Erscheinungsmerkmale einschätzen und gestalten,
+- – die Angemessenheit ihres Verhaltens in unterschiedlichen Situationen des Berufslebens einschätzen,
+- – Besprechungen vorbereiten, leiten und dokumentieren,
+- – Verkaufs- und Verhandlungstechniken anwenden,
+- – Produkte in verschiedenen Verkaufssituationen präsentieren.
 **Lehrstoff:**
 Unternehmenskultur, Corporate Identity (Corporate Design, Corporate Behaviour, Corporate Communication), Verhaltensregeln im Berufsleben
 Vorbereitung, Leitung und Dokumentation von Besprechungen, Moderationstechniken, Verkaufs- und Verhandlungstechniken, Produktpräsentationen
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können
-- - unterschiedliche Kundentypen klassifizieren und mit ihnen adäquat umgehen,
-- - sich auf die Besonderheiten verschiedener Kundengruppen einstellen,
-- - Verkaufsgespräche strukturiert und kundenzentriert führen,
-- - besondere Situationen im Umgang mit Kunden bewältigen,
-- - Maßnahmen zur Erhaltung und Erweiterung des Kundenstocks planen und durchführen,
-- - Unterschiede in den Werten und Verhaltensregeln wichtiger internationaler Handelspartner wahrnehmen und in ihr Verhaltensrepertoire einbauen,
-- - mit nationalen und internationalen Bewerbungssituationen sowohl im Beruf als auch im Studium professionell umgehen.
+- – unterschiedliche Kundentypen klassifizieren und mit ihnen adäquat umgehen,
+- – sich auf die Besonderheiten verschiedener Kundengruppen einstellen,
+- – Verkaufsgespräche strukturiert und kundenzentriert führen,
+- – besondere Situationen im Umgang mit Kunden bewältigen,
+- – Maßnahmen zur Erhaltung und Erweiterung des Kundenstocks planen und durchführen,
+- – Unterschiede in den Werten und Verhaltensregeln wichtiger internationaler Handelspartner wahrnehmen und in ihr Verhaltensrepertoire einbauen,
+- – mit nationalen und internationalen Bewerbungssituationen sowohl im Beruf als auch im Studium professionell umgehen.
 **Lehrstoff:**
 Kundenadäquates Verhalten, Verkaufsgespräche, Customer Relationship Management, Konfliktmanagement, Behandlung von Reklamationen und Beschwerde, Kundenberatung und Produktpräsentationen
 Gesellschaft, Kultur und Verhaltensregeln in wichtigen Import- und Exportländern Österreichs, interkulturelle Do‘s und Dont’s, Fachsprache für Verhandlungsführung und Moderation, bei Bedarf in einer Fremdsprache
@@ -9231,88 +10142,88 @@ Berufsfelder und deren typische Anforderungen und Tätigkeiten, Arbeitsmarktsitu
 Bildungsziele des Clusters „Sprachen und Kommunikation“:
 Der Cluster „Sprachen und Kommunikation“ beinhaltet die Unterrichtsgegenstände „Deutsch“, „Englisch einschließlich Wirtschaftssprache“ und „Lebende Fremdsprache“.
 Die Studierenden
-- - gebrauchen die Unterrichtssprache als Basis für Lernprozesse in allen Unterrichtsgegenständen und nutzen die Sprache für die gesamte Lernkarriere,
-- - verstehen den Aufbau von Sprachkompetenz als Erweiterung des kulturellen Horizonts und der geistigen Entwicklung sowie als unabdingbare Voraussetzung für eine aktive und reflektierte Teilnahme am gesellschaftlichen und beruflichen Leben,
-- - können in der Unterrichtssprache in unterschiedlichen Lebens- und Arbeitsverhältnissen situationsadäquat schriftlich und mündlich kommunizieren (Sprachregister),
-- - können Informationen aus verschiedenen Lebensbereichen aufnehmen, verarbeiten sowie kritisch bewerten und daraus Entscheidungen und Handlungen ableiten (Methodenkompetenz, Quellenkritik),
-- - können über die Unterrichtssprache hinaus in mindestens zwei Fremdsprachen auf dem Niveau B1 (Lebende Fremdsprache(n)) bzw. auf dem Niveau B2 (Englisch einschließlich Wirtschaftssprache) laut GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) situationsadäquat schriftlich und mündlich kommunizieren,
-- - zeigen interkulturelles Verständnis, indem sie Gemeinsamkeiten sowie unterschiedliche Sichtweisen zwischen der eigenen Kultur und fremden Kulturen erkennen und respektieren sowie situationsadäquat handeln (Interkulturelle Kompetenz),
-- - können den Wert von Sprachen erkennen und zeigen Bereitschaft, Sprachkenntnisse zu vertiefen bzw. weitere Sprachen zu erlernen,
-- - verstehen den Einsatz von Sprachen als Bereicherung und als wichtiges Kommunikationsmittel in einer globalisierten Welt sowie in einer plurikulturellen Gesellschaft,
-- - erkennen die Notwendigkeit von Mehrsprachigkeit für die berufliche Entwicklung.
+- – gebrauchen die Unterrichtssprache als Basis für Lernprozesse in allen Unterrichtsgegenständen und nutzen die Sprache für die gesamte Lernkarriere,
+- – verstehen den Aufbau von Sprachkompetenz als Erweiterung des kulturellen Horizonts und der geistigen Entwicklung sowie als unabdingbare Voraussetzung für eine aktive und reflektierte Teilnahme am gesellschaftlichen und beruflichen Leben,
+- – können in der Unterrichtssprache in unterschiedlichen Lebens- und Arbeitsverhältnissen situationsadäquat schriftlich und mündlich kommunizieren (Sprachregister),
+- – können Informationen aus verschiedenen Lebensbereichen aufnehmen, verarbeiten sowie kritisch bewerten und daraus Entscheidungen und Handlungen ableiten (Methodenkompetenz, Quellenkritik),
+- – können über die Unterrichtssprache hinaus in mindestens zwei Fremdsprachen auf dem Niveau B1 (Lebende Fremdsprache(n)) bzw. auf dem Niveau B2 (Englisch einschließlich Wirtschaftssprache) laut GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen) situationsadäquat schriftlich und mündlich kommunizieren,
+- – zeigen interkulturelles Verständnis, indem sie Gemeinsamkeiten sowie unterschiedliche Sichtweisen zwischen der eigenen Kultur und fremden Kulturen erkennen und respektieren sowie situationsadäquat handeln (Interkulturelle Kompetenz),
+- – können den Wert von Sprachen erkennen und zeigen Bereitschaft, Sprachkenntnisse zu vertiefen bzw. weitere Sprachen zu erlernen,
+- – verstehen den Einsatz von Sprachen als Bereicherung und als wichtiges Kommunikationsmittel in einer globalisierten Welt sowie in einer plurikulturellen Gesellschaft,
+- – erkennen die Notwendigkeit von Mehrsprachigkeit für die berufliche Entwicklung.
 Englisch einschließlich Wirtschaftssprache:
 Die Studierenden
-- - können Spracherwerbsstrategien und ein hinreichend breites Spektrum sprachlicher Mittel anwenden, um sich klar auszudrücken und auch als Sprachmittlerin und Sprachmittler zu agieren,
-- - können Gemeinsamkeiten mit und Unterschiede zu anderen Sprachen erkennen, um diese für das eigene Sprachlernen zu nutzen,
-- - können kulturelle, gesellschaftliche, politische und wirtschaftliche Gemeinsamkeiten bzw. Unterschiede zwischen Österreich und anderen Ländern erkennen, um plurikulturelles Verständnis zu entwickeln,
-- - zeigen interkulturelles Verständnis, indem sie sich der wesentlichen Gemeinsamkeiten mit und den Unterschieden zwischen der eigenen und fremden Kultur bewusst sind und können situationsadäquat reagieren und agieren.
+- – können Spracherwerbsstrategien und ein hinreichend breites Spektrum sprachlicher Mittel anwenden, um sich klar auszudrücken und auch als Sprachmittlerin und Sprachmittler zu agieren,
+- – können Gemeinsamkeiten mit und Unterschiede zu anderen Sprachen erkennen, um diese für das eigene Sprachlernen zu nutzen,
+- – können kulturelle, gesellschaftliche, politische und wirtschaftliche Gemeinsamkeiten bzw. Unterschiede zwischen Österreich und anderen Ländern erkennen, um plurikulturelles Verständnis zu entwickeln,
+- – zeigen interkulturelles Verständnis, indem sie sich der wesentlichen Gemeinsamkeiten mit und den Unterschieden zwischen der eigenen und fremden Kultur bewusst sind und können situationsadäquat reagieren und agieren.
 Die Studierenden verfügen im Bereich „Kommunikative Sprachkompetenz“ über
-- - ausreichende sprachliche Mittel, um sich in der jeweiligen Situation und den betreffenden Personen gegenüber angemessen und klar auszudrücken,
-- - ein hinreichend breites Spektrum sprachlicher Mittel, um klare Beschreibungen und Standpunkte darzulegen,
-- - einen großen Wortschatz in ihrem Sachgebiet und in den meisten allgemeinen Themenbereichen. Sie können Formulierungen variieren, um häufige Wiederholungen zu vermeiden,
-- - ein ausreichendes Spektrum an grammatischen Strukturen, um auf dem Niveau B2 angemessen schriftlich und mündlich kommunizieren zu können,
-- - eine klare, natürliche Aussprache und Intonation.
+- – ausreichende sprachliche Mittel, um sich in der jeweiligen Situation und den betreffenden Personen gegenüber angemessen und klar auszudrücken,
+- – ein hinreichend breites Spektrum sprachlicher Mittel, um klare Beschreibungen und Standpunkte darzulegen,
+- – einen großen Wortschatz in ihrem Sachgebiet und in den meisten allgemeinen Themenbereichen. Sie können Formulierungen variieren, um häufige Wiederholungen zu vermeiden,
+- – ein ausreichendes Spektrum an grammatischen Strukturen, um auf dem Niveau B2 angemessen schriftlich und mündlich kommunizieren zu können,
+- – eine klare, natürliche Aussprache und Intonation.
 Die Studierenden können in der Fertigkeit „Hören“
-- - die Hauptaussagen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen Präsentationen verstehen, wenn Standardsprache gesprochen wird,
-- - Fachdiskussionen im eigenen Ausbildungsbereich und beruflichen Umfeld verstehen,
-- - längeren Redebeiträgen und komplexer Argumentation folgen, sofern die Thematik einigermaßen vertraut ist und der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist,
-- - audiovisuelle Aufnahmen, Redebeiträge, Diskussionen, Dokumentationen, Präsentationen in Standardsprache verstehen, denen man im beruflichen Leben oder in der Ausbildung begegnet, und sie erfassen dabei nicht nur den Informationsgehalt, sondern auch Standpunkte und Einstellung der Sprechenden.
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen Präsentationen verstehen, wenn Standardsprache gesprochen wird,
+- – Fachdiskussionen im eigenen Ausbildungsbereich und beruflichen Umfeld verstehen,
+- – längeren Redebeiträgen und komplexer Argumentation folgen, sofern die Thematik einigermaßen vertraut ist und der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist,
+- – audiovisuelle Aufnahmen, Redebeiträge, Diskussionen, Dokumentationen, Präsentationen in Standardsprache verstehen, denen man im beruflichen Leben oder in der Ausbildung begegnet, und sie erfassen dabei nicht nur den Informationsgehalt, sondern auch Standpunkte und Einstellung der Sprechenden.
 Die Studierenden können in der Fertigkeit „Lesen“
-- - selbstständig lesen, Lesestil und –tempo verschiedenen Texten und Zwecken anpassen und geeignete Nachschlagewerke selektiv benützen und sie verfügen über einen entsprechend großen Lesewortschatz,
-- - Texte zu aktuellen Fragen lesen und verstehen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
-- - berufsbezogene Korrespondenz und komplexe Texte durchsuchen und wichtige Einzelinformationen auffinden, Inhalt und Wichtigkeit von Nachrichten, Artikeln und Berichten zu einem breiten Spektrum allgemeiner und berufsbezogener Themen erfassen,
-- - komplexe Anleitungen im eigenen Fachgebiet und detaillierte Vorschriften oder Warnungen verstehen, sofern schwierige Passagen mehrmals gelesen werden können.
+- – selbstständig lesen, Lesestil und –tempo verschiedenen Texten und Zwecken anpassen und geeignete Nachschlagewerke selektiv benützen und sie verfügen über einen entsprechend großen Lesewortschatz,
+- – Texte zu aktuellen Fragen lesen und verstehen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
+- – berufsbezogene Korrespondenz und komplexe Texte durchsuchen und wichtige Einzelinformationen auffinden, Inhalt und Wichtigkeit von Nachrichten, Artikeln und Berichten zu einem breiten Spektrum allgemeiner und berufsbezogener Themen erfassen,
+- – komplexe Anleitungen im eigenen Fachgebiet und detaillierte Vorschriften oder Warnungen verstehen, sofern schwierige Passagen mehrmals gelesen werden können.
 Die Studierenden können in der Fertigkeit „An Gesprächen teilnehmen“
-- - die Sprache fließend, korrekt und wirkungsvoll über ein breites Spektrum allgemeiner und berufsbezogener Themen einsetzen und dabei Zusammenhänge zwischen Ideen und Gedanken deutlich machen, wobei der Grad der Formalität den Umständen anzupassen ist,
-- - sich so spontan und fließend verständigen, dass ein Gespräch und anhaltende Beziehungen zu Gesprächspartnern und auch Muttersprachlern ohne größere Anstrengungen auf beiden Seiten gut möglich ist,
-- - die Bedeutung von Ereignissen und Erfahrungen für sich selbst hervorheben und Standpunkte durch relevante Erklärungen und Argumente klar begründen und verteidigen,
-- - aktiv an routinemäßigen allgemeinen und berufsbezogenen formellen Diskussionen teilnehmen und dabei ihre Gedanken und Meinungen präzise ausdrücken, überzeugend argumentieren und auf komplexe Argumentationen anderer situations- und adressatenadäquat reagieren,
-- - wirksam und fließend ein Interview bzw. Gespräch führen, von vorbereiteten Fragen abweichen, auf interessante Antworten näher eingehen und nachfragen,
-- - ein Alltagsproblem oder ein berufsbezogenes Problem erläutern und zielorientierte Gespräche führen, in denen es darum geht, eine Lösung herbeizuführen.
+- – die Sprache fließend, korrekt und wirkungsvoll über ein breites Spektrum allgemeiner und berufsbezogener Themen einsetzen und dabei Zusammenhänge zwischen Ideen und Gedanken deutlich machen, wobei der Grad der Formalität den Umständen anzupassen ist,
+- – sich so spontan und fließend verständigen, dass ein Gespräch und anhaltende Beziehungen zu Gesprächspartnern und auch Muttersprachlern ohne größere Anstrengungen auf beiden Seiten gut möglich ist,
+- – die Bedeutung von Ereignissen und Erfahrungen für sich selbst hervorheben und Standpunkte durch relevante Erklärungen und Argumente klar begründen und verteidigen,
+- – aktiv an routinemäßigen allgemeinen und berufsbezogenen formellen Diskussionen teilnehmen und dabei ihre Gedanken und Meinungen präzise ausdrücken, überzeugend argumentieren und auf komplexe Argumentationen anderer situations- und adressatenadäquat reagieren,
+- – wirksam und fließend ein Interview bzw. Gespräch führen, von vorbereiteten Fragen abweichen, auf interessante Antworten näher eingehen und nachfragen,
+- – ein Alltagsproblem oder ein berufsbezogenes Problem erläutern und zielorientierte Gespräche führen, in denen es darum geht, eine Lösung herbeizuführen.
 Die Studierenden können in der Fertigkeit „Zusammenhängend sprechen“
-- - zu vielen Themen aus ihren Interessens- und Fachgebieten eine klare und detaillierte Darstellung geben, einen Standpunkt zu einer aktuellen Frage erläutern sowie Vor- und Nachteile verschiedener Möglichkeiten angeben,
-- - in gleichmäßigem Tempo sprechen, auch wobei kaum auffällig lange Pausen entstehen, auch wenn sie nach Strukturen oder Wörtern suchen,
-- - etwas klar beschreiben oder erzählen und dabei wichtige Aspekte anführen sowie mit relevanten Details und Beispielen stützen,
-- - eine Anzahl von Verknüpfungsmitteln verwenden, um ihre Äußerungen zu einem klaren, zusammenhängenden Text zu verbinden, vorbereitete berufsbezogene Präsentationen gut strukturiert und sprachlich klar gestalten, sodass für Zuhörerinnen und Zuhörer die Hauptpunkte und wichtige unterstützende Details eindeutig erkennbar sind und dabei auch spontan auf Nachfragen reagieren,
-- - verschiedenste Abläufe beschreiben, Regeln erklären, detaillierte Arbeitsanleitungen oder Anweisungen geben, sodass andere danach handeln können.
+  - – zu vielen Themen aus ihren Interessens- und Fachgebieten eine klare und detaillierte Darstellung geben, einen Standpunkt zu einer aktuellen Frage erläutern sowie Vor- und Nachteile verschiedener Möglichkeiten angeben,
+  - – in gleichmäßigem Tempo sprechen, auch wobei kaum auffällig lange Pausen entstehen, auch wenn sie nach Strukturen oder Wörtern suchen,
+  - – etwas klar beschreiben oder erzählen und dabei wichtige Aspekte anführen sowie mit relevanten Details und Beispielen stützen,
+  - – eine Anzahl von Verknüpfungsmitteln verwenden, um ihre Äußerungen zu einem klaren, zusammenhängenden Text zu verbinden, vorbereitete berufsbezogene Präsentationen gut strukturiert und sprachlich klar gestalten, sodass für Zuhörerinnen und Zuhörer die Hauptpunkte und wichtige unterstützende Details eindeutig erkennbar sind und dabei auch spontan auf Nachfragen reagieren,
+  - – verschiedenste Abläufe beschreiben, Regeln erklären, detaillierte Arbeitsanleitungen oder Anweisungen geben, sodass andere danach handeln können.
 Die Studierenden können in der Fertigkeit „Schreiben“
-- - strukturierte Berichte, Artikel und argumentative Texte zu verschiedenen Themen aus dem eigenen Interessens- und Fachgebiet verfassen und dabei zentrale Punkte hervorheben, Standpunkte angemessen darstellen und durch geeignete Beispiele und/oder Begründungen stützen sowie die Vor- und Nachteile verschiedener Optionen erläutern,
-- - zusammenhängend und klar verständlich schreiben und dabei die üblichen Konventionen der Gestaltung und der Gliederung in Absätze einhalten,
-- - sich in den für das Fachgebiet wesentlichen Bereichen der berufsbezogenen schriftlichen Kommunikation praxisgerecht ausdrücken und sich angemessen auf die jeweiligen Adressateninnen und Adressaten beziehen,
-- - berufliche Korrespondenz und Protokolle, die sich auf ein vertrautes Aufgabengebiet beziehen, klar formulieren, wobei sie die Regeln der entsprechenden Textsorten beachten.
+  - – strukturierte Berichte, Artikel und argumentative Texte zu verschiedenen Themen aus dem eigenen Interessens- und Fachgebiet verfassen und dabei zentrale Punkte hervorheben, Standpunkte angemessen darstellen und durch geeignete Beispiele und/oder Begründungen stützen sowie die Vor- und Nachteile verschiedener Optionen erläutern,
+  - – zusammenhängend und klar verständlich schreiben und dabei die üblichen Konventionen der Gestaltung und der Gliederung in Absätze einhalten,
+- – sich in den für das Fachgebiet wesentlichen Bereichen der berufsbezogenen schriftlichen Kommunikation praxisgerecht ausdrücken und sich angemessen auf die jeweiligen Adressateninnen und Adressaten beziehen,
+- – berufliche Korrespondenz und Protokolle, die sich auf ein vertrautes Aufgabengebiet beziehen, klar formulieren, wobei sie die Regeln der entsprechenden Textsorten beachten.
 Lebende Fremdsprache:
 Die Studierenden
-- - können Spracherwerbsstrategien anwenden, um sich klar auszudrücken und auch als Sprachmittlerin und Sprachmittler zu agieren,
-- - können Gemeinsamkeiten mit und Unterschiede zu anderen Sprachen erkennen, um diese für das eigene Sprachlernen zu nutzen,
-- - können kulturelle, gesellschaftliche, politische und wirtschaftliche Gemeinsamkeiten bzw. Unterschiede zwischen Österreich und anderen Ländern erkennen, um plurikulturelles Verständnis zu entwickeln,
-- - zeigen interkulturelles Verständnis, indem sie sich der wesentlichen Gemeinsamkeiten mit und den Unterschieden zwischen der eigenen und fremden Kultur bewusst sind und können situationsadäquat reagieren und agieren.
+- – können Spracherwerbsstrategien anwenden, um sich klar auszudrücken und auch als Sprachmittlerin und Sprachmittler zu agieren,
+- – können Gemeinsamkeiten mit und Unterschiede zu anderen Sprachen erkennen, um diese für das eigene Sprachlernen zu nutzen,
+- – können kulturelle, gesellschaftliche, politische und wirtschaftliche Gemeinsamkeiten bzw. Unterschiede zwischen Österreich und anderen Ländern erkennen, um plurikulturelles Verständnis zu entwickeln,
+- – zeigen interkulturelles Verständnis, indem sie sich der wesentlichen Gemeinsamkeiten mit und den Unterschieden zwischen der eigenen und fremden Kultur bewusst sind und können situationsadäquat reagieren und agieren.
 Die Studierenden verfügen im Bereich „Kommunikative Sprachkompetenz“ über
-- - einen ausreichend großen Wortschatz, um sich mit Hilfe von Umschreibungen über Themen des eigenen Alltagslebens äußern zu können,
-- - einen guten Grundwortschatz,
-- - ein ausreichendes Spektrum an grammatischen Strukturen, um auf dem Niveau B1 angemessen schriftlich und mündlich kommunizieren zu können,
-- - eine verständliche Aussprache,
-- - sprachliche Mittel, um ein ausreichendes Spektrum von Sprachfunktionen zu realisieren und auf sie zu reagieren.
+- – einen ausreichend großen Wortschatz, um sich mit Hilfe von Umschreibungen über Themen des eigenen Alltagslebens äußern zu können,
+- – einen guten Grundwortschatz,
+- – ein ausreichendes Spektrum an grammatischen Strukturen, um auf dem Niveau B1 angemessen schriftlich und mündlich kommunizieren zu können,
+- – eine verständliche Aussprache,
+- – sprachliche Mittel, um ein ausreichendes Spektrum von Sprachfunktionen zu realisieren und auf sie zu reagieren.
 Die Studierenden können in der Fertigkeit „Hören“
-- - den Hauptpunkten von längeren Gesprächen folgen, sofern deutlich artikuliert und in Standardsprache gesprochen wird,
-- - verstehen, was in einem Alltagsgespräch gesagt wird,
-- - das Wesentliche von kurzen und klar strukturierten Berichten, Präsentationen, Vorträgen und Reden zu vertrauten Themen aus dem beruflichen Bereich verstehen, wenn deutlich und in Standardsprache gesprochen wird,
-- - Anweisungen, Auskünfte, Nachrichten und Mitteilungen sowie öffentliche Durchsagen in Alltags-, Ausbildungs- und Berufssituationen sowie auf Reisen verstehen.
+- – den Hauptpunkten von längeren Gesprächen folgen, sofern deutlich artikuliert und in Standardsprache gesprochen wird,
+- – verstehen, was in einem Alltagsgespräch gesagt wird,
+- – das Wesentliche von kurzen und klar strukturierten Berichten, Präsentationen, Vorträgen und Reden zu vertrauten Themen aus dem beruflichen Bereich verstehen, wenn deutlich und in Standardsprache gesprochen wird,
+- – Anweisungen, Auskünfte, Nachrichten und Mitteilungen sowie öffentliche Durchsagen in Alltags-, Ausbildungs- und Berufssituationen sowie auf Reisen verstehen.
 Die Studierenden können in der Fertigkeit „Lesen“
-- - einen klar strukturierten und sprachlich nicht zu komplexen Text global verstehen,
-- - in Texten aus dem beruflichen Alltag wichtige Informationen auffinden und verstehen,
-- - in längeren Texten relevante Informationen auffinden, um eine bestimmte Aufgabe zu lösen,
-- - klar strukturierte berufliche Standardkorrespondenz, die sich auf vertraute Situationen bezieht, gut genug verstehen, um angemessen zu reagieren.
+- – einen klar strukturierten und sprachlich nicht zu komplexen Text global verstehen,
+- – in Texten aus dem beruflichen Alltag wichtige Informationen auffinden und verstehen,
+- – in längeren Texten relevante Informationen auffinden, um eine bestimmte Aufgabe zu lösen,
+- – klar strukturierte berufliche Standardkorrespondenz, die sich auf vertraute Situationen bezieht, gut genug verstehen, um angemessen zu reagieren.
 Die Studierenden können in der Fertigkeit „An Gesprächen teilnehmen“
-- - Gespräche in vertrauten beruflichen Standardsituationen beginnen, in Gang halten und beenden,
-- - sich aktiv an formellen und informellen Gesprächen und Diskussionen beteiligen.
+- – Gespräche in vertrauten beruflichen Standardsituationen beginnen, in Gang halten und beenden,
+- – sich aktiv an formellen und informellen Gesprächen und Diskussionen beteiligen.
 Die Studierenden können in der Fertigkeit „Zusammenhängend sprechen“
-- - Erlebnisse, Sachverhalte und Abläufe im beruflichen Umfeld einfach, aber strukturiert beschreiben, erklären oder zusammenfassen,
-- - vorbereitete, unkomplizierte Präsentationen zu einem vertrauten Thema vortragen.
+- – Erlebnisse, Sachverhalte und Abläufe im beruflichen Umfeld einfach, aber strukturiert beschreiben, erklären oder zusammenfassen,
+- – vorbereitete, unkomplizierte Präsentationen zu einem vertrauten Thema vortragen.
 Die Studierenden können in der Fertigkeit „Schreiben“
-- - Texte über Ereignisse, Erfahrungen und Erlebnisse verfassen,
-- - die eigene Meinung angemessen darstellen und durch geeignete Beispiele und Begründungen illustrieren,
-- - berufsbezogene schriftliche Kommunikation in vertrauten Bereichen erfolgreich bewältigen,
-- - einfache Präsentationen im beruflichen Bereich erstellen.
+- – Texte über Ereignisse, Erfahrungen und Erlebnisse verfassen,
+- – die eigene Meinung angemessen darstellen und durch geeignete Beispiele und Begründungen illustrieren,
+- – berufsbezogene schriftliche Kommunikation in vertrauten Bereichen erfolgreich bewältigen,
+- – einfache Präsentationen im beruflichen Bereich erstellen.
 **2.1 Deutsch**
 **Didaktische Grundsätze:**
 Der Unterricht ist so zu gestalten, dass die Studierenden in den Bereichen „Zuhören“, „Sprechen“, „Lesen“, „Schreiben“, „Sprachbewusstsein“ und „Reflexion über gesellschaftliche Realität“ die für den Beruf, das Studium, die Weiterbildung und die individuelle Entwicklung notwendige rezeptive und produktive Sprachkompetenz erwerben.
@@ -9320,25 +10231,25 @@ Der Unterricht ist so zu gestalten, dass die Studierenden in den Bereichen „Zu
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie aktiv zuhören.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie aktiv zuhören.
 Bereich Sprechen
-- - Sprache situationsangemessen gebrauchen,
-- - Gespräche führen, indem sie sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie passende Gesprächsformen in beruflichen Sprechsituationen anwenden.
+- – Sprache situationsangemessen gebrauchen,
+- – Gespräche führen, indem sie sich konstruktiv an Gesprächen und Diskussionen beteiligen sowie passende Gesprächsformen in beruflichen Sprechsituationen anwenden.
 Bereich Lesen
-- - unterschiedliche Lesetechniken anwenden, indem sie sowohl still sinnerfassend als auch laut gestaltend lesen,
-- - Texte formal und inhaltlich erschließen, indem sie Texten Informationen entnehmen und relevante von irrelevanten Informationen unterscheiden.
+- – unterschiedliche Lesetechniken anwenden, indem sie sowohl still sinnerfassend als auch laut gestaltend lesen,
+- – Texte formal und inhaltlich erschließen, indem sie Texten Informationen entnehmen und relevante von irrelevanten Informationen unterscheiden.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen,
-- - Texte adressatenadäquat formulieren,
-- - Texte redigieren, indem sie Texte formal überarbeiten,
-- - Schreiben als Hilfsmittel einsetzen, indem sie relevante Informationen strukturiert schriftlich wiedergeben.
+- – Texte mit unterschiedlicher Intention verfassen,
+- – Texte adressatenadäquat formulieren,
+- – Texte redigieren, indem sie Texte formal überarbeiten,
+- – Schreiben als Hilfsmittel einsetzen, indem sie relevante Informationen strukturiert schriftlich wiedergeben.
 Bereich Reflexion über gesellschaftliche Realität
-- - Einblicke in unterschiedliche Kulturen und Lebenswelten gewinnen,
-- - über Aspekte der eigenen Lebenswelt reflektieren.
+- – Einblicke in unterschiedliche Kulturen und Lebenswelten gewinnen,
+- – über Aspekte der eigenen Lebenswelt reflektieren.
 Bereich Sprachbewusstsein
-- - grundlegende Sprachnormen sowie grundlegende Regeln der Orthographie und Zeichensetzung erkennen und anwenden,
-- - einen umfassenden Wortschatz anwenden und Begriffe definieren,
-- - mit Fehlern konstruktiv umgehen und häufige Fehlerquellen erkennen.
+- – grundlegende Sprachnormen sowie grundlegende Regeln der Orthographie und Zeichensetzung erkennen und anwenden,
+- – einen umfassenden Wortschatz anwenden und Begriffe definieren,
+- – mit Fehlern konstruktiv umgehen und häufige Fehlerquellen erkennen.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien
@@ -9360,25 +10271,25 @@ Eine einstündige Schularbeit
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Kerninformationen entnehmen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Kerninformationen entnehmen.
 Bereich Sprechen
-- - Sprache partnergerecht gebrauchen, indem sie sprachsensibel formulieren und Gestaltungsmittel angemessen einsetzen,
-- - Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, indem sie eigene Anliegen sprachlich differenziert vorbringen.
+- – Sprache partnergerecht gebrauchen, indem sie sprachsensibel formulieren und Gestaltungsmittel angemessen einsetzen,
+- – Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, indem sie eigene Anliegen sprachlich differenziert vorbringen.
 Bereich Lesen
-- - Texte formal und inhaltlich erschließen, indem sie verschiedene Techniken der Texterfassung einsetzen,
-- - sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen.
+- – Texte formal und inhaltlich erschließen, indem sie verschiedene Techniken der Texterfassung einsetzen,
+- – sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen,
-- - Texte situationsbezogen sowie sachlich richtig verfassen,
-- - Texte redigieren, indem sie diese formal bearbeiten.
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen,
+- – Texte situationsbezogen sowie sachlich richtig verfassen,
+- – Texte redigieren, indem sie diese formal bearbeiten.
 Bereich Reflexion über gesellschaftliche Realität
-- - unterschiedliche Kulturen und Lebenswelten beschreiben
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren,
-- - zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen.
+- – unterschiedliche Kulturen und Lebenswelten beschreiben
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren,
+- – zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen.
 Bereich Sprachbewusstsein
-- - grundlegende Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthographie und Zeichensetzung anwenden,
-- - einen umfassenden Wortschatz anwenden und Begriffe definieren, Wörterbücher und andere Hilfsmittel verwenden,
-- - Strategien zur Fehlervermeidung anwenden.
+- – grundlegende Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthographie und Zeichensetzung anwenden,
+- – einen umfassenden Wortschatz anwenden und Begriffe definieren, Wörterbücher und andere Hilfsmittel verwenden,
+- – Strategien zur Fehlervermeidung anwenden.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien
@@ -9399,26 +10310,26 @@ Eine zweistündige Schularbeit
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Kerninformationen entnehmen und Redeabsichten erkennen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Kerninformationen entnehmen und Redeabsichten erkennen.
 Bereich Sprechen
-- - Sprache partnergerecht gebrauchen, indem sie Stil- und Sprachebenen erkennen, sprachsensibel formulieren, Gestaltungsmittel angemessen einsetzen und Feedback geben,
-- - Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, indem sie eigene Anliegen sprachlich differenziert vorbringen.
+- – Sprache partnergerecht gebrauchen, indem sie Stil- und Sprachebenen erkennen, sprachsensibel formulieren, Gestaltungsmittel angemessen einsetzen und Feedback geben,
+- – Gespräche führen, indem sie praxisbezogene Informationen einholen und weitergeben, indem sie eigene Anliegen sprachlich differenziert vorbringen.
 Bereich Lesen
-- - Texte formal und inhaltlich erschließen, indem sie verschiedene Techniken der Texterfassung einsetzen sowie Textsorten und deren strukturelle Merkmale erkennen,
-- - sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen und eine bedürfnisgerechte Auswahl treffen.
+- – Texte formal und inhaltlich erschließen, indem sie verschiedene Techniken der Texterfassung einsetzen sowie Textsorten und deren strukturelle Merkmale erkennen,
+- – sich in der Medienlandschaft sowohl rezeptiv als auch produktiv orientieren, indem sie Medienangebote nutzen und eine bedürfnisgerechte Auswahl treffen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen,
-- - Texte situationsbezogen sowie sachlich richtig verfassen und geschlechtergerecht formulieren,
-- - Texte redigieren, indem sie diese formal bearbeiten.
+- – Texte mit unterschiedlicher Intention verfassen und die textsortenspezifischen Merkmale gezielt einsetzen,
+- – Texte situationsbezogen sowie sachlich richtig verfassen und geschlechtergerecht formulieren,
+- – Texte redigieren, indem sie diese formal bearbeiten.
 Bereich Reflexion über gesellschaftliche Realität
-- - Einblicke in unterschiedliche Kulturen und Lebenswelten beschreiben,
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren,
-- - zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen,
-- - den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht erkennen.
+- – Einblicke in unterschiedliche Kulturen und Lebenswelten beschreiben,
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren,
+- – zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen,
+- – den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht erkennen.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthographie und Zeichensetzung anwenden,
-- - einen umfassenden Wortschatz einschließlich der relevanten Fachsprachen anwenden und Begriffe definieren; Wörterbücher und andere Hilfsmittel verwenden,
-- - Strategien zur Fehlervermeidung einsetzen.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre zeigen, Wortarten und Wortbildungsmuster sowie grundlegende Regeln der Orthographie und Zeichensetzung anwenden,
+- – einen umfassenden Wortschatz einschließlich der relevanten Fachsprachen anwenden und Begriffe definieren; Wörterbücher und andere Hilfsmittel verwenden,
+- – Strategien zur Fehlervermeidung einsetzen.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Erkennen von Redeabsichten, Fragetechniken
@@ -9438,26 +10349,26 @@ Eine zweistündige Schularbeit
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen.
 Bereich Sprechen
-- - Sprache sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen unterscheiden, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren,
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren.
+- – Sprache sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen unterscheiden, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren,
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren.
 Bereich Lesen
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren,
-- - Texte verstehen, indem sie Bezüge zu anderen Texten herstellen.
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren,
+- – Texte verstehen, indem sie Bezüge zu anderen Texten herstellen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
-- - Texte gemäß ihrer Funktion verfassen,
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten.
+- – Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
+- – Texte gemäß ihrer Funktion verfassen,
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten.
 Bereich Reflexion über gesellschaftliche Realität
-- - unterschiedlich Kulturen und Lebenswelten beschreiben,
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren,
-- - zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen,
-- - den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht bewerten.
+- – unterschiedlich Kulturen und Lebenswelten beschreiben,
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren,
+- – zu Problemen aus Gesellschaft, Politik und Wirtschaft Stellung nehmen,
+- – den Einfluss von Medien in gesellschaftlicher, wirtschaftlicher und politischer Hinsicht bewerten.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
-- - Fachtermini text- und situationsadäquat einsetzen,
-- - Strategien zur Fehlervermeidung einsetzen.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
+- – Fachtermini text- und situationsadäquat einsetzen,
+- – Strategien zur Fehlervermeidung einsetzen.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Anwendung von rhetorischen Kenntnissen in Sprech- und Präsentationssituationen unter besonderer Berücksichtigung von para- und nonverbalen Äußerungen
@@ -9477,26 +10388,26 @@ Eine zweistündige Schularbeit
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen.
 Bereich Sprechen
-- - Sprache sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen,
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel gezielt einsetzen.
+- – Sprache sozial verantwortlich gebrauchen, indem sie Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen,
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel gezielt einsetzen.
 Bereich Lesen
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren sowie Textaussagen bewerten,
-- - Texte verstehen, indem sie Bezüge zu anderen Texten sowie zu ihren Erfahrungen herstellen.
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie diese auf ihre Intention hin analysieren sowie Textaussagen bewerten,
+- – Texte verstehen, indem sie Bezüge zu anderen Texten sowie zu ihren Erfahrungen herstellen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
-- - Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
-- - Texte redigieren, indem sie diese formal bearbeiten.
+- – Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
+- – Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
+- – Texte redigieren, indem sie diese formal bearbeiten.
 Bereich Reflexion über gesellschaftliche Realität
-- - unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren,
-- - über Aspekte der Berufs- und Arbeitswelt reflektieren,
-- - gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen,
-- - den Informations-, Bildungs- und Unterhaltungswert von Medien erkennen.
+- – unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren,
+- – über Aspekte der Berufs- und Arbeitswelt reflektieren,
+- – gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen,
+- – den Informations-, Bildungs- und Unterhaltungswert von Medien erkennen.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
-- - Fachtermini text- und situationsadäquat einsetzen,
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
+- – Fachtermini text- und situationsadäquat einsetzen,
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Gestaltungsmittel unterschiedlicher Stil- und Sprachebenen verstehen, auf Gesprächsbeiträge angemessen reagieren, Sach- und Beziehungsebene unterscheiden, gegensätzliche Standpunkte vorbringen und verteidigen
@@ -9516,26 +10427,26 @@ Eine zweistündige Schularbeit
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen und Zusammenhänge herstellen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte zuordnen und Zusammenhänge herstellen.
 Bereich Sprechen
-- - Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Zielgruppenorientierung einsetzen.
+- – Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Zielgruppenorientierung einsetzen.
 Bereich Lesen
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
-- - Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Weltwissen sowie zu ihren Erfahrungen herstellen.
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
+- – Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Weltwissen sowie zu ihren Erfahrungen herstellen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
-- - Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten.
+- – Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
+- – Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten.
 Bereich Reflexion über gesellschaftliche Realität
-- - unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren,
-- - gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen,
-- - über den Informations-, Bildungs- und Unterhaltungswert von Medien reflektieren,
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten.
+- – unterschiedliche Kulturen und Lebenswelten beschreiben und analysieren,
+- – gesellschaftliche, politische und wirtschaftliche Phänomene zu Interessen und Wertvorstellungen in Beziehung setzen,
+- – über den Informations-, Bildungs- und Unterhaltungswert von Medien reflektieren,
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
-- - Fachtermini text- und situationsadäquat einsetzen,
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
+- – Fachtermini text- und situationsadäquat einsetzen,
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Gestaltungsmittel unterschiedlicher Stil- und Sprachebenen einsetzen, sprachliche Register (Standard-, Umgangssprache, Dialekte, Soziolekte) nützen, Sach- und Beziehungsebene unterscheiden, Argumente abwägen,
@@ -9558,27 +10469,27 @@ Die Studierenden können im
 Bereich Zuhören
 - - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Weltwissen zuordnen und Zusammenhänge herstellen.
 Bereich Sprechen
-- - Sprache sozial verantwortlich gebrauchen, indem sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerecht appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Kundenorientierung gezielt einsetzen.
+- – Sprache sozial verantwortlich gebrauchen, indem sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerecht appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Kundenorientierung gezielt einsetzen.
 Bereich Lesen
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
-- - Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
+- – Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
-- - Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und dafür informationstechnologische Mittel einsetzen.
+- – Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
+- – Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und dafür informationstechnologische Mittel einsetzen.
 Bereich Reflexion über gesellschaftliche Realität
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen,
-- - zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen,
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen,
-- - Medien, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen,
-- - den Kunst- und Literaturbetrieb als Mittel der öffentlichen Meinungsbildung reflektieren.
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen,
+- – zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen,
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen,
+- – Medien, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen,
+- – den Kunst- und Literaturbetrieb als Mittel der öffentlichen Meinungsbildung reflektieren.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
-- - Fachtermini text- und situationsadäquat einsetzen,
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen,
-- - innere und äußere Mehrsprachigkeit in ihrer Bedeutung erfassen,
-- - die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
+- – Fachtermini text- und situationsadäquat einsetzen,
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen,
+- – innere und äußere Mehrsprachigkeit in ihrer Bedeutung erfassen,
+- – die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Gestaltungsmittel unterschiedlicher Stil- und Sprachebenen anwenden, sprachliche Register (Standard-, Umgangssprache, Dialekte, Soziolekte) gezielt einsetzen, Kommunikations- und Argumentationsstrategien anwenden
@@ -9598,29 +10509,29 @@ Eine zweistündige Schularbeit (bei Bedarf dreistündig)
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können im
 Bereich Zuhören
-- - mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Welt-, Sach- und Fachwissen zuordnen und Zusammenhänge herstellen.
+- – mündlichen Darstellungen folgen und diese verstehen, indem sie Gestaltungsmittel und Redeabsichten erkennen sowie Inhalte ihrem Welt-, Sach- und Fachwissen zuordnen und Zusammenhänge herstellen.
 Bereich Sprechen
-- - Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen unterscheiden und differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
-- - öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Zielgruppen- und Kundenorientierung gezielt einsetzen.
+- – Sprache sozial verantwortlich gebrauchen, indem sie geschlechter- und minderheitengerechte Formulierungen verwenden, sie mit belasteten Begriffen und abwertenden Bezeichnungen kritisch umgehen, Stil- und Sprachebenen unterscheiden und differenziert einsetzen, in unterschiedlichen Gesprächssituationen sachgerecht argumentieren und zielgerichtet appellieren, Gestaltungsmittel angemessen einsetzen und sachliche Kritik äußern,
+- – öffentlich sprechen, indem sie Inhalte mit Medienunterstützung präsentieren und Kommunikationsmittel hinsichtlich Zielgruppen- und Kundenorientierung gezielt einsetzen.
 Bereich Lesen
-- - sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
-- - Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
+- – sich kritisch mit literarischen Texten und Sachtexten auseinandersetzen, indem sie einen Zusammenhang zwischen formalen, sprachlichen und inhaltlichen Aspekten erkennen, Texte auf ihre Intention hin analysieren sowie Textaussagen bewerten,
+- – Texte verstehen, indem sie Bezüge zu anderen Texten, zum eigenen Welt-, Sach- und Fachwissen sowie zu ihren Erfahrungen herstellen.
 Bereich Schreiben
-- - Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
-- - Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
-- - Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und dafür informationstechnologische Mittel einsetzen.
+- – Texte mit unterschiedlicher Intention verfassen und die Schreibhandlungen im Sinne der textsortenspezifischen Merkmale erfüllen,
+- – Texte gemäß ihrer Funktion verfassen und geschlechtergerecht formulieren,
+- – Texte redigieren, indem sie diese formal und inhaltlich bearbeiten und dafür informationstechnologische Mittel einsetzen.
 Bereich Reflexion über gesellschaftliche Realität
-- - typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen,
-- - zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen,
-- - durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen,
-- - Medien, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen,
-- - den Kunst- und Literaturbetrieb als Mittel der öffentlichen Meinungsbildung reflektieren.
+- – typische Merkmale von Gattungen und Stilrichtungen anhand von exemplarischen Werken herausarbeiten sowie die daraus erkennbaren Haltungen und Intentionen erfassen,
+- – zu künstlerischen, insbesondere zu literarischen Werken und Erscheinungen sowie Entwicklungen Stellung nehmen,
+- – durch die Beschäftigung mit Kunstwerken Einblick in unterschiedliche Kunstformen gewinnen,
+- – Medien, Kunst- und Literaturbetrieb als Institutionen und Wirtschaftsfaktoren verstehen,
+- – den Kunst- und Literaturbetrieb als Mittel der öffentlichen Meinungsbildung reflektieren.
 Bereich Sprachbewusstsein
-- - Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
-- - Fachtermini text- und situationsadäquat einsetzen,
-- - Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen,
-- - innere und äußere Mehrsprachigkeit in ihrer Bedeutung erfassen,
-- - die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
+- – Sprachnormen anwenden, indem sie Fertigkeiten und Kenntnisse in der Text- und Satzgrammatik sowie der Formenlehre umsetzen, Wortarten und Wortbildungsmuster sowie Regeln der Orthographie und Zeichensetzung anwenden,
+- – Fachtermini text- und situationsadäquat einsetzen,
+- – Sprachmuster, Sprachklischees sowie Sprachwandelphänomene erkennen,
+- – innere und äußere Mehrsprachigkeit in ihrer Bedeutung erfassen,
+- – die deutsche Sprache und ihre Varietäten im Verhältnis zu anderen Sprachen betrachten.
 **Lehrstoff:**
 Zuhören und Sprechen:
 Aktives Zuhören in Gesprächssituationen und bei der Rezeption von Medien, Argumentationsstrategien gezielt einsetzen
@@ -9642,13 +10553,13 @@ Der Unterricht ist so zu gestalten, dass die Studierenden sowohl in den rezeptiv
 1. Semester – Kompetenzmodul 1:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - können einfache sprachliche Strukturen anwenden,
-- - beherrschen einen begrenzten Wortschatz zur Bewältigung konkreter Alltagssituationen im Rahmen mündlicher und schriftlicher Kommunikation,
-- - verstehen einfache, alltägliche und vertraute mündliche Kommunikation, wenn langsam, klar und deutlich gesprochen wird,
-- - verstehen einfache und kurze Alltagstexte,
-- - können sich in einfachen routinemäßigen Sprachsituationen verständigen,
-- - können einfache Texte zu vertrauten Themen verfassen,
-- - können sowohl schriftlich als auch mündlich Menschen, Lebensbedingungen, Alltagsroutine, Vorlieben oder Abneigungen usw. in einfachen Sätzen beschreiben sowie über Erlebnisse und Erfahrungen berichten
+- – können einfache sprachliche Strukturen anwenden,
+- – beherrschen einen begrenzten Wortschatz zur Bewältigung konkreter Alltagssituationen im Rahmen mündlicher und schriftlicher Kommunikation,
+- – verstehen einfache, alltägliche und vertraute mündliche Kommunikation, wenn langsam, klar und deutlich gesprochen wird,
+- – verstehen einfache und kurze Alltagstexte,
+- – können sich in einfachen routinemäßigen Sprachsituationen verständigen,
+- – können einfache Texte zu vertrauten Themen verfassen,
+- – können sowohl schriftlich als auch mündlich Menschen, Lebensbedingungen, Alltagsroutine, Vorlieben oder Abneigungen usw. in einfachen Sätzen beschreiben sowie über Erlebnisse und Erfahrungen berichten
 **Lehrstoff:**
 Festigung aller Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9666,14 +10577,14 @@ Eine einstündige Schularbeit
 2. Semester – Kompetenzmodul 2:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - können einfache sprachliche Strukturen anwenden,
-- - beherrschen einen begrenzten Wortschatz zur Bewältigung konkreter Alltagssituationen im Rahmen mündlicher und schriftlicher Kommunikation,
-- - verstehen einfache, alltägliche und vertraute berufsrelevante mündliche Kommunikation, wenn langsam, klar und deutlich gesprochen wird,
-- - verstehen Texte, in denen vor allem einfache Alltags- oder Berufssprache vorkommt,
-- - können sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen unkomplizierten und direkten Austausch von Informationen geht,
-- - können sich in einfachen routinemäßigen berufsrelevanten Sprachsituationen verständigen,
-- - können Texte zu vertrauten Themen verfassen,
-- - können sowohl schriftlich als auch mündlich Menschen, Alltags- und einfache Berufsroutine, Vorlieben oder Abneigungen usw. in einfachen Sätzen beschreiben sowie über Ereignisse, Erlebnisse und Erfahrungen berichten.
+- – können einfache sprachliche Strukturen anwenden,
+- – beherrschen einen begrenzten Wortschatz zur Bewältigung konkreter Alltagssituationen im Rahmen mündlicher und schriftlicher Kommunikation,
+- – verstehen einfache, alltägliche und vertraute berufsrelevante mündliche Kommunikation, wenn langsam, klar und deutlich gesprochen wird,
+- – verstehen Texte, in denen vor allem einfache Alltags- oder Berufssprache vorkommt,
+- – können sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen unkomplizierten und direkten Austausch von Informationen geht,
+- – können sich in einfachen routinemäßigen berufsrelevanten Sprachsituationen verständigen,
+- – können Texte zu vertrauten Themen verfassen,
+- – können sowohl schriftlich als auch mündlich Menschen, Alltags- und einfache Berufsroutine, Vorlieben oder Abneigungen usw. in einfachen Sätzen beschreiben sowie über Ereignisse, Erlebnisse und Erfahrungen berichten.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9691,15 +10602,15 @@ Eine einstündige Schularbeit
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - können grundlegende sprachliche Strukturen anwenden,
-- - beherrschen einen ausreichenden Wortschatz zur Bewältigung von Alltagssituationen, zum strukturierten Berichten und Beschreiben von Erfahrungen und Ereignissen, eigener Gefühle und Reaktionen,
-- - kommen mühelos in den meisten einfachen Routinegesprächen zurecht, können Fragen stellen und beantworten und in vorhersehbaren Alltagssituationen Gedanken und Informationen austauschen,
-- - verstehen einfache, alltägliche und vertraute berufsrelevante mündliche Kommunikation, wenn klar und deutlich gesprochen wird,
-- - verstehen Texte, in denen vor allem Alltags- oder einfache Berufssprache vorkommt und erkennen die wesentlichen Informationen,
-- - verstehen einfache berufsrelevante Sachtexte,
-- - verstehen einfache berufsbezogene Korrespondenz,
-- - können sowohl schriftlich als auch mündlich eine detaillierte Beschreibung von Menschen, Lebens- und Arbeitsbedingungen, Alltags- und einfache Berufsroutine, Vorlieben oder Abneigungen usw. geben sowie über Ereignisse, Erlebnisse und Erfahrungen berichten,
-- - können auf einfache berufsbezogene Korrespondenz situationsadäquat reagieren.
+- – können grundlegende sprachliche Strukturen anwenden,
+- – beherrschen einen ausreichenden Wortschatz zur Bewältigung von Alltagssituationen, zum strukturierten Berichten und Beschreiben von Erfahrungen und Ereignissen, eigener Gefühle und Reaktionen,
+- – kommen mühelos in den meisten einfachen Routinegesprächen zurecht, können Fragen stellen und beantworten und in vorhersehbaren Alltagssituationen Gedanken und Informationen austauschen,
+- – verstehen einfache, alltägliche und vertraute berufsrelevante mündliche Kommunikation, wenn klar und deutlich gesprochen wird,
+- – verstehen Texte, in denen vor allem Alltags- oder einfache Berufssprache vorkommt und erkennen die wesentlichen Informationen,
+- – verstehen einfache berufsrelevante Sachtexte,
+- – verstehen einfache berufsbezogene Korrespondenz,
+- – können sowohl schriftlich als auch mündlich eine detaillierte Beschreibung von Menschen, Lebens- und Arbeitsbedingungen, Alltags- und einfache Berufsroutine, Vorlieben oder Abneigungen usw. geben sowie über Ereignisse, Erlebnisse und Erfahrungen berichten,
+- – können auf einfache berufsbezogene Korrespondenz situationsadäquat reagieren.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und öffentlicher Bereich:
@@ -9717,16 +10628,16 @@ Eine einstündige Schularbeit
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - beherrschen grundlegende sprachliche Strukturen gut, Fehler, die nicht sinnstörend sind, kommen vor.
-- - beherrschen einen ausreichend großen Wortschatz zur Bewältigung von Alltagssituationen und routinemäßiger berufsrelevanter mündlicher und schriftlicher Kommunikation,
-- - verstehen alltägliche und vertraute berufsrelevante Kommunikation, wenn klar und deutlich gesprochen wird,
-- - verstehen Texte, in denen vor allem Alltags- oder einfache Berufssprache vorkommt und können diese auf ihre Relevanz untersuchen,
-- - verstehen einfache berufsrelevante Sachtexte, die Bilder und Infografiken enthalten und können diesen die wesentlichen Informationen entnehmen,
-- - verstehen einfache berufsbezogene Korrespondenz,
-- - bewältigen einfache routinemäßige berufsrelevante mündliche und schriftliche Kommunikation,
-- - können in einer kurzen und vorbereiteten Präsentation ein Thema aus ihrem Alltag und ihrer Ausbildung vorstellen,
-- - können sowohl schriftlich als auch mündlich eine detaillierte Beschreibung zu verschiedenen vertrauten Themen geben, detailliert über Lebens- und Arbeitsbedingungen, Alltags- und Berufsroutine, Vorlieben oder Abneigungen usw. berichten, Ereignisse, Erlebnisse und Erfahrungen detailliert beschreiben,
-- - können auf einfache berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren.
+- – beherrschen grundlegende sprachliche Strukturen gut, Fehler, die nicht sinnstörend sind, kommen vor.
+- – beherrschen einen ausreichend großen Wortschatz zur Bewältigung von Alltagssituationen und routinemäßiger berufsrelevanter mündlicher und schriftlicher Kommunikation,
+- – verstehen alltägliche und vertraute berufsrelevante Kommunikation, wenn klar und deutlich gesprochen wird,
+- – verstehen Texte, in denen vor allem Alltags- oder einfache Berufssprache vorkommt und können diese auf ihre Relevanz untersuchen,
+- – verstehen einfache berufsrelevante Sachtexte, die Bilder und Infografiken enthalten und können diesen die wesentlichen Informationen entnehmen,
+- – verstehen einfache berufsbezogene Korrespondenz,
+- – bewältigen einfache routinemäßige berufsrelevante mündliche und schriftliche Kommunikation,
+- – können in einer kurzen und vorbereiteten Präsentation ein Thema aus ihrem Alltag und ihrer Ausbildung vorstellen,
+- – können sowohl schriftlich als auch mündlich eine detaillierte Beschreibung zu verschiedenen vertrauten Themen geben, detailliert über Lebens- und Arbeitsbedingungen, Alltags- und Berufsroutine, Vorlieben oder Abneigungen usw. berichten, Ereignisse, Erlebnisse und Erfahrungen detailliert beschreiben,
+- – können auf einfache berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9744,16 +10655,16 @@ Eine einstündige Schularbeit (bei Bedarf zweistündig)
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - beherrschen ein Repertoire an elementaren sprachlichen Mitteln, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen mit voraussagbaren Inhalten zu bewältigen,
-- - beherrschen einen ausreichend großen Wortschatz, um sich mit Hilfe von einigen Umschreibungen über die meisten Themen des eigenen Alltagslebens äußern zu können,
-- - können die grammatischen Strukturen anwenden, wobei Fehler vorkommen können, aber klar bleibt, was ausgedrückt werden soll,
-- - verstehen berufsrelevante Vorträge oder Reden, wenn die Thematik vertraut und die Darstellung unkompliziert und klar strukturiert ist,
-- - verstehen die Hauptpunkte in einer Kommunikationssituation, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise im Berufsleben, in der Ausbildung oder der Freizeit begegnet,
-- - verstehen unkomplizierte Sachtexte und Infografiken, die mit den eigenen Interessen und berufsrelevanten Themen in Zusammenhang stehen,
-- - verstehen berufsbezogene Standardsituationen und berufsbezogene Korrespondenz,
-- - können eine vorbereitete Präsentation zu einem vertrauten berufsrelevanten oder allgemeinen Thema, in der die Hauptpunkte hinreichend präzise erläutert werden, durchführen,
-- - können auf einfache berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
-- - können detaillierte Texte zu vertrauten Themen verfassen.
+- – beherrschen ein Repertoire an elementaren sprachlichen Mitteln, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen mit voraussagbaren Inhalten zu bewältigen,
+- – beherrschen einen ausreichend großen Wortschatz, um sich mit Hilfe von einigen Umschreibungen über die meisten Themen des eigenen Alltagslebens äußern zu können,
+- – können die grammatischen Strukturen anwenden, wobei Fehler vorkommen können, aber klar bleibt, was ausgedrückt werden soll,
+- – verstehen berufsrelevante Vorträge oder Reden, wenn die Thematik vertraut und die Darstellung unkompliziert und klar strukturiert ist,
+- – verstehen die Hauptpunkte in einer Kommunikationssituation, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise im Berufsleben, in der Ausbildung oder der Freizeit begegnet,
+- – verstehen unkomplizierte Sachtexte und Infografiken, die mit den eigenen Interessen und berufsrelevanten Themen in Zusammenhang stehen,
+- – verstehen berufsbezogene Standardsituationen und berufsbezogene Korrespondenz,
+- – können eine vorbereitete Präsentation zu einem vertrauten berufsrelevanten oder allgemeinen Thema, in der die Hauptpunkte hinreichend präzise erläutert werden, durchführen,
+- – können auf einfache berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
+- – können detaillierte Texte zu vertrauten Themen verfassen.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9771,16 +10682,16 @@ Eine einstündige Schularbeit (bei Bedarf zweistündig)
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - können ein Repertoire an hinreichend sprachlichen Mitteln anwenden, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen mit voraussagbaren Inhalten zu bewältigen und setzen einige komplexe Satzstrukturen ein,
-- - beherrschen einen ausreichend großen allgemeinen und grundlegenden berufsrelevanten Wortschatz, wobei Lücken im Wortschatz noch Umschreibungen notwendig machen,
-- - können die grammatischen Strukturen anwenden, wobei Fehler vorkommen können, aber klar bleibt, was ausgedrückt werden soll,
-- - können routinemäßige berufsrelevante Sprachsituationen durchführen,
-- - verstehen Standardsprache im direkten Kontakt und in den Medien, wenn es um vertraute oder auch weniger vertraute Themen des gesellschaftlichen, beruflichen Lebens und der Ausbildung geht,
-- - verstehen Texte über aktuelle Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
-- - verstehen mühelos vertraute berufsbezogene Korrespondenz,
-- - können sowohl schriftlich als auch mündlich zu einer Reihe von vertrauten Themen Standpunkte darlegen, diese durch relevante Erklärungen und Argumente begründen und adressatenadäquat appellieren und Empfehlungen abgeben,
-- - können vorbereitete Präsentationen durchführen und auf Fragen reagieren,
-- - können detaillierte Texte zu vertrauten Themen aus Alltag und Berufswelt verfassen,
+- – können ein Repertoire an hinreichend sprachlichen Mitteln anwenden, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen mit voraussagbaren Inhalten zu bewältigen und setzen einige komplexe Satzstrukturen ein,
+- – beherrschen einen ausreichend großen allgemeinen und grundlegenden berufsrelevanten Wortschatz, wobei Lücken im Wortschatz noch Umschreibungen notwendig machen,
+- – können die grammatischen Strukturen anwenden, wobei Fehler vorkommen können, aber klar bleibt, was ausgedrückt werden soll,
+- – können routinemäßige berufsrelevante Sprachsituationen durchführen,
+- – verstehen Standardsprache im direkten Kontakt und in den Medien, wenn es um vertraute oder auch weniger vertraute Themen des gesellschaftlichen, beruflichen Lebens und der Ausbildung geht,
+- – verstehen Texte über aktuelle Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
+- – verstehen mühelos vertraute berufsbezogene Korrespondenz,
+- – können sowohl schriftlich als auch mündlich zu einer Reihe von vertrauten Themen Standpunkte darlegen, diese durch relevante Erklärungen und Argumente begründen und adressatenadäquat appellieren und Empfehlungen abgeben,
+- – können vorbereitete Präsentationen durchführen und auf Fragen reagieren,
+- – können detaillierte Texte zu vertrauten Themen aus Alltag und Berufswelt verfassen,
 - - können auf vertraute berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
@@ -9799,17 +10710,17 @@ Eine zweistündige Schularbeit
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - können ein Repertoire an hinreichend sprachlichen Mitteln anwenden, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen zu bewältigen,
-- - verfügen über einen ausreichend großen allgemeinen und grundlegenden berufsrelevanten Wortschatz,
-- - können komplexere grammatische Strukturen gut anwenden,
-- - verstehen Standardsprache im direkten Kontakt und in den Medien, wenn es um vertraute oder auch weniger vertraute Themen des gesellschaftlichen, beruflichen Lebens und der Ausbildung geht,
-- - verstehen Sachtexte und Texte zu allgemeinen Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
-- - verstehen mühelos vertraute berufsbezogene Korrespondenz,
-- - können auf vertraute berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
-- - können routinemäßige berufsrelevante Sprachsituationen durchführen,
-- - können sowohl schriftlich als auch mündlich zu einem breiten Spektrum an vertrauten Themen Informationen austauschen, die eigenen Absichten erklären sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben,
-- - können vorbereitete Präsentationen durchführen und spontan auf Fragen reagieren,
-- - können klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Themen aus Alltag und Berufswelt verfassen und dabei die für die jeweilige Textsorte relevanten Kriterien anwenden.
+- – können ein Repertoire an hinreichend sprachlichen Mitteln anwenden, das es ihnen ermöglicht, Alltagssituationen und berufliche Situationen zu bewältigen,
+- – verfügen über einen ausreichend großen allgemeinen und grundlegenden berufsrelevanten Wortschatz,
+- – können komplexere grammatische Strukturen gut anwenden,
+- – verstehen Standardsprache im direkten Kontakt und in den Medien, wenn es um vertraute oder auch weniger vertraute Themen des gesellschaftlichen, beruflichen Lebens und der Ausbildung geht,
+- – verstehen Sachtexte und Texte zu allgemeinen Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
+- – verstehen mühelos vertraute berufsbezogene Korrespondenz,
+- – können auf vertraute berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
+- – können routinemäßige berufsrelevante Sprachsituationen durchführen,
+- – können sowohl schriftlich als auch mündlich zu einem breiten Spektrum an vertrauten Themen Informationen austauschen, die eigenen Absichten erklären sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben,
+- – können vorbereitete Präsentationen durchführen und spontan auf Fragen reagieren,
+- – können klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Themen aus Alltag und Berufswelt verfassen und dabei die für die jeweilige Textsorte relevanten Kriterien anwenden.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9827,18 +10738,18 @@ Eine zweistündige Schularbeit (bei Bedarf dreistündig)
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - beherrschen ein breites Repertoire an sprachlichen Mitteln und einige komplexe Satzstrukturen, die es ihnen ermöglichen, klare Beschreibungen zu geben, Standpunkte auszudrücken und etwas zu erörtern,
-- - beherrschen einen großen Wortschatz in berufsrelevanten und in den meisten allgemeinen Themenbereichen, indem sie Formulierungen variieren, um häufige Wiederholungen zu vermeiden,
-- - beherrschen die Grammatik gut und machen keine Fehler, die zu Missverständnissen führen,
-- - verstehen einen Vortrag oder ein Gespräch zu einem berufsrelevanten Thema oder einer beruflichen Situation, soweit der Beitrag klar vorgetragen wird,
-- - verstehen Texte über allgemeine und berufsrelevante Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
-- - verstehen anspruchsvollere Sachtexte und entscheiden beim raschen Lesen, welche Informationen für einen bestimmten Zweck relevant sind,
-- - verstehen mühelos vertraute berufsbezogene Korrespondenz,
-- - können routinemäßige berufsrelevante Sprachsituationen bewältigen,
-- - können eine klare und systematisch angelegte Präsentation verfassen und vortragen, indem sie die wesentlichen Punkte hervorheben und spontan auf Nachfragen reagieren,
-- - können auf berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
-- - können sowohl schriftlich als auch mündlich zu einem breiten Spektrum an vertrauten Themen Informationen austauschen, die eigenen Absichten erklären sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben,
-- - können klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Themen aus Alltag und Berufswelt verfassen und dabei die für die jeweilige Textsorte relevanten Kriterien adäquat anwenden.
+- – beherrschen ein breites Repertoire an sprachlichen Mitteln und einige komplexe Satzstrukturen, die es ihnen ermöglichen, klare Beschreibungen zu geben, Standpunkte auszudrücken und etwas zu erörtern,
+- – beherrschen einen großen Wortschatz in berufsrelevanten und in den meisten allgemeinen Themenbereichen, indem sie Formulierungen variieren, um häufige Wiederholungen zu vermeiden,
+- – beherrschen die Grammatik gut und machen keine Fehler, die zu Missverständnissen führen,
+- – verstehen einen Vortrag oder ein Gespräch zu einem berufsrelevanten Thema oder einer beruflichen Situation, soweit der Beitrag klar vorgetragen wird,
+- – verstehen Texte über allgemeine und berufsrelevante Themen, in denen eine bestimmte Haltung oder ein bestimmter Standpunkt vertreten wird,
+- – verstehen anspruchsvollere Sachtexte und entscheiden beim raschen Lesen, welche Informationen für einen bestimmten Zweck relevant sind,
+- – verstehen mühelos vertraute berufsbezogene Korrespondenz,
+- – können routinemäßige berufsrelevante Sprachsituationen bewältigen,
+- – können eine klare und systematisch angelegte Präsentation verfassen und vortragen, indem sie die wesentlichen Punkte hervorheben und spontan auf Nachfragen reagieren,
+- – können auf berufsbezogene Korrespondenz adressaten- und situationsadäquat reagieren,
+- – können sowohl schriftlich als auch mündlich zu einem breiten Spektrum an vertrauten Themen Informationen austauschen, die eigenen Absichten erklären sowie Standpunkte durch relevante Erklärungen und Argumente darlegen, verteidigen, adressatenadäquat appellieren und Empfehlungen abgeben,
+- – können klare und strukturierte Texte zu einem breiten Spektrum an vertrauten Themen aus Alltag und Berufswelt verfassen und dabei die für die jeweilige Textsorte relevanten Kriterien adäquat anwenden.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich:
@@ -9861,13 +10772,13 @@ Die sprachlichen Aktivitäten sind so zu wählen, dass die Studierenden ausreich
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - verstehen vertraute Wörter und einfache Sätze, wenn langsam und deutlich gesprochen wird,
-- - verstehen ganz einfache, kurze Texte und schriftliche Mitteilungen in vertrauten Alltagssituationen (Schilder, Annoncen, Formulare, einfache Prospekte usw.),
-- - verständigen sich auf sehr einfache Art in vertrauten Alltagsgesprächen, wenn die Gesprächspartner sich auch um das Gelingen des Gesprächs bemühen,
-- - können elementare Informationen über sich und andere schriftlich und mündlich weitergeben,
-- - können elementare sprachliche Strukturen anwenden,
-- - können ein sehr elementares Spektrum einfacher Wendungen in Bezug auf Dinge und Bedürfnisse konkreter Art anwenden,
-- - können zu einigen wenigen Alltagsthemen mit formelhaften Wendungen kurze, einfache Texte schreiben oder ergänzen.
+- – verstehen vertraute Wörter und einfache Sätze, wenn langsam und deutlich gesprochen wird,
+- – verstehen ganz einfache, kurze Texte und schriftliche Mitteilungen in vertrauten Alltagssituationen (Schilder, Annoncen, Formulare, einfache Prospekte usw.),
+- – verständigen sich auf sehr einfache Art in vertrauten Alltagsgesprächen, wenn die Gesprächspartner sich auch um das Gelingen des Gesprächs bemühen,
+- – können elementare Informationen über sich und andere schriftlich und mündlich weitergeben,
+- – können elementare sprachliche Strukturen anwenden,
+- – können ein sehr elementares Spektrum einfacher Wendungen in Bezug auf Dinge und Bedürfnisse konkreter Art anwenden,
+- – können zu einigen wenigen Alltagsthemen mit formelhaften Wendungen kurze, einfache Texte schreiben oder ergänzen.
 **Lehrstoff:**
 Aufbau der Fertigkeiten „Lesen“, „Hören“, „An Gesprächen teilnehmen“, „Zusammenhängendes Sprechen“ und „Schreiben“ und der für das Kompetenzniveau kommunikationsrelevanten grammatischen Strukturen
 Privater und Öffentlicher Bereich, Bildung:
@@ -9881,13 +10792,13 @@ Eine einstündige Schularbeit (bei Bedarf zweistündig)
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - verstehen vertraute Wörter und einfache Sätze, wenn langsam und deutlich gesprochen wird,
-- - verstehen ganz einfache, kurze Texte und schriftliche Mitteilungen in vertrauten Alltagssituationen (Schilder, Annoncen, Formulare, einfache Prospekte usw.),
-- - verständigen sich auf sehr einfache Art in vertrauten Alltagsgesprächen, wenn die Gesprächspartner sich auch um das Gelingen des Gesprächs bemühen,
-- - können elementare Informationen über sich und andere schriftlich und mündlich weitergeben,
-- - können elementare sprachliche Strukturen anwenden,
-- - können ein sehr elementares Spektrum einfacher Wendungen in Bezug auf Dinge und Bedürfnisse konkreter Art anwenden,
-- - können zu einigen wenigen Alltagsthemen mit formelhaften Wendungen kurze, einfache Texte schreiben oder ergänzen.
+- – verstehen vertraute Wörter und einfache Sätze, wenn langsam und deutlich gesprochen wird,
+- – verstehen ganz einfache, kurze Texte und schriftliche Mitteilungen in vertrauten Alltagssituationen (Schilder, Annoncen, Formulare, einfache Prospekte usw.),
+- – verständigen sich auf sehr einfache Art in vertrauten Alltagsgesprächen, wenn die Gesprächspartner sich auch um das Gelingen des Gesprächs bemühen,
+- – können elementare Informationen über sich und andere schriftlich und mündlich weitergeben,
+- – können elementare sprachliche Strukturen anwenden,
+- – können ein sehr elementares Spektrum einfacher Wendungen in Bezug auf Dinge und Bedürfnisse konkreter Art anwenden,
+- – können zu einigen wenigen Alltagsthemen mit formelhaften Wendungen kurze, einfache Texte schreiben oder ergänzen.
 **Lehrstoff:**
 Aufbau der Fertigkeiten „Lesen“, „Hören“, „An Gesprächen teilnehmen“, „Zusammenhängendes Sprechen“ und „Schreiben“ und der für das Kompetenzniveau kommunikationsrelevanten grammatischen Strukturen
 Privater und Öffentlicher Bereich, Bildung:
@@ -9901,13 +10812,13 @@ Eine einstündige Schularbeit (bei Bedarf zweistündig)
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Studierenden
-- - verstehen Fragen und Auskünfte, einfache Dialoge über vertraute Themen, wenn deutlich gesprochen wird,
-- - verstehen einfache Anleitungen und Vorschriften, kurze Briefe, E-Mails und können vertrauten Alltagstexten die wichtigsten Informationen entnehmen,
-- - können einfache Informationen über sich und andere in einem erweiterten Themenspektrum schriftlich wie mündlich austauschen und wiedergeben,
-- - können Gegenwärtiges und Vergangenes in einfacher Form schriftlich wie mündlich wiedergeben,
-- - können kurze, einfache Texte zu Themen des Alltags verfassen, wobei oft formelhafte Wendungen eingesetzt werden und Aussagen mit einfachen Bindewörtern verknüpft werden,
-- - können einfache sprachliche Strukturen anwenden,
-- - können einen begrenzten Wortschatz zur Bewältigung konkreter vertrauter Alltagssituationen anwenden.
+- – verstehen Fragen und Auskünfte, einfache Dialoge über vertraute Themen, wenn deutlich gesprochen wird,
+- – verstehen einfache Anleitungen und Vorschriften, kurze Briefe, E-Mails und können vertrauten Alltagstexten die wichtigsten Informationen entnehmen,
+- – können einfache Informationen über sich und andere in einem erweiterten Themenspektrum schriftlich wie mündlich austauschen und wiedergeben,
+- – können Gegenwärtiges und Vergangenes in einfacher Form schriftlich wie mündlich wiedergeben,
+- – können kurze, einfache Texte zu Themen des Alltags verfassen, wobei oft formelhafte Wendungen eingesetzt werden und Aussagen mit einfachen Bindewörtern verknüpft werden,
+- – können einfache sprachliche Strukturen anwenden,
+- – können einen begrenzten Wortschatz zur Bewältigung konkreter vertrauter Alltagssituationen anwenden.
 **Lehrstoff:**
 Festigung und kontinuierliche Progression in den Fertigkeiten anhand folgender Domänen:
 Privater und Öffentlicher Bereich, Bildung:
@@ -12670,7 +13581,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 
 ## Anl. 1/02.1
-<!-- {"label":"Anl. 1/02.1","id":"NOR40226430","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/02.1","id":"NOR40234942","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A2.1**
 **Lehrplan der Handelsakademie für Berufstätige – Kommunikation und Medieninformatik**
@@ -12689,7 +13600,7 @@ Wie im Lehrplan der Handelsakademie für Kommunikation und Medieninformatik (sie
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 11 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III) |
+| 1.1 | Religion/Ethik8 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 | 1.2 | Persönlichkeitsbildung und soziale Kompetenz | 1 | - | - | - | - | - | - | - | 1 | III |
 | 1.3 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | - | - | 1 | - | - | - | 2 | II |
 | 2. | Sprachen und Kommunikation | 48 |
@@ -12730,6 +13641,7 @@ ____________________________
 5 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 6 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 7 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
+8 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (Anlage A1.3).
@@ -12778,9 +13690,115 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 **Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:**
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Persönlichkeitsbildung und soziale Kompetenz“ sowie „Kundenorientierung und Verkauf, Business Behaviour“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“ „Persönlichkeitsbildung und soziale Kompetenz“ sowie „Kundenorientierung und Verkauf, Business Behaviour“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+1. Semester – Kompetenzmodul 1
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung; Grundrechte, Soziale Beziehungen
+Formen von Familie, Partnerschaft und Freundschaft; Autoritäten und Vorbilder
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+2. Semester – Kompetenzmodul 2
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Mensch**
+Umweltmodelle, globale und lokale Umweltthemen, Nachhaltigkeit, Klima
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+3. Semester – Kompetenzmodul 3
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Umgang mit Tieren**
+moralischer Status von Tieren, Tierrechte, Tierschutz
+4. Semester – Kompetenzmodul 4
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+5. Semester – Kompetenzmodul 5
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation; Umgang mit dem Fremden, Diversität und Transkulturalität
+**Krankheit und Gesundheit, Ende des Lebens**
+ärztliches und pflegerisches Berufsethos, Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6
+**Identität und Moralentwicklung**
+Konzepte der Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien
+7. Semester – Kompetenzmodul 7
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht
+**Moral und Recht**
+Naturrecht und Positives Recht, ethische Dimensionen des Strafrechts, Recht auf Widerstand, Zivilcourage
+8. Semester – Kompetenzmodul 8
+**Religions- und Moralkritik, Humanismus**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; säkulare Gesellschaft, humanistische Lebensgestaltung
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
 **1.2 Persönlichkeitsbildung und soziale Kompetenz**
 1. Semester – Kompetenzmodul 1:
 **Bildungs- und Lehraufgabe:**
@@ -15358,7 +16376,7 @@ Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (sieh
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A1.3).
 
 ## Anl. 1/03
-<!-- {"label":"Anl. 1/03","id":"NOR40226497","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/03","id":"NOR40234943","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A3**
 **Lehrplan der Zweisprachigen Handelsakademie**
@@ -15485,7 +16503,7 @@ Diese Unterrichtsprinzipien sind insbesondere
 | I. | II. | III. | IV. | V. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 23 |
-| 1.1 | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1.1 | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 1.2 | Persönlichkeitsbildung und soziale Kompetenz | 2 | – | – | – | – | 2 | III |
 | 1.3 | Business Behaviour | – | 1 | 1 | 1 | – | 3 | II |
 | 1.4 | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
@@ -15533,6 +16551,7 @@ _________________________
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 10 Arbeitsstunden zu je 60 Minuten.
+11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Der Pflichtgegenstand Religion ist von schulautonomen Gestaltungsmöglichkeiten ausgenommen.
@@ -15593,9 +16612,138 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“, „Persönlichkeitsbildung und soziale Kompetenz“, „Business Behaviour“ sowie „Bewegung und Sport“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung
 **1.2 Persönlichkeitsbildung und soziale Kompetenz**
 Wie im Lehrplan der Handelsakademie (Anlage A1)
 **1.3 Business Behaviour**
@@ -16210,7 +17358,7 @@ Wie im Lehrplan der Handelsakademie (Anlage A1)
 Wie im Lehrplan der Handelsakademie (Anlage A1)
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR40226498","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/04","id":"NOR40234944","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A4**
 **Lehrplan des Aufbaulehrganges der Handelsakademie**
@@ -16228,7 +17376,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 | I. | II. | III. | Summe | gruppe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 5 |
-| 1.1 | Religion | 1 | 1 | 1 | 3 | (III) |
+| 1.1 | Religion/Ethik11 | 1 | 1 | 1 | 3 | (III)/III |
 | 1.2 | Business Behaviour | 1 | – | 1 | 2 | II |
 | 2. | Sprachen und Kommunikation | 25 |
 | 2.1 | Deutsch | 3 | 3 | 2 | 8 | (I) |
@@ -16270,6 +17418,7 @@ _______________________
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 10 Arbeitsstunden zu je 60 Minuten.
+11 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -16337,9 +17486,90 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Verhaltensrepertoire und Haltungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“ und „Business Behaviour“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Verhaltensrepertoire und Haltungen, die zu einer erfolgreichen Gestaltung des öffentlichen, privaten und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion,“ „Ethik“, und „Business Behaviour“.
 **1.1 Religion**
 Siehe die Lehrpläne für den Religionsunterricht, Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012.
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+**I. Jahrgang**
+**1. Semester – Kompetenzmodul 1**
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage
+**2. Semester – Kompetenzmodul 2**
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches**
+**II. Jahrgang**
+**3. Semester – Kompetenzmodul 3**
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**4. Semester - Kompetenzmodul 4**
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+**III. Jahrgang – Kompetenzmodul 5**
+**5. Semester**
+**Sport**
+erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+**Humanismus**
+säkulare Gesellschaft, humanistische Lebensgestaltung
+**6. Semester**
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 **1.2 Business Behaviour**
 I. Jahrgang:
 1. Semester – Kompetenzmodul 1:
@@ -20569,7 +21799,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind sowohl die
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/04.1
-<!-- {"label":"Anl. 1/04.1","id":"NOR40226432","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/04.1","id":"NOR40234945","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A4.1**
 **Lehrplan des Aufbaulehrganges der Handelsakademie für Berufstätige**
@@ -20589,7 +21819,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 | 1. | 2. | 3. | 4. | 5. | 6. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 7 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 1 | 1 | 6 | (III) |
+| 1.1 | Religion/Ethik8 | 1 | 1 | 1 | 1 | 1 | 1 | 6 | (III)/III |
 | 1.2 | Business Behaviour | - | - | - | - | 1 | - | 1 | II |
 | 2. | Sprachen und Kommunikation | 39 |
 | 2.1 | Deutsch | 1 | 1 | 2 | 2 | 2 | 2 | 10 | (I) |
@@ -20625,6 +21855,7 @@ _______________________
 5 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 6 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 7 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
+8 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
@@ -20660,9 +21891,87 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 **Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:**
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“ und „Business Behaviour“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“, und „Business Behaviour“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+**1. Semester – Kompetenzmodul 1**
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage
+**2. Semester – Kompetenzmodul 2**
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches**
+**3. Semester – Kompetenzmodul 3**
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**4. Semester – Kompetenzmodul 4**
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+**5. Semester – Kompetenzmodul 5**
+**Sport**
+erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+**Humanismus**
+säkulare Gesellschaft, humanistische Lebensgestaltung
+**6. Semester – Kompetenzmodul 6**
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 **1.2 Business Behaviour**
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -24705,7 +26014,7 @@ Sinngemäß wie im Lehrplan der Handelsakademie (Anlage A1).
 Sinngemäß wie im Lehrplan der Handelsakademie (Anlage A 1).
 
 ## Anl. 1/05
-<!-- {"label":"Anl. 1/05","id":"NOR40226499","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/05","id":"NOR40234946","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A5**
 **Lehrplan des Kollegs der Handelsakademie**
@@ -24723,7 +26032,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1.1 | Religion/Ethik11 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 1.2 | Kundenorientierung und Verkauf, Business Behaviour | – | 1 | 1 | – | 2 | II |
 | 2. | Sprachen und Kommunikation | 25 |
 | 2.1 | Englisch einschließlich Wirtschaftssprache | 3 | 2 | 2 | 2 | 9 | I |
@@ -24760,6 +26069,7 @@ __________________
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 10 Arbeitsstunden zu je 60 Minuten.
+11 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie (Anlage A1).
@@ -24816,9 +26126,80 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 Bildungsziele des Clusters „Persönlichkeit und Bildungskarriere“:
-Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“ sowie „Kundenorientierung und Verkauf, Business Behaviour“.
+Der Cluster „Persönlichkeit und Bildungskarriere“ umfasst Unterrichtsgegenstände zur Entwicklung von Persönlichkeit und sozialer Kompetenz sowie von Verhaltensrepertoire und Einstellungen, die zu einer erfolgreichen Gestaltung des öffentlichen und beruflichen Lebens beitragen. Er beinhaltet die Unterrichtsgegenstände „Religion“, „Ethik“ sowie „Kundenorientierung und Verkauf, Business Behaviour“.
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+1.Semester – Kompetenzmodul 1
+**Individuation und Sozialisation**
+Identität und Moralentwicklung; Liebe und Sexualität; Glück, Sucht und Selbstverantwortung
+**Handeln und Moral**
+Grundbegriffe und Prinzipien der Ethik; Konflikte und Konfliktbewältigung; Krieg und Frieden
+2. Semester – Kompetenzmodul 2
+**Mensch und Gemeinschaft**
+Beginn des Lebens, Gesundheit und Krankheit, Ende des Lebens; Soziale Beziehungen, das Fremde
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+3. Semester– Kompetenzmodul 3
+**Recht und Gerechtigkeit**
+Konzepte und Positionen der Ethik; Moral und Recht; Menschenwürde, Menschenrechte, Menschenpflichten
+**Glauben und Wissen**
+Judentum, Christentum, Islam; Fernöstliche Religionen und Weltanschauungen; Religions- und Moralkritik, Humanismus
+4. Semester– Kompetenzmodul 4
+**Freiheit und Verantwortung**
+Umgang mit Natur, Tieren und Klima; Medien und Kommunikation; Wirtschaft und Konsum; Technik und Wissenschaft
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 **1.2 Kundenorientierung und Verkauf, Business Behaviour**
 2. Semester – Kompetenzmodul 2:
 **Bildungs- und Lehraufgabe:**
@@ -27165,7 +28546,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 
 ## Anl. 1/05.1
-<!-- {"label":"Anl. 1/05.1","id":"NOR40226433","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/05.1","id":"NOR40234947","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A5.1**
 **Lehrplan des Kollegs der Handelsakademie – Digital Business**
@@ -27182,8 +28563,8 @@ Wie im Lehrplan der Handelsakademie – Digital Business (siehe Anlage A1.1).
 | A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrverpflichtungs-gruppe |
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
-| 1. | Religion | 4 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1. | Religion und Ethik | 4 |
+| 1.1 | Religion/Ethik11 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 2. | Sprachen und Kommunikation | 8 |
 | 2.1 | Fachsprache Englisch | 2 | 2 | 2 | 2 | 8 | I |
 | 3. | Entrepreneurship – Wirtschaft und Management | 40 |
@@ -27214,6 +28595,8 @@ ________________________
 2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
 3 Mit Computerunterstützung.
 4 Arbeitsstunden zu je 60 Minuten.
+(Anm.: Die Fußnoten 5 bis 10 wurden nicht vergeben)
+11 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie – Digital Business (Anlage A1.1).
@@ -27261,9 +28644,80 @@ Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung.
 Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenstände zu Clustern (Sprachen und Kommunikation, Entrepreneurship – Wirtschaft und Management, Mathematik) zusammengefasst. Fachübergreifendes Denken und Verstehen und fachübergreifendes Arbeiten zwischen den Unterrichtsgegenständen ist im Cluster zu forcieren. Es ist auch über die Cluster hinaus die Zusammenarbeit der Lehrerinnen und Lehrer zu fördern.
 **A. Pflichtgegenstände**
 **A.1 Stammbereich**
-**1. RELIGION**
+**1. RELIGION UND ETHIK**
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+1.Semester – Kompetenzmodul 1
+**Individuation und Sozialisation**
+Identität und Moralentwicklung; Liebe und Sexualität; Glück, Sucht und Selbstverantwortung
+**Handeln und Moral**
+Grundbegriffe und Prinzipien der Ethik; Konflikte und Konfliktbewältigung; Krieg und Frieden
+2. Semester– Kompetenzmodul 2
+**Mensch und Gemeinschaft**
+Beginn des Lebens, Gesundheit und Krankheit, Ende des Lebens; Soziale Beziehungen, das Fremde
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+3. Semester – Kompetenzmodul 3
+**Recht und Gerechtigkeit**
+Konzepte und Positionen der Ethik; Moral und Recht; Menschenwürde, Menschenrechte, Menschenpflichten
+**Glauben und Wissen**
+Judentum, Christentum, Islam; Fernöstliche Religionen und Weltanschauungen; Religions- und Moralkritik, Humanismus
+4. Semester – Kompetenzmodul 4
+**Freiheit und Verantwortung**
+Umgang mit Natur, Tieren und Klima; Medien und Kommunikation; Wirtschaft und Konsum; Technik und Wissenschaft
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 **2. SPRACHEN UND KOMMUNIKATION**
 **2.1 Fachsprache Englisch**
 **Didaktische Grundsätze:**
@@ -28735,7 +30189,7 @@ Wie im Lehrplan der Handelsakademie – Digital Business (siehe Anlage A1.1).
 Wie im Lehrplan der Handelsakademie – Digital Business (siehe Anlage A1.1).
 
 ## Anl. 1/05.2
-<!-- {"label":"Anl. 1/05.2","id":"NOR40226434","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/05.2","id":"NOR40234948","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A5.2**
 **Lehrplan des Kollegs der Handelsakademie – Kommunikation und Medieninformatik**
@@ -28753,7 +30207,7 @@ Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (sieh
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1.1 | Religion/Ethik8 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 1.2 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | 1 | - | 2 | II |
 | 2. | Sprachen und Kommunikation | 11 |
 | 2.1 | Englisch einschließlich Wirtschaftssprache | 3 | 2 | 3 | 3 | 11 | I |
@@ -28788,6 +30242,7 @@ _________________________
 5 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 6 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 7 Arbeitsstunden zu je 60 Minuten.
+8 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (Anlage A1.3).
@@ -28835,6 +30290,77 @@ Im Lehrplan werden sich inhaltlich und thematisch ergänzende Unterrichtsgegenst
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 **1.1 Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+Bei der Behandlung der Anwendungsbereiche ist die Umsetzung in den jeweils möglichen beruflichen Handlungsfeldern zu berücksichtigen.
+1.Semester – Kompetenzmodul 1
+**Individuation und Sozialisation**
+Identität und Moralentwicklung; Liebe und Sexualität; Glück, Sucht und Selbstverantwortung
+**Handeln und Moral**
+Grundbegriffe und Prinzipien der Ethik; Konflikte und Konfliktbewältigung; Krieg und Frieden
+2. Semester – Kompetenzmodul 2
+**Mensch und Gemeinschaft**
+Beginn des Lebens, Gesundheit und Krankheit, Ende des Lebens; Soziale Beziehungen, das Fremde
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
+3. Semester – Kompetenzmodul 3
+**Recht und Gerechtigkeit**
+Konzepte und Positionen der Ethik; Moral und Recht; Menschenwürde, Menschenrechte, Menschenpflichten
+**Glauben und Wissen**
+Judentum, Christentum, Islam; Fernöstliche Religionen und Weltanschauungen; Religions- und Moralkritik, Humanismus
+4. Semester – Kompetenzmodul 4
+**Freiheit und Verantwortung**
+Umgang mit Natur, Tieren und Klima; Medien und Kommunikation; Wirtschaft und Konsum; Technik und Wissenschaft
+Vertiefung: Festigung und Vertiefung eines schultypenrelevanten Anwendungsbereiches
 **1.2 Kundenorientierung und Verkauf, Business Behaviour**
 2. Semester – Kompetenzmodul 2:
 **Bildungs- und Lehraufgabe:**
@@ -30160,7 +31686,7 @@ Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (sieh
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A1.3).
 
 ## Anl. 1/06
-<!-- {"label":"Anl. 1/06","id":"NOR40226506","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/06","id":"NOR40234949","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A6**
 **Kolleg der Handelsakademie für Berufstätige**
@@ -30178,7 +31704,7 @@ Wie im Lehrplan der Handelsakademie (Anlage A 1).
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1.1 | Religion/Ethik10 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 1.2 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | 1 | - | 2 | II |
 | 2. | Sprachen und Kommunikation | 22 |
 | 2.1 | Englisch einschließlich Wirtschaftssprache | 2 | 2 | 2 | 2 | 8 | I |
@@ -30213,6 +31739,7 @@ _______________
 7 In Amtsschriften ist der schulautonom festgelegte Ausbildungsschwerpunkt bzw. sind die schulautonom festgelegten Ausbildungsschwerpunkte anzuführen.
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
+10 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie (Anlage A1).
@@ -30268,6 +31795,8 @@ Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung
 **A.1 Stammbereich**
 **1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE**
 **1.1 Religion**
+Wie im Lehrplan Kolleg der Handelsakademie (siehe Anlage A5).
+**1.1-1 ETHIK**
 Wie im Lehrplan Kolleg der Handelsakademie (siehe Anlage A5).
 **1.2 Kundenorientierung und Verkauf, Business Behaviour**
 Wie im Lehrplan Kolleg der Handelsakademie (siehe Anlage A5) mit Ausnahme jener, das Pflichtpraktikum betreffenden Teile.
@@ -30427,7 +31956,7 @@ Wie im Lehrplan Kolleg der Handelsakademie (siehe Anlage A5).
 Wie im Lehrplan Kolleg der Handelsakademie (siehe Anlage A5).
 
 ## Anl. 1/06.1
-<!-- {"label":"Anl. 1/06.1","id":"NOR40226435","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/06.1","id":"NOR40234950","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A6.1**
 **Lehrplan des Kollegs der Handelsakademie für Berufstätige – Digital Business**
@@ -30444,8 +31973,8 @@ Wie im Lehrplan der Handelsakademie – Digital Business (Anlage A1.1).
 | A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrver-pflichtungs-gruppe |
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
-| 1. | Religion | 4 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1. | Religion und Ethik | 4 |
+| 1.1 | Religion/Ethik4 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 2. | Sprachen und Kommunikation | 8 |
 | 2.1 | Englisch einschließlich Wirtschaftssprache | 2 | 2 | 2 | 2 | 8 | I |
 | 3. | Entrepreneurship – Wirtschaft und Management | 32 |
@@ -30474,6 +32003,7 @@ ______________________
 1 Die Stundentafel kann nach den Bestimmungen des V. Abschnittes schulautonom geändert werden.
 2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
 3 Mit Computerunterstützung.
+4 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie- Digital Business (Anlage A1.1).
@@ -30518,8 +32048,10 @@ Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung.
 **VII. Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände**
 **A. Pflichtgegenstände**
 **A.1 Stammbereich**
-**1. RELIGION**
+**1. RELIGION UND ETHIK**
 **1.1 Religion**
+Wie im Lehrplan des Kollegs der Handelsakademie – Digital Business (siehe Anlage A5.1).
+**1.2 Ethik**
 Wie im Lehrplan des Kollegs der Handelsakademie – Digital Business (siehe Anlage A5.1).
 **2. SPRACHEN UND KOMMUNIKATION**
 **2.1 Englisch einschließlich Wirtschaftssprache**
@@ -30563,7 +32095,7 @@ Wie im Lehrplan des Kollegs der Handelsakademie – Digital Business (siehe Anla
 Wie im Lehrplan des Kollegs der Handelsakademie – Digital Business (siehe Anlage A5.1).
 
 ## Anl. 1/06.2
-<!-- {"label":"Anl. 1/06.2","id":"NOR40226436","since":"2020-09-11","amended_by":"BGBl. II Nr. 393/2020"} -->
+<!-- {"label":"Anl. 1/06.2","id":"NOR40234951","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A6.2**
 **Lehrplan des Kollegs der Handelsakademie für Berufstätige – Kommunikation und Medieninformatik**
@@ -30581,7 +32113,7 @@ Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (sieh
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
-| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+| 1.1 | Religion/Ethik7 | 1 | 1 | 1 | 1 | 4 | (III)/III |
 | 1.2 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | 1 | - | 2 | II |
 | 2. | Sprachen und Kommunikation | 8 |
 | 2.1 | Englisch einschließlich Wirtschaftssprache | 2 | 2 | 2 | 2 | 8 | I |
@@ -30614,6 +32146,7 @@ ____________________________
 4 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 5 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 6 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
+7 Pflichtgegenstand für Studierende, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **V. Schulautonome Lehrplanbestimmungen**
 **Allgemeine Bestimmungen**
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (Anlage A1.3).
@@ -30633,6 +32166,8 @@ Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer S
 Die Anzahl der Wochenstunden, die in Form der Sozialphase geführt wird, hat mindestens 50 % der Gesamtwochenstunden pro Semester und Ausbildungsgang zu betragen. Eine diesbezügliche Aufteilung in Sozialphase und Individualphase ist der zuständigen Schulbehörde vorzulegen.
 **VI. Lehrpläne für den Religionsunterricht**
 **1.1 Religion**
+Wie im Lehrplan des Kollegs der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A5.2).
+**1.1-1 ETHIK**
 Wie im Lehrplan des Kollegs der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A5.2).
 **1.2 Kundenorientierung und Verkauf, Business Behaviour**
 Wie im Lehrplan des Kollegs der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A5.2) mit Ausnahme jener, das Pflichtpraktikum betreffenden Teile.
@@ -30678,7 +32213,7 @@ Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (sieh
 Wie im Lehrplan der Handelsakademie – Kommunikation und Medieninformatik (siehe Anlage A1.3).
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR40219861","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40234952","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B1**
 **LEHRPLAN DER HANDELSSCHULE**
@@ -30779,7 +32314,7 @@ Diese Unterrichtsprinzipien sind insbesondere
 | 1. | Deutsch | 5 | 5 | 4 | 14 | (I) |
 | 2. | Englisch einschließlich Wirtschaftssprache | 3 | 3 | 3 | 9 | I |
 | A.2 | Sozialkompetenz und Persönlichkeitsentwicklung | 16 |
-| 3. | Religion | 2 | 2 | 2 | 6 | (III) |
+| 3. | Religion/Ethik8 | 2 | 2 | 2 | 6 | (III)/III |
 | 4. | Persönlichkeitsbildung und soziale Kompetenz | 2 | 2 | 1 | 5 | III |
 | 5. | Bewegung und Sport | 2 | 2 | 1 | 5 | (IVa) |
 | A.3 | Wirtschaftskompetenz | 38 |
@@ -30825,6 +32360,7 @@ ____________________
 5 Arbeitsstunden zu je 60 Minuten.
 6 Siehe V. Abschnitt – Schulautonome Lehrplanbestimmungen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -31262,6 +32798,112 @@ Die Schülerinnen und Schüler
 - – setzen sich mit Weltanschauungen, Religionen und anderen Kulturen auseinander und begegnen Andersdenkenden respektvoll.
 **3. Religion**
 Siehe Abschnitt VI. (Lehrpläne für den Religionsunterricht)
+**1.1-1 ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen. Dabei können weitere Bereichsethiken thematisiert oder Lehrstoffe behandelt werden.
+1. Klasse (1. und 2. Semester):
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft;
+Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+2. Klasse:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität;
+Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+3. Klasse – Kompetenzmodul 5:
+5. Semester:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos;
+Gesundheitliche Aspekte des Sports;
+Umgang mit Alter, Sterben und Tod
+6. Semester:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Technik**
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
 **4. Persönlichkeitsbildung und soziale Kompetenz**
 **Didaktische Grundsätze:**
 Die Schülerinnen und Schüler erwerben neben fachlichen und methodischen Fähigkeiten auch soziale und personale Kompetenzen. Die Hauptaufgabe des Unterrichtsgegenstandes „Persönlichkeitsbildung und soziale Kompetenz“ ist die Vermittlung von Kriterien und Regeln für soziale Kompetenzen. Es werden die für die berufliche Tätigkeit und das Leben in einer Gemeinschaft unerlässlichen Fähigkeiten und Verhaltensweisen trainiert.
@@ -32961,8 +34603,8 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die Bildun
 **Freigegenstände und unverbindliche Übungen**
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-## Anl. 2/02
-<!-- {"label":"Anl. 2/02","id":"NOR40042040","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+## Anl. 2/02b
+<!-- {"label":"Anl. 2/02b","id":"NOR40234953","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B2B**
 **LEHRPLAN DES ZWEISEMESTRIGEN VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE FÜR DEN EINTRITT IN DEN III. JAHRGANG DER HANDELSAKADEMIE FÜR BERUFSTÄTIGE**
@@ -32971,7 +34613,7 @@ Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Leh
 | A. Pflichtgegenstände 1) | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Semester |
 | 1. | 2. |
-| 1. | Religion | 1 | 1 | 2 | (III) |
+| 1. | Religion/Ethik *5) | 1 | 1 | 2 | (III)/III |
 | 2. | Deutsch | 3 | 3 | 6 | (I) |
 | 3. | Englisch einschließlich Wirtschaftssprache | 3 | 3 | 6 | I |
 | 4. | Zweite lebende Fremdsprach einschließlich Wirtschaftssprache 2) | 4 | 4 | 8 | I |
@@ -33000,6 +34642,7 @@ _________________________
 2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 3) Mit Computerunterstützung. (Anm.: gegenstandslos)
 4) Als Kurs für eine Klasse – jedoch nur für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+*5) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 **II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE**
 **1. Allgemeines Bildungsziel**
 Der zweisemestrige Vorbereitungslehrgang für Berufstätige hat die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, zum Eintritt in das 5. Semester einer Handelsakademie für Berufstätige zu befähigen.
@@ -33021,6 +34664,14 @@ c) Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstä
 Wie im Lehrplan der Handelsschule (B1).
 **V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 **A. PFLICHTGEGENSTÄNDE**
+**1. ETHIK**
+Bildungs- und Lehraufgabe:
+Wie im Lehrplan der Handelsakademie für Berufstätige (A2).
+Lehrstoff:
+- 1. Semester:
+Wie im 1. Semester des Lehrplanes der Handelsakademie für Berufstätige (A2).
+- 2. Semester:
+Wie im 2. Semester des Lehrplanes der Handelsakademie für Berufstätige (A2).
 **2. DEUTSCH**
 **Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
