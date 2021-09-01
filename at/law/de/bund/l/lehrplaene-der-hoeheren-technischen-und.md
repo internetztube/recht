@@ -12289,79 +12289,82 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 **Anlage 1.6**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTROTECHNIK**
 | I. STUNDENTAFEL1 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände) |
-| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
-| 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
-| 5. | Wirtschaft und Recht3 | – | – | – | 3 | 2 | 5 | II bzw. III |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 5. | Wirtschaft und Recht4 | – | – | – | 3 | 2 | 5 | II bzw. III |
 | 6. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | IVa |
 | 7. | Angewandte Mathematik | 4 | 3 | 3 | 2 | 2 | 14 | I |
 | 8. | Naturwissenschaften | 3 | 3 | 2 | 2 | – | 10 | II |
 | B. | Fachtheorie und Fachpraxis |
-| 1. | Energiesysteme4 | 3(1) | 3(1) | 3 | 2 | 2 | 13 | I |
-| 2. | Automatisierungstechnik4 | 2 | 2 | 2(0,5) | 2 | 2 | 10 | I |
+| 1. | Energiesysteme5 | 3(1) | 3(1) | 3 | 2 | 2 | 13 | I |
+| 2. | Automatisierungstechnik5 | 2 | 2 | 2(0,5) | 2 | 2 | 10 | I |
 | 3. | Antriebstechnik | – | 3 | 2 | 2 | 2 | 9 | I |
 | 4. | Industrieelektronik | – | – | 2 | 2 | 2 | 6 | I |
-| 5. | Angewandte Informatik und fachspezifische Informationstechnik4 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
-| 6. | Computergestützte Projektentwicklung4 | 2(2) | 2(2) | 2(2) | 3(3) | 4(4) | 13 | I |
+| 5. | Fachspezifische Informationstechnik5 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
+| 6. | Computergestützte Projektentwicklung5 | 2(2) | 2(2) | 2(2) | 3(3) | 4(4) | 13 | I |
 | 7. | Laboratorium | – | – | 3 | 4 | 6 | 13 | I |
-| 8. | Werkstätte und Produktionstechnik5 | 8 | 8 | 7 | 4 | 2 | 29 | III bzw. IV |
-| Pflichtgegenstände der schulautonomen Vertiefung B.1 | – | – | – | – | 4 | 4 | I |
+| 8. | Werkstätte und Produktionstechnik6 | 8 | 8 | 7 | 4 | 2 | 29 | III bzw. IV |
+| Pflichtgegenstände der schulautonomen Vertiefung B.1 | – | – | – | 2 | 2 | 4 | I |
 | C. | Verbindliche Übung |
-| Soziale und personale Kompetenz6 | 1(1) | 1(1) | – | – | – | 2 | III |
-| Gesamtwochenstundenzahl | 36 | 37 | 38 | 37 | 37 | 185 |
-| B.1 | Pflichtgegenstände der schulautonomen Vertiefung7 | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| Soziale und personale Kompetenz7 | 1(1) | 1(1) | – | – | – | 2 | III |
+| Gesamtwochenstundenzahl | 36 | 37 | 38 | 39 | 35 | 185 |
+| B.1 | Pflichtgegenstände der schulautonomen Vertiefung8 | Wochenstunden | Lehrver-pflichtungs-gruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
-| 1.1 | Energiesysteme – Vertiefung | – | – | – | – | 2 | 2 | I |
-| 1.2 | Automatisierungstechnik – Vertiefung | – | – | – | – | 2 | 2 | I |
-| 1.3 | Antriebstechnik –Vertiefung | – | – | – | – | 2 | 2 | I |
-| 1.4 | Industrieelektronik – Vertiefung | – | – | – | – | 2 | 2 | I |
-| 1.5 | Angewandte Informatik und fachspezifische Informationstechnik – Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.1 | Energiesysteme – Vertiefung | – | – | – | 2 | - | 2 | I |
+| 1.2 | Erneuerbare Energien | – | – | – | 2 | - | 2 | I |
+| 1.3 | Elektromobilität | – | – | – | 2 | - | 2 | I |
+| 1.4 | Robotik | – | – | – | 2 | - | 2 | I |
+| 1.5 | Smart Systems | – | – | – | - | 2 | 2 | I |
+| 1.6 | System Connectivity | – | – | – | - | 2 | 2 | I |
+| 1.7 | Netzwerktechnik | – | – | – | - | 2 | 2 | I |
+| 1.8 | Leistungselektronik | – | – | – | - | 2 | 2 | I |
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
-| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrverpflichtungsgruppe |
+| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrver-pflichtungs-gruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | E. | Freigegenstände |
-| 1. | Zweite lebende Fremdsprache8 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 1. | Zweite lebende Fremdsprache9 | 2 | 2 | 2 | 2 | 2 | (I) |
 | 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
 | 3. | Naturwissenschaftliches Laboratorium | – | 2 | – | – | – | III |
 | 4. | Forschen und Experimentieren | 2 | – | – | – | – | III |
 | 5. | Entrepreneurship und Innovation | – | – | – | 2 | – | III |
 | F. | Unverbindliche Übung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
-| G. | Förderunterricht9 |
+| G. | Förderunterricht10 |
 | 1. | Deutsch |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-__________________________
-1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
-2 Einschließlich volkswirtschaftlicher Grundlagen.
-3 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
-4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
-5 Mit Werkstättenlaboratorium-Anteilen im Ausmaß von vier Wochenstunden im IV. Jahrgang und zwei Wochenstunden im V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
-6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 angeführten Pflichtgegenständen.
-7 Im Rahmen der schulautonomen Vertiefung sind zwei Pflichtgegenstände aus B.1 zu wählen.
-8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
-| 4. Pflichtgegenstände der schulautonomen Vertiefung1 |
-| Gesamtwochenstundenzahl | x3 |
-| Freigegenstände und Unverbindliche Übung4 |
-______________________________
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
-2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik.
-4 Wie Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung11 | x12 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
+| 4. | Pflichtgegenstände der schulautonomen Vertiefung11 |
+| Gesamtwochenstundenzahl | x13 |
+| Freigegenstände und Unverbindliche Übung14 |
+___________________
+1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
+4 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
+5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+6 Mit Werkstättenlaboratorium-Anteilen im Ausmaß von vier Wochenstunden im IV. Jahrgang und zwei Wochenstunden im V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
+7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 angeführten Pflichtgegenständen.
+8 Im Rahmen der schulautonomen Vertiefung sind bis zu zwei Pflichtgegenstände aus B1 zu wählen, wobei das Höchstausmaß von insgesamt vier Wochenstunden nicht überschritten werden darf.
+9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+11 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
+12 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+13 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+14 Wie Stundentafel der Höheren Lehranstalt für Elektrotechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -12371,66 +12374,80 @@ Die Absolventinnen und Absolventen der Höheren Lehranstalt für Elektrotechnik 
 **Energiesysteme:**
 Im Bereich Elektrotechnische Grundlagen können die Absolventinnen und Absolventen das Verhalten elektrischer Schaltungen in Gleich-, Wechsel- und Drehstromkreisen untersuchen und begründen. Sie können die grundlegenden Gesetze der Elektrotechnik anwenden und zeitlich rasch veränderliche Vorgänge sowie deren Auswirkung auf elektrische Kreise interpretieren.
 Im Bereich Niederspannungstechnik können die Absolventinnen und Absolventen elektrische Anlagen unter Einhaltung der Normen und Vorschriften auslegen, geeignete Methoden des Personen- und Anlagenschutzes auswählen und einsetzen, Installationsbusse planen und konfigurieren, die technischen Grundlagen der elektromagnetischen Verträglichkeit, der Netzrückwirkung und der Kompensation analysieren und bewerten und die Netzqualität beurteilen.
-Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in Netzen durchführen und auswerten. Sie können die Komponenten der Verteilung elektrischer Energie und den entsprechenden Schutz von Netzen auswählen und einsetzen, die verschiedenen Betriebszustände beurteilen, Betriebsmittel auswählen sowie Mittel- und Hochspannungsanlagen planen.
-Im Bereich Lichttechnik können die Absolventinnen und Absolventen unter Berücksichtigung der lichttechnischen Grundgrößen die Berechnungsmethoden für lichttechnische Anlagen anwenden, die Lichtquellen auswählen sowie verschiedene Lichtquellen auf Basis der Berechnung vergleichen und bewerten.
+Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in Netzen durchführen und auswerten. Sie können die Komponenten der Verteilung elektrischer Energie und den entsprechenden Schutz von Netzen auswählen und einsetzen, die verschiedenen Betriebszustände beurteilen und Betriebsmittel auswählen.
+Im Bereich Lichttechnik können die Absolventinnen und Absolventen unter Berücksichtigung der lichttechnischen Grundgrößen die Berechnungsmethoden für lichttechnische Anlagen anwenden und Lichtquellen auswählen.
 Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen Anlagen zur Nutzung erneuerbarer Energie auswählen und einsetzen sowie Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes und deren Anteil am Primärenergieeinsatz bewerten.
-Im Bereich Konventionelle Energieerzeugung können die Absolventinnen und Absolventen die Methoden zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken beschreiben, die Kraftwerksleistungen abschätzen und die Vor- und Nachteile der einzelnen Kraftwerkstypen sowie deren Einsatz in Energieversorgungsnetzen darstellen.
+Im Bereich Energieerzeugung können die Absolventinnen und Absolventen die Methoden zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken beschreiben, die Kraftwerksleistungen abschätzen und die Vor- und Nachteile der einzelnen Kraftwerkstypen sowie deren Einsatz in Energieversorgungsnetzen darstellen.
 Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen Komponenten und Systeme der Netzleit- und Netzschutztechnik benennen, analysieren und bewerten, die physikalischen und chemischen Methoden zur Speicherung elektrischer Energie vergleichen, die Systeme und Komponenten für Transport, Übertragung und Verteilung elektrischer Energie und die Prinzipien des Netzbetriebes und der Netzstabilität anwenden sowie die Aufgaben und Ziele von Regelzonen in überregionalen Verbundnetzen beschreiben.
 Im Bereich Energiewirtschaft können die Absolventinnen und Absolventen die rechtlichen und technischen Rahmenbedingungen und Marktregeln der Elektrizitätswirtschaft im nationalen und internationalen Umfeld sowie die Grundlagen der Tarifgestaltung erklären, die Möglichkeiten zur Steuerung der Energieflüsse benennen und die gültigen Einspeise- bzw. Bezugsbedingungen sowie Tarife bei der Projektierung und Planung von Anlagen und Verbrauchern berücksichtigen.
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen den ökologischen Fußabdruck bestimmen, den Energieeinsatz in Haushalt und Verkehr untersuchen, geeignete Energiespeicher erklären und deren Lade- und Entladeverhalten beurteilen, Ladestationen für E-Fahrzeuge auswählen und analysieren, die Grundprinzipien des nachhaltigen Wirtschaftens bewerten und den Ressourceneinsatz für die E-Mobilität abschätzen.
 **Automatisierungstechnik:**
-Im Bereich Grundlagen der Mechatronik können die Absolventinnen und Absolventen die grundlegenden Werkstoffe der Mechatronik auswählen und beschreiben sowie die grundlegenden Maschinenelemente angeben. Sie können normgerechte Werkzeichnungen einfacher mechatronischer Komponenten erstellen, Fertigungsverfahren für die Mechatronik beschreiben und geeignete Förder- und Handhabungssysteme für einfache Anwendungen auswählen und einsetzen.
-Im Bereich Messtechnik können die Absolventinnen und Absolventen die Prinzipien und Einsatzbereiche der Messtechnik beschreiben. Sie können Sensoren beschreiben, auswählen und einsetzen sowie Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären. Sie können die Methoden der Signalumwandlung beschreiben, Messschaltungen mit geeigneten Messgeräten aufbauen, parametrieren und in Betrieb nehmen, Messergebnisse auswerten, umwandeln und computerunterstützt weiterverarbeiten sowie die Einflussgrößen und Kopplungsarten der EMV beschreiben.
+Im Bereich Grundlagen der Mechatronik können die Absolventinnen und Absolventen die grundlegenden Werkstoffe der Mechatronik auswählen und beschreiben sowie die grundlegenden Maschinenelemente angeben. Sie können normgerechte Werkzeichnungen einfacher mechatronischer Komponenten erstellen, Fertigungsverfahren für die Mechatronik beschreiben und geeignete Förder- und Handhabungssysteme sowie Systeme der Elektromobilität für einfache Anwendungen auswählen und einsetzen.
+Im Bereich Messtechnik können die Absolventinnen und Absolventen die Prinzipien und Einsatzbereiche der Messtechnik beschreiben. Sie können Sensoren beschreiben, auswählen und einsetzen sowie Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären. Sie können die Methoden der Signalumwandlung beschreiben, Messschaltungen mit geeigneten Messgeräten planen und Messergebnisse analysieren sowie die Einflussgrößen und Kopplungsarten der EMV beschreiben.
 Im Bereich Digitaltechnik können die Absolventinnen und Absolventen die grundlegenden Elemente der kombinatorischen und sequentiellen Logik erklären und deren Funktionen beschreiben. Sie können die Prinzipien von Zahlensystemen und Codes wiedergeben, das Verhalten von Logikschaltungen analysieren, Fehler erkennen und beheben sowie Lösungskonzepte für konkrete digitale Aufgabenstellungen erarbeiten.
-Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Aktoren beschreiben, auswählen und einsetzen, die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären, Automatisierungssysteme aufbauen und visualisieren sowie die Grundelemente einer pneumatischen Steuerung beschreiben. Sie können die Komponenten der Mess-, Steuerungs- und Regelungstechnik einer Anlage anhand eines Rohrleitungs- und Instrumentenfließschemas (RI) auswählen und zuordnen sowie Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben. Sie können Software für steuerungstechnische Aufgabenstellungen erstellen, Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten, die grundlegenden Normen und Richtlinien für die Maschinensicherheit angeben und Bussysteme der Automatisierungstechnik einsetzen.
-Im Bereich Regelungstechnik können die Absolventinnen und Absolventen das dynamische Verhalten von Regelkreisen analysieren, Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten und Verfahren zur Streckenidentifikation einsetzen. Sie können die Arbeitsweise analoger, digitaler und unstetiger Regler erklären, Regelkreise für unterschiedliche Aufgaben entwerfen, parametrieren und in Betrieb nehmen sowie die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben.
+Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Aktoren beschreiben, auswählen und einsetzen, die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären, Automatisierungssysteme sowie die Grundelemente einer pneumatischen Steuerung beschreiben. Sie können die Komponenten der Mess-, Steuerungs- und Regelungstechnik einer Anlage anhand eines Rohrleitungs- und Instrumentenfließschemas (RI) auswählen und zuordnen sowie Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben. Sie können Software für steuerungstechnische Aufgabenstellungen erstellen, Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten, die grundlegenden Normen und Richtlinien für die Maschinensicherheit angeben und Bussysteme der Automatisierungstechnik einsetzen.
+Im Bereich Regelungstechnik können die Absolventinnen und Absolventen das dynamische Verhalten von Regelkreisen analysieren, Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten und Verfahren zur Streckenidentifikation einsetzen. Sie können die Arbeitsweise analoger, digitaler und unstetiger Regler erklären, Regelkreise für unterschiedliche Aufgaben entwerfen und parametrieren sowie die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben.
 **Antriebstechnik:**
 Im Bereich Elektromagnetismus kennen und verstehen die Absolventinnen und Absolventen die Größen und Gesetze des magnetischen Feldes. Sie kennen den Aufbau und die Eigenschaften magnetischer Werkstoffe und verstehen die Anwendung und Ausnutzung magnetischer Felder in elektrischen Maschinen und Geräten sowie die Induktionsvorgänge und die Kraftwirkung in Magnetfeldern.
 Im Bereich Betriebsumfeld von elektrischen Maschinen kennen die Absolventinnen und Absolventen die Bauformen, die Betriebsarten, die Schutzarten und die Kühlarten elektrischer Maschinen und Transformatoren sowie die einschlägigen Vorschriften und Normen von elektrischen Maschinen und Transformatoren. Sie können einfache Erwärmungs- und Abkühlvorgänge analysieren und das Leistungsschild elektrischer Maschinen und Transformatoren interpretieren.
-Im Bereich Grundlagen des Maschinenbaus kennen und verstehen die Absolventinnen und Absolventen die relevanten Grundlagen der Statik, Dynamik und Festigkeitslehre und können Berechnungen der Mechanik und Festigkeitslehre durchführen. Sie kennen die gebräuchlichen Arbeits- und Kraftmaschinen und können die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
+Im Bereich Grundlagen des Maschinenbaus kennen und verstehen die Absolventinnen und Absolventen die relevanten Grundlagen der Statik und Dynamik und können Berechnungen der Mechanik durchführen. Sie kennen die gebräuchlichen Arbeits- und Kraftmaschinen und können die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
 Im Bereich Transformator verstehen die Absolventinnen und Absolventen den Aufbau und die Funktionsweise von Transformatoren und können mit Hilfe des Ersatzschaltbildes und des Zeigerdiagramms das Betriebsverhalten beschreiben.
-Im Bereich Motoren und Generatoren verstehen die Absolventinnen und Absolventen den Aufbau, die Funktionsweise und das Betriebsverhalten von Gleichstrom-, Asynchron- und Synchronmaschinen und können die Ersatzschaltbilder von Gleichstrom-, Asynchron- und Synchronmaschinen anwenden. Sie können die Kennlinien von Gleichstrom-, Asynchron- und Synchronmaschinen bewerten und interpretieren, verstehen die Methoden zur Steuerung und kennen die Vor- und Nachteile. Sie können für verschiedene Einsatzfälle die geeigneten Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
+Im Bereich Motoren und Generatoren verstehen die Absolventinnen und Absolventen den Aufbau, die Funktionsweise und das Betriebsverhalten von Gleichstrom-, Asynchron- und Synchronmaschinen und können die Ersatzschaltbilder von Gleichstrom-, Asynchron- und Synchronmaschinen anwenden. Sie können die Kennlinien von Gleichstrom-, Asynchron- und Synchronmaschinen bewerten und interpretieren, verstehen die Methoden zur Steuerung und kennen die Vor- und Nachteile. Sie können für verschiedene Einsatzfälle die geeignete Asynchronmaschine oder Synchronmaschine auswählen.
 Im Bereich Angewandte Leistungselektronik verstehen die Absolventinnen und Absolventen den Aufbau und die Funktionsweise von netzgeführten und selbstgeführten Umrichtern. Sie kennen die Arten und verstehen die Wirkungsweise und das Betriebsverhalten von leistungselektronischen Schaltungen. Sie kennen die einschlägigen Vorschriften und Normen, können leistungselektronische Komponenten auswählen und anwenden sowie Spannungs- und Stromverläufe von leistungselektronischen Schaltungen analysieren.
-Im Bereich Elektrische Antriebssysteme verstehen die Absolventinnen und Absolventen die Komponenten von elektrischen Antriebssystemen. Sie können die Antriebssysteme im Bereich der Elektromobilität erklären und die Kenngrößen für eine Antriebsauslegung bestimmen. Sie können Komponenten zu elektrischen Antrieben kombinieren und einsetzen sowie den stationären Betrieb von elektrischen Antriebssystemen analysieren.
+Im Bereich Elektrische Antriebssysteme verstehen die Absolventinnen und Absolventen die Komponenten von elektrischen Antriebssystemen. Sie können die Antriebssysteme erklären und die Kenngrößen für eine Antriebsauslegung bestimmen. Sie können Komponenten zu elektrischen Antrieben kombinieren und einsetzen sowie den stationären Betrieb von elektrischen Antriebssystemen analysieren.
 **Industrieelektronik:**
 Im Bereich Bauelemente können die Absolventinnen und Absolventen den Aufbau und die Kennlinien von Bauelementen der industriellen Elektronik beschreiben sowie die Funktionsweise von Bauelementen und deren Kennwerte erklären. Sie können Bauelemente sowohl anhand von Datenblättern auswählen als auch für elektronische Schaltungen dimensionieren.
-Im Bereich Analoge Grundschaltungen können die Absolventinnen und Absolventen analoge Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen. Sie können analoge Schaltungen simulieren und deren Ergebnisse interpretieren sowie das Betriebsverhalten von analogen Schaltungen analysieren.
-Im Bereich Digitale Grundschaltungen können die Absolventinnen und Absolventen digitale Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen. Sie können digitale Schaltungen analysieren, simulieren und deren Ergebnisse interpretieren sowie Schaltungen mit programmierbarer Logik entwerfen und einsetzen.
+Im Bereich elektronische Grundschaltungen können die Absolventinnen und Absolventen Schaltungen zur Stabilisierung bzw. Anpassung der Spannung für digitale Systeme auswählen, dimensionieren und in Bezug auf Energieeffizienz bewerten, sowie digitale Interfaceschaltungen beschreiben, auswählen und anwenden.
 Im Bereich Komponenten der Leistungselektronik können die Absolventinnen und Absolventen den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben. Sie können anhand von Datenblättern Leistungshalbleiter auswählen und transiente Vorgänge analysieren sowie Schaltungen der Leistungselektronik simulieren und deren Ergebnisse interpretieren.
-Im Bereich Schaltungstechnik können die Absolventinnen und Absolventen Schaltungen zur Filterung, Impuls- und Schwingungserzeugung auswählen und dimensionieren sowie Stabilisierungsschaltungen beschreiben und dimensionieren. Sie können verschiedene Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten anwenden.
-Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen die verschiedenen Modulationsverfahren beschreiben. Sie können die Grundlagen der Leitungstheorie erklären.
-**Angewandte Informatik und fachspezifische Informationstechnik:**
-Im Bereich Informatiksysteme, Mensch und Gesellschaft können die Absolventinnen und Absolventen Hardware-Komponenten und deren Funktionen benennen und erklären, eine PCKonfiguration bewerten und Anschaffungsentscheidungen treffen sowie einfache Fehler der Hardware beheben. Sie können Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, Daten verwalten, Software installieren und deinstallieren sowie die Arbeitsumgebung einrichten und gestalten. Sie können Netzwerksressourcen nutzen, Netzwerkkomponenten benennen und einsetzen sowie im Netzwerk auftretende Probleme identifizieren. Sie können Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen, sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen. Sie können die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen kritisch Stellung nehmen.
-Im Bereich Publikation und Kommunikation können die Absolventinnen und Absolventen Daten eingeben, bearbeiten, formatieren und drucken sowie Dokumente (einschließlich Seriendokumente) erstellen und bearbeiten. Sie können Präsentationen erstellen, das Internet nutzen, im Web publizieren und über das Netz kommunizieren.
-Im Bereich Tabellenkalkulation und Datenbanken können die Absolventinnen und Absolventen in Tabellenkalkulationen Berechnungen durchführen, Entscheidungsfunktionen einsetzen, Diagramme erstellen, Daten austauschen und Datenbestände auswerten. Sie können einfache Aufgabenstellungen analysieren und diese für eine Standarddatenbanksoftware aufbereiten.
-Im Bereich Algorithmen, Objekte und Datenstrukturen können die Absolventinnen und Absolventen Ablaufalgorithmen entwerfen und Berechnungsschritte systematisch angeben. Sie können Kommentare, Konstanten und Variablen in einer Programmiersprache darstellen und Befehlsstrukturen einer Programmiersprache anwenden. Sie können Datenstrukturen und Objekte aus einfachen Datentypen zusammensetzen und komplexe Befehlsstrukturen erstellen.
+Im Bereich Schaltungstechnik können die Absolventinnen und Absolventen Operationsverstärkerschaltungen dimensionieren, sowie die Eigenschaften von Operationsverstärkern beschreiben. Sie können verschiedene Verfahren zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten anwenden.
+Im Bereich EMV leistungselektronischer Systeme können die Absolventinnen und Absolventen nichtsinusförmige Signale beschreiben und deren Entstehung erklären, sowie die Kopplungsmechanismen zwischen Systemen benennen und erklären, dazu passende Entstörmaßnahmen und Entwurfsregeln benennen und diese anwenden.
+Im Bereich für energieeffiziente Systeme können die Absolventinnen und Absolventen die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen. Sie können digitale Leistungsverstärkerschaltungen erklären und dimensionieren. Sie können Managementschaltungen für elektrische Energiespeicher erklären und dimensionieren. Sie können Verfahren zur Energieumwandlung in Solaranlagen erklären und dimensioniere, sowie unterschiedliche Topologien in Solaranlagen bewerten.
+**Fachspezifische Informationstechnik:**
+Im Bereich Angewandte Informatik können die Absolventinnen und Absolventen Eigenschaften marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, Daten verwalten, Software installieren und deinstallieren sowie die Arbeitsumgebung einrichten und gestalten. Sie können Netzwerksressourcen nutzen, Netzwerkkomponenten benennen und einsetzen sowie im Netzwerk auftretende Probleme identifizieren. Sie können Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen, sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen. Sie können die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen kritisch Stellung nehmen. Sie können Daten eingeben, bearbeiten, formatieren und drucken sowie Dokumente (einschließlich Seriendokumente) erstellen und bearbeiten. Sie können Präsentationen erstellen, das Internet nutzen, im Web publizieren und über das Netz kommunizieren. Sie können in Tabellenkalkulationen Berechnungen durchführen, Entscheidungsfunktionen einsetzen, Diagramme erstellen, Daten austauschen und Datenbestände auswerten. Sie können einfache Aufgabenstellungen analysieren und diese für eine Standarddatenbanksoftware aufbereiten. Sie können Ablaufalgorithmen entwerfen und sprachunabhängig darstellen. Sie können Kommentare, Konstanten und Variablen in einer Programmiersprache darstellen und Befehlsstrukturen einer Programmiersprache anwenden. Sie können Datenstrukturen und Objekte aus einfachen Datentypen zusammensetzen und komplexe Befehlsstrukturen erstellen.
 Im Bereich Bussysteme können die Absolventinnen und Absolventen Übertragungsmedien beschreiben, analysieren und auswählen, die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären sowie Komponenten mit Hilfe von Standardschnittstellen und Bussystemen in Betrieb nehmen.
-Im Bereich Embedded Systems können die Absolventinnen und Absolventen Mikrocontroller und deren Peripheriekomponenten beschreiben, konfigurieren und einsetzen, Hard- und Software für Embedded Systems anwenden und anpassen sowie Echtzeitbetriebssysteme beschreiben und einsetzen.
-Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen strukturierte Netzwerke projektieren, sichere Datenverbindungen beschreiben und einrichten, Methoden zur Datensicherung anwenden sowie Internetdienste einsetzen.
-Im Bereich Programmierung können die Absolventinnen und Absolventen die Grundlagen der prozessornahen Programmierung anwenden, Programme und objektorientierte Strukturen für technische Anwendungen entwickeln, debuggen und simulieren und programmbegleitende Dokumentationen sowie webbasierte Applikationen erstellen.
-Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Client-Server Systeme und deren Eigenschaften erläutern, Methoden zum Datenaustausch zwischen Applikationen erklären, Verfügbarkeit und Systemzustände analysieren sowie die Begriffe der Virtualisierung und Ausfallsicherheit und deren Anwendung erklären.
-Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen die Grundlagen von Datenbanken beschreiben, in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen und ändern, Aufgabenstellungen analysieren und für eine Datenbank aufbereiten sowie Prozessdaten verteilter Systeme verarbeiten und visualisieren.
+Im Bereich Embedded Systems können die Absolventinnen und Absolventen mikrocontrollerbasierte Systeme und deren Peripheriekomponenten beschreiben, konfigurieren und einsetzen, Hard- und Software für Embedded Systems anwenden und anpassen sowie Echtzeitbetriebssysteme beschreiben und einsetzen.
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen strukturierte Netzwerke beschreiben, sichere Datenverbindungen beschreiben und einrichten, Methoden zur Datensicherung anwenden sowie Internetdienste einsetzen.
+Im Bereich Programmierung können die Absolventinnen und Absolventen die Grundlagen der prozessornahen Programmierung anwenden, Programme und objektorientierte Strukturen für technische Anwendungen entwickeln, debuggen und programmbegleitende Dokumentationen sowie webbasierte Applikationen erstellen.
+Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen die Grundlagen von Datenbanken beschreiben, in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen und ändern, Aufgabenstellungen analysieren und für eine Datenbank aufbereiten sowie Prozessdaten verarbeiten und visualisieren.
 **3. Berufsbezogene Lernergebnisse der schulautonomen Vertiefung des Abschnittes B.1:**
 **Energiesysteme – Vertiefung:**
-Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben, planen und überprüfen.
-Im Bereich Konventionelle Energieerzeugung können die Absolventinnen und Absolventen Wirkungsweise, Einsatzbereiche und Regelverhalten konventioneller Energieerzeugungsanlagen bewerten, Kraftwerksleistungen ermitteln sowie für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten.
+Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in mehrfach gespeisten und vermaschten Netzen durchführen und auswerten.
+Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben und planen.
+Im Bereich Energieerzeugung können die Absolventinnen und Absolventen Wirkungsweise, Einsatzbereiche und Regelverhalten von Energieerzeugungsanlagen bewerten, Kraftwerksleistungen ermitteln sowie für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten.
 Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen die Aufgabenbereiche lokaler, regionaler und überregionaler Netze, die Bedeutung und Methoden der Leistungsbereitstellung, des Energie- und Leistungsmanagements und der Energiespeicherung für die verschiedenen Netzebenen erklären.
-**Automatisierungstechnik – Vertiefung:**
-Im Bereich Messtechnik können die Absolventinnen und Absolventen geeignete Messmethoden zur Erfassung von EMV-Größen auswählen sowie Methoden zur Objekterkennung in Automatisierungssystemen einsetzen.
-Im Bereich Digitaltechnik können die Absolventinnen und Absolventen Schaltwerke nach den Grundlagen der Automatentheorie entwerfen.
-Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Busanbindungen für Automatisierungssysteme planen.
-Im Bereich Regelungstechnik können die Absolventinnen und Absolventen vermaschte Regelkreise beschreiben, Algorithmen für digitale Regler erstellen, Modelle zur Beschreibung und Simulation von dynamischen Systemen entwickeln, Regler und Regelkreise optimieren sowie fortgeschrittene Regelungskonzepte auslegen und einsetzen.
-**Antriebstechnik – Vertiefung:**
-Im Bereich Elektrische Antriebstechnik und Leistungselektronik können die Absolventinnen und Absolventen unsymmetrische Belastungsfälle von Drehstrom-Transformatoren analysieren und Transformatoren für den Parallelbetrieb auswählen. Sie verstehen die Bauarten, die Wirkungsweise und das Betriebsverhalten von Asynchron-/Synchron-Sondermaschinen und deren Vor- und Nachteile. Sie können zu einer Maschine den passenden Stromrichter auswählen, konfigurieren und parametrieren und das Zusammenwirken analysieren. Sie können elektrische Antriebe auslegen und projektieren sowie das dynamische Verhalten von elektrischen Antriebssystemen analysieren.
-**Industrieelektronik – Vertiefung:**
-Im Bereich Komponenten der Leistungselektronik können die Absolventinnen und Absolventen Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen und Schutzbeschaltungen für elektronische Bauelemente erklären.
-Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen Eigenschaften und Anwendungen von Übertragungsmedien beschreiben, Multiplex-Verfahren erklären und anwenden sowie optoelektronische Schaltungen beschreiben und anwenden.
-**Angewandte Informatik und fachspezifische Informationstechnik – Vertiefung:**
-Im Bereich Bussysteme können die Absolventinnen und Absolventen Bussysteme konzipieren und implementieren sowie Signalverläufe und Protokolle an Schnittstellen und Bussen analysieren und Fehlerzustände beheben.
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen die Errichtung von Ladestationen anhand der gültigen Normen analysieren und anwenden.
+**Erneuerbare Energien:**
+Im Bereich Photovoltaik können die Absolventinnen und Absolventen Anlagen projektieren und die Wirtschaftlichkeit unter Einbeziehung der möglichen Förderungen bewerten.
+Im Bereich Windkraftanlagen können die Absolventinnen und Absolventen Anlagenkonzepte vergleichen, die Anbindung an das elektrische Netz und den Betrieb beschreiben.
+Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen die Bedeutung und die Methoden der Energiespeicherung erklären.
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen die Errichtung von Ladestationen anhand der gültigen Normen analysieren und anwenden.
+Im Bereich Erneuerbare Energien können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zu Nutzung erneuerbarer Energien beschreiben, Methoden zur Erreichung von Energie- und Leistungsautarkie entwickeln und die Einbindung in bestehende Verteilnetze erklären.
+**Elektromobilität:**
+Im Bereich Elektromobilität können die Absolventinnen und Absolventen die Technologien elektrischer Antriebe und deren Anwendung beschreiben. Sie verstehen das Zusammenspiel der Komponenten in einem elektrifizierten Antriebsstrang eines Elektrofahrzeuges und können die gängigen Antriebskonzepte für Elektrofahrzeuge erklären. Sie können zu einem zu einer Maschine den passenden Stromrichter auswählen, konfigurieren und parametrisieren und das Zusammenwirken analysieren. Sie können die unterschiedlichen Energiespeicher, Batterietechnologien und Batteriemanagementsysteme für die handelsüblichen Elektrofahrzeuge beschreiben. Sie können den Energiebedarf von batterieelektrischen Fahrzeugen und Hybridfahrzeugen ermitteln und die unterschiedlichen Ladesysteme, normgerechten Lademodi und Ladesteckersysteme beschreiben. Sie können die Schutzmaßnahmen und gesetzlichen Grundlagen für das Arbeiten an Hochvoltbordnetzen anwenden.
+**Robotik:**
+Im Bereich Handhabungstechnik können die Absolventinnen und Absolventen geeignete Sensoren für konkrete Aufgabenstellungen auswählen und dimensionieren. Sie können geeignete Aktoren und Effektoren für konkrete Aufgabenstellungen auswählen und einsetzen. Sie können optische Sensorik für die Objekterkennung auswählen.
+Im Bereich Autonome/Industrielle Robotik können die Absolventinnen und Absolventen Energiequellen für mobile Roboter benennen und für eine konkrete Anwendung auswählen. Sie können Antriebe für mobile Roboter anwendungsorientiert dimensionieren und einsetzen. Sie können einfache automatisierte Abläufe simulieren und programmieren. Sie können einfache Algorithmen für die Orientierung im Raum erstellen. Sie können Algorithmen für die Klassifizierung von Objekten und Farben benennen und anwenden. Sie können Verfahren des maschinellen Lernens benennen und anwenden. Sie können Vernetzung mit Robotersteuerung umsetzen.
+Im Bereich Automatisierte Fertigungszellen können die Absolventinnen und Absolventen geeignete Komponenten für Fertigungszellen auswählen und zu Systemen kombinieren. Sie können die wichtigsten Sicherheitsvorschriften und -maßnahmen für automatisierte Fertigungen erklären. Sie können einfache automatisierte Fertigungsabläufe simulieren und programmieren. Sie können umfangreiche Automatisierungsaufgaben mit mehreren vernetzten Komponenten lösen. Sie können Fertigungszellen normgerecht (Maschinensicherheitsverordnung) auslegen, programmieren, optimieren und warten.
+Im Bereich Rapid Prototyping können die Absolventinnen und Absolventen aktuelle Verfahren benennen und für einen Anwendungsfall auswählen und Netzwerkdienste konfigurieren und anwenden. Sie können geeignete Verfahren zum Herstellen von Komponenten auswählen und einsetzen.
+**Smart Systems:**
+Im Bereich Künstliche Intelligenz können die Absolventinnen und Absolventen Begriffe wie „Machine Learning“ und „Deep Learning“ erklären und dazu praktische Beispiele aufführen.
+Im Bereich Autonome Systeme, Virtual Reality (VR) können die Absolventinnen und Absolventen Systeme mit Sensorik am Stand der Technik zur Abstands-, Lage- oder Gestenerfassung parametrieren und Videosignale zur Betrachtung mit VR-Brillen verarbeiten.
+Im Bereich Augmented Reality (AR) können die Absolventinnen und Absolventen Einsatzgebiete der AR nennen und beurteilen sowie eine einfache Merker- oder Bildbasierte AR-Anwendung realisieren.
+**System Connectivity:**
+Im Bereich Bussysteme können die Absolventinnen und Absolventen Bussysteme konzipieren und implementieren.
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen Netzwerkdienste konfigurieren und anwenden. Sie können Netzwerkkomponenten konfigurieren und in Betrieb nehmen.
+Im Bereich Betriebssysteme können die Absolventinnen und Absolventen Betriebssysteme installieren und konfigurieren.
+Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Maßnahmen zur Ausfallsicherheit setzen. Sie können virtualisierte Systeme einrichten. Sie können Methoden zum Datenaustausch zwischen Applikationen anwenden.
+Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen bestehende Datenbankapplikationen analysieren und erweitern. Sie können Datenbankapplikationen entwickeln und anwenden. Sie können dynamische Webapplikationen entwickeln.
 Im Bereich Embedded Systems können die Absolventinnen und Absolventen Methoden der Interprozesskommunikation beschreiben.
-Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen Netzwerkkomponenten konfigurieren und in Betrieb nehmen sowie Netzwerkdienste konfigurieren und anwenden.
-Im Bereich Programmierung können die Absolventinnen und Absolventen anwenderspezifische Applikationen entwickeln und Aufgabenstellungen objektorientiert umsetzen.
-Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Maßnahmen zum Schutz kritischer Komponenten einsetzen, Methoden zum Datenaustausch zwischen Applikationen anwenden sowie virtualisierte Systeme einrichten.
-Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen Datenbankapplikationen entwickeln und analysieren sowie dynamische Webapplikationen entwickeln.
+Im Bereich Programmierung können die Absolventinnen und Absolventen anwenderspezifische Applikationen entwickeln. Sie können Aufgabenstellungen objektorientiert umsetzen.
+**Netzwerktechnik:**
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen die Vorgänge der Informationsübertragung in Netzwerken beschreiben. Sie können grundlegende Dienste in Netzwerken erläutern, konfigurieren und einsetzen. Sie können strukturierte Netzwerke projektieren. Sie können aktive Komponenten eines Netzwerkes in Betrieb nehmen, konfigurieren und warten. Sie können die sicherheitsrelevanten Aspekte in einem Netzwerk erläutern. Sie können sichere Datenverbindungen beschreiben und einrichten. Sie können Fehler in Netzwerksystemen diagnostizieren und beheben. Sie können Maßnahmen gegen Schadprogramme und unberechtigte Zugriffe setzen.
+Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Client-Server Systeme und deren Eigenschaften erläutern.
+**Leistungselektronik:**
+Im Bereich energieeffiziente Schaltungstechnik können die Absolventinnen und Absolventen Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen und Schutzbeschaltungen für elektronische Bauelemente erklären.
+Im Bereich E-Mobilität können die Absolventinnen und Absolventen den Aufbau und die Funktion der elektronischen Komponenten eines Elektrofahrzeuges erklären.
+Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen den Einsatz optoelektronischer Systeme in der Leistungselektronik beschreiben und anwenden sowie die Ausbreitung von Impulsen an Leitungen erklären.
 **IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 Siehe Anlage 1.
 **V. DIDAKTISCHE GRUNDSÄTZE**
@@ -12440,7 +12457,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und Ethik.
 Siehe Anlage 1.
 **6. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -12488,9 +12505,9 @@ Bereich Analysis
 - – Anfangswertprobleme mit linearen Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten lösen und im Besonderen die Lösungsfälle der linearen Schwingungsgleichung mit konstanten Koeffizienten interpretieren;
 - – partielle Ableitungen berechnen und mit Hilfe des Differentials Fehler abschätzen.
 **Lehrstoff:**
-Bereich Funktionale Zusammenhänge
+Bereich Funktionale Zusammenhänge:
 Funktionen mehrerer Variablen (Darstellung von Funktionen von zwei Variablen).
-Bereich Analysis
+Bereich Analysis:
 Lineare Differential- und Differenzengleichungen (lineare Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten, elementare Lösungsmethoden).
 Funktionen mehrerer Variablen:
 Partielle Ableitungen; totales Differential, lineare Fehlerfortpflanzung und maximaler Fehler.
@@ -12501,7 +12518,7 @@ Bereich Analysis
 - – Funktionen in Taylorreihen entwickeln und damit näherungsweise Funktionswerte berechnen;
 - – periodische Funktionen durch trigonometrische Polynome approximieren und die Fourierkoeffizienten interpretieren.
 **Lehrstoff:**
-Bereich Analysis
+Bereich Analysis:
 Funktionenreihen (Taylorreihen, Fourierreihen).
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
@@ -12512,9 +12529,9 @@ Bereich Integralrechnung
 Bereich Analysis
 - – die kontinuierliche Fourier-Transformation auf aperiodische Zeitfunktionen anwenden und die Fourier-Transformierte interpretieren.
 **Lehrstoff:**
-Bereich Integralrechnung
+Bereich Integralrechnung:
 Integraltransformationen (Original- und Bildbereich, Transformation und inverse Transformation).
-Bereich Analysis
+Bereich Analysis:
 Funktionenreihen.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -12531,7 +12548,7 @@ Bereich Elektrotechnische Grundlagen
 - – die grundlegenden Gesetze der Elektrotechnik anwenden.
 **Lehrstoff:**
 Bereich Elektrotechnische Grundlagen:
-Gleichstromtechnik (Größen und Gesetze, Leistung, Arbeit, Wirkungsgrad, Anpassung, Berechnung von linearen Netzwerken, Stromleitung, temperaturabhängige Widerstände); Elektrisches Feld (Größen und Gesetze, Energie und Kräfte im elektrostatischen Feld).
+Gleichstromtechnik (Größen und Gesetze, Leistung, Arbeit, Wirkungsgrad, Anpassung, Berechnung von linearen Netzwerken, Stromleitung, temperaturabhängige Widerstände); Elektrisches Feld (Größen und Gesetze, Energie und Kräfte im elektrostatischen Feld), Kondensator.
 II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -12548,14 +12565,13 @@ Die Schülerinnen und Schüler können im
 Bereich Elektrotechnische Grundlagen
 - – das grundlegende Verhalten elektrischer Schaltungen im eingeschwungenen Zustand untersuchen und begründen.
 Bereich Lichttechnik
-- – verschiedene Lichtquellen auf Basis der Berechnung vergleichen und bewerten;
 - – Lichtquellen benennen und auswählen;
 - – die lichttechnischen Grundgrößen und die Berechnungsmethoden für lichttechnische Anlagen anwenden.
 **Lehrstoff:**
 Bereich Elektrotechnische Grundlagen:
 Wechselstromtechnik (Resonanz, Filter, Frequenzgang).
 Bereich Lichttechnik:
-Lichttechnische Größen und Gesetze (Grundgrößen, Berechnungsmethoden); Lichtquellen (Arten der Lichterzeugung, Lampen und Leuchten, Einsatzbereiche).
+Lichttechnische Größen und Gesetze (Grundgrößen, Berechnungsmethoden); Lichtquellen (Arten der Lichterzeugung).
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -12563,27 +12579,36 @@ Die Schülerinnen und Schüler können im
 Bereich Elektrotechnische Grundlagen
 - – das Verhalten elektrischer Schaltungen in Drehstromkreisen untersuchen und begründen.
 Bereich Niederspannungstechnik
-- – geeignete Methoden des Anlagenschutzes in der Haus- und Gewerbeinstallation auswählen;
 - – geeignete Methoden des Personenschutzes auswählen und einsetzen;
-- – die Einhaltung der Normen und Vorschriften überprüfen, das Verhalten der Schutzeinrichtungen analysieren und die Netzqualität beurteilen.
+- – die Einhaltung der Normen und Vorschriften überprüfen, das Verhalten der Schutzeinrichtungen analysieren.
+Bereich E-Mobilität und Nachhaltigkeit
+- – den ökologischen Fußabdruck bestimmen;
+- – den Energieeinsatz in Haushalt und Verkehr untersuchen.
 **Lehrstoff:**
 Bereich Elektrotechnische Grundlagen:
 Drehstromtechnik (Drei- und Vierleiternetze, Leistungen, Lastzustände).
 Bereich Niederspannungstechnik:
-Normen und Vorschriften (ETG, TAEV, Stand und Regeln der Technik); Schutztechnik (Leitungsschutz, Erdung, Überspannungs- und Blitzschutz, Personenschutz).
+Normen und Vorschriften (ETG, TAEV, Stand und Regeln der Technik); Schutztechnik (Personenschutz).
+Bereich E-Mobilität und Nachhaltigkeit:
+Energiebedarf und Tarifgestaltung; Energieinhalte von fossilen Brenn- und Treibstoffen; Normverbrauchswerte und Reichweiten; Wirkungsgrad und Verluste.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elektrotechnische Grundlagen
 - – Prinzipien von Schalt- und Ausgleichsvorgängen und deren Auswirkung auf elektrische Kreise benennen und anwenden.
 Bereich Niederspannungstechnik
-- – Installationsbusse analysieren, planen und konfigurieren und damit elektrische Anlagen projektieren und prüfen;
+- – geeignete Methoden des Anlagenschutzes in der Haus- uns Gewerbeinstallation auswählen;
 - – Leitungen auf Strombelastbarkeit und Spannungsabfall entsprechend den gültigen Normen und Vorschriften bemessen und beurteilen.
+Bereich E-Mobilität und Nachhaltigkeit:
+- – geeignete Energiespeicher erklären;
+- – Lade- und Entladeverhalten von Akkumulatoren beurteilen.
 **Lehrstoff:**
 Bereich Elektrotechnische Grundlagen:
 Gleichstromtechnik (Schaltvorgänge im Gleichstromkreis).
 Bereich Niederspannungstechnik:
-Arten und Anwendungsbereiche von Installationsbussen; Ortsnetze (Niederspannungsverteilnetze, Gebäudeversorgung).
+Schutztechnik (Leitungsschutz, Erdung, Überspannungs- und Blitzschutz); Ortsnetze (Niederspannungsverteilnetze, Gebäudeversorgung).
+Bereich E-Mobilität und Nachhaltigkeit:
+Lade- und Entladekurven modellieren und grafisch darstellen; Arten und Charakteristika von Energiespeichern.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
@@ -12591,14 +12616,18 @@ Die Schülerinnen und Schüler können im
 Bereich Niederspannungstechnik
 - – die technischen Grundlagen der Kompensation anwenden.
 Bereich Mittel- und Hochspannungstechnik
-- – die Komponenten der Verteilung der elektrischen Energie, das Verhalten und den Schutz von Netzen in verschiedenen Betriebszuständen sowie die Funktionsweise und den Aufbau von Schaltanlagen und Schaltgeräten benennen;
-- – Betriebsmittel von Mittel- und Hochspannungsanlagen auswählen und die Anlagen planen;
+- – die Komponenten der Verteilung der elektrischen Energie und die Funktionsweise und den Aufbau von Schaltanlagen und Schaltgeräten benennen;
+- – Betriebsmittel von Mittel- und Hochspannungsanlagen auswählen;
 - – Lastflussberechnungen in Netzen durchführen und auswerten.
+Bereich E-Mobilität und Nachhaltigkeit:
+- – Ladestationen für E-Autos (Konzepte und Ladeleistung) analysieren.
 **Lehrstoff:**
 Bereich Niederspannungstechnik:
-Kompensation (Arten, Ziele).
+Messung und Verrechnung elektrischer Energie (Blindleistung); Kompensation (Arten, Ziele).
 Bereich Mittel- und Hochspannungstechnik:
-Kabel und Freileitungen (Aufbau, Einsatzbereiche, Kennwerte); Lastfluss (einfach und zweifach gespeiste Leitung, Prinzipien für Behandlung von vermaschten Netzen); Schaltanlagen, Schaltgeräte und Schaltvorgänge (Prinzipien, Kennwerte, Bauformen).
+Kabel und Freileitungen (Aufbau, Einsatzbereiche, Kennwerte); Lastfluss (einfach gespeiste Leitung); Schaltanlagen, Schaltgeräte und Schaltvorgänge (Prinzipien, Kennwerte, Bauformen).
+Bereich E-Mobilität und Nachhaltigkeit:
+Ladestationen für E-Autos (Prinzipien, Kennwerte und Bauformen); die Komponenten und der Aufbau von Ladestationen.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -12607,7 +12636,7 @@ Bereich Niederspannungstechnik
 - – die technischen Grundlagen der EMV hinsichtlich der Netzrückwirkungen bewerten.
 Bereich Mittel- und Hochspannungstechnik
 - – Kurzschlussstromberechnungen in Netzen durchführen und auswerten.
-Bereich Konventionelle Energieerzeugung
+Bereich Energieerzeugung
 - – die Möglichkeiten zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken sowie deren Funktion beschreiben;
 - – Kraftwerksleistungen abschätzen;
 - – die Vor- und Nachteile der einzelnen Kraftwerkstypen sowie deren Einsatz in Energieversorgungsnetzen darstellen.
@@ -12615,9 +12644,9 @@ Bereich Konventionelle Energieerzeugung
 Bereich Niederspannungstechnik:
 Spannungsqualität, EMV–Netzrückwirkungen (Ursachen und Wirkungen von Oberschwingungen).
 Bereich Mittel- und Hochspannungstechnik:
-Kurzschlussstromberechnung, Grundlagen der Kurzschlussfestigkeit.
-Bereich Konventionelle Energieerzeugung:
-Konventionelle Energieerzeugungsanlagen (Arten, Charakteristika).
+Kurzschlussstromberechnung.
+Bereich Energieerzeugung:
+Energieerzeugungsanlagen (Arten, Charakteristika).
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -12625,17 +12654,16 @@ Die Schülerinnen und Schüler können im
 Bereich Erneuerbare Energie
 - – die Möglichkeiten der Nutzung erneuerbarer Energie und deren Anteil am Primärenergieeinsatz benennen;
 - – Anlagen zur Nutzung erneuerbarer Energie auswählen und einsetzen;
-- – Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes bewerten;
-- – die physikalischen und chemischen Methoden zur Speicherung elektrischer Energie vergleichen.
+- – Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes bewerten.
 Bereich Elektrische Energiesysteme
 - – Komponenten und Systeme der Netzleit- und Netzschutztechnik auch unter Berücksichtigung des bidirektionalen Energietransports benennen, analysieren und bewerten;
 - – die Systeme und Komponenten für Transport, Übertragung und Verteilung elektrischer Energie benennen und bewerten;
 - – die Prinzipien des Netzbetriebes mit Frequenz-/Wirkleistungsregelung und Spannungs-/Blindleistungsregelung sowie die Aufgaben und Ziele von Regelzonen in überregionalen Verbundnetzen benennen, analysieren und bewerten.
 **Lehrstoff:**
 Bereich Erneuerbare Energie:
-Primärenergieträger (Arten, Charakteristika); Anlagen mit erneuerbaren Energien (Prinzipien, Eigenschaften).
+Primärenergieträger (Arten, Charakteristika); Anlagen mit erneuerbaren Energien (Prinzipien, Eigenschaften); Stromerzeugung (Gegenüberstellung von Großkraftwerken und dezentralen Anlagen; hybride Energietransportnetze).
 Bereich Elektrische Energiesysteme:
-Verbund- und Inselbetrieb (Netzregelung, ungestörter und gestörter Betrieb, dezentrale Energieeinspeisung); Komponenten der Netzleit- und Netzschutztechnik (Arten, Schutzziele); intelligente Stromnetze (Laststeuerung, Smart Grids); Energiespeicher (Arten, Anwendungsbereiche).
+Verbund- und Inselbetrieb (Netzregelung, ungestörter und gestörter Betrieb, dezentrale Energieeinspeisung); Komponenten der Netzleit- und Netzschutztechnik (Arten, Schutzziele); intelligente Stromnetze (Laststeuerung, Smart Grids).
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -12643,9 +12671,13 @@ Bereich Energiewirtschaft
 - – die rechtlichen und technischen Rahmenbedingungen und Marktregeln der Elektrizitätswirtschaft im europäischen und österreichischen Umfeld erklären;
 - – die Grundlagen der Tarifgestaltung und die Möglichkeiten zur Steuerung der Energieflüsse erklären;
 - – die gültigen Einspeise- bzw. Bezugsbedingungen und Tarife bei der Projektierung und Planung von Anlagen und Verbrauchern berücksichtigen.
+Bereich E-Mobilität und Nachhaltigkeit:
+- – die Grundprinzipien des nachhaltigen Wirtschaftens bewerten und den Ressourceneinsatz für die E-Mobilität abschätzen.
 **Lehrstoff:**
 Bereich Energiewirtschaft:
-Energieflüsse (Verbundnetze, Supergrids, regionaler und überregionaler Energieausgleich); Strommärkte, Tarifgestaltung, Einspeisebedingungen (Entwicklung, Marktliberalisierung, Strom als Ware).
+Energieflüsse (Verbundnetze, regionaler und überregionaler Energieausgleich); Strommärkte, Tarifgestaltung, Einspeisebedingungen (Entwicklung, Marktliberalisierung, Strom als Ware).
+Bereich E-Mobilität und Nachhaltigkeit:
+Begriffsdefinition (Nachhaltigkeit, Earth Overshoot Day); Ökologischer Fußabdruck von Mobilitätskonzepten (Individualverkehr versus öffentlichen Verkehr).
 **2. AUTOMATISIERUNGSTECHNIK**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -12663,66 +12695,67 @@ II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Messtechnik
-- – die Prinzipien und Einsatzbereiche der Messtechnik beschreiben.
+Bereich Digitaltechnik
+- – die grundlegenden Elemente der kombinatorischen Logik erklären sowie deren Funktionen beschreiben;
+- – die Prinzipien von Zahlensystemen und Codes wiedergeben.
+Bereich Steuerungs- und Leittechnik
+- – die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären;
+- – Software für einfache steuerungstechnische Aufgaben erstellen.
 **Lehrstoff:**
-Bereich Messtechnik:
-Grundbegriffe (Messprinzipien, Messabweichung, Auflösung, Empfindlichkeit, Messbereichserweiterung, Statistik, Kennwerte von Wechselgrößen, etc.); Messung elektrischer Größen (Strom, Spannung, Frequenz, Phasenwinkel, Leistung, Arbeit, Widerstand, Impedanz).
+Bereich Digitaltechnik:
+Kombinatorische Logik (Schaltnetze); Zahlensysteme (Codierung, fehlererkennende, fehlerkorrigierende, einschrittige Codes).
+Bereich Steuerungs- und Leittechnik:
+SPS-Hardware (I/O-Beschaltung mit Dokumentation, Aufbau und Arbeitsweise); SPS-Software (SPS-Programmiersprachen nach IEC).
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Messtechnik
+- – die Prinzipien und Einsatzbereiche der Messtechnik beschreiben;
 - – Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären.
 Bereich Digitaltechnik
-- – die grundlegenden Elemente der kombinatorischen und sequentiellen Logik erklären sowie deren Funktionen beschreiben;
-- – die Prinzipien von Zahlensystemen und Codes wiedergeben;
-- – das Verhalten von Logikschaltungen analysieren sowie Fehler erkennen und beheben;
-- – Lösungskonzepte für konkrete digitale Aufgabenstellungen erarbeiten.
+- – die grundlegenden Elemente der sequentiellen Logik erklären sowie deren Funktionen beschreiben.
 **Lehrstoff:**
 Bereich Messtechnik:
-Digitale Messgeräte (Multimeter, Aufbau und Kenngrößen, Oszilloskop, Aufbau und Kenngrößen, Funktionsweise, Trigger, Tastteiler).
+Grundbegriffe (Messprinzipien, Messabweichung, Auflösung, Empfindlichkeit, Messbereichserweiterung, Statistik, Kennwerte von Wechselgrößen); Messung elektrischer Größen (Strom, Spannung, Frequenz, Phasenwinkel, Leistung, Arbeit, Widerstand, Impedanz); digitale Messgeräte (Multimeter, Aufbau und Kenngrößen, Oszilloskop, Aufbau und Kenngrößen, Funktionsweise, Trigger, Tastteiler).
 Bereich Digitaltechnik:
-Kombinatorische Logik (Schaltnetze, Boolsche Algebra); equentielle Logik (Schaltungsanalyse und Schaltungssynthese, Schaltwerke); Zahlensysteme (Codierung, fehlererkennende, fehlerkorrigierende, einschrittige Codes).
+Sequentielle Logik (Schaltungsanalyse und Schaltungssynthese, Schaltwerke).
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Steuerungs- und Leittechnik
-- – die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären;
-- – Automatisierungssysteme aufbauen und visualisieren;
-- – Software für steuerungstechnische Aufgabenstellungen erstellen;
-- – Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten.
+- – Automatisierungssysteme visualisieren;
+- – Software für steuerungstechnische Aufgabenstellungen erstellen.
 **Lehrstoff:**
 Bereich Steuerungs- und Leittechnik:
-SPS-Hardware (Leistungsmerkmale und Auswahlkriterien, I/O-Beschaltung mit Dokumentation, dezentrale Peripherie, Aufbau und Arbeitsweise); SPS-Software (SPS-Programmiersprachen nach IEC); Visualisierung.
+SPS-Software (Programmierung und Visualisierung).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Messtechnik
-- – die Methoden der Signalumwandlung beschreiben;
-- – Messschaltungen mit geeigneten Messgeräten aufbauen, parametrieren und in Betrieb nehmen.
+- – Sensoren beschreiben, auswählen und einsetzen;
+- – Messschaltungen planen und simulieren.
 Bereich Steuerungs- und Leittechnik
 - – Aktoren beschreiben, auswählen und einsetzen;
-- – die Grundelemente einer pneumatischen Steuerung beschreiben.
+- – die Grundelemente einer elektro-pneumatischen Steuerung beschreiben.
 **Lehrstoff:**
 Bereich Messtechnik:
-ADC/DAC (Aliasing, verschiedene Verfahren, Kenngrößen); Messverstärker (Messwandler, Grundschaltungen und Anwendungen mit idealem OPV, Kenngrößen).
+Sensorik (Messkette, Normsignale, Messung nichtelektrischer Größen.
 Bereich Steuerungs- und Leittechnik:
-Aktorik (Grundlagen der Pneumatik, elektromechanische Aktoren).
+Aktorik (Grundlagen der Elektro-Pneumatik, Aktoren).
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Messtechnik
-- – Messergebnisse auswerten, umwandeln und computerunterstützt weiterverarbeiten;
-- – Sensoren beschreiben, auswählen und einsetzen.
+- – die Methoden der Signalumwandlung beschreiben;
+- – Elemente der computerunterstützten Messtechnik beschreiben und auswählen.
 Bereich Steuerungs- und Leittechnik
-- – die MSRT-Komponenten einer Anlage anhand eines RI-Fließbildes auswählen und zuordnen;
-- – Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben;
-- – Bussysteme der Automatisierungstechnik einsetzen.
+- – die MSRT-Komponenten einer Anlage anhand eines RI-Fließbildes zuordnen;
+- – Bussysteme der Automatisierungstechnik beschreiben.
 **Lehrstoff:**
 Bereich Messtechnik:
-Computerunterstützte Messtechnik (Hard- und Software); Sensorik (Messkette, Normsignale, Messung nichtelektrischer Größen).
+ADC/DAC (Aliasing, verschiedene Verfahren, Kenngrößen); Messverstärker (Messwandler, Grundschaltungen und Anwendungen mit idealem OPV, Kenngrößen); Computerunterstützte Messtechnik (Hard- und Software).
 Bereich Steuerungs- und Leittechnik:
 Automatisierungsebenen und eingesetzte Bussysteme (verschiedene Bussysteme der Automatisierungstechnik); Entwurfsprinzipien von Steuerungen (RI-Fließbild, Ablaufketten, Zustandsübergangsdiagramm).
 8. Semester – Kompetenzmodul 8:
@@ -12731,36 +12764,36 @@ Die Schülerinnen und Schüler können im
 Bereich Steuerungs- und Leittechnik
 - – die grundlegenden Normen und Richtlinien für die Maschinensicherheit angeben.
 Bereich Regelungstechnik
-- – die Arbeitsweise analoger Regler erklären;
+- – die Arbeitsweise stetiger Regler erklären;
 - – die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben;
-- – das dynamische Verhalten von Regelkreisen analysieren;
-- – Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten;
-- – Verfahren zur Streckenidentifikation einsetzen.
+- – Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten.
 **Lehrstoff:**
 Bereich Steuerungs- und Leittechnik:
 Maschinensicherheit (Not-Halt, Verriegelungen, Anlagendokumentation, Normen, Vorschriften, Maschinenrichtlinie).
 Bereich Regelungstechnik:
-Analoge Regler (Prinzipien und Realisierung); Grundbegriffe (Regelkreis, Sprungantwort, Größen, Blockschaltbild); Regelkreiselemente (Beschreibung im Zeit- und Frequenzbereich, Identifikation von Regelstrecken); Reglerentwurf (Führungs- und Störübertragungsverhalten, Stabilität).
+Stetige Regler (Aufgabe und Arbeitsweise); Grundbegriffe (Regelkreis, Sprungantwort, Größen, Blockschaltbild); Regelkreiselemente (Beschreibung im Zeit- und Frequenzbereich, Identifikation von Regelstrecken).
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Regelungstechnik
-- – Regelkreise entwerfen, parametrieren und in Betrieb nehmen;
-- – die Arbeitsweise digitaler und unstetiger Regler erklären.
+- – das dynamische Verhalten von Regelkreisen analysieren;
+- – Regelkreise für industrielle Anwendungen entwerfen und parametrieren;
+- – Verfahren zur Streckenidentifikation einsetzen;
+- – die Arbeitsweise stetiger, digitaler und unstetiger Regler erklären.
 **Lehrstoff:**
 Bereich Regelungstechnik:
-Digitale Regler (Algorithmen, Parametrierung); unstetige Regler.
+Reglerentwurf (Stabilität, Regelstrecken analysieren, Regler entwerfen und parametrieren); stetige Regler (Prinzipien und Realisierung); digitale Regler (Algorithmen, Parametrierung); unstetige Regler.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Messtechnik
 - – die Einflussgrößen und Kopplungsarten der EMV beschreiben.
 Bereich Regelungstechnik
-- – Regelkreise für industrielle Anwendungen entwerfen, parametrieren und in Betrieb nehmen.
+- – Regelkreise für industrielle Anwendungen entwerfen und parametrieren.
 **Lehrstoff:**
 Bereich Messtechnik:
-EMV-Messtechnik (Kopplungsarten, Störungen, Störungsunterdrückung).
+EMV-Grundlagen (Kopplungsarten, Störungen, Störungsunterdrückung).
 Bereich Regelungstechnik:
 Reglerentwurf (Analyse und Realisierung industrieller Regelkreise).
 **3. ANTRIEBSTECHNIK**
@@ -12773,52 +12806,62 @@ Bereich Elektromagnetismus
 - – den Aufbau und die Eigenschaften magnetischer Werkstoffe beschreiben;
 - – die Anwendung und Ausnutzung magnetischer Felder in elektrischen Maschinen und Geräten erklären;
 - – die Induktionsvorgänge und die Kraftwirkungen in Magnetfeldern erklären.
+**Lehrstoff:**
+Bereich Elektromagnetismus:
+Magnetische Felder, Feldverteilungen; magnetische Größen; magnetische Werkstoffe (dia-, para-, ferromagnetische Stoffe, Weicheisen, Dauermagnete); magnetischer Kreis (Ersatzschaltung, Analogie zum elektrischen Kreis); Kräfte und Energie im Magnetfeld (Kräfte zwischen Leitern, Kräfte an Grenzflächen); Induktionsvorgänge (zeitlich veränderliche Magnetfelder, Bewegungsspannung, Induktivitäten, Selbstinduktion, Gegeninduktion).
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
 Bereich Betriebsumfeld elektrischer Maschinen
 - – die Bauformen, die Betriebsarten, die Schutzarten und die Kühlarten elektrischer Maschinen und Transformatoren auswählen;
 - – die einschlägigen Vorschriften und Normen von elektrischen Maschinen und Transformatoren anwenden;
 - – einfache Erwärmungs- und Abkühlvorgänge analysieren;
 - – das Leistungsschild elektrischer Maschinen und Transformatoren interpretieren.
+Bereich Grundlagen des Maschinenbaus
+- – die relevanten Grundlagen der Statik und Dynamik und Festigkeitslehre erklären;
+- – Berechnungen der Mechanik durchführen.
+Bereich Motoren und Generatoren
+- – einen allgemeinen Überblick über die wichtigsten elektrischen Maschinen geben.
 **Lehrstoff:**
-Bereich Elektromagnetismus:
-Induktionsvorgänge (zeitlich veränderliche Magnetfelder, Bewegungsspannung, Induktivitäten, Selbstinduktion, Gegeninduktion); Kräfte und Energie im Magnetfeld (Kräfte zwischen Leitern, Kräfte an Grenzflächen); magnetische Felder, Feldverteilungen; magnetische Größen; magnetische Werkstoffe (dia-, para-, ferromagnetische Stoffe, Weicheisen, Dauermagnete); magnetischer Kreis (Ersatzschaltung, Analogie zum elektrischen Kreis).
 Bereich Betriebsumfeld elektrischer Maschinen:
 Elektrische Ausrüstung von Maschinen, Motorschutz; Leistungsschildangaben; nationale und internationale Normen und Vorschriften (Betriebsarten, Schutzarten, Wärmeklassen, Kühlarten, Bauformen und Baugrößen); Verluste, Kühlung.
+Bereich Grundlagen des Maschinenbaus:
+Einfache Berechnungen der Mechanik; Grundlagen der Statik und Dynamik.
 Bereich Motoren und Generatoren:
 Überblick über die elektrischen Maschinen.
-4. Semester – Kompetenzmodul 4:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Grundlagen des Maschinenbaus
-- – die relevanten Grundlagen der Statik, Dynamik und Festigkeitslehre erklären;
-- – Berechnungen der Mechanik und Festigkeitslehre durchführen;
-- – die gebräuchlichen Arbeits- und Kraftmaschinen beschreiben;
-- – die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
-**Lehrstoff:**
-Bereich Grundlagen des Maschinenbaus:
-Arbeits- und Kraftmaschinen (Übersicht); einfache Berechnungen der Mechanik und Festigkeitslehre; Fahrprofil, Fahrwiderstände; Grundlagen der Festigkeitslehre; Grundlagen der Statik und Dynamik.
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Motoren und Generatoren
+- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Gleichstrommaschinen beschreiben;
+- – die Ersatzschaltbilder von Gleichstrommaschinen anwenden;
+- – die Kennlinien von Gleichstrommaschinen bewerten und interpretieren;
+- – die Methoden zur Steuerung von Gleichstrommaschinen und deren Vor- und Nachteile erklären.
 Bereich Transformator
 - – das Ersatzschaltbild und das Zeigerdiagramm des Transformators anwenden;
 - – die Bauarten, die Wirkungsweise und das Betriebsverhalten von Transformatoren erklären.
 **Lehrstoff:**
-Bereich Transformator:
-Aufbau und Wirkungsweise; Bauformen; Betriebsverhalten von Transformatoren (Ersatzschaltbilder und Zeigerdiagramme, Belastung, Leerlauf, Kurzschluss); Drehstromtransformatoren (Schaltgruppen); Sonderformen von Transformatoren.
 Bereich Motoren und Generatoren:
-Gleichstrommaschine (Aufbau und Schaltungen).
+Gleichstrommaschine (Aufbau und Schaltungen, Drehzahlstellung, Anlassen, Bremsen, Betriebsverhalten von Motor und Generator).
+Bereich Transformator:
+Aufbau und Wirkungsweise; Bauformen; Betriebsverhalten von Transformatoren (Ersatzschaltbilder und Zeigerdiagramme, Belastung, Leerlauf, Kurzschluss).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Transformator
+- – den Aufbau eines Drehstromtransformators beschreiben;
+- – die gebräuchlichsten Schaltgruppen eines Drehstromtransformators beschreiben und anwenden;
+- – die Funktionsweise und Anwendung von Kleintransformatoren, Spartransformatoren und Messwandlern erklären.
 Bereich Motoren und Generatoren
-- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Gleichstrom- und Asynchronmaschinen beschreiben;
-- – die Ersatzschaltbilder von Gleichstrom- und Asynchronmaschinen anwenden;
-- – die Kennlinien von Gleichstrommaschinen bewerten und interpretieren;
-- – die Methoden zur Steuerung von Gleichstrom- und Asynchronmaschinen und deren Vor- und Nachteile erklären.
+- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Asynchronmaschinen beschreiben;
+- – die Ersatzschaltbilder von Asynchronmaschinen anwenden;
+- – die Methoden zur Steuerung von Asynchronmaschinen und deren Vor- und Nachteile erklären.
 **Lehrstoff:**
+Bereich Transformator:
+Drehstromtransformatoren (gebräuchlichste Schaltgruppen, Anwendungen); Sonderformen von Transformatoren (Kleintransformatoren, Spartransformator, Messwandler).
 Bereich Motoren und Generatoren:
-Asynchronmaschine (Drehfeld, Raumzeiger, Drehstromwicklungen, Betriebsverhalten, Ersatzschaltbild, Betriebsbereiche, Aufbau von Ständer, Läufer und Wicklungen); Gleichstrommaschine (Drehzahlstellung, Anlassen, Bremsen, Betriebsverhalten von Motor und Generator); Grundlage von Drehstrommaschinen.
+Grundlage von Drehstrommaschinen; Asynchronmaschine (Drehfeld, Raumzeiger, Drehstromwicklungen, Aufbau von Ständer, Läufer und Wicklungen, Betriebsverhalten, Ersatzschaltbild, Betriebsbereiche).
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
@@ -12827,48 +12870,55 @@ Bereich Motoren und Generatoren
 - – die Kennlinien von Asynchron- und Synchronmaschinen bewerten und interpretieren;
 - – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Synchronmaschinen erklären;
 - – das Ersatzschaltbild der Synchronmaschine anwenden;
-- – die Methoden zur Steuerung von Synchronmaschinen und deren Vor- und Nachteile erklären.
+- – die Methoden zur Steuerung von Synchronmaschinen und deren Vor- und Nachteile erklären;
+- – das Betriebsverhalten der Asynchron- und Synchronmaschine im Bereich der Elektromobilität erklären.
 **Lehrstoff:**
 Bereich Motoren und Generatoren:
 Asynchronmaschine (Stromortskurve, Drehzahlstellung, Anlassen und Bremsen); Synchronmaschine (Aufbau, Vollpol- und Schenkelpolmaschine, Erregersysteme, Betriebsverhalten der Vollpolmaschine im Insel- und Netzbetrieb, Synchronisation, Drehzahlstellung).
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Motoren und Generatoren
+- – den Aufbau und die Funktion von Schrittmotor, Bürstenloser Gleichstrommaschine (BLDC) und Reluktanzmotor erklären.
 Bereich Angewandte Leistungselektronik
-- – periodische nichtsinusförmige Größen und deren Ursachen erklären;
-- – Maßnahmen zur Reduzierung von Oberschwingungen auswählen und anwenden;
-- – die Arten von leistungselektronischen Schaltungen sowie deren Wirkungsweise und Betriebsverhalten erklären;
-- – die einschlägigen Vorschriften und Normen anwenden;
-- – leistungselektronische Komponenten auswählen und anwenden;
-- – die Spannungs- und Stromverläufe von leistungselektronischen Schaltungen analysieren.
+- – den Aufbau von Gleichrichter, Gleichstromsteller sowie deren Wirkungsweise und Betriebsverhalten erklären;
+- – die grundlegenden Spannungs- und Stromverläufe von Gleichstromsteller und Gleichrichter analysieren.
 **Lehrstoff:**
+Bereich Motoren und Generatoren:
+Aufbau und Funktionsweise von Schrittmotoren, Bürstenlosen Gleichstrommaschinen (BLDC) und Reluktanzmotoren.
 Bereich Angewandte Leistungselektronik:
-Grundfunktionen von Stromrichtern (Gleichrichten, Wechselrichten, Umrichten); netzgeführte Stromrichter (Mittelpunktschaltungen, Brückenschaltungen, Umkehrstromrichter); nichtsinusförmige Vorgänge und deren Ursachen (nichtlineare Kennlinie, periodische Schaltvorgänge, Oberschwingungen); Wechselstrom- u. Drehstromsteller.
+Grundfunktionen von netzgeführten Stromrichtern (Gleichrichter, Wechselrichter, Gleichstromsteller); einfache Mittelpunktschaltungen und Brückenschaltungen (H-Brücke).
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Motoren und Generatoren
-- – für verschiedene Einsatzfälle die geeignete Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
 Bereich Angewandte Leistungselektronik
+- – den Aufbau und die grundlegende Funktionsweise von Wechsel- und Drehstromsteller sowie Pulswechselrichter erklären;
 - – den Aufbau und die Funktionsweise von selbstgeführten Stromrichtern erklären.
+Bereich Grundlagen des Maschinenbaus
+- – die gebräuchlichen Arbeits- und Kraftmaschinen beschreiben;
+- – die Kennlinien von Arbeits- und Kraftmaschinen interpretieren;
+- – die Fahrprofile berechnen und interpretieren und Fahrwiderstände richtig einfließen lassen.
 Bereich Elektrische Antriebssysteme
 - – die Kenngrößen für eine Antriebsauslegung bestimmen;
 - – Komponenten zu elektrischen Antrieben kombinieren und einsetzen;
-- – den stationären Betrieb von elektrischen Antriebssystemen analysieren.
+- – für verschiedene Einsatzfälle die geeignete Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
 **Lehrstoff:**
 Bereich Angewandte Leistungselektronik:
-Selbstgeführte Stromrichter (Gleichstromsteller, Wechselrichter); Frequenzumrichter (Zwischenkreisumrichter, Pulsumrichter).
+Grundfunktionen von Wechselstrom-, Drehstromsteller und Pulswechselrichter; Selbstgeführte Stromrichter (Gleichstromsteller, Wechselrichter); Frequenzumrichter (Zwischenkreisumrichter, Pulsumrichter).
+Bereich Grundlagen des Maschinenbaus:
+Arbeits- und Kraftmaschinen (Übersicht); Fahrprofil, Fahrwiderstände.
 Bereich Elektrische Antriebssysteme:
-Komponenten eines Antriebssystems; typische Antriebskonfigurationen; Zusammenwirken von Antriebs- und Arbeitsmaschinen (Arbeitspunkt, Stabilität).
+Komponenten eines Antriebssystems; typische Antriebskonfigurationen (Industrieantriebe und Antriebe für die Elektromobilität).
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elektrische Antriebssysteme
+- – den stationären Betrieb elektrischer Antriebssysteme analysieren;
 - – die Antriebssysteme im Bereich der Elektromobilität erklären.
 **Lehrstoff:**
 Bereich Elektrische Antriebssysteme:
-Elektromobilität (Hybridantriebe, Elektrofahrzeuge, Bahnantriebe).
+Zusammenwirken von Antriebs- und Arbeitsmaschinen (Arbeitspunkt, Stabilität); Elektromobilität (Hybridantriebe, Elektrofahrzeuge, Bahnantriebe).
 **4. INDUSTRIEELEKTRONIK**
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
@@ -12877,93 +12927,115 @@ Die Schülerinnen und Schüler können im
 Bereich Bauelemente
 - – den Aufbau und die Kennlinien von Bauelementen der industriellen Elektronik beschreiben sowie die Funktionsweise von Bauelementen und deren Kennwerte erklären;
 - – anhand von Datenblättern Bauelemente auswählen;
-- – Bauelemente für elektronische Schaltungen dimensionieren.
+- – Bauelemente für elektronische Schaltungen dimensionieren;
+- – den Aufbau und die Wirkungsweise einer Solarzelle erklären und das Ersatzschaltbild sowie die Kennlinien darstellen.
+Bereich Schaltungstechnik
+- – Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten erklären.
 **Lehrstoff:**
 Bereich Bauelemente:
-Bauelemente (passive und aktive Bauelemente); Halbleitergrundlagen (Leitungsmechanismen, Aufbau von Halbleitern); integrierte Bauelemente (Aufbau und Funktion).
+Bauelemente (passive und aktive Bauelemente); Halbleitergrundlagen (Leitungsmechanismen, Aufbau von Halbleitern); Solarzelle.
+Bereich Schaltungstechnik:
+Leiterplattenentwurf und Fertigungsverfahren, Entwurf von Baugruppen und Geräten mit besonderer Berücksichtigung der Anforderungen der Leistungselektronik (Spannungen, Ströme, thermisches Verhalten).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Analoge Grundschaltungen
-- – analoge Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen;
-- – analoge Schaltungen simulieren und deren Ergebnisse interpretieren;
-- – das Betriebsverhalten von analogen Schaltungen analysieren.
-Bereich Schaltungstechnik
-- – verschiedene Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten erklären;
-- – elektronische Schaltungen thermisch dimensionieren.
+Bereich elektronische Grundschaltungen
+- – Schaltungen zur Stabilisierung bzw. Anpassung der Spannung für digitale Systeme auswählen, dimensionieren und in Bezug auf Energieeffizienz bewerten;
+- – digitale Interfaceschaltungen beschreiben, auswählen und anwenden.
 **Lehrstoff:**
-Bereich Analoge Grundschaltungen:
-Gleichrichterschaltungen (Aufbau und Funktion, Glättung, Stabilisierung); Simulationssoftware (Einsatz von Simulationssoftware); Transistoren (Transistor als Schalter, Transistor als Verstärker).
-Bereich Schaltungstechnik:
-Bauelemente (Kühlung von Bauelementen); Baugruppen und Geräte (Verfahren zur Fertigung elektronischer Baugruppen und Geräte); Stabilisierung (Stabilisierungsschaltungen und Glättung).
+Bereich elektronische Grundschaltungen:
+Analoge Netzgeräte, Stabilisierungsschaltungen (Parallel- und Serienstabilisierung), Festspannungsregler; Thermische Auslegung; Interfaceschaltungen zu mikroelektronischen Systemen; einfache Filter zur Erzeugung analoger Signale aus digital modulierten Signalen.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Digitale Grundschaltungen
-- – digitale Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen;
-- – digitale Schaltungen analysieren, simulieren und deren Ergebnisse interpretieren;
-- – Schaltungen mit programmierbarer Logik entwerfen und einsetzen.
+Bereich Komponenten der Leistungselektronik
+- – den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben und diese anhand von Datenblättern auswählen;
+- – Schaltungen der Leistungselektronik erklären und analysieren.
+Bereich Schaltungstechnik
+- – die Eigenschaften und Funktion von Operationsverstärkern beschreiben;
+- – Operationsverstärkerschaltungen erklären, entwerfen und dimensionieren.
 **Lehrstoff:**
-Bereich Digitale Grundschaltungen:
-Logikfamilien und deren Eigenschaften; Logikgatter (Aufbau und Wirkungsweise); Pegelanpassung (Interfaceschaltungen, Signalpegel, Ausgangs- und Verlustleistung); programmierbare Logik (Aufbau und Eigenschaften, Entwicklungsumgebungen zur programmierbaren Logik); Rechenschaltungen der Digitaltechnik.
+Bereich Komponenten der Leistungselektronik:
+Bauteile der Leistungselektronik; Konzeption von Treiberstufen; Analyse des transienten Schaltverhaltens.
+Bereich Schaltungstechnik:
+Differenzverstärker; Operationsverstärkerschaltungen (lineare Operationsverstärkerschaltungen, nichtlineare Operationsverstärkerschaltungen); Quellen (Spannungsquellen, Stromquellen).
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Komponenten der Leistungselektronik
-- – den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben und diese anhand von Datenblättern auswählen;
-- – Schaltungen der Leistungselektronik simulieren und deren Ergebnisse interpretieren;
-- – transiente Vorgänge an Halbleiterbauelementen analysieren.
-Bereich Schaltungstechnik
-- – Operationsverstärkerschaltungen entwerfen und dimensionieren;
-- – Strom- und Spannungsquellen dimensionieren.
+Bereich EMV leistungselektronischer Systeme
+- – nichtsinusförmige Signale beschreiben und deren Entstehung erklären;
+- – Kopplungsmechanismen zwischen Systemen benennen und erklären;
+- – Entstörmaßnahmen und Entwurfsregeln benennen und diese anwenden.
 **Lehrstoff:**
-Bereich Komponenten der Leistungselektronik:
-Leistungselektronik (Schaltverhalten, Bauelemente).
-Bereich Schaltungstechnik:
-Operationsverstärkerschaltungen (lineare Operationsverstärkerschaltungen, nichtlineare Operationsverstärkerschaltungen); Quellen (Spannungsquellen, Stromquellen).
+Bereich EMV leistungselektronischer Systeme:
+Nichtsinusförmige Größen, Ursachen und Auswirkungen; Transiente Schaltvorgänge; Kopplungsmechanismen (leitungsgebunden, leitungsungebunden); Vorschriften der Elektromagentischen Verträglichkeit; Entstörmaßnahmen (Netzfilter, Schirmung) EMV-gerechter Leiterplattenentwurf, Gehäuse-, Anschluss- und Abschirmtechniken.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Komponenten der Leistungselektronik
-- – die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen.
-Bereich Schaltungstechnik
-- – Schaltungen zur Filterung, Impuls- und Schwingungserzeugung auswählen und dimensionieren;
-- – Leistungsverstärkerschaltungen erklären und dimensionieren.
+Bereich Leistungselektronik für energieeffiziente Systeme
+- – die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen;
+- – Leistungsverstärkerschaltungen erklären und dimensionieren;
+- – Managementschaltungen für elektrische Energiespeicher erklären und dimensionieren.
 **Lehrstoff:**
-Bereich Komponenten der Leistungselektronik:
-Netzteile (lineare Netzteile, getaktete Netzteile).
-Bereich Schaltungstechnik:
-Filterschaltungen (Aufbau und Eigenschaften); Signalerzeugung (Schaltungen zur Signalerzeugung).
+Bereich Leistungselektronik für energieeffiziente Systeme:
+Getaktete Netzteile, digitale Leistungsverstärker, Batteriemanagementsysteme zur nachhaltigen Energiespeicherung in der Antriebstechnik und Energieversorgung.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Schaltungstechnik
-- – Vorschriften zur elektromagnetischen Verträglichkeit interpretieren und anwenden.
-Bereich Übertragungstechnik
-- – die verschiedenen Modulationsverfahren beschreiben;
-- – die Grundlagen der Leitungstheorie erklären.
+Bereich Leistungselektronik für energieeffiziente Systeme
+- – Verfahren zur Energieumwandlung in Solaranlagen erklären und dimensionieren;
+- – unterschiedliche Topologien in Solaranlagen bewerten.
 **Lehrstoff:**
-Bereich Schaltungstechnik:
-Elektromagnetische Verträglichkeit (Schaltungsdesign, Beeinflussung und Gegenmaßnahmen).
-Bereich Übertragungstechnik:
-Leitungstheorie (Kenngrößen); Modulationsverfahren (analoge und digitale Modulationsverfahren).
-**5. ANGEWANDTE INFORMATIK UND FACHSPEZIFISCHE INFORMATIONSTECHNIK**
-Bildungs- und Lehraufgaben und Lehrinhalte der ersten beiden Jahrgänge siehe Gegenstand „Angewandte Informatik“ Anlage 1.
+Bereich Leistungselektronik für energieeffiziente Systeme:
+Freilaufdioden (Abschattungseffekte); String- und Modulwechselrichter; Anbindung an Speicher und Netze.
+**5. FACHSPEZIFISCHE INFORMATIONSTECHNIK**
+I. Jahrgang (1. und 2. Semester):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – Anwendersoftware für konkrete Aufgabenstellungen einsetzen;
+- – Webbasierte Tools für teamorientierte Prozesse anwenden;
+- – Anwenderdaten sichern und gezielt wiederherstellen.
+Bereich Programmierung
+- – die grundlegende Sprachsyntax fachspezifischer Programmiersprachen einsetzen;
+- – Konstanten, Variablen, Kontrollstrukturen in einer fachspezifischen Programmiersprache anwenden.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Grundlagen von aktuellen Betriebssystemen; Anwendersoftware, Internetdienste; sicherheitsrelevante Netzwerkeinstellungen; Sicherungsprozesse (Backup, Restore, Recovery).
+Bereich Programmierung:
+Sprachkonzepte, Syntaxregeln; einfache Programmierbeispiele; Softwaredokumentation.
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Programmierung
+- – komplexe Datenstrukturen erklären und anwenden;
+- – komplexe Kontrollstrukturen erklären und anwenden;
+- – Funktionen erstellen und im Programm verwenden.
+**Lehrstoff:**
+Bereich Programmierung:
+Komplexe Kontroll- und Datenstrukturen, Funktionen.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Programmierung
+- – Ablaufalgorithmen entwerfen und Berechnungsschritte systematisch angeben;
+- – Strukturen, Pointer und Zeichenketten in einer fachspezifischen Programmiersprache einsetzen;
+- – die Grundstrukturen objektorientierter Programmierung kennen.
+**Lehrstoff:**
+Bereich Programmierung:
+Programm- und Datenstrukturen; Klassen und Objekte; Softwareengineering.
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bussysteme
-- – Übertragungsmedien beschreiben, analysieren und auswählen.
-Bereich Netzwerktechnik
-- – strukturierte Netzwerke projektieren.
+Bereich Embedded Systems
+- – Mikrocontroller und einfache Peripheriekomponenten beschreiben, konfigurieren und einsetzen.
 **Lehrstoff:**
-Bereich Bussysteme:
-Leitungscodes (elektrische Eigenschaften, Fehlertoleranz); Übertragungsmedien für Netzwerke.
-Bereich Netzwerktechnik:
-ISO/OSI–Modell; Netzwerke – Ethernet (Verfahren); Netzwerkkomponenten (aktive und passive Komponenten); strukturierte Verkabelung.
+Bereich Embedded Systems:
+Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher, Mikrocontroller Hardware-Funktionsblöcke.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -12973,47 +13045,48 @@ Bereich Embedded Systems
 Bereich Programmierung
 - – die Grundlagen der prozessornahen Programmierung erklären und anwenden sowie Programme für technische Anwendungen entwickeln;
 - – programmbegleitende Dokumentationen erstellen;
-- – erstellte Software in Entwicklungsumgebungen simulieren und debuggen.
+- – erstellte Software in Entwicklungsumgebungen debuggen.
 **Lehrstoff:**
 Bereich Embedded Systems:
-Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher; Mikrocontroller Hardware – Funktionsblöcke.
+Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher; Mikrocontroller Hardware– Funktionsblöcke.
 Bereich Programmierung:
 Mikrocontroller Programmierung.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bussysteme
-- – die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären;
-- – Komponenten mit Hilfe von Standardschnittstellen und Bussystemen verbinden und in Betrieb nehmen.
+Bereich Programmierung
+- – Komponenten mit Hilfe von Standardschnittstellen verbinden und in Betrieb nehmen.
 Bereich Embedded Systems
+- – Mikrocontroller und erweiterte Peripheriekomponenten beschreiben, konfigurieren und einsetzen;
 - – Echtzeitbetriebssysteme beschreiben.
 **Lehrstoff:**
-Bereich Bussysteme:
-Busprotokolle; Feldbussysteme (Arten, Eigenschaften, Anwendung); Industrial Ethernet; Schnittstellen (Eigenschaften, Standards); Zugriffsverfahren.
+Bereich Programmierung:
+Schnittstellen zu externen Komponenten entwickeln.
 Bereich Embedded Systems:
-Echtzeitfähige Systeme (Realtime).
+Erweiterte Peripheriekomponenten von Mikrocontrollern; echtzeitfähige Systeme (Realtime).
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Bussysteme
+- – Übertragungsmedien beschreiben, analysieren und auswählen;
+- – die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären.
 Bereich Netzwerktechnik
-- – Methoden zur Datensicherung anwenden;
+- – strukturierte Netzwerke beschreiben;
 - – sichere Datenverbindungen beschreiben und einrichten.
 Bereich Programmierung
 - – webbasierte Applikationen erstellen.
 **Lehrstoff:**
+Bereich Bussysteme:
+Leitungscodes (elektrische Eigenschaften, Fehlertoleranz); Übertragungsmedien für Netzwerke; Busprotokolle; Feldbussysteme (Arten, Eigenschaften, Anwendungen); Industrial Ethernet; Schnittstellen (Eigenschaften, Standards); Zugriffsverfahren.
 Bereich Netzwerktechnik:
-Firewalls; Netzwerkdienste (Namensauflösung, Dateiserver); Sicherungsprozesse (Backup, Restore, Recovery); Übertragungsprotokolle (gesicherte und ungesicherte Protokolle).
+Firewalls; Netzwerkdienste (Namensauflösung, Dateiserver); Übertragungsprotokolle (gesicherte und ungesicherte Protokolle).
 Bereich Programmierung:
-Erstellung fachspezifischer Applikationen; Peripherieanbindung und Datenaustausch; statische Webseiten (HTML).
+Komponenten für Bussysteme; Erstellung fachspezifischer Applikationen; Peripherieanbindung und Datenaustausch; dynamische Webseiten.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Embedded Systems
-- – Echtzeitbetriebssysteme einsetzen.
-Bereich Netzwerktechnik
-- – Internetdienste einsetzen.
 Bereich Programmierung
 - – komplexe Applikationen erstellen;
 - – objektorientierte Strukturen entwickeln.
@@ -13023,25 +13096,22 @@ Bereich Prozessdatentechnik
 - – in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen und ändern;
 - – Prozessdaten verteilter Systeme aufbereiten und visualisieren.
 **Lehrstoff:**
-Bereich Embedded Systems:
-Echtzeitfähige Systeme (Anwendung von Echtzeitsystemen).
-Bereich Netzwerktechnik:
-Authentifizierung, Digitale Signatur, Verschlüsselung.
 Bereich Programmierung:
-Grundlagen objektorientierte Programmierung (Klassen, Objekte, Methoden, Vererbung).
+Grundlagen objektorientierte Programmierung (Klassen, Objekte, Methoden).
 Bereich Prozessdatentechnik:
 Grundlagen Datenbanken (Arten, Zugriffe); Visualisierung.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Verteilte Systeme
-- – Client-Server Systeme und deren Eigenschaften erläutern;
-- – Methoden zum Datenaustausch zwischen Applikationen erklären;
-- – Verfügbarkeit und Systemzustände analysieren;
-- – die Begriffe Virtualisierung und Ausfallsicherheit und deren Anwendung erklären.
+Bereich Embedded Systems
+- – Betriebsmittel an das Internet anbinden.
+Bereich Netzwerktechnik
+- – Internetdienste einsetzen.
 **Lehrstoff:**
-Bereich Verteilte Systeme:
-Ausfallsicherheit; Client-Server-Systeme (Anwendungen); Verfügbarkeit; Virtualisierung (Server, Desktop).
+Bereich Embedded Systems:
+IoT (Internet of Things), Smart Devices mit Internetanbindung, IoT-Plattform; echtzeitfähige Systeme (Anwendung von Echtzeitsystemen).
+Bereich Netzwerktechnik:
+Authentifizierung, Digitale Signatur, Verschlüsselung.
 **6. COMPUTERGESTÜTZTE PROJEKTENTWICKLUNG**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -13114,7 +13184,7 @@ Bereich Projektmanagement
 Bereich Projektentwicklung:
 Gegenstandsübergreifende Projekte zu den Lehrinhalten der fachtheoretischen Gegenstände.
 Bereich Projektmanagement:
-Grundlagen des Projektmanagements (Planung, Ablauf, Dokumentation).
+Grundlagen des Projektmanagements (Planung, Ablauf, Dokumentation, Building Information Modeling).
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -13154,10 +13224,10 @@ Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs der nachstehende
 Die Schülerinnen und Schüler können im
 Bereich Laborbetrieb
 - – Messungen auswerten und Protokolle verfassen;
-- – Gefahren beim Umgang mit rotierenden Maschinen einschätzen sowie potentielle Gefahrensituationen sicher erkennen und soweit als möglich vermeiden;
+- – Gefahren beim Umgang mit rotierenden Maschinen einschätzen sowie potentielle Gefahrensituationen sicher erkennen und soweit wie möglich vermeiden;
 - – Messungen händisch und mit Computerunterstützung durchführen sowie die Messwerte protokollieren;
 - – Messungen effizient und sicherheitsbewusst durchführen;
-- – Gefahren beim Umgang mit gefährlichen Spannungen und Strömen einschätzen sowie solche potentielle Gefahrensituationen sicher erkennen und soweit als möglich vermeiden;
+- – Gefahren beim Umgang mit gefährlichen Spannungen und Strömen einschätzen sowie solche potentielle Gefahrensituationen sicher erkennen und soweit wie möglich vermeiden;
 - – geeignete Messgeräte auswählen und bedienen;
 - – normgerechte Diagramme anfertigen;
 - – Messschaltungen aufbauen und in Betrieb nehmen.
@@ -13170,77 +13240,87 @@ Die Schülerinnen und Schüler können
 - – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
 - – die Anordnungen der Sicherheitsunterweisung und Einschulung berücksichtigen.
 **Lehrstoff aller Bereiche:**
-Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung; Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
+Werkstättenbetrieb und Werkstättenordnung; Dokumentation, Sicherheitsunterweisung; Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
 Herstellung eines oder mehrerer facheinschlägiger Produkte und Durchführung von Wartungs- oder Instandsetzungsarbeiten auf Projektbasis unter Berücksichtigung unterschiedlicher Bearbeitungstechniken, Materialien und Prüfverfahren.
 Verwendung der im Folgenden angeführten Werkstätten (I. bis III. Jahrgang) und Werkstättenlaboratorien (IV. und V. Jahrgang).
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Industrieelektronik und Fachspezifische Informationstechnik
+– PC-Systeme konfektionieren und in Betrieb nehmen;
+- grundlegende Komponenten der Netzwerktechnik in Betrieb nehmen;
+- Netzwerkverkabelungen herstellen und prüfen.
 Bereich Werkstättenbetrieb
 - – die facheinschlägigen Sicherheits- und Unfallvorschriften beachten und anwenden;
 - – team- und projektorientiert sowie ressourcenschonend handeln und arbeiten;
 - – Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und facheinschlägige Werkstoffe bearbeiten.
 **Lehrstoff:**
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
-Werkstätte „Computertechnik“ (Inbetriebnahme von PC Systemen).
+Werkstätte „Computertechnik“ (Hardware und Software von Rechnersystemen, Grundlagen Netzwerktechnik, Netzwerkverkabelung und Netzwerkverbindungen herstellen).
 Bereich Werkstättenbetrieb:
 Werkstätte „Mechanische Grundausbildung für Elektrotechnik“ (manuelle Fertigkeiten der Werkstoffbearbeitung, grundlegende maschinelle Bearbeitung facheinschlägiger Werkstoffe, Umsetzung einfacher Werkzeichnungen, Messen).
-Werkstätte „Elektroinstallation 1“ (elektrische Standardkomponenten, ein- und mehrdrähtige Leitungen, Klemm- und Pressverbindungstechniken, Grundschaltungen der Elektroinstallation).
-Werkstätte „Elektronik 1“ (Bauteilerkennung und Bestimmung, Löten, Widerstandsnetzwerke, Strom-, Spannungs- und Widerstandsmessung).
+Werkstätte „Elektroinstallation“ (elektrische Standardkomponenten, ein- und mehrdrähtige Leitungen, Klemm- und Pressverbindungstechniken, Grundschaltungen der Elektroinstallation).
+Werkstätte „Elektronik“ (Bauteilerkennung und Bestimmung, Löten, Aufbau und Inbetriebnahme einfacher elektronischer Schaltungen, Messung elektrischer Größen, Strom-, Spannungs- und Widerstandsmessung).
 II. Jahrgang:
 3. und 4. Semester – Kompetenzmodule 3 und 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Industrieelektronik und Fachspezifische Informationstechnik
-- – einfache Leiterplattenlayouts erstellen, optimieren und Printplatten herstellen;
-- – Komponenten von Gehäusesystemen unter Verwendung von Werkzeugmaschinen herstellen und Gehäusesysteme zusammenbauen;
+- – einfache Leiterplatten herstellen;
+- – Komponenten von Gehäusesystemen herstellen und Gehäusesysteme zusammenbauen;
 - – thermische Verbindungen unter Anwendung verschiedener Verfahrenstechniken und unterschiedlicher Materialien herstellen;
 - – unterschiedliche Kunststoffe manuell und maschinell verarbeiten;
+- – einfache digitale Systeme programmieren;
 - – einfache elektronische Schaltungen mit aktiven und passiven Bauteilen aufbauen und testen.
 Bereich Antriebstechnik
 - – einfache elektrische Maschinen und Geräte reparieren, warten und in Betrieb nehmen.
 Bereich Automatisierungstechnik
-- – Schütz- und Relaissteuerungen nach Schaltplänen aufbauen, verdrahten und auf Funktion überprüfen.
+- – Schütz- und Relaissteuerungen nach Schaltplänen aufbauen, verdrahten und auf Funktion überprüfen, sowie einfache SPS programmieren.
 Bereich Energiesysteme
 - – einfache Schaltungen der Elektrotechnik aufbauen und in Betrieb nehmen;
 - – Elektroinstallationen durchführen;
 - – Haupt- und Steuerstromkreise aufbauen;
-- – Elektroverteiler nach Schaltplänen bestücken, verdrahten und auf Funktion prüfen.
+- – Elektroverteiler nach Schaltplänen bestücken, verdrahten und auf Funktion prüfen;
+- – Smart Building Systeme aufbauen, programmieren und in Betrieb nehmen.
 **Lehrstoff:**
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
 Werkstätte „Produktions- und Kunststofftechnik“ (thermische Verbindungs- und Verfahrenstechnik, Geräte- und Gehäusebau, Bearbeitung von Kunststoffen).
-Werkstätte „Elektronik 2“ (Aufbau und Inbetriebnahme von elektronischen Schaltungen, Leiterplattenfertigung, Fehlersuche und -behebung).
+Werkstätte „Digitalisierung 1“ (Aufbau und Inbetriebnahme von elektronischen Schaltungen, Leiterplattenfertigung, Fehlersuche und -behebung, Programmierung und Entwicklung von einfachen digitalen Systemen).
 Bereich Antriebstechnik:
-Werkstätte „Elektrische Maschinen und Geräte“ (Arbeiten an elektrischen Maschinen und Geräten, Fehlersuche und Instandsetzung, Wartung von elektrischen Maschinen und Geräten).
+Werkstätte „Elektrische Maschinen und Geräte“ (Arbeiten an elektrischen Maschinen und Geräten, Prüfen und Instandsetzung, Wartung von elektrischen Maschinen und Geräten).
 Bereich Automatisierungstechnik:
 Werkstätte „Steuerungstechnik 1“ (verbindungsprogrammierte Steuerungen, Anschluss von Gleich-, Wechsel- und Drehstromverbrauchern).
 Bereich Energiesysteme:
-Werkstätte „Elektroinstallation 2“ (Unterputz- und Feuchtrauminstallation, Elektroverteilerbau, Kleinspannungsanlagen).
+Werkstätte „Smart Building 1“ (Elektroverteilerbau, Arbeiten mit Smart Home Komponenten).
 III. Jahrgang:
 5. und 6. Semester – Kompetenzmodule 5 und 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Industrieelektronik und Fachspezifische Informationstechnik
-- – Prototypen mit elektronischen und elektrischen Komponenten herstellen;
+- – Prototypen mit elektronischen und elektrischen Komponenten herstellen und programmieren;
 - – fachspezifische Prototypen fertigen und in Betrieb nehmen;
 - – Funktionen und Anwendungen einfacher elektrotechnischer und elektronischer Standardkomponenten bestimmen und anwenden.
 Bereich Automatisierungstechnik
 - – mechatronische Systeme aufbauen, in Betrieb nehmen und Fehler analysieren sowie beheben;
 - – speicherprogrammierbare Steuerungssysteme in Betrieb nehmen und testen;
 - – mit pneumatischen Komponenten Schalt- und Steuerkreise aufbauen und auf Funktion überprüfen.
+Bereich Energiesysteme
+- – Niederspannungsanlagen und Komponenten der erneuerbaren Energie unter Beachtung der gültigen Normen und Vorschriften installieren und in Betrieb nehmen;
+- – elektrische Betriebsmittel fachgerecht einsetzen und überprüfen;
+- – Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen.
 Bereich Werkstättenbetrieb
 - – produktspezifische Kalkulationen durchführen;
 - – Arbeitsberichte und technische Dokumentationen erstellen;
 - – Arbeitsabläufe und Ressourcen planen und organisieren.
 **Lehrstoff:**
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
-Werkstätte „Gebäude- und Hausleittechnik 1“ (Installationsbus anschließen und konfigurieren, Aufbau und Inbetriebnahme von Komponenten von elektrischen Heizungs-, Lüftungs- und Klimasystemen, Aufbau und Inbetriebnahme von Alarm-, Video- und Brandmeldeanlagen, Zutritts- und Zeiterfassungssysteme).
-Werkstätte „Elektronik 3“ (Aufbau, Prüfung und Inbetriebnahme von Baugruppen der Industrieelektronik unter Berücksichtigung der gesetzlichen Vorschriften und der elektromagnetischen Verträglichkeit, Leiterplattendesign, manuelle und maschinelle Fertigung von Prototypen von elektrischen und elektronischen Komponenten).
+Werkstätte „Smart Building 2“ (Installationsbus anschließen und konfigurieren, Aufbau und Inbetriebnahme von Komponenten von elektrischen Heizungs-, Lüftungs- und Klimasystemen, Aufbau und Inbetriebnahme von Gebäudeautomatisierungssystemen).
+Werkstätte „Digitalisierung 2“ (Aufbau, Prüfung und Inbetriebnahme von Baugruppen der Prozessautomatisierung (Antriebs- und Messtechnik), komplexe digitale Komponenten zu Systemen verbinden und programmieren).
 Bereich Automatisierungstechnik:
 Werkstätte „Mechatronik“ (Aufbau und Inbetriebnahme von mechatronischen Systemen, Fehleranalyse und Behebung, Sensoren und Aktoren anschließen und überprüfen, elektropneumatische Schaltungen aufbauen und in Betrieb nehmen).
 Werkstätte „Steuerungstechnik 2“ (Aufbau, Inbetriebnahme und Überprüfung von Steuerungen).
 Bereich Energiesysteme:
-Werkstätte „Elektroinstallation 3“ (Installation und Inbetriebnahme von Niederspannungsanlagen unter Beachtung der gültigen Normen und Vorschriften, elektrische Betriebsmittel fachgerecht einsetzen und überprüfen, Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen).
+Werkstätte „Elektroinstallation und erneuerbare Energie“ (Installation und Inbetriebnahme von Niederspannungsanlagen und Komponenten der erneuerbaren Energie unter Beachtung der gültigen Normen und Vorschriften, elektrische Betriebsmittel fachgerecht einsetzen und überprüfen, Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen).
 Bereich Werkstättenbetrieb:
 Werkstätte „Produktplanung und Prüfung“ (Auftrags- und Bestellwesen, Herstellen von Fertigungsunterlagen, Qualitätskontrolle und Qualitätssicherung, Produkt- und Prozessorientierung).
 IV. Jahrgang:
@@ -13253,21 +13333,23 @@ Bereich Industrieelektronik und Fachspezifische Informationstechnik
 Bereich Antriebstechnik
 - – elektrische Antriebe überprüfen;
 - – Antriebssteuerungen der Anwendung entsprechend einsetzen.
-Bereich Energiesysteme
+Bereich Automatisierungstechnik
+- – automatisierte Anlagen unter Berücksichtigung der Maschinensicherheit aufbauen, in Betrieb nehmen und überprüfen.
+Bereich Energiesysteme und Infrastruktur der Elektromobilität
 - – Anlagen für erneuerbare Energie errichten, in Betrieb nehmen und in bestehende Systeme integrieren;
-- – Störstrahlungen von elektrischen Betriebsmitteln und Anlagen messen und Gegenmaßnahmen setzen;
-- – unterschiedliche Schutzmaßnahmen anwenden und überprüfen;
+- – Netzrückwirkungen von elektrischen Betriebsmitteln und Anlagen messen und analysieren;
+- – Schutzmaßnahmen anwenden und überprüfen;
 - – Prüfprotokolle anfertigen und das Anlagenbuch führen.
 **Lehrstoff:**
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
-Werkstättenlaboratorium „Gebäude- und Hausleittechnik 2“ (Aufbau, Inbetriebnahme und Protokollierung von heterogenen Netzwerken, Bussysteme, audiovisuelle Informationsanlagen, Lichttechnik).
+Werkstättenlaboratorium „Smart Building 3“ (Aufbau, Inbetriebnahme und Protokollierung von heterogenen Netzwerken, Bussysteme, audiovisuelle Informationsanlagen, Lichttechnik).
 Bereich Antriebstechnik:
-Werkstättenlaboratorium „Elektrische Antriebstechnik 1“ (Parametrierung elektrischer Antriebe, Störungssuche und Fehlerbehebung, Prüf- und Messaufgaben an elektrischen Antrieben, Inbetriebnahme von Stromrichtern).
+Werkstättenlaboratorium „Elektrische Antriebstechnik 1 und Robotik“ (Parametrierung elektrischer Antriebe, Störungssuche und Fehlerbehebung, Prüf- und Messaufgaben an elektrischen Antrieben, Inbetriebnahme von Stromrichtern).
 Bereich Automatisierungstechnik:
-Werkstättenlaboratorium „Automatisierungstechnik und Robotik 1“ (Aufbau, Inbetriebnahme und Überprüfung von automatisierten Anlagen unter Berücksichtigung der Maschinensicherheit).
-Bereich Energiesysteme:
-Werkstättenlaboratorium „Erneuerbare Energien 1“ (Aufbau, Inbetriebnahme und Überprüfung von alternativen Energiesystemen, Messungen an Netzschnittstellen durchführen, Energiezählsysteme einsetzen).
-Werkstättenlaboratorium „Niederspannungsanlagen“ (Aufbau und Inbetriebnahme von elektrischen Niederspannungsanlagen, Anwendung und Überprüfung von Schutzmaßnahmen, Erstellung anlagenspezifischer Prüfprotokolle und Anlagenbuch, Messen und Prüfen elektrischer Anlagen, Blitz- und Überspannungsschutz sowie Erdungsanlagen).
+Werkstättenlaboratorium „Automatisierungstechnik 1“ (Aufbau, Inbetriebnahme und Überprüfung von automatisierten Anlagen unter Berücksichtigung der Maschinensicherheit).
+Bereich Energiesysteme und Infrastruktur der Elektromobilität:
+Werkstättenlaboratorium „Erneuerbare Energien 1“ (Aufbau, Inbetriebnahme und Überprüfung von alternativen Energiesystemen, Messungen an Netzschnittstellen durchführen, Energiezählsysteme einsetzen, Energiemanagement).
+Werkstättenlaboratorium „Niederspannungsanlagen“ (Aufbau und Inbetriebnahme von elektrischen Niederspannungsanlagen, Infrastruktur der Elektromobilität, Anwendung und Überprüfung von Schutzmaßnahmen, Erstellung anlagenspezifischer Prüfprotokolle und Anlagenbuch, Messen und Prüfen elektrischer Anlagen, Blitz- und Überspannungsschutz sowie Erdungsanlagen).
 V. Jahrgang – Kompetenzmodul 9:
 9. und 10. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -13281,152 +13363,216 @@ Bereich Automatisierungstechnik
 - – Prozessdaten im laufenden Betrieb ermitteln, speichern und visualisieren.
 Bereich Energiesysteme
 - – mit der Gefahr von hohen Spannungen und großen Strömen bewusst und sicher umgehen;
-- – Funktion und Anwendung autarker Energiesysteme und der entsprechenden Standardkomponenten umsetzen.
+- – Funktion und Anwendung autarker Energiesysteme und der entsprechenden Standardkomponenten umsetzen;
+- – Infrastruktur der Elektromobilität in Betrieb nehmen.
 **Lehrstoff:**
 Bereich Antriebstechnik:
-Werkstättenlaboratorium „Elektrische Antriebstechnik 2“ (Konfiguration, Parametrierung, Inbetriebnahme, Optimierung und Prüfung von Antriebssystemen, Leistungselektronik).
+Werkstättenlaboratorium „Elektrische Antriebstechnik 2 und Robotik 2“ (Konfiguration, Parametrierung, Inbetriebnahme, Optimierung und Prüfung von Antriebssystemen).
 Bereich Automatisierungstechnik:
-Werkstättenlaboratorium „Automatisierungstechnik und Robotik 2“ (Aufbau, Programmierung und Inbetriebnahme von Automatisierungs- und Regelungsanlagen, Industrieroboter, Anbindung elektrotechnischer Systeme über LAN, WAN und Feldbusse).
-Werkstättenlaboratorium „Prozessleittechnik“ (Inbetriebnahme von vernetzten Systemen, Prozessautomation, Visualisierung von Prozessabläufen).
+Werkstättenlaboratorium „Automatisierungstechnik“ (Aufbau, Programmierung und Inbetriebnahme von Automatisierungs- und Regelungsanlagen, Anbindung elektrotechnischer Systeme über LAN, WAN und Feldbusse).
+Werkstättenlaboratorium „Prozessleittechnik“ (Inbetriebnahme von vernetzten Systemen, Prozessautomation, Visualisierung von Prozessabläufen, Integration von IoT Komponenten).
 Bereich Energiesysteme:
-Werkstättenlaboratorium „Erneuerbare Energien 2“ (autarke Energiesysteme und Anlagen, Planung, Inbetriebnahme, Fehleranalyse, Auswertung und Dokumentation, Elektromobilität).
+Werkstättenlaboratorium „Erneuerbare Energien 2“ (autarke Energiesysteme und Anlagen, Planung, Inbetriebnahme, Fehleranalyse, Auswertung und Dokumentation, Infrastruktur der Elektromobilität).
 **C. Verbindliche Übung**
 **SOZIALE UND PERSONALE KOMPETENZ**
 Siehe Anlage 1.
 **B.1 Pflichtgegenstände der schulautonomen Vertiefung**
 **1.1 ENERGIESYSTEME – VERTIEFUNG**
-V. Jahrgang – Kompetenzmodul 9:
-9. Semester:
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Mittel- und Hochspannungstechnik
+- – Lastflussberechnungen in Netzen durchführen und auswerten;
+- – Kurzschlussstromberechnungen in Netzen durchführen und auswerten.
 Bereich Erneuerbare Energie
 - – das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben;
-- – Anlagen zur Nutzung erneuerbarer Energie planen und überprüfen.
-Bereich Konventionelle Energieerzeugung
+- – Anlagen zur Nutzung erneuerbarer Energie planen und beurteilen.
+Bereich Energieerzeugung
 - – für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten;
-- – Wirkungsweise, Einsatzbereiche und Regelverhalten konventioneller Energieerzeugungsanlagen bewerten;
-- – Kraftwerksleistungen ermitteln.
+- – Wirkungsweise, Einsatzbereiche und Regelverhalten von Energieerzeugungsanlagen bewerten.
 Bereich Elektrische Energiesysteme
 - – die Aufgabenbereiche lokaler, regionaler und überregionaler Netze angeben.
 **Lehrstoff:**
+Bereich Mittel- und Hochspannungstechnik:
+Lastfluss (zweifach gespeiste Leitung, Prinzipien für Behandlung von vermaschten Netzen), Grundlagen der Kurzschlussfestigkeit.
 Bereich Erneuerbare Energie:
-Anlagen mit erneuerbaren Energien (zB Windkraftanlagen, Photovoltaikanlagen, solarthermische Anlagen, Kleinwasserkraftwerke, Biomasseanlagen, geothermische Anlagen, Eigenschaften und Betrieb).
-Bereich Konventionelle Energieerzeugung:
-Konventionelle Energieerzeugungsanlagen (zB Wasserkraftwerke, Dampfkraftwerke mit unterschiedlicher Wärmeerzeugung, Gasturbinenkraftwerke, Kraft-Wärme-Kopplung, Kombi-Kraftwerke, Lastzustände, Eigenbedarfsanlagen, Regelverhalten).
+Anlagen mit erneuerbaren Energien solarthermische Anlagen, Kleinwasserkraftwerke, Biomasseanlagen, geothermische Anlagen, Eigenschaften und Betrieb).
+Bereich Energieerzeugung:
+Ausgewählte Schutzsysteme und Synchronisiereinrichtungen in Erzeugungsanlagen, Regelverhalten bei Laständerungen (Wirkleistungs-, Blindleistungsänderungen).
 Bereich Elektrische Energiesysteme:
-Netzebenen und Netztopologien (Smart und Super Grids, Transport-, Übertragungs- und Verteilnetze auf Wechselstrom- und Gleichstrombasis)..
-10. Semester:
+Übertragungs- und Verteilnetze auf Gleichstrombasis.
+8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elektrische Energiesysteme
 - – die Regelungsmöglichkeiten der Energieflüsse der verschiedenen Netzebenen erklären;
 - – die Bedeutung und Methoden der Leistungsbereitstellung, des Energie- und Leistungsmanagements und der Energiespeicherung erklären.
+Bereich E-Mobilität und Nachhaltigkeit
+- – Ladestationen normgerecht auswählen.
 **Lehrstoff:**
 Bereich Elektrische Energiesysteme:
 Energiespeicher (Leistungsvermögen, Verfügbarkeit); Energie- und Leistungsmanagement (Spitzenlastmanagement, Lastausgleich, Wirk- und Blindleistungsregelung).
-**1.2 AUTOMATISIERUNGSTECHNIK – VERTIEFUNG**
+Bereich E-Mobilität und Nachhaltigkeit:
+Ladestationen (Netzanschluss, gültige Normen).
+**1.2 ERNEUERBARE ENERGIEN**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Photovoltaik
+- – Photovoltaikprojekte technisch projektieren und die Wirtschaftlichkeit bewerten;
+- – die Fördermöglichkeiten erklären;
+- – geeignete Montagearten auswählen.
+Bereich Windkraftanlage
+- – Anlagenkonzepte vergleichen;
+- – die für die Netzanbindung bestimmenden Parameter bewerten.
+Bereich Elektrische Energiesysteme
+- – die Bedeutung und Methoden der Energiespeicherung erklären.
+**Lehrstoff:**
+Bereich Photovoltaik:
+Autarke und netzgekoppelte Photovoltaikanlagen (Anlagenkonzepte, Betriebsverhalten, technisch-wirtschaftliche Kennzahlen); Anlagenplanung (Kosten, Fördermöglichkeiten, Montage).
+Bereich Windkraftanlagen:
+Anlagenkonzepte; Anschluss an das elektrische Netz; Windkraftanlagen im Netzbetrieb.
+Bereich Elektrische Energiesysteme:
+Energiespeicher (Leistungsvermögen, Verfügbarkeit).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Erneuerbare Energie
+- – das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben;
+- – Methoden zur Errichtung von Energie- und Leistungsautarkie entwickeln;
+- – die Einbindung erneuerbarer Energien in bestehende Verteilnetze planen.
+Bereich E-Mobilität und Nachhaltigkeit
+- – Ladestationen normgerecht auswählen.
+**Lehrstoff:**
+Bereich Erneuerbare Energie:
+Anlagen mit erneuerbaren Energien (solarthermische Anlagen, Biomasseanlagen, Eigenschaften und Betrieb); Netzanbindung; intelligente Laststeuerung.
+Bereich E-Mobilität und Nachhaltigkeit:
+Ladestationen (Netzanschluss, gültige Normen).
+**1.3 ELEKTROMOBILITÄT**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Elektromobilität
+- – die Technologien elektrischer Antriebe und deren Anwendungen beschreiben;
+- – die Antriebskonzepte für Elektrofahrzeuge und das Zusammenspiel der Komponenten im elektrifizierten Antriebsstrang erklären;
+- – die passenden Stromrichter auswählen und parametrieren und das Zusammenwirken mit dem Antriebsstrang analysieren;
+- – die unterschiedlichen Energiespeicher, Batterietechnologien und Batteriemanagementsysteme beschreiben.
+**Lehrstoff:**
+Bereich Elektromobilität:
+Elektromotoren (Funktion, Aufbau, Einsatzbereiche und Anwendungen in der Elektromobilität); Frequenzumrichter (Servoumrichter, Pulsungsarten, Modulationsverfahren); Komponenten für Antriebssysteme (Antriebsstrang, Steuereinheit, Motor und Getriebe), Hybridfahrzeuge; Struktur von Energiespeichern für die Elektromobilität, Batterie- bzw. Akkumulator-Technologien (Kennwerte), Redox-Flow Technik, Brennstoffzelle; Batteriemanagement (Cell-Balancing, Klimatisierung).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Elektromobilität
+- – den Energiebedarf von batterieelektrischen Fahrzeugen und Hybridfahrzeuge analysieren;
+- – die unterschiedlichen Ladesysteme, die normgerechten Lademodi und Ladesteckersysteme beschreiben;
+- – die Rahmenbedingungen und Anforderungen der Energieversorgung für das Laden von E-Fahrzeugen erklären;
+- – die Schutzmaßnahmen und gesetzlichen Grundlagen anwenden.
+**Lehrstoff:**
+Bereich Elektromobilität:
+Wirkungsgradbetrachtungen (Motor, Getriebe, Energiespeicher, Leistungselektronik, Einflüsse zusätzlicher Verbraucher); Ladesysteme (Aufbau Komponenten und Kennwerte von Ladestationen), Ladeverfahren, Drahtlose Ladetechnik, Anforderung an Ladekabel, Wirkungsgrad des Stromnetzes (Primärenergie, Energieeinsatz, Energieumwandlung, regenerative Energieträger, Rekuperationsenergie, Anschluss Ladestation), Anforderungen bezüglich des Arbeitens an Hochvoltbordnetzen., Schutz gegen direktes und indirektes Berühren, Schutzausrüstung.
+**1.4 ROBOTIK**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Handhabungstechnik
+- – geeignete Sensoren für konkrete Aufgabenstellungen auswählen und dimensionieren;
+- – geeignete Aktoren und Effektoren für konkrete Aufgabenstellungen auswählen und einsetzen.
+Bereich Autonome/Industrielle Robotik
+- – Energiequellen für mobile Roboter benennen und für eine konkrete Anwendung auswählen;
+- – Antriebe für mobile Roboter anwendungsorientiert dimensionieren und einsetzen;
+- – einfache automatisierte Abläufe simulieren und programmieren.
+Bereich Automatisierte Fertigungszellen
+- – geeignete Komponenten für Fertigungszellen auswählen und zu Systemen kombinieren;
+- – die wichtigsten Sicherheitsvorschriften und -maßnahmen für automatisierte Fertigungen erklären;
+- – einfache automatisierte Fertigungsabläufe simulieren und programmieren.
+Bereich Rapid Prototyping
+- – aktuelle Verfahren benennen und für einen Anwendungsfall auswählen, Netzwerkdienste konfigurieren und anwenden;
+- – geeignete Verfahren zum Herstellen von Komponenten auswählen und einsetzen.
+**Lehrstoff:**
+Bereich Handhabungstechnik:
+Greiftechnik, Handlingmodule, Koordinatensysteme in der Handhabung (TCP); Simulations- und Programmiertechniken; Sensoren für autonome Roboter (LIDAR, Radar, Magnetometer, GPS); Aktoren für autonome/industrielle Roboter (Greifer, Handlingmodule, Servos); Effektoren für mobile autonome Roboter (Räder, Ketten und Beine); Spezialantriebe.
+Bereich Autonome/Industrielle Robotik:
+Akkus für mobile Anwendungen, Ladetechnik für Akkus; Motoren und Getriebe, Antriebe für mobile/industrielle Roboter; vektorielle Kinematik, Koordinatensystemtransformationen, Kinetik; Simulations- und Programmiertechniken; Betriebssysteme von Robotersteuerungen.
+Bereich Automatisierte Fertigungszellen:
+Industriesensorik, Genauigkeit, Taktzeit, Steuerungs-, Regelungs- und Sicherheitstechnik; Einzelachssteuerung; Simulations- und Programmiertechniken.
+Bereich Rapid Prototyping:
+Laser Cutting, 3D Druckverfahren; 3D Fräsen.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Handhabungstechnik
+- – optische Sensorik für die Objekterkennung auswählen.
+Bereich Autonome/Industrielle Robotik
+- – Einfache Algorithmen für die Orientierung im Raum erstellen;
+- – Algorithmen für die Klassifizierung von Objekten und Farben benennen und anwenden;
+- – Verfahren des maschinellen Lernens benennen und anwenden;
+- – Vernetzung mit Robotersteuerung umsetzen.
+Bereich Automatisierte Fertigungszellen
+- – umfangreiche Automatisierungsaufgaben mit mehreren vernetzten Komponenten lösen;
+- – Fertigungszellen normgerecht (Maschinensicherheitsverordnung) auslegen, programmieren, optimieren und warten.
+**Lehrstoff:**
+Bereich Handhabungstechnik:
+Optische Sensoren für Objekt- und Farberkennung, Module, Sonderbauformen.
+Bereich Autonome/Industrielle Robotik:
+Algorithmen für Orientierung im Raum, Koordinatensysteme; Algorithmen für Objektklassifizierung und Farberkennung; Algorithmen der künstlichen Intelligenz.
+Bereich Automatisierte Fertigungszellen:
+Kooperation mehrerer programmierbarer Systeme, Taktzeitoptimierung, Sicherheitstechnik.
+**1.5 SMART SYSTEMS**
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Messtechnik
-- – Methoden zur Objekterkennung in Automatisierungssystemen einsetzen.
-Bereich Steuerungs- und Leittechnik
-- – Busanbindungen für Automatisierungssysteme planen.
-Bereich Regelungstechnik
-- – vermaschte Regelkreise beschreiben;
-- – Regler und Regelkreise optimieren;
-- – Modelle zur Beschreibung und Simulation von dynamischen Systemen entwickeln;
-- – Algorithmen für digitale Regler erstellen.
+Bereich Künstliche Intelligenz (KI)
+- – Begriffe wie „Machine Learning“ und „Deep Learning“ anhand von Beispielen aus der Praxis erklären;
+- – Die Grundbegriffe der Künstlichen Intelligenz und deren Möglichkeiten verstehen.
+Bereich Autonome Systeme, Virtual Reality (VR)
+- – Systeme mit Sensorik am Stand der Technik (zur Abstands-, Lage- oder Gestenerfassung) parametrieren und Life-Videos handhaben.
+Bereich Augmented Reality (AR)
+- – Einsatzgebiete der AR nennen und beurteilen sowie eine einfache Marker- oder bildbasierte AR-Anwendung realisieren.
 **Lehrstoff:**
-Bereich Messtechnik:
-Sensorik (Objekterkennung).
-Bereich Steuerungs- und Leittechnik:
-Automatisierungsebenen und eingesetzte Bussysteme (anforderungsgerechte Auswahl von Bussystemen).
-Bereich Regelungstechnik:
-Digitale Regler (Algorithmen erstellen); Modellbildung und Simulation (Linearisierung); Reglerentwurf (Optimierung, Gütekriterien); vermaschte Regelkreise.
+Bereich Künstliche Intelligenz (KI):
+Aktuelle Beispiele für den Einsatz selbstlernender Systeme in Produktionsabläufen oder beim autonomen Fahren / Fliegen.
+Bereich Autonome Systeme, Virtual Reality (VR):
+Parametrieren und Testen autonomer Systeme anhand von (Modell-)Robotern, autonomen Fahr- oder Flugsystemen; Verarbeitung von Videosignalen zur Betrachtung mit VR-Brillen.
+Bereich Augmented Reality (AR):
+Anwendungsfelder der AR und VR, Unterschiede zwischen AR und VR; technische Grundlagen (Geräte, Sensoren, Displays, Betriebssysteme, Bedienkonzepte, Koordinatensysteme, Rendering).
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Messtechnik
-- – geeignete Messmethoden zur Erfassung von EMV-Größen auswählen.
-Bereich Digitaltechnik
-- – Schaltwerke nach den Grundlagen der Automatentheorie entwerfen.
-Bereich Regelungstechnik
-- – fortgeschrittene Regelungskonzepte auslegen und einsetzen.
+Bereich Autonome Systeme, Virtual Reality (VR)
+- – Systeme mit Sensorik am Stand der Technik (zur Abstands-, Lage- oder Gestenerfassung) parametrieren und mit Einbindung von Life-Videos handhaben.
 **Lehrstoff:**
-Bereich Messtechnik:
-EMV-Messtechnik (Messmethoden).
-Bereich Digitaltechnik:
-Entwurf und Aufbau von Automaten (Zustandsübergangsdiagramm).
-Bereich Regelungstechnik:
-Fortgeschrittene Regelungskonzepte (zB Fuzzy-Regler).
-**1.3 ANTRIEBSTECHNIK – VERTIEFUNG**
-V. Jahrgang – Kompetenzmodul 9:
-9. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik
-- – die Bauarten, die Wirkungsweise sowie das Betriebsverhalten von Asynchron-/Synchron-Sondermaschinen und deren Vor- und Nachteile beschreiben;
-- – unsymmetrische Belastungsfälle von Drehstrom-Transformatoren analysieren und Transformatoren für den Parallelbetrieb auswählen;
-- – zu einem Motor den passenden Stromrichter auswählen und parametrieren und das Zusammenwirken analysieren.
-**Lehrstoff:**
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik:
-Frequenzumrichter (Servoumrichter, Pulsungsarten, Modulationsverfahren); Asynchronmaschine (Asynchrongeneratoren, Einphasenmotor, Linearmotor, Servomotor); Drehstromtransformatoren (Parallelbetrieb, unsymmetrische Belastung); Gleichstrommaschine (Vierquadrantenbetrieb, Universalmotor, EK-Motor); Synchronmaschine (Schrittmotor, Reluktanzmotor, Servomotor); Servo- und Positionierantriebe.
-10. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik
-- – elektrische Antriebe auslegen und projektieren;
-- – das dynamische Verhalten von elektrischen Antriebssystemen analysieren.
-**Lehrstoff:**
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik:
-Betriebsverhalten von elektrischen Maschinen bei Stromrichterspeisung; dynamischer Betrieb (Positionieren, Reversieren, Lastwechsel, Bremsen, Beschleunigen); Energieeffizienz von Antriebssystemen (Energierückgewinnung, Effizienzklassen).
-**1.4 INDUSTRIEELEKTRONIK – VERTIEFUNG**
-V. Jahrgang – Kompetenzmodul 9:
-9. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Komponenten der Leistungselektronik
-- – Schutzbeschaltungen für elektronische Bauelemente erklären;
-- – Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen.
-Bereich Übertragungstechnik
-- – Multiplex-Verfahren erklären und anwenden;
-- – optoelektronische Schaltungen beschreiben und anwenden.
-**Lehrstoff:**
-Bereich Komponenten der Leistungselektronik:
-Leistungselektronik (Schutzbeschaltungen, Ansteuerschaltungen).
-Bereich Übertragungstechnik:
-Leitungstheorie (Anwendungen); Multiplexverfahren; optische Signalübertragung (Sendeschaltungen, Empfangsschaltungen).
-10. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Übertragungstechnik
-- – Eigenschaften und Anwendungen von Übertragungsmedien beschreiben.
-**Lehrstoff:**
-Bereich Übertragungstechnik:
-Übertragungstechniken (leitungsgebundene Übertragungstechniken, Übertragungsmedien, leitungsungebundene Übertragungstechniken).
-**1.5 ANGEWANDTE INFORMATIK UND FACHSPEZIFISCHE INFORMATIONSTECHNIK – VERTIEFUNG**
+Bereich Autonome Systeme, Virtual Reality (VR):
+Parametrieren und Testen autonomer Systeme anhand von Modell-) Roboter, autonomen Fahr- und Flugsystemen; Verarbeitung von Videosignalen zur Betrachtung mit VR-Brillen.
+**1.6 SYSTEM CONNECTIVITY**
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Bussysteme
-- – Signalverläufe und Protokolle an Schnittstellen und Bussen analysieren und Fehlerzustände beheben;
 - – Bussysteme konzipieren und implementieren.
 Bereich Netzwerktechnik
 - – Netzwerkdienste konfigurieren und anwenden;
 - – Netzwerkkomponenten konfigurieren und in Betrieb nehmen.
+Bereich Betriebssysteme
+- – Betriebssysteme implementieren und konfigurieren.
 Bereich Verteilte Systeme
 - – Maßnahmen zur Ausfallsicherheit setzen.
 Bereich Prozessdatentechnik
-- – bestehende Datenbankapplikationen analysieren und erweitern;
+- – bestehenden Datenbankapplikationen analysieren und erweitern;
 - – Datenbankapplikationen entwickeln und anwenden.
 **Lehrstoff:**
 Bereich Bussysteme:
-Feldbussysteme, Industrial Ethernet (Auswahl, Parametrierung, Inbetriebnahme); Zugriffsverfahren, Busprotokolle (Signalverläufe, Analyse).
+Zugriffsverfahren, Busprotokolle (Signalverläufe, Analyse).
 Bereich Netzwerktechnik:
-Konfigurieren von Netzwerkkomponenten (Switch, Router); Netzwerkdienste (Konfigurierung, Sicherheit).
+Konfigurieren von Netzwerkkomponente (Switch, Router); Netzwerkdienste (Konfiguration, Sicherheit).
+Bereich Betriebssysteme:
+Rechte und Benutzerverwaltung; Sicherheit; Optimierung.
 Bereich Verteilte Systeme:
 Ausfallsicherheit, Verfügbarkeit (Redundanz, Fehlertoleranz).
 Bereich Prozessdatentechnik:
@@ -13453,6 +13599,64 @@ Bereich Verteilte Systeme:
 Client-Server-Systeme (Implementierung, Konfigurierung, Anwendung); Datenaustausch zwischen Applikationen (Protokolle, Konfiguration, Einsatz); Virtualisierung.
 Bereich Prozessdatentechnik:
 Webbasierte Programmierung (dynamische Webseiten, Skriptsprache).
+**1.7 NETZWERKTECHNIK**
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Netzwerktechnik
+- – die Vorgänge der Informationsübertragung in Netzwerken beschreiben;
+- – grundlegende Dienste in Netzwerken erläutern, konfigurieren und einsetzen;
+- – strukturierte Netzwerke projektieren;
+- – aktive Komponenten eines Netzwerkes in Betrieb nehmen und konfigurieren;
+- – aktive Komponenten eines Netzwerkes warten.
+Bereich Verteilte Systeme
+- – Client-Server Systeme und deren Eigenschaften erläutern.
+**Lehrstoff:**
+Bereich Netzwerktechnik:
+Grundlagen der Netzwerktechnik; Schichtenmodelle, Aufgaben der Schichten; aktive Komponenten der Netzwerkinfrastruktur.
+Bereich Verteilte Systeme:
+Client-Server Prinzip.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Netzwerktechnik
+- – die sicherheitsrelevanten Aspekte in einem Netzwerk erläutern;
+- – sichere Datenverbindungen beschreiben und einrichten;
+- – Fehler in Netzwerksystemen diagnostizieren und beheben;
+- – Maßnahmen gegen Schadprogramme und unberechtigten Zugriff setzen.
+**Lehrstoff:**
+Bereich Netzwerktechnik:
+Schichtenmodelle: OSI Network Layer, Internet Protokoll (IPv4, IPv6); Firewalls; Security in Netzwerken; Arten und Eigenschaften von Schadprogrammen; Planung, Dokumentation und Verkabelung von Netzwerken; Fehlersuche und Monitoring von Netzwerken.
+**1.8 LEISTUNGSELEKTRONIK**
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich energieeffiziente Schaltungstechnik
+- – Schaltungen der Leistungselektronik zur Stromversorgung und Motorsteuerung entwerfen;
+- – Schutzbeschaltungen für elektronische Bauelemente erklären;
+- – transiente Schaltvorgänge analysieren und berechnen.
+Bereich Übertragungstechnik
+- – Eigenschaften und Anwendungen von Übertragungsmedien beschreiben.
+**Lehrstoff:**
+Bereich energieeffiziente Schaltungstechnik:
+Leistungselektronische Schutz- und Ansteuerschaltungen; resonant entlastete Schaltungen.
+Bereich Übertragungstechnik:
+Leitungsgebundene Übertragungstechniken, Übertragungsmedien und deren charakteristische Eigenschaften; leitungsungebundene Übertragungstechniken.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich E-Mobilität
+- – den Aufbau und die Funktion der elektronischen Komponenten (BMS, Inverter) eines Elektrofahrzeuges (BEV und REEV) erklären.
+Bereich Übertragungstechnik
+- – den Einsatz optoelektronischer Systeme in der Leistungselektronik beschreiben und anwenden;
+- – die Ausbreitung von Impulsen an Leitungen erklären.
+**Lehrstoff:**
+Bereich E-Mobilität:
+Bauteile und Komponenten eines Elektrofahrzeuges.
+Bereich Übertragungstechnik:
+Leitungstheorie (Anwendungen); optische Signalübertragung (Sendeschaltungen, Empfangsschaltungen, Potentialtrennung); Impulsausbreitung (Wellenwiderstand, Reflexionen, Leitungsabschluss).
 **D. Pflichtpraktikum**
 Siehe Anlage 1.
 **Freigegenstände, Unverbindliche Übung, Förderunterricht**
@@ -13472,7 +13676,7 @@ Siehe Anlage 1.
 **3. Weitere Pflichtgegenstände und Verbindliche Übung**
 Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **4. Pflichtgegenstände der schulautonomen Vertiefung**
-Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.“
+Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **Freigegenstände und Unverbindliche Übung**
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
@@ -16707,80 +16911,81 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 **Anlage 1.10**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIK**
 | I. STUNDENTAFEL1 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände) |
-| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
-| 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
 | 5. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
 | 6. | Angewandte Mathematik | 4 | 3 | 3 | 2 | 2 | 14 | (I) |
 | 7. | Naturwissenschaften | 3 | 3 | 2 | 2 | – | 10 | II |
 | B. | Fachtheorie und Fachpraxis |
-| 1. | Technische Informatik3 | 3(2) | 2(1) | 2 | – | – | 7 | I bzw. IVa |
-| 2. | Programmieren und Software Engineering4 | 5(3) | 6(3) | 6(2) | 5(2) | 4 | 26 | I |
-| 3. | Datenbanken und Informationssysteme5 | 2(2) | 2(2) | 3(2) | 4(2) | 4 | 15 | I bzw. II |
-| 4. | Netzwerksysteme und Verteilte Systeme6 | – | 2(1) | 3(2) | 4(2) | 4 | 13 | I |
-| 5. | Betriebswirtschaft und Management7 | 4 | 4 | 4(1) | 4 | 3 | 19 | I, II bzw. III |
-| 6. | Systemplanung und Projektentwicklung4 | – | – | 3 | 6(3) | 8(5) | 17 | I |
+| 1. | Computerarchitektur und Betriebssysteme4 | 3(2) | 2 | - | – | – | 5 | I bzw. IVa |
+| 2. | Programmieren und Software Engineering5 | 5(3) | 5(3) | 5(2) | 5(2) | 4 | 24 | I |
+| 3. | Datenbanken und Informationssysteme6 | 2(2) | 2(2) | 3(2) | 3(2) | 3 | 13 | I bzw. II |
+| 4. | Netzwerksysteme und Cyber Security7 | – | 2(1) | 3(1) | 2(1) | 2 | 9 | I |
+| 5. | Webprogrammierung und Mobile Computing | - | 2(1) | 2(2) | 2(1) | 2 | 8 | I |
+| 6. | Data Science und Artificial Intelligence | - | - | - | 2 | 2 | 4 | I |
+| 7. | Betriebswirtschaft und Management8 | 4 | 4 | 4 | 3 | 3 | 18 | I, II bzw. III |
+| 8. | Systemplanung und Projektentwicklung5 | – | – | 3 | 6(3) | 7(5) | 16 | I |
 | C. | Verbindliche Übung |
-| Soziale und personale Kompetenz8 | 1(1) | 1(1) | – | – | – | 2 | III |
-| Gesamtwochenstundenzahl | 33 | 33 | 36 | 36 | 32 | 170 |
+| Soziale und personale Kompetenz9 | 1(1) | 1(1) | – | – | – | 2 | III |
+| Gesamtwochenstundenzahl | 33 | 34 | 35 | 36 | 32 | 170 |
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
-| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrverpflichtungsgruppe |
+| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrver-pflichtungs-gruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | E. | Freigegenstände |
-| 1. | Zweite lebende Fremdsprache9 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 1. | Zweite lebende Fremdsprache10 | 2 | 2 | 2 | 2 | 2 | (I) |
 | 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
 | 3. | Naturwissenschaftliches Laboratorium | – | 2 | – | – | – | III |
 | 4. | Forschen und Experimentieren | 2 | – | – | – | – | III |
 | 5. | Entrepreneurship und Innovation | – | – | – | 2 | – | III |
 | F. | Unverbindliche Übung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
-| G. | Förderunterricht10 |
+| G. | Förderunterricht11 |
 | 1. | Deutsch |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-_______________________________
-1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
-2 Einschließlich volkswirtschaftlicher Grundlagen.
-3 Mit Computerpraktikum im I. Jahrgang und Übungen in elektronischer Datenverarbeitung im II Jahrgang, jeweils im Ausmaß der in Klammern angeführten Wochenstunden und mit Einstufung in die Lehrverpflichtungsgruppe IVa.
-4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
-5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden. Die Lehrverpflichtungsgruppe II bezieht sich auf den I. und II. Jahrgang, die Lehrverpflichtungsgruppe I auf den III., IV. und V. Jahrgang.
-6 Mit Übungen im Laboratorium im II. Jahrgang und mit Übungen in elektronischer Datenverarbeitung im III. und IV. Jahrgang, jeweils im Ausmaß der in Klammern angeführten Wochenstunden.
-7 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß einer Wochenstunde im III. Jahrgang. Die Lehrverpflichtungsgruppe I bezieht sich auf jeweils zwei Wochenstunden im I., III. und IV. Jahrgang sowie jeweils eine Wochenstunde im II. und V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf jeweils eine Wochenstunde im II., IV. und V. Jahrgang. Die Lehrverpflichtungsgruppe II bezieht sich auf alle übrigen Wochenstunden.
-8 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
-9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
-| Gesamtwochenstundenzahl | x3 |
-| Freigegenstände und Unverbindliche Übung4 |
-______________________________
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Informatik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
-2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Informatik.
-4 Wie Stundentafel der Höheren Lehranstalt für Informatik.
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung12 | x13 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x14 |
+| Freigegenstände und Unverbindliche Übung15 |
+_________________________
+1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
+4 Mit Computerpraktikum im I. Jahrgang im Ausmaß der in Klammern angeführten Wochenstunden und mit Einstufung in die Lehrverpflichtungsgruppe IVa.
+5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+6 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden. Die Lehrverpflichtungsgruppe II bezieht sich auf den I. und II. Jahrgang, die Lehrverpflichtungsgruppe I auf den III., IV. und V. Jahrgang.
+7 Mit Übungen im Laboratorium im II. Jahrgang und mit Übungen in elektronischer Datenverarbeitung im III. und IV. Jahrgang, jeweils im Ausmaß der in Klammern angeführten Wochenstunden.
+8 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß einer Wochenstunde im III. Jahrgang. Die Lehrverpflichtungsgruppe I bezieht sich auf jeweils zwei Wochenstunden im I., III. und IV. Jahrgang sowie jeweils eine Wochenstunde im II. und V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf jeweils eine Wochenstunde im II., IV. und V. Jahrgang. Die Lehrverpflichtungsgruppe II bezieht sich auf alle übrigen Wochenstunden.
+9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
+10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+12 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Informatik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+13 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+14 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Informatik.
+15 Wie Stundentafel der Höheren Lehranstalt für Informatik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
 **1. Einsatzgebiete und Tätigkeitsfelder:**
 Die Absolventinnen und Absolventen der Höheren Lehranstalt für Informatik können ingenieurmäßige Tätigkeiten auf dem Gebiet der Applikations- und Softwareentwicklung, der Informationssystemorganisation, der System- und Anforderungsanalytik, des Applikationsdesigns, des Datenbankdesigns und der Datenbankprogrammierung, der Anwendungs- und Systemprogrammierung, des Software Engineerings, der Systemberatung, des Projektmanagements, der Datenschutz- und Datensicherheitstechnik, der Systemadministration, des Systemmanagements sowie des Informatik-Trainings ausführen. Sie sind auch besonders zur Aufnahme einer adäquaten selbstständigen unternehmerischen Tätigkeit ausgebildet.
 **2. Berufsbezogene Lernergebnisse des Abschnittes B:**
-**Technische Informatik:**
+**Computerarchitektur und Betriebssysteme:**
 Im Bereich Hardwarearchitektur können die Absolventinnen und Absolventen Aufbau und Funktionsweise von Rechnern erklären, Komponenten für bestimmte Funktionen auswählen und die Eignung von Computersystemen für gegebene Anforderungen beurteilen.
 Im Bereich Computerpraktikum können die Absolventinnen und Absolventen Computersysteme assemblieren und erweitern, Betriebssysteme und Anwendungssoftware installieren und konfigurieren, fehlerhafte Komponenten identifizieren und ersetzen sowie einfache Netzwerkstrukturen erstellen.
-Im Bereich Basis-Webtechniken können die Absolventinnen und Absolventen Webseiten unter Einsatz von Skriptsprachen realisieren, dynamische Elemente in Webseiten einbinden und Gestaltungsvorlagen für Webseiten erstellen. Sie können Webapplikationen nach vorgegebenen Spezifikationen unter Einbindung von Datenbanken entwickeln.
 Im Bereich Betriebssysteme können die Absolventinnen und Absolventen die Komponenten von Betriebssystemen erklären, Betriebssystemumgebungen einrichten und administrieren, Maßnahmen zur Vermeidung von Sicherheitsrisiken und zur Performanceoptimierung treffen, Kommandosprachen anwenden und Software zur Automatisierung von Systemabläufen entwickeln.
 **Programmieren und Software Engineering:**
-Im Bereich Theoretische Informatik können die Absolventinnen und Absolventen die Grundlagen der Aussagenlogik und Prädikatenlogik auf praktische Problemstellungen anwenden, Grundlagen der formalen Sprachen verdeutlichen und Grammatiken erstellen, Automaten für praktische Aufgabenstellungen entwerfen, Problemstellungen mittels Anwendung der Graphentheorie lösen, Grundzüge des Compilerbaus klarmachen, Konzepte von Programmiersprachen darlegen, die Grundlagen der mehrwertigen Logik erläutern sowie bei grundlegenden numerischen Problemstellungen Lösungsverfahren angeben.
+Im Bereich Theoretische Informatik können die Absolventinnen und Absolventen die Grundlagen der Aussagenlogik und Prädikatenlogik auf praktische Problemstellungen anwenden, Grundlagen der formalen Sprachen verdeutlichen, Grammatiken erstellen und Konzepte von Programmiersprachen darlegen.
 Im Bereich Algorithmen und Datenstrukturen können die Absolventinnen und Absolventen Algorithmen selber entwerfen, Algorithmen metasprachlich beschreiben und in Programmen umsetzen, dynamische Datenstrukturen charakterisieren und anwenden, rekursive Algorithmen auf rekursive Datenstrukturen formulieren und implementieren. Sie können Algorithmen nach Kriterien der Komplexität und Effizienz auswählen.
 Im Bereich Softwarearchitektur und Softwareentwurf können die Absolventinnen und Absolventen verschiedene Softwarearchitekturen beschreiben und für konkrete, in der Praxis auftretende, Problemstellungen entsprechende Architekturen erstellen. Sie können Zusammenhänge von Problemstellungen erfassen und dafür einen umfassenden Entwurf der Struktur der Software erstellen sowie Systeme unter Berücksichtigung ihrer Dynamik analysieren und dafür einen umfassenden Entwurf des Verhaltens der Software erstellen.
 Im Bereich Benutzeroberflächen und graphisches Design können die Absolventinnen und Absolventen Programme für Anwendungen mit grafischen Userinterfaces erstellen. Sie können komplexe Benutzerschnittstellen unter dem Aspekt der Usability entwerfen und implementieren sowie entsprechende Hilfesysteme zur Verfügung stellen.
@@ -16792,14 +16997,21 @@ Im Bereich Daten- und Informationsmodellierung können die Absolventinnen und Ab
 Im Bereich Relationales Datenmodell können die Absolventinnen und Absolventen Definitionen, Anfragen und Manipulationen in Relationalen Datenbanken vornehmen sowie relationale Datenbanken unter Verwendung prozeduraler Erweiterung implementieren sowie relationale Datenbanken unter Beachtung der Normalisierung analysieren und entwerfen.
 Im Bereich Datensicherheit und Datenschutz können die Absolventinnen und Absolventen Datenbankanwendungen so entwickeln, dass Datenkonsistenz und Datensicherheit optimal gewährleistet sind sowie bei der Entwicklung von Datenbankanwendungen Probleme des Mehrbenutzerbetriebs erkennen und Lösungsstrategien einsetzen sowie bei der Realisierung von Informationssystemen passende Vorkehrungen zur Einhaltung des Datenschutzes treffen.
 Im Bereich Datenbanksystemarchitektur und Betrieb von Informationssystemen können die Absolventinnen und Absolventen die wesentlichen Elemente der internen Architektur konkreter Datenbankprodukte erläutern und damit optimale Konfigurationen verwirklichen sowie die Strukturen der physischen Datenorganisation für entsprechende Optimierungen beim Datenzugriff einsetzen. Sie können individuelle Installationen von Informationssystemen vornehmen und fortgeschrittene Betriebsformen realisieren sowie kritische Performancesituationen in Informationssystemen beurteilen und Maßnahmen zur Leistungsoptimierung setzen.
-Im Bereich Datenmodelle und Betriebliche Informationssysteme können die Absolventinnen und Absolventen aktuelle Datenmodelle und Datenbanktechnologien darlegen, diese auch entsprechend anwenden sowie die Prinzipien von Analytischen Systemen und Betrieblichen Informationssystemen beschreiben und solche Systeme für konkrete Aufgabenstellungen auch einsetzen.
-**Netzwerksysteme und verteilte Systeme:**
+Im Bereich Datenmodelle und Betriebliche Informationssysteme können die Absolventinnen und Absolventen aktuelle Datenmodelle und Datenbanktechnologien darlegen, diese entsprechend anwenden und solche Systeme für konkrete Aufgabenstellungen auch einsetzen.
+**Netzwerksysteme und Cyber Security:**
 Im Bereich Netzwerktechnologie und Netzwerkdienste können die Absolventinnen und Absolventen komplexe Netzwerke entsprechend den Anforderungen konfigurieren und hinsichtlich der verwendeten Technologien und Komponenten bewerten. Sie können die Funktionalität von Netzwerkdiensten evaluieren und nach anwendungsspezifischen Kriterien implementieren.
 Im Bereich Netzwerkplanung und Netzwerkmanagement können die Absolventinnen und Absolventen die Anforderungen an Netzwerke definieren, die Implementierung planen sowie Vorschläge zur Verbesserung der Verfügbarkeit und Performance umsetzen und testen. Sie können, unter Einsatz von Verwaltungs- und Managementsystemen, komplexe Netzwerke und Systeme analysieren und realisieren, auf ihre Eignung für spezifische Anwendungsfälle bewerten und Fehler strukturiert suchen.
-Im Bereich Architektur und Entwicklung verteilter Systeme können die Absolventinnen und Absolventen die Architektur verteilter Systeme erklären sowie die Aufgaben und die Funktionsweisen der verschiedenen Komponenten von verteilten Systemen beschreiben. Sie können komplexe verteilte Systeme, auch mobile und serverbasierte, entwerfen, auf aktuellen Entwicklungsplattformen implementieren, in Betrieb nehmen und strukturiert testen.
 Im Bereich Netzwerk- und Systemsicherheit können die Absolventinnen und Absolventen die wesentlichen Aspekte und Bedrohungen der Netzwerksicherheit beschreiben sowie umfassende Maßnahmen zur Absicherung von Netzwerken und Systemen organisatorisch und technisch umsetzen.
+**Webprogrammierung und Mobile Computing:**
+Im Bereich Webentwicklung können die Absolventinnen und Absolventen Webseiten unter Einsatz von Skriptsprachen realisieren, dynamische Elemente in Webseiten einbinden und Gestaltungsvorlagen für Webseiten erstellen. Sie können Webapplikationen nach vorgegebenen Spezifikationen unter Einbindung von Datenbanken entwickeln.
+Im Bereich Architektur und Entwicklung verteilter Systeme können die Absolventinnen und Absolventen die Architektur verteilter Systeme erklären sowie die Aufgaben und die Funktionsweisen der verschiedenen Komponenten von verteilten Systemen beschreiben. Sie können komplexe verteilte Systeme, auch mobile und serverbasierte, entwerfen, auf aktuellen Entwicklungsplattformen implementieren, in Betrieb nehmen und strukturiert testen.
+Im Bereich Mobile Computing haben die Absolventinnen und Absolventen eine umfassende Programmierkompetenz mit der sie auf die vielfältigen Aufgaben im Informatikbereich nicht nur bestens vorbereitet sind, sondern darüber hinaus ein tiefgehendes Verständnis für die Besonderheiten der App-Entwicklung mit ihren unterschiedlichen Anwendungsdomänen (zB Games, Sports, Internet of Things) aufweisen.
+**Data Science und Artificial Intelligence:**
+Im Bereich Big Data können die Absolventinnen und Absolventen Daten aus komplexen Datenquellen einlesen, transformieren und statistische Verarbeitungsschritte durchführen, sowie die Ergebnisse der Auswertungen professionell visualisieren.
+Im Bereich Konzepte und Modelle des maschinellen Lernens können die Absolventinnen und Absolventen Modelle unter Findung von geeigneten Modellklassen für verschiedene Problemstellungen auswählen und diese Modelle mit unterschiedlichen Modelarchitekturen trainieren.
+Im Bereich ethische Grundsätze diskutieren die Absolventinnen und Absolventen die Vorteile, Gefahren und Auswirkungen der künstlichen Intelligenz auf die analoge Gesellschaft.
 **Betriebswirtschaft und Management:**
-Im Bereich Externe Unternehmensrechnung können die Absolventinnen und Absolventen rechtliche Grundlagen des Rechnungswesens und der doppelten Buchhaltung darlegen, laufende Buchungen erfassen und deren Erfolgswirksamkeit bestimmen. Sie können Bestands-, Kapital- und Vermögenskonten richtig bewerten und Erfolgskonten richtig stellen sowie die Auswirkung auf den Erfolg eines Unternehmens klarmachen sowie Zusammenhänge zwischen einzelnen Themen des Jahresabschlusses herstellen. Sie können einfache Lohn- und Gehaltsabrechnungen durchführen und interpretieren, außerdem aus gegebenen Daten die gesetzlichen Lohn- und Gehaltsabgaben sowie die Jahrespersonalkosten ermitteln. Sie können einfache Einnahmen-Ausgaben-Rechnungen durchführen, den Jahresabschluss von Unternehmen vornehmen und bewerten sowie erforderliche Vorarbeiten durchführen. Sie können einfache Kennzahlen des Rechnungswesens ermitteln, interpretieren und sinnvolle Maßnahmen entwickeln.
+Im Bereich Externe Unternehmensrechnung können die Absolventinnen und Absolventen rechtliche Grundlagen des Rechnungswesens und der doppelten Buchhaltung darlegen, laufende Buchungen erfassen und deren Erfolgswirksamkeit bestimmen. Sie können Bestands-, Kapital- und Vermögenskonten richtig bewerten und Erfolgskonten richtigstellen sowie die Auswirkung auf den Erfolg eines Unternehmens klarmachen sowie Zusammenhänge zwischen einzelnen Themen des Jahresabschlusses herstellen. Sie können einfache Lohn- und Gehaltsabrechnungen durchführen und interpretieren, außerdem aus gegebenen Daten die gesetzlichen Lohn- und Gehaltsabgaben sowie die Jahrespersonalkosten ermitteln. Sie können einfache Einnahmen-Ausgaben-Rechnungen durchführen, den Jahresabschluss von Unternehmen vornehmen und bewerten sowie erforderliche Vorarbeiten durchführen. Sie können einfache Kennzahlen des Rechnungswesens ermitteln, interpretieren und sinnvolle Maßnahmen entwickeln.
 Im Bereich Interne Unternehmensrechnung können die Absolventinnen und Absolventen die Kostenrechnung im betrieblichen Umfeld einordnen, die Abgrenzung zum externen Rechnungswesen erläutern und Beispiele aus der Vollkostenrechnung lösen und interpretieren. Sie können auf Basis der Vollkostenrechnung Aufgaben zur Teilkostenrechnung lösen und interpretieren. Sie können unterschiedliche Möglichkeiten der Finanzierung beschreiben, Investitionen planen und deren Ergebnisse interpretieren.
 Im Bereich Betriebliche Funktionen können die Absolventinnen und Absolventen Aufgaben betrieblicher Funktionsbereiche – auch in ausgewählten Branchen – analysieren, bewerten und erforderliche Maßnahmen entwickeln sowie Querverbindungen zu anderen Funktionsbereichen herstellen.
 Im Bereich Unternehmen-Rechtsgrundlagen können die Absolventinnen und Absolventen Kaufverträge von der Anbahnung bis zur Erfüllung abwickeln, rechtliche Möglichkeiten bei nicht vertragskonformer Erfüllung von Kaufverträgen darstellen, analysieren und sinnvolle Handlungen daraus ableiten. Sie können wesentliche Merkmale der Rechtsformen von Unternehmen angeben sowie deren Vor- und Nachteile analysieren. Sie können die für die Erfüllung der Aufgaben in den betrieblichen Funktionsbereichen erforderlichen Vollmachten im Unternehmen beurteilen sowie Informationen aus dem Firmenbuch nutzen. Sie können Grundbegriffe des Steuerrechts in den Bereichen Einkommensteuer, Lohnsteuer, Kapitalertragssteuer und Körperschaftsteuer erklären.
@@ -16821,7 +17033,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Naturwissenschaften“ und „Ethik“:
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -16868,7 +17080,7 @@ Bereich Funktionale Zusammenhänge
 Bereich Fehlerrechnung
 - – grundlegende Problemstellungen der Computernumerik darlegen und mathematische Lösungsmöglichkeiten einsetzen.
 **Lehrstoff:**
-Bereich Analysis
+Bereich Analysis:
 Differential- und Integralrechnung:
 Fachbezogene Anwendungen der Differential- und Integralrechnung.
 Lineare Differentialgleichungen:
@@ -16881,7 +17093,7 @@ Bereich Funktionale Zusammenhänge:
 Funktionen mehrerer Variablen; Darstellung von Funktionen von zwei Variablen.
 Interpolation:
 Interpolationspolynome.
-Bereich Fehlerrechnung
+Bereich Fehlerrechnung:
 Computernumerik:
 Numerische Verfahren, Fehlerabschätzung bei computerinterner Zahlendarstellung, Vorgangsweisen zur Fehlerminimierung.
 8. Semester – Kompetenzmodul 8:
@@ -16895,14 +17107,14 @@ Bereich Matrizen
 Bereich Stochastik
 - – die Anzahl möglicher Anordnungen von unterscheidbaren und nicht unterscheidbaren Objekten mit und ohne Berücksichtigung der Reihenfolge bestimmen.
 **Lehrstoff:**
-Bereich Algebra und Geometrie
+Bereich Algebra und Geometrie:
 Rechnen in algebraischen Strukturen:
 Menge, Gruppe, Ring, Körper, Restklassen.
 Codierung und Chiffrierung:
 Algebraische und zahlentheoretische Grundlagen der Codierung und Chiffrierung, symmetrische und asymmetrische Verschlüsselung.
-Bereich Matrizen
+Bereich Matrizen:
 Inverse Matrix, Matrizen als Operatoren von Abbildungen, homogene Koordinaten, Anwendungen aus der Fachtheorie.
-Bereich Stochastik
+Bereich Stochastik:
 Kombinatorik:
 Permutationen, Kombinationen, Variationen.
 V. Jahrgang – Kompetenzmodul 9:
@@ -16916,7 +17128,7 @@ Bereich Analysis sowie Algebra und Geometrie
 **Lehrstoff:**
 Beurteilende Statistik:
 Verteilung des Stichprobenmittels, zentraler Grenzwertsatz, Intervallschätzung, Prinzip des Alternativtests, Einstichproben t-Test.
-Bereich Analysis sowie Algebra und Geometrie
+Bereich Analysis sowie Algebra und Geometrie:
 Relevante mathematische Methoden:
 Fachbezogene Anwendungen.
 10. Semester:
@@ -16926,7 +17138,7 @@ Die Schülerinnen und Schüler können die für das Fachgebiet relevanten mathem
 Relevante mathematische Methoden:
 Fachbezogene Anwendungen.
 **B. Fachtheorie und Fachpraxis**
-**1. TECHNISCHE INFORMATIK**
+**1. COMPUTERARCHITEKTUR UND BETRIEBSSYSTEME**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -16935,34 +17147,17 @@ Die Schülerinnen und Schüler können
 - – die Anordnungen der Sicherheitsunterweisung und Einschulung berücksichtigen.
 **Lehrstoff:**
 Hardwarearchitekturen, computerinterne Informationsdarstellung, Hardwarekomponenten, Schnittstellen, Peripherie, mobile Geräte, aktuelle Entwicklungen.
-Praktikumsbetrieb und Praktikumsordnung, Sicherheitsunterweisung, Qualitätsprüfung und Qualitätssicherung, technische Dokumentation, elektrotechnische Grundlagen, Konfiguration und Installation von informationstechnischen Systemen und Anlagen, Durchführung von Wartungs- und Instandsetzungsarbeiten, Assemblierung von Computerkomponenten, Standardinstallation von Betriebssystemen und Anwendungssoftware, Vernetzung, Fehlersuche und Reparatur; Recycling.
+Technische Dokumentation, elektrotechnische Grundlagen, Konfiguration und Installation von informationstechnischen Systemen und Anlagen, Durchführung von Wartungs- und Instandsetzungsarbeiten, Assemblierung von Computerkomponenten, Standardinstallation von Betriebssystemen und Anwendungssoftware, Vernetzung, Fehlersuche und Reparatur; Recycling.
+Praktikumsbetrieb und Praktikumsordnung, Sicherheitsunterweisung.
 II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können
-- – den Aufbau von Webseiten erläutern und die Sprachelemente zu deren Gestaltung anwenden;
-- – Webseiten unter Einsatz von Skriptsprachen realisieren, dynamische Elemente in Webseiten einbinden und Gestaltungsvorlagen für Webseiten erstellen.
-**Lehrstoff:**
-Kommunikation zwischen Browser und Server, Komponenten von Webseiten, Auszeichnungssprachen, Formatierungstechniken.
-Elemente von Skriptsprachen, dynamische Elemente, Gestaltungsvorlagen.
-4. Semester – Kompetenzmodul 4:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können
-- – Webseiten auf Basis konkreter Vorgaben unter Verwendung von Skriptsprachen erstellen;
-- – Webapplikationen nach vorgegebenen Spezifikationen unter Einbindung von Datenbanken entwickeln.
-**Lehrstoff:**
-Aktuelle Webtechniken, Skriptsprachen.
-Struktur von Webapplikationen, Datenanbindung.
-III. Jahrgang:
-5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – die wesentlichen Komponenten von Betriebssystemen angeben sowie deren Aufgaben, Funktionsweisen und Zusammenwirken erklären;
 - – Betriebssystemumgebungen einrichten und an der Verwaltungsschnittstelle Administrationstätigkeiten durchführen.
 **Lehrstoff:**
-Architektur und Arten von Betriebssystemen, Prozessverwaltung und -synchronisation, Speicherverwaltung, Geräteverwaltung, Dateiverwaltung, Benutzerverwaltung, Virtualisierung.
-Installation und Konfiguration von Betriebssystemen, Verwaltungsschnittstelle, Administration.
-6. Semester – Kompetenzmodul 6:
+Architektur und Arten von Betriebssystemen, Prozessverwaltung und -synchronisation, Speicherverwaltung, Geräteverwaltung, Dateiverwaltung, Benutzerverwaltung, Virtualisierung. Installation und Konfiguration von Betriebssystemen, Verwaltungsschnittstelle, Administration.
+4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – potenzielle Sicherheitsrisiken in Betriebssystemen beurteilen und Maßnahmen zu deren Vermeidung treffen;
@@ -16980,9 +17175,9 @@ Die Schülerinnen und Schüler können
 - – Basisalgorithmen in Programmen umsetzen;
 - – einfache Programme entwickeln.
 **Lehrstoff:**
-Pseudocode, Struktogramme.
+Pseudocode und graphische Darstellung der Ablauflogik.
 Begriff des Algorithmus, Basisalgorithmen, Suchen, Sortieren.
-Syntax, Anweisungen, Operatoren, Ausdrücke, skalare und zusammengesetzte Datentypen, Kontrollstrukturen, Prozeduren und Funktionen, Zugriffe auf Textdateien, Tests und Fehlersuche, einfache integrierte Entwicklungsumgebungen.
+Syntax, Anweisungen, Operatoren, Ausdrücke, Datentypen, Kontrollstrukturen, Prozeduren und Funktionen, Zugriffe auf Textdateien, Tests und Fehlersuche, einfache integrierte Entwicklungsumgebungen.
 II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -16993,9 +17188,9 @@ Die Schülerinnen und Schüler können
 - – einfache, klassenbasierte Programme in objektorientierten Programmiersprachen umsetzen.
 **Lehrstoff:**
 Syntax und Semantik der Aussagenlogik, aussagenlogische Formeln, Wahrheitstabellen, Normalformen, Äquivalenzumformungen.
-Umsetzung von Problemstellungen in rekursive Algorithmen, Endrekursion, Umwandlung in iterative Lösungen.
+Umsetzung von Problemstellungen in rekursive Algorithmen, Umwandlung in iterative Lösungen.
 Einfach- und doppeltverkettete Listen, Stack, Queue.
-Grundzüge der Objektorientierung, Verwendung einfacher Container-Datentypen, rekursive Funktionen, reguläre Ausdrücke, einfache Fehlerbehandlung, Verarbeitung von Kommandozeilenparameter.
+Grundzüge der Objektorientierung, Verwendung einfacher Container-Datentypen, rekursive Funktionen, einfache Fehlerbehandlung, Verarbeitung von Kommandozeilenparameter.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -17013,53 +17208,43 @@ III. Jahrgang:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – die Grundlagen der formalen Sprachen verdeutlichen und Grammatiken für gegebene Sprachen erstellen;
-- – die Grundlagen der Automaten klarlegen sowie Automaten für gegebene Aufgabenstellungen entwerfen und implementieren;
 - – fortgeschrittene, objektorientierte Programmiertechniken aufzeigen und diese in entsprechenden Programmiersprachen umsetzen;
 - – Programme für Anwendungen mit grafischen Userinterfaces erstellen.
 **Lehrstoff:**
-Begriffe und Einteilung der formalen Sprachen, Grammatik, Darstellungsformen.
-Definition und Einteilung der Automaten, Zusammenhang zu formalen Sprachen, Konstruktion geeigneter Automaten, Implementierungstechniken.
+Begriffe der formalen Sprachen, Grammatik, Darstellungsformen, reguläre Ausdrücke.
 Polymorphie, generische Datentypen und Programmiertechniken, Serialisierung von Objekten, Versionsverwaltung, Teststrategien, Unit-Tests.
 Elemente von graphischen Benutzeroberflächen, Design, Layout, Usability, Eventhandling.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die Grundlagen der Graphentheorie veranschaulichen sowie Problemstellungen mittels Graphen lösen und implementieren;
-- – die Grundzüge des Compilerbaus klarmachen und einfache Parser implementieren;
 - – komplexe, objektorientierte Programme unter Einbindung verschiedener fertiger Softwarekomponenten erstellen;
-- – grundlegende nebenläufige Programmiertechniken anwenden.
+- – grundlegende nebenläufige Programmiertechniken anwende;
+- – einfache, standardisierte Strukturen der Software anwenden.
 **Lehrstoff:**
-Definition, Arten und Eigenschaften von Graphen, Speicherungsformen, Algorithmen für verschiedene Anwendungen.
-Struktur eines Compilers, Syntaktische Analyse, Implementierung von Parser, Hashing.
+Algorithmen für verschiedene Anwendungen.
 Graphische Benutzerschnittstellen mit Validierung der Benutzereingaben und Fehlerbehandlung, Zugriffe auf Datenbanken.
 Threads, Lebenszyklus, Race Conditions.
+Design Patterns.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die Konzepte von Programmiersprachen darlegen;
-- – die Grundlagen der mehrwertigen Logik erläutern;
 - – Zusammenhänge von Problemstellungen erfassen und dafür einen umfassenden Entwurf der Struktur der Software erstellen;
 - – Software für unterschiedliche Plattformen erstellen.
 **Lehrstoff:**
-Einteilung und Eigenschaften von Programmiersprachen, Typsysteme, Programmierparadigmen.
-Grundlagen und Motivation der mehrwertigen Logiken, dreiwertige Logiken, Fuzzy-Sets.
-Entwurfsrichtlinien, Strukturdiagramme, Patterns.
+Entwurfsrichtlinien, Entwurfsdiagramme, komplexe Design Patterns.
 Entwicklungstechniken für unterschiedliche Plattformen, Thread-Synchronisation, Zugriff auf semi-strukturierte Daten, Build-Management, Dokumentationsgenerierung.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – Algorithmen nach Kriterien der Komplexität und Effizienz auswählen;
-- – grundlegende numerische Problemstellungen charakterisieren und Lösungsverfahren angeben;
 - – Systeme unter Berücksichtigung ihrer Dynamik analysieren und dafür einen umfassenden Entwurf des Verhaltens der Software erstellen;
-- – Software für den Produktivbetrieb erstellen;
-- – fortgeschrittene Programmiertechniken anwenden.
+- – mit Hilfe von fortgeschrittenen Programmiertechniken Software für den Produktivbetrieb erstellen.
 **Lehrstoff:**
 Komplexität von Algorithmen, Optimierung.
-Grundzüge der Numerik, Fehleranalyse, Anwendungen.
-Verhaltensdiagramme, Patterns.
-Entwicklungstechniken für zuverlässige Systeme, Bug- und Issuetracking, Hilfesysteme, Integrationstests.
-Parallele Programmierung, Reflection, objektorientierter Zugriff auf Massendaten.
+Erweiterte Entwurfsrichtlinien und –diagramme, vertiefende Design Patterns.
+Entwicklungstechniken für zuverlässige Systeme.
+Nebenläufige Programmierung, Reflection, objektorientierter Zugriff auf Massendaten.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -17072,10 +17257,10 @@ Einsatz aktueller Programmiertechniken, Kommunikation zwischen heterogenen Syste
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – komplexe Benutzerschnittstellen unter dem Aspekt der Usability entwerfen und implementieren;
+- – komplexe Anwendungssoftware unter dem Aspekt der Usability entwerfen und implementieren;
 - – komplexe, plattformübergreifende Softwaresysteme für den Produktivbetrieb erstellen.
 **Lehrstoff:**
-Visuelle Gestaltung und Dialoggestaltung, Softwareergonomie.
+Full Stack Development.
 Anwendung aktueller Softwaretechnologien, Erstellung von Frameworks, Softwarequalität, Performance-Tests.
 **3. DATENBANKEN UND INFORMATIONSSYSTEME**
 I. Jahrgang (1. und 2. Semester):
@@ -17110,11 +17295,11 @@ III. Jahrgang:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – grundlegende Datei- und Datenbankkonzepte darstellen wie auch prinzipielle Eigenschaften von Datenbanksystemen erklären;
-- – Datenbanksysteme einrichten und betreiben;
+- – konzeptuelle Datenmodelle für Infrastrukturen entwickeln und diese in Datenmodelle entsprechend transformieren;
 - – Definitionen, Anfragen und Manipulationen in relationalen Datenbanken vornehmen.
 **Lehrstoff:**
 Eigenschaften von Dateien und Datenbanksystemen, Drei-Ebenen-Architektur, Datenunabhängigkeit.
-Installation, Konfiguration, Datenbankadministration.
+Struktur und Semantik einfacher konzeptueller Modelle, Darstellungsarten, Transformationsregeln, Relationale Entwurfstheorie.
 Datendefinitionssprache, Constraints, Datenmanipulations- und -anfragesprache, Datensichten.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
@@ -17125,8 +17310,8 @@ Die Schülerinnen und Schüler können
 - – Datenmodelle mit semistrukturierten Daten bei konkreten Aufgabenstellungen anwenden.
 **Lehrstoff:**
 Entwurfsmethodik, Objekte, Attribute, Beziehungen, Implementierungsmöglichkeiten, Redundanz.
-Data-Dictionary, Systemtabellen, Information Schema Views.
-Stored Routines, Triggers, Datenintegrität.
+Systemtabellen, Information Schema Views.
+Einfache Stored Routines, Triggers, Datenintegrität.
 Aufbau semistrukturierter Dokumente, Grammatik, Bearbeitung und Verarbeitung semistrukturierter Daten.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
@@ -17136,41 +17321,39 @@ Die Schülerinnen und Schüler können
 - – konzeptuelle Datenmodelle für komplexe Informationsstrukturen entwickeln und diese in Datenmodelle entsprechend transformieren;
 - – relationale Datenbanken unter Beachtung der Normalisierung analysieren und entwerfen.
 **Lehrstoff:**
-Anwendungssysteme, Entwicklungsumgebungen, Softwareverteilung.
-Struktur und Semantik konzeptueller Modelle, Darstellungsarten, Business Rules, Transformationsregeln für die Ableitung in Datenmodelle.
+Anwendungssysteme, Entwicklungsumgebungen, Stored Routines, Packages, Triggers.
+Struktur und Semantik konzeptueller Modelle, Business Rules, Transformationsregeln für die Ableitung in Datenmodelle.
 Relationale Entwurfstheorie, funktionale Abhängigkeit, Normalformen.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – Datenbankanwendungen so entwickeln, dass Datenkonsistenz und Datensicherheit optimal gewährleistet sind;
+- – Konsistente, datensichere Datenbanksysteme einrichten und betreiben;
 - – bei der Entwicklung von Datenbankanwendungen Probleme des Mehrbenutzerbetriebs erkennen und Lösungsstrategien einsetzen;
 - – bei der Realisierung von Informationssystemen passende Vorkehrungen zur Einhaltung des Datenschutzes treffen.
 **Lehrstoff:**
-Transaktionsverwaltung, Fehlerbehandlung, Recovery, Datensicherung, Verfügbarkeit.
+Installation, Konfiguration, DBA Tätigkeiten.
 Fehler bei unkontrolliertem Mehrbenutzerbetrieb, Serialisierbarkeit, Concurrency-Control-Techniken.
-Modelle für die Zugriffskontrolle, Ressourcen, Benutzer, Rechte, Rollen, Authentifizierung und Protokollierung, Kryptologie.
+Modelle für die Zugriffskontrolle, Ressourcen, Benutzer, Rechte, Rollen.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – die Strukturen der physischen Datenorganisation erklären und diese für entsprechende Optimierungen beim Datenzugriff einsetzen;
-- – die wesentlichen Elemente der internen Architektur konkreter Datenbankprodukte erläutern und damit optimale Konfigurationen verwirklichen;
+- – die wesentlichen Elemente der internen Architektur konkreter Datenbankprodukte erläutern und damit optimale, performante Konfigurationen verwirklichen;
 - – aktuelle Datenmodelle und Datenbanktechnologien darlegen sowie diese auch entsprechend anwenden.
 **Lehrstoff:**
-Speichermedien, Organisations- und Zugriffsformen, Indizes, Hashing, Clustering, Anfragebearbeitung und -optimierung.
-Interner Aufbau von Datenbank-Management-Systemen, Prozessmanagement, Speichermanagement.
+Organisations- und Zugriffsformen, Anfragebearbeitung und -optimierung.
+Aufbau von Datenbank-Management-Systemen, Prozessmanagement, Speichermanagement, DB-Tuning.
 Aktuelle Datenmodelle samt Strukturen und Operationen, Datenbanktechnologie in aktuellen Datenmodellen.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – individuelle Installationen von Informationssystemen vornehmen und fortgeschrittene Betriebsformen realisieren;
-- – kritische Performancesituationen in Informationssystemen beurteilen und Maßnahmen zur Leistungsoptimierung setzen;
+- – aktuelle Datenmodelle und Datenbanktechnologien darlegen, sowie diese auch entsprechend anwenden;
 - – die Prinzipien von analytischen Systemen und betrieblichen Informationssystemen beschreiben und solche Systeme für konkrete Aufgabenstellungen auch einsetzen.
 **Lehrstoff:**
-Administration, Managementtools, Dienstprogramme.
-Leistungsbewertung, Performanceoptimierung, Tuning.
-Data Warehouse, Online Analytical Processing Systeme, Datamining, Business Intelligence, Management Information Systeme, Decision Support Systeme, Anwendungsspezifische Informationssysteme.
-**4. NETZWERKSYSTEME UND VERTEILTE SYSTEME**
+Data Warehouse, Anwendungsspezifische Informationssysteme.
+Aktuelle Datenmodelle samt Strukturen und Operationen, Datenbanktechnologie in aktuellen Datenmodellen.
+**4. NETZWERKSYSTEME UND CYBER SECURITY**
 II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -17201,49 +17384,153 @@ Adressierungsdienste, Verzeichnisdienste, Authentifizierungsdienste, weitere Net
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – beim Entwurf von Netzwerken geeignete Vorgangsweisen einsetzen sowie die Aufgaben des Netzwerkmanagements erklären;
-- – die wesentlichen Aspekte und Bedrohungen der Netzwerksicherheit beschreiben.
+- – die wesentlichen Aspekte und Bedrohungen der Netzwerksicherheit beschreiben und Authentifizierungsdienste anwenden.
 **Lehrstoff:**
 Netzwerkmodelle, Netzwerkentwurf, Aufgaben des Netzwerkmanagements.
-Sicherheitsrisiken, Bedrohungsarten, sicherheitsrelevante Maßnahmen.
+Sicherheitsrisiken, Bedrohungsarten, sicherheitsrelevante Maßnahmen, Authentifizierung.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – Verwaltungssysteme von Netzwerken konfigurieren, in Betrieb nehmen und Maßnahmen zum Schutz von Netzwerken und Systemen entwickeln und umsetzen;
-- – die Architektur verteilter Systeme erklären sowie die Aufgaben und die Funktionsweisen der verschiedenen Komponenten von verteilten Systemen beschreiben;
-- – einfache verteilte Systeme entwerfen und implementieren, implementierte Systeme analysieren sowie vorgegebene Algorithmen auf ihre Korrektheit überprüfen und testen.
+- – Verwaltungssysteme von Netzwerken konfigurieren und in Betrieb nehmen;
+- – Maßnahmen zum Schutz von Netzwerken und Systemen entwickeln und umsetzen.
 **Lehrstoff:**
 Verwaltungssysteme, Komponenten von Sicherheitslösungen, Security Policies.
-Hardware- und Software-Architektur verteilter Systeme, öffentliche Netze.
-Webapplikationen, Socket-API.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die Anforderungen an Netzwerke definieren, die Implementierung planen sowie Vorschläge zur Verbesserung der Verfügbarkeit und Performance umsetzen und testen;
-- – einfache Applikationen für mobile Systeme entwerfen und implementieren, implementierte Systeme analysieren und testen;
-- – Synchronisationsmethoden zwischen verschiedenen Applikationen korrekt verwenden.
+- – die Sicherheitsanforderungen an Netzwerke definieren und kryptographische Verfahren anwenden und implementieren;
+- – Vorschläge zur Verbesserung der Verfügbarkeit und Performance umsetzen und testen.
 **Lehrstoff:**
-Sicherheitsverwaltung, Verfügbarkeit, Lastverteilung, Performanceanalyse, Tuning.
-Mobile Applications, Entwicklungsumgebungen, Einbindung in das Anwendungssystem.
-Applikationssynchronisation, Interprozesskommunikation.
+Sicherheitsverwaltung und Kryptologie.
+Verfügbarkeit, Lastverteilung, Performanceanalyse, Tuning.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – komplexe Netzwerke und Systeme analysieren und realisieren, auf ihre Eignung für spezifische Anwendungsfälle bewerten und Fehler strukturiert suchen;
-- – serverbasierte verteilte Systeme entwerfen, implementieren und testen.
+- – komplexe Netzwerke und Systeme analysieren und realisieren, sowie Fehler strukturiert suchen;
+- – Sicherheitslösungen kennen, sowie spezifische Anwendungsfälle bewerten.
 **Lehrstoff:**
-Evaluierung und Vergleich komplexer Netzwerksysteme, serviceorientierte Architektur.
-Enterprise Application Architecture, Server Applications, Middle Ware.
+Evaluierung und Vergleich komplexer Netzwerksysteme.
+Rechtliche Rahmenbedingungen und Fehleranalyse.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – umfassende Maßnahmen zur Absicherung von Netzwerken und Systemen organisatorisch und technisch umsetzen;
-- – komplexe verteilte Systeme entwerfen, auf aktuellen Entwicklungsplattformen implementieren, in Betrieb nehmen und strukturiert testen.
+- – Sicherheitslösungen definieren, anwenden und testen.
 **Lehrstoff:**
 Sicherheitskonzepte, Sicherheitslösungen.
-Komplexe verteilte Systeme, Multi-Tier-Systeme, Cloud Computing.
-**5. BETRIEBSWIRTSCHAFT UND MANAGEMENT**
+Penetration Test.
+**5. WEBPROGRAMMIERUNG UND MOBILE COMPUTING**
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – den Aufbau von Webseiten erläutern und die Sprachelemente zu deren Gestaltung anwenden;
+- – Webseiten unter Einsatz von Skriptsprachen realisieren, dynamische Elemente in Webseiten einbinden und Gestaltungsvorlagen für Webseiten erstellen.
+**Lehrstoff:**
+Kommunikation zwischen Browser und Server, Komponenten von Webseiten, Auszeichnungssprachen, Formatierungstechniken.
+Einfache Elemente von Skriptsprachen, dynamische Elemente, Gestaltungsvorlagen.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Webseiten auf Basis konkreter Vorgaben unter Verwendung von Skriptsprachen erstellen;
+- – Webapplikationen nach vorgegebenen Spezifikationen entwickeln.
+**Lehrstoff:**
+Aktuelle Webtechniken, Skriptsprachen.
+Webapplikationen clientseitig entwickeln.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – einfache Backends implementieren;
+- – einfache Webbenutzerschnittstellen entwickeln;
+- – den Einsatz von Protokollen für Webapplikationen verstehen.
+**Lehrstoff:**
+Kommunikation zwischen Frontend und Backend.
+Dynamisch Frontends, Funktionen Backend.
+Komplexe Elemente Auszeichnungssprachen, Formatierungstechniken.
+Komplexe Elemente von Skriptsprachen, dynamische Elemente, Gestaltungsvorlagen.
+HTTP(S)-Protokoll.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Backends mit Anbindung einer Datenbank entwickeln;
+- – Webbenutzerschnittstellen entwerfen und mit Hilfe eines Webframeworks entwickeln.
+**Lehrstoff:**
+Aktuelle Webtechniken, Skriptsprachen, Datenanbindung.
+Webapplikationen clientseitig entwickeln, Usability.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – die Architektur verteilter Systeme erklären sowie die Aufgaben und die Funktionsweisen der verschiedenen Komponenten von verteilten Systemen beschreiben;
+- – verteilte Systeme entwerfen und implementieren, implementierte Systeme analysieren sowie vorgegebene Algorithmen auf ihre Korrektheit überprüfen und testen.
+**Lehrstoff:**
+Software-Architektur verteilter Systeme.
+Web Development Stack, Sockets Internet of Things.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – sichere Applikationen für mobile Systeme entwerfen, implementieren, analysieren und testen;
+- – Synchronisationsmethoden zwischen sicheren Applikationen verwenden.
+**Lehrstoff:**
+Mobile Applications, Entwicklungsumgebungen, Einbindung in das Anwendungssystem.
+Authentifizierung, Webservices, REST.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – serviceorientierte Webapplikationen entwickeln;
+- – serverbasierte verteilte Systeme entwerfen, implementieren und testen.
+**Lehrstoff:**
+Serviceorientierte Architektur.
+Enterprise Application Architecture, Server Applications, Middle Ware.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – komplexe verteilte Systeme entwerfen, implementieren und strukturiert testen mit aktuellen Technologien entwickeln.
+**Lehrstoff:**
+Komplexe verteilte Systeme, Multi-Tier-Systeme.
+**6. DATA SCIENCE UND ARTIFICIAL INTELLIGENCE**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Daten aus Datenquellen in Datenstrukturen einlesen und grundlegende Verarbeitungsschritte durchführen;
+- – die Daten mit einfachen Diagrammen visualisieren;
+- – die grundlegenden Konzepte des maschinellen Lernens verstehen.
+**Lehrstoff:**
+Einlesen, Vorbehandeln und Aggregieren von Datensätzen.
+Datenvisualisierung in Standard-Diagrammen.
+Generalisierung, Regularisierung, Unterscheiden von verschiedenen Zugängen im maschinellen Lernen.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – einfachste Modelle des maschinellen Lernens verstehen und mit Daten trainieren;
+- – eine geeignete DB in Betrieb nehmen und eine Datenbank-basierte Applikation für die Anwendung im maschinellen Lernen entwickeln.
+**Lehrstoff:**
+Trainieren einfacher, vorgegebener Modelle mit vorgegebenen Daten, Konfiguration und Verwendung von geeigneten Datenbanken.
+Datenbanken für die Anwendung im Bereich Machine Learning konzipieren.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – einfache Modelle trainieren;
+- – die geeignete Modellklasse für eine bestimmte Problemstellung auswählen und darauf basierend Modelle trainieren.
+**Lehrstoff:**
+Trainieren von unterschiedlichen Modell-Architekturen Over-/Underfitting.
+Kennzahlen während des Trainingsprozesses interpretieren.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Ethische Grundsätze und Handlungsweise im Zusammenhang mit künstlicher Intelligenz verstehen;
+- – einfache Applikationen für maschinelles Lernen selbst erstellen und trainierte Modelle persistent abspeichern und in Applikationen integrieren.
+**Lehrstoff:**
+Ethische Leitlinien für künstliche Intelligenz und „vertrauenswürdige“ KI-Systeme.
+Applikationsentwicklung mit Schwerpunkt maschinelles Lernen.
+Integration von geeigneten Datenbanken und Modellen für maschinelles Lernen in eigene Applikationen.
+**7. BETRIEBSWIRTSCHAFT UND MANAGEMENT**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -17261,22 +17548,22 @@ Die Schülerinnen und Schüler können
 - – wesentliche Merkmale der Rechtsformen von Unternehmen angeben sowie deren Vor- und Nachteile analysieren;
 - – Aufgaben ausgewählter betrieblicher Funktionsbereiche analysieren, bewerten und erforderliche Maßnahmen entwickeln sowie Querverbindungen zu anderen Funktionsbereichen herstellen;
 - – Belegbeispiele richtig bearbeiten und verbuchen sowie deren Auswirkung auf den Erfolg des Unternehmens darstellen;
-- – Bewertungsgrundsätze eines Jahresabschlusses erklären, Vermögenspositionen richtig bewerten, notwendige Buchungen durchführen und die Auswirkung auf den Erfolg eines Unternehmens klarlegen.
+- – die Grundlagen des Jahresabschlusses von Unternehmen darstellen, Vermögenspositionen richtig bewerten, notwendige Buchungen durchführen und die Auswirkung auf den Erfolg eines Unternehmens klarlegen.
 **Lehrstoff:**
-Überblick über Rechtsformen von Unternehmen, Einzelunternehmen, Personengesellschaften, Kapitalgesellschaften.
+Grundlagen Unternehmensrecht(UGB), Rechtsformen.
 Beschaffung, Lagerung, Absatz.
 Belegbearbeitung, laufende Buchungen.
-Jahresabschluss, Bewertung allgemein, Vermögen.
+Aufgaben Jahresabschluss und Bewertungsgrundlagen.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – die für die Erfüllung der Aufgaben in den betrieblichen Funktionsbereichen erforderlichen Vollmachten im Unternehmen beurteilen sowie Informationen aus dem Firmenbuch nutzen;
 - – Aufgaben spezieller betrieblicher Funktionsbereiche in produzierenden Unternehmen analysieren, bewerten und erforderliche Maßnahmen entwickeln sowie Querverbindungen zu anderen Funktionsbereichen herstellen;
-- – Bestands-, Kapital- und Vermögenskonten richtig bewerten und Erfolgskonten richtig stellen sowie notwendige Buchungen durchführen und deren Auswirkung auf den Erfolg eines Unternehmens klarmachen und Zusammenhänge zwischen einzelnen Themen des Jahresabschlusses herstellen.
+- – Bestands-, Kapital- und Vermögenskonten richtig bewerten und Erfolgskonten richtigstellen sowie notwendige Buchungen durchführen und deren Auswirkung auf den Erfolg eines Unternehmens klarmachen und Zusammenhänge zwischen einzelnen Themen des Jahresabschlusses herstellen.
 **Lehrstoff:**
 Vollmachten, Firmenbuch.
 Produktion, betriebliche Funktionen in produzierenden Unternehmen.
-Eigenkapital, Fremdkapital, Richtigstellung von Aufwänden, Erträgen und Vermögen.
+Bewerten von Vermögen und Kapital, Richtigstellen von Erfolgskonten.
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -17285,50 +17572,51 @@ Die Schülerinnen und Schüler können
 - – die unterschiedlichen Organisationsmodelle als Grundlagen des betrieblichen Aufbaus und der betrieblichen Prozesse analysieren und entwickeln;
 - – die Kostenrechnung im betrieblichen Umfeld einordnen, die Abgrenzung zum externen Rechnungswesen erläutern und Beispiele aus der Vollkostenrechnung lösen und interpretieren.
 **Lehrstoff:**
-Funktionen in ausgewählten Branchen.
-Aufbau-, Ablauf- und Prozessorganisation, informale Einflüsse.
+Betriebliche Funktionen ausgewählter Branchen.
+Aufbau-, Ablauf- und Prozessorganisation.
 Vollkostenrechnung, Kostenartenrechnung, Kostenstellenrechnung, Kostenträgerrechnung, Bezugs- und Absatzkalkulation.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – in Organisationen Strukturen und Prozesse unter Beachtung sozialer Einflüsse reorganisieren;
 - – auf Basis der Vollkostenrechnung Aufgaben zur Teilkostenrechnung lösen und interpretieren;
-- – einfache Lohn- und Gehaltsabrechnungen durchführen und interpretieren, aus gegebenen Daten die gesetzlichen Lohn- und Gehaltsabgaben sowie die Jahrespersonalkosten ermitteln.
+- – einfache Lohn- und Gehaltsabrechnungen durchführen und interpretieren, aus gegebenen Daten die gesetzlichen Lohn- und Gehaltsabgaben ermitteln.
 **Lehrstoff:**
 Organisationsmodelle, Reorganisationsmethoden und -instrumente, Business Rules, Einflussfaktoren auf betriebliche Organisationen.
 Teilkostenrechnung, Anwendungsbereiche, Deckungsbeitrag, Break-Even-Point.
-Abrechnung von Löhnen und Gehältern, Gehaltsabgaben, Jahrespersonalkosten.
+Abrechnung von Löhnen und Gehältern, gesetzliche Abgaben, arbeitsrechtliche Grundlagen.
 IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die Grundzüge des österreichischen Rechts charakterisieren und einen Überblick über das Zivilrecht geben;
+- – die Grundzüge des österreichischen und EU Rechts charakterisieren und einen Überblick über das Zivilrecht geben;
 - – die für den beruflichen Start erforderlichen Maßnahmen setzen soweit diese nicht bereits aus der Situation heraus früher gesetzt wurden und Methoden des Personalmanagements einsetzen sowie Kernbereiche in ihrem sozialen Umfeld gestalten;
-- – die Grundlagen des Jahresabschlusses von Unternehmen darstellen und einfache Einnahmen-Ausgaben-Rechnungen durchführen.
+- – die Grundlagen des Jahresabschlusses von Unternehmen darstellen und einfache Einnahmen-Ausgaben-Rechnungen und Bilanzierung erklären.
 **Lehrstoff:**
-Überblick über die Grundstrukturen des österreichischen Rechts, Grundzüge des Personen-, Sachen- und Schuldrechts, Grundzüge des Konsumentenschutzes, Grundzüge des zivilgerichtlichen Verfahrens und des Schuldenregulierungsverfahrens.
-Bewerbung, Abschluss und Auflösung von Dienstverhältnissen, Karriereplanung, Motivation, Kommunikation, gesunder Arbeitsplatz.
-Grundlagen von Jahresabschlüssen, einfache Jahresabschlüsse, Einnahmen-Ausgaben-Rechnung, rechtliche Bestimmungen, Umsatzsteuer, Belegorganisation.
+Überblick über die Grundstrukturen des österreichischen und EU-Rechts, Grundzüge des Konsumentenschutzes, Grundzüge des zivilgerichtlichen Verfahrens.
+Bewerbung, Abschluss und Auflösung von Dienstverhältnissen, Karriereplanung, Human Resources, Personalentwicklung.
+Ein-Ausgaben-Rechnung, steuerliche Pauschalierung, Grundlagen der Bilanzierung.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die Voraussetzungen für den Antritt eines Gewerbes angeben, ein Gewerbe anmelden und die wichtigsten Bestimmungen des Arbeitsrechtes wiedergeben;
-- – Methoden des Managements einsetzen und Mitarbeiter in ihrem eigenen Bereich führen;
-- – den Jahresabschluss von Unternehmen vornehmen, bewerten und interpretieren sowie erforderliche Vorarbeiten durchführen.
+- – nach Prinzipien des Entrepreneurships unternehmerische Ideen formulieren, deren Umsetzung planen und Auswirkungen von Investitionen verstehen;
+- – den Jahresabschluss von Unternehmen vornehmen, bewerten und interpretieren sowie erforderliche Vorarbeiten durchführen;
+- – Unterschiedliche Möglichkeiten der Finanzierung beschreiben, Investitionen planen und deren Ergebnisse interpretieren.
 **Lehrstoff:**
-Arten von Gewerben, Voraussetzungen für den Gewerbeantritt, Verfahren zur Anmeldung von Gewerben, Grundzüge des kollektiven Arbeitsrechts, individuelles Arbeitsrecht.
+Gewerberecht, Grundzüge des kollektiven Arbeitsrechts, Unternehmungsgründung.
 Managementmethoden und -techniken, Mitarbeiterführung.
-Abschluss von Gesellschaften, Vorbereitung, Interpretation, steuerliche Mehr-Weniger-Rechnung.
+Vorbereitung, Interpretation, steuerliche Mehr-Weniger-Rechnung, Abschluss von Gesellschaften.
+Methoden der Investitionsrechnung und Finanzierung.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die wesentlichen Schritte bei der Unternehmensgründung und Unternehmensauflösung deutlich machen sowie diese beispielhaft anwenden;
-- – unterschiedliche Möglichkeiten der Finanzierung beschreiben, Investitionen planen und deren Ergebnisse interpretieren;
+- – Methoden des Managements einsetzen und Mitarbeiter in ihrem Bereich führen;
+- – einen Überblick über die rechtlichen Grundlagen in der Informatik gebe, sowie E-Business Lösungen im Rahmen der rechtlichen Bestimmungen konzipieren;
 - – einfache Kennzahlen des Rechnungswesens ermitteln, interpretieren und sinnvolle Maßnahmen entwickeln.
 **Lehrstoff:**
-Businessplan, Maßnahmen bei der Unternehmensgründung und Unternehmensauflösung.
-Statische und dynamische Investitionsrechnung, Innen- und Außenfinanzierung, Sonderformen der Finanzierung.
+Managementmethoden und –techniken, Prinzipien der Mitarbeiterführung.
+Internet Recht, Methoden und deren rechtliche Grundlagen für Digital Business, DSGVO, Medienrecht, Lizenzierungen.
 Berechnung, Interpretation und Analyse von Kennzahlen.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -47109,6 +47397,1587 @@ Siehe Anlage 1.
 **Pflichtgegenstände, Verbindliche Übung**
 **1. DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
 **Siehe Anlage 1.2. RELIGION**
+Siehe Abschnitt VI.
+**3. WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNG**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII. Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII. Unterabschnitt E bis F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+## Anl. 1/33
+<!-- {"label":"Anl. 1/33","id":"NOR40237808","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
+
+**Anlage 1.33**
+**LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MATERIAL- UND UMWELTTECHNOLOGIE**
+**I. STUNDENTAFEL1**
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+**1. Stundentafel der höheren Lehranstalt für Material- und Umwelttechnologie**
+| Wochenstunden | Lehrver- |
+| Pflichtgegenstände, Verbindliche Übung | Jahrgang | Summe | pflich- |
+| tungs- |
+| I. | II. | III. | IV. | V. | gruppe |
+| A. | Allgemeinbildende Pflichtgegenstände |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
+| 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
+| 3. | Englisch | 2 | 3 | 3 | 2 | 2 | 12 | (I) |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 5. | Wirtschaft und Recht4 | – | – | – | 3 | 2 | 5 | II bzw. III |
+| 6. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | IVa |
+| 7. | Angewandte Mathematik | 3 | 3 | 3 | 2 | 2 | 13 | I |
+| B. | Fachtheorie und Fachpraxis |
+| 1. | Informatik, Projekt- und Qualitätsmanagement5 | 2(2) | 2(2) | 2 | 2 | 2 | 10 | I |
+| 2. | Science | 6 | 4 | 2 | 2 | 4 | 18 | I |
+| 3. | Technisches und Computational Design5 | 2(2) | 4(2) | 4 | 2 | 3 | 15 | I |
+| 4. | Umwelt- und Verfahrenstechnik | – | 3 | 2 | 2 | 2 | 9 | I |
+| 5. | Energietechnik | – | 3 | 2 | 2 | 2 | 9 | I |
+| 6. | Science Lab5 | 5(5) | 4(4) | 4(4) | 4(4) | 4(4) | 21 | I |
+| 7. | Seminar5 | 2(1) | 3(1) | – | – | – | 5 | II |
+| Pflichtgegenstände der alternativen Ausbildungsschwerpunkte B.1 | – | – | 9 | 10 | 10 | 29 |
+| C. | Verbindliche Übungen |
+| Soziale und personale Kompetenz5 | 1(1) | 1(1) | 2 | III |
+| Gesamtwochenstundenzahl | 32 | 38 | 39 | 38 | 38 | 185 |
+| Wochenstunden | Lehrver- |
+| B.1 | Pflichtgegenstände der alternativen Ausbildungsschwerpunkte | Jahrgang | Summe | pflich- |
+| tungs- |
+| I. | II. | III. | IV. | V. | gruppe |
+| 1.1. | Metallurgie |
+| 1. | Struktur- und Funktionswerkstoffe | – | – | 2 | 2 | 2 | 6 | I |
+| 2. | Metallurgische Prozess- und Verfahrenstechnik | – | – | 3 | 3 | 3 | 9 | I |
+| 3. | Fertigungstechnik und Industriewirtschaft6 | – | – | 3(2) | 4(2) | 3(1) | 10 | I/IV |
+| 4. | Seminar5 | 1(1) | 1(1) | 2(1) | 4 | II |
+| 1.2. | Umwelttechnik |
+| 1. | Nachhaltigkeit und Managementsysteme | – | – | 2 | 2 | 2 | 6 | I |
+| 2. | Ecological Engineering und Recycling | – | – | 3 | 3 | 3 | 9 | I |
+| 3. | Umweltanalytik | – | – | 2 | 2 | 2 | 6 | I |
+| 4. | Seminar5 | 2(1) | 3(1) | 3(1) | 8 | II |
+| 1.3. | Future Materials |
+| 1. | Funktionale Materialien und Smart Materials | – | – | 2 | 2 | 2 | 6 | I |
+| 2. | Strukturmaterialien | – | – | 3 | 3 | 3 | 9 | I |
+| 3. | Materialcharakterisierung | – | – | 2 | 2 | 2 | 6 | I |
+| 4. | Seminar5 | 2(1) | 3(1) | 3(1) | 8 | II |
+| D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
+| Wochenstunden | Lehrver- |
+| Freigegenstände, Unverbindliche Übung, Förderunterricht | Jahrgang | pflich- |
+| tungs- |
+| I. | II. | III. | IV. | V. | gruppe |
+| E. | Freigegenstände |
+| 1. | Zweite lebende Fremdsprache7 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
+| 3. | Naturwissenschaftliches Laboratorium | – | 2 | – | – | – | III |
+| 4. | Forschen und Experimentieren | 2 | – | – | – | – | III |
+| 5. | Entrepreneurship und Innovation | – | – | – | 2 | – | III |
+| 6. | Wissenschaftliches Arbeiten | – | – | – | 2 | 2 | I |
+| F. | Unverbindliche Übung |
+| Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
+| G. | Förderunterricht8 |
+| 1. | Deutsch |
+| 2. | Englisch |
+| 3. | Angewandte Mathematik |
+| 4. | Fachtheoretische Pflichtgegenstände |
+**2. Stundentafel der Deutschförderklasse**
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung9 | x10 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Freigegenstände und Unverbindliche Übungen11 |
+| Gesamtwochenstundenzahl | x12 |
+_______________________
+1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
+4 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
+5 Mit Übungen im Ausmaß der in Klammern angeführten Wochenstunden.
+6 Mit Werkstätte und Produktionstechnik im Ausmaß der in Klammern angeführten Wochenstundenzahlen.
+7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel in Z 1; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen erfolgt durch die Schulleitung.
+10 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+11 Gemäß Stundentafel gemäß Z 1.
+12 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel gemäß Z 1.
+**II. ALLGEMEINES BILDUNGSZIEL**
+Siehe Anlage 1.
+**III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
+**1. Einsatzgebiete und Tätigkeitsfelder:**
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Material- und Umwelttechnologie sind in der Lage, auf Basis ihrer interdisziplinären naturwissenschaftlichen und technischen, insbesondere verfahrenstechnischen Ausbildung Aufgabenstellungen unter Berücksichtigung ökologischer, ökonomischer und gesellschaftlicher Aspekte zu lösen.
+Aufgrund der starken Vernetzung von naturwissenschaftlichen und technischen Fachbereichen ist es ihnen möglich, Problemstellungen hinsichtlich der Ressourcenschonung und dem Umweltschutz sowie dem Energieeinsatz betreffend dem gesamten Produktlebenszyklus (Kreislaufwirtschaft) in Abhängigkeit von der Zielsetzung zu optimieren und sind bestrebt, neue Lösungswege aufzuzeigen.
+Sie sind für die Ausübung ingenieursmäßiger Tätigkeiten in der roh- und werkstoffverarbeitenden sowie chemischen Industrie aber auch ua. in den Bereichen Pharmazeutik, Umwelt und Recycling qualifiziert.
+**2. Berufsbezogene Lernergebnisse des Abschnitts B:**
+**Informatik, Projekt- und Qualitätsmanagement:**
+Im Bereich Angewandte Informatik Im Bereich Angewandte Informatik kennen die Absolventinnen und Absolventen Hardware-Komponenten und deren Funktion und können IT-Arbeitsumgebungen einrichten. Darüber hinaus können sie Office-Applikationen anwenden sowie Richtlinien des Datenschutzes und der Datensicherheit berücksichtigen.
+Sie können Algorithmen in einer Programmiersprache umsetzen und kennen das Konzept der objektorientierten Programmierung. Darüber hinaus können sie erweiterte Funktionen der Tabellenkalkulation anwenden.
+Sie können aus einer Problemstellung ein Datenmodell entwerfen und dieses in einem Datenbanksystem umsetzen sowie Betriebsdaten erfassen und auswerten. Darüber hinaus können sie Netzwerksressourcen nutzen und im Netzwerk auftretende Probleme identifizieren.
+Im Bereich Projektmanagement können die Absolventinnen und Absolventen Werkzeuge zur Planung und Steuerung von Projekten anwenden.
+Im Bereich Qualitätsmanagement kennen die Absolventinnen und Absolventen Voraussetzungen, Inhalte und den Ablauf für eine Zertifizierung. Sie können Methoden und Werkzeuge des Qualitätsmanagements auswählen und einsetzen.
+Im Bereich Zukunftstechnologien erfahren die Absolventinnen und Absolventen die jeweils aktuellen Zukunftstechnologien und können Trends abschätzen.
+**Science:**
+Im Bereich Grundlagen der Physik können die Absolventinnen und Absolventen normgerechte Zeichnungen lesen und Abbildungsmethoden erklären, Vorgänge und Erscheinungsformen in Natur und Technik beobachten und unter Verwendung der physikalischen Größen mitsamt Formel, Definition und Maßeinheit beschreiben. Sie können einfache physikalische Experimente planen und durchführen, deren Ergebnisse protokollieren und fachgerecht festhalten sowie ihre Bedeutung und Möglichkeiten ihrer Messung erklären und typische in der Praxis auftretende Werte angeben werden. Die Absolventinnen und Absolventen können durch Vergleichen, Abschätzen oder Messen physikalische Vorgänge und Ergebnisse auf Plausibilität prüfen und einfache Zusammenhänge zwischen Messgrößen in Form von Tabellen, Diagrammen und Gleichungen darstellen und interpretieren. Sie können einfache klimaphysikalische Erscheinungen und Vorgänge in der Himmelsmechanik verstehen sowie deren Verlässlichkeit und Grenzen anhand von einfachen Beispielen erläutern.
+Im Bereich Grundlagen der Chemie können die Absolventinnen und Absolventen sich anhand verschiedener Versuche die Grundbegriffe der chemischen Arbeitstechnik, Gefahrenquellen, Sicherheitsmaßnahmen und die Chemikalienkennzeichnung aneignen und können mit den wichtigsten stöchiometrischen Begriffen umgehen. Sie können Aggregatszustände und Gemische kategorisieren und die passenden Trennmethoden anwenden. Weiters können sie durch die Kenntnis der verschiedenen Atommodelle die Tendenzen im Periodensystem erkennen und dadurch Stoffeigenschaften verstehen. Zudem können sie chemische Phänomene aus dem Alltag verstehen und an Versuchen nachvollziehen. Darüber hinaus sind sie in der Lage sich einen Überblick über die verschiedenen Typen von chemischen Reaktionen in der anorganischen Chemie zu verschaffen und diese einzuordnen. Sie können Grundlagen der nasschemischen anorganischen Analytik verstehen und anwenden. Darüber hinaus können sie wichtige, aktuelle Fragestellungen der Ökologie und Umwelt, eingeteilt nach den verschiedenen Ökosystemen, beschreiben und bewerten.
+Im Bereich Biowissenschaften können die Absolventinnen und Absolventen die Bedeutung von Mikroorganismen für den Menschen, die Umwelt und die Technologie verstehen.
+Im Bereich klassische Physik können die Absolventinnen und Absolventen Vorgänge und Erscheinungen in Flüssigkeiten und Gasen beobachten, unter Verwendung physikalischer Größen beschreiben und interpretieren und die notwendigen Gesetze anwenden. Im Bereich der Elektrostatik können sie die grundlegenden physikalischen Gesetze anwenden und interpretieren sowie die Funktionsweisen des elektrischen Stromkreises und den abgeleiteten Größen erklären. Sie können Experimente zu Bewegungen, Schwingungs- und Wellenerscheinungen sowie zu physikalischen Feldern planen, durchführen, protokollieren und mit den zugehörigen Größen (mathematisch) beschreiben. Weiters kennen sie die Zusammenhänge zwischen elektrischem und magnetischem Feld sowie elektromagnetischen Feldern/Wellen erklären, können die Maxwell’sche Feldtheorie deuten und die auftretenden Phänomene (mathematisch) beschreiben. Grundlegende Schalt- und Messaufgaben und ähnliche Laborübungen können sie selbstständig und sorgfältig ausführen, kritisch auswerten und protokollieren. Zudem können sie die Phänomene der Optik mit gezielten Experimenten beobachten, anhand der Erkenntnisse Zusammenhänge ableiten und mathematisch beschreiben.
+Im Bereich anorganische Technologien können die Absolventinnen und Absolventen die wichtigsten anorganischen Stoffe mit ihren Eigenschaften und Anwendungen benennen und deren Herstellungsverfahren beschreiben. Darüber hinaus können sie Strategien zur positiven Beeinflussung chemischer Gleichgewichte an den Verfahren erkennen und aufzeigen.
+Im Bereich Thermodynamik können die Absolventinnen und Absolventen thermodynamische Prozesse mit den dazugehörigen physikalischen Größen verbinden und mathematisch beschreiben. Darüber hinaus können sie physikalische Experimente zu thermodynamischen Phänomenen planen, durchführen und protokollieren sowie einen Bezug zu technischen Anwendungen herstellen. Sie können weiters die grundlegenden Energieformen, deren Umwandlungsprozesse und daraus folgende Wirkungen begreifen und technische Anwendungen erklären.
+Im Bereich Festkörperphysik können die Absolventinnen und Absolventen den grundlegenden Aufbau von Materialien beschreiben sowie die zugehörigen Grundgesetze anwenden und verstehen.
+Im Bereich organischen Chemie können die Absolventinnen und Absolventen organische Verbindungen anhand ihrer Nomenklatur, funktionellen Gruppen und Reaktionstypen erkennen sowie wichtige Eigenschaften und Reaktionen von organischen Verbindungen selbst überprüfen.
+Im Bereich organische Technologie können die Absolventinnen und Absolventen organische Rohstoffe und Produkte erkennen und die Bedeutung dieser Stoffe für Wirtschaft, Technik, Gesellschaft und Umwelt verstehen. Darüber hinaus können sie wichtige organisch-technologische Verfahren beschreiben und die kulturell-gesellschaftspolitischen Konsequenzen erkennen sowie organische Produkte selbst herstellen und die Einsatzgebiete, Eigenschaften und Herstellungsverfahren dieser beschreiben.
+Im Bereich nachwachsende Rohstoffe und Ökologie können die Absolventinnen und Absolventen die Gewinnung, die Herstellung, Eigenschaften und die Verarbeitung ausgewählter biogener Rohstoffe verstehen. Darüber hinaus können sie organische Schadstoffe, die durch anthropogenen Einfluss entstanden sind, den Verursachern zuordnen sowie die Umweltrelevanz dieser Stoffe erkennen.
+Im Bereich Biochemie können die Absolventinnen und Absolventen die Struktur, die Funktion und den Energieinhalt von Biomolekülen verstehen. Darüber hinaus können sie einen Zusammenhang zwischen Ernährung und Gesundheit herstellen und die Bedeutung einer gesunden Ernährung erkennen sowie den Aufbau der Zellen beschreiben und die Bedeutung der Zellorganellen nachvollziehen.
+Im Bereich Halbleiterphysik kennen die Absolventinnen und Absolventen allgemeine Eigenschaften von Halbleitern und Halbleiterbauteilen und können verschiedene technische Anwendungen und deren Schaltungen erklären.
+Im Bereich Biotechnologie können die Absolventinnen und Absolventen die Grundzüge des Stoffwechsels verschiedener Organismen verstehen und den Stoff- und Energietransport in der Zelle erklären, die Grundlagen der mikrobiellen Arbeitstechnik verstehen und anwenden sowie die Möglichkeiten zur Gewinnung von Stoffen durch biotechnologische Verfahren nachvollziehen.
+Im Bereich moderne Physik können die Absolventinnen und Absolventen die Grundzüge ausgewählter Kapitel der modernen Physik beschreiben und ihre Auswirkungen auf die Technik darstellen. Sie können weiters die Konsequenzen von naturwissenschaftlichen Ergebnissen in Bezug auf Nachhaltigkeit und persönliche sowie gesellschaftliche Verantwortung abschätzen, Schlussfolgerungen für ihr Handeln daraus ziehen und dies darstellen und begründen.
+Im Bereich Genetik und Gentechnik können die Absolventinnen und Absolventen den Bau und die Funktionen biochemisch relevanter Moleküle verstehen, den Nutzen und die Gefahren der Gentechnik kritisch hinterfragen und die Prinzipien der Informationsweitergabe auf biochemischem Wege anführen.
+Im Bereich Grundlagen der Pharmachemie können die Absolventinnen und Absolventen die Wirkungsweise von pharmazeutischen Produkten anhand ausgewählter Beispiele erklären und nachvollziehen sowie den Entwicklungsprozess von Medikamenten analysieren und bewerten.
+**Technisches und Computational Design:**
+Im Bereich Bauteilgestaltung können die Absolventinnen und Absolventen normgerechte Zeichnungen lesen und Abbildungsmethoden erklären. Mit Hilfe von Abbildungsmethoden und CAD-Systemen können sie einfache Konstruktionsaufgaben lösen.
+Im Bereich Baugruppengestaltung und Maschinenelemente können die Absolventinnen und Absolventen mit Hilfe von CAD-Systemen Maschinenelemente, technische Bauteile und einfache Baugruppen normgerecht darstellen. Darüber hinaus können sie unter Anwendung von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung durchführen und grundlegende Maschinenelemente erklären.
+Im Bereich Mechanik kennen die Absolventinnen und Absolventen die Gesetzmäßigkeiten der technischen Mechanik und können diese auf technische Probleme hinsichtlich Analyse, Berechnung, Darstellung und Interpretation der Ergebnisse von konkreten Fragestellungen aus den Gebieten Statik, Festigkeitslehre, Kinematik, Kinetik, Hydromechanik und Thermodynamik fachübergreifend anwenden.
+**Umwelt- und Verfahrenstechnik:**
+Im Bereich Ökologie können die Absolventinnen und Absolventen die Grundlagen der Ökologie, des Klimaschutzes und des Klimawandels beschreiben. Darüber hinaus können sie die Entstehung, Toxizität und Wirkungsweisen von Umweltschadstoffen erklären.
+Im Bereich verfahrenstechnische Grundlagen können die Absolventinnen und Absolventen den Aufbau, die Wirkungsweise und den Prozessablauf mechanischer Grundoperationen erklären und mechanische Grundoperationen auslegen. Sie können den Aufbau, die Wirkungsweise und den Prozessablauf der thermischen und chemischen Trennverfahren erklären, auslegen sowie Komponenten auswählen und kombinieren. Weiters können sie den Energieumsatz chemischer Reaktionen berechnen. Sie können den Aufbau, die Wirkungsweise und den Ablauf biotechnologischer Prozesse erklären und die wesentlichen aeroben und anaeroben Verfahren beschreiben, Komponenten auswählen und kombinieren. Sie sind befähigt, Produktionsprozesse anhand von Messgrößen zu kontrollieren, zu steuern und zu optimieren. Damit können sie den Aufbau, die Wirkungsweise und den Prozessablauf einer Abgas- und Abwasserreinigung erklären, Komponenten auswählen und kombinieren. Sie können den Aufbau, die Wirkungsweise und den Ablauf von biologischen Prozessen und Verfahren erklären. Sie können die Sicherheitstechnik für verfahrenstechnische Anwendungen im Bereich Umwelt, Recycling und Metallurgie sowie Werkstofftechnik und Rohstofftechnik auswählen und kombinieren zudem Schwachstellen, Gefahren und Optimierungspotenziale bei verfahrenstechnischen Anwendungen im Bereich Umwelt, Recycling und Metallurgie sowie Werkstofftechnik und Rohstofftechnik erkennen. Sie sind befähigt, eine Grobplanung verfahrenstechnischer Prozesse durchzuführen sowie Konzepte der Umwelttechnik- und Verfahrenstechnik anhand aktueller Fallbeispiele zu erstellen und anzuwenden.
+Im Bereich technisches Recycling können die Absolventinnen und Absolventen die Verfahren des Wertstoffrecyclings allgemein beschreiben und die technischen Grundlagen des Wertstoffrecyclings erklären.
+**Energietechnik:**
+Im Bereich erneuerbare Energie- und Speichersysteme können die Absolventinnen und Absolventen die Grundlagen zu Energieformen, Energienutzung und Umwandlung, die wichtigsten erneuerbaren Energien sowie die Möglichkeiten der Energiegewinnung und deren Auswirkung auf die Umwelt erklären. Darüber hinaus können sie Funktionsweisen der wesentlichen alternativen Speichersysteme beschreiben sowie moderne und ökologische Methoden der Energiespeicherung auswählen.
+Im Bereich elektrische Energietechnik können die Absolventinnen und Absolventen Grundlagen der Elektrotechnik verstehen und elektrische Anlagen beschreiben. Zudem können sie den Aufbau und Funktionsweise von Batteriesystemen beschreiben. Sie können intelligente Stromnetze beschreiben und verstehen sowie Konzepte und ökologische Aspekte der E-Mobilität beschreiben.
+Im Bereich thermische Energie- und Prozesstechnik können die Absolventinnen und Absolventen die Eigenschaften der wichtigsten Brennstoffe, sowie chemische und physikalische Vorgänge der Verbrennung erklären und die Grundlagen der Verbrennungstechnik und die wichtigsten Brennersysteme erläutern. Sie können die Grundgesetze und die unterschiedlichen Arten der Wärmeübertragung erklären und anwenden, sowie einfache thermodynamische Zustandsänderungen berechnen. Sie können einfache Kreisprozesse berechnen und analysieren sowie Stoff- und Energiebilanzen für unterschiedliche Prozesse berechnen. Weiters können sie Konzepte der Energietechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+Im Bereich Energiemanagement können die Absolventinnen und Absolventen die ökologischen und volkswirtschaftlichen Zusammenhänge der Energiewirtschaft verstehen. Sie können den Aufbau, Abläufe und Prozesse im Rahmen eines Energiemanagementsystems nach ISO 50001 verstehen. Darüber hinaus können sie Systeme der erneuerbaren Energieerzeugung und Übertragung benennen, erklären und bewerten. Zudem können sie moderne und ökologische Energiekonzepte für Verkehr und Industrie entwickeln sowie Konzepte für ein Energiemanagementsystem anhand aktueller Fallbeispiele erstellen und anwenden.
+**Struktur- und Funktionswerkstoffe:**
+Im Bereich Metallkunde können die Absolventinnen und Absolventen metallische Werkstoffe einteilen und deren Anwendungsgebiete erklären und analysieren sowie grundlegende Eigenschaften von Struktur- und Funktionswerkstoffen beschreiben. Sie können Metallanwendungen in ausgewählten Bereichen (High-Tech Werkstoffe für Mobilität, Leichtbau, Urbanisierung mit Stahl) definieren und beschreiben. Sie können grundlegende metallurgische Diagramme und Schaubilder lesen, anwenden und analysieren sowie ausgewählte Arten zur Wärmebehandlung metallischer Werkstoffe beschreiben und differenzieren. Darüber hinaus können sie den Einfluss verschiedener Legierungselemente auf Eigenschaften der Stähle beschreiben.
+Im Bereich Herstellungstechnologie können die Absolventinnen und Absolventen Herstellungswege zur Erzeugung von Stählen im Gebäudebau (zB Baustählen) beschreiben.
+Im Bereich Stähle können die Absolventinnen und Absolventen festigkeitssteigernde Mechanismen als Grundlage zur Herstellung hochfester Stähle für den Leichtbau erklären und analysieren. Sie können hochfeste Stähle beschreiben und analysieren. Damit sind sie befähigt, Stähle im Werkzeugbau, der Lebensmittel- und chemischen Industrie sowie Medizintechnik (Werkzeugstähle und korrosionsbeständige Stähle) erklären und analysieren.
+Im Bereich Nichteisenlegierungen können die Absolventinnen und Absolventen die Werkstofftechnik von Nichteisenmetallen (Guss- und Knetlegierungen) und deren Einsatzgebiete beschreiben und erklären.
+Im Bereich Sonderwerkstoffe und Beschichtungen können die Absolventinnen und Absolventen die Werkstofftechnik und Pulvermetallurgie von Hartmetallen und deren Anwendungen beschreiben sowie Verfahren zur Herstellung spezieller Beschichtungen metallischer Werkstoffe beschreiben und deren Anwendungsgebiete definieren und analysieren.
+**Metallurgische Prozess- und Verfahrenstechnik:**
+Im Bereich Metallurgische Prozess- und Verfahrenstechnik können die Absolventinnen und Absolventen die Grundlagen und Diagramme der hydro-, elektro- und pyrometallurgischen Gewinnungs- und Raffinationsprozesse anwenden sowie die Technologie bei der primären Erzeugung und dem Recycling von Stahl und den wichtigsten Nichteisenmetallen und den daraus erzeugten Produkten beschreiben, erklären, kombinieren und analysieren.
+**Fertigungstechnik und Industriewirtschaft:**
+Im Bereich Fertigungstechnik können die Absolventinnen und Absolventen grundlegende Fertigungsverfahren zur Verarbeitung metallischer Werkstoffe (Urformen, Umformen, Trennen, Fügen usw.) erklären und beschreiben sowie Fügeverfahren als Teil der Leichtbautechnologie beschreiben und analysieren. Zudem können sie Grundlagen der Additiven Fertigung (3D-Druck) in Theorie und Praxis beschreiben.
+Im Bereich Gießereitechnik können die Absolventinnen und Absolventen ausgewählte Ofentypen beschreiben und erklären. Sie können ausgewählte Verfahren der Urformung (Gießen, Pulvermetallurgie) beschreiben und anhand von dabei erzeugten Produkten erklären und analysieren sowie Halbzeuge und Fertigerzeugnisse definieren und unterscheiden.
+Im Bereich Umformtechnik können die Absolventinnen und Absolventen Grundbegriffe in der Umformtechnik erklären und anwenden sowie ausgewählte Verfahren der Umformtechnik (Walzverfahren) beschreiben und anhand von dabei erzeugten Produkten analysieren.
+Im Bereich Industriewirtschaft können die Absolventinnen und Absolventen Grundbegriffe in der Betriebs- und Mitarbeiterführung erklären und anwenden (Personalplanung, I-H-Management, Kommunikation am Arbeitsplatz). Zudem können sie Grundbegriffe in der Betriebs- und Mitarbeiterführung erklären und anwenden (Change-Management, Investitionskostenrechnung).
+**Nachhaltigkeit und Managementsysteme:**
+Im Bereich Sustainability können die Absolventinnen und Absolventen den ökologischen Rucksack von Produkten und Prozessen bestimmen sowie den ökologischen Fußabdruck von Produkten und Prozessen berechnen. Sie können die wichtigsten Prozesse der Kreislaufwirtschaft beschreiben sowie Bewertungsmethoden in der Ökobilanzierung verstehen und anwenden.
+Im Bereich Managementsysteme können die Absolventinnen und Absolventen Voraussetzungen, Inhalt und Ablauf der Zertifizierung eines betrieblichen Umweltmanagementsystems erläutern sowie Grundzüge des Umweltrechts beschreiben. Sie verstehen Konzepte zur Abfallreduktion und können Lebenszyklusanalysen für Produkte ermitteln. Sie verstehen soziale, ökologische und ökonomische Komponenten des CSR-Konzeptes und können Voraussetzungen, Inhalt und Ablauf der Zertifizierung eines betrieblichen Nachhaltigkeitsmanagementsystems nach ISO 26000 erläutern. Sie sind befähigt, Konzepte für Managementsysteme anhand aktueller Fallbeispiele zu erstellen und anzuwenden.
+**Ecological Engineering und Recycling:**
+Im Bereich Verfahrenstechnik können die Absolventinnen und Absolventen Aggregate der mechanischen, chemischen und thermischen Verfahrenstechnik auslegen sowie Grundfließbilder erklären und erstellen. Darüber hinaus können sie mikrobiologische Prozesse erklären. Sie können die energetische Verwertung von festen Abfällen beschreiben sowie Konzepte für die Verfahrenstechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+Im Bereich stoffliche Verwertung können die Absolventinnen und Absolventen Recyclingprozesse bei der Wiederverwertung ausgewählter Werkstoffe anwenden. Sie können Recyclingprozesse von flüssigen und gasförmigen Stoffen, Inertstoffrecycling, Recycling von Papier und Pappe, Elektroschrott und Elektronikaltgeräte sowie von Altfahrzeugen erklären. Darüber hinaus können sie Konzepte der stofflichen Verwertung anhand aktueller Fallbeispiele erstellen und anwenden.
+**Umweltanalytik:**
+Im Bereich Umweltanalytik können die Absolventinnen und Absolventen Probenahmetechniken und Varianten der Probenvorbereitung beschreiben und diese für ausgewählte Fragestellungen anwenden. Sie verstehen die Grundlagen analytischer Schnelltests, instrumenteller Analysenmethoden und die klassischen Verfahren der Umweltanalytik und können diese für einfache Fragestellungen anwenden sowie deren Ergebnisse aus- und bewerten. Zudem können sie Maßnahmen des primären und sekundären Schallschutzes beschreiben. Sie verstehen die Grundlagen der Messung von Geräuschemissionen und können diese für einfache Fragestellungen anwenden sowie deren Ergebnisse aus- und bewerten. Darüber hinaus können sie nicht elektrische Größen mittels geeigneter Sensoren messen. Sie können technische Berechnungen für ausgewählte Problemstellungen durchführen und die Ergebnisse bewerten sowie Auswertungen von Messergebnissen vornehmen und validieren.
+**Funktionale Materialien und Smart Materials:**
+Im Bereich Materialien der Medizintechnik kennen die Absolventinnen und Absolventen die Eigenschaften und den Aufbau von Materialien für die Medizintechnik und haben ein fundiertes Verständnis für den Zusammenhang zwischen den Materialeigenschaften und dem medizintechnischen Anwendungseinsatz.
+Im Bereich Smart Materials können die Absolventinnen und Absolventen den Anwendungsgebieten, die entsprechenden Smart Materials, besonders aus den Bereichen hybride Materialien, funktionale Ober- und Grenzflächen und mit Intelligenz ausgestattete Materialien zuordnen und entsprechend den technischen und wirtschaftlichen Anforderungen Materialeinsatzkonzepte beurteilen.
+Im Bereich Materialien der Informationstechnologie können die Absolventinnen und Absolventen aufgrund eines Anforderungsprofils geeignete Materialien für den Einsatz in der Halbleitertechnik auswählen und durch Modellierung Zusammenhänge ableiten, die es den Absolventinnen und Absolventen ermöglichen Materialien, Sensoren und die dazu passende IT-Unterstützung zu intelligenten Materialanwendungen (Smart Materials) zu kombinieren.
+**Strukturmaterialien:**
+Im Bereich Materialien der Mobilität können die Absolventinnen und Absolventen die Eigenschaften und den Aufbau von Materialien für den Einsatz im Bereich Automobil, schienengebundener Mobilität und der Luft- und Raumfahrt erklären und die Abläufe einer Materialauswahl zielgerichtet für den Anwendungsfall einsetzen.
+Im Bereich Materialien für Life Style und Sport können die Absolventinnen und Absolventen Strukturmaterialien für Sportanwendungen und Anwendungen im Fashion-Bereich mit den Anwendungsgebieten so verknüpfen, dass die Marktfähigkeit eines Produktes abgeschätzt werden kann.
+Im Bereich Materialien der Energie- und Umwelttechnik können die Absolventinnen und Absolventen die Herstellrouten der eingesetzten Materialien im Bereich Energie- und Umwelttechnik erklären und Anforderungen aufgrund des Einsatzzwecks so definieren, dass dies in die Entwicklung eines Anwendungskonzeptes mündet.
+**Materialcharakterisierung:**
+Im Bereich zerstörende Werkstoffprüfung können die Absolventinnen und Absolventen Verfahren der zerstörenden Werkstoffprüfung, physikalisch-technologische, mechanische, chemische und spezielle Prüf- und Analyseverfahren praktisch durchführen und zur Analyse des Materialverhaltens bis hin zur Schadensanalytik einsetzen.
+Im Bereich zerstörungsfreie Werkstoffprüfung können die Absolventinnen und Absolventen Versuchsreihen mittels Design of Experiments-Methoden (DoE) planen, durchführen und die Ergebnisse aus zerstörungsfreien Prüfverfahren mit den gewünschten Materialeigenschaften in Beziehung setzen und zur Auswahl bzw. Auslegung von Materialien in allen Bereichen einsetzen sowie Schlussfolgerungen aus den Analyseergebnissen zur Werkstoffauswahl ziehen.
+**IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
+**Allgemeine Bestimmungen**
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1b Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der gehobenen Berufe auf technischem, gewerblichem und kunstgewerblichem Gebiet, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
+Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zunehmen.
+**Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff**
+Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“, „Angewandte Informatik“ und „Naturwissenschaften“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen werden.
+Anstelle des Pflichtgegenstandes Englisch kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen auf diese lebende Fremdsprache.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der fachtheoretischen und fachpraktischen Pflichtgegenstände Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben und nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
+- 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorzunehmen.
+- 2. Das Stundenausmaß der betreffenden Pflichtgegenstände kann insgesamt um bis zu fünf Wochenstunden im Verlauf der Ausbildung reduziert werden, um im Ausmaß der Reduktionen entweder zusätzliche Pflichtgegenstände einzuführen oder das Stundenausmaß von vorgesehenen Pflichtgegenständen zu erhöhen.
+- 3. Bei Anwendung der in Z 1 und Z 2 genannten Maßnahmen ist zu beachten, dass die Gesamtwochenstundenzahl der Ausbildung erhalten bleibt. Die Reduktionen gemäß Z 2 unterliegen der Beschränkung, dass sie nicht zum gänzlichen Entfall der betroffenen Pflichtgegenstände führen dürfen.
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und Unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, Unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+**Bestimmungen über Ausbildungsschwerpunkte und schulautonome Schwerpunktsetzungen**
+Durch schulautonome Lehrplanbestimmungen können im Abschnitt „Fachtheorie und Fachpraxis“ Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
+- 1. In Ergänzung zu den Pflichtgegenständen des Abschnitts „Fachtheorie und Fachpraxis“ ist einer der unter Abschnitt B.2 festgelegten alternativen Ausbildungsschwerpunkte zu wählen.
+- 2. Um eine auf das regionale Umfeld der Schule abgestimmte Schwerpunktsetzung zu ermöglichen, können zusätzliche alternative Ausbildungsschwerpunkte im Ausmaß von 21 Wochenstunden durch schulautonome Beschlussfassung festgelegt werden.
+Die Führung eines Ausbildungsschwerpunktes gemäß Z 1 ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung der Fachrichtung der Zusatz „Ausbildungsschwerpunkt …“ (mit der festgelegten Bezeichnung) angefügt wird.
+**Bestimmungen bezüglich integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL)**
+Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und fachpraktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch“ und „Englisch“) im III. und IV. Jahrgang mindestens 72 Unterrichtsstunden pro Jahrgang, im V. Jahrgang mindestens 30 Unterrichtsstunden pro Jahrgang, in Abstimmung mit dem Pflichtgegenstand „Englisch“ gleichmäßig über das Schuljahr verteilt in englischer Sprache zu unterrichten. Im I. und II. Jahrgang können bis zu 36 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ in englischer Sprache unterrichtet werden. Die Festlegung der Pflichtgegenstände und des Stundenausmaßes in den einzelnen Pflichtgegenständen und Jahrgängen hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Dasselbe gilt für den Freigegenstand „Zweite lebende Fremdsprache“. Unberührt bleibt die Möglichkeit der Anordnung einer lebenden Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes.
+**Richtlinien für die Bildungs- und Lehraufgabe sowie die didaktischen Grundsätze**
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen im Lehrplan neue Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen für bestehende Unterrichtsgegenstände ein höheres Stundenausmaß vorgesehen wird, sind zusätzliche Bildungs- und Lehraufgaben und ein zusätzlicher Lehrstoff in schulautonomen Lehrplanbestimmungen vorzunehmen.
+Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes zu achten.
+Schülerinnen und Schüler sollen allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+**V. DIDAKTISCHE GRUNDSÄTZE**
+Siehe Anlage 1 mit folgenden Ergänzungen:
+**Unterrichtsorganisation:**
+Um das allgemeine Bildungsziel technischer, gewerblicher und kunstgewerblicher höherer Lehranstalten umsetzen zu können, bedarf es spezifischer, darauf abgestimmter Unterrichtsformen. Zielführend für die Verzahnung von praktischen und theoretischen Inhalten sind Konzepte wie verschränkter Unterricht, fächerübergreifender Unterricht sowie Projektorientierung.
+In Verbindung mit diesen Unterrichtsformen stehen Lernformen wie kompetenzorientierter, kooperativer und offener Unterricht.
+Diese Ziele erfordern die Unterrichtsorganisation der Lehrenden in Teams sowie darauf abgestimmte strukturelle Rahmenbedingungen, die es den Lehrenden ermöglichen, diese Ziele umzusetzen.
+Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichts erfüllt werden.
+Die Orientierung an der Arbeitswelt verlangt eine Öffnung der Schule. Externen Lernorten kommt ein hoher Stellenwert zu, Kooperationen sind verstärkt in das Unterrichtsgeschehen miteinzubeziehen.
+**Fachpraxis und Fachtheorie:**
+Bei der Planung des Unterrichts ist in besonderem Ausmaß auf die zeitliche und inhaltliche Abstimmung zwischen Fachpraxis und Fachtheorie im Abschnitt B und den alternativen Ausbildungsschwerpunkten (Stundentafel I.1) zu achten. Die Planung hat sicherzustellen, dass der Lehrstoff konsekutiv unterrichtet werden kann und die Schülerinnen und Schüler dadurch im Lernfortschritt unterstützt werden.
+**Alternative Ausbildungsschwerpunkte gemäß Stundentafel I.1:**
+Die Schülerinnen und Schüler können innerhalb einer von der Schulleiterin bzw. vom Schulleiter festgelegten Frist zwischen den schulautonom festgelegten alternativen Ausbildungsschwerpunkten wählen.
+**Seminar:**
+Die Bildungs- und Lehraufgabe und der Lehrstoff der verbindlichen Übung „Seminar“ gemäß Stundentafel I.1 ist durch „Blended Learning“-Konzepte (Flipped-Classroom, kooperatives offenes Lernen, Projektunterricht, e-Learning) zu erfüllen.
+Dabei ist den Schülerinnen und Schülern durch ein digitales Selbstlernangebot die Möglichkeit des selbstgesteuerten, eigenverantwortlichen Lernens zu geben, welches einen individuellen Lernrhythmus ermöglicht. Dies wird besonders für interaktive Verstehensprozesse und Vertiefungen genutzt.
+Über fachspezifische Kompetenzen hinausgehend sollen die Schülerinnen und Schüler ihre Kompetenzen in den Bereichen Selbstständigkeit, Zielorientiertheit, Flexibilität, Durchsetzungsvermögen, Kommunikationsfähigkeit, Kritikfähigkeit, Selbstreflexion, Selbstmotivation, Entscheidungsfreude, Teamfähigkeit, Durchhalte- und Problemlösungsvermögen, Kreativität, Eigeninitiative und Verantwortungsbewusstsein stärken.
+**VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+Siehe Anlage 1.
+**VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
+**Pflichtgegenstände, Verbindliche Übung**
+**A. Allgemeinbildende Pflichtgegenstände**
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Ethik“:
+Siehe Anlage 1.
+**5. BEWEGUNG UND SPORT**
+Siehe BGBl. Nr. 37/1989 idgF.
+**7. ANGEWANDTE MATHEMATIK**
+Siehe Anlage 1 mit folgenden Ergänzungen:
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Funktionale Zusammenhänge
+- – logarithmische Skalierungen erklären und anwenden.
+**Lehrstoff:**
+Bereich Funktionale Zusammenhänge:
+Darstellung von Funktionen (Logarithmische Skalierungen).
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Zahlen und Maße
+- – komplexe Zahlen multiplizieren und dividieren sowie unterschiedliche Darstellungen komplexer Zahlen erklären und anwenden.
+**Lehrstoff:**
+Bereich Zahlen und Maße:
+Komplexe Zahlen (Polarform, Multiplikation, Division).
+III. Jahrgang:
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Analysis
+- – Integralmittelwerte erklären und anwenden.
+**Lehrstoff:**
+Bereich Analysis.
+Integralrechnung (Integralmittelwerte).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Analysis
+- – Funktionen in zwei Variablen geometrisch als Flächen im Raum interpretieren und anhand von Beispielen veranschaulichen;
+- – partielle Ableitungen berechnen und mit Hilfe des Differentials Fehler abschätzen;
+- – einfache Differenzengleichungen erster Ordnung lösen.
+**Lehrstoff:**
+Bereich Analysis:
+Funktionen mehrerer Variablen (partielle Ableitungen, lineare Fehlerfortpflanzung und maximaler Fehler); Differenzial- und Differenzengleichungen (Trennen der Variablen, lineare Differenzialgleichungen erster Ordnung, lineare Differenzengleichungen erster Ordnung).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Analysis
+- – lineare Differenzialgleichungen erster und zweiter Ordnung aufstellen und lösen.
+Bereich Algebra und Geometrie
+- – Gleichungssysteme in Matrixform darstellen und mit Hilfe der inversen Matrix lösen.
+**Lehrstoff:**
+Bereich Analysis:
+Differenzialgleichungen (lineare Differenzialgleichungen zweiter Ordnung mit konstanten Koeffizienten, numerische Lösung von Anfangswertproblemen).
+Bereich Algebra und Geometrie:
+Matrizen (inverse Matrix).
+**B. Fachtheorie und Fachpraxis**
+**1. INFORMATIK, PROJEKT- UND QUALITÄTSMANAGEMENT**
+I. Jahrgang (1. und 2. Semester):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – Daten vor Beschädigung und unberechtigtem Zugriff schützen, sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen;
+- – Daten eingeben, bearbeiten, formatieren, drucken sowie Dokumente (einschließlich Seriendokumente) erstellen und bearbeiten;
+- – Präsentationen erstellen, das Internet nutzen, im Web publizieren und über das Netz kommunizieren;
+- – in Tabellenkalkulationen Berechnungen durchführen, Entscheidungsfunktionen einsetzen, Diagramme erstellen, Daten austauschen und Datenbestände auswerten.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Hardwarekomponenten, Betriebssysteme, Datensicherheit, Textverarbeitung und Präsentation, Publikation und Präsentation im Web, Tabellen und Diagramme.
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – Algorithmen in einer Programmiersprache implementieren;
+- – Webprogrammierung zur Datendarstellung verwenden.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Programmierung (Variable und Datentypen, Kontrollstrukturen, Modularisierung, Kommentieren und Dokumentieren von Programmen, Entwurfswerkzeuge); Webprogrammierung (Auszeichnungssprachen, Trennung von Darstellung und Inhalten, clientseitige Skriptsprachen).
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – Algorithmen in einer Programmiersprache implementieren;
+- – die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen Stellung nehmen.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Anwendungen (erweiterte Funktionen der Tabellenkalkulation, strukturierte Programmierung); rechtliche und gesellschaftliche Aspekte im Umfeld der Informationstechnik.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen, ändern und löschen;
+- – einfache Aufgabenstellungen analysieren und diese für eine Standarddatenbanksoftware aufbereiten;
+- – aus einer Problemstellung ein Datenmodell entwerfen und dieses in einem Datenbanksystem umsetzen.
+Bereich Projektmanagement
+- – Projektorganisationsformen beschreiben und Projektaufgaben den Projektrollen zuordnen;
+- – die Werkzeuge des Projektmanagements zur Planung und Steuerung von Projekten anwenden;
+- – den Projektfortschritt anhand von Soll-Ist-Vergleichen analysieren.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Datenmodelle (relationales Datenmodell, Abfragen, Formulare, Berichte, Berechnungen, Datenimport und Datenexport, Modellierung); Datenbankentwurf (logischer Datenbankentwurf, Relationenschema, Schlüssel, Schlüsselkandidat, Primärschlüssel, Fremdschlüssel, Indizes, referentielle Integrität); einfache Datenbankabfragen.
+Bereich Projektmanagement:
+Grundlagen des Projektmanagements (Projektmerkmale, Projektarten, Projektphasen, Projektrollen, Formen der Projektorganisation, Bildung und Führung von Projektteams), Werkzeuge des Projektmanagements (Projektziele, Projektauftrag, Risikoanalyse, Umfeldanalyse, Projektstrukturplan, Projektterminplan, Meilensteinplan, Ressourcen-, Kapazitäts- und Kostenplanung), Projektcontrolling (Projektdokumentation, Soll-Ist-Vergleiche, Abweichungsanalyse, Projektabnahme).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Angewandte Informatik
+- – Netzwerksressourcen nutzen, Netzwerkkomponenten benennen und einsetzen sowie im Netzwerk auftretende Probleme identifizieren;
+- – Betriebsdaten erfassen und auswerten.
+**Lehrstoff:**
+Bereich Angewandte Informatik:
+Netzwerke (Komponenten und Protokolle, Adressierung, Netzwerkdienste, Sicherheit), Betriebsdatenerfassung (Geräte, Funktion, Anwendungsgebiete).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Projektmanagement
+- – einfache Projekte initiieren, planen, kalkulieren und eine geeignete Teamstruktur und Teamkommunikation, Arbeitsumgebung und Qualitätssicherung sowohl konzipieren als auch aufbauen.
+Bereich Qualitätsmanagement
+- – Methoden und Werkzeuge des Qualitätsmanagements auswählen und einsetzen.
+**Lehrstoff:**
+Bereich Projektmanagement:
+Methoden des Projektmanagements, Teambildung und Teamkommunikation.
+Bereich Qualitätsmanagement:
+Qualitätsmanagement (Qualitätsmerkmale, Fehler, Qualitätskosten, Aufgaben und Ziele des Qualitätsmanagements, CE-Kennzeichnung), Methoden und Werkzeuge des Qualitätsmanagements (Qualitätswerkzeuge, Fehlermöglichkeiten- und Einflussanalyse, Prozessregelung).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Qualitätsmanagement
+- – aus Analyseergebnissen im Bereich des betrieblichen Qualitätsmanagements Schlussfolgerungen ziehen und Maßnahmen ableiten.
+**Lehrstoff:**
+Bereich Qualitätsmanagement:
+Statistische Methoden (Stichprobenprüfung, Diskrete Verteilung, Normalverteilung, Vertrauensbereiche).
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Zukunftstechnologien
+- – die jeweils aktuellen Zukunftstechnologien erkennen.
+**Lehrstoff:**
+Bereich Zukunftstechnologien:
+Zukunftstechnologien und deren gesellschaftliche Auswirkungen.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Zukunftstechnologien
+- – die jeweils aktuellen Zukunftstechnologien in der betrieblichen Praxis anwenden.
+**Lehrstoff:**
+Bereich Zukunftstechnologien:
+Zukunftstechnologien in der betrieblichen Praxis.
+**2. SCIENCE**
+I. Jahrgang (1. und 2. Semester):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Grundlagen der Physik
+- – Vorgänge und Erscheinungsformen in Natur und Technik beobachten und unter Verwendung physikalischer Größen beschreiben;
+- – einfache physikalische Experimente planen und durchführen sowie die Ergebnisse protokollieren und fachgerecht festhalten;
+- – die in Naturwissenschaften und Technik häufig gebrauchten physikalischen Größen sowie deren Formelzeichen, Definitionen und Maßeinheiten nennen, ihre Bedeutung und Möglichkeiten ihrer Messung erklären und typische in der Praxis auftretende Werte angeben;
+- – Werte durch Vergleichen, Abschätzen oder Messen ermitteln, Ergebnisse auf Plausibilität prüfen und eine Aussage über deren Genauigkeit machen;
+- – einfache Zusammenhänge zwischen Messgrößen in Form von Tabellen, Diagrammen und Gleichungen darstellen und dazu eigene Erklärungen formulieren;
+- – einfache klimaphysikalische Erscheinungen interpretieren und Vorgänge in der Himmelsmechanik und im Kosmos verstehen;
+- – die Gewinnung naturwissenschaftlicher Erkenntnisse sowie deren Verlässlichkeit und Grenzen anhand von einfachen Beispielen erläutern.
+Bereich Grundlagen der Chemie
+- – sich anhand verschiedener Versuche die Grundbegriffe der chemischen Arbeitstechnik, Gefahrenquellen, Sicherheitsmaßnahmen und die Chemikalienkennzeichnung aneignen und praktisch und theoretisch Molmassen ermitteln, Lösungen herstellen und die Ausbeute von Reaktionen berechnen;
+- – Aggregatszustände und Gemische kategorisieren und die passenden Trennmethoden anwenden;
+- – durch die Kenntnis der verschiedenen Atommodelle die Tendenzen im Periodensystem erkennen und dadurch Stoffeigenschaften verstehen;
+- – chemische Phänomene aus dem Alltag verstehen und an Versuchen nachvollziehen;
+- – sich einen Überblick über die verschiedenen Typen von chemischen Reaktionen in der Anorganischen Chemie verschaffen und diese einordnen;
+- – das Donor-/Akzeptor-Konzept nachvollziehen und auf die besprochenen Reaktionstypen anwenden;
+- – Grundlagen der nasschemischen anorganischen Analytik verstehen und anwenden;
+- – Wichtige, aktuelle Fragestellungen der Ökologie und Umwelt, eingeteilt nach den verschiedenen Ökosystemen, beschreiben und bewerten.
+Bereich Biowissenschaften
+- – die Bedeutung von Mikroorganismen für den Menschen, die Umwelt und die Technologie verstehen.
+**Lehrstoff:**
+Bereich Grundlagen der Physik:
+Definition und Messung von physikalischen Größen: Internationales Einheitensystem (Größengleichungen, Basiseinheiten, Vorsilben); Mechanische, elektrische, akustische, optische und thermodynamische Größen; Anwendungen.
+Mechanik: Grundlagen der Translation und der Dynamik, Energie, Erhaltungssätze, insbesondere Energieerhaltung, Leistung, Wirkungsgrad, Rotation, Drehimpuls und Dreh-/Trägheitsmoment.
+Ausgewählte Phänomene der Klima-/Astrophysik und Meteorologie: Entstehung und Aufbau des Universums, Himmelsmechanik, die Kepler’schen Gesetze, Gravitationsfelder, Planeten/Sterne; Entstehung und physikalische Zusammenhänge in der Erdatmosphäre, Klimatologie und Wettervorhersagen.
+Erkenntnisgewinn in der Naturwissenschaft und Auswirkungen auf die Gesellschaft (anhand ausgewählter Beispiele): Beobachtung, Experiment, Hypothese, Theorie, Modell, Prognose; Entwicklung physikalischer Weltbilder (zB vom geozentrischen zum heliozentrischen Weltbild, von der klassischen zur modernen Physik).
+Bereich Grundlagen der Chemie:
+Grundlegende chemische Arbeitstechniken im Labor: Unfallvermeidung, Verhalten im Notfall, Chemikalienkennzeichnung (HP Sätze).
+Überblick und Anwendung von Trennmethoden, Bestimmung von Schmelz- und Siedepunkten: Chromatographie, Destillation, Filtrationen, Zentrifugation, Untersuchung von Gemischen.
+Aufbau der Materie: Stoffbegriff, Element, Verbindungen, Gemische.
+Stoffeigenschaften und Stöchiometrie: Chemisches Verhalten von Metallen und Nichtmetallen; SI Einheiten, Masse, Volumen, Dichte, Molare Masse, Stoffmenge, Gehaltsangaben, Umsatzberechnungen.
+Chemische Phänomene im Alltag: Batterien, Osmose, Korrosion, Seifen herstellen, Lebensmittel untersuchen.
+Chemische Reaktionen: Säure-Base Reaktion, Redox-Reaktion, Komplexbildungs- und Fällungsreaktionen.
+Donor-Akzeptor-Konzept: im Bereich der Säure-Base Reaktionen und Redox-Reaktionen, Messung von pH-Wert und Potenzialen, Korrosionsvorgänge, Batterie-Typen.
+Analytische Chemie: Fällungsreaktionen in der anorganischen Analytik und Trennungsgang.
+Ökologie und Umwelt: ökologische Begriffe, Stoffkreisläufe, Ökosysteme und wichtige Analysemethoden (Luft, Wasser, Boden).
+Bereich Biowissenschaften:
+Mikroorganismen (Pro- und Eukaryoten, Biodiversität, Bedeutung für die Umwelt, Technologie, Mensch).
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich klassische Physik
+- – Vorgänge und Erscheinungen in Flüssigkeiten und Gasen beobachten, unter Verwendung physikalischer Größen beschreiben und interpretieren und die notwendigen Gesetze anwenden;
+- – die Grundlagen der Elektrostatik inklusive der aufgestellten physikalischen Gesetze anwenden und interpretieren;
+- – die Funktionsweisen des elektrischen Stromkreises verstehen sowie die abgeleiteten Größen erklären.
+Bereich anorganische Technologien
+- – die wichtigsten anorganischen Stoffe mit ihren Eigenschaften und Anwendungen benennen und deren Herstellungsverfahren beschreiben;
+- – Strategien zur positiven Beeinflussung chemischer Gleichgewichte an den Verfahren erkennen und aufzeigen.
+**Lehrstoff:**
+Bereich klassische Physik:
+Aero-/Fluidmechanik: Eigenschaften von Flüssigkeiten und Gasen, hydrostatisches Paradoxon, Auftrieb, Druck, Grundlagen der Hydraulik, Strömungen, Aerodynamik des Fliegens.
+Elektrostatik: Elektrische Ladung und elektrische Kraft, das elektrische Feld, die elektrische Spannung, der Kondensator.
+Der elektrische Stromkreis: Stromstärke, das Ohm’sche Gesetz, spezifischer Widerstand, Schaltung von Widerständen, elektrische Arbeit und Leistung, Messung elektrischer Größen.
+Bereich anorganische Technologien:
+Anorganische Rohstoffe Produkte: Schwefel, Salpeter- und Salzsäure, Natronlauge und Ammoniak.
+Nichtmetalle, technische Gase: Wasserstoff, Stickstoff, Kohlenstoff.
+Metalle und Halbmetalle: Eisen- und Aluminium, Silicium.
+Anorganische Verfahrenstechnik: Haber-Bosch-, Doppelkontakt und Ostwald-Verfahren, Chloralkali-Elektrolyse.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich klassische Physik
+- – den Zusammenhang zwischen elektrischem und magnetischem Feld erklären und die auftretenden Phänomene (mathematisch) beschreiben und Laborübungen zu Schaltungs- und Messaufgaben selbstständig und sorgfältig ausführen und kritisch auswerten.
+Bereich Thermodynamik
+- – thermodynamische Größen mit den dazugehörigen physikalischen Größen mathematisch beschreiben.
+Bereich Festkörperphysik
+- – den grundlegenden Aufbau von Materialien beschreiben und die zugehörigen Grundgesetze anwenden und verstehen.
+Bereich organische Chemie
+- – organische Verbindungen anhand ihrer Nomenklatur, funktionellen Gruppen und Reaktionstypen erkennen;
+- – wichtige Eigenschaften und Reaktionen von organischen Verbindungen selbst überprüfen.
+**Lehrstoff:**
+Bereich klassische Physik:
+Elektromagnetismus (Permanentmagnetismus, der Elektromagnet, Lorentzkraft, elektromagnetische Induktion, Anwendungsbeispiele).
+Bereich Thermodynamik:
+Erscheinungsform der Materie, Brown’sche Bewegung, kinetische Gastheorie, Phasenübergänge.
+Bereich Festkörperphysik:
+Grundlagen der Festkörperphysik.
+Bereich organische Chemie:
+Organische Verbindungen: Organische Nomenklatur und funktionelle Gruppen, organische Reaktionstypen (Alkane, Alkene, Alkine, Cyclische Kohlenwasserstoffe, Halogenierte Kohlenwasserstoffe, Aromaten, Alkohole und ihre Oxidationsprodukte, Organische Säuren und Amine).
+Organische Analytik: Nachweisreaktionen für funktionelle Gruppen durchführen.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich ausgewählte Kapitel der klassischen Physik
+- – basierend auf dem Wissen aus der Elektrostatik, Elektrodynamik und dem Elektromagnetismus die Entstehung von elektromagnetischen Feldern/Wellen erklären, die Maxwell’sche Feldtheorie deuten sowie das elektromagnetische Spektrum erklären;
+- – Experimente zu Bewegungen, Schwingungs- und Wellenerscheinungen sowie zu physikalischen Feldern planen, durchführen und protokollieren und mit den zugehörigen Größen beschreiben.
+Bereich organische Technologie
+- – organische Rohstoffe und Produkte erkennen und die Bedeutung dieser Stoffe für Wirtschaft, Technik, Gesellschaft und Umwelt verstehen;
+- – wichtige organisch-technologische Verfahren beschreiben und die kulturell-gesellschaftspolitischen Konsequenzen erkennen;
+- – organische Produkte selbst herstellen und die Einsatzgebiete, Eigenschaften und Herstellungsverfahren dieser beschreiben.
+**Lehrstoff:**
+Bereich ausgewählte Kapitel der klassischen Physik:
+Elektromagnetische Felder (Freie elektrische Schwingungen, elektromagnetische Wellen, Maxwell’sche Feldtheorie, elektromagnetisches Spektrum); Schwingungen und Wellen (Schwingungs- und Wellenphänomene in der Mechanik, harmonische und nicht-harmonische Schwingungen, verschiedene Pendel, freie/erzwungene Schwingung, Reflexion und Interferenz von Wellen, Huygen’sches Prinzip).
+Bereich organische Technologie:
+Fossile Rohstoffe ihre Produkte (Erdöl, Erdgas, Lösungsmittel, Kunststoffe, Farbstoffe, Detergenzien); Organische Technologie (Gewinnung, Veredelung und Weiterverarbeitung fossiler Rohstoffe); Einfache organische Synthesen (Aspirin, Esther, Farbstoffe, Seifen).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich ausgewählte Kapitel der klassischen Physik
+- – Bewegungen, Schwingungs- und Wellenerscheinungen mathematisch beschreiben, entsprechende Modelle anwenden und Ergebnisse auf Plausibilität prüfen;
+- – die Phänomene der Optik mit gezielten Experimenten beobachten, anhand der Erkenntnisse Zusammenhänge ableiten und mathematisch beschreiben.
+Bereich nachwachsende Rohstoffe und Ökologie
+- – die Gewinnung, die Herstellung, Eigenschaften und die Verarbeitung ausgewählter biogener Rohstoffe verstehen;
+- – organische Schadstoffe, die durch anthropogenen Einfluss entstanden sind, den Verursachern zuordnen sowie die Umweltrelevanz dieser Stoffe erkennen.
+**Lehrstoff:**
+Bereich ausgewählte Kapitel der klassischen Physik:
+Schwingungen und Wellen (Beschreibung von Schwingungs- und Wellenphänomenen, Akustik); Optik (Entstehung des Lichts, Geometrische Optik, Wellenoptik).
+Bereich nachwachsende Rohstoffe und Ökologie:
+Nachwachsende Rohstoffe Ökoenergie, Spannungsfeld Ökologie – Ökonomie anhand aktueller Themen, aktuelle Forschungsbereiche (Brennstoffzelle, Biokunststoffe, Biotreibstoffe, Recycling durch Mikroorganismen); Organische Umweltgifte (Pestizide, Lösungsmittel, sonstige Problemstoffe).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Thermodynamik
+- – physikalische Experimente zu thermodynamischen Phänomenen planen, durchführen und protokollieren und mit den dazugehörigen Größen (mathematisch) beschreiben, sowie einen Bezug zu technischen Anwendungen herstellen.
+Bereich Biochemie
+- – die Struktur, die Funktion und den Energieinhalt von Biomolekülen verstehen und den Aufbau zu größeren biologischen Einheiten nachvollziehen;
+- – einen Zusammenhang zwischen Ernährung und Gesundheit herstellen und die Bedeutung einer gesunden Ernährung erkennen;
+- – den Aufbau der Zellen beschreiben und die Bedeutung der Zellorganellen nachvollziehen.
+**Lehrstoff:**
+Bereich Thermodynamik:
+Hauptsätze der Wärmelehre, Wärmetransport, Zustandsänderungen, Wärmekraft- und Kältemaschinen, Kreisprozesse.
+Bereich Biochemie:
+Grundlagen der Biochemie (Struktur, Eigenschaften und Funktion von Proteinen, Kohlenhydraten und Lipiden); Grundlagen der Ernährung (Lebensmittelzusatzstoffen, Wirkungsweise von Enzymen, Ernährungsmethode, Lebensmittelunverträglichkeiten); Molekulare Grundlagen der Zelle (Zellorganellen, Aufbau und funktionsweise von Zellmembranen, Zellteilung).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Thermodynamik
+- – die grundlegenden Energieformen, deren Umwandlungsprozesse und daraus folgende Wirkungen begreifen.
+Bereich Halbleiterphysik
+- – allgemeine Eigenschaften von Halbleitern und Halbleiterbauteilen kennen und verschiedene technische Anwendungen und deren Schaltungen verstehen.
+Bereich Biotechnologie
+- – die Grundzüge des Stoffwechsels verschiedener Organismen verstehen und den Stoff- und Energietransport in der Zelle erklären;
+- – die Grundlagen der mikrobiellen Arbeitstechnik verstehen und anwenden;
+- – die Möglichkeiten zur Gewinnung von Stoffen durch biotechnologische Verfahren nachvollziehen.
+**Lehrstoff:**
+Bereich Thermodynamik:
+Technische Anwendungen und aktuelle gesellschaftliche Themen (Energieverwendung, Effizienzsteigerung und Klimaproblematik).
+Bereich Halbleiterphysik:
+Reiner/Dotierter Halbleiter, Halbleiterdiode, Transistor, weitere Halbleiterbauteile.
+Bereich Biotechnologie:
+Stoffwechselprozesse und Transportmechanismen (Katabolismus, Anabolismus, Fotosynthese, Energieumsatz und Stofftransport); Grundlagen mikrobieller Arbeitstechnik (Steriles Arbeiten, Herstellen von Nährmedien, überimpfen, autoklavieren); Biotechnologie und Verfahrenstechnik (ausgewählte Beispiele biotechnologisch erzeugter Produkte (Zitronensäure, Penicillin, Insulin, Lebensmitteltechnologie)).
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich klassische Physik
+- – die mathematischen Methoden auf komplexe Problemstellungen aus diversen Bereichen der Physik anwenden.
+Bereich moderne Physik
+- – Grundzüge ausgewählter Kapitel der modernen Physik beschreiben und ihre Auswirkungen auf die Technik darstellen.
+Bereich Genetik und Gentechnik
+- – den Bau und die Funktionen biochemisch relevanter Moleküle verstehen;
+- – den Nutzen und die Gefahren der Gentechnik kritisch hinterfragen;
+- – die Prinzipien der Informationsweitergabe auf biochemischem Wege anführen.
+**Lehrstoff:**
+Bereich klassische Physik:
+Komplexere mathematische Aufgabenstellungen zu physikalischen Phänomenen.
+Bereich moderne Physik:
+Atom-, Kern- und Teilchenphysik, Quantenphysik, Relativitätstheorie.
+Bereich Genetik und Gentechnik:
+Molekulare Grundlagen der Genetik (Aufbau und Funktionen von Nukleinsäuren, DNA, RNA, Proteinbiosynthese (natürlich, technisch), analytische Methoden (Elektrophorese)); Ausgewählte Beispiele der Gentechnik (CRISPR Cas9, PCR, sequenzieren).
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich klassische und moderne Physik
+- – die Konsequenzen von naturwissenschaftlichen Ergebnissen in Bezug auf Nachhaltigkeit und persönliche sowie gesellschaftliche Verantwortung abschätzen, Schlussfolgerungen für ihr Handeln daraus ziehen und dies darstellen und begründen.
+Bereich Grundlagen der Pharmachemie
+- – die Wirkungsweise von pharmazeutischen Produkten anhand ausgewählter Beispiele erklären und nachvollziehen;
+- – den Entwicklungsprozess von Medikamenten analysieren und bewerten.
+**Lehrstoff:**
+Bereich klassische und moderne Physik:
+Erkenntnisse und Entwicklungen aktueller und zukünftiger Problemstellungen in der Physik.
+Bereich Grundlagen der Pharmachemie:
+Pharmazeutische Produkte (Einteilung der Pharmaka in Gruppen, Antibiotika, Schmerzmittel).
+**3. TECHNISCHES UND COMPUTATIONAL DESIGN**
+I. Jahrgang (1. und 2. Semester):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Bauteilgestaltung
+- – normgerechte Zeichnungen lesen und Abbildungsmethoden erklären;
+- – unter Anwendung von Abbildungsmethoden einfache Konstruktionsaufgaben lösen;
+- – mit Hilfe von CAD-Systemen einfache Konstruktionsaufgaben lösen.
+**Lehrstoff:**
+Bereich Bauteilgestaltung:
+Grundbegriffe der Konstruktion, Skizzieren und Darstellen einfacher technischer Objekte, Erfassen einfacher technischer Körper unter Anwendung von CAD-Systemen.
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – unter Anwendung von CAD-Systemen Maschinenelemente, technische Bauteile und einfache Baugruppen normgerecht darstellen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die Grundgesetze der Statik auf einfache technische Anwendungsfälle anwenden;
+- – ebene Kraftsysteme hinsichtlich Ermittlung der Resultierenden sowie Berechnung von unbekannten Kräften analysieren.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Zusammenstellungszeichnungen, Darstellen einfacher technischer Körper unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente.
+Bereich Mechanik:
+Grundbegriffe der Statik: Kraft, Moment, Resultierende und unbekannte Kräfte in ebenen Kraftsystemen.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung durchführen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die Grundgesetze der Festigkeitslehre anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Zusammenstellungszeichnungen, Darstellen technischer Körper unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente, Einfache Bauteilanalyse mit FEM-Simulationen.
+Bereich Mechanik:
+Einführung in die Festigkeitslehre: Grundbeanspruchungsarten erkennen und berechnen.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung durchführen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die Grundgesetze der Festigkeitslehre anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Darstellen technischer Bauteile unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente, Einfache Bauteilanalyse mit FEM-Simulationen und einfache Bewegungssimulationen.
+Bereich Mechanik:
+Festigkeitslehre: Grundbeanspruchungsarten und zusammengesetzte Beanspruchungen berechnen.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung und Bewegungsanalyse durchführen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die kinematischen Grundbegriffe erklären und auf technische Bewegungsvorgänge anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Darstellen technischer Bauteile unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente, Einfache Bauteilanalyse mit FEM-Simulationen und einfache Bewegungssimulationen.
+Bereich Mechanik:
+Kinematik: Kinematische Größen, Anwendung auf technische Bewegungsvorgänge.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung und Bewegungsanalyse durchführen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die kinetischen Grundbegriffe erklären und anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Darstellen technischer Bauteile unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente, Einfache Bauteilanalyse mit FEM-Simulationen und einfache Bewegungssimulationen.
+Bereich Mechanik:
+Kinetik: Kinetische Größen, Anwendung auf einfache technische Anwendungsfälle.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung und Bewegungsanalyse durchführen;
+- – grundlegende Maschinenelemente erklären.
+Bereich Mechanik
+- – die kinetischen Grundbegriffe auf technische Bewegungsvorgänge anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Darstellen technischer Bauteile unter Anwendung von CAD-Systemen, Grundlegende Maschinenelemente, Einfache Bauteilanalyse mit FEM-Simulationen und einfache Bewegungssimulationen.
+Bereich Mechanik:
+Kinetik: Kinetische Größen auf technische Bewegungsvorgänge anwenden.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung, Fluid- und Wärmeströmung durchführen.
+Bereich Mechanik
+- – die Grundbegriffe der Hydromechanik erklären und anwenden;
+- – die Grundbegriffe der Thermodynamik erklären und anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Bauteilanalyse mit FEM-Simulationen.
+Bereich Mechanik:
+Hydromechanik: Fluideigenschaften, Hydrostatik, Hydrodynamik; Thermodynamik: Gasgesetze, Hauptsätze.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Baugruppengestaltung und Maschinenelemente
+- – mit Hilfe von CAD-Systemunterstützung einfache FEM-Simulationen hinsichtlich der Bauteilbeanspruchung, Fluid- und Wärmeströmung durchführen.
+Bereich Mechanik
+- – die Grundbegriffe der Hydromechanik anwenden;
+- – die Grundbegriffe der Thermodynamik anwenden.
+**Lehrstoff:**
+Bereich Baugruppengestaltung und Maschinenelemente:
+Bauteilanalyse mit FEM-Simulationen.
+Bereich Mechanik:
+Kenntnisse fachübergreifend anwenden.
+**4. UMWELT- UND VERFAHRENSTECHNIK**
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Ökologie
+- – die Grundlagen der Ökologie, des Klimaschutzes und des Klimawandels beschreiben.
+**Lehrstoff:**
+Bereich Ökologie:
+Grundlagen der Ökologie, Klimawandel, Klimaschutz.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – den Aufbau, die Wirkungsweise und den Prozessablauf mechanischer Grundoperationen erklären und können mechanische Grundoperationen auslegen;
+- – das Zusammenwirken von verfahrenstechnischen Grundoperationen und Verfahrenskombinationen erklären und können Komponenten auswählen und kombinieren.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Grundoperationen der mechanischen Verfahrenstechnik (Zerkleinern, Klassieren, Sortieren, Agglomerieren, Entwässern); Partikelabscheidung aus Flüssigkeiten und Gasen.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – den Aufbau, die Wirkungsweise und den Prozessablauf der thermischen Trennverfahren erklären und thermische Trennverfahren auslegen;
+- – Komponenten auswählen und kombinieren.
+Bereich technisches Recycling
+- – die Verfahren des Wertstoffrecyclings allgemein beschreiben.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Grundoperationen der thermischen Verfahrenstechnik und Arbeitsweisen von Aggregaten.
+Bereich technisches Recycling:
+Überblick zum Recycling von Wertstoffen.
+6. Semester: Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – den Aufbau, die Wirkungsweise und den Prozessablauf der chemischen Trennverfahren und der chemischen Prozesse erklären und chemische Trennverfahren auslegen;
+- – Komponenten auswählen und kombinieren;
+- – den Energieumsatz chemischer Reaktionen berechnen.
+Bereich technisches Recycling
+- – die technischen Grundlagen des Wertstoffrecycling erklären.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Grundzüge der chemischen Thermodynamik; Grundoperationen der chemischen Verfahrenstechnik.
+Bereich technisches Recycling:
+Technische Grundlagen des Wertstoffrecyclings.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – den Aufbau, die Wirkungsweise und den Ablauf biotechnologischer Prozesse erklären;
+- – die wesentlichen aerobe und anaerobe Verfahren beschreiben;
+- – Komponenten auswählen und kombinieren;
+- – Produktionsprozesse anhand von Messgrößen kontrollieren, steuern und optimieren.
+Bereich Ökologie
+- – die Entstehung, Toxizität und Wirkungsweisen von Umweltschadstoffen erklären.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Mikrobiologische Grundlagen und Prozesse; aerobe und anaerobe Verfahren.
+Bereich Ökologie:
+Umweltschadstoffe.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – den Aufbau, die Wirkungsweise und den Ablauf einer Abgas- und Abwasserreinigung erklären;
+- – Komponenten auswählen und kombinieren;
+- – den Aufbau, die Wirkungsweise und den Ablauf von biologischen Prozessen und Verfahren erklären.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Abgas- und Abwasserreinigung; grundlegende Prozesse der biologischen Verfahrenstechnik.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – Sicherheitstechnik für verfahrenstechnische Anwendungen im Bereich Umwelt, Recycling und Metallurgie sowie Werkstofftechnik und Rohstofftechnik auswählen und kombinieren;
+- – Schwachstellen, Gefahren und Optimierungspotenziale bei verfahrenstechnischen Anwendungen im Bereich Umwelt, Recycling und Metallurgie sowie Werkstofftechnik und Rohstofftechnik erkennen;
+- – eine Grobplanung verfahrenstechnischer Prozesse durchführen.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Sicherheitstechnik; Optimierung von verfahrenstechnischen Konzepten im Bereich Umwelt, Recycling und Metallurgie sowie Werkstofftechnik und Rohstofftechnik.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich verfahrenstechnische Grundlagen
+- – Konzepte der Umwelttechnik- und Verfahrenstechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+**Lehrstoff:**
+Bereich verfahrenstechnische Grundlagen:
+Projekte und Fallbeispiele im Bereich der Umwelt- und Verfahrenstechnik.
+**5. ENERGIETECHNIK**
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich erneuerbare Energie- und Speichersysteme
+- – die Grundlagen zu Energieformen, Energienutzung und Umwandlung erklären.
+**Lehrstoff:**
+Bereich erneuerbare Energie- und Speichersysteme:
+Grundlagen zu Energieformen; Energienutzung und Umwandlung.
+4. Semester – Kompetenzmodul 4:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich erneuerbare Energie- und Speichersysteme
+- – die wichtigsten erneuerbaren Energien erklären;
+- – die Möglichkeiten der Energiegewinnung und deren Auswirkung auf die Umwelt erklären.
+**Lehrstoff:**
+Bereich erneuerbare Energie- und Speichersysteme:
+Grundlagen zur alternativen Energieumwandlung.
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich erneuerbare Energie- und Speichersysteme
+- – Funktionsweisen der wesentlichen alternativen Speichersysteme beschreiben;
+- – moderne und ökologische Methoden der Energiespeicherung auswählen.
+Bereich elektrische Energietechnik
+- – Grundlagen der Elektrotechnik verstehen;
+- – elektrische Anlagen beschreiben;
+- – Aufbau und Funktionsweise von Batteriesystemen beschreiben.
+**Lehrstoff:**
+Bereich erneuerbare Energie- und Speichersysteme
+Alternative Speichersysteme.
+Bereich elektrische Energietechnik:
+Grundlagen für elektrische Anlagen und Netze; Batteriesysteme.
+6. Semester: Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich thermische Energie- und Prozesstechnik
+- – Eigenschaften der wichtigsten Brennstoffe erklären;
+- – chemische und physikalische Vorgänge der Verbrennung erklären;
+- – die Grundlagen der Verbrennungstechnik und die wichtigsten Brennersysteme erklären.
+**Lehrstoff:**
+Bereich thermische Energie- und Prozesstechnik:
+Brennstoffe; Chemie und Physik der Verbrennung; Verbrennungsrechnung.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Energiemanagement
+- – ökologischen und volkswirtschaftlichen Zusammenhänge der Energiewirtschaft verstehen.
+Bereich thermische Energie- und Prozesstechnik
+- – die Grundgesetze und die unterschiedlichen Arten der Wärmeübertragung erklären und anwenden;
+- – einfache thermodynamische Zustandsänderungen berechnen.
+**Lehrstoff:**
+Bereich Energiemanagement:
+Energiewirtschaft.
+Bereich thermische Energie- und Prozesstechnik:
+Wärmeübergang und -übertragung; thermodynamische Zustandsänderungen.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Energiemanagement
+- – den Aufbau, Abläufe und Prozesse im Rahmen eines Energiemanagementsystems nach ISO 50001 verstehen.
+Bereich elektrische Energietechnik
+- – intelligente Stromnetze beschreiben und verstehen;
+- – Konzepte und ökologische Aspekte der E-Mobilität beschreiben.
+Bereich thermische Energie- und Prozesstechnik
+- – einfache Kreisprozesse berechnen und analysieren;
+- – Stoff- und Energiebilanzen für unterschiedliche Prozesse berechnen.
+**Lehrstoff:**
+Bereich Energiemanagement:
+Energiemanagementsystem ISO 50001.
+Bereich elektrische Energietechnik
+Smart Grid, E-Mobilität.
+Bereich thermische Energie- und Prozesstechnik:
+Stoff- und Energiebilanzen.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Energiemanagement
+- – Systeme der erneuerbaren Energieerzeugung und Übertragung benennen, erklären und bewerten;
+- – moderne und ökologische Energiekonzepte für Verkehr und Industrie entwickeln.
+**Lehrstoff:**
+Bereich Energiemanagement:
+Alternative Energieträger; erneuerbare Energiesysteme und -konzepte.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich erneuerbare Energie- und Speichersysteme
+- – Konzepte der Energietechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+Bereich Energiemanagement
+- – Konzepte für ein Energiemanagementsystem anhand aktueller Fallbeispiele erstellen und anwenden.
+Bereich thermische Energie- und Prozesstechnik
+- – Konzepte der Energietechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+**Lehrstoff:**
+Bereich erneuerbare Energie- und Speichersysteme:
+Projekte und Fallbeispiele im Bereich der erneuerbaren Energiesysteme.
+Bereich Energiemanagement:
+Projekte und Fallbeispiele im Bereich eines Energiemanagementsystems.
+Bereich thermische Energie- und Prozesstechnik:
+Projekte und Fallbeispiele im Bereich der thermischen Energietechnik.
+**6. SCIENCE LAB**
+I. bis V. Jahrgang:
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs zu den Jahrgängen, Semestern und Kompetenzmodulen erfolgt nach Maßgabe der festzulegenden Projekte und sonstigen organisatorischen Gegebenheiten.
+**Bildungs- und Lehraufgabe aller Bereiche:**
+Die Schülerinnen und Schüler können
+- – Projekte mit Aufgabenstellungen aus den fachtheoretischen Gegenständen realisieren, dabei Fachgebiete vernetzen sowie Methoden, Produktions- und Betriebsmittel anwendungskonform einsetzen;
+- – die Methoden des Projektmanagements mit ständig alternierenden Phasen von Lernen, Anwenden und Anpassen umsetzen;
+- – Aufgaben im Team wahrnehmen;
+- – Projekte dokumentieren.
+**Lehrstoff aller Bereiche:**
+Durchführung von Projekten mit fachpraktischem Bezug, Anwendung von Methoden des Projektmanagements, Vernetzung und Vertiefung von Fachgebieten, anwendungskonformer und bedarfsorientierter Einsatz von Produktions- und Betriebsmitteln, regelmäßige Evaluierung der Ergebnisse.
+**7. SEMINAR**
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs zu den Jahrgängen, Semestern und Kompetenzmodulen erfolgt nach Maßgabe der festzulegenden Projekte und sonstigen organisatorischen Gegebenheiten
+I. bis V. Jahrgang:
+**Bildungs- und Lehraufgabe aller Bereiche:**
+Die Schülerinnen und Schüler können
+- – Übungen aus der Lebensrealität der Schüler/innen, die Aufgabenstellungen aus den fachtheoretischen Gegenständen betreffen, zielgerichtet durchführen, dabei Fachgebiete vernetzen sowie Methoden, Arbeitsmittel anwendungskonform einsetzen;
+- – die Methoden des Projektmanagements mit ständig alternierenden Phasen von Lernen, Anwenden und Anpassen umsetzen;
+- – Aufgaben im Team wahrnehmen;
+- – Projekte dokumentieren.
+**Lehrstoff aller Bereiche:**
+Durchführung von Projekten mit fachlichem Bezug, Anwendung von Methoden des modernen Projektmanagements, Vernetzung und Vertiefung von Fachgebieten, anwendungskonforme und bedarfsorientierte Umsetzung und Durchführung, regelmäßige Evaluierung der Ergebnisse.
+Die in den Bildungs- und Lehraufgaben angeführten Kompetenzen und der entsprechende Lehrstoff der Seminare erfordern eine Abstimmung mit dem allgemeinbildenden, fachtheoretischen und fachpraktischen Ausbildungsziel.
+**B.1 Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs der nachstehenden alternativen Pflichtgegenstände in die jeweiligen Kompetenzmodule erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
+**B.1.1 Metallurgie**
+**1. STRUKTUR- UND FUNKTIONSWERKSTOFFE**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallkunde
+- – Metallische Werkstoffe einteilen und deren Anwendungsgebiete erklären und analysieren;
+- – grundlegende Eigenschaften von Struktur- und Funktionswerkstoffen beschreiben;
+- – Metallanwendungen in ausgewählten Bereichen (High-Tech Werkstoffe für Mobilität, Leichtbau, Urbanisierung mit Stahl) definieren und beschreiben.
+**Lehrstoff:**
+Bereich Metallkunde:
+Einteilung und Anwendungen metallischer Werkstoffe, Eigenschaften von Struktur- und Funktionswerkstoffen, Anwendung metallischer Werkstoffe in ausgewählten Gebieten (High-Tech-Werkstoffe im Bereich Mobilität, Leichtbau, Urbanisierung mit Stahl).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallkunde
+- – grundlegende metallurgische Diagramme und Schaubilder lesen, anwenden und analysieren;
+- – ausgewählte Arten zur Wärmebehandlung metallischer Werkstoffe beschreiben und differenzieren.
+**Lehrstoff:**
+Bereich Metallkunde:
+Grundlegende metallurgische Diagramme (Eisen-Kohlenstoff-Diagramm) und Schaubilder (Gefügeschaubilder, ZTU-Schaubilder), Wärmebehandlung metallischer Werkstoffe.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallkunde
+- – den Einfluss verschiedener Legierungselemente auf Eigenschaften der Stähle beschreiben.
+Bereich Herstellungstechnologie
+- – Herstellungswege zur Erzeugung von Stählen im Gebäudebau (zB Baustählen) beschreiben.
+**Lehrstoff:**
+Bereich Metallkunde:
+Einfluss von Legierungselementen auf Eigenschaften der Stähle.
+Bereich Herstellungstechnologie:
+Werkstofftechnische Beschreibung ausgewählter Produkte (zB Baustähle, Warmarbeitsstähle usw.).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Stähle
+festigkeitssteigernde Mechanismen als Grundlage zur Herstellung hochfester Stähle für den Leichtbau erklären und analysieren.
+Bereich Nichteisenlegierungen
+- – Werkstofftechnik von Nichteisenmetallen (Guss- und Knetlegierungen) und deren Einsatzgebiete beschreiben und erklären.
+**Lehrstoff:**
+Bereich Stähle:
+Mechanismen zur Festigkeitssteigerung in hochfesten Stählen für den Leichtbau.
+Bereich Nichteisenlegierungen:
+Werkstofftechnik von Nichteisenmetallen (zB Aluminium und Kupfer, Guss- und Knetlegierungen), Einsatzbereiche.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Stähle
+- – Hochfeste Stähle beschreiben und analysieren;
+- – Stähle im Werkzeugbau, der Lebensmittel- und chemischen Industrie sowie Medizintechnik (Werkzeugstähle und korrosionsbeständige Stähle) erklären und analysieren.
+**Lehrstoff:**
+Bereich Stähle:
+Werkstofftechnik ausgewählter Produkte (hochfester Stähle, Werkzeugstähle, korrosionsbeständiger Stähle).
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sonderwerkstoffe und Beschichtungen
+- – Werkstofftechnik und Pulvermetallurgie von Hartmetallen und deren Anwendungen beschreiben;
+- – Verfahren zur Herstellung spezieller Beschichtungen metallischer Werkstoffe beschreiben und deren Anwendungsgebiete definieren und analysieren.
+**Lehrstoff:**
+Bereich Sonderwerkstoffe und Beschichtungen:
+Herstellungswege und Werkstofftechnik ausgewählter Produkte (Hartmetalle), Verfahren zur Beschichtung metallischer Werkstoffe.
+**2. METALLURGISCHE PROZESS- UND VERFAHRENSTECHNIK**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik
+- – die Stahlerzeugungsrouten beschreiben;
+- – die Einsatzstoffe für die Stahlerzeugung benennen und begründen;
+- – die Prozesse und Verfahren der Eisenerzreduktion und die daraus entstehenden Produkte beschreiben und analysieren.
+**Lehrstoff:**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+Bedeutung von Stahl als High-Tech-Werkstoff, Erklären der klassischen und zukünftigen Stahlerzeugungsroten mit Bezug auf den Einsatz von Wasserstoff, Eisenträger und sonstige Betriebsstoffe für die Stahlerzeugung einschließlich Sinter und Pellets für den Hochofenprozess, der Hochofen und seine Produkte, Eisenschwammerzeugung, Roheisenvorbehandlung.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik
+- – Vorgänge und Aggregate der Primärschmelzmetallurgie erklären.
+**Lehrstoff:**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+LD-Konverter und Elektrolichtbogenofen (physikalisch-chemische Grundlagen sowie deren Anwendung für das Frischen und Prozessführung), Anlagentechnik.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik
+- – die Verfahrenstechnik für modernes Stahldesign im Bereich der Sekundärmetallurgie erklären und analysieren;
+- – die Grundlagen und Diagramme der hydro- und pyrometallurgischen Gewinnungs- und Raffinationsprozesse anwenden;
+- – die Technologie bei der primären Erzeugung und des Recyclings der wichtigsten Nichteisenmetalle beschreiben und erklären.
+**Lehrstoff**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+Warum, Ziel, Aufgaben sowie die Kernprozesse und -verfahren einer modernen Sekundärmetallurgie benennen und beschreiben.
+Reduktion (Kohlenstoff, Wasserstoff, Metallothermie), Schlackenmetallurgie, Konvertieren und Raffination.
+Grundlagen von Laugung, Raffinations- und Gewinnungselektrolyse, Solventextraktion. Fällung, Zementation.
+Verfahrenstechnologien bei der Vorbereitung zur Reduktion sowie grundlegende Prozesse der Reduktions- und Raffinationsmetallurgie von Nichteisenmetallen.
+Aufbereitungs-, Verwertungs- und Raffinationsprozesse beim Recycling von Nichteisenmetallen.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik
+- – die Verfahrenstechnik für modernes Stahldesign im Bereich der Gießtechnik erklären und analysieren;
+- – die Technologie bei der primären Erzeugung und des Recyclings der wichtigsten Nichteisenmetalle beschreiben und erklären und analysieren.
+**Lehrstoff:**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+Grundlagen der Erstarrung, Gießen in der industriellen Praxis mit Strang- und Blockguss, Sondergießverfahren.
+Verfahrenstechnik beim Recycling und er primären Gewinnung von Nichteisenmetallen. Recycling von metallhaltigen Reststoffen.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik
+- – metallurgische Sonderverfahren für die Erzeugung anspruchsvoller Produkte erklären;
+- – Recyclingtechnologie erklären und richtig für entsprechende Fragestellungen auswählen.
+**Lehrstoff:**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+Umschmelzverfahren, Vakuuminduktionsofen, Triple-Melting.
+Recyclingprozesse für ausgewählte Reststoffe, Multimetallrückgewinnung.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+- – einen Ausblick auf die Metallgewinnung in der Zukunft geben;
+- – Stoffströme in der Metallurgie verstehen und erklären.
+**Lehrstoff:**
+Bereich Metallurgische Prozess- und Verfahrenstechnik:
+Recycling, Zukunftstechnologien der Stahlerzeugung mit Wasserstoff, Energie- und Massenbilanzen, Vernetzung von Stoffströmen.
+**3. FERTIGUNGSTECHNIK UND INDUSTRIEWIRTSCHAFT**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fertigungstechnik
+- – grundlegende Fertigungsverfahren zur Verarbeitung metallischer Werkstoffe (Urformen, Umformen, Trennen, Fügen usw.) erklären, beschreiben und ausführen.
+Bereich Gießereitechnik
+- – ausgewählte Ofentypen beschreiben und erklären.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Fertigungstechnik:
+Fertigungsverfahren zur Verarbeitung metallischer Werkstoffe wie Urformen, Umformen, Trennen und Fügen.
+Bereich Gießereitechnik:
+Ofentypen in Gießereien.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft – Werkstätte und Produktionstechnik:**
+Bereich Fertigungstechnik:
+Werkstätte „Fertigungstechnik“ (Grundlegende Bearbeitungsverfahren in Ergänzung und in Abstimmung mit der Fachtheorie).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Gießereitechnik
+- – ausgewählte Verfahren der Urformung (Gießen, Pulvermetallurgie) beschreiben und anhand von dabei erzeugten Produkten erklären und analysieren;
+- – Halbzeuge und Fertigerzeugnisse definieren und unterscheiden.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Gießereitechnik:
+Ausgewählte urformende Fertigungsverfahren (Gießverfahren, Pulvermetallurgie) zur Verarbeitung metallischer Werkstoffe und jeweils hergestellte Produkte, Halbzeuge und Fertigerzeugnisse mit Beispielen.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft – Werkstätte und Produktionstechnik:**
+Bereich Fertigungstechnik:
+Werkstätte „Fertigungstechnik“ (Grundlegende Bearbeitungsverfahren in Ergänzung und in Abstimmung mit der Fachtheorie).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fertigungstechnik
+- – Grundbegriffe in der Umformtechnik erklären und anwenden;
+- – ausgewählte Verfahren der Umformtechnik (Walzverfahren) beschreiben und anhand von dabei erzeugten Produkten analysieren.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Fertigungstechnik:
+Grundlegende Vorgänge in der Umformtechnik, ausgewählte umformende Fertigungsverfahren (Walverfahren) zur Verarbeitung metallischer Werkstoffe und erzeugte Produktgruppen.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft – Werkstätte und Produktionstechnik:**
+Bereich Fertigungstechnik:
+Werkstätte „Fertigungstechnik“ (Grundlegende Bearbeitungsverfahren in Ergänzung und in Abstimmung mit der Fachtheorie).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fertigungstechnik
+- – ausgewählte Verfahren der Umformtechnik (Schmiedeverfahren, Pressen, Tiefziehen) beschreiben und anhand von dabei erzeugten Produkten differenzieren;
+- – spezielle Verfahren (thermomechanische Behandlung) als Teil der Leichtbautechnologie erklären und analysieren.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Fertigungstechnik:
+Ausgewählte umformende Fertigungsverfahren (Schmiedeverfahren, Pressen, Tiefziehen) zur Verarbeitung metallischer Werkstoffe und erzeugte Produkte, thermomechanische Behandlung als Teil der Leichtbautechnologie.
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft – Werkstätte und Produktionstechnik:**
+Werkstätte „Fertigungstechnik“ (Grundlegende Bearbeitungsverfahren in Ergänzung und in Abstimmung mit der Fachtheorie).
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fertigungstechnik
+- – Fügeverfahren als Teil der Leichtbautechnologie beschreiben und analysieren.
+Bereich Industriewirtschaft
+- – Grundbegriffe in der Betriebs- und Mitarbeiterführung erklären und anwenden (Personalplanung, I-H-Management, Kommunikation am Arbeitsplatz).
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Fertigungstechnik:
+Fügeverfahren und Fügen im Leichtbau.
+Bereich Industriewirtschaft:
+Betriebs- und Mitarbeiterführung (Personalplanung, I-H-Management, Kommunikation am Arbeitsplatz).
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft – Werkstätte und Produktionstechnik:**
+Werkstätte „Fertigungstechnik“ (Grundlegende Bearbeitungsverfahren in Ergänzung und in Abstimmung mit der Fachtheorie).
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fertigungstechnik
+- – Grundlagen der Additiven Fertigung (3D-Druck) in Theorie und Praxis beschreiben.
+Bereich Industriewirtschaft
+- – Grundbegriffe in der Betriebs- und Mitarbeiterführung erklären und anwenden (Change-Management, Investitionskostenrechnung).
+**Lehrstoff – Fertigungstechnik und Industriewirtschaft:**
+Bereich Fertigungstechnik:
+Additive Fertigung (3D-Druck).
+Bereich Industriewirtschaft:
+Betriebs- und Mitarbeiterführung (Change-Management, Investitionskostenrechnung).
+**B.1.2 Umwelttechnik**
+**1. NACHHALTIGKEIT UND MANAGEMENTSYSTEME**
+III. Jahrgang
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sustainability
+- – den ökologischen Rucksack von Produkten und Prozessen bestimmen;
+- – den ökologischen Fußabdruck von Produkten und Prozessen berechnen.
+**Lehrstoff:**
+Bereich Sustainability:
+Ökologischer Rucksack, Ökologischer Fußabdruck.
+6. Semester: Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sustainability
+- – die wichtigsten Prozesse der Kreislaufwirtschaft beschreiben;
+- – Bewertungsmethoden in der Ökobilanzierung verstehen und anwenden.
+**Lehrstoff:**
+Bereich Sustainability:
+Kreislaufwirtschaft; Ökobilanzierung.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Managementsysteme
+- – Voraussetzungen, Inhalt und Ablauf der Zertifizierung eines betrieblichen Umweltmanagementsystems erläutern;
+- – Grundzüge des Umweltrechts beschreiben.
+**Lehrstoff:**
+Bereich Managementsysteme:
+Umweltmanagement, Umweltrecht.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Managementsysteme
+- – Konzepte zur Abfallreduktion verstehen;
+- – Lebenszyklusanalysen für Produkte ermitteln.
+**Lehrstoff:**
+Bereich Managementsysteme:
+Life Cycle Thinking; Life Cycle Analysis; Zero Waste Production.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Managementsysteme
+- – soziale, ökologische und ökonomische Komponenten des CSR-Konzeptes verstehen;
+- – Voraussetzungen, Inhalt und Ablauf der Zertifizierung eines betrieblichen Nachhaltigkeitsmanagementsystems nach ISO 26000 erläutern.
+**Lehrstoff:**
+Bereich Managementsysteme:
+ISO 26000, Nachhaltigkeitsbericht, Corporate Social Responsibility.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sustainability
+- – nachhaltige Konzepte für Produkte und Prozesse anhand aktueller Fallbeispiele erstellen und anwenden.
+Bereich Managementsysteme
+- – Konzepte für Managementsysteme anhand aktueller Fallbeispiele erstellen und anwenden.
+**Lehrstoff:**
+Bereich Sustainability:
+Projekte und Fallbeispiele im Bereich der Sustainability.
+Bereich Managementsysteme:
+Projekte und Fallbeispiele im Bereich der Managementsysteme.
+**2. ECOLOGICAL ENGINEERING UND RECYCLING**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – Aggregate der mechanischen Verfahrenstechnik auslegen;
+- – Grundfließbilder erklären und erstellen.
+**Lehrstoff:**
+Bereich Verfahrenstechnik:
+Aggregate und Verfahren der mechanischen Verfahrenstechnik (Zerkleinerungsmaschinen, Korngrößenanalyse).
+6. Semester: Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – Aggregate der mechanischen Verfahrenstechnik auslegen;
+- – Grundfließbilder erklären und erstellen.
+**Lehrstoff:**
+Bereich Verfahrenstechnik:
+Aggregate und Verfahren der mechanischen Verfahrenstechnik (Apparate der Schwerkraft- und Fliehkraftsedimentation, Filterapparate für Suspensionen).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – Aggregate der chemischen und thermischen Verfahrenstechnik auslegen;
+- – Grundfließbilder erklären und erstellen.
+Bereich stoffliche Verwertung
+- – Recyclingprozesse bei der Wiederverwertung ausgewählter Werkstoffe anwenden.
+**Lehrstoff:**
+Bereich Verfahrenstechnik:
+Aggregate und Verfahren der chemischen und thermischen Verfahrenstechnik (Trockner, Verdampfer, Destillation, Rektifikation).
+Bereich stoffliche Verwertung:
+Metallrecycling; Kunststoffrecycling.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – Aggregate der chemischen und thermischen Verfahrenstechnik auslegen;
+- – Grundfließbilder erklären und erstellen;
+- – mikrobiologische Prozesse erklären.
+Bereich stoffliche Verwertung
+- – Recyclingprozesse von flüssigen und gasförmigen Stoffen; Inertstoffrecycling; Recycling von Papier und Pappe erklären.
+**Lehrstoff:**
+Bereich Verfahrenstechnik:
+Aggregate und Verfahren der chemischen und thermischen Verfahrenstechnik (Flüssig-Flüssig-Extraktion, Sorption, Absorption, Reaktionssysteme und Apparate); Biologische Verfahren (Fermentation, Aufarbeitung der Bioprodukte).
+Bereich stoffliche Verwertung:
+Recyclingprozesse bei der Wiederverwertung von organischen Lösemitteln und lösemittelhaltigen Abfällen, Recycling von Mineralölen, Lösemittelrückgewinnung aus Dämpfen und Abluft; Säuren und Beizlösungen, Glas, Baustoffe, Papier, Pappe und Verbundverpackungen.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – die energetische Verwertung von festen Abfällen beschreiben.
+Bereich stoffliche Verwertung
+- – Recyclingprozesse von Elektroschrott und Elektronikaltgeräte erklären;
+- – Recyclingprozesse von Altfahrzeugen erklären.
+**Lehrstoff**
+Bereich Verfahrenstechnik:
+Monoverbrennung von festen Abfällen; Thermische Abfallbehandlung durch Pyrolyse oder Vergasung; Mitverbrennung von Abfällen und Einsatz von Ersatzbrennstoffen.
+Bereich stoffliche Verwertung:
+EU-Altfahrzeugrichtlinie; Shredderschwer- und Leichtfraktion; WEEE-Richtlinie; mechanische Aufbereitung, Schmelztechnik, Pyrolyse und Löseprozesse von Elektro- und Elektronikaltgeräten.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfahrenstechnik
+- – Konzepte für die Verfahrenstechnik anhand aktueller Fallbeispiele erstellen und anwenden.
+Bereich stoffliche Verwertung
+- – Konzepte der stofflichen Verwertung anhand aktueller Fallbeispiele erstellen und anwenden.
+**Lehrstoff:**
+Bereich Verfahrenstechnik:
+Projekte und Fallbeispiele im Bereich der erneuerbaren Energiesysteme.
+Bereich stoffliche Verwertung:
+Projekte und Fallbeispiele im Bereich der stofflichen Verwertung.
+**3. UMWELTANALYTIK**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- - Probenahmetechniken und Varianten der Probenvorbereitung beschreiben und diese für ausgewählte Fragestellungen anwenden.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Probenahme von Feststoffen, Flüssigkeiten und Gasen; Probenvorbereitung.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- – die Grundlagen analytischer Schnelltests verstehen und diese für einfache Fragestellungen anwenden sowie deren Ergebnisse auswerten und bewerten;
+- – die Grundlagen instrumenteller Analysenmethoden verstehen und diese für einfache Fragestellungen anwenden sowie deren Ergebnisse auswerten und bewerten.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Analytische Schnelltests; Instrumentelle Analytik.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- – die Grundlagen der klassischen Verfahren der Umweltanalytik verstehen und diese für einfache Fragestellungen anwenden sowie deren Ergebnisse auswerten und bewerten.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Klassische Verfahren der Umweltanalytik.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- – Maßnahmen des primären und sekundären Schallschutzes beschreiben;
+- – die Grundlagen der Messung von Geräuschemissionen verstehen und diese für einfache Fragestellungen anwenden sowie deren Ergebnisse auswerten und bewerten;
+- – Messungen nicht elektrischer Größen mittels geeigneter Sensoren durchführen.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Lärmschutz und Messung von Geräuschemissionen; Onlineanalytik.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- – technische Berechnungen für ausgewählte Problemstellungen durchführen und die Ergebnisse bewerten;
+- – Auswertungen von Messergebnissen durchführen und validieren.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Spezielle technische Berechnungen aus dem Fachgebiet Umwelttechnik, statistische Auswertung von Versuchsergebnissen, Validierung von Verfahren.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Umweltanalytik
+- – technische Berechnungen für ausgewählte Problemstellungen durchführen und die Ergebnisse bewerten.
+**Lehrstoff:**
+Bereich Umweltanalytik:
+Umweltanalytische Problemlösungsstrategien (Probenahme, Aufschlussverfahren, Anreicherungs- und Trenntechniken, Methodenwahl).
+**B.1.3 Future Materials**
+**1. FUNKTIONALE MATERIALIEN UND SMART MATERIALS**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Medizintechnik
+- – Materialien für Medizinanwendungen beschreiben.
+Bereich Smart Materials
+- – Hybride Materialien beschreiben.
+**Lehrstoff:**
+Bereich Materialien der Medizintechnik:
+Eigenschaften, Aufbau und Einsatzgebiete von Materialien für Implantate (mechanische und optische Eigenschaften, Oberflächenbeschaffenheit; Beschichtungen); Biokompatibilität.
+Bereich Smart Materials:
+Eigenschaften, Aufbau und Beeinflussung von hybriden Materialien (Wechselwirkungen zwischen organischen und anorganischen Materialien; Sol-Gel-Prozesse).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Medizintechnik
+- – Materialien für Medizinwandungen mit biologischem Ursprung auswählen.
+Bereich Smart Materials
+- – Hybride Materialien auswählen.
+**Lehrstoff:**
+Bereich Materialien der Medizintechnik:
+Eigenschaften, Aufbau und Einsatzgebiete von Materialien biologischen Ursprungs (Prozesstechnik und Materialcharakterisierung).
+Bereich Smart Materials:
+Vergleich von hybriden Materialien (Kombinationsmaterialien aus synthetischen und biologischen Komponenten, bioaktive Funktionalisierung von Materialien).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Informationstechnologie
+- – Materialien für Anwendungen der Informationstechnologie auswählen und vergleichen.
+Bereich Smart Materials
+- – Materialien die mit der Umwelt interagieren beschreiben.
+**Lehrstoff:**
+Bereich Materialien der Informationstechnologie:
+Eigenschaften, Aufbau und Beeinflussung von Halbleitermaterialien (siliziumbasierende Halbleiterbauteile, organische Halbleiter (Organic Light Emitting Diode (OLED)).
+Bereich Smart Materials:
+Eigenschaften, Aufbau und Beeinflussung von funktionalen Ober- und Grenzflächen (funktionale Oberflächen und Filme, Beschichtungsverfahren (Physical Vapor Deposition (PVD), Chemical Vapor Deposition (CVD), Nasschemische Beschichtung, Galvanik, Halbleiterdotierung, Drucktechnik).
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Informationstechnologie
+- – Materialien für Anwendungen der Informationstechnologie analysieren.
+Bereich Smart Materials
+- – Materialien die mit der Umwelt interagieren analysieren.
+**Lehrstoff:**
+Bereich Materialien der Informationstechnologie:
+Anwendung von Halbleitermaterialien und Einsatz von smart Materials (Sensortechniken, transparente und biegsame Elektronikkomponenten, Piezomaterialien, Bauelemente).
+Bereich Smart Materials:
+Strukturierung und Funktionalisierung von Ober- und Grenzflächen (Mikro- und nanostrukturierte Materialien und Oberflächen: selbstorganisierte Oberflächenstrukturen, Oberflächenstrukturierung mittels Elektronenstrahl, Oberflächencharakterisierung).
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Medizintechnik
+- – den Einsatz von Materialien für Medizinwandungen beurteilen.
+Bereich Smart Materials
+- – neue Materialkategorien beschreiben.
+**Lehrstoff:**
+Bereich Materialien der Medizintechnik:
+Einsatzgebiete von Medizinanwendungen im Bereich Prothetik (Haltbarkeit, Verschleißmechanismen, (keramische) Beschichtungen, selbstheilende Materialien; Kombination von Sensorik und Aktorik).
+Bereich Smart Materials:
+Neue Materialkategorien (shape-memory und superelastische Materialien, nicht-Newtonsche Fluide, Metallschäume, super-hydrophobe Materialien, Meta-Materialien).
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Informationstechnologie
+- – Materialien mit Informationstechnologie zu intelligenten Materialien kombinieren.
+Bereich Smart Materials
+- – neue Materialkategorien beschreiben.
+**Lehrstoff:**
+Bereich Materialien der Informationstechnologie:
+Materialien in Kombination mit Informationstechnologie (Micro-electromechanical Systems (MEMS): Mikrosensoren, Mikroaktuatoren, Mikrostruktur und Mikroelektronik).
+Bereich Smart Materials:
+Neue Materialkategorien (Hochleistungskeramiken, Gläser, amorphe Metalle, carbon nanotubes, magnetokalorische Materialien, Superholz).
+**2. STRUKTURMATERIALIEN**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – Materialien für Mobilitätsanwendungen im Bereich Automobil beschreiben.
+Bereich Materialien für Life Style und Sport
+- – Materialien für Anwendungen im Sport beschreiben.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Eigenschaften, Aufbau und Beeinflussung von Strukturmaterialien für Automobilanwendungen (Karosserie).
+Bereich Materialien für Life Style und Sport:
+Eigenschaften, Aufbau und Beeinflussung von Strukturmaterialien für Sportanwendungen (Geeignete Werkstoffwahl zur Leistungsoptimierung im Spitzen- und Breitensport).
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – Materialien für Mobilitätsanwendungen im Bereich Automobil auswählen.
+Bereich Materialien für Life Style und Sport
+- – Materialien für Anwendungen im Sport auswählen.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Eigenschaften, Aufbau und Veredelung von Strukturmaterialien für Automobilanwendungen (Motor, Achsen, Wellen).
+Bereich Materialien für Life Style und Sport:
+Eigenschaften, Aufbau und Beeinflussung von Strukturmaterialien für Sportanwendungen (Verbundwerkstoffe, Strukturkeramiken).
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – Materialien für Mobilitätsanwendungen im schienengebundenen Bereich analysieren.
+Bereich Materialien der Energie- und Umwelttechnik
+- – Materialien für Anwendungen in der Energie- und Umwelttechnik beschreiben und vergleichen.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Eigenschaften, Aufbau und Beeinflussung von Strukturmaterialien für Anwendungen in der schienengebundenen Mobilität (Einsatz von Wärmebehandlungsverfahren für die Beeinflussung der mechanischen Eigenschaften).
+Bereich Materialien für Energie- und Umwelttechnik:
+Eigenschaften, Aufbau und Beeinflussung von Strukturmaterialien für Energie- und Umwelttechnikanwendungen im Bereich Energieerzeugung (nuklear, fossil, regenerativ); Korrosion.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – Materialien für Mobilitätsanwendungen im schienengebundenen Bereich analysieren (Schiene).
+Bereich Materialien der Energie- und Umwelttechnik
+- – Materialien für Anwendungen in der Energie- und Umwelttechnik analysieren.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Eigenschaften, Aufbau und Veredelung von Strukturmaterialien für Anwendungen in der schienengebundenen Mobilität (Einsatz von Oberflächenwärmebehandlungsverfahren für die Beeinflussung der mechanischen Eigenschaften).
+Bereich Materialien für Energie- und Umwelttechnik:
+Eigenschaften, Aufbau und Veredelung von Strukturmaterialien für Energie- und Umwelttechnikanwendungen im Bereich Energiewandlung (Gasturbinen, Verbrennungsmotoren, Brennstoffzellen, Thermoelektrika); Tribologie.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – den Einsatz von Materialien für Mobilitätsanwendungen im Bereich der Luft- und Raumfahrt beurteilen.
+Bereich Materialien der Energie- und Umwelttechnik
+- – den Einsatz von Materialien für Anwendungen in der Energie- und Umwelttechnik beurteilen.
+Bereich Materialien für Life Style und Sport
+- – Materialien für Anwendungen im Fashion-Bereich analysieren und vergleichen.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Einsatz von Strukturmaterialien für Anwendungen in der Luft- und Raumfahrt (Flugzeugtriebwerke, Flugzeugaufbau, Radaufhängungen).
+Bereich Materialien für Energie- und Umwelttechnik:
+Einsatz von Strukturmaterialien für Energie- und Umwelttechnikanwendungen im Bereich Energieverteilung (Stromleitung und Transformierung). Hochtemperaturanwendungen.
+Bereich Materialien für Life Style und Sport:
+Einsatz von Strukturmaterialien für Fashion-Anwendungen (Strukturmaterialien im Bergsport, Extremsport, Lauf- und Ballsport, Schwimmsport); Material Footprint.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Materialien der Mobilität
+- – den Einsatz von Materialien für Mobilitätsanwendungen im Bereich der Luft- und Raumfahrt beurteilen.
+Bereich Materialien der Energie- und Umwelttechnik
+- – den Einsatz von Materialien für Anwendungen in der Energie- und Umwelttechnik beurteilen.
+Bereich Materialien für Life Style und Sport
+- – Materialien für Anwendungen im Fashion-Bereich analysieren und vergleichen.
+**Lehrstoff:**
+Bereich Materialien der Mobilität:
+Einsatz der Strukturmaterialien für Anwendungen in der Luft- und Raumfahrt (Radaufhängungen, Satellitentechnik).
+Bereich Materialien für Energie- und Umwelttechnik:
+Einsatz von Strukturmaterialien für Energie- und Umwelttechnikanwendungen im Bereich Energiespeicherung und Energienutzung (Batterien, Superkondensatoren, Wärmedämmung, Beleuchtung); Material Footprint.
+Bereich Materialien für Life Style und Sport:
+Einsatz von Strukturmaterialien für Fashion-Anwendungen (Wearable Technology).
+**3. MATERIALCHARAKTERISIERUNG**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – die zerstörenden und physikalisch-technologischen Prüfverfahren erklären.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – die Grundlagen der Werkstoffprüfung von Werkstoffen erklären.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Zerstörende Werkstoffprüfung und physikalisch-technologische Prüfverfahren.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Grundlagen der Werkstoffprüfung.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – mechanische Prüfverfahren erklären.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – die zerstörungsfreien Prüfverfahren erklären.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Mechanische Prüfverfahren.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Wichtige zerstörungsfreie Werkstoffprüfungen.
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – chemische Prüfverfahren anwenden.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – bildgebende Analyseverfahren anwenden.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Mechanische Prüfverfahren; chemische Analyseverfahren.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Bildgebende Verfahren.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – spezielle Werkstoffprüfungen erklären.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – die Methoden der Versuchsplanung, Versuchsdurchführung und Versuchsauswertung in der Werkstoffentwicklung anwenden.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Spezielle Werkstoffprüfungen.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Design of Experiments, Werkstoffentwicklung.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – die Vorgangsweise bei der Schadensanalytik beschreiben.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – die Werkstoffauswahl durchführen und moderne Methoden der Werkstoffentwicklung anwenden.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Schadensanalytik.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Werkstoffauswahl, Simulation und KI im Werkstoffbereich.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich zerstörende Werkstoffprüfung
+- – eine Schadensanalyse durchführen.
+Bereich zerstörungsfreie Werkstoffprüfung
+- – einen Werkstoff anhand eines Anforderungsprofils auswählen.
+**Lehrstoff:**
+Bereich zerstörende Werkstoffprüfung:
+Schadensanalytik.
+Bereich zerstörungsfreie Werkstoffprüfung:
+Werkstoffauswahl.
+**C. Verbindliche Übungen**
+**SOZIALE UND PERSONALE KOMPETENZ**
+Siehe Anlage 1.
+**D. Pflichtpraktikum**
+Siehe Anlage 1.
+**Freigegenstände, Unverbindliche Übung, Förderunterricht**
+**E. Freigegenstände**
+Siehe Anlage 1 und weiters:
+**6. WISSENSCHAFTLICHES ARBEITEN**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfassen einer wissenschaftlichen Arbeit
+- – die Vorgehensweise beim Verfassen einer wissenschaftlichen Arbeit erklären.
+**Lehrstoff:**
+Bereich Verfassen einer wissenschaftlichen Arbeit:
+Aufbau einer Arbeit, Themeneingrenzung und Arbeitsplanung.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Literaturrecherche
+- – eine Literaturrecherche durchführen und korrekt zitieren.
+**Lehrstoff:**
+Bereich Literaturrecherche:
+Literaturrecherche, Gliederung und Verständlichkeit von Text, Quellennachweise und Zitierregeln.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfassen einer wissenschaftlichen Arbeit
+- – ein Thema strukturiert darstellen und eine Forschungsfrage formulieren;
+- – wissenschaftlich argumentieren.
+**Lehrstoff:**
+Bereich Verfassen einer wissenschaftlichen Arbeit:
+Strukturierung einer wissenschaftlichen Arbeit; wissenschaftliche Argumentation und Erkenntnisgewinn.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Verfassen einer wissenschaftlichen Arbeit
+- – Informationen gegliedert zu einer wissenschaftlichen Arbeit zusammenstellen.
+**Lehrstoff:**
+Bereich Verfassen einer wissenschaftlichen Arbeit:
+Datendarstellung; Interpretation und Schlussfolgerungen; Umsetzung in einem Textverarbeitungsprogramm, formale Richtlinien.
+**F. Unverbindliche Übung**
+**BEWEGUNG UND SPORT**
+Siehe BGBl. Nr. 37/1989 idgF.
+**G. Förderunterricht**
+Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
+Siehe Anlage 1.
+**2. RELIGION**
 Siehe Abschnitt VI.
 **3. WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNG**
 Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII. Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
