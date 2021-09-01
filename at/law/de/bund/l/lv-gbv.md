@@ -34,14 +34,13 @@ language_status: "official"
 - 5. Freie Gewinne: Gewinne, die als freier Teil der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 144 Abs. 3 Posten D.V. VAG 2016) geführt werden, für die noch keine Festlegung oder Erklärung erfolgt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175023","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40237198","since":"2021-09-01","amended_by":"BGBl. II Nr. 355/2021"} -->
 
 **Mindestgewinnbeteiligung**
-§ 3. (1) Die Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) zuzüglich allfälliger Direktgutschriften haben in jedem Geschäftsjahr mindestens 85% der Mindestbemessungsgrundlage gemäß § 4 zu betragen.
-(2) Auf die Mindestgewinnbeteiligung gemäß Abs. 1 können Überdotierungen aus früheren Geschäftsjahren angerechnet werden. Der anrechnungsfähige Betrag ergibt sich aus der wie folgt gekürzten Überdotierung: Die Kürzung hat für jedes auf die Überdotierung folgende Geschäftsjahr 10% der Überdotierung zu betragen; ferner sind alle bereits erfolgten Anrechnungen aus Vorjahren abzuziehen. Überdotierungen sind in der zeitlichen Reihenfolge, von der Ältesten beginnend, der ihnen zugrunde liegenden Aufwendungen bis zur Höhe ihrer Anrechnungsfähigkeit anzurechnen.
+§ 3. Die Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) zuzüglich allfälliger Direktgutschriften haben in jedem Geschäftsjahr mindestens 85% der Mindestbemessungsgrundlage gemäß § 4 zu betragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40187626","since":"2016-11-17","amended_by":"BGBl. II Nr. 322/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40237199","since":"2021-09-01","amended_by":"BGBl. II Nr. 355/2021"} -->
 
 **Mindestbemessungsgrundlage**
 § 4. (1) Die Mindestbemessungsgrundlage bestimmt sich aus den folgenden Posten und ist zu jedem Bilanzstichtag zu ermitteln:
@@ -60,16 +59,24 @@ language_status: "official"
 | 13. | + | Auflösung der Risikorücklage gemäß § 143 VAG 2016 (§146 Abs. 5 Posten IV.13.a. VAG 2016); |
 | 14. | – | Zuweisung an die Risikorücklage gemäß § 143 VAG 2016 (§ 146 Abs. 5 Posten IV.14.a. VAG 2016); |
 | 15. | – | Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß Abs. 3 Z 3; |
-| 16. | + | Erträge aus der Auflösung der Zinszusatzrückstellung gemäß § 3 Abs. 6 VU-HZV. |
-(2) Die Höhe der Mindestbemessungsgrundlage im Sinne des § 92 Abs. 4 VAG 2016 ist das Maximum aus der Summe der Posten gemäß Abs. 1 Z 1 bis 16 und dem Posten gemäß Abs. 1 Z 16.
+| 16. | + | Erträge aus der Auflösung der Zinszusatzrückstellung gemäß § 3 Abs. 6 VU-HZV; |
+| 17. | – | Anrechnung von Überdotierungen oder negativen Mindestbemessungsgrundlagen aus früheren Geschäftsjahren gemäß Abs. 6. |
+(2) Die Höhe der Mindestbemessungsgrundlage im Sinne des § 92 Abs. 4 VAG 2016 ist das Maximum aus der Summe der Posten gemäß Abs. 1 Z 1 bis 17 und dem Posten gemäß Abs. 1 Z 16.
 (3) In der Berechnung gemäß Abs. 1 und 2 sind zu berücksichtigen:
 - 1. die Posten gemäß Abs. 1 Z 2 und Z 3 im Verhältnis des mittleren Deckungserfordernisses des Geschäftsjahres der Lebensversicherungsverträge gemäß § 1 abzüglich des nicht gemäß Z 3 finanzierten Anteils der Zinszusatzrückstellung zu den mittleren gesamten Kapitalanlagen (§ 144 Abs. 2 Posten B. VAG 2016) und laufenden Guthaben bei Kreditinstituten, Schecks und Kassenbestand (§ 144 Abs. 2 Posten F.II. VAG 2016) des Geschäftsjahres;
 - 2. alle anderen Posten gemäß Abs. 1 nur insoweit, als sie auf Lebensversicherungsverträge gemäß § 1 entfallen; Erträge und Aufwendungen, die nicht direkt zuordenbar sind, sind möglichst verursachungsgerecht mit Hilfe geeigneter Schlüssel auf diese aufzuteilen.
-- 3. Für die Dotierung der Zinszusatzrückstellung gemäß § 3 VU-HZV kann bei der Ermittlung der Mindestbemessungsgrundlage gemäß Abs. 1 Z 15 ein Betrag abgezogen werden, der nicht höher ist als das Minimum von 0,3% des mittleren Deckungserfordernisses des Geschäftsjahres der Lebensversicherungsverträge gemäß § 1 und der Hälfte der Differenz der Soll-Werte der Zinszusatzrückstellung gemäß § 3 VU-HZV vom aktuellen Bilanzstichtag zum vorherigen Bilanzstichtag. Der Betrag des Postens gemäß Abs. 1 Z 15 ist mit der Summe der Posten gemäß Abs. 1 Z 1 bis 14 nach oben begrenzt.
+- 3. Für die Dotierung der Zinszusatzrückstellung gemäß § 3 VU-HZV kann bei der Ermittlung der Mindestbemessungsgrundlage gemäß Abs. 1 Z 15 ein Betrag abgezogen werden, der nicht höher ist als das Minimum von 0,3% des mittleren Deckungserfordernisses des Geschäftsjahres der Lebensversicherungsverträge gemäß § 1 und der Hälfte der Differenz der Soll-Werte der Zinszusatzrückstellung gemäß § 3 VU-HZV vom aktuellen Bilanzstichtag zum vorherigen Bilanzstichtag. Der Betrag des Postens gemäß Abs. 1 Z 15 ist mit der Summe der Posten gemäß Abs. 1 Z 1 bis 14 nach oben begrenzt oder Null, wenn diese Summe negativ ist.
 (4) In der Berechnung gemäß Abs. 1 und 2 sind nicht zu berücksichtigen:
 - 1. Steuern vom Einkommen und vom Ertrag (§ 146 Abs. 5 Posten IV.11. VAG 2016), soweit sie auf die Dotierung oder Auflösung der Zinszusatzrückstellung gemäß § 3 VU-HZV entfallen;
 - 2. der Aufwand oder Ertrag aus der Veränderung bilanzierter latenter Steuern.
 (5) Wird die Höhe der vom Versicherungsunternehmen für den Vertragsabschluss und die Verwaltung des Versicherungsvertrags dem Versicherungsnehmer in Rechnung gestellten Kosten mit dem Versicherungsnehmer vertraglich vereinbart, dann sind für diese Versicherungsverträge die Teile der Posten in Abs. 1, die auf die geschäftsplanmäßig verrechneten Kosten und auf die verursachungsgerecht mit den Verträgen verbundenen Aufwendungen entfallen, bei der Ermittlung der Mindestbemessungsgrundlage nicht anzusetzen.
+(6) Bei der Ermittlung der Mindestbemessungsgrundlage gemäß Abs. 1 und 2 können Überdotierungen oder negative Mindestbemessungsgrundlagen aus früheren Geschäftsjahren im Posten gemäß Abs. 1 Z 17 angerechnet werden. Der ungekürzte anrechnungsfähige Betrag aus einem früheren Geschäftsjahr ergibt sich aus der positiven Differenz der abgeleiteten Bemessungsgrundlage und der Summe der Posten gemäß Abs. 1 Z 1 bis 16. Die abgeleitete Bemessungsgrundlage ergibt sich aus der durch 0,85 dividierten Summe der Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) und allfälliger Direktgutschriften. Anrechnungen von negativen Mindestbemessungsgrundlagenteilen, die sich aus der Summe der Posten gemäß Abs. 1 Z 1 bis 14 ergeben, dürfen erst berücksichtigt werden, wenn sie nach dem Bilanzstichtag 31. Dezember 2020 entstanden sind.
+Bezogen auf den jeweiligen Bilanzstichtag ergibt sich daraus folgende Formel:
+A = Max( 0 ; B / 0,85 - C), wobei gilt:
+- A: Ungekürzter anrechnungsfähiger Betrag aus Überdotierung und negativer Mindestbemessungsgrundlagen;
+- B: Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) inklusive allfälliger Direktgutschriften;
+- C: Summe der Posten gemäß Abs. 1 Z 1 bis 16; für einen Bilanzstichtag vor dem 31. Dezember 2021 ist der Teil der Summe mit den Posten gemäß Abs. 1 Z 1 bis 14, sofern er negativ ist, mit Null anzusetzen.
+Der ungekürzte anrechnungsfähige Betrag A aus einem früheren Geschäftsjahr ist dann für jeden folgenden Bilanzstichtag um 10% des ursprünglichen Wertes zu kürzen. Ferner sind alle bereits erfolgten Anrechnungen aus diesem Geschäftsjahr abzuziehen. Die gekürzten anrechnungsfähigen Beträge sind in ihrer zeitlichen Reihenfolge, mit dem ältesten beginnend, anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40175025","since":"2016-01-01"} -->
