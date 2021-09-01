@@ -85,7 +85,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (8) Jeder Schulversuch ist vom Bundesministerium für Bildung, Wissenschaft und Forschung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40237217","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40237218","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Begriffsbestimmungen**
 § 7. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -206,19 +206,21 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 § 15. Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40228138","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **§ 16. Unterricht und Lehreinrichtungen**
 (1) Der Unterricht an höheren land- und forstwirtschaftlichen Lehranstalten besteht aus einem allgemeinbildenden Unterricht und einem Fachunterricht. Letzterer gliedert sich in einen theoretischen und soweit ihn die Bildungs- und Lehraufgaben erforderlich machen einen praktischen Unterricht.
 (2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
+(3) Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40212011","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40228139","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
 
 **§ 17. Lehrpläne**
 (1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport;
-- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
+- b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände;
+- c) Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
 (3) Für körperbehinderte und sinnesbehinderte Schülerinnen und Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der höheren land- und forstwirtschaftlichen Lehranstalt Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 SchUG das Auslangen gefunden wird.
 
