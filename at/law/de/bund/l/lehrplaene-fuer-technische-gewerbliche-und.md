@@ -154,7 +154,7 @@ Im Bereich Tabellenkalkulation können Absolventinnen und Absolventen mit geeign
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der technischen, gewerblichen und kunstgewerblichen Berufe, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittmöglichkeiten zwischen Schulen sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zu nehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ sowie „Bewegung und Sport“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- und Lehraufgaben im Bereich der fachpraktischen und fachtheoretischen Pflichtgegenstände Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorzunehmen.
@@ -278,6 +278,118 @@ l) Alevitischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände**
+**ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+1. Klasse (1. und 2. Semester):
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft;
+Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+2. Klasse:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+3. Klasse:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports;
+Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Technik**
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+4. Klasse- Kompetenzmodul 7:
+7. Semester:
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+**Vertiefung**
+Festigung und Vertiefung der Anwendungsbereiche der vorangehenden Schulstufen.
+8. Semester (nur in der 4-jährigen Fachschule):
+**Vertiefung**
+Festigung und Vertiefung der Anwendungsbereiche der vorangehenden Schulstufen.
 **DEUTSCH UND KOMMUNIKATION**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -588,16 +700,18 @@ Politische Bildung (Auswirkungen globaler Trends auf die individuelle Lebens- un
 **BEWEGUNG UND SPORT**
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 **ANGEWANDTE MATHEMATIK**
-1. Klasse (1. und 2. Semester):
-**Bildungs- und Lehraufgabe**
+**1. Klasse (1. und 2. Semester):**
+**Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Zahlen und Maße
-- – mit natürlichen, ganzen und rationalen Zahlen rechnen;
-- – Zahlen in Gleitkommaform angeben und mit Zehnerpotenzen rechnen;
+- – mit reellen Zahlen rechnen;
+- – Zahlen in Gleitkommadarstellung angeben und mit Zehnerpotenzen rechnen;
 - – Zahlen auf die maßgebende Stelle runden;
+- – die Potenzgesetze verstehen;
 - – Maßzahlen mit Einheiten darstellen und mithilfe von Zehnerpotenzen in andere Einheiten umrechnen;
-- – lineare Zusammenhänge zwischen Größen erkennen und anwenden;
 - – Prozentrechnungen verstehen und anwenden.
+Bereich Funktionale Zusammenhänge
+- – lineare Zusammenhänge zwischen Größen erkennen und anwenden.
 Bereich Algebra und Geometrie
 - – Sachverhalte in Form von Termen darstellen;
 - – Terme gemäß den Gesetzen der Algebra umformen;
@@ -606,74 +720,78 @@ Bereich Algebra und Geometrie
 - – die Winkelfunktionen Sinus, Cosinus und Tangens als Seitenverhältnisse in einem rechtwinkligen Dreieck verstehen und anwenden.
 **Lehrstoff:**
 Bereich Zahlen und Maße:
-Natürliche und ganze Zahlen, Rechnen mit Brüchen, Darstellungen rationaler Zahlen (Dezimalform oder Bruch), Potenzen und Wurzeln, Überschlagsrechnungen, direkte und indirekte Proportionalität, Prozentrechnungen.
+Natürliche und ganze Zahlen, Rechnen mit Brüchen, Darstellungen rationaler Zahlen (Dezimalform oder Bruch), Potenzen und Wurzeln, Wurzeln als Potenzen mit rationalen Hochzahlen, Fixkommadarstellung, Gleitkommadarstellung, Einheiten, Überschlagsrechnungen, Prozentrechnungen.
+Bereich Funktionale Zusammenhänge:
+Direkte und indirekte Proportionalität.
 Bereich Algebra und Geometrie:
-Terme (Monome, Binome, Bruchterme), Rechengesetze, lineare Gleichungen in einer Variablen, Textgleichungen, Sätze im rechtwinkligen Dreieck, Ähnlichkeit (Strahlensätze), Trigonometrie des rechtwinkligen Dreiecks.
+Terme (Monome, Binome, Bruchterme, Rechengesetze), lineare Gleichungen in einer Variablen, Textgleichungen, Sätze im rechtwinkligen Dreieck, Ähnlichkeit (Strahlensätze), Trigonometrie des rechtwinkligen Dreiecks.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Funktionale Zusammenhänge
-- – das rechtwinklige Koordinatensystem zur Darstellung von Punkten und Geraden benutzen;
-- – lineare Zusammenhänge als Funktion und in graphischer Form darstellen;
+- – Lineare Funktionen durch Funktionsgleichungen, Wertetabellen und grafisch im rechtwinkligen Koordinatensystem darstellen;
 - – den Zusammenhang zwischen einer linearen Funktion und einer Geraden in einem rechtwinkligen Koordinatensystem erklären;
 - – lineare Zusammenhänge erkennen und die passende Funktion aufstellen;
-- – Kreisfunktionen erklären und interpretieren.
+- – Trigonometrische Funktionen anhand des Einheitskreises erklären und interpretieren.
 Bereich Algebra und Geometrie
 - – lineare Gleichungssysteme in 2 Variablen aus gegebenen Textvorgaben erstellen und lösen;
 - – Seiten und Winkeln in schiefwinkligen Dreiecken mithilfe des Sinus- bzw. Kosinussatzes berechnen.
 **Lehrstoff:**
 Bereich Funktionale Zusammenhänge:
-Das kartesische (rechtwinklige) Koordinatensystem, die lineare Funktion, Darstellungen der linearen Funktion, Kreisfunktionen, Anwendungen auf fachbezogene Sachverhalte.
+Kartesisches (rechtwinkliges) Koordinatensystem, lineare Funktion, Darstellungen der linearen Funktion, Trigonometrische Funktionen, Anwendungen auf fachbezogene Sachverhalte.
 Bereich Algebra und Geometrie:
-Lineare Gleichungen in zwei Variablen, Lösungsverfahren, Lösungsfälle, graphisches Lösungsverfahren, Trigonometrie des schiefwinkligen Dreiecks.
+Lineare Gleichungen in zwei Variablen, Lösungsverfahren, Lösungsfälle, graphisches Lösungsverfahren, Trigonometrie des schiefwinkligen Dreiecks, Anwendungen auf fachbezogene Sachverhalte.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Zahlen und Maße
+- – Zahlenmenge der komplexen Zahlen erkennen und deren Elemente in der Gauß'schen Zahlenebene darstellen und interpretieren und einfache Rechnungen durchführen.
 Bereich Funktionale Zusammenhänge
-- – die quadratische Funktion graphisch in einem rechtwinkligen Koordinatensystem darstellen und die Begriffe Scheitel, Steigung und Krümmung interpretieren;
+- – die quadratische Funktion graphisch in einem rechtwinkligen Koordinatensystem darstellen und die Begriffe Scheitelpunkt und Monotonieverhalten interpretieren;
 - – quadratische Zusammenhänge erkennen und als Funktion darstellen.
 Bereich Algebra und Geometrie
-- – quadratische Gleichungen erkennen, lösen und den Lösungsfall angeben;
+- – quadratische Gleichungen erkennen und lösen;
 - – den Zusammenhang zwischen den Lösungen und der quadratischen Gleichung erklären;
 - – quadratische Gleichungen in ihrem Fachgebiet anwenden;
-- – Länge, Flächen und Rauminhalte von Körpern berechnen.
+- – Umfang und Flächeninhalt von geometrischen Figuren; Oberfläche und Rauminhalt von geometrischen Körpern berechnen.
 **Lehrstoff:**
+Bereich Zahlen und Maße:
+Komplexe Zahlen:
+Darstellung; Grundrechnungsarten.
 Bereich Funktionale Zusammenhänge:
-Quadratische Funktionen, graphische Darstellung, Bestimmung des Scheitels und der Streckung.
+Quadratische Funktionen (graphische Darstellung, Bestimmung des Scheitels sowie der Streckung und Verschiebung längs x-Achse und y-Achse).
 Bereich Algebra und Geometrie:
-Quadratische Gleichungen (Lösungsfälle inkl. komplexe Lösungen, graphische Lösung), ebene Figuren (Quadrat, Rechteck, Parallelogramm, Raute, Deltoid, Trapez), Körper (Würfel, Quader, Pyramide, Zylinder, Kegel, Kugel).
+Quadratische Gleichungen (Lösungsfälle inkl. komplexe Lösungen, graphische Lösung), ebene Figuren (Quadrat, Rechteck, Parallelogramm, Raute, Deltoid, Trapez, Kreis), Körper (Würfel, Quader, Pyramide, Zylinder, Kegel, Kugel).
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Funktionale Zusammenhänge
-- – lineares Wachstum erkennen und beschreiben;
-- – exponentielles Wachstum erkennen und beschreiben;
-- – den Begriff des Logarithmus verstehen und anwenden.
+- – lineare Entwicklungen erkennen, beschreiben und berechnen;
+- – exponentielle Entwicklungen erkennen und beschreiben;
+- – den Begriff des Logarithmus verstehen.
 **Lehrstoff:**
 Bereich Funktionale Zusammenhänge:
-Prozentuelle Zunahme und Abnahme, Potenzen mit rationalen Hochzahlen, die Exponentialfunktion, der Logarithmus.
+Prozentuelle Zunahme und Abnahme, Exponentialfunktion, Logarithmus.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Algebra und Geometrie
 - – Vektoren verstehen und mit ihnen rechnen;
-- – Linearkombinationen von Vektoren erkennen und erstellen;
-- – das skalare und das vektorielle Produkt interpretieren und anwenden.
+- – Linearkombinationen von Vektoren erkennen und erstellen.
 Bereich Stochastik
 - – erhobene Daten aufbereiten und in statistischen Diagrammen darstellen;
 - – Kenngrößen von Daten berechnen und interpretieren.
 **Lehrstoff:**
 Bereich Algebra und Geometrie:
-Vektoren in der Ebene und im Raum, das skalare und das vektorielle Produkt, Anwendungen aus dem Fachgebiet.
+Rechnen mit Vektoren unter Berücksichtigung der Anforderungen des Fachgebiets.
 Bereich Stochastik:
-Statistische Diagramme (Histogramme, Boxplot), Kenngrößen statistischer Daten.
+Statistische Diagramme, Kenngrößen statistischer Daten.
 In allen Klassen:
-Anwendungen aus dem Fachgebiet, Gebrauch der in der Praxis üblichen Rechenhilfsmittel.
+Anwendungen aus dem Fachgebiet, zeitgemäße Rechenhilfen einsetzen.
 Schularbeiten:
-1.-3. Klasse: eine bis zwei Schularbeit/en pro Semester, bei Bedarf auch zweistündig.
-**NATURWISSENSCHAFTLICHE GRUNDLAGEN**
+**1.-3. Klasse: eine bis zwei Schularbeit/en pro Semester, bei Bedarf auch zweistündig.NATURWISSENSCHAFTLICHE GRUNDLAGEN**
 1. Klasse (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -868,35 +986,30 @@ Informelle Gespräche und formelle Besprechungen und Diskussionen, Präsentation
 Schriftliche Textsorten und -formate:
 Beschreibungen von Produkten und Arbeitsprozessen, Berichte, Vertiefung des formellen Schriftverkehrs.
 **ANGEWANDTE MATHEMATIK**
-4. Klasse – Kompetenzmodul 7:
-7. Semester:
+4. Klasse:
+7. Semester– Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe aller Bereiche:**
+Die Schülerinnen und Schüler können
+- – Ergebnisse aus quantitativen Aufgabenstellungen auf dem jeweiligen Wissensstand ermitteln;
+- – Berechnungen mit zeitgemäßer Technologie durchführen;
+- – mathematische Methoden und Verfahren wiederholen sowie anwendungsbezogene Kompetenzen festigen.
+**Lehrstoff aller Bereiche:**
+Anwendungen aus dem jeweiligen Fachgebiet auch unter Verwendung zeitgemäßer Technologie der Kompetenzmodule 1 bis 6.
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Zahlen und Maße
-- – mit reellen Zahlen rechnen;
-- – unterschiedliche Darstellungsformen interpretieren und anwenden.
 Bereich Algebra und Geometrie
 - – Terme interpretieren und die Mengenbegriffe Grundmenge, Definitionsmenge und Wertemenge auf Terme anwenden;
 - – die Winkelfunktionen auf die Berechnung von geometrischen Figuren anwenden;
 - – lineare und quadratische Gleichungen lösen und die Lösungsfälle interpretieren;
 - – Gleichungen höheren Grades mithilfe von Technologie lösen.
 Bereich Funktionale Zusammenhänge
-- – funktionale Zusammenhänge erkennen, eine Funktion aufstellen und deren Gültigkeit überprüfen;
-- – Kreisfunktionen darstellen und miteinander verknüpfen.
-Bereich Analysis
-- – den Differentialquotienten als Grenzwert des Differenzenquotienten interpretieren;
-- – lineare Näherungen von Funktionen verstehen und erstellen;
-- – den Begriff der Ableitung als Steigung der Tangente interpretieren;
-- – das Integral als Fläche unter einer Kurve interpretieren.
+- – funktionale Zusammenhänge erkennen und interpretieren sowie lineare Funktionen aufstellen.
 **Lehrstoff:**
-Bereich Zahlen und Maße:
-Rechnen in der Menge der reellen Zahlen, Potenzen und Wurzeln.
 Bereich Algebra und Geometrie:
 Polynome, Bruchterme, Winkelfunktionen, lineare Gleichungen, quadratische Gleichungen, Gleichungen höheren Grades.
 Bereich Funktionale Zusammenhänge:
-Lineare Funktionen, quadratische Funktionen, Potenzfunktionen, Exponentialfunktionen, Kreisfunktionen.
-Bereich Analysis:
-Differenzen-, Differentialquotient, Ableitungsregeln, Kurvenuntersuchungen, Integrationsregeln, Anwendungen der Integralrechnung.
+Lineare Funktionen, quadratische Funktionen, Polynomfunktionen, Potenzfunktionen, Exponentialfunktionen, Logarithmusfunktionen, trigonometrische Funktionen.
+Schularbeiten im Bereich Angewandter Mathematik: eine Schularbeit, bei Bedarf mehrstündig.
 **Verbindliche Übung**
 **SOZIALE UND PERSONALE KOMPETENZ**
 1. Klasse (1. und 2. Semester):
@@ -1302,9 +1415,9 @@ Die Schülerin/der Schüler
 Kompetenzbereich Rechtschreibung
 Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prinzipien innerhalb ihres/seines produktiven Wortschatzes.
 Die Schülerin/der Schüler
-  - – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
-  - – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
-  - – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
 Überfachliche Kompetenzen
 Lernbereich 3:
 Sprachlernkompetenz (Sprachlernstrategien)
@@ -3196,7 +3309,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -3206,21 +3319,23 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | 8. | Angewandte Informatik | 2 | 2 | – | – | – | – | – | 4 | (I) |
 | B. | Fachpraxis und Fachtheorie |
 | 1. | Unternehmensführung | – | – | 2 | 2 | 2 | 2 | 1 | 9 | II |
-| 2. | Design2 3 | – | – | 2 (1) | 2 (1) | 4 (1) | 4 (1) | 3 (1) | 15 | III bzw. I |
-| 3. | Technologie-Flachglas |
-| 3.a | Technologie–Flachglas – Atelier und Produktion | 11 | 11 | 12 | 12 | 12 | 12 | 3 | 73 | IV |
-| 3.b | Technologie-Flachglas | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | I |
-| 4. | Technisches Zeichnen und Darstellende Geometrie2 | 2 | 2 | 2 | 2 | – | – | – | 8 | (II) |
-| 5. | Entwurf2 | 4 | 4 | 4 | 4 | 5 | 5 | 2 | 28 | (I) |
-| 6. | Kunstgeschichte und Designtheorie | – | – | 1 | 1 | 2 | 2 | 1 | 7 | (III) |
-| 7. | Betriebstechnik und Projekte | – | – | – | – | – | – | 1 | 1 | (I) |
-| 8. | Betriebspraxis | – | – | – | – | – | – | 20 | 20 | IV |
+| 2. | Design3 4 | – | – | 2 (1) | 2 (1) | 4 (1) | 4 (1) | 3 (1) | 15 | III bzw. I |
+| 3. | Grundlagen Technologie |
+| 3.a | Grundlagen Technologie – Atelier und Produktion | 11 | 11 | - | - | - | - | - | 22 | IV |
+| 3.b | Grundlagen Technologie – | 2 | 2 | - | - | - | - | - | 4 | I |
+| 4. | Technologie-Flachglas |
+| 4.a | Technologie-Flachglas – Atelier und Produktion | - | - | 12 | 12 | 12 | 12 | 3 | 51 | IV |
+| 4.b | Technologie-Flachglas | - | - | 2 | 2 | 2 | 2 | 1 | 9 | I |
+| 5. | Technisches Zeichnen und Darstellende Geometrie3 | 2 | 2 | 2 | 2 | – | – | – | 8 | (II) |
+| 6. | Entwurf3 | 4 | 4 | 4 | 4 | 5 | 5 | 2 | 28 | (I) |
+| 7. | Kunstgeschichte und Designtheorie | – | – | 1 | 1 | 2 | 2 | 1 | 7 | (III) |
+| 8. | Betriebstechnik und Projekte | – | – | – | – | – | – | 1 | 1 | (I) |
+| 9. | Betriebspraxis | – | – | – | – | – | – | 20 | 20 | IV |
 | C. | Verbindliche Übung |
-| 1. | Soziale und personale Kompetenz4 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
-| Gesamtsemesterwochenstundenzahl | 37 | 37 | 38 | 38 | 37 | 37 | 36 | 260 |
+| 1. | Soziale und personale Kompetenz5 | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
+| Gesamtsemesterwochen-stundenzahl | 37 | 37 | 38 | 38 | 37 | 37 | 36 | 260 |
 | D. | Pflichtpraktikum | mindestens 4 Wochen in der unterrichtsfreien Zeit vor Eintritt in die 4. Klasse |
-| Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semesterwochenstunden |
-| Lehrverpflichtungsgruppe |
+| Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semesterwochenstunden | Lehrverpflichtungsgruppe |
 | Klasse |
 | 1. | 2. | 3. | 4. |
 | Semester |
@@ -3233,31 +3348,30 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | F. | Unverbindliche Übungen |
 | 1. | Bewegung und Sport | 1 | 1 | 1 | 1 | 1 | 1 | 1 | (IVa) |
 | 2. | Sprachtraining Deutsch | 2 | 2 | 2 | 2 | – | – | – | II |
-| G. | Förderunterricht5 |
+| G. | Förderunterricht6 |
 | 1. | Deutsch und Kommunikation |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-_____________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
-2 Mit Übungen.
-3 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden.
-4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
-5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
+3 Mit Übungen.
+4 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden.
+5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
+6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
 | Gesamtsemesterwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übungen4 |
-______________________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der 3,5-jährigen Fachschule für Glastechnik und Gestaltung; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
 2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Semesterwochenstunden der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergeben sich aus der Differenz zur Gesamtsemesterwochenstundenzahl.
 3 Die Gesamtsemesterwochenstundenzahl entspricht jener des jeweiligen Semesters gemäß der Stundentafel der 3,5-jährigen Fachschule für Glastechnik und Gestaltung.
 4 Wie Stundentafel der 3,5-jährigen Fachschule für Glastechnik und Gestaltung.
 **LEHRPLAN DER FACHSCHULE FÜR GLASTECHNIK UND GESTALTUNG**
-**I.2 Stundentafel1 der 4–jährigen Fachschule mit Ausbildungsschwerpunkten2**
+**I.2 Stundentafel1 der 4-jährigen Fachschule mit Ausbildungsschwerpunkten2**
 (Gesamtsemesterwochenstundenzahl und Semesterwochenstunden der einzelnen Unterrichtsgegenstände)
 | Pflichtgegenstände, Verbindliche Übung | Semesterwochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Klasse |
@@ -3265,7 +3379,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik3 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -3275,20 +3389,20 @@ ______________________________
 | 8. | Angewandte Informatik | 2 | 2 | – | – | – | – | – | – | 4 | (I) |
 | B. | Fachpraxis und Fachtheorie |
 | 1. | Unternehmensführung | – | – | 2 | 2 | 2 | 2 | 1 | 1 | 10 | II |
-| 2. | Design 3 4 | – | – | 2 (1) | 2 (1) | 4 (1) | 4 (1) | 3 (1) | 3 (1) | 18 | III bzw. I |
-| 3. | Technologie |
-| 3.a | Technologie – Atelier und Produktion | 11 | 11 | – | – | – | – | – | – | 22 | IV |
-| 3.b | Technologie | 2 | 2 | 1 | 1 | 1 | 1 | – | 1 | 4 | (I) |
-| 4. | Technisches Zeichnen und Darstellende Geometrie3 | 2 | 2 | 2 | 2 | – | – | – | – | 8 | (II) |
-| 5. | Entwurf3 | 4 | 4 | 4 | 4 | 6 | 6 | 2 | 4 | 34 | (I) |
+| 2. | Design4 5 | – | – | 2 (1) | 2 (1) | 4 (1) | 4 (1) | 2 (1) | 4 (1) | 18 | III bzw. I |
+| 3. | Grundlagen Technologie |
+| 3.a | Grundlagen Technologie – Atelier und Produktion | 11 | 11 | – | – | – | – | – | – | 22 | IV |
+| 3.b | Grundlagen Technologie | 2 | 2 | - | - | - | - | – | - | 4 | (I) |
+| 4. | Technisches Zeichnen und Darstellende Geometrie4 | 2 | 2 | 2 | 2 | – | – | – | – | 8 | (II) |
+| 5. | Entwurf 4 | 4 | 4 | 4 | 4 | 6 | 6 | 2 | 4 | 34 | (I) |
 | 6. | Kunstgeschichte und Designtheorie | – | – | 1 | 1 | 2 | 2 | 1 | 2 | 9 | (III) |
 | 7. | Betriebstechnik und Projekte | – | – | – | – | – | – | 1 | – | 1 | (I) |
-| Pflichtgegenstände der Ausbildungsschwerpunkte B.1 – B.3 | – | – | 13 | 13 | 13 | 13 | 6 | 16 | 74 | I bzw. IV |
-| A./B. | Alternative Pflichtgegenstände5 |
+| Pflichtgegenstände der Ausbildungsschwerpunkte B.1 – B.3 | – | – | 14 | 14 | 14 | 14 | 7 | 16 | 79 | I bzw. IV |
+| A./B. | Alternative Pflichtgegenstände6 |
 | 1.1 | Vertiefung Allgemeinbildung | – | – | – | – | – | – | 20 | – | 20 | I |
 | 1.2 | Betriebspraxis | – | – | – | – | – | – | 20 | – | 20 | IV |
 | C. | Verbindliche Übung |
-| 1. | Soziale und personale Kompetenz6 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | – | 4 | III |
+| 1. | Soziale und personale Kompetenz7 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | – | 4 | III |
 | Gesamtsemesterwochen-stundenzahl | 37 | 37 | 38 | 38 | 38 | 38 | 38 | 32 | 296 |
 | B. | Pflichtgegenstände der Schwerpunktsetzungen | Semesterwochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Klasse |
@@ -3298,15 +3412,15 @@ ______________________________
 | B.1 | Hohlglas und Gestaltung |
 | 1.1 | Technologie-Hohlglas |
 | 1.1a | Technologie-Hohlglas – Atelier und Produktion | – | – | 12 | 12 | 12 | 12 | 5 | 14 | 67 | IV |
-| 1.1b | Technologie-Hohlglas | – | – | 1 | 1 | 1 | 1 | 1 | 2 | 7 | I |
+| 1.1b | Technologie-Hohlglas | – | – | 2 | 2 | 2 | 2 | 2 | 2 | 12 | I |
 | B.2 | Flachglas und Gestaltung |
 | 2.1 | Technologie-Flachglas |
 | 2.1a | Technologie-Flachglas – Atelier und Produktion | – | – | 12 | 12 | 12 | 12 | 5 | 14 | 67 | IV |
-| 2.1b | Technologie-Flachglas | – | – | 1 | 1 | 1 | 1 | 1 | 2 | 7 | I |
+| 2.1b | Technologie-Flachglas | – | – | 2 | 2 | 2 | 2 | 2 | 2 | 12 | I |
 | B.3 | Technisches Glas und Gestaltung |
 | 3.1 | Technologie-Technisches Glas |
 | 3.1a | Technologie-Technisches Glas – Atelier und Produktion | – | – | 12 | 12 | 12 | 12 | 5 | 14 | 67 | IV |
-| 3.1b | Technologie-Technisches Glas | – | – | 1 | 1 | 1 | 1 | 1 | 2 | 7 | I |
+| 3.1b | Technologie-Technisches Glas | – | – | 2 | 2 | 2 | 2 | 2 | 2 | 12 | I |
 | D. | Pflichtpraktikum | mindestens 4 Wochen in der unterrichtsfreien Zeit vor Eintritt in die 4. Klasse |
 | Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semesterwochenstunden | Lehrverpflichtungsgruppe |
 | Klasse |
@@ -3321,28 +3435,28 @@ ______________________________
 | F. | Unverbindliche Übungen |
 | 1. | Bewegung und Sport | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | (IVa) |
 | 2. | Sprachtraining Deutsch | 2 | 2 | 2 | 2 | – | – | – | – | II |
-| G. | Förderunterricht7 |
+| G. | Förderunterricht8 |
 | 1. | Deutsch und Kommunikation |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-_________________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
 2 Mit Ausbildungsschwerpunkten B.1 „Hohlglas und Gestaltung“, B.2 „Flachglas und Gestaltung“ sowie B.3 „Technisches Glas und Gestaltung“.
-3 Mit Übungen.
-4 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Teilung in Schülergruppen wie im Laboratorium. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden.
-5 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
-6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
-7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
+4 Mit Übungen.
+5 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Teilung in Schülergruppen wie im Laboratorium. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden.
+6 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
+7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
+8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der Schwerpunktsetzungen, Verbindliche Übung |
-| 4. Pflichtgegenstände der Schwerpunktsetzungen1 |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der Schwerpunktsetzungen, Verbindliche Übung |
+| 4. | Pflichtgegenstände der Schwerpunktsetzungen1 |
 | Gesamtsemesterwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übungen4 |
-______________________________
+______________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der Schwerpunktsetzungen gemäß der Stundentafel der 4-jährigen Fachschule für Glastechnik und Gestaltung; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der Schwerpunktsetzungen erfolgt durch die Schulleitung.
 2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der Schwerpunktsetzungen entfallen, erfolgt durch die Schulleitung; die Semesterwochenstunden der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der Schwerpunktsetzungen ergeben sich aus der Differenz zur Gesamtsemesterwochenstundenzahl.
 3 Die Gesamtsemesterwochenstundenzahl entspricht jener des jeweiligen Semesters gemäß der Stundentafel der 4-jährigen Fachschule für Glastechnik und Gestaltung.
@@ -3351,9 +3465,9 @@ ______________________________
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
 Das fachbezogene Qualifikationsprofil des Lehrplans gemäß Stundentafel I.1 erfüllt zumindest die Anforderungen einer facheinschlägigen Lehrabschlussprüfung (vgl. BGBl. II Nr. 187/2010 idgF sowie BGBl. II Nr. 272/2013 idgF). Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechts einschließlich der Kollektivverträge sowie des Sozialversicherungsrechts wird mit dem Zeugnis der Abschlussprüfung zumindest der Nachweis einer mit einer facheinschlägigen Lehrabschlussprüfung abgeschlossenen beruflichen Ausbildung gemäß § 34a Berufsausbildungsgesetz, BGBl. Nr. 142/1969 idgF erbracht.
-Darüber hinausgehend werden den Absolventinnen und Absolventen mit dem Unterricht gemäß Stundentafel I.2 in der 2. bis 4. Klasse zusätzliche Kompetenzen vermittelt (vgl. BGBl. II Nr. 224/2010 idgF sowie BGBl. II Nr. 37/1981 idgF), die spezifischen Anforderungen des regionalen Arbeitsmarktes in besonderer Weise Rechnung tragen.
+Darüberhinausgehend werden den Absolventinnen und Absolventen mit dem Unterricht gemäß Stundentafel I.2 in der 2. bis 4. Klasse zusätzliche Kompetenzen vermittelt (vgl. BGBl. II Nr. 224/2010 idgF sowie BGBl. II Nr. 37/1981 idgF), die spezifischen Anforderungen des regionalen Arbeitsmarktes in besonderer Weise Rechnung tragen.
 **1. Einsatzgebiete und Tätigkeitsfelder:**
-Die Fachschule für Glastechnik und Gestaltung ist eine technische, gewerbliche und künstlerische Ausbildung die fachpraktische und fachtheoretische Kenntnisse und Fähigkeiten miteinander verknüpft. Die Absolventinnen und Absolventen der Fachschule für Glastechnik und Gestaltung verfügen über ein fundiertes Verständnis und Fachwissen im Bereich der Glasbe- und -verarbeitung, der Gestaltung durch Oberflächenbearbeitung und Heißglasverformung sowie der technischen und konstruktiven Anwendung des Werkstoffes Glas. Ebenso verfügen sie über fachliche und technische Kennnisse zum Apparate- und Instrumentenbau. Die Praxisnähe wird durch ein Praktikum in Betrieben vertieft.
+Die Fachschule für Glastechnik und Gestaltung ist eine technische, gewerbliche und künstlerische Ausbildung, die fachpraktische und fachtheoretische Kenntnisse und Fähigkeiten miteinander verknüpft. Die Absolventinnen und Absolventen der Fachschule für Glastechnik und Gestaltung verfügen über ein fundiertes Verständnis und Fachwissen im Bereich der Glasbe- und -verarbeitung, der Gestaltung durch Oberflächenbearbeitung und Heißglasverformung sowie der technischen und konstruktiven Anwendung des Werkstoffes Glas. Ebenso verfügen sie über fachliche und technische Kennnisse zum Apparate- und Instrumentenbau. Die Praxisnähe wird durch ein Praktikum in Betrieben vertieft.
 Darüber hinaus werden wie bei allen technischen, gewerblichen und künstlerischen Ausbildungen die Grundlagen zur unternehmerischen Selbstständigkeit geschaffen. Die Absolventinnen und Absolventen werden durch die praktische Ausbildung besonders befähigt selbstständig Aufgaben im Bereich der Planung, Gestaltung und Ausführung in technischen und kunsthandwerklichen Unternehmen tätig zu sein. Weitere Betätigungsfelder sind im fachlichen Umfeld der Glas- und Bauindustrie sowie in gewerblich- technischen und kunsthandwerklichen Unternehmen. Die Absolventinnen und Absolventen sind befähigt Tätigkeiten die sich auf der grafisch-designerischen Ausbildung gründen sowie verwandten Tätigkeiten auszuüben. Weitere Betätigungsfelder finden sich bei öffentlichen Institutionen und Ämtern im Bereich facheinschlägiger Tätigkeiten des Baunebengewerbes.
 Die Absolventinnen und Absolventen der Fachschule Glastechnik und Gestaltung können eigenständige Tätigkeiten auf dem Gebiet der Glasbe- und -verarbeitung ausführen. Die Einsatzgebiete liegen im Bereich der Umsetzung und der Mitarbeit an der Planung und Ausführung von Arbeiten, der Glasbe- und -verarbeitung einschließlich der Tätigkeiten der Arbeitsvorbereitung und der entsprechenden Qualitätssicherung. Die Erstellung von erforderlichen Dokumentationen im Fachbereich zählt ebenfalls zu den Kernkompetenzen.
 **2. Berufsbezogene Lernergebnisse des Abschnittes B:**
@@ -3363,32 +3477,32 @@ Im Bereich Recht können die Absolventinnen und Absolventen die Voraussetzungen 
 Im Bereich Wirtschaft und Betriebstechnik können die Absolventinnen und Absolventen die Struktur des Jahresabschlusses beschreiben, aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen. Sie können die wichtigsten Kostenbegriffe erklären, eine einfache Kostenstellenrechnung durchführen, mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und beurteilen. Sie können die verschiedenen Erscheinungsformen der Ertragsteuern erläutern, das System der Umsatzsteuer, der Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären. Sie können die Funktionsweise der Marketing-Instrumente erläutern, einfache Organigramme und Abläufe in Unternehmen interpretieren, Ziele und Aufgaben der Logistik sowie Vertriebs- und Beschaffungsprozesse beschreiben. Außerdem können Sie Gestaltungsgrundsätze der Produktion beschreiben, Methoden der Zeitermittlung erläutern, Arbeitspläne erstellen und Methoden des Projektmanagements und Qualitätsmanagements anwenden.
 **Design:**
 Im Bereich Design können die Absolventinnen und Absolventen themenspezifische Entwurfs- bzw. Designprojekte recherchieren, analysieren, ausführen und optimieren. Sie können wirtschaftliche Faktoren in den Gestaltungsprozess integrieren. Sie können themenbezogene Designobjekte aus Vergangenheit und Gegenwart benennen, besprechen und analytisch betrachten.
-Im Bereich Medienlabor können die Absolventinnen und Absolventen Grundlagen in 3-dimensionalen Modelling-Programmen ausüben und entsprechende Aufgabenstellungen lösen. Sie können 3-dimensionale Renderings für Präsentationen und Dokumentationen entsprechend aufbereiten.
+Im Bereich Medienlabor können die Absolventinnen und Absolventen Grundlagen in 3-dimensionalen Modelling-Programmen ausüben und entsprechende Aufgabenstellungen lösen. Sie können 3-dimensionale Renderings für Präsentationen und Dokumentationen entsprechend aufbereiten. Sie sind in der Lage Projekte und Präsentationen auszuarbeiten und den Vorgaben entsprechend auszuführen.
 **Ergänzung gemäß Stundentafel I.2:**
 Im Bereich Design können die Absolventinnen und Absolventen themenspezifische Entwurfs- bzw. Designprojekte recherchieren, analysieren, ausführen und optimieren. Sie können technologische, konstruktive, formale, ökonomische und nachhaltige Aspekte eines Designprojektes benennen sowie Projekte präsentieren und argumentieren.
-Im Bereich Medienlabor können die Absolventinnen und Absolventen Grundlagen in Desktop Publishing Programmen ausführen und entsprechende Aufgabenstellungen bearbeiten. Sie können Vektor- und Bilddateiendateien für Drucksorten und digitale Präsentationen entsprechend aufbereiten.
-**Technologie-Flachglas – gemäß Stundentafel I.1:**
-Im Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik können die Absolventinnen und Absolventen durch projektorientierte Arbeitsaufträge nach eigenem Entwurf bereichsübergreifend und im Team arbeiten. Sie können technikübergreifende Bleifelder nach eigenem Entwurf anfertigen und Glasabtrennungen mittels CNC-Technik fertigen. Sie sind in der Lage, werkstättenspezifische Tätigkeiten auszuführen und einfache Verschmelzungsarbeiten anzufertigen. Sie verfügen über grundlegende Fertigkeiten des Fassadenbaus.
-Im Bereich Glastechnologie können die Absolventinnen und Absolventen Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
-**Technologie – gemäß Stundentafel I.2:**
+Im Bereich Medienlabor können die Absolventinnen und Absolventen Aufgabenstellungen mit Desktop Publishing Programmen bearbeiten und ausführen. Sie können Vektor- und Bilddateiendateien für Drucksorten und digitale Präsentationen entsprechend aufbereiten.
+**Grundlagen Technologie:**
 Im Bereich Grundlagen und Fachbegriffe können die Absolventinnen und Absolventen aus dem Aufbau des Werkstoffes Glas auf seine Eigenschaften schließen sowie technisches und naturwissenschaftliches Basiswissen für die Auswahl der am besten geeigneten Materialien anwenden. Sie können auf Grund wirtschaftlicher und fachbezogener Grundkenntnisse verschiedene Glasarten unterscheiden.
 Im Bereich Be- und Verarbeitungstechniken können die Absolventinnen und Absolventen die Vielfalt der gegenwärtigen Glasbearbeitungs- und Veredlungstechniken unterscheiden und erklären sowie technische Grundkenntnisse für ausgewählte Herstellungsverfahren anwenden.
-Im Bereich Herstellungstechniken und Werkstoffe können die Absolventinnen und Absolventen die gültigen Regelwerke und den derzeitigen Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen. Sie können ihr technisches und naturwissenschaftliches Basiswissen über weitere Werkstoffe anwenden. Sie können unter Berücksichtigung von Formgebung, Konstruktion und Zusammenbau Kombinationen von Glas mit anderen Materialien herleiten sowie Werkstoffe und Hilfsstoffe sachgerecht einsetzen.
-Im Bereich Sicherheitstechnik können die Absolventinnen und Absolventen eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen. Sie können Werkstoffe und Bauteile nach ökologischen Grundsätzen beurteilen und anwenden.
-Im Bereich Thermische beanspruchte Verglasungen können die Absolventinnen und Absolventen unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen. Sie können die energietechnische Fachsprache einsetzen und geeignete mathematisch-naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit begründen, bewerten und präsentieren.
-Im Bereich Werkstoffe und Optik können die Absolventinnen und Absolventen physikalische Grundkenntnisse im Bereich des Glasbaues anwenden und erklären. Sie können aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
-Im Bereich Besondere Glaserzeugnisse können die Absolventinnen und Absolventen Glaseigenschaften beachten und die Qualität von speziellen Glaserzeugnissen nach Werkstoff- und Fertigungsfehlern bewerten. Sie können fachübergreifende Kenntnisse aus den Naturwissenschaften integrieren und anwenden.
-Im Bereich Mechanische Beanspruchungen von Gläsern können die Absolventinnen und Absolventen Glaseigenschaften erkennen und die Qualität von speziellen Glaserzeugnissen nach Werkstoff- und Fertigungsfehlern bewerten sowie fachübergreifende Kenntnisse aus den Naturwissenschaften integrieren und anwenden.
+Im Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik können die Absolventinnen und Absolventen grundlegende werkstättenspezifische Tätigkeiten ausführen und Arbeitsabläufe anhand von computerunterstützter Dokumentation evaluieren.
+**Technologie-Flachglas – gemäß Stundentafel I.1:**
+Im Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik können die Absolventinnen und Absolventen projektorientierte Arbeitsaufträge im Team umsetzen. Sie können Glasabtrennungen herstellen, grundlegende Fertigkeiten des Fassadenbaus anwenden und systembedingte Öffnungselemente herstellen und montieren. Sie sind in der Lage einfache CNC-Objekte zu konfigurieren und zu erstellen. Sie können einfache Verschmelzungsarbeiten anfertigen und Entwürfe und Designvorgaben umsetzen.
+Im Bereich Glastechnologie können die Absolventinnen und Absolventen Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen. Sie sind in der Lage die Vor- und Nachteile von Funktionsgläsern zu benennen.
+Im Bereich Herstellungstechniken und Werkstoffe können die Absolventinnen und Absolventen die gültigen Regelwerke und den derzeitigen Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen. Sie können ihr technisches und naturwissenschaftliches Basiswissen über weitere Werkstoffe anwenden. Sie können Kombinationen von Glas mit anderen Materialien anwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuordnen.
+Im Bereich Sicherheitstechnik können die Absolventinnen und Absolventen eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen. Sie können Werkstoffe und Bauteile nach ökologischen Grundsätzen beurteilen und einsetzen.
+Im Bereich Thermisch beanspruchte Verglasungen können die Absolventinnen und Absolventen unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen. Sie können die energietechnische Fachsprache einsetzen und geeignete mathematisch-naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit begründen, bewerten und präsentieren.
+Im Bereich Werkstoffe und Optik können die Absolventinnen und Absolventen physikalische Grundkenntnisse im Bereich des Glasbaus anwenden und erklären. Sie können aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
 **Technisches Zeichnen und Darstellende Geometrie:**
-Im Bereich Elemente des technischen Zeichnens können die Absolventinnen und Absolventen Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms im 2-dimensionalen und 3-dimensionalen Bereich eigenständig anwenden sowie von Objekten des Fachbereichs 3-dimensionale technische Zeichnungen, Visualisierungen und Schaubilder eigenständig erarbeiten.
-Im Bereich Parallelrisse können die Absolventinnen und Absolventen räumliche Figuren in 3-Tafelprojektionen mit dem CAD-Programm erarbeiten sowie von Objekten des Fachbereichs technische Zeichnungen mit dem CAD-Programm eigenständig erarbeiten.
+Im Bereich Elemente des technischen Zeichnens können die Absolventinnen und Absolventen Funktionen des CAD-Programms 2-dimensional und 3-dimensional anwenden sowie von Objekten des Fachbereichs technische Zeichnungen erarbeiten.
+Im Bereich Parallelrisse können die Absolventinnen und Absolventen räumliche Figuren in Dreitafelprojektionen und technische Zeichnungen von Objekten des Fachbereichs mittels CAD-Programm erarbeiten.
+Im Bereich Visualisierung können die Absolventinnen und Absolventen 3-dimensionale Konstruktionen und Schaubilder von Objekten mittels CAD-Programm anfertigen.
 **Entwurf:**
 Im Bereich Entwurf können die Absolventinnen und Absolventen mit Kunden und Lieferanten kommunizieren und ausführungsreife Entwürfe für Anwendungen anfertigen. Sie können Flach- und Hohlglas gestalten und optisch verändern sowie Projekte grafisch aufarbeiten und präsentieren.
 **Ergänzung gemäß Stundentafel I.2:**
-Im Bereich Entwurf können die Absolventinnen und Absolventen Glas als integrierendes Element der Architektur und des Interieurs einsetzen. Sie können Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten erledigen. Sie sind in der Lage, Flach- und Hohlglas komplex zu gestalten und optisch zu verändern sowie die Entwurfsprozesse zu dokumentieren.
+Im Bereich Entwurf können die Absolventinnen und Absolventen Glas als integrierendes Element der Architektur und des Interieurs einsetzen. Sie können Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten durchführen. Sie sind in der Lage, Flach- und Hohlglas komplex zu gestalten und optisch zu verändern sowie die Entwurfsprozesse zu dokumentieren.
 Kunstgeschichte und Designtheorie:
-Im Bereich Fachterminologie können die Absolventinnen und Absolventen die wesentlichen Fachtermini der Kunstgeschichte und Kulturphilosophie und verstehen sie im Kontext. Sie können die Grundzüge ausgewählter Drucktechniken und relevante Drucke anhand der spezifischen Merkmale erkennen und vergleichen.
-Im Bereich Kunstformen und Stilrichtungen können die Absolventinnen und Absolventen die allgemeinen Merkmale der Architektur, Bildhauerei und Malerei ausgewählter Kunstepochen sowie die jeweils relevanten historischen, religiösen, sozialen und politischen Entwicklungen erkennen und vergleichen.
+Im Bereich Fachterminologie können die Absolventinnen und Absolventen die wesentlichen Fachtermini der Kunstgeschichte und Kulturphilosophie wiedergeben und verstehen sie im Kontext. Sie können Informationen zielorientiert recherchieren, verarbeiten und weitergeben. Sie können die Grundzüge ausgewählter Drucktechniken und relevante Drucke anhand der spezifischen Merkmale erkennen und vergleichen.
+Im Bereich Kunstformen und Stilrichtungen können die Absolventinnen und Absolventen die Merkmale der Architektur, Bildhauerei und Malerei ausgewählter Kunstepochen sowie die jeweils relevanten historischen, religiösen, sozialen und politischen Entwicklungen erkennen und vergleichen.
 **Ergänzung gemäß Stundentafel I.2:**
 Im Bereich Designtheorie können die Absolventinnen und Absolventen die Grundzüge der Design-geschichte unterscheiden sowie die Funktionen von Design erklären und an ausgewählten Beispielen anwenden.
 Im Bereich Funktion und Bedeutung von Kunst, Werkanalyse und Interpretation können die Absolventinnen und Absolventen Fachbegriffe und Vorgehensweisen zur Analyse und Interpretation von Kunst und Design selbstständig anwenden und in Zusammenhang bringen. Sie können die Bedeutungen, Werte und deren Wandel von Kunst und Geschichte erkennen.
@@ -3398,16 +3512,29 @@ Im Bereich Unternehmensgründung können die Absolventinnen und Absolventen Chan
 **3. Berufsbezogene Lernergebnisse der Ausbildungsschwerpunkte gemäß Abschnitt B.1 – B.3:**
 **B.1 Hohlglas und Gestaltung:**
 **Technologie-Hohlglas:**
-Im Bereich Oberflächentechnik, -gestaltung und Konstruktion können die Absolventinnen und Absolventen durch projektorientierte Arbeitsaufträge teamfähig arbeiten. Sie können Wappen und Portraits anfertigen, oberflächliche Gestaltungen auf unterschiedlichen Formen vornehmen, Materialverbindungen mit Schliff bearbeiten sowie nach Entwurf und nach Maß Kunstverglasungen herstellen. Sie sind in der Lage, Emailarbeiten, Gürtlerarbeiten mit Glas und Glasteilen zu kombinieren, Drucke nach eigenem Entwurf auszuarbeiten und anzufertigen sowie Einschmelzungen und einfache Formen am Ofen herzustellen.
-Im Bereich Glastechnologie können die Absolventinnen und Absolventen die passenden Funktionsgläser anhand von Fallbeispielen zuordnen und argumentieren sowie für die Betriebstechnik relevanten Themen erläutern und argumentieren.
+Im Bereich Oberflächentechnik, -gestaltung und Konstruktion können die Absolventinnen und Absolventen durch projektorientierte Arbeitsaufträge teamfähig arbeiten. Sie können 3-dimensionale Objekte anfertigen, Oberflächengestaltungen auf unterschiedlichen Formen vornehmen, nach Entwurf Materialverbindungen mit Schliff bearbeiten sowie nach Maß Kunstverglasungen herstellen. Sie sind in der Lage, Drucke nach Entwurf sowie Mehrfarbendrucke auf unterschiedlichen Materialien anzufertigen. Sie können einfache Fusingformen am Ofen herstellen.
+Im Bereich Glastechnologie können die Absolventinnen und Absolventen Qualitätsmerkmale, manuelle Herstellungsverfahren, Verbindungstechniken, Glasbeschichtungen und die benötigten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe auswählen. Sie können die im Fachbereich betriebs- und umwelttechnisch relevanten Themen erläutern und argumentieren.
+Im Bereich Herstellungstechniken und Werkstoffe können die Absolventinnen und Absolventen die maßgeblichen Regelwerke und den Stand der Technik bei der Planung und Ausführung von Produkten miteinbeziehen. Sie können technisches und naturwissenschaftliches Basiswissen über nicht glasbasierende Werkstoffe erklären. Sie sind in der Lage Kombinationen von Glas mit anderen Materialien anzuwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuzuordnen.
+Im Bereich Sicherheitstechnik können die Absolventinnen und Absolventen eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen sowie Werkstoffe und Bauteile nach ökologischen Grundsätzen auswählen und einsetzen.
+Im Bereich Thermisch beanspruchte Verglasungen können die Absolventinnen und Absolventen unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen. Sie können die energietechnische Fachsprache einsetzen, geeignete naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit bewerten und präsentieren.
+Im Bereich Werkstoffe und Optik können die Absolventinnen und Absolventen physikalische Grundkenntnisse im Bereich des Glasbaus anwenden und erklären. Sie können aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
+Im Bereich Besondere Glaserzeugnisse können die Absolventinnen und Absolventen physikalische Grundkenntnisse anwenden und erklären sowie spezielle Glasarten und Glaserzeugnisse unterscheiden und auswählen. Sie können Produktinformationen beachten und technische Richtlinien anwenden.
+Im Bereich Mechanische Beanspruchung von Gläsern können die Absolventinnen und Absolventen Glaseigenschaften berücksichtigen und die Qualität von Glaserzeugnissen anhand von Werkstoff- und Fertigungsfehlern klassifizieren. Sie können werkstoffrelevante Berechnungen durchführen und anwenden.
 **B.2 Flachglas und Gestaltung:**
 **Technologie-Flachglas:**
-Im Bereich Oberflächentechnik, -gestaltung und Glastechnik können die Absolventinnen und Absolventen projektorientierte Arbeitsaufträge im Team umsetzen. Sie können mit unterschiedlichen Techniken arbeiten und nach Entwurf und nach Maß Kunstverglasungen herstellen. Sie sind in der Lage, Wandgestaltungen und Objekte mittels CNC-Technik herzustellen und die Arbeitsvorbereitung selbstständig vorzunehmen. Sie können Drucke nach eigenem Entwurf ausarbeiten und anfertigen sowie Einschmelzungen und Formen herstellen.
-Im Bereich Glastechnologie können die Absolventinnen und Absolventen Verglasungen mit unterschiedlichen Techniken anfertigen. Sie können die passenden Funktionsgläser an Hand von Fallbeispielen zuordnen, argumentieren und beschreiben sowie die aktuellen Normen und Richtlinien nennen.
+Siehe den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.1 mit folgenden Ergänzungen:
+Im Bereich Oberflächentechnik, -gestaltung und Glastechnik können die Absolventinnen und Absolventen projektorientierte Arbeitsaufträge im Team umsetzen. Sie können Glasabtrennungen herstellen und grundlegende Fertigkeiten des Fassadenbaus anwenden. Sie können einfache Verschmelzungsarbeiten anfertigen, Entwürfe und Designvorgaben in der Werkstätte umsetzen. Sie sind in der Lage einfache Drucke mit Farbverlauf auf Glas anzufertigen und Mehrfarbdrucke herzustellen.
+Im Bereich Glastechnologie können die Absolventinnen und Absolventen Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen. Sie können Funktionsgläser an Hand von Fallbeispielen zuordnen und argumentieren.
 **B.3 Technisches Glas und Gestaltung:**
 **Technologie-Technisches Glas:**
-Im Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung können die Absolventinnen und Absolventen projektorientierte Arbeitsaufträge im Team umsetzen. Sie können komplexe Glasapparate herstellen sowie nach eigener technischer Zeichnung Glasapparate und kreative Projekte umsetzen.
-Im Bereich Glastechnologie können die Absolventinnen und Absolventen Funktionsgläser herstellen sowie die aktuellen Normen und Richtlinien nennen. Sie sind in der Lage, figurale Formen zu entwerfen und umzusetzen sowie Oberflächen zu bearbeiten. Sie können die passenden Funktionsgläser an Hand von Fallbeispielen zuordnen.
+Im Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung können die Absolventinnen und Absolventen Verbindungen und Anschmelzungen herstellen. Sie können figurale Formen und einfache Formen, Glas-Hohlkörper, Apparaturen und Einschmelzungen herstellen sowie Oberflächen kreativ gestalten und kalt bearbeiten. Sie können projektorientierte Arbeitsaufträge auch im Team umsetzen. Sie können nach eigener technischer Zeichnung Glasapparate und kreative Projekte umsetzen.
+Im Bereich Glastechnologie können die Absolventinnen und Absolventen manuelle und maschinelle Herstellungsverfahren, Klebetechniken, Schmelztechniken, Glasbeschichtungen, Verbindungstechniken und Oberflächenbehandlungen anwenden. Sie können werkstoffrelevante Berechnungen durchführen und anwenden.
+Im Bereich Herstellungstechniken und Werkstoffe können die Absolventinnen die gültigen Regelwerke und den Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen und erläutern. Sie können technisches und naturwissenschaftliches Basiswissen für weitere Werkstoffe anwenden. Sie sind in der Lage Kombinationen von Glas mit anderen Materialien anzuwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuordnen.
+Im Bereich Sicherheitstechnik können die Absolventinnen und Absolventen eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen sowie Werkstoffe und Bauteile nach ökologischen Grundsätzen auswählen und einsetzen.
+Im Bereich Thermisch beanspruchte Verglasungen können die Absolventinnen und Absolventen unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen. Sie können die energietechnische Fachsprache einsetzen, geeignete mathematisch-naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit bewerten und präsentieren.
+Im Bereich Werkstoffe und Optik können die Absolventinnen und Absolventen physikalische Grundkenntnisse im Bereich des Glasbaus anwenden und erklären. Sie können aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
+Im Bereich Besondere Glaserzeugnisse können die Absolventinnen und Absolventen physikalische Grundkenntnisse anwenden und erklären sowie spezielle Glasarten und Glaserzeugnisse unterscheiden und auswählen. Sie können Produktinformationen beachten und technische Richtlinien anwenden.
+Im Bereich Mechanische Beanspruchung von Gläsern können die Absolventinnen und Absolventen Glaseigenschaften berücksichtigen und die Qualität von Glaserzeugnissen anhand von Werkstoff- und Fertigungsfehlern klassifizieren. Sie können werkstoffrelevante Berechnungen durchführen und anwenden.
 **IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 Siehe Anlage 1.
 **V. DIDAKTISCHE GRUNDSÄTZE**
@@ -3421,21 +3548,14 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“ und „Naturwissenschaftliche Grundlagen“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
-B. Fachpraxis und Fachtheorie
+**B. Fachpraxis und Fachtheorie**
 **1. UNTERNEHMENSFÜHRUNG**
 Siehe Anlage 1.
 **2. DESIGN**
-**Bildungs- und Lehraufgabe im Bereich Medienlabor:**
-Die Schülerinnen und Schüler können
-- – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
-- – die Anordnungen der Sicherheitsunterweisung und Einschulung berücksichtigen.
-**Lehrstoff im Bereich Medienlabor:**
-Laborbetrieb und Laborordnung; Sicherheitsunterweisung; Schutzmaßnahmen; technische Dokumentation; Einschulung, Qualitätsprüfung und Qualitätssicherung, Wartung von Maschinen und Geräten.
-Aufbau und Einrichtung von Messaufbauten sowie Durchführung von Wartungs- und Instandsetzungsarbeiten von Messapparaturen.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -3444,12 +3564,13 @@ Bereich Design
 - – Grundlagen der Entwurfs- und Projektentwicklung wiedergeben.
 Bereich Medienlabor
 - – Grundlagen in pixelbasierenden Bildbearbeitungsprogrammen anwenden und entsprechende Aufgabenstellungen lösen;
-- – Bilddateien für Präsentationen und Dokumentationen entsprechend aufbereiten.
+- – Bilddateien für Präsentationen und Dokumentationen entsprechend aufbereiten;
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Bereich Design:
 Grundlagen der Entwurfs- und Projektentwicklung; Grundlagen von Materialien und Umsetzungstechniken.
 Bereich Medienlabor:
-Grundlagen von pixelbasierenden Bildbearbeitungsprogrammen (allgemeine Softwaregrundlagen; Dateiformate; Farbsysteme; Auflösung, Grundlagen der Bildoptimierung; Grundlagen von Farben; Verläufen und Zeichenwerkzeugen; Grundlagen Auswahlwerkzeuge).
+Grundlagen von pixelbasierenden Bildbearbeitungsprogrammen; allgemeine Softwaregrundlagen; Dateiformate; Farbsysteme; Auflösung, Grundlagen der Bildoptimierung; Grundlagen von Farben; Verläufen und Zeichenwerkzeugen; Grundlagen Auswahlwerkzeuge.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3457,14 +3578,15 @@ Bereich Design
 - – Grundlagen der Entwurfs- und Projektentwicklung wiedergeben und anhand einfacher themenspezifischer Aufgabenstellungen bearbeiten;
 - – themenbezogene Designobjekte aus Vergangenheit und Gegenwart benennen.
 Bereich Medienlabor
-- – Grundlagen in vektorbasierten Grafikprogrammen ausführen und entsprechende Aufgabenstellungen bewerkstelligen;
-- – Vektordateien für Präsentationen und Dokumentationen entsprechend aufbereiten.
+- – vektorbasierte Grafikprogramme ausführen und Aufgabenstellungen des Fachgebietes umsetzen;
+- – Vektordateien für Präsentationen und Dokumentationen entsprechend aufbereiten;
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Projekte: Entwurfsprojekte mit den Themenschwerpunkten Abstraktion und Funktion.
 Bereich Design:
 Entwurfs- und Projektentwicklung für die schwerpunktspezifischen Aufgaben, Materialien, Umsetzungstechniken und Technologien.
 Bereich Medienlabor:
-Grundlagen von vektorbasierenden Grafikprogrammen (allgemeine Softwaregrundlagen; Dateiformate; Farbsysteme; Grundlagen des Erstellens und Transformierens von freien und geometrischen 2-dimensionalen Körpern; Grundlagen Flächenfüllungen und Konturen; Grundlagen Textwerkzeuge).
+Grundlagen von vektorbasierenden Grafikprogrammen; allgemeine Softwaregrundlagen; Dateiformate; Farbsysteme; Grundlagen des Erstellens und Transformierens von freien und geometrischen 2-dimensionalen Körpern; Grundlagen Flächenfüllungen und Konturen; Grundlagen Textwerkzeuge.
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -3472,15 +3594,16 @@ Die Schülerinnen und Schüler können im
 Bereich Design
 - – Entwurfs- und Designprojekte strukturieren und Grundlagen der Projektorganisation anwenden;
 - – spezielle Arten der Entwurfs- und Projektentwicklung in Bezug auf spezifische Themen einsetzen;
-- – themenbezogene Designobjekte aus Vergangenheit und Gegenwart benennen und erklären.
+- – Designobjekte aus Vergangenheit und Gegenwart benennen und erklären.
 Bereich Medienlabor
-- – aufbauende, fortgeschrittene Anwendungen in pixelbasierenden Bildbearbeitungsprogrammen umsetzen und entsprechende Aufgabenstellungen erfüllen.
+- – fortgeschrittene Anwendungen in pixelbasierenden Bildbearbeitungsprogrammen ausführen und Aufgabenstellungen des Fachgebietes umsetzen.
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Projekte: Entwurfsprojekte mit dem Themenschwerpunkt Glasanwendung.
 Bereich Design:
 Materialspezifische Recherchen, Konzepte, angewandte Arbeiten, Modelle bzw. Prototypen.
 Bereich Medienlabor:
-Pixelbasierende Bildbearbeitungsprogramme (Bildebenen; Kanäle; Einstellungsebenen; Ebenenmasken; Grundlagen der Filteranwendungen; Textwerkzeuge; Grundlagen der Bildretusche).
+Pixelbasierende Bildbearbeitungsprogramme (Bildebenen; Kanäle; Einstellungsebenen; Ebenenmasken); Grundlagen der Filteranwendungen; Textwerkzeuge; Grundlagen der Bildretusche.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3489,24 +3612,26 @@ Bereich Design
 - – spezielle Arten der Entwurfs- und Projektentwicklung themenspezifisch umsetzen und optimieren;
 - – Gestaltungsgesetze, -techniken und -methoden analysieren und projektbezogen einsetzen.
 Bereich Medienlabor
-- – aufbauende, fortgeschrittene Anwendungen in vektorbasierten Grafikprogrammen ausführen und entsprechende Aufgabenstellungen bewältigen.
+- – fortgeschrittene Anwendungen in vektorbasierten Grafikprogrammen ausführen und entsprechende Aufgabenstellungen bewältigen;
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Projekte: Entwurfsprojekte mit dem Themenschwerpunkt Oberflächengestaltung.
 Bereich Design:
 Entwurfs- und Projektentwicklung für schwerpunktspezifische Aufgaben (Recherchen, Analysen, Konzeption, Materialien, Gestaltung, Präsentation).
 Bereich Medienlabor:
-Vektorbasierende Grafikprogramme (fortgeschrittenes Erstellen, Bearbeiten und Transformieren von freien und geometrischen 2-dimensionalen Körpern; Formmodi; Ebenen; Transparenzen und Masken; Schnittmasken; Vektorsierungen von Bilddateien; Spezialeffekte).
+Vektorbasierende Grafikprogramme (Erstellung, Bearbeitung und Transformation von freien und geometrischen 2-dimensionalen Körpern); Formmodi; Ebenen; Transparenzen und Masken; Schnittmasken; Vektorsierungen von Bilddateien; Spezialeffekte.
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Design
-- – themenspezifische Entwurfs- bzw. Designprojekte recherchieren, analysieren, ausführen und optimieren.
+- – themenspezifische Entwurfs- bzw. Designprojekte recherchieren, analysieren, ausführen und optimieren;
 - – wirtschaftliche Faktoren in den Gestaltungsprozess integrieren;
 - – themenbezogene Designobjekte aus Vergangenheit und Gegenwart benennen, besprechen und analytisch betrachten.
 Bereich Medienlabor
 - – Grundlagen in 3-dimensionalen Modelling-Programmen ausüben und entsprechende Aufgabenstellungen lösen;
-- – 3-dimensionale Renderings für Präsentationen und Dokumentationen entsprechend aufbereiten.
+- – 3-dimensionale Renderings für Präsentationen und Dokumentationen entsprechend aufbereiten;
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Projekt: Designprojekte mit dem Schwerpunkt 3-dimensionale Arbeitsmodelle und Renderings.
 Bereich Design:
@@ -3521,16 +3646,16 @@ Bereich Design
 - – technologische, konstruktive, formale, ökonomische und nachhaltige Aspekte eines Designprojektes benennen;
 - – Projekte präsentieren und argumentieren.
 Bereich Medienlabor
-- – Grundlagen in Desktop Publishing Programmen ausführen und entsprechende Aufgabenstellungen bearbeiten;
-- – Vektor- und Bilddateiendateien für Drucksorten und digitale Präsentationen entsprechend aufbereiten.
+- – Desktop Publishing Programme ausführen und entsprechende Aufgabenstellungen bearbeiten;
+- – Vektor- und Bilddateiendateien für Drucksorten und digitale Präsentationen entsprechend aufbereiten;
+- – Projekte und Präsentationen aus dem Bereich Design ausarbeiten und den Vorgaben entsprechend aufbereiten.
 **Lehrstoff:**
 Projekt: Designprojekte mit dem Schwerpunkt Präsentation, Gestaltung und Kommunikation im öffentlichen Raum.
 Bereich Design:
 Projektentwicklung und Projektmanagement (qualitative Recherchen, Analysen, Konzeption und Ideen, Modelle, Optimierung, Finalisierung, Präsentation).
 Bereich Medienlabor:
 Grundlagen von Anwendungen in Desktop-Publishing Programmen; Grundlagen der Druckvorstufe.
-**3. TECHNOLOGIE-FLACHGLAS**
-gemäß Stundentafel I.1
+**3. GRUNDLAGEN – TECHNOLOGIE**
 **Bildungs- und Lehraufgabe aller Bereiche:**
 Die Schülerinnen und Schüler können
 - – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
@@ -3538,14 +3663,28 @@ Die Schülerinnen und Schüler können
 **Lehrstoff aller Bereiche:**
 Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung, Schutzmaßnahmen; technische Dokumentation, Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
 Entwurf, Gestaltung und Herstellung von facheinschlägigen Produkten; Durchführung von Projekt-, Restaurations- und Instandsetzungsarbeiten unter Berücksichtigung unterschiedlicher Bearbeitungs- und Herstellungstechniken und Materialien unter Berücksichtigung entsprechender Dokumentationen in den angeführten Werkstätten.
-Klasse (1. und 2. Semester):
+1. Klasse (1. und 2. Semester):
 Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs nachstehender Bereiche zur 1. Klasse (1. und 2. Semester) erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
+Bereich Grundlagen und Fachbegriffe
+- – aus dem Aufbau des Werkstoffes Glas auf seine Eigenschaften schließen;
+- – technisches und naturwissenschaftliches Basiswissen für die Auswahl der am besten geeigneten Materialien anwenden;
+- – auf Grund wirtschaftlicher und fachbezogener Grundkenntnisse verschiedene Glasarten unterscheiden.
+Bereich Be- und Verarbeitungstechniken
+- – die Vielfalt der gegenwärtigen Glasbearbeitungs- und Veredlungstechniken unterscheiden und erklären;
+- – technische Grundkenntnisse für ausgewählte Herstellungsverfahren anwenden.
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – grundlegende werkstättenspezifische Tätigkeiten ausführen;
 - – die Arbeitsabläufe anhand von computerunterstützter Dokumentation evaluieren.
 **Lehrstoff:**
+Bereich Grundlagen und Fachbegriffe:
+Aufbau und Eigenschaften des Werkstoffes Glas.
+Glasherstellung (zB Glasrohstoffe, Glasschmelzöfen, Glasschmelzprozess, Kühlung des Glases, Kühlöfen, Masse, Dichte, Volumenberechnungen).
+Glasarten (natürlich und künstlich entstandene Gläser sowie deren Glasbestandteile, Eigenschaften, Anwendungsmöglichkeiten und Einteilung der Gläser nach der chemischen Zusammensetzung).
+Bereich Be- und Verarbeitungstechniken:
+Glasverarbeitung und Glasbearbeitung (zB Trennverfahren, Schleifen, Sandstrahlen, Ätzen, Gravieren, Bedrucken, Bohren, Malen).
+Glasherstellung (manuelle und maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
 Werkstätte „Malerei“ (Einführung in die Techniken der Federzeichnung; Pinselkonturen; Schwemmtechnik; Schattiertechnik; Beize).
 Werkstätte „Gravur“ (Grundschnitte mit unterschiedlichen Schleifmitteln).
@@ -3553,7 +3692,17 @@ Werkstätte „Kuglerei und Schleiferei“ (Einführung in die Bedienung von Sch
 Werkstätte „Kunstverglasung“ (Glasschneiden, Schneiden nach Maß und Schablonen; Berechnung, Zuschnitt und Fertigung einfacher Flächenteilungen).
 Werkstätte „Glasbau“ (Handhabung von Flachglas; Lagerung; Transport; Zuschnitt einfacher Grundformen; einfache Kantenbearbeitung; Verglasungsarbeiten mit offener Dreiecksfase).
 Werkstätte „Glasbläserei“ (freies Formen; Ziehen, Biegen, Blasen und Quetschen mit Borosilikat- und AR-Glas).
-Werkstätte „Metallbau“ (Grundtechniken der Metallbe- und -verarbeitung; Blechbearbeitung; Falzen; Abkanten; Nieten; Korrosionsschutz).
+Werkstätte „Metalltechnik“ (Grundtechniken der Metallbearbeitung und Metallverarbeitung; Blechbearbeitung; Falzen; Abkanten; Bohren; Nieten; Beschichtungen).
+**4. TECHNOLOGIE-FLACHGLAS**
+Gemäß Stundentafel I.1
+**Bildungs- und Lehraufgabe aller Bereiche:**
+Die Schülerinnen und Schüler können
+- – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
+- – die Anordnungen der Sicherheitsunterweisung und Einschulung berücksichtigen.
+**Lehrstoff aller Bereiche:**
+Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung, Schutzmaßnahmen; technische Dokumentation, Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
+Entwurf, Gestaltung und Herstellung von facheinschlägigen Produkten; Durchführung von Projekt-, Restaurations- und Instandsetzungsarbeiten unter Berücksichtigung unterschiedlicher Bearbeitungs- und Herstellungstechniken und Materialien unter Berücksichtigung entsprechender Dokumentationen in den angeführten Werkstätten.
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs nachstehender Bereiche erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -3562,45 +3711,61 @@ Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – verschiedene Dekore anfertigen;
 - – einfache Formen mit Facettenschliff und Veredelungsschliffen anfertigen;
 - – nach Vorgabe ein Bleifeld nach Maß anfertigen;
-- – eine Verglasung in Tiffanytechnik anfertigen;
-- – grundlegende Bearbeitungen von Flachglas ausführen;
-- – verschiedene Bearbeitungsverfahren sowie Messen und Prüfen;
+- – eine Verglasung in Folientechnik anfertigen;
+- – grundlegende Be- und Verarbeitungen ausführen;
 - – einfache Einrahmungstätigkeiten ausführen;
 - – grundlegende werkstättenspezifische Tätigkeiten ausführen.
 Bereich Glastechnologie
-- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen.
+- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen;
+- – Handwerkzeuge und Maschinen erläutern und nach Einsatzgebieten zuordnen.
+Bereich Herstellungstechniken und Werkstoffe
+- – die gültigen Regelwerke und den derzeitigen Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen;
+- – technisches und naturwissenschaftliches Basiswissen über weitere Werkstoffe erklären;
+- – Kombinationen von Glas mit anderen Materialien anwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuordnen.
 **Lehrstoff:**
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Pinselkontur; Schattiertechnik; Folientechnik).
+Werkstätte „Malerei“ (Pinselkontur; Schattiertechnik).
 Werkstätte „Schleiferei“ (Facettenschliff, Keilschnitte, Oliven, Kleben).
-Werkstätte „Kunstverglasung“ (Schneideübungen; Schablonieren; Verbleien; Löten).
-Werkstätte „Glasbau“ (Zuschnitte, Kantenbearbeitung, Glasbohren, Trennen, Beschichten; Drahtglas und VSG bearbeiten).
-Werkstätte „Metallbau“ (Messen; Prüfen; Richten, Sägen, Gewindeschneiden; Bohren; Senken).
+Werkstätte „Kunstverglasung“ (Schneideübungen; Schablonieren; Verbinden; Löten).
+Werkstätte „Glasbau“ (Zuschnitte, Kantenbearbeitung, Glasbohren, Trennen; Klotzung, Abdichtung; Beschichtung; Bearbeitung von Drahtglas, Verbund- und Sicherheitsgläser).
+Werkstätte „Metallbau“ (Messen, Prüfen; Richten, Sägen; Gewindeschneiden, Bohren, Senken).
 Werkstätte „Rahmenwerkstätte“ (rahmenlose Bilderverglasung, Passepartout, Bilderrahmung mit einfachen Leisten).
 Bereich Glastechnologie:
 Manuelle Glasherstellungstechniken.
+Maschinen und Werkzeuge für manuelle Bearbeitung.
+Bereich Herstellungstechniken und Werkstoffe:
+Hohlglasherstellung (maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
+Metalle (Aufbau, Eigenschaften, Metallarten).
+Kunststoffe (Kunststoffe mit Eignung für Verglasungen).
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – diverse Gläser mit Radier- und Lacktechnik bearbeiten;
 - – auf einfache Formen mit Flächenbearbeitung ausführen;
-- – nach Vorgabe eine Eloxalverglasung und eine Messingverglasung anfertigen;
+- – nach Vorgabe eine Sprossenverglasungen anfertigen;
 - – einfache Gläser für den Möbelbau anfertigen und montieren;
 - – spanende und spanlose Fertigungsverfahren einsetzen;
-- – komplexere Einrahmungstätigkeiten ausführen.
+- – komplexere Einrahmungstätigkeiten und Laminiertechniken ausführen;
+- – einfache Reparaturarbeiten durchführen.
 Bereich Glastechnologie
-- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, auswählen sowie den Einsatz und die Wartungserfordernisse erklären.
+- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden und auswählen sowie den Einsatz und die Wartungserfordernisse erklären.
+Bereich Sicherheitstechnik
+- – eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen;
+- – Werkstoffe und Bauteile nach ökologischen Grundsätzen auswählen und einsetzen.
 **Lehrstoff:**
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
 Werkstätte „Malerei“ (Radier- und Lacktechnik).
 Werkstätte „Schleiferei“ (Flächenschliff und Außenrundungen; Sandstrahltechnik).
-Werkstätte „Kunstverglasung“ (Eloxalverglasung und Messingverglasung mit rechtwinkeligen Passstücken).
-Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; Anfertigung von Gläsern für den Möbelbau wie Drehtüren und Schiebetüren).
+Werkstätte „Kunstverglasung“ (Verbindungstechnik mit Metallsprossen).
+Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; manuelle Isolierglasherstellung und Größenermittlung; Maßaufnahme an einer Reparaturverglasung).
 Werkstätte „Metallbau“ (Bohren, Drehen, Fräsen, Biegen Schären, Abkanten).
-Werkstätte „Rahmenwerkstätte“ (Arbeiten mit Holzleisten, Einlageleisten und Passepartout).
+Werkstätte „Rahmenwerkstätte“ (Arbeiten mit Holzleisten, Einlageleisten und Passepartout; Laminieren).
 Bereich Glastechnologie:
 Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe.
+Bereich Sicherheitstechnik:
+Verbundwerkstoffe (Arten, Aufbau, Eigenschaften).
+Sicherheitsgläser (Arten, Herstellung, Eigenschaften, Anwendungsmöglichkeiten, Prüfmethoden).
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -3609,221 +3774,149 @@ Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – eine Überzugsmalerei auf Wasserbasis in Stupftechnik ausführen;
 - – Flächenschliffe ausführen und mit Klebetechnik verbinden;
 - – ein Bleifeld mit Doppelkern berechnen und anfertigen;
-- – Duschabtrennungen in CNC–Schneidetechnik anfertigen;
+- – Glasabtrennungen in CNC–Schneidetechnik anfertigen;
 - – Grundlagen thermischer Verformungstechniken anwenden;
 - – unterschiedliche Verbindungstechniken im Metallbau verwenden;
 - – grundlegende werkstättenspezifische Tätigkeiten ausführen;
 - – einen einfachen Druck mit Farbverlauf oder Mehrfachdrucke auf Glas anfertigen.
 Bereich Glastechnologie
-- – die verschiedenen Montagetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und argumentieren.
+- – die verschiedenen Montagetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und einsetzen.
+Bereich Thermisch beanspruchte Verglasungen
+- – unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen;
+- – die energietechnische Fachsprache einsetzen;
+- – geeignete mathematisch-naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit bewerten und präsentieren.
 **Lehrstoff:**
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
 Werkstätte „Malerei“ (Schattiertechnik; Federzeichnung; Beizen).
 Werkstätte „Schleiferei“ (Flächenschliff; Tiefschnitt; Klebetechniken).
 Werkstätte „Kunstverglasung“ (Glasschnittberechnung; Doppelkernberechnung; Formenschnitte und Verbindungstechniken).
-Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; CNC–Eingabe und CNC-Zuschnitt von Lagerplatten).
+Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; CNC–Eingabe und CNC-Zuschnitt ).
 Werkstätte „Ofentechnik“ (mehrschichtige Glasreliefs; Pulverschablonentechniken).
 Werkstätte „Metallbau“ (Schweißen; Kleben).
 Werkstätte „Siebdruck“ (Druckvorbereitung; Siebherstellung; Siebreinigung; digitale Druck-vorbereitung).
 Bereich Glastechnologie:
-Glasklebetechnik, Montagetechnik und Dichtstoffe.
+Fügetechnik, Montagetechnik und Dichtstoffe.
+Bereich Thermisch beanspruchte Verglasungen:
+Chemischer Apparatebau (Herstellung von Glasstäben und Glasrohren).
+Thermodynamik (Wärmeenergie, Wärmetausch, Wärmeübertragung; Wärmedehnung und Berechnungen; Berechnungen der U-Werte).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – Entwurf und Design mit Kenntnissen aus der Werkstätte umsetzen;
 - – Malereien auf unterschiedlichste Glasformen anfertigen;
-- – Flächenschliffe auf diversen Glasobjekten unmsetzen;
+- – Flächenschliffe auf diversen Glasobjekten anfertigen;
 - – Objekte nach Entwurf anfertigen;
-- – Verglasungsarbeiten mit Spezialgläsern anfertigen;
-- – Dickglas bearbeiten;
+- – Verglasungsarbeiten mit Spezialgläsern durchführen;
+- – Dickglas handhaben und bearbeiten;
 - – Befestigungstechniken und Rahmenbau anwenden;
 - – thermisches Verformen von Glas umsetzen.
 Bereich Glastechnologie
 - – Glasbeschichtungen beschreiben und ihren Anwendungsbereichen zuordnen;
-- – verschiedene Glas Apparaturen ihren Einsatzbereichen zuordnen und deren Funktion sowie Herstellung erläutern.
+- – verschiedene Sondergläser ihren Einsatzbereichen zuordnen und deren Funktion sowie Herstellung erläutern;
+- – Funktionsgläser kennen und aktuelle Normen und Richtlinien wiedergeben.
+Bereich Werkstoffe und Optik
+- – physikalische Grundkenntnisse im Bereich des Glasbaues anwenden und erklären;
+- – aus der Zusammensetzung von Gläser auf deren Eigenschaften und Anwendungen schließen.
 **Lehrstoff:**
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
 Werkstätte „Malerei“ (Schwemmtechnik; Brennen; Farbanalyse).
 Werkstätte „Schleiferei“ (Flächenschliff; Verklebungen; Spiegelbelegen; Materialkombinationen).
-Werkstätte „Kunstverglasung“ (Konstruktion und praktische Umsetzung von Entwürfen; Bleifelder in ISO einbauen).
+Werkstätte „Kunstverglasung“ (Konstruktion und praktische Umsetzung von Entwürfen; Einbau von Bleifeldern in Isolierglas).
 Werkstätte „Glasbau“ (Profilbauglas; Schneiden von Dickglas; Bohren; Sägen; Schleifen; Kleben).
-Werkstätte „Metallbau“ (Befestigungstechnik an verschiedenen Bausubstanzen; Rahmenbau).
+Werkstätte „Metallbau“ (Befestigungstechnik an verschiedenen Bausubstanzen; Rahmenbau; einfache systembedingte Verglasungsarbeiten; Herstellung von Anschlüssen).
 Werkstätte „Ofentechnik“ (Teilverschmelzung; Biegen; Absenken).
 Bereich Glastechnologie:
-Glasbeschichtungstechnik; Glas Apparatebau.
+Glasbeschichtungstechnik; Sonderglasaufbauten; Funktionsgläser (zB Sonnenschutz, Wärmeschutz).
+Bereich Werkstoffe und Optik:
+Beschichtete Gläser (Optik; Wellenbereiche des Lichtes, Lichtzerlegung, Lichtbrechung, Lichtstreuung, Reflexion, Absorption, Transmission ua).
+Isolierverglasungen (Herstellung, Aufbau, Eigenschaften).
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – projektorientierte Arbeitsaufträge im Team umsetzen;
-- – nach eigenem Entwurf werkstättenübergreifend arbeiten;
-- – technikübergreifende Bleifelder nach eigenem Entwurf anfertigen;
-- – Glasabtrennungen in CNC-Technik herstellen;
+- – Glasabtrennungen herstellen;
+- – einfache CNC-Objekte konfigurieren und erstellen;
 - – grundlegende Fertigkeiten des Fassadenbaus anwenden;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen;
-- – einfache Verschmelzungsarbeiten anfertigen.
+- – systembedingte Öffnungselemente herstellen und montieren;
+- – einfache Verschmelzungsarbeiten anfertigen;
+- – Entwürfe und Designvorhaben in der Werkstätte umsetzen.
 Bereich Glastechnologie
-- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Replikat; Mehrschichttechnik).
-Werkstätte „Kunstverglasung“ (Vernetzung verschiedener Techniken).
-Werkstätte „Glasbau“ (Ganzglastechnik für Drehtüren, Anschlagtüren; Glasabtrennungen; Arbeiten mit dem Waterjet).
-Werkstätte „Metallbau“ (Arbeiten mit dem Verarbeiterkatalog, Zuschnitt, Dichtebenen; Fertigung).
-Werkstätte „Ofentechnik“ (Teilverschmelzungen; Vollverschmelzungen; Kantengestaltungen).
-Bereich Glastechnologie:
-Funktionsgläser Teil 1 (Sonnenschutz Sichtschutz; Wärmeschutz).
-**3. TECHNOLOGIE**
-gemäß Stundentafel I.2
-1. Klasse (1. Semester):
-**Bildungs- und Lehraufgabe**
-Die Schülerinnen und Schüler können im
-Bereich Grundlagen und Fachbegriffe
-- – aus dem Aufbau des Werkstoffes Glas auf seine Eigenschaften schließen;
-- – technisches und naturwissenschaftliches Basiswissen für die Auswahl der am besten geeigneten Materialien anwenden;
-- – auf Grund wirtschaftlicher und fachbezogener Grundkenntnisse verschieden Glasarten unterscheiden.
-**Lehrstoff:**
-Bereich Grundlagen und Fachbegriffe:
-Aufbau und Eigenschaften des Werkstoffes Glas.
-Glasherstellung (Glasrohstoffe, Glasschmelzöfen, Glasschmelzprozess, Kühlung des Glases, Kühlöfen, Masse, Dichte, Volumen berechnen).
-Glasarten (natürlich und künstlich entstandene Gläser sowie deren Glasbestandteile, Eigenschaften, Anwendungsmöglichkeiten und Einteilung der Gläser nach der chemischen Zusammensetzung).
-2. Semester:
-**Bildungs- und Lehraufgabe**
-Die Schülerinnen und Schüler können im
-Bereich Be- und Verarbeitungstechniken
-- – die Vielfalt der gegenwärtigen Glasbearbeitungs- und Veredlungstechniken unterscheiden und erklären;
-- – technische Grundkenntnisse für ausgewählte Herstellungsverfahren anwenden.
-**Lehrstoff:**
-Bereich Be- und Verarbeitungstechniken:
-Glasbearbeitung und Glasveredelung (Trennverfahren, Schleifen, Sandstrahlen, Ätzen, Gravieren, Bedrucken, Bohren, Malen).
-Flachglasherstellung (manuelle und maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
-2. Klasse:
-3. Semester – Kompetenzmodul 3:
-**Bildungs- und Lehraufgabe**
-Die Schülerinnen und Schüler können im
-Bereich Herstellungstechniken und Werkstoffe
-- – die gültigen Regelwerke und den derzeitigen Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen;
-- – technisches und naturwissenschaftliches Basiswissen über weitere Werkstoffe anwenden;
-- – unter Berücksichtigung von Formgebung, Konstruktion und Zusammenbau, Kombinationen von Glas mit anderen Materialien herleiten sowie Werkstoffe und Hilfsstoffe sachgerecht einsetzen.
-**Lehrstoff:**
-Bereich Herstellungstechniken und Werkstoffe:
-Hohlglasherstellung (maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
-Metalle (Aufbau, Eigenschaften, Metallbearbeitung, Metallarten).
-Kunststoffe (Aufbau, Eigenschaften, Arten, Anwendungsmöglichkeiten; Kunststoffe mit Eignung für Verglasungen).
-4. Semester – Kompetenzmodul 4:
-Bildungs- und Lehraufgabe
-Die Schülerinnen und Schüler können im
-Bereich Sicherheitstechnik
-- – eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen;
-- – Werkstoffe und Bauteile nach ökologischen Grundsätzen beurteilen und anwenden.
-**Lehrstoff:**
-Bereich Sicherheitstechnik:
-Verbundwerkstoffe (Arten, Aufbau, Eigenschaften).
-Sicherheitsgläser (Arten, Herstellung, Eigenschaften, Anwendungsmöglichkeiten, Prüfmethoden).
-3. Klasse:
-5. Semester – Kompetenzmodul 5:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Thermische beanspruchte Verglasungen
-- – unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen;
-- – die energietechnische Fachsprache einsetzen;
-- – geeignete mathematisch-naturwissenschaftlicher Verfahren anwenden und die Ergebnisse ihrer Tätigkeit begründen, bewerten und präsentieren.
-**Lehrstoff:**
-Bereich Thermische beanspruchte Verglasungen:
-Isolierverglasungen (Herstellung, Aufbau, Produkte, Eigenschaften, Anwendungen).
-Thermodynamik (Wärmeenergie, Wärmeaustausch, Wärmeübertragung; Wärmedehnung und Berechnungen; Viskositätsveränderungen, Eigenschaftsveränderungen, Verarbeitungsmöglichkeiten; Berechnungen der U–Werte).
-6. Semester – Kompetenzmodul 6:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Werkstoffe und Optik
-- – physikalische Grundkenntnisse im Bereich des Glasbaues anwenden und erklären;
-- – aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
-**Lehrstoff:**
-Bereich Werkstoffe und Optik:
-Beschichtete Gläser (Optik; Wellenbereiche des Lichtes, Lichtzerlegung, Lichtbrechung, Lichtstreuung, Reflexion, Absorption, Transmission ua.).
-Chemischer Apparatebau (Verwendung von Gläsern nach der chemischen Zusammensetzung, Herstellung von Glasstäben und Glasrohren).
-4. Klasse – Kompetenzmodul 7:
-7. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
+- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien anwenden;
+- – die Vor- und Nachteile von Funktionsisoliergläsern benennen.
 Bereich Besondere Glaserzeugnisse
 - – physikalische Grundkenntnisse anwenden und erklären;
-- – spezielle Glasarten und Glaserzeugnissen unterscheiden und diese unter Nutzung ihrer Kenntnisse auswählen;
-- – Produktinformationen und technischen Richtlinien angemessen auswählen;
-- – ökonomische und ökologische Aspekte einschätzen.
+- – spezielle Glasarten und Glaserzeugnisse unterscheiden und diese unter Nutzung ihrer Kenntnisse auswählen;
+- – Produktinformationen beachten und technische Richtlinien anwenden.
 **Lehrstoff:**
+Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
+Werkstätte „Glasbau“ (Ganzglastechnik für Drehtüren, Anschlagtüren; Glasabtrennungen; Arbeiten mit dem Waterjet).
+Werkstätte „Metallbau“ (Halb- und Fertigprodukte, Zuschnitt, Dichtebenen).
+Werkstätte „Ofentechnik“ (Teilverschmelzung; Vollverschmelzung; Kantenbearbeitung).
+Werkstätte „Gestaltung“ (Malerei, Kunstverglasung, Drucktechnik).
+Bereich Glastechnologie:
+Funktionsgläser (zB Sonnenschutz, Wärmeschutz, Sichtschutz, Brandschutz, Schallschutz); Isolierglasaufbauten.
 Bereich Besondere Glaserzeugnisse:
 Schallschutzverglasungen (Schwingungen und Wellen und deren Bedeutung, Bedeutung der Frequenz).
-Gläser für spezielle Anwendungen (Glaskeramik, Glasfasern, Glaslote).
-8. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Mechanische Beanspruchungen von Gläsern
-- – Glaseigenschaften beachten und die Qualität von speziellen Glaserzeugnissen nach Werkstoff- und Fertigungsfehlern bewerten;
-- – fachübergreifende Kenntnisse aus den Naturwissenschaften integrieren und anwenden.
-**Lehrstoff:**
-Bereich Mechanische Beanspruchungen von Gläsern:
-Spannungen (Begriffsklärung, Berechnungen).
-Qualitätsprüfung (Spannungen im Glas, Einschlüsse und weitere qualitätsmindernde Ursachen).
-**4.TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE**
-1. Klasse (1. Semester):
+Gläser für spezielle Anwendungen (zB Glaskeramik, Glasfasern, Glaslote).
+**5. TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE**
+Gilt auch für den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.2.
+1. Klasse (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elemente des technischen Zeichnens
-- – mit den Zeichenutensilien, technischen Zeichenplatten und Maßstab eigenständig technische Zeichnungen normgerecht, sauber und übersichtlich zeichnen.
-Bereich Parallelriss
+- – mit den Zeichenutensilien, technischen Zeichenplatten und Maßstab technische Zeichnungen normgerecht, sauber und übersichtlich ausführen;
+- – die Oberfläche und Werkzeuge des CAD-Programms und einfache Zeichenfunktionen benennen und handhaben;
+- – einfache 2-dimensionale Zeichnungen mittels CAD-Programm anfertigen.
+Bereich Parallelrisse
 - – Gegenstände des Fachbereichs in maßstäbliche Risse zeichnen;
-- – einfache Grundkonstruktionen anfertigen.
+- – einfache Grundkonstruktionen anfertigen;
+- – räumliche Figuren in Dreitafelprojektionen darstellen;
+- – einfache technische Pläne lesen, beschriften und benennen;
+- – Schattenkonstruktionen von Figuren darstellen.
 **Lehrstoff:**
 Bereich Elemente des technischen Zeichnens:
 Zeichengeräte, Zeichnen mit Bleistift, technische Zeichenplatte, Zeichnungsnormen und Bemaßungen, Pläne lesen, Grundkonstruktionen, Modellvorbereitung.
+Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms.
 Bereich Parallelrisse:
-Räumliches Achsenkreuz, Koordinatensystem, Grund –, Auf – und Seitenriss, Gerade und Strecken, ebene Figuren und Ebenen in projizierenden Lagen und Hauptlagen, die wahre Gestalt einer Figur.
-2. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Elemente des technischen Zeichnens
-- – die Oberfläche und Werkzeuge des CAD–Programms und einfache Zeichenfunktionen benennen, handhaben und einfache 2 -dimensionale Zeichnungen anfertigen.
-Bereich Parallelrisse
-- – einfache Grundkonstruktionen anfertigen;
-- – räumliche Figuren in 3-Tafelprojektionen eigenständig darstellen;
-- – einfache technische Pläne lesen, beschriften und benennen;
-- – Schattenkonstruktion von Figuren darstellen.
-**Lehrstoff:**
-Bereich Elemente des technischen Zeichnens:
-Zeichen-, Editier- und Ausgabefunktionen des CAD–Programms.
-Bereich Parallelrisse:
-Vertiefung der Parallelrisse, einfache geometrische und technische Körper und deren Umsetzung in Papiermodelle.
-Anwendung der CAD–Technik zur Erstellung von einfachen 2-dimensionalen Zeichnungen von Objekten der Fachrichtung.
+Räumliches Achsenkreuz, Koordinatensystem; Grund–, Auf– und Seitenriss; Gerade und Strecken, ebene Figuren und Ebenen in projizierenden Lagen und Hauptlagen; die wahre Gestalt einer Figur.
+Vertiefung Parallelrisse; einfache geometrische und technische Körper und deren Umsetzung in Papiermodelle.
+Anwendung der CAD-Technik zur Erstellung von einfachen 2-dimensionalen Zeichnungen von Objekten der Fachrichtung.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elemente des technischen Zeichnens
-- – Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms 2-dimensional eigenständig anwenden.
+- – Funktionen des CAD-Programms 2-dimensional anwenden;
+- – technische Zeichnungen von Objekten des Fachbereichs 2-dimensional mittels CAD–Programm visualisieren;
+- – Schaubilder von Objekten mittels CAD-Programm erarbeiten.
 Bereich Parallelrisse
-- – räumliche Figuren in 3-Tafelprojektionen mit dem CAD-Programm erarbeiten;
-- – von Objekten des Fachbereichs technische Zeichnungen mit dem CAD-Programm eigenständig erarbeiten.
+- – räumliche Figuren in Dreitafelprojektionen mit dem CAD-Programm erarbeiten;
+- – technische Zeichnungen von Objekten des Fachbereichs mittels CAD-Programm erarbeiten.
 **Lehrstoff:**
 Bereich Elemente des technischen Zeichnens:
-Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms für 2-dimensionale Anwendungen.
+Zeichen-, Editier- und Ausgabefunktionen des CAD–Programms für 2-dimensionale Anwendungen; Schaubilder von gebräuchlichen Objekten der Fachrichtung.
 Bereich Parallelrisse:
-Vertiefung der Parallelrisse, 3-Tafelprojektion, Planleseübungen; Anwendung der CAD–Technik zur Erstellung von normgerechten Plänen, Werkzeichnungen und Stücklisten gebräuchlicher Objekte der Fachrichtung.
+Vertiefung der Parallelrisse; Dreitafelprojektion; Planleseübungen.
+Anwendung der CAD–Technik; Erstellung von normgerechten Plänen, Werkzeichnungen und Stücklisten gebräuchlicher Objekte der Fachrichtung.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Elemente des technischen Zeichnens
-- – Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms 2-dimensional und 3-dimensional eigenständig anwenden;
-- – von Objekten des Fachbereichs technische Zeichnungen, 3-dimensionale Visualisierungen sowie Schaubilder eigenständig erarbeiten.
+- – Funktionen des CAD-Programms 2-dimensional und 3-dimensional anwenden;
+- – technische Zeichnungen von Objekten des Fachbereichs mittels CAD-Programm erarbeiten.
+Bereich Visualisierung
+- – 3-dimensionale Konstruktionen mittels CAD-Programm erstellen;
+- – Schaubilder von Objekten mittels CAD-Programm anfertigen.
 **Lehrstoff:**
 Bereich Elemente des technischen Zeichnens:
-Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms für 3-dimensionale Anwendungen.
-Bereich Parallelrisse:
-Vertiefung der Parallelrisse, 3-Tafelprojektion, Planleseübungen.
-Anwendung der CAD–Technik zur Erstellung von normgerechten Plänen, Schaubildern von gebräuchlichen Objekten der Fachrichtung.
-**5.ENTWURF**
+Zeichen-, Editier- und Ausgabefunktionen des CAD-Programms; 2- und 3-dimensionale Anwendungen.
+Bereich Visualisierung:
+Anwendung der CAD–Technik zur Erstellung von normgerechten Plänen; Aufbau und Rendering von 3-dimensionalen Objekten der Fachrichtung.
+**6. ENTWURF**
+Gilt auch für den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.2.
 1. Klasse (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3834,7 +3927,7 @@ Bereich Entwurf
 **Lehrstoff:**
 Bereich Entwurf:
 Materialien; grundlegende Zeichen- und Maltechniken; Naturform–Kunstform; Schulung von Fantasie und Wahrnehmung; Experimentieren.
-Figuration (Schemata und Beobachtung); geometrische Flächen und Körper (Grundform, Proportion); Farbgestaltung; Architektur, Pflanzen und Tiere (Darstellung und Gestaltung); Arbeitsbesprechungen.
+Figuration (Schemata und Beobachtung); geometrische Flächen und Körper (Grundform, Proportion); Farbgestaltung; Architektur, Pflanzen und Tiere (Darstellung und Gestaltung).
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -3856,7 +3949,8 @@ Bereich Entwurf
 - – Flach- und Hohlglas grundlegend gestalten und optisch verändern.
 **Lehrstoff:**
 Bereich Entwurf:
-Skizzieren (Raum, Licht, Schatten, Perspektive); grafisches Erfassen und Umsetzen; Themen gestalten, Komposition; Recherchen im Entwurfsprozess (Nutzen, Vorteile, Risiken); Analysen Vergleich und Diskussion; Ornament und Dekor; Entwurf für Werkstätte und Atelier.
+Skizzieren (Raum, Licht, Schatten, Perspektive); grafisches Erfassen und Umsetzen; Themen gestalten, Komposition; Recherchen im Entwurfsprozess (Nutzen, Vorteile, Risiken); Analysen Vergleich und Diskussion; Ornament und Dekor.
+Entwurf für Werkstätte und Atelier.
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -3867,7 +3961,7 @@ Bereich Entwurf
 - – konstruktive und natürliche Grundformen sowie deren Abstraktion verarbeiten.
 **Lehrstoff:**
 Bereich Entwurf:
-Werkstoffe und Oberflächen; Proportion und Maßstab; Natur und Figuration (freies Gestalten und Experiment); Kunstbetrachtung; Kreativtechniken.
+Werkstoffe und Oberflächen; Proportion und Maßstab; Natur und Figuration (freies Gestalten und Experimentieren); Kunstbetrachtung; Kreativtechniken.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3877,8 +3971,8 @@ Bereich Entwurf
 - – Flach- und Hohlglas gestalten und optisch verändern.
 **Lehrstoff:**
 Bereich Entwurf:
-Entwurf (Machbarkeit und Ausführung); Werkstofforientierung, Kostenbewusstsein; Anwendung von Grafik- und CAD-Programmen; Präsentation (Layout, Ensemble- und Gesamtwirkung); Typografie (Beziehung Geschichte-Gegenwart); Kommunizieren von Entwürfen; Dokumentation (Entwurfsprozesse visualisieren und digitalisieren); Film und Fotografie; Vorbereitung von Drucksorten für Laser- und Tintenstrahldrucker.
-4. Klasse – Kompetenzmodul 7 :
+Entwurf (Machbarkeit und Ausführung); Werkstofforientierung, Kostenbewusstsein; Anwendung von Grafik- und CAD-Programmen; Präsentation (Layout, Ensemble- und Gesamtwirkung); Typografie (Beziehung Geschichte-Gegenwart); Kommunizieren von Entwürfen; Dokumentation (Visualisierung und Digitalisierung von Entwurfsprozessen); Film und Fotografie; Vorbereitung von Drucksorten für Laser- und Tintenstrahldrucker.
+4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3895,13 +3989,14 @@ Werkbeispiele und Kunstbetrachtung; Präsentation (Layout, Typografie, Texte); D
 Die Schülerinnen und Schüler können im
 Bereich Entwurf
 - – Glas als integrierendes Element der Architektur und des Interieurs einsetzen;
-- – Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten erledigen;
+- – Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten durchführen;
 - – Flach- und Hohlglas komplex gestalten und optisch verändern;
 - – Entwurfsprozesse dokumentieren.
 **Lehrstoff:**
 Bereich Entwurf:
-Entwürfe in Verbindung zu Werkstätte und Atelier; Entwerfen mit Kostenvorgabe (Material – Kostenvarianten); Dokumentation von Entwurfsprozessen; Bearbeitung konkreter Aufgaben im Team; konstruktive, werkstoffbezogene, komplexe Anwendungen; Illustration.
-**6. KUNSTGESCHICHTE UND DESIGNTHEORIE**
+Entwerfen mit Kostenvorgabe (Material – Kostenvarianten); Dokumentation von Entwurfsprozessen; Bearbeitung konkreter Aufgaben im Team; konstruktive, werkstoffbezogene, komplexe Anwendungen; Illustration.
+**7. KUNSTGESCHICHTE UND DESIGNTHEORIE**
+Gilt auch für den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.2.
 2. Klasse:
 3. Semester- Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -3920,28 +4015,19 @@ Bereich Kunstformen und Stilrichtungen
 - – die Grundzüge der jeweils relevanten historischen, religiösen, sozialen und politischen Entwicklungen erklären.
 **Lehrstoff:**
 Bereich Kunstformen und Stilrichtungen:
-Architekturformen der vorgeschichtlichen Kulturen, Ägypten, der Antike, des Mittelalters und der Neuzeit.
+Architekturformen der vorgeschichtlichen Kulturen, Ägypten, Antike, Mittelalters und Neuzeit.
+3. Klasse:
 5. Semester- Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Kunstformen und Stilrichtungen
-- – allgemeine Merkmale der Bildhauerarbeit relevanter Kunstepochen erkennen und vergleichen;
-- – die stilistische Entwicklung ausgewählter Bildhauerarbeiten unter dem Aspekt bedeutsamer, historischer, religiöser, sozialer und politischer Entwicklungen aufzeigen.
+- – allgemeine Merkmale der Bildhauerarbeiten oder Malereien in relevanten Kunstepochen erkennen und vergleichen;
+- – die stilistische Entwicklung ausgewählter Bildhauerarbeiten oder Malereien unter dem Aspekt bedeutsamer, historischer, religiöser, sozialer und politischer Entwicklungen aufzeigen.
 **Lehrstoff:**
-**Bereich Kunstformen und Stilrichtungen:**
-Stilformen der Bildhauerarbeiten aus vorgeschichtliche Kulturen, Ägypten, Antike, Mittelalter und der Neuzeit.
-Definitionen von Skulptur, Plastik und Relief.
+Bereich Kunstformen und Stilrichtungen:
+Stilformen der Bildhauerarbeiten aus vorgeschichtliche Kulturen, Ägypten, Antike, Mittelalter und Neuzeit.
+Stilformen der Malerei; Definitionen von Skulptur, Plastik und Relief.
 6. Semester- Kompetenzmodul 6:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Fachterminologie
-- – Grundzüge ausgewählter Drucktechniken erkennen;
-- – relevante Drucke anhand der spezifischen Merkmale erkennen und vergleichen.
-**Lehrstoff:**
-Bereich Fachterminologie:
-Drucktechniken (Holzschnitt, Kupferstich, Lithografie, Radierung und Siebdruck).
-3. Klasse – Kompetenzmodul 7:
-7. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Kunstformen und Stilrichtungen
@@ -3949,7 +4035,22 @@ Bereich Kunstformen und Stilrichtungen
 - – die jeweils relevanten historischen, religiösen, sozialen und politischen Entwicklungen erkennen und vergleichen.
 **Lehrstoff:**
 Bereich Kunstformen und Stilrichtungen:
-Stilformen der Malerei aus vorgeschichtliche Kulturen, Ägypten, Antike, Mittelalter und der Neuzeit.
+Stilformen der Malerei aus vorgeschichtliche Kulturen, Ägypten, Antike, Mittelalter und Renaissance.
+4. Klasse – Kompetenzmodul 7:
+7. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Fachterminologie
+- – Grundzüge ausgewählter Drucktechniken erkennen;
+- – relevante Drucke anhand der spezifischen Merkmale erkennen und vergleichen.
+Bereich Kunstformen und Stilrichtungen
+- – Stilformen der Bildgattung Malerei ausgewählter Kunstepochen erkennen und vergleichen;
+- – die jeweils relevanten historischen, religiösen, sozialen und politischen Entwicklungen erkennen und vergleichen.
+**Lehrstoff:**
+Bereich Fachterminologie:
+Drucktechniken (Holzschnitt, Kupferstich, Lithografie, Radierung und Siebdruck).
+Bereich Kunstformen und Stilrichtungen:
+- – Stilformen der Malerei von der Renaissance bis zur Modernen.
 8. Semester – gemäß Stundentafel I.2:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -3963,8 +4064,9 @@ Bereich Funktion und Bedeutung von Kunst, Werkanalyse und Interpretation
 Bereich Designtheorie:
 Geschichte der angewandten Kunst und Design, Funktion von Kunst und Design.
 Bereich Funktion und Bedeutung von Kunst, Werkanalyse und Interpretation:
-Methoden der Kunstbetrachtung wie relevante Form- und Stilmerkmale, Ikonografie und Ikonologie, ausgewählte Beispiele.
-**7. BETRIEBSTECHNIK UND PROJEKTE**
+Methoden der Kunstbetrachtung, relevante Form- und Stilmerkmale, Ikonografie und Ikonologie.
+**8. BETRIEBSTECHNIK UND PROJEKTE**
+Gilt auch für den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.2.
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -3979,7 +4081,7 @@ Bereich Projektmanagement:
 Projektcontrolling.
 Bereich Unternehmensgründung:
 Geschäftsidee, Finanzierung, Marketing, Rechtsform, Förderungsprogramme.
-**8. BETRIEBSPRAXIS**
+**9. BETRIEBSPRAXIS**
 Gemäß Stundentafel I.1
 Siehe Anlage 1.
 **A./B. Alternative Pflichtgegenstände**
@@ -4002,6 +4104,7 @@ Die Schülerinnen und Schüler können
 **Lehrstoff aller Bereiche:**
 Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung, Schutzmaßnahmen; technische Dokumentation, Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
 Entwurf, Gestaltung und Herstellung von facheinschlägigen Produkten; Durchführung von Projekt-, Restaurations- und Instandsetzungsarbeiten unter Berücksichtigung unterschiedlicher Bearbeitungs- und Herstellungstechniken und Materialien unter Berücksichtigung entsprechender Dokumentationen in den angeführten Werkstätten.
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs nachstehender Bereiche erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -4014,22 +4117,30 @@ Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – eine Emailarbeit mit unterschiedlichen Techniken anfertigen;
 - – einfache Gegenstände aus Kupfer bzw. aus Messing herstellen;
 - – einfache Formen ausschneiden und überschleifen;
-- – ein Mosaikfeld nach Vorgabe anfertigen;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen.
+- – ein Mosaikfeld nach Vorgabe anfertigen.
 Bereich Glastechnologie
-- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen.
+- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen;
+- – facheinschlägige Metallbearbeitungstechniken erläutern.
+Bereich Herstellungstechniken und Werkstoffe
+- – maßgebliche Regelwerke und den Stand der Technik bei der Planung und Ausführung von Produkten erklären;
+- – technisches und naturwissenschaftliches Basiswissen über nicht glasbasierende Werkstoffe erklären;
+- – Kombinationen aus Glas mit anderen Materialien anwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuordnen.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
-Werkstätte „Malerei“ (Pinseldruck; Quetschen).
+Werkstätte „Malerei“ (Pinsel- und Federtechniken).
 Werkstätte „Gravur“ (einfache plastische Ausschneidetechniken; Linien; Kreise; Oliven).
 Werkstätte „Kuglerei“ (Bleikristallschliffe).
 Werkstätte „Kunstverglasung“ (Schneideübungen; Schablonieren; Verbleien; Löten).
-Werkstätte „Email“ (Einführung in die Grundtechniken wie Sägen, Feilen, Entfetten, Grundieren, nass in nass-Technik, Sgraffito, Rühremail).
-Werkstätte „Gürtlerei“ (Grundtechniken der Buntmetallbearbeitung und -verarbeitung, Anreißen, Sägen, Feilen, Löten; Falzen; Abkanten; Treiben; Sicken; Punzieren; Tiefziehen).
+Werkstätte „Email“ (Einführung in die Grundtechniken; nass in nass-Technik, Sgraffito, Rühremail).
+Werkstätte „Gürtlerei“ (Grundtechniken der Buntmetallbearbeitung und -verarbeitung).
 Werkstätte „Kunststofftechnik“ (Sägen; Schleifen).
-Werkstätte „Mosaik“ (Grundtechniken der Mosaikverlegung wie Schneiden, Schleifen, Zwicken, Kleben, Füllen, Netzen).
+Werkstätte „Mosaik“ (Grundtechniken der Mosaikverlegung wie zB Schneiden, Schleifen, Zwicken, Kleben, Füllen, Netzen).
 Bereich Glastechnologie:
-Manuelle Glasherstellungstechniken.
+Manuelle Glasherstellungstechniken; Metallbearbeitung.
+Bereich Herstellungstechniken und Werkstoffe:
+Hohlglaserstellung (maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
+Metalle (Aufbau, Eigenschaften, Metallarten).
+Kunststoffe mit Eignung für Verglasungen.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -4037,26 +4148,33 @@ Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – diverse Gläser mit Lüsterfarben oder Beizen gleichmäßig überziehen und reiffeln;
 - – figurale Formen in abstrakter Form ausschneiden und überarbeiten;
 - – Kanten und Ränder diverser Glasformen überarbeiten und gestalten;
-- – Bleifelder berechnen, bemaßen und anfertigen;
+- – Sprossenverglasungen berechnen, bemaßen und anfertigen;
 - – eine Emailarbeit mit Hilfe unterschiedlichen Techniken herstellen;
 - – einen Folienschnitt anfertigen;
 - – nach Entwurf einfache Werkstücke herstellen und oberflächenbehandeln;
 - – Kunststoffteile zuschneiden und fachgerecht verkleben;
 - – ein Mosaikfeld nach eigenem Entwurf in der Umkehrtechnik anfertigen.
 Bereich Glastechnologie
-- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, fallbezogen auswählen sowie den Einsatz und die Pflegeerfordernisse erklären.
+- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, fallbezogen auswählen;
+- – den Einsatz und die Wartungserfordernisse von Werkzeugen, Geräten, Maschinen und Arbeitsbehelfen erklären.
+Bereich Sicherheitstechnik
+- – eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen;
+- – Werkstoffe und Bauteile nach ökologischen Grundsätzen auswählen und einsetzen.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
 Werkstätte „Malerei“ (Rändern; Beizen; Lüstern).
 Werkstätte „Gravur“ (figurale Formen mit unterschiedlichen Schleifmitteln; Kombination Gravieren – Kleben – Sandstrahlen).
 Werkstätte „Kuglerei“ (Kanten und Randbearbeitung).
-Werkstätte „Kunstverglasung“ (Bemaßungen).
-Werkstätte „Email“ (Graphittechnik; Zellenemail; Strukturemail; Streuemail; Folienschnitt).
-Werkstätte „Gürtlerei“ (Ziselieren; Richten; Biegen; Schleifen; Bohren; Oberflächenbehandlung).
+Werkstätte „Kunstverglasung“ (Bemaßungen, Berechnungen; Anfertigung von Verbindungen mit Metallsprossen).
+Werkstätte „Email“ (Emailgrundtechniken wie zB Graphitemail; Zellenemail; Strukturemail; Streuemail; Folienschnitt).
+Werkstätte „Gürtlerei“ (Ziselieren; Richten; Biegen; Oberflächenbehandlung).
 Werkstätte „Kunststofftechnik“ (Kleben; Schneiden).
 Werkstätte „Mosaik“ (Entwerfen; Umkehrtechnik).
 Bereich Glastechnologie:
 Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe.
+Bereich Sicherheitstechnik:
+Verbundwerkstoffe (Arten, Aufbau, Eigenschaften).
+Sicherheitsgläser (Arten, Herstellung, Eigenschaften, Anwendungsmöglichkeiten, Prüfmethoden).
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -4064,45 +4182,55 @@ Die Schülerinnen und Schüler können im
 Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – eine Überzugsmalerei auf Wasserbasis in Stupftechnik ausführen und mit Goldmalerei überarbeiten;
 - – eine Kombinationsarbeit im Tiefschnitt mit unterschiedlichen Techniken durchführen;
-- – Blöcke oder Vasen im Hoch oder Tiefschnitt anfertigen;
+- – Blöcke oder Vasen im Hoch- oder Tiefschnitt anfertigen;
 - – ein Bleifeld mit Doppelkern berechnen und anfertigen;
-- – eine Emailarbeit in Grubenemailtechnik anfertigen;
+- – eine Emailarbeit in Grubenemail- oder Folienschnitttechnik anfertigen;
 - – Fassungen anfertigen;
 - – Mosaikfelder mit Hilfe der Segmenttechnik direkt verlegen;
 - – verschiedene Oberflächenstrukturen bei Buntmetallen erzeugen;
-- – einen einfachen Druck mit Farbverlauf auf Glas anfertigen;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen.
+- – einfache Arbeiten in Relieftechnik anfertigen;
+- – Gläser unterschiedlicher Formate manipulieren und lagern.
 Bereich Glastechnologie
-- – die verschiedenen Montagetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und argumentieren.
+- – verschiedene Verbindungstechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und argumentieren;
+- – verschiedene Dichtstoffe nennen und nach Einsatzgebieten zuordnen.
+Bereich Thermisch beanspruchte Verglasungen
+- – unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen;
+- – die energietechnische Fachsprache einsetzen;
+- – geeignete naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit bewerten und präsentieren.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
 Werkstätte „Malerei“ (Federzeichnung; Quetschen mit rein metallischer Auflage; Überzug auf Wasserbasis; Stupfen).
 Werkstätte „Gravur“ (Kupferrad, Diamant, Korund, Sandstrahltechniken; Tiefschnitt; Grundschnitte).
 Werkstätte „Kuglerei“ (Hohl- und Massivkörper; Hochschnitt; Tiefschnitt).
-Werkstätte „Kunstverglasung“ (Glasschnittberechnung; Doppelkernberechnung).
+Werkstätte „Kunstverglasung“ (Glasschnittberechnung; Doppelkernberechnung; Glasschnitt, Bleiverglasung).
 Werkstätte „Glasbau“ (Manipulieren; Transportieren; Lagern von Glas).
-Werkstätte „Email“ (Grubenemail; Löten; Fassungen).
+Werkstätte „Email“ (Grubenemail; Löten; Folienschnitt; Fassungen).
 Werkstätte „Mosaik“ (direkte Verlegung; Segmentmosaik).
-Werkstätte „Gürtlerei“ (mechanische und chemische Oberflächenbehandlung; Bürsten; Kratzen; Polieren).
-Werkstätte „Siebdruck“ (Druckvorbereitung; Siebherstellung; Siebreinigung).
+Werkstätte „Gürtlerei“ (mechanische und chemische Oberflächenbehandlung zB Bürsten; Kratzen; Polieren, Ätzen, Patinieren).
+Werkstätte „Ofentechnik“ (Reliefschmelze; Schablonenstreutechnik).
 Bereich Glastechnologie:
-Glasklebetechnik, Montagetechnik und Dichtstoffe.
+Fügetechnik; Dichtstoffe.
+Bereich Thermisch beanspruchte Verglasungen:
+Chemischer Apparatebau (Herstellung von Glasstäben und Glasrohren).
+Thermodynamik (Wärmeenergie, Wärmeaustausch, Wärmeübertragung; Wärmedehnung und Berechnungen; Berechnungen der U-Werte).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – Entwurf und Design mit den Kenntnissen der Werkstätte umsetzen;
-- – 3-dimensionale Malereien auf unterschiedlichste Glasformen anfertigen;
-- – plastische Portraits nach Fantasie auf unterschiedlichsten Gläsern schneiden;
+- – mit Maltechniken 3-dimensionale Effekte auf unterschiedlichste Glasformen anfertigen;
+- – Portraits auf unterschiedlichsten Gläsern schneiden;
 - – Flächenschliffe auf diversen Glasobjekten ausführen;
 - – 3-dimensionale Objekte nach Entwurf anfertigen;
 - – Dickgläser schneiden und bearbeiten;
 - – mit verschiedenen Techniken Schmuck herstellen;
 - – Oberflächengestaltungen verbinden und ausführen;
-- – Rasterdrucke auf Glas ausführen.
+- – Zuschnitte nach Zeichnungen und Schablonen anfertigen und farblich gestalten.
 Bereich Glastechnologie
-- – Glasbeschichtungen beschreiben und ihren Anwendungsbereichen zuordnen;
-- – verschiedene Glas-Apparaturen ihren Einsatzbereichen zuordnen und deren Funktion sowie Herstellung erläutern.
+- – Glasbeschichtungen beschreiben und die dazu benötigten Werkzeuge und Hilfsmittel erläutern.
+Bereich Werkstoffe und Optik
+- – physikalische Grundkenntnisse im Bereich des Glasbaus anwenden und erklären;
+- – aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
 Werkstätte „Malerei“ (Brennen; Hinterlegen; Transparentemail; Schattiertechnik; Beize).
@@ -4110,56 +4238,70 @@ Werkstätte „Gravur“ (plastische Bearbeitung; Portrait; technikübergreifend
 Werkstätte „Kuglerei“ (Flächenschliff; Verklebungen).
 Werkstätte „Kunstverglasung“ (Konstruktion und Fertigung von 3-dimensionalen Objekten; praktische Umsetzung von Entwürfen).
 Werkstätte „Glasbau“ (Schneiden von Dickglas; Bohren; Sägen; Schleifen; Kleben).
-Werkstätte „Email“ (Ringe; Schmuckprojekt).
+Werkstätte „Email“ (Schmuckprojekt wie zB Ringe, Anhänger, Broschen).
 Werkstätte „Mosaik“ (Umsetzung von Entwürfen; Materialvarianten; Materialkombinationen).
-Werkstätte „Gürtlerei“ (Beizen; Patinieren; Verzinnen; Hämmern; Wachsen; Lackieren).
-Werkstätte „Siebdruck“ (3-Farbendruck; Rasterdruck; CMYK-Druck).
+Werkstätte „Gürtlerei“ (Beizen; Patinieren; Verzinnen; Hämmern).
+Werkstätte „Ofentechnik“ (Gestaltung von Klarglaszuschnitten mit Farbpulvern; Teilverschmelzungen).
 Bereich Glastechnologie:
-Glasbeschichtungstechnik; Glas Apparatebau.
+Glasbeschichtungstechnik.
+Bereich Werkstoffe und Optik:
+Beschichtete Gläser; Optik (Wellenbereiche des Lichts, Lichtzerlegung, Lichtbrechung, Lichtstreuung, Reflexion, Absorption, Transmission ua).
+Isolierverglasungen (Herstellung, Aufbau, Eigenschaften).
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – durch projektorientierte Arbeitsaufträge teamfähig arbeiten;
-- – nach eigenem Entwurf bereichsübergreifend ein Werkstück anfertigen;
-- – technikübergreifende Bleifelder nach eigenem Entwurf anfertigen;
-- – nach Entwurf eigenständige Emailarbeiten technikübergreifend herstellen;
+- – nach Entwurf ein Werkstück anfertigen;
+- – nach Entwurf unterschiedliche Techniken anwenden;
+- – Bleifelder nach Entwurf anfertigen;
+- – nach Entwurf eigenständige Emailarbeiten herstellen;
 - – 3-dimensionale Objekte anfertigen,
-- – 4 Farben Druck auf unterschiedlichen Materialien anfertigen;
-- – einfache Verschmelzungsarbeiten anfertigen;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen.
+- – einen einfachen Druck mit Farbverlauf auf Glas anfertigen;
+- – Verschmelzungsarbeiten anfertigen;
+- – Rasterdrucke auf Glas ausführen;
+- – einfache Formen am Ofen herstellen.
 Bereich Glastechnologie
-- – Funktionsgläser Teil1 Sonnenschutz; Wärmeschutz; Sichtschutz beschreiben und die aktuellen Normen und Richtlinien nennen.
+–die im Fachbereich betriebs- und umwelttechnisch relevanten Themen erläutern und argumentieren.
+Bereich Besondere Glaserzeugnisse
+- – physikalische Grundkenntnisse anwenden und erklären;
+- – spezielle Glasarten und Glaserzeugnisse unterscheiden und diese unter Nutzung ihrer Kenntnisse auswählen;
+- – Produktinformationen beachten und technische Richtlinien anwenden.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
 Werkstätte „Malerei“ (Schapertechnik; Stupftechnik).
 Werkstätte „Gravur“ (eigenständige Umsetzung von Entwürfen auf diversen Werkstücken).
 Werkstätte „Kuglerei“ (Entwicklung und Gestaltung von Objekten; Flächenschliff; Kleben).
-Werkstätte „Kunstverglasung“ (Vernetzung verschiedener Techniken).
-Werkstätte „Email“ (individuelle Umsetzung von Entwürfen).
-Werkstätte „Gürtlerei“ (Herstellung 3-dimensionaler Objekte)
-Werkstätte „Siebdruck“ (digitale Druckvorbereitung; Farbseperation; Filmherstellung; Druck auf unterschiedlichen Materialien).
-Werkstätte „Ofentechnik“ (Teilverschmelzungen; Vollverschmelzungen; Kantengestaltungen).
+Werkstätte „Kunstverglasung“ (werkstoffabhängige Be- und Verarbeitungstechniken).
+Werkstätte „Email“ (eigenständige Umsetzung von Entwürfen).
+Werkstätte „Gürtlerei“ (Herstellung 3-dimensionaler Objekte).
+Werkstätte „Siebdruck“ (Druckvorbereitung; Siebherstellung; Siebreinigung; Rasterdruck, 4-Farbendruck; Filmherstellung).
+Werkstätte „Ofentechnik“ (Teilverschmelzungen; Vollverschmelzungen; Kantenbearbeitung; Arbeiten am Ofen).
 Bereich Glastechnologie:
-Funktionsgläser Teil 2 (Strahlenschutz; Schallschutz; Brandschutz).
+Betriebs- und Werkstättensicherheit; Entsorgung und Recycling; Spezifikation der Schleif- und Arbeitsmittel.
+Bereich Besondere Glaserzeugnisse:
+Schallschutzverglasungen (Bedeutung von Schwingung, Wellen und Frequenzen).
+Gläser für spezielle Anwendungen (zB Glaskeramik, Glasfasern, Glaslote).
 8. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächentechnik, -gestaltung und Konstruktion
 - – durch projektorientierte Arbeitsaufträge teamfähig arbeiten;
 - – Wappen und Portraits anfertigen;
-- – oberflächliche Gestaltungen auf unterschiedlichen Objekten umsetzen;
+- – Oberflächengestaltungen auf unterschiedlichen Objekten umsetzen;
 - – nach Entwurf Materialverbindungen mit Schliff bearbeiten;
 - – nach Entwurf und nach Maß Kunstverglasungen herstellen;
 - – Emailarbeiten mit Glasteilen kombinieren;
 - – Gürtlereiarbeiten mit Glas kombinieren;
 - – Drucke nach eigenem Entwurf ausarbeiten und anfertigen;
-- – Einschmelzungen und Formen herstellen;
-- – einfache Formen am Ofen herstellen.
+- – Mehrfarbendruck auf unterschiedlichen Materialien anfertigen;
+- – feuerfeste Fusingformen herstellen.
 Bereich Glastechnologie
-- – die passenden Funktionsgläser anhand von Fallbeispielen zuordnen und argumentieren;
-- – Funktionsgläser beschreiben und die aktuellen Richtlinien nennen.
+- – die Qualitätsmerkmale beschreiben, zuordnen und argumentieren.
+Bereich Mechanische Beanspruchung von Gläsern
+- – Glaseigenschaften berücksichtigen und die Qualität von Glaserzeugnissen anhand von Werkstoff- und Fertigungsfehlern klassifizieren;
+- – werkstoffrelevante Berechnungen durchführen und anwenden.
 **Lehrstoff:**
 Bereich Oberflächentechnik, -gestaltung und Konstruktion:
 Werkstätte „Malerei“ (Wappen; Portrait).
@@ -4167,165 +4309,44 @@ Werkstätte „Gravur“ (Oberflächengestaltung mit unterschiedlichen Schleifmi
 Werkstätte „Kuglerei“ (Materialverbindungen; freie Formgebung; technische Umsetzung von Entwürfen).
 Werkstätte „Kunstverglasung“ (fachgerechte Umsetzung von Entwürfen; projektorientiertes Arbeiten).
 Werkstätte „Email“ (Metall-Email-Glaskombinationen).
-Werkstätte „Gürtlerei“ (Werkstättenübergreifende Gestaltung).
-Werkstätte „Siebdruck“ (Umsetzung eigener Entwürfe; Arbeitsvorbereitung zur Ausgabe an CNC gesteuerten Maschinen).
-Werkstätte „Ofentechnik“ (Herstellung von Absenkformen; mehrschichtige Arbeiten mit Einschmelzungen; Arbeiten am Ofen).
+Werkstätte „Gürtlerei“ (Metall-Email-Glaskombinationsarbeiten).
+Werkstätte „Siebdruck“ (digitale Druckvorbereitung; Farbseparation; Mehrfarbendruck; Druck auf unterschiedlichen Materialien).
+Werkstätte „Ofentechnik“ (Herstellung von Absenkformen zur 3-dimensionalen Umformung; verschiedene Fusingtechniken).
 Bereich Glastechnologie:
-Funktionsgläser Teil 2 (Brandschutz; Strahlenschutz; Schallschutz).
+Glasfehler (Ursachen); Qualitätsprüfung.
+Bereich Mechanische Beanspruchung von Gläsern:
+Spannungen (Begriffserklärung, Berechnungen, Qualitätsprüfung (zB Spannungen, Einschlüsse); qualitätsmindernde Ursachen (zB Schmelzfehler, Kühlfehler).
 **B.2 Flachglastechnik und Gestaltung**
 **2.1 TECHNOLOGIE-FLACHGLAS**
-**Bildungs- und Lehraufgabe aller Bereiche:**
-Die Schülerinnen und Schüler können
-- – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
-- – die Anordnungen der Sicherheitsunterweisung und Einschulung berücksichtigen.
-**Lehrstoff aller Bereiche:**
-Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung, Schutzmaßnahmen; technische Dokumentation, Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
-Entwurf, Gestaltung und Herstellung von facheinschlägigen Produkten; Durchführung von Projekt-, Restaurations- und Instandsetzungsarbeiten unter Berücksichtigung unterschiedlicher Bearbeitungs- und Herstellungstechniken und Materialien unter Berücksichtigung entsprechender Dokumentationen in den angeführten Werkstätten.
-2. Klasse:
-3. Semester – Kompetenzmodul 3:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
-- – verschiedene Dekore anfertigen;
-- – einfache Formen mit Facettenschliff und Veredelungsschliffen anfertigen;
-- – nach Vorgabe ein Bleifeld nach Maß anfertigen;
-- – eine Verglasung in Tiffanytechnik anfertigen;
-- – grundlegende Bearbeitungen von Flachglas ausführen;
-- – verschiedene Bearbeitungsverfahren sowie Messen und Prüfen;
-- – einfache Einrahmungstätigkeiten ausführen;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen.
-Bereich Glastechnologie
-- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Pinselkontur; Schattiertechnik; Folientechnik).
-Werkstätte „Schleiferei“ (Facettenschliff, Keilschnitte, Oliven, Kleben).
-Werkstätte „Kunstverglasung“ (Schneideübungen; Schablonieren; Verbleien; Löten).
-Werkstätte „Glasbau“ (Zuschnitte, Kantenbearbeitung, Glasbohren, Trennen, Beschichten; Drahtglas und VSG bearbeiten).
-Werkstätte „Metallbau“ (Messen; Prüfen; Richten, Sägen, Gewindeschneiden; Bohren; Senken).
-Werkstätte „Rahmenwerkstätte“ (rahmenlose Bilderverglasung, Passepartout, Bilderrahmung mit einfachen Leisten).
-Bereich Glastechnologie:
-Manuelle Glasherstellungstechniken.
-4. Semester – Kompetenzmodul 4:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
-- – diverse Gläser mit Radier- und Lacktechnik bearbeiten;
-- – auf einfache Formen mit Flächenbearbeitung ausführen;
-- – nach Vorgabe eine Eloxalverglasung und eine Messingverglasung anfertigen;
-- – einfache Gläser für den Möbelbau anfertigen und montieren;
-- – spanende und spanlose Fertigungsverfahren einsetzen;
-- – komplexere Einrahmungstätigkeiten ausführen.
-Bereich Glastechnologie
-- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, auswählen sowie den Einsatz und die Wartungserfordernisse erklären.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Radier- und Lacktechnik).
-Werkstätte „Schleiferei“ (Flächenschliff und Außenrundungen; Sandstrahltechnik).
-Werkstätte „Kunstverglasung“ (Eloxalverglasung und Messingverglasung mit rechtwinkeligen Passstücken).
-Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; Anfertigung von Gläsern für den Möbelbau wie Drehtüren und Schiebetüren).
-Werkstätte „Metallbau“ (Bohren, Drehen, Fräsen, Biegen Schären, Abkanten).
-Werkstätte „Rahmenwerkstätte“ (Arbeiten mit Holzleisten, Einlageleisten und Passepartout).
-**Bereich Glastechnologie:**
-Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe.
-3. Klasse:
-5. Semester – Kompetenzmodul 5:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
-- – eine Überzugsmalerei auf Wasserbasis in Stupftechnik ausführen;
-- – Flächenschliffe ausführen und mit Klebetechnik verbinden;
-- – ein Bleifeld mit Doppelkern berechnen und anfertigen;
-- – Duschabtrennungen in CNC–Schneidetechnik anfertigen;
-- – Grundlagen der thermischen Verformung anwenden;
-- – unterschiedliche Verbindungstechniken im Metallbau anwenden;
-- – grundlegende Tätigkeiten der spezifischen Werkstätten ausführen;
-- – einen einfachen Druck mit Farbverlauf und Mehrfarbendrucke auf Glas anfertigen.
-Bereich Glastechnologie
-- – die verschiedenen Montagetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und argumentieren.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Schattiertechnik; Federzeichnung; Beizen).
-Werkstätte „Schleiferei“ (Flächenschliff; Tiefschnitt; Klebetechniken).
-Werkstätte „Kunstverglasung“ (Glasschnittberechnung; Doppelkernberechnung; Formenschnitte und Verbindungstechniken).
-Werkstätte „Glasbau“ (Größenermittlung, Beschlagauswahl, Fertigung und Montage; CNC–Eingabe und Zuschnitt von Lagerplatten).
-Werkstätte „Ofentechnik“ (mehrschichtige Glasreliefs; Pulverschablonentechniken).
-Werkstätte „Metallbau“ (Schweißen; Kleben).
-Werkstätte „Siebdruck“ (Druckvorbereitung; Siebherstellung; Siebreinigung; digitale Druck-vorbereitung).
-Bereich Glastechnologie:
-Glasklebetechnik, Montagetechnik und Dichtstoffe.
-6. Semester – Kompetenzmodul 6:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
-- – Entwurf und Design in der Werkstätte umsetzen;
-- – Malereien auf unterschiedlichste Glasformen anfertigen;
-- – Flächenschliffe auf diversen Glasobjekten ausführen;
-- – Objekte nach Entwurf anfertigen;
-- – Verglasungen mit Spezialgläsern anfertigen;
-- – Dickglas bearbeiten;
-- – Befestigungstechnik und Rahmenbau anwenden;
-- – thermisches Verformen von Glas umsetzen.
-Bereich Glastechnologie
-- – Glasbeschichtungen beschreiben und ihren Anwendungsbereichen zuordnen;
-- – verschiedene Glas Apparaturen ihren Einsatzbereichen zuordnen und deren Funktion sowie Herstellung erläutern.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Schwemmtechnik; Brennen; Farbanalyse).
-Werkstätte „Schleiferei“ (Flächenschliff; Verklebungen; Spiegelbelegen; Materialkombinationen).
-Werkstätte „Kunstverglasung“ (Konstruktion und praktische Umsetzung von Entwürfen; Bleifelder in ISO einbauen).
-Werkstätte „Glasbau“ (Profilbauglas; Schneiden von Dickglas; Bohren; Sägen; Schleifen; Kleben).
-Werkstätte „Metallbau“ (Befestigungstechnik an verschiedenen Bausubstanzen; Rahmenbau).
-Werkstätte „Ofentechnik“ (Teilverschmelzung; Biegen; Absenken).
-Bereich Glastechnologie:
-Glasbeschichtungstechnik; Glas-Apparatebau.
-4. Klasse – Kompetenzmodul 7:
-7. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
-- – projektorientierte Arbeitsaufträge im Team umsetzen;
-- – nach eigenem Entwurf werkstättenübergreifend arbeiten;
-- – technikübergreifende Bleifelder nach eigenem Entwurf anfertigen;
-- – Glasabtrennungen in CNC-Technik herstellen;
-- – grundlegende Fertigkeiten im Fassadenbau anwenden;
-- – grundlegende werkstättenspezifische Tätigkeiten ausführen;
-- – einfache Verschmelzungsarbeiten anfertigen.
-Bereich Glastechnologie
-- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
-**Lehrstoff:**
-Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Replikat; Mehrschichttechnik).
-Werkstätte „Kunstverglasung“ (Vernetzung verschiedener Techniken).
-Werkstätte „Glasbau“ (Ganzglastechnik für Drehtüren, Anschlagtüren; Glasabtrennungen; Arbeiten mit dem Waterjet).
-Werkstätte „Metallbau“ (Arbeiten mit dem Verarbeiterkatalog, Zuschnitt, Dichtebenen; Fertigung).
-Werkstätte „Ofentechnik“ (Teilverschmelzungen; Vollverschmelzungen; Kantengestaltungen).
-Bereich Glastechnologie:
-Funktionsgläser Teil 1 (Sonnenschutz; Wärmeschutz; Sichtschutz).
+Siehe den gleichnamigen Pflichtgegenstand gemäß Stundentafel I.1 mit folgenden Ergänzungen:
 8. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik
 - – projektorientierte Arbeitsaufträge im Team umsetzen;
-- – mit Sprühtechniken arbeiten;
-- – nach Entwurf und nach Maß Kunstverglasungen herstellen;
-- – Wandgestaltung und Objektbau mittels CNC-Technik herstellen;
-- – Arbeitsvorbereitung selbstständig vornehmen;
-- – Drucke nach eigenem Entwurf ausarbeiten und anfertigen;
-- – Einschmelzungen und Formen herstellen.
+- – Glasabtrennungen herstellen;
+- – grundlegende Fertigkeiten des Fassadenbaus anwenden;
+- – einfache Verschmelzungsarbeiten anfertigen;
+- – Entwürfe und Designvorgaben in der Werkstätte umsetzen;
+- – einen einfachen Druck mit Farbverlauf auf Glas anfertigen;
+- – Mehrfarbdrucke herstellen.
 Bereich Glastechnologie
-- – die passenden Funktionsgläser an Hand von Fallbeispielen zuordnen und argumentieren;
-- – die Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
+- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen;
+- – Funktionsgläser an Hand von Fallbeispielen zuordnen und argumentieren.
+Bereich Mechanische Beanspruchung von Gläsern
+- – Glaseigenschaften berücksichtigen und die Qualität von Glaserzeugnissen anhand von Werkstoff- und Fertigungsfehlern klassifizieren;
+- – werkstoffrelevante Berechnungen durchführen und anwenden.
 **Lehrstoff:**
 Bereich Oberflächenbearbeitung, -gestaltung und Glastechnik:
-Werkstätte „Malerei“ (Beschichten; Airbrushtechniken).
-Werkstätte „Kunstverglasung“ (fachgerechte Umsetzung von Entwürfen; projektorientiertes Arbeiten).
-Werkstätte „Glasbau“ (Spiegelmontage; Dickglasbearbeitung; Klebetechnik; Arbeiten mit dem Waterjet).
-Werkstätte „Metallbau“ (Arbeitsvorbereitung, Ablauforganisation, Dokumentation).
-Werkstätte „Siebdruck“ (Farbseperation; Filmherstellung; Druck auf unterschiedlichen Materialien; Umsetzung eigener Entwürfe).
-Werkstätte „Ofentechnik“ (Herstellung von Absenkformen; mehrschichtige Arbeiten mit Einschmelzungen).
+Werkstätte „Glasbau“ (Ganzglastechnik für Drehtüren, Anschlagtüren; Glasabtrennungen; Arbeiten mit dem Waterjet).
+Werkstätte „Metallbau“ (Halb- und Fertigprodukte, Zuschnitt, Dichtebenen).
+Werkstätte „Ofentechnik“ (Teilverschmelzung; Vollverschmelzung; Kantenbearbeitung).
+Werkstätte „Gestaltung“ (Malerei, Kunstverglasung, Drucktechnik).
+Werkstätte „Siebdruck“ (digitale Druckvorbereitung; Filmherstellung; Siebherstellung; Siebreinigung; Rasterdruck, Mehrfarbdrucke).
 Bereich Glastechnologie:
-Funktionsgläser Teil 2 (Strahlenschutz; Brandschutz; Schallschutz).
+Funktionsgläser (Brandschutz; Schallschutz).
+Bereich Mechanische Beanspruchung von Gläsern:
+Spannungen (Begriffserklärung, Berechnungen); Qualitätsprüfung (zB Spannungen, Einschlüsse); qualitätsmindernde Ursachen (zB Schmelzfehler, Kühlfehler).
 **B.3 Technisches Glas und Gestaltung**
 **3.1 TECHNOLOGIE-TECHNISCHES GLAS**
 **Bildungs- und Lehraufgabe aller Bereiche:**
@@ -4335,6 +4356,7 @@ Die Schülerinnen und Schüler können
 **Lehrstoff aller Bereiche:**
 Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung, Schutzmaßnahmen; technische Dokumentation, Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
 Entwurf, Gestaltung und Herstellung von facheinschlägigen Produkten; Durchführung von Projekt-, Restaurations- und Instandsetzungsarbeiten unter Berücksichtigung unterschiedlicher Bearbeitungs- und Herstellungstechniken und Materialien unter Berücksichtigung entsprechender Dokumentationen in den angeführten Werkstätten.
+Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs nachstehender Bereiche erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -4342,25 +4364,42 @@ Die Schülerinnen und Schüler können im
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – Verbindungen und Einschmelzungen laut Skizze herstellen.
 Bereich Glastechnologie
-- – die manuellen Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen.
+- – manuelle und maschinelle Herstellungsverfahren von Glas erläutern und nach Einsatzgebieten und Eigenschaften zuordnen.
+Bereich Herstellungstechniken und Werkstoffe
+- – die gültigen Regelwerke und den derzeitigen Stand der Technik bei der Planung und Ausführung von Produkten berücksichtigen und erläutern;
+- – technisches und naturwissenschaftliches Basiswissen für weitere Werkstoffe anwenden;
+- – Kombinationen von Glas mit anderen Materialien anwenden sowie Werkstoffe und Hilfsstoffe sachgerecht zuordnen.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
-Werkstätte „Glasbläserei“ (Laborglas; Glas-Glas Verbindungen; Einschmelzungen; AR-Glas und Buntglas; Zierformen).
+Werkstätte „Glasbläserei“ (Laborglas; Glas-Glas Verbindungen; Anschmelzungen; AR-Glas und Buntglas; Zierformen).
 Bereich Glastechnologie:
 Manuelle Glasherstellungstechniken.
+Manuelle und maschinelle Erzeugung von Rohren und Stäben und deren Eigenschaften.
+Bereich Herstellungstechniken und Werkstoffe:
+Hohlglasherstellung (maschinelle Herstellungstechniken, Produkteigenschaften, Anwendbarkeit).
+Metalle (Aufbau, Eigenschaften, Metallarten).
+Kunststoffe mit Eignung für Verglasungen.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – Perlen entwerfen und umsetzen;
 - – Oberflächen kalt bearbeiten;
+- – Einschmelzungen herstellen;
+- – Glas-Hohlkörper formen.
 Bereich Glastechnologie
-- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, fallbezogen auswählen sowie den Einsatz und die Wartungserfordernisse erklären.
+- – die geeigneten Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe entsprechend dem Einsatzgebiet unterscheiden, fallbezogen auswählen sowie betriebsrelevanten Sicherheitsauflagen benennen.
+Bereich Sicherheitstechnik
+- – eine Auswahl der am besten geeigneten Produkte, Verarbeitungs- und Montagemethoden unter Berücksichtigung wirtschaftlicher und ästhetischer Gesichtspunkte treffen;
+- – Werkstoffe und Bauteile nach ökologischen Grundsätzen auswählen und einsetzen.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
-Werkstätte „Glasbläserei“ (Perlen; Schleifen, Sägen, Kleben, Schneiden).
+Werkstätte „Glasbläserei“ (Perlen; Schleifen, Sägen, Kleben, Schneiden; Erzeugung von Einschmelzungen und Körper lt. Skizzen).
 Bereich Glastechnologie:
-Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe.
+Werkzeuge, Geräte, Maschinen und Arbeitsbehelfe; betriebsrelevante Sicherheits- und Schutzmaßnahmen.
+Bereich Sicherheitstechnik:
+Verbundwerkstoffe (Arten, Aufbau, Eigenschaften).
+Sicherheitsgläser (Arten, Herstellung, Eigenschaften, Anwendungsmöglichkeiten, Prüfmethoden).
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -4371,14 +4410,23 @@ Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – grundlegende werkstättenspezifische Tätigkeiten ausführen;
 - – einfache Formen am Ofen herstellen.
 Bereich Glastechnologie:
-- – die verschiedenen Montagetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und argumentieren.
+- – die verschiedenen Klebetechniken nennen, deren Wirkung erläutern und nach Einsatzgebieten zuordnen und anwenden;
+- – einfache Laborgeräte nennen, ihre Funktion beschreiben und nach ihren Einsatzgebieten zuordnen;
+- – Schmelztechniken nennen und anwenden.
+Bereich Thermisch beanspruchte Verglasungen
+- – unter Berücksichtigung ihrer praktischen Kenntnisse und Fertigkeiten ein gestelltes technisches Problem systematisch lösen;
+- – die energietechnische Fachsprache einsetzen;
+- – geeignete mathematisch-naturwissenschaftliche Verfahren anwenden und die Ergebnisse ihrer Tätigkeit bewerten und präsentieren.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
 Werkstätte „Glasbläserei“ (Laborglas; Glasapparatebau mit Einschmelzungen; figurales Formen mit Borosilikat- und AR-Glas).
 Werkstätte „Fusingwerkstatt“ (Heißglasverarbeitung im Fusingofen).
-Werkstätte „Glasmachen“ (Heißglasverarbeitung am Hafenofen – Einlegen, Schmelzen, Grundtechniken mit der Glasmacherpfeife, Tempern).
+Werkstätte „Glasmachen“ (Heißglasverarbeitung am Hafenofen – Einlegen, Schmelzen; Grundtechniken mit der Glasmacherpfeife, Tempern).
 Bereich Glastechnologie:
-Glasklebetechnik, Montagetechnik und Dichtstoffe.
+Glasklebetechnik, einfache Laborgläser; Schmelztechniken.
+Bereich Thermisch beanspruchte Verglasungen:
+Chemischer Apparatebau (Herstellung von Glasstäben und Glasrohren).
+Thermodynamik (Wärmeenergie, Wärmeaustausch, Wärmeübertragung; Wärmedehnung und Berechnungen; Berechnungen der U-Werte).
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -4387,14 +4435,20 @@ Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – Oberflächen kreativ gestalten;
 - – lampengeformtes Glas mit Fusingtechniken weiterverarbeiten.
 Bereich Glastechnologie
-- – Glasbeschichtungen beschreiben und ihren Anwendungsbereichen zuordnen;
+- – Glasbeschichtungen und Oberflächenbehandlungen beschreiben und anwenden;
 - – verschiedene Glas-Apparaturen ihren Einsatzbereichen zuordnen und deren Funktion sowie Herstellung erläutern.
+Bereich Werkstoffe und Optik
+- – physikalische Grundkenntnisse im Bereich des Glasbaus anwenden und erklären;
+- – aus der Zusammensetzung bestimmter Gläser auf deren Eigenschaften und Anwendungen schließen.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
 Werkstätte „Glasbläserei“ (Glasapparatebau; maschinelle Verformung; Sandstrahlen, Lüstern).
 Werkstätte „Fusingwerkstatt“ (Schmelz- und Absenktechniken in Verbindung mit lampengeformten Glas).
 Bereich Glastechnologie:
-Glasbeschichtungstechnik; Glas Apparatebau.
+Glasbeschichtungstechnik; Oberflächenbehandlung; Glas-Apparatebau.
+Bereich Werkstoffe und Optik:
+Beschichtete Gläser (Optik; Wellenbereiche des Lichts, Lichtzerlegung, Lichtbrechung, Lichtstreuung; Reflexion, Absorption, Transmission ua).
+Isolierverglasungen (Herstellung, Aufbau, Eigenschaften).
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -4403,12 +4457,20 @@ Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – durch projektorientierte Arbeitsaufträge teamfähig arbeiten;
 - – komplexe Glasapparate herstellen.
 Bereich Glastechnologie
-- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
+- – Verbindungstechniken erläutern;
+- – Eigenschaften der Laborgläser erläutern.
+Bereich Besondere Glaserzeugnisse
+- – physikalische Grundkenntnisse erklären und anwenden;
+- – spezielle Glasarten und Glaserzeugnisse unterscheiden und diese unter Nutzung ihrer Kenntnisse auswählen;
+- – Produktinformationen beachten und technische Richtlinien anwenden.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
-Werkstätte „Glasbläserei“ (Laborglas, Glasapparatebau; Drehbank Arbeiten).
+Werkstätte „Glasbläserei“ (Laborglas, Glasapparatebau; Drehbank-Arbeiten).
 Bereich Glastechnologie:
-Funktionsgläser Teil 1 (Sonnenschutz; Wärmeschutz; Sichtschutz).
+Glasschliffe und Hähne; Laborglaseigenschaften.
+Bereich Besondere Glaserzeugnisse:
+Schallschutzverglasungen (Schwingungen, Wellen und Frequenzen und deren Bedeutung).
+Gläser für spezielle Anwendungen (zB Glaskeramik, Glasfasern, Glaslote).
 8. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -4416,13 +4478,17 @@ Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung
 - – durch projektorientierte Arbeitsaufträge teamfähig arbeiten;
 - – nach eigener technischer Zeichnung Glasapparate und kreative Projekte umsetzen.
 Bereich Glastechnologie
-- – die passenden Funktionsgläser an Hand von Fallbeispielen zuordnen und argumentieren;
-- – Funktionsgläser beschreiben und die aktuellen Normen und Richtlinien nennen.
+- – labortechnische Berechnungen und Kalkulationen durchführen.
+Bereich Mechanische Beanspruchung von Gläsern
+- – Glaseigenschaften berücksichtigen und die Qualität von Glaserzeugnisse anhand von Werkstoff- und Fertigungsfehlern klassifizieren;
+- – werkstoffrelevante Berechnungen durchführen und anwenden.
 **Lehrstoff:**
 Bereich Heißglasbearbeitung, -verarbeitung und Gestaltung:
-Werkstätte „Glasbläserei“ (Umsetzung dekorativer Entwürfe in Borosilikat- und AR-Glas).
+Werkstätte „Glasbläserei“ (Umsetzung dekorativer Entwürfe in Borosilikat- und AR-Glas; Arbeitsvorbereitung an der Drehbank).
 Bereich Glastechnologie:
-Funktionsgläser Teil 2 (Strahlenschutz; Schallschutz; Brandschutz).
+Labortechnische Berechnungen; Kalkulationen.
+Bereich Mechanische Beanspruchung von Gläsern:
+Spannungen (Begriffserklärung, Berechnungen; Qualitätsprüfung (zB Spannungen, Einschlüsse); qualitätsmindernde Ursachen (zB Schmelzfehler, Kühlfehler).
 **D. Pflichtpraktikum**
 Siehe Anlage 1.
 **Freigegenstände, Unverbindliche Übungen, Förderunterricht**
@@ -5894,7 +5960,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik3 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -5903,30 +5969,30 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | 7. | Naturwissenschaftliche Grundlagen | 2 | 2 | – | – | – | – | – | 4 | (II) |
 | B. | Fachpraxis und Fachtheorie |
 | 1. | Unternehmensführung | – | – | 2 | 2 | 2 | 2 | 1 | 9 | II |
-| 2. | Betriebstechnik und Projekte3 | – | – | 3 (1) | 3 (1) | 3 (2) | 3 (2) | 3 (1) | 15 | II |
-| 3. | Informationssysteme3 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | 3 (1) | 21 | I |
-| 4. | Medientechnik3 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
+| 2. | Betriebstechnik und Projekte4 | – | – | 3 (1) | 3 (1) | 3 (2) | 3 (2) | 3 (1) | 15 | II |
+| 3. | Informationssysteme und IT-Sicherheit4 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | 3 (1) | 21 | I |
+| 4. | Medientechnik4 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
 | 5. | Systemtechnik |
 | 5.a | Systemtechnik – Computerpraktikum | 6 | 6 | 2 | 2 | 1 | 1 | – | 18 | IVa |
-| 5.b | Systemtechnik3 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
+| 5.b | Systemtechnik4 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
 | 6. | Netzwerktechnik |
 | 6.a | Netzwerktechnik – Computerpraktikum | – | – | 2 | 2 | 1 | 1 | – | 6 | IVa |
-| 6.b | Netzwerktechnik3 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
+| 6.b | Netzwerktechnik4 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 18 | I |
 | 7. | Betriebspraxis | – | – | – | – | – | – | 20 | 20 | IV |
-| Pflichtgegenstände der Ausbildungsschwerpunkte B.1 – B.33 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
+| Pflichtgegenstände der Ausbildungsschwerpunkte B.1 – B.34 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
 | C. | Verbindliche Übung |
-| 1. | Soziale und personale Kompetenz4 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
-| Gesamtsemesterwochenstundenzahl | 34 | 34 | 34 | 34 | 34 | 34 | 35 | 239 |
-| Pflichtgegenstand der Ausbildungsschwerpunkte | Semesterwochenstunden | Summe | Lehrverpflichtungsgruppe |
+| 1. | Soziale und personale Kompetenz5 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
+| Gesamtsemesterwochen-stundenzahl | 34 | 34 | 34 | 34 | 34 | 34 | 35 | 239 |
+| Pflichtgegenstand der Ausbildungsschwer-punkte | Semesterwochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Klasse |
 | 1. | 2. | 3. | 4. |
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
-| B.1 | Medientechnik3 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
-| B.2 | Systemtechnik3 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
-| B.3 | Netzwerktechnik3 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
+| B.1 | Medientechnik4 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
+| B.2 | Systemtechnik4 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
+| B.3 | Netzwerktechnik4 | – | – | – | – | 5 (5) | 5 (5) | 4 (4) | 14 | I |
 | D. | Pflichtpraktikum | mindestens 4 Wochen in der unterrichtsfreien Zeit vor Eintritt in die 4. Klasse |
-| Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semsterwochenstunden | Lehrverpflichtungsgruppe |
+| Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semesterwochenstunden | Lehrverpflichtungsgruppe |
 | Klasse |
 | 1. | 2. | 3. | 4. |
 | Semester |
@@ -5939,26 +6005,25 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | F. | Unverbindliche Übungen |
 | 1. | Bewegung und Sport | 1 | 1 | 1 | 1 | 1 | 1 | 1 | IVa |
 | 2. | Sprachtraining Deutsch | 2 | 2 | 2 | 2 | – | – | – | II |
-| G. | Förderunterricht5 |
+| G. | Förderunterricht6 |
 | 1. | Deutsch und Kommunikation |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-_______________
-1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
-2 Mit Ausbildungsschwerpunkt B.1 „Medientechnik“, B.2 „Systemtechnik“, B.3 „Netzwerktechnik“.
-3 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
-4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
-5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+______________________________
+1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.2 Mit Ausbildungsschwerpunkt B.1 „Medientechnik“, B.2 „Systemtechnik“, B.3 „Netzwerktechnik“.3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
+4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
+5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
+6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der Ausbildungsschwerpunkte, Verbindliche Übung |
-| 4. Pflichtgegenstände der Ausbildungsschwerpunkte1 |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der Ausbildungsschwerpunkte, Verbindliche Übung |
+| 4. | Pflichtgegenstände der Ausbildungsschwerpunkte1 |
 | Gesamtsemesterwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übungen4 |
-______________________________
+________________________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der Ausbildungsschwerpunkte gemäß der Stundentafel der Fachschule für Informationstechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
 2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Semesterwochenstunden der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der Ausbildungsschwerpunkte ergeben sich aus der Differenz zur Gesamtsemesterwochenstundenzahl.
 3 Die Gesamtsemesterwochenstundenzahl entspricht jener des jeweiligen Semesters gemäß der Stundentafel der Fachschule für Informationstechnik.
@@ -5968,7 +6033,7 @@ Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
 Das fachbezogene Qualifikationsprofil des Lehrplans erfüllt zumindest die Anforderungen einer facheinschlägigen Lehrabschlussprüfung (vgl. BGBl. II Nr. 149/2006 idgF sowie BGBl. II Nr. 480/2006 idgF). Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechts einschließlich der Kollektivverträge sowie des Sozialversicherungsrechts wird mit dem Zeugnis der Abschlussprüfung zumindest der Nachweis einer mit einer facheinschlägigen Lehrabschlussprüfung abgeschlossenen beruflichen Ausbildung gemäß § 34a Berufsausbildungsgesetz, BGBl. Nr. 142/1969 idgF erbracht.
 **1. Einsatzgebiete und Tätigkeitsfelder:**
-Die Absolventinnen und Absolventen der Fachschule für Informationstechnik sind befähigt, vor allem praktische Tätigkeiten im Bereich der System- und Informationstechnik, Netzwerktechnik, Medientechnik, Informationssysteme und in anderen informationstechnischen Fachbereichen auszuführen.
+Die Absolventinnen und Absolventen der Fachschule für Informationstechnik sind befähigt, vor allem praktische Tätigkeiten im Bereich der System- und Informationstechnik, Netzwerktechnik, Medientechnik, Informationssysteme, IT-Sicherheit und in anderen informationstechnischen Fachbereichen auszuführen.
 Sie sind in den genannten Tätigkeitsfeldern in der Lage, informationstechnische Problemstellungen zu analysieren, Lösungen unter vorgegebenen Rahmenbedingungen zu erarbeiten und zu bewerten. Sie sind in der Lage, Arbeitsaufträge auszuführen, zu kommunizieren und eigenständig oder im Team unter Anleitung von anderen Fachleuten, aber auch unter Zuhilfenahme von Softwarewerkzeugen, auszuführen.
 Selbstständige und unterstützende Tätigkeiten bei betriebswirtschaftlichen, betriebsorganisatorischen sowie projektbezogenen Aufgaben in einem Unternehmen zählen ebenfalls zu den Einsatzgebieten der Absolventinnen und Absolventen der Fachschule für Informationstechnik. Sie kennen die wesentlichen Methoden des Projektmanagements und können Projekte planen und durchführen.
 **2. Berufsbezogene Lernergebnisse des Abschnittes B:**
@@ -5981,9 +6046,9 @@ Im Bereich Betriebswirtschaft können die Absolventinnen und Absolventen die wic
 Im Bereich Kaufvertrag können die Absolventinnen und Absolventen den Unterschied zwischen Kauf-, Miet- und Leasingvertrag erklären sowie zwischen Handelskauf und Privatkauf unterscheiden. Außerdem sind sie in der Lage, den Schriftverkehr im Rahmen von Kaufverträgen zu verfassen.
 Im Bereich Projektmanagement können die Absolventinnen und Absolventen grundlegende Methoden und Rollen beschreiben und anwenden sowie Projekte präsentieren und dokumentieren. Weiters sind sie in der Lage, selbstständig Ziele zu formulieren. Sie können Kreativitätstechniken zu unterschiedlichen Aufgabenszenarien situationsadäquat auswählen und einsetzen. Sie können Probleme und Konflikte in Teamstrukturen analysieren und geeignete Lösungsmöglichkeiten aufzeigen. Ebenso können sie die theoretischen Grundlagen des Projektmanagements im Rahmen von fächerübergreifenden technischen Projekten anwenden. Auf systematische Weise können sie wesentliche Projektrisiken erkennen und geeignete Maßnahmen vorsehen.
 Im Bereich Unternehmensgründung können die Absolventinnen und Absolventen Chancen und Risiken einer Unternehmensgründung abschätzen und einen Businessplan für einen Kleinbetrieb erstellen.
-**Informationssysteme:**
-Im Bereich Grundlagen der Informationsverarbeitung können die Absolventinnen und Absolventen die wesentlichen Begriffe und Abkürzungen erläutern. Sie erlernen den verantwortungsvollen Umgang mit dem Medium Internet sowie mit sozialen Medien und können mögliche Risiken einschätzen.
-Im Bereich Bürosoftware können die Absolventinnen und Absolventen Standardsoftwareprodukte der Textverarbeitung, Tabellenkalkulation und Präsentation anwenden und vertiefte Funktionalitäten der Dokumentenautomation nutzen.
+**Informationssysteme und IT-Sicherheit:**
+Im Bereich Grundlagen der Informationsverarbeitung können die Absolventinnen und Absolventen die wesentlichen Begriffe und Abkürzungen erläutern. Sie erlernen den verantwortungsvollen Umgang mit dem Medium Internet sowie mit sozialen Medien. Sie können die typischen Funktionalitäten von Anwendungssoftware beschreiben und diese zur Erstellung unterschiedlicher Dokumente anwenden sowie Clouddienste nützen.
+Im Bereich IT-Sicherheit können die Absolventinnen und Absolventen Bedrohungen und Angriffsvektoren benennen. Sie können die Grundbegriffe der Datensicherheit benennen sowie grundlegende Schutzmechanismen erklären und anwenden. Sie können die Grundlagen verschiedener Authentifizierungsmethoden erklären und kennen wichtige Faktoren für die Sicherstellung der Datensicherheit. Sie können grundlegende Werkzeuge der IT-Sicherheit einsetzen.
 Im Bereich Datenbanksysteme können die Absolventinnen und Absolventen in Datenbanksoftwareprodukten Tabellen und Abfragen erstellen sowie Informationen für Bildschirm- und Druckerausgabe aufbereiten. Sie können Aufgabenstellungen analysieren, konzeptionell umsetzen und in Datenbanksystemen abbilden. Die Absolventinnen und Absolventen können ausgewählte Anwendungssysteme der Industrie, des Handels, der Logistik sowie der öffentlichen Verwaltung bewerten, parametrisieren und anhand praktischer Aufgabenstellungen anwenden.
 **Medientechnik:**
 Im Bereich Informationsdarstellung im Internet können die Absolventinnen und Absolventen statische und dynamische Webseiten mit semantisch richtigem Code und klarer Trennung zwischen Struktur, Inhalt und Layout erstellen. Sie können Aktionen und Anwendungen in serverseitigen und clientseitigen Skriptsprachen umsetzen.
@@ -6020,6 +6085,8 @@ Im Bereich Switching und Routing können die Absolventinnen und Absolventen komp
 Siehe Anlage 1.
 **V. DIDAKTISCHE GRUNDSÄTZE**
 Siehe Anlage 1.
+**IT-Sicherheit**
+Der fachtheoretische und fachpraktische Unterricht geht von einer umfassenden Sicht informationstechnischer Kompetenzen aus. Die Vermittlung der IT-Sicherheit ist ein wichtiges Bildungsziel.
 **VI. UNTERRICHTSORGANISATION**
 Siehe Anlage 1.
 **VII. UNTERRICHTSPRINZIPIEN**
@@ -6029,7 +6096,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“ und „Naturwissenschaftliche Grundlagen“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -6115,69 +6182,76 @@ Bereich Projektmanagement:
 Projektressourcen, Projektcontrolling.
 Bereich Unternehmensgründung:
 Geschäftsidee, Finanzierung, Marketing, Rechtsform, Förderungsprogramme.
-**3. INFORMATIONSSYSTEME**
+**3. INFORMATIONSSYSTEME UND IT-SICHERHEIT**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Grundlagen der Informationsverarbeitung
 - – grundlegende Begriffe der Informatik erklären und zuordnen;
-- – grundlegend mit dem Internet und den sozialen Medien umgehen sowie mögliche Risiken erkennen.
-Bereich Bürosoftware
-- – Dokumente mit Textverarbeitungsprogrammen erstellen und bearbeiten;
-- – mit angemessener Schreibfertigkeit Texte erstellen;
-- – einfache Präsentationen mit einschlägiger Software erstellen;
-- – einfache Tabellenkalkulationen und grafische Auswertungen erstellen und interpretieren.
+- – grundlegend mit dem Internet und den sozialen Medien umgehen;
+- – einfache Dokumente mit Anwendungssoftware erstellen, bearbeiten und lokale Dateisysteme sowie Netzwerkspeicher zur Ablage nutzen.
+Bereich IT-Sicherheit
+- – Bedrohungen und Angriffsvektoren benennen;
+- – die Grundbegriffe der Datensicherheit benennen;
+- – das Spannungsfeld zwischen Sicherheit und Privatsphäre erkennen.
 **Lehrstoff:**
 Bereich Grundlagen der Informationsverarbeitung:
-Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien.
-Bereich Bürosoftware:
-Normgerechte Dokumentenerstellung, Zehnfingersystem, Präsentationen, Tabellenkalkulationen.
+Informatikfachbegriffe erläutern und einordnen, Internet, soziale Medien, Anwendungssoftware, normgerechte Dokumentenerstellung.
+Bereich IT-Sicherheit:
+Bedrohungen, Angriffsvektoren, Schutz personenbezogener Daten, Grundbegriffe der Datensicherheit.
 2. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Grundlagen der Informationsverarbeitung
 - – weiterführende Begriffe der Informatik erklären und zuordnen;
-- – verantwortungsvoll mit dem Internet und den sozialen Medien umgehen sowie mögliche Risiken abschätzen.
-Bereich Bürosoftware
-- – grundlegende Funktionen für die Dokumentautomation verwenden und adaptieren;
-- – erweiterte Präsentationen mit einschlägiger Software erstellen;
-- – Daten importieren, überarbeiten und exportieren;
-- – erweiterte Tabellenkalkulationen und grafische Auswertungen erstellen und interpretieren.
+- – verantwortungsvoll mit dem Internet und den sozialen Medien umgehen sowie mögliche Risiken abschätzen;
+- – Dokumente mit Anwendungssoftware kollaborativ erstellen und bearbeiten.
+Bereich IT-Sicherheit
+- – einfache Bedrohungen und Angriffsvektoren erkennen;
+- – grundlegende Schutzmechanismen nennen und exemplarisch anwenden.
 **Lehrstoff:**
 Bereich Grundlagen der Informationsverarbeitung:
-Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien.
-Bereich Bürosoftware:
-Normgerechte Dokumentenerstellung, Präsentationen, Tabellenkalkulationen, Datenimport und export.
+Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien, normgerechte Dokumentenerstellung, Präsentationen, Tabellenkalkulationen, Datenimport und export.
+Bereich IT-Sicherheit:
+Bedrohungen, Angriffsvektoren, Erkennung von Schadsoftware, Schutz personenbezogener Daten, Sicherheitseinstellungen und Dokumentenschutz.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bürosoftware
-- – komplexe Problemstellungen mit Programmen einer Office-Suite lösen;
-- – einfache Automatisierung in Standardprogrammen entwickeln.
+Bereich Grundlagen der Informationsverarbeitung
+- – Problemstellungen mit Anwendungssoftware lösen;
+- – einfache Automatisierung in Anwendungssoftware einsetzen.
+Bereich IT-Sicherheit
+- – die Grundlagen verschiedener Authentifizierungsmethoden erklären;
+- – Quellen für Datenspuren benennen und einschränken;
+- – grundlegende Zugriffsschutzmechanismen erklären und exemplarisch einrichten.
 Bereich Datenbanksysteme
 - – einfache Datenbanken mit einer marktüblichen Datenbanksoftware erstellen;
 - – Formulare, einfache Abfragen und Berichte erstellen;
 - – einfache strukturierte Datenbankabfragen erstellen.
 **Lehrstoff:**
-Bereich Bürosoftware:
-Dokumentenautomation, Office-Suite.
+Bereich Grundlagen der Informationsverarbeitung:
+Dokumentenautomation, Anwendungssoftware.
+Bereich IT-Sicherheit:
+Authentifizierung, Autorisierung, Überwachungsmechanismen, Datenspuren, sichere Datenträger.
 Bereich Datenbanksysteme:
 Tabellen, Abfragen, Formulare, Berichte, strukturierte Abfragesprache.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bürosoftware
-- – vertiefte Automatisierungen in Standardprogrammen entwickeln;
-- – Online-Dokumente kollaborativ bearbeiten.
+Bereich IT-Sicherheit
+- – Rechtemanagement von Anwendungen beschreiben und exemplarisch anwenden;
+- – Werkzeuge zur Verschlüsselung konfigurieren und einsetzen;
+- – Schadsoftwareschutz konfigurieren und überwachen;
+- – digitale Identität erklären und digitale Signaturen verwenden sowie rechtliche Rahmenbedingungen nennen.
 Bereich Datenbanksysteme
 - – Konzept der Primär- und Fremdschlüssel verstehen und anwenden;
 - – Tabellen in Beziehungen stellen und tabellenübergreifende Abfragen erstellen;
 - – einfache Funktionen in Datenbanken anwenden;
 - – einfache strukturierte Definitions- und Manipulationsabfragen erstellen.
 **Lehrstoff:**
-Bereich Bürosoftware:
-Cloud, Online-Dokumente.
+Bereich IT-Sicherheit:
+Anwendungssicherheit, Werkzeuge zur Verschlüsselung, Schadsoftwareschutz, digitale Identität, digitale Signatur, rechtliche Grundlagen.
 Bereich Datenbanksysteme:
 Primärschlüssel, Fremdschlüssel, Beziehungen, Funktionen, Datendefinitions- und Manipulationsabfragen.
 3. Klasse:
@@ -6252,7 +6326,7 @@ Bereich Bildbearbeitung
 - – geeignete Softwareprodukte für die Bildbearbeitung auswählen und anwenden.
 Bereich Informationsdarstellung im Internet
 - – den Unterschied zwischen clientseitigen und serverseitigen Skriptsprachen erklären;
-- – bei erweiterten Webseiten einfache Aktionen in einer clientseitigen Skriptspache umsetzen.
+- – bei erweiterten Webseiten einfache Aktionen in einer clientseitigen Skriptsprache umsetzen.
 **Lehrstoff:**
 Bereich Bildbearbeitung:
 Bildformate, Datenformate und Codecs, Komprimierungsmethoden, Farbmodelle, Bildbearbeitung, Fotomontagen.
@@ -6271,7 +6345,7 @@ Bereich Fotografie
 - – Fotoausrüstung situationsbezogen einstellen und bedienen;
 - – Aufnahmen für multimediale Weiterverarbeitung erstellen.
 Bereich Informationsdarstellung im Internet
-- – bei erweiterten Webseiten einfache Aktionen in einer serverseitigen Skriptspache umsetzen;
+- – bei erweiterten Webseiten einfache Aktionen in einer serverseitigen Skriptsprache umsetzen;
 - – mit Hilfe einer serverseitigen Skriptsprache Daten aus einer Datenbank in einer erweiterten Webseite ausgeben.
 **Lehrstoff:**
 Bereich Printmedien:
@@ -6345,7 +6419,7 @@ Kodierung und Zahlensysteme, Assemblierung von Computersystemen, Datenablage und
 Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Werkstätte „Mechanische Grundausbildung“ (Manuelle Fertigkeiten und einfache mechanische Verfahren der Werkstoffbearbeitung, Verbindungstechniken).
 Werkstätte „Elektrotechnik und Elektronik“ (Elektrische Standardkomponenten, elektromechanische und elektronische Bauelemente erkennen und deren Funktion beschreiben, Zurichten und Verlegen von blanken und isolierten Leitungen, Weichlöttechnik).
-Bereich Grundlagen der Informatik:
+Bereich Grundlagen der Informatik :
 Werkstätte „Computerinfrastruktur“ (Computerassemblierung und Hardwarekonfiguration).
 2. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -6366,13 +6440,13 @@ Bereich Grundlagen der Informatik (in Verbindung mit den Bereichen Zahlen und Ma
 **Lehrstoff – Systemtechnik:**
 Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Elektrische Größen und Einheiten, Stromarten, Strom- Spannungsquellen, Grundgesetze der Elektrotechnik, Gleichstromtechnik, Messung elektronischer Grundgrößen.
-Bereich Grundlagen der Informatik:
+Bereich Grundlagen der Informatik :
 Assemblierung von Computersystemen, Datenablage und –speicherung, Hard- und Software.
 **Lehrstoff – Systemtechnik – Computerpraktikum:**
 Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Werkstätte „Elektrotechnik und Elektronik“ (Aufbau von Grund- und Installationsschaltungen der Elektrotechnik, Messen elektrischer Größen, einfache Fehlersuche und Fehlerbehebung).
 Werkstätte „Mechanische Grundausbildung“ (Montagearbeiten für IT-Infrastruktur).
-Bereich Grundlagen der Informatik:
+Bereich Grundlagen der Informatik :
 Werkstätte „Computerinfrastruktur“ (Grundlegende Installation und Konfiguration von Betriebssystemen, Installation von Hardware und Peripheriegeräten).
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
@@ -6397,7 +6471,7 @@ Bereich Grundlagen der Informatik
 - – grundlegende Eigenschaften von Wahrheitsfunktionen erklären;
 - – algorithmische Lösungsansätze für einfache Problemstellungen erklären.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Energiesituation, Energieeffizienz, Umwelteinflüsse, passive Bauelemente, Wechselstromtechnik.
 Werkstätte „Elektrotechnik und Elektronik“ (Elektronische Messtechnik, aktive und passive Bauelemente, IT-relevante Gebäudeinstallationen).
 Bereich Betriebssysteme:
@@ -6428,7 +6502,7 @@ Bereich Grundlagen der Informatik
 - – grundlegende Eigenschaften der Gatterdarstellung beschreiben;
 - – einfache Problemstellungen mit Hilfe von Algorithmen lösen.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Das magnetische Feld, Elektromotor und Generator, Halbleiterbauelemente, Halbleitertechnik.
 Werkstätte „Elektrotechnik und Elektronik“ (Digitaltechnik, Mikrocontroller, Energieversorgung von Netzwerk- und Serverkomponenten, unterbrechungsfreie Stromversorgung, Infrastrukturüberwachung in Serverräumen).
 Bereich Betriebssysteme:
@@ -6454,7 +6528,7 @@ Bereich Betriebssysteme
 - – PC-Anwendungsprobleme beheben und deren Ursachen ermitteln;
 - – Client Systeme verwalten und warten.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Transistorschaltungen, Operationsverstärker, Messfehler, Mikrocontroller.
 Bereich Betriebssysteme:
 Netzwerkeinstellungen, Wartung von Betriebssystemen, Automatisierung von Abläufen, Virtualisierung, Server-Dienste.
@@ -6474,7 +6548,7 @@ Bereich Betriebssysteme
 - – in einem Serverbetriebssystem Konfigurationen zur Personifizierung durchführen;
 - – Probleme beheben und deren Ursachen beschreiben.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Elektronische Wandler, Messung nichtelektrischer Größen, Mikrocontroller.
 Bereich Betriebssysteme:
 Konfiguration und Wartung von Server-Diensten, Virtualisierung, Cloud-Dienste, Sicherheitskonzepte.
@@ -6660,7 +6734,7 @@ Bereich Betriebssysteme
 - – Betriebssystemen für spezielle Anwendungen auswählen und anpassen;
 - – einfache Netzwerk- und Cloud-Dienste für Heimanwendungen und Kleinbetriebe planen und umsetzen.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Dimensionierung, Funktionsanalyse, Simulation mit facheinschlägiger Software von elektronischen Baugruppen, Erstellung von Fertigungsunterlagen mittels CAD.
 Bereich Betriebssysteme:
 Tools zur Systemüberwachung, Wartung verteilter Systeme, Betriebssysteme für Kleinrechner, private Cloud-Dienste, Netzwerkdienst im Verbund.
@@ -6678,9 +6752,9 @@ Bereich Betriebssysteme
 - – Fehlerbeschreibungen von Benutzern praktisch verstehen und Abhilfe schaffen;
 - – Visualisierung von Computersystemen und Systemabläufen.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Erstellung einfacher Programme für Mikrocontroller, Funktionsweise von SPS-Systemen, Prozessvisualisierung, Grundlagen der Haustechnik und Gebäudeautomatisierung.
-Bereich Betriebssystem:
+Bereich Betriebssysteme:
 Vorschriften und Normen für Computersystem und Datensicherheit, erweiterte Netzwerk-Dienste, Grundlagen von Skriptsprachen, Systemschnittstellen, Grundlagen Computer- und Systemsupport, Visualisierungstools.
 4. Klasse – Kompetenzmodul 7:
 7. Semester:
@@ -6695,7 +6769,7 @@ Bereich Betriebssysteme
 - – Lizensierung verstehen und im System technisch umsetzen;
 - – Betriebssysteme und Echtzeit- und Steuerungssysteme auswählen und praktisch einsetzen.
 **Lehrstoff:**
-Bereich Elektrotechnik und Elektronik für Informationstechnologie:
+Bereich Elektrotechnik und Elektronik für Informationstechnik:
 Erstellung von Regelkreisen mittels Mikrokontroller und SPS, industrielle Bussysteme, Haustechnik, Gebäudeautomatisierung, Sicherheitseinrichtung in Gebäuden.
 Bereich Betriebssysteme:
 Kenngrößen von Computersystemen, Lizensierung, Echtzeitanforderungen, Schnittstellen in Steuerungssystemen.
@@ -6798,7 +6872,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 14 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -6811,17 +6885,17 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | 11. | Hard- und Software für blinde und sehbehinderte Anwender | 2 | 2 | 1 | 1 | – | – | – | 6 | (I) |
 | B. | Fachpraxis und Fachtheorie |
 | 1. | Unternehmensführung | – | – | 2 | 2 | 2 | 2 | 1 | 9 | II |
-| 2. | Betriebstechnik und Projekte2 | – | – | 3 (1) | 3 (1) | 3 (2) | 3 (2) | 3 (1) | 15 | (II) |
-| 3. | Informationssysteme2 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | 3 (1) | 21 | (I) |
-| 4. | Medientechnik2 | 2 (2) | 2 (2) | 1 | 1 | 2 (1) | 2 (1) | – | 10 | (I) |
+| 2. | Betriebstechnik und Projekte3 | – | – | 3 (1) | 3 (1) | 3 (2) | 3 (2) | 3 (1) | 15 | (II) |
+| 3. | Informationssysteme und IT-Sicherheit3 | 3 (2) | 3 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | 3 (1) | 21 | (I) |
+| 4. | Medientechnik3 | 2 (2) | 2 (2) | 1 | 1 | 2 (1) | 2 (1) | – | 10 | (I) |
 | 5.a | Systemtechnik – Computerpraktikum | 5 | 5 | 2 | 2 | 1 | 1 | – | 16 | (IVa) |
-| 5.b | Systemtechnik2 | 2 (2) | 2 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 16 | (I) |
+| 5.b | Systemtechnik3 | 2 (2) | 2 (2) | 3 (2) | 3 (2) | 3 (1) | 3 (1) | – | 16 | (I) |
 | 6.a | Netzwerktechnik – Computerpraktikum | – | – | 2 | 2 | 1 | 1 | – | 6 | (IVa) |
-| 6.b | Netzwerktechnik2 | 2 (2) | 2 (2) | 3 (2) | 3 (2) | 7 (6) | 7 (6) | 4 (4) | 28 | (I) |
+| 6.b | Netzwerktechnik3 | 2 (2) | 2 (2) | 3 (2) | 3 (2) | 7 (6) | 7 (6) | 4 (4) | 28 | (I) |
 | 7. | Betriebspraxis | – | – | – | – | – | – | 20 | 20 | IV |
 | C. | Verbindliche Übung |
-| 1. | Soziale und personale Kompetenz3 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
-| Gesamtsemesterwochenstundenzahl | 34 | 34 | 34 | 34 | 34 | 34 | 34 | 238 |
+| 1. | Soziale und personale Kompetenz4 | 1 (1) | 1 (1) | 1 (1) | 1 (1) | – | – | – | 4 | III |
+| Gesamtsemester-wochenstundenzahl | 34 | 34 | 34 | 34 | 34 | 34 | 34 | 238 |
 | D. | Pflichtpraktikum | mindestens 4 Wochen in der unterrichtsfreien Zeit vor Eintritt in die 4. Klasse |
 | Freigegenstände, Unverbindliche Übungen, Förderunterricht | Semesterwochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Klasse |
@@ -6838,22 +6912,23 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | 1. | Bewegung und Sport | 1 | 1 | 1 | 1 | 1 | 1 | 1 | (IVa) |
 | 2. | Sprachtraining Deutsch | 2 | 2 | 2 | 2 | – | – | – | II |
 | 3. | Spielmusik | 1 | 1 | 1 | 1 | 1 | 1 | – | (III) |
-| G. | Förderunterricht4 |
+| G. | Förderunterricht5 |
 | 1. | Deutsch und Kommunikation |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Blindenspezifische Schriftsysteme |
 | 5. | Fachtheoretische Pflichtgegenstände |
-_____________
+_____________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
-2 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
-3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
-4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
+3 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
+4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
+5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
-| 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. | Religion | 2 | (III) |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
 | Gesamtsemesterwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übungen4 |
 ______________________________
@@ -6866,7 +6941,7 @@ Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
 Das fachbezogene Qualifikationsprofil des Lehrplans erfüllt zumindest die Anforderungen einer facheinschlägigen Lehrabschlussprüfung. Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechts einschließlich der Kollektivverträge sowie des Sozialversicherungsrechts wird mit dem Zeugnis der Abschlussprüfung zumindest der Nachweis einer mit einer facheinschlägigen Lehrabschlussprüfung abgeschlossenen beruflichen Ausbildung gemäß § 34a Berufsausbildungsgesetz, BGBl. Nr. 142/1969 idgF erbracht.
 **1. Einsatzgebiete und Tätigkeitsfelder:**
-Die Absolventinnen und Absolventen der Fachschule für Informationstechnik sind befähigt, vor allem praktische Tätigkeiten im Bereich der System- und Informationstechnik, Netzwerktechnik, Medientechnik, Informationssysteme und in anderen informationstechnischen Fachbereichen auszuführen.
+Die Absolventinnen und Absolventen der Fachschule für Informationstechnik sind befähigt, vor allem praktische Tätigkeiten im Bereich der System- und Informationstechnik, Netzwerktechnik, Medientechnik, Informationssysteme, IT-Sicherheit und in anderen informationstechnischen Fachbereichen auszuführen.
 Sie sind in den genannten Tätigkeitsfeldern in der Lage, informationstechnische Problemstellungen zu analysieren, Lösungen unter vorgegebenen Rahmenbedingungen zu erarbeiten und zu bewerten. Sie sind in der Lage, Arbeitsaufträge auszuführen, zu kommunizieren und eigenständig oder im Team unter Anleitung von anderen Fachleuten, aber auch unter Zuhilfenahme von Softwarewerkzeugen, auszuführen.
 Selbstständige und unterstützende Tätigkeiten bei betriebswirtschaftlichen, betriebsorganisatorischen sowie projektbezogenen Aufgaben in einem Unternehmen zählen ebenfalls zu den Einsatzgebieten der Absolventinnen und Absolventen der Fachschule für Informationstechnik. Sie kennen die wesentlichen Methoden des Projektmanagements und können Projekte planen und durchführen.
 **Berufsbezogene Lernergebnisse des Abschnitts B:**
@@ -6879,9 +6954,9 @@ Im Bereich Betriebswirtschaft können die Absolventinnen und Absolventen die wic
 Im Bereich Kaufvertrag können die Absolventinnen und Absolventen den Unterschied zwischen Kauf-, Miet- und Leasingvertrag erklären sowie zwischen Handelskauf und Privatkauf unterscheiden. Außerdem sind sie in der Lage, den Schriftverkehr im Rahmen von Kaufverträgen zu verfassen.
 Im Bereich Projektmanagement können die Absolventinnen und Absolventen grundlegende Methoden und Rollen beschreiben und anwenden sowie Projekte präsentieren und dokumentieren. Weiters sind sie in der Lage, selbstständig Ziele zu formulieren. Sie können Kreativitätstechniken zu unterschiedlichen Aufgabenszenarien situationsadäquat auswählen und einsetzen. Sie können Probleme und Konflikte in Teamstrukturen analysieren und geeignete Lösungsmöglichkeiten aufzeigen. Ebenso können sie die theoretischen Grundlagen des Projektmanagements im Rahmen von fächerübergreifenden technischen Projekten anwenden. Auf systematische Weise können sie wesentliche Projektrisiken erkennen und geeignete Maßnahmen vorsehen.
 Im Bereich Unternehmensgründung können die Absolventinnen und Absolventen Chancen und Risiken einer Unternehmensgründung abschätzen und einen Businessplan für einen Kleinbetrieb erstellen.
-**Informationssysteme:**
-Im Bereich Grundlagen der Informationsverarbeitung können die Absolventinnen und Absolventen die wesentlichen Begriffe und Abkürzungen erläutern. Sie erlernen den verantwortungsvollen Umgang mit dem Medium Internet sowie sozialen Medien und können mögliche Risiken einschätzen.
-Im Bereich Bürosoftware können die Absolventinnen und Absolventen Standardsoftwareprodukte der Textverarbeitung, Tabellenkalkulation und Präsentation anwenden und vertiefte Funktionalitäten der Dokumentenautomation nutzen.
+**Informationssysteme und IT-Sicherheit:**
+Im Bereich Grundlagen der Informationsverarbeitung können die Absolventinnen und Absolventen die wesentlichen Begriffe und Abkürzungen erläutern. Sie erlernen den verantwortungsvollen Umgang mit dem Medium Internet sowie sozialen Medien. Sie können die typischen Funktionalitäten von Anwendungssoftware beschreiben und diese zur Erstellung unterschiedlicher Dokumente anwenden sowie Clouddienste nützen.
+Im Bereich IT-Sicherheit können die Absolventinnen und Absolventen Bedrohungen und Angriffsvektoren benennen. Sie können die Grundbegriffe der Datensicherheit benennen sowie grundlegende Schutzmechanismen erklären und anwenden. Sie können die Grundlagen verschiedener Authentifizierungsmethoden erklären und kennen wichtige Faktoren für die Sicherstellung der Datensicherheit. Sie können grundlegende Werkzeuge der IT-Sicherheit einsetzen
 Im Bereich Datenbanksysteme können die Absolventinnen und Absolventen in Datenbanksoftwareprodukten Tabellen, Abfragen erstellen sowie Informationen für Bildschirm- und Druckerausgabe aufbereiten. Sie können Aufgabenstellungen analysieren, konzeptionell umsetzen und in Datenbanksystemen abbilden. Die Absolventinnen und Absolventen können ausgewählte Anwendungssysteme der Industrie, des Handels, der Logistik sowie der öffentlichen Verwaltung bewerten, parametrisieren und anhand praktischer Aufgabenstellungen anwenden.
 **Medientechnik:**
 Im Bereich Informationsdarstellung im Internet können die Absolventinnen und Absolventen statische und dynamische Webseiten mit semantisch richtigem Code und klarer Trennung zwischen Struktur, Inhalt und Layout erstellen. Sie können Aktionen und Anwendungen in serverseitigen und clientseitigen Skriptsprachen umsetzen.
@@ -6898,14 +6973,14 @@ Im Bereich Betriebssysteme können die Absolventinnen und Absolventen die implem
 Im Bereich Grundlagen der Netzwerktechnik können die Absolventinnen und Absolventen die grundlegenden Netzwerktechnologien und Netzwerkkomponenten bewerten, Netzwerke entsprechend den Anforderungen aufbauen, konfigurieren, Adresskonzepte anwenden, Kommunikationsmodelle beschreiben und deren Protokolle zuordnen sowie grundlegende Netzwerkdienste konfigurieren.
 Im Bereich Switching und Routing können die Absolventinnen und Absolventen Switching- und Routingkonfigurationen vornehmen, komplexes Switching und Routing unter Einsatz von dynamischen Protokollen nutzen sowie konkrete Switching- und Routingaufgaben durchführen und optimieren.
 Im Bereich Netzwerkdienste können Absolventinnen und Absolventen Serversysteme entsprechend den Anforderungen auswählen und installieren, wesentliche Netzwerkdienste an Serversystemen installieren und konfigurieren sowie Konfigurationen in einem Serversystem automatisieren.
-Im Bereich Netzwerksicherheit können Absolventinnen und Absolventen mögliche Gefahrenszenarien in Netzwerken identifizieren, grundlegende Absicherungsmaßnahmen von Serversystemen und Absicherungsmaßnahmen von Netzwerken konfigurieren, Sicherheitskonzepte und Security- Policies für Netzwerke erstellen und umsetzen, geeignete Abwehrmaßnahmen zum Schutz von Netzwerken treffen und entsprechende Verschlüsselungsmethoden auswählen .sowie virtuelle LANs konfigurieren.
+Im Bereich Netzwerksicherheit können Absolventinnen und Absolventen mögliche Gefahrenszenarien in Netzwerken identifizieren, grundlegende Absicherungsmaßnahmen von Serversystemen und Absicherungsmaßnahmen von Netzwerken konfigurieren, Sicherheitskonzepte und Security- Policies für Netzwerke erstellen und umsetzen, geeignete Abwehrmaßnahmen zum Schutz von Netzwerken treffen und entsprechende Verschlüsselungsmethoden auswählen sowie virtuelle LANs konfigurieren.
 Im Bereich Netzwerkmanagement können die Absolventinnen und Absolventen Netzwerke konzipieren und realisieren, grundlegende Überwachungen in einem Netzwerk durchführen, Netzwerkmanagementkonzepte erstellen und realisieren sowie bezüglich Schwachstellen und Fehler strukturiert analysieren sowie Netzwerküberwachung und Netzwerkreporting durchführen.
 **IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 **Allgemeine Bestimmungen:**
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der technischen, gewerblichen und kunstgewerblichen Berufe, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittmöglichkeiten zwischen Schulen sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zu nehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ und „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- und Lehraufgaben im Bereich der fachpraktischen und fachtheoretischen Pflichtgegenstände Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorzunehmen.
@@ -6953,6 +7028,8 @@ Eine permanente Anpassung von Schulungsmaterialien und Unterrichtsmethoden auf d
 Der Lehrstoff ist unter Heranziehung der im Werkstättenunterricht gewonnenen praktischen Erfahrungen zu behandeln. Die Vermittlung des Lehrstoffes soll mittels blindengerechter Modelle oder tastbarer Darstellungen geschehen.
 Für Schülerinnen und Schüler mit Seheinschränkungen sind neben den Modellen vergrößerte Darstellungen zu verwenden.
 Der Unterricht im Gegenstand Lebenspraktische Fertigkeiten ist nach den Erkenntnissen der modernen Ernährungswissenschaft lebensnah und behindertengerecht zu gestalten. Geruchs- und Geschmackssinn, Tastsinn und Gehör sind bei der Zubereitung von Nahrungsmitteln und beim Umgang mit mechanischen und elektrischen Geräten gezielt einzusetzen. Bei der Wahl von Verfahrensweisen, Geräten und Hilfsmitteln ist es wichtig, dass sie Zeit und Kraft sparen und dem Sehgeschädigten Sicherheit gewährleisten. Grundlegende Arbeitstechniken sind durch verstärktes Einüben zu automatisieren. Der Unterricht soll in geblockter Form durchgeführt werden.
+**IT-Sicherheit**
+Der fachtheoretische und fachpraktische Unterricht geht von einer umfassenden Sicht informationstechnischer Kompetenzen aus. Die Vermittlung der IT-Sicherheit ist ein wichtiges Bildungsziel.
 **VI. UNTERRICHTSORGANISATION**
 Siehe Anlage 1.
 **VII. UNTERRICHTSPRINZIPIEN**
@@ -6962,7 +7039,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“ und „Naturwissenschaftliche Grundlagen“.
+„Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Ethik“.
 Siehe Anlage 1.
 **2. DEUTSCH UND KOMMUNIKATION**
 1. Klasse (1. Semester):
@@ -6995,7 +7072,7 @@ Die Schülerinnen und Schüler können
 - – bewusst mit Medien umgehen.
 **Lehrstoff:**
 Lesen:
-Lesetechniken und –strategien, Herausfiltern von Informationen, Erfassen der wesentlichen Inhalte, verständliches Vorlesen und sinnerfassendes Lesen,
+Lesetechniken und –strategien, Herausfiltern von Informationen, Erfassen der wesentlichen Inhalte, verständliches Vorlesen und sinnerfassendes Lesen.
 Mündliche und schriftliche Kommunikation:
 Darstellen von erlebten, gehörten, gesehenen und gelesenen Sachverhalten (Beschreiben, Berichten, Anleiten und Referieren – auch berufsspezifische Themenbereiche), praxisnahe Textformen (Exzerpt, Kurzfassung, Lebenslauf, Stellenbewerbung u.a.), kreative Textformen.
 Reflexion:
@@ -7066,7 +7143,7 @@ Die Schülerinnen und Schüler können
 Sprachbewusstsein:
 Rechtschreibung und Grammatik, Fachbegriffe und Fremdwörter aus dem beruflichen Umfeld.
 Zuhören und Sprechen:
-Stellungnahme zu relevanten Themen der Medienberichterstattung, Argumentieren und Appellieren, adressatenorientiertes und anlassbezogenes Sprechen (einfache monologische und dialogische Gesprächsformen (z. B. Rede, Beratungsgespräch, Verkaufsgespräch, Bewerbungsgespräch), nichtlineare Texte.
+Stellungnahme zu relevanten Themen der Medienberichterstattung, Argumentieren und Appellieren, adressatenorientiertes und anlassbezogenes Sprechen (einfache monologische und dialogische Gesprächsformen (zB Rede, Beratungsgespräch, Verkaufsgespräch, Bewerbungsgespräch), nichtlineare Texte.
 Lesen:
 Textsortenwissen (fiktionale und nichtfiktionale Texte).
 Schreiben:
@@ -7207,8 +7284,8 @@ Die Schülerinnen und Schüler können
 - – die Rolle des Sports in Gesellschaft und Wirtschaft beschreiben;
 - – „Life Time-Sportarten“ und Möglichkeiten sportlicher Betätigung über die Schulzeit hinaus nennen;
 - – Wettläufe auf Kurz- und Mittelstrecken sowie den Weitsprung durchführen;
-- – die allgemeine Leistungsfähigkeit, Ausdauer und Belastbarkeit, wobei der individuelle Leistungszuwachs Beachtung findet, verbessern
-- – einfache Choreografien vorführen
+- – die allgemeine Leistungsfähigkeit, Ausdauer und Belastbarkeit, wobei der individuelle Leistungszuwachs Beachtung findet, verbessern;
+- – einfache Choreografien vorführen.
 **Lehrstoff:**
 Schwimmen:
 Vertiefende und erweiterte Fähigkeiten, Fertigkeiten und Kenntnisse in allen erlernten Schwimmstilen, Schwimmen auf Schnelligkeit und Ausdauer, Staffeln in verschiedenen Lagen.
@@ -7283,7 +7360,7 @@ Die Schülerinnen und Schüler können
 - – Notizen auf Punktschrifttafeln schreiben und lesen;
 - – Zeichen aus speziellen Schriftsystemen – so weit in den einzelnen Fachgebieten benötigt (8 Punkte Braille, Mathematik) – schreiben und lesen.
 **Lehrstoff:**
-Einschübe in Basis-, Voll- und Kurzschrift, Einschübe von Fremdsprachen, mathematischen Zeichen und Computer-Braille, spezielle Schriftsysteme ( nach Erfordernis in den einzelnen Fachgebieten), Lesen von Texten, Vortragen (Rezitieren) eines Textes in Kurzschrift, Vertiefen und Festigen der Blindenkurzschrift und des Computer Brailles einschließlich der Beschränkungen bei der Anwendung der Kürzungen sowie der Satz-, Hilfs- und Sonderzeichen.
+Einschübe in Basis-, Voll- und Kurzschrift, Einschübe von Fremdsprachen, mathematischen Zeichen und Computer-Braille, spezielle Schriftsysteme (nach Erfordernis in den einzelnen Fachgebieten), Lesen von Texten, Vortragen (Rezitieren) eines Textes in Kurzschrift, Vertiefen und Festigen der Blindenkurzschrift und des Computer Brailles einschließlich der Beschränkungen bei der Anwendung der Kürzungen sowie der Satz-, Hilfs- und Sonderzeichen.
 **9. ORIENTIERUNG UND MOBILITÄT**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -7307,7 +7384,7 @@ Die Schülerinnen und Schüler können
 - – die Techniken der Sehenden Begleitung sowohl in der Rolle des zu Führenden als auch des Begleiters anwenden.
 **Lehrstoff:**
 Sinnesschulung:
-Tasten (haptische Wahrnehmung), Hören (auditive, aurale oder akustische Wahrnehmung), Sehen (visuelle Wahrnehmung, Low Vision),
+Tasten (haptische Wahrnehmung), Hören (auditive, aurale oder akustische Wahrnehmung), Sehen (visuelle Wahrnehmung, Low Vision).
 Langstocktechniken:
 Diagonaltechnik, Senkrechter Stock, Treppentechniken, Pendeltechnik.
 Ruhiges Wohngebiet:
@@ -7354,7 +7431,7 @@ Im belebten Wohngebiet oder Geschäftsviertel.
 Langstocktechniken:
 Pendelgleittechnik, Pendelziehtechnik, Handwechsel.
 Soziale Interaktion:
-Kontaktaufnahme mit fremden Personen (z. B: Informationen erfragen, Hilfe gezielt annehmen bzw. ablehnen, Einkaufsgespräche führen, an Kassen bezahlen, Fahrscheine lösen).
+Kontaktaufnahme mit fremden Personen (zB Informationen erfragen, Hilfe gezielt annehmen bzw. ablehnen, Einkaufsgespräche führen, an Kassen bezahlen, Fahrscheine lösen).
 Belebtes Wohngebiet oder Geschäftsviertel:
 Überquerung an mehrphasigen Verkehrsampeln, Überquerungen an einem Kreisverkehr mit Zebrastreifen, Vertrautmachen mit Kaufhäusern, Rolltreppe, Lift, Ausnützung des Fußgängerverkehrs, Sehende Hilfe, Erfragen von Informationen, Vertrautmachen mit breiten Einfahrten und Tankstellen als Gefahrenquelle besonderer Art, selbstständige Routen und Einkauf.
 Benützung öffentlicher Verkehrsmittel:
@@ -7417,8 +7494,8 @@ Die Schülerinnen und Schüler
 - – sind über Bezugsquellen und Finanzierungsmöglichkeiten der jeweiligen Hilfsmittel informiert;
 - – können blinden- und sehbehindertenspezifische Hardware an betriebsübliche Computer anschließen.
 **Lehrstoff:**
-Hardware (Aufbau, Anschluss, Inbetriebnahme und Bedienung externer Geräte),
-Braille-Aus- und Eingabegeräte (BrailleDisplays, Braille-Drucker, Braille-Tastatur, Laptop mit transportablem Braille-Display, Notizgeräte)
+Hardware (Aufbau, Anschluss, Inbetriebnahme und Bedienung externer Geräte).
+Braille-Aus- und Eingabegeräte (BrailleDisplays, Braille-Drucker, Braille-Tastatur, Laptop mit transportablem Braille-Display, Notizgeräte).
 Bildschirmlesegeräte mit PC-Anschlussmöglichkeit und Bildteilung am Monitor sowie schwenkbarer Kamera zum Erkennen entfernter Objekte, Scanner zum Umwandeln von herkömmlichem Druck in Braille oder Sprache.
 2. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -7427,7 +7504,7 @@ Die Schülerinnen und Schüler können
 - – die Möglichkeiten der Blindenvoll- und Blindenkurzschriftübersetzungsprogramme erklären;
 - – Betriebssysteme an die Bedürfnisse des Users mit einer Sehbehinderung oder Blindheit anpassen und konfigurieren.
 **Lehrstoff:**
-ScreenReader (Bildschirmausleseprogramme für Braillezeile)
+ScreenReader (Bildschirmausleseprogramme für Braillezeile).
 Vergrößerungsprogramme, Sprachein- und –ausgabe, Blindenvoll- und Blindenkurzschriftübersetzungsprogramme, OCR-Programme.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
@@ -7437,7 +7514,7 @@ Die Schülerinnen und Schüler können
 - – Schriftgut digitalisieren, wahlweise in Basis-, Blindenvoll- oder Blindenkurzschrift übersetzen und am Braille-Drucker ausdrucken;
 - – Sicherheitshinweise und Service der blindenspezifischen Hilfsmittel erläutern.
 **Lehrstoff:**
-Anpassung und Konfiguration von Betriebssystemen und Anwendungen an die Bedürfnisse des sehbehinderten und blinden Users (braillezeilen-, sprachausgabe-, darstellungsspezifisch :Farbgebung, Auflösung, Cursor-Arten und -Darstellung, Tastaturmaus, Bildschirmlupe, Einsatz mehrerer Bildschirme), Service, Sicherheitshinweise, Wartung und Pflege.
+Anpassung und Konfiguration von Betriebssystemen und Anwendungen an die Bedürfnisse des sehbehinderten und blinden Users (braillezeilen-, sprachausgabe-, darstellungsspezifisch Farbgebung, Auflösung, Cursor-Arten und -Darstellung, Tastaturmaus, Bildschirmlupe, Einsatz mehrerer Bildschirme), Service, Sicherheitshinweise, Wartung und Pflege.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -7445,7 +7522,7 @@ Die Schülerinnen und Schüler können
 - – Zeichen aus blindenspezifische Schriftsystemen schreiben und lesen;
 - – Vor- und Nachteile der spezifischen Hard- und Software im Hinblick auf deren Einsatzbereich beurteilen.
 **Lehrstoff:**
-Hilfsmittel (allgemeine Hilfsmittel, optische Hilfsmittel),Schriftsysteme (8 Punkte Braille, Mathematik, Physik und Chemie),Zeichen aus speziellen Schriftsystemen – so weit in den einzelnen Fachgebieten benötigt .
+Hilfsmittel (allgemeine Hilfsmittel, optische Hilfsmittel), Schriftsysteme (8 Punkte Braille, Mathematik, Physik und Chemie), Zeichen aus speziellen Schriftsystemen – so weit in den einzelnen Fachgebieten benötigt.
 **B. Fachpraxis und Fachtheorie**
 **1. UNTERNEHMENSFÜHRUNG**
 Siehe Anlage 1.
@@ -7528,70 +7605,76 @@ Bereich Projektmanagement:
 Projektressourcen, Projektcontrolling.
 Bereich Unternehmensgründung:
 Geschäftsidee, Finanzierung, Marketing, Rechtsform, Förderungsprogramme.
-**3. INFORMATIONSSYSTEME**
+**3. INFORMATIONSSYSTEME UND IT-SICHERHEIT**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Grundlagen der Informationsverarbeitung
 - – grundlegende Begriffe der Informatik erklären und zuordnen;
-- – grundlegend mit dem Internet und den sozialen Medien umgehen sowie mögliche Risiken erkennen.
-Bereich Bürosoftware
-- – Dokumente mit Textverarbeitungsprogrammen erstellen und bearbeiten;
-- – mit angemessener Schreibfertigkeit Texte erstellen;
-- – einfache Präsentationen mit einschlägiger Software erstellen;
-- – einfache Tabellenkalkulationen und grafische Auswertungen erstellen und interpretieren.
+- – grundlegend mit dem Internet und den sozialen Medien;
+- – einfache Dokumente mit Anwendungssoftware erstellen, bearbeiten und lokale Dateisysteme sowie Netzwerkspeicher zur Ablage nutzen.
+Bereich IT-Sicherheit
+- – Bedrohungen und Angriffsvektoren benennen;
+- – die Grundbegriffe der Datensicherheit benennen;
+- – das Spannungsfeld zwischen Sicherheit und Privatsphäre erkennen.
 **Lehrstoff:**
 Bereich Grundlagen der Informationsverarbeitung:
-Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien.
-Bereich Bürosoftware:
-normgerechte Dokumentenerstellung, Zehnfingersystem, Präsentationen, Tabellenkalkulationen.
+Informatikfachbegriffe erläutern und einordnen, Internet, soziale Medien, Anwendungssoftware, normgerechte Dokumentenerstellung.
+Bereich IT-Sicherheit:
+Bedrohungen, Angriffsvektoren, Schutz personenbezogener Daten, Grundbegriffe der Datensicherheit.
 2. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Grundlagen der Informationsverarbeitung
 - – weiterführende Begriffe der Informatik erklären und zuordnen;
 - – verantwortungsvoll mit dem Internet und den sozialen Medien umgehen sowie mögliche Risiken abschätzen;
-Bereich Bürosoftware
-- – grundlegende Funktionen für die Dokumentautomation verwenden und adaptieren;
-- – erweiterte Präsentationen mit einschlägiger Software erstellen;
-- – Daten importieren, überarbeiten und exportieren;
-- – erweiterte Tabellenkalkulationen und grafische Auswertungen erstellen und interpretieren.
+- – Dokumente mit Anwendungssoftware kollaborativ erstellen und bearbeiten.
+Bereich IT-Sicherheit
+- – einfache Bedrohungen und Angriffsvektoren erkennen;
+- – grundlegende Schutzmechanismen nennen und exemplarisch anwenden.
 **Lehrstoff:**
 Bereich Grundlagen der Informationsverarbeitung:
-Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien.
-Bereich Bürosoftware:
-normgerechte Dokumentenerstellung, Präsentationen, Tabellenkalkulationen, Datenimport und -export.
+Informatikfachbegriffe erläutern und einordnen, Risiken im Internet, soziale Medien, normgerechte Dokumentenerstellung, Präsentationen, Tabellenkalkulationen, Datenimport und export.
+Bereich IT-Sicherheit:
+Bedrohungen, Angriffsvektoren, Erkennung von Schadsoftware, Schutz personenbezogener Daten, Sicherheitseinstellungen und Dokumentenschutz.
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bürosoftware
-- – komplexe Problemstellungen mit Programmen einer Office-Suite lösen;
-- – einfache Automatisierung in Standardprogrammen entwickeln.
+Bereich Grundlagen der Informationsverarbeitung
+- – Problemstellungen mit Anwendungssoftware lösen;
+- – einfache Automatisierung in Anwendungssoftware einsetzen.
+Bereich IT-Sicherheit
+- – die Grundlagen verschiedener Authentifizierungsmethoden erklären;
+- – Quellen für Datenspuren benennen und einschränken;
+- – grundlegende Zugriffsschutzmechanismen erklären und exemplarisch einrichten.
 Bereich Datenbanksysteme
 - – einfache Datenbanken mit einer marktüblichen Datenbanksoftware erstellen;
 - – Formulare, einfache Abfragen und Berichte erstellen;
 - – einfache strukturierte Datenbankabfragen erstellen;
 - – Konzept der Primär- und Fremdschlüssel verstehen und anwenden.
 **Lehrstoff:**
-Bereich Bürosoftware
-Dokumentenautomation, Office-Suite.
+Bereich Grundlagen der Informationsverarbeitung:
+Dokumentenautomation, Anwendungssoftware.
+Bereich IT-Sicherheit:
+Authentifizierung, Autorisierung, Überwachungsmechanismen, Datenspuren, sichere Datenträger.
 Bereich Datenbanksysteme:
 Tabellen, Abfragen, Formulare, Berichte, strukturierte Abfragesprache, Primärschlüssel, Fremdschlüssel.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Bürosoftware
-- – einfache und vertiefende Automatisierungen in Standardprogrammen entwickeln;
-- – Online-Dokumente kollaborativ bearbeiten.
+Bereich IT-Sicherheit
+- – Rechtemanagement von Anwendungen beschreiben und exemplarisch anwenden;
+- – Werkzeuge zur Verschlüsselung konfigurieren und einsetzen;
+- – Schadsoftwareschutz konfigurieren und überwachen;
+- – digitale Identität erklären und digitale Signaturen verwenden sowie rechtliche Rahmenbedingungen nennen.
 Bereich Datenbanksysteme
 - – Tabellen in Beziehungen stellen und tabellenübergreifende Abfragen erstellen;
 - – einfache Funktionen in Datenbanken anwenden;
 - – einfache strukturierte Definitions- und Manipulationsabfragen erstellen.
 **Lehrstoff:**
-Bereich Bürosoftware:
-Dokumentenautomation, Office-Suite.
-Cloud, Online-Dokumente;
+Bereich IT-Sicherheit:
+Anwendungssicherheit, Werkzeuge zur Verschlüsselung, Schadsoftwareschutz, digitale Identität, digitale Signatur, rechtliche Grundlagen.
 Bereich Datenbanksysteme:
 Primärschlüssel, Fremdschlüssel, Beziehungen, Funktionen, Datendefinitions- und Manipulationsabfragen.
 3. Klasse:
@@ -7646,7 +7729,7 @@ Bild- und Grafikformate, einfache Bildbearbeitung.
 2. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Informationsdarstellung im Internet:
+Bereich Informationsdarstellung im Internet
 - – erweiterte Webseiten nach rein semantischen Grundlagen erstellen;
 - – bei erweiterten Webseiten klar zwischen Struktur, Formatierung und Inhalt unterscheiden sowie diese auch erstellen.
 Bereich Grafik- und Animationsformate, Bildbearbeitung
@@ -7689,7 +7772,7 @@ Bereich Informationsdarstellung im Internet
 **Lehrstoff:**
 Bereich Audio:
 Audiotechnik, Dateiformate und Codecs, Bearbeitungen und Konvertierung von Audiodateien.
-Bereich Informationsdarstellung im Internet
+Bereich Informationsdarstellung im Internet:
 Serverseitige Skriptsprache, strukturierte Abfragesprache.
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
@@ -7709,7 +7792,7 @@ Bereich Video:
 Dateiformate und Codecs, Speichermedien, Videobearbeitung.
 Bereich Informationsdarstellung im Internet:
 CMS-Tools.
-**4.a SYSTEMTECHNIK – COMPUTERPRAKTIKUM**
+**5.a SYSTEMTECHNIK – COMPUTERPRAKTIKUM**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -7878,8 +7961,7 @@ Das magnetische Feld, Elektromotor und Generator, Halbleiterbauelemente, Halblei
 Bereich Betriebssysteme:
 Weiterführende Konzepte und Einstellungen moderner Betriebssysteme, Benutzer- und Gruppenverwaltung, Dateiberechtigungen, Backupstrategien.
 Bereich Grundlagen der Informatik:
-Anwendungen der Aussagenlogik auf Schaltkreise, Analyse und Synthese von Schaltungen, kombinatorische und
-sequentielle Bausteine, Gatterdarstellung, algorithmische Lösungsansätze.
+Anwendungen der Aussagenlogik auf Schaltkreise, Analyse und Synthese von Schaltungen, kombinatorische und sequentielle Bausteine, Gatterdarstellung, algorithmische Lösungsansätze.
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -7893,7 +7975,7 @@ Bereich Betriebssysteme
 - – aktuelle Betriebssysteme administrieren, warten und Fehler beheben;
 - – grundlegende Abläufe bei Wartungsarbeiten in aktuellen Betriebssystemen automatisieren;
 - – grundlegende Server-Dienste erklären und einrichten;
-- – grundlegende Konzepte von Virtualisierungstechniken erklären und anwenden.
+- - grundlegende Konzepte von Virtualisierungstechniken erklären und anwenden.
 **Lehrstoff:**
 Bereich Elektrotechnik und Elektronik für Informationstechnologie:
 Transistorschaltungen, Operationsverstärker, Messfehler, Mikrocontroller.
@@ -7968,7 +8050,7 @@ Bereich Grundlagen der Netzwerktechnik
 - – die Adressierung der Komponenten in einem einfachen Netzwerk erkennen.
 **Lehrstoff:**
 Bereich Grundlagen der Netzwerktechnik:
-Netzwerktechnologien, Übertragungsmedien, Netzwerkkomponenten .
+Netzwerktechnologien, Übertragungsmedien, Netzwerkkomponenten.
 2. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -8104,7 +8186,7 @@ Die Schülerinnen und Schüler können
 - – anderen Kulturen und anderen Lebensformen offen gegenüberstehen;
 - – sehr einfache kurze Texte zu vertrauten Themen verfassen und dabei die Sätze mit den häufigsten Konnektoren verbinden.
 **Lehrstoff:**
-Freundeskreis ( zwischenmenschliche Beziehungen, Gemeinsamkeiten, Unterschiede), Freizeit ( Freizeitaktivitäten, Interessen und Abneigungen, Alltagsleben, soziales Leben).
+Freundeskreis (zwischenmenschliche Beziehungen, Gemeinsamkeiten, Unterschiede), Freizeit (Freizeitaktivitäten, Interessen und Abneigungen, Alltagsleben, soziales Leben).
 2. Klasse:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
@@ -8140,7 +8222,7 @@ Festigung der einzelnen Kompetenzen mit dem Schwerpunkt mündliche Kommunikation
 Die Schülerinnen und Schüler können
 - – einfache mündliche Kommunikation in alltäglichen und vertrauten Situationen anwenden, wenn in deutlich artikulierter Standardsprache gesprochen wird;
 - – sich in einer Reihe von unterschiedlichen Situationen verständigen, in denen es um einen unkomplizierten und direkten Austausch von Informationen in Zusammenhang mit Familie, Reisen und Gesundheit geht;
-- – sowohl mündlich als auch schriftlich eine einfache Beschreibungen zu verschiedenen vertrauten Themen geben, Meinungen äußern, nach dem Weg fragen und Auskunft geben sowie über Ereignisse, persönliche Erlebnisse und Erfahrungen berichten.
+- – sowohl mündlich als auch schriftlich einfache Beschreibungen zu verschiedenen vertrauten Themen geben, Meinungen äußern, nach dem Weg fragen und Auskunft geben sowie über Ereignisse, persönliche Erlebnisse und Erfahrungen berichten.
 **Lehrstoff:**
 Festigung der einzelnen Kompetenzen anhand folgender und Themen (Reisen und Tourismus, Gesundheit und Hygiene).
 6. Semester – Kompetenzmodul 6:
@@ -8196,7 +8278,7 @@ Die Schülerinnen und Schüler können
 - – eigene Aufzeichnungen in Braille mit der Blindenschreibmaschine verfassen;
 - – Handzettel für Reden, Referate und Vorträge in Braille anfertigen.
 **Lehrstoff:**
-Erhöhte Anforderungen beim Schreiben und Lesen der Blindenschrift, Symbole und Anwendungsregeln der Teilkurzschrift (mit inhaltlicher Abstimmung auf den Pflichtgegenstand „Blindenspezifische Schriftsysteme").
+Erhöhte Anforderungen beim Schreiben und Lesen der Blindenschrift, Symbole und Anwendungsregeln der Teilkurzschrift (mit inhaltlicher Abstimmung auf den Pflichtgegenstand „Blindenspezifische Schriftsysteme“).
 3. Klasse:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
@@ -8247,7 +8329,7 @@ Die Schülerinnen und Schüler können
 - – sachgemäße Wäschepflege durchführen.
 **Lehrstoff:**
 Zielbewusstes Einkaufen, einfache Speisen und Getränke, sorgfältige Lagerhaltung von Lebensmitteln und Speisen, Lebenshygiene unter Berücksichtigung der Sehbehinderung, Entwicklung und Förderung umweltbewussten Verhaltens.
-**5. MITARBEITERFÜHRUNG UND – AUSBILDUNG**
+**5. MITARBEITERFÜHRUNG UND –AUSBILDUNG**
 Siehe Anlage 1.
 **F. Unverbindliche Übungen**
 **1. BEWEGUNG UND SPORT**
