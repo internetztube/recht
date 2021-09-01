@@ -102,7 +102,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40231533","since":"2021-03-25","amended_by":"BGBl. I Nr. 37/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40235996","since":"2021-09-01","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
@@ -113,7 +113,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (2a) Jede Ausschreibung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll, erwünscht sind.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
-(4) Die in den §§ 2 bis 4 genannten Funktionen und Arbeitsplätze sind auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ Jobbörse der Republik Österreich auszuschreiben. Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+(4) Die in den §§ 2 bis 4 genannten Funktionen und Arbeitsplätze sind in der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Jobbörse der Republik Österreich auszuschreiben. Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung“ aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
 (6) Abweichend von den Abs. 4 und 5 sind in Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, jene Arbeitsplätze, die den im § 4 Abs. 1 Z 1 umschriebenen und gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätzen zugeordnet sind, nur behördenintern auf geeignete Weise auszuschreiben.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 120/2012)
@@ -303,16 +303,15 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40229847","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40235997","since":"2021-09-01","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
 **Unterabschnitt A**
 **Allgemeine Bestimmungen**
 **Bekanntmachung und Ausschreibungspflicht**
-§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ Jobbörse der Republik Österreich bekannt zu machen. Diese Bekanntmachung (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank erfolgt. Die bundesinterne Karrieredatenbank besteht aus den von Bundesbediensteten selbst erstellten Karriereprofilen, die sie den für die Aufnahme zuständigen Dienststellen im Rahmen von standardisierten IKT-Lösungen und IT-Verfahren für das Personalmanagement des Bundes freigegeben haben. Die Karriereprofile können Angaben zur Person, Ausbildung, Berufserfahrung und Präferenzen enthalten. Die Freigabe des Profils kann jederzeit von den betreffenden Bundesbediensteten zurückgenommen werden.
-(1a) Jede Bekanntmachung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz wirksam werden soll, erwünscht sind.
-(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
+§ 20. (1) Jede freigewordene oder neu geschaffene Planstelle ist vor der Besetzung öffentlich in der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Jobbörse der Republik Österreich auszuschreiben.
+(2) Zur Gewinnung bundesinterner Interessentinnen und Interessenten kann abweichend von Abs. 1 eine ressortinterne oder eine bundesinterne Bekanntmachung im internen Teil der Jobbörse der Republik Österreich erfolgen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12105043","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -341,10 +340,10 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40229848","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40235998","since":"2021-09-01","amended_by":"BGBl. I Nr. 136/2021"} -->
 
 **Verlautbarung**
-§ 23. (1) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ Jobbörse der Republik Österreich zu veröffentlichen.
+§ 23. (1) Die Ausschreibung ist in der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Jobbörse der Republik Österreich zu veröffentlichen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden (zum Beispiel an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle).
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
