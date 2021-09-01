@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142943","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40237250","since":"2021-09-01","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -21,8 +21,8 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Arbeitskräften, die zur Arbeitsleistung an Dritte überlassen werden.
 (2) Ausgenommen vom Geltungsbereich der Abschnitte II bis V dieses Bundesgesetzes ist
 - 1. die Überlassung von Arbeitskräften durch den Bund, ein Land, eine Gemeinde oder einen Gemeindeverband und
-- 2. die Überlassung von Arbeitern, die dem Landarbeitsgesetz 1984, BGBl. Nr. 287, unterliegen.
-(2a) Auf die Überlassung von Angestellten, die dem Landarbeitsgesetz 1984 unterliegen, sind nicht anzuwenden:
+- 2. die Überlassung von Arbeitern, die dem Landarbeitsgesetz 2021 (LAG 2021), BGBl. I Nr. 78/2021, unterliegen.
+(2a) Auf die Überlassung von Angestellten, die dem Landarbeitsgesetz 2021 unterliegen, sind nicht anzuwenden:
 - 1. § 6,
 - 2. § 10 Abs. 3 hinsichtlich der Arbeitszeit.
 (3) Ausgenommen vom Geltungsbereich der §§ 10 bis 16a dieses Bundesgesetzes ist die Überlassung von Arbeitskräften zwischen inländischen Unternehmen, wenn eine der folgenden Voraussetzungen vorliegt:
@@ -194,10 +194,12 @@ Für die Informationspflichten im Zusammenhang mit Sicherheit und Gesundheitssch
 (6) Der Überlasser ist verpflichtet, der überlassenen Arbeitskraft das Ende der Überlassung an den Beschäftiger mindestens vierzehn Tage vor deren Ende mitzuteilen, wenn die Überlassung an den Beschäftiger zumindest drei Monate dauert und das Ende der Überlassung nicht auf objektiv unvorhersehbare Ereignisse zurückzuführen ist.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40142952","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 12a","id":"NOR40237251","since":"2021-09-01","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Informationspflichten des Beschäftigers**
-§ 12a. Der Beschäftiger ist verpflichtet, den Überlasser über die für die Überlassung wesentlichen Umstände vor deren Beginn in Kenntnis zu setzen, insbesondere über die benötigte Qualifikation der überlassenen Arbeitskraft und die damit verbundene kollektivvertragliche Einstufung in den im Beschäftigerbetrieb für vergleichbare Arbeitnehmer für vergleichbare Tätigkeiten anzuwendenden Kollektivvertrag sowie über die im Beschäftigerbetrieb geltenden wesentlichen Arbeits- und Beschäftigungsbedingungen, welche in verbindlichen Bestimmungen allgemeiner Art festgelegt sind und sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen. Gleiches gilt im Fall des § 10 Abs. 1 letzter Satz auch für verbindliche Bestimmungen allgemeiner Art das Entgelt betreffend.
+§ 12a. (1) Der Beschäftiger ist verpflichtet, den Überlasser über die für die Überlassung wesentlichen Umstände vor deren Beginn in Kenntnis zu setzen, insbesondere über die benötigte Qualifikation der überlassenen Arbeitskraft und die damit verbundene kollektivvertragliche Einstufung in den im Beschäftigerbetrieb für vergleichbare Arbeitnehmer für vergleichbare Tätigkeiten anzuwendenden Kollektivvertrag sowie über die im Beschäftigerbetrieb geltenden wesentlichen Arbeits- und Beschäftigungsbedingungen, welche in verbindlichen Bestimmungen allgemeiner Art festgelegt sind und sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen. Gleiches gilt im Fall des § 10 Abs. 1 letzter Satz auch für verbindliche Bestimmungen allgemeiner Art das Entgelt betreffend.
+(2) Der Beschäftiger von grenzüberschreitend nach Österreich überlassenen Arbeitskräften hat deren Arbeitgeber über die für diese geltenden gesetzlichen arbeitsrechtlichen Regelungen und die für deren Entlohnung geltenden kollektivvertraglichen Bestimmungen zu informieren.
+(3) Der Beschäftiger hat die Entsendung oder Überlassung einer überlassenen Arbeitskraft in einen anderen Mitgliedstaat der Europäischen Union, einen anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder die Schweiz davor dem Überlasser mitzuteilen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40210600","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
