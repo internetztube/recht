@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne der humanberuflichen Schulen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186571","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40231166","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 § 1. Für die nachstehend genannten Schulformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Einjährige Fachschule für wirtschaftliche Berufe (Anlage A1)
@@ -26,6 +26,7 @@ language_status: "official"
 - 8. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kommunikations- und Mediendesign (Anlage A8)
 - 9. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Sozialmanagement (Anlage A9)
 - 10. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Umwelt und Wirtschaft (Anlage A10)
+- 10a. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Wasser- und Kommunalwirtschaft (Anlage A10a)
 - 11. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kultur- und Kongressmanagement (Anlage A11)
 - 12. Höhere Lehranstalt – Kolleg für wirtschaftliche Berufe (Anlage A12)
 - 13. Höhere Lehranstalt – Kolleg für wirtschaftliche Berufe, Fachrichtung Kommunikations- und Mediendesign (Anlage A13)
@@ -38,6 +39,7 @@ language_status: "official"
 - 20. Höhere Lehranstalt für Mode (Anlage C2)
 - 21. Höhere Lehranstalt für Mode – Aufbaulehrgang Mode (Anlage C3)
 - 22. Höhere Lehranstalt für Modedesign und Produktgestaltung (Anlage C4)
+- 22a. Höhere Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei (Anlage C4a)
 - 23. Höhere Lehranstalt – Kolleg für Mode, Fachrichtung Modemanagement und Design (Anlage C5)
 - 24. Höhere Lehranstalt – Kolleg für Mode, Fachrichtung Modedesign Damen/Herren (Anlage C6)
 - 25. Höhere Lehranstalt – Kolleg für Mode, Fachrichtung Mode – Design – Textil (Anlage C7)
@@ -82,7 +84,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen A1 bis A11, B1 bis B5, C1 bis C6, D1 und D2, E1 sowie F1 jeweils unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40219818","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40235020","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A1**
 **EINJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -813,7 +815,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40219819","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40235029","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A10**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE FACHRICHTUNG „UMWELT UND WIRTSCHAFT“**
@@ -4546,8 +4548,15 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 **Freigegenstände und Unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
+## Anl. 1/10a
+<!-- {"label":"Anl. 1/10a","id":"NOR40231168","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
+
+**Anlage A10a**
+**HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE FACHRICHTUNG „WASSER- UND KOMMUNALWIRTSCHAFT“**
+(Anm.: Anlage A10a als PDF dokumentiert)
+
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40219820","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40235030","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A11**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KULTUR- UND KONGRESSMANAGEMENT“**
@@ -8187,7 +8196,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
-<!-- {"label":"Anl. 1/12","id":"NOR40219816","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/12","id":"NOR40235031","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A12**
 **KOLLEG FÜR WIRTSCHAFTLICHE BERUFE**
@@ -9980,7 +9989,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/13
-<!-- {"label":"Anl. 1/13","id":"NOR40219817","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/13","id":"NOR40235032","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A13**
 **KOLLEG FÜR WIRTSCHAFTLICHE BERUFE**
@@ -11391,7 +11400,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40219821","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40235021","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A2**
 **ZWEIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -12280,7 +12289,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR40219822","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40235022","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A3**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -14170,7 +14179,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR40219823","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40235023","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A4**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE FÜR HÖRBEEINTRÄCHTIGTE**
@@ -15935,7 +15944,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR40219824","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR40235024","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A5**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE**
@@ -19756,7 +19765,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR40219825","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40235025","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A6**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG**
@@ -22648,7 +22657,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40219826","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40235026","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A7**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG FÜR HÖRBEEINTRÄCHTIGTE**
@@ -25237,7 +25246,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40219827","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40235027","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A8**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KOMMUNIKATIONS- UND MEDIENDESIGN“**
@@ -27805,7 +27814,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40219828","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40235028","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage A9**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE - FACHRICHTUNG „SOZIALMANAGEMENT“**
@@ -31210,7 +31219,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt E anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40219830","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40235033","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B1**
 **HOTELFACHSCHULE**
@@ -32830,7 +32839,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/2
-<!-- {"label":"Anl. 2/2","id":"NOR40219831","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/2","id":"NOR40235034","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B2**
 **TOURISMUSFACHSCHULE**
@@ -34468,7 +34477,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR40219832","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR40235035","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B3**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS**
@@ -37686,7 +37695,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/4
-<!-- {"label":"Anl. 2/4","id":"NOR40219833","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/4","id":"NOR40235036","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B4**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS – AUFBAULEHRGANG**
@@ -40067,7 +40076,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/5
-<!-- {"label":"Anl. 2/5","id":"NOR40219829","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 2/5","id":"NOR40235037","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage B5**
 **KOLLEG FÜR TOURISMUS**
@@ -41856,7 +41865,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40219837","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40235040","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C1**
 **FACHSCHULE FÜR MODE**
@@ -43618,7 +43627,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"NOR40219838","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/2","id":"NOR40235041","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C2**
 **HÖHERE LEHRANSTALT FÜR MODE**
@@ -47124,7 +47133,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/3
-<!-- {"label":"Anl. 3/3","id":"NOR40219839","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/3","id":"NOR40235042","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C3**
 **HÖHERE LEHRANSTALT FÜR MODE – AUFBAULEHRGANG**
@@ -49660,7 +49669,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR40222730","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40235043","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C4**
 **HÖHERE LEHRANSTALT FÜR MODEDESIGN UND PRODUKTGESTALTUNG**
@@ -54219,8 +54228,15 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 **Freigegenstände und Unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
+## Anl. 3/4a
+<!-- {"label":"Anl. 3/4a","id":"NOR40231169","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
+
+**Anlage C4a**
+**HÖHERE LEHRANSTALT FÜR HAIRSTYLING, VISAGISTIK UND MASKENBILDNEREI**
+(Anm.: Anlage C4a als PDF dokumentiert)
+
 ## Anl. 3/5
-<!-- {"label":"Anl. 3/5","id":"NOR40222731","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
+<!-- {"label":"Anl. 3/5","id":"NOR40235044","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C5**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEMANAGEMENT UND DESIGN**
@@ -55143,7 +55159,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/6
-<!-- {"label":"Anl. 3/6","id":"NOR40222732","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
+<!-- {"label":"Anl. 3/6","id":"NOR40235045","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C6**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEDESIGN DAMEN/ FACHRICHTUNG MODEDESIGN HERREN**
@@ -56162,7 +56178,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/7
-<!-- {"label":"Anl. 3/7","id":"NOR40219836","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/7","id":"NOR40235046","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage C7**
 **KOLLEG FÜR MODE FACHRICHTUNG MODE – DESIGN TEXTIL**
@@ -57126,7 +57142,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 4/1
-<!-- {"label":"Anl. 4/1","id":"NOR40219842","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 4/1","id":"NOR40235047","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage D1**
 **HÖHERE LEHRANSTALT FÜR KUNST UND GESTALTUNG**
@@ -60439,7 +60455,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4/2
-<!-- {"label":"Anl. 4/2","id":"NOR40219841","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 4/2","id":"NOR40235048","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage D2**
 **KOLLEG FÜR KUNST UND GESTALTUNG SCHWERPUNKT „SCHMUCK – DESIGN“**
@@ -61582,7 +61598,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 5/1
-<!-- {"label":"Anl. 5/1","id":"NOR40219843","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 5/1","id":"NOR40235049","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage E1**
 **FACHSCHULE FÜR SOZIALBERUFE**
@@ -63422,7 +63438,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 6/1
-<!-- {"label":"Anl. 6/1","id":"NOR40219844","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 6/1","id":"NOR40235050","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage F1**
 **HÖHERE LEHRANSTALT FÜR PRODUKTMANAGEMENT UND PRÄSENTATION**
