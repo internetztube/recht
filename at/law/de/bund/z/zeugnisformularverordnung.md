@@ -39,7 +39,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40227230","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40234864","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -105,7 +105,7 @@ language_status: "official"
 - 15. beim Eintritt der Rechtskraft des Ausschlußbescheides gemäß § 49 des Schulunterrichtsgesetzes (§ 33 Abs. 2 lit. e des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Rechtskraft des Ausschlußbescheides gemäß § 49 des Schulunterrichtsgesetzes mit ......................................... gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 15a. wenn ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33 Abs. 2 lit. f und § 82a des Schulunterrichtsgesetzes):
-„Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt, sofern alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes aufgenommen werden können; andernfalls hört er/sie in Folge des Abschlusses in ................ Pflichtgegenständen mit ,Nicht genügend‘ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser Schule zu sein.“;
+„Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt, sofern alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes aufgenommen werden können; andernfalls hört er/sie in Folge des Abschlusses in ................ Pflichtgegenständen mit,Nicht genügend‘ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser Schule zu sein.“;
 - 15b. wenn der Schüler einer zumindest dreijährigen mittleren oder höheren Schule in zumindest einem Pflichtgegenstand der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a des Schulunterrichtsgesetzes zu keinem (weiteren) Antritt zu einer Semesterprüfung berechtigt ist und Z 4b nicht zur Anwendung kommt:
 „Er/Sie hat aufgrund des Fehlens einer (weiteren) Antrittsmöglichkeit zu Semesterprüfungen in Pflichtgegenständen nach § 23a bzw. § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 oder 6a des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 befreit wurde:
@@ -132,7 +132,7 @@ language_status: "official"
 „Er/Sie ist gemäß § 31b des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr im Pflichtgegenstand Deutsch nach dem Leistungsniveau ……………, im Pflichtgegenstand Mathematik nach dem Leistungsniveau …………… und im Pflichtgegenstand Lebende Fremdsprache nach dem Leistungsniveau …………… zu unterrichten.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr ........ nach dem Lehrplan .................................... BGBl. II Nr. .../.............. unterrichtet worden.“.
-(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken.
+(2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus ........................................... bis spätestens .............. zugelassen.“
 (3a) Für das vorläufige Semesterzeugnis gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
