@@ -1804,7 +1804,7 @@ bei der Anwendung des § 12a Abs. 4 und 5 als Hochschullehrpersonen, die eine Ho
 (5) Während der Dauer einer Dienstzuteilung gemäß § 200c Abs. 2 BDG 1979 ruht der Anspruch auf Dienstzulage gemäß Abs. 1 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt V) anzuwenden.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR40230237","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 54d","id":"NOR40230322","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Lehrvergütung**
 § 54d. (1) Der Hochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 200e Abs. 2 BDG 1979) betraut ist, gebührt eine monatliche Vergütung.
@@ -2203,7 +2203,7 @@ von 44,8 €. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer. Je Son
 von 136,6 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehrer. An einer Polytechnischen Schule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR40197595","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 59c","id":"NOR40230245","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59c. (1) Einem Lehrer, der nach § 9 Abs. 1 BLVG zur Unterstützung des Schulleiters bestellt ist, gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
 - 1. auch ein Fachvorstand vorgesehen ist, 33 vH,
@@ -2211,7 +2211,7 @@ von 136,6 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Leh
 der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
 (2) Einer Lehrperson, die nach § 207n Abs. 7 BDG 1979 oder nach § 207n Abs. 8 BDG 1979 in Verbindung mit § 207p Abs. 1 BDG 1979 mit der Administration betraut ist, gebührt eine Dienstzulage in der Höhe, die sich aus Abs. 1 ergibt, wenn die Einrechnung für diese Tätigkeit mindestens 6,3 Werteinheiten beträgt und die Zuordnung zu einer Schule mit mindestens zwölf Klassen erfolgt.
 (3) Ist in den Fällen des Abs. 2 eine Lehrperson durch die Schulcluster-Leitung laut Organisationsplan mit der Administration mehrerer Schulen betraut, so sind für die Gebührlichkeit und die Höhe der Dienstzulage die Klassen der Schulen zusammenzuzählen. Bei der Betrauung mehrerer Lehrpersonen mit der Administration gebührt die Dienstzulage in dem Ausmaß, das dem Anteil an der Verwendung in der Administration entspricht.
-(4) Der Bereichsleitung gemäß § 207p Abs. 2 BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 57 Abs. 2 lit. b in Verbindung mit Abs. 2a für die Dienstzulagengruppe V in der jeweiligen Dienstzulagenstufe vorgesehen ist. § 57 Abs. 3 und 4 ist mit der Maßgabe anzuwenden, dass der Zeit der Ausübung der Funktion Bereichsleitung Zeiten der Ausübung der dort genannten Funktionen gleichzuhalten sind. In den Fällen des § 207n Abs. 11 letzter Satz BDG 1979 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 57 Abs. 12 gebührende Dienstzulage übersteigen. Die vorstehenden Sätze finden auf die Bereichsleitung gemäß § 26e LDG 1984 mit der Maßgabe Anwendung, dass an die Stelle der in § 57 Abs. 2 lit. b für die Dienstzulagengruppe V vorgesehenen Dienstzulagen die in § 106 Abs. 2 Z 9 LDG 1984 für die Dienstzulagengruppe VI vorgesehenen Dienstzulagen treten.
+(4) Der Bereichsleitung gemäß § 207p Abs. 2 BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 57 Abs. 2 lit. b in Verbindung mit Abs. 2a für die Dienstzulagengruppe V in der jeweiligen Dienstzulagenstufe vorgesehen ist. § 57 Abs. 3 und 4 ist mit der Maßgabe anzuwenden, dass der Zeit der Ausübung der Funktion Bereichsleitung Zeiten der Ausübung der dort genannten Funktionen gleichzuhalten sind. In den Fällen des § 207n Abs. 11 letzter Satz BDG 1979 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 57 Abs. 12 gebührende Dienstzulage übersteigen. Die vorstehenden Sätze finden auf die Bereichsleitung gemäß § 26e LDG 1984 mit der Maßgabe Anwendung, dass an die Stelle der in § 57 Abs. 2 lit. b für die Dienstzulagengruppe V vorgesehenen Dienstzulagen die in § 106 Abs. 2 Z 9 LDG 1984 für die Dienstzulagengruppe VI vorgesehenen Dienstzulagen treten. Bereichsleitungen in Schulclustern mit bis zu 200 Schülerinnen und Schülern gebührt keine Dienstzulage.
 
 ## § 59d
 <!-- {"label":"§ 59d","id":"NOR40072608","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
