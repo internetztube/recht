@@ -161,11 +161,11 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (3) Befreiungen gemäß Abs. 1 sind von der Bildungsdirektion mit Bescheid auszusprechen. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40230929","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40235380","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **E. Erfüllung der allgemeinen Schulpflicht**
 **Feststellung der Erfüllung der allgemeinen Schulpflicht**
-§ 16. (1) Zur Überprüfung der Erfüllung der allgemeinen Schulpflicht haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 lit. b des Bildungsdokumentationsgesetzes 2020, zu den mit Verordnung gemäß § 7 Abs. 4 des Bildungsdokumentationsgesetzes 2020 festgelegten Stichtagen der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiter der Bildungsdirektionen im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten jener Schülerinnen und Schüler, die bis einschließlich der 10. Schulstufe eine zur Erfüllung der allgemeinen Schulpflicht geeignete Schule besuchen, automationsunterstützt zu übermitteln:
+§ 16. (1) Zur Überprüfung der Erfüllung der allgemeinen Schulpflicht haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 lit. b des Bildungsdokumentationsgesetzes 2020, bis spätestens 15. Oktober jedes Jahres der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiter der Bildungsdirektionen im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten jener Schülerinnen und Schüler, die bis einschließlich der 10. Schulstufe eine zur Erfüllung der allgemeinen Schulpflicht geeignete Schule besuchen, automationsunterstützt zu übermitteln:
 - 1. Die Namen (Vor- und Familiennamen),
 - 2. das Geburtsdatum,
 - 3. das Geschlecht,
@@ -184,7 +184,7 @@ Die Eltern oder sonstigen Erziehungsberechtigten haben den Besuch einer Schule g
 - 2. von in den Datenmeldungen gemäß Abs. 1 und 2 sowie in den gemäß Abs. 3 übermittelten Daten erfassten Personen und
 - 3. von ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2 erfassten Personen
 sind unverzüglich nach erfolgtem Datenabgleich und beendeter Datenauswertung zu löschen.
-(7) Hinsichtlich der verbleibenden, nur von den gemäß Abs. 5 übermittelten Datensätzen erfassten Personen haben die Bildungsdirektionen in ihrem örtlichen Wirkungsbereich Vorkehrungen zu treffen, die nach Möglichkeit zur Erfüllung der Schulpflicht durch die betroffenen Personen führen. Ist dies binnen angemessener, höchstens zweiwöchiger Frist nicht möglich, so ist gemäß § 24 Abs. 4 bei der Bezirksverwaltungsbehörde Strafanzeige zu erstatten. Unverzüglich nach Feststellung der Erfüllung der Schulpflicht oder nach Erstattung der Strafanzeige, spätestens mit Ende des Kalenderjahres, sind auch diese Datensätze zu löschen.
+(7) Hinsichtlich der verbleibenden, nur von den gemäß Abs. 5 übermittelten Datensätzen erfassten Personen haben die Bildungsdirektionen in ihrem örtlichen Wirkungsbereich Vorkehrungen zu treffen, die nach Möglichkeit zur Erfüllung der Schulpflicht durch die betroffenen Personen führen. Ist dies binnen angemessener, höchstens zweiwöchiger Frist nicht möglich, so ist gemäß § 24 Abs. 4 bei der Bezirksverwaltungsbehörde Strafanzeige zu erstatten. Unverzüglich nach Feststellung der Erfüllung der Schulpflicht oder nach Erstattung der Strafanzeige, spätestens am 31. August des Folgejahres, sind auch diese Datensätze zu löschen.
 (8) Die Spezifizierung der in Abs. 1 genannten Informationen einschließlich der Festlegung der Übermittlungsformate hat durch Verordnung des zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen. § 4 Abs. 5 des Bildungsdokumentationsgesetzes 2020 findet hinsichtlich der Datensicherheitsbestimmungen Anwendung.
 
 ## § 17
