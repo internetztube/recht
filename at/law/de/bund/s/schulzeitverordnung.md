@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231174","since":"2021-02-04","amended_by":"BGBl. II Nr. 51/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40231170","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -88,13 +88,19 @@ language_status: "official"
 (4) Soweit der fachpraktische Unterricht an den in Abs. 1, 2 und 3 genannten Schulen ein Abweichen von § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordert, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schülerinnen und Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schülerinnen und Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schülerinnen und Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186443","since":"2018-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40231171","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
 
 **Sonderbestimmungen für die Schulen für wirtschaftliche Berufe**
 § 9. (1) An den Fachschulen für wirtschaftliche Berufe beginnen die Hauptferien für die Schülerinnen und Schüler der 2. Klasse am 1. Juni.
-(2) An den höheren Lehranstalten für wirtschaftliche Berufe, einschließlich der Fachrichtung „Umwelt und Wirtschaft“, ausgenommen die Fachrichtungen „Kultur- und Kongressmanagement“, „Sozialmanagement“ sowie „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
+(2) An den höheren Lehranstalten für wirtschaftliche Berufe, einschließlich der Fachrichtungen „Umwelt und Wirtschaft“ sowie „Wasser- und Kommunalwirtschaft“, ausgenommen die Fachrichtungen „Kultur- und Kongressmanagement“, „Sozialmanagement“ sowie „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
 (3) An den höheren Lehranstalten für wirtschaftliche Berufe, Fachrichtung „Sozialmanagement“, beginnen die Hauptferien für Schülerinnen und Schüler des III. und IV. Jahrganges am 1. Juni.
 (4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40231173","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
+
+**Sonderbestimmungen für höhere technische und gewerbliche Lehranstalten**
+§ 9a. An der höheren Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40194205","since":"2019-09-01","amended_by":"BGBl. II Nr. 178/2017"} -->
