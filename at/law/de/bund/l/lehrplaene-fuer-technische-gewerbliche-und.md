@@ -71,7 +71,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in Anlage 1 unter Abschnitt VI enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. I Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40219814","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40237788","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN TECHNISCHEN, GEWERBLICHEN UND KUNSTGEWERBLICHEN FACHSCHULEN**
@@ -1323,7 +1323,7 @@ Kompetenzbereich Interkulturelle Handlungsfähigkeit
 Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40217066","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40234901","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.1**
 **LEHRPLAN DER FACHSCHULE FÜR BAUTECHNIK**
@@ -1336,7 +1336,7 @@ Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befä
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -1384,6 +1384,7 @@ ____________________
 5 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenstände.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -1406,7 +1407,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -1467,6 +1468,7 @@ ______________
 7 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 8 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenstände.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -1579,7 +1581,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -2189,7 +2191,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX. Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40217074","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40234910","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.10**
 **LEHRPLAN DER FACHSCHULE FÜR GEBÄUDETECHNIK**
@@ -2202,7 +2204,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -2251,6 +2253,7 @@ _________________
 3 Mit Werkstättenlaboratorium im Ausmaß der angeführten Semesterwochenstunden im 7. Semester.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie im entsprechenden Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -2273,7 +2276,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -2326,6 +2329,7 @@ _________________
 5 Von der Schülerin/vom Schüler ist ein Pflichtgegenstand zu wählen.
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie im entsprechenden Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -2391,7 +2395,7 @@ Siehe Anlage 1
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -3178,7 +3182,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40217075","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40237809","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1.11**
 **LEHRPLAN DER FACHSCHULE FÜR GLASTECHNIK UND GESTALTUNG**
@@ -4445,7 +4449,7 @@ Für die Pflichtgegenstände der Schwerpunktsetzungen sind die Bildungs- und Leh
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
-<!-- {"label":"Anl. 1/12","id":"NOR40217076","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/12","id":"NOR40234912","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.12**
 **LEHRPLAN DER FACHSCHULE FÜR HOLZWIRTSCHAFT**
@@ -4458,7 +4462,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -4504,6 +4508,7 @@ ___________________
 2 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -4526,7 +4531,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -4600,6 +4605,7 @@ ___________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Mit Werkstättenlaboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -4706,7 +4712,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -5875,7 +5881,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/13
-<!-- {"label":"Anl. 1/13","id":"NOR40217077","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/13","id":"NOR40237818","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1.13**
 **LEHRPLAN DER FACHSCHULE FÜR INFORMATIONSTECHNIK**
@@ -6779,7 +6785,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/14
-<!-- {"label":"Anl. 1/14","id":"NOR40217078","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/14","id":"NOR40237853","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1.14**
 **LEHRPLAN DER FACHSCHULE FÜR INFORMATIONSTECHNIK FÜR BLINDE UND SEHBEHINDERTE MENSCHEN**
@@ -8286,7 +8292,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/15
-<!-- {"label":"Anl. 1/15","id":"NOR40217079","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/15","id":"NOR40234915","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.15**
 **LEHRPLAN DER FACHSCHULE FÜR KERAMIK UND OFENBAU**
@@ -8299,7 +8305,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik4 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -8350,6 +8356,7 @@ _______________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
 2 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 3 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+4 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -8373,7 +8380,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -8430,6 +8437,7 @@ ________________
 2 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -8515,7 +8523,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -9775,7 +9783,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/16
-<!-- {"label":"Anl. 1/16","id":"NOR40217080","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/16","id":"NOR40234916","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.16**
 **LEHRPLAN DER FACHSCHULE FÜR KORB- UND MÖBELFLECHTEREI FÜR BLINDE UND SEHBEHINDERTE MENSCHEN**
@@ -9787,7 +9795,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (III) |
+| 1. | Religion/Ethik4 | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (III)/III |
 | 2. | Deutsch und Kommunikation | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | 6 | (III) |
@@ -9834,6 +9842,7 @@ ___________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
 2 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 3 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+4 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -9872,7 +9881,7 @@ Im Bereich Flechttechnologie können die Absolventinnen und Absolventen Material
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der technischen, gewerblichen und kunstgewerblichen Berufe, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittmöglichkeiten zwischen Schulen sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zu nehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ sowie „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- und Lehraufgaben im Bereich der fachpraktischen und fachtheoretischen Pflichtgegenstände Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorzunehmen.
@@ -9931,6 +9940,112 @@ Siehe Anlage 1.
 **A. Allgemeinbildende Pflichtgegenstände**
 „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
 Siehe Anlage 1.
+**1. ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen. Dabei können weitere Bereichsethiken thematisiert oder Lehrstoffe behandelt werden.
+1. Klasse (1. und 2. Semester):
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft;
+Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+2. Klasse:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität;
+Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+3. Klasse – Kompetenzmodul 5:
+5. Semester:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos;
+Gesundheitliche Aspekte des Sports;
+Umgang mit Alter, Sterben und Tod
+6. Semester:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Technik**
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
 **2. DEUTSCH UND KOMMUNIKATION**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -10857,7 +10972,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/17
-<!-- {"label":"Anl. 1/17","id":"NOR40217081","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/17","id":"NOR40234917","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.17**
 **LEHRPLAN DER FACHSCHULE FÜR LEDERDESIGN**
@@ -10870,7 +10985,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -10919,6 +11034,7 @@ _______________
 3 Mit Übungen.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -10972,7 +11088,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -11498,7 +11614,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/18
-<!-- {"label":"Anl. 1/18","id":"NOR40217082","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/18","id":"NOR40234918","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.18**
 **LEHRPLAN DER FACHSCHULE FÜR MALEREI UND GESTALTUNG**
@@ -11511,7 +11627,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -11557,6 +11673,7 @@ ____________________
 3 Teilung in Schülergruppen wie im Laboratorium.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -11579,7 +11696,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -11631,6 +11748,7 @@ _________________
 3 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -11739,7 +11857,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -12618,7 +12736,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/19
-<!-- {"label":"Anl. 1/19","id":"NOR40217083","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/19","id":"NOR40234919","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.19**
 **LEHRPLAN DER FACHSCHULE FÜR MASCHINENBAU**
@@ -12631,7 +12749,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -12677,6 +12795,7 @@ _____________________
 2 Mit Werkstättenlaboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -12699,7 +12818,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -12782,6 +12901,7 @@ _______________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Nur in Kombination mit dem Ausbildungsschwerpunkt B.2 oder B.3 oder B.4.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -12885,7 +13005,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -14572,7 +14692,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff wie im Abschnitt IX Unterabschnitt B.1 bis B.6 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40217067","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40234902","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.2**
 **LEHRPLAN DER FACHSCHULE FÜR BILDHAUEREI**
@@ -14585,7 +14705,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -14629,6 +14749,7 @@ ___________________
 3 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -14651,7 +14772,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -14698,6 +14819,7 @@ ________________
 4 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -14767,7 +14889,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -15183,7 +15305,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/20
-<!-- {"label":"Anl. 1/20","id":"NOR40217084","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/20","id":"NOR40234920","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.20**
 **LEHRPLAN DER FACHSCHULE FÜR MASCHINENBAU FÜR BLINDE UND SEHBEHINDERTE MENSCHEN**
@@ -15196,7 +15318,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 14 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -15248,6 +15370,7 @@ __________________
 2 Mit Werkstättenlaboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -15301,7 +15424,7 @@ Die Absolventinnen und Absolventen können im Bereich Automatisierungstechnik pn
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der technischen, gewerblichen und kunstgewerblichen Berufe, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittmöglichkeiten zwischen Schulen sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zu nehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ sowie „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- und Lehraufgaben im Bereich der fachpraktischen und fachtheoretischen Pflichtgegenstände Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorzunehmen.
@@ -15358,7 +15481,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **2. DEUTSCH UND KOMMUNIKATION**
 1. Klasse (1. Semester):
@@ -16500,7 +16623,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/21
-<!-- {"label":"Anl. 1/21","id":"NOR40217085","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/21","id":"NOR40234921","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.21**
 **LEHRPLAN DER FACHSCHULE FÜR MECHATRONIK**
@@ -16513,7 +16636,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -16561,6 +16684,7 @@ _______________
 3 Mit Werkstättenlaboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -16583,7 +16707,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -16654,6 +16778,7 @@ ______________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 Mit Übungen im Laboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -16725,7 +16850,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -18199,7 +18324,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/22
-<!-- {"label":"Anl. 1/22","id":"NOR40217086","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/22","id":"NOR40234922","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.22**
 **LEHRPLAN DER FACHSCHULE FÜR MEDIENGESTALTUNG UND DIGITALE DRUCKPRODUKTION**
@@ -18212,7 +18337,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -18262,6 +18387,7 @@ ___________________
 3 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -18284,7 +18410,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -18350,6 +18476,7 @@ ____________________________
 5 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -18411,7 +18538,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -19553,7 +19680,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/23
-<!-- {"label":"Anl. 1/23","id":"NOR40217087","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/23","id":"NOR40234923","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.23**
 **LEHRPLAN DER FACHSCHULE FÜR PRÄZISIONS- UND UHRENTECHNIK**
@@ -19566,7 +19693,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -19615,6 +19742,7 @@ __________________
 3 Mit Werkstättenlaboratorium im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -19637,7 +19765,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -19702,6 +19830,7 @@ ____________________
 5 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -19769,7 +19898,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -20867,7 +20996,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/24
-<!-- {"label":"Anl. 1/24","id":"NOR40217088","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/24","id":"NOR40234924","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.24**
 **LEHRPLAN DER FACHSCHULE FÜR STEINTECHNIK UND STEINGESTALTUNG**
@@ -20880,7 +21009,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -20923,6 +21052,7 @@ _____________________
 2 Mit Übungen.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -20945,7 +21075,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -20991,6 +21121,7 @@ ________________________
 3 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -21067,7 +21198,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -21607,7 +21738,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/25
-<!-- {"label":"Anl. 1/25","id":"NOR40217089","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/25","id":"NOR40234925","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.25**
 **LEHRPLAN DER FACHSCHULE FÜR STREICH- UND SAITENINSTRUMENTENERZEUGUNG**
@@ -21620,7 +21751,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -21663,6 +21794,7 @@ _____________________
 3 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -21685,7 +21817,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -21731,6 +21863,7 @@ ____________________
 4 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -21811,7 +21944,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -22446,7 +22579,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/26
-<!-- {"label":"Anl. 1/26","id":"NOR40217090","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/26","id":"NOR40234926","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.26**
 **LEHRPLAN DER FACHSCHULE FÜR TISCHLEREI**
@@ -22459,7 +22592,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -22506,6 +22639,7 @@ ____________________
 4 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -22528,7 +22662,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik9 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -22580,6 +22714,7 @@ _____________________
 6 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+9 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -22645,7 +22780,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -23240,7 +23375,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/27
-<!-- {"label":"Anl. 1/27","id":"NOR40217091","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/27","id":"NOR40234927","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.27**
 **LEHRPLAN DER FACHSCHULE FÜR VERGOLDEN UND SCHRIFTDESIGN**
@@ -23253,7 +23388,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -23297,6 +23432,7 @@ ______________________
 3 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -23319,7 +23455,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -23366,6 +23502,7 @@ ____________________
 4 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -23433,7 +23570,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -23858,7 +23995,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/28
-<!-- {"label":"Anl. 1/28","id":"NOR40217092","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/28","id":"NOR40234928","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.28**
 **LEHRPLAN DER FACHSCHULE FÜR WEBEREI FÜR BLINDE UND SEHBEHINDERTE MENSCHEN**
@@ -23870,7 +24007,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (III) |
+| 1. | Religion/Ethik4 | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (III)/III |
 | 2. | Deutsch und Kommunikation | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | 6 | (III) |
@@ -23917,6 +24054,7 @@ ___________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
 2 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 3 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+4 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -23956,7 +24094,7 @@ Im Bereich Produktionstechnik und Design erzielen die Absolventinnen und Absolve
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der technischen, gewerblichen und kunstgewerblichen Berufe, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittmöglichkeiten zwischen Schulen sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zu nehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ sowie „Bewegung und Sport“, Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- und Lehraufgaben im Bereich der fachpraktischen und fachtheoretischen Pflichtgegenstände Abweichungen von der Stundentafel nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorzunehmen.
@@ -24015,6 +24153,111 @@ Siehe Anlage 1.
 **A. Allgemeinbildende Pflichtgegenstände**
 „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
 Siehe Anlage 1.
+**1. ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen. Dabei können weitere Bereichsethiken thematisiert oder Lehrstoffe behandelt werden.
+1. Klasse (1. und 2. Semester):
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft;
+Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+2. Klasse:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität;
+Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+3. Klasse – Kompetenzmodul 5:
+5. Semester:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos;
+Gesundheitliche Aspekte des Sports;
+Umgang mit Alter, Sterben und Tod
+6. Semester:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Technik**
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
 **2. DEUTSCH UND KOMMUNIKATION**
 1. Klasse (1. Semester):
 **Bildungs- und Lehraufgabe:**
@@ -24957,7 +25200,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR40217068","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40234903","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.3**
 **LEHRPLAN DER FACHSCHULE FÜR BÜCHSENMACHER**
@@ -24970,7 +25213,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik4 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -25015,6 +25258,7 @@ ___________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt IV abgewichen werden.
 2 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 3 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+4 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -25037,7 +25281,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -25085,6 +25329,7 @@ ________________
 2 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -25159,7 +25404,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -25674,7 +25919,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR40217069","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40234904","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.4**
 **LEHRPLAN DER FACHSCHULE FÜR CHEMIE**
@@ -25687,7 +25932,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -25733,6 +25978,7 @@ ________________
 2 Mit Übungen im 1. und. 2. Semester sowie Übungen im Laboratorium im 5. und 6. Semester im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -25755,7 +26001,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -25807,6 +26053,7 @@ _______________
 3 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -25873,7 +26120,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -26647,7 +26894,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR40217070","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR40234905","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.5**
 **LEHRPLAN DER FACHSCHULE FÜR CHEMISCHE TECHNOLOGIE**
@@ -26660,7 +26907,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -26707,6 +26954,7 @@ ________________
 2 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -26728,7 +26976,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -26776,6 +27024,7 @@ ______________
 2 Mit Übungen im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -26847,7 +27096,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -27630,7 +27879,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR40217071","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40234906","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.6**
 **LEHRPLAN DER FACHSCHULE FÜR DRECHSLER**
@@ -27643,7 +27892,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -27687,6 +27936,7 @@ ____________________
 3 Mit Medienlabor im Ausmaß der in Klammern angeführten Semesterwochenstunden. Die Lehrverpflichtungsgruppe I bezieht sich auf die in Klammern angeführten Semesterwochenstunden. Teilung in Schülergruppen wie im Laboratorium.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -27709,7 +27959,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -27756,6 +28006,7 @@ _____________________
 4 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -27836,7 +28087,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -28500,7 +28751,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40217072","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40234907","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.7**
 **LEHRPLAN DER FACHSCHULE FÜR ELEKTRONIK UND TECHNISCHE INFORMATIK**
@@ -28513,7 +28764,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -28560,6 +28811,7 @@ ___________________
 3 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 4 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 5 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -28582,7 +28834,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -28643,6 +28895,7 @@ ________________
 5 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -28753,7 +29006,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“ und „Naturwissenschaftliche Grundlagen“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -29743,7 +29996,7 @@ Für die Pflichtgegenstände der Ausbildungsschwerpunkte sind die Bildungs- und 
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40217073","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40234908","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.8**
 **LEHRPLAN DER FACHSCHULE FÜR ELEKTROTECHNIK**
@@ -29756,7 +30009,7 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | 6 | (III) |
@@ -29805,6 +30058,7 @@ _______________________
 2 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Semesterwochenstunden.
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -29827,7 +30081,7 @@ ______________________________
 | Semester |
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 2 | – | – | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung | 2 | 2 | 1 | 1 | – | – | – | – | 6 | (III) |
@@ -29880,6 +30134,7 @@ __________________
 4 Von der Schülerin/vom Schüler ist ein alternativer Pflichtgegenstand zu wählen.
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -29956,7 +30211,7 @@ Siehe Anlage 1.
 **IX. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -30564,8 +30819,19 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40186635","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40234909","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.9**
 **LEHRPLAN DER FACHSCHULE FÜR FLUGTECHNIK**
-Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014.
+Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014, mit folgenden Änderungen:
+1. In Anlage 1 Abschnitt II (Schulautonome Lehrplanbestimmungen) Unterabschnitt IIb (Schulautonome Abweichungen von der Stundentafel) lautet der Klammerausdruck im Einleitungsteil des ersten Satzes: „(ausgenommen sind die Pflichtgegenstände „Religion“ und „Ethik“)“.
+2. In Anlage 1 Abschnitt V (Gemeinsame Unterrichtsgegenstände: Bildungs- und Lehraufgabe sowie Aufteilung des Lehrstoffes auf die Schulstufen) wird nach dem den Pflichtgegenstand Bewegung und Sport betreffenden Unterabschnitt folgender Unterabschnitt eingefügt:
+**„ETHIK**
+Siehe Anlage 1 der Verordnung BGBl. II Nr. 240/2016 in der jeweils geltenden Fassung.“
+3. In Anlage 1.1.8 (Anm. 1) Abschnitt I (Stundentafel) wird die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1. | Religion/Ethik3 | 2 | 2 | 2 | 2 | 8 | III“ |
+(_____________________
+Anm. 1: Die Novelle BGBl. II Nr. 240/2021 enthält in Art. 2 Z 45 und 46 noch weitere Novellierungsanweisungen zur Anlage 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007 (die jedoch bereits außer Kraft getreten ist), mit folgendem Wortlaut:
+„45. In Anlage 1.1.8 Abschnitt I wird nach der Fußnote 2 folgende Fußnote 3 eingefügt:
+„3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.“
+46. In Anlage 1.1.8 Abschnitt VI (Bildungs- und Lehraufgabe der Unterrichtsgegenstände; Aufteilung des Lehrstoffes auf die Schulstufen) wird in Unterabschnitt A (Pflichtgegenstände) die Wendung „„Deutsch und Kommunikation“, „Geschichte und politische Bildung“ und „Geografie und Wirtschaftskunde“:“ durch die Wendung „„Deutsch und Kommunikation“, „Geschichte und politische Bildung“, „Geografie und Wirtschaftskunde“ sowie „Ethik“:“ ersetzt.“.“)
