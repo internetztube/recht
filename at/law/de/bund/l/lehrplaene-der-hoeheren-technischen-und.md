@@ -78,7 +78,7 @@ language_status: "official"
 Die in den Anlagen unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40219846","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40234855","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE, BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN (EINSCHLIESSLICH KUNSTGEWERBLICHEN) LEHRANSTALTEN**
@@ -1718,7 +1718,7 @@ Kompetenzbereich Interkulturelle Handlungsfähigkeit
 Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
 
 ## Anl. 1.1
-<!-- {"label":"Anl. 1.1","id":"NOR40217036","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.1","id":"NOR40234861","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.1**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ART AND DESIGN**
@@ -4892,7 +4892,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.2
-<!-- {"label":"Anl. 1.2","id":"NOR40217037","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.2","id":"NOR40234862","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.2**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BAUTECHNIK**
@@ -7293,7 +7293,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.3
-<!-- {"label":"Anl. 1.3","id":"NOR40217038","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.3","id":"NOR40234863","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.3**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BIOMEDIZIN- UND GESUNDHEITSTECHNIK**
@@ -9384,7 +9384,7 @@ Für die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes sind die 
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.4
-<!-- {"label":"Anl. 1.4","id":"NOR40217039","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.4","id":"NOR40234866","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.4**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMIEINGENIEURE**
@@ -11055,7 +11055,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.5
-<!-- {"label":"Anl. 1.5","id":"NOR40217040","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.5","id":"NOR40234867","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.5**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTRONIK UND TECHNISCHE INFORMATIK**
@@ -12150,7 +12150,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.6
-<!-- {"label":"Anl. 1.6","id":"NOR40217041","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.6","id":"NOR40237789","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1.6**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTROTECHNIK**
@@ -13343,7 +13343,7 @@ Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- un
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.7
-<!-- {"label":"Anl. 1.7","id":"NOR40217355","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1.7","id":"NOR40234869","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.7**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR FLUGTECHNIK**
@@ -14530,7 +14530,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.8
-<!-- {"label":"Anl. 1.8","id":"NOR40217043","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.8","id":"NOR40234870","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.8**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR GEBÄUDETECHNIK**
@@ -15768,7 +15768,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.9
-<!-- {"label":"Anl. 1.9","id":"NOR40217044","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1.9","id":"NOR40234871","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.9**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR GRAFIK- UND KOMMUNIKATIONSDESIGN**
@@ -16565,7 +16565,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40217045","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40237792","since":"2021-09-01","amended_by":"BGBl. II Nr. 383/2021"} -->
 
 **Anlage 1.10**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIK**
@@ -17302,7 +17302,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40217356","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40234873","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.11**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIONSTECHNOLOGIE**
@@ -18718,7 +18718,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
-<!-- {"label":"Anl. 1/12","id":"NOR40217047","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/12","id":"NOR40234874","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.12**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INNENARCHITEKTUR UND HOLZTECHNOLOGIEN**
@@ -20372,7 +20372,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/13
-<!-- {"label":"Anl. 1/13","id":"NOR40217357","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/13","id":"NOR40234875","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.13**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR KUNSTSTOFFTECHNIK**
@@ -21458,7 +21458,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/14
-<!-- {"label":"Anl. 1/14","id":"NOR40217049","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/14","id":"NOR40234876","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.14**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR LEBENSMITTELTECHNOLOGIE – GETREIDE- UND BIOTECHNOLOGIE**
@@ -22597,7 +22597,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/15
-<!-- {"label":"Anl. 1/15","id":"NOR40217050","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/15","id":"NOR40234877","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.15**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR LEBENSMITTELTECHNOLOGIE – LEBENSMITTELSICHERHEIT**
@@ -23644,7 +23644,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/16
-<!-- {"label":"Anl. 1/16","id":"NOR40217358","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/16","id":"NOR40234878","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.16**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MASCHINENBAU**
@@ -27376,7 +27376,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/17
-<!-- {"label":"Anl. 1/17","id":"NOR40217052","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/17","id":"NOR40234879","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.17**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MECHATRONIK**
@@ -28718,7 +28718,7 @@ Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- un
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E bis F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/18
-<!-- {"label":"Anl. 1/18","id":"NOR40217053","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/18","id":"NOR40234880","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.18**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MEDIEN**
@@ -30570,7 +30570,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/19
-<!-- {"label":"Anl. 1/19","id":"NOR40217054","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/19","id":"NOR40234881","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.19**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MEDIENINGENIEURE UND PRINTMANAGEMENT**
@@ -31943,7 +31943,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/20
-<!-- {"label":"Anl. 1/20","id":"NOR40217055","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/20","id":"NOR40234882","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.20**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR METALLISCHE WERKSTOFFTECHNIK**
@@ -32961,7 +32961,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/21
-<!-- {"label":"Anl. 1/21","id":"NOR40217056","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/21","id":"NOR40234883","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2020"} -->
 
 **Anlage 1.21**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR METALLURGIE UND UMWELTTECHNIK**
@@ -32970,7 +32970,7 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik8 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 3 | 3 | 2 | 2 | 12 | (I) |
 | 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
@@ -33018,6 +33018,7 @@ __________________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 6 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+8 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 Stundentafel für Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -33081,7 +33082,7 @@ Siehe Anlage 1.
 **VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER UNTERRICHTSGEGENSTÄNDE**
 **Pflichtgegenstände, Verbindliche Übung**
 **A. Allgemeinbildende Pflichtgegenstände**
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Angewandte Informatik“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Angewandte Informatik“ und „Ethik“.
 Siehe Anlage 1.
 **5. BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
@@ -33956,7 +33957,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/22
-<!-- {"label":"Anl. 1/22","id":"NOR40217359","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/22","id":"NOR40234884","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.22**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – ROHSTOFF- UND ENERGIETECHNIK**
@@ -36224,7 +36225,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/24
-<!-- {"label":"Anl. 1/24","id":"NOR40217058","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/24","id":"NOR40234885","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.24**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – BETRIEBSINFORMATIK**
@@ -37329,7 +37330,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/25
-<!-- {"label":"Anl. 1/25","id":"NOR40217360","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/25","id":"NOR40234886","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.25**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – HOLZTECHNIK**
@@ -38535,7 +38536,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/26
-<!-- {"label":"Anl. 1/26","id":"NOR40217060","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/26","id":"NOR40234887","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.26**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – LOGISTIK**
@@ -39650,7 +39651,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/27
-<!-- {"label":"Anl. 1/27","id":"NOR40217061","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/27","id":"NOR40234888","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.27**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – MASCHINENBAU**
@@ -40709,7 +40710,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/28
-<!-- {"label":"Anl. 1/28","id":"NOR40217062","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/28","id":"NOR40234889","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.28**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE TECHNISCHES MANAGEMENT**
@@ -42988,7 +42989,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/30
-<!-- {"label":"Anl. 1/30","id":"NOR40217361","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/30","id":"NOR40234890","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.30**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – PRODUKTMANAGEMENT UND FUTURETECS**
@@ -44134,7 +44135,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII. Unterabschnitt E bis F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/31
-<!-- {"label":"Anl. 1/31","id":"NOR40217362","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/31","id":"NOR40234891","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.31**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – INFORMATIONSTECHNOLOGIE UND SMART PRODUCTION**
@@ -45376,7 +45377,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII. Unterabschnitt E bis F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/32
-<!-- {"label":"Anl. 1/32","id":"NOR40217363","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1/32","id":"NOR40234892","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
 **Anlage 1.32**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR TECHNIK IN MEDIZIN, LIFE SCIENCE UND SPORT**
