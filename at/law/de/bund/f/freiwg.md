@@ -56,7 +56,7 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (2) Als zentrales Informations- und Vernetzungsmedium über und für das freiwillige Engagement in Österreich ist ein Internetportal beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz einzurichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40222452","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40222459","since":"2021-09-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Abschnitt 2**
 **Freiwilliges Sozialjahr**
@@ -64,19 +64,16 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 § 5. Dieser Abschnitt regelt zivilrechtliche Aspekte des ordentlichen und des außerordentlichen Freiwilligen Sozialjahres und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt, insbesondere für die Zwecke der Sozialversicherung und der Familienbeihilfe.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40222453","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40235895","since":"2021-09-01","amended_by":"BGBl. I Nr. 165/2021"} -->
 
 **Freiwilliges Sozialjahr**
-§ 6. (1) Das Freiwillige Sozialjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele des ordentlichen Freiwilligen Sozialjahrs sind insbesondere die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für soziale Berufsfelder, die Berufsorientierung, die Stärkung sozialer Kompetenzen und die Förderung des freiwilligen sozialen Engagements der Teilnehmer/innen.
-(2) Sofern im Zusammenhang mit Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen ein Einsatz über die Dauer des ordentlichen Freiwilligen Sozialjahres (§ 7 Abs. 1) hinaus erforderlich ist, kann die bestehende Einsatzvereinbarung verlängert werden oder eine Vereinbarung über ein außerordentliches Freiwilliges Sozialjahr getroffen werden.
+§ 6. Das Freiwillige Sozialjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele des Freiwilligen Sozialjahrs sind insbesondere die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für soziale Berufsfelder, die Berufsorientierung, die Stärkung sozialer Kompetenzen und die Förderung des freiwilligen sozialen Engagements der Teilnehmer/innen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40222454","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40235896","since":"2021-09-01","amended_by":"BGBl. I Nr. 165/2021"} -->
 
 **Teilnehmer/innen**
-§ 7. (1) Die Teilnehmer/innen des ordentlichen Freiwilligen Sozialjahres sind Personen ohne einschlägige abgeschlossene Berufsausbildung nach Vollendung des 17. Lebensjahres – bei besonderer Eignung nach Vollendung des 16. Lebensjahres – die einmalig eine freiwillige praktische Hilfstätigkeit in der Dauer von sechs bis zwölf Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle im Inland gemäß § 9 zur Erreichung der in § 6 genannten Ziele ausüben (Ausbildungsverhältnis). Der Einsatz hat sich an Lernzielen zu orientieren und erfolgt unter pädagogischer Begleitung und fachlicher Anleitung, Beaufsichtigung und Verantwortung der jeweiligen Einsatzstelle. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein.
-(2) Teilnehmer/innen mit aufrechter Einsatzvereinbarung können bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen über den in Abs. 1 genannten Zeitraum hinaus verlängert werden. Eine entsprechende Verlängerung des ordentlichen Freiwilligen Sozialjahres ist unabhängig von der vereinbarten Dauer gem. § 12 Abs. 1 Ziff. 3 nur einmalig um maximal weitere sechs Monate möglich und gesondert zu vereinbaren.
-(3) Teilnehmer/innen eines außerordentlichen Freiwilligen Sozialjahres können bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen im Inland eingesetzt werden, sofern bereits ein freiwilliger Dienst gemäß Abschnitte 2, 3 oder 4 absolviert wurde. Sie können einmalig aufgrund einer Vereinbarung für die Dauer von maximal neun Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle tätig werden. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein. Verpflichtungen gemäß § 8 Abs. 4 Z 2 entfallen.
+§ 7. Die Teilnehmer/innen des Freiwilligen Sozialjahres sind Personen ohne einschlägige abgeschlossene Berufsausbildung nach Vollendung des 17. Lebensjahres – bei besonderer Eignung nach Vollendung des 16. Lebensjahres – die einmalig eine freiwillige praktische Hilfstätigkeit in der Dauer von sechs bis zwölf Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle im Inland gemäß § 9 zur Erreichung der in § 6 genannten Ziele ausüben (Ausbildungsverhältnis). Der Einsatz hat sich an Lernzielen zu orientieren und erfolgt unter pädagogischer Begleitung und fachlicher Anleitung, Beaufsichtigung und Verantwortung der jeweiligen Einsatzstelle. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40137439","since":"2012-06-01"} -->
@@ -137,10 +134,10 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (3) Für die Zwecke der Evaluierung des Freiwilligen Sozialjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Dachverband der Sozialversicherungsträger verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesministerium für Wirtschaft, Familie und Jugend auf Anfrage, mindestens jedoch einmal jährlich Anzahl, Alter, Geschlecht und Dauer des Einsatzes der Teilnehmer/innen am Freiwilligen Sozialjahr und deren Einsatzstelle im jeweiligen Bundesland, gegliedert nach Trägern, sowie die Gesamtanzahl der in der jeweiligen Einsatzstelle beschäftigten Arbeitnehmer/innen bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40222455","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40235897","since":"2021-09-01","amended_by":"BGBl. I Nr. 165/2021"} -->
 
 **Vereinbarung, Zertifikat**
-§ 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am ordentlichen Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
+§ 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
 - 1. Vor- und Familienname, Geburtsdatum und Anschrift des Teilnehmers/der Teilnehmerin,
 - 2. die Bezeichnung des Trägers des Freiwilligen Sozialjahres und der Einsatzstelle,
 - 3. die Dauer des Freiwilligen Sozialjahres sowie Regelungen für den Fall der vorzeitigen Beendigung des Einsatzes, wobei die Rückerstattung von Ausbildungskosten nicht vereinbart werden darf,
@@ -154,11 +151,11 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
   - b) an den Dachverband der Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung und
   - c) an die Träger der Sozialversicherung für die Zwecke der Sozialversicherung, sowie
   - d) an Abgabenbehörden für Zwecke der Familienbeihilfe
-- 10. Einsatzvereinbarungen gemäß § 7 Abs. 2 sind gesondert zu vereinbaren.
+(Anm.: Z 10 mit Ablauf des 31.8.2021 außer Kraft getreten)
 übermittelt werden.
 (2) Der anerkannte Träger stellt unter Beteiligung der jeweiligen Einsatzstelle dem/der Teilnehmer/in nach Abschluss des Einsatzes ein Zertifikat aus. Das Zertifikat muss die Angabe des Anerkennungsbescheides des Trägers, den Zeitraum und Angaben zu den im Rahmen des Freiwilligen Sozialjahres erworbenen Fähigkeiten und Kompetenzen enthalten.
-(3) § 12 Abs. 1 Z 8 ist bei Einsatzvereinbarungen gemäß § 7 Abs. 3 nicht anzuwenden.
-(4) Einsatzvereinbarungen von Teilnehmer/innen gemäß § 27, die aufgrund von Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen den Dienst im Inland fortsetzen, sind abzuändern.
+(3) Einsatzvereinbarungen von Teilnehmer/innen gemäß § 27, die aufgrund von Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen den Dienst mit Zustimmung des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz im Inland fortsetzen, sind entsprechend abzuändern.
+(Anm.: Abs. 4 mit Ablauf des 31.8.2021 außer Kraft getreten)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40137444","since":"2012-06-01"} -->
@@ -473,7 +470,7 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40231632","since":"2021-03-25","amended_by":"BGBl. I Nr. 43/2021"} -->
+<!-- {"label":"§ 46","id":"NOR40235898","since":"2021-09-01","amended_by":"BGBl. I Nr. 165/2021"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
@@ -484,10 +481,11 @@ sein.
 (7) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 6 Abs. 2 sowie das Wort „ordentlichen“ in § 6 Abs. 1 treten mit Ablauf des 31. August 2021 außer Kraft.
 (8) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 2 und Abs. 3 sowie das Wort „ordentlichen“ in § 7 Abs. 1 treten mit Ablauf des 31. August 2021 außer Kraft.
 (9) § 12 Abs. 1, Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 12 Abs. 3 und Abs. 4, das Wort „ordentlichen“ in Abs. 1 sowie Z 10 treten mit Ablauf des 31. August 2021 außer Kraft.
-(10) § 27 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 27 Z 2 tritt mit Ablauf des 31. August 2021 außer Kraft.
-(11) § 27a Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 27a Abs. 1 letzter Satz tritt mit Ablauf des 31. August 2021 außer Kraft.
+(10) § 27 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 27 Z 2 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
+(11) § 27a Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 27a Abs. 1 letzter Satz tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 (12) § 36 Abs. 1a sowie § 41 Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 46 Abs. 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2021 tritt rückwirkend mit 1. Jänner 2021 in Kraft.
+(14) § 6, § 7, § 12 Abs. 3, § 46 Abs. 10, 11 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2021 treten mit 1. September 2021 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
