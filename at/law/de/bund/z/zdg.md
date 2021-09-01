@@ -46,7 +46,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs. 1 entsprechen und in ihrer Bedeutung den in Abs. 2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221542","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40221547","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
 - 1. welche Dienstleistungen die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben. Für den Fall des Vorliegens einer Berufsberechtigung in einem der Gebiete des § 3 Abs. 2 und des Einvernehmens zwischen dem Rechtsträger und dem Zivildienstpflichtigen ist auch ein qualifizierter Einsatz zulässig;
@@ -175,7 +175,7 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 7 aufgehoben durch Art. 81 Z 7, BGBl. I Nr. 32/2018)
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40221543","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 8a","id":"NOR40221548","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 8a. (1) Die Zivildienstserviceagentur kann den Rechtsträger der Einrichtung (§ 4 Abs. 1) anweisen, seiner Einrichtung zugewiesene Zivildienstleistende (§ 8 Abs. 1) zur Erbringung von Dienstleistungen nach § 21 Abs. 1
 - 1. in der Einrichtung selbst heranzuziehen oder
@@ -323,7 +323,7 @@ vorgelegt haben.
 § 20. In den Verfahren nach diesem Abschnitt kommt dem Zivildienstpflichtigen Parteistellung zu. Der jeweilige Rechtsträger ist über die Zuweisung und andere behördliche Entscheidungen nach diesem Abschnitt zu informieren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40221544","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40221549","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Abschnitt IV**
 **Außerordentlicher Zivildienst**
@@ -376,7 +376,7 @@ vorgelegt haben.
 (5) Die Zivildienstleistenden sind von den Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, und der Landesgesetze auf dem Gebiete des Personalvertretungsrechtes ausgenommen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40222253","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 23a","id":"NOR40222257","since":"2021-09-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 23a. (1) Zivildienstleistende haben Anspruch auf Dienstfreistellung.
 (2) Das Ausmaß der Freistellung beträgt zwei Wochen oder zwölf Arbeitstage, bei einer Fünftagewoche zehn Arbeitstage. Im Falle einer Dienstzeit von acht Monaten (§ 1 Abs. 5 Z 3) gebührt die Freistellung im halben Ausmaß.
@@ -474,7 +474,7 @@ ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag 
 (3) Dienstort im Sinne dieses Bundesgesetzes ist jene Ortsgemeinde, in der der Zivildienstleistende seinen Dienst regelmäßig beginnt und beendet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40222255","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40221550","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
 (2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 130 Euro je Zivildienstleistendem zu leisten.
@@ -483,12 +483,7 @@ ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag 
 - 1. im Rettungswesen und in der Katastrophenhilfe 600 Euro und
 - 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 410 Euro.
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
-(6) Für die Dauer des außerordentlichen Zivildienstes sind anstelle der in den Absätzen 1 bis 5 sowie der in § 21 Abs. 4 festgelegten Regelungen die in den Absätzen 7 bis 11 festgelegten Regelungen anzuwenden.
-(7) Die Zivildienstserviceagentur kann sich gegen angemessene Entschädigung für die administrative Abwicklung der Zuweisung von Zivildienstleistenden gemäß § 21 eines anerkannten Rechtsträgers oder, falls es besondere Umstände notwendig machen, auch mehrerer anerkannter Rechtsträger bedienen. Die Zivildienstserviceagentur hat Zivildienstleistende gemäß § 21 einem solchen anerkannten Rechtsträger zuzuweisen. Anerkannte Rechtsträger sind Rechtsträger, die zumindest eine gemäß § 4 anerkannte Einrichtung aufweisen.
-(8) Ein mit der administrativen Abwicklung betrauter Rechtsträger, dem Zivildienstleistende gemäß § 21 zugewiesen worden sind, hat den Bedarf für eine weitere Zuweisung zu erheben und entsprechend dem gemeldeten Bedarf Zivildienstleistende anderen anerkannten Rechtsträgern oder deren Einrichtungen zuzuweisen, um deren Bedarf zu decken. Die weitere Dienstleistung bei einer Einrichtung des mit der administrativen Abwicklung betrauten Rechtsträgers ist zulässig.
-(9) Mit der Zuweisung an einen anderen anerkannten Rechtsträger, der zugewiesene Zivildienstleistende gemäß § 21 nur in eigenen anerkannten Einrichtungen zur Dienstleistung heranziehen darf, gehen alle Pflichten und Rechte betreffend die Zivildienstleistenden gemäß § 21 auf den anderen anerkannten Rechtsträger über.
-(10) Die Zivildienstserviceagentur hat dem Zivildienstleistenden gemäß § 21 die Pauschalvergütung gemäß § 25a (bestehend aus der Grundvergütung sowie dem Zuschlag zur Grundvergütung) sowie die Entschädigung oder Fortzahlung der Dienstbezüge gemäß § 34b Abs. 1 auszuzahlen.
-(11) Die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen sind von dem mit der administrativen Abwicklung betrauten Rechtsträger zu entrichten und diesem vom Bund zu ersetzen. Der mit der administrativen Abwicklung betraute Rechtsträger gilt diesbezüglich als Dienstgeber im Sinne des § 33 ASVG.
+(Anm.: Abs. 6 bis 11 mit Ablauf des 31.9.2021 außer Kraft getreten)
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40154849","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
@@ -562,7 +557,7 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 (4) Über Beschwerden gegen Bescheide des Heerespersonalamtes gemäß Abs. 3 entscheidet das Bundesverwaltungsgericht.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40221937","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 34b","id":"NOR40221938","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG 2001 einen Einsatzpräsenzdienst leistet.
 (2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 anzuwenden. Dabei tritt an die Stelle der in § 44 Abs. 2 Z 1 HGG 2001 genannten militärischen Dienststelle die Zivildienstserviceagentur. (Anm. 1)
