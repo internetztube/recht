@@ -373,8 +373,28 @@ durchzuführen. Schulleiterinnen und Schulleiter, Lehrpersonen, Schülerinnen un
 (4) Personenbezogene Daten auf Grundlage dieses Paragraphen dürfen nur verarbeitet werden, sofern zur Pseudonymisierung im automationsunterstützten Datenverkehr die Verwendung des jeweils im Bereich zu verwendenden bPK sichergestellt ist und zu den in unverschlüsselter Form verwendeten bPK keine Identitätsdaten der Betroffenen vorliegen. Zur Unkenntlichmachung von Einzelpersonen in den Ergebnissen haben neben den zuvor genannten Maßnahmen geeignete statistische Verfahren sicherzustellen, dass Datensätze mit seltenen Merkmalskombinationen nicht auf individuelle Personen rückführbar sind.
 (5) Die näheren Bestimmungen zu den Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40230954","since":"2021-09-01"} -->
+
+**Datenverarbeitungen hinsichtlich Kompetenzerhebungen**
+§ 16. (1) Die Schulleiterin oder der Schulleiter hat zum Zweck der periodischen, standardisierten Überprüfung von Lernergebnissen der Schülerinnen und Schüler, der Unterrichts- und Förderplanung in Verbindung mit durch die zuständigen Lehrpersonen nach schulrechtlichen Bestimmungen geführten Gesprächen, des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG hinsichtlich der verpflichtend durchzuführenden Aufgabenstelllungen der Kompetenzerhebungen gemäß § 17 Abs. 1a SchUG schülerinnen- und schülerbezogene Daten gemäß § 5 Abs. 1 sowie Anlage 10 nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten. § 4 Abs. 2 IQS-G findet Anwendung.
+(2) Die Schulleiterin oder der Schulleiter hat zu gemäß Abs. 4 festzulegenden Stichtagen die Daten gemäß Anlage 10 unter Angabe der Schule, an der die Kompetenzerhebung durchgeführt wird, nach Maßgabe der technischen Möglichkeiten im automationsunterstützten Datenverkehr unter Verwendung des bPK-AS in verschlüsselter Form und des bPK-BF dem IQS zu übermitteln. Die Datensätze sind vom IQS auf Vollständigkeit und Schlüssigkeit zu überprüfen.
+(3) Das IQS hat als Verantwortlicher gemäß Art. 4 Z 7 DSGVO die Datensätze gemäß Anlage 10 Z 1 bis 7 und 9 bis 18 der für die Vollziehung des IQS-G zuständigen Bundesministerin oder dem für die Vollziehung des IQS-G zuständigen Bundesminister zum Zweck der Sicherung und Weiterentwicklung der Qualität gemäß § 5 Abs. 2 BD-EG sowie der Sicherstellung der Grundsätze der Leistungsbeurteilung gemäß § 11 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der Fassung der Verordnung BGBl. II Nr. 259/2019, zu übermitteln.
+(4) Die näheren Bestimmungen zu den Stichtagen und Berichtszeiträumen, Abfrageberechtigungen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der für die Vollziehung des IQS-G zuständigen Bundesministerin oder des für die Vollziehung des IQS-G zuständigen Bundesministers festzulegen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40230955","since":"2021-09-01"} -->
+
+**Datenverarbeitungen hinsichtlich sozioökonomischer Faktoren**
+§ 17. (1) Die Bundesanstalt „Statistik Österreich“ hat als Verantwortliche gemäß Art. 4 Z 7 DSGVO, sofern eine Re-Identifikation von Einzelpersonen ausgeschlossen ist, zum Zweck der Steuerung Daten zu statistischen Kontextinformationen aus unabhängigen, in der Bundesanstalt „Statistik Österreich“ vorliegenden Datenquellen zur Gesamtevidenz der Schülerinnen und Schüler (Bildungsstand, Geburtsland und Erwerbsstatus der Erziehungsberechtigten, Geburtsland der Schülerin oder des Schülers sowie andere Umweltfaktoren) im automationsunterstützten Datenverkehr
+- 1. der zuständigen Bundesministerin oder dem zuständigen Bundesminister für Zwecke des Bildungscontrollings gemäß § 5 BD-EG sowie
+- 2. der Leiterin oder dem Leiter des IQS zum Zweck der periodischen, standardisierten Überprüfung von Ergebnissen der Schülerinnen und Schüler, der Kontextualisierung der Kompetenzerhebungen mit sozioökonomischen Faktoren sowie des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG in Form eines verschlüsselten bPK-BF,
+zu übermitteln. Die Daten werden grundsätzlich in kategorisierter Form übermittelt, außer es ist für konkrete Zwecke zwingend erforderlich. Zur Unkenntlichmachung von Einzelpersonen in den Ergebnissen haben neben der Verwendung von pseudonymisierten Daten geeignete statistische Verfahren sicherzustellen, dass Datensätze mit seltenen Merkmalskombinationen nicht auf individuelle Personen rückführbar sind.
+(2) Durch technische und organisatorische Maßnahmen im Sinne von Art. 32 DSGVO ist sicherzustellen, dass der Zugriff auf die Gesamtdaten von einzelnen Personen nicht möglich ist. Protokollierungen der durchgeführten Abfragen zum Nachweis der Rechtmäßigkeit derselben sind durchzuführen.
+(3) Die näheren Bestimmungen zu den Stichtagen, zu den Verfahrensabläufen, zur Ausdifferenzierung der zu liefernden Daten, zu technischen Verfahren und Formaten der Datenübermittlung, zu den Datensicherheitsmaßnahmen sowie zur Kennzeichnung der Schulstandorte, Schulstufen und Klassen sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40230956","since":"2021-01-08"} -->
+<!-- {"label":"§ 18","id":"NOR40230957","since":"2021-09-01"} -->
 
 **6. Abschnitt**
 **Bundesstatistik zum Bildungswesen und Bildungsstandregister**
@@ -803,6 +823,37 @@ Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschu
   - b) Kennzeichnung des Studiums bzw. der Studienrichtungsgruppe, für welches bzw. für welche die Zulassung zur Studienberechtigungsprüfung beantragt wurde,
   - c) Datum des Antrages auf Zulassung zur Studienberechtigungsprüfung und
   - d) Datum der erfolgreichen Ablegung der Studienberechtigungsprüfung.
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR40230975","since":"2021-09-01"} -->
+
+**Anlage 10 zu § 16 Abs. 1 und 2**
+**Verarbeitung von Daten hinsichtlich Kompetenzerhebungen:**
+Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 16 Abs. 1 und 2 schülerinnen- und schülerbezogen zu verarbeiten:
+- 1. die Schulkennzahl;
+- 2. die Schulformkennzahl;
+- 3. das Schuljahr;
+- 4. die Schulstufe;
+- 5. die Klasse;
+- 6. das bildungseinrichtungsspezifische Personenkennzeichen;
+- 7. das bPK-BF und das bPK-AS in verschlüsselter Form;
+- 8. die Erhebungs-ID;
+- 9. den Monat und das Jahr der Geburt;
+- 10. die Staatsangehörigkeit;
+- 11. das Geschlecht;
+- 12. die Eigenschaft als ordentliche oder außerordentliche Schülerin bzw. ordentlicher oder außerordentlicher Schüler. Im Fall der Aufnahme als außerordentliche Schülerin oder außerordentlicher Schüler auch die Dauer der Aufnahme;
+- 13. die Sprachen der Schülerin oder des Schülers in folgender Differenzierung:
+  - a) bis zu drei Erstsprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahres erfolgte,
+  - b) bis zu drei im Alltag gebrauchte Sprachen;
+- 14. die Information, ob ein sonderpädagogischer Förderbedarf festgestellt wurde;
+- 15. die Daten der Durchführung der Kompetenzerhebung;
+- 16. die Begründung für eine allfällige Nichtteilnahme:
+  - a) begründet gemäß § 9 des Schulpflichtgesetzes 1985 oder einer sonstigen schulrechtlichen Norm oder
+  - b) unbegründet;
+- 17. im Rahmen der Kompetenzerhebung erhobene Leistungs- und Kontextdaten;
+- 18. die Dokumentation über die erfolgte Durchführung der Gespräche;
+- 19. Identifikatoren der fachspezifischen Unterrichtsgruppe und
+- 20. Identifikatoren der fachspezifischen Lehrperson.
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR40230976","since":"2021-01-08"} -->
