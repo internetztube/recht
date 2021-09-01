@@ -3176,13 +3176,13 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 262. § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40235439","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+<!-- {"label":"§ 263","id":"NOR40238068","since":"2021-09-01","amended_by":"BGBl. I Nr. 179/2021"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.
-(2) Die Versicherungsanstalt hat für die Durchführung der zweimal zu erfolgenden Impfung sowie für die jeweilige Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(2) Die Versicherungsanstalt hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Versicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
 
 ## § 264
 <!-- {"label":"§ 264","id":"NOR40230088","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
