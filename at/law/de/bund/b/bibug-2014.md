@@ -26,7 +26,7 @@ language_status: "official"
 - 3. Personalverrechner.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225713","since":"2020-07-22","amended_by":"BGBl. I Nr. 97/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40225714","since":"2021-09-01","amended_by":"BGBl. I Nr. 97/2020"} -->
 
 **Berechtigungsumfang – Bilanzbuchhalter**
 § 2. (1) Den zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten ist es vorbehalten, folgende Tätigkeiten auszuüben:
@@ -37,7 +37,7 @@ language_status: "official"
 - 5. die Akteneinsicht auf elektronischem Wege gegenüber den Abgabenbehörden des Bundes, sowie das Stellen von Rückzahlungsanträgen,
 - 6. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Umsatzsteuervoranmeldungen und der Zusammenfassenden Meldungen, sowie die Erklärung zur Verwendung von Gutschriften (§ 214 der Bundesabgabenordnung, BGBl. Nr. 194/1961),
 - 7. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Lohnverrechnung und der lohnabhängigen Abgaben, sowie die Vertretung im Rahmen der gemeinsamen Prüfung aller lohnabhängigen Abgaben, jedoch nicht die Vertretung im Rechtsmittelverfahren und
-- 7a. in der Zeit vom 20. Mai 2020 bis 31. August 2021 die Vertretung in Beihilfeangelegenheiten in Zusammenhang mit Zuschüssen, die einem Unternehmen auf der Grundlage von § 2 Abs. 2 Z 7 des Bundesgesetzes über die Einrichtung einer Abbaubeteiligungsaktiengesellschaft des Bundes, BGBl. I Nr. 51/2014, gewährt werden,
+(Anm.: Z 7a mit Ablauf des 31.8.2021 außer Kraft getreten)
 - 8. die kalkulatorische Buchhaltung (Kalkulation).
 (2) Die zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
 - 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
