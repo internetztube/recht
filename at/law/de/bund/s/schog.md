@@ -149,7 +149,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
   - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
-- h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
+- h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung – außer wenn an diesem anstelle eines Pflichtgegenstandes teilgenommen wird – keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
   - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht und durch Lehrer zu besorgen ist,
@@ -300,7 +300,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
 (2) Im Lehrplan (§ 6) der 1. bis 4. Schulstufe sind vorzusehen:
-- a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Bewegung und Sport;
+- a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport;
 - b) als verbindliche Übungen: Verkehrserziehung und eine lebende Fremdsprache; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen.
 (3) Im Lehrplan (§ 6) der Oberstufe sind vorzusehen:
 - 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
