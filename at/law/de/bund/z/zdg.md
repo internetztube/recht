@@ -54,7 +54,6 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 3. welchem Gebiet nach § 3 Abs. 2 die Einrichtung zuzuordnen ist;
 - 4. gegebenenfalls welche Einsatzstellen einer Einrichtung zuzuordnen sind und wie viele Zivildienstplätze diese Einsatzstellen jeweils umfassen;
 - 5. dass eine Beherrschung des Rechtsträgers einer Einrichtung durch eine Gebietskörperschaft vorliegt, wenn die Beherrschungskriterien gemäß § 28 Abs. 3 erfüllt sind.
-Die Anzahl der gemäß § 21 Abs. 1 zugewiesenen außerordentlichen Zivildienstleistenden ist auf die Anzahl der in den Z 2 und 4 genannten Zivildienstplätze nicht anzurechnen.
 (2) In Betracht kommen Einrichtungen
 - 1. des Bundes, der Länder, der Gemeinden und Gemeindeverbände,
 - 2. sonstiger öffentlich-rechtlicher Körperschaften oder
@@ -182,7 +181,7 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 - 2. an eine von der Zivildienstserviceagentur bestimmte andere Einrichtung abzustellen.
 § 21 Abs. 1 ist sinngemäß anzuwenden. Die nach den Z 1 und 2 geleisteten Dienste gelten als ordentlicher Zivildienst gemäß § 7.
 (2) Bei Verfügungen nach Abs. 1 ist nach Maßgabe der den Einsatz bedingenden Voraussetzungen auf die Aufrechterhaltung des Dienstbetriebes der Einrichtung Bedacht zu nehmen.
-(3) In den Fällen des Abs. 1 hat der Rechtsträger der Einrichtung die Zivildienstleistenden entsprechend anzuweisen. Abweichend von § 22 Abs. 1 Verwaltungsgerichtsverfahrensgesetz kann einer Beschwerde gegen eine solche Anweisung jedoch aufgrund zwingenden öffentlichen Interesses eine aufschiebende Wirkung nicht zuerkannt werden.
+(3) In den Fällen des Abs. 1 hat der Rechtsträger der Einrichtung die Zivildienstleistenden entsprechend anzuweisen.
 (4) Der Zivildienstleistende ist verpflichtet, einer Anordnung nach Abs. 3 unverzüglich Folge zu leisten.
 (5) In den Fällen, in denen der Zivildienstleistende nicht bei der bisherigen Einrichtung Dienst verrichtet, gilt er als der Einrichtung zugewiesen, zu der er nach Abs. 1 Z 2 abgestellt worden ist.
 (6) Sofern ein Einsatz nach Abs. 1 über die bescheidmäßig verfügte Dauer des ordentlichen Zivildienstes (§ 8 Abs. 1) hinaus erforderlich wird, ist der weitere Einsatz von der Zivildienstserviceagentur bescheidmäßig zu verfügen und gilt als außerordentlicher Zivildienst gemäß § 21 Abs. 1.
@@ -327,14 +326,11 @@ vorgelegt haben.
 
 **Abschnitt IV**
 **Außerordentlicher Zivildienst**
-§ 21. (1) Die Zivildienstserviceagentur hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des Einsatzpräsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten. Hinsichtlich der Zuweisung von Zivildienstleistenden an Rechtsträger sowie die Anweisung Zivildienstleistender durch Rechtsträger gilt § 8a sinngemäß.
+§ 21. (1) Die Zivildienstserviceagentur hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des Einsatzpräsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten.
 (2) Die §§ 8 (ausgenommen Abs. 2), 9, 11 (ausgenommen Abs. 1, soweit dieser die Angabe des Zeitpunktes, in dem der Zivildienst endet, und den Ausspruch der Verpflichtung nach Abs. 1 letzter Satz betrifft), 12, 13, 13a, 15, 17, 18, 19, 19a und 20 sind anzuwenden.
 (3) Die Pflicht, außerordentlichen Zivildienst zu leisten, erlischt mit der Vollendung des 50. Lebensjahres.
 (4) Sofern der Umfang der für die Verpflichtung gemäß Abs. 1 maßgeblichen Umstände den Einsatz so vieler Zivildienstpflichtiger erfordert, dass die Kapazität der zur Verfügung stehenden Einrichtungen für ihre Aufnahme nicht ausreicht, kann die Zivildienstserviceagentur die Zuweisung zur Leistung des außerordentlichen Zivildienstes zum Bundesministerium für Inneres vornehmen.
-(5) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann durch Verordnung für die Dauer des außerordentlichen Zivildienstes zur Sicherung der Aufrechterhaltung der kritischen Infrastruktur und der Daseinsvorsorge weitere Dienstleistungsgebiete bestimmen, in denen die Mitwirkung von Zivildienstleistenden vorgesehen werden kann.
-(6) Entgegen § 4 Abs. 2 Z 3 können auch sonstige juristische Personen, die auf Gewinn berechnet sind und ihre Geschäftsleitung oder ihren Sitz im Inland haben, anerkannt werden. Diese Anerkennung ist jedenfalls mit der Dauer des außerordentlichen Zivildienstes befristet. Solchermaßen anerkannte Rechtsträger haben dem Bund vollen Kostenersatz für den Einsatz der Zivildienstleistenden zu erstatten. Ein solcher Anerkennungsbescheid gilt als Bescheid im Sinne des § 57 Abs. 1 AVG.
-(7) Bescheide gemäß § 18 gelten für die Dauer des außerordentlichen Zivildienstes als Bescheide im Sinne des § 57 Abs. 1 AVG (unaufschiebbare Maßnahmen).
-(8) Die Dienstzeit-Verordnung für Zivildienstleistende-DZ-V, BGBl. Nr. 678/1988, gilt auch für den außerordentlichen Zivildienst.
+(Anm.: Abs. 5 bis 8 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR12061639","since":"1986-12-24"} -->
@@ -384,7 +380,7 @@ vorgelegt haben.
 (4) Kommt eine Vereinbarung gemäß Abs. 3 nicht zustande, so gebührt dem Zivildienstleistenden die Hälfte der Dienstfreistellung zu Beginn des siebenten Monats und der Rest am Ende des letzten Monats seiner Dienstleistung.
 (4a) Aus beruflichen Gründen oder aus Gründen der Ausbildung ist dem Zivildienstleistenden unbeschadet des Anspruches nach Abs. 1 eine Dienstfreistellung im Ausmaß von bis zu zwei Tagen, die auch getrennt verbraucht werden kann, zu gewähren. Der Zivildienstleistende hat den Vorgesetzten zumindest eine Woche vor dem Termin darüber zu informieren und eine entsprechende Bestätigung vorzulegen.
 (5) Erkrankt der Zivildienstleistende während der Dienstfreistellung, so sind die Tage der Erkrankung nicht auf den Gesamtanspruch anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat und den Bestimmungen dieses Bundesgesetzes über die Meldung und den Nachweis der Erkrankung entsprochen worden ist.
-(6) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluss an einen ordentlichen Zivildienst leistet, hat Anspruch auf zusätzliche Dienstfreistellung im Ausmaß von einem Arbeitstag pro Monat. Kommt eine Vereinbarung gemäß Abs. 3 nicht zustande, so gebührt dem Zivildienstleistenden die Dienstfreistellung am Ende des letzten Monats seiner Dienstleistung.
+(Anm.: Abs. 6 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40122089","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -560,7 +556,7 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 <!-- {"label":"§ 34b","id":"NOR40221938","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG 2001 einen Einsatzpräsenzdienst leistet.
-(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 anzuwenden. Dabei tritt an die Stelle der in § 44 Abs. 2 Z 1 HGG 2001 genannten militärischen Dienststelle die Zivildienstserviceagentur. (Anm. 1)
+(Anm.: Abs. 2 mit Ablauf des 31.8.2021 außer Kraft getreten) (Anm. 1)
 (Anm.: Abs. 3 aufgehoben durch Art. 81 Z 11, BGBl. I Nr. 32/2018)
 (_______________________
 Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 17. Juni 2021, G 47-75/2021-8, G 184/20214, G 194/2021-4, dem Bundeskanzler zugestellt am 19. Juli 2021, zu Recht erkannt:
