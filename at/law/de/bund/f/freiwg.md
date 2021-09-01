@@ -61,7 +61,7 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 **Abschnitt 2**
 **Freiwilliges Sozialjahr**
 **Regelungsgegenstand**
-§ 5. Dieser Abschnitt regelt zivilrechtliche Aspekte des ordentlichen und des außerordentlichen Freiwilligen Sozialjahres und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt, insbesondere für die Zwecke der Sozialversicherung und der Familienbeihilfe.
+§ 5. Dieser Abschnitt regelt zivilrechtliche Aspekte des Freiwilligen Sozialjahres und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt, insbesondere für die Zwecke der Sozialversicherung und der Familienbeihilfe.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40235895","since":"2021-09-01","amended_by":"BGBl. I Nr. 165/2021"} -->
