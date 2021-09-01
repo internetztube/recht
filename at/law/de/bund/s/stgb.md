@@ -181,11 +181,12 @@ language_status: "official"
 (3) Vom Verfall ist abzusehen, soweit der für verfallen zu erklärende Vermögenswert oder die Aussicht auf dessen Einbringung außer Verhältnis zum Verfahrensaufwand steht, den der Verfall oder die Einbringung erfordern würde.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40123658","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 20b","id":"NOR40235978","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Erweiterter Verfall**
 § 20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegen oder als Mittel der Terrorismusfinanzierung (§ 278d) bereitgestellt oder gesammelt wurden, sind für verfallen zu erklären.
-(2) Ist eine rechtswidrige Tat nach den §§ 165, 278, 278c, für deren Begehung oder durch die Vermögenswerte erlangt wurden, oder ein solches Verbrechen begangen worden, sind auch jene Vermögenswerte für verfallen zu erklären, die in einem zeitlichen Zusammenhang mit dieser Tat erlangt wurden, sofern die Annahme naheliegt, dass sie aus einer rechtswidrigen Tat stammen und ihre rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
+(2) Ist eine rechtswidrige Tat nach den §§ 278 oder 278c, für deren Begehung oder durch die Vermögenswerte erlangt wurden, oder ein solches Verbrechen begangen worden, sind auch jene Vermögenswerte für verfallen zu erklären, die in einem zeitlichen Zusammenhang mit dieser Tat erlangt wurden, sofern die Annahme naheliegt, dass sie aus einer rechtswidrigen Tat stammen und ihre rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
+(2a) Darüber hinaus sind auch Vermögenswerte, die aus einer mit Strafe bedrohten Handlung stammen und in einem Verfahren wegen einer Straftat nach §§ 104, 104a, 165, 207a, 215a Abs. 1 oder 2, 216, 217, 246, 277 bis 280, 302, 304 bis 309 oder nach dem fünfundzwanzigsten Abschnitt, nach § 28a des Suchtmittelgesetzes – SMG, BGBl. I Nr. 112/1997, nach den §§ 39 oder 40 des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958, oder nach § 114 des Fremdenpolizeigesetzes –FPG, BGBl. I Nr. 100/2005, sichergestellt oder beschlagnahmt wurden, für verfallen zu erklären, wenn der Betroffene nicht wegen dieser Straftat verfolgt oder verurteilt werden kann. Bei der Entscheidung über den Verfall kann das Gericht seine Überzeugung davon, dass der Vermögenswert aus einer mit Strafe bedrohten Handlung stammt, insbesondere auf einen auffallenden Widerspruch zwischen dem Vermögenswert und den rechtmäßigen Einkünften des Betroffenen stützen, wobei insbesondere auch die Umstände des Auffindens des Vermögenswertes, die sonstigen persönlichen und wirtschaftlichen Verhältnisse des Betroffenen sowie die Ermittlungsergebnisse zu der Tat, die Anlass für das Verfahren war, berücksichtigt werden können.
 (3) § 20 Abs. 2 bis Abs. 4 StGB gilt entsprechend.
 
 ## § 20c
@@ -304,7 +305,7 @@ language_status: "official"
 (3) Im allgemeinen ist die Strafe umso strenger zu bemessen, je größer die Schädigung oder Gefährdung ist, die der Täter verschuldet hat oder die er zwar nicht herbeigeführt, aber auf die sich sein Verschulden erstreckt hat, je mehr Pflichten er durch seine Handlung verletzt, je reiflicher er seine Tat überlegt, je sorgfältiger er sie vorbereitet oder je rücksichtsloser er sie ausgeführt hat und je weniger Vorsicht gegen die Tat hat gebraucht werden können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40217842","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40235979","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Besondere Erschwerungsgründe**
 § 33. (1) Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
@@ -313,6 +314,7 @@ language_status: "official"
 - 3. einen anderen zur strafbaren Handlung verführt hat;
 - 4. der Urheber oder Anstifter einer von mehreren begangenen strafbaren Handlung oder an einer solchen Tat führend beteiligt gewesen ist;
 - 5. aus rassistischen, fremdenfeindlichen oder anderen besonders verwerflichen Beweggründen, insbesondere solchen, die sich gegen eine der in § 283 Abs. 1 Z 1 genannten Gruppen von Personen oder ein Mitglied einer solchen Gruppe ausdrücklich wegen der Zugehörigkeit zu dieser Gruppe richten, gehandelt hat;
+- 5a. aus religiös motivierten extremistischen Beweggründen gehandelt hat;
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat;
 - 8. die Tat unter Missbrauch der personenbezogenen Daten einer anderen Person begangen hat, um das Vertrauen eines Dritten zu gewinnen, wodurch dem rechtmäßigen Identitätseigentümer ein Schaden zugefügt wird.
@@ -324,7 +326,7 @@ language_status: "official"
 - 5. unter Einsatz eines außergewöhnlich hohen Ausmaßes an Gewalt oder nachdem der Tat eine solche Gewaltanwendung vorausgegangen ist;
 - 6. unter Einsatz oder Drohung mit einer Waffe
 begangen hat.
-(Anm.: Abs. 3 aufgehoben durch Art. 4 Z 2, BGBl. I Nr. 105/2019)
+(3) Ein Erschwerungsgrund ist es ferner auch, wenn der Täter einer strafbaren Handlung nach § 165 ein Verpflichteter im Sinne des Art. 2 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 141 vom 05.06.2015 S 73, in der Fassung der Richtlinie (EU) 2018/843, ABl. Nr. L 156 vom 19.06.2018 S 43, ist und die Straftat in Ausübung seiner beruflichen Tätigkeit, die unter diese Richtlinie fällt, begangen hat.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
@@ -549,14 +551,14 @@ einer medizinischen Behandlung zu unterziehen, die einen operativen Eingriff umf
 (3) Das Gericht hat während der Probezeit die Bewährungshilfe auch nachträglich anzuordnen oder sie aufzuheben, soweit dies nach § 50 geboten erscheint. In den Fällen des § 50 Abs. 2 Z 1 bis 3 ist jedenfalls nach Ablauf eines Jahres seit der Entlassung nach Einholung eines Berichtes des Bewährungshelfers und einer Stellungnahme des Leiters der zuständigen Geschäftsstelle für Bewährungshilfe zu entscheiden, ob die Anordnung der Bewährungshilfe weiterhin notwendig oder zweckmäßig ist.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40105133","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 52a","id":"NOR40235980","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Gerichtliche Aufsicht bei Sexualstraftätern und sexuell motivierten Gewalttätern**
 § 52a. (1) Wird ein Rechtsbrecher, der wegen einer strafbaren Handlung
 - 1. gegen die sexuelle Integrität und Selbstbestimmung oder
 - 2. gegen Leib und Leben oder die Freiheit, wenn diese Handlung begangen wurde, um sich geschlechtlich zu erregen oder zu befriedigen,
 zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme angeordnet worden ist, bedingt entlassen, so ist er für die Dauer der Probezeit unter gerichtliche Aufsicht zu stellen, soweit die Überwachung des Verhaltens des Rechtsbrechers (Abs. 2), insbesondere hinsichtlich der Befolgung einer Weisung gemäß § 51 Abs. 3 oder einer Weisung, bestimmte Tätigkeiten nicht auszuüben, notwendig oder zweckmäßig ist, ihn von weiteren solchen mit Strafe bedrohten Handlungen abzuhalten.
-(2) Das Gericht hat während der gerichtlichen Aufsicht das Verhalten des Rechtsbrechers und die Erfüllung der Weisungen mit Unterstützung der Bewährungshilfe, in geeigneten Fällen unter Betrauung der Sicherheitsbehörden, der Jugendgerichtshilfe oder anderer geeigneter Einrichtungen, zu überwachen. Die mit der Überwachung betrauten Stellen haben dem Gericht über die von ihnen gesetzten Maßnahmen und ihre Wahrnehmungen zu berichten. Der Bewährungshelfer hat dem Gericht bei Anordnung der gerichtlichen Aufsicht, soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, in jedem Fall aber in der ersten Hälfte der gerichtlichen Aufsicht mindestens alle drei, in der zweiten Hälfte mindestens alle sechs Monate zu berichten.
+(2) Das Gericht hat während der gerichtlichen Aufsicht das Verhalten des Rechtsbrechers und die Erfüllung der Weisungen mit Unterstützung der Bewährungshilfe, in geeigneten Fällen unter Betrauung der Sicherheitsbehörden oder anderer geeigneter Einrichtungen, zu überwachen. Die mit der Überwachung betrauten Stellen haben dem Gericht über die von ihnen gesetzten Maßnahmen und ihre Wahrnehmungen zu berichten. Der Bewährungshelfer hat dem Gericht bei Anordnung der gerichtlichen Aufsicht, soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, in jedem Fall aber in der ersten Hälfte der gerichtlichen Aufsicht mindestens alle drei, in der zweiten Hälfte mindestens alle sechs Monate zu berichten.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind zur Erfüllung der den Sicherheitsbehörden gemäß Abs. 2 übertragenen Aufgaben zur Feststellung der Identität einer Person nach den Vorschriften des Sicherheitspolizeigesetzes ermächtigt, wenn aufgrund bestimmter Tatsachen anzunehmen ist, sie stehe unter gerichtlicher Aufsicht und habe die ihr erteilten Weisungen nicht befolgt oder sonst ein Verhalten gesetzt, das mit den Zwecken der gerichtlichen Aufsicht nicht vereinbar ist.
 
 ## § 53
@@ -1823,14 +1825,21 @@ in unvertretbarer Weise wesentliche Informationen (§ 163a Abs. 1) falsch oder u
 (7) Wer eine Tat nach Abs. 5 begeht, ist nicht zu bestrafen, wenn die Vortat zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen, sofern er mit diesem in Hausgemeinschaft lebt, begangen wurde.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40194046","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 165","id":"NOR40235982","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Geldwäscherei**
-§ 165. (1) Wer Vermögensbestandteile, die aus einer mit mehr als einjährigen Freiheitsstrafe bedrohten Handlung oder einem Vergehen nach den §§ 223, 229, 289, 293, 295 oder nach den §§ 27 oder 30 Suchtmittelgesetz herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer wissentlich Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, die aus einer in Abs. 1 genannten mit Strafe bedrohten Handlung eines anderen stammen.
-(3) Ebenso ist zu bestrafen, wer wissentlich der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegende Vermögensbestandteile in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
-(4) Wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
-(5) Ein Vermögensbestandteil rührt aus einer strafbaren Handlung her, wenn ihn der Täter der strafbaren Handlung durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
+§ 165. (1) Wer
+- 1. Vermögensbestandteile, die aus einer kriminellen Tätigkeit (Abs. 5) herrühren, mit dem Vorsatz, ihren illegalen Ursprung zu verheimlichen oder zu verschleiern oder eine andere Person, die an einer solchen kriminellen Tätigkeit beteiligt ist, zu unterstützen, damit diese den Rechtsfolgen ihrer Tat entgeht, umwandelt oder einem anderen überträgt, oder
+- 2. die wahre Natur, Herkunft, Lage, Verfügung oder Bewegung von Vermögensbestandteilen, die aus einer kriminellen Tätigkeit (Abs. 5) herrühren, verheimlicht oder verschleiert,
+ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer Vermögensbestandteile erwirbt, sonst an sich bringt, besitzt, umwandelt, einem anderen überträgt oder sonst verwendet, wenn er zur Zeit des Erlangens weiß, dass sie aus einer kriminellen Tätigkeit (Abs. 5) eines anderen herrühren.
+(3) Ebenso ist zu bestrafen, wer Vermögensbestandteile, die der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegen, in deren Auftrag oder Interesse erwirbt, sonst an sich bringt, besitzt, umwandelt, einem anderen überträgt oder sonst verwendet, wenn er zur Zeit des Erlangens von dieser Verfügungsmacht weiß.
+(4) Wer die Tat in Bezug auf einen Vermögensbestandteil, dessen Wert 50 000 Euro übersteigt, oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(5) Kriminelle Tätigkeiten sind mit mehr als einjähriger Freiheitsstrafe oder nach den §§ 223, 229, 289, 293, 295 oder den §§ 27 oder 30 des Suchtmittelgesetzes mit Strafe bedrohte Handlungen, wenn sie
+- 1. den österreichischen Strafgesetzen unterliegen und rechtswidrig begangen wurden oder
+- 2. im Ausland begangen wurden, ohne den österreichischen Strafgesetzen zu unterliegen, aber sowohl nach den österreichischen Strafgesetzen als auch – sofern es sich nicht um Taten nach Art. 2 Z 1 lit. a bis e und h der Richtlinie (EU) 2018/1673 über die strafrechtliche Bekämpfung der Geldwäsche, ABl. Nr. L 284 vom 12.11.2018 S 22, und geltendem Unionsrecht handelt – nach den Gesetzen des Tatorts den Tatbestand einer mit gerichtlicher Strafe bedrohten Handlung erfüllen und rechtswidrig begangen wurden. Es ist weder erforderlich, dass der Täter wegen der kriminellen Tätigkeit verurteilt werden kann, noch dass alle Sachverhaltselemente oder alle Umstände im Zusammenhang mit dieser Tätigkeit, wie etwa die Identität des Täters, feststehen.
+(6) Vermögensbestandteile sind Vermögenswerte aller Art, ob körperlich oder unkörperlich, beweglich oder unbeweglich, materiell oder immateriell, und Rechtstitel oder Urkunden in jeder – einschließlich elektronischer oder digitaler – Form, die das Eigentumsrecht oder Rechte an solchen Vermögenswerten belegen, weiters Einheiten virtueller Währungen und die auf diese entfallenden Wertzuwächse oder durch diese belegte Rechte, nicht aber bloße Ersparnisse, wie etwa nicht eingetretene Wertverluste, Forderungsverzichte oder ersparte Aus- und Abgaben.
+(7) Ein Vermögensbestandteil rührt aus einer kriminellen Tätigkeit (Abs. 5) her, wenn ihn der Täter der kriminellen Tätigkeit durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögensbestandteils verkörpert.
 
 ## § 165a
 <!-- {"label":"§ 165a","id":"NOR12036318","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
@@ -2775,6 +2784,16 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 (4) Der Täter ist nach Abs. 1 und 2 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 (5) Nach Abs. 1 und 2 ist nicht zu bestrafen, wer sich freiwillig und bevor die Behörde von seinem Verschulden erfahren hat, aus der Bewegung in einer Weise zurückzieht, die eindeutig zu erkennen gibt, dass die staatsfeindliche Ausrichtung nicht mehr unterstützt wird.
 
+## § 247b
+<!-- {"label":"§ 247b","id":"NOR40235985","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+
+**Religiös motivierte extremistische Verbindung**
+§ 247b. (1) Wer eine religiös motivierte extremistische Verbindung gründet oder sich in einer solchen führend betätigt, ist, wenn er oder ein anderer Teilnehmer eine ernstzunehmende gesetzwidrige Handlung ausgeführt oder zu ihr beigetragen hat, in der sich die religiös motivierte extremistische Ausrichtung eindeutig manifestiert, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer an einer solchen Verbindung mit dem Vorsatz teilnimmt, dadurch die Begehung von religiös motivierten extremistischen Handlungen zu fördern, oder sie mit erheblichen Geldmitteln oder sonst in erheblicher Weise unterstützt, ist unter der Bedingung des Abs. 1 mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(3) Eine religiös motivierte extremistische Verbindung ist eine solche, die fortgesetzt auf gesetzwidrige Art und Weise die wesentlichen Elemente der demokratischen rechtsstaatlichen Grundordnung der Republik durch eine ausschließlich religiös begründete Gesellschafts- und Staatsordnung zu ersetzen versucht, indem sie die Vollziehung von Gesetzen, Verordnungen oder sonstigen hoheitlichen Entscheidungen zu verhindern oder sich religiös begründete Hoheitsrechte anzumaßen oder solche Rechte durchzusetzen versucht.
+(4) Der Täter ist nach Abs. 1 und 2 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+(5) Nach Abs. 1 und 2 ist nicht zu bestrafen, wer sich freiwillig und bevor die Behörde von seinem Verschulden erfahren hat, aus der Verbindung in einer Weise zurückzieht, die eindeutig zu erkennen gibt, dass die religiös motivierte extremistische Ausrichtung nicht mehr unterstützt wird.
+
 ## § 248
 <!-- {"label":"§ 248","id":"NOR40173721","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
@@ -2997,11 +3016,11 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40194052","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 278","id":"NOR40235983","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Kriminelle Vereinigung**
 § 278. (1) Wer eine kriminelle Vereinigung gründet oder sich an einer solchen als Mitglied beteiligt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 165, 177b, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
+(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 177b, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
 (3) Als Mitglied beteiligt sich an einer kriminellen Vereinigung, wer im Rahmen ihrer kriminellen Ausrichtung eine strafbare Handlung begeht oder sich an ihren Aktivitäten durch die Bereitstellung von Informationen oder Vermögenswerten oder auf andere Weise in dem Wissen beteiligt, dass er dadurch die Vereinigung oder deren strafbare Handlungen fördert.
 (4) Hat die Vereinigung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied zu bestrafen, wenn sich die Vereinigung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, dass sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen krimineller Vereinigung nicht zu bestrafen, wer freiwillig von der Vereinigung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Vereinigung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, dass die aus der Vereinigung entstandene Gefahr beseitigt wird.
 

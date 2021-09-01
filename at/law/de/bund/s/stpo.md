@@ -287,7 +287,7 @@ aufzuheben.
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40229374","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40235962","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
@@ -309,12 +309,13 @@ aufzuheben.
 - 8b. des Vergehens der grob fahrlässigen Schädigung von Lebensräumen in geschützten Gebieten (§ 181i StGB)
 - 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB),
 - 9a. des Vergehens der staatsfeindlichen Bewegung (§ 247a Abs. 2 StGB),
-- 9b. des Vergehens der Verhetzung (§ 283 Abs. 4) und
+- 9b. des Vergehens der Verhetzung (§ 283 Abs. 4),
+- 9c. des Vergehens der religiös motivierten extremistischen Verbindung (§ 247b Abs. 2 StGB) und
 - 10. der Vergehen, für die auf Grund besonderer Bestimmungen das Landesgericht zuständig ist.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40229398","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40235963","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -349,7 +350,7 @@ aufzuheben.
 - 7. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
 (4) Dem Einzelrichter des Landesgerichts obliegt, soweit nicht das Landesgericht als Geschworenen- oder Schöffengericht zuständig ist, das Hauptverfahren wegen
 - 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
-- 2. der im § 30 Abs. 1 Z 1 bis 9b angeführten Vergehen,
+- 2. der im § 30 Abs. 1 Z 1 bis 9c angeführten Vergehen,
 - 3. Straftaten, für die der Einzelrichter des Landesgerichts auf Grund besonderer Bestimmungen zuständig ist.
 (5) Dem Einzelrichter des Landesgerichts obliegt das Verfahren über Beschwerden gegen Entscheidungen
 - 1. über die Kosten des Strafverfahrens nach dem 18. Hauptstück und
@@ -1153,12 +1154,12 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (5) Die Kriminalpolizei hat die Staatsanwaltschaft von einem Aufschub nach Abs. 4 unverzüglich zu verständigen. Im Fall einer kontrollierten Lieferung, das ist der Transport von Gegenständen aus dem, in das oder durch das Bundesgebiet, ohne dass die Staatsanwaltschaft verpflichtet wäre, nach § 2 Abs. 1 vorzugehen, gelten die Bestimmungen der §§ 71 und 72 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG) sinngemäß.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40164019","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 100","id":"NOR40235964","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Berichte**
 § 100. (1) Die Kriminalpolizei hat Ermittlungen aktenmäßig festzuhalten, sodass Anlass, Durchführung und Ergebnis dieser Ermittlungen nachvollzogen werden können. Die Ausübung von Zwang und von Befugnissen, die mit einem Eingriff in Rechte verbunden sind, hat sie zu begründen.
 (2) Die Kriminalpolizei hat der Staatsanwaltschaft schriftlich (Abs. 1) oder im Wege automationsunterstützter Datenverarbeitung zu berichten, wenn und sobald
-- 1. sie vom Verdacht eines schwer wiegenden Verbrechens oder einer sonstigen Straftat von besonderem öffentlichen Interesse (§ 101 Abs. 2 zweiter Satz) Kenntnis erlangt (Anfallsbericht),
+- 1. sie vom Anfangsverdacht eines schwer wiegenden Verbrechens, insbesondere eines Verbrechens nach den §§ 278b bis 278e und 278g StGB, oder einer sonstigen Straftat von besonderem öffentlichen Interesse (§ 101 Abs. 2 zweiter Satz) Kenntnis erlangt (Anfallsbericht),
 - 2. eine Anordnung oder Genehmigung der Staatsanwaltschaft oder eine Entscheidung des Gerichts erforderlich oder zweckmäßig ist oder die Staatsanwaltschaft einen Bericht verlangt (Anlassbericht),
 - 3. in einem Verfahren gegen eine bestimmte Person seit der ersten gegen sie gerichteten Ermittlung drei Monate abgelaufen sind, ohne dass berichtet worden ist, oder seit dem letzten Bericht drei Monate vergangen sind (Zwischenbericht),
 - 4. Sachverhalt und Tatverdacht soweit geklärt scheinen, dass eine Entscheidung der Staatsanwaltschaft über Anklage, Rücktritt von Verfolgung, Einstellen oder Abbrechen des Verfahrens ergehen kann (Abschlussbericht).
@@ -4472,9 +4473,10 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (3) Vor der Entscheidung hat das Gericht den Ankläger, den Verurteilten und den Bewährungshelfer zu hören und eine Strafregisterauskunft einzuholen. Von der Anhörung des Verurteilten kann abgesehen werden, wenn sich erweist, daß sie ohne unverhältnismäßigen Aufwand nicht durchführbar ist.
 
 ## § 496
-<!-- {"label":"§ 496","id":"NOR40093591","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 496","id":"NOR40235965","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
-§ 496. Wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass die bedingte Nachsicht einer Strafe oder eines Strafteils widerrufen werde, und der Verurteilte aus diesem Grund flüchten werde (§ 173 Abs. 2 Z 1 und Abs. 3), ist seine Festnahme zulässig, zu der die Kriminalpolizei von sich aus berechtigt ist, wenn wegen Gefahr im Verzug eine Anordnung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden kann. Für das weitere Verfahren gelten die im 9. Hauptstück enthaltenen Bestimmungen sinngemäß mit der Maßgabe, dass die Haftfrist einen Monat beträgt. Über drei Monate hinaus darf die Haft in keinem Fall aufrecht erhalten werden.
+§ 496. (1) Wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass die bedingte Nachsicht einer Strafe oder eines Strafteils widerrufen werde, und der Verurteilte aus diesem Grund flüchten werde (§ 173 Abs. 2 Z 1 und Abs. 3), ist seine Festnahme zulässig, zu der die Kriminalpolizei von sich aus berechtigt ist, wenn wegen Gefahr im Verzug eine Anordnung der Staatsanwaltschaft nicht rechtzeitig eingeholt werden kann. Für das weitere Verfahren gelten die im 9. Hauptstück enthaltenen Bestimmungen sinngemäß mit der Maßgabe, dass die Haftfrist einen Monat beträgt. Über drei Monate hinaus darf die Haft in keinem Fall aufrecht erhalten werden.
+(2) Wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass ein Verurteilter, der unter gerichtlicher Aufsicht nach § 52a oder § 52b StGB steht, ihm erteilte Weisungen nicht befolgt oder sich dem Einfluss des Bewährungshelfers entzieht, ist die Vorführung des Verurteilten zur sofortigen Erteilung einer förmlichen Mahnung zulässig. Zur Vorführung ist die Kriminalpolizei von sich aus berechtigt, wenn wegen Gefahr im Verzug eine Anordnung des Gerichts nicht rechtzeitig eingeholt werden kann.
 
 ## § 497
 <!-- {"label":"§ 497","id":"NOR40023214","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
