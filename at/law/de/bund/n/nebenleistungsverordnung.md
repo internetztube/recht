@@ -72,7 +72,7 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 (8) Jahrgänge gelten als Klassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40192131","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40237993","since":"2021-09-06","amended_by":"BGBl. II Nr. 399/2021"} -->
 
 § 6. (1) Die pädagogische Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
 - 1. die Betreuung von IT-Anlagen für alle Unterrichtsbereiche und pädagogische Maßnahmen am Schulstandort, vor allem auch hinsichtlich wichtiger und abschließender Prüfungen, und die Durchführung einer standortbezogenen Internetpolicy einschließlich eines Ausbildungsübereinkommens für die Schülerinnen und Schüler,
@@ -115,8 +115,16 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schuljahr auf Grund der Gesamtzahl der Schülerinnen und Schüler zum Stichtag der österreichischen Schulstatistik zum vorangegangenen Schuljahr für die betreffende Schulart. Mit den oben angeführten sich an der Anzahl der Schülerinnen und Schüler bemessenden Werteinheiten gelten die gleichfalls mitzubetreuenden Lehrkräfte als berücksichtigt.
 (3) Für die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an einem Schulstandort mit einer IT-Fachrichtung oder einem IT-Ausbildungsschwerpunkt oder für Schulen mit einem IT-Schwerpunkt im Umfang von insgesamt mindestens zusätzlichen sechs Wochenstunden gebührt eine Einrechnung in die Lehrverpflichtung von 1,105 Werteinheiten.
 (4) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN, wenn mindestens die Hälfte der Schülerinnen und Schüler sowie der Lehrkräfte eines Schulstandortes mit LMS-Systemen verwaltet werden, gebührt eine Einrechnung in die Lehrverpflichtung von 1,105 Werteinheiten.
+(4a) Für das gemäß § 6 Z 1 des Bundesgesetzes zur Finanzierung der Digitalisierung des Schulunterrichts – SchDigiG, BGBl. I Nr. 9/2021 eingerichtete Mobile Device Management (MDM) gebührt insbesondere für
+- 1. die pädagogisch-fachliche Unterstützung von Schülerinnen und Schülern in digitalen Klassen betreffend digitale Endgeräte sowie von Lehrpersonen, die in diesen Klassen unterrichten (im Rahmen aller Unterrichtsfächer ergänzend zur Verbindlichen Übung Digitale Grundbildung),
+- 2. die laufende und wiederkehrende Abstimmung der pädagogischen Erfordernisse für das MDM-System mit der IT-Systembetreuung; insbesondere die am Schulstandort benötigte Softwarekonfiguration/App-Bereitstellung für digitale Schülerendgeräte aufgrund von Anforderungen seitens der Lehrpersonen sowie
+- 3. die organisatorische Betreuung digitaler Klassen am Schulstandort
+für am informations- und kommunikationstechnologie-gestützten Unterricht gemäß § 1 SchDigiG teilnehmende Schülerinnen und Schüler eine Einrechnung in die Lehrverpflichtung von
+- 1. 1,105 Werteinheiten bei bis zu 100 teilnehmenden Schülerinnen und Schülern sowie
+- 2. 2,210 Werteinheiten bei mehr als 100 teilnehmenden Schülerinnen und Schülern.
+Abs. 2 vorletzter Satz ist anzuwenden.
 (5) Zur Ausübung der IT-Betreuung ist eine entsprechende fachliche Eignung durch einen facheinschlägigen Studienabschluss, durch den Nachweis einer mindestens dreijährigen facheinschlägigen Tätigkeit in der Schule oder Wirtschaft oder entsprechende IT-Zertifikate, die sich auf eine Betreuung von komplexen IT-Anlagen beziehen, nachzuweisen. Überdies ist je Schuljahr eine facheinschlägige Weiterbildung im Ausmaß von 15 Stunden zu absolvieren.
-(6) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3 und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Einrechnungen.
+(6) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3, 4 und 4a gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Einrechnungen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40192132","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
