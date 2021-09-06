@@ -53,7 +53,7 @@ gleichzuhalten.
 (8) Jahrgänge gelten als Klassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192151","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40237997","since":"2021-09-06","amended_by":"BGBl. II Nr. 399/2021"} -->
 
 § 4. (1) Ist eine Vertragslehrperson mit der pädagogischen Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung betraut, ist diese Tätigkeit in dem in Abs. 2 angeführten Ausmaß der Unterrichtserteilung gleichzuhalten. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
 - 1. die Betreuung von IT-Anlagen für alle Unterrichtsbereiche und pädagogische Maßnahmen am Schulstandort, vor allem auch hinsichtlich wichtiger und abschließender Prüfungen, und die Durchführung einer standortbezogenen Internetpolicy einschließlich eines Ausbildungsübereinkommens für die Schülerinnen und Schüler,
@@ -96,8 +96,16 @@ gleichzuhalten.
 Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schuljahr auf Grund der Gesamtzahl der Schülerinnen und Schüler zum Stichtag der österreichischen Schulstatistik zum vorangegangenen Schuljahr für die betreffende Schulart. Mit den oben angeführten sich an der Anzahl der Schülerinnen und Schüler bemessenden Wochenstunden gelten die gleichfalls mitzubetreuenden Lehrpersonen als berücksichtigt.
 (3) Für die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an einem Schulstandort mit einer IT-Fachrichtung oder einem IT-Ausbildungsschwerpunkt oder schulautonomer Vertiefungen oder für Schulen mit einem IT-Schwerpunkt im Umfang von insgesamt mindestens zusätzlichen sechs Wochenstunden gebührt eine Gleichhaltung im Ausmaß von 1,216 Wochenstunden.
 (4) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN, wenn mindestens die Hälfte der Schülerinnen und Schüler sowie der Lehrpersonen eines Schulstandortes mit LMS-Systemen verwaltet werden, gebührt eine Gleichhaltung im Ausmaß von 1,216 Wochenstunden.
+(4a) Für das gemäß § 6 Z 1 des Bundesgesetzes zur Finanzierung der Digitalisierung des Schulunterrichts – SchDigiG, BGBl. I Nr. 9/2021 eingerichtete Mobile Device Management (MDM) gebührt
+- 1. die pädagogisch-fachliche Unterstützung von Schülerinnen und Schülern in digitalen Klassen betreffend digitale Endgeräte sowie von Lehrpersonen, die in diesen Klassen unterrichten (im Rahmen aller Unterrichtsfächer ergänzend zur Verbindlichen Übung Digitale Grundbildung),
+- 2. die laufende und wiederkehrende Abstimmung der pädagogischen Erfordernisse für das MDM-System mit der IT-Systembetreuung; insbesondere die am Schulstandort benötigte Softwarekonfiguration/App-Bereitstellung für digitale Schülerendgeräte aufgrund von Anforderungen seitens der Lehrpersonen sowie
+- 3. die organisatorische Betreuung digitaler Klassen am Schulstandort
+für am informations- und kommunikationstechnologie-gestützten Unterricht gemäß § 1 SchDigiG teilnehmende Schülerinnen und Schüler eine Einrechnung in die Unterrichtsverpflichtung von
+- 1. 1,216 Wochenstunden bei bis zu 100 teilnehmenden Schülerinnen und Schülern sowie
+- 2. 2,431 Wochenstunden bei mehr als 100 teilnehmenden Schülerinnen und Schülern.
+Abs. 2 vorletzter Satz ist anzuwenden.
 (5) Zur Ausübung der IT-Betreuung ist eine entsprechende fachliche Eignung durch einen facheinschlägigen Studienabschluss, durch den Nachweis einer mindestens dreijährigen facheinschlägigen Tätigkeit in der Schule oder Wirtschaft oder entsprechende IT-Zertifikate, die sich auf eine Betreuung von komplexen IT-Anlagen beziehen, nachzuweisen. Überdies ist je Schuljahr eine facheinschlägige Weiterbildung im Ausmaß von 15 Stunden zu absolvieren.
-(6) Die Gleichhaltungen gemäß Abs. 3 und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Gleichhaltungen.
+(6) Die Gleichhaltungen gemäß Abs. 3, 4 und 4a gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Gleichhaltungen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40177680","since":"2015-09-01"} -->
