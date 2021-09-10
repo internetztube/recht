@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Reinigung von Abluft und wässrigen Kondensaten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164400","since":"2014-08-19","amended_by":"BGBl. II Nr. 201/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40237896","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Abluft: Bei einem technischen oder chemischen Prozess (ausgenommen einem Verbrennungsprozess) entstehendes, feste, flüssige oder dampfförmige Bestandteile enthaltendes Gas oder bei der Entlüftung von Räumen oder technischen Anlagen anfallende, feste, flüssige oder dampfförmige Bestandteile enthaltende Luft.
@@ -23,6 +23,7 @@ language_status: "official"
 - 5. Abluftreinigung: Physikalische, physikalisch-chemische, chemische oder biologische Verfahren oder Kombination derartiger Verfahren zur Entfernung von Verunreinigungen aus Abluft, bei deren Einsatz Abwasser anfällt.
 - 6. Wässriges Kondensat: Wasser gemäß § 1 Abs. 3 Z 25 Allgemeine Abwasseremissionsverordnung (AAEV), BGBl. Nr. 186/1996.
 - 7. Brennstoffwärmeleistung: jene einer Anlage mittels dem Brennstoff stündlich zugeführte durchschnittliche, auf den unteren Heizwert bezogene Wärmemenge, die zum Erreichen der auslegungsmäßig vorgesehenen Anlagenleistung im Dauerbetrieb (Nennlast) erforderlich ist. Bei unbefeuerten Abhitzekesseln ergibt sich die Brennstoffwärmeleistung analog aus der mit den heißen Abgasen zugeführten durchschnittlichen Wärmemenge. Die Brennstoffwärmeleistung wird in der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25, mit dem gleichbedeutenden Begriff „Feuerungswärmeleistung“ bezeichnet und in Megawatt (MW) angegeben. (§ 3 Z 10 des Emissionsschutzgesetzes für Kesselanlagen – EG-K, BGBl. I Nr. 127/2013)
+- 8. Großfeuerungsanlage: Verbrennungsanlage, die in den Anwendungsbereich laut Anhang F der AEV Verbrennungsgas, BGBl. II Nr. 271/2003 in der Fassung der Verordnung BGBl. II Nr. 389/2021, fällt.
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von
 - 1. Abwasser aus der Reinigung von Abluft und des dabei anfallenden wässrigen Kondensates;
 - 2. Abwasser aus der Reinigung eines Gemisches von Verbrennungsgas und Abluft, wenn dieses Gemisch in seiner Beschaffenheit mehr als geringfügig von der Beschaffenheit des Verbrennungsgases abweicht, einschließlich des dabei anfallenden wässrigen Kondensates;
@@ -30,11 +31,12 @@ language_status: "official"
 - 4. wässrigen Kondensaten aus der Verdichtung von Luft in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben.
 (3) Abs. 2 gilt nicht für die Einleitung von
 - 1. Abwasser und wässrigen Kondensaten aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
-- 2. Abwasser aus der Reinigung von Verbrennungsgas ausgenommen solchem gemäß Abs. 2 Z 2 (§ 4 Abs. 2 Z 4.2 AAEV);
+- 2. Abwasser aus der Behandlung von Verbrennungsgas ausgenommen solchem gemäß Abs. 2 Z 2 (§ 4 Abs. 2 Z 4.2 AAEV);
 - 3. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 4. Abwasser aus der Reinigung von Abluft und des dabei anfallenden wässrigen Kondensates aus der Chemischreinigung von Textilien, Teppichen sowie Pelz-, Leder- oder Fellwaren (§ 4 Abs. 2 Z 4.5 AAEV);
 - 5. Abwasser aus der Reinigung von Abluft und wässrigen Kondensaten eines Herkunftsbereiches gemäß § 4 Abs. 2 AAEV, wenn der Geltungsbereich der maßgeblichen Abwasseremissionsverordnung sich auch auf die Einleitung des Abwassers aus der Reinigung von Abluft und wässrigen Kondensaten jenes Herkunftsbereiches erstreckt;
-- 6. häuslichem Abwasser.
+- 6. häuslichem Abwasser;
+- 7. wässrigen Kondensaten aus der Verbrennungsgaslinie einer Großfeuerungsanlage.
 (4) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV.
 (5) Sofern es bei einer rechtmäßig bestehenden Einleitung gemäß Abs. 2 für die Einhaltung der Emissionsbegrenzungen der Anlage A erforderlich ist oder sofern bei einer beantragten Einleitung gemäß Abs. 2 die Einhaltung der Emissionsbegrenzungen der Anlage A nicht durch andere Maßnahmen gewährleistet ist, können unter anderem folgende die wasserwirtschaftlichen Verhältnisse von Anlagen zur Reinigung von Abluft und wässrigen Kondensaten betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
 - 1. Einsatz von trockenen Abluftreinigungsverfahren, soweit dies auf Grund der Abluftinhaltsstoffe und der Anforderungen an die Beschaffenheit der gereinigten Abluft möglich ist;
@@ -105,7 +107,7 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 (6) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214739","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237897","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
@@ -113,6 +115,7 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 (4) § 1 Abs. 1 Z 6 und Z 7, § 1 Abs. 5 Z 4, § 2, § 4 Abs. 2 bis 4, Abs. 5 und die Anlagen A und B in der Fassung der Verordnung BGBl. II Nr. 201/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Wenn eine am Tag des Inkrafttretens der Verordnung BGBl. II Nr. 201/2014 rechtmäßig bestehende Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas in eine öffentliche Kanalisation den Anforderungen nach § 4 Abs. 4 AEV Abluftreinigung, BGBl. II Nr. 218/2000, oder BGBl. II Nr. 62/2005, entspricht, so gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung als eingehalten (§ 4 Abs. 4).
 (6) § 2, § 4 Abs. 4 Z 4 lit. f), § 4 Abs. 5 und 6, Anlage A A 1 und A 3 und Anlage A Fußnote g) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(7) § 1 Abs. 1 Z 8 sowie § 1 Abs. 3 Z 2, 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 389/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214740","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
