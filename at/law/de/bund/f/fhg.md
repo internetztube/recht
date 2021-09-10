@@ -409,7 +409,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40232296","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40237280","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -424,9 +424,10 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (10) § 1, § 4 Abs. 11, § 13 Abs. 8, § 23 Abs. 4 und 5, § 23a samt Überschrift sowie § 27 Abs. 15 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (11) Der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, § 2 Abs. 1, § 2 Abs. 2a, § 2 Abs. 5 bis 7, § 2a samt Überschrift, § 3 samt Überschrift, § 3b Abs. 3 und 4, § 4, § 6, § 7, § 8, § 8a samt Überschrift, § 9 Abs. 1 und 5, § 10, § 11, § 12, § 13 Abs. 4 und 6, § 16 samt Überschrift, § 17 Abs. 2, § 18 Abs. 2 bis 4, § 19 samt Überschrift, § 22, § 23 Abs. 1 bis 3, § 26 Abs. 11 sowie § 27 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
 (12) § 3 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2021, tritt mit 1. Oktober 2021 in Kraft.
+(13) Das Inhaltsverzeichnis, § 1 Abs. 1, § 3 Abs. 2 Z 2, 10 und 11, § 3a, § 4 Abs. 3 und Abs. 5 Z 4, § 9 samt Überschrift, § 10 Abs. 3 Z 4 und 10, § 12 Abs. 3 und 4, § 13a samt Überschrift sowie § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40225397","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40237281","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Die vor dem 1. Mai 2002 gemäß § 13 anerkannten Fachhochschul-Studiengänge sind Fachhochschul-Diplomstudiengänge gemäß § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2002.
@@ -446,6 +447,8 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (15) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 3b mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen personenbezogenen Daten gemäß Art. 4 Nr. 1 DSGVO und sonstigen Informationen voraus.
 (16) § 8 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 ist auf jene Fachhochschulen anwendbar, die nach dem 1. Jänner 2021 eine Akkreditierung als Fachhochschule erhalten.
 (17) Studierende in Fachhochschul-Diplomstudiengängen haben den Fachhochschul-Diplomstudiengang bis 31. Dezember 2021 abzuschließen. Für diese Studierenden sind die Bestimmungen des FHStG in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018 anzuwenden.
+(18) Lehrgänge zur Weiterbildung gemäß § 9 in der Fassung vor dem 1. Oktober 2021, in denen die Verleihung eines Mastergrades gemäß § 9 Abs. 2 in der Fassung vor dem 1. Oktober 2021 vorgesehen ist, können bis zum 30. September 2023 eingerichtet werden.
+(19) Die Zulassung zu einem Lehrgang zur Weiterbildung gemäß Abs. 18 ist bis längstens 30. September 2023 zulässig. Teilnehmerinnen und Teilnehmer, die bis zum 30. September 2023 in Lehrgänge zur Weiterbildung aufgenommen wurden, haben den Lehrgang ab dem 1. Oktober 2023 binnen der dreifachen Dauer der im Curriculum festgelegten Studienzeit abzuschließen. Für diese Teilnehmerinnen und Teilnehmer sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem 1. Oktober 2021 weiterhin anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40213480","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
