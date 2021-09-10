@@ -436,7 +436,7 @@ des Betriebes zulässig ist;
 (2) Bei grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40235199","since":"2021-07-07","amended_by":"BGBl. I Nr. 132/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40237252","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
@@ -467,6 +467,7 @@ des Betriebes zulässig ist;
 (24) § 22d Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 21/2019 tritt mit 1. April 2019 in Kraft.
 (24) (Anm.: richtig: (25)) § 20 Abs. 1 und 3, § 22 Abs. 5 und § 22c Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (26) § 10 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2021 tritt mit dem Tag in Kraft, mit dem die Änderung des § 1159 ABGB, JGS Nr. 946/1811 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 in Kraft tritt.
+(27) Die §§ 1 Abs. 2 Z 2, 1 Abs. 2a, 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit 1. September 2021 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2021 ereignen. § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gilt nicht für Arbeitnehmer im Sinne des § 1 Abs. 9 LSDBG.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40181292","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
