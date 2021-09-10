@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40214939","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40237908","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Einrichtungen gemäß Abs. 3 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Nachstehend genannte Stoffe dürfen nicht eingeleitet werden:
 - 1. nicht zur Anwendung gelangte
@@ -47,7 +47,7 @@ die den gesetzlichen Bestimmungen der Z 1 nicht unterliegen.
 unterliegen.
 (5) Die Abs. 1 und 2 gelten nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
-- 2. Abwasser aus der Reinigung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV);
+- 2. Abwasser aus der Behandlung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV);
 - 3. Abwasser aus Laboratorien (§ 4 Abs. 2 Z 4.3 AAEV);
 - 4. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 5. Abwasser aus Wasch- und Chemischreinigungsprozessen von Textilien (§ 4 Abs. 2 Z 4.5 AAEV);
@@ -138,11 +138,12 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
 (6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214941","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237909","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 oder 2, die nach dem 23. Dezember 1993 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 oder 2 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern, BGBl. Nr. 870/1993, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 1 Abs. 8 Z 1 lit. g, § 4 Abs. 6, Anhang A Pkt. 2.4, Anhang A Fußnote b) und i ) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
+(4) § 1 Abs. 5 Z 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214942","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
