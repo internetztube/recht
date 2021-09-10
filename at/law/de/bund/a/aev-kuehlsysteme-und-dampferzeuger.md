@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Kühlsystemen und Dampferzeugern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40214981","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40237906","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Kühlung: Temperaturerniedrigung eines Stoffes (Kühlmedium) durch Wärmeübertragung auf einen anderen Stoff mit geringerer Temperatur (Kühlmittel).
@@ -51,7 +51,7 @@ Das Einleitungsverbot für Stoffe der Z 1 und 2 gilt als eingehalten, wenn nachg
 von Dampferzeugern in ein Fließgewässer oder eine öffentliche Kanalisation sind die in Anhang C festgelegten Emissionsbegrenzungen vorzuschreiben. Stoffe gemäß Abs. 2 dürfen nicht eingeleitet werden; das Einleitungsverbot für Stoffe des Abs. 2 gilt als eingehalten, wenn nachgewiesen wird, dass die für einen Dampferzeuger verwendeten Arbeits- und Hilfsstoffe die Stoffe des Abs. 2 nicht enthalten.
 (5) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus der Entleerung geschlossener Umlaufkühlsysteme (Abs. 1 Z 4 lit. b) in ein Fließgewässer oder eine öffentliche Kanalisation sind die Emissionsbegrenzungen gemäß § 4 Abs. 1 AAEV vorzuschreiben. Stoffe gemäß Abs. 2 dürfen nicht eingeleitet werden; das Einleitungsverbot für derartige Stoffe gilt als eingehalten, wenn nachgewiesen wird, dass die für ein geschlossenes Umlaufkühlsystem verwendeten Arbeits- und Hilfsstoffe die Stoffe des Abs. 2 nicht enthalten.
 (6) Die Abs. 2 bis 5 gelten nicht für die Einleitung von
-- 1. Abwasser aus der Reinigung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV);
+- 1. Abwasser aus der Behandlung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV);
 - 2. Abwasser aus Laboratorien (§ 4 Abs. 2 Z 4.3 AAEV);
 - 3. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 4. Abwasser aus der Reinigung von Abluft und wässrigen Kondensaten (§ 4 Abs. 2 Z 4.6 AAEV);
@@ -117,11 +117,12 @@ geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die 
 (6) Bei einer Einleitung gemäß § 1 Abs. 5 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV; die Probenahme ist gemäß Anlage A Abschnitt V Abs. 3 Z 3 der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214984","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237907","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 5 hat innerhalb von zwei Jahren den Emissionsbegrenzungen des § 1 Abs. 2 bis 5 sowie der Anhänge A bis C zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Kühlsystemen und Dampferzeugern, BGBl. Nr. 1072/1994, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 1 Abs. 2 Z 6, § 1 Abs. 8 Z 1 lit. h, § 2, § 4 Abs. 5 und 6, Anhang A Pkt. 22, Anhang A Fußnote c), Anhang B Pkt. 22, Anhang B Fußnote b), Anhang C Pkt. 22 und Anhang C Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
+(4) § 1 Abs. 6 Z 1 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214985","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
