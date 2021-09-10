@@ -104,12 +104,13 @@ zu messen.
 § 7. Für registerpflichtige Personen, die in den Jahren 2015 oder 2016 Jahresfrachten prioritärer Stoffe nach der EmRegV-OW durch Einzelmessungen ermittelt und ins EMREG-OW gemeldet haben, sind bis zum Berichtsjahr 2022 die Frachten jener Stoffe zu berechnen und zu melden, die zuletzt als Stoffe der Kategorie B nach der EmRegV-OW zu messen waren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40215099","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40237916","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
 (2) Anlage C in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) § 5 Abs. 5, § 6 Abs. 4 bis 6, Anlage B in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage F außer Kraft.
+(4) Anlage C in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196196","since":"2018-01-01"} -->
@@ -384,7 +385,7 @@ Wasserwirtschaftliche Bewegungsdaten:
 - 2) Summe aus Acenaphthen, Acenaphthylen, Anthracen, Benzo[a]anthracen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[g,h,i]perylen, Benzo[k]fluoranthen, Chrysen, Dibenzo[a,h]anthracen, Fluoranthen, Fluoren, Indeno[1,2,3-cd]pyren, Naphthalin, Phenanthren, Pyren; nicht alle Einzelsubstanzen sind als PS eingestuft
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40200959","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40237917","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 **Anlage C**
 **Zuordnung der prioritären Stoffe zu (Ab)Wasserherkunftsbereichen gemäß AAEV in Kombination mit Kategorien von Tätigkeiten entsprechend Anhang 1 der IE-RL 2010/75/EU**
@@ -395,7 +396,7 @@ Wasserwirtschaftliche Bewegungsdaten:
 | 3.1 | Abwasser aus Gerbereien, Lederfabriken und Pelzzurichtereien | 6.3 | Gerben von Häuten oder Fellen mit einer Verarbeitungskapazität von mehr als 12 t Fertigerzeugnissen pro Tag | Blei, Cypermethrin, Naphthalin, Nickel, Quecksilber, Tributylzinnverbindungen |
 | 3.2 | Abwasser aus Textilveredelungs- und -behandlungsbetrieben | 6.2 | Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder Färben von Textilfasern oder Textilien mit einer Verarbeitungskapazität von über 10 t pro Tag | Blei, DEHP, Naphthalin, Nickel, Nonylphenole, Octylphenole |
 | 4.1 | Abwasser aus Kühlsystemen und Dampferzeugern | 1.1 | Verbrennung von Brennstoffen in Anlagen mit einer Feuerungswärmeleistung von 50 MW oder mehr | Benzol, Dioxine und dioxinähnliche Verbindungen, Naphthalin, Nickel, Nonylphenole, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
-| 4.2 | Abwasser aus der Reinigung von Verbrennungsgas | 1.1 | Verbrennung von Brennstoffen in Anlagen mit einer Feuerungswärmeleistung von 50 MW oder mehr | Benzol, Dioxine und dioxinähnliche Verbindungen, Naphthalin, Nickel, Nonylphenole, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
+| 4.2 | Abwasser aus der Behandlung von Verbrennungsgas | 1.1 | Verbrennung von Brennstoffen in Anlagen mit einer Feuerungswärmeleistung von 50 MW oder mehr | Benzol, Dioxine und dioxinähnliche Verbindungen, Naphthalin, Nickel, Nonylphenole, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
 | 5.1 5.2.b) 5.5 5.6 | 5.1. Beseitigung oder Verwertung von gefährlichen Abfällen mit einer Kapazität von über 10 t pro Tag im Rahmen einer oder mehrerer der folgenden Tätigkeiten: a) biologische Behandlung; b) physikalisch-chemische Behandlung; c) Vermengung oder Vermischung vor der Durchführung einer der anderen in den Nummern 5.1 und 5.2 genannten Tätigkeiten; d) Rekonditionierung vor der Durchführung einer der anderen in den Nummern 5.1 und 5.2 genannten Tätigkeiten; e) Rückgewinnung/ Regenerierung von Lösungsmitteln; f) Verwertung/Rück-gewinnung von anderen anorganischen Stoffen als Metallen und Metallverbindungen; g) Regenerierung von Säuren oder Basen; h) Wiedergewinnung von Bestandteilen, die der Bekämpfung von Verunreinigungen dienen; i) Wiedergewinnung von Katalysatorenbestandteilen; j) Wiederaufbereitung von Öl oder andere Wiederverwend-ungsmöglichkeiten von Öl; k) Oberflächenaufbringung 5.2. Beseitigung oder Verwertung von Abfällen in Abfallverbrennungsanlagen oder in Abfall-mitverbrennungsanlagen b) für gefährliche Abfälle mit einer Kapazität von über 10 t pro Tag 5.5. Zeitweilige Lagerung von gefährlichen Abfällen, die nicht unter Nummer 5.4 fallen, bis zur Durchführung einer der in den Nummern 5.1, 5.2, 5.4 und 5.6 aufgeführten Tätigkeiten mit einer Gesamtkapazität von über 50 t, mit Ausnahme der zeitweiligen Lagerung bis zur Sammlung – auf dem Gelände, auf dem die Abfälle erzeugt worden sind. 5.6. Unterirdische Lagerung gefährlicher Abfälle mit einer Gesamtkapazität von über 50 t. | Alachlor, Anthracen, Atrazin, Benzol, Blei, Bromierte Diphenylether, C10-C13-Chloralkane, Cybutryn, Cypermethrin, DEHP, Dichlormethan, Dioxine und dioxinähnliche Verbindungen, Diuron, Fluoranthen, Heptachlor und Heptachlorepoxid, Hexabromcyclododecan (HBCDD), Hexachlorbenzol, Isoproturon, Naphthalin, Nickel, Nonylphenole, Octylphenole, PAK-16, Pentachlorbenzol, Pentachlorphenol, PFOS, Simazin, Terbutryn, Trichlorbenzole, Trichlormethan |
 | 5.2 5.2.a) | 5.2. Beseitigung oder Verwertung von Abfällen in Abfallverbrennungsanlagen oder in Abfall-mitverbrennungsanlagen a) für nicht gefährliche Abfälle mit einer Kapazität von über 3 t pro Stunde. | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Fluoranthen, Nickel, PAK-16, Quecksilber |
 | 5.1 | Abwasser aus Schlachtbetrieben und fleischverarbeitenden Betrieben | 6.4.a) | Betrieb von Schlachthäusern mit einer Produktionskapazität von mehr als 50 t Schlachtkörper pro Tag | Blei, Nickel, Nonylphenole, PAK-16, Quecksilber |
