@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Erdölverarbeitung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40208865","since":"2018-11-06","amended_by":"BGBl. II Nr. 275/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40237902","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Die in Anlage A, Tabelle 1, Spalte I und Tabelle 2 festgelegten Emissionsbegrenzungen sind bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser in ein Fließgewässer vorzuschreiben, wenn der einleitende Betrieb oder die Anlage einer oder mehreren der folgenden Tätigkeiten dient:
 - 1. Lagern von Erdöl oder dessen Fraktionen für die Verarbeitung gemäß Z 2;
@@ -30,7 +30,7 @@ language_status: "official"
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser aus einer Anlage oder einem Betrieb gemäß Abs. 1 in eine öffentliche Kanalisation sind die in Anlage A, Tabelle 1, Spalte II festgelegten Emissionsbegrenzungen vorzuschreiben.
 (3) Abs. 1 und 2 gelten nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
-- 2. Abwasser aus der Reinigung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV) ausgenommen solchem gemäß Abs. 1 Z 6;
+- 2. Abwasser aus der Behandlung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV) ausgenommen solchem gemäß Abs. 1 Z 6;
 - 3. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 4. Abwasser aus der Herstellung von Kohlenwasserstoffen und organischen Lösemitteln (§ 4 Abs. 2 Z 6.3.1 AAEV);
 - 5. Abwasser oder Niederschlagswasser aus der Lagerung von Erdöl oder dessen Fraktionen sowie von Produkten gemäß Abs. 1 außerhalb von Betrieben oder Anlagen zur Erdölverarbeitung;
@@ -94,7 +94,7 @@ Anm. 1: Z 2 erster Satz der Novelle BGBl. II Nr. 275/2018 lautet: „In § 3 Abs
 (6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214757","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237903","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sieben Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
@@ -102,7 +102,8 @@ Anm. 1: Z 2 erster Satz der Novelle BGBl. II Nr. 275/2018 lautet: „In § 3 Abs
 (4) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 275/2018 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU in Bezug auf das Raffinieren von Mineralöl und Gas (ABl. L 307 vom 28.10.2014, S. 38) den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 28. 10. 2018 den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
-(3) § 2, § 4 Abs. 6, Anlage A Fußnoten e) und h) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(5) § 2, § 4 Abs. 6, Anlage A Fußnoten e) und h) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(6) § 1 Abs. 3 und § 5 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 389/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40208872","since":"2018-11-06","amended_by":"BGBl. II Nr. 275/2018"} -->

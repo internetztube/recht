@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von Kohlenwasserstoffen und organischen Grundchemikalien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12143239","since":"2000-01-12"} -->
+<!-- {"label":"§ 1","id":"NOR40237910","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben.
 (2) Abs. 1 gilt für Abwasser, Mischwasser oder Niederschlagswasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
@@ -42,7 +42,7 @@ Fraktionen für die Herstellungsprozesse der Z 2 bis 6;
   - – das Verbrennungsgas mit Abluft derart vermischt anfällt, daß die Beschaffenheit des Gemisches mehr als geringfügig von der Beschaffenheit des Verbrennungsgases abweicht.
 (3) Abs. 1 gilt nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
-- 2. Abwasser aus der Reinigung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV) ausgenommen solchem gemäß Abs. 2 Z 10,
+- 2. Abwasser aus der Behandlung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV) ausgenommen solchem gemäß Abs. 2 Z 10,
 - 3. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
 - 4. Abwasser aus der Herstellung von
   - a) Kunstharzen,
@@ -108,11 +108,12 @@ Toxizität (Nr. 2), Blei (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9), Quecksilber (N
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40215014","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237911","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt. 19 und Pkt. 25, Anlage A Fußnote b), f), h) bis n) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(4) § 1 Abs. 3 Z 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40215015","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->

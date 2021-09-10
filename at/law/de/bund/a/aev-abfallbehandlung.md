@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Abfallbehandlung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12143339","since":"2000-01-12"} -->
+<!-- {"label":"§ 1","id":"NOR40237900","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Abfall: Bewegliche Sache gemäß § 2 Abfallwirtschaftsgesetz (AWG, BGBl. Nr. 325/1990).
@@ -40,7 +40,7 @@ unter Einsatz von biologischen Verfahren;
 - 3. Reinigen der für die Tätigkeiten der Z 1 und 2 erforderlichen Anlagen einschließlich des Innenreinigens der Transportbehälter für die Anlieferung der zu behandelnden Abfälle.
 (6) Die Abs. 2 und 3 gelten nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
-- 2. Abwasser aus der Reinigung von Verbrennungsgas der Abfallverbrennung (§ 4 Abs. 2 Z 4.2 AAEV),
+- 2. Abwasser aus der Behandlung von Verbrennungsgas der Abfallverbrennung (§ 4 Abs. 2 Z 4.2 AAEV),
 - 3. Abwasser aus Laboratorien (§ 4 Abs. 2 Z 4.3 AAEV),
 - 4. Abwasser aus der Wasseraufbereitung sowie aus der Behandlung von bei der Wasseraufbereitung anfallenden festen oder flüssigen Rückständen (§ 4 Abs. 2 Z 4.4 AAEV),
 - 5. Abwasser aus der Aufarbeitung verbrauchter fotografischer Bäder (§ 4 Abs. 2 Z 7 AAEV),
@@ -97,11 +97,12 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214721","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237901","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 oder 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A oder B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt, 36, Anlage A Fußnoten a), f), g), h), Anlage B Pkt. 2.4, Anlage B Pkt. 36, Anlage B Fußnoten a) und f) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
+(4) § 1 Abs. 6 Z 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214722","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
