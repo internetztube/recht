@@ -152,7 +152,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (3) Die Haftung des Auftraggebers erstreckt sich auf den Arbeitnehmer jedes weiteren Auftragnehmers, wenn die Auftragserteilung als Rechtsgeschäft anzusehen ist, das darauf abzielt, die Haftung zu umgehen (Umgehungsgeschäft), und der Auftraggeber dies wusste oder auf Grund offensichtlicher Hinweise ernsthaft für möglich halten musste und sich damit abfand.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40223779","since":"2021-01-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40237301","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **3. Abschnitt**
 **Behörden**
@@ -160,7 +160,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 § 11. (1) Folgende Behörden und Stellen sind im Rahmen der Vollziehung des LSD-BG tätig:
 - 1. das Amt für Betrugsbekämpfung mit Sachverhaltsermittlungen in Bezug auf Arbeitnehmer mit gewöhnlichem Arbeitsort außerhalb Österreichs, die nicht dem ASVG unterliegen;
 - 2. die Österreichische Gesundheitskasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) mit der Wahrnehmung der nach § 13 übertragenen Aufgaben, insbesondere der Lohnkontrolle in Bezug auf Arbeitnehmer, die nicht dem ASVG unterliegen;
-- 3. die Österreichische Gesundheitskasse mit der Wahrnehmung der nach § 14 übertragenen Aufgaben in Bezug:
+- 3. die Träger der Krankenversicherung mit der Wahrnehmung der nach § 14 übertragenen Aufgaben in Bezug:
   - a) auf Arbeitnehmer, die dem ASVG unterliegen,
   - b) auf Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, die nicht dem ASVG unterliegen, sowie
   - c) auf dem ASVG unterliegende Heimarbeiter im Sinne des Heimarbeitsgesetzes;
@@ -314,12 +314,12 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 - 9. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40223781","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40237306","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Information der Behörden**
-§ 20. (1) Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3, 5 und 6 an die Österreichische Gesundheitskasse und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
+§ 20. (1) Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3, 5 und 6 an den zuständigen Träger der Krankenversicherung und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
 (2) Die Zentrale Koordinationsstelle hat die Meldung einer Überlassung nach § 19 Abs. 4 an:
-- 1. den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG),
+- 1. den zuständigen Krankenversicherungsträger,
 - 2. die Bauarbeiter-Urlaubs- und Abfertigungskasse, und
 - 3. den Bundesminister für Arbeit, Soziales und Konsumentenschutz
 elektronisch zu übermitteln.
@@ -457,12 +457,12 @@ rechtskräftig bestraft wurde oder ihm eine solche Bestrafung zuzurechnen ist. E
 (5) § 18 AÜG oder vergleichbare österreichische Rechtsvorschriften bleiben unberührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40223782","since":"2021-01-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40237314","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Parteistellung in Verwaltungs(straf)verfahren**
 § 32. (1) Parteistellung in Verwaltungs(straf)verfahren hat:
 - 1. nach den §§ 26, 27 Abs. 1, 2 oder 3, 28 das Amt für Betrugsbekämpfung, in den Fällen des § 29 Abs. 1 in Verbindung mit § 13 das Kompetenzzentrum LSDB,
-- 2. nach den § 29 Abs. 1 in Verbindung mit § 14 und in den Fällen des § 27 Abs. 1 zweiter Satz und § 27 Abs. 4 die Österreichische Gesundheitskasse,
+- 2. nach den § 29 Abs. 1 in Verbindung mit § 14 und in den Fällen des § 27 Abs. 1 zweiter Satz und § 27 Abs. 4 der zuständige Träger der Krankenversicherung,
 - 3. nach den §§ 26, 27 Abs. 1 zweiter Satz, § 27 Abs. 2 und 27 Abs. 3, 28 und 29 Abs. 1 in Verbindung mit § 15 die Bauarbeiter-Urlaubs- und Abfertigungskasse,
 auch wenn die Anzeige nicht durch die in den Z 1 bis 3 genannten Einrichtungen erfolgt. Diese können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
 (2) In Verwaltungs(straf)verfahren nach § 31 Abs. 1 und 4 haben das Kompetenzzentrum LSDB, das Amt für Betrugsbekämpfung und die Bauarbeiter-Urlaubs- und Abfertigungskasse im Baubereich (Abschnitt I oder § 33d des BUAG) Parteistellung; diese können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
@@ -831,7 +831,7 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40224130","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 72","id":"NOR40237318","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
@@ -843,3 +843,4 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 (7) § 11 Abs. 1 Z 1 und 6, Abs. 2 und 4, § 12 Abs. 1 und 2 samt Überschrift, § 13 Abs. 2 Z 1 und 2, Abs. 4, § 16 Abs. 1, § 17 Abs. 1 Z 4, § 22 Abs. 1a, § 32 Abs. 1 Z 1 und Abs. 2, § 33, § 34 Abs. 1 bis 3, § 35 Abs. 4, § 41 Abs. 2 und § 69, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Jänner 2021 in Kraft.
 (8) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
 (9) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft.
+(10) Die §§ 1 Abs. 2, 3, 5 bis 9, 2 Abs. 2, 3 und 4, 3 Abs. 5 und 7, 12 Abs. 1 Z 3 bis 6, 14 samt Überschrift, 15 Abs. 2, 19, 21, 22, 24 Abs. 1 erster Satz, 25a, 26 bis 28 samt Überschriften, 29 Abs. 1, 33, 34 samt Überschrift, 35 Abs. 2 und 4 und die Überschrift zu § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit 1. September 2021 in Kraft und sind auf Entsendungen und Überlassungen anzuwenden, die nach dem 31. August 2021 begonnen haben. Die §§ 2 Abs. 3 und 35 Abs. 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 174/2021 treten mit Ablauf des 31. August 2021 außer Kraft und sind auf Sachverhalte anzuwenden, die sich vor dem 1. September 2021 ereignet haben. Die §§ 2 Abs. 3 und 3 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 gelten nicht für Arbeitnehmer im Sinne des § 1 Abs. 9. Die §§ 11 Abs. 1 Z 3, 20 Abs. 1 und 2 Z 1, 32 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Die §§ 26 bis 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2021 sind auf alle zum Zeitpunkt des Inkrafttretens dieser Bestimmungen anhängigen Verfahren einschließlich von Verfahren vor dem Verwaltungsgerichtshof und Verfassungsgerichtshof anzuwenden.
