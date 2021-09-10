@@ -610,12 +610,12 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinier
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161817","since":"1999-08-20"} -->
+<!-- {"label":"Art. 4","id":"NOR40237233","since":"2021-09-10"} -->
 
-**Artikel IV**
-**Umsetzung**
-**(Anm.: aus BGBl. I Nr. 185/1999, zu BGBl. Nr. 140/1979)**
-Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
+**Artikel 4**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 175/2021, zu den §§ 7c, 7d, 8, 9, 9a, 13a, 28a und 41a, BGBl. Nr. 140/1979)**
+Mit Artikel 2 und 3 dieses Bundesgesetzes werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160238","since":"1986-01-01"} -->

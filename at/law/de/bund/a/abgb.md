@@ -8422,6 +8422,14 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 3. Sofern die Beteiligten nichts anderes vereinbaren, hat die Kosten der Schlichtung, des gerichtlichen Vergleichs oder der Mediation zunächst der Nachbar zu tragen, der die gütliche Einigung angestrebt hat. Wenn keine gütliche Einigung erzielt werden kann, sind diese Kosten im Rechtsstreit wie vorprozessuale Kosten zu behandeln.
 - 4. Der Kläger hat der Klage eine Bestätigung der Schlichtungsstelle, des Gerichts oder des Mediators darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40237223","since":"2021-09-10"} -->
+
+**Artikel 4**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 175/2021, zu den §§ 932, 933, 933b und 1503, JGS Nr. 946/1811)**
+Mit Artikel 2 und 3 dieses Bundesgesetzes werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
+
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR40052795","since":"2005-01-01"} -->
 
