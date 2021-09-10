@@ -31,12 +31,13 @@ language_status: "official"
 (4) Einem Kartell im Sinn des Abs. 1 stehen Empfehlungen zur Einhaltung bestimmter Preise, Preisgrenzen, Kalkulationsrichtlinien, Handelsspannen oder Rabatte gleich, durch die eine Beschränkung des Wettbewerbs bezweckt oder bewirkt wird (Empfehlungskartelle). Ausgenommen sind Empfehlungen, in denen ausdrücklich auf ihre Unverbindlichkeit hingewiesen wird und zu deren Durchsetzung wirtschaftlicher oder gesellschaftlicher Druck weder ausgeübt werden soll noch ausgeübt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192497","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40236029","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Ausnahmen**
 § 2. (1) Vom Verbot nach § 1 sind Kartelle ausgenommen, die unter angemessener Beteiligung der Verbraucher an dem entstehenden Gewinn zur Verbesserung der Warenerzeugung oder -verteilung oder zur Förderung des technischen oder wirtschaftlichen Fortschritts beitragen, ohne dass den beteiligten Unternehmern
 - a) Beschränkungen auferlegt werden, die für die Verwirklichung dieser Ziele nicht unerlässlich sind, oder
 - b) Möglichkeiten eröffnet werden, für einen wesentlichen Teil der betreffenden Waren den Wettbewerb auszuschalten.
+Die Verbraucher sind auch dann angemessen beteiligt, wenn der Gewinn, der aus der Verbesserung der Warenerzeugung oder -verteilung oder der Förderung des technischen oder wirtschaftlichen Fortschritts entsteht, zu einer ökologisch nachhaltigen oder klimaneutralen Wirtschaft wesentlich beiträgt.
 (2) Jedenfalls vom Verbot nach § 1 ausgenommen sind die folgenden Kartelle:
 - 1. Kartelle, an denen Unternehmer beteiligt sind, die zueinander im Wettbewerb stehen und gemeinsam am relevanten Markt einen Anteil von nicht mehr als 10 % haben, oder Kartelle, an denen Unternehmer beteiligt sind, die nicht miteinander im Wettbewerb stehen und die jeweils am relevanten Markt einen Anteil von nicht mehr als 15 % haben, sofern sie in beiden Fällen weder die Festsetzung der Verkaufspreise, die Einschränkung der Erzeugung oder des Absatzes noch die Aufteilung der Märkte bezwecken (Bagatellkartelle);
 - 2. Vereinbarungen über die Bindung des Letztverkäufers im Handel mit Büchern, Kunstdrucken, Musikalien, Zeitschriften und Zeitungen an den vom Verleger festgesetzten Verkaufspreis, sowie Vereinbarungen zwischen Zeitungs- und Zeitschriftenverlagen einerseits und Unternehmen, die Zeitschriften oder Zeitungen mit Remissionsrecht beziehen und mit einem solchen an Letztverkäufer verkaufen (Pressegrossisten), andererseits, soweit diese Vereinbarungen für den flächendeckenden und diskriminierungsfreien Vertrieb von Zeitungs- und Zeitschriftensortimenten im stationären Einzelhandel erforderlich sind;
@@ -55,14 +56,14 @@ sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. 
 (2) Soweit eine Verordnung nach Abs. 1 besondere Bestimmungen für Kreditinstitute, Unternehmen der Vertragsversicherung oder Pensionskassen enthält, ist sie auch im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146401","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40236030","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **2. Abschnitt**
 **Marktbeherrschung**
 **Begriffsbestimmung**
 § 4. (1) Marktbeherrschend im Sinn dieses Bundesgesetzes ist ein Unternehmer, der als Anbieter oder Nachfrager
 - 1. keinem oder nur unwesentlichem Wettbewerb ausgesetzt ist oder
-- 2. eine im Verhältnis zu den anderen Wettbewerbern überragende Marktstellung hat; dabei sind insbesondere die Finanzkraft, die Beziehungen zu anderen Unternehmern, die Zugangsmöglichkeiten zu den Beschaffungs- und Absatzmärkten sowie die Umstände zu berücksichtigen, die den Marktzutritt für andere Unternehmer beschränken.
+- 2. eine im Verhältnis zu den anderen Wettbewerbern überragende Marktstellung hat; dabei sind insbesondere die Finanzkraft, die Beziehungen zu anderen Unternehmern, die Zugangsmöglichkeiten zu den Beschaffungs- und Absatzmärkten, die Bedeutung seiner Vermittlungsleistungen für den Zugang anderer Unternehmer zu Beschaffungs- und Absatzmärkten, der Zugang zu wettbewerblich relevanten Daten, der aus Netzwerkeffekten gezogene Nutzen sowie die Umstände zu berücksichtigen, die den Marktzutritt für andere Unternehmer beschränken.
 (1a) Zwei oder mehr Unternehmer sind marktbeherrschend, wenn zwischen ihnen ein wesentlicher Wettbewerb nicht besteht und sie in ihrer Gesamtheit die Voraussetzungen des Abs. 1 erfüllen.
 (2) Wenn ein Unternehmer als Anbieter oder Nachfrager am relevanten Markt
 - 1. einen Anteil von mindestens 30% hat oder
@@ -72,7 +73,13 @@ sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. 
 - 1. einen Anteil von mindestens 50 % hat und aus drei oder weniger Unternehmern besteht oder
 - 2. einen Anteil von mindestens zwei Dritteln hat und aus fünf oder weniger Unternehmern besteht,
 dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen nach Abs. 1a nicht bestehen.
-(3) Als marktbeherrschend gilt auch ein Unternehmer, der eine im Verhältnis zu seinen Abnehmern oder Lieferanten überragende Marktstellung hat; eine solche liegt insbesondere vor, wenn diese zur Vermeidung schwerwiegender betriebswirtschaftlicher Nachteile auf die Aufrechterhaltung der Geschäftsbeziehung angewiesen sind.
+(Anm.: Abs, 3 aufgehoben durch BGBl. I Nr. 176/2021)
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40236053","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Relative Marktmacht**
+§ 4a. Als marktbeherrschend gilt auch ein Unternehmer, der eine im Verhältnis zu seinen Abnehmern oder Lieferanten überragende Marktstellung hat; eine solche liegt insbesondere vor, wenn diese zur Vermeidung schwerwiegender betriebswirtschaftlicher Nachteile auf die Aufrechterhaltung der Geschäftsbeziehung angewiesen sind. Ein Unternehmer, der als Vermittler auf einem mehrseitigen digitalen Markt tätig ist, gilt auch als marktbeherrschend, wenn die Nachfrager seiner Vermittlungsleistungen auf die Begründung einer Geschäftsbeziehung zur Vermeidung schwerwiegender betriebswirtschaftlicher Nachteile angewiesen sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40146402","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -125,12 +132,12 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (3) Ein Zusammenschluss ist ein Medienzusammenschluss auch dann, wenn nur eines der beteiligten Unternehmen zu den im Abs. 1 Z 1 bis 3 aufgezählten Unternehmen gehört und an mindestens einem weiteren am Zusammenschluss beteiligten Unternehmen ein oder mehrere Medienunternehmen, Mediendienste oder Medienhilfsunternehmen mittelbar oder unmittelbar insgesamt zu mindestens 25% beteiligt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40192498","since":"2017-11-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40236031","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Anmeldebedürftige Zusammenschlüsse**
 § 9. (1) Zusammenschlüsse bedürfen der Anmeldung bei der Bundeswettbewerbsbehörde, wenn die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss die folgenden Umsatzerlöse erzielten:
 - 1. weltweit insgesamt mehr als 300 Millionen Euro,
-- 2. im Inland insgesamt mehr als 30 Millionen Euro und
+- 2. im Inland insgesamt mehr als 30 Millionen Euro, davon mindestens zwei Unternehmen jeweils mehr als eine Million Euro, und
 - 3. mindestens zwei Unternehmen weltweit jeweils mehr als fünf Millionen Euro.
 (2) Ausgenommen von Abs. 1 sind Zusammenschlüsse, wenn die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss die folgenden Umsatzerlöse erzielten:
 - 1. nur eines der beteiligten Unternehmen im Inland mehr als fünf Millionen Euro und
@@ -143,11 +150,11 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 4. das zu erwerbende Unternehmen in erheblichem Umfang im Inland tätig ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40065795","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40236032","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Anmeldung**
-§ 10. (1) Zur Anmeldung ist jeder am Zusammenschluss beteiligte Unternehmer berechtigt. Die Anmeldung ist mit den Beilagen in vier Gleichschriften einzubringen; sie hat zu enthalten:
-- 1. genaue und erschöpfende Angaben zu den Umständen, durch die eine marktbeherrschende Stellung entstehen oder verstärkt werden kann, vor allem
+§ 10. (1) Zur Anmeldung ist jeder am Zusammenschluss beteiligte Unternehmer berechtigt. Sofern die Anmeldung nicht elektronisch eingebracht wird, ist sie mit den Beilagen in vier Gleichschriften einzubringen. Die Anmeldung hat zu enthalten:
+- 1. genaue und erschöpfende Angaben zu den Umständen, durch die eine marktbeherrschende Stellung entsteht oder verstärkt werden kann oder sonst wirksamer Wettbewerb erheblich behindert werden kann, vor allem
   - a) zur Unternehmensstruktur, und zwar insbesondere für jedes beteiligte Unternehmen die Angabe
     - – der Eigentumsverhältnisse einschließlich von Unternehmensverbindungen im Sinn des § 7,
     - – der im letzten Geschäftsjahr vor dem Zusammenschluss erzielten Umsätze (Menge und Erlöse) getrennt nach bestimmten Waren und Dienstleistungen im Sinn des § 23,
@@ -156,7 +163,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 2. wenn es sich um einen Medienzusammenschluss handelt, auch genaue und erschöpfende Angaben zu den Umständen, durch die die Medienvielfalt überdies beeinträchtigt werden kann.
 (2) Der Bundesminister für Justiz kann im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit durch Verordnung nähere Bestimmungen über Form und Inhalt von Anmeldungen erlassen.
 (3) Unverzüglich nach dem Einlangen der Anmeldung hat die Bundeswettbewerbsbehörde
-- 1. die Anmeldung und ihre Beilagen in zwei Gleichschriften an den Bundeskartellanwalt weiterzuleiten;
+- 1. die Anmeldung und ihre Beilagen an den Bundeskartellanwalt weiterzuleiten;
 - 2. die Anmeldung öffentlich bekanntzumachen. Die Bekanntmachung hat den Namen der Beteiligten und in kurzer Form die Art des Zusammenschlusses, die betroffenen Geschäftszweige sowie alle sonstigen für die rechtmäßige Durchführung des Zusammenschlusses maßgeblichen Umstände anzugeben. Ebenso ist jede Änderung der Anmeldung, die bekannt zu machende Tatsachen betrifft, bekannt zu machen.
 (4) Jeder Unternehmer, dessen rechtliche oder wirtschaftliche Interessen durch den Zusammenschluss berührt werden, kann binnen 14 Tagen ab der Bekanntmachung nach Abs. 3 gegenüber der Bundeswettbewerbsbehörde und dem Bundeskartellanwalt eine schriftliche Äußerung abgeben; darauf ist in der Bekanntmachung hinzuweisen. Der Einschreiter hat kein Recht auf eine bestimmte Behandlung der Äußerung. Die Amtspartei (§ 40), bei der eine solche Äußerung einlangt, hat die andere Amtspartei hievon unverzüglich zu verständigen.
 
@@ -171,16 +178,20 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (4) Vor Ablauf der Frist können die Amtsparteien gegenüber dem Anmelder auf die Stellung eines Prüfungsantrags verzichten. Haben sie auf die Stellung eines Prüfungsantrags zwar nicht verzichtet, innerhalb der Antragsfrist aber keinen Prüfungsantrag gestellt, dann haben sie dies dem Anmelder unverzüglich mitzuteilen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40065797","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40236033","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Prüfung**
 § 12. (1) Wenn die Prüfung des Zusammenschlusses beantragt worden ist, hat das Kartellgericht
 - 1. den Antrag zurückzuweisen, wenn kein anmeldebedürftiger Zusammenschluss vorliegt;
-- 2. den Zusammenschluss zu untersagen, wenn zu erwarten ist, dass durch den Zusammenschluss eine marktbeherrschende Stellung (§ 4) entsteht oder verstärkt wird; oder, wenn dies nicht der Fall ist,
+- 2. den Zusammenschluss zu untersagen, wenn zu erwarten ist, dass
+  - a. durch den Zusammenschluss eine marktbeherrschende Stellung (§ 4) entsteht oder verstärkt wird oder
+  - b. wirksamer Wettbewerb sonst erheblich behindert wird;
+oder, wenn dies nicht der Fall ist,
 - 3. auszusprechen, dass der Zusammenschluss nicht untersagt wird.
 (2) Trotz Vorliegens der Untersagungsvoraussetzungen nach Abs. 1 hat das Kartellgericht auszusprechen, dass der Zusammenschluss nicht untersagt wird, wenn
-- 1. zu erwarten ist, dass durch den Zusammenschluss auch Verbesserungen der Wettbewerbsbedingungen eintreten, die die Nachteile der Marktbeherrschung überwiegen, oder
-- 2. der Zusammenschluss zur Erhaltung oder Verbesserung der internationalen Wettbewerbsfähigkeit der beteiligten Unternehmen notwendig und volkswirtschaftlich gerechtfertigt ist.
+- 1. zu erwarten ist, dass durch den Zusammenschluss auch Verbesserungen der Wettbewerbsbedingungen eintreten, die die Nachteile des Zusammenschlusses überwiegen,
+- 2. der Zusammenschluss zur Erhaltung oder Verbesserung der internationalen Wettbewerbsfähigkeit der beteiligten Unternehmen notwendig und volkswirtschaftlich gerechtfertigt ist, oder
+- 3. die volkswirtschaftlichen Vorteile die Nachteile des Zusammenschlusses erheblich überwiegen.
 (3) Wenn die Voraussetzungen sonst nicht gegeben sind, kann das Kartellgericht den Ausspruch, dass der Zusammenschluss nicht untersagt wird, mit entsprechenden Beschränkungen oder Auflagen verbinden. Wenn sich nach diesem Ausspruch die maßgeblichen Umstände ändern, kann das Kartellgericht auf Antrag eines am Zusammenschluss beteiligten Unternehmers erteilte Beschränkungen oder Auflagen ändern oder aufheben.
 
 ## § 13
@@ -296,51 +307,59 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 § 25. Rechtsvorschriften, die Preise, Preisgrenzen oder Kalkulationsrichtlinien festsetzen oder zu ihrer Festsetzung ermächtigen, werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40065811","since":"2006-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40236034","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **II. Hauptstück**
 **Rechtsdurchsetzung**
 **1. Abschnitt**
 **Abstellung von Zuwiderhandlungen und Feststellungen**
 **Abstellung**
-§ 26. Das Kartellgericht hat Zuwiderhandlungen gegen die im ersten Hauptstück enthaltenen Verbote wirksam abzustellen und den beteiligten Unternehmern und Unternehmervereinigungen die hiezu erforderlichen Aufträge zu erteilen; diese Aufträge dürfen mit Beziehung auf die Zuwiderhandlung nicht unverhältnismäßig sein. Eine Änderung der Unternehmensstruktur darf das Kartellgericht nur dann auftragen, wenn keine anderen gleich wirksamen Maßnahmen zur Verfügung stehen oder diese mit einer größeren Belastung für die beteiligten Unternehmer verbunden wären.
+§ 26. Das Kartellgericht hat Zuwiderhandlungen gegen die im ersten Hauptstück enthaltenen Verbote oder gegen Art. 101 oder 102 AEUV wirksam abzustellen und den beteiligten Unternehmern und Unternehmervereinigungen die hiezu erforderlichen Aufträge zu erteilen; diese Aufträge dürfen mit Beziehung auf die Zuwiderhandlung nicht unverhältnismäßig sein. Eine Änderung der Unternehmensstruktur darf das Kartellgericht nur dann auftragen, wenn keine anderen gleich wirksamen Maßnahmen zur Verfügung stehen oder diese mit einer größeren Belastung für die beteiligten Unternehmer verbunden wären.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40065812","since":"2006-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40236035","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Verpflichtungszusagen**
-§ 27. (1) Statt der in § 26 vorgesehenen Abstellung kann das Kartellgericht Verpflichtungszusagen der beteiligten Unternehmer und Unternehmervereinigungen für bindend erklären, wenn zu erwarten ist, dass diese Zusagen künftige Zuwiderhandlungen ausschließen. Durch diese Entscheidung wird das Verfahren beendet.
+§ 27. (1) Statt der in § 26 vorgesehenen Abstellung kann das Kartellgericht Verpflichtungszusagen der beteiligten Unternehmer und Unternehmervereinigungen für bindend erklären, wenn auch unter Berücksichtigung von Stellungnahmen der Marktteilnehmer zu erwarten ist, dass diese Zusagen künftige Zuwiderhandlungen ausschließen. Durch diese Entscheidung wird das Verfahren beendet.
 (2) Das Kartellgericht hat das Verfahren wieder aufzunehmen,
 - 1. wenn sich die tatsächlichen Verhältnisse in einem für die Entscheidung wesentlichen Punkt geändert haben,
 - 2. wenn die beteiligten Unternehmer oder Unternehmervereinigungen ihre Verpflichtungen nicht einhalten oder
 - 3. wenn die Entscheidung auf unvollständigen, unrichtigen oder irreführenden Angaben der beteiligten Unternehmer oder Unternehmervereinigungen beruht.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40146407","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40236036","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Feststellungen**
-§ 28. (1) Wenn die Zuwiderhandlung gegen ein im ersten Hauptstück enthaltenes Verbot bereits beendet ist, hat das Kartellgericht die Zuwiderhandlung festzustellen, soweit daran ein berechtigtes Interesse besteht.
+§ 28. (1) Wenn die Zuwiderhandlung gegen ein im ersten Hauptstück enthaltenes Verbot oder gegen Art. 101 oder 102 AEUV bereits beendet ist, hat das Kartellgericht die Zuwiderhandlung festzustellen, soweit daran ein berechtigtes Interesse besteht.
 (1a) Ein berechtigtes Interesse im Sinn des Abs. 1 liegt auch vor, wenn
 - 1. die Feststellung einer Zuwiderhandlung gegen einen Unternehmer oder eine Unternehmervereinigung begehrt wird, dem oder der die Bundeswettbewerbsbehörde Kronzeugenstatus zuerkannt hat, oder
 - 2. die Feststellung begehrt wird, um Schadenersatz wegen der Zuwiderhandlung geltend zu machen, es sei denn, dass das Kartellgericht gegen die Zuwiderhandlung bereits eine Abstellungsentscheidung erlassen, deswegen eine Geldbuße verhängt oder die Zuwiderhandlung festgestellt hat oder ein hierauf gerichtetes Verfahren anhängig ist.
 (2) Im Übrigen hat das Kartellgericht festzustellen, ob und inwieweit ein Sachverhalt diesem Bundesgesetz unterliegt.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40236054","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Feststellung einer marktbeherrschenden Stellung**
+§ 28a. Das Kartellgericht hat festzustellen, dass ein Unternehmer auf einem mehrseitigen digitalen Markt marktbeherrschend (§ 4) ist, soweit daran ein berechtigtes Interesse besteht. Wenn sich nach dieser Feststellung die maßgeblichen Umstände ändern, hat das Kartellgericht auf Antrag des betroffenen Unternehmers festzustellen, dass die Marktbeherrschung nicht mehr besteht.
+
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40146408","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40236037","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **2. Abschnitt**
 **Geldbußen**
 **Geldbußentatbestände**
-§ 29. Das Kartellgericht hat Geldbußen zu verhängen, und zwar
+§ 29. (1) Das Kartellgericht hat Geldbußen zu verhängen, und zwar
 - 1. bis zu einem Höchstbetrag von 10 % des im vorausgegangenen Geschäftsjahr erzielten Gesamtumsatzes gegen einen Unternehmer oder eine Unternehmervereinigung, der oder die vorsätzlich oder fahrlässig
   - a) dem Kartellverbot (§ 1), dem Missbrauchsverbot (§ 5), dem Verbot von Vergeltungsmaßnahmen (§ 6) oder dem Durchführungsverbot (§ 17) zuwiderhandelt,
   - b) einem Auftrag nach § 16 nicht nachkommt,
   - c) nach § 27 für verbindlich erklärte Verpflichtungszusagen nicht einhält oder
   - d) gegen Art. 101 oder Art. 102 AEUV verstößt;
 - 2. bis zu einem Höchstbetrag von 1 % des im vorausgegangenen Geschäftsjahr erzielten Gesamtumsatzes gegen einen Unternehmer oder eine Unternehmervereinigung, der oder die vorsätzlich oder fahrlässig
-  - a) einer Entscheidung des Kartellgerichts nach § 19 Abs. 3 nicht nachkommt;
-  - b) in der Anmeldung eines Zusammenschlusses nach § 9 unrichtige oder irreführende Angaben macht.
-(Anm.: lit. c aufgehoben durch BGBl. I Nr. 13/2013)
+  - a) einer Entscheidung des Kartellgerichts nach § 19 Abs. 3, einer gegen eine Zuwiderhandlung gegen Art. 101 oder Art. 102 AEUV gerichteten Abstellungsentscheidung nach § 26 oder einer solchen einstweiligen Verfügung nach § 48 nicht nachkommt;
+  - b) in der Anmeldung eines Zusammenschlusses nach § 9 unrichtige oder irreführende Angaben macht;
+  - c) die im Rahmen einer gegen eine Zuwiderhandlung gegen Art. 101 oder Art. 102 AEUV gerichteten Hausdurchsuchung (§ 12 WettbG) vorgesehenen Amtshandlungen der Bundeswettbewerbsbehörde nicht duldet oder ein von ihr dabei angebrachtes Siegel beschädigt oder ablöst.
+(2) Die Geldbuße richtet sich gegen Zuwiderhandlungen, die von Unternehmen begangen wurden. Ein Unternehmen ist jede eine wirtschaftliche Tätigkeit ausübende Einheit, unabhängig von ihrer Rechtsform und ihrer Finanzierung.
+(3) Die Geldbuße ist gegen Unternehmer zu verhängen, die die an der Zuwiderhandlung beteiligten Unternehmen im Zeitpunkt der Zuwiderhandlung betrieben haben, als rechtliche Nachfolger danach betreiben oder in wirtschaftlicher Kontinuität fortführen. Sie kann auch gegen Muttergesellschaften verhängt werden, die zu derselben wirtschaftlichen Einheit gehören wie ein an der Zuwiderhandlung beteiligtes Unternehmen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40192499","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
@@ -357,10 +376,14 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 4. den aus der Rechtsverletzung entstandenen Schaden ganz oder teilweise gutgemacht hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40065816","since":"2006-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40236038","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Unternehmervereinigungen**
-§ 31. Bei der Bemessung von Geldbußen nach § 29 Z 1 gegen eine Unternehmervereinigung, deren Zuwiderhandlung mit der Tätigkeit ihrer Mitglieder im Zusammenhang steht, ist die Summe der Gesamtumsätze derjenigen Mitglieder maßgeblich, die auf dem Markt tätig waren, auf dem sich die Zuwiderhandlung der Vereinigung auswirkte. Dies gilt jedoch nicht für Unternehmervereinigungen mit gesetzlicher Mitgliedschaft.
+§ 31. (1) Bei der Bemessung von Geldbußen nach § 29 Abs. 1 Z 1 gegen eine Unternehmervereinigung, deren Zuwiderhandlung mit der Tätigkeit ihrer Mitglieder im Zusammenhang steht, ist die Summe der Gesamtumsätze derjenigen Mitglieder maßgeblich, die auf dem Markt tätig waren, auf dem sich die Zuwiderhandlung der Vereinigung auswirkte. Die finanzielle Haftung eines einzelnen Unternehmers für eine Geldbuße der Unternehmervereinigung darf 10 % des im vorausgegangenen Geschäftsjahr erzielten Gesamtumsatzes dieses Unternehmers nicht übersteigen.
+(2) Wird gegen eine Unternehmervereinigung eine Geldbuße wegen einer Zuwiderhandlung gegen Art. 101 oder 102 AEUV (§ 29 Abs. 1 Z 1 lit. d) unter Berücksichtigung des Umsatzes ihrer Mitglieder verhängt, so ist die Unternehmervereinigung verpflichtet, von ihren Mitgliedern Beiträge zur Deckung der Geldbuße zu verlangen, sofern dies für deren vollständige Begleichung erforderlich ist.
+(3) Kann auf diese Weise die Geldbuße gegen eine Unternehmervereinigung nicht binnen einer vom Kartellgericht zu bestimmenden Frist vollständig eingebracht werden, so hat das Kartellgericht auf Antrag einer Amtspartei Unternehmer, deren Vertreter den Entscheidungsgremien der Unternehmervereinigung im Zeitpunkt der Zuwiderhandlung angehört haben, zur Zahlung des ausstehenden Teils der gegen die Unternehmervereinigung verhängten Geldbuße zu verpflichten.
+(4) Kann auch von den in Abs. 3 genannten Unternehmern die Geldbuße nicht vollständig eingebracht werden, so hat das Kartellgericht auf Antrag einer Amtspartei Mitglieder der Unternehmervereinigung, die auf dem Markt tätig waren, auf dem die Zuwiderhandlung stattgefunden hat, zur Zahlung des ausstehenden Teils der gegen die Unternehmervereinigung verhängten Geldbuße zu verpflichten.
+(5) Unternehmer, die darlegen, dass sie den die Zuwiderhandlung begründenden Beschluss der Unternehmervereinigung nicht umgesetzt haben und denen die Zuwiderhandlung entweder nicht bekannt war oder die sich aktiv vor Einleitung des wettbewerbsrechtlichen Verfahrens davon distanziert haben, können nach den Abs. 3 und 4 nicht verpflichtet werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40219945","since":"2020-01-01","amended_by":"BGBl. I Nr. 109/2019"} -->
@@ -370,33 +393,102 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (2) Von den Geldbußen sollen jährlich 1,5 Millionen Euro für Zwecke der Bundeswettbewerbsbehörde verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40192501","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40236039","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Verjährung**
-§ 33. Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde. Diese Frist wird unterbrochen, sobald mindestens einem an der Rechtsverletzung beteiligten Unternehmer oder einer beteiligten Unternehmervereinigung eine auf Ermittlung oder Verfolgung der Rechtsverletzung gerichtete Handlung der Bundeswettbewerbsbehörde bekannt gegeben wird. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre ab Beendigung der Rechtsverletzung. Die Dauer eines Verfahrens vor einem Gericht wird in die Frist nicht eingerechnet.
+§ 33. (1) Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde. Diese Frist wird unterbrochen, sobald mindestens einem an der Rechtsverletzung beteiligten Unternehmer oder einer beteiligten Unternehmervereinigung eine auf Ermittlung oder Verfolgung der Rechtsverletzung gerichtete Handlung der Bundeswettbewerbsbehörde bekannt gegeben wird. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre ab Beendigung der Rechtsverletzung. Die Dauer eines Verfahrens vor einem Gericht wird in die Frist nicht eingerechnet.
+(2) Die Verjährung der Rechtsverletzung wird überdies für die Dauer eines Verfahrens vor einer Wettbewerbsbehörde eines EUMitgliedstaats oder EWRVertragsstaats oder vor der Kommission wegen desselben nach Art. 101 oder 102 AEUV verbotenen Verhaltens gehemmt. Die Hemmung der Verjährungsfrist beginnt mit der Mitteilung der ersten förmlichen Ermittlungshandlung an mindestens einen Unternehmer, gegen den sich das Verfahren richtet, und endet mit der Entscheidung über die Abstellung oder Feststellung, die Annahme einer Verpflichtungszusage oder die Geldbuße oder mit dem Abschluss eines bei einer Rechtsmittelinstanz anhängigen Verfahrens. Sie gilt für alle Unternehmer oder Unternehmervereinigungen, die an der Rechtsverletzung beteiligt waren. Die Verjährungsfrist endet jedoch jedenfalls zehn Jahre ab Beendigung der Rechtsverletzung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40065819","since":"2006-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40236040","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **3. Abschnitt**
 **Exekution**
 **Exekution auf Grund kartellgerichtlicher Beschlüsse und Vergleiche**
 § 34. (1) Einstweilige Verfügungen des Kartellgerichts und rechtskräftige Beschlüsse des Kartellgerichts und des Kartellobergerichts sowie die vor ihnen geschlossenen Vergleiche sind Exekutionstitel.
 (2) Zum Antrag auf Bewilligung der Exekution auf Grund von Beschlüssen, mit denen die Zuwiderhandlung gegen ein Verbot nach den §§ 5 oder 6 abgestellt wird, ist neben dem Antragsteller im kartellgerichtlichen Verfahren auch der durch den Missbrauch einer marktbeherrschenden Stellung unmittelbar betroffene Unternehmer berechtigt.
-(3) Die Bewilligung und der Vollzug der Exekution ist auf Grund von kartellgerichtlichen Exekutionstiteln bei dem Bezirksgericht, in dessen Sprengel der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat (§§ 66, 75 JN), oder bei dem in den §§ 18 und 19 EO bezeichneten Exekutionsgericht zu beantragen.
+(3) Die Bewilligung und der Vollzug der Exekution ist auf Grund von kartellgerichtlichen Exekutionstiteln bei dem Bezirksgericht, in dessen Sprengel der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat (§§ 66, 75 JN), oder bei dem in den § 4 ff EO bezeichneten Exekutionsgericht zu beantragen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40192502","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40236041","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Zwangsgelder**
 § 35. (1) Das Kartellgericht hat gegen einen Unternehmer oder eine Unternehmervereinigung Zwangsgelder bis zu einem Höchstbetrag von 5% des im vorausgegangenen Geschäftsjahr erzielten durchschnittlichen Tagesumsatzes für jeden Tag des Verzugs von dem in seiner Entscheidung bestimmten Zeitpunkt an festzusetzen, um ihn beziehungsweise sie zu zwingen,
 - a) eine Abstellungsentscheidung nach § 26, einen Auftrag nach § 16 oder eine einstweilige Verfügung nach § 48 zu befolgen;
 - b) eine durch Entscheidung nach § 27 für bindend erklärte Verpflichtungszusage einzuhalten;
-- c) im Rahmen einer Hausdurchsuchung (§ 12 WettbG) den Zugang zu Beweismitteln, die in elektronischer Form in den zu durchsuchenden Räumlichkeiten abgerufen werden können, zu ermöglichen.
-(2) Ist der Unternehmer oder die Unternehmervereinigung der Verpflichtung nachgekommen, zu deren Durchsetzung das Zwangsgeld festgesetzt worden war, so kann das Kartellgericht die endgültige Höhe des Zwangsgelds auf einen Betrag festsetzen, der unter dem Betrag liegt, der sich aus der ursprünglichen Entscheidung ergeben würde.
+- c) im Rahmen einer Hausdurchsuchung (§ 12 WettbG) den Zugang zu Beweismitteln, die in elektronischer Form in den zu durchsuchenden Räumlichkeiten abgerufen werden können, zu ermöglichen;
+- d) die im Rahmen einer Hausdurchsuchung (§ 12 WettbG) vorzunehmenden Amtshandlungen der Bundeswettbewerbsbehörde zu dulden.
+(2) Ist der Unternehmer oder die Unternehmervereinigung der Verpflichtung nachgekommen, zu deren Durchsetzung das Zwangsgeld festgesetzt worden war, so kann das Kartellgericht die endgültige Höhe des Zwangsgelds auf einen Betrag festsetzen, der unter dem Betrag liegt, der sich aus der ursprünglichen Entscheidung ergeben würde. Die Höhe eines Zwangsgelds kann nicht mehr endgültig festgesetzt werden, wenn fünf Jahre vergangen sind, nachdem der Unternehmer oder die Unternehmervereinigung der Verpflichtung nachkam.
+(3) Auf die Einbringung von Zwangsgeldern ist § 32 Abs. 1 anzuwenden.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40236055","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**3a. Abschnitt**
+**Zustellung und Einbringung von Geldbußen und Zwangsgeldern innerhalb der EU und des EWR**
+**Anwendungsbereich dieses Abschnitts**
+§ 35a. (1) Dieser Abschnitt gilt für Ersuchen einer nationalen Wettbewerbsbehörde eines EUMitgliedstaats oder EWRVertragsstaats an eine nationale Wettbewerbsbehörde in einem anderen solchen Staat oder an eine andere nach dem Recht des ersuchten Staates für die Durchsetzung zuständige öffentliche Stelle auf
+- 1. Zustellung
+  - a) eines Schriftstückes, in dem dem Empfänger von einer Wettbewerbsbehörde eine Zuwiderhandlung gegen Art. 101 oder 102 AEUV zur Last gelegt wird, oder einer Entscheidung über eine solche Zuwiderhandlung,
+  - b) einer Entscheidung, die in einem auf die Durchsetzung der Art. 101 oder 102 AEUV gerichteten Verfahren einer Wettbewerbsbehörde ergeht, sowie
+  - c) eines sonstigen Schriftstücks, das Gegenstand eines auf die Durchsetzung der Art. 101 oder 102 AEUV gerichteten Verfahrens einer Wettbewerbsbehörde ist;
+- 2. Einbringung einer Geldbuße oder eines Zwangsgelds gegen Unternehmer oder Unternehmervereinigungen wegen einer Zuwiderhandlung gegen
+  - a) Art. 101 oder 102 AEUV,
+  - b) die Verpflichtung, zur Durchsetzung der Art. 101 oder 102 AEUV angeordnete oder genehmigte Nachprüfungen zu dulden,
+  - c) die Verpflichtung, richtige, vollständige und fristgerechte Antworten auf zur Durchsetzung der Art. 101 oder 102 AEUV ergangene Auskunftsverlangen zu geben oder zu Befragungen zu erscheinen,
+  - d) das Verbot, zur Durchsetzung der Art. 101 oder 102 AEUV angebrachte Siegel zu brechen,
+  - e) Entscheidungen auf Abstellung von Zuwiderhandlungen gegen Art. 101 oder 102 AEUV, darauf gerichtete einstweilige Maßnahmen oder Verpflichtungszusagen.
+(2) Nationale Wettbewerbsbehörde im Sinn dieses Abschnitts ist eine Behörde, die von einem Mitgliedstaat nach Art. 35 der Verordnung (EG) Nr. 1/2003 zur Durchführung der in den Artikeln 81 und 82 des Vertrags niedergelegten Wettbewerbsregeln, ABl. L 1 vom 4.1.2003 S. 1 (Verordnung (EG) Nr. 1/2003), als für die Anwendung der Art. 101 und 102 AEUV zuständige Behörde bestimmt worden ist, einschließlich des Kartellgerichts, des Bundeskartellanwalts und der Bundeswettbewerbsbehörde.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40236056","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Verfahren**
+§ 35b. (1) Einem Ersuchen auf Zustellung von Schriftstücken oder Einbringung einer Geldbuße oder eines Zwangsgelds ist ein einheitlicher Titel und eine Kopie des zuzustellenden oder zu vollstreckenden Dokuments anzuschließen.
+(2) Der einheitliche Titel hat folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Empfängers oder des zur Zahlung Verpflichteten sowie sonstige für die Identifizierung dieser Person erforderliche Angaben,
+- 2. eine Zusammenfassung der einschlägigen Fakten und Umstände,
+- 3. eine Zusammenfassung des zuzustellenden Dokuments oder der zu vollstreckenden Entscheidung,
+- 4. Name, Anschrift und andere Kontaktangaben der ersuchten Behörde und
+- 5. den Zeitraum, in dem die Zustellung oder Einbringung erfolgen soll, beispielsweise gesetzliche Fristen oder Verjährungsfristen.
+(3) Für Ersuchen auf Einbringung einer Geldbuße oder eines Zwangsgelds hat der einheitliche Titel folgende weiteren Angaben zu enthalten:
+- 1. das Datum der Rechtskraft und das Datum der Vollstreckbarkeit der Entscheidung,
+- 2. den Betrag und die Währung der Geldbuße oder des Zwangsgelds.
+(4) Der einheitliche Titel ist in der oder einer der Amtssprachen des Staates der ersuchten Behörde zu übermitteln, wenn dies nach dessen Recht vorgesehen ist. Dem Ersuchen ist überdies eine Übersetzung des zuzustellenden Schriftstücks oder der zu vollstreckenden Entscheidung in die Amtssprache oder eine der Amtssprachen des Staates der ersuchten Behörde anzuschließen, wenn dies nach dessen Recht vorgesehen ist. Das Kartellgericht hat die Kosten der Übersetzung aus Amtsgeldern zu berichtigen und dem Unternehmer oder der Unternehmervereinigung zum Ersatz aufzuerlegen. Das Kartellgericht hat den einheitlichen Titel in Form einer Amtsbestätigung nach § 186 Abs. 1 AußStrG auszustellen.
+(5) Entstehen einer ausländischen ersuchten Behörde aus Anlass der Erledigung eines Zustellungs- oder Vollstreckungsersuchens des Kartellgerichts Kosten, so hat das Kartellgericht diese Kosten aus Amtsgeldern zu berichtigen, soweit diese Kosten vertretbar sind. Diese Kosten sind sonstige Kosten im Sinn des § 55.
+(6) Wird ein an die Bundeswettbewerbsbehörde zu richtendes Gesuch beim Kartellgericht eingebracht, so hat das Kartellgericht dieses von Amts wegen an die Bundeswettbewerbsbehörde weiterzuleiten. Wird ein eingehendes Ersuchen einer nationalen Wettbewerbsbehörde auf den Rahmenbeschluss 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen, ABl. Nr. L 76 vom 22.3.2005 S. 16, gestützt, so ist dieses an die zuständige Vollstreckungsbehörde oder das zuständige Gericht weiterzuleiten.
+
+## § 35c
+<!-- {"label":"§ 35c","id":"NOR40236057","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Zustellung von Schriftstücken**
+§ 35c. Das Kartellgericht kann andere nationale Behörden eines EUMitgliedstaats oder EWRVertragsstaats um Zustellung von Schriftstücken und bei Streitigkeiten über die Wirksamkeit einer Zustellung um Feststellung ersuchen, ob die für den Zustellvorgang maßgeblichen Zustellvorschriften des Rechtes des Mitgliedstaats der ersuchten Behörde eingehalten wurden. Als Zustellnachweis genügt die Verständigung der ersuchten Behörde über die erfolgte Zustellung.
+
+## § 35d
+<!-- {"label":"§ 35d","id":"NOR40236058","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Einbringung von Geldbußen und Zwangsgeldern über Ersuchen ausländischer Wettbewerbsbehörden**
+§ 35d. (1) Ein einheitlicher Titel einer nationalen Wettbewerbsbehörde eines EUMitgliedstaats oder EWRVertragsstaats, der eine rechtskräftige und vollstreckbare Entscheidung dokumentiert, mit der eine Geldbuße oder ein Zwangsgeld gegen einen Unternehmer oder eine Unternehmervereinigung verhängt wurde, ist ein Exekutionstitel im Sinn der EO.
+(2) Ein Ersuchen auf Einbringung einer Geldbuße oder eines Zwangsgelds ist beim Kartellgericht als zuständiger nationaler Wettbewerbsbehörde einzubringen. Das Kartellgericht hat das Ersuchen ohne ungebührliche Verzögerung zu erledigen.
+(3) Der einheitliche Titel und die zugrundeliegende Entscheidung sind in deutscher Sprache zu übermitteln. Das Kartellgericht kann es auf Ersuchen einer nationalen Wettbewerbsbehörde im Einzelfall zulassen, dass der einheitliche Titel oder die zu vollstreckende Entscheidung ohne Übersetzung vorgelegt werden, soweit auch die ersuchende Wettbewerbsbehörde für vergleichbare Ersuchen des Kartellgerichts keine Übersetzungen verlangt. Das Kartellgericht kann vom Erfordernis der Übermittlung einer Übersetzung auch absehen, wenn deren Kosten voraussichtlich in der einzubringenden Geldbuße oder dem einzubringenden Zwangsgeld Deckung finden. In diesen Fällen hat das Kartellgericht selbst eine Übersetzung des einheitlichen Titels und der Entscheidung der ersuchenden Wettbewerbsbehörde zu veranlassen. Das Kartellgericht hat die Kosten der Übersetzung aus Amtsgeldern zu berichtigen und dem Unternehmer oder der Unternehmervereinigung zum Ersatz aufzuerlegen.
+(4) Sind einem Ersuchen nicht die erforderlichen Beilagen angeschlossen oder enthält der einheitliche Titel nicht die erforderlichen Angaben, so hat das Kartellgericht die ersuchende Wettbewerbsbehörde aufzufordern, binnen einer angemessen festzusetzenden Frist das Fehlende zu ergänzen, und darauf hinzuweisen, dass bei fruchtlosem Ablauf der Frist dem Ersuchen nicht entsprochen werden kann. Wenn die Einbringung einer Geldbuße oder eines Zwangsgelds offensichtlich der öffentlichen Ordnung widerspricht, so hat das Kartellgericht das Ersuchen nach Einholung einer Stellungnahme der ersuchenden Wettbewerbsbehörde ebenfalls abzulehnen. Ein Ersuchen ist überdies abzulehnen, wenn es weder die Zustellung eines Schriftstückes noch die Einbringung einer Geldbuße oder eines Zwangsgelds im Sinn des § 35a zum Gegenstand hat oder das Ersuchen nicht von einer Wettbewerbsbehörde gestellt wird.
+(5) Wenn das Kartellgericht keinen Grund findet, das Ersuchen abzulehnen, hat es anzuordnen, dass der Zahlungspflichtige mit Lastschriftanzeige (§ 6a Abs. 2 GEG) zur Zahlung der Geldbuße oder des Zwangsgelds aufgefordert wird. Ist der einzubringende Betrag nicht in Euro angegeben, so hat die Umrechnung nach dem am Tag der Erlassung der zu vollstreckenden Entscheidung geltenden Wechselkurs zu erfolgen. Kommt der Zahlungspflichtige der Aufforderung nicht nach, so ist die Einbringungsstelle um Einleitung der Exekution zu ersuchen.
+(6) Die Exekution zur Einbringung einer Geldbuße oder eines Zwangsgelds bedarf keiner Anerkennung oder Vollstreckbarerklärung. Dem Antrag an das Exekutionsgericht ist außer dem einheitlichen Titel auch die zu vollstreckende Entscheidung samt Übersetzung anzuschließen. Der Zahlungspflichtige kann Mängel des Ersuchens auf Einbringung einer Geldbuße oder eines Zwangsgelds (Abs. 4), die das Kartellgericht zur Ablehnung des Ersuchens berechtigen, mit Einstellungsantrag geltend machen. Auf den Einstellungsantrag ist § 418 EO anzuwenden.
+(7) Einwendungen gegen die Rechtmäßigkeit des einheitlichen Titels und den Bestand oder die Vollstreckbarkeit der zu vollstreckenden Entscheidung sind bei der zuständigen Behörde des Staates der ersuchenden Behörde nach dessen Recht geltend zu machen. Hat der Zahlungspflichtige solche Einwendungen erhoben, so kann die Exekution auf Antrag aufgeschoben werden. Wurde den Einwendungen Folge gegeben, so ist die Exekution auf Antrag einzustellen. Die Exekution ist auf Antrag oder von Amts wegen auch einzustellen, wenn die Entscheidung über die Geldbuße oder das Zwangsgeld oder ihre Vollstreckbarkeit aufgehoben wurde oder die Einbringung aus anderen Gründen nicht mehr begehrt wird.
+(8) Die ersuchende Behörde ist über die Ergebnisse der zur Einbringung im Inland vorgenommenen Maßnahmen zu verständigen. Der Erlös aus der Einbringung fällt dem Bund zu.
+
+## § 35e
+<!-- {"label":"§ 35e","id":"NOR40236059","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Einbringung von Geldbußen und Zwangsgeldern im Ausland**
+§ 35e. (1) Wenn die Einbringung einer vom Kartellgericht verhängten Geldbuße oder eines vom Kartellgericht verhängten Zwangsgelds mangels ausreichender Vermögenswerte des Unternehmers oder der Unternehmervereinigung im Inland ohne Erfolg geblieben oder aussichtslos ist, hat das Kartellgericht über Antrag einer Amtspartei ein Ersuchen um Vollstreckung an eine nationale Behörde eines EUMitgliedstaats oder EWRVertragsstaats zu stellen, wenn zu erwarten ist, dass die Geldbuße oder das Zwangsgeld dort eingebracht werden kann. In den einheitlichen Titel sind Angaben über die Schritte zur Einbringung der Geldbuße oder des Zwangsgelds oder zur Aussichtslosigkeit solcher Schritte aufzunehmen.
+(2) Das Kartellgericht hat die ersuchte Behörde unverzüglich davon in Kenntnis zu setzen, wenn
+- 1. der Unternehmer oder die Unternehmervereinigung die Geldbuße oder das Zwangsgeld ganz oder teilweise gezahlt hat,
+- 2. die Entscheidung über die Geldbuße oder das Zwangsgeld oder ihre Vollstreckbarkeit aufgehoben, abgeändert oder herabgesetzt wurde, oder
+- 3. die Vollstreckung aus anderen Gründen nicht mehr begehrt wird.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40146411","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40236042","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **4. Abschnitt**
 **Gemeinsame Bestimmungen**
@@ -404,7 +496,8 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 § 36. (1) Das Kartellgericht entscheidet grundsätzlich nur auf Antrag.
 (1a) Ein Antrag auf Verhängung von Geldbußen hat ein bestimmtes Begehren zu enthalten, das die Bezeichnung der belangten Unternehmer oder Unternehmervereinigungen sowie Angaben über die näheren Umstände des Verstoßes enthält. Ferner sind im Antrag die Ergebnisse des von der antragstellenden Amtspartei durchgeführten Ermittlungsverfahrens zusammenzufassen und die Beweise anzuführen, die vom Kartellgericht aufgenommen werden sollen. Wird eine Geldbuße in bestimmter Höhe beantragt, so ist auch dies zu begründen.
 (2) Zum Antrag auf Prüfung von Zusammenschlüssen, auf nachträgliche Maßnahmen nach § 16 Z 1, auf eine Feststellung nach § 28 Abs. 1a Z 1 sowie auf Verhängung von Geldbußen und Zwangsgeldern sind nur die Bundeswettbewerbsbehörde und der Bundeskartellanwalt berechtigt. Das Kartellgericht darf keine höhere Geldbuße und kein höheres Zwangsgeld verhängen als beantragt.
-(3) Hat die Bundeswettbewerbsbehörde den Bundeskartellanwalt benachrichtigt, dass sie gegen einen Unternehmer oder eine Unternehmervereinigung im Sinn des § 11 Abs. 3 und 4 WettbG vorgeht, dann entfällt die Berechtigung des Bundeskartellanwaltes wegen der gegenständlichen Zuwiderhandlung einen Antrag auf Verhängung einer Geldbuße zu stellen.
+(2a) Zum Antrag auf eine Feststellung nach § 28a sind nur die Bundeswettbewerbsbehörde, der Bundeskartellanwalt und die durch bundesgesetzliche Vorschriften zur Regulierung bestimmter Wirtschaftszweige eingerichteten Behörden (Regulatoren) berechtigt.
+(3) Hat die Bundeswettbewerbsbehörde den Bundeskartellanwalt benachrichtigt, dass sie gegen einen Unternehmer oder eine Unternehmervereinigung im Sinn des § 11b Abs. 1 und 2 WettbG vorgeht, dann entfällt die Berechtigung des Bundeskartellanwaltes wegen der gegenständlichen Zuwiderhandlung einen Antrag auf Verhängung einer Geldbuße zu stellen.
 (4) In allen anderen Fällen sind zum Antrag berechtigt:
 - 1. die Bundeswettbewerbsbehörde und der Bundeskartellanwalt,
 - 2. durch bundesgesetzliche Vorschriften zur Regulierung bestimmter Wirtschaftszweige eingerichtete Behörden (Regulatoren),
@@ -413,20 +506,21 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (5) Der Antrag kann bis zur Entscheidung des Kartellgerichts zurückgenommen werden; das Verfahren ist damit jedoch nur dann beendet, wenn keine der Amtsparteien (§ 40) binnen 14 Tagen nach Zustellung der Zurücknahmeerklärung die Fortsetzung des Verfahrens beantragt. Wurde ein zulässiger Rekurs erhoben, so kann der Antrag, soweit er Gegenstand des Rekursverfahrens ist, noch bis zur Entscheidung des Kartellobergerichts, allerdings nur mit Zustimmung des Antragsgegners und der Amtsparteien zurückgenommen werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40192503","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40236043","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Entscheidungsveröffentlichung**
-§ 37. (1) Das Kartellgericht hat sowohl stattgebende als auch ab- oder zurückweisende rechtskräftige Entscheidungen über die Abstellung einer Zuwiderhandlung, die Feststellung einer Zuwiderhandlung, die Verhängung einer Geldbuße, Anträge auf Erlassung einstweiliger Verfügungen oder über Anträge nach den §§ 11 und 16 durch Aufnahme in die Ediktsdatei (§ 89j GOG) zu veröffentlichen. Die Veröffentlichung erfolgt unter Angabe der Beteiligten und des wesentlichen Inhalts der Entscheidung einschließlich der verhängten Sanktionen. Sie muss einem berechtigten Interesse der Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse Rechnung tragen. Wurde die Entscheidung des Kartellgerichts durch eine Entscheidung des Kartellobergerichts abgeändert, so ist die Entscheidung des Kartellobergerichts zu veröffentlichen.
+§ 37. (1) Das Kartellgericht hat sowohl stattgebende als auch ab- oder zurückweisende rechtskräftige Entscheidungen über die Abstellung einer Zuwiderhandlung, die Feststellung einer Zuwiderhandlung oder einer marktbeherrschenden Stellung, die Verhängung einer Geldbuße, Anträge auf Erlassung einstweiliger Verfügungen oder über Anträge nach den §§ 11 und 16 sowie rechtskräftige Entscheidungen über die Annahme von Verpflichtungszusagen und über die Änderung oder Aufhebung von Auflagen oder Beschränkungen nach § 12 Abs. 3 zweiter Satz durch Aufnahme in die Ediktsdatei (§ 89j GOG) zu veröffentlichen. Die Veröffentlichung erfolgt unter Angabe der Beteiligten und des wesentlichen Inhalts der Entscheidung einschließlich der verhängten Sanktionen. Sie muss einem berechtigten Interesse der Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse Rechnung tragen. Wurde die Entscheidung des Kartellgerichts durch eine Entscheidung des Kartellobergerichts abgeändert, so ist die Entscheidung des Kartellobergerichts zu veröffentlichen.
 (2) Das Kartellgericht hat den Parteien Gelegenheit zu geben, die Teile der Entscheidung zu bezeichnen, die sie von der Veröffentlichung ausnehmen wollen. Es hat über die zur Veröffentlichung bestimmte Fassung der Entscheidung mit Beschluss des Vorsitzenden zu entscheiden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40192504","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 37a","id":"NOR40236044","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **5. Abschnitt**
 **Ersatz des Schadens aus Wettbewerbsrechtsverletzungen**
 **Geltungsbereich und Zweck des Abschnitts**
 § 37a. (1) Die Bestimmungen dieses Abschnitts regeln die zivilrechtliche Haftung für und die Geltendmachung von Schäden, die durch Wettbewerbsrechtsverletzungen verursacht werden.
 (2) Sie dienen der Umsetzung der Richtlinie 2014/104/EU des Europäischen Parlaments und des Rates über bestimmte Vorschriften für Schadenersatzklagen nach nationalem Recht wegen Zuwiderhandlungen gegen wettbewerbsrechtliche Bestimmungen der Mitgliedstaaten und der Europäischen Union, ABl. Nr. L 349 vom 5.12.2014, S. 1.
+(3) § 37k Abs. 5 zweiter Satz und Abs. 6 sowie § 37m Z 3 gelten für die Benutzung von Beweismitteln in allen gerichtlichen Verfahren.
 
 ## § 37b
 <!-- {"label":"§ 37b","id":"NOR40192517","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
@@ -574,11 +668,11 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 38. Das Kartellgericht und das Kartellobergericht entscheiden in Angelegenheiten nach diesem Bundesgesetz im Verfahren außer Streitsachen. Im Verfahren über die Verhängung einer Geldbuße ist § 39 Abs. 4 AußStrG nicht anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40146413","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40236045","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
-**Schutz von Geschäftsgeheimnissen**
+**Schutz von Geschäftsgeheimnissen und Akteneinsicht**
 § 39. (1) Mehrere Verfahren dürfen nicht verbunden werden, wenn dadurch eine Partei Zugang zu Geschäfts- und Betriebsgeheimnissen bekäme, auf deren Offenlegung sie sonst keinen Anspruch hätte, es sei denn, dass die Person, die an der Nichtverbreitung ein berechtigtes Interesse hat, der Verbindung zustimmt.
-(2) In die Akten des Kartellgerichts können am Verfahren nicht als Partei beteiligte Personen nur mit Zustimmung der Parteien Einsicht nehmen.
+(2) In die Akten des Kartellgerichts können am Verfahren nicht als Partei beteiligte Personen nur mit Zustimmung der Parteien Einsicht nehmen. In eine Kronzeugenerklärung (§ 37b Z 4) oder Vergleichsausführung (§ 37b Z 5) kann neben den Amtsparteien nur ein als Partei beteiligter Unternehmer oder eine solche Unternehmervereinigung und auch dies nur für Zwecke der Ausübung seiner bzw. ihrer Verteidigungsrechte in dem betroffenen Verfahren Einsicht nehmen. Die durch Einsicht in die Akten gewonnenen Informationen aus Kronzeugenerklärungen und Vergleichsausführungen darf diese Partei außerhalb des Verfahrens vor dem Kartellgericht oder dem Kartellobergericht nur in Verfahren über die Aufteilung einer den Kartellbeteiligten gesamtschuldnerisch auferlegten Geldbuße verwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40065825","since":"2006-01-01"} -->
@@ -638,15 +732,16 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (2) Der Antragsgegner ist vor der Erlassung einer einstweiligen Verfügung zu hören. Der Rekurs gegen eine solche Entscheidung hat keine aufschiebende Wirkung. Das Kartellgericht hat auf Antrag des Rekurswerbers dem Rekurs aufschiebende Wirkung zuzuerkennen, wenn dies unter Abwägung aller beteiligten Interessen gerechtfertigt ist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40192507","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 49","id":"NOR40236046","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Rechtsmittelverfahren**
 § 49. (1) Die Amtsparteien (§ 40) müssen sich auch im Verfahren vor dem Kartellobergericht nicht durch Rechtsanwälte vertreten lassen.
-(2) Die Rekursfrist gegen Endentscheidungen beträgt vier Wochen, die Rekursfrist gegen einstweilige Verfügungen, Entscheidungen nach § 37 Abs. 2 oder Zwischenerledigungen vierzehn Tage. Die anderen Parteien können binnen der jeweils selben Frist nach der Zustellung des Rekurses eine Rekursbeantwortung einbringen.
+(2) Die Rekursfrist gegen Endentscheidungen beträgt vier Wochen, die Rekursfrist gegen einstweilige Verfügungen, Abweisungen und Zurückweisungen von Anträgen auf Erlassung von einstweiligen Verfügungen, Entscheidungen nach § 37 Abs. 2 oder Zwischenerledigungen vierzehn Tage. Die anderen Parteien können binnen der jeweils selben Frist nach der Zustellung des Rekurses eine Rekursbeantwortung einbringen.
+(2a) Die Parteien können im Rekurs oder der Rekursbeantwortung jene Textpassagen der Entscheidung des Kartellgerichts bezeichnen, die sie von der Wiedergabe in der Entscheidung des Kartellobergerichts ausgenommen sehen wollen (§ 37 Abs. 2).
 (3) Der Rekurs kann sich auch darauf gründen, dass sich aus den Akten erhebliche Bedenken gegen die Richtigkeit der der Entscheidung des Kartellgerichts zugrunde gelegten entscheidenden Tatsachen ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40192508","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 50","id":"NOR40236047","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **IV. Hauptstück**
 **Gebühren**
@@ -657,7 +752,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 - 3. für ein Verfahren über Feststellungen (§ 28 Abs. 2) eine Rahmengebühr bis 17.000 Euro;
 - 4. für ein Verfahren über die Verhängung einer Geldbuße, das nicht mit einem Verfahren nach Z 2 verbunden ist, sowie für das Verfahren zur Abschöpfung (§ 111 TKG 2003, § 56 PMG) eine Rahmengebühr bis 34.000 Euro;
 - 5. für ein Verfahren über die Verhängung von Zwangsgeldern (§ 35) und in Verfahren über Hausdurchsuchungen, sofern Widerspruch gegen die Einsichtnahme in oder Beschlagnahme von Urkunden (§ 12 Abs. 5 WettbG) erhoben wird, eine Rahmengebühr bis 8.500 Euro;
-- 6. für sonstige Verfahren eine Rahmengebühr bis 34.000 Euro.
+- 6. für sonstige Verfahren eine Rahmengebühr bis 34.000 Euro. Für Verfahren nach § 28a sind keine Rahmengebühren zu entrichten.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40065836","since":"2006-01-01"} -->
@@ -666,11 +761,12 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 51. Neben den Rahmengebühren nach § 50 sind keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40146417","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40236048","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Zahlungspflichtige Personen**
-§ 52. (1) Zahlungspflichtig für die Gebühr nach § 50 Z 1 ist der Anmelder.
-(2) Die Zahlungspflicht für die Gebühr nach § 50 Z 2 bis 6 ist nach Maßgabe des Verfahrenserfolgs dem Antragsteller, dem Antragsgegner oder beiden verhältnismäßig aufzuerlegen; die Amtsparteien sind jedoch von der Zahlung der sie treffenden Gebühren befreit.
+§ 52. (1) Zahlungspflichtig für die Gebühr nach § 50 Z 1 ist der Anmelder; für die Gebühr nach § 50 Z 3 der Antragsteller.
+(2) Die Zahlungspflicht für die Gebühr nach § 50 Z 2 bis 6 ist nach Maßgabe des Verfahrenserfolgs dem Antragsteller, dem Antragsgegner oder beiden verhältnismäßig aufzuerlegen.
+(3) Die Amtsparteien sind von der Zahlung der sie treffenden Gebühren befreit.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40065838","since":"2006-01-01"} -->
@@ -725,18 +821,18 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (3) Hat ein Kartell ausschließlich Waren zum Gegenstand, die in der Anlage zu diesem Bundesgesetz angeführt sind, so muss dem Senat des Kartellgerichts anstelle des von der Bundeskammer für Arbeiter und Angestellte entsandten fachkundigen Laienrichters ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs entsandter fachkundiger Laienrichter angehören. Hat ein Kartell sowohl Waren, die in der Anlage zu diesem Bundesgesetz angeführt sind, als auch andere Waren zum Gegenstand, so sind für diese beiden Warengruppen gesonderte Verfahren durchzuführen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40065845","since":"2006-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40236049","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Geschäftsverteilung**
-§ 60. (1) Die §§ 45 und 46 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, sind mit der Maßgabe anzuwenden, dass Sachen der Kartellgerichtsbarkeit beim Oberlandesgericht Wien auf zumindest zwei, höchstens jedoch auf fünf Senatsabteilungen zu verteilen sind.
+§ 60. (1) Die §§ 45 und 46 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, sind mit der Maßgabe anzuwenden, dass Sachen der Kartellgerichtsbarkeit beim Oberlandesgericht Wien auf die vom Senatspräsidenten und den Senatsvorsitzenden jeweils geleiteten Fachsenatsabteilungen, die zu einer Senatsgruppe zusammengefasst sind, zu verteilen sind. Die Auslastung der einzelnen Vorsitzenden dieser Fachsenatsabteilungen mit Sachen der Kartellgerichtsbarkeit soll tunlichst 50 % nicht unterschreiten.
 (2) § 13 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, ist mit der Maßgabe anzuwenden, dass Sachen der Kartellgerichtsbarkeit beim Obersten Gerichtshof nur einer einzigen Senatsabteilung zuzuweisen sind.
 (3) Durch die Geschäftsverteilung müssen auch die fachkundigen Laienrichter, die den einzelnen Senaten angehören, bestimmt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40065846","since":"2006-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40236050","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **Berichterstatter**
-§ 61. Der Senatsvorsitzende beim Oberlandesgericht Wien kann, sofern er nicht selbst Bericht erstattet, einen fachkundigen Laienrichter als Berichterstatter bestimmen.
+§ 61. Der Senatsvorsitzende erstattet selbst Bericht, sofern er nicht in Ausnahmefällen einen fachkundigen Laienrichter als Berichterstatter bestimmt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40065847","since":"2006-01-01"} -->
@@ -922,15 +1018,21 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (2) Abs. 1 gilt auch für beabsichtigte Anmeldungen von Zusammenschlüssen; in einem solchen Fall bindet die Verzichtserklärung den Bundeskartellanwalt nur dann, wenn die beabsichtigte Anmeldung mit der tatsächlich vorgenommenen übereinstimmt und die Verzichtserklärung nicht auf unrichtigen oder unvollständigen Angaben beruht, die von einem der beteiligten Unternehmen zu vertreten sind.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40146422","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 83","id":"NOR40236051","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **VI. Hauptstück**
-**Anwendung des Gemeinschaftsrechts**
+**Anwendung des Unionsrechts**
 **Zuständigkeit**
 § 83. (1) Mit Beziehung auf die Anwendung der Art. 101 und 102 AEUV und der aufgrund der Artikel 42 und 43 AEUV erlassenen Wettbewerbsregeln im Einzelfall ist zuständige Wettbewerbsbehörde im Sinn der Verordnung (EG) Nr. 1/2003 zur Durchführung der in den Art. 81 und 82 des Vertrags niedergelegten Wettbewerbsregeln, ABl. Nr. L 1 vom 4.1.2003, S. 1 (Verordnung 1/2003),
 - 1. das Kartellgericht für die Erlassung von Entscheidungen;
 - 2. unbeschadet des § 3 Abs. 1 WettbG der Bundeskartellanwalt für die Antragstellung beim Kartellgericht.
 (2) Das Kartellgericht und der Bundeskartellanwalt haben bei der Anwendung der Art. 101 und 102 AEUV und der aufgrund der Artikel 42 und 43 AEUV erlassenen Wettbewerbsregeln die Verfahrensvorschriften dieses Gesetzes anzuwenden.
+
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR40236060","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Austausch von Kronzeugenerklärungen**
+§ 83a. Das Kartellgericht und der Bundeskartellanwalt dürfen Kronzeugenerklärungen nur dann nach Art. 12 der Verordnung (EG) Nr. 1/2003 mit einer nationalen Wettbewerbsbehörde eines EUMitgliedstaats oder EWRVertragsstaats austauschen, wenn der Unternehmer oder die Unternehmervereinigung, der oder die die Erklärung abgegeben hat, dem zustimmt oder die bei der ausländischen Wettbewerbsbehörde abgegebene Erklärung sich auf dieselbe Zuwiderhandlung wie die vor dem Kartellgericht oder dem Bundeskartellanwalt abgegebene Erklärung bezieht und es dem Erklärenden im Zeitpunkt, zu dem die Kronzeugenerklärung weitergeleitet wird, nicht freisteht, die Erklärung gegenüber der Wettbewerbsbehörde, die sie erhalten hat, zurückzuziehen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40065869","since":"2006-01-01"} -->
@@ -945,7 +1047,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 85. Soweit die Mitgliedstaaten nach Art. 15 Abs. 2 der Verordnung 1/2003 zur Übermittlung einer Kopie schriftlicher Urteile verpflichtet sind, hat das entscheidende Gericht gleichzeitig mit der Zustellung an die Parteien eine Urteilsausfertigung der Bundeswettbewerbsbehörde zwecks Weiterleitung an die Kommission zuzustellen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40219946","since":"2019-12-28","amended_by":"BGBl. I Nr. 109/2019"} -->
+<!-- {"label":"§ 86","id":"NOR40236052","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
 
 **VII. Hauptstück**
 **Schlussbestimmungen**
@@ -960,6 +1062,8 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (8) § 30 Abs. 3, §§ 37a bis 37m in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 treten mit 27. Dezember 2016 in Kraft. § 79 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 tritt mit 12. Februar 2015 in Kraft.
 (9) Die §§ 37a bis 37g in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 sind auf den Ersatz von Schäden anzuwenden, die nach dem 26. Dezember 2016 entstanden sind. § 37h ist auf Ansprüche anzuwenden, die am 26. Dezember 2016 noch nicht verjährt sind, sofern nicht die Anwendung des bis dahin geltenden Rechts für den Geschädigten günstiger ist. Die §§ 37j bis 37m in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Schriftsatz nach dem 26. Dezember 2016 eingebracht wird. Ordnungstrafen nach § 37m dürfen jedoch nur für ein Verhalten verhängt werden, das nach dem 30. April 2017 gesetzt wurde. § 37a Abs. 1 und 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2017 ist auf den Ersatz von Schäden weiterhin anzuwenden, die vor dem 27. Dezember 2016 entstanden sind.
 (10) § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2019 tritt am 1. Jänner 2020 in Kraft.
+(11) Die Einfügung der Einträge für §§ 4a und 28a, des 3a. Abschnitts und der §§ 35a bis 35e, die Änderung des Eintrags für § 39, die Änderung des Eintrags für das VI. Hauptstück und die Einfügung des Eintrags für § 83a des Inhaltsverzeichnisses sowie § 2 Abs. 1, §§ 4 und 4a samt Überschrift, § 9 Abs. 1 Z 2, § 10 Abs. 1 und 3, § 12 Abs. 1 und 2, § 26, § 27 Abs. 1, § 28 Abs. 1, § 28a samt Überschrift, §§ 29, 31, 33, 34 Abs. 3, § 35, die Überschrift des 3a. Abschnitts, §§ 35a bis 35e samt Überschriften, § 36 Abs. 2a und 3, § 37 Abs. 1, § 37a Abs. 3, § 39 samt Überschrift, § 49 Abs. 2 und 2a, § 52, § 60 Abs. 1, § 61 samt Überschrift, die Überschrift des VI. Hauptstücks und § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
+(12) § 9 Abs. 1 Z 2, § 10 Abs. 1 und 3, § 12 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 sind auf Zusammenschlüsse anzuwenden, die nach dem 31. Dezember 2021 angemeldet werden. §§ 29 und 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 sind auf Zuwiderhandlungen anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes begangen werden. § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2021 ist auf Rechtsverletzungen anzuwenden, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht verjährt sind.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40093916","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -1039,6 +1143,12 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 - 1. hinsichtlich des § 3 Abs. 1, des § 10 Abs. 2, des § 18 Abs. 1 und des § 65 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
 - 2. hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Finanzen und
 - 3. hinsichtlich des IV. Hauptstücks im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR40236061","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+
+**Beziehung zum Unionsrecht**
+§ 96. Durch das Bundesgesetz BGBl. I Nr. 176/2021 wird die Richtlinie 2019/1/EU zur Stärkung der Wettbewerbsbehörden der Mitgliedstaaten im Hinblick auf eine wirksamere Durchsetzung der Wettbewerbsvorschriften und zur Gewährleistung des reibungslosen Funktionierens des Binnenmarkts, ABl. Nr. L 11 vom 14.1.2019 S. 3, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40207287","since":"2006-01-01"} -->
