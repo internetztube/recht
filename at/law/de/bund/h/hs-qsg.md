@@ -651,7 +651,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (12) Die Pädagogischen Hochschulen haben das erste Audit gemäß § 22 zwischen 1. Jänner 2023 und 31. Dezember 2025 durchzuführen und zu beenden. Dieses Audit hat nach einheitlichen Standards zu erfolgen, die für die einzelnen Pädagogischen Hochschulen im Ziel- und Leistungsplan gemäß § 30 HG festgelegt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40232294","since":"2021-05-28","amended_by":"BGBl. I Nr. 93/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40237363","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -664,6 +664,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 bis 5, § 2 Z 1, § 3 Abs. 3 Z 6 und 12, § 4 Abs. 2 und 3, § 5 Abs. 2 Z 1 lit. e, § 6 Abs. 1 Z 1 und Abs. 2, § 8 Abs. 2, § 9 Abs. 1 Z 10 und 13, § 10 Abs. 1, § 11 Abs. 1 und 2, § 12 Abs. 2, 3, 5 und 7, § 15 Abs. 2, § 18 Abs. 1 bis 3, § 19 Abs. 1 und 1a, § 20 Abs. 2, § 22 Abs. 2, 3 und 5; § 23 samt Überschrift, § 24 samt Überschrift, § 25 Abs. 4 und 6, § 26 Abs. 1 Z 4 und 5, Abs. 2 Z 1 und 2, Abs. 3, § 27 Abs. 8, § 27a Abs. 5, § 27b Abs. 5, § 28 Abs. 1 und 2, § 29 samt Überschrift, § 29 Abs. 1, § 31 Abs. 2 Z 1 bis 3 und Abs. 7 und § 36 Abs. 9 bis 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
 (9) § 26 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (10) § 22 Abs. 2 Z 7 tritt mit 1. Oktober 2021 in Kraft und ist auf Verfahren anzuwenden, die nach dem 1. Oktober 2021 begonnen werden.
+(11) Das Inhaltsverzeichnis, § 1 Abs. 2, § 3 Abs. 3, § 9 Abs. 2 Z 15 und Z 16 (Anm.: offensichtlich gemeint § 9 Abs. 1 Z 15 und Z 16), § 18 Abs. 3, § 19 Abs. 3, § 21 erster Satz, § 22 Abs. 2 Z 5, § 26a samt Überschrift sowie § 36 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
