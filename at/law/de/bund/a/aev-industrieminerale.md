@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Aufbereitung, Veredelung und Weiterverarbeitung von Industriemineralen einschließlich der Herstellung von Fertigprodukten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140541","since":"1998-11-28"} -->
+<!-- {"label":"§ 1","id":"NOR40237904","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 Z 5 oder 8 darf nicht eingeleitet werden.
 (2) Abwasser aus einer Anlage gemäß Abs. 5 darf grundsätzlich nicht in ein Fließgewässer oder in eine öffentliche Kanalisation eingeleitet werden; ausgenommen ist Abwasser, welches bei der routinemäßigen Reinigung und Wartung dieser Anlage anfällt (Richtlinie 87/217 EWG). Bei der wasserrechtlichen Bewilligung einer Einleitung von derartigem Abwasser aus einer Anlage gemäß Abs. 5 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionsbegrenzungen vorzuschreiben. Die in der Natur vorkommenden Mineralfasern
@@ -45,7 +45,7 @@ dürfen – ausgenommen in Fällen des § 2 Abs. 3 Asbestverordnung – in einem
 (7) Die Abs. 1 bis 3 gelten nicht für die Einleitung von
 - 1. Niederschlagswasser oder Grundwasser, welches in einer Lagerstätte bei der Gewinnung und/oder Lagerung eines Industrieminerals anfällt, sofern dieses Wasser nicht in Tätigkeiten gemäß Abs. 4 bis 6 eingesetzt wird (§ 1 Abs. 2 Z 2 und 3 AAEV),
 - 2. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
-- 3. Abwasser aus der Reinigung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV),
+- 3. Abwasser aus der Behandlung von Verbrennungsgas (§ 4 Abs. 2 Z 4.2 AAEV),
 - 4. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
 - 5. Abwasser aus der Herstellung von künstlichen Mineralfasern (§ 4 Abs. 2 Z 6.2 AAEV),
 - 6. Abwasser aus der Herstellung von metallischen Beschichtungen auf keramischen Oberflächen (§ 4 Abs. 2 Z 6.4 AAEV),
@@ -109,7 +109,7 @@ Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (N
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214949","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40237905","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlagen A bis C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Innerhalb von zwei Jahren hat eine Abwassereinleitung gemäß
 - 1. § 1 Abs. 4 Z 5 oder 8 der Anforderung des § 1 Abs. 1 zweiter Satz,
@@ -117,6 +117,7 @@ Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (N
 zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 2 Abs. 1, § 4 Abs. 4, Anlage A Pkt. 20, Anlage A Fußnote b), Anlage B Pkt. 2 und Pkt. 20, Anlage B Fußnote e), Anlage C Pkt. 2 und Pkt. 20 und Anlage C Fußnote c) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
+(4) § 1 Abs. 7 Z 3 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214950","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
