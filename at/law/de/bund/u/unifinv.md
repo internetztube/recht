@@ -19,14 +19,14 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, und regelt die bei der Aufteilung der Budgetsäulen für die universitären Leistungsbereiche Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie Infrastruktur und strategische Entwicklung gemäß § 12 Abs. 2 UG auf die Universitäten anzuwendenden Indikatoren und Fächergewichtungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205809","since":"2018-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40237991","since":"2021-09-16","amended_by":"BGBl. II Nr. 397/2021"} -->
 
 **Aufteilung der Budgetsäulen auf die Teilbeträge**
 § 2. (1) Für die Aufteilung der Budgetsäulen für die universitären Leistungsbereiche Lehre, Forschung bzw. Entwicklung und Erschließung der Künste gemäß § 12 Abs. 2 UG auf die Teilbeträge gemäß § 12a Abs. 2 UG werden folgende Indikatoren gemäß § 12 Abs. 4 UG festgelegt:
 - 1. Budgetsäule Lehre: Diese wird
   - a) mit einem Anteil von 96 vH über den Basisindikator 1 „Ordentliche Bachelor-, Master- und Diplomstudien, die mit mindestens 16 ECTS-Anrechnungspunkten oder 8 positiv beurteilten Semesterstunden pro Studienjahr prüfungsaktiv betrieben werden“,
   - b) mit einem Anteil von 2 vH über den Wettbewerbsindikator 1a „Anzahl der Studienabschlüsse in ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“ und
-  - c) mit einem Anteil von 2 vH über den Wettbewerbsindikator 1b „Anzahl der mit mindestens 40 ECTS-Anrechnungspunkten oder 20 Semesterstunden prüfungsaktiv betriebenen ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“
+  - c) mit einem Anteil von 3 vH über den Wettbewerbsindikator 1b „Anzahl der mit mindestens 40 ECTS-Anrechnungspunkten oder 20 Semesterstunden prüfungsaktiv betriebenen ordentlichen Bachelor-, Master- und Diplomstudien pro Studienjahr mit Gewichtung nach Fächergruppen“
 verteilt.
 Zur Sicherstellung der Umsetzung von Qualitätsmaßnahmen in der Lehre kann eine Universität die Beträge gemäß lit. b und c erst dann in voller Höhe in Anspruch nehmen, wenn sie mindestens fünf der folgenden qualitätssichernden Maßnahmen in der Lehre nachweist:
 – Beurteilung der Lehre durch Studierende als Teil des Qualitätskreislaufs, unter Berücksichtigung der Pflichtlehrveranstaltungen längstens alle vier Semester;
@@ -140,12 +140,13 @@ Nicht zugeordnete individuelle Studien werden mit dem Faktor 1 gewichtet.
 (2) Fehlende Daten sind in Absprache mit der jeweiligen Universität von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung mit geeigneten statistischen Methoden zu ermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40205815","since":"2018-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40237987","since":"2021-09-16","amended_by":"BGBl. II Nr. 397/2021"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. August 2018 in Kraft.
 (2) Die Hochschulraum-Strukturmittelverordnung – HRSMV, BGBl. II Nr. 292/2012, zuletzt geändert durch die Verordnung BGBl. II Nr. 97/2016, tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 (3) Die HRSMV ist bis zum Ablauf des 31. Dezember 2018 für die Abrechnung der Hochschulraum-Strukturmittel für das Jahr 2018 anzuwenden.
+(4) § 2 Abs. 1 Z 1 lit. a und b, Z 2 lit. a bis d, § 5 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 397/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40205817","since":"2018-08-01"} -->
