@@ -253,7 +253,7 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 - 4. Prüfungen gemäß dieser Bestimmung sind in einem Abstand von jeweils drei Jahren durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40227971","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40237989","since":"2021-09-16","amended_by":"BGBl. II Nr. 397/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 24. (1) Diese Verordnung tritt – mit Ausnahme des § 20 Abs. 8 – mit 1. März 2017 in Kraft.
@@ -265,6 +265,7 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 (7) Die ersten beiden Prüfungen gemäß § 23 haben für die Rechnungsjahre 2020 und 2021 zu erfolgen.
 (8) Die Normkosten pro Quadratmeter der Raumkategorien mit Gewichtungsfaktor 1 gemäß Anlage 1 werden für die Rechnungsjahre 2020 und 2021 auf Basis der gemäß § 15 Univ. RechnungsabschlussVO im Mitteilungsblatt kundgemachten Daten der Gewinn- und Verlustrechnung sowie der ergänzenden Angaben und Erläuterungen für die Rechnungsjahre 2018 und 2019 gemäß Anlage 1 berechnet.
 (9) § 1, § 9 Z 3, § 18 Abs. 2 Z 1 erster Satz, § 20 Abs. 2, § 22 Abs. 2, Abs. 4 Schlussteil, Abs. 5 und 6, § 23 Z 2 sowie Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 533/2020 treten mit 1. Dezember 2020 in Kraft.
+(10) Die Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 397/2021 tritt mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40227972","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
