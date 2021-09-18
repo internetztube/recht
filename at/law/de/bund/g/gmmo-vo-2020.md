@@ -23,6 +23,13 @@ language_status: "official"
 (3) Die Bestimmungen gemäß §§ 11 und 12 gelten sinngemäß auch für Speicherunternehmen, deren Speicheranlagen an ein Fernleitungsnetz angeschlossen sind.
 (4) MVGM und Speicherunternehmen, deren Speicheranlagen an ein Verteilernetz angeschlossen sind, haben die für die operative Abwicklung notwendigen Rechte und Pflichten in Verträgen zu vereinbaren.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR40238684","since":"2021-09-18"} -->
+
+**(Anm: Erstes und zweites Clearing für Bilanzgruppenverantwortliche und dessen kommerzielle Abwicklung)**
+§ 24. (Anm.: Abs. 1 bis 5 und 7 treten mit Beginn des Gastages 1.10.2022, 6 Uhr, in Kraft)
+(6) Für die Korrektur fehlerhafter Allokationsdaten, welche jedoch erst nach Durchführung des eigentlichen Clearings identifiziert werden, hat die Bilanzierungsstelle für einen angemessenen Zeitraum von höchstens drei Jahren eine Nachverrechnung zu ermöglichen. In diesem Fall wird das gesamte Clearing einer Bilanzgruppe für den betroffenen Abrechnungsmonat neu aufgerollt. Diese Nachverrechnung kann entweder die für die Abgabe der betroffenen Allokation verantwortliche Stelle oder der betroffene Bilanzgruppenverantwortliche initiieren. Die Bilanzierungsstelle ist berechtigt, für die Kompensation der damit verbundenen Zusatzaufwände ein Entgelt zu erheben. Die Bilanzierungsstelle hat monatlich eine Dokumentation sämtlicher Nachverrechnungen an die Regulierungsbehörde zu übermitteln.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40220372","since":"2020-01-01"} -->
 
@@ -32,7 +39,7 @@ language_status: "official"
 (6) Die Ausübung der Tätigkeit eines Bilanzgruppenverantwortlichen für Bilanzgruppen gemäß Abs. 5, für besondere Bilanzgruppen des MVGM zur Abwicklung von Maßnahmenplänen gemäß § 25 GWG 2011, Notaushilfslieferungen und sonstige betriebliche Transportabwicklungen und für die besondere Bilanzgruppe der Bilanzierungsstelle bedarf keiner Genehmigung gemäß § 93 GWG 2011. Diese sind der Regulierungsbehörde jedoch vorab anzuzeigen. Mit der Einrichtung einer besonderen Bilanzgruppe haben Netzbetreiber einen Vertrag mit der Bilanzierungsstelle abzuschließen, in dem die Rechte und Pflichten im Zusammenhang mit den jeweiligen Aufgaben der Vertragsparteien geregelt werden. Bilden mehrere Netzbetreiber gemeinsam eine besondere Bilanzgruppe, so hat der Bilanzgruppenverantwortliche dem MVGM zu melden, welche Netzbetreiber an dieser beteiligt sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40220365","since":"2020-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40238006","since":"2021-09-18","amended_by":"BGBl. II Nr. 398/2021"} -->
 
 **7. Teil**
 **Schlussbestimmungen**
