@@ -177,8 +177,9 @@ Abs. 2 vorletzter Satz ist anzuwenden.
 § 11. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40217213","since":"2019-08-28","amended_by":"BGBl. II Nr. 256/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40237998","since":"2021-09-21","amended_by":"BGBl. II Nr. 399/2021"} -->
 
 § 12. (1) Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
 (2) § 4 Abs. 1, § 9 Abs. 4 und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 9 Abs. 2 außer Kraft.
 (3) Der Titel und § 3 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
+(4) Der Titel sowie § 4 Abs. 4a und 6 in der Fassung der Verordnung BGBl. II Nr. 399/2021 treten mit 6. September 2021 in Kraft. § 4 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 399/2021 tritt mit Ablauf des 31. August 2023 außer Kraft.
