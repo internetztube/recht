@@ -66,7 +66,8 @@ und
 § 6. Die zusätzliche Rückstellung gemäß § 5 ist im Deckungsstock gemäß § 300 Abs. 1 Z 1 VAG 2016 zu bedecken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40175073","since":"2016-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40238099","since":"2021-09-29","amended_by":"BGBl. II Nr. 407/2021"} -->
 
 **Inkrafttreten**
-§ 7. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+§ 7. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(2) § 2 Abs. 5 sowie § 3 in der Fassung der Verordnung BGBl. II Nr. 407/2021 treten mit 1. Jänner 2022 in Kraft.
