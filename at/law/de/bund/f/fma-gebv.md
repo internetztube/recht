@@ -44,7 +44,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40219365","since":"2019-11-27","amended_by":"BGBl. II Nr. 352/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40238104","since":"2021-09-29","amended_by":"BGBl. II Nr. 409/2021"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -63,6 +63,7 @@ language_status: "official"
 (15) 2. Teil 2. Abschnitt TP I.B.1., I.F.1. bis I.F.6., I.G.1., II.A.1., III.A.1., III.B.1., III.C.1., III.C.22., III.E.1. und III.E.15 bis III.E.24. in der Fassung der Verordnung BGBl. II Nr. 220/2018 treten mit 1. September 2018 in Kraft.
 (16) 2. Teil 2. Abschnitt TP I.B.1., I.J.1., II.A.1., III.A.1., III.B.1., III.C.1. bis III.C.13., III.C.16., III.C.17., III.C.19., III.C.20., III.D.1. bis III.D.3., III.D.5., III.E.1. bis III.E.3., III.E.5. bis III.E.7., III.E.10., III.F.1., III.F.2., III.G.9., III.H.1. bis III.H.12. samt Überschrift, III.L.1. samt Überschrift und IV.A.1. treten mit 1. August 2019 in Kraft. Auf die Billigung von Nachträgen zu Prospekten, die gemäß Art. 46 Abs. 3 der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, weiterhin dem Recht zum Zeitpunkt ihrer Billigung unterliegen, ist die TP III.H.1. in der Fassung der Verordnung BGBl. I Nr. 206/2017 anzuwenden.
 (17) Der 2. Teil 2. Abschnitt TP III.H.8., TP III.H.10. und TP III.H.13. bis III.H.16. und TP V.A.1. samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 352/2019 treten mit 1. Jänner 2020 in Kraft.
+(18) Der 2. Teil 2. Abschnitt TP I.B.1., TP I.B.2., TP I.B.6. bis TP I.B.8., TP I.B.10. bis TP I.B.86., TP I.B.92. bis TP I.B.105. sowie TP III.C.1. und TP III.C.14. in der Fassung der Verordnung BGBl. II Nr. 409/2021 tritt mit 30. September 2021 in Kraft. Der 2. Teil 2. Abschnitt TP I.B.7. und TP I.B.24. in der Fassung der Verordnung BGBl. II Nr. 352/2019 treten mit Ablauf des 29. September 2021 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40219366","since":"2020-01-01","amended_by":"BGBl. II Nr. 352/2019"} -->
