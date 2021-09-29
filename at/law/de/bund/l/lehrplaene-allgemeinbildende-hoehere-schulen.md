@@ -93,7 +93,7 @@ ___________________________
 3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40234958","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40238112","since":"2021-09-29","amended_by":"BGBl. II Nr. 411/2021"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -163,6 +163,10 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 (27) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 250/2021 treten wie folgt in Kraft:
 - 1. Der Vierte Teil jeweils der Anlagen A, A/w, A/m1, A/m2, A/m3, A/sp, A/sl, A/lF, B, B/m1, B/m2, B/sp und C sowie der Sechste Teil der Anlage A treten hinsichtlich der 5. Klasse mit 1. September 2021 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft,
 - 2. der vierte und Sechste Teil der Anlage D treten hinsichtlich der 1. Semester mit 1. September 2021 und hinsichtlich der weiteren Semester mit 1. Februar bzw. 1. September der Folgenjahre semesterweise aufsteigend in Kraft.
+(28) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 411/2021 treten wie folgt in Kraft:
+- 1. Artikel I § 1 Z 10 und Anlage A/ThNa treten mit 1. September 2022 in Kraft;
+- 2. Anlage A/lF Vierter Teil Z 1 tritt hinsichtlich der 1. Klassen mit 1. September 2022 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 3. Anlage A/lF Vierter Teil Z 2 lit. a tritt hinsichtlich der 5. Klassen mit 1. September 2022 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
