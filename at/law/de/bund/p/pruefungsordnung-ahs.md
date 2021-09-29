@@ -392,20 +392,20 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
 (2) Als zuständige Landesschulinspektorin oder zuständiger Landesschulinspektor gilt die oder der für Kroatisch bzw. Ungarisch zuständige Fachinspektorin oder zuständige Fachinspektor. Wird eine andere Expertin oder ein anderer Experte mit der Vorsitzführung betraut, so muss diese oder dieser die kroatische bzw. die ungarische Sprache beherrschen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40180981","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40238109","since":"2021-09-29","amended_by":"BGBl. II Nr. 411/2021"} -->
 
-**Sonderbestimmungen für das Gymnasium mit Dritter lebender Fremdsprache am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien**
+**Sonderbestimmungen für das Gymnasium mit Dritter lebender Fremdsprache und mit digitalen, naturwissenschaftlichen und technologischen Kompetenzen am Öffentlichen Gymnasium der Stiftung „Theresianische Akademie“ in Wien**
 § 33. Abweichend von § 12 hat die Klausurprüfung bei drei Klausurarbeiten je eine schriftliche Klausurarbeit aus folgenden Prüfungsgebieten zu umfassen:
 - 1. „Deutsch“ (standardisiert),
 - 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht (in den Sprachen Latein, Englisch, Französisch, Italienisch, Spanisch standardisiert):
   - a) „Latein (sechsjährig)“ oder
-  - b) „Latein (vierjährig)“ oder
+(Anm.: lit. b aufgehoben durch Art. 1 Z 3, BGBl. I Nr. 411/2021)
   - c) „Lebende Fremdsprache (achtjährig)“ oder
   - d) „Lebende Fremdsprache (sechsjährig)“ oder
-  - e) „Lebende Fremdsprache (vierjährig)“ oder
+(Anm.: lit. e aufgehoben durch Art. 1 Z 3, BGBl. I Nr. 411/2021)
   - f) „Lebende Fremdsprache (dreijährig)“ und
 - 3. „Mathematik“ (standardisiert).
-Bei vier Klausurarbeiten hat die Klausurprüfung eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus einem noch nicht gewählten Prüfungsgebiet gemäß Z 2 zu umfassen.
+Bei vier Klausurarbeiten hat die Klausurprüfung im Gymnasium mit Dritter lebender Fremdsprache eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus einem noch nicht gewählten Prüfungsgebiet gemäß Z 2 oder aus dem Prüfungsgebiet „Darstellende Geometrie“ zu umfassen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40197897","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
@@ -422,7 +422,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40227181","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40238110","since":"2021-09-29","amended_by":"BGBl. II Nr. 411/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -442,3 +442,6 @@ anzuwenden.
 - 2. § 18 Abs. 1 und 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2019 Anwendung;
 - 3. § 16 Abs. 2 und 3, § 18 Abs. 3, § 25 Abs. 3 und § 30 Abs. 5 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) § 16 Abs. 5 und § 18 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft.
+(9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 411/2021 treten wie folgt in bzw. außer Kraft:
+- 1. Das Inhaltsverzeichnis, die Überschrift des § 33 sowie der Schlussteil des § 33 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
+- 2. § 33 Z 2 lit. b und e tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
