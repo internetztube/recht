@@ -1500,7 +1500,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40232232","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
+<!-- {"label":"§ 109","id":"NOR40238124","since":"2021-09-30","amended_by":"BGBl. I Nr. 178/2021"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1514,6 +1514,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (9) § 2 Abs. 2 bis 2c und 8 bis 10 sowie § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
 (10) Der letzte Satz des § 107 idF BGBl. I Nr. 45/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2021 außer Kraft.
 (11) § 32 Abs. 5, § 42 Abs. 1a zweiter Satz, § 49 Abs. 2a und § 74b Abs. 6 erster Satz sowie § 56 Abs. 1 und 2 der Anlage 1 zum Geschäftsordnungsgesetz 1975 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 23b in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 tritt mit 1. August 2021 in Kraft.
+(12) § 29 Abs. 2, § 32b Abs. 2 bis 4, § 32c Abs. 2, § 32d Abs. 2 und 4 bis 11 sowie § 87 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2021 treten mit 1. Dezember 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
