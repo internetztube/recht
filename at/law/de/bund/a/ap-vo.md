@@ -31,7 +31,7 @@ language_status: "official"
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gem. § 63 Abs. 5 BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218554","since":"2019-10-19","amended_by":"BGBl. II Nr. 306/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40238125","since":"2021-09-30","amended_by":"BGBl. II Nr. 413/2021"} -->
 
 **In-Kraft-Treten**
 § 5. (1) Diese Verordnung tritt mit 29. September 2005 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 29. September 2005 enden.
@@ -57,6 +57,7 @@ zu beantworten.
 (13) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 95/2017 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2017 enden.
 (14) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 196/2018 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2018 enden.
 (15) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 306/2019 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2019 enden.
+(16) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 413/2021 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2021 enden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069361","since":"2005-09-29"} -->
@@ -65,7 +66,7 @@ zu beantworten.
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40218555","since":"2019-10-19","amended_by":"BGBl. II Nr. 306/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40238126","since":"2021-09-30","amended_by":"BGBl. II Nr. 413/2021"} -->
 
 **Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht (AzP)**
 Als Bankprüfer der (des) ………………………………………………………………………. (Firma des Kreditinstituts) ……………………………………………………………………….. übermittle(n) ich (wir) über das Geschäftsjahr des Kreditinstituts/der Zweigstelle eines Kreditinstituts gemäß § 9 BWG/der Zweigstelle eines CRR-Finanzinstituts gemäß § 11 Abs. 1 BWG/gemäß § 13 Abs. 1 BWG vom xx. xx. xxxx bis zum xx. xx. xxxx sowie über dessen Jahresabschluss/deren Angaben gemäß § 44 Abs. 4 BWG zum xx. xx. xxxx die nachstehende Anlage zum Prüfungsbericht.
@@ -77,18 +78,19 @@ Name, Telefonnummer und E-Mail-Adresse des Sachbearbeiters:
 Prüfungsdauer (in Personentagen):
 Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbesondere zu Geschäftsentwicklung, Risiko-, Ertrags- und Vermögenslage sowie Refinanzierungssituation):
 | Allgemeine Ausführungen (Zutreffendes ankreuzen) | ja | nein |
-| 1. | Ist das Kreditinstitut Teil einer Kreditinstitutsgruppe gemäß § 30 BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 1a. | Wenn ja, gilt das Kreditinstitut als übergeordnetes Kreditinstitut gemäß § 30 Abs. 5 BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 1b. | Ist das Kreditinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2019/876, ABl. Nr. L 150 vom 07.06.2019 S. 1, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 2. | Ist das Kreditinstitut Teil eines Kreditinstitute-Verbundes gemäß § 30a BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 2a. | Wenn ja, gilt das Kreditinstitut als Zentralorganisation gemäß § 30a Abs. 1 BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 3. | Ist das Kreditinstitut Teil eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 3a. | Wenn ja, ist das Kreditinstitut für die Erstellung einer konsolidierten oder aggregierten Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 verantwortlich? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 3b. | Wenn 3a. ja, wurde eine konsolidierte Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 erstellt? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 4. | Ist das Kreditinstitut Teil eines Liquiditätsverbundes gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 4a. | Wenn ja, gilt das Kreditinstitut als Zentralinstitut gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 5. | Übersteigt die Bilanzsumme des Kreditinstituts eine Milliarde Euro? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
-| 6. | Hat das Kreditinstitut übertragbare Wertpapiere ausgegeben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 des Börsegesetzes 2018 (BörseG 2018), BGBl. I Nr. 107/2017 zugelassen sind? | /Dokumente/Bundesnormen/NOR40218555/image001.png | /Dokumente/Bundesnormen/NOR40218555/image001.png |
+| 1. | Ist das Kreditinstitut Teil einer Kreditinstitutsgruppe gemäß § 30 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1a. | Wenn ja, gilt das Kreditinstitut als übergeordnetes Kreditinstitut gemäß § 30 Abs. 5 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1b. | Ist das Kreditinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Abs. 1 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 1c. | Wenn ja, gilt das Kreditinstitut als verantwortliches Unternehmen gemäß § 30 Abs. 6 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 2. | Ist das Kreditinstitut Teil eines Kreditinstitute-Verbundes gemäß § 30a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 2a. | Wenn ja, gilt das Kreditinstitut als Zentralorganisation gemäß § 30a Abs. 1 BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3. | Ist das Kreditinstitut Teil eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3a. | Wenn ja, ist das Kreditinstitut für die Erstellung einer konsolidierten oder aggregierten Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 verantwortlich? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 3b. | Wenn 3a. ja, wurde eine konsolidierte Bilanz gemäß Art. 113 Abs. 7 Buchstabe e der Verordnung (EU) Nr. 575/2013 erstellt? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 4. | Ist das Kreditinstitut Teil eines Liquiditätsverbundes gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 4a. | Wenn ja, gilt das Kreditinstitut als Zentralinstitut gemäß § 27a BWG? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 5. | Übersteigt die Bilanzsumme des Kreditinstituts eine Milliarde Euro? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
+| 6. | Hat das Kreditinstitut übertragbare Wertpapiere ausgegeben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 des Börsegesetzes 2018 (BörseG 2018), BGBl. I Nr. 107/2017 zugelassen sind? | /Dokumente/Bundesnormen/NOR40238126/image001.png | /Dokumente/Bundesnormen/NOR40238126/image001.png |
 **Teil II**
 **(Bei Feststellungen ist jedenfalls eine Gesetzesreferenz anzugeben)**
 | 1. Konsolidierung und Freistellungsvorschriften |
@@ -157,7 +159,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 | Prüfungsergebnis des Bankprüfers in Zusammenhang mit der Risikogewichtung und dem Verbot qualifizierter Beteiligungen außerhalb des Finanzsektors gemäß Art. 89, 90 und 91 der Verordnung (EU) Nr. 575/2013: |
 | Feststellungen: | Gesetzesreferenz |
 | 10.1. |
-| Prüfungsergebnis des Bankprüfers in Zusammenhang mit dem Kreditrisiko einer Verbriefungsposition gemäß Art. 405 der Verordnung (EU) Nr. 575/2013: |
+| Prüfungsergebnis des Bankprüfers in Zusammenhang mit dem Kreditrisiko einer Verbriefungsposition gemäß Art. 6 der Verordnung (EU) Nr. 2017/2402: |
 | Feststellungen: | Gesetzesreferenz |
 | 10.2. |
 | 11. Indikatoren des Sanierungsplans |
@@ -186,7 +188,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 | 13.1. |
 | 14. Wohlverhalten in Zusammenhang mit Wertpapiergeschäften |
 | Prüfungshandlungen des Bankprüfers: |
-| Prüfungsergebnis des Bankprüfers in Zusammenhang mit der Beachtung 1. des 2. Hauptstücks „Organisatorische Anforderungen“ des Wertpapieraufsichtsgesetzes 2018, BGBl. I Nr. 107/2017 (WAG 2018) und des Abschnittes 3 des Kapitels II sowie des Kapitels III der Delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 vom 31.03.2017 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2019/1011, ABl. Nr. L 165 vom 21.06.2019 S. 1, 2. des Titels II „Transparenz für Handelsplätze“, des Titels III „Transparenz für systematische Internalisierer und Wertpapierfirmen, die mit OTC handeln“ und des Titels IV „Meldung von Geschäften“ der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 54 und 3. des 3. Abschnitts über multilaterale Handelssysteme und des 4. Abschnittes über systematische Internalisierung des 1. Hauptstücks des BörseG 2018: |
+| Prüfungsergebnis des Bankprüfers in Zusammenhang mit der Beachtung 1. des 2. Hauptstücks „Organisatorische Anforderungen“ des Wertpapieraufsichtsgesetzes 2018, BGBl. I Nr. 107/2017 (WAG 2018) und des Abschnittes 3 des Kapitels II sowie des Kapitels III der Delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 vom 31.03.2017 S. 1, in der Fassung der Delegierten Verordnung (EU) 2019/1011, ABl. Nr. L 165 vom 21.06.2019 S. 1, 2. des Titels II „Transparenz für Handelsplätze“, des Titels III „Transparenz für systematische Internalisierer und Wertpapierfirmen, die mit OTC handeln“ und des Titels IV „Meldung von Geschäften“ der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, und der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 54 und 3. des 3. Abschnitts über multilaterale Handelssysteme und des 4. Abschnittes über systematische Internalisierung des 1. Hauptstücks des BörseG 2018: |
 | Feststellungen: | Gesetzesreferenz |
 | 14.1. |
 | 15. Erfordernis von Abzügen bei institutsbezogenen Sicherungssystemen |
@@ -221,7 +223,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 | 19a.1. |
 **Teil III**
 | 20. Konzessionierung (§ 4 und § 5 BWG) |
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Konzessionierung des Kreditinstitutes (z. B. Übereinstimmung der erteilten Konzession mit dem Geschäftsmodell): | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Konzessionierung des Kreditinstitutes (z. B. Übereinstimmung der erteilten Konzession mit dem Geschäftsmodell, Erfüllung der Voraussetzungen des § 5a BWG): | Gesetzesreferenz |
 | 20.1. |
 | 21. Eigentümerbestimmungen (§ 20, § 20a und § 20b BWG) |
 | Wahrnehmungen des Bankprüfers in Zusammenhang mit den gesetzlichen Eigentümerbestimmungen gemäß § 20, § 20a und § 20b BWG: | Gesetzesreferenz |
@@ -246,9 +248,9 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 | 23.7. |
 | Wahrnehmungen des Bankprüfers in Zusammenhang mit dem Alternative Investmentfonds Manager-Gesetz (AIFMG), BGBl. I Nr. 135/2013: | Gesetzesreferenz |
 | 23.8. |
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, geändert durch die Delegierte Verordnung (EU) 2019/463, ABl. Nr. L 80 vom 22.03.2019 S. 16, in Verbindung mit dem SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016: | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, in der Fassung der Delegierten Verordnung (EU) 2019/463, ABl. Nr. L 80 vom 22.03.2019 S. 16, in Verbindung mit dem SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016: | Gesetzesreferenz |
 | 23.9. |
-| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55, in Verbindung mit dem PRIIP-Vollzugsgesetz, BGBl. I Nr. 15/2018: | Gesetzesreferenz |
+| Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1, in der Fassung der Verordnung (EU) 2019/1156, ABl. Nr. L 188 vom 12.07.2019 S. 55, in Verbindung mit dem PRIIP-Vollzugsgesetz, BGBl. I Nr. 15/2018: | Gesetzesreferenz |
 | 23.10. |
 | Wahrnehmungen des Bankprüfers in Zusammenhang mit der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016 S. 43, in Verbindung mit dem Referenzwerte-Vollzugsgesetz, BGBl. I Nr. 93/2017: | Gesetzesreferenz |
 | 23.11. |
@@ -303,30 +305,50 @@ Falls Frage 1b im Teil I dieser Anlage mit ja beantwortet wurde, sind für jede 
 **Interne Kapitaladäquanz**
 Angabe, ob (i) nach „Going-Concern-“, (ii) „Gone-Concern-Perspektive“ oder nach (iii) normativer und ökonomischer Perspektive gesteuert wird; bei Going-Concern- und Gone-Concern-Perspektive ist auch das angewandte Konfidenzniveau anzugeben:
 Erfolgt die Steuerung nach der Going-Concern-Perspektive, ist neben der Spalte „Risikokapital gone concern oder ökonomische Perspektive“ (B) auch die Spalte „Risikokapital going concern“ (C) zu befüllen. Im Falle der Steuerung nach der Gone-Concern-Perspektive sowie bei einer Steuerung nach normativer und ökonomischer Perspektive ist die alleinige Befüllung der Spalte (B) ausreichend.
-Die Spalten „Haltedauerannahme“ (D) und „Qualitative Beschreibung“ (E) sind unter Berücksichtigung der Gone- Concern-Perspektive oder der normativen und ökonomischen Perspektive zu befüllen.
+Die Spalte D „Haltedauerannahme“ und die Zeilen „E. Qualitative Beschreibung“ sind unter Berücksichtigung der Gone- Concern-Perspektive oder der normativen und ökonomischen Perspektive zu befüllen.
 | Risiko | Säule I | Säule II |
-| A | B | C | D | E |
-| Eigenmittelanforderung (Säule I) per 31.12.20XX | Risikokapital gone concern oder ökonomische Perspektive (Säule II) –per 31.12.20XX | Risikokapital going concern (Säule II) per 31.12.20XX | Haltedauerannahme | Qualitative Beschreibung |
-| 1.Kreditrisiko |
+| A | B | C | D |
+| Eigenmittelanforderung (Säule I) per 31.12.20XX | Risikokapital gone concern oder ökonomische Perspektive (Säule II) per 31.12.20XX | Risikokapital going concern (Säule II) per 31.12.20XX | Haltedauer-annahme |
+| 1. Kreditrisiko |
+| E. Qualitative Beschreibung |
 | 1.1. Kreditrisiko im engeren Sinn |
+| E. Qualitative Beschreibung |
 | 1.2. Kreditkonzentrationsrisiko |
+| E. Qualitative Beschreibung |
 | 1.3. Beteiligungsrisiko |
+| E. Qualitative Beschreibung |
 | 1.4. Verbriefungsrisiko aus Investorpositionen |
+| E. Qualitative Beschreibung |
 | 1.5. Risiko aus der Vergabe von Fremdwährungskrediten, soweit nicht unter 1.1. erfasst |
+| E. Qualitative Beschreibung |
 | 2. Konzentrationsrisiko |
+| E. Qualitative Beschreibung |
 | 3. Risikoarten des Handelsbuchs |
+| E. Qualitative Beschreibung |
 | 4. Warenpositionsrisiko und Fremdwährungskredit-Risiko |
+| E. Qualitative Beschreibung |
 | 4.1. Fremdwährungskredit-Risiko aus Beteiligungen |
+| E. Qualitative Beschreibung |
 | 5. Operationelles Risiko |
+| E. Qualitative Beschreibung |
 | 6. CVA-Risiko |
+| E. Qualitative Beschreibung |
 | 7. Abwicklungsrisiko |
-| 8.Verbriefungsrisiko aus Originatorposition |
+| E. Qualitative Beschreibung |
+| 8. Verbriefungsrisiko aus Originatorposition |
+| E. Qualitative Beschreibung |
 | 9. Zinsrisiko im Bankbuch |
+| E. Qualitative Beschreibung |
 | 10. Restrisiko aus kreditrisikomindernden Techniken |
+| E. Qualitative Beschreibung |
 | 11. Risiken, die aus dem makroökonomischen Umfeld erwachsen |
+| E. Qualitative Beschreibung |
 | 12. Sonstige Risikoarten sofern in den vorgehenden Punkten noch nicht berücksichtigt |
+| E. Qualitative Beschreibung |
 | 12.1. Credit spread-Risiko im Bankbuch |
-| 13. Abzug von Diversifikations–effekten |
+| E. Qualitative Beschreibung |
+| 13. Abzug von Diversifikationseffekten |
+| E. Qualitative Beschreibung |
 Bei Steuerung gemäß Going-Concern- oder Gone-Concern-Perspektive eine vergleichende Gegenüberstellung des Kapitals, bei Steuerung gemäß ökonomischer Perspektive eine beschreibende Darstellung, jeweils in Bezug auf:
 – Höhe
 – Zusammensetzung
