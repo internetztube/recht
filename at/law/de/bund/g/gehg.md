@@ -1804,7 +1804,7 @@ bei der Anwendung des § 12a Abs. 4 und 5 als Hochschullehrpersonen, die eine Ho
 (5) Während der Dauer einer Dienstzuteilung gemäß § 200c Abs. 2 BDG 1979 ruht der Anspruch auf Dienstzulage gemäß Abs. 1 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt V) anzuwenden.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR40230322","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 54d","id":"NOR40241133","since":"2021-10-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Lehrvergütung**
 § 54d. (1) Der Hochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 200e Abs. 2 BDG 1979) betraut ist, gebührt eine monatliche Vergütung.
@@ -1814,7 +1814,7 @@ bei der Anwendung des § 12a Abs. 4 und 5 als Hochschullehrpersonen, die eine Ho
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 anzuwenden.
 (4) Bei einer Hochschullehrperson, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut ist (§ 200f BDG 1979), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
-(5) Bei Hochschullehrpersonen der Verwendungsgruppen PH 1 und PH 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 200e Abs. 3 BDG 1979 wahrzunehmen haben sowie bei Hochschullehrpersonen, die überwiegend in der Fortbildung gemäß § 200l Abs. 4 BDG 1979 eingesetzt sind oder die überwiegend für die Begleitung von Schulentwicklungsprozessen gemäß § 200l Abs. 5 BDG 1979 verwendet werden, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(5) Bei Hochschullehrpersonen der Verwendungsgruppen PH 1 und PH 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 200e Abs. 3 BDG 1979 wahrzunehmen haben sowie bei Hochschullehrpersonen, die überwiegend in der Fortbildung gemäß § 200l Abs. 4 BDG 1979 eingesetzt sind oder die überwiegend für die Begleitung von Schulentwicklungsprozessen verwendet werden, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
 (5a) Tritt eine Hochschullehrperson während eines Studienjahres gemäß § 13 BDG 1979 in den Ruhestand, reduzieren sich die in Abs. 1, 4 und 5 genannten Zahlen von Lehrveranstaltungsstunden um 8,33 vH je gesamtes Monat, in dem sich die Hochschullehrperson nicht mehr im Aktivstand bzw. im Dienststand befindet.
 (6) Bei einer Hochschullehrperson mit herabgesetzter Wochendienstzeit oder in Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
 (7) Lehrveranstaltungsstunden an der Praxisschule (§ 200l Abs. 6 BDG 1979) sind für den Anspruch auf die Lehrvergütung nicht zu berücksichtigen.
