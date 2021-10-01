@@ -104,18 +104,18 @@ language_status: "official"
 § 9a. An der höheren Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40194205","since":"2019-09-01","amended_by":"BGBl. II Nr. 178/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40238142","since":"2021-10-01","amended_by":"BGBl. II Nr. 415/2021"} -->
 
 **Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
 - 1. Für die Schüler der II. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 178/2017)
 - 3. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen
-  - a) „Landwirtschaft“, „Landtechnik“, „Lebensmittel- und Biotechnologie“ und „Umwelt- und Ressourcenmanagement“ vier Wochen,
+  - a) „Landwirtschaft“, „Landtechnik“, „Lebensmittel- und Biotechnologie“, „Umwelt- und Ressourcenmanagement“ sowie „Informationstechnologie in der Landwirtschaft“ vier Wochen,
   - b) „Landwirtschaft und Ernährung“ fünf Wochen sowie
   - c) „Garten- und Landschaftsgestaltung“, „Gartenbau“ und „Forstwirtschaft“ sechs Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. Für die Schüler der IV. Jahrgänge beginnt das Unterrichtsjahr in den Fachrichtungen
-  - a) „Landwirtschaft“, „Landtechnik“ und „Umwelt- und Ressourcenmanagement“ sechs Wochen,
+  - a) „Landwirtschaft“, „Landtechnik“, „Umwelt- und Ressourcenmanagement“ sowie „Informationstechnologie in der Landwirtschaft“ sechs Wochen,
   - b) „Wein- und Obstbau“ acht Wochen sowie
   - c) „Landwirtschaft und Ernährung“ fünf Wochen
 nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
@@ -140,7 +140,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40231172","since":"2021-02-04","amended_by":"BGBl. II Nr. 51/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40238143","since":"2021-10-01","amended_by":"BGBl. II Nr. 415/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -171,3 +171,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 2. § 10 Abs. 1 Z 4 tritt mit 1. September 2019 in Kraft.
 § 10 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung außer Kraft.
 (11) § 1 Abs. 1 Z 11, § 9 Abs. 2 und § 9a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 51/2021 treten mit 1. September 2021 in Kraft.
+(12) § 10 Abs. 1 Z 3 lit. a und Z 4 lit. a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
