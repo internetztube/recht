@@ -1978,7 +1978,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 
 ## § 48p
-<!-- {"label":"§ 48p","id":"NOR40230398","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48p","id":"NOR40249688","since":"2021-10-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Lehrvergütung**
 § 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
@@ -1988,7 +1988,7 @@ bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochs
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
 (4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
-(5) Bei Vertragshochschullehrpersonen der Entlohnungsgruppen ph 1 und ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 48h Abs. 3 wahrzunehmen haben sowie bei Vertragshochschullehrpersonen, die überwiegend in der Fortbildung gemäß § 48n Abs. 4 eingesetzt sind oder die überwiegend für die Begleitung von Schulentwicklungsprozessen gemäß § 48n Abs. 5 verwendet werden, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(5) Bei Vertragshochschullehrpersonen der Entlohnungsgruppen ph 1 und ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 48h Abs. 3 wahrzunehmen haben sowie bei Vertragshochschullehrpersonen, die überwiegend in der Fortbildung gemäß § 48n Abs. 4 eingesetzt sind oder die überwiegend für die Begleitung von Schulentwicklungsprozessen verwendet werden, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
 (5a) Endet ein Dienstverhältnis einer Vertragshochschullehrperson während eines Studienjahres und hat diese Vertragshochschullehrperson danach Anspruch auf eine Alterspension, reduzieren sich die in Abs. 1, 4 und 5 genannten Zahlen von Lehrveranstaltungsstunden um 8,33 vH je gesamtes Monat, in dem sich die Vertragshochschullehrperson nicht mehr im Dienststand befindet.
 (6) Auf Vertragshochschullehrpersonen mit herabgesetzter Wochendienstzeit, in Teilbeschäftigung oder Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
 (7) Lehrveranstaltungsstunden an der Praxisschule (§ 48n Abs. 6) sind für den Anspruch auf die Lehrvergütung nicht zu berücksichtigen.
