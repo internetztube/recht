@@ -705,7 +705,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (4) Jagdpächterinnen und Jagdpächter und Eigenjagdberechtigte, die das Eigenjagdgebiet nicht verpachtet und keine Jagdverwalterin oder keinen Jagdverwalter im Sinne des § 59 bestellt haben, haben sich innerhalb von zwei Monaten nach Beginn des Jagdjahres eine Jagdkarte zu lösen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40023480","since":"2021-03-12","amended_by":"LGBl. Nr. 11/2021"} -->
+<!-- {"label":"§ 61","id":"LBG40023463","since":"2021-10-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 61**
 **Jagdkarte**
@@ -717,7 +717,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (4) Bei erstmaliger Bewerbung um eine Jagdkarte hat die Bewerberin oder der Bewerber den Nachweis der jagdlichen Eignung durch die erfolgreiche Ablegung einer Prüfung vor einer bei der Bezirksverwaltungsbehörde einzurichtenden Prüfungskommission zu erbringen (Jagdprüfung).
 (5) Der Nachweis der jagdlichen Eignung gilt auch als erbracht, wenn die Bewerberin oder der Bewerber im Besitze einer gültigen Jagdkarte für ein anderes Bundesland ist. Erfolgreich abgelegte Prüfungen an der Universität für Bodenkultur oder der erfolgreiche Abschluss einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule ersetzen die Jagdprüfung voll oder zum Teil, wenn die Landesregierung durch Verordnung feststellt, dass diese Prüfungen auf Grund der Studien(Lehr)pläne den in § 63 angeführten Prüfungsstoff voll oder zum Teil umfassen.
 (6) Von Staatsangehörigen aus EU-Mitgliedstaaten oder EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung in seinem Wohnsitzstaat berechtigt. Von österreichischen Staatsbürgerinnen und Staatsbürgern, die einen Wohnsitz ausschließlich in einem solchen Staat haben, kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung im Staat ihres Wohnsitzes berechtigt. Für die übrigen Staatsangehörigen gilt der Nachweis der jagdlichen Eignung erbracht, wenn sie in den letzten 20 Jahren wenigstens einmal im Besitz einer gültigen Jagdkarte eines Staates waren, in dem vor Ausstellung der ersten Jagdkarte die erfolgreiche Ablegung einer gleichartigen jagdlichen Eignungsprüfung vorgeschrieben ist. Als gleichartig ist eine jagdliche Eignungsprüfung anzusehen, wenn sie im Wesentlichen die Prüfungsthemen des § 63 Abs. 4 beinhaltet.
-(7) Die Bezirksverwaltungsbehörde hat eine Jagdkarte auszustellen, wenn die Voraussetzungen des Abs. 3 vorliegen und die Jagdkartenwerberin oder der Jagdkartenwerber die Entrichtung der Jagdkartenabgabe und den Bestand einer Jagdhaftpflichtversicherung nachweist. Die Jagdhaftpflichtversicherung wird durch Bezahlung des Beitrages an den Burgenländischen Landesjagdverband (Verbandsbeitrages) nachgewiesen. Zur Ausstellung der Jagdkarte ist jene Bezirksverwaltungsbehörde zuständig, in deren Bereich die Antragstellerin oder der Antragsteller den Hauptwohnsitz hat. Hat die Antragstellerin oder der Antragsteller den Hauptwohnsitz außerhalb des Burgenlandes, so kann der Antrag bei jeder Bezirksverwaltungsbehörde des Burgenlandes eingebracht werden.
+(7) Die Bezirksverwaltungsbehörde hat eine Jagdkarte auszustellen, wenn die Voraussetzungen des Abs. 3 vorliegen und die Jagdkartenwerberin oder der Jagdkartenwerber die Entrichtung der Jagdkartenabgabe und den Bestand einer Jagdhaftpflichtversicherung nachweist. Zur Ausstellung der Jagdkarte ist jene Bezirksverwaltungsbehörde zuständig, in deren Bereich die Antragstellerin oder der Antragsteller den Hauptwohnsitz hat. Hat die Antragstellerin oder der Antragsteller den Hauptwohnsitz außerhalb des Burgenlandes, so kann der Antrag bei jeder Bezirksverwaltungsbehörde des Burgenlandes eingebracht werden.
 (8) Der Verlust einer Jagdkarte ist unverzüglich der Bezirksverwaltungsbehörde anzuzeigen, die die Jagdkarte ausgestellt hat. Die Behörde hat die Jagdkarte für ungültig zu erklären. Die Kosten sind von der Verlustträgerin oder dem Verlustträger einzubringen.
 (9) Eine Jagdkarte wird auch dann ungültig, wenn die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind, das Lichtbild fehlt oder die Inhaberin oder den Inhaber nicht mehr einwandfrei erkennen lässt.
 
@@ -819,7 +819,7 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 (6) Für den Nachweis der Eignung zur Beizjagd gelten die Voraussetzungen des § 61 Abs. 5 und 6 sinngemäß.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40018956","since":"2017-05-01"} -->
+<!-- {"label":"§ 68","id":"LBG40023395","since":"2021-10-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **3. Abschnitt**
 **Abgaben und Vordrucke**
@@ -830,7 +830,7 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 | 2. | Jagdgastkarte für |
 | a) | einen Tag | 18,00 Euro |
 | b) | einen Monat | 34,90 Euro |
-(2) Die Jagdkartenabgabe ist vom Burgenländischen Landesjagdverband einzuheben. Zu diesem Zwecke hat der Burgenländische Landesjagdverband den Inhaberinnen und Inhabern einer gültigen Jagdkarte vor Ablauf des Jagdjahres eine Zahlungserinnerung zuzusenden.
+(2) Die Jagdkartenabgabe ist vom Amt der Burgenländischen Landesregierung oder einer von ihr ermächtigten Stelle einzuheben. Zu diesem Zweck hat das Amt der Burgenländischen Landesregierung oder die von ihr ermächtigte Stelle den Inhaberinnen und Inhabern einer gültigen Jagdkarte vor Ablauf des Jagdjahres eine Zahlungserinnerung zuzusenden.
 (3) Der Ertrag der Jagdkartenabgabe gemäß Abs. 1 Z 1 ist vierteljährlich dem Land abzuführen.
 (4) Der Burgenländische Landesjagdverband hat den Bezirksverwaltungsbehörden wöchentlich die Namen der Personen mitzuteilen, die die Jagdkartenabgabe und die Jagdhaftpflichtversicherung bezahlt haben (§ 61 Abs. 1 zweiter Satz).
 
