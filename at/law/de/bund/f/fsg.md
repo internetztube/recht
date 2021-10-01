@@ -1261,12 +1261,6 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 - 2. zum Entfernen eines Busses aus der Gefahrenzone
 zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin ausüben. Dies gilt auch, wenn die Lenkberechtigung für die Klasse C gemäß § 17a Abs. 2 verlängert wird. Im Fall der Wiedererteilung der Lenkberechtigung geht diese Berechtigung hingegen verloren.
 
-## § 41b
-<!-- {"label":"§ 41b","id":"NOR40231654","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
-
-**Bestimmungen in Zusammenhang mit COVID19; zweite Phase**
-§ 41b. (1) Die Gültigkeit der Bewilligungen für Ausbildungsfahrten gemäß § 19, die nach dem 31. Mai 2020 abgelaufen sind oder ablaufen würden, gilt als verlängert und endet erst mit 30. September 2021.
-
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
 
