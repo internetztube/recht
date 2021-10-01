@@ -22,7 +22,7 @@ language_status: "official"
 (3) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225363","since":"2021-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40232297","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
 
 **2. Abschnitt**
 **Privathochschulen**
@@ -39,7 +39,8 @@ language_status: "official"
 - 1. Freiheit der Wissenschaft und ihrer Lehre (Art. 17 des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger, RGBl. Nr. 142/1867);
 - 2. Freiheit des künstlerischen Schaffens, der Vermittlung von Kunst und ihrer Lehre (Art. 17a des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger);
 - 3. Verbindung von Forschung und Lehre;
-- 4. Vielfalt wissenschaftlicher und künstlerischer Theorien, Methoden und Lehrmeinungen.
+- 4. Vielfalt wissenschaftlicher und künstlerischer Theorien, Methoden und Lehrmeinungen;
+- 5. Sicherstellung guter wissenschaftlicher Praxis und akademischer Integrität.
 (3) Für die Akkreditierung von Studien an einer Privathochschule sind jedenfalls folgende Voraussetzungen zu erfüllen:
 - 1. Die Studienpläne müssen materiellen, fachlichen und formalen Anforderungen nach internationalen Standards entsprechen;
 - 2. Für die Durchführung des Studiengangs ist an allen Standorten ausreichend qualifiziertes Lehr- und Forschungspersonal vorhanden;
@@ -76,7 +77,7 @@ language_status: "official"
 (6) Die Verlängerung der Akkreditierung als Privatuniversität erfolgt gemäß den Voraussetzungen des § 3 Abs. 1 und § 4 Abs. 1.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40225366","since":"2021-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40237253","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Organisation und Personal**
 § 5. (1) Jede Privathochschule hat durch Erlassung einer Satzung die zur Erfüllung ihrer Aufgaben erforderlichen Ordnungsvorschriften festzulegen. Die Satzung hat die Prinzipien der Hochschulautonomie zu achten und den internationalen hochschulischen Standards zu entsprechen. Die Satzung ist zu veröffentlichen.
@@ -116,7 +117,7 @@ language_status: "official"
 (5) Wenn Gebietskörperschaften die Akkreditierung einer Privathochschule gemäß § 2 beabsichtigen oder einer solchen geldwerte Leistungen zukommen sollen, ist dies vor Einbringen des Antrags zur Akkreditierung der zuständigen Bundesministerin oder dem zuständigen Bundesminister bekannt zu geben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40225369","since":"2021-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40237254","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **3. Abschnitt Studien und Studierende**
 **Studien**
@@ -126,13 +127,13 @@ language_status: "official"
 (4) Privathochschulen sind berechtigt, Lehrgänge zur Weiterbildung einzurichten und Privatuniversitäten sind berechtigt, Universitätslehrgänge einzurichten. Diese können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außerhochschulischen Rechtsträgern durchgeführt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40225370","since":"2021-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40237255","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Gemeinsame Studienprogramme**
 § 9. Bei gemeinsamen Studienprogrammen haben die beteiligten Bildungseinrichtungen Vereinbarungen über die Durchführung, insbesondere über die Festlegung der Leistungen, die die betreffenden Studierenden an den beteiligten Bildungseinrichtungen zu erbringen haben, zu schließen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40225371","since":"2021-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40237256","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Gemeinsam eingerichtete Studien**
 § 10. (1) Bei gemeinsam eingerichteten Studien haben die beteiligten österreichischen Bildungseinrichtungen eine Vereinbarung insbesondere über die Durchführung sowie die Arbeits- und die Ressourcenaufteilung zu schließen.
@@ -177,7 +178,7 @@ language_status: "official"
 § 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40237257","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40237260","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
