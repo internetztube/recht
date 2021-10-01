@@ -411,7 +411,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (3) Abs. 1 und 2 sind auf befristete Betrauungen mit einem Arbeitsplatz gemäß § 28 Abs. 4 und auf Verwendungen gemäß § 8 Abs. 1 und Abs. 2 Z 1 und 4 nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40023223","since":"2020-12-25","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40022452","since":"2021-10-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 33**
 **Telearbeit**
@@ -433,7 +433,6 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
   - d) strukturelle Veränderungen des Arbeitsablaufs oder eine Organisationsänderung es erfordern, oder
 - 2. durch Erklärung der oder des Bediensteten.
 (5) Vom Dienstgeber sind den Bediensteten die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel zur Verfügung zu stellen.
-(6) Zur Verfolgung öffentlicher Interessen darf Telearbeit durch den Dienstgeber zeitlich befristet angeordnet werden, wenn dies aus zwingenden dienstlichen Gründen erforderlich ist und die erforderliche technische Ausstattung vorhanden ist..
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40021781","since":"2020-01-01"} -->
@@ -493,7 +492,7 @@ Im Sinne dieses Abschnitts bedeuten:
 - 4. Wochenarbeitszeit ist die Arbeitszeit innerhalb eines Zeitraums von Montag bis einschließlich Sonntag.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40023224","since":"2021-05-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 38","id":"LBG40022453","since":"2021-10-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 38**
 **Dienstplan**
@@ -504,7 +503,6 @@ Im Sinne dieses Abschnitts bedeuten:
 - 1. die zeitliche Lage und Dauer der Blockzeit, des Gleitzeitrahmens und des fiktiven Normaldienstplans sowie
 - 2. eine Obergrenze für die jeweils in das Folgekalenderquartal übertragbare Zeitguthaben bzw. Zeitschulden
 festzulegen.
-(4a) Abweichend von Abs. 4 darf zur Verfolgung öffentlicher Interessen der Verbrauch von Zeitguthaben aus der gleitenden Arbeitszeit vom Dienstgeber durch kalendermäßige Festsetzung angeordnet werden, wenn dies aus zwingenden dienstlichen Interessen erforderlich ist, der Bedienstete dienstfähig ist und der Dienstbetrieb für einen mindestens sechs Werktage andauernden Zeitraum erheblich eingeschränkt ist.
 (5) Bei Schicht- oder Wechseldienst ist ein Schicht- oder Wechseldienstplan zu erstellen. Dabei darf die regelmäßige Wochenarbeitszeit im Durchschnitt der Wochen des Kalenderjahres nicht über- oder unterschritten werden. Schichtdienst ist jene Form der Arbeitszeit, bei der aus organisatorischen Gründen an einer Arbeitsstätte der Dienstbetrieb über die Zeit des Normaldienstplans hinaus aufrechterhalten werden muss und eine Bedienstete oder ein Bediensteter eine andere oder einen anderen ohne wesentliche zeitmäßige Überschneidung an der Arbeitsstätte ablöst. Bei wesentlichen zeitmäßigen Überschneidungen liegt Wechseldienst vor.
 (6) Ist im Rahmen eines Dienstplans regelmäßig an Sonn- und Feiertagen Dienst zu leisten und wird die oder der Bedienstete zu solchen Sonn- und Feiertagsdiensten eingeteilt, so ist eine entsprechende Ersatzruhezeit festzusetzen. Der Dienst an Sonn- oder Feiertagen gilt als Werktagsdienst. Wird die oder der Bedienstete während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (7) Für Bedienstete, in deren Arbeitszeit auf Grund der Eigenart des Dienstes regelmäßig oder in erheblichem Umfang Dienstbereitschaft beziehungsweise Wartezeiten fallen und diese durch organisatorische Maßnahmen nicht vermieden werden können, kann die Landesregierung durch Verordnung bestimmen, dass der Dienstplan eine längere als die in den Abs. 2 und 4 vorgesehene Wochenarbeitszeit umfasst (verlängerter Dienstplan). Soweit die Wochenarbeitszeit nach dem verlängerten Dienstplan die in den Abs. 2 oder 4 vorgesehene Wochenarbeitszeit übersteigt, gilt diese Zeit nicht als Arbeitszeit im Sinne dieses Abschnittes.
@@ -772,13 +770,12 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (5) Bei Wegfall der Voraussetzungen für die Umrechnung des Erholungsurlaubes gemäß Abs. 1 ist ein noch ausstehender Urlaubsrest von Stunden auf Arbeitstage umzurechnen. Ergeben sich bei dieser Umrechnung Bruchteile eines Arbeitstages, so ist dieser Teil des Erholungsurlaubes weiterhin nach Stunden zu verbrauchen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40023225","since":"2021-05-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 61","id":"LBG40022454","since":"2021-10-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 61**
 **Verbrauch des Erholungsurlaubes**
 (1) Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse der oder des Bediensteten angemessen Rücksicht zu nehmen ist. Die oder der Bedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
 (2) In den ersten sechs Monaten des Dienstverhältnisses darf der Verbrauch des Erholungsurlaubes ein Zwölftel des jährlichen Ausmaßes für jeden begonnenen Monat des Dienstverhältnisses nicht übersteigen.
-(3) Abweichend von Abs. 1 darf zur Verfolgung öffentlicher Interessen der Verbrauch von Erholungsurlaub vom Dienstgeber durch kalendermäßige Festsetzung angeordnet werden, wenn dies aus zwingenden dienstlichen Interessen erforderlich ist, der Bedienstete dienstfähig ist und der Dienstbetrieb für einen mindestens sechs Werktage andauernden Zeitraum erheblich eingeschränkt ist. Diese Anordnung ist auch für den nicht verfallenen Erholungsurlaub aus vorangegangenen Kalenderjahren zulässig, wobei insgesamt maximal zwei Wochen verbraucht werden müssen. Eine Woche an Urlaubsguthaben ist auf das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit des Bediensteten gemäß § 38 zu beziehen. Für Bedienstete, denen in einem Kalenderjahr auf Grund von angeordneten Urlaubssperren oder aus anderen gerechtfertigten Gründen der Verbrauch des Erholungsurlaubes nicht möglich war, ist diese dienstgeberseitige Anordnung unzulässig. Bei der Anordnung ist auf die persönlichen Verhältnisse der oder des Bediensteten Rücksicht zu nehmen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"LBG40021809","since":"2020-01-01"} -->
