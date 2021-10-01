@@ -6308,36 +6308,23 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (2) Ist der Dienstnehmer in die Hausgemeinschaft des Dienstgebers aufgenommen, so hat dieser in Ansehung des Wohn- und Schlafraumes, der Verpflegung sowie der Arbeits- und Erholungszeit die mit Rücksicht auf Gesundheit, Sittlichkeit und Religion des Dienstnehmers erforderlichen Anordnungen zu treffen.
 
 ## § 1158
-<!-- {"label":"§ 1158","id":"NOR12018891","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1158","id":"NOR40198683","since":"2021-10-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Endigung des Dienstverhältnisses.**
 § 1158. (1) Das Dienstverhältnis endet mit dem Ablaufe der Zeit, für die es eingegangen wurde.
 (2) Ein auf Probe oder nur für die Zeit eines vorübergehenden Bedarfes vereinbartes Dienstverhältnis kann während des ersten Monates von beiden Teilen jederzeit gelöst werden.
 (3) Ein für die Lebenszeit einer Person oder für länger als fünf Jahre vereinbartes Dienstverhältnis kann von dem Dienstnehmer nach Ablauf von fünf Jahren unter Einhaltung einer Kündigungsfrist von sechs Monaten gelöst werden.
-(4) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
+(Anm.: Abs. 4 aufgehoben durch Art. 6 Z 2, BGBl. I Nr. 153/2017)
 
 ## § 1159
-<!-- {"label":"§ 1159","id":"NOR12018892","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1159","id":"NOR40198684","since":"2021-10-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
-**Kündigungsfristen.**
-§ 1159. Die Kündigung ist zulässig:
-wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstande hat, das Entgelt nach Stunden oder Tagen, nach Stück oder Einzelleistungen bemessen ist, jederzeit für den folgenden Tag; wenn ein solches Dienstverhältnis die Erwerbstätigkeit des Dienstnehmers hauptsächlich in Anspruch nimmt und schon drei Monate gedauert hat oder wenn das Entgelt nach Wochen bemessen ist, spätestens am ersten Werktage für den Schluß der Kalenderwoche. Die Wirkung der Kündigung tritt im Falle der Entlohnung nach Stück oder Einzelleistungen keinesfalls vor Vollendung der zur Zeit der Kündigung in Ausführung begriffenen Leistungen ein.
-
-## § 1159a
-<!-- {"label":"§ 1159a","id":"NOR12018893","since":"1917-01-01"} -->
-
-§ 1159a. (1) Wenn ein Dienstverhältnis, das Dienste höherer Art zum Gegenstande hat, die Erwerbstätigkeit des Dienstnehmers hauptsächlich in Anspruch nimmt und schon drei Monate gedauert hat, so ist ohne Rücksicht auf die Art der Bemessung des Entgelts eine mindestens vierwöchentliche Kündigungsfrist einzuhalten.
-(2) Dasselbe gilt überhaupt, wenn das Entgelt nach Jahren bemessen ist.
-
-## § 1159b
-<!-- {"label":"§ 1159b","id":"NOR12018894","since":"1917-01-01"} -->
-
-§ 1159b. In allen anderen Fällen kann das Dienstverhältnis unter Einhaltung einer mindestens vierzehntägigen Kündigungsfrist gelöst werden.
-
-## § 1159c
-<!-- {"label":"§ 1159c","id":"NOR12018895","since":"1917-01-01"} -->
-
-§ 1159c. Die Kündigungsfrist muß immer für beide Teile gleich sein. Wurden ungleiche Fristen vereinbart, so gilt für beide Teile die längere Frist.
+**Kündigung**
+§ 1159. (1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
+(2) Mangels einer für den Dienstnehmer günstigeren Vereinbarung kann der Dienstgeber das Dienstverhältnis mit Ablauf eines jeden Kalendervierteljahres durch vorgängige Kündigung lösen. Die Kündigungsfrist beträgt sechs Wochen und erhöht sich nach dem vollendeten zweiten Dienstjahr auf zwei Monate, nach dem vollendeten fünften Dienstjahr auf drei, nach dem vollendeten fünfzehnten Dienstjahr auf vier und nach dem vollendeten fünfundzwanzigsten Dienstjahr auf fünf Monate. Durch Kollektivvertrag können für Branchen, in denen Saisonbetriebe im Sinne des § 53 Abs. 6 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 überwiegen, abweichende Regelungen festgelegt werden.
+(3) Die Kündigungsfrist kann durch Vereinbarung nicht unter die im Absatz 2 bestimmte Dauer herabgesetzt werden; jedoch kann vereinbart werden, dass die Kündigungsfrist am Fünfzehnten oder am Letzten des Kalendermonats endigt.
+(4) Mangels einer für ihn günstigeren Vereinbarung kann der Dienstnehmer das Dienstverhältnis mit dem letzten Tage eines Kalendermonats unter Einhaltung einer einmonatigen Kündigungsfrist lösen. Diese Kündigungsfrist kann durch Vereinbarung bis zu einem halben Jahr ausgedehnt werden; doch darf die vom Dienstgeber einzuhaltende Frist nicht kürzer sein als die mit dem Dienstnehmer vereinbarte Kündigungsfrist. Durch Kollektivvertrag können für Branchen, in denen Saisonbetriebe im Sinne des § 53 Abs. 6 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 überwiegen, abweichende Regelungen festgelegt werden.
+(5) Ist das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes vereinbart, so kann es während des ersten Monats von beiden Teilen jederzeit unter Einhaltung einer einwöchigen Kündigungsfrist gelöst werden.
 
 ## § 1160
 <!-- {"label":"§ 1160","id":"NOR40210623","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
