@@ -351,7 +351,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40226653","since":"2020-10-01","amended_by":"BGBl. I Nr. 108/2020"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40235905","since":"2021-10-01","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -360,7 +360,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
 (5) Abs. 3 ist auf eingetragene Partner(innen) ebenso wie auf Lebensgefährtinnen sinngemäß anzuwenden.
 (6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
-(7) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung im Auftrag des Arbeitsmarktservice, die im Zeitraum ab 1. Oktober 2020 bis spätestens 31. Dezember 2021 begonnen haben und mindestens vier Monate dauern, gebührt zusätzlich zum täglichen Arbeitslosengeld und zum Zusatzbetrag gemäß Abs. 6 ein Bildungsbonus in der Höhe von 4 € täglich. Gebührt kein Zusatzbetrag gemäß Abs. 6, so gebührt auch kein Bildungsbonus.
+(7) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung im Auftrag des Arbeitsmarktservice, die im Zeitraum ab 1. Oktober 2020 bis spätestens 31. Dezember 2021 begonnen haben und mindestens vier Monate dauern, gebührt zusätzlich zum täglichen Arbeitslosengeld und zum Zusatzbetrag gemäß Abs. 6 ein Bildungsbonus in der Höhe von 4 € täglich. Gebührt kein Zusatzbetrag gemäß Abs. 6, so gebührt auch kein Bildungsbonus. Der Bildungsbonus gebührt abweichend von oben genannten Zeiträumen auch, wenn die Maßnahmen im Auftrag des Arbeitsmarktservice vor dem 1. Oktober 2020 begonnen haben und über den 1. Juli 2021 hinaus andauern.
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40210699","since":"2020-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -646,13 +646,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag. Bis zum Vorliegen des Umsatzsteuerbescheides für das betreffende Kalenderjahr ist der Umsatz in einem bestimmten Kalendermonat jeweils durch Zusammenrechnung des für diesen Kalendermonat nachgewiesenen Umsatzes mit den für frühere Kalendermonate desselben Kalenderjahres nachgewiesenen Umsätzen geteilt durch die Anzahl der Monate im Kalenderjahr, für die eine Umsatzerklärung vorliegt, zu ermitteln.
 
 ## Art. 2 § 36c
-<!-- {"label":"Art. 2 § 36c","id":"NOR12113795","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 36c","id":"NOR40235906","since":"2021-10-01","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Mitwirkungspflicht**
 § 36c. (1) Personen, deren Einkommen oder Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, haben die erforderlichen Erklärungen und Nachweise auf Verlangen der regionalen Geschäftsstelle abzugeben bzw. vorzulegen.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne des § 36a Abs. 2 und 3 anweisen, haben alle Angaben, die zur Feststellung des Einkommens notwendig sind, binnen vier Wochen ab Aufforderung durch die regionale Geschäftsstelle mitzuteilen.
 (3) Die gemäß Abs. 1 und 2 bescheidmäßig festgestellten Verpflichtungen können von den Vollstreckungsbehörden nach dem Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53, erzwungen werden.
-(4) Die Abgabenbehörden haben für Personen, deren Einkommen bzw. Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den regionalen Geschäftsstellen bekanntzugeben, wenn die obgenannten Personen ihrer Mitwirkungspflicht im Verfahren nicht oder nicht ausreichend nachgekommen sind oder begründete Zweifel an der Richtigkeit der Angaben bestehen. Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt sinngemäß.
+(4) Die Abgabenbehörden haben für Personen, deren Einkommen bzw. Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den regionalen Geschäftsstellen bekanntzugeben, wenn die obgenannten Personen ihrer Mitwirkungspflicht im Verfahren nicht oder nicht ausreichend nachgekommen sind oder begründete Zweifel an der Richtigkeit der Angaben bestehen. Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt sinngemäß. Die nach diesem Bundesgesetz jeweils zuständigen Stellen sind zur Einstellung, Rückforderung oder Gewährung einer Leistung berechtigt, Transparenzportalabfragen nach § 32 Abs. 5 Transparenzdatenbankgesetz 2012 – TDBG 2012, BGBl. I Nr. 99/2012, durchzuführen.
 (5) Personen, deren Einkommen oder Umsatz aus selbständiger Erwerbstätigkeit für die Beurteilung des Anspruches auf eine Leistung nach diesem Bundesgesetz herangezogen wurde, sind verpflichtet, den Einkommen- bzw. den Umsatzsteuerbescheid für das Kalenderjahr, in dem die Leistung bezogen wurde, binnen zwei Wochen nach dessen Erlassung der zuständigen regionalen Geschäftsstelle vorzulegen.
 (6) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 36a Abs. 5 und § 36b Abs. 2 vorlegt bzw. keine Erklärung nach § 36a Abs. 6 und § 36b Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Familienzuschlag und auf Notstandshilfe gegeben.
 
@@ -1234,7 +1234,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40235329","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40235330","since":"2021-10-01","amended_by":"BGBl. I Nr. 121/2021"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
