@@ -13,7 +13,7 @@ language_status: "official"
 # Hochschul-Qualitätssicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40225360","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40237355","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -27,7 +27,8 @@ language_status: "official"
 - 1. Zertifizierung des Qualitätsmanagementsystems von Bildungseinrichtungen;
 - 2. Akkreditierung von Studien;
 - 3. Akkreditierung von Bildungseinrichtungen;
-- 4. Aufsicht über die nach diesem Bundesgesetz akkreditierten Bildungseinrichtungen und die nach diesem Bundesgesetz akkreditierten Studien.
+- 4. Aufsicht über die nach diesem Bundesgesetz akkreditierten Bildungseinrichtungen und die nach diesem Bundesgesetz akkreditierten Studien;
+- 5. Überprüfungsverfahren für Lehrgänge zur Weiterbildung.
 (3) Die externe Qualitätssicherung soll im Zusammenspiel mit den internen Qualitätsmanagementsystemen der in Abs. 1 genannten Bildungseinrichtungen gewährleisten, dass diese hohen Anforderungen entsprechen und ihre Qualität laufend weiterentwickeln.
 (4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
@@ -42,7 +43,7 @@ language_status: "official"
 - 4. Zertifizierung ist die formelle Bescheinigung der Konformität des Qualitätsmanagementsystems einer Bildungseinrichtung mit definierten Kriterien und Standards.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225334","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40237356","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **2. Abschnitt**
 **Einrichtung der Agentur und Organe**
@@ -61,7 +62,8 @@ language_status: "official"
 - 9. Information und Beratung zu Fragen der Qualitätssicherung und Qualitätsentwicklung;
 - 10. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
 - 11. Durchführung der Meldeverfahren für Studien ausländischer Bildungseinrichtungen;
-- 12. Information und Beratung zu Fragen der Anerkennung nicht-formal und informell erworbener Kompetenzen.
+- 12. Information und Beratung zu Fragen der Anerkennung nicht-formal und informell erworbener Kompetenzen;
+- 13. Entwicklung und Durchführung der Überprüfungsverfahren für Lehrgänge zur Weiterbildung.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat sich regelmäßig einer externen Evaluierung nach internationalen Standards zu unterziehen.
 
 ## § 4
@@ -120,7 +122,7 @@ language_status: "official"
 (2) Das Board ist beschlussfähig, wenn mindestens zehn Mitglieder persönlich anwesend sind. Eine Entscheidung kommt nur zu Stande, wenn mindestens acht Mitglieder für einen Antrag gestimmt haben. Die Beschlussfassung kann auf schriftlichem Weg erfolgen, sofern sich nicht mindestens ein Mitglied dagegen ausspricht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40225339","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40237357","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Aufgaben des Boards und Geschäftsordnung**
 § 9. (1) Dem Board obliegen insbesondere folgende Aufgaben:
@@ -138,7 +140,8 @@ language_status: "official"
 - 12. Aufsicht über die akkreditierten Bildungseinrichtungen und Studien hinsichtlich der Akkreditierungsvoraussetzungen;
 - 13. Aufgaben gemäß FHG und PrivHG;
 - 14. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
-- 15. Entscheidung über Meldung von Studien ausländischer Bildungseinrichtungen.
+- 15. Entscheidung über Meldung von Studien ausländischer Bildungseinrichtungen;
+- 16. Entscheidung Überprüfungsverfahren Lehrgänge zur Weiterbildung.
 (2) Das Board ist bei der Erfüllung seiner Aufgaben an keine Weisungen gebunden.
 (3) Das Board hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben, der Aufgaben der Beschwerdekommission und der Geschäftsstelle sowie die Erfüllung der übrigen Aufgaben der Agentur für Qualitätssicherung und Akkreditierung Austria sicherstellt. In der Geschäftsordnung ist auch Näheres über die Organisation der Geschäftsstelle zu regeln.
 
@@ -249,24 +252,24 @@ nominiert werden.
 (3) Sämtliche mit der Errichtung der Agentur für Qualitätssicherung und Akkreditierung Austria und der Vermögensübertragung nach § 36 Abs. 4 und 5 und der Übertragung von Rechten, Forderungen und Verbindlichkeiten vom Bund an die Agentur verbundenen Vorgänge sind von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40225344","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40237358","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **4. Abschnitt**
 **Grundsätze und Verfahren der Qualitätssicherung**
 **Qualitätssicherungsverfahren**
 § 18. (1) Das Qualitätsmanagementsystem von Universitäten gemäß § 6 Abs. 1 UG, von Fachhochschulen nach FHG, die die Voraussetzungen gemäß § 23 Abs. 9 erfüllen, sowie von öffentlichen Pädagogischen Hochschulen und anerkannten privaten Pädagogischen Hochschulen ist in periodischen Abständen einem Audit zu unterziehen.
 (2) Die staatliche Anerkennung von Bildungseinrichtungen als Fachhochschule, als Privathochschule oder als Privatuniversität erfolgt durch Akkreditierung der Bildungseinrichtungen (institutionelle Akkreditierung) und Akkreditierung der Studien (Programmakkreditierung).
-(3) Neu einzurichtende Fachhochschul-Studiengänge und Studien an Privathochschulen und Privatuniversitäten, die mit einem akademischen Grad enden, sind zu akkreditieren.
+(3) Neu einzurichtende ordentliche Fachhochschul-Studiengänge und Studien an Privathochschulen und Privatuniversitäten, die mit einem akademischen Grad enden, ausgenommen Hochschullehrgänge oder Universitätslehrgänge, sind zu akkreditieren.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria sowie von dieser beauftragte Auftragsverarbeiter sind berechtigt, zur Erfüllung ihrer Aufgaben personenbezogene Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO), von Studierenden und dem Personal der betroffenen Einrichtungen zu verarbeiten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40225345","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40237359","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Durchführung der Qualitätssicherungsverfahren**
 § 19. (1) Audits an Universitäten gemäß § 6 Abs. 1 UG, an Fachhochschulen nach FHG sowie an öffentlichen und anerkannten privaten Pädagogischen Hochschulen nach HG gemäß den in § 22 genannten Prüfbereichen können durch die Agentur für Qualitätssicherung und Akkreditierung Austria, durch eine im European Quality Assurance Register for Higher Education (EQAR) registrierte oder eine andere international anerkannte und unabhängige Qualitätssicherungsagentur durchgeführt werden. In diesen Fällen hat das Ergebnis dieselben Wirkungen wie ein Audit, das von der Agentur für Qualitätssicherung und Akkreditierung Austria durchgeführt wurde.
 (1a) Bildungseinrichtungen, die ihr internes Qualitätsmanagement unter Zuhilfenahme der Beratung der Agentur für Qualitätssicherung und Akkreditierung Austria, einer im EQAR registrierten oder anderen international anerkannten und unabhängigen Qualitätssicherungsagentur aufgebaut haben, dürfen beim nächsten durchzuführenden Qualitätssicherungsverfahren nicht diese Agentur wählen.
 (2) Die zuständige Bundesministerin oder der zuständige Bundesminister hat die Qualitätssicherungsagenturen gemäß Abs. 1 mittels Verordnung kundzumachen.
-(3) Akkreditierungsverfahren sind von der Agentur für Qualitätssicherung und Akkreditierung Austria durchzuführen.
+(3) Akkreditierungsverfahren und Überprüfungsverfahren für Lehrgänge zur Weiterbildung sind von der Agentur für Qualitätssicherung und Akkreditierung Austria durchzuführen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40225346","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -276,13 +279,13 @@ nominiert werden.
 (2) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die Höhe der Verfahrenspauschale für Akkreditierungsverfahren gemäß § 18 Abs. 2 und 3 festzulegen und entsprechend zu veröffentlichen. Die Festlegung bedarf der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40130543","since":"2012-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR40237360","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Veröffentlichung der Verfahrensergebnisse**
-§ 21. Die Ergebnisse der Audits und Akkreditierungsverfahren sind sowohl von der Agentur als auch von der antragstellenden Bildungseinrichtung zu veröffentlichen. Dies umfasst den Ergebnisbericht des Qualitätssicherungsverfahrens und die Entscheidung der Qualitätssicherungsagentur einschließlich der Begründung der Entscheidung. Ausgenommen von der Veröffentlichung sind jedenfalls personenbezogene Daten und jene Berichtsteile, die sich auf Finanzierungsquellen sowie Geschäfts- und Betriebsgeheimnisse beziehen.
+§ 21. Die Ergebnisse der Audits, der Akkreditierungsverfahren und der Überprüfungsverfahren für Lehrgänge zur Weiterbildung sind sowohl von der Agentur als auch von der antragstellenden Bildungseinrichtung zu veröffentlichen. Dies umfasst den Ergebnisbericht des Qualitätssicherungsverfahrens und die Entscheidung der Qualitätssicherungsagentur einschließlich der Begründung der Entscheidung. Ausgenommen von der Veröffentlichung sind jedenfalls personenbezogene Daten und jene Berichtsteile, die sich auf Finanzierungsquellen sowie Geschäfts- und Betriebsgeheimnisse beziehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40225347","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40237361","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Audit und Zertifizierung**
 § 22. (1) Die Zertifizierung des Qualitätsmanagementsystems einer Bildungseinrichtung hat durch ein Audit gemäß den in Abs. 2 genannten Prüfbereichen zu erfolgen.
@@ -291,8 +294,9 @@ nominiert werden.
 - 2. Strukturen und Verfahren der Qualitätssicherung in den Bereichen Studien und Lehre, Forschung oder Entwicklung und Erschließung der Künste oder Angewandte Forschung und Entwicklung oder wissenschaftlich-berufsfeldbezogene Forschung, Organisation und Administration und Personal;
 - 3. Einbindung von Internationalisierung und gesellschaftlichen Zielsetzungen in das Qualitätsmanagementsystem;
 - 4. Informationssysteme und Beteiligung von Interessengruppen;
-- 5. Strukturen und Verfahren der Qualitätssicherung von Universitätslehrgängen gemäß § 56 UG, von Lehrgängen zur Weiterbildung an Fachhochschulen gemäß § 9 FHG sowie von Lehrgängen zur Weiterbildung, die in Kooperationsform im Sinne des § 3 Abs. 2 Z 11 FHG betrieben werden, und von Hochschullehrgängen gemäß § 39 HG;
+- 5. Strukturen und Verfahren der Qualitätssicherung von Universitätslehrgängen gemäß § 56 UG, von Hochschullehrgängen gemäß § 9 FHG und von Hochschullehrgängen gemäß § 39 HG;
 - 6. Strukturen und Verfahren der Qualitätssicherung hinsichtlich Begleitung und Beratung von Bildungsinstitutionen durch öffentliche Pädagogische Hochschulen und anerkannte private Pädagogische Hochschulen.
+- 7. Strukturen und Verfahren der Qualitätssicherung gemäß § 14 Abs. 2 UG an Universitäten.
 Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführenden Agentur einen Prüfbereich als Vertiefung des Audits wählen, wenn dies in Hinblick auf die institutionelle Profilbildung und Entwicklung und die Weiterentwicklung von Strukturen und Verfahren der Qualitätssicherung dienlich ist.
 (3) Die Ausgestaltung der Verfahren unter Beachtung der Prüfbereiche erfolgt durch die durchführende Qualitätssicherungsagentur, dies ist von der Qualitätssicherungsagentur auf ihrer Webseite zu veröffentlichen.
 (4) Die Zertifizierung ist auf sieben Jahre befristet. Die Zertifizierung ist bis zum Abschluss eines laufenden Audit-Verfahrens zu verlängern.
@@ -420,6 +424,26 @@ Neben diesen Prüfbereichen können die Bildungseinrichtungen mit der durchführ
 - 5. in den in §§ 23 und 24 genannten Fällen.
 (3) Im Falle des Erlöschens oder des Widerrufes der Akkreditierung von Fachhochschul-Studiengängen oder von Studien an Privathochschulen oder Privatuniversitäten hat der Erhalter oder der Träger der Privathochschule oder Privatuniversität der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden der betroffenen Studien einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Zur Finanzierung auslaufender Studien ist vom Erhalter oder vom Träger der Privatuniversität finanzielle Vorsorge zu treffen. Diese muss im Zuge des Akkreditierungsverfahrens nachgewiesen werden.
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40237364","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+
+**Lehrgänge zur Weiterbildung**
+§ 26a. (1) Universitätslehrgänge an Universitäten nach UG, Hochschullehrgänge an Fachhochschulen nach FHG, Hochschullehrgänge an Privathochschulen und Universitätslehrgänge an Privatuniversitäten nach PrivHG sowie Hochschullehrgänge an Pädagogischen Hochschulen nach HG, die mit einem akademischen Grad enden, sind bei Vorliegen von begründeten Zweifeln hinsichtlich der qualitativen Durchführung und Inhalte des Lehrgangs einer externen studiengangsbezogenen Überprüfung zu unterziehen. Diese Zweifel können insbesondere die Qualifikation des Personals, den Einbezug in das hochschulische Qualitätsmanagementsystem, das Curriculum und die für die Durchführung des Lehrgangs erforderliche Infrastruktur umfassen und sind im Wege von mit dem Lehrgang befassten Personen oder Institutionen einzubringen.
+(2) Die zuständige Bundesministerin bzw. der zuständige Bundesminister hat zunächst der Hochschule eine Möglichkeit zur Stellungnahme zu geben. Können die begründeten Zweifel von der Hochschule nicht binnen einer Frist von acht Wochen ausgeräumt werden, hat die zuständige Bundesministerin bzw. der zuständige Bundesminister die Durchführung eines Überprüfungsverfahrens durch die Agentur für Qualitätssicherung und Akkreditierung Austria zu veranlassen.
+(3) Die Prüfbereiche umfassen jedenfalls:
+- 1. Lehrgang und Lehrgangsmanagement;
+- 2. Personal;
+- 3. Qualitätssicherung;
+- 4. Verfahren zur Validierung;
+- 5. Infrastruktur;
+- 6. Kooperationen mit außerhochschulischen Bildungseinrichtungen.
+(4) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der Prüfbereiche und methodischen Verfahrensgrundsätze des Überprüfungsverfahrens zu treffen sind.
+(5) Werden im Zuge des Überprüfungsverfahrens keine Mängel festgestellt, hat die Agentur für Qualitätssicherung und Akkreditierung Austria durch Bescheid festzustellen, dass der Lehrgang den Prüfbereichen gemäß Abs. 3 entspricht. Werden im Zuge des Überprüfungsverfahrens Mängel festgestellt, die
+- 1. als innerhalb eines bestimmten Zeitraums behebbar eingestuft werden, hat die Bildungseinrichtung innerhalb eines Zeitraums von bis zu zwei Jahren nachzuweisen, dass die Auflagen erfüllt werden, erfolgt dies nicht, ist die Durchführung des Lehrganges mit Bescheid zu untersagen;
+- 2. nicht als innerhalb eines bestimmten Zeitraums behebbar eingestuft werden, ist die Durchführung des Lehrganges per Bescheid zu untersagen.
+(6) Auf das Verfahren sind das AVG und das Zustellgesetz anzuwenden. § 25 Abs. 3 erster und zweiter Satz sowie § 26 Abs. 6 gelten sinngemäß. Die Kosten des Überprüfungsverfahrens sind von der Bildungseinrichtung zu tragen, § 20 Abs. 1 gilt sinngemäß.
+(7) Wird die Durchführung eines Lehrganges untersagt, ist den Studierenden ein Studienabschluss zu ermöglichen und es dürfen keine Studierenden mehr in den Lehrgang aufgenommen werden. Die Bildungseinrichtung hat der Agentur für Qualitätssicherung und Akkreditierung Austria einen Plan zur Abwicklung vorzulegen, der den Studierenden des betreffenden Lehrganges einen Studienabschluss innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. Der Plan bedarf der Genehmigung durch die Agentur für Qualitätssicherung und Akkreditierung Austria, die Genehmigung kann mit Auflagen erteilt werden. Die Finanzierung auslaufender Lehrgänge ist von der Bildungseinrichtung zu tragen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40225352","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -634,7 +658,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 § 35a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund von § 30 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Agentur für Qualitätssicherung und Akkreditierung Austria noch die zuständigen Bundesministerinnen oder Bundesminister noch die Ombudsstelle für Studierende eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40225358","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 36","id":"NOR40237362","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Übergangsbestimmungen**
 § 36. (1) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 hat bis 1. Oktober 2011 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
@@ -649,6 +673,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (10) Die Funktionsdauer der Mitglieder der Generalversammlung nach § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018 endet mit 31. Dezember 2020.
 (11) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 hat bis 30. November 2020 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
 (12) Die Pädagogischen Hochschulen haben das erste Audit gemäß § 22 zwischen 1. Jänner 2023 und 31. Dezember 2025 durchzuführen und zu beenden. Dieses Audit hat nach einheitlichen Standards zu erfolgen, die für die einzelnen Pädagogischen Hochschulen im Ziel- und Leistungsplan gemäß § 30 HG festgelegt werden.
+(13) § 24 Abs. 5 ist anzuwenden, bis alle Studierenden ihr Studium gemäß § 14 Abs. 9 PrivHG beendet haben.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40237363","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
