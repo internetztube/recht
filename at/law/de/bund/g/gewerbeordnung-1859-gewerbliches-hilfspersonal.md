@@ -43,13 +43,6 @@ Die für höhere Dienstleistungen in der Regel mit Jahres- oder Monatsgehalt ang
 **Pflichten der Hilfsarbeiter.**
 Die Hilfsarbeiter sind verpflichtet dem Gewerbsinhaber Treue, Folgsamkeit und Achtung zu erweisen, sich anständig zu betragen, die bedungene oder ortsübliche Arbeitszeit einzuhalten, die ihnen anvertrauten gewerblichen Verrichtungen nach besten Kräften zu besorgen, über die Betriebsverhältnisse Verschwiegenheit zu beobachten, sich gegen die übrigen Hilfsarbeiter und Hausgenossen verträglich zu benehmen und die Lehrlinge, sowie die unter der Aufsicht der Hilfsarbeiter arbeitenden Kinder gut zu behandeln. Zur Leistung von häuslichen Arbeiten, insofern diese nicht zum Gewerbsbetriebe gehören, sind die Hilfsarbeiter vorbehaltlich anderweitiger Vereinbarung nicht verpflichtet.
 
-## § 77
-<!-- {"label":"§ 77","id":"NOR40042586","since":"1885-06-08"} -->
-
-**§. 77.**
-**Entlohnung. Kündigung.**
-Wenn über die Zeit der Entlohnung des Hilfsarbeiters, und über die Kündigungsfrist nicht Anderes vereinbart ist, wird die Bedingung wöchentlicher Entlohnung und eine 14tägige Kündigungsfrist vorausgesetzt. Doch sind Hilfsarbeiter, welche nach dem Stücke entlohnt werden oder im Accord arbeiten, erst dann auszutreten berechtigt, wenn sie die übernommene Arbeit ordnungsmäßig beendet haben.
-
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40042587","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
