@@ -13,78 +13,81 @@ language_status: "official"
 # Schweinegesundheitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188745","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40238080","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
-§ 1. Diese Verordnung gilt für alle Betriebe im Sinne des § 1 TGG, die Schweine zur Zucht oder Mast halten.
+§ 1. Diese Verordnung gilt für alle Betriebe im Sinne des § 1 TGG, die Schweine halten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188746","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40238081","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind
 - 1. Betrieb: alle Schweineställe oder sonstige Standorte für Schweine einschließlich der dazugehörigen Nebengebäude und des dazugehörigen Geländes, die hinsichtlich der tatsächlichen Nutzung und der räumlichen Anordnung, insbesondere der Ver- oder Entsorgung, eine Einheit bilden;
-- 2. Stall: ein räumlich, lüftungstechnisch und funktionell abgegrenzter Bereich zur Haltung von Schweinen innerhalb eines Betriebes;
-- 3. Isolierstall: ein leicht zu reinigender und zu desinfizierender, gesondert zugänglicher Stall oder ein sonstiger zur Aufstallung entsprechend geeigneter Bereich, der innerhalb des Betriebes epidemiologisch getrennt ver- und entsorgt wird;
+- 2. Stall: ein räumlich und funktionell abgegrenzter Bereich zur Haltung von Schweinen in einem festen, geschlossenen Gebäude innerhalb eines Betriebes;
+- 3. Isolierstall: ein leicht zu reinigender und zu desinfizierender, gesondert zugänglicher Stall oder ein sonstiger zur Aufstallung entsprechend geeigneter Bereich, der innerhalb des Betriebes lüftungstechnisch und epidemiologisch getrennt ver- und entsorgt wird;
 - 4. Zuchtbetrieb: ein Betrieb, der Ferkel zu Zucht- oder Mastzwecken erzeugt oder Eber hält;
 - 5. Aufzuchtbetrieb: ein Betrieb, der Ferkel aus Zuchtbetrieben bezieht, aufzieht und zu Zucht- oder Mastzwecken abgibt;
 - 6. Mastbetrieb: ein Betrieb, der Ferkel aus Zucht- oder Aufzuchtbetrieben bezieht und diese bis zur Schlachtung hält;
 - 7. kombinierter Betrieb: ein Betrieb, der sowohl Schweinezucht als auch Schweinemast betreibt;
-- 8. Freilandhaltung: Haltung von Schweinen im Freien ohne feste Stallgebäude lediglich mit Schutzeinrichtungen;
-- 9. Auslaufhaltung: Haltung von Schweinen in Ställen, die über einen Stallinnen- und Stallaußenbereich verfügen;
+- 7a. Stallhaltung: Haltung von Schweinen im Stall, ohne Möglichkeit, sich im Freien aufzuhalten;
+- 8. Freilandhaltung: Haltung von Schweinen im Freien ohne Stall, lediglich mit Schutzeinrichtungen;
+- 9. Auslaufhaltung: Haltung von Schweinen im Stall, wobei für die Tiere die Möglichkeit besteht, sich im Freien aufzuhalten. Die technischen Voraussetzungen für eine ausschließliche Stallhaltung sind gegeben;
+- 9a. Offenstallhaltung: ein räumlich und funktionell abgegrenzter Bereich zur Haltung von Schweinen auf befestigten, flüssigkeitsdichten und zumindest teilweise überdachten Flächen, ohne Möglichkeit einer ausschließlichen Stallhaltung;
 - 10. Biosicherheitsmaßnahmen: alle präventiven Maßnahmen, die der Verminderung des Risikos des Eintrages und der Ausbreitung von Krankheitserregern dienen;
 - 11. Kompartiment: Gruppe von Betrieben, die bestimmte, rechtlich definierte Haltungsbedingungen anwenden; alle Betriebe in einem Mitgliedstaat der EU, die derartige Haltungsbedingungen anwenden, können als Kompartiment betrachtet werden;
-- 12. amtlicher Tierarzt/amtliche Tierärztin: Amtstierarzt/Amtstierärztin der zuständigen Behörde oder ein/eine vom Landeshauptmann gemäß § 2 Abs. 6 TGG bestellter freiberuflicher Tierarzt/bestellte freiberufliche Tierärztin;
+- 12. amtlicher Tierarzt/amtliche Tierärztin: Amtstierarzt/Amtstierärztin der zuständigen Behörde oder ein/eine vom Landeshauptmann/von der Landeshauptfrau gemäß § 2 Abs. 6 TGG bestellter freiberuflicher Tierarzt/bestellte freiberufliche Tierärztin;
 - 13. VIS: das gemäß § 8 Tierseuchengesetz (TSG), RGBl. Nr. 177/1909, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 163/2015, eingerichtete elektronische Veterinärregister.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188747","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40238082","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **2. Hauptstück**
 **Anforderungen an die Schweinehaltung und Biosicherheitsmaßnahmen**
-**Anforderungen an die Stallhaltung**
-§ 3. (1) Sofern Schweine nicht in Freilandhaltung gehalten werden, hat die Haltung den Anforderungen des Anhangs 1 zu entsprechen.
-(2) Bei
-- 1. Mast- und Aufzuchtbetrieben, die mehr als 30 Mast- oder Aufzuchtplätze haben,
-- 2. Zuchtbetrieben, die mehr als fünf Sauenplätze/Eberplatze haben sowie
-- 3. kombinierten Betrieben, die entweder mehr als 30 Mast- oder Aufzuchtplätze oder mehr als fünf Sauenplätze/Eberplätze haben,
-hat die Haltung neben den Anforderungen gemäß Abs. 1 auch den Anforderungen des Anhangs 2 zu entsprechen.
+**Haltungsanforderungen**
+§ 3. (1) Die Haltung – ausgenommen die Freilandhaltung gemäß § 4 – hat den Anforderungen des Anhangs 1 zu entsprechen.
+(2) Folgende Haltungen haben darüber hinaus den Anforderungen des Anhangs 2 zu entsprechen
+- 1. Mast- und Aufzuchtbetrieben, die mehr als 30 Tiere zur Mast- oder Aufzucht halten,
+- 2. Zuchtbetriebe, die mehr als fünf Sauen/Eber halten sowie
+- 3. kombinierte Betriebe, die entweder mehr als 30 Tiere zur Mast- oder Aufzucht halten oder mehr als fünf Sauen/Eber halten.
+(3) Die Aufnahme und die Beendigung von Auslaufhaltungen und Offenstallhaltungen ist online im VIS zu melden. Der Betriebsinhaber/die Betriebsinhaberin hat für die fristgerechte Meldung zu sorgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188748","since":"2017-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40238083","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Anforderungen an Freilandhaltungen und andere besondere Haltungsformen**
 § 4. (1) Freilandhaltungen von Schweinen haben den Anforderungen des Anhangs 3 zu entsprechen.
-(2) Die Haltung von Schweinen, welche
-- 1. auf bewirtschafteten Almen mit Käseproduktion zur Verwertung der anfallenden Molke oder saisonal in umfriedeten Weiden gemästet werden und
-- 2. nach dem Auftrieb zur Verwendung gemäß Z 1 nicht in einen schweinehaltenden Betrieb eingebracht werden,
-hat den Anforderungen des Anhangs 4 zu entsprechen.
-(3) Schweine aus Haltungen gemäß Abs. 2 sind nach Ende der Alpung oder saisonalen Haltung der direkten Schlachtung in einem Schlachtbetrieb zuzuführen. Sofern eine direkte Verbringung zum Schlachtbetrieb nicht möglich ist, dürfen die Tiere ohne Zwischenverkauf – bis zu ihrer direkten Verbringung in den Schlachtbetrieb – epidemiologisch getrennt von anderen Schweinen aufgestallt werden, wovon der zuständige Amtstierarzt/die zuständige Amtstierärztin im Vorhinein in Kenntnis zu setzen ist.
+(2) Der Landeshauptmann/die Landeshauptfrau kann die Haltung von Schweinen, welche
+- 1. auf bewirtschafteten Almen mit Käseproduktion zur Verwertung der anfallenden Molke in umfriedeten Weiden gemästet werden und
+- 2. nach der Verbringung auf die Alm zur Verwendung gemäß Z 1 nicht in einen schweinehaltenden Betrieb eingebracht werden,
+nach Durchführung einer Risikoanalyse gewähren. Die Haltung dieser Tiere hat den Anforderungen des Anhangs 4 zu entsprechen.
+(3) Schweine aus Haltungen gemäß Abs. 2 sind nach Ende der Alpung der direkten Schlachtung in einem Schlachtbetrieb zuzuführen. Sofern eine direkte Verbringung zum Schlachtbetrieb nicht möglich ist, dürfen die Tiere ohne Zwischenverkauf – bis zu ihrer direkten Verbringung in den Schlachtbetrieb – epidemiologisch getrennt von anderen Schweinen aufgestallt werden, wovon der zuständige Amtstierarzt/die zuständige Amtstierärztin im Vorhinein in Kenntnis zu setzen ist.
+(4) Die Bewilligung im Sinne des Abs. 2 ist vom Landeshauptmann/von der Landeshauptfrau unter Angabe der LFBIS-Nummer der Alm, dem Namen und der Anschrift des Eigentümers/der Eigentümerin der Tiere, der Anzahl der gehaltenen Schweine, sowie dem Tag des Verbringens auf und von der Alm, unverzüglich im VIS einzutragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188749","since":"2017-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40238084","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Genehmigungspflichtige Haltungen**
 § 5. (1) Der Betrieb einer Freilandhaltung bedarf der Genehmigung durch die zuständige Bezirksverwaltungsbehörde. Die Genehmigung ist zu erteilen, wenn
 - 1. die Anforderungen des Abschnitt I des Anhangs 3 erfüllt sind und
 - 2. der Betrieb in einem Gebiet liegt, das zum Zeitpunkt der Genehmigung frei von anzeigepflichtigen Tierseuchen, die auf Schweine übertragbar sind, ist.
-In einem Gebiet, das durch Kundmachung der Bundesministerin/des Bundesministers für Gesundheit und Frauen in den „Amtlichen Veterinärnachrichten“ als durch – auf Schweine übertragbare – anzeigepflichtige Tierseuchen gefährdetes Gebiet ausgewiesen ist, darf die Genehmigung nur dann erteilt werden, wenn durch ausreichende Biosicherheitsmaßnahmen mit großer Sicherheit gewährleistet ist, dass die Gefahr eines Eintrages der Erreger in den Betrieb abgewandt werden kann. Hiezu kann die Behörde zusätzliche Bedingungen und Auflagen entsprechend den veterinärpolizeilichen Anforderungen vorschreiben.
+In einem Gebiet, das durch Kundmachung der Bundesministerin/des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz in den „Amtlichen Veterinärnachrichten“ als durch – auf Schweine übertragbare – anzeigepflichtige Tierseuchen gefährdetes Gebiet ausgewiesen ist, darf die Genehmigung nur dann erteilt werden, wenn durch ausreichende Biosicherheitsmaßnahmen mit großer Sicherheit gewährleistet ist, dass die Gefahr eines Eintrages der Erreger in den Betrieb abgewandt werden kann. Hiezu kann die Behörde zusätzliche Bedingungen und Auflagen entsprechend den veterinärpolizeilichen Anforderungen vorschreiben.
 (2) Die Genehmigung ist von der Bezirksverwaltungsbehörde zu widerrufen, wenn
 - 1. die Freilandhaltung nicht so betrieben wird, dass die gemäß § 4 vorgesehenen Anforderungen erfüllt werden, oder
 - 2. der Betrieb in einem Gebiet liegt, das aktuell als durch – auf Schweine übertragbare – anzeigepflichtige Tierseuchen gefährdetes Gebiet ausgewiesen ist und keine entsprechenden Biosicherheitsmaßnahmen gemäß Abs. 1 zur Verminderung des Risikos der Einschleppung des Erregers bestehen.
 Soweit tierseuchenrechtliche Gründe nicht entgegenstehen, kann die zuständige Behörde im Fall von Z 2 an Stelle des Widerrufes einer Genehmigung zusätzliche Maßnahmen, die der Abwehr einer Gefahr durch auf Schweine übertragbare anzeigepflichtige Tierseuchen dienen, für den Betrieb der Freilandhaltung anordnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40188750","since":"2017-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40238085","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Betriebseigene Kontrollen und Hygienemaßnahmen**
 § 6. (1) Der Betriebsinhaber/die Betriebsinhaberin hat durch interne Kontrollen und durch Hygienemaßnahmen das seuchenhygienische Risiko für die Schweine seines/ihres Bestandes niedrig zu halten.
 (2) Der Betriebsinhaber/die Betriebsinhaberin hat sicherzustellen, dass
-- 1. sämtliche Ein- und Ausstallungen kontrolliert werden,
+- 1. sämtliche Zu- und Abgänge dokumentiert werden,
 - 2. Aufzeichnungen über die verwendeten Transportmittel für Schweine geführt werden und
-- 3. bei Verwendung von Eigentransportmitteln eine Reinigung und allenfalls erforderliche Desinfektion der Transportmittel durchgeführt wird.
+- 3. bei Verwendung von Eigentransportmitteln eine Reinigung und allenfalls erforderliche Desinfektion der Transportmittel im Anschluss an einen Transport, spätestens aber unmittelbar nach Rückkehr zum eigenen Betrieb, auf einem dafür vorgesehenen geeigneten Platz durchgeführt wird. Bei mehreren Transportvorgängen zum selben Betrieb hat die Reinigung und Desinfektion jedenfalls nach dem letzten Transportvorgang stattzufinden.
 Die Aufzeichnungen nach Z 2 sind mindestens ein Jahr lang in geordneter Form aufzubewahren.
 
 ## § 7
@@ -100,11 +103,11 @@ Die Aufzeichnungen nach Z 2 sind mindestens ein Jahr lang in geordneter Form auf
 (4) Bei Beständen, die nicht § 3 Abs. 2 oder § 4 Abs. 1 unterliegen, hat der Betriebsinhaber/die Betriebsinhaberin für eine tierärztliche Betreuung des Bestandes Sorge zu tragen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40188752","since":"2017-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40238086","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Tierärztliche Bestandsbetreuung und besondere Untersuchungen**
 § 8. (1) Die Bestandsbetreuung umfasst zumindest
-- 1. die tierärztliche Beratung mit dem Ziel, den Gesundheitsstatus des Bestandes aufrechtzuerhalten und sofern erforderlich zu verbessern und
+- 1. die tierärztliche Beratung mit dem Ziel, den Gesundheitsstatus des Bestandes aufrechtzuerhalten und sofern erforderlich zu verbessern sowie tierwohlrelevante Aspekte in Management und Haltung zu optimieren und
 - 2. die klinische Untersuchung der Schweine insbesondere auf Anzeichen einer anzeigepflichtigen Tierseuche; dies hat bei Beständen, für die § 3 Abs. 2 oder § 4 Abs. 1 gelten, regelmäßig zu erfolgen.
 Bei Zuchtbetrieben ist die Dokumentation nach § 9 in die Untersuchung und Beratung einzubeziehen.
 (2) Die Tierärztin/der Tierarzt hat im Bestandsregister
@@ -121,10 +124,10 @@ nachweislich zu dokumentieren.
 hat der Betriebsinhaber/die Betriebsinhaberin unverzüglich eine Tierärztin/einen Tierarzt, bei Beständen für die gemäß § 7 Abs. 1 bis 3 eine Betreuungstierärztin/ein Betreuungstierarzt zu beauftragen ist, diese/diesen zu verständigen. Diese/dieser hat – sofern sie/er nicht wegen Vorliegens des Verdachts einer anzeigepflichtigen Tierseuche eine Anzeige (§ 17 TSG) zu erstatten hat – alle zur Feststellung der Ursachen erforderlichen Untersuchungen zu veranlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40188753","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40238087","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Zusätzliche Anforderungen an Zuchtbetriebe und kombinierte Betriebe**
-§ 9. Der Betriebsinhaber/die Betriebsinhaberin eines Zuchtbetriebes oder kombinierten Betriebes mit mehr als fünf Sauenplätzen oder mehr als 30 Mast- oder Aufzuchtplätzen hat sicherzustellen, dass für jede Sau unverzüglich
+§ 9. Der Betriebsinhaber/die Betriebsinhaberin eines Zuchtbetriebes oder kombinierten Betriebes hat sicherzustellen, dass für jede Sau unverzüglich
 - 1. Belegungsdatum,
 - 2. der Nachweis über den zur Zucht verwendeten Eber oder die Herkunft des verwendeten Samens,
 - 3. Umrauschen,
@@ -135,20 +138,20 @@ hat der Betriebsinhaber/die Betriebsinhaberin unverzüglich eine Tierärztin/ein
 dokumentiert werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188754","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40238088","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Amtliche Beaufsichtigung**
-§ 10. (1) Betriebe, die dieser Verordnung unterliegen, sind vom amtlichen Tierarzt/der amtlichen Tierärztin stichprobenmäßig zu kontrollieren. Zu diesem Zweck ist vom Landeshauptmann ein risikobasierter Kontrollplan zu erstellen, der sich dabei auch am Stichprobenplan gemäß § 13 orientieren kann. Die Kontrolle hat mindestens Folgendes zu umfassen:
+§ 10. (1) Betriebe, die dieser Verordnung unterliegen, sind vom amtlichen Tierarzt/der amtlichen Tierärztin stichprobenmäßig zu kontrollieren. Zu diesem Zweck ist vom Landeshauptmann/von der Landeshauptfrau ein risikobasierter Kontrollplan zu erstellen, der sich dabei auch am Stichprobenplan gemäß § 13 orientieren kann. Die Kontrolle hat mindestens Folgendes zu umfassen:
 - 1. die genaue Einhaltung der vorgeschriebenen Haltungsanforderungen sowie der Kontrollen und Hygienemaßnahmen gemäß § 6 und
 - 2. eine vom amtlichen Tierarzt/der amtlichen Tierärztin ohne Ankündigung durchzuführende Untersuchung des Gesundheitszustandes sämtlicher Schweine jedes Betriebes sowie des Erhaltungszustandes und der Eignung der Gebäude, Räumlichkeiten, Einrichtungen und Ausstattungsgegenstände für die jeweilige Produktion unter Einhaltung der sonstigen Hygienebedingungen (regelmäßige Veterinärkontrolle); hiebei dürfen auch Proben für Laboruntersuchungen entnommen werden.
-(2) Die Kontrollhäufigkeit gemäß Abs. 1 ist unter Berücksichtigung von Art und Größe des Betriebes sowie unter Berücksichtigung allfälliger amtlicher Anerkennungen gemäß § 12 und durchgeführter Überwachungsmaßnahmen gemäß § 13 zu bemessen; dabei ist auch auf die Anzahl und Schwere jener Mängel Bedacht zu nehmen, die bei den vorhergegangenen Kontrollen festgestellt wurden. Die Ergebnisse der Kontrollen des Vorjahres sowie der Kontrollplan für das laufende Jahr sind dem Bundesministerium für Gesundheit und Frauen vom Landeshauptmann jährlich bis 31. März vorzulegen.
-(3) Der Bericht des Landeshauptmannes gemäß Abs. 2 gilt als übermittelt, wenn alle erforderlichen Daten über die Kontrollergebnisse bis längstens 28. Februar des Folgejahres in das VIS eingegeben wurden.
+(2) Die Kontrollhäufigkeit gemäß Abs. 1 ist unter Berücksichtigung von Art und Größe des Betriebes sowie unter Berücksichtigung allfälliger amtlicher Anerkennungen gemäß § 12 und durchgeführter Überwachungsmaßnahmen gemäß § 13 zu bemessen; dabei ist auch auf die Anzahl und Schwere jener Mängel Bedacht zu nehmen, die bei den vorhergegangenen Kontrollen festgestellt wurden. Die Ergebnisse der Kontrollen des Vorjahres sowie der Kontrollplan für das laufende Jahr sind dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz vom Landeshauptmann/Landeshauptfrau jährlich bis 31. März vorzulegen.
+(3) Der Bericht des Landeshauptmannes/der Landeshauptfrau gemäß Abs. 2 gilt als übermittelt, wenn alle erforderlichen Daten über die Kontrollergebnisse bis längstens 28. Februar des Folgejahres in das VIS eingegeben wurden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40188755","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40238089","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Behördliche Maßnahmen**
-§ 11. Die zuständige Bezirksverwaltungsbehörde kann
+§ 11. Die zuständige Behörde kann
 - 1. bei Feststellung von Mängeln geeignete Anordnungen zur Mängelbehebung erteilen,
 - 2. bei Schweinehaltungen, in denen die Schweine nicht nach den Anforderungen §§ 3 und 4 gehalten werden oder die nicht nach den Bestimmungen dieser Verordnung kontrolliert wurden, das Verbringen von Schweinen aus dem Betrieb beschränken sowie
 - 3. für Schweinehaltungen Ausnahmen von den Haltungs- oder Kontrollbedingungen zulassen, wenn auf andere Weise sichergestellt ist, dass der Schutzzweck der Verordnung erfüllt wird.
@@ -161,13 +164,13 @@ dokumentiert werden.
 (2) Die amtliche Anerkennung gemäß Abs. 1 ist durch die Bezirksverwaltungsbehörde mit Bescheid zu entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40188757","since":"2018-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40238090","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **3. Hauptstück**
 **Überwachung der Tiergesundheit**
 **Überwachung bestimmter Krankheiten**
-§ 13. (1) Schweine, deren Haltung dieser Verordnung unterliegt, sind im Rahmen eines Überwachungsprogramms der Bundesministerin/des Bundesministers für Gesundheit und Frauen – nach einem von der AGES erstellten und von der Bundesministerin/dem Bundesminister für Gesundheit und Frauen genehmigten und in den „Amtlichen Veterinärnachrichten“ veröffentlichten Stichprobenplan – einer entsprechenden Untersuchung auf die jeweilige in Anhang 5 genannte Krankheit zu unterziehen. Dabei sind die einschlägigen Vorschriften der Europäischen Union zu beachten sowie alle Betriebe eines Bundeslandes zu berücksichtigen, wobei auch auf die Anzahl der im jeweiligen Bundesland diesbezüglich bereits durchgeführten Untersuchungen Bedacht zu nehmen ist. Betriebe, deren Bestand oder Bestände in der Vergangenheit mit den in Anhang 5 genannten Krankheiten infiziert waren, Betriebe mit Tierimporten oder Verbringungen innerhalb der Europäischen Union, Betriebe mit starkem Tierverkehr und Handel sowie Betriebe, die in einem Gebiet liegen, das durch Kundmachung des Bundesministers/der Bundesministerin für Gesundheit und Frauen in den „Amtlichen Veterinärnachrichten“ als durch – auf Schweine übertragbare – anzeigepflichtige Tierseuchen gefährdetes Gebiet ausgewiesen ist, sind bevorzugt in der Stichprobenplanung vorzusehen.
-(2) Die Durchführung der Untersuchungen ist in Form von Stichprobenkontrollen nach einem von der AGES erstellten risikobasierten Stichprobenplan gemäß Abs. 1 vom Landeshauptmann anzuordnen. Bei der Organisation der Untersuchungen ist darauf zu achten, dass im Zuge der Probenahme nach Möglichkeit auch andere Kontrollen und Untersuchungen auf andere Krankheiten, die mit Verordnungen nach dem TGG überwacht werden, durchgeführt werden können. Der Landeshauptmann hat sicherzustellen, dass mit den durchgeführten Untersuchungen die Vorgaben des Stichprobenplans erreicht werden.
+§ 13. (1) Schweine, deren Haltung dieser Verordnung unterliegt, sind im Rahmen eines Überwachungsprogramms der Bundesministerin/des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz – nach einem von der AGES erstellten und von der Bundesministerin/dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz genehmigten und in den „Amtlichen Veterinärnachrichten“ veröffentlichten Stichprobenplan – einer entsprechenden Untersuchung auf die jeweilige in Anhang 5 genannte Krankheit zu unterziehen. Dabei sind die einschlägigen Vorschriften der Europäischen Union zu beachten sowie alle Betriebe eines Bundeslandes zu berücksichtigen, wobei auch auf die Anzahl der im jeweiligen Bundesland diesbezüglich bereits durchgeführten Untersuchungen Bedacht zu nehmen ist. Betriebe, deren Bestand oder Bestände in der Vergangenheit mit den in Anhang 5 genannten Krankheiten infiziert waren, Betriebe mit Tierimporten oder Verbringungen innerhalb der Europäischen Union, Betriebe mit starkem Tierverkehr und Handel sowie Betriebe, die in einem Gebiet liegen, das durch Kundmachung des Bundesministers/der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz in den „Amtlichen Veterinärnachrichten“ als durch – auf Schweine übertragbare – anzeigepflichtige Tierseuchen gefährdetes Gebiet ausgewiesen ist, sind bevorzugt in der Stichprobenplanung vorzusehen.
+(2) Die Durchführung der Untersuchungen ist in Form von Stichprobenkontrollen nach einem von der AGES erstellten risikobasierten Stichprobenplan gemäß Abs. 1 vom Landeshauptmann/von der Landeshauptfrau anzuordnen. Bei der Organisation der Untersuchungen ist darauf zu achten, dass im Zuge der Probenahme nach Möglichkeit auch andere Kontrollen und Untersuchungen auf andere Krankheiten, die mit Verordnungen nach dem TGG überwacht werden, durchgeführt werden können. Der Landeshauptmann hat sicherzustellen, dass mit den durchgeführten Untersuchungen die Vorgaben des Stichprobenplans erreicht werden.
 (3) Die Untersuchungen sind unter Berücksichtigung von allenfalls erforderlichen Maßnahmen zur Bekämpfung von Tierseuchen, des Standes der Bekämpfungsverfahren, des Verseuchungsgrades, des jeweiligen Standes der Wissenschaft und unter Bedachtnahme auf die einschlägigen Vorschriften der Europäischen Union und der OIE festzulegen.
 
 ## § 14
@@ -178,64 +181,70 @@ dokumentiert werden.
 (2) Stehen den amtlichen Probenziehern die amtlichen Einsendesysteme VIS oder Schlachthofrückmeldesystem funktionell zur Verfügung, so sind die Einsendungen über diese auch zu erfassen und an die AGES elektronisch zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40188759","since":"2017-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40238091","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **4. Hauptstück**
 **Evaluierungsmaßnahmen, Schluss- und Übergangsbestimmungen**
 **Biosicherheitskommission**
-§ 15. (1) Zur Evaluierung sowie Vorbereitung der Verbesserung und Anpassung der Maßnahmen dieser Verordnung wird beim Bundesministerium für Gesundheit und Frauen eine Biosicherheitskommission für Schweinegesundheit (Schweinegesundheitskommission – SGK) eingerichtet.
+§ 15. (1) Zur Evaluierung sowie Vorbereitung der Verbesserung und Anpassung der Maßnahmen dieser Verordnung wird beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz eine Biosicherheitskommission für Schweinegesundheit (Schweinegesundheitskommission – SGK) eingerichtet.
 (2) Die SGK besteht aus:
-- 1. einer Vertreterin/einem Vertreter des Bundesministeriums für Gesundheit und Frauen als Vorsitzende/Vorsitzenden,
-- 2. einer Vertreterin/einem Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 1. einer Vertreterin/einem Vertreter des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz als Vorsitzende/Vorsitzenden,
+- 2. einer Vertreterin/einem Vertreter des Bundesministeriums für Landwirtschaft, Regionen und Tourismus;
 - 3. je zwei Vertreterinnen/ zwei Vertreter der Landwirtschaftskammer Österreichs und der Österreichischen Tierärztekammer;
 - 4. je einer/eines Vertreterin/Vertreter der AGES und der Veterinärmedizinischen Universität sowie
 - 5. einer Vertreterin/einem Vertreter des TGD-Beirates.
-Weiters ist die Landeshauptleutekonferenz berechtigt drei Expertinnen/Experten aus dem Vollzugsbereich des Veterinärwesens als Mitglieder zu nennen; die Landwirtschaftskammer Österreichs ist berechtigt vier Expertinnen/Experten aus dem Bereich der Schweinehaltung, wobei die verschiedenen Produktionsrichtung zu berücksichtigen sind, als Mitglieder namhaft zu machen.
+Weiters ist die Landeshauptleutekonferenz berechtigt drei Expertinnen/Experten aus dem Vollzugsbereich des Veterinärwesens als Mitglieder zu nennen; die Landwirtschaftskammer Österreichs ist berechtigt vier Expertinnen/Experten aus dem Bereich der Schweinehaltung, wobei die verschiedenen Produktionsrichtungen zu berücksichtigen sind, als Mitglieder namhaft zu machen.
 (3) Für den/die Vorsitzenden/e und jedes Mitglied ist ein Ersatzmitglied zu bestellen.
-(4) Der/die Vorsitzende ist von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen zu bestellen und abzuberufen. Die Mitglieder und Ersatzmitglieder gemäß Abs. 2 Z 2 bis Z 4 sowie die Experten/innen der Länder und der Landwirtschaftskammer Österreichs sind von den jeweils entsendungs- oder nennungsberechtigten Stellen bekanntzugeben und von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen im Einvernehmen mit diesen Stellen zu bestellen und abzuberufen.
+(4) Der/die Vorsitzende ist von der Bundesministerin/vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu bestellen und abzuberufen. Die Mitglieder und Ersatzmitglieder gemäß Abs. 2 Z 2 bis Z 4 sowie die Experten/innen der Länder und der Landwirtschaftskammer Österreichs sind von den jeweils entsendungs- oder nennungsberechtigten Stellen bekanntzugeben und von der Bundesministerin/vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit diesen Stellen zu bestellen und abzuberufen.
 (5) Der Wirkungsbereich der SGK umfasst:
 - 1. Erstellung von Vorschlägen für und Evaluierung von Leitlinien, Handbüchern und Checklisten zur Umsetzung und Kontrolle der Biosicherheitsmaßnahmen;
 - 2. Ausarbeitung von Vorschlägen zur Verbesserung der Hygiene und anderer Tiergesundheitsmaßnahmen in der Schweinehaltung sowie
 - 3. Ausarbeitung von Vorschlägen zur Änderung dieser Verordnung auf Grund von Vollzugserfahrungen.
 (6) Die SGK ist bei Anwesenheit von zwei Drittel der Mitglieder beschlussfähig. Eine Angelegenheit gilt als beschlossen, wenn mehr als die Hälfte der anwesenden Mitglieder zustimmt.
-(7) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen kann von der SGK beschlossene Vorschläge, denen die/der Vorsitzende und die vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entsendeten Mitglieder zugestimmt haben, in den „Amtlichen Veterinärnachrichten“ als allgemein verbindliche Anordnung veröffentlichen.
+(7) Die Bundesministerin/der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann von der SGK beschlossene Vorschläge, denen die/der Vorsitzende und die vom Bundesministerium für Landwirtschaft, Regionen und Tourismus entsendeten Mitglieder zugestimmt haben, in den „Amtlichen Veterinärnachrichten“ als allgemein verbindliche Anordnung veröffentlichen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40188760","since":"2017-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40238092","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Übergangsregelungen**
-§ 16. (1) Bis zum 1. Jänner 2025 sind am 31. Dezember 2016 bestehende Betriebe nicht verpflichtet, die Bedingungen des Anhangs 2 zu erfüllen, sofern dadurch Nachrüstungen der betrieblichen Einrichtungen durch bauliche Maßnahmen erforderlich werden. Sonstige Anforderungen des Anhangs 2 müssen am 31. Dezember 2016 bestehende Betriebe längstens bis 1. Jänner 2020 zu erfüllen.
+§ 16. (1) Bis zum 1. Jänner 2025 sind am 31. Dezember 2016 bestehende Betriebe nicht verpflichtet, die Bedingungen des Anhangs 2 zu erfüllen, sofern dadurch Nachrüstungen der betrieblichen Einrichtungen durch bauliche Maßnahmen erforderlich werden. Sonstige Anforderungen des Anhangs 2 müssen am 31. Dezember 2016 bestehende Betriebe längstens bis 1. Jänner 2020 erfüllen.
 (2) Betriebsinhaber/-inhaberinnen von am 31. Dezember 2016 bestehenden Betrieben, welche nach § 7 dieser Verordnung einen Betreuungstierarzt/eine Betreuungstierärztin zu bestellen haben, haben diese ehest möglich zu beauftragen und den Namen bis längstens 31. März 2017 bei der Bezirksverwaltungsbehörde zu melden.
 (3) Am 31. Dezember 2016 bestehende Freilandhaltungen gelten vorläufig als genehmigt. Die vorläufige Genehmigung erlischt, wenn nicht bis zum 31. Dezember 2017 die Erteilung der endgültigen Genehmigung nach § 5 Abs. 1 beantragt wird oder, im Falle rechtzeitiger Antragstellung, mit Eintritt der Rechtskraft der Entscheidung über den Antrag.
+(4) Die Meldungen von Offenstallhaltungen und Auslaufhaltungen ins VIS gemäß § 3 Abs. 3 sowie die wildschweinsichere Lagerung von Futter und Einstreu gemäß Anhang 1 Abschnitt II Z 4 haben bis zum Ablauf des 15. November 2021 zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40188761","since":"2017-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40238093","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 17. (1) Diese Verordnung – ausgenommen §§ 13 und 14 – tritt mit 1. Jänner 2017 in Kraft.
 (2) §§ 13 und 14 treten mit 1. Jänner 2018 in Kraft.
+(3) Die §§ 1 und 2, § 3 samt Überschrift, die §§ 4, 5, 6, 8, 9, 10, 11, 13, 15, 16, 17 sowie die Anhänge 1 und 3 in der Fassung von BGBl. II Nr. 405/2021 treten mit Ablauf des 30. September 2021 in Kraft. Gleichzeitig treten Anhang 2 Abschnitt II Z 3, Anhang 2 Abschnitt III Z 2 sowie Anhang 3 Abschnitt III Z 2 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40188762","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40238094","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Anhang 1**
-**Allgemeine Anforderungen an Schweinehaltungen**
+**Allgemeine Anforderungen an Stallhaltungen, Auslaufhaltungen und Offenstallhaltungen**
 **Abschnitt I**
 **Bauliche Voraussetzungen**
-1. Der Stall sowie die dazugehörenden Nebenräume müssen sich in einem guten baulichen Allgemeinzustand befinden.
+1. Der Stall sowie die dazugehörigen Nebenräume und Auslaufbereiche müssen sich in einem guten baulichen Allgemeinzustand befinden.
 2. Die Ein- und Ausgänge müssen gegen unbefugten Zutritt oder unbefugtes Befahren gesichert werden können.
 3. Der Stall muss durch ein Schild mit der Aufschrift „Für Unbefugte Betreten verboten – wertvoller Schweinebestand“ oder eine sinngemäße Formulierung kenntlich gemacht werden.
-4. Der Stall muss so eingerichtet sein, dass Schweine nicht entweichen können.
-5. Auslaufhaltungen müssen so eingefriedet werden, dass sowohl ein Entweichen der Schweine als auch ein Eindringen sowie ein direkter Kontakt von Haus- und Wildschweinen unterbunden wird. Sie müssen durch ein Schild „Wertvoller Schweinebestand – unbefugtes Betreten und Füttern verboten“ oder eine sinngemäße Formulierung kenntlich gemacht werden.
+4. Der Stall muss so eingerichtet sein, dass Schweine nicht entweichen können und das Eindringen anderer Tiere bestmöglich verhindert wird.
+5. Auslaufhaltungen und Offenstallhaltungen müssen so abgesichert werden, dass sowohl ein Entweichen der Schweine als auch ein Eindringen sowie ein direkter Kontakt von Haus- und Wildschweinen sicher unterbunden wird. Sie müssen durch ein Schild „Wertvoller Schweinebestand – unbefugtes Betreten und Füttern verboten“ oder eine sinngemäße Formulierung kenntlich gemacht werden.
 6. Der Stall sowie die dazugehörigen Nebenräume und Einrichtungen müssen sich in einem Zustand befinden, der eine ordnungsgemäße Reinigung sowie eine Desinfektion und Schadnagerbekämpfung ermöglicht.
 **Abschnitt II**
 **Anforderungen an den Betrieb**
-1. Der Stall und der sonstige Aufenthaltsort der Schweine bei Auslaufhaltung darf von betriebsfremden Personen nur in Abstimmung mit dem Tierhalter betreten werden.
+1. Der Stall sowie die dazugehörigen Nebenräume, Einrichtungen und der sonstige Aufenthaltsort der Schweine darf von betriebsfremden Personen nur in Abstimmung mit dem Tierhalter betreten werden.
 2. Stall und Nebenräume müssen jederzeit ausreichend hell beleuchtet werden können.
 3. Im Stall oder in den dazugehörigen Nebenräumen müssen sich ein Wasserabfluss sowie Einrichtungen, an denen Schuhwerk gereinigt und desinfiziert werden kann, befinden.
+4. Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass Futter, Einstreu und Kompost vor Wildschweinen sicher geschützt gelagert werden.
+**Abschnitt III**
+**Reinigung und Desinfektion**
+Zwischen der Ausstallung und der Wiederbelegung ist der freigewordene Stall bzw. das Stallabteil, einschließlich der vorhandenen Einrichtungen, Gegenstände und Gerätschaften, zu reinigen und zu desinfizieren.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40188763","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40238095","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Anhang 2**
 **Zusätzliche Anforderungen an Schweinehaltungen gemäß § 3 Abs. 2**
@@ -258,12 +267,12 @@ Der Betrieb muss
 Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 1. der Stall von betriebsfremden Personen nur mit Einwegkleidung oder betriebseigener Schutzkleidung betreten wird und diese Personen die Schutzkleidung nach Verlassen der Ställe ablegen,
 2. im Betrieb jederzeit ausreichend Einwegkleidung oder betriebseigene und gereinigte Schutzkleidung zur Verfügung steht,
-3. Futter und Einstreu am Betrieb vor Wildschweinen geschützt gelagert werden kann und
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 405/2021)
 4. über die Eintragung in das nach der Tierkennzeichnungsverordnung erforderliche Bestandsregister hinaus in eine sonstige Bestandsdokumentation unverzüglich die Zahl der täglichen Todesfälle, bei Saugferkeln die Zahl der Saugferkelverluste je Wurf, die Zahl der Aborte und Totgeburten eingetragen werden.
 **Abschnitt III**
 **Reinigung und Desinfektion**
 1. Nach jeder Einstallung oder Ausstallung von Schweinen sind die dazu eingesetzten Gerätschaften und der Verladeplatz zu reinigen. Zwischen der Ausstallung und der Wiederbelegung ist der freigewordene Stall einschließlich der vorhandenen Einrichtungen und Gegenstände zu reinigen.
-2. Betriebseigene Fahrzeuge sind unmittelbar nach Abschluss von Tiertransporten vollständig zu reinigen.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 405/2021)
 3. Fahrzeuge, Maschinen und sonstige Gerätschaften, die unmittelbar in der Schweinehaltung von verschiedenen Betrieben gemeinsam benutzt werden, sind jeweils im abgebenden Betrieb zu reinigen und zu desinfizieren, bevor sie in einem anderen Betrieb eingesetzt werden.
 4. Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 - a) im Anlassfall, jedoch mindestens einmal jährlich eine planmäßige und wirkungsvolle Schadnagerbekämpfung durchgeführt wird,
@@ -282,7 +291,7 @@ Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 - b) bereits auf das Transportfahrzeug verladene Tiere nicht in den Stall zurücklaufen können.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40188764","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40238096","since":"2021-10-01","amended_by":"BGBl. II Nr. 405/2021"} -->
 
 **Anhang 3**
 **Allgemeine Anforderungen an Freilandhaltungen**
@@ -315,14 +324,14 @@ Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 **Abschnitt III**
 **Reinigung und Desinfektion**
 1. Nach jedem Einstellen in die oder Verbringen aus der Freilandhaltung sind die dazu eingesetzten Gerätschaften zu reinigen und zu desinfizieren.
-2. Betriebseigene Fahrzeuge sind unmittelbar nach Abschluss von Tiertransporten vollständig auf einem befestigten Platz zu reinigen.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 405/2021)
 3. Fahrzeuge, Maschinen und sonstige Gerätschaften, die unmittelbar in der Schweinehaltung von verschiedenen Betrieben gemeinsam benutzt werden, sind jeweils im abgebenden Betrieb zu reinigen und zu desinfizieren, bevor sie in einem anderen Betrieb eingesetzt werden.
 4. Der Betriebsinhaber bzw. die Betriebsinhaberin hat sicherzustellen, dass
 a) Behälter oder sonstige geeignete Einrichtungen zur Aufbewahrung verendeter Schweine nach jeder
 Entleerung umgehend gereinigt und desinfiziert werden und
 b) Schutzkleidung, sofern es sich nicht um Einwegschutzkleidung handelt, regelmäßig in kurzen Abständen gereinigt wird; sofern es sich um Einwegschutzkleidung handelt, muss diese nach Gebrauch unschädlich entsorgt werden.
 c) Einstreu sicher vor Wildschweinen geschützt gelagert wird.
-5. Im Rahmen der Reinigung und Desinfektion anfallende Flüssigkeiten sind schadlos zu entsorgen.
+5. Reinigung und Desinfektion sind entsprechend den Herstellerangaben (Produktinformation und Sicherheitsdatenblatt) durchzuführen. Bei der Entsorgung sind die geltenden toxikologischen und ökologischen Rechtsvorschriften und Normen zu beachten.
 **Abschnitt IV**
 **Isolierung und Transport**
 1. Schweine, die in einen Betrieb eingestellt werden sollen, müssen mindestens drei Wochen lang abgesondert gehalten werden. Werden während dieser Zeit weitere Schweine eingestellt, so verlängert sich diese Zeit für alle Tiere so lange, bis das zuletzt eingestellte Tier mindestens drei Wochen lang abgesondert gehalten wurde. Tiere dürfen nur verbracht werden,
