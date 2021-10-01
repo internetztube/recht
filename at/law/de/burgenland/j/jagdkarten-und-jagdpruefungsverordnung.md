@@ -31,11 +31,11 @@ Anlage 3 in gelber Farbe für die einmonatige Jagdgastkarte.
 (2) Die Jagderlaubnisscheine gemäß § 66 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, sind von den Jagdausübungsberechtigten nach dem Muster der Anlage 4 auszustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40019231","since":"2017-06-10"} -->
+<!-- {"label":"§ 3","id":"LBG40023767","since":"2021-10-01","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 3**
 **Bedarfsdeckung**
-Die Bezirksverwaltungsbehörden und der Burgenländische Landesjagdverband haben den erforderlichen Bedarf an Jagdkarten, 24-stündigen Jagdgastkarten und an einmonatigen Jagdgastkarten gemäß § 2 ausnahmslos beim Amt der Burgenländischen Landesregierung zu decken.
+(Anm.: entfallen mit LGBl. Nr. 49/2021)
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40019232","since":"2017-06-10"} -->
