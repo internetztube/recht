@@ -20,16 +20,17 @@ language_status: "official"
 (2) Ein Honorar nach Abs. 1 gebührt nur dann, wenn von der/vom Versicherten bzw. anspruchsberechtigten Angehörigen am selben Tag bei der/beim jeweiligen Leistungserbringer/in keine Leistung aus der gesetzlichen Krankenversicherung in Anspruch genommen wurde oder durch die jeweilige öffentliche Apotheke am selben Tag keine SARS-CoV-2-Antigentests zur Eigenanwendung nach § 742b ASVG bzw. § 380b GSVG, § 374b BSVG und § 261b B-KUVG an die/den Versicherte/n bzw. anspruchsberechtigte/n Angehörige/n abgegeben wurden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40235658","since":"2021-05-19"} -->
+<!-- {"label":"§ 2","id":"NOR40244803","since":"2021-10-01","amended_by":"BGBl. II Nr. 224/2022"} -->
 
 **Anzahl der Ausdrucke**
 § 2. (1) Im zweiten Quartal des Jahres 2021 gebührt pro Monat je Versicherte/Versicherten bzw. anspruchsberechtigte/n Angehörige/n ein Honorar nach § 1 Abs. 1 für
 - 1. maximal einen Ausdruck aus dem Elektronischen Impfpass, sofern nicht bereits die Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 möglich ist, oder
 - 2. die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die erste Impfung gegen SARSCoV2, sofern nicht bereits die Ausstellung eines Impfzertifikats für die zweite Impfung möglich ist, oder
 - 3. die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die zweite Impfung gegen SARSCoV2.
-(2) Im dritten und vierten Quartal des Jahres 2021 gebührt pro Monat je Versicherter/Versicherten bzw. je anspruchsberechtigte/n Angehörige/n ein Honorar nach § 1 Abs. 1 für
+(2) Im dritten Quartal des Jahres 2021 gebührt pro Monat je Versicherter/Versicherten bzw. je anspruchsberechtigte/n Angehörige/n ein Honorar nach § 1 Abs. 1 für
 - 1. die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die erste Impfung gegen SARSCoV2, sofern nicht bereits die Ausstellung eines Impfzertifikats für die zweite Impfung möglich ist, oder
 - 2. die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die zweite Impfung gegen SARSCoV2.
+(3) Im vierten Quartal des Jahres 2021 und im ersten Quartal des Jahres 2022 gebührt pro Monat je Versicherter/Versichertem bzw. je anspruchsberechtigte/n Angehörige/n ein Honorar nach § 1 Abs. 1 für die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die zuletzt erfolgte Impfung gegen SARS-CoV-2.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40235659","since":"2021-05-19"} -->
