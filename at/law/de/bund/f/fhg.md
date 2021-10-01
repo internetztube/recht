@@ -13,12 +13,12 @@ language_status: "official"
 # Fachhochschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40225378","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40237272","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
 **Anwendungsbereich**
-§ 1. (1) Dieses Bundesgesetz regelt die Einrichtung von Fachhochschulen sowie die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung.
+§ 1. (1) Dieses Bundesgesetz regelt die Einrichtung von Fachhochschulen sowie die Durchführung von Fachhochschul-Studiengängen und Hochschullehrgängen zur Weiterbildung.
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
@@ -46,7 +46,7 @@ language_status: "official"
 (3) Mit jenen Erhaltern von Fachhochschul-Studiengängen, die Bundesmittel gemäß Abs. 1 Z 3 erhalten, sind Finanzierungsvereinbarungen abzuschließen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225380","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40237273","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Ziele und leitende Grundsätze**
 § 3. (1) Fachhochschulen haben die Aufgabe, Studiengänge auf Hochschulniveau anzubieten, die einer wissenschaftlich fundierten Berufsausbildung dienen. Die wesentlichen Ziele sind:
@@ -55,7 +55,8 @@ language_status: "official"
 - 3. die Förderung der Durchlässigkeit des Bildungssystems und der beruflichen Flexibilität der Absolventinnen und Absolventen.
 (2) Grundsätze für die Gestaltung von Fachhochschul-Studiengängen sind:
 - 1. Fachhochschul-Studiengänge haben die Vielfalt wissenschaftlicher Lehrmeinungen und wissenschaftlicher und/oder wissenschaftlich-künstlerischer Methoden zu beachten; das Prinzip der Freiheit der Lehre bezieht sich auf die Durchführung von Lehrveranstaltungen im Rahmen der zu erfüllenden Lehraufgaben und deren inhaltliche und methodische Gestaltung unter Berücksichtigung der Absätze 1 und 2.
-- 2. Der Arbeitsaufwand für Fachhochschul-Bachelorstudiengänge hat 180 ECTS-Anrechnungspunkte und für Fachhochschul-Masterstudiengänge 60, 90 oder 120 ECTS-Anrechnungspunkte zu betragen. Für die Berechnung der ECTS-Anrechnungspunkte gilt § 54 Abs. 2 zweiter Satz Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, sinngemäß. Für berufsbegleitende Fachhochschul-Bachelorstudiengänge kann die Zuteilung der ECTS-Anrechnungspunkte auf das Studienjahr auch unterschritten werden. Wird der Zugang zu einem Fachhochschul-Studiengang gemäß § 4 Abs. 4 vierter Satz beschränkt, so kann die Anzahl der Anrechnungspunkte um bis zu 60 ECTS-Anrechnungspunkte reduziert werden.
+- 1a. Fachhochschul-Studiengänge haben für die Sicherstellung der guten wissenschaftlichen Praxis und der akademischen Integrität Sorge zu tragen.
+- 2. Der Arbeitsaufwand für Fachhochschul-Bachelorstudiengänge hat 180 ECTS-Anrechnungspunkte und für Fachhochschul-Masterstudiengänge 60, 90 oder 120 ECTS-Anrechnungspunkte zu betragen. Für die Berechnung der ECTS-Anrechnungspunkte gilt § 54 Abs. 2 zweiter Satz Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, sinngemäß. Für berufsbegleitende Fachhochschul-Studiengänge kann die Zuteilung der ECTS-Anrechnungspunkte auf das Studienjahr auch unterschritten werden. Wird der Zugang zu einem Fachhochschul-Studiengang gemäß § 4 Abs. 4 vierter Satz beschränkt, so kann die Anzahl der Anrechnungspunkte um bis zu 60 ECTS-Anrechnungspunkte reduziert werden.
 - 2a. Fachhochschul-Bachelorstudiengänge dürfen nur in Verbindung mit Fachhochschul-Masterstudiengängen derselben Fachhochschule eingerichtet werden.
 - 3. Im Rahmen von Fachhochschul-Bachelorstudiengängen ist den Studierenden ein Berufspraktikum vorzuschreiben, das einen ausbildungsrelevanten Teil des Studiums darstellt. Die Studienzeit wird um die Dauer des Berufspraktikums nicht verlängert.
 - 4. Ein Fachhochschulstudium ist so zu gestalten, dass es in der festgelegten Studienzeit abgeschlossen werden kann. Dabei ist zu berücksichtigen, dass die Jahresarbeitsleistung einer oder eines Studierenden 1 500 Stunden nicht überschreiten darf.
@@ -64,14 +65,14 @@ language_status: "official"
 - 7. Die besuchten Lehrveranstaltungen und abgelegten Prüfungen sind den Studierenden jährlich, jedenfalls bei Ausscheiden aus dem Fachhochschul-Studiengang, schriftlich zu bestätigen.
 - 8. Die Lehrveranstaltungen sind ihrer Aufgabenstellung und dem curricular verankerten Qualifikationsprofil entsprechend didaktisch zu gestalten.
 - 9. Die Lehrveranstaltungen sind einer Bewertung durch die Studierenden zu unterziehen; die Bewertungsergebnisse dienen der Qualitätssicherung und sind für die pädagogisch-didaktische Weiterbildung der Lehrenden heranzuziehen.
-- 10. Fachhochschul-Studiengänge dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
-- 11. Fachhochschulen sind berechtigt, Lehrgänge zur Weiterbildung einzurichten. Diese können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit außerhochschulischen Rechtsträgern durchgeführt werden.
+- 10. Fachhochschul-Studiengänge dürfen auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten werden. Gemeinsame Studienprogramme (joint programmes) sind Studien, die auf Grund von Vereinbarungen zwischen zwei oder mehreren Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen, Privatuniversitäten oder ausländischen anerkannten postsekundären Bildungseinrichtungen durchgeführt und abgeschlossen werden. Ein gemeinsames Studienprogramm kann zu einem joint degree führen, wobei eine gemeinsame Urkunde über die Verleihung des gemeinsamen akademischen Grades auszustellen ist. Ein gemeinsames Studienprogramm kann zu einem double degree führen, wobei zwei Urkunden über die Verleihung der akademischen Grade auszustellen sind. Ein gemeinsames Studienprogramm kann zu einem multiple degree führen, wobei mehrere Urkunden über die Verleihung der akademischen Grade auszustellen sind. Gemeinsam eingerichtete Studien sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Pädagogischen Hochschulen, Fachhochschulen, Privathochschulen oder Privatuniversitäten durchgeführt werden, wobei ein gleichlautendes Curriculum zu erlassen ist. Wenn die beteiligten Bildungseinrichtungen beschließen, ein gemeinsames Studienprogramm oder ein gemeinsam eingerichtetes Studium nicht mehr durchzuführen, ist von den beteiligten Bildungseinrichtungen Vorsorge zu treffen, dass Studierenden der Abschluss des Studiums innerhalb einer angemessenen Frist, die jedenfalls die Studiendauer zuzüglich von zwei Semestern zu umfassen hat, möglich ist.
+(Anm.: Z 11 aufgehoben durch Art. 2 Z 5, BGBl. I Nr. 177/2021)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40196356","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 3a","id":"NOR40237274","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Gemeinsame Studienprogramme**
-§ 3a. Bei gemeinsamen Studienprogrammen haben die beteiligten Bildungseinrichtungen Vereinbarungen über die Durchführung, insbesondere über die Festlegung der Leistungen, die die betreffenden Studierenden an den beteiligten Bildungseinrichtungen zu erbringen haben, zu schließen.
+§ 3a. Bei gemeinsamen Studienprogrammen haben die beteiligten Bildungseinrichtungen Vereinbarungen über die Durchführung, insbesondere über die Festlegung der Leistungen, die die betreffenden Studierenden an den beteiligten Bildungseinrichtungen zu erbringen haben, und die Finanzierung zu schließen.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40225381","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -86,18 +87,18 @@ language_status: "official"
 (7) Studien zur Erlangung eines Lehramtes können nur als gemeinsam eingerichtete Studien im Sinne von § 54 Abs. 9 UG sowie § 38 Abs. 2c HG mit zumindest einer Universität und bzw. oder Pädagogischen Hochschule durchgeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40225382","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40237275","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Studierende**
 § 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen ohne Unterschied des Geschlechts, der sozialen Herkunft, der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters, der sexuellen Orientierung und der Staatsbürgerschaft allgemein zugänglich.
 (2) Ordentliche Studierende sind die Studierenden, die zu den ordentlichen Studien zugelassen sind. Außerordentliche Studierende sind die Studierenden, die zu den außerordentlichen Studien zugelassen sind.
-(3) Ordentliche Studien sind Fachhochschul-Bachelorstudiengänge und Fachhochschul-Masterstudiengänge. Außerordentliche Studien sind Lehrgänge zur Weiterbildung gemäß § 9 sowie der Besuch einzelner Lehrveranstaltungen.
+(3) Ordentliche Studien sind Fachhochschul-Bachelorstudiengänge und Fachhochschul-Masterstudiengänge. Außerordentliche Studien sind Hochschullehrgänge gemäß § 9 sowie der Besuch einzelner Lehrveranstaltungen.
 (4) Fachliche Zugangsvoraussetzung zu einem Fachhochschul-Bachelorstudiengang ist die allgemeine Universitätsreife oder eine einschlägige berufliche Qualifikation; fachliche Zugangsvoraussetzung zu einem Fachhochschul-Masterstudiengang ist ein abgeschlossener facheinschlägiger Fachhochschul-Bachelorstudiengang oder der Abschluss eines gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung. Dies ist eine Bildungseinrichtung, die Studien im Ausmaß von mindestens sechs Semestern durchführt, bei denen die Zulassung die allgemeine Universitätsreife im Sinne dieses Bundesgesetzes voraussetzt, und die auf Grund der Rechtsvorschriften des Staates, in dem sie ihren Sitz hat, als postsekundäre Bildungseinrichtung anerkannt ist. Wenn die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, ist die Studiengangsleitung berechtigt, die Feststellung der Gleichwertigkeit mit der Auflage von Prüfungen zu verbinden, die während des jeweiligen Masterstudiums abzulegen sind. Baut das wissenschaftliche und didaktische Konzept eines Fachhochschul-Studienganges auf Berufserfahrung auf, darf der Zugang zu diesem Fachhochschul-Studiengang auf eine entsprechende Zielgruppe beschränkt werden. Wird für einen Studiengang die Beherrschung einer bestimmten Sprache gefordert, so haben die Studierenden die Kenntnis dieser Sprache nachzuweisen.
 (5) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. österreichisches Reifezeugnis einschließlich eines Zeugnisses über die Berufsreifeprüfung,
 - 2. anderes österreichisches Zeugnis über die Zuerkennung der Studienberechtigung für eine bestimme Studienrichtungsgruppe an einer Universität, Pädagogischen Hochschule oder Fachhochschule,
 - 3. ausländisches Zeugnis, das einem dieser österreichischen Zeugnisse auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifizierung oder auf Grund der Entscheidung der Studiengangsleitung des inländischen Fachhochschul-Studienganges im Einzelfall gleichwertig ist,
-- 4. Urkunde über den Abschluß eines mindestens dreijährigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung.
+- 4. Urkunde über den Abschluss eines mindestens dreijährigen Studiums (mit 180 ECTS-Anrechnungspunkten) an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung.
 (5a) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zugangsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann der Erhalter der Fachhochschule die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch von der Fachhochschule bestellte Sachverständige vornehmen lassen. Dafür kann vom Erhalter der Fachhochschule eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser die Zugangsvoraussetzungen erfüllt.
 (6) Ist die Gleichwertigkeit ausländischer Zeugnisse im Hinblick auf die Inhalte und die Anforderungen einer österreichischen Reifeprüfung nicht gegeben, so hat die Studiengangsleitung die Ergänzungsprüfungen vorzuschreiben, die für die Herstellung der Gleichwertigkeit mit einer inländischen Reifeprüfung erforderlich und vor der Zulassung abzulegen sind.
 (7) Wenn es das Ausbildungsziel des betreffenden Studienganges erfordert, haben Studienanfängerinnen und Studienanfänger mit einer einschlägigen beruflichen Qualifikation Zusatzprüfungen nachzuweisen. Die Benennung der einschlägigen beruflichen Qualifikationen und die Zusatzprüfungen werden im Rahmen der Akkreditierung auf Antrag des Erhalters für den beantragten Studiengang oder im Einzelfall, für nicht im Akkreditierungsbescheid geregelte Qualifikationen, von der Studiengangsleitung festgelegt.
@@ -210,17 +211,29 @@ language_status: "official"
 (2) Der Antrag auf Verlängerung der Akkreditierung ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40225386","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40237276","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
-**Lehrgänge zur Weiterbildung**
-§ 9. (1) Fachhochschulen sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Fachhochschul-Studiengänge auch Lehrgänge zur Weiterbildung anzubieten. Diese Lehrgänge zur Weiterbildung sind in einer angemessenen Form in die hochschulinterne Qualitätssicherung und entwicklung einzubinden.
-(2) Im Studienplan eines Lehrganges zur Weiterbildung dürfen im jeweiligen Fach international gebräuchliche Mastergrade festgelegt werden, die den Absolventinnen und Absolventen jener Lehrgänge zur Weiterbildung zu verleihen sind, deren Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen entsprechender ausländischer Masterstudien vergleichbar sind. Die Qualität der Lehre ist durch ein wissenschaftlich und didaktisch entsprechend qualifiziertes Lehrpersonal sicher zu stellen.
-(3) Wenn Abs. 2 nicht zur Anwendung kommt, darf die Bezeichnung „Akademische ...“ bzw. „Akademischer ...“ mit einem die Inhalte des jeweiligen Lehrganges zur Weiterbildung charakterisierenden Zusatz festgelegt werden, die den Absolventinnen und Absolventen jener Lehrgänge zur Weiterbildung zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
-(4) Für den Besuch von Lehrgängen zur Weiterbildung haben die außerordentlichen Studierenden einen Lehrgangsbeitrag zu entrichten. Er ist unter der Berücksichtigung der tatsächlichen Kosten des Lehrganges zur Weiterbildung festzusetzen.
-(5) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung der Fachhochschule und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
+**Hochschullehrgänge**
+§ 9. (1) Fachhochschulen sind berechtigt, in den Fachrichtungen der bei ihnen akkreditierten Fachhochschul-Studiengänge auch Hochschullehrgänge einzurichten. Diese sind in die hochschulinterne Qualitätssicherung und -entwicklung einzubinden. Die Qualität der Lehre ist durch wissenschaftlich, wissenschaftlich-künstlerisch, künstlerisch oder berufspraktisch und didaktisch entsprechend qualifiziertes Lehrpersonal sicherzustellen.
+(2) Hochschullehrgänge können auch als außerordentliche Bachelorstudien und außerordentliche Masterstudien eingerichtet werden. Der Arbeitsaufwand für außerordentliche Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für außerordentliche Masterstudien 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein außerordentliches Masterstudium kann in Ausnahmefällen weniger ECTS-Anrechnungspunkte betragen, wenn dieses in Umfang und Anforderungen mit mehreren fachlich in Frage kommenden ausländischen Masterstudien vergleichbar ist.
+(3) Hochschullehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien angeboten und durchgeführt werden.
+(4) Hochschullehrgänge können zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit einem außerhochschulischen Rechtsträger angeboten und durchgeführt werden. Abweichend davon ist für Hochschullehrgänge, in denen der akademische Grad „Bachelor Professional“ oder „Master Professional“ verliehen werden soll, eine erweiterte Zusammenarbeit mit einer außerhochschulischen Bildungseinrichtung erforderlich. In diesem Fall sind Verträge insbesondere über die Festlegungen der Leistungen, die die beteiligten Einrichtungen zu erbringen haben, die Durchführung und die Finanzierung zu schließen. Diese Verträge sind ohne Personenbezug sowie die Angabe von privaten Finanzierungsquellen und von Betriebs- und Geschäftsgeheimissen auf den Webseiten der beteiligten Einrichtungen zu veröffentlichen.
+(5) Für den Besuch von Hochschullehrgängen haben die außerordentlichen Studierenden einen Lehrgangsbeitrag zu entrichten. Er ist unter der Berücksichtigung der tatsächlichen Kosten des Hochschullehrganges festzusetzen.
+(6) Voraussetzung für die Zulassung
+- 1. zu einem Hochschullehrgang mit Bachelorabschluss ist die allgemeine Universitätsreife und eine mehrjährige einschlägige Berufserfahrung.
+- 2. zu einem Hochschullehrgang, in dem der akademische Grad „Bachelor Professional“ verliehen werden soll, ist eine einschlägige berufliche Qualifikation oder eine mehrjährige einschlägige Berufserfahrung. Wenn es das Curriculum erfordert, können Ergänzungsprüfungen vorgesehen werden. Das Kollegium kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Hochschullehrlanges vorgesehenen Prüfungen sind.
+(7) Voraussetzung für die Zulassung zu einem Hochschullehrgang mit Masterabschluss ist ein abgeschlossener facheinschlägiger Fachhochschul-Bachelorstudiengang mit mindestens 180 ECTS-Anrechnungspunkten, der Abschluss eines anderen fachlich in Frage kommenden Studiums mindestens desselben hochschulischen Bildungsniveaus an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung oder ein im Curriculum des Hochschullehrganges definiertes Studium und eine mehrjährige einschlägige Berufserfahrung. Zum Ausgleich wesentlicher fachlicher Unterschiede können Ergänzungsprüfungen vorgeschrieben werden. Das Kollegium kann festlegen, welche dieser Ergänzungsprüfungen Voraussetzung für die Ablegung von im Curriculum des Hochschullehrganges vorgesehenen Prüfungen sind. Abweichend davon kann für Hochschullehrgänge, in denen der akademische Grad „Executive Master of Business Administration“ verliehen wird, im Curriculum auch eine einschlägige berufliche Qualifikation als Zugangsvoraussetzung festgelegt werden, sofern Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
+(8) Den Absolventinnen und Absolventen
+- 1. von außerordentlichen Bachelorstudien ist der akademische Grad „Bachelor of Arts (Continuing Education)“, abgekürzt „BA (CE)“, „Bachelor of Science (Continuing Education)“, abgekürzt „BSc (CE)“, oder „Bachelor Professional“, abgekürzt „BPr“, zu verleihen.
+- 2. von außerordentlichen Masterstudien ist der akademische Grad „Master of Arts (Continuing Education)“, abgekürzt „MA (CE)“, „Master of Science (Continuing Education)“, abgekürzt „MSc (CE)“, oder „Master Professional“, abgekürzt „MPr“, zu verleihen.
+- 3. von außerordentlichen Masterstudien im Bereich „Business Administration“ ist der akademische Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen, sofern Umfang und Anforderungen mit Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
+- 4. von außerordentlichen Masterstudien im Bereich „Business Administration“ ist der akademische Grad „Executive Master of Business Administration“, abgekürzt „EMBA“, zu verleihen, sofern Zugangsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
+- 5. von außerordentlichen Masterstudien im Bereich „Recht“ ist der akademische Grad „Master of Laws“, abgekürzt „LL.M.“, zu verleihen, sofern Zugangsgsbedingungen, Umfang und Anforderungen mit Zugangsbedingungen, Umfang und Anforderungen mehrerer fachlich in Frage kommender ausländischer Masterstudien nachweislich vergleichbar sind.
+(9) Wenn Abs. 8 nicht zur Anwendung kommt, darf die Bezeichnung „Akademische …“ bzw. „Akademischer …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die den Absolventinnen und Absolventen jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
+(10) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung der Fachhochschule und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40225387","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40237277","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Kollegium, Studiengangsleitung**
 § 10. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist an jeder Fachhochschule ein Kollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
@@ -229,13 +242,13 @@ language_status: "official"
 - 1. Wahl der Leitung sowie der Stellvertretung auf Grund eines Dreiervorschlages des Erhalters. Mit Zustimmung des Kollegiums kann dieser Vorschlag auf zwei Personen reduziert werden. Die vorgeschlagenen Personen müssen hauptberuflich tätig sein. Gibt die amtierende Kollegiumsleitung und/oder deren Stellvertretung ihr Interesse bekannt, die Funktion für eine weitere Funktionsperiode auszuüben, kann eine Bestellung ohne Wahl erfolgen, wenn das Kollegium mit Zweidrittelmehrheit und der Erhalter zustimmen. Wiederholte Wiederbestellungen sind zulässig. Die Leitung des Kollegiums hat die Bezeichnung „Akademische Leiterin“ oder „Akademischer Leiter“ oder die Bezeichnung „Vorsitzende“ oder „Vorsitzender“ zu führen.
 - 2. Antrag an den Erhalter auf Abberufung der Leitung oder der Stellvertretung oder Stellungnahme zu einer diesbezüglichen Absicht des Erhalters für den Fall, dass diese Organe ihre Aufgaben gröblich verletzt oder vernachlässigt haben oder nicht mehr in der Lage sind, ihre Aufgaben zu erfüllen;
 - 3. Änderungen betreffend akkreditierte Studiengänge im Einvernehmen mit dem Erhalter;
-- 4. Einrichtung und Auflassung von Studiengängen und Lehrgängen zur Weiterbildung im Einvernehmen mit dem Erhalter;
+- 4. Einrichtung und Auflassung von Studiengängen und Hochschullehrgängen im Einvernehmen mit dem Erhalter;
 - 5. Antragstellung zum Budget (Investitions-, Sach- und Personalaufwand) an den Erhalter;
 - 6. strategische Weiterentwicklung von Lehre, angewandter Forschung und Internationalisierung zur Sicherstellung kompetenz- und zukunftsorientierter Studien auf Hochschulniveau im Einvernehmen mit dem Erhalter;
 - 7. Inhaltliche Koordination des gesamten Lehrbetriebes;
 - 8. Sicherung der Qualität der Lehre und Forschung sowie Evaluierung des gesamten Lehrbetriebes samt Prüfungsordnung und Studienpläne;
 - 9. Verleihung von im Universitätswesen üblichen akademischen Ehrungen im Einvernehmen mit dem Erhalter;
-- 10. Erlassung einer Geschäftsordnung und einer Satzung im Einvernehmen mit dem Erhalter. In der Satzung sind jedenfalls die Studien- und Prüfungsordnungen, die Wahlordnung für das Kollegium, die Einrichtung allfälliger Arbeitsausschüsse und deren Statuten, Bestimmungen über Präsenzquoren des Kollegiums, Gleichstellungsplan, Bestimmungen über die Einrichtung und Auflassung von Studiengängen und Lehrgängen zur Weiterbildung sowie Richtlinien für die sinngemäße Verwendung von Bezeichnungen des Universitätswesens und über Verleihung von akademischen Ehrungen aufzunehmen. Die Satzung ist in geeigneter Form zu veröffentlichen;
+- 10. Erlassung einer Geschäftsordnung und einer Satzung im Einvernehmen mit dem Erhalter. In der Satzung sind jedenfalls die Studien- und Prüfungsordnungen, die Wahlordnung für das Kollegium, die Einrichtung allfälliger Arbeitsausschüsse und deren Statuten, Bestimmungen über Präsenzquoren des Kollegiums, Gleichstellungsplan, Bestimmungen über die Einrichtung und Auflassung von Studiengängen und Hochschullehrgängen sowie Richtlinien für die sinngemäße Verwendung von Bezeichnungen des Universitätswesens und über Verleihung von akademischen Ehrungen aufzunehmen. Die Satzung ist in geeigneter Form zu veröffentlichen;
 - 11. Entscheidung über Beschwerden gegenüber Entscheidungen der Studiengangsleitung.
 (4) Der Leitung des Kollegiums obliegt:
 - 1. sofern es hauptberuflich tätige Personen sind, die Beauftragung und Erteilung von Anweisungen an Mitglieder des Lehr- und Forschungspersonals, um eine ordnungsgemäße Durchführung des Lehrbetriebes sowie eine qualitätsvolle praxisorientierte Ausbildung auf Hochschulniveau sicherzustellen, sowie im Rahmen der Qualitätssicherung die Beauftragung und die Erteilung von fachlichen Anweisungen an Studiengangsleitungen und an Leitungen von akademischen Organisationseinheiten.
@@ -269,11 +282,13 @@ language_status: "official"
 (5) Die in Abs. 1 vorgesehenen Bestimmungen für das Aufnahmeverfahren sind für Fachhochschul-Studiengänge gemäß § 2 Abs. 2a anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40225389","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40237278","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Anerkennung nachgewiesener Kenntnisse**
 § 12. (1) Bezüglich der Anerkennung nachgewiesener Kenntnisse gilt das Prinzip der lehrveranstaltungsbezogenen Anerkennung oder der modulbezogenen Anerkennung. Die Gleichwertigkeit der erworbenen Kenntnisse mit dem Anforderungsprofil hinsichtlich Inhalt und Umfang der zu erlassenden Lehrveranstaltungen oder den zu erlassenden Modulen ist auf Antrag der oder des Studierenden festzustellen. Bei Feststellung der Gleichwertigkeit sind positiv absolvierte Prüfungen anzuerkennen. Eine Wissensüberprüfung ist in diesen Fällen nicht vorzusehen.
 (2) Besondere Kenntnisse oder Erfahrungen aus der beruflichen Praxis sind in Bezug auf die Anerkennung von Lehrveranstaltungen, Modulen oder des Berufspraktikums zu berücksichtigen; das gilt insbesondere für berufsbegleitend organisierte Studiengänge und Studiengangsteile.
+(3) Die Fachhochschule kann absolvierte Prüfungen gemäß § 78 Abs. 1 Z 2 lit. b und c UG bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten sowie berufliche oder außerberufliche Qualifikationen bis zu einem Höchstausmaß von 60 ECTS-Anrechnungspunkten anerkennen. Diese Anerkennungen sind bis zu einem Höchstausmaß von insgesamt 90 ECTS-Anrechnungspunkten zulässig.
+(4) Die Fachhochschule kann berufliche oder außerberufliche Qualifikationen nach Durchführung einer Validierung der Lernergebnisse bis zu dem in Abs. 3 festgelegten Höchstausmaß anerkennen. In diesem Fall sind die Regelungen und Standards zum Verfahren zur Validierung der Lernergebnisse in der Satzung festzulegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40225390","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
@@ -288,6 +303,15 @@ language_status: "official"
 (7) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (8) Auf die Aufbewahrung von fachhochschulspezifischen Daten ist § 53 UG sinngemäß anzuwenden.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 8 siehe Anlage 2)
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40237282","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+
+**Sondervorschrift für die Durchführung von Prüfungen mit Mitteln der elektronischen Kommunikation**
+§ 13a. Bei Prüfungen mit Mitteln der elektronischen Kommunikation ist eine ordnungsgemäße Durchführung der Prüfung zu gewährleisten, wobei zusätzlich zu den allgemeinen Regelungen zu Prüfungen folgende Mindesterfordernisse einzuhalten sind:
+- 1. Bekanntgabe der Standards vor dem Beginn des Semesters, die die technischen Geräte der Studierenden erfüllen müssen, um an diesen Prüfungen teilnehmen zu können.
+- 2. Zur Gewährleistung der eigenständigen Erbringung der Prüfungsleistung durch die Studierende oder den Studierenden sind technische oder organisatorische Maßnahmen vorzusehen.
+- 3. Bei technischen Problemen, die ohne Verschulden der oder des Studierenden auftreten, ist die Prüfung abzubrechen und nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40129978","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
@@ -386,10 +410,10 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 (Anm.: Datenschutz-Folgenabschätzung siehe Anlage 3)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40201693","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 23a","id":"NOR40237279","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Datenschutz-Folgenabschätzungen**
-§ 23a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund des § 4 Abs. 11, des § 13 Abs. 8 sowie des § 23 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Einrichtungen zur Durchführung von Fachhochschul-Studiengängen noch die Agentur für Qualitätssicherung und Akkreditierung Austria eine Datenschutz-Folgenabschätzung durchführen müssen.
+§ 23a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund des § 4 Abs. 11, des § 11, des § 13 Abs. 8 sowie des § 23 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Einrichtungen zur Durchführung von Fachhochschul-Studiengängen noch die Agentur für Qualitätssicherung und Akkreditierung Austria eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40129971","since":"2012-03-01"} -->
