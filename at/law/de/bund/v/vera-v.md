@@ -45,15 +45,12 @@ language_status: "official"
 § 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40224931","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40238241","since":"2021-10-01","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-- 2. Anlage A3c, sofern
-  - a) entweder die Summe der Marktpreise aller Aktien den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht oder
-  - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
-Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 432/2021)
 - 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
 - 4. Anlage A3g, sofern das Kreditinstitut nicht zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt ist; eine Beschwerde im Sinne der Anlage A3g ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
   - a) einer Bankdienstleistung gemäß § 1 Abs. 1 BWG, mit Ausnahme der Bankgeschäfte gemäß § 1 Abs. 1 Z 13, Z 13a und Z 21 BWG,
@@ -307,15 +304,6 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **Risikoausweis unkonsolidiert**
 **Zinsrisiko gemäß § 5 Abs. 1 Z 1 VERA-V**
 (Anm.: Anlage A3b als PDF dokumentiert)
-
-## Anl. 1/3c
-<!-- {"label":"Anl. 1/3c","id":"NOR40188377","since":"2016-12-31"} -->
-
-**Anlage A3c**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Risikoausweis unkonsolidiert**
-**Aktienpositionsrisiko gemäß § 5 Abs. 1 Z 2 VERA-V**
-(Anm.: Anlage A3c als PDF dokumentiert)
 
 ## Anl. 1/3e
 <!-- {"label":"Anl. 1/3e","id":"NOR40188378","since":"2016-12-31"} -->
