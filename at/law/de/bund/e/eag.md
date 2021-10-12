@@ -13,12 +13,12 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40236652","since":"2021-07-28"} -->
+<!-- {"label":"§ 1","id":"NOR40238057","since":"2021-10-12","amended_by":"BGBl. I Nr. 181/2021"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40236653","since":"2021-07-28"} -->
@@ -467,15 +467,13 @@ Ein Investitionszuschuss ist ausschließlich für die Errichtung der Gasaufberei
 (4) Die EAGFörderabwicklungsstelle hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für jedes abgelaufene Kalenderjahr einen mit dem Prüfbericht und Bestätigungsvermerk eines Wirtschaftsprüfers versehenen Jahresabschluss samt Lagebericht bis zum 30. Juni des Folgejahres vorzulegen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40236724","since":"2021-07-28"} -->
+<!-- {"label":"§ 71","id":"NOR40238058","since":"2021-10-12","amended_by":"BGBl. I Nr. 181/2021"} -->
 
 **5. Teil**
 **Aufbringung und Verwaltung der Fördermittel**
 **Aufbringung der Fördermittel**
 § 71. (1) Die Fördermittel für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 werden aufgebracht:
 - 1. aus der Erneuerbaren-Förderpauschale gemäß § 73, abzüglich jenes Anteils, der für Förderungen nach dem 3. Teil dieses Bundesgesetzes zu verwenden ist;
-- 2. für Förderungen gemäß § 62 in einem Ausmaß von 50% aus der Erneuerbaren-Förderpauschale gemäß § 73 und dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag;
-- 3. aus allfälligen Bundesmitteln und Unionsmitteln;
 - 2. aus dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag, abzüglich jenes Anteils, der für Förderungen nach dem 3. Teil dieses Bundesgesetzes zu verwenden ist;
 - 3. aus den vereinnahmten Beträgen der gemäß § 28 zu leistenden Pönalen;
 - 4. aus den vereinnahmten Beträgen der gemäß § 98 und § 55 ÖSG 2012 verhängten Verwaltungsstrafen;
@@ -484,6 +482,8 @@ Ein Investitionszuschuss ist ausschließlich für die Errichtung der Gasaufberei
 - 7. durch sonstige Zuwendungen.
 (2) Die Fördermittel für Förderungen nach dem 3. Teil dieses Bundesgesetzes werden aufgebracht:
 - 1. aus dem gemäß § 76 festgelegten Grüngas-Förderbeitrag;
+- 2. für Förderungen gemäß § 62 in einem Ausmaß von 50% aus der Erneuerbaren-Förderpauschale gemäß § 73 und dem gemäß § 75 festgelegten Erneuerbaren-Förderbeitrag;
+- 3. aus allfälligen Bundesmitteln und Unionsmitteln;
 - 4. aus Zinsen der veranlagten Mittel nach diesem Absatz.
 
 ## § 72
@@ -927,6 +927,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 (2) Die Bestimmungen des 1. Hauptstückes des 2. Teils dieses Bundesgesetzes, mit Ausnahme des § 12, sowie § 98 Abs. 3 Z 1 treten mit dem der Genehmigung oder Nichtuntersagung durch die Europäische Kommission gemäß Art. 108 Abs. 3 AEUV folgenden Monatsersten in Kraft (Anm. 1). Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
 (_________________
 Anm. 1: Nichtuntersagung erfolgte am 20.12.2021)
+
+## § 103a
+<!-- {"label":"§ 103a","id":"NOR40238059","since":"2021-10-12","amended_by":"BGBl. I Nr. 181/2021"} -->
+
+**Inkrafttretensbestimmung der EAG-Novelle BGBl. I Nr. 181/2021**
+§ 103a. (Verfassungsbestimmung) § 1 und § 71 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40236757","since":"2021-07-28"} -->
