@@ -385,7 +385,7 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40232051","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40238073","since":"2021-10-13","amended_by":"BGBl. I Nr. 180/2021"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -439,6 +439,7 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 - 47. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020 tritt mit dem 1. Oktober 2020 in Kraft und gilt bis 31. Oktober 2020, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2022.
 - 48. § 18b Abs. 1, Abs. 1b und Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020 tritt mit 1. November 2020 in Kraft und gilt bis 9. Juli 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Dezember 2022. Dem Arbeitnehmer ab 1. November 2020 bereits gewährte Sonderbetreuungszeit ist auf einen geltend gemachten Anspruch auf Sonderbetreuungszeit oder eine vereinbarte Sonderbetreuungszeit nach diesem Bundesgesetz anzurechnen; für die Vergütung dieser Zeiten gilt § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020.
 - 49. § 2h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
+- 50. § 18b Abs. 1, 1a. 1b und 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2021 treten rückwirkend mit 1. September 2021 in Kraft und gelten bis 31. Dezember 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2023.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
