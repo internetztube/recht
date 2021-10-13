@@ -11930,6 +11930,12 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 - 3. rückwirkend mit 8. Juni 2021 die Überschrift zu § 742a und Abs. 2a.
 (2) § 49 Abs. 3 Z 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2021 tritt mit 1. Juli 2021 in Kraft. Der dritte Halbsatz ist nur auf jene Fälle anzuwenden, in denen die Wochen-, Monats- oder Jahreskarte nach dem 30. Juni 2021 erworben wird.
 
+## § 758
+<!-- {"label":"§ 758","id":"NOR40238061","since":"2021-10-13","amended_by":"BGBl. I Nr. 179/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 179/2021**
+§ 758. § 747 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
