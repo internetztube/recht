@@ -5205,6 +5205,12 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 - 1. mit 1. Juli 2021 die §§ 378 Abs. 5, 380b Abs. 2 und 384 Abs. 1;
 - 2. rückwirkend mit 8. Juni 2021 die Überschrift zu § 380a und Abs. 2a.
 
+## § 391
+<!-- {"label":"§ 391","id":"NOR40238065","since":"2021-10-13","amended_by":"BGBl. I Nr. 179/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 179/2021**
+§ 391. § 384 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
