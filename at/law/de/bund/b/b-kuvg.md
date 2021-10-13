@@ -3236,6 +3236,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 - 1. mit 1. Juli 2021 die §§ 258 Abs. 2, 2a, 3a, 3b sowie Abs. 6 erster Satz, 259 Abs. 5, 261b Abs. 2 und 263 Abs. 1;
 - 2. rückwirkend mit 8. Juni 2021 die Überschrift zu § 261a und Abs. 2a
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR40238069","since":"2021-10-13","amended_by":"BGBl. I Nr. 179/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 179/2021**
+§ 271. § 263 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
