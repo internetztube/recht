@@ -51,7 +51,7 @@ language_status: "official"
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 432/2021)
-- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
+- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
 - 4. Anlage A3g, sofern das Kreditinstitut nicht zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt ist; eine Beschwerde im Sinne der Anlage A3g ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
   - a) einer Bankdienstleistung gemäß § 1 Abs. 1 BWG, mit Ausnahme der Bankgeschäfte gemäß § 1 Abs. 1 Z 13, Z 13a und Z 21 BWG,
   - b) einer Wertpapierdienstleistung gemäß § 1 Z 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017,
