@@ -13,21 +13,21 @@ language_status: "official"
 # Kreditinstitute-Risikomanagementverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160080","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40238227","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Zweck**
-§ 1. Diese Verordnung dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in das österreichische Recht. Sie regelt die Mindestanforderungen zum Zwecke der ordnungsgemäßen Erfassung, Steuerung, Überwachung und Begrenzung der Risikoarten gemäß § 39 Abs. 2b BWG.
+§ 1. Diese Verordnung dient der Umsetzung der Richtlinie 2013/36/EU in das österreichische Recht. Sie regelt die Mindestanforderungen zum Zwecke der ordnungsgemäßen Erfassung, Steuerung, Überwachung und Begrenzung der Risikoarten gemäß § 39 Abs. 2b BWG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40164845","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40238228","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
 **Anwendungsbereich**
-§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, sofern diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1 (in der Fassung der Berichtigung ABl. Nr. L 321 vom 30.11.2013 S. 6), oder gemäß § 10 Abs. 6 InvFG 2011 von der Einhaltung des § 39 Abs. 4 BWG auf Einzelbasis befreit wurden.
+§ 2. (1) Diese Verordnung ist insoweit auf Kreditinstitute gemäß § 1 Abs. 1 BWG anzuwenden, als diese nicht gemäß § 3 BWG oder § 30a Abs. 6 BWG in Verbindung mit Art. 10 der Verordnung (EU) Nr. 575/2013 oder gemäß § 10 Abs. 6 InvFG 2011 von der Einhaltung des § 39 Abs. 4 BWG auf Einzelbasis befreit wurden.
 (2) Kreditinstitutsgruppen gemäß § 30 BWG, institutsbezogene Sicherungssysteme gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 sowie die Zentralorganisation eines Kreditinstitute-Verbundes gemäß § 30a BWG haben die Anforderungen dieser Verordnung auf konsolidierter Basis zu erfüllen.
 (3) § 12 (Liquiditätsrisiko) gilt ebenso für das Zentralinstitut eines Liquiditätsverbundes gemäß § 27a BWG. Zentralinstitute haben dabei sämtliche Risiken, die sich aus dem System des gemeinsamen Liquiditätsausgleichs ergeben können, in das Liquiditätsrisikomanagement einzubeziehen.
-(4) Diese Verordnung gilt ebenso für CRR-Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 431/2021)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40164846","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
@@ -43,12 +43,12 @@ language_status: "official"
 (8) Kreditinstitute haben bei Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken die Ergebnisse interner Stresstests zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40160083","since":"2014-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40238229","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
 **Begriffsbestimmungen**
 § 4. Für diese Verordnung gelten folgende Begriffsbestimmungen:
 - 1. Kreditrisiko: das Risiko, das in der Gefahr eines teilweisen oder vollständigen Ausfalls vertraglich vereinbarter Zahlungen besteht;
-- 2. Gegenparteiausfallrisiko: Gegenparteiausfallrisiko im Sinne des Art. 272 Abs. 1 der Verordnung (EU) Nr. 575/2013;
+- 2. Gegenparteiausfallrisiko: Gegenparteiausfallrisiko im Sinne des Art. 272 Nr. 1 der Verordnung (EU) Nr. 575/2013;
 - 3. Kreditrisikominderung: Kreditrisikominderung im Sinne des Art. 4 Abs. 1 Nr. 57 der Verordnung (EU) Nr. 575/2013;
 - 4. Restrisiko aus kreditrisikomindernden Techniken: das Risiko, dass die vom Kreditinstitut eingesetzten bankaufsichtlich anerkannten kreditrisikomindernden Techniken weniger wirksam sind als erwartet;
 - 5. Konzentrationsrisiko: das Risiko möglicher nachteiliger Folgen, die sich aus Konzentrationen oder Wechselwirkungen gleichartiger und verschiedenartiger Risikofaktoren oder Risikoarten ergeben könnten, wie beispielsweise das Risiko, das aus Krediten an denselben Kunden, an eine Gruppe verbundener Kunden oder an Kunden aus derselben Region oder Branche oder an Kunden mit denselben Leistungen und Waren, aus dem Gebrauch von kreditrisikomindernden Techniken und insbesondere aus indirekten Großkrediten erwächst;
@@ -62,7 +62,7 @@ language_status: "official"
   - e) die sonstigen mit Optionen verbundenen Risiken,
   - f) das Warenpositionsrisiko und
   - g) das Risiko aus Fremdwährungs- und Goldpositionen;
-- 9. Zinsänderungsrisiko: das Risiko möglicher Zinsänderungen, die sich auf die im Anlagebuch erfassten Geschäfte auswirken;
+(Anm.: Z 9 aufgehoben durch BGBl. II Nr. 431/2021)
 - 10. Operationelles Risiko: das operationelle Risiko im Sinne des Art. 4 Abs. 1 Nr. 52 der Verordnung (EU) Nr. 575/2013;
 - 11. Verschuldung: Verschuldung im Sinne des Art. 4 Abs. 1 Nr. 93 der Verordnung (EU) Nr. 575/2013;
 - 12. Risiko einer übermäßigen Verschuldung: das Risiko einer übermäßigen Verschuldung im Sinne des Art. 4 Abs. 1 Nr. 94 der Verordnung (EU) Nr. 575/2013.
@@ -116,17 +116,11 @@ language_status: "official"
 (4) Kreditinstitute, die bei der Berechnung der Eigenmittelanforderungen für das Positionsrisiko gemäß Teil 3 Titel IV Kapitel 2 der Verordnung (EU) Nr. 575/2013 ihre Positionen in einer oder mehreren Aktien eines Aktienindexes gegen eine oder mehrere Positionen im Aktienindex-Future oder einem anderen Aktienindex-Produkt aufrechnen, haben über genügend internes Kapital zur Deckung des Basisrisikos von Verlusten für den Fall zu verfügen, dass der Wert des Terminkontrakts oder des anderen Produkts sich nicht völlig gleichläufig mit dem der zugrunde liegenden Aktien entwickelt. Kreditinstitute haben ebenfalls über genügend internes Kapital zu verfügen, wenn sie entgegengesetzte Positionen in Aktienindex-Terminkontrakten halten, deren Laufzeit oder Zusammensetzung nicht übereinstimmen.
 (5) Kreditinstitute, die das Verfahren nach Art. 345 der Verordnung (EU) Nr. 575/2013 nutzen, haben sicherzustellen, dass sie über ausreichend internes Kapital zur Deckung des Verlustrisikos verfügen, das zwischen dem Zeitpunkt, zu dem die Verpflichtung eingegangen wird, und dem nächsten Arbeitstag besteht.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40164849","since":"2014-10-01"} -->
-
-**Zinsänderungsrisiko bei Geschäften des Anlagebuchs**
-§ 10. Kreditinstitute haben über geeignete Systeme zu verfügen, um das Risiko möglicher Zinsänderungen, die sich auf die im Anlagebuch erfassten Geschäfte auswirken, ermitteln, messen, steuern, überwachen und begrenzen zu können.
-
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40160090","since":"2014-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40238230","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
 **Operationelles Risiko**
-§ 11. (1) Kreditinstitute haben ihr operationelles Risiko, einschließlich des Modellrisikos, und die Absicherung gegen selten eintretende Ereignisse mit gravierenden Folgen mit Hilfe geeigneter Grundsätze und Verfahren zu bewerten und zu steuern. Kreditinstitute haben schriftlich festzulegen, was für die Zwecke dieser Grundsätze und Verfahren ein operationelles Risiko darstellt. Bedeutende Schadensfälle sind hinsichtlich ihrer Ursachen zu analysieren und die Ergebnisse zu dokumentieren.
+§ 11. (1) Kreditinstitute haben zur Beurteilung und Steuerung ihrer operationellen Risiken, einschließlich des Modellrisikos und des mit einer Auslagerung verbundenen Risikos, und zur Absicherung gegen selten eintretende Ereignisse mit gravierenden Folgen auf geeignete Grundsätze und Verfahren zurückzugreifen. Bedeutende Schadensfälle sind hinsichtlich ihrer Ursachen zu analysieren und die Ergebnisse zu dokumentieren.
 (2) Kreditinstitute haben über Notfall- und Betriebskontinuitätspläne zu verfügen, die bei einer schwerwiegenden Betriebsunterbrechung die Fortführung der Geschäftstätigkeit und die Begrenzung von Verlusten sicherstellen.
 
 ## § 12
@@ -155,19 +149,21 @@ language_status: "official"
 (3) Kreditinstitute haben das Risiko einer übermäßigen Verschuldung präventiv zu überwachen und zu diesem Zweck der potenziellen Erhöhung dieses Risikos, zu der es durch erwartete oder realisierte Verluste und der dadurch bedingten Verringerung der Eigenmittel je nach geltenden Rechnungslegungsvorschriften kommen kann, gebührend Rechnung zu tragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40164851","since":"2014-10-01","amended_by":"BGBl. II Nr. 235/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40238231","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
-**Risiken, die aus dem makroökonomischen Umfeld erwachsen**
-§ 14. (1) Kreditinstitute haben über geeignete Grundsätze und Verfahren zur Ermittlung, Steuerung, Überwachung und Begrenzung des Risikos, das sich aus Veränderungen des makroökonomischen Umfelds ergeben kann, zu verfügen. Kreditinstitute haben hierbei jene Risiken zu erfassen, die aus wesentlichen Verschlechterungen der realen BIP-Wachstumsrate, einem wesentlichen Anstieg der Arbeitslosigkeit, der signifikanten Veränderung der Inflationsrate, der Immobilienpreise und des Wechselkurses sowie signifikanten Verschlechterungen der Leistungs- und Kapitalverkehrsbilanz in Staaten, in denen das Kreditinstitut Risikopositionen hält, resultieren können.
-(2) Kreditinstitute haben makroökonomische Risiken für all jene Staaten zu ermitteln, zu steuern und zu überwachen, gegenüber denen das Kreditinstitut direkte oder indirekte Risikopositionen hält.
-(3) Kreditinstitute haben im Rahmen der in Abs. 1 genannten Verfahren die Volatilität der institutsinternen Kennzahlen zu berücksichtigen und deren potentielle Auswirkungen auf die Solvenz- und die Liquiditätslage des Kreditinstitutes zu beurteilen. Im Rahmen dieser Beurteilungen sind auch Korrelationen zwischen makroökonomischen Kennzahlen, der Entwicklung von Finanzmärkten und Vermögenswerten des Kreditinstitutes angemessen zu berücksichtigen. Die Berechnungen haben nach anerkannten wissenschaftlichen Methoden zu erfolgen.
-(4) Kreditinstitute haben die Ergebnisse der Beurteilungen nach Abs. 3 in geeigneter Weise in ihre institutsinternen Szenario-Analysen einfließen zu lassen.
+**Verweise**
+§ 14. Verweise in dieser Verordnung auf folgende Bundesgesetze oder Rechtsakte der Europäischen Union beziehen sich, sofern nichts anderes angeordnet ist, jeweils auf die folgenden Fassungen:
+- 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
+- 2. Bankwesengesetz – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021;
+- 3. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
+- 4. Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40164852","since":"2014-09-25","amended_by":"BGBl. II Nr. 235/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40238232","since":"2021-10-15","amended_by":"BGBl. II Nr. 431/2021"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 15. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft.
 (2) § 2 Abs. 1, § 3 Abs. 1, § 5 Abs. 1 und 2, § 6, § 10, § 12 Abs. 1 und § 14 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 235/2014 treten mit 1. Oktober 2014 in Kraft.
+(3) § 1, § 2 Abs. 1, § 4 Z 2, § 11 Abs. 1 erster Satz und § 14 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 431/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 4, § 4 Z 9 und § 10 samt Überschrift treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 431/2021 außer Kraft.
