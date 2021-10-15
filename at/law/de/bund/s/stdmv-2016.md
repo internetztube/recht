@@ -94,7 +94,7 @@ language_status: "official"
 (3) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40220981","since":"2020-02-28","amended_by":"BGBl. II Nr. 39/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40238237","since":"2021-10-15","amended_by":"BGBl. II Nr. 433/2021"} -->
 
 **3. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -102,6 +102,7 @@ language_status: "official"
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
 (2) Die Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungs-Verordnung – STDM-V), BGBl. II Nr. 474/2006, in der Fassung der Verordnung BGBl. II Nr. 342/2015, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
 (3) Anlage 1 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 39/2020 treten mit 30. März 2020 in Kraft.
+(4) § 3 Z 2, 3, 4 und 5, § 9 Abs. 1 samt Überschrift, § 9 Abs. 3, § 10a samt Überschrift sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 433/2021 treten mit 31. Dezember 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40220990","since":"2020-03-30","amended_by":"BGBl. II Nr. 39/2020"} -->
