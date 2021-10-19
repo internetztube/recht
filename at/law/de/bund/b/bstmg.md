@@ -240,7 +240,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 2. Bestimmungen über die äußere Form und das Anbringen von Hinweisen auf die Mautpflicht (§ 1 Abs. 4);
 - 3. Informationen über Ausnahmen von der Pflicht zur Entrichtung der fahrleistungsabhängigen und der zeitabhängigen Maut (§§ 5 Abs. 1, 10 Abs. 2, 13 Abs. 1, 1a und 1b);
 - 4. Bestimmungen über die Auf- und Abbuchung von Mautguthaben und über die Zulässigkeit der Verrechnung im Nachhinein (§ 7 Abs. 1);
-- 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut, ihre Anbringung am oder im Fahrzeug, ihren Einsatz sowie über den europäischen elektronischen Mautdienst (§ 7 Abs. 1, 3 und 4);
+- 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut, ihre Anbringung am oder im Fahrzeug, ihren Einsatz sowie über den europäischen elektronischen Mautdienst (§ 7 Abs. 1, 3 und 4) und das Muster für Informationsschreiben (§ 30b Abs. 6);
 - 6. Bestimmungen über die Pflichten der Kraftfahrzeuglenker (§ 8 Abs. 2);
 - 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife sowie Bestimmungen über die für die Zuordnung von Fahrzeugen zu einer Tarifgruppe erforderlichen Nachweise (§ 9);
 - 8. Informationen über die Mautkilometertarife (§ 9 Abs. 2 und 3), die Mautabschnittstarife gemäß § 9 Abs. 6 und die Vignettenpreise (§ 12);
@@ -285,14 +285,16 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 3. Kontakt-, Kommunikations-, Zahlungs-, Transaktions- und Verrechnungsdaten;
 - 4. Daten im Zusammenhang mit interoperablen Mautsystemen;
 - 5. Daten über Fälle der Mautprellerei (einschließlich Verdachtsfälle);
-- 6. Daten, die gemäß § 19a Abs. 3 gespeichert werden.
+- 6. Daten, die gemäß § 19a Abs. 3 gespeichert werden;
+- 7. Daten, die gemäß §§ 30 und 30a Abs. 2 erlangt werden.
 (3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der zeitabhängigen Maut sowie der Streckenmaut (§ 32 Abs. 1) folgende Daten verarbeiten:
 - 1. Daten über Fahrzeuge, die über eine digitale Vignette oder über eine digitale Streckenmautberechtigung verfügen;
 - 2. Kontakt-, Kommunikations-, Zahlungs- und Verrechnungsdaten;
 - 3. Transaktionsdaten bei der Streckenmaut;
 - 4. Daten über Fälle der Mautprellerei (einschließlich Verdachtsfälle);
-- 5. Daten, die gemäß § 19a Abs. 3 gespeichert werden.
-(Anm.: Abs. 4 aufgehoben durch Art. 17 Z 5, BGBl. I Nr. 62/2018)
+- 5. Daten, die gemäß § 19a Abs. 3 gespeichert werden;
+- 6. Daten, die gemäß §§ 30 und 30a Abs. 2 erlangt werden.
+(4) Spätestens drei Jahre nach Zahlung der Ersatzmaut oder nach Abschluss des Verwaltungsstrafverfahrens sind Zulassungsdaten, die auf Grund von automationsunterstützten Abrufen im Wege der Nationalen Kontaktstelle gemäß § 30a Abs. 2 erlangt wurden, in nicht rückführbarer Weise zu löschen. Dies gilt nicht, solange gerichtliche Verfahren über Maut, Ersatzmaut oder Verwaltungsstrafen oder Verfahren zur Vollstreckung der Verwaltungsstrafe anhängig sind.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40193146","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
@@ -337,7 +339,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 **Automatische Überwachung**
 § 19a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf zur Feststellung der ordnungsgemäßen Entrichtung der Maut und zur Verfolgung von Mautprellerei technische Einrichtungen einsetzen, die insbesondere die Erfassung von Fahrzeugart, Achsenzahl, Windschutzscheibe des Fahrzeugs, Fahrzeuglenker, Kennzeichen, Klebevignette, Ort und Zeit der Straßenbenützung ermöglichen. Der Einsatz bildgebender technischer Einrichtungen zur Feststellung der ordnungsgemäßen Entrichtung der zeitabhängigen Maut hat an regelmäßig wechselnden Mautabschnitten zu erfolgen, wobei aber an jedem Mautabschnitt mehrfach im Jahr ein solcher Einsatz erfolgen darf.
 (2) Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle erwiesenermaßen ordnungsgemäßer Entrichtung der Maut betreffen, sind unverzüglich in nicht rückführbarer Weise zu löschen. Bilddaten, die Fälle der Mautprellerei (einschließlich Verdachtsfälle) dokumentieren, dürfen im Mautsystem gespeichert, aber nur für Zwecke der Einbringung der Maut, der Aufforderung zur Zahlung einer Ersatzmaut und der Verfolgung von Mautprellerei verarbeitet werden.
-(3) Ebenfalls im Mautsystem gespeichert werden dürfen aus der automatischen Überwachung gewonnene Daten von Fahrzeugen (Kennzeichen und technische Fahrzeugmerkmale), bei denen nicht eindeutig erkennbar ist, welcher Art der Mautentrichtung (§§ 2 und 32) diese unterliegen. Die Speicherung dieser Daten darf ausschließlich in pseudonymisierter Form und für den Zweck erfolgen, bei einer zukünftigen Erfassung von Fahrzeugen im Rahmen der automatischen Überwachung Fehlerkennungen automationsunterstützt zu minimieren. Die Speicherung hat in einer Weise zu erfolgen, die keine Rückschlüsse auf den Zeitpunkt und den Ort der Erfassung der Daten zulässt. Diese Daten sind spätestens am Ende des Jahres, das dem Jahr der letzten Erfassung folgt, in nicht rückführbarer Weise zu löschen. Die Speicherung von Bilddaten für diesen Zweck ist unzulässig.
+(3) Ebenfalls im Mautsystem gespeichert werden dürfen aus der automatischen Überwachung gewonnene Daten von Fahrzeugen (Kennzeichen und technische Fahrzeugmerkmale) und Auskunftsdaten von automationsunterstützten Abrufen gemäß § 30a Abs. 2 betreffend Fahrzeuge, bei denen nicht eindeutig erkennbar ist, welcher Art der Mautentrichtung (§§ 2 und 32) diese unterliegen. Die Speicherung dieser Daten darf ausschließlich in pseudonymisierter Form und für den Zweck erfolgen, bei einer zukünftigen Erfassung von Fahrzeugen im Rahmen der automatischen Überwachung Fehlerkennungen automationsunterstützt zu minimieren. Die Speicherung hat in einer Weise zu erfolgen, die keine Rückschlüsse auf den Zeitpunkt und den Ort der Erfassung der Daten zulässt. Diese Daten sind spätestens am Ende des Jahres, das dem Jahr der letzten Erfassung folgt, in nicht rückführbarer Weise zu löschen. Die Speicherung von Bilddaten für diesen Zweck ist unzulässig.
 (4) Spätestens drei Jahre nach Einbringung der Maut, nach Zahlung der Ersatzmaut oder nach Abschluss des Verwaltungsstrafverfahrens sind im Mautsystem Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle der Mautprellerei dokumentieren, in nicht rückführbarer Weise zu löschen. Dies gilt nicht, solange gerichtliche Verfahren über Maut, Ersatzmaut oder Verwaltungsstrafe oder Verfahren zur Vollstreckung der Verwaltungsstrafe anhängig sind.
 
 ## § 20
