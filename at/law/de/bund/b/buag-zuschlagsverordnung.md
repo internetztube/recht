@@ -52,7 +52,7 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2021/1 bis 2021/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40228680","since":"2020-12-16","amended_by":"BGBl. II Nr. 564/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40238369","since":"2021-10-21","amended_by":"BGBl. II Nr. 436/2021"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
@@ -68,3 +68,4 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (10) § 5 in der Fassung der Verordnung BGBl. II Nr. 362/2018 tritt mit 1. Jänner 2019 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2019 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (11) § 5 in der Fassung der Verordnung BGBl. II Nr. 383/2019 tritt mit 1. Jänner 2020 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2020 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (12) § 5 in der Fassung der Verordnung BGBl. II Nr. 564/2020 tritt mit 1. Jänner 2021 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2021 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(13) § 4 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 564/2020 tritt rückwirkend mit 1. Dezember 2020 außer Kraft. § 4 samt Überschrift und § 5 in der Fassung der Verordnung BGBl. II Nr. 436/2021 treten mit 1. Jänner 2022 in Kraft.
