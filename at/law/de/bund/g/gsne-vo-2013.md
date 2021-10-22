@@ -54,7 +54,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40223686","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40238386","since":"2021-10-22","amended_by":"BGBl. II Nr. 437/2021"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -84,6 +84,9 @@ language_status: "official"
 - 1. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2017/01, Mindestmengengerüst: 6.714.000 kWh/h) 1,27.
 - 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2015/05, Mindestmengengerüst: 1.913.490 kWh/h) 1,40;
 - 3. Einspeisepunkt Murfeld (Projekt GCA 2015/08, Mindestmengengerüst: 2.775.120 kWh/h) 1,34;
+- 4. Einspeisepunkt Reintal (Projekt GCA 2015/01a, Mindestmengengerüst: 2.658.744 kWh/h) 4,48;
+- 5. Einspeisepunkt Reintal (Projekt GCA 2020/01, Mindestmengengerüst: 1.194.924 kWh/h) 5,01.
+(4a) Für die in Abs. 4 Z 4 und 5 aufgezählten Projekte wird der f-Faktor im Sinne des Art. 23 der Verordnung (EU) 2017/459 zur Festlegung eines Netzkodex über Mechanismen für die Kapazitätszuweisung in Fernleitungsnetzen und zur Aufhebung der Verordnung (EU) Nr. 984/2013, ABl. Nr. L 72 vom 17.03.2017 S. 1, mit 0,8 festgelegt.
 (5) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz wird für die folgenden Einspeisepunkte für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Einspeiseleistung für dynamisch zuordenbare Einspeisekapazitäten, wie folgt bestimmt (die Ausspeisepunkte in Klammer bezeichnen jene Ausspeisepunkte, in deren Kombination der Transport garantiert angeboten wird):
 - 1. Überackern (Oberkappel): 0,88
 - 2. Arnoldstein (Verteilergebiet): 0,68
@@ -445,7 +448,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40228954","since":"2020-12-19","amended_by":"BGBl. II Nr. 574/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40238387","since":"2021-10-22","amended_by":"BGBl. II Nr. 437/2021"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -466,6 +469,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (16) Die Bestimmungen der GSNE-VO 2013 – Novelle 2020, BGBl. II Nr. 423/2019, treten mit Beginn des Gastages 1. Jänner 2020 in Kraft.
 (17) § 3 Abs. 1 bis Abs. 7a sowie Abs. 9 bis Abs. 10, § 4 Abs. 1 und Abs. 2, Abs. 5 bis Abs. 7, § 7 Abs. 2, § 8 Abs. 3, § 12 Abs. 4 und Abs. 5 sowie Anlage 1 und Anlage 3, in der Fassung der GSNE-VO 2013 – 2. Novelle 2020, BGBl. II Nr. 254/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
 (18) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 2 Z 1 und 2, § 11 Abs. 3, § 12 Abs. 4 und 5, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der GSNE-VO 2013 – Novelle 2021, BGBl. II Nr. 574/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
+(19) § 3 Abs. 4 Z 4 und 5 sowie § 3 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 437/2021 treten mit dem der Kundmachung folgenden Gastag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
