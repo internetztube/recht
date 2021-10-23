@@ -110,7 +110,7 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
 (6) Der für das Gesundheitswesen zuständige Bundesminister stattet die COVID-19-bezogenen Daten des Statistik-Registers mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) aus. Der Bundesanstalt „Statistik Österreich“ (Bundesanstalt) sind auf deren Anfrage binnen vier Wochen zum Zweck der statistischen Aufbereitung und wissenschaftliche Erforschung der COVID-19-Krisensituation die mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) versehenen COVID-19-bezogenen Daten des Statistik-Registers zu übermitteln. Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die mit dem vbPKAS versehenen COVID19-bezogenen Daten des Statistik-Registers zum Zweck der Erstellung von Statistiken im Zusammenhang mit der epidemiologischen Überwachung sowie dem Monitoring der Wirksamkeit der Maßnahmen in Bezug auf die Bekämpfung von COVID19 mit einem konkreten, näher zu bezeichnenden Auftrag an die Bundesanstalt zu übermitteln und die Bundesanstalt erstellt aus den ihr übermittelten Daten die Statistik (§ 4 in Verbindung mit § 23 Abs. 1 Z 1 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999).
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40234493","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 4b","id":"NOR40238371","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Zertifikate im Zusammenhang mit SARSCoV2**
 § 4b. (1) Zum Nachweis der Durchführung eines Tests auf eine Infektion mit SARSCoV2, einer überstandenen Infektion mit SARSCoV2 und einer empfangenen Schutzimpfung gegen COVID19 können folgende Zertifikate herangezogen werden:
@@ -135,6 +135,7 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
   - b) den Kundenservicestellen der Österreichischen Gesundheitskasse als datenschutzrechtlich Verantwortliche (Art. 4 Z 7 DSGVO) ermöglicht, einer anfordernden Person das Impfzertifikat (Abs. 1 Z 3)
 in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter Form und auf Anforderung auch an die Vertretung der betroffenen Person ausgefolgt werden. Jede über das für den Druck von Zertifikaten unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten ist unzulssig.
 - 3. für Bürgerinnen und Bürger die Möglichkeit zur Einsichtnahme, zum Druck und zum Download von Zertifikaten im Wege des Zugangsportals (§ 23 GTelG 2012) zu schaffen; Die Authentifizierung der Bürgerinnen und Bürger hat gemäß § 3 EGovG zu erfolgen.
+- 4. niedergelassenen Ärztinnen und Ärzten eine Anwendung zur Verfügung zu stellen, die ihnen als datenschutzrechtlich Verantwortliche (Art. 4 Z 7 DSGVO) die Dokumentation von Tests gemäß Abs. 2 Z 1 und 2 sowie den Druck von Zertifikaten gemäß Abs. 1 ermöglicht. Die Authentifizierung der Ärztinnen und Ärzte hat gemäß § 3 E-GovG in Verbindung mit dem eHealth-Verzeichnisdienst (§ 9 GTelG 2012) zu erfolgen.
 (8) Ein fehlerhaftes Genesungs- oder Impfzertifikat ist auf Grund einer Information der sie betreffenden Person von dem für das Gesundheitswesen zuständigen Bundesminister vor Ablauf seiner Gültigkeitsdauer zu widerrufen. Der für das Gesundheitswesen zuständige Bundesminister hat eine Stelle zu benennen, die Informationen über fehlerhafte Zertifikate entgegennimmt. Die benannte Stelle hat die Art des Fehlers zu erheben, für die Behebung des Fehlers zu sorgen und gegebenenfalls die Neuausstellung und Bereitstellung des Zertifikats binnen fünf Arbeitstagen an die betroffene Person zu veranlassen. Widerrufene Zertifikate sind unverzüglich im EPIService zu löschen.
 (9) Die Verarbeitung von Daten gemäß Abs. 1 durch den für das Gesundheitswesen zuständigen Bundesminister ist außer zu den in den §§ 4b bis 4f genannten Zwecken, ausschließlich zur Fehlersuche und Fehlerbehebung sowie für statistische Auswertungen zulässig.
 (10) Die für die Umsetzung der §§ 4b bis 4e erforderlichen Mittel sind den genannten Rechtsträgern aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
@@ -200,7 +201,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (6) Sämtliche Daten im EPIService sind eine Woche nach Gültigkeitsende des Genesungszertifikats zu löschen.
 
 ## § 4e
-<!-- {"label":"§ 4e","id":"NOR40235878","since":"2021-07-27","amended_by":"BGBl. I Nr. 143/2021"} -->
+<!-- {"label":"§ 4e","id":"NOR40238372","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Impfzertifikat**
 § 4e. (1) Das Impfzertifikat hat folgende Daten zu enthalten:
@@ -220,14 +221,14 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (3) Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene einen abweichenden Ausstellungszeitpunkt oder die Gültigkeitsdauer und deren Berechnungsmethode für Impfzertifikate festlegen.
 (4) Das Impfzertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH werden im EPIService gespeichert. Impfstellen dürfen einer geimpften Person das Impfzertifikat ausdrucken, wofür ihnen das Impfzertifikat vom für das Gesundheitswesen zuständigen Bundesminister übermittelt werden darf. Zu diesem Zweck sind die Impfstellen berechtigt, das Impfzertifikat in personenbezogener Form zu verarbeiten.
 (5) Der für das Gesundheitswesen zuständige Bundesminister hat das Impfzertifikat im PDFFormat samt bPKGH der ELGA GmbH zur Speicherung im zentralen Impfregister zu übermitteln. Die ELGA GmbH hat das Impfzertifikat im zentralen Impfregister zu speichern und jenen Personen, bei denen bis zum Ablauf des 30. Juni 2021 die Impfserie abgeschlossen wurde, eine gedruckte Fassung des Impfzertifikats (PDF-Format) zur Verfügung zu stellen. Die ELGA GmbH hat eine für die Speicherung des Impfzertifikats im zentralen Impfregister sowie für den Druck und Versand von Impfzertifikaten beschränkte spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
-(6) Bürgerinnen und Bürger können auf das Impfzertifikat auch im Wege des § 24e Abs. 1 Z 1 GTelG 2012 zugreifen. Niedergelassene Ärztinnen und Ärzte im Sinne des § 24c Abs. 2 Z 1 GTelG 2012, sowie Apotheken gemäß § 1 Apothekengesetz, RGBl. Nr. 5/1907, dürfen die im zentralen Impfregister verfügbar gemachten Impfzertifikate für die Bürgerinnen und Bürger ausdrucken und haben hierfür eine spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
+(6) Bürgerinnen und Bürger können auf das Impfzertifikat auch im Wege des § 24e Abs. 1 Z 1 GTelG 2012 zugreifen. Apotheken gemäß § 1 Apothekengesetz, RGBl. Nr. 5/1907, dürfen die im zentralen Impfregister verfügbar gemachten Impfzertifikate für die Bürgerinnen und Bürger ausdrucken und haben hierfür eine spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
 (7) Sämtliche Daten im EPIService sind ein Jahr nach Übermittlung des Impfzertifikats an das zentrale Impfregister zu löschen.
 
 ## § 4f
-<!-- {"label":"§ 4f","id":"NOR40234504","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 4f","id":"NOR40238373","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Verarbeitung der Nachweise durch Überprüfende**
-§ 4f. (1) Überprüfende (§ 1 Abs. 5b Z 1 bis 3 des COVID19-Maßnahmengesetzes – COVID19MG, BGBl. I Nr. 12/2020) dürfen Zertifikate gemäß § 4b Abs. 1 zum Zweck ihrer Verifizierung verarbeiten. Die Authentifizierung der Überprüfenden hat zu unterbleiben.
+§ 4f. (1) Überprüfende (§ 1 Abs. 5d Z 1 bis 3 des COVID19-Maßnahmengesetzes – COVID19MG, BGBl. I Nr. 12/2020) dürfen Zertifikate gemäß § 4b Abs. 1 zum Zweck ihrer Verifizierung verarbeiten. Die Authentifizierung der Überprüfenden hat zu unterbleiben.
 (2) Die Identifizierung einer Person durch Überprüfende hat anhand eines amtlichen Lichtbildausweises oder einer elektronischen Vorzeigemethode, die jedenfalls das kryptographisch gesicherte Bild aus einem amtlichen Lichtbildausweis der Person zu enthalten hat, zu erfolgen.
 (3) Die Verifizierung von Zertifikaten durch Überprüfende darf ausschließlich auf dem Endgerät des Überprüfenden („offline“) erfolgen und hat die Signaturprüfung, aus der die syntaktische und inhaltliche Korrektheit sowie die zeitliche Gültigkeit hervorzugehen hat, zu umfassen.
 (4) Elektronische Anwendungen zur Verifizierung von Zertifikaten gemäß §§ 4c bis 4e haben – ausgenommen bei ihrer Verwendung beim Grenzübertritt – die bereitgestellten Zertifikatsdaten für Überprüfende eingeschränkt darzustellen, nämlich mit Nachname(n), Vorname(n) und dem Geburtsdatum der Person, für die das Zertifikat ausgestellt wurde, sowie text- und farbcodiert entweder mit
@@ -302,10 +303,10 @@ durchführen. Dazu werden geeignete Testmethoden für den Nachweis des Vorliegen
 (7) § 4 Abs. 9, 10 und 12 bis 14 gilt sinngemäß.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40235152","since":"2021-06-29","amended_by":"BGBl. I Nr. 105/2021"} -->
+<!-- {"label":"§ 5c","id":"NOR40238370","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Erhebung von Kontaktdaten**
-§ 5c. (1) Zum Zweck der Ermittlung von Kontaktpersonen bei Umgebungsuntersuchungen kann, soweit und solange dies aufgrund der COVID-19-Pandemie unbedingt erforderlich und verhältnismäßig ist, längstens jedoch bis 31. Dezember 2021, durch Verordnung bestimmt werden, dass
+§ 5c. (1) Zum Zweck der Ermittlung von Kontaktpersonen bei Umgebungsuntersuchungen kann, soweit und solange dies aufgrund der COVID-19-Pandemie unbedingt erforderlich und verhältnismäßig ist, längstens jedoch bis 30. Juni 2022, durch Verordnung bestimmt werden, dass
 - 1. Betreiber von Gastronomiebetrieben,
 - 2. Betreiber von Beherbergungsbetrieben,
 - 3. Betreiber von nicht öffentlichen Freizeiteinrichtungen,
@@ -341,15 +342,26 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40232477","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40238374","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Absonderung Kranker.**
 § 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen verfügt werden können.
-(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen angehalten oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. Jede Anhaltung, die länger als 14 Tage aufrecht ist, ist dem Bezirksgericht von der Bezirksverwaltungsbehörde anzuzeigen, die sie verfügt hat. Das Bezirksgericht hat von Amts wegen in längstens dreimonatigen Abständen ab der Anhaltung oder der letzten Überprüfung die Zulässigkeit der Anhaltung in sinngemäßer Anwendung des § 17 des Tuberkulosegesetzes zu überprüfen, sofern die Anhaltung nicht vorher aufgehoben wurde.
+(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen abgesondert oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann.
 (2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
 (3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
 (4) Abgesehen von den Fällen der Absonderung eines Kranken im Sinne des Abs. 2 kann die Überführung aus der Wohnung, in der er sich befindet, nur mit behördlicher Genehmigung und unter genauer Beobachtung der hiebei von der Behörde anzuordnenden Vorsichtsmaßregeln erfolgen.
 (5) Diese Genehmigung ist nur dann zu erteilen, wenn eine Gefährdung öffentlicher Rücksichten hiedurch nicht zu besorgen steht und der Kranke entweder in eine zur Aufnahme solcher Kranker bestimmte Anstalt gebracht werden soll oder die Überführung nach der Sachlage unbedingt geboten erscheint.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40238379","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+
+**Rechtsschutz bei Absonderungen**
+§ 7a. (1) Personen, die gemäß § 7 abgesondert werden oder abgesondert wurden oder denen gegenüber eine Absonderung angeordnet wurde, haben das Recht, das Landesverwaltungsgericht mit der Behauptung, in ihren Rechten verletzt zu sein, anzurufen.
+(2) Gegen die Anordnung der Absonderung mittels Mandatsbescheids (§ 57 Abs. 1 AVG) ist eine Vorstellung nicht zulässig.
+(3) Für Beschwerden gemäß Abs. 1 gelten die für Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG anwendbaren Bestimmungen des VwGVG mit der Maßgabe, dass die belangte Behörde jene Behörde ist, die den angefochtenen Bescheid erlassen hat oder der die Absonderung zuzurechnen ist. Örtlich zuständig ist das Landesverwaltungsgericht jenes Landes, in dem die belangte Behörde ihren Sitz hat. Das Landesverwaltungsgericht hat die belangte Behörde umgehend über das Einlangen der Beschwerde zu informieren.
+(4) Die Entscheidung des Landesverwaltungsgerichtes über die Rechtmäßigkeit der Absonderung hat binnen einer Woche zu ergehen, es sei denn, die Absonderung hätte vorher geendet. Hat das Landesverwaltungsgericht dem Beschwerdeführer gemäß § 13 Abs. 3 AVG aufgetragen, innerhalb bestimmter Frist einen Mangel der Beschwerde zu beheben, wird die Zeit bis zur Behebung des Mangels oder bis zum fruchtlosen Ablauf der Frist in die Entscheidungsfrist nicht einberechnet.
+(5) Sofern die Absonderung noch andauert, hat das Landesverwaltungsgericht jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Absonderung maßgeblichen Voraussetzungen vorliegen.
+(6) Soll eine Absonderung länger als 14 Tage dauern, ist sie dem Landesverwaltungsgericht von der Bezirksverwaltungsbehörde, die sie verfügt hat, unverzüglich anzuzeigen. Das Landesverwaltungsgericht hat in längstens vierwöchigen Abständen ab der Absonderung oder der letzten Überprüfung über die Notwendigkeit der Absonderung zu entscheiden. Die Bezirksverwaltungsbehörde, die die Absonderung verfügt hat, hat die Verwaltungsakten so rechtzeitig vorzulegen, dass dem Landesverwaltungsgericht eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt, und hat darzulegen, warum die Aufrechterhaltung der Absonderung notwendig ist. Mit Vorlage der Verwaltungsakten gilt die Beschwerde als für die abgesonderte Person eingebracht. Das Landesverwaltungsgericht hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Absonderung maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Absonderung verhältnismäßig ist. Diese Überprüfung hat zu entfallen, soweit eine Beschwerde nach Abs. 1 bereits eingebracht wurde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12129992","since":"1947-08-22"} -->
@@ -439,13 +451,14 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 § 16. Für Orte und Gebiete, für welche die Gefahr des Entstehens oder der Einschleppung einer anzeigepflichtigen Krankheit aus anderen Gegenden besteht, können unbeschadet der geltenden Meldevorschriften besondere Anordnungen über die Meldung von Fremden und Einheimischen sowie über die Evidenthaltung der Meldungen erlassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40079909","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40238375","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Überwachung bestimmter Personen.**
 § 17. (1) Personen, die als Träger von Krankheitskeimen einer anzeigepflichtigen Krankheit anzusehen sind, können einer besonderen sanitätspolizeilichen Beobachtung oder Überwachung unterworfen werden. Sie dürfen nach näherer Anordnung der Bezirksverwaltungsbehörde (Gesundheitsamt) nicht bei der Gewinnung oder Behandlung von Lebensmitteln in einer Weise tätig sein, welche die Gefahr mit sich bringt, daß Krankheitskeime auf andere Personen oder auf Lebensmittel übertragen werden. Für diese Personen kann eine besondere Meldepflicht, die periodische ärztliche Untersuchung sowie erforderlichenfalls die Desinfektion und Absonderung in ihrer Wohnung angeordnet werden; ist die Absonderung in der Wohnung in zweckmäßiger Weise nicht durchführbar, so kann die Absonderung und Verpflegung in eigenen Räumen verfügt werden.
 (2) Bezieht sich der Ansteckungsverdacht auf die Übertragung des Flecktyphus, der Blattern, der Asiatischen Cholera oder der Pest, so ist die sanitätspolizeiliche Beobachtung und Überwachung der ansteckungsverdächtigen Person im Sinne des vorhergehenden Absatzes jedenfalls durchzuführen.
 (3) Für Personen, die sich berufsmäßig mit der Krankenbehandlung, der Krankenpflege oder Leichenbesorgung beschäftigen, und für Hebammen ist die Beobachtung besonderer Vorsichten anzuordnen. Für solche Personen können Verkehrs- und Berufsbeschränkungen sowie Schutzmaßnahmen, insbesondere Schutzimpfungen, angeordnet werden.
 (4) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, kann die Bezirksverwaltungsbehörde im Einzelfall für bestimmte gefährdete Personen die Durchführung von Schutzimpfungen oder die Gabe von Prophylaktika anordnen.
+(5) Für Absonderungen gemäß Abs. 1 gilt § 7a sinngemäß.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12130002","since":"1947-08-22"} -->
@@ -484,14 +497,13 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (2) Den betreffenden Bewohnern ist über ihr Begehren, und zwar im Falle ihrer Mittellosigkeit unentgeltlich, eine angemessene Unterkunft und Verpflegung beizustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12130007","since":"1947-08-22"} -->
+<!-- {"label":"§ 23","id":"NOR40238376","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
-**Verkehrsbeschränkung für bestimmte Gegenstände.**
+**Verkehrsbeschränkung für bestimmte Gegenstände**
 § 23. Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Ruhr, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Milzbrand oder Rotz kann der Verkehr mit Gegenständen, die als Träger von Krankheitskeimen in Betracht kommen und aus einem von der Krankheit befallenen Gebiete stammen, untersagt oder von bestimmten Vorsichten abhängig gemacht werden.
-(BGBl. Nr. 449/1925, Artikel III Abs. 2.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40232013","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40238382","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Verkehrsbeschränkungen in Bezug auf Epidemiegebiete**
 § 24. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die in Epidemiegebieten aufhältigen Personen Verkehrsbeschränkungen anzuordnen. Ebenso können Beschränkungen für das Betreten von Epidemiegebieten angeordnet werden.
@@ -507,11 +519,11 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
   - b) das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr und
   - c) zur Verhinderung der Verbreitung von COVID-19: die Verpflichtung zum Tragen einer den Mund- und Nasenbereich abdeckenden mechanischen Schutzvorrichtung,
 - 2. die Untersagung des Betretens des Epidemiegebietes, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
-(4) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5e COVID19-MG sinngemäß.
+(4) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5d COVID19-MG sinngemäß.
 (5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gelten als Epidemiegebiete gemäß Abs. 1 bestimmte örtlich abgegrenzte oder abgrenzbare Teile des Bundesgebietes, in denen außergewöhnliche regionale Umstände im Hinblick auf die Verbreitung von SARS-CoV-2 vorliegen. Außergewöhnliche regionale Umstände liegen etwa vor, wenn aufgrund der Bewertung der epidemiologischen Situation gemäß § 1 Abs. 7 COVID-19-MG im bundesweiten Vergleich ein besonders hohes Risiko der Verbreitung von SARS-CoV-2 anzunehmen ist oder wenn aufgrund wesentlich veränderter Eigenschaften des Virus die bereits gesetzten Bekämpfungsmaßnahmen oder die weitere Bekämpfungsstrategie erheblich gefährdet sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40232014","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40238383","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Verkehrsbeschränkungen gegenüber dem Ausland**
 § 25. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die Einreise oder die Beförderung von Menschen in das Bundesgebiet oder für die Ein- und Durchfuhr von Waren Verkehrsbeschränkungen anzuordnen.
@@ -529,7 +541,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
   - b) die Warenkontrolle und
   - c) die Beschränkung der Warenein- und -durchfuhr auf bestimmte Zwecke,
 - 2. die Untersagung der Ein- und Durchfuhr von Waren, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
-(5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5e COVID19-MG sinngemäß.
+(5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5d COVID19-MG sinngemäß.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40234497","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
@@ -560,10 +572,10 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (2) In gleicher Weise werden die erforderlichen Anordnungen über die Anwendung der Bestimmungen dieses Gesetzes auf Schiffen und Hafenbauten und sonstigen im Bereiche der Seebehörden gelegenen Objekten durch Verordnung erlassen.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40079914","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+<!-- {"label":"§ 26a","id":"NOR40238377","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Besondere Vorschriften betreffend Zoonosen**
-§ 26a. (1) Labors, die Zoonoseerreger im Sinne des Anhang I des Zoonosengesetzes, BGBl. I Nr. 128/2005, diagnostizieren, haben soweit Erkrankungen an diesen Erregern der Meldepflicht nach diesem Bundesgesetz unterliegen die entsprechenden Isolate an das zuständige nationale Referenzlabor zur weiteren Untersuchung zu übermitteln.
+§ 26a. (1) Labors, die Zoonoseerreger im Sinne des Anhang I des Zoonosengesetzes, BGBl. I Nr. 128/2005, diagnostizieren, haben – soweit Erkrankungen an diesen Erregern der Meldepflicht nach diesem Bundesgesetz unterliegen – die entsprechenden Isolate oder im Fall von Campylobacter auf Grundlage eines Sentinel-Systems an das zuständige nationale Referenzlabor zur weiteren Untersuchung zu übermitteln.
 (2) Die nationalen Referenzlaboratorien sind verpflichtet, das örtlich und zeitlich gehäufte Auftreten von Zoonoseerregern im Sinne des Abs. 1 in einem Bundesland oder bundesländerübergreifend den betroffenen Leitern der Landeskommissionen für Zoonosenbekämpfung, den betroffenen Bezirksverwaltungsbehörden, der Geschäftsstelle der Bundeskommission zur Überwachung von Zoonosen und der Österreichischen Agentur für Gesundheit und Ernährungssicherheit unverzüglich zu melden.
 (3) Die nationalen Referenzlaboratorien sind verpflichtet, monatlich den Leitern der Landeskommissionen für Zoonosenbekämpfung eine Aufstellung sämtlicher Befunde von Erkrankungen an Zoonoseerregern im Sinne des Abs. 1 für das jeweilige Bundesland zu übermitteln.
 (4) Art. Inhalt und Umfang der Meldungen nach Abs. 2 und 3 hat der Bundesminister für Gesundheit und Frauen durch Verordnung festzulegen. Dabei kann eine Übermittlung personenbezogener Daten in jenem Umfang festgelegt werden, als dies zur Abklärung lebensmittelbedingter Krankheitsausbrüche durch Zoonoseerreger erforderlich ist.
@@ -862,7 +874,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40235879","since":"2021-07-27","amended_by":"BGBl. I Nr. 143/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40238378","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -875,22 +887,23 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (8) § 3a, § 13 Abs. 5, § 28a Abs. 1a und § 43 Abs. 4a und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 3a tritt mit Ablauf des 31.12.2021 außer Kraft.
 (9) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Verordnungen, die vor dem 5. April entgegen den Bestimmungen dieses Bundesgesetzes kundgemacht wurden, gelten als den Bestimmungen dieses Bundesgesetzes entsprechend kundgemacht, wenn durch die Kundmachung ein zumindest den Bestimmungen dieses Bundesgesetzes entsprechendes Maß an Publizität erreicht wurde. Dies gilt jedenfalls dann, wenn die Verordnung in einem Gesetzblatt oder in einem Amtsblatt eines Landes kundgemacht wurde.
 (10) Die Änderungen in § 4 Abs. 7, § 4a Abs. 5, § 5 Abs. 4, §§ 5a und § 5b samt Überschriften, § 15, § 27a, die Änderungen in § 28c, § 32 Abs. 6, die Änderungen in § 36, § 43 Abs. 4a, § 45 samt Überschrift, § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(11) Die §§ 5a, 5b und 46 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
+(11) Die §§ 5a, 5b und 46 treten mit Ablauf des 30. Juni 2022 außer Kraft.
 (12) Die Überschrift von § 46 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(13) § 28a Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(13) § 28a Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (14) Der Titel, § 4 Abs. 1, § 5 Abs. 4 und 5, § 5a Abs. 5, § 15 Abs. 1 und Abs. 2 Z 4 und 5, § 15 Abs. 5 bis 8, § 32 Abs. 7, § 43a und § 51 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(15) § 7 Abs. 1a dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist auch auf alle bei Inkrafttreten aufrechten Anhaltungen nach § 7 Abs. 1a anzuwenden. § 7 Abs. 1a dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt mit 31. Dezember 2021 außer Kraft. Mit 1. Jänner 2022 tritt § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I 103/2020 wieder in Kraft.
-(16) § 25a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt zu dem Zeitpunkt in Kraft, in dem der für das Gesundheitswesen zuständige Bundesminister durch Verordnung feststellt, dass die technischen Voraussetzungen für die Vollziehung gegeben sind, und tritt mit Ablauf des 31. Dezember 2021 außer Kraft (Anm. 1).
+(15) § 7 Abs. 1a dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist auch auf alle bei Inkrafttreten aufrechten Anhaltungen nach § 7 Abs. 1a anzuwenden.
+(16) § 25a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt zu dem Zeitpunkt in Kraft, in dem der für das Gesundheitswesen zuständige Bundesminister durch Verordnung feststellt, dass die technischen Voraussetzungen für die Vollziehung gegeben sind, und tritt mit Ablauf des 30. Juni 2022 außer Kraft (Anm. 1).
 (17) § 4 Abs. 4 Z 1, § 5a Abs. 1 und Abs. 6, § 5b Abs. 3 Z 1, § 5c samt Überschrift, § 15 Abs. 3, § 25a Abs. 1 und 2, § 28 Abs. 1 und 1a, § 28d samt Überschrift, § 40 und § 50 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 3b samt Überschrift, § 4 Abs. 4, § 5a Abs. 1, 2, 3, 7 und 8, § 5b Abs. 3, § 5c Abs. 2, § 15 Abs. 2 und 9, § 27 Abs. 1, § 28c Abs. 4, § 50 Abs. 11 und § 50c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 2 Z 5 und § 15 Abs. 9 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
-(19) Die Überschrift zu § 1, die §§ 4 Abs. 1, 2, 3a, 4, 6, 15, 18 bis 20, § 5a Abs. 7, § 15 Abs. 2 Z 5 und Abs. 9, die Überschrift zu § 24 und § 24, § 28c Abs. 4 und § 28d in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(19) Die Überschrift zu § 1, die §§ 4 Abs. 1, 2, 3a, 4, 6, 15, 18 bis 20, § 5a Abs. 7, § 15 Abs. 2 Z 5 und Abs. 9, die Überschrift zu § 24 und § 24, § 28c Abs. 4 und § 28d in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 3a tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (19a) Die Überschrift zu § 5 sowie § 15 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2021 treten mit 19. Mai in Kraft.
 (20) § 15 gelangt auf COVID19 nicht zur Anwendung.
-(21) § 4 Abs. 18, 19 und 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 5a Abs. 2 und 7, § 5c Abs. 1 Z 8, § 5c Abs. 2, § 7 Abs. 1a, § 15 Abs. 2 Z 5, § 15 Abs. 4, § 24 samt Überschrift, § 25 samt Überschrift, § 25a Abs. 1, § 25a Abs. 2 Z 8, § 32 Abs. 1 Z 7, § 36 Abs. 1 lit. f und § 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 15 Abs. 6 zweiter und dritter Satz sowie § 15 Abs. 8 und 9 außer Kraft. § 49 Abs. 3 ist auch auf Anträge anzuwenden, die vor seinem Inkrafttreten gestellt wurden. § 4 Abs. 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 24 Abs. 4 und § 25 Abs. 5 treten mit Ablauf des 31. Dezember 2021, § 49 Abs. 3 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
+(21) § 4 Abs. 18, 19 und 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 5a Abs. 2 und 7, § 5c Abs. 1 Z 8, § 5c Abs. 2, § 7 Abs. 1a, § 15 Abs. 2 Z 5, § 15 Abs. 4, § 24 samt Überschrift, § 25 samt Überschrift, § 25a Abs. 1, § 25a Abs. 2 Z 8, § 32 Abs. 1 Z 7, § 36 Abs. 1 lit. f und § 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 15 Abs. 6 zweiter und dritter Satz sowie § 15 Abs. 8 und 9 außer Kraft. § 49 Abs. 3 ist auch auf Anträge anzuwenden, die vor seinem Inkrafttreten gestellt wurden. § 4 Abs. 22 bis 24, § 4a Abs. 6, §§ 4b und 4c, § 24 Abs. 4 und § 25 Abs. 5 sowie § 49 Abs. 3 treten mit Ablauf des 30. Juni 2022 außer Kraft.
 (22) Die §§ 4e Abs. 5 zweiter Satz, 5c Abs. 1 und 50 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (23) Die Überschrift zu § 2, § 4 Abs. 1, Abs. 4 Z 3, Abs. 6 und Abs. 7, § 4a Abs. 1 und Abs. 6, § 5 Abs. 4, § 5a Abs. 1, Abs. 2 Z 1, Abs. 7 und Abs. 8, § 25a Abs. 2 Z 3 und Z 10, § 28a Abs. 1 sowie § 28d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 4 Abs. 18 bis 24 außer Kraft. § 4 Abs. 3a sowie §§ 4b bis 4f samt Überschriften treten mit 4. Juni 2021 in Kraft. §§ 4b bis 4f samt Überschriften treten mit Ablauf des 30. Juni 2022 außer Kraft.
-(24) § 50 Abs. 20 tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(24) § 50 Abs. 20 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (25) § 4e Abs. 1a und § 50 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(26) § 4b Abs. 7 Z 4, § 4e Abs. 6, § 4f Abs. 1, § 5a Abs. 1a, § 5c Abs. 1, § 7 Abs. 1a, § 7a samt Überschrift, § 17 Abs. 5, die Überschrift zu § 23, § 24 Abs. 4, § 25 Abs. 5 und § 26a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 7 Abs. 1a zweiter und dritter Satz außer Kraft. Verfahren gemäß § 7 Abs. 1a, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Bezirksgericht anhängig waren, sind gemäß den Bestimmungen des § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 weiterzuführen. Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Landesverwaltungsgericht anhängig waren, sind nach der Rechtslage vor BGBl. I Nr. 183/2021 weiterzuführen. § 5a Abs 3 und § 36 Abs 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit 1. November 2021 in Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
