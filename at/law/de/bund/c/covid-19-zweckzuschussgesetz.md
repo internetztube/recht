@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Zweckzuschussgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40238450","since":"2021-10-01","amended_by":"BGBl. I Nr. 187/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40238451","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Zweckzuschuss**
 § 1. (1) Der Bund leistet aus Mitteln des COVID-19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in Höhe ihrer zusätzlich entstandenen Aufwendungen aufgrund der COVID-19-Krise
@@ -26,7 +26,7 @@ language_status: "official"
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40238266","since":"2021-10-01","amended_by":"BGBl. I Nr. 187/2021"} -->
+<!-- {"label":"§ 1a","id":"NOR40238272","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Sonderbestimmungen für bevölkerungsweite Testungen**
 § 1a. Für die Abwicklung von bevölkerungsweiten Testungen im Rahmen von Screeningprogrammen nach § 5a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950 in der jeweils geltenden Fassung, und deren Kostentragung gilt Folgendes:
@@ -37,7 +37,7 @@ language_status: "official"
 - 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40238267","since":"2021-10-01","amended_by":"BGBl. I Nr. 187/2021"} -->
+<!-- {"label":"§ 1b","id":"NOR40238273","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Sonderbestimmungen für Impfstellen für bevölkerungsweite Impfaktionen gegen COVID19**
 § 1b. (1) Der Bund ersetzt den Ländern die zusätzlich entstandenen Aufwendungen für Impfstellen im Zusammenhang mit der unentgeltlichen Verabreichung von Impfungen gegen COVID19. Diese Impfstellen müssen vom Land selbst, in dessen Auftrag oder mit dessen vorherigen Zustimmung eingerichtet werden. Auch wenn eine derartige Impfstelle von einer Gemeinde im Auftrag des Landes oder mit vorheriger Zustimmung des Landes eingerichtet wird, muss der Kostenersatz im Wege des Landes beim Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege des Landes ausbezahlt werden.
@@ -62,10 +62,10 @@ language_status: "official"
 (3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu zehn Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
 
 ## § 1e
-<!-- {"label":"§ 1e","id":"NOR40231994","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+<!-- {"label":"§ 1e","id":"NOR40238270","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Mehraufwand der Rettungs und Krankentransportdienste**
-§ 1e. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in dem Ausmaß, wie die Länder den Rettungs und Krankentransportdiensten die aufgrund von COVID19 entstandenen zusätzlichen Aufwendungen für Rettungs- und Krankentransportleistungen ersetzen. Als zusätzlich entstandene Aufwendungen im Sinn dieser Bestimmung gelten
+§ 1e. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in dem Ausmaß, wie die Länder den Rettungs- und Krankentransportdiensten die aufgrund von COVID19 bis 31. März 2022 entstandenen zusätzlichen Aufwendungen für Rettungs- und Krankentransportleistungen ersetzen. Als zusätzlich entstandene Aufwendungen im Sinn dieser Bestimmung gelten
 - 1. der Mehraufwand aufgrund des Transports von Personen, die zum Zeitpunkt des Transportes als COVID19-Verdachstfälle gegolten haben,
 - 2. der Mehraufwand aufgrund des Rettungs- und Krankentransports von an COVID19 erkrankten Personen, soweit nach sozialversicherungsrechtlichen Bestimmungen kein Anspruch auf einen Kostenersatz gegenüber den Krankenversicherungsträgern geltend gemacht werden kann, sowie
 - 3. der Mehraufwand für besondere Hygiene- und Desinfektionsmaßnahmen (einschließlich des dadurch erhöhten Personalaufwandes und der Verwendung von Schutzbekleidung), der aufgrund von COVID19 bei Rettungs- und Krankentransporten notwendig ist.
@@ -104,7 +104,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40235877","since":"2021-07-27","amended_by":"BGBl. I Nr. 144/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40238271","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -120,3 +120,8 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden, hat die Anrechnung auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe im Sinn des § 1a Z 5 zweiter Satz erst mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBI. I Nr. 80/2021 zu unterbleiben. § 1a Z 5 tritt mit Ablauf des 30. September 2021 und § 1b Abs. 4 mit Ablauf des 30. Juni 2021 außer Kraft.
 (9) § 1d Abs. 3 erster Satz und § 4 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2021 treten mit 1. Juni 2021 in Kraft. § 1f in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (10) § 1 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 1b Abs. 4 in der Fassung des BGBl. I Nr. 144/2021 tritt rückwirkend am 1. Juli 2021 in Kraft und tritt mit Ablauf des 30. September 2021 außer Kraft.
+(11) In der Fassung des Bundesgesetzes BGBl. I Nr. 187/2021 treten in Kraft
+- 1. § 1 Abs. 1 Z 1, 2, 4, und 5, § 1a Z 5 und § 1b Abs. 4 mit 1. Oktober 2021,
+- 2. § 1 Abs. 1 Z 6 und § 1c Abs. 1 mit 1. November 2021,
+- 3. § 1a Z 1, § 1b Abs. 3 sowie § 1e Abs. 1 mit dem der Kundmachung folgenden Tag,
+- 4. § 1d Abs. 2 rückwirkend mit 1. Juli 2021.
