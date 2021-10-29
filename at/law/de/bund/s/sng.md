@@ -229,7 +229,7 @@ __________________
 (5) Der Rechtsschutzbeauftragte hat dem ständigen Unterausschuss des Ausschusses für innere Angelegenheiten zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit für Auskünfte über wesentliche Entwicklungen zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des ständigen Unterausschusses mitzuteilen, der für eine umgehende Einberufung sorgt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40236119","since":"2021-07-27","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40238328","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
@@ -238,6 +238,7 @@ __________________
 (4) § 2 Abs. 3 und 4, § 2a samt Überschrift, § 4 Z 3, § 6 Abs. 1 Z 3 sowie § 21 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 2 Abs. 5 außer Kraft.
 (5) Der Titel, die §§ 1 und 2 samt Überschrift, § 2a Abs. 1, 4 und 7, die §§ 2b bis 4 samt Überschriften, § 6, die §§ 6a bis 8 samt Überschriften, das 2a. Hauptstück samt Überschrift, § 9 Abs. 2, § 10 samt Überschrift, § 11 Abs. 1, 1a und 3, § 12, § 13 Abs. 1, § 14, § 15 Abs. 1 und 3, § 16 Abs. 1 und 2, § 17 samt Überschrift, § 17a Abs. 1, 3, 4 und 6 samt Überschrift, die §§ 17b bis 17e samt Überschriften sowie die Überschriften zum 2., 3., 4., 4a und 5. Hauptstück in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten mit 1. Dezember 2021 in Kraft.
 (6) (Verfassungsbestimmung) § 17a Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 tritt mit 1. Dezember 2021 in Kraft.
+(7) § 11 Abs. 1 Z 5 und 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->
