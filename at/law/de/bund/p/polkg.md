@@ -202,7 +202,7 @@ Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist n
 § 19. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40203040","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40238330","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft. Das Verwenden personenbezogener Daten ist jedoch schon ab dem auf die Kundmachung folgenden Tag zulässig, soweit dies für die Vorbereitung der Inkraftsetzung des Übereinkommens vom 28. April 1995 über den Beitritt der Republik Österreich zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, erforderlich ist.
@@ -215,6 +215,7 @@ Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist n
 (8) § 8 Abs. 4 sowie § 17 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 (9) § 2 Abs. 2 Z 1, § 5 Abs. 3 Z 1 und § 8a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (10) § 3 Abs. 2 Z 1, § 5 Abs. 1 Z 2 und Abs. 3 Z 1, § 7 Abs. 1 und 5, § 8, § 8a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 9 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 11, § 12 sowie § 18 Z 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Gleichzeitig tritt § 10 samt Überschrift und Eintrag im Inhaltsverzeichnis außer Kraft.
+(11) § 5 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12066139","since":"1997-10-01"} -->
