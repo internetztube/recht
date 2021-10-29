@@ -294,7 +294,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40209054","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40238357","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Februar 1999 in Kraft.
@@ -302,3 +302,4 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 (3) Die Bestimmungen des § 20 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 (4) § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt am 1. Jänner 2014 in Kraft.
 (5) Die §§ 14 Abs. 1, 3 und 4, 19 und 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 treten mit 1. Jänner 2020 in Kraft. Gleichzeitig tritt § 14 Abs. 2 außer Kraft.
+(6) § 1 Abs. 2, § 6 Abs. 1 Z 3, § 8 Abs. 2 Z 2 und § 12 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
