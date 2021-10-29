@@ -2548,7 +2548,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40234479","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 194","id":"NOR40238339","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2559,6 +2559,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (6) § 39 Abs. 5 Z 3, § 40 Abs. 1 Z 8, § 42 Abs. 3 Z 7, § 46, § 82 Abs. 2 Z 3, § 129 Abs. 1 und § 177 Abs. 5 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2017 (Anm.: offensichtliches Redaktionsversehen: gemeint 21.7.2019) in Kraft. § 47 und § 175 Z 1 treten mit Ablauf des 20. Juli 2019 außer Kraft.
 (7) § 164 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (8) § 179 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 3. September 2020 in Kraft.
+(9) § 93 Abs. 10 und § 153 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
