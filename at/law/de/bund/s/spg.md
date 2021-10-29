@@ -1423,7 +1423,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40236095","since":"2021-07-27","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 94","id":"NOR40238333","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1481,6 +1481,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (51) § 38a Abs. 4, 6, 10 und 11 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (51a) § 38a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2021 tritt mit 1. September 2021 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 124/2021 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 144/2020 erhalten würde.
 (52) Die §§ 6 Abs. 1, 57 Abs. 1 Z 2, 84 Abs. 1a, 91a Abs. 2, 91b Abs. 2 und 96 Abs. 10, die Bezeichnung des 4. Abschnitts des 2. Hauptstücks des 3. Teils sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten mit 1. Dezember 2021 in Kraft. Gleichzeitig tritt der bisherige 4. Abschnitt des 2. Hauptstücks des 3. Teils außer Kraft.
+(53) § 53 Abs. 3a und 3c sowie § 58e Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
