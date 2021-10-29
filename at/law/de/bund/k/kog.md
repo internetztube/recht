@@ -628,7 +628,7 @@ enthalten.
 (4) Für Rechtsstreitigkeiten über Grund und Höhe der Kostenerstattung sowie allfälliger Rückforderungen sind die ordentlichen Gerichte zuständig.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40176224","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40238314","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **4. Abschnitt**
 **Finanzierung der Tätigkeiten**
@@ -638,7 +638,7 @@ enthalten.
 (2) Die Finanzierungsbeiträge sind von der Telekommunikationsbranche zu leisten. Die Branche Telekommunikation umfasst jene Bereitsteller, die nach § 15 TKG 2003 zur Anzeige verpflichtet sind, soweit es sich nicht um die Bereitstellung von Kommunikationsnetzen und diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt (Beitragspflichtige).
 (3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei alle im Inland aus der Erbringung von Telekommunikationsdiensten erzielten Umsätze für die Berechnung heranzuziehen sind.
 (4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich des Zuschusses aus dem Bundeshaushalt zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
-(5) Beträge, die nach § 111 TKG 2003 abgeschöpft wurden, werden auf die von den übrigen Beitragspflichtigen zu leistenden Finanzierungsbeiträge angerechnet. Die Anrechnung erfolgt höchstens bis zur Höhe des im entsprechenden Jahr geschuldeten Finanzierungsbeitrags jedes Beitragspflichtigen. Mit allenfalls nach dieser Anrechnung verbleibenden Restbeträgen ist gemäß Abs. 4 dritter Satz zu verfahren.
+(5) Beträge, die nach § 190 TKG 2021 abgeschöpft wurden, werden auf die von den übrigen Beitragspflichtigen zu leistenden Finanzierungsbeiträge angerechnet. Die Anrechnung erfolgt höchstens bis zur Höhe des im entsprechenden Jahr geschuldeten Finanzierungsbeitrags jedes Beitragspflichtigen. Mit allenfalls nach dieser Anrechnung verbleibenden Restbeträgen ist gemäß Abs. 4 dritter Satz zu verfahren.
 (6) Unterschreitet der voraussichtliche Finanzierungsbeitrag eines Beitragspflichtigen den Betrag von 300 Euro, ist von diesem Beitragspflichtigen kein Finanzierungsbeitrag einzuheben und werden dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt. Dieser Betrag vermindert und erhöht sich ab dem Jahr 2012 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (7) Die Beitragspflichtigen haben jeweils bis spätestens 15. Jänner der RTR-GmbH ihre für das laufende Jahr geplanten Umsätze zu melden. Erfolgt trotz Aufforderung und Setzung einer angemessenen Nachfrist keine Meldung der geplanten Umsätze, hat die RTR-GmbH den voraussichtlichen Umsatz des Beitragspflichtigen zu schätzen.
 (8) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Zugleich hat die RTR-GmbH jene Umsatzschwelle zu veröffentlichen, bei deren Unterschreitung (Abs. 6) kein Finanzierungsbeitrag einzuheben ist. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 7 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
@@ -754,7 +754,7 @@ enthalten.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40235295","since":"2021-07-01","amended_by":"BGBl. I Nr. 108/2021"} -->
+<!-- {"label":"§ 44","id":"NOR40238683","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -791,6 +791,7 @@ entfallen.
 (24) § 2 Abs. 1 Z 12 bis 15 und Abs. 3 Z 14, § 13 Abs. 4, § 17 Abs. 1 Z 4 und 5 sowie Abs. 7 und 8, § 19 Abs. 3 Z 3 und 5a, § 20 Abs. 1 und 2, der 2a. Abschnitt , § 21 Abs. 1, § 26 Abs. 1 und 2, § 29 Abs. 1 und 3, § 32a samt Überschrift, § 32b samt Überschrift, § 33 samt Überschrift, § 35 Abs. 1, § 35a samt Überschrift, § 39 Abs. 1, § 39a samt Überschrift, § 41 und § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. Die in § 32b Abs. 4 und § 33 Abs. 3c vorgesehenen Berichte sind erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
 (25) § 2 Abs. 1 und 3, § 13 Abs. 4, § 17 Abs. 6a und § 19 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2020 treten mit 1. Jänner 2021 in Kraft.
 (23a) § 9 Abs. 1a, § 10 Abs. 5a, § 28 Abs. 5a und § 32 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. § 45 Abs. 17 tritt am 1. April 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(27) § 2 Abs. 1 Z 4 und 5, § 13 Abs. 3 Z 7 und 8 sowie Abs. 4 Z 1 lit. d, § 17 Abs. 2 und 4, § 17a Abs. 1, § 33a Abs. 4, § 39 Abs. 1, § 40 Abs. 1 und die Absatzbezeichnung des § 44 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt §§ 19 Abs. 3 Z 4 außer Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40229956","since":"2020-12-24","amended_by":"BGBl. I Nr. 10/2021"} -->
