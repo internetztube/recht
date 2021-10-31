@@ -13,7 +13,7 @@ language_status: "official"
 # Freie Medizinprodukteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40055649","since":"2004-09-11"} -->
+<!-- {"label":"§ 1","id":"NOR40238703","since":"2021-10-31","amended_by":"BGBl. II Nr. 453/2021"} -->
 
 § 1. Der Handel mit den im Folgenden aufgezählten Medizinprodukten zur Eigenanwendung ist unbeschadet der Rechte sonstiger gesetzlich zum Verkauf von Medizinprodukten Berechtigter dem reglementierten Gewerbe des Handels mit Medizinprodukten (Teil des reglementierten Gewerbes gemäß § 94 Z 33 GewO 1994) nicht vorbehalten:
 - 1. Fieberthermometer,
@@ -21,7 +21,8 @@ language_status: "official"
 - 3. Heftpflaster und Verbände ohne Arzneimittelkomponente,
 - 4. einfachere Erste-Hilfe-Ausstattungen wie Verbandzeug in Behältern im Sinne des § 102 Abs. 10 Kraftfahrgesetz 1967 KFG 1967, BGBl. Nr. 267/1967, zuletzt geändert durch BGBl. I Nr. 29/2004,
 - 5. Kondome,
-- 6. Blutdruckmessgeräte.
+- 6. Blutdruckmessgeräte,
+- 7. Probenbehältnisse inklusive zugehöriger Produkte zur Probenentnahme für die Bestimmung von SARS-CoV-2 mittels Mundspül- bzw. Gurgellösungen oder anderer Materialien zur Speichelprobengewinnung, die dazu bestimmt sind, vom Laien zur Entnahme von Proben verwendet und anschließend von Dritten untersucht zu werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40055650","since":"2004-09-11"} -->
@@ -42,3 +43,8 @@ language_status: "official"
 - 6. Kanülen, Lancetten, Spritzen,
 - 7. Magnetfeldtherapiegeräte zur Eigenanwendung.
 (2) Drogisten haben die unter Abs. 1 Z 4 bis Z 7 genannten Produkte derart zu verwahren, dass eine Abgabe ausschließlich im Rahmen eines Beratungsgespräches mit einer Person, die die persönliche und fachliche Eignung besitzt, erfolgen kann.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40238705","since":"2021-10-31","amended_by":"BGBl. II Nr. 453/2021"} -->
+
+§ 3. Der Titel und § 1 Z 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 453/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
