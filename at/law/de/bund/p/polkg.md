@@ -64,7 +64,7 @@ language_status: "official"
 (2) Jede nachgeordnete Sicherheitsbehörde ist bei Gefahr im Verzug zuständig, ausländischen Sicherheitsbehörden Amtshilfe zu leisten; hievon ist der Bundesminister für Inneres unverzüglich zu unterrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203032","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40238329","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Aufgabenerfüllung**
 § 5. (1) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe zu leisten
@@ -74,7 +74,7 @@ language_status: "official"
 (3) Ein Ermitteln von Daten zum Zwecke des Leistens von Amtshilfe ist nur zulässig
 - 1. durch Verarbeiten von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst oder durch automatisierte Abfragen der Fahndungsevidenzen, des Zentralen Melderegisters (§ 16 Meldegesetz 1991 – MeldeG, BGBl. Nr. 9/1992) und des Zentralen Fremdenregisters (§ 26 BFA-Verfahrensgesetz – BFA-VG, BGBl. I Nr. 87/2012) ermittelt hat,
 - 2. durch Einholen von Auskünften anderer Sicherheitsbehörden,
-- 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts, der von diesen betriebenen Anstalten und von Betreibern öffentlicher Telekommunikationsdienste nach Maßgabe des § 53 Abs. 3a, 3b und 3c des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, sowie § 90 Abs. 7 des Telekommunikationsgesetzes 2003 (TKG), BGBl. Nr. 70/2003,
+- 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts, der von diesen betriebenen Anstalten und von Betreibern öffentlicher Telekommunikationsdienste nach Maßgabe des § 53 Abs. 3a, 3b und 3c des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, sowie § 181 Abs. 9 des Telekommunikationsgesetzes 2021 (TKG 2021), BGBl. I Nr. 190/2021,
 - 4. durch Befragen von Menschen, die in Kenntnis des amtlichen Charakters der Befragung freiwillig Auskunft erteilen (offene Befragung),
 - 5. durch Observieren, wenn dies eine wesentliche Voraussetzung zur wirksamen Leistung von Amtshilfe darstellt.
 (4) Bei der offenen Befragung und der Observation durch Organe des öffentlichen Sicherheitsdienstes dürfen Organe ausländischer Sicherheitsbehörden mit Zustimmung des Bundesministers für Inneres anwesend sein, wenn dies zur Wahrnehmung von Aufgaben nach § 1 Abs. 1 erforderlich ist und Gegenseitigkeit besteht. Bei einer offenen Befragung ist der Befragte in diesem Falle auf die Anwesenheit des Organs einer ausländischen Sicherheitsbehörde hinzuweisen.
