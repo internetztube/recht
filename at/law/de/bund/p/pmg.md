@@ -444,8 +444,8 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 
 **Zusammensetzung der Post-Control-Kommission**
 § 41. (1) Die Post-Control-Kommission besteht aus drei Mitgliedern.
-(2) § 118 Abs. 1 bis 6 TKG 2003, BGBl. I Nr. 70/2003, gilt mit folgender Maßgabe sinngemäß auch für die Post-Control-Kommission:
-- 1. Das richterliche Mitglied der Telekom-Control-Kommission und das Mitglied, das in der Telekom-Control-Kommission über juristische und ökonomische Kenntnisse zu verfügen hat, sind in dieser Funktion auch Mitglieder der Post-Control-Kommission, solange sie Funktionsträger in der Telekom-Control-Kommission sind. Die für diese beiden Mitglieder bestellten Ersatzmitglieder der Telekom-Control-Kommission nach § 118 Abs. 2 TKG 2003 sind auch deren Ersatzmitglieder in der Post-Control-Kommission.
+(2) § 196 Abs. 1 bis 7 TKG 2021, gilt mit folgender Maßgabe sinngemäß auch für die Post-Control-Kommission:
+- 1. Das richterliche Mitglied der Telekom-Control-Kommission und das Mitglied, das in der Telekom-Control-Kommission über juristische und ökonomische Kenntnisse zu verfügen hat, sind in dieser Funktion auch Mitglieder der Post-Control-Kommission, solange sie Funktionsträger in der Telekom-Control-Kommission sind. Die für diese beiden Mitglieder bestellten Ersatzmitglieder der Telekom-Control-Kommission nach § 196 Abs. 2 des TKG 2021 sind auch deren Ersatzmitglieder in der Post-Control-Kommission.
 - 2. Der Post-Control-Kommission hat neben den in Z 1 genannten Mitgliedern ein Mitglied sowie ein Ersatzmitglied mit Kenntnissen im Postwesen anzugehören. Die Bestellung des Mitgliedes und des Ersatzmitgliedes erfolgt durch die Bundesregierung über Vorschlag der Bundesministerin für Verkehr, Innovation und Technologie.
 (3) Die Mitglieder der Post-Control-Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten nach den Bestimmungen der Reisegebührenvorschrift und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesministerin für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Post-Control-Kommission zu besorgenden Aufgaben festzusetzen ist.
 
@@ -487,6 +487,23 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 § 44a. (1) Rechtsmittel gegen Entscheidungen der Regulierungsbehörden haben abweichend von § 13 VwGVG, BGBl. I. Nr. 33/2013, keine aufschiebende Wirkung. Das Bundesverwaltungsgericht (Art. 131 Abs. 1 B-VG) kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Berufungswerber ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
 (2) Das Bundesverwaltungsgericht entscheidet über Beschwerden in jenen Fällen, in denen die Post-Control-Kommission belangte Behörde ist (§ 6 Abs. 2 VwGVG), durch Senate.
 (3) Hat die Regulierungsbehörde in einem Verfahren das Ermittlungsverfahren nach § 39 Abs. 3 AVG für geschlossen erklärt, gilt die durch § 44 Abs. 2 bewirkte Rechtsfolge auch im Verfahren vor dem Bundesverwaltungsgericht.
+
+## § 44b
+<!-- {"label":"§ 44b","id":"NOR40238344","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+
+**Großverfahren**
+§ 44b. (1) Sind an einem Verfahren vor der PostControl-Kommission voraussichtlich mehr als 100 Personen beteiligt, können sie die Einleitung des Verfahrens durch Edikt kundmachen.
+(2) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, hat dies zur Folge, dass jemand seine Stellung als Partei verliert, wenn er nicht innerhalb einer Frist von sechs Wochen ab Veröffentlichung des Edikts seine Betroffenheit schriftlich glaubhaft macht. § 42 Abs. 3 AVG ist sinngemäß anzuwenden.
+(3) Das Edikt hat zu enthalten:
+- 1. die Beschreibung des Verfahrensgegenstandes;
+- 2. die Frist gemäß Abs. 2;
+- 3. den Hinweis auf die Rechtsfolgen des Abs. 2;
+- 4. gegebenenfalls den Hinweis, dass das Verfahren unter Zuhilfenahme von elektronischen Kommunikationswegen geführt wird und Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden können;
+- 5. gegebenenfalls den Hinweis, dass die Regulierungsbehörde den Parteien Akteneinsicht auch elektronisch gewährt.
+(4) Die Regulierungsbehörde kann eine mündliche Verhandlung durch Edikt anberaumen, wenn die Einleitung des Verfahrens mit Edikt kundgemacht worden ist oder gleichzeitig kundgemacht wird. Es gelten die Rechtsfolgen des § 42 Abs. 1 AVG. § 44e Abs. 1 und 2 AVG sind anzuwenden.
+(5) Das Edikt zur Verfahrenseinleitung sowie das Edikt zur Anberaumung einer mündlichen Verhandlung sind auf der Website der Regulierungsbehörde kundzumachen.
+(6) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, können Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden. § 44f AVG ist sinngemäß anzuwenden.
+(7) Die Verfahren können unter Zuhilfenahme von elektronischen Kommunikationswegen geführt werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40112400","since":"2011-01-01"} -->
