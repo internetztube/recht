@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Zweckzuschussgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40238451","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40238452","since":"2021-11-01","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Zweckzuschuss**
 § 1. (1) Der Bund leistet aus Mitteln des COVID-19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder in Höhe ihrer zusätzlich entstandenen Aufwendungen aufgrund der COVID-19-Krise
@@ -46,20 +46,12 @@ language_status: "official"
 (4) Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
 
 ## § 1c
-<!-- {"label":"§ 1c","id":"NOR40231992","since":"2021-04-01","amended_by":"BGBl. I Nr. 62/2021"} -->
+<!-- {"label":"§ 1c","id":"NOR40238268","since":"2021-11-01","amended_by":"BGBl. I Nr. 187/2021"} -->
 
 **Aufwand für COVID19-Tests in öffentlichen Apotheken**
-§ 1c. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Durchführung von Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV 2 (COVID19Test) ersetzen.
+§ 1c. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den bis 31. März 2022 entstandenen Aufwand für die kostenlose Durchführung von Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV 2 (COVID19-Test) ersetzen.
 (2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlosen COVID19Tests von Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, einschließlich deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
-
-## § 1d
-<!-- {"label":"§ 1d","id":"NOR40238269","since":"2021-07-01","amended_by":"BGBl. I Nr. 187/2021"} -->
-
-**Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
-§ 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
-(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit die genannten Personen vor dem 1. Jänner 2012 geboren wurden und für diese nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
-(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu zehn Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
 
 ## § 1e
 <!-- {"label":"§ 1e","id":"NOR40238270","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
