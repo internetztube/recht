@@ -1159,7 +1159,7 @@ Sind diese Tage keine Arbeitstage, ist die Sonderzahlung am vorhergehenden Arbei
 keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"LBG40021838","since":"2020-01-01"} -->
+<!-- {"label":"§ 91","id":"LBG40025113","since":"2021-11-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **10. Abschnitt**
 **Sonstige Vergütungen und Leistungen**
@@ -1174,7 +1174,8 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 - 6. Ersatz des Mehraufwandes für Dienstreisen und auswärtige Dienstleistungen (§ 97),
 - 7. Ersatz des Mehraufwandes bei Unterbrechung eines Urlaubes aus dienstlichen Gründen (§ 98),
 - 8. Fahrtkostenzuschuss (§ 99),
-- 9. Vergütungen für Nebentätigkeiten (§ 100).
+- 9. Vergütungen für Nebentätigkeiten (§ 100),
+- 10. Nachtdienstvergütung (§ 100a).
 (2) Anspruch auf eine Vergütung kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsbezug besteht. Vergütungen sind im Nachhinein fällig.
 (3) Die unter Abs. 1 Z 1 bis 4 angeführten Vergütungen können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Vergütung begründen, dauernd oder so regelmäßig erbracht werden, dass die Ermittlung monatlicher Durchschnittswerte möglich ist (Einzelpauschale). Ein Anspruch auf Pauschalierung besteht nicht. Die Festsetzung einheitlicher Pauschalen für im Wesentlichen gleichartige Dienste ist zulässig (Gruppenpauschale). Bei pauschalierten Vergütungen für zeitliche Mehrleistungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
 (4) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 6 angemessen zu sein und ist
@@ -1203,6 +1204,7 @@ festzusetzen.
 | B1/25 | 22% |
 | B1/26 | 22% |
 (10) Mit dem jeweiligen Monatsgehalt der Berufsfamilie „Infrastuktur“ und dem der Modellfunktionen „Führung VI“ und „Führung V“ der Berufsfamilie „Führung“ im Gehaltsschema B1 sind alle Bereitschaftsdienste (§ 95) abgegolten.
+(11) Abweichend von Abs. 9 gelten zeitliche Mehrleistungen, die nachweislich im Rahmen von vom Dienstgeber angeordneter Tätigkeit in einem Krisenstab erbracht werden, nicht als abgegolten. Von der in diesem Fall gebührenden Grundvergütung gemäß § 92 Abs. 2 ist jener Anteil in Abzug zu bringen, mit dem die zeitlichen Mehrleistungen abgegolten werden.
 
 ## § 92
 <!-- {"label":"§ 92","id":"LBG40021839","since":"2020-01-01"} -->
@@ -1300,6 +1302,13 @@ Wird die oder der Bedienstete an mehreren Dienststellen dauernd verwendet, so gi
 (1) Soweit die Nebentätigkeit (§ 22 Abs. 1) der oder des Bediensteten nicht nach anderen Vorschriften des Landes oder den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt eine gesonderte Vergütung.
 (2) Die Höhe der Vergütung gemäß Abs. 1 wird von der Landesregierung unter Bedachtnahme auf die Art und die Bedeutung der Nebentätigkeit sowie auf den mit der Tätigkeit verbundenen Zeitaufwand festgesetzt. Eine Pauschalierung ist zulässig. Dabei ist auch zu berücksichtigen, in welchem Umfang die Nebentätigkeit zulässigerweise während der Arbeitszeit ausgeübt werden darf.
 (3) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einer oder einem Bediensteten für ihre oder seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - an das Land abzuführen. Für die Bemessung der Vergütung, die der oder dem Bediensteten für eine solche Nebentätigkeit aus Landesmitteln gebührt, gelten die Vorschriften des Abs. 2.
+
+## § 100a
+<!-- {"label":"§ 100a","id":"LBG40025123","since":"2021-11-01","amended_by":"LGBl. Nr. 80/2022"} -->
+
+**§ 100a**
+**Nachtdienstvergütung**
+Den Bediensteten, die in der Zeit zwischen 22:00 Uhr und 6:00 Uhr Dienst versehen, gebührt für die mit der dienstlichen Tätigkeit im Nachtdienst verbundene außerordentliche Erschwernis für jede angefangene Stunde tatsächlich geleisteter dienstlicher Tätigkeit eine Vergütung von 1,025 Promille des Referenzbetrages gemäß § 4 Abs. 4 des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67/2001.
 
 ## § 101
 <!-- {"label":"§ 101","id":"LBG40021848","since":"2020-01-01"} -->
@@ -1603,14 +1612,14 @@ Die Bestimmungen dieses Abschnittes gelten für Bedienstete gemäß § 2 Abs. 1,
 (4) Die Dienstgeberfunktion gegenüber den zugewiesenen pädagogischen Fachkräften wird von der Landesregierung ausgeübt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"LBG40021868","since":"2020-01-01"} -->
+<!-- {"label":"§ 121","id":"LBG40025115","since":"2021-11-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **14. Abschnitt**
 **Sonderbestimmungen für Lehrerinnen und Lehrer des Joseph Haydn-Konservatoriums**
 **§ 121**
 **Anwendungsbereich**
 (1) Die Bestimmungen dieses Abschnitts gelten für die Bediensteten gemäß § 2 Abs. 1, die als Lehrerinnen oder Lehrer am Joseph Haydn-Konservatorium verwendet werden; im Folgenden werden sie als „Vertragslehrerinnen und Vertragslehrer“ bezeichnet.
-(2) Soweit in diesem Abschnitt nichts Abweichendes geregelt ist, gelten für die Bediensteten gemäß Abs. 1 die Bestimmungen des 1. bis 11. Abschnitts sowie des 16. bis 18. Abschnitts dieses Gesetzes mit Ausnahme von §§ 38 bis 47.
+(2) Soweit in diesem Abschnitt nichts Abweichendes geregelt ist, gelten für die Bediensteten gemäß Abs. 1 die Bestimmungen des 1. bis 11. Abschnitts sowie des 16. bis 18. Abschnitts dieses Gesetzes mit Ausnahme von §§ 38 bis 47 und § 100a.
 (3) §§ 48 bis 53 gelten mit der Maßgabe, dass
 - 1. das Ausmaß der Herabsetzung der Lehrverpflichtung so zu vereinbaren ist, dass die verbleibende Unterrichtstätigkeit ganze Unterrichtsstunden umfasst; die verbleibende Lehrverpflichtung darf nicht unter 10 und muss unter 20 Werteinheiten liegen,
 - 2. der Dienstgeber das Ausmaß der Herabsetzung mit Wirksamkeit für ein Schuljahr von Amts wegen aus dienstlichen Gründen insoweit absenken kann, als es erforderlich ist, um eine Unterschreitung des Ausmaßes der Dienstleistung im Verhältnis zum zuletzt wirksamen Beschäftigungsausmaß zu vermeiden; die Absenkung darf vom zuletzt antragsgemäß gewährten Ausmaß um nicht mehr als 2,5 Werteinheiten abweichen,
@@ -1754,7 +1763,7 @@ Die §§ 72 und 86 sind auf Vertragslehrerinnen und Vertragslehrer mit der Abwei
 Bei Vertragslehrerinnen und Vertragslehrern mit einer Gesamtverwendungsdauer als Lehrkraft am Joseph Haydn-Konservatorium von weniger als fünf Jahren ist der Kündigungsgrund des § 107 Abs. 4 auch dann erfüllt, wenn die Vertragslehrerin oder der Vertragslehrer nicht mehr am Joseph Haydn-Konservatorium zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Ansonsten gilt die § 107 Abs. 3 enthaltene Kündigungsbeschränkung.
 
 ## § 132
-<!-- {"label":"§ 132","id":"LBG40021879","since":"2020-01-01"} -->
+<!-- {"label":"§ 132","id":"LBG40025117","since":"2021-11-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **15. Abschnitt**
 **Sonderbestimmungen für Angehörige der Gesundheitsberufe bei der Burgenländischen Krankenanstalten-Gesellschaft m.b.H.**
@@ -1766,7 +1775,7 @@ Bei Vertragslehrerinnen und Vertragslehrern mit einer Gesamtverwendungsdauer als
 - 3. der 3. Abschnitt (Verwendung) mit Ausnahme von § 33 (Telearbeit);
 - 4. vom 4. Abschnitt (Arbeitszeit) § 48 (Herabsetzung der regelmäßigen Wochenarbeitszeit aus beliebigem Anlass), § 49 (Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes), § 50 (Dienstleistung während der Herabsetzung der regelmäßigen Wochenarbeitszeit), § 51 (Änderung und vorzeitige Beendigung der Herabsetzung der regelmäßigen Wochenarbeitszeit), § 52 (Pflegeteilzeit) und § 53 (Wiedereingliederungsteilzeit);
 - 5. der 5. Abschnitt (Allgemeine Rechte der Bediensteten), der 6. Abschnitt (Recht auf Erholungsurlaub), der 7. Abschnitt (Dienstfreistellungen), der 8. Abschnitt (Sonstige Urlaube) und der 9. Abschnitt (Recht auf Besoldung);
-- 6. der 10. Abschnitt (Sonstige Vergütungen und Leistungen) mit Ausnahme von § 92 (Überstundenvergütung) und § 93 (Sonn- und Feiertagsvergütung) und
+- 6. der 10. Abschnitt (Sonstige Vergütungen und Leistungen) mit Ausnahme von § 92 (Überstundenvergütung), § 93 (Sonn- und Feiertagsvergütung) und § 100a (Nachtdienstvergütung) und
 - 7. der 11. Abschnitt (Ende des Dienstverhältnisses) und der 16. bis 18. Abschnitt.
 (2) § 48 Abs. 3 erster Satz gilt mit der Abweichung, dass die Herabsetzung der Wochendienstzeit nicht auf die Dauer eines Jahres oder Vielfachen eines Jahres, sondern auf beliebige Dauer, mindestens jedoch auf Dauer von drei Monaten vereinbart werden kann.
 (3) § 95 Abs. 3 gilt mit der Ergänzung, dass im Rahmen einer Betriebsvereinbarung die Entschädigung für die Rufbereitschaft in der Form von pauschalen Stundensätzen für Verwendungsgruppen festgelegt werden können.
