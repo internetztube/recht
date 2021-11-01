@@ -13,13 +13,13 @@ language_status: "official"
 # Funker-Zeugnisgesetz 1998
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12159487","since":"1999-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40238353","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **1. Abschnitt**
 **Geltungsbereich und Begriffsbestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für den Flugfunkdienst, für den Seefunkdienst und für den Binnenschiffsfunkdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gelten für den Flugfunkdienst, für den Seefunkdienst und für den Binnenschiffsfunkdienst die Bestimmungen des Telekommunikationsgesetzes, BGBl. I Nr. 100/1997.
+(2) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gelten für den Flugfunkdienst, für den Seefunkdienst und für den Binnenschiffsfunkdienst die Bestimmungen des Telekommunikationsgesetzes 2021, BGBl. I Nr. 190/2021, TKG 2021,.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12159488","since":"1999-02-01"} -->
@@ -101,7 +101,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstellen, bei Schiffserdfunkstellen und bei Küsten- und Uferfunkstellen und darüber hinaus zur Teilnahme am weltweiten Seenot- und Sicherheitsfunksystem GMDSS.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12159492","since":"1999-02-01"} -->
+<!-- {"label":"§ 6","id":"NOR40238354","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **3. Abschnitt**
 **Ausstellung von Funker-Zeugnissen**
@@ -109,7 +109,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 6. (1) Ein Funker-Zeugnis ist auf Antrag auszustellen, wenn der Antragsteller
 - 1. das 16. Lebensjahr vollendet hat,
 - 2. fachlich befähigt ist und
-- 3. die ihm durch das Telekommunikationsgesetz auferlegte Verpflichtung zur Geheimhaltung schriftlich bekräftigt hat.
+- 3. die ihm durch das TKG 2021 auferlegte Verpflichtung zur Geheimhaltung schriftlich bekräftigt hat.
 (2) Die fachliche Befähigung ist nachzuweisen durch
 - 1. die erfolgreiche Ablegung der Funkerprüfung oder einer gemäß Abs. 5 anerkannten Prüfung
 - 2. sofern der Antrag auf Ausstellung eines in § 4 Z 2 lit. e bis h angeführten Zeugnisses gerichtet ist, darüber hinaus durch die Vorlage einer Ausbildungsbestätigung.
@@ -124,13 +124,13 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 7. Die Berechtigung ist schriftlich zu erteilen. Hierüber ist eine Urkunde mit der Bezeichnung „Funker-Zeugnis“ auszustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12159494","since":"1999-02-01"} -->
+<!-- {"label":"§ 8","id":"NOR40238355","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Anerkennung ausländischer Funker-Zeugnisse**
 § 8. (1) Der Bundesminister für Wissenschaft und Verkehr kann unter Bedachtnahme auf das Vorliegen von Gegenseitigkeit und die Gleichwertigkeit der Ausbildung im Ausland ausgestellte Zeugnisse durch Verordnung anerkennen.
 (2) Im Ausland ausgestellte gültige Funker-Zeugnisse können auf Antrag anerkannt werden, wenn der Antragsteller
 - 1. das 16. Lebensjahr vollendet hat,
-- 2. die ihm durch das Telekommunikationsgesetz auferlegte Verpflichtung zur Geheimhaltung schriftlich bekräftigt hat und wenn
+- 2. die ihm durch das TKG 2021 auferlegte Verpflichtung zur Geheimhaltung schriftlich bekräftigt hat und wenn
 - 3. keine Zweifel an der fachlichen Befähigung des Antragstellers bestehen.
 (3) Über die Anerkennung gemäß Abs. 2 ist eine Urkunde mit der Bezeichnung „Anerkennung eines Funker-Zeugnisses“ auszustellen.
 (4) § 6 Abs. 3 gilt sinngemäß.
@@ -170,16 +170,18 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 (3) Wird der Antrag auf Ausstellung eines Funker-Zeugnisses oder einer Anerkennung zurückgezogen oder hat er als zurückgezogen zu gelten, so darf der Antragsteller nicht vor Ablauf von drei Monaten neuerlich zur Ablegung der Prüfung antreten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12159498","since":"1999-02-01"} -->
+<!-- {"label":"§ 12","id":"NOR40238356","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Entziehung**
 § 12. (1) Die Entziehung ist auszusprechen, wenn
-- 1. der Inhaber des Funker-Zeugnisses oder der Anerkennung gemäß § 8 Abs. 2 gegen dieses Gesetz, gegen eine auf Grund dieses Gesetzes erlassene Verordnung oder gegen das Telekommunikationsgesetz, BGBl. I Nr. 100/1997, gröblich oder wiederholt verstößt,
+- 1. der Inhaber des Funker-Zeugnisses oder der Anerkennung gemäß § 8 Abs. 2 gegen dieses Gesetz, gegen eine auf Grund dieses Gesetzes erlassene Verordnung oder gegen das TKG 2021 (Anm. 1), gröblich oder wiederholt verstößt,
 - 2. Verstöße gegen Nebenbestimmungen, die dem die betriebene Funkstelle bewilligenden Bescheid beigefügt sind, wiederholt zu Beanstandungen geführt haben oder
 - 3. eine der Voraussetzungen für die Ausstellung des Zeugnisses oder für die Anerkennung nicht gegeben war oder nicht mehr gegeben ist.
 (2) Inhabern eines gemäß § 8 Abs. 1 anerkannten Funker-Zeugnisses ist das Recht, die mit diesem Funker-Zeugnis verliehene Berechtigung auszuüben, bei Vorliegen einer der in Abs. 1 genannten Voraussetzungen abzuerkennen.
 (3) Die Entziehung und die Aberkennung begründen keinen Anspruch auf Entschädigung und sind an keine Frist gebunden.
 (4) Die Urkunde (Funker-Zeugnis oder Anerkennung) ist innerhalb von vier Wochen nach Rechtskraft der Entziehung der Behörde zurückzustellen.
+(______________________
+Art. 12 Z 4 der Novelle 190/2021 lautet: „In § 12 Abs. 1 Z 1 wird der Ausdruck „Telekommunikationsgesetzes, BGBl. I Nr. 100/1997“ durch den Ausdruck „TKG 2021“ ersetzt.“. Der zu ersetzende Ausdruck lautet richtig: „Telekommunikationsgesetz, BGBl. I Nr. 100/1997“.)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12159499","since":"1999-02-01"} -->
