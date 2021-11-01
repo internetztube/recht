@@ -26,7 +26,7 @@ language_status: "official"
 (3) Auf die Tätigkeit des Österreichischen Rundfunks und seiner Tochtergesellschaften als Fernsehveranstalter (Abs. 1 Z 1) oder Mediendiensteanbieter (Abs. 1 Z 2) findet ausschließlich das ORF-Gesetz, BGBl. Nr. 379/1984, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229196","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40238360","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Gesetzes ist:
@@ -93,9 +93,9 @@ Die Anwendung von lit. b und c setzt voraus, dass in dem betreffenden Drittstaat
 - 39. Weiterverbreitung: der Empfang und die gleichzeitige, vollständige und unveränderte Übertragung von für die Allgemeinheit empfangbaren Fernsehprogrammen auf drahtlosem terrestrischem Weg oder in Kabel- und sonstigen elektronischen Kommunikationsnetzen oder über Satellit. Als Weiterverbreitung gilt auch die Übertragung eines Rahmenprogramms, sofern die Dauer der darin eingefügten Fensterprogramme den Zeitraum von insgesamt 120 Minuten täglich nicht überschreitet oder die Einfügung regionaler Sendungen des Österreichischen Rundfunks (§ 3 Abs. 2 ORF-G) in bundesweit ausgestrahlte Programme des Österreichischen Rundfunks durch einen Kabelnetzbetreiber;
 - 40. Werbung: jede Äußerung bei der Ausübung eines Handels, Gewerbes, Handwerks oder freien Berufs, die in Fernsehprogrammen vom Anbieter (Fernsehwerbung) oder als Bestandteil eines audiovisuellen Mediendienstes auf Abruf vom Anbieter entweder gegen Entgelt oder eine ähnliche Gegenleistung oder als Eigenwerbung gesendet oder bereitgestellt wird, mit dem Ziel, den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, gegen Entgelt zu fördern. Werbung umfasst weiters jede Äußerung zur Unterstützung einer Sache oder Idee, die gegen Entgelt oder eine ähnliche Gegenleistung verbreitet wird (ideelle Werbung);
 - 41. Zugangsberechtigungssystem: jede technische Maßnahme und/oder Vorrichtung, die den Zugang zu einem geschützten Hörfunk- oder Fernsehdienst in unverschlüsselter Form von einem Abonnement oder einer vorherigen individuellen Erlaubnis abhängig macht;
-- 42. Zugehörige Einrichtungen: diejenigen mit einem Kommunikationsnetz (§ 3 Z 11 TKG 2003) und/oder einem Kommunikationsdienst (§ 3 Z 9 TKG 2003) verbundenen Einrichtungen, welche die Bereitstellung von Diensten über dieses Netz und/oder diesen Dienst ermöglichen und/oder unterstützen. Dieser Begriff schließt auch Zugangsberechtigungssysteme und elektronische Programmführer ein;
+- 42. Zugehörige Einrichtungen: diejenigen mit einem Kommunikationsnetz (§ 4 Z 1 TKG 2021) und/oder einem Kommunikationsdienst (§ 4 Z 4 TKG 2021) verbundenen Einrichtungen, welche die Bereitstellung von Diensten über dieses Netz und/oder diesen Dienst ermöglichen und/oder unterstützen. Dieser Begriff schließt auch Zugangsberechtigungssysteme und elektronische Programmführer ein;
 - 43. Zulassung: die rundfunk- und fernmelderechtliche Bewilligung zur Ausstrahlung eines Rundfunkprogramms in einem Versorgungsgebiet mit Hilfe der zugeordneten Übertragungskapazitäten;
-- 44. Zusatzdienst: ein über eine Multiplex-Plattform zusätzlich zum digitalen Programm verbreiteter Dienst.
+- 44. Zusatzdienst: ein über eine Multiplex-Plattform zusätzlich zum digitalen Programm verbreiteter Dienst oder ein mit dem digitalen Programm verbundener ergänzender Dienst.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40229222","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
@@ -259,14 +259,14 @@ Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von meh
 (6) Die Vorschriften des Kartellgesetzes 2005, BGBl. I Nr. 61/2005, bleiben unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119532","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40238361","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **5. Abschnitt**
 **Frequenzen und Verbreitungsauftrag**
 **Terrestrische Frequenzzuordnung**
 § 12. (1) Die Regulierungsbehörde hat die nicht zugeteilten und verfügbaren drahtlosen Übertragungskapazitäten nach Frequenz und Standort unter Berücksichtigung der topografischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs sowie nach Maßgabe des Digitalisierungskonzepts (§ 21), soweit sie sich nach Überprüfung durch die Regulierungsbehörde als geeignet erweisen, zur Einführung und zum Ausbau von digitalem terrestrischem Fernsehen zu reservieren und zur Planung von Multiplex-Plattformen heranzuziehen (§§ 23 und 25a).
 (2) Übertragungskapazitäten, deren Nutzungsberechtigung zurückgegeben oder entzogen wurde (§ 14 und § 26), sind von der Regulierungsbehörde nach Maßgabe des Digitalisierungskonzeptes (§ 21) auf ihre Eignung zur Einführung und zum Ausbau von digitalem terrestrischem Fernsehen zu überprüfen, gegebenenfalls dafür zu reservieren und zur Planung von Multiplex-Plattformen heranzuziehen (§§ 23 und 25a).
-(3) Sonstige verfügbare Übertragungskapazitäten kann die Regulierungsbehörde nach Maßgabe des Digitalisierungskonzepts und nach Anhörung des Bundeskanzlers auch für andere Dienste nach den Bestimmungen des TKG 2003 heranziehen.
+(3) Sonstige verfügbare Übertragungskapazitäten kann die Regulierungsbehörde nach Maßgabe des Digitalisierungskonzepts und nach Anhörung des Bundeskanzlers auch für andere Dienste nach den Bestimmungen des TKG 2021 heranziehen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40119533","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -425,38 +425,38 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (6) Die Regulierungsbehörde kann unter Berücksichtigung des Digitalisierungskonzeptes und der Ausstattung der Konsumenten mit Endgeräten, sofern das Programm eines Inhabers einer Zulassung zur Ausstrahlung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz oder des Österreichischen Rundfunks über eine terrestrische Multiplex-Plattform verbreitet wird, in begründeten Einzelfällen nach Anhörung des Nutzungsberechtigten und unter Berücksichtigung der wirtschaftlichen Zumutbarkeit zur Ermöglichung des Ausbaus oder zur Optimierung der Versorgung dieser Multiplex-Plattform den Nutzungsberechtigten auffordern, die Nutzung einer ihm zugeordneten analogen Übertragungskapazität unter Verzicht auf die weitere Nutzung innerhalb einer gemäß Abs. 1 festgelegten Frist einzustellen. Abs. 2 gilt sinngemäß. Die Regulierungsbehörde hat dem Multiplex-Betreiber diese oder andere geeignete Übertragungskapazitäten in diesem Gebiet zuzuordnen. Dabei hat die Regulierungsbehörde unter Berücksichtigung der technischen Realisierbarkeit und der wirtschaftlichen Interessen des Nutzungsberechtigten festzulegen, innerhalb welcher Frist die Übertragungskapazität vom Multiplex-Betreiber in Betrieb zu nehmen ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40119542","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40238362","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Zugang zu Multiplex-Plattformen**
 § 27. (1) Digitale Programme und Zusatzdienste sind vorbehaltlich § 20 von Multiplex-Betreibern unter fairen, ausgewogenen und nichtdiskriminierenden Bedingungen zu verbreiten.
 (2) Die für die technische Verbreitung der digitalen Programme und Zusatzdienste anfallenden Kosten sind den Anbietern jeweils anteilsmäßig vom Multiplex-Betreiber in Rechnung zu stellen.
 (3) Die Regulierungsbehörde kann Multiplex-Betreibern Verpflichtungen auferlegen, die den Zugang zu Multiplex-Plattformen im Sinne des Abs. 1 sicherstellen.
-(4) Die Bestimmungen der vorstehenden Absätze kommen nur zur Anwendung, soweit dem Multiplex-Betreiber nicht aufgrund eines Verfahrens nach §§ 36 ff TKG 2003 spezifische Verpflichtungen auferlegt wurden.
+(4) Die Bestimmungen der vorstehenden Absätze kommen nur zur Anwendung, soweit dem Multiplex-Betreiber nicht aufgrund eines Verfahrens nach §§ 87 ff TKG 2021 spezifische Verpflichtungen auferlegt wurden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40054514","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 27a","id":"NOR40238363","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Zugang zu zugehörigen Einrichtungen**
 § 27a. (1) Betreiber haben zu fairen, ausgewogenen und nichtdiskriminierenden Bedingungen Zugang zu zugehörigen Einrichtungen zu gewähren.
 (2) Die Regulierungsbehörde kann Betreibern Verpflichtungen auferlegen, die den Zugang zu zugehörigen Einrichtungen im Sinne des Abs. 1 und die diskriminierungsfreie Nutzung dieser Einrichtungen sicherstellen. Dabei hat die Regulierungsbehörde insbesondere sicherzustellen, dass
-- 1. falls elektronische Programmführer (Navigator) angeboten werden, über diese die digitalen Programme und Zusatzdienste unter fairen, ausgewogenen und nicht diskriminierenden für den Konsumenten auffindbar sind,
+- 1. falls elektronische Programmführer (Navigator) angeboten werden, über diese die digitalen Programme und Zusatzdienste unter fairen, ausgewogenen und nicht diskriminierenden Bedingungen für den Konsumenten auffindbar sind,
 - 2. API-Eigentümer anderen Anbietern von digitalen Programmen oder Zusatzdiensten Informationen über technische Parameter zur Nutzung der API gegen angemessene Vergütung zur Verfügung stellen.
-(3) Die Regulierungsbehörde hat mit Verordnung festzulegen, zu welchen zugehörigen Einrichtungen Zugang im Sinne des Abs. 1 zu gewähren ist und auf welche Weise eine diskriminierungsfreie Nutzung dieser Einrichtungen sicherzustellen ist. Vor Erlassung einer Verordnung ist ein Konsultationsverfahren gemäß § 128 TKG 2003 durchzuführen.
-(4) Bevor die Regulierungsbehörde Betreibern Verpflichtungen gemäß Abs. 2 auferlegt, hat sie ein Konsultationsverfahren gemäß § 128 TKG 2003 durchzuführen. Falls die Anordnung Auswirkungen auf den Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft hat, hat die Regulierungsbehörde auch ein Koordinationsverfahren gemäß § 129 TKG 2003 durchzuführen.
+(3) Die Regulierungsbehörde hat mit Verordnung festzulegen, zu welchen zugehörigen Einrichtungen Zugang im Sinne des Abs. 1 zu gewähren ist und auf welche Weise eine diskriminierungsfreie Nutzung dieser Einrichtungen sicherzustellen ist. Vor Erlassung einer Verordnung ist ein Konsultationsverfahren gemäß § 206 TKG 2021 durchzuführen.
+(4) Bevor die Regulierungsbehörde Betreibern Verpflichtungen gemäß Abs. 2 auferlegt, hat sie ein Konsultationsverfahren gemäß § 206 TKG 2021 durchzuführen. Falls die Anordnung Auswirkungen auf den Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft hat, hat die Regulierungsbehörde auch ein Koordinationsverfahren gemäß § 207 TKG 2021 durchzuführen.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40054515","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 27b","id":"NOR40238364","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Zugang zu Zugangsberechtigungssystemen**
-§ 27b. (1) Die Regulierungsbehörde hat mit Verordnung Bedingungen für Zugangsberechtigungssysteme festzulegen, die den fairen, angemessenen und diskriminierungsfreien Zugang zu diesen Diensten gewährleisten. Die Regulierungsbehörde berücksichtigt dabei die Bestimmungen des Anhangs I der Richtlinie 2002/19/EG („Zugangsrichtlinie“).
-(2) Auf Antrag des betroffenen Betreibers oder von Amts wegen und nach Durchführung eines Marktanalyseverfahrens gemäß § 37 Abs. 1 TKG 2003 kann die Regulierungsbehörde die in der Verordnung nach Abs. 1 festgelegten Bedingungen für Betreiber die nicht über eine beträchtliche Marktmacht verfügen, ändern oder aufheben sofern, die in Art. 6 Abs. 3 lit. a und b der Richtlinie 2002/19/EG („Zugangsrichtlinie“) angeführten Bedingungen vorliegen.
-(3) Bevor die Regulierungsbehörde Bedingungen für Betreiber ändert oder aufhebt hat sie ein Konsultationsverfahren gemäß § 128 TKG 2003 durchzuführen. Falls die Anordnung Auswirkungen auf den Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft hat, hat die Regulierungsbehörde auch ein Koordinationsverfahren gemäß § 129 TKG 2003 durchzuführen.
+§ 27b. (1) Die Regulierungsbehörde hat mit Verordnung Bedingungen für Zugangsberechtigungssysteme festzulegen, die den fairen, angemessenen und diskriminierungsfreien Zugang zu diesen Diensten gewährleisten. Die Regulierungsbehörde berücksichtigt dabei die Bestimmungen des Anhangs II Teil I der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation.
+(2) Auf Antrag des betroffenen Betreibers oder von Amts wegen und nach Durchführung eines Marktanalyseverfahrens gemäß § 89 Abs. 1 TKG 2021 kann die Regulierungsbehörde die in der Verordnung nach Abs. 1 festgelegten Bedingungen für Betreiber, die nicht über eine beträchtliche Marktmacht verfügen, ändern oder aufheben, sofern die in Art. 62 Abs. 2 lit. a und b der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation angeführten Bedingungen vorliegen.
+(3) Bevor die Regulierungsbehörde Bedingungen für Betreiber ändert oder aufhebt, hat sie ein Konsultationsverfahren gemäß § 206 TKG 2021 durchzuführen. Falls die Anordnung Auswirkungen auf den Handel zwischen den Mitgliedstaaten der Europäischen Union hat, hat die Regulierungsbehörde auch ein Koordinationsverfahren gemäß § 207 TKG 2021 durchzuführen.
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40054516","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 27c","id":"NOR40238365","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Interoperabilität von Digitalfernsehgeräten**
-§ 27c. Die Regulierungsbehörde hat mit Verordnung Anforderungen für die Interoperabilität von Digitalfernsehgeräten festzulegen. Die Regulierungsbehörde berücksichtigt dabei die Bestimmungen des Anhangs VI der Richtlinie 2002/22/EG („Universaldienstrichtlinie“).
+§ 27c. Die Regulierungsbehörde hat mit Verordnung Anforderungen für die Interoperabilität von Digitalfernsehgeräten festzulegen. Die Regulierungsbehörde berücksichtigt dabei Art. 113 Abs. 1 und 3 und Anhang XI Z 1 und 2 der Richtlinie (EU) 2018/1972 über den europäischen Kodex für die elektronische Kommunikation.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40119543","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
