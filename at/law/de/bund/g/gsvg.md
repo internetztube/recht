@@ -5106,15 +5106,6 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 (2a) Für die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die Vertragsambulatorien gelten die Abs. 1 und 2 mit der Maßgabe, dass der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zunächst durch Verordnung nähere Bestimmungen über die konkreten Voraussetzungen, insbesondere hinsichtlich der elektronischen Meldung, festzulegen hat. Diese Verordnung darf rückwirkend in Kraft treten.
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
-## § 380b
-<!-- {"label":"§ 380b","id":"NOR40235415","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
-
-**SARSCoV2-Antigentests zur Eigenanwendung**
-§ 380b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARSCoV2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind jene nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen, die vor dem 1. Jänner 2012 geboren wurden. An jede bezugsberechtigte Person darf pro Monat eine Packung zu zehn Stück abgegeben werden.
-(3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID19Krisenbewältigungsfonds zu ersetzen.
-(4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
-
 ## § 381
 <!-- {"label":"§ 381","id":"NOR40226692","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
