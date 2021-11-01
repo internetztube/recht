@@ -30,7 +30,7 @@ Verordnung, mit der besondere Schutzmaßnahmen zur Verhinderung einer Notsituati
 § 2. Diese Verordnung samt Anhang 1 und Anhang 2 tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40231989","since":"2021-03-27","amended_by":"BGBl. II Nr. 131/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40239778","since":"2021-11-01","amended_by":"BGBl. II Nr. 518/2021"} -->
 
 **Anhang 1**
 **zu Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Lockdown-Umsatzersatzes II für vom Lockdown indirekt erheblich betroffene Unternehmen (VO Lockdown-Umsatzersatz II)**
@@ -154,8 +154,7 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
   - 6.2.2 der COFAG, dem Bundesminister für Finanzen oder einem anderen von diesen Bevollmächtigten das Recht auf jederzeitige Prüfung sowie auf jederzeitige Einsichtnahme in die sonstigen Aufzeichnungen und Belege des Antragstellers einzuräumen;
   - 6.2.3 sofern personenbezogene Daten Dritter (insbesondere von Mitarbeitern, Geschäftsführern oder Gesellschaftern) betroffen sind, durch jeden Unterfertigenden als jeweils datenschutzrechtlichen Verantwortlichen zu bestätigen, dass allenfalls notwendige Einwilligungserklärungen gemäß Art. 7 der Datenschutzgrundverordnung (EU-DSGVO) vom 4. Mai 2016 vorliegen;
   - 6.2.4 Änderungen der für die Förderungsgewährung maßgeblichen Verhältnisse unverzüglich der COFAG schriftlich bekannt zu geben;
-  - 6.2.5 das Bundesgesetz betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (COVID-19-Maßnahmengesetz – COVID-19-MG), BGBl. I Nr. 12/2020 und die auf seiner Basis ergangenen Verordnungen zu beachten;
-  - 6.2.6 die COFAG über alle gegen das Unternehmen anhängigen Verfahren gemäß § 8 Abs. 3, Abs. 4 und Abs. 6 COVID-19-MG zu informieren und im Falle einer rechtskräftigen Verurteilung den gewährten Lockdown-Umsatzersatz II an die COFAG zurückzuzahlen.
+(Anm.: Punkte 6.2.5 und 6.2.6 aufgehoben durch BGBl. II Nr. 518/2021)
 Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragsteller dem Antragseinbringer mittels Beauftragung, dass er sich gemäß den Punkten 6.2.1 bis 6.2.6 verpflichtet.
 - 7 Entscheidung über Anträge
 - 7.1 Die COFAG entscheidet über die eingereichten Anträge auf Auszahlung des Lockdown-Umsatzersatzes II jeweils nach abgeschlossener Antragsprüfung gemäß Punkt 5.
