@@ -396,7 +396,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (2) Die vom Universaldienstbetreiber verwendeten Postleitzahlen und deren Änderungen sind der Regulierungsbehörde in Papierform und elektronisch verarbeitbarer Form zu übermitteln und von dieser im Internet zu veröffentlichen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40208876","since":"2020-01-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40238341","since":"2021-11-01"} -->
 
 **5. Abschnitt**
 **Postbehörden, Aufsichtsrecht**
@@ -404,7 +404,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 § 37. (1) Postbehörde ist der Bundesminister für Verkehr, Innovation und Technologie als Oberste Postbehörde.
 (2) Regulierungsbehörde im Sinne dieses Gesetzes und im Sinne der Richtlinie des Europäischen Parlaments und des Rates über gemeinsame Vorschriften für die Entwicklung des Binnenmarktes der Postdienste der Gemeinschaft und die Verbesserung der Dienstequalität ist hinsichtlich der Aufgaben nach § 40 die Post-Control-Kommission, hinsichtlich sämtlicher anderer Aufgaben die Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH).
 (3) Der örtliche Zuständigkeitsbereich der Obersten Postbehörde und der Regulierungsbehörde umfasst das gesamte Bundesgebiet.
-(4) Zur Durchführung von Verwaltungsverfahren nach diesem Bundesgesetz ist für das gesamte Bundesgebiet das mit § 112 des Telekommunikationsgesetzes 2003, BGBl. I Nr. 70/2003, eingerichtete Fernmeldebüro zuständig. Gegen dessen Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+(4) Zur Durchführung von Verwaltungsverfahren nach diesem Bundesgesetz ist für das gesamte Bundesgebiet das mit § 191 des Telekommunikationsgesetzes 2021 – TKG 2021, BGBl. I Nr. 190/2021, eingerichtete Fernmeldebüro zuständig. Gegen dessen Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40112393","since":"2011-01-01"} -->
@@ -440,7 +440,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 - 11. das Setzen von Aufsichtsmaßnahmen nach § 50.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40112396","since":"2011-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40238342","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Zusammensetzung der Post-Control-Kommission**
 § 41. (1) Die Post-Control-Kommission besteht aus drei Mitgliedern.
