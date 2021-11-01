@@ -23,15 +23,15 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40229256","since":"2021-01-01","amended_by":"BGBl. I Nr. 151/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40238308","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
 - 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G, BGBl. I Nr. 32/2001, und dem AMD-G, BGBl. I Nr. 84/2001,
 - 2. Verfahren zur Mitbenützung von Sendeanlagen nach § 8 ORF-G, BGBl. I Nr. 83/2001,
 - 3. Vorbereitung, Einführung und Weiterentwicklung von digitalem Rundfunk,
-- 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003, BGBl. I Nr. 70,
-- 5. sonstige Verfahren gemäß § 120 TKG 2003,
+- 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2021, BGBl. I Nr. 190/2021,
+- 5. sonstige Verfahren gemäß § 199 TKG 2021,
 - 6. Wahrnehmung der Rechtsaufsicht einschließlich der Führung von Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des AMD-G;
 - 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der § 31 bis 35 Abs. 1, § 36 Abs. 1 und 2, §§ 37 und 38 sowie 42 bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, hat die Regulierungsbehörde jene Sachverhalte, bei denen der begründete Verdacht einer Verletzung der genannten Bestimmungen vorliegt, von Amts wegen weiter zu verfolgen,
 - 8. Verfahren nach dem KartG 2005, BGBl. I Nr. 61, und dem WettbewerbsG, BGBl. I Nr. 62/2002, soweit der KommAustria die Stellung einer Amtspartei zukommt,
@@ -161,7 +161,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40229257","since":"2021-01-01","amended_by":"BGBl. I Nr. 151/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40238309","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -173,8 +173,8 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 4. Verfahren aufgrund von Beschwerden (§ 25 PrR-G, § 61 AMD-G);
 - 5. Angelegenheiten der Frequenzverwaltung im Bereich des Rundfunks, einschließlich Überprüfung von Zuordnungen und Entzugsverfahren;
 - 6. Planung und Umsetzung der Digitalisierung, einschließlich der Erarbeitung des Digitalisierungskonzepts und Erstellung des Digitalisierungsberichts;
-- 7. Wettbewerbsregulierung von Rundfunknetzen nach dem TKG 2003 sowie sonstige Aufgaben nach dem TKG 2003;
-- 8. Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, sofern es sich um Mehrparteienverfahren handelt;
+- 7. Wettbewerbsregulierung von Rundfunknetzen nach dem TKG 2021 sowie sonstige Aufgaben nach dem TKG 2021;
+- 8. Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2021, sofern es sich um Mehrparteienverfahren handelt;
 - 9. Verfahren hinsichtlich Verbreitungsaufträgen in Kabelnetzen;
 - 10. Wahrnehmung der Aufgaben in Verfahren nach dem KartellG und dem WettbewerbsG;
 - 11. Wahrnehmung der Aufgaben nach dem Verbraucherbehörden-Kooperationsgesetz;
@@ -193,7 +193,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
   - a1) Verfahren zu Änderungen von Eigentums- oder Mitgliederverhältnissen gemäß § 10 Abs. 7 und 8, § 25 Abs. 7 und § 25a Abs. 11 AMDG sowie nach § 15b Abs. 5 und 6 und § 22 Abs. 4 und 5 PrRG;
   - b) Rechtsaufsicht hinsichtlich der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 35 Abs. 1, § 36 Abs. 1 und 2, §§ 37 und 38 und 42 bis 45 AMDG, §§ 19 und 20 PrRG sowie 3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G);
   - c) Angelegenheiten der anzeigepflichtigen Dienste außerhalb der Rechtsaufsicht;
-  - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, soweit es sich um Einparteienverfahren handelt;
+  - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2021, soweit es sich um Einparteienverfahren handelt;
   - e) Bewilligung von Versuchsbetrieben, Ereignis- und Ausbildungsrundfunk;
   - f) Festsetzung der Finanzierungsbeiträge durch Bescheid;
   - g) Erstellung und Aktualisierung der Verzeichnisse gemäß § 3 Abs. 8 und § 54c Abs. 5 AMDG;
@@ -248,7 +248,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40229258","since":"2021-01-01","amended_by":"BGBl. I Nr. 151/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40238310","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -256,9 +256,9 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 2. die fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen;
 - 3. die Unterstützung bei der Digitalisierung des Rundfunks in Österreich gemäß dem 6. Abschnitt des AMD-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren;
 - 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2 und in den Angelegenheiten nach § 2 Abs. 3.
-(2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
+(2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 198 TKG 2021) und Ziele (§ 1 Abs. 2 TKG 2021) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
 (3) Die RTR-GmbH bildet den Geschäftsapparat der Post-Control-Kommission. Dabei unterstützt sie die Post-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Post-Control-Kommission gesetzlich übertragenen Aufgaben (§ 40 Postmarktgesetz, BGBl. I Nr. 123/2009) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Post-Control-Kommission und der RTR-GmbH in Angelegenheiten des Postwesens.
-(4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
+(4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2021, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
 (5) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem Signatur- und Vertrauensdienstegesetz – SVG, BGBl. I Nr. 50/2016.
 (6) Die RTR-GmbH nimmt unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Tätigkeiten eigenständig wahr:
 - 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds;
@@ -274,10 +274,10 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und 
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40132543","since":"2011-05-26","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"§ 17a","id":"NOR40238311","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Geschäftsführer für den Fachbereich Telekommunikation und Post**
-§ 17a. (1) Der Geschäftsführer der RTR-GmbH für den Fachbereich Telekommunikation und Post wird vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Eine Weiterbestellung ist zulässig. Der Bestellung hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist vom Bundesminister für Verkehr, Innovation und Technologie zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+§ 17a. (1) Der Geschäftsführer der RTRGmbH für den Fachbereich Telekommunikation und Post wird von der Bundesministerin für Landwirtschaft, Regionen und Tourismus für eine Amtszeit von mindestens drei Jahren aus einem Kreis von aufgrund ihrer Verdienste, Kompetenzen, Kenntnisse und Erfahrungen fachlich anerkannten und erfahrenen Persönlichkeiten bestellt. Eine Weiterbestellung ist zulässig. Der Bestellung hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist von der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
 (2) Nach Ablauf der Funktionsperiode führt der bisherige Geschäftsführer die Geschäfte bis zur Bestellung eines neuen Geschäftsführers fort.
 (3) Zum Geschäftsführer dürfen nicht ernannt werden:
 - 1. Personen gemäß § 4 Z 1, 3 und 6;
@@ -315,7 +315,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40229259","since":"2021-01-01","amended_by":"BGBl. I Nr. 151/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40238312","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
@@ -324,7 +324,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 - 1. über die Tätigkeit der KommAustria;
 - 2. über die Tätigkeit der Telekom-Control-Kommission;
 - 3. über die Aufgaben und Tätigkeiten, die Personalentwicklung und die aufgewendeten Finanzmittel der RTR-GmbH (einschließlich des Haushaltsplans in Angelegenheiten der KommAustria), getrennt nach Fachbereichen;
-- 4. zur Erfüllung der Berichtspflicht nach § 34 Abs. 2 TKG 2003;
+(Anm.: Z 4 aufgehoben durch Art. 2 Z 7, BGBl. I Nr. 190/2021)
 - 5. über die Vergabe der Mittel einschließlich eines Rechnungsabschlusses
   - a. aus dem Digitalisierungsfonds;
   - b. aus dem Fernsehfonds Austria;
@@ -587,7 +587,7 @@ enthalten.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40208881","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 33a","id":"NOR40238313","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **3a. Abschnitt**
 **Frequenzwechsel**
@@ -600,7 +600,7 @@ enthalten.
 - 4. Kosten für Informationskampagnen zu ausschließlich aufgrund der Umstellung erforderlichen Frequenzumstellungen;
 - 5. Kosten für den aufgrund der Umstellung erforderlichen Serviceaufwand.
 (3) Kosten nach Abs. 1 und 2 sind jedenfalls nur insoweit zu erstatten als sie für die Planung und Umsetzung des der Räumung des Frequenzbereichs 694 bis 790 MHz dienenden Frequenzwechsels in den Frequenzbereich 470 bis 694 MHz bzw. für daraus resultierende technische Umstellungen innerhalb des Frequenzbereiches 470 bis 694 MHz unter Berücksichtigung der Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit unbedingt erforderlich sind.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 55 Abs. 1 TKG 2003 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 16 Abs. 1 TKG 2021 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40208882","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
@@ -699,12 +699,12 @@ enthalten.
 § 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40229164","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 39","id":"NOR40238315","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach dem TKG 2003 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach dem TKG 2021 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
 (2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundesverwaltungsgericht, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
@@ -716,10 +716,10 @@ enthalten.
 § 39a. Die KommAustria hat, sobald ihre Zuständigkeiten im Bereich der Aufsicht und Regulierung elektronischer Medien berührt sind, in den von ihr zu besorgenden Angelegenheiten an Sitzungen von Vereinigungen europäischer Regulierungsbehörden oder deren Arbeitsgruppen teilzunehmen oder einen von ihr zur Abgabe von Erklärungen ermächtigten Vertreter zu entsenden. Sie hat der Europäischen Kommission und anderen unabhängigen nationalen Regulierungsbehörden auf deren Anfrage Informationen über einen audiovisuellen Mediendiensteanbieter zu übermitteln, soweit diese erforderlich sind, um die Rechtshoheit über einen Anbieter oder eine Umgehung der Regelungen für die Zuständigkeit zur Rechtsaufsicht (§ 3 AMDG) festzustellen. Dies gilt nur insoweit, als die Informationen nicht schon aus dem gemäß § 3 AMDG geführten Verzeichnis ersichtlich sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40172784","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40238316","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Großverfahren**
-§ 40. (1) Sind an einem Verfahren vor der KommAustria, der Telekom-Control-Kommission, der Post-Control-Kommission oder der RTR-GmbH voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
+§ 40. (1) Sind an einem Verfahren vor der KommAustria voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
 (2) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, so hat dies zur Folge, dass jemand seine Stellung als Partei verliert, wenn er nicht innerhalb einer Frist von sechs Wochen ab Veröffentlichung des Edikts seine Betroffenheit schriftlich glaubhaft macht. § 42 Abs. 3 AVG ist sinngemäß anzuwenden.
 (3) Das Edikt hat zu enthalten:
 - 1. die Beschreibung des Verfahrensgegenstandes;
@@ -754,7 +754,7 @@ enthalten.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40238683","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 44","id":"NOR40238317","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
