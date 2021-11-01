@@ -22,7 +22,7 @@ language_status: "official"
 - 3. für Barackenspitäler im Zeitraum März 2020 bis März 2022,
 - 4. durch Verzicht auf seine Ansprüche gegen die Länder gemäß § 1 Abs. 2 des Bundesgesetzes, mit dem eine Ermächtigung zur Verfügung über Bundesvermögen erteilt wird, BGBl. I Nr. 23/2020 in der Fassung BGBl. I Nr. 44/2020, auf Aufrechnung aus der Verteilung von medizinischen Produkten, die vom Bund zur Verhinderung der Ausbreitung von SARS-CoV-2 sowie zur Behandlung von COVID-19-Patienten im Zeitraum März 2020 bis März 2022 beschafft wurden,
 - 5. für alle im direkten Zusammenhang mit nach Z 2 entstandenen Kosten, wie Infrastrukturkosten sowie Recruiting- und Schulungskosten, im Zeitraum von März 2020 bis März 2022 und
-- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis Oktober 2021.
+- 6. für den administrativen Aufwand im Zusammenhang mit nach § 5 des Epidemiegesetzes 1950 angeordneten Testungen im Zeitraum von März 2020 bis März 2022.
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
 
 ## § 1a
