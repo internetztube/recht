@@ -120,11 +120,11 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 § 11. Der Bundesminister für Verkehr, Innovation und Technologie hat mit interessierten Betreibern vertraglich zu vereinbaren, dass diese gegen Vorlage von Bescheiden gemäß § 9 Abs. 1 Leistungen im Wert der durch die Verordnung gemäß § 6 festgesetzten Zuschussleistung an den im Bescheid genannten Anspruchsberechtigten erbringen. Weiters ist in einem derartigen Vertrag festzuhalten, dass den Betreibern die entsprechenden Beträge periodisch durch die GIS Gebühren Info Service GmbH refundiert werden. Gleichzeitig ist die dabei einzuhaltende Vorgangsweise festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40125554","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40238358","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
 
 **Information**
 § 12. (1) Der GIS Gebühren Info Service GmbH obliegt ferner die umfassende Information der Öffentlichkeit über die Möglichkeit der Zuerkennung von Zuschussleistungen zu den Fernsprechentgelten gemäß § 11.
-(2) Die Rundfunk und Telekom Regulierungs-GmbH hat der GIS Gebühren Info Service GmbH die ihr gemäß § 18 des Telekommunikationsgesetzes, BGBl. I Nr. 100/1998, angezeigten Entgelte mitzuteilen.
+(2) Die Rundfunk und Telekom Regulierungs-GmbH hat der GIS Gebühren Info Service GmbH die ihr gemäß § 133 des Telekommunikationsgesetzes 2021, BGBl. I Nr. 190/2021, angezeigten Entgelte mitzuteilen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Vertragsabschlüsse mit den Betreibern im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 13
