@@ -133,10 +133,11 @@ zu erfolgen.
 (3) Auf Antrag kann die FMA in begründeten Fällen die Fristen gemäß Abs. 2 erstrecken.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172042","since":"2016-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40238709","since":"2021-11-03","amended_by":"BGBl. II Nr. 454/2021"} -->
 
 **Inkrafttreten**
-§ 14. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+§ 14. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+(2) § 1 Abs. 2 erster Satz, § 12, § 13 Abs. 2 Z 2, Anlage 1, Anlage 2 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 454/2021 treten mit 31. Dezember 2021 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 30. Oktober 2021 enden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172043","since":"2016-01-01"} -->
