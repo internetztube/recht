@@ -135,11 +135,12 @@ Die Inanspruchnahme der Befreiung von der motorbezogenen Versicherungssteuer sow
 - – ab Beginn jenes Tages, der im Datenaustausch gemäß § 3 als „gültig ab“ übermittelt wird,
 - – bis zum Ablauf jenes Tages, der im Datenaustausch gemäß § 3 als „gültig bis“ übermittelt wird.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40218380","since":"2019-12-01","amended_by":"BGBl. II Nr. 298/2019"} -->
+## § 9
+<!-- {"label":"§ 9","id":"NOR40238859","since":"2021-11-13","amended_by":"BGBl. II Nr. 463/2021"} -->
 
 **Inkrafttreten**
-§ 8. (1) Diese Verordnung tritt mit 1. September 2018 in Kraft.
+§ 9. (1) Diese Verordnung tritt mit 1. September 2018 in Kraft.
 (2) In der Fassung des BGBl. II Nr. 298/2019 treten in Kraft:
 - 1. § 2 Abs. 5 bis 8 mit 1. September 2019,
 - 2. der Titel, § 1 sowie §§ 3 bis 8 samt Überschriften mit 1. Dezember 2019.
+(3) § 4 Abs. 2 und 3, § 5 Abs. 3 bis 7, § 7 Abs. 3 und § 8, jeweils in der Fassung der Verordnung BGBl. II Nr. 463/2021, treten mit 29. November 2021 in Kraft. Zur Sicherstellung der Implementierung der Änderungen kann die Gemeinschaftseinrichtung den Versicherern und der ASFINAG bereits vor dem 29. November 2021 die notwendigen Daten elektronisch zur Verfügung stellen.
