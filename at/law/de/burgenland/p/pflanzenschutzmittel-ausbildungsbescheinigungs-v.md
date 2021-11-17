@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländische Pflanzenschutzmittel-Ausbildungsbescheinigungs-Verordnung 2015
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40016908","since":"2015-01-21"} -->
+<!-- {"label":"§ 1","id":"LBG40024097","since":"2021-11-17","amended_by":"LGBl. Nr. 74/2021"} -->
 
 **§ 1**
 **Ausbildungsbescheinigung**
-(1) Die Ausbildungsbescheinigung hat die gemäß § 6 Abs. 1 des Burgenländischen Pflanzenschutzmittelgesetzes 2012, LGBl. Nr. 46/2012, in der Fassung des Gesetzes LGBl. Nr. 45/2014, aufgelisteten Angaben zu enthalten.
+(1) Die Ausbildungsbescheinigung hat die gemäß § 6 Abs. 1 des Burgenländischen Pflanzenschutzmittelgesetzes 2012, LGBl. Nr. 46/2012, in der Fassung des Gesetzes LGBl. Nr. 31/2021, aufgelisteten Angaben zu enthalten.
 (2) Die Ausbildungsbescheinigung hat aus Hartplastik zu bestehen und hinsichtlich Aussehen und Format dem Muster der Anlage 1 zu entsprechen.
 (3) Die Ausbildungsbescheinigung wird ungültig, wenn Eintragungen, Unterschriften oder die ausstellende Stelle unkenntlich geworden sind, das Lichtbild die Besitzerin oder den Besitzer nicht mehr einwandfrei erkennen lässt oder Beschädigungen oder sonstige Merkmale seine Vollständigkeit, Einheit oder Echtheit in Frage stellen.
 
@@ -41,11 +41,12 @@ language_status: "official"
 (2) Die anfallenden Gebühren und Verwaltungsabgaben für das Duplikat hat die Antragstellerin oder der Antragsteller zu tragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40016911","since":"2015-01-21"} -->
+<!-- {"label":"§ 4","id":"LBG40024098","since":"2021-11-17","amended_by":"LGBl. Nr. 74/2021"} -->
 
 **§ 4**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 1 und die Anlage 2 in der Fassung der Verordnung LGBl. Nr. 74/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016913","since":"2015-01-21"} -->
@@ -53,6 +54,6 @@ Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40016914","since":"2015-01-21"} -->
+<!-- {"label":"Anl. 2","id":"LBG40024099","since":"2021-11-17","amended_by":"LGBl. Nr. 74/2021"} -->
 
 **Anlage 2**
