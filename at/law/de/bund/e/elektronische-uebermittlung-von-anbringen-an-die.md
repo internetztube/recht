@@ -13,12 +13,12 @@ language_status: "official"
 # Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231986","since":"2021-04-01","amended_by":"BGBl. II Nr. 129/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40239937","since":"2021-11-22","amended_by":"BGBl. II Nr. 534/2021"} -->
 
-§ 1. Bis zum Ablauf des 30. Juni 2021 ist die Einreichung folgender Anbringen betreffend die Entrichtung von Geldstrafen und Wertersätzen, von Kosten des Strafverfahrens sowie der Zwangs- und Ordnungsstrafen aufgrund von im Zusammenhang mit den Maßnahmen zur Verhinderung der Verbreitung des Coronavirus stehenden wirtschaftlichen Notlagen per E-Mail an den Postkorb corona@bmf.gv.at zulässig:
-- 1. Ansuchen um Stundung oder Ratenzahlung gemäß § 172 Abs. 1 FinStrG iVm § 212 Abs. 1 Bundesabgabenordnung – BAO, BGBl Nr. 194/1961;
-- 2. Anregungen auf Abstandnahme von der Festsetzung von Stundungszinsen gemäß § 172 Abs. 1 FinStrG iVm § 206 Abs. 1 lit. a BAO;
-- 3. Anträge auf Herabsetzung oder Nichtfestsetzung von Säumniszuschlägen gemäß § 172 Abs. 1 FinStrG iVm § 217 Abs. 7 BAO.
+§ 1. Bis zum Ablauf des 30. Juni 2022 ist die Einreichung folgender Anbringen betreffend die Entrichtung von Geldstrafen und Wertersätzen, von Kosten des Strafverfahrens sowie der Zwangs- und Ordnungsstrafen aufgrund von im Zusammenhang mit den Maßnahmen zur Verhinderung der Verbreitung des Coronavirus stehenden wirtschaftlichen Notlagen per E-Mail an den Postkorb corona@bmf.gv.at zulässig:
+- 1. Ansuchen um Stundung oder Ratenzahlung;
+- 2. Anregungen auf Abstandnahme von der Festsetzung von Stundungszinsen;
+- 3. Ansuchen um Neuverteilung der Ratenbeträge im Rahmen des COVID-19-Ratenzahlungsmodells.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40222745","since":"2020-03-15"} -->
