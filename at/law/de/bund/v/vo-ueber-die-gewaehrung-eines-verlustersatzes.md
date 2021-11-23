@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Diese Verordnung samt Anhang tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40234929","since":"2021-06-09","amended_by":"BGBl. II Nr. 252/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40238950","since":"2021-11-23","amended_by":"BGBl. II Nr. 479/2021"} -->
 
 **Anhang**
 **zur Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Verlustersatzes durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (VO über die Gewährung eines Verlustersatzes)**
@@ -128,8 +128,8 @@ Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des Verlustersatzes 
 - 5.2 Das Einbringen des Antrags auf Gewährung eines Verlustersatzes hat durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu erfolgen. Die Vertretung bei der Antragstellung über FinanzOnline durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter erfordert, dass diesem eine ausreichende schriftliche Vollmacht vom antragstellenden Unternehmen vorliegt, um den Antrag auf Gewährung eines Verlustersatzes nach diesen Richtlinien über FinanzOnline im Namen und auf Rechnung des Antragstellers stellen zu können.
 - 5.3 Die Auszahlung des Verlustersatzes erfolgt in zwei Tranchen und kann jeweils innerhalb folgender Zeiträume durch den Antragseinbringer unter Vorlage der gemäß diesen Richtlinien erforderlichen Informationen, Daten und Nachweisen beantragt werden:
 - (a) Die erste Tranche umfasst 70% des voraussichtlichen Verlustersatzes. Die Auszahlung der ersten Tranche kann ab 16. Dezember 2020 und muss bis 30. Juni 2021 beantragt werden.
-- (b) Die Auszahlung der zweiten Tranche kann ab 1. Juli 2021 und muss bis 31. Dezember 2021 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte Verlustersatz zur Auszahlung. Im Zuge der Antragstellung für die zweite Tranche sind nötigenfalls auch inhaltliche Korrekturen zum Erstantrag (tatsächliche Kosten und Umsatzausfälle) vorzunehmen. Bei der Beantragung der zweiten Tranche können auch noch die gewählten Betrachtungszeiträume gemäß Punkt 4.4.2 durch den Antragsteller geändert werden. Eine bereits ausgezahlte erste Tranche ist bei Auszahlung der zweiten Tranche gegenzurechnen.
-- (c) Eine Endabrechnung hat bis 31. Dezember 2021 zu erfolgen und ist im Zuge der Beantragung der zweiten Tranche vorzunehmen.
+- (b) Die Auszahlung der zweiten Tranche kann ab 1. Juli 2021 und muss bis 31. März 2022 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte Verlustersatz zur Auszahlung. Im Zuge der Antragstellung für die zweite Tranche sind nötigenfalls auch inhaltliche Korrekturen zum Erstantrag (tatsächliche Kosten und Umsatzausfälle) vorzunehmen. Bei der Beantragung der zweiten Tranche können auch noch die gewählten Betrachtungszeiträume gemäß Punkt 4.4.2 durch den Antragsteller geändert werden. Eine bereits ausgezahlte erste Tranche ist bei Auszahlung der zweiten Tranche gegenzurechnen.
+- (c) Eine Endabrechnung hat bis 31. März 2022 zu erfolgen und ist im Zuge der Beantragung der zweiten Tranche vorzunehmen.
 - 5.4 Der Antrag auf Gewährung des Verlustersatzes hat eine Darstellung der geschätzten beziehungsweise tatsächlichen Verluste gemäß Punkt 4.2 und Umsatzausfälle gemäß Punkt 4.4.5 in den antragsgegenständlichen Betrachtungszeiträumen zu enthalten.
 - 5.5 Für die Beantragung der ersten Tranche sind – teilweise in aggregierter Form – die Höhe des Verlustes gemäß Punkt 4.2 sowie des Umsatzausfalles gemäß Punkt 4.4.5 bestmöglich zu schätzen (Prognoserechnung).
   - 5.5.1 Die prognostizierten Umsätze der gemäß Punkt 4.4.2 gewählten antragsgegenständlichen Betrachtungszeiträume in den Jahren 2020 beziehungsweise 2021 sind den Umsätzen der entsprechenden Vergleichszeiträume 2019 gegenüberzustellen.
