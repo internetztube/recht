@@ -162,15 +162,16 @@ Für den Unterricht in den Landwirtschaftlichen Fachschulen sind die in den Anla
 (3) Von der Schulbehörde genehmigte schulautonome Lehrplanbestimmungen sind von der Schulleiterin oder dem Schulleiter in geeigneter Weise in der Schule kundzumachen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40019722","since":"2017-09-04"} -->
+<!-- {"label":"§ 15","id":"LBG40024100","since":"2021-11-24","amended_by":"LGBl. Nr. 76/2021"} -->
 
 **§ 15**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung tritt mit Beginn des Schuljahres 2017/2018 in Kraft. Gleichzeitig tritt die Verordnung, mit der Bestimmungen über die Organisation sowie Lehrpläne für die Landwirtschaftlichen Berufs- und Fachschulen erlassen werden, LGBl. Nr. 60/1990, in der Fassung des Gesetzes LGBl. Nr. 69/2007, außer Kraft.
 (2) Die im Schuljahr 2017/2018 geführten zweiten, dritten und vierten Klassen der Landwirtschaftlichen Fachschulen können nach den bisher geltenden Lehrplanbestimmungen zu Ende geführt werden.
+(3) Die Anlagen 1, 4 und 5 in der Fassung der Verordnung LGBl. Nr. 76/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40019724","since":"2017-09-04"} -->
+<!-- {"label":"Anl. 1","id":"LBG40024101","since":"2021-11-24","amended_by":"LGBl. Nr. 76/2021"} -->
 
 **Anlage 1**
 
@@ -185,11 +186,11 @@ Für den Unterricht in den Landwirtschaftlichen Fachschulen sind die in den Anla
 **Anlage 3**
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG40019727","since":"2017-09-04"} -->
+<!-- {"label":"Anl. 4","id":"LBG40024102","since":"2021-11-24","amended_by":"LGBl. Nr. 76/2021"} -->
 
 **Anlage 4**
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"LBG40019728","since":"2017-09-04"} -->
+<!-- {"label":"Anl. 5","id":"LBG40024103","since":"2021-11-24","amended_by":"LGBl. Nr. 76/2021"} -->
 
 **Anlage 5**
