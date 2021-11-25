@@ -361,13 +361,6 @@ Für die gemäß § 41 Abs. 8 des Burgenländischen Landwirtschaftlichen Schulge
 (1) § 24 samt Überschrift tritt mit Ablauf des 31. August 1998 außer Kraft.
 (2) §§ 1, 2 Abs. 2, § 3 Abs. 3, 4, 5, 6 und 7, § 4 Abs. 1, 3, 4 und 5, die Überschrift des § 5, § 5 Abs. 1 und 2, § 6 Abs. 1, 2, 3, 4, 9 und 10, § 7 Abs. 1 und 3, § 8 Abs. 5, 6, 8, 9, 10 und 11, § 9 Abs. 2, 5, 8, 9, 10 und 11, § 10 Abs. 1, 2, 3, 4, 5 und 6 (neu), § 11 Abs. 1, 2, 3, 4, 5, 7, 8, 9 und 10, §§ 12, 13 Abs. 1, 2, 3, 4 und 5, § 14 Abs. 3, 4 und 5 (neu), die Überschrift des 4. Abschnitts, § 16 Abs. 1, 2 und 4, § 17 Abs. 1 und 2, § 18 Abs. 2, 4, 6, 7, 9, 10 und 13, § 19 Abs. 10, § 20 Abs. 1, 2, und 3, §§ 21, 22 (neu) und die Überschrift des 7. Abschnitts sowie die Anlagen 1, 2 und 3 in der Fassung der Verordnung LGBl. Nr. 77/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 25 außer Kraft.
 
-## § 25
-<!-- {"label":"§ 25","id":"LBG12006291","since":"1997-05-03"} -->
-
-**§ 25**
-**Außerkrafttreten**
-§ 24 samt Überschrift tritt mit Ablauf des 31. August 1998 außer Kraft.
-
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024127","since":"2021-11-24","amended_by":"LGBl. Nr. 77/2021"} -->
 
