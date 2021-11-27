@@ -240,14 +240,14 @@ language_status: "official"
 - 6. Prüfung des Vorliegens der Voraussetzungen gemäß § 95 Abs. 3 Z 2 ASchG.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40198864","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40239173","since":"2021-11-27","amended_by":"BGBl. II Nr. 490/2021"} -->
 
 **Betriebsaufnahmebewilligung und Bewilligung**
-§ 18. (1) Im Rahmen nachstehender Anträge ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen:
+§ 18. (1) Im Rahmen nachstehender Anträge und Anzeigen ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen:
 - 1. Antrag auf Erteilung der Betriebsaufnahmebewilligung gemäß § 73 Abs. 2 LFG,
 - 2. Antrag auf Benützung einer Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) gemäß § 78 Abs. 1 LFG,
 - 3. Antrag auf Erteilung einer Betriebsaufnahmebewilligung für Hubschrauber-Landeflächen bei Krankenhäusern gemäß § 80b Abs. 1 in Verbindung mit § 73 LFG,
-- 4. Antrag auf den Betrieb von ortsfesten Anlagen für Zwecke der Flugsicherung (Flugsicherungsanlagen) gemäß § 122 Abs. 1 LFG.
+- 4. Erstattung der Fertigstellungsanzeige für ortsfeste Anlagen für Zwecke der Flugsicherung (Flugsicherungsanlagen) gemäß § 122 Abs. 2a LFG.
 (2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes insbesondere zu umfassen:
 - 1. Prüfbefunde über die Abnahmeprüfungen, insbesondere gemäß § 7 AM-VO,
 - 2. Nachweis der Durchführung der Sicherheits- und Gesundheitsschutzkennzeichnung gemäß KennV,
