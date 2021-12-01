@@ -441,10 +441,10 @@ innehaben.
 (2) (Verfassungsbestimmung) Die Datenschutzbehörde übt ihre Befugnisse auch gegenüber den in Art. 19 BVG bezeichneten obersten Organen der Vollziehung sowie gegenüber den obersten Organen gemäß Art. 30 Abs. 3 bis 6, 125, 134 Abs. 8 und 148h Abs. 1 und 2 B-VG im Bereich der diesen zustehenden Verwaltungsangelegenheiten aus.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40201409","since":"2018-05-25","amended_by":"BGBl. I Nr. 24/2018"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40237245","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **3. Hauptstück**
-**Verarbeitung personenbezogener Daten für Zwecke der Sicherheitspolizei einschließlich des polizeilichen Staatsschutzes, des militärischen Eigenschutzes, der Aufklärung und Verfolgung von Straftaten, der Strafvollstreckung und des Maßnahmenvollzugs**
+**Verarbeitung personenbezogener Daten für Zwecke der Sicherheitspolizei einschließlich des Verfassungsschutzes, des militärischen Eigenschutzes, der Aufklärung und Verfolgung von Straftaten, der Strafvollstreckung und des Maßnahmenvollzugs**
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und Begriffsbestimmungen**
