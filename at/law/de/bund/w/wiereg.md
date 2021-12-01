@@ -331,7 +331,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (8) Abs. 1 bis 7 sind ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40216609","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40237247","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Behördliche Einsicht in das Register**
 § 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
@@ -358,7 +358,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (4) Die Registerbehörde, die Geldwäschemeldestelle und die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte für strafrechtliche Zwecke dürfen zu einem gemeldeten obersten Rechtsträger alle Rechtsträger suchen, bei denen dieser oberste Rechtsträger gemeldet wurde.
 (5) Die in Abs. 1 genannten Behörden haben im Wege der Amtshilfe Auszüge gemäß § 10 an die zuständigen Behörden und zentralen Meldestellen der anderen Mitgliedstaaten zu übermitteln.
 (6) Die Registerbehörde darf in gemäß § 5a übermittelte Compliance-Packages Einsicht nehmen. Andere Behörden gemäß Abs. 1 dürfen nur dann in Compliance-Packages Einsicht nehmen, wenn diese nicht eingeschränkt sind.
-(7) Der Geldwäschemeldestelle und dem Bundesamt für Verfassungsschutz und Terrorismusbekämpfung (§ 1 Abs. 3 PStSG) darf von der Registerbehörde für die Zwecke der Verhinderung der Geldwäscherei und Terrorismusfinanzierung Einsicht über ein Anzeigetool auf bestimmte Daten der Risikoanalyse gemäß § 14 Abs. 3 Z 1 gewährt werden und ein Webservice für die Einbindung des Register eingerichtet werden. Der Registerbehörde steht es frei, hinsichtlich der Ausgestaltung der Risikoanalyse und dem Webservice mit der Geldwäschemeldestelle und dem Bundesamt für Verfassungsschutz und Terrorismusbekämpfung zusammenzuarbeiten. Aufwände, die mit der Ausgestaltung und Durchführung der Risikoanalysen, dem Anzeigetool und dem Webservice zusammenhängen, sind nach einem zu vereinbarenden Schlüssel von der Geldwäschemeldestelle und dem Bundesamt für Verfassungsschutz und Terrorismusbekämpfung mitzutragen.
+(7) Der Geldwäschemeldestelle und der Direktion Staatsschutz und Nachrichtendienst (§ 1 Abs. 3 SNG) darf von der Registerbehörde für die Zwecke der Verhinderung der Geldwäscherei und Terrorismusfinanzierung Einsicht über ein Anzeigetool auf bestimmte Daten der Risikoanalyse gemäß § 14 Abs. 3 Z 1 gewährt werden und ein Webservice für die Einbindung des Register eingerichtet werden. Der Registerbehörde steht es frei, hinsichtlich der Ausgestaltung der Risikoanalyse und dem Webservice mit der Geldwäschemeldestelle und der Direktion Staatsschutz und Nachrichtendienst zusammenzuarbeiten. Aufwände, die mit der Ausgestaltung und Durchführung der Risikoanalysen, dem Anzeigetool und dem Webservice zusammenhängen, sind nach einem zu vereinbarenden Schlüssel von der Geldwäschemeldestelle und der Direktion Staatsschutz und Nachrichtendienst mitzutragen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40216598","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->

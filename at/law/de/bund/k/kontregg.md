@@ -66,7 +66,7 @@ language_status: "official"
 (4) Die Kontrolle der Einhaltung der Vorschriften der Abs. 1b und 1c obliegt dem zuständigen Finanzamt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40230822","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40237240","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **2. Teil**
 **Einsicht in das Kontenregister**
@@ -75,9 +75,9 @@ language_status: "official"
 - 1. für strafrechtliche Zwecke den Staatsanwaltschaften und den Strafgerichten,
 - 2. für finanzstrafrechtliche Zwecke überdies den Finanzstrafbehörden und dem Bundesfinanzgericht,
 - 3. wenn es im Interesse der Abgabenerhebung zweckmäßig und angemessen ist, für abgabenrechtliche Zwecke den Abgabenbehörden des Bundes und dem Bundesfinanzgericht,
-- 4. für die Zwecke der Verhinderung und Bekämpfung der Geldwäscherei und damit zusammenhängender Vortaten sowie der Terrorismusfinanzierung der Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002 und dem Bundesamt für Verfassungsschutz und Terrorismusbekämpfung gemäß § 1 Abs. 3 des Polizeilichen Staatsschutzgesetzes – PStSG, BGBl. I Nr. 5/2016;
+- 4. für die Zwecke der Verhinderung und Bekämpfung der Geldwäscherei und damit zusammenhängender Vortaten sowie der Terrorismusfinanzierung der Geldwäschemeldestelle gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002 und der Direktion Staatsschutz und Nachrichtendienst gemäß § 1 Abs. 3 des Staatsschutz- und Nachrichtendienst-Gesetzes – SNG, BGBl. I Nr. 5/2016;
 - 5. für Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung gemäß § 25 Abs. 1 FMGwG, der Finanzmarktaufsichtsbehörde;
-- 6. für Zwecke der Verhütung, Aufdeckung, Untersuchung oder Verfolgung von Straftaten im Sinne des Anhangs I der Verordnung (EU) Nr. 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) ABl. Nr. L 135 vom 24.05.2016 S. 53, dem Bundeskriminalamt, dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung und dem Bundesamt für Verfassungsschutz und Terrorismusbekämpfung;
+- 6. für Zwecke der Verhütung, Aufdeckung, Untersuchung oder Verfolgung von Straftaten im Sinne des Anhangs I der Verordnung (EU) Nr. 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) ABl. Nr. L 135 vom 24.05.2016 S. 53, dem Bundeskriminalamt, dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung und der Direktion Staatsschutz und Nachrichtendienst;
 - 7. für sanktionenrechtliche Zwecke der Oesterreichischen Nationalbank und dem Bundesminister für Inneres.
 (1a) Die Geldwäschemeldestelle hat dem Europäischen Polizeiamt (Europol) im Rahmen seiner Zuständigkeiten für Zwecke der Aufgabenerfüllung von Europol und nach Bundes- und Landesgesetzen für die Verhinderung von Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden auf deren Ersuchen Auskünfte aus dem Kontenregister zugänglich zu machen, sofern letztere die Auskünfte für die Zwecke der Verhinderung der Geldwäscherei und Terrorismusfinanzierung benötigen. Die Geldwäschemeldestelle hat die Auskünfte gemäß Abs. 1 Z 4 oder Z 6 einzuholen und auf einem sicheren Übertragungsweg zu übermitteln.
 (2) Suchbegriffe dürfen nur konkrete Personen, Konten oder Schließfächer sein.
