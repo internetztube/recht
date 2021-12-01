@@ -591,17 +591,36 @@ enthalten.
 <!-- {"label":"§ 33a","id":"NOR40245622","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
 
 **3a. Abschnitt**
-**Frequenzwechsel**
-**Kostenerstattung bei Frequenzwechsel**
-§ 33a. (1) Den Inhabern von Multiplex-Zulassungen gebührt ein Kostenersatz für die aus der Umwidmung von Rundfunkfrequenzen im Frequenzbereich 694 bis 790 MHz nachweislich entstandenen Umstellungskosten, wobei ein Betrag von höchstens 3,55 Millionen Euro zur Verfügung steht. Die RTR-GmbH, Fachbereich Medien, hat die Kosten nach Maßgabe der folgenden Bestimmungen zu erstatten. § 21 Abs. 2 gilt sinngemäß.
-(2) Als erstattungsfähige Umstellungskosten sind anzusehen:
-- 1. Anschaffungskosten für technische Einrichtungen;
-- 2. Kosten der Umstellung an technischen Einrichtungen;
-- 3. Kosten für Projektmanagement und Frequenzplanung für die Umstellung;
-- 4. Kosten für Informationskampagnen zu ausschließlich aufgrund der Umstellung erforderlichen Frequenzumstellungen;
-- 5. Kosten für den aufgrund der Umstellung erforderlichen Serviceaufwand.
-(3) Kosten nach Abs. 1 und 2 sind jedenfalls nur insoweit zu erstatten als sie für die Planung und Umsetzung des der Räumung des Frequenzbereichs 694 bis 790 MHz dienenden Frequenzwechsels in den Frequenzbereich 470 bis 694 MHz bzw. für daraus resultierende technische Umstellungen innerhalb des Frequenzbereiches 470 bis 694 MHz unter Berücksichtigung der Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit unbedingt erforderlich sind.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 16 Abs. 1 TKG 2021 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
+**Medienunternehmen und digitale Transformation**
+**Fördergegenstand, Mittel und Förderungswerber**
+§ 33a. (1) Zur Erhaltung der Vielfalt an Anbietern und zur Förderung des Auf- und Ausbaus des digitalen Angebots in der Medienlandschaft sollen jene privaten Medienunternehmen (§ 1 Z 6 MedienG, BGBl. Nr. 314/1981), die ihre Medieninhalte mittels der von ihnen verbreiteten periodischen Medien auf das österreichische Publikum ausrichten, durch finanzielle Zuwendungen unterstützt werden.
+(2) Der Bund stellt für den Fördergegenstand jährlich 20 Millionen Euro zur Verfügung. Die Mittel sind der RTRGmbH jeweils in zwei gleich hohen Teilbeträgen per 31. Jänner und 30. Juni zu überweisen.
+(3) Mit den der RTRGmbH nach Abs. 2 zur Verfügung stehenden Mitteln können folgende Unternehmen finanziell unterstützt werden:
+- 1. Medienunternehmen, in denen die inhaltliche Gestaltung einer Tages-, Wochen- oder Monatszeitung von nicht bloß lokaler Bedeutung besorgt wird, vorausgesetzt, der weitaus überwiegende Anteil der jeweiligen Medieninhalte (§ 1 Abs. 1 Z 1a MedienG) wird gleichzeitig mit der oder höchstens zwei Wochen nach der Verbreitung im Druckwerk auch elektronisch bereitgestellt; von „nicht bloß lokaler Bedeutung“ ist bei einer Tages-, Wochen- oder Monatszeitung auszugehen, wenn sie in zumindest drei Bezirken eines Bundeslandes oder im Fall der Stadt Wien in allen Gemeindebezirken verbreitet wird. Im Fall von Wochen- und Monatszeitungen ist auch dann von einer über den lokalen Bereich hinausgehenden Bedeutung auszugehen, wenn ihr jeweiliger Medieninhaber einem Unternehmensverbund im Sinne von § 244 UGB angehört und sichergestellt ist, dass gemeinsam mit den Wochen- und Monatszeitungen anderer Unternehmen desselben Verbunds zumindest drei Bezirke eines Bundeslandes als Verbreitungsgebiet erfasst sind;
+- 2. Medienunternehmen, in denen die inhaltliche Gestaltung von Tages-, Wochen- oder Monatszeitungen, die in der Sprache einer Volksgruppe gemäß Art. 8 Abs. 2 BVG gestaltet werden, besorgt wird,
+- 3. Hörfunkveranstalter nach dem PrRG,
+- 4. Fernsehveranstalter nach dem AMDG, die Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks ausstrahlen,
+- 5. Fernsehveranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen,
+- 6. nichtkommerzielle Rundfunkveranstalter, die Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (§ 29 Abs. 3 erster Satz, erster und zweiter Fall in Verbindung mit Abs. 3 zweiter Satz) sowie
+- 7. nichtkommerzielle Rundfunkveranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen (§ 29 Abs. 3 erster Satz, dritter Fall in Verbindung mit Abs. 3 zweiter Satz).
+(4) Im Fall der Gewährung von Förderungen an Medienunternehmen von Tages-, Wochen- oder Monatszeitungen im Sinne von Abs. 3 Z 1 müssen überdies die nachfolgend angeführten Kriterien erfüllt sein, wobei deren Erfüllung anhand des Beobachtungszeitraums des jeweils vorangehenden Kalenderjahrs zu beurteilen ist:
+- 1. Die Tageszeitung beschäftigt zumindest sechs hauptberuflich tätige Journalisten und erscheint zumindest 240mal;
+- 2. die Wochenzeitung beschäftigt zumindest zwei hauptberuflich tätige Journalisten und erscheint zumindest 41mal;
+- 3. die Monatszeitung erscheint zumindest sechsmal;
+- 4. die Wochen- oder Monatszeitung ist an einen allgemeinen Personenkreis gerichtet und dient vorwiegend der redaktionell aufbereiteten politischen, allgemein wirtschaftlichen und kulturellen Information und Meinungsbildung und
+- 5. bei der Wochen- und Monatszeitung handelt es sich nicht um
+  - a) ein Nachschlagewerk zu Waren, Dienstleistungen oder Anbietern (wie Restaurant- oder Gastronomieführer oder Veranstaltungskalender),
+  - b) eine Cartoon-, Rätsel-, oder Bastelzeitschrift,
+  - c) eine Kundenzeitung oder Publikation eines Unternehmens zur Kundenakquisition und Information über die Waren, Dienstleistungen oder Angebote des Unternehmens,
+  - d) eine ihrem Inhalt nach hauptsächlich auf interne Angelegenheiten beschränkte Vereins- oder Clubzeitschrift oder
+  - e) eine Publikation einer Interessenvertretung oder einer politischen Partei im Sinne von § 2 Z 1 Parteiengesetz 2012 – PartG, BGBl. I Nr. 56/2012.
+(5) Von der Förderung sind Förderungswerber ausgeschlossen, in deren Medium in dem Jahr, das dem Datum des Förderansuchens vorangeht, wiederholt
+- 1. zum gewaltsamen Kampf gegen die Demokratie oder den Rechtsstaat aufgerufen wurde, oder
+- 2. Gewalt gegen Menschen als Mittel der Politik befürwortet wurde, oder
+- 3. zur allgemeinen Missachtung der Rechtsordnung auf einem bestimmten Rechtsgebiet aufgefordert wurde.
+Der Ausschluss von der Förderung tritt nicht ein, wenn die Aufrufe, Befürwortungen oder Aufforderungen weder von einem Entscheidungsträger noch Mitarbeiter des Förderungswerbers geäußert wurden und auch sonst keinem Entscheidungsträger oder Mitarbeiter des Unternehmens der Vorhalt gemacht werden kann, bezüglich des inkriminierten Inhalts Dritter die gebotene journalistische Sorgfalt außer Acht gelassen zu haben.
+(6) Wird im Medium eines Förderungswerbers eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für Vorhaben in dem dem Datum der rechtskräftigen Verurteilung folgenden Kalenderjahr. Dies gilt nicht, wenn die den Inhalt des Mediums betreffende rechtskräftige Verurteilung über eine Person ausgesprochen wurde, die weder Entscheidungsträger noch Mitarbeiter des Förderungswerbers ist und keinem Entscheidungsträger oder Mitarbeiter des Unternehmens der Vorhalt gemacht werden kann, bezüglich des inkriminierten Inhalts die gebotene journalistische Sorgfalt außer Acht gelassen zu haben.
+(7) Voraussetzung ist weiter, dass der Förderungswerber zum Zeitpunkt des Ansuchens eine zumindest einjährige tatsächliche und regelmäßige Geschäftstätigkeit aufweist und der RTRGmbH glaubhaft macht, dass von einer ordnungsgemäßen Geschäftsführung ausgegangen werden kann und die ordnungsgemäße Durchführung des geförderten Vorhabens insbesondere aufgrund der vorliegenden fachlichen, wirtschaftlichen und organisatorischen Voraussetzungen und unter Berücksichtigung der Förderung aus Bundesmitteln auch finanziell gesichert erscheint. Dies ist durch geeignete Unterlagen, insbesondere durch einen Kosten-, Zeit- und Finanzierungsplan nachzuweisen.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40243200","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
@@ -953,8 +972,9 @@ entfallen.
 (14) Für den Tätigkeitsbericht gemäß § 19 über das Jahr 2021 hat die RTR-GmbH in dem dem Fonds zur Förderung des privaten Rundfunks gewidmeten Kapitel das Ergebnis der von ihr veranlassten Evaluierung über die Maßnahmen zur Förderung der Medienkompetenz im Bereich des Fernsehens darzustellen und die Evaluierung der Öffentlichkeit zur Verfügung zu stellen.
 (15) Abweichend von § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzliche zwei Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
 (16) Abweichend von § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzlich weitere 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
-(17) Das in § 27 Abs. 4 normierte Verbot, Förderungen zu kumulieren, findet im Zusammenhang mit aus Anlass und zur Abmilderung der Auswirkungen der COVID-19 Krise für das Jahr 2020 und das Jahr 2021 gewährten anderen Förderungen keine Anwendung.
+(Anm.: Abs. 17 mit Ablauf des 31.12.2021 außer Kraft getreten)
 (17a) Abweichend von § 19 Abs. 4 können jene Teile des das Jahr 2021 betreffenden Berichts, die durch die Novelle BGBl. I Nr. 150/2020 neu hinzugetretene Aufgaben der KommAustria und der RTRGmbH im Fachbereich Medien betreffen, bis 30. September den in § 19 genannten Mitgliedern der Bundesregierung vorgelegt werden.
+(18) Als finanzielle Zuwendungen im Sinne des § 33a Abs. 1 und 2 stehen für den Zeitraum von 1. Dezember 2021 bis zum Ablauf des 31. Dezember 2022 insgesamt 54 Millionen Euro zur Verfügung. Dieser Betrag ist der RTR GmbH per 1. August 2022 zu überweisen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
