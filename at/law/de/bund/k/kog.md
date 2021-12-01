@@ -248,7 +248,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40238310","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40243191","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -264,8 +264,9 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds;
 - 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfonds Austria;
 - 3. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
-- 4. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des privaten Rundfunks.
-Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
+- 4. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des privaten Rundfunks;
+- 5. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung der digitalen Transformation.
+Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
 (6a) Die RTRGmbH hat ferner unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Aufgaben eigenständig wahrzunehmen:
 - 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
 - 2. Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste;
@@ -587,7 +588,7 @@ enthalten.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40238313","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 33a","id":"NOR40245622","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
 
 **3a. Abschnitt**
 **Frequenzwechsel**
@@ -603,17 +604,156 @@ enthalten.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 16 Abs. 1 TKG 2021 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40208882","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 33b","id":"NOR40243200","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
 
-**Geltendmachung**
-§ 33b. (1) Zur Geltendmachung der Kostenerstattung sind nur Inhaber von über den 30. Juni 2020 hinaus befristeten Multiplex-Zulassungen gemäß § 25 AMD-G (MUX-Betreiber) berechtigt, denen aufgrund der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, normierten Änderung der Frequenznutzung im Frequenzbereich 694 bis 790 MHz mit 1. Juli 2020 Umstellungskosten im Sinne dieses Abschnitts entstehen oder seit dem 26. Oktober 2016 bereits entstanden sind.
-(2) Voraussetzung für eine Kostenerstattung sind der Abschluss der Umstellung innerhalb der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, vorgesehenen Frist (30. Juni 2020) und die Aufrechterhaltung der in der Multiplex-Zulassung vorgesehenen Versorgungsverpflichtung, wobei auch ein von einem Berechtigten aufgrund der internationalen Koordinierung nicht zu vertretender verspäteter Umstieg und dadurch entstehende Kosten bei der Erstattung nach den Bestimmungen dieses Abschnitts berücksichtigt werden können.
+**Förderungsziele und Kumulierungsbeschränkung**
+§ 33b. (1) Mit den nach den veranschlagten Konten insgesamt zur Verfügung stehenden Mitteln können Förderungen zur Verfolgung der folgenden Förderungsziele gewährt werden:
+- 1. Digitale Transformation (§ 33c)
+- 2. Digital-Journalismus (§ 33d)
+- 3. Jugendschutz und Barrierefreiheit (§ 33e).
+(2) Fördermittel nach diesem Abschnitt können nur insoweit mit Fördermitteln anderer Förderinstitutionen oder Gebietskörperschaften kumuliert werden, als dadurch die in den Richtlinien festgelegten Fördergrenzen für die förderbaren Aufwendungen pro Projekt nicht überschritten werden (Kumulierungsbeschränkung). Die Richtlinien gemäß § 33f haben dazu nähere Regelungen zu treffen.
+(3) Förderungen gemäß § 29 und § 30 sowie Förderungen nach dem PresseFG 2004 und dem Publizistikförderungsgesetz 1984 sind von der Kumulierungsbeschränkung nach Abs. 2 ausgenommen.
+(4) Eine Förderung nach diesem Abschnitt ist jedenfalls ausgeschlossen, soweit konkret gänzlich oder teilweise für die nach den Richtlinien förderbaren Aufwendungen des eingereichten Projekts eine Förderung aus anderen von der RTRGmbH oder der KommAustria zu verwaltenden Mitteln gewährt oder zugesagt wurde (Doppelförderungsverbot).
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40208883","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 33c","id":"NOR40243201","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Digitale Transformation**
+§ 33c. Unter dieses Förderungsziel fallen Maßnahmen zur Transformation und zum Ausbau der Digitalisierung der Medienlandschaft, wie insbesondere die
+- 1. Modernisierung der digitalen Distribution durch verbesserten Zugang der Nutzer zu Online-Inhalten,
+- 2. Schaffung und Erneuerung digitaler Infrastruktur und
+- 3. Erstellung und Bereitstellung digitaler Inhalte.
+
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR40243202","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Digital-Journalismus**
+§ 33d. (1) Unter dieses Förderungsziel fallen Maßnahmen zur Stärkung der journalistischen Tätigkeit in der zunehmend digitalisierten Medienlandschaft, wie insbesondere die Gewährung von Mitteln für die geeignete Aus-, Fort- und Weiterbildung von journalistischen Mitarbeitern sowie der Förderung von Lehrredaktionen und Volontariaten im Bereich des Digitaljournalismus.
+(2) Die Richtlinien haben nähere Bestimmungen über die Erstattungsfähigkeit von Aus-, Fort- und Weiterbildungskosten, insbesondere auch über die Eignung der für die Ausbildung eingesetzten Einrichtungen, zu enthalten.
+
+## § 33e
+<!-- {"label":"§ 33e","id":"NOR40243203","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Jugendschutz und Barrierefreiheit**
+§ 33e. (1) Unter dieses Förderungsziel fallen Maßnahmen im Bereich der Erhöhung des Jugendschutzes und Maßnahmen im Bereich der barrierefreien Zugänglichmachung von Inhalten.
+(2) Mit dem Ziel einer Erhöhung des Jugendschutzes können zur finanziellen Unterstützung der Entwicklung oder des Einsatzes von Systemen
+- 1. zur Kennzeichnung, Einstufung oder Beschreibung von Inhalten, die die körperliche, geistige oder sittliche Entwicklung Minderjähriger beeinträchtigen können und
+- 2. der Altersverifikation oder vergleichbaren Maßnahmen der Zugangskontrolle zum Schutz vor den in Z 1 bezeichneten Inhalten
+Förderungen gewährt werden.
+(2) Mit dem Ziel einer Erhöhung der barrierefrei zugänglichen Medieninhalte kann die barrierefreie Aufbereitung und Bereitstellung des audiovisuellen Angebots an Inhalten (einschließlich der Herstellung von barrierefreier Information im Sinne von § 2 Z 4a AMDG) sowie des Inhaltsangebots digitaler Ausgaben von Druckwerken und von Hörfunkinhalten finanziell unterstützt werden. Dabei können insbesondere folgende Maßnahmen gefördert werden:
+- 1. Verbesserung des Zugangs zu Inhalten durch Gebärdensprache, (automatisierte) Untertitelung, Audiokommentar,
+- 2. Einsatz und Entwicklung von künstlicher Intelligenz zur Herstellung der Barrierefreiheit,
+- 3. Gestaltung von Applikationen zur Erleichterung oder Herstellung des barrierefreien Zugangs zu audiovisuellen Inhalten,
+- 4. Herstellung barrierefreier, online bereitgestellter Sendungen,
+- 5. Entwicklung barrierefreier Zugangsmöglichkeiten zum Inhalt digitaler Ausgaben von Druckwerken, wie insbesondere das Bereitstellen von Inhalten in einfacher Sprache, in leicht lesbarer Sprache sowie die Audiowiedergabe von Textinhalten,
+- 6. Herstellung von Sendungen sowie Verbesserung des Zugangs zu Inhalten in einfacher Sprache.
+
+## § 33f
+<!-- {"label":"§ 33f","id":"NOR40243204","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Förderrichtlinien**
+§ 33f. (1) Die RTRGmbH hat für die Durchführung und Abwicklung der Förderungen Richtlinien zu erlassen und in geeigneter Weise auf ihrer Website bekannt zu machen. Die Richtlinien sind jährlich zu überprüfen und gegebenenfalls anzupassen.
+(2) Die Richtlinien haben die insgesamt zur Verfügung stehenden Mittel in Prozentsätzen zwischen den in den §§ 33c bis 33e angeführten Förderungszielen aufzuteilen und überdies festzulegen, welche Mittel jeweils für die Branchen Rundfunk und Print zur Verfolgung dieser Ziele zur Verfügung stehen. Bei der Festlegung einer sachgerechten Aufteilung zwischen den einzelnen Förderungszielen und zwischen den beiden Branchen (Rundfunk und Print) hat die RTRGmbH die ökonomische und publizistische Entwicklung der jeweiligen Branchenmärkte, insbesondere die Entwicklung im Bereich redaktionell gestalteter Inhalte, vor dem Hintergrund der internationalen Wettbewerbssituation laufend zu beobachten und potentiell negative Auswirkungen auf die österreichische Medienlandschaft im digitalen Bereich zu berücksichtigen.
+(3) Übersteigt die aufgrund der zulässigen Förderansuchen zu gewährende Gesamtsumme an Förderungen die nach Abs. 2 vorgenommene Dotierung, so ist eine proportionale Kürzung der errechneten Förderbeträge vorzunehmen. Dabei ist das Verhältnis der den unterschiedlichen Branchen (Rundfunk und Print) prozentmäßig zugeordneten Mittel im Sinne des Abs. 2 zu beachten. Die in einem Kalenderjahr für die Erreichung der in § 33b Abs. 1 genannten Förderungsziele nicht ausgeschöpften Mittel können zum Ausgleich einer Überbeanspruchung der Mittel für die Erreichung anderer Förderungsziele verwendet werden. Dabei ist ebenfalls die Aufrechterhaltung des prozentmäßigen Verhältnisses der für die Branchen (Rundfunk und Print) zur Verfügung stehenden Mittel im Sinne des Abs. 2 zu berücksichtigen. Am Ende eines Kalenderjahres nicht ausgeschöpfte Mittel werden einer Rücklage zugeführt und sind im darauffolgenden Kalenderjahr unter Berücksichtigung der Kriterien in Abs. 2 auf die einzelnen Förderungsziele aufzuteilen.
+(4) Zur Präzisierung der Kriterien für die einzelnen in den §§ 33c bis 33e angeführten Förderungsziele, insbesondere auch durch eine demonstrative Auflistung anschaulicher Projektbeispiele, zur Konkretisierung der Förderungsvoraussetzungen und für die Beurteilung der Förderungswürdigkeit von Projekten, haben die Richtlinien insbesondere Bestimmungen zu enthalten über:
+- 1. Gegenstand der Förderung;
+- 2. förderbare direkte Kosten und Gemeinkosten;
+- 3. Auszahlungsmodus und -formalitäten einschließlich der Möglichkeit vollständiger oder teilweiser Vorauszahlungen;
+- 4. Mindestmaß an förderbaren Aufwendungen pro Projekt sowie die Einrechnung prozentmäßig festgelegter Anteile an Personalkosten in die Bemessungsgrundlage. Ein Mindestmaß an förderbaren Aufwendungen pro Projekt kann für Projekte zu Verwirklichung des Förderungsziels „Digital-Journalismus“ und „Jugendschutz und Barrierefreiheit“ entfallen;
+- 5. absolute und relative Fördergrenzen pro Projekt, Unternehmen, Unternehmensverbund und Art des vom Medienunternehmen bereitgestellten periodischen Mediums;
+- 6. persönliche und sachliche Voraussetzungen für die Gewährung einer Förderung, darunter auch über die formellen Voraussetzungen zur Einbringung von Ansuchen um Förderung gemeinsamer Projekte zweier oder mehrerer Förderungswerber;
+- 7. Verfahren betreffend
+  - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen),
+  - b) Auszahlungsmodus,
+  - c) Nachweise, Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung,
+  - d) Einstellung und Rückforderung der Förderung,
+  - e) zumindest einen, höchstens zwei Antragstermine;
+- 8. Vertragsmodalitäten.
+(5) Die Richtlinien haben auch Kategorien an sowie Höchstgrenzen für Aufwendungen festzulegen, die geltend gemacht werden können, weil sie in unmittelbarem Zusammenhang mit einem Projekt von einem mit dem Förderungswerber im Sinne von § 244 UGB, dRGBl. S 219/1897, direkt oder indirekt verbundenen Unternehmen getätigt wurden.
+
+## § 33g
+<!-- {"label":"§ 33g","id":"NOR40243205","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Anreizförderung**
+§ 33g. (1) Die Richtlinien können auch vorsehen, dass bis zu einem Drittel der insgesamt zur Verfügung stehenden Mittel Unternehmen im Sinne des § 33a Abs. 3 Z 1 und 2 (mit Ausnahme von Monatszeitungen) auf deren Ansuchen als Vorauszahlung im Zusammenhang mit einem konkreten Projekt gewährt werden (Anreizförderung). Bedingung dafür ist, dass der RTRGmbH regelmäßig, zumindest aber alle sechs Monate gerechnet ab dem Zeitpunkt der Vorauszahlung über eine den Förderungszielen nach den §§ 33c bis 33e entsprechende Verwendung berichtet wird. Von einer entsprechenden Verwendung ist auszugehen, wenn das Unternehmen durch Vorlage geeigneter Expertisen Dritter glaubhaft macht, dass die erhaltene Anreizförderung zur Verwirklichung eines oder mehrerer Förderungsziele im Sinne des § 33c bis § 33e verwendet und nicht bloß zur Finanzierung von Kosten eingesetzt wurde, die der Förderungswerber normalerweise im Rahmen seiner laufenden Geschäftstätigkeit ohnedies zu tragen gehabt hätte.
+(2) Im Fall der Anreizförderung entfällt das Kriterium des Mindestmaßes an förderbaren Aufwendungen im Sinne des § 33f Abs. 4 Z 4. Vorauszahlungen aus der Anreizförderung sind in die prozentmäßige Fördergrenze pro Projekt im Sinne des Abs. 4 Z 5 einzurechnen.
+(3) Für die Bemessung der Höhe der Anreizförderung je antragsberechtigtem Unternehmen sind die Umsätze im Digitalbereich, die durch den Vertrieb von digitalen redaktionellen Inhalten erzielt werden, weiters die Reichweiten und Auflagen, zudem die im der Förderung nach diesem Bundesgesetz vorangegangenen Kalenderjahr erhaltenen Fördermittel gemäß PresseFG 2004 sowie die dem redaktionellen Bereich zugeordneten Personalstände heranzuziehen und mit den jeweiligen Daten der anderen Förderwerber in Relation zu setzen.
+(4) Werden Umsätze im Digitalbereich im Sinne des vorstehenden Absatzes in einem mit dem Förderungswerber im Sinne des § 244 Unternehmensgesetzbuch — UGB, dRGB1. S 219/1897, verbundenen Unternehmen erwirtschaftet, sind diese Umsätze dem Förderungswerber für die Berechnung der Anreizförderung zuzuordnen. Bei der Berücksichtigung der Personalstände ist in den Richtlinien eine verhältnismäßige Deckelung vorzusehen. Bei Volksgruppenzeitungen (§ 33a Abs. 3 Z 2) sind für die Bemessung der Höhe der Anreizförderung ausschließlich die durchschnittlichen Abonnentenzahlen im Kalenderjahr heranzuziehen. Die Anreizförderung ist im Sinne des § 33f Abs. 4 Z 5 gesondert zu betrachten. In den Richtlinien sind nähere Bestimmungen über die Voraussetzungen für deren Gewährung und über deren Aufteilung zwischen den Förderungswerbern vorzusehen.
+(5) Gelangt die RTRGmbH bei der begleitenden Förderkontrolle im Fall der Anreizförderung zur Auffassung, dass die Vorauszahlungen aus der Anreizförderung vollständig oder auch nur teilweise entgegen den in Abs. 1 genannten Bedingungen verwendet werden oder wird der Berichtspflicht nach Abs. 1 nicht entsprochen, so sind die diesbezüglichen Mittel zurückzufordern. Über Streitigkeiten bei der Rückforderung entscheiden die ordentlichen Gerichte.
+
+## § 33h
+<!-- {"label":"§ 33h","id":"NOR40243207","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Fachbeirat**
+§ 33h. (1) Zur Beratung der RTRGmbH bei der Vergabe der Mittel nach diesem Abschnitt wird ein Fachbeirat eingerichtet.
+(2) Die RTRGmbH hat vor Entscheidung über Förderungsansuchen eine Äußerung des Beirates einzuholen, welcher zur Erfüllung der Förderungsvoraussetzungen und weiterer, in den Richtlinien aufgestellter Förderkriterien Stellung zu nehmen hat. Zu diesem Zweck kann der Fachbeirat jederzeit den Förderungswerber anhören. Der Fachbeirat hat eine begründete schriftliche Stellungnahme abzugeben.
+(3) Der Fachbeirat besteht aus fünf Mitgliedern, die von der Bundesregierung für die Dauer von drei Jahren ernannt werden, und muss zumindest zwei Frauen als Mitglieder umfassen. Die Mitglieder haben fachkundige Personen aus dem Medienbereich zu sein sowie über mehrjährige einschlägige Praxis in für die Erreichung der Förderungsziele einschlägigen Bereichen und über einschlägige Fachkenntnisse – insbesondere in den Bereichen Medienrecht und Publizistik – zu verfügen. Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
+(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind für die Tätigkeit im Fachbeirat notwendige Reisekosten nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, zu ersetzen. Sämtliche Kosten des Fachbeirats sind aus den nach diesem Abschnitt zur Verfügung stehenden Mitteln zu bestreiten.
+(5) Der Fachbeirat hat aus seiner Mitte eine/n Vorsitzende/n zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTRGmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens vier Mitgliedern mit einfacher Mehrheit gefasst, wobei die Geschäftsordnung auch die Abhaltung von Sitzungen ohne physische Anwesenheit der Mitglieder vorsehen kann. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
+(6) Dem Fachbeirat dürfen nicht angehören
+- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
+- 2. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 3. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG);
+- 4. Mitglieder der Kommunikationsbehörde Austria und Mitglieder des Bundesverwaltungsgerichtes sowie Angestellte der RTRGmbH.
+(7) Die Funktionsperiode der Mitglieder endet
+- 1. durch Zeitablauf,
+- 2. durch Tod,
+- 3. durch Abberufung durch die Bundesregierung oder
+- 4. durch Verzicht auf die Funktion.
+
+## § 33i
+<!-- {"label":"§ 33i","id":"NOR40243208","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Abwicklung der Förderungen**
+§ 33i. (1) Die Vergabe der Förderungen nach diesem Abschnitt obliegt der RTRGmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Medien.
+(2) Die bereitgestellten Mittel sind von der RTRGmbH unter einem eigenen Konto mit der Bezeichnung „Fonds zur digitalen Transformation“ nutzbringend anzulegen und nach Maßgabe der Bestimmungen dieses Abschnitts zu verwalten. Die RTRGmbH hat die Bücher in Bezug auf die Aufgaben nach diesem Abschnitt in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der RTRGmbH dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke dieses Abschnitts zur Verfügung stehenden Mitteln sind auch der – unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit – Personal- und Sachaufwand der RTRGmbH für die Besorgung der Aufgaben nach diesem Abschnitt zu bestreiten.
+(3) Unbeschadet des § 19 KOG hat die RTRGmbH sämtliche Förderergebnisse spätestens innerhalb des dem Datum der Förderentscheidung folgenden Quartals in geeigneter Weise auf ihrer Website zu veröffentlichen.
+
+## § 33j
+<!-- {"label":"§ 33j","id":"NOR40243209","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Förderansuchen, Fristen, Nachweise und Belege**
+§ 33j. (1) Ansuchen um Gewährung von Förderungen sind bei der RTRGmbH einzubringen, die einen Antragstermin festzulegen, und spätestens vier Monate vor dem Termin öffentlich bekanntzumachen hat. Die Richtlinien können für den Fall, dass die zur Verfügung stehenden Mittel nicht ausgeschöpft werden, einen weiteren Antragstermin vorsehen. Auf die Gewährung einer Förderung besteht kein Rechtsanspruch. Für Rechtsstreitigkeiten im Zusammenhang mit Förderungen nach diesem Abschnitt sind die ordentlichen Gerichte zuständig.
+(2) Das Ansuchen hat das Vorliegen der jeweiligen Förderungsvoraussetzungen darzulegen. Die Details werden in den Förderrichtlinien geregelt. Medienunternehmen haben der RTRGmbH die für die Beurteilung des Vorliegens der Förderungsvoraussetzungen und für die Berechnung der Höhe der Förderung erforderlichen Angaben in zum Nachweis geeigneter Form, wie etwa durch Urkunden, Erklärungen, Daten und Belege, zu übermitteln. Im Fall von Ansuchen um Zuschüsse zu den Kosten eines Projekts hat das Ansuchen Aufstellungen über die angefallenen, bei Ansuchen im Fall von zukünftigen Projekten über die voraussichtlich anfallenden Kosten zu enthalten.
+(3) Förderungsnehmer haben über die widmungsgemäße Verwendung der Fördermittel genaue Aufzeichnungen zu führen und diese der RTRGmbH nach Ende des Förderzeitraums oder Abschluss des geförderten Projekts zu übermitteln, wenn nicht die RTRGmbH einen konkreten Termin festlegt und bekannt macht. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen und können für andere Förderungen nach diesem Abschnitt verwendet werden.
+(4) Die RTRGmbH kann Förderungswerber im Zuge der Prüfung von Förderansuchen zur Ergänzung ihrer Angaben auffordern.
+
+## § 33k
+<!-- {"label":"§ 33k","id":"NOR40243210","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Auszahlung**
+§ 33k. (1) Die Auszahlung der Förderungen nach diesem Abschnitt erfolgt – mit Ausnahme der Gewährung von Vorauszahlungen bei der Anreizförderung – in zwei Teilbeträgen. Der erste Teilbetrag ist bis spätestens acht Wochen nach Entscheidung der RTRGmbH über die Gewährung der Förderung, der zweite Teilbetrag bis spätestens nach Ende des Förderzeitraums oder Abschlusses des geförderten Projekts und erfolgter Endprüfung durch die RTRGmbH zur Auszahlung zu bringen.
+(2) Über zugesagte Mittel kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
+(3) Für den Fall, dass ein Medienunternehmen zum Zeitpunkt der beabsichtigten Auszahlung eines Teilbetrages keine entsprechend förderungsrelevante Aktivität mehr entfaltet oder keine Medieninhalte mehr bereitstellt, ist von einer Auszahlung abzusehen. Der einbehaltene Betrag kann für andere Förderungen nach diesem Abschnitt verwendet werden.
+
+## § 33l
+<!-- {"label":"§ 33l","id":"NOR40243195","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**3b. Abschnitt**
+**Frequenzwechsel**
+**Kostenerstattung bei Frequenzwechsel**
+§ 33l. (1) Den Inhabern von Multiplex-Zulassungen gebührt ein Kostenersatz für die aus der Umwidmung von Rundfunkfrequenzen im Frequenzbereich 694 bis 790 MHz nachweislich entstandenen Umstellungskosten, wobei ein Betrag von höchstens 3,55 Millionen Euro zur Verfügung steht. Die RTR-GmbH, Fachbereich Medien, hat die Kosten nach Maßgabe der folgenden Bestimmungen zu erstatten. § 21 Abs. 2 gilt sinngemäß.
+(2) Als erstattungsfähige Umstellungskosten sind anzusehen:
+- 1. Anschaffungskosten für technische Einrichtungen;
+- 2. Kosten der Umstellung an technischen Einrichtungen;
+- 3. Kosten für Projektmanagement und Frequenzplanung für die Umstellung;
+- 4. Kosten für Informationskampagnen zu ausschließlich aufgrund der Umstellung erforderlichen Frequenzumstellungen;
+- 5. Kosten für den aufgrund der Umstellung erforderlichen Serviceaufwand.
+(3) Kosten nach Abs. 1 und 2 sind jedenfalls nur insoweit zu erstatten als sie für die Planung und Umsetzung des der Räumung des Frequenzbereichs 694 bis 790 MHz dienenden Frequenzwechsels in den Frequenzbereich 470 bis 694 MHz bzw. für daraus resultierende technische Umstellungen innerhalb des Frequenzbereiches 470 bis 694 MHz unter Berücksichtigung der Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit unbedingt erforderlich sind.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 16 Abs. 1 TKG 2021 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
+
+## § 33m
+<!-- {"label":"§ 33m","id":"NOR40243196","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+
+**Geltendmachung**
+§ 33m. (1) Zur Geltendmachung der Kostenerstattung sind nur Inhaber von über den 30. Juni 2020 hinaus befristeten Multiplex-Zulassungen gemäß § 25 AMD-G (MUX-Betreiber) berechtigt, denen aufgrund der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, normierten Änderung der Frequenznutzung im Frequenzbereich 694 bis 790 MHz mit 1. Juli 2020 Umstellungskosten im Sinne dieses Abschnitts entstehen oder seit dem 26. Oktober 2016 bereits entstanden sind.
+(2) Voraussetzung für eine Kostenerstattung sind der Abschluss der Umstellung innerhalb der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, vorgesehenen Frist (30. Juni 2020) und die Aufrechterhaltung der in der Multiplex-Zulassung vorgesehenen Versorgungsverpflichtung, wobei auch ein von einem Berechtigten aufgrund der internationalen Koordinierung nicht zu vertretender verspäteter Umstieg und dadurch entstehende Kosten bei der Erstattung nach den Bestimmungen dieses Abschnitts berücksichtigt werden können.
+
+## § 33n
+<!-- {"label":"§ 33n","id":"NOR40243197","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Festlegung der Modalitäten für die Erstattung**
-§ 33c. (1) Die erstattungsfähigen Kosten sind insgesamt auf den in § 33a Abs. 1 genannten Betrag beschränkt und nur bis zur Höhe der tatsächlich entstandenen Aufwendungen erstattungsfähig.
+§ 33n. (1) Die erstattungsfähigen Kosten sind insgesamt auf den in § 33a Abs. 1 genannten Betrag beschränkt und nur bis zur Höhe der tatsächlich entstandenen Aufwendungen erstattungsfähig.
 (2) Für die Abwicklung der Erstattung von Umstellungskosten hat die RTR-GmbH, Fachbereich Medien, im Einvernehmen mit der KommAustria Richtlinien zu erstellen. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
 - 1. Präzisierung der erstattungsfähigen Kosten (abhängig von der Art der Kosten);
 - 2. Festlegung des Zeitpunktes, ab dem die angefallenen Kosten erstattet werden, wobei als frühester Zeitpunkt der 26. Oktober 2016 anzusetzen ist;
@@ -794,7 +934,7 @@ entfallen.
 (27) § 2 Abs. 1 Z 4 und 5, § 13 Abs. 3 Z 7 und 8 sowie Abs. 4 Z 1 lit. d, § 17 Abs. 2 und 4, § 17a Abs. 1, § 33a Abs. 4, § 39 Abs. 1, § 40 Abs. 1 und die Absatzbezeichnung des § 44 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt §§ 19 Abs. 3 Z 4 außer Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40229956","since":"2020-12-24","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 45","id":"NOR40245624","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
