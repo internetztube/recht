@@ -250,12 +250,12 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 (Anm.: lit. e aufgehoben durch Art. 7 Z 8, BGBl. I Nr. 58/2019)(2) Im Falle des Abs. 1 lit. a ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40230404","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40237243","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
 - 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
-  - a) die Bediensteten der Landespolizeidirektionen einschließlich der ihnen nachgeordneten Dienststellen, soweit diese nicht unter lit. b fallen, des Bundeskriminalamtes, der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten, des Bundesamts für Verfassungsschutz und Terrorismusbekämpfung, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren sowie die den Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden bzw. in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Zentralleitung (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
+  - a) die Bediensteten der Landespolizeidirektionen einschließlich der ihnen nachgeordneten Dienststellen, soweit diese nicht unter lit. b fallen, des Bundeskriminalamtes, der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten, der Direktion Staatsschutz und Nachrichtendienst, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren sowie die den Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden bzw. in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Zentralleitung (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
   - b) die sonstigen Bediensteten bei der Zentralleitung des Bundesministeriums für Inneres, soweit diese nicht unter lit. a fallen, die Bediensteten der dem Geschäftsbereich B zugeordneten Büros, der sicherheits- und verwaltungspolizeilichen Abteilungen, der Polizeikommissariate der Landespolizeidirektionen, der Personalabteilung und der nicht der Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden oder nicht in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Logistikabteilung der Landespolizeidirektion Wien, sowie die Bediensteten des Bundesamts für Fremdenwesen und Asyl (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
 - 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
