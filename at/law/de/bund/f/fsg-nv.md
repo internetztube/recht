@@ -58,13 +58,13 @@ language_status: "official"
 § 4a. Dieser Kurstyp ist von Personen zu absolvieren, denen von der Behörde gemäß § 30b FSG eine Nachschulung im Rahmen des Vormerksystems angeordnet wurde. Im Rahmen dieses Kurstyps sind die Ursachen, die zur Anordnung dieser Maßnahme geführt haben, zu erörtern, wobei im Rahmen dieser Nachschulung sowohl Inhalte der in § 2 als auch § 3 genannten Kurstypen in entsprechendem Umfang aufzuarbeiten sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066473","since":"2005-07-21","amended_by":"BGBl. II Nr. 220/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40238693","since":"2021-12-01","amended_by":"BGBl. II Nr. 452/2021"} -->
 
 **2. Abschnitt**
 **Kursablauf**
 **Umfang und Einteilung der Kurse**
 § 5. (1) Bei Einteilung der Nachschulungskurse hat die ermächtigte Einrichtung den Kurstyp, an dem der Betreffende teilzunehmen hat, zu bestimmen. Die ermächtigte Einrichtung hat darauf zu achten, dass jeder Teilnehmer an einem Kurs desjenigen Kurstyps gemäß §§ 2 bis 4 teilnimmt, in dem die Problematik aufgearbeitet wird, die der Grund für die Anordnung der Nachschulung war. Der Betreffende hat den oder die Strafbescheid(e) oder – sofern eine Bestrafung nicht erfolgt ist – den Bescheid, mit dem die Nachschulung angeordnet wurde, zur Anmeldung zur Nachschulung mitzubringen. Beim Zusammentreffen mehrerer Nachschulungsgründe hat die ermächtigte Einrichtung festzulegen, welcher Kurstyp zu absolvieren ist. In diesem Fall ist von der ermächtigten Einrichtung sicherzustellen, dass alle der Nachschulung zugrundeliegenden Ursachen erörtert werden. Es ist zulässig, dass Probeführerscheinbesitzer und Nicht-Probeführerscheinbesitzer am selben Kurs teilnehmen.
-(2) Die Nachschulung gemäß §§ 2 bis 4 ist in Gruppen mit mindestens sechs und höchstens elf Teilnehmern, die Nachschulung gemäß § 4a in Gruppen mit mindestens drei und höchstens elf Teilnehmern durchzuführen. Ist einem Teilnehmer die Teilnahme an einer Gruppensitzung nicht möglich, kann in begründeten Ausnahmefällen höchstens eine Gruppensitzung durch ein Einzelgespräch im Ausmaß von einem Drittel der Dauer der versäumten Gruppensitzung ersetzt werden. Abgesehen davon hat die Zusammensetzung der Gruppe über die gesamte Dauer des Nachschulungskurses gleich zu bleiben.
+(2) Die Nachschulung gemäß §§ 2 bis 4 und 4a ist in Gruppen mit mindestens drei und höchstens elf Teilnehmern durchzuführen. Ist einem Teilnehmer die Teilnahme an einer Gruppensitzung nicht möglich, kann in begründeten Ausnahmefällen höchstens eine Gruppensitzung durch ein Einzelgespräch im Ausmaß von einem Drittel der Dauer der versäumten Gruppensitzung ersetzt werden. Abgesehen davon hat die Zusammensetzung der Gruppe über die gesamte Dauer des Nachschulungskurses gleich zu bleiben.
 (3) Die Nachschulungskurse haben folgendes Ausmaß aufzuweisen:
 | Erstmaliger Besuch einer Nachschulung | Wiederholter Besuch einer Nachschulung desselben Kurstyps innerhalb von fünf Jahren |
 | Nachschulung gemäß §§ 2 oder 4 | mindestens vier Gruppensitzungen zu insgesamt 15 Kurseinheiten | Mindestens fünf Gruppensitzungen zu insgesamt 18 Kurseinheiten |
