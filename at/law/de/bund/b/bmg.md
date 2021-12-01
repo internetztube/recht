@@ -409,7 +409,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40231000","since":"2021-02-01","amended_by":"BGBl. I Nr. 30/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40237235","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -443,7 +443,7 @@ Wirtschaftliche Koordination, einschließlich der Koordination der Maßnahmen zu
 Koordination von Grundsatzfragen des europäischen Haushalts inklusive des mehrjährigen Finanzrahmens; zusammenfassende Behandlung der europäischen Strukturpolitik.
 Koordination in Angelegenheiten der umfassenden Landesverteidigung.
 Koordination des Nationalen Sicherheitsrates.
-Auskunftsrecht für den Bundeskanzler und den Vizekanzler beim Heeresnachrichtenamt, beim Abwehramt und beim Bundesamt für Verfassungsschutz und Terrorismusbekämpfung.
+Auskunftsrecht für den Bundeskanzler und den Vizekanzler beim Heeresnachrichtenamt, beim Abwehramt und bei der Direktion Staatsschutz und Nachrichtendienst.
 Anlassbezogene Koordination innerstaatlicher Maßnahmen zur Bewältigung überregionaler oder internationaler Krisen oder Katastrophen.
 Koordination in Angelegenheiten der Telekommunikation, Informationstechnologien und Medien.
 Angelegenheiten der strategischen Netz- und Informationssicherheit.
