@@ -75,7 +75,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40221852","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40236064","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -84,10 +84,11 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 - 1b. den Gerichten zum Zweck eines gerichtlichen Verfahrens, das dem Wohl von schutzberechtigten Personen dient, hinsichtlich der Parteien, ihrer gesetzlichen Vertreter und der Personen, die zum gesetzlichen Vertreter bestellt werden sollen, sowie jeweils deren engen familiären Umfelds,
 - 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
 - 2a. den zur Einleitung und Durchführung des Strafvollzuges zuständigen Anstalten zum Zweck der Vorbereitung der Klassifizierung (§§ 134, 161 des Strafvollzugsgesetzes),
-- 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit,
+- 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verlässlichkeit oder der in den luftfahrtrechtlichen Vorschriften geforderten Zuverlässigkeit,
 - 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen,
 - 5. den Sicherheitsbehörden zur Durchführung einer Sicherheitsüberprüfung (§ 55 des Sicherheitspolizeigesetzes),
 - 6. den mit Aufgaben der nachrichtendienstlichen Abwehr betrauten militärischen Dienststellen zur Durchführung einer Verlässlichkeitsprüfung (§ 23 des Militärbefugnisgesetzes),
+- 6a. den Behörden gemäß § 1 Abs. 3 Staatsschutz- und Nachrichtendienst-Gesetz – SNG, BGBl. I Nr. 148/2021, für Zwecke des § 1 Abs. 2 und § 2a SNG,
 - 7. den Passbehörden, den Staatsbürgerschaftsbehörden, den Fremdenpolizeibehörden, dem Bundesamt für Fremdenwesen und Asyl, dem Asylgerichtshof und den mit der Erteilung, Versagung und Entziehung von Aufenthaltstiteln befassten Behörden zur Durchführung von Verfahren nach dem Passgesetz 1992, dem Staatsbürgerschaftsgesetz 1985, dem Fremdenpolizeigesetz 2005, dem Asylgesetz 2005 und dem Niederlassungs- und Aufenthaltsgesetz,
 - 8. den Kinder- und Jugendhilfeträgern, soweit dies zur Vermeidung oder zur Abwehr einer konkreten von einer bestimmten Person ausgehenden Gefährdung eines bestimmten minderjährigen Kindes erforderlich ist,
 - 9. Vereinen und Einrichtungen gemäß § 220b StGB, soweit dies zur Vermeidung oder zur Abwehr einer konkreten von einer bestimmten Person ausgehenden Gefährdung einer bestimmten wehrlosen Person (§ 220b StGB) erforderlich ist.
