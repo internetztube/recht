@@ -2852,10 +2852,10 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 § 255. Staatsgeheimnisse im Sinn dieses Abschnitts sind Tatsachen, Gegenstände oder Erkenntnisse, insbesondere Schriften, Zeichnungen, Modelle und Formeln, und Nachrichten darüber, die nur einem begrenzten Personenkreis zugänglich sind und vor einer fremden Macht oder einer über- oder zwischenstaatlichen Einrichtung geheimgehalten werden müssen, um die Gefahr eines schweren Nachteils für die Landesverteidigung der Republik Österreich oder für die Beziehungen der Republik Österreich zu einer fremden Macht oder einer über- oder zwischenstaatlichen Einrichtung hintanzuhalten.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR12029805","since":"1975-01-01"} -->
+<!-- {"label":"§ 256","id":"NOR40236062","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Geheimer Nachrichtendienst zum Nachteil Österreichs**
-§ 256. Wer zum Nachteil der Republik Österreich einen geheimen Nachrichtendienst einrichtet oder betreibt oder einen solchen Nachrichtendienst wie immer unterstützt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 256. Wer zum Nachteil der Republik Österreich einen geheimen Nachrichtendienst einrichtet oder betreibt oder einen solchen Nachrichtendienst wie immer unterstützt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12029806","since":"1975-01-01"} -->

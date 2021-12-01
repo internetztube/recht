@@ -78,10 +78,10 @@ language_status: "official"
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40179863","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40236089","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Bundesminister für Inneres**
-§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, sowie der Chefärztliche Dienst bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes und des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung als Organisationseinheiten der Generaldirektion für die öffentliche Sicherheit sowie des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung erfolgt jeweils durch besonderes Bundesgesetz.
+§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, sowie der Chefärztliche Dienst bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes und der Direktion Staatsschutz und Nachrichtendienst als Organisationseinheiten der Generaldirektion für die öffentliche Sicherheit sowie des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung erfolgt jeweils durch besonderes Bundesgesetz.
 (2) Die dem Bundesminister für Inneres beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
 (3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung krimineller Verbindungen oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
@@ -697,28 +697,10 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
 (3) Der Bescheid ist zu eigenen Handen zuzustellen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeauflage vorgeführt werden, wenn dies im Bescheid angedroht ist.
 (4) Einer Beschwerde gegen einen Bescheid nach Abs. 1 kommt eine aufschiebende Wirkung nicht zu.
 
-## § 49d
-<!-- {"label":"§ 49d","id":"NOR40185377","since":"2016-08-01"} -->
+## § 50
+<!-- {"label":"§ 50","id":"NOR40236090","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **4. Abschnitt**
-**Besondere Befugnisse zur Verhinderung von Radikalisierung und extremistisch motivierten Straftaten**
-**Gefährderansprache zur Deradikalisierung**
-§ 49d. (1) Die Sicherheitsbehörden gemäß § 1 Abs. 3 und 5 Polizeiliches Staatsschutzgesetz – PStSG, BGBl. I Nr. 5/2016, sind ermächtigt, einem Menschen, von dem aufgrund bestimmter Tatsachen, insbesondere wegen vorangegangener Verwaltungsübertretungen nach Art. III Abs. 1 Z 4 EGVG, § 3 Abzeichengesetz 1960 oder § 3 Symbole-Gesetz, anzunehmen ist, er werde einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Z 1 bis 3 PStSG begehen, mit Bescheid aufzuerlegen, zu einem bestimmten Zeitpunkt bei einer Dienststelle persönlich zu erscheinen, um ihn nachweislich über rechtskonformes Verhalten zu belehren. Bei der Belehrung ist insbesondere auf das besondere Gefährdungspotential durch Radikalisierung und die damit verbundenen Rechtsfolgen einzugehen und auf Deradikalisierungsprogramme hinzuweisen.
-(2) Bei der Festlegung des Zeitpunkts und der Dienststelle sind die persönlichen Lebensumstände und Bedürfnisse des Betroffenen zu berücksichtigen.
-(3) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Gefährderansprache vorgeführt werden, wenn dies im Bescheid angedroht ist.
-
-## § 49e
-<!-- {"label":"§ 49e","id":"NOR40185378","since":"2016-08-01"} -->
-
-**Meldeverpflichtung**
-§ 49e. (1) Die Sicherheitsbehörden gemäß § 1 Abs. 3 und 5 PStSG sind ermächtigt, einem Menschen, von dem aufgrund bestimmter Tatsachen, insbesondere wegen vorangegangener Verwaltungsübertretungen nach Art. III Abs. 1 Z 4 EGVG, § 3 Abzeichengesetz 1960 oder § 3 Symbole-Gesetz, anzunehmen ist, er werde einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Z 1 bis 3 PStSG begehen, mit Bescheid aufzuerlegen, sich ein- oder mehrmals innerhalb eines Zeitraums von längstens sechs Monaten bei einer Dienststelle zu melden; eine wiederholte Anordnung ist zulässig.
-(2) Bei der Festlegung der Zeitpunkte und der Dienststelle sind die persönlichen Lebensumstände und Bedürfnisse des Betroffenen zu berücksichtigen.
-(3) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeverpflichtung vorgeführt werden, wenn dies im Bescheid angedroht ist.
-
-## § 50
-<!-- {"label":"§ 50","id":"NOR40185360","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
-
-**5. Abschnitt**
 **Unmittelbare Zwangsgewalt**
 § 50. (1) Die Organe des öffentlichen Sicherheitsdienstes sind, sofern nicht anderes bestimmt ist, ermächtigt, die ihnen von diesem Bundesgesetz oder von einer auf Grund dieses Bundesgesetzes erlassenen Verordnung eingeräumten Befugnisse mit unmittelbarer Zwangsgewalt durchzusetzen.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben anwesenden Betroffenen die Ausübung von unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Hievon kann in den Fällen der Notwehr oder der Beendigung gefährlicher Angriffe (§ 33) soweit abgesehen werden, als dies für die Verteidigung des angegriffenen Rechtsgutes unerläßlich erscheint.
@@ -930,12 +912,12 @@ Für die Übermittlung personenbezogener Daten für Zwecke der internationalen p
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40220069","since":"2019-12-28","amended_by":"BGBl. I Nr. 113/2019"} -->
+<!-- {"label":"§ 57","id":"NOR40236091","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist, dürfen die Sicherheitsbehörden als gemeinsam Verantwortliche Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden gemeinsam verarbeiten, wenn
 - 1. gegen den Betroffenen ein inländischer richterlicher Befehl, eine Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung gemäß § 171 StPO sowie eine Anordnung der Staatsanwaltschaft gemäß § 169 StPO oder eine Anordnung des Vorsitzenden eines finanzbehördlichen Spruchsenates zur Ermittlung des Aufenthaltes oder zur Festnahme besteht;
-- 2. aufgrund der Gesamtbeurteilung des Betroffenen, insbesondere aufgrund der bisher von ihm begangenen Straftaten, zu befürchten ist, er werde künftig eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union – EU-JZG, BGBl. I Nr. 36/2004, oder nach § 6 Abs. 2 PStSG begehen;
+- 2. aufgrund der Gesamtbeurteilung des Betroffenen, insbesondere aufgrund der bisher von ihm begangenen Straftaten, zu befürchten ist, er werde künftig eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union – EU-JZG, BGBl. I Nr. 36/2004, oder nach § 6 Abs. 3 SNG begehen;
 - 3. gegen den Betroffenen ein Vorführbefehl nach dem Strafvollzugsgesetz, BGBl. Nr. 144/1969, besteht;
 - 4. gegen den Betroffenen ein ausländischer richterlicher Befehl zur Festnahme oder eine andere, nach den Formvorschriften des ersuchenden Staates getroffene Anordnung mit gleicher Rechtswirkung besteht, die im Inland wirksam ist;
 - 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr krimineller Verbindungen ermittelt wird;
@@ -1268,7 +1250,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40229129","since":"2021-09-01","amended_by":"BGBl. I Nr. 144/2020"} -->
+<!-- {"label":"§ 84","id":"NOR40236092","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
@@ -1281,7 +1263,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 - 6. einem mit Verordnung gemäß § 37 Abs. 1 angeordneten Betretungsverbot zuwiderhandelt oder
 - 7. einer Verpflichtung nach § 53 Abs. 5 nicht unverzüglich nachkommt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. Waffen und Gegenstände einer Verwaltungsübertretung gemäß Z 4a sind nach Maßgabe des § 17 VStG für verfallen zu erklären.
-(1a) Wer einer Meldeverpflichtung zur Normverdeutlichung nach § 38b, einer Meldeauflage nach § 49c, einer Gefährderansprache zur Deradikalisierung nach § 49d oder einer Meldeverpflichtung nach § 49e nicht nachkommt oder die amtliche Belehrung nach § 38b, § 49c oder § 49d behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+(1a) Wer einer Meldeverpflichtung zur Normverdeutlichung nach § 38b oder einer Meldeauflage nach § 49c nicht nachkommt oder die amtliche Belehrung nach § 38b oder § 49c behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
 (1b) Ein Gefährder (§ 38a), der
 - 1. den vom Betretungsverbot gemäß § 38a umfassten Bereich betritt,
 - 2. sich sonst trotz Annäherungsverbots gemäß § 38a einem Gefährdeten annähert,
@@ -1348,21 +1330,21 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im
 (2) Das oberste, mit der Führung der Organe des öffentlichen Sicherheitsdienstes betraute Organ kann gegen Bescheide gemäß § 5b, wegen Rechtswidrigkeit Beschwerde an das Landesverwaltungsgericht sowie gegen dessen Erkenntnisse Revision an den Verwaltungsgerichtshof erheben. Die Beschwerde- oder Revisionsfrist beginnt mit der Zustellung der Entscheidung an die Behörde.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR40179876","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 91a","id":"NOR40236093","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **3. Abschnitt**
 **Rechtsschutzbeauftragter**
 **Rechtsschutzbeauftragter**
 § 91a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Ermittlungsdienst der Sicherheitsbehörden ist beim Bundesminister für Inneres ein Rechtsschutzbeauftragter mit der erforderlichen Anzahl von Stellvertretern eingerichtet, die bei der Besorgung der ihnen auf dem Gebiet der Sicherheitspolizei zukommenden Aufgaben unabhängig und weisungsfrei sind und der Amtsverschwiegenheit unterliegen.
-(2) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Im Bereich des polizeilichen Staatsschutzes (Polizeiliches Staatsschutzgesetz – PStSG, BGBl. I Nr. 5/2016) haben sie sich regelmäßig über ihre Wahrnehmungen zu unterrichten und in grundsätzlichen Fragen der Aufgabenerfüllung eine einvernehmliche Vorgangsweise anzustreben. Sie werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig. Zumindest bei einem Stellvertreter muss es sich um eine Person handeln, die als Richter oder Staatsanwalt mindestens zehn Jahre tätig war und nicht gemäß § 91b Abs. 1 zweiter Satz ausgeschlossen ist. Der Rechtsschutzbeauftragte hat gemeinsam mit seinen Stellvertretern nähere Regelungen zu ihrem Zusammenwirken, insbesondere über die Vertretung des Rechtsschutzbeauftragten im Verhinderungsfall, die Einberufung von Sitzungen, die Zusammensetzung des Rechtsschutzsenates (§ 14 Abs. 3 PStSG) sowie dessen Entscheidungsfindung in einer Geschäftsordnung zu treffen.
+(2) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Im Bereich des Verfassungsschutzes (Staatschutz- und Nachrichtendienstgesetz – SNG, BGBl. I Nr. 5/2016) haben sie sich regelmäßig über ihre Wahrnehmungen zu unterrichten und in grundsätzlichen Fragen der Aufgabenerfüllung eine einvernehmliche Vorgangsweise anzustreben. Sie werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von zehn Jahren bestellt. Wiederbestellungen sind nicht zulässig. Zumindest bei einem Stellvertreter muss es sich um eine Person handeln, die als Richter oder Staatsanwalt mindestens zehn Jahre tätig war und nicht gemäß § 91b Abs. 1 zweiter Satz ausgeschlossen ist. Der Rechtsschutzbeauftragte hat gemeinsam mit seinen Stellvertretern nähere Regelungen zu ihrem Zusammenwirken, insbesondere über die Vertretung des Rechtsschutzbeauftragten im Verhinderungsfall, die Einberufung von Sitzungen, die Zusammensetzung des Rechtsschutzsenates (§ 14 Abs. 3 SNG) sowie dessen Entscheidungsfindung in einer Geschäftsordnung zu treffen.
 (3) (Verfassungsbestimmung) Eine Einschränkung seiner Befugnisse nach § 91c sowie seiner Rechte und Pflichten nach § 91d kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 91b
-<!-- {"label":"§ 91b","id":"NOR40179877","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 91b","id":"NOR40236094","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Organisation**
 § 91b. (1) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
-(2) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Wenn ein Grund besteht, die volle Unbefangenheit des Rechtsschutzbeauftragten oder eines Stellvertreters in Zweifel zu ziehen, hat sich dieser des Einschreitens in der Sache zu enthalten.
+(2) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neubestellung. Wenn ein Grund besteht, die volle Unbefangenheit des Rechtsschutzbeauftragten oder eines Stellvertreters in Zweifel zu ziehen, hat sich dieser des Einschreitens in der Sache zu enthalten.
 (3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten und seinen Stellvertretern die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung, wobei diese den jeweiligen gesetzlichen Aufgaben adäquat anzupassen sind. Zur Gewährung der Unabhängigkeit sind dem Rechtsschutzbeauftragten Büroräumlichkeiten außerhalb des Raumverbundes der Generaldirektion für die öffentliche Sicherheit oder einer ihr nachgeordneten Sicherheitsbehörde zur Verfügung zu stellen. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
@@ -1496,7 +1478,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40179881","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 96","id":"NOR40236096","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
 
 **Übergangsbestimmungen**
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
@@ -1510,6 +1492,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (7) Die jeweilige Landespolizeidirektion übernimmt als Rechtsnachfolgerin die Funktion als Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 für alle registrierten Meldungen und nicht meldepflichtigen Datenanwendungen der Sicherheitsdirektionen, Bundespolizeidirektionen und Polizeikommanden des zugehörigen Bundeslandes. Alle registrierten Meldungen werden unter der Registernummer der Sicherheitsdirektion, in Wien aber unter der Registernummer der Bundespolizeidirektion weitergeführt. Neumeldungen der bereits registrierten Meldungen der Rechtsvorgänger an die Datenschutzbehörde sind nicht erforderlich. Die sich aus der Rechtsnachfolge ergebenden notwendigen Berichtigungen im Datenverarbeitungsregister sind von der Datenschutzbehörde vorzunehmen.
 (8) Daten, die auf Grundlage des § 53a Abs. 1 in der Fassung vor BGBl. I Nr. 5/2016 für den Personen- und Objektschutz bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 5/2016 verarbeitet wurden, dürfen auf Grundlage des § 53a Abs. 1a in der Fassung BGBl. I Nr. 5/2016 weiterverarbeitet sowie unter den Voraussetzungen des § 53a Abs. 5a in der Fassung BGBl. I Nr. 5/2016 auch im Informationsverbundsystem geführt werden.
 (9) § 91a Abs. 2 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 kommt bei Neu- oder Wiederbestellung eines Stellvertreters des Rechtsschutzbeauftragten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 5/2016 zur Anwendung.
+(10) § 91a Abs. 2 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 kommt bei Bestellungen des Rechtsschutzbeauftragten oder eines Stellvertreters nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 148/2021 zur Anwendung.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40217795","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
