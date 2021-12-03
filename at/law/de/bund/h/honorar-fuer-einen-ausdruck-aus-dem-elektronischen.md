@@ -33,7 +33,8 @@ language_status: "official"
 (3) Im vierten Quartal des Jahres 2021 und im ersten Quartal des Jahres 2022 gebührt pro Monat je Versicherter/Versichertem bzw. je anspruchsberechtigte/n Angehörige/n ein Honorar nach § 1 Abs. 1 für die Ausstellung maximal eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 für die zuletzt erfolgte Impfung gegen SARS-CoV-2.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40235659","since":"2021-05-19"} -->
+<!-- {"label":"§ 3","id":"NOR40239605","since":"2021-12-03","amended_by":"BGBl. II Nr. 517/2021"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt rückwirkend mit 19. Mai 2021 in Kraft.
+§ 3. (1) Diese Verordnung tritt rückwirkend mit 19. Mai 2021 in Kraft.
+(2) § 2 Abs. 2 und 3 in der Fasssung der Verordnung BGBl. II Nr. 517/2021 tritt rückwirkend mit 1. Oktober 2021 in Kraft. Ein Honorar nach § 1 Abs. 1 gebührt auch für Impfzertifikate für eine weitere, über die zweite Impfung hinausgehende, Impfung gegen SARS-CoV-2, die im September 2021 ausgestellt wurden.
