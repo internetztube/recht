@@ -196,7 +196,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40264323","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40264324","since":"2021-12-04","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -11835,10 +11835,10 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40238060","since":"2021-09-01","amended_by":"BGBl. I Nr. 179/2021"} -->
+<!-- {"label":"§ 747","id":"NOR40239415","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2021 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
+§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
 (2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 (2b) Die Österreichische Gesundheitskasse hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistung sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
@@ -11859,7 +11859,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 750
-<!-- {"label":"§ 750","id":"NOR40231468","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 750","id":"NOR40239413","since":"2021-12-04"} -->
 
 **Informationsschreiben Impfung gegen SARS-CoV-2**
 § 750. (1) Der Dachverband hat die nach den Bundesgesetzen krankenversicherten Personen und deren anspruchsberechtigte Angehörige, welche am 1. März 2021 der COVID19Risikogruppe nach der COVID19RisikogruppeVerordnung, BGBl. II Nr. 203/2020, zugeordnet waren, und bis 1. April 2021 noch keine Impfung gegen SARSCoV2 erhalten haben, über ihr erhöhtes Risiko, schwer an COVID-19 zu erkranken, und die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARSCoV2 zu informieren. Dies gilt nicht für Personen, die am 1. März 2021 das 16. Lebensjahr noch nicht vollendet hatten. Der Bund hat dem Dachverband die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
@@ -11931,6 +11931,15 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 179/2021**
 § 758. § 747 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
+
+## § 760
+<!-- {"label":"§ 760","id":"NOR40239414","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 197/2021**
+§ 760. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2021 in Kraft:
+- 1. mit dem auf den Tag der Kundmachung folgenden Tag § 750 Abs. 1a und Abs. 2;
+- 2. mit 3. Dezember 2021 § 735 Abs. 2, 2a, 3a bis 3d und 6.
+(2) Eine Verordnung nach § 735 Abs. 3b kann bereits ab dem 3. Dezember 2021 erlassen werden, sie darf jedoch frühestens mit 15. Dezember 2021 in Kraft treten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
