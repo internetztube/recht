@@ -448,6 +448,56 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 5 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
 (5) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 6 umfasst die Bereiche „Zuhören und Sprechen“ sowie „Reflexion“ des Pflichtgegenstandes „Deutsch“.
 
+## § 35d
+<!-- {"label":"§ 35d","id":"NOR40239770","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**4b. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei**
+**Diplomarbeit**
+§ 35d. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die besuchte schulautonome Vertiefung oder
+- 2. die besuchte schulautonome Vertiefung und den Pflichtgegenstand „Betriebswirtschaft, Marketing sowie Verkaufs- und Dienstleistungsmanagement“ oder
+- 3. höchstens zwei Pflichtgegenstände aus dem Cluster „Hairstyling, Visagistik und Maskenbildnerei“ und einen weiteren Pflichtgegenstand.
+
+## § 35e
+<!-- {"label":"§ 35e","id":"NOR40239771","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Klausurprüfung**
+§ 35e. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst die Pflichtgegenstände „Rechnungswesen“ und „Betriebswirtschaft, Marketing sowie Verkaufs- und Dienstleistungsmanagement“.
+
+## § 35f
+<!-- {"label":"§ 35f","id":"NOR40239772","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Mündliche Prüfung**
+§ 35f. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 35e Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 35e Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 7).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die besuchte schulautonome Vertiefung oder
+- 2. den Pflichtgegenstand „Betriebswirtschaft, Marketing sowie Verkaufs- und Dienstleistungsmanagement“ und einen fachtheoretischen Pflichtgegenstand aus dem Cluster „Hairstyling, Visagistik und Maskenbildnerei“ oder
+- 3. zwei oder drei fachtheoretische Pflichtgegenstände aus dem Cluster „Hairstyling, Visagistik und Maskenbildnerei“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden, im Pflichtgegenstand „Zweite lebende Fremdsprache“ jedoch mindestens sechs Wochenstunden unterrichteten Pflichtgegenstand des Stammbereiches, ausgenommen die bereits gemäß § 35e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Frisurengestaltung und Schönheitspflege“ und „Bewegung und Sport“ oder
+- 2. die besuchte schulautonome Vertiefung, sofern diese nicht bereits gemäß Abs. 1 Z 2 zum Schwerpunktfach Fachkolloquium gewählt wurde, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Geschichte und Trendforschung“ oder
+- 5. „Geschichte und Recht“ oder
+- 6. „Farb- und Stilberatung und Trendforschung“ oder
+- 7. „Kultur und gesellschaftliche Reflexion“.
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Geschichte und Trendforschung“ gemäß Abs. 3 Z 4 umfasst den Bereich „Geschichte“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Mode- und Kunstgeschichte, Trendforschung“.
+(6) Das Prüfungsgebiet „Wahlfach Geschichte und Recht“ gemäß Abs. 3 Z 5 umfasst den Bereich „Geschichte“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(7) Das Prüfungsgebiet „Farb- und Stilberatung und Trendforschung“ gemäß Abs. 3 Z 6 umfasst die Pflichtgegenstände „Farb- und Stilberatung“ und „Mode- und Kunstgeschichte, Trendforschung“.
+(8) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 7 umfasst die Bereiche „Zuhören und Sprechen“ sowie „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(9) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 2 und 3 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40207343","since":"2018-09-01"} -->
 
@@ -1056,6 +1106,60 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 (7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 6 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht und Umweltrecht“.
 (8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR40239773","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**12a. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Wasser- und Kommunalwirtschaft“**
+**Diplomarbeit**
+§ 61a. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen Pflichtgegenstand, ausgenommen den Pflichtgegenstand „Bewegung und Sport“, in Kombination mit dem Pflichtgegenstand
+- 1. „Betriebswirtschaft und Umweltmanagement“ oder
+- 2. „Angewandte Biologie, Gewässerökologie und ökologische Umweltanalytik“ oder
+- 3. „Angewandte Chemie, Wasserbehandlung und chemische Umweltanalytik“ oder
+- 4. „Angewandte Physik, Hydrotechnik und Umweltmess- und Regeltechnik“ oder
+- 5. „Landschafts- und Raumplanung“.
+
+## § 61b
+<!-- {"label":"§ 61b","id":"NOR40239774","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Klausurprüfung**
+§ 61b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Ökocontrolling“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebswirtschaft und Umweltmanagement“.
+
+## § 61c
+<!-- {"label":"§ 61c","id":"NOR40239775","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Mündliche Prüfung**
+§ 61c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 61b Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 61b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 Z 1 bis 3 sowie Z 4 lit. a bis d oder mit der Bezeichnung gemäß Abs. 2 Z 4 lit. e) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Angewandte Biologie, Gewässerökologie und ökologische Umweltanalytik“ oder
+- 2. den Pflichtgegenstand „Angewandte Chemie, Wasserbehandlung und chemische Umweltanalytik“ oder
+- 3. den Pflichtgegenstand „Angewandte Physik, Hydrotechnik und Umweltmess- und Regeltechnik“ oder
+- 4. einen Pflichtgegenstand, ausgenommen die bereits gemäß § 61b zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Umweltmanagement“ und „Bewegung und Sport“, und
+  - a) den Pflichtgegenstand „Angewandte Biologie, Gewässerökologie und ökologische Umweltanalytik“ oder
+  - b) den Pflichtgegenstand „Angewandte Chemie, Wasserbehandlung und chemische Umweltanalytik“ oder
+  - c) den Pflichtgegenstand „Angewandte Physik, Hydrotechnik und Umweltmess- und Regeltechnik“ oder
+  - d) den Pflichtgegenstand „Landschafts- und Raumplanung“ oder
+  - e) „Umweltmanagement“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 61b zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Umweltmanagement“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 61b zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Umweltmanagement“ und „Bewegung und Sport“, oder
+- 3. „Umweltmanagement“, sofern dies nicht bereits gemäß Abs. 1 Z 2 zur mündlichen Prüfung gewählt wurde, oder
+- 4. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 5. „Kultur und gesellschaftliche Reflexion“.
+(4) Die Prüfungsgebiete „Schwerpunktfach Fachkolloquium Umweltmanagement“ gemäß Abs. 2 Z 4 lit. e und „Wahlfach Umweltmanagement“ gemäß Abs. 3 Z 3 umfassen den Lehrstoffbereich „Umweltmanagement“ des Pflichtgegenstandes „Betriebswirtschaft und Umweltmanagement“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 4 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 5 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40207367","since":"2018-09-01"} -->
 
@@ -1167,7 +1271,7 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40190860","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 70","id":"NOR40239768","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
 
 **Mündliche Prüfung**
 § 70. (1) Die mündliche Prüfung umfasst
@@ -1178,7 +1282,7 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
   - b) „Kultur“ oder
   - c) „Slowenisch“ (an der Zweisprachigen Bundeshandelsakademie) oder
   - d) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
-  - e) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
+  - e) „Geografie und Internationale Wirtschafts- und Kulturräume“ (ausgenommen Aufbaulehrgang) oder
   - f) „Naturwissenschaften“ oder
   - g) „Recht“ oder
   - h) „Volkswirtschaft“ oder
@@ -1852,7 +1956,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40227198","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 95","id":"NOR40239769","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -1879,6 +1983,9 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 (6) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 465/2020 geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
 - 1. Das Inhaltsverzeichnis betreffend die die 3., 3a., 15., 15b. bis 15e. sowie 21a. Unterabschnitte des 4. Abschnitts betreffenden Zeilen sowie § 16 Abs. 4, § 17 Abs. 4, die Überschrift des 3., 3a. und 15. Unterabschnittes des 4. Abschnitts, die 15b. bis 15e. Unterabschnitte des 4. Abschnittes, der 21a. Unterabschnitt des 4. Abschnitts sowie § 92 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft;
 - 2. Der Einleitungsteil des § 59, § 61 Abs. 1 Z 2 und 3, Abs. 2 Z 4, Abs. 3 Z 3 bis 6, Abs. 4 bis 7 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft und finden auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2020/21 Anwendung. Bis zu Wirksamwerden sind diese Bestimmungen in der Fassung vor der Verordnung BGBl. II Nr. 231/2018 sowie für die Wiederholungen der bis vor dem Haupttermin im Schuljahr 2020/21 stattgefundenen Reife- und Diplomprüfungen auch über diesen Zeitpunkt hinaus anzuwenden.
+(7) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 527/2021 treten wie folgt in Kraft:
+- 1. § 70 Abs. 1 Z 3 lit. e tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. das Inhaltsverzeichnis betreffend den 4b. Unterabschnitt des 4. Abschnitts, das Inhaltsverzeichnis betreffend den 12a. Unterabschnitt des 4. Abschnitts, der 4b. Unterabschnitt des 4. Abschnitts sowie der 12a. Unterabschnitt des 4. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2025/26 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
