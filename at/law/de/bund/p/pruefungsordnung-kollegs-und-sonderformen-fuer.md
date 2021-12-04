@@ -465,10 +465,10 @@ und einen weiteren Pflichtgegenstand oder
 (2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 1 umfasst die Pflichtgegenstände „Technologie“ und „Theorie des modernen Schmucks und Modeschmuck“.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40191052","since":"2016-09-01"} -->
+<!-- {"label":"§ 40","id":"NOR40239781","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
 
 **7. Unterabschnitt**
-**Reife- und Diplomprüfung an der Handelsakademie für Berufstätige**
+**Reife- und Diplomprüfung an der Handelsakademie für Berufstätige (einschließlich des Aufbaulehrganges für Berufstätige)“**
 **Diplomarbeit**
 § 40. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
 - 1. einen oder mehrere Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ oder
@@ -494,7 +494,7 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40191054","since":"2016-09-01"} -->
+<!-- {"label":"§ 42","id":"NOR40239782","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
 
 **Mündliche Prüfung**
 § 42. (1) Die mündliche Prüfung umfasst
@@ -504,7 +504,7 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
   - a) „Religion“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
-  - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
+  - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ (ausgenommen Aufbaulehrgang für Berufstätige) oder
   - e) „Naturwissenschaften“ oder
   - f) „Recht“ oder
   - g) „Volkswirtschaft“ oder
@@ -526,6 +526,61 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 (8) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. i umfasst die Pflichtgegenstände „Englisch einschließlich Wirtschaftssprache“ und „Lebende Fremdsprache“.
 (9) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 3 lit. k umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten ein im Ausmaß von mindestens vier Wochenstunden, beim Fremdsprachenseminar jedoch ein im Ausmaß von mindestens sechs Wochenstunden unterrichtetes Seminar.
 (10) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 3 lit. l umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen im Ausmaß von mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen im Ausmaß von mindestens sechs Wochenstunden unterrichteten Freigegenstand.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40239784","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**7a. Unterabschnitt**
+**Reife- und Diplomprüfung an der Handelsakademie für Berufstätige – Kommunikation und Medieninformatik**
+**Diplomarbeit**
+§ 42a. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst einen oder mehrere Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“.
+(2) Nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten kann das Prüfungsgebiet „Diplomarbeit“ zusätzlich zu Abs. 1 einen Pflichtgegenstand des Stammbereiches (ausgenommen den Pflichtgegenstand „Bewegung und Sport“) umfassen.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40239785","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Klausurprüfung**
+§ 42b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 9 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 9 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 9 Abs. 1 Z 3 und
+- 3. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ (360 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“.
+(3) Das Prüfungsgebiet „Angewandte Mathematik“ gemäß Abs. 1 Z 2 lit. b umfasst den Pflichtgegenstand „Mathematik und angewandte Mathematik“.
+(4) Das Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ gemäß Abs. 1 Z 3 umfasst
+- 1. den Pflichtgegenstand „Betriebswirtschaft“ und
+- 2. den Pflichtgegenstand „Unternehmensrechnung“ und
+- 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40239786","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Mündliche Prüfung**
+§ 42c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 42b Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 42b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“) und
+- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Religion“ oder
+  - b) „Kultur“ oder
+  - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
+  - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
+  - e) „Naturwissenschaften“ oder
+  - f) „Recht“ oder
+  - g) „Volkswirtschaft“ oder
+  - h) jene Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“, die nicht Teil des Prüfungsgebietes „Betriebswirtschaftliches Kolloquium vertiefend aus …“ sind, oder
+  - i) „Wirtschaftsinformatik“ oder
+  - j) „Seminar (mit Bezeichnung des Seminars)“ oder
+  - k) „Freigegenstand (mit Bezeichnung des Freigegenstandes)“.
+(2) Das Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“) gemäß Abs. 1 Z 2 umfasst
+- 1. bis zu zwei Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“ nach Wahl der Schule: „Medieninformatik“, „Internet, Social Media, Kommunikation und Öffentlichkeitsarbeit“ und
+- 2. den Pflichtgegenstand „Betriebswirtschaft“.
+(3) Das Prüfungsgebiet „Kultur“ gemäß Abs. 1 Z 3 lit. b umfasst den Teilbereich „Reflexion über gesellschaftliche Realität“ des Pflichtgegenstandes „Deutsch“.
+(4) Das Prüfungsgebiet „Geschichte und Internationale Wirtschafts- und Kulturräume“ gemäß Abs. 1 Z 3 lit. c umfasst die Pflichtgegenstände „Politische Bildung und Geschichte (Wirtschafts- und Sozialgeschichte)“ und „Internationale Wirtschafts- und Kulturräume“.
+(5) Das Prüfungsgebiet „Geografie und Internationale Wirtschafts- und Kulturräume“ gemäß Abs. 1 Z 3 lit. d umfasst die Pflichtgegenstände „Geografie (Wirtschaftsgeografie)“ und „Internationale Wirtschafts- und Kulturräume“.
+(6) Das Prüfungsgebiet „Naturwissenschaften“ gemäß Abs. 1 Z 3 lit. e umfasst die Pflichtgegenstände „Naturwissenschaften“ und „Technologie, Ökologie und Warenlehre“.
+(7) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminares)“ gemäß Abs. 1 Z 3 lit. j umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten ein mindestens vier Wochenstunden unterrichtetes Seminar.
+(8) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 3 lit. k umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40191055","since":"2016-09-01"} -->
@@ -570,6 +625,84 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 - 2. „Lebende Fremdsprache“.
 (4) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 2 lit. e umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten ein im Ausmaß von mindestens vier Wochenstunden, beim Fremdsprachenseminar jedoch ein im Ausmaß von mindestens sechs Wochenstunden unterrichtetes Seminar.
 (5) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 2 lit. f umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen im Ausmaß von mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen im Ausmaß von mindestens sechs Wochenstunden unterrichteten Freigegenstand.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40239787","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**8a. Unterabschnitt**
+**Diplomprüfung am Kolleg der Handelsakademie – Digital Business (einschließlich des Kollegs für Berufstätige)**
+**Diplomarbeit**
+§ 45a. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst einen oder mehrere Pflichtgegenstände des Erweiterungsbereiches „Digital Business“.
+(2) Nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten kann das Prüfungsgebiet „Diplomarbeit“ zusätzlich zu Abs. 1 einen Pflichtgegenstand des Stammbereiches umfassen.
+
+## § 45b
+<!-- {"label":"§ 45b","id":"NOR40239788","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Klausurprüfung**
+§ 45b. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ (360 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ umfasst
+- 1. den Pflichtgegenstand „Betriebswirtschaft“ und
+- 2. den Pflichtgegenstand „Unternehmensrechnung“ und
+- 3. die Teilbereiche „E-Business-Center (Übungsfirma)“ und „Case Studies“ des Pflichtgegenstandes „E-Business und E-Business-Center (Übungsfirma), Case Studies“.
+
+## § 45c
+<!-- {"label":"§ 45c","id":"NOR40239789","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Mündliche Prüfung**
+§ 45c. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Informationstechnologisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Digital Business“, ausgenommen die Pflichtgegenstände „E-Business und E-Business-Center (Übungsfirma), Case Studies“ sowie „Officemanagement und Angewandte Informatik“) und
+- 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Wirtschaftsrecht und E-Business“ oder
+  - b) „Volkswirtschaft“ oder
+  - c) „Berufsbezogene Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache)“ oder
+  - d) „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ oder
+  - e) „Seminar (mit Bezeichnung des Seminars)“.
+(2) Das Prüfungsgebiet „Schwerpunktfach: Informationstechnologisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Digital Business“, ausgenommen die Pflichtgegenstände „E-Business und E-Business-Center (Übungsfirma), Case Studies“ sowie „Officemanagement und Angewandte Informatik“) gemäß Abs. 1 Z 1 umfasst
+- 1. bis zu zwei Pflichtgegenstände des Erweiterungsbereiches „Digital Business“ nach Wahl der Schule: „Wirtschaftsinformatik und Datenbanksysteme“, „Betriebssysteme und Netzwerkmanagement“, „Internet, Multimedia und Contentmanagement“, „Angewandte Programmierung“, „Softwareentwicklung und Projektmanagement“ und
+- 2. den Pflichtgegenstand „Betriebswirtschaft“.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“ bzw. „Fachsprache Englisch“.
+(4) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 2 lit. d umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
+(5) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 2 lit. e umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, beim „Fremdsprachenseminar“ jedoch ein mindestens sechs Wochenstunden unterrichtetes Seminar.
+
+## § 45d
+<!-- {"label":"§ 45d","id":"NOR40239790","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**8b. Unterabschnitt**
+**Diplomprüfung am Kolleg der Handelsakademie – Kommunikation und Medieninformatik (einschließlich des Kollegs für Berufstätige)**
+**Diplomarbeit**
+§ 45d. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst einen oder mehrere Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“.
+(2) Nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten kann das Prüfungsgebiet „Diplomarbeit“ zusätzlich zu Abs. 1 einen Pflichtgegenstand des Stammbereiches umfassen.
+
+## § 45e
+<!-- {"label":"§ 45e","id":"NOR40239791","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Klausurprüfung**
+§ 45e. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ (360 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ umfasst
+- 1. den Pflichtgegenstand „Betriebswirtschaft“ und
+- 2. den Pflichtgegenstand „Unternehmensrechnung“ und
+- 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
+
+## § 45f
+<!-- {"label":"§ 45f","id":"NOR40239792","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+
+**Mündliche Prüfung**
+§ 45f. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“) und
+- 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Recht“ oder
+  - b) „Volkswirtschaft“ oder
+  - c) „Berufsbezogene Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache)“ oder
+  - d) „Wirtschaftsinformatik“ oder
+  - e) „Seminar ERP“ oder
+  - f) „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ oder
+  - g) „Seminar (mit Bezeichnung des Seminars)“.
+(2) Das Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus Kommunikation und Medieninformatik“ gemäß Abs. 1 Z 1 umfasst
+- 1. bis zu zwei Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“ nach Wahl der Schule: „Medieninformatik“, „Internet, Social Media, Kommunikation und Öffentlichkeitsarbeit“ und
+- 2. den Pflichtgegenstand „Betriebswirtschaft“.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“.
+(4) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 2 lit. f umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
+(5) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 2 lit. g umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten ein mindestens vier Wochenstunden unterrichtetes Seminar.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40191058","since":"2016-09-01"} -->
@@ -846,7 +979,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40227224","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 65","id":"NOR40239783","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -856,6 +989,10 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 1. Das Inhaltsverzeichnis zum 11a. Unterabschnitt, § 15 Abs. 3 zweiter Satz sowie § 21 Abs. 1 und 5, der 11. Unterabschnitt, der 11a. Unterabschnitt sowie der 13. Unterabschnitt treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 5 Abs. 1 bis 3 sowie § 14 Abs. 3 treten mit 1. September 2019 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2019/20 Anwendung.
 (3) Das Inhaltsverzeichnis sowie der 1a. Unterabschnitt des 4. Abschnittes, § 13 Abs. 4 und § 14 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft.
+(4) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 527/2021 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis betreffend den 8a. Unterabschnitt des 3. Abschnitts, das Inhaltsverzeichnis betreffend den 8b. Unterabschnitt des 3. Abschnitts, der 8a. Unterabschnitt des 3. Abschnitts sowie der 8b. Unterabschnitt des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2021/22 Anwendung;
+- 2. das Inhaltsverzeichnis betreffend den 7. Unterabschnitt des 3. Abschnitts, die Bezeichnung des 7. Unterabschnitts des 3. Abschnitts sowie § 42 Abs. 1 Z 3 lit. d treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2022/23 Anwendung;
+- 3. das Inhaltsverzeichnis betreffend den 7a. Unterabschnitt des 3. Abschnitts sowie der 7a. Unterabschnitt des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2024/25 Anwendung.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
