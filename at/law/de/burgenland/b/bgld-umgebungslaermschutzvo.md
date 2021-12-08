@@ -27,12 +27,12 @@ Diese Verordnung gilt für die Ausarbeitung von strategischen Lärmkarten gemä�
 Für die Begriffsbestimmungen gilt Abschnitt 4 der ÖAL-Richtlinie Nr. 36 - Blatt 2, Ausgabe 1. Jänner 2010.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40020712","since":"2019-04-03"} -->
+<!-- {"label":"§ 3","id":"LBG40024192","since":"2021-12-08","amended_by":"LGBl. Nr. 85/2021"} -->
 
 **§ 3**
 **Lärmindizes und Bewertungsmethoden**
 (1) Der Lden (Tag-Abend-Nacht-Lärmindex) in Dezibel (dB) ist mit folgender Gleichung definiert:
-/Dokumente/Landesnormen/LBG40020712/image001.jpg
+/Dokumente/Landesnormen/LBG40024192/image001.jpg
 Hiebei gilt:
 - 1. Lday (Taglärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen an allen Kalendertagen am Tag erfolgen.
 - 2. Levening (Abendlärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen an allen Kalendertagen am Abend erfolgen.
@@ -47,6 +47,7 @@ Hiebei gilt:
 (3) Die Werte für Lden sowie Lnight werden mit den in Anhang II der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, in der Fassung des Anhangs der Richtlinie 2015/996/EU zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, beschriebenen Methoden bestimmt. Dabei sind folgende Regelwerke heranzuziehen:
 - 1. Für die Berechnung der Schallemissionen durch Straßenverkehr die RVS 04.02.11, Berechnung von Schallemissionen und Lärmschutz, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Allgemeines), 4 (Ermittlung des Schallleistungspegels), 5 (Schallpegelmessungen).
 - 2. Für die Berechnung der Schallausbreitung von Straßenverkehr und die Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden die ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Jänner 2019.
+(4) Zur Bewertung der gesundheitsschädlichen Auswirkungen sind die in der Anlage 1 dieser Verordnung genannten Methoden heranzuziehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40020713","since":"2019-04-03"} -->
@@ -58,11 +59,12 @@ Hiebei gilt:
 (3) Grundsätzlich gilt für den durch Verkehr auf Hauptverkehrsstraßen verursachten Lärm ein Schwellenwert von Lden von 60 dB und ein Lnight von 50 dB.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40020714","since":"2019-04-03"} -->
+<!-- {"label":"§ 5","id":"LBG40024193","since":"2021-12-08","amended_by":"LGBl. Nr. 85/2021"} -->
 
 **§ 5**
 **Umsetzungshinweise**
-Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12 in der Fassung der Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, umgesetzt.
+(1) Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002S. 12 in der Fassung der Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, umgesetzt.
+(2) Durch die Änderungen in der Fassung der Verordnung LGBl. Nr. 85/2021 wird die Richtlinie 2020/367/EU zur Änderung des Anhangs III der Richtlinie 2002/49/EG im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132, umgesetzt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40020715","since":"2019-04-03"} -->
@@ -75,9 +77,15 @@ Die erwähnten Normen und Richtlinien können bei folgenden Stellen bezogen werd
 - 4. ISO - ÖNORM: Austrian Standards plus GmbH, Heinestraße 38, 1020 Wien.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40020716","since":"2019-04-03"} -->
+<!-- {"label":"§ 7","id":"LBG40024194","since":"2021-12-08","amended_by":"LGBl. Nr. 85/2021"} -->
 
 **§ 7**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt an dem der Kundmachung im Landesgesetzblatt für Burgenland folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über die Erstellung von strategischen Lärmkarten und Aktionsplänen betreffend den Umgebungslärm (Bgld. Umgebungslärmschutzverordnung), LGBl. Nr. 71/2007, außer Kraft.
+(3) § 3 Abs. 4, § 5 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 85/2021 treten mit dem der Kundmachung im Landesgesetzblatt für das Burgenland folgenden Tag in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40024195","since":"2021-12-08","amended_by":"LGBl. Nr. 85/2021"} -->
+
+**Anlage 1**
