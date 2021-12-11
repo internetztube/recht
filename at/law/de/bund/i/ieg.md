@@ -70,13 +70,14 @@ language_status: "official"
 (2) Solche Bezeichnungen oder Zusätze dürfen auch nicht im geschäftlichen Verkehr zur Bezeichnung des Geschäftszwecks oder zu Werbemaßnahmen verwendet werden, wenn die Waren nicht oder nicht mehr zur Gänze zum Bestand einer Konkursmasse, eines im Ausgleich befindlichen oder sonst zahlungsunfähigen Unternehmens gehören.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40118066","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40239167","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Schlußbestimmung.**
 § 16. (1) Diese Kaiserliche Verordnung tritt am 1. Jänner 1915 in Wirksamkeit.
 (2) Mit dem Vollzuge ist Mein Justizminister im Einvernehmen mit den übrigen beteiligten Ministern beauftragt.
 (3) Die §§ 12 und 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007 treten mit 1. Jänner 2008 in Kraft.
 (4) Die §§ 9a bis 12a sowie 14 und 15 treten mit Ablauf des 30. Juni 2010 außer Kraft.
+(5) §§ 4 bis 6 samt Überschrift treten mit Ablauf des 7. Juli 2022 außer Kraft. § 5 ist aber weiterhin auf Insolvenzverfahren anzuwenden, die vor dem 8. Juli 2022 eröffnet wurden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40118067","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
