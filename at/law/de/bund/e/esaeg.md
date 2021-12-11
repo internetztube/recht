@@ -820,7 +820,7 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 § 60. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 16 der Bundesminister für Justiz, hinsichtlich des § 20 Abs. 5 der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40214185","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 61","id":"NOR40239155","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Inkrafttreten**
 § 61. (1) § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
@@ -829,6 +829,7 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 (4) § 7 Abs. 2 Z 1, § 44 Z 2, 3 und 5, § 45 Abs. 4 Z 5, § 47 Abs. 2 Z 5 lit. a, c, d, e, Z 7, 8 und 9, § 47 Abs. 2 Z 10, § 48 Abs. 3, § 55 und § 59 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 42 samt Überschrift tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (5) § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 tritt mit 3. Jänner 2018 in Kraft.
 (6) § 38 Abs. 2 und § 52 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft.
+(7) § 7 Abs. 1 Z 3 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195172","since":"2017-07-27"} -->
