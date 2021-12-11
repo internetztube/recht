@@ -63,12 +63,12 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 7. eine die Belange der Bausparer wahrende vereinfachte Abwicklung der Bausparverträge im Falle der Einstellung des Geschäftsbetriebes der Bausparkasse oder der Rücknahme der Konzession durch die FMA.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12056102","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40239137","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 § 4. (1) Die Allgemeinen Bedingungen für das Bauspargeschäft sind jedem Bausparer bei Vertragsabschluß auszuhändigen und haben jedenfalls Bestimmungen zu enthalten über:
 - 1. die Höhe und Fälligkeit der Leistungen der Bausparer und der Bausparkasse sowie die Rechtsfolgen, die bei Leistungsverzug eintreten,
 - 2. die Verzinsung der Bauspareinlagen und der Bauspardarlehen,
-- 3. die Ermittlung der Reihenfolge bei der Zuteilung der Vertragssummen unter Anführung der Mindestwartezeit sowie die Bedingungen für die Auszahlung der Vertragssumme; die Mindestwartezeit darf 18 Monate nicht unterschreiten,
+- 3. die Ermittlung der Reihenfolge bei der Zuteilung der Vertragssummen sowie die Bedingungen für die Auszahlung der Vertragssumme,
 - 4. die Sicherstellung der Darlehen und der Garantien gemäß § 2 Abs. 1 Z 5,
 - 5. die Voraussetzungen, unter denen
   - a) ein Bausparvertrag geteilt oder mit einem anderen Bausparvertrag zusammengelegt werden kann,
@@ -222,7 +222,7 @@ S 372/1933.
 S 285/1932.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40195147","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40239138","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1994 in Kraft.
@@ -234,6 +234,7 @@ S 285/1932.
 (1f) § 15 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (1g) § 2 Abs. 1 Z 2 lit. b, die Z 10 bis 11 und Z 15 der Anlage zu Artikel III, § 12, Teil 1 Passiva und die Z 3 und 4 der Anlage zu Artikel III, § 12, Teil 1 Passiva Posten unter der Bilanz in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (1h) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
+(1i) § 2 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit in diesem Bundesgesetz auf das Bankwesengesetz verwiesen wird, ist dieses in seiner jeweils geltenden Fassung anzuwenden.
 
