@@ -91,7 +91,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 4. Dürfen die Anteile gemäß den Fondsbestimmungen oder der Satzung nur an das Publikum in Drittstaaten vertrieben werden, oder die Anteile nicht an das Publikum in Österreich oder in anderen Mitgliedstaaten vertrieben werden, so findet der 2. Teil dieses Bundesgesetzes keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40195261","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40239672","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **2.Teil**
 **Verwaltung und Beaufsichtigung von OGAW**
@@ -116,9 +116,9 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
     - ii) Führung von Aufzeichnungen;
   - c) Vertrieb;
 - 2. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die Verwaltung von AIF gemäß AIFMG sofern der Verwaltungsgesellschaft diesbezüglich eine Konzession nach AIFMG erteilt wurde;
-- 3. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die individuelle Verwaltung von Portfolios – einschließlich der Portfolios von Pensionsfonds – mit einem Ermessensspielraum im Rahmen des Mandats der Anleger, sofern die betreffenden Portfolios eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2004/39/EG genannten Instrumente enthalten (§ 3 Abs. 2 Z 2 WAG 2018);
+- 3. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die individuelle Verwaltung von Portfolios – einschließlich der Portfolios von Pensionsfonds – mit einem Ermessensspielraum im Rahmen des Mandats der Anleger, sofern die betreffenden Portfolios eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2014/65/EU genannten Instrumente enthalten (§ 3 Abs. 2 Z 2 WAG 2018);
 - 4. folgende Nebentätigkeiten:
-  - a) Anlageberatung in Bezug auf eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2004/39/EG genannten Instrumente;
+  - a) Anlageberatung in Bezug auf eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2014/65/EU genannten Instrumente;
   - b) Verwahrung und technische Verwaltung in Bezug auf die Anteile von OGA.
 (3) Die ausschließliche Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 und 4 oder die Erbringung von Nebendienstleistungen gemäß Abs. 2 Z 4, ohne Berechtigung zur Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 ist im Rahmen der Konzession als Verwaltungsgesellschaft nicht zulässig. § 1 Abs. 3 BWG gilt für Verwaltungsgesellschaften nicht.
 (4) Die unter Abs. 2 Z 3 und 4 angeführten Dienstleistungen beziehen sich nicht auf Dienstleistungen, die von einer Gegenpartei dem Staat, der Zentralbank eines Mitgliedstaates oder anderen nationalen Einrichtungen mit ähnlichen Aufgaben im Rahmen der Geld-, Wechselkurs-, Staatsschuld- oder Reservepolitik des betreffenden Mitgliedstaates erbracht werden.
@@ -177,7 +177,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40206195","since":"2018-09-01","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40239161","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -350,14 +350,14 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten nähere Kriterien im Hinblick auf die Mitarbeiterkategorien gemäß § 17a Abs. 1, auf welche die Vergütungspolitik und -praxis jedenfalls anzuwenden ist, die Kriterien zur Prüfung der erheblichen Bedeutung einer Verwaltungsgesellschaft sowie die in § 17c Abs. 1 genannten Grundsätze der Vergütungspolitik festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40195265","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40239673","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Persönliche Geschäfte**
 § 18. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen festzulegen, umzusetzen und aufrechtzuerhalten, die relevante Personen, deren Tätigkeiten zu einem Interessenkonflikt Anlass geben könnten, oder die aufgrund von Tätigkeiten, die sie für die Verwaltungsgesellschaft ausüben, Zugang zu Insider-Informationen im Sinne von Art. 7 Abs. 1 bis 4 der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1 oder zu anderen vertraulichen Informationen über OGAW oder über die mit oder für OGAW getätigten Geschäfte haben, daran hindern sollen,
 - 1. ein persönliches Geschäft (Art. 28 der delegierten Verordnung (EU) 2017/565) zu tätigen, bei dem zumindest eine der folgenden Voraussetzungen erfüllt ist:
   - a) Die Person darf das persönliche Geschäft nicht tätigen, das gegen ein Verbot gemäß Art. 8, 10 oder 12 oder dem Kapitel 3 der Verordnung (EU) Nr. 596/2014 verstößt;
   - b) es ist mit dem Missbrauch oder der vorschriftswidrigen Weitergabe vertraulicher Informationen verbunden;
-  - c) es kollidiert mit einer Pflicht der Verwaltungsgesellschaft aus diesem Bundesgesetz, dem WAG 2018 oder einer gemäß der Richtlinie 2009/65/EG oder der Richtlinie 2004/39/EG erlassenen Verordnung oder wird voraussichtlich damit kollidieren;
+  - c) es kollidiert mit einer Pflicht der Verwaltungsgesellschaft aus diesem Bundesgesetz, dem WAG 2018 oder einer gemäß der Richtlinie 2009/65/EG oder der Richtlinie 2014/65/EU erlassenen Verordnung oder wird voraussichtlich damit kollidieren;
 - 2. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags einer anderen Person ein Geschäft mit Finanzinstrumenten zu empfehlen, das – würde es sich um ein persönliches Geschäft (Art. 28 der delegierten Verordnung (EU) 2017/565) der relevanten Person handeln – unter Z 1 oder unter Art. 37 Abs. 2 Buchstabe a oder b der delegierten Verordnung (EU) 2017/565 fiele oder einen anderweitigen Missbrauch von Informationen über laufende Aufträge darstellen würde, oder diese Person zu einem solchen Geschäft zu veranlassen;
 - 3. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags und unbeschadet des § 153 Abs. 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, Informationen oder Meinungen an eine andere Person weiterzugeben, wenn der relevanten Person klar ist oder nach vernünftigem Ermessen klar sein sollte, dass diese Weitergabe die andere Person dazu veranlassen wird oder veranlassen dürfte,
   - a) ein Geschäft mit Finanzinstrumenten einzugehen, das – würde es sich um ein persönliches Geschäft (Art. 28 der delegierten Verordnung (EU) 2017/565) der relevanten Person handeln – unter Z 1 oder unter Art. 37 Abs. 2 Buchstabe a oder b der delegierten Verordnung (EU) 2017/565 fiele oder einen anderweitigen Missbrauch von Informationen über laufende Aufträge darstellen würde;
@@ -615,7 +615,7 @@ Verwaltet die Verwaltungsgesellschaft bereits OGAW der gleichen Art in Österrei
 (9) Die Verwaltungsgesellschaft hat der FMA alle künftigen sachlichen Änderungen an den Unterlagen nach Abs. 6 mitzuteilen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40173455","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40239674","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Österreichische Verwaltungsgesellschaften in Mitgliedstaaten**
 § 37. (1) Jede Verwaltungsgesellschaft gemäß § 5 Abs. 1, die eine Zweigstelle im Hoheitsgebiet eines anderen Mitgliedstaats errichten möchte, hat dies zuvor der FMA schriftlich anzuzeigen und dabei folgende Angaben zu übermitteln:
@@ -633,6 +633,7 @@ Verwaltet die Verwaltungsgesellschaft bereits OGAW der gleichen Art in Österrei
 (7) Der bloße Vertrieb von Anteilen des von der Verwaltungsgesellschaft verwalteten OGAW in einem anderen Mitgliedstaat, der nicht der Herkunftmitgliedstaat des OGAW ist, ohne eine Zweigstelle zu errichten und ohne weitere Tätigkeiten oder Dienste anzubieten, bedarf keiner Anzeige gemäß Abs. 1 oder 5; es findet lediglich das Verfahren gemäß § 139 Anwendung.
 (8) Sofern die Verwaltungsgesellschaft die Verwaltung eines in einem anderen Mitgliedstaat bewilligten OGAW beabsichtigt, hat sie die Unterlagen gemäß § 36 Abs. 6 direkt bei der zuständigen Behörde des Herkunftmitgliedstaates des OGAW vorzulegen. Erhält die FMA in diesem Zusammenhang ein Auskunftsersuchen der zuständigen Behörde des Herkunftmitgliedstaates des OGAW im Sinne von § 36 Abs. 7, so hat die FMA ihre Stellungnahme binnen zehn Arbeitstagen nach Erhalt des ursprünglichen Auskunftsersuchens abzugeben.
 (9) Die Verwaltungsgesellschaft hat der FMA und den zuständigen Behörden des Aufnahmemitgliedstaates jede Änderung der nach Abs. 1 übermittelten Angaben mindestens einen Monat vor deren Vornahme und jede Änderung der gemäß Abs. 5 übermittelten Angaben vor deren Vornahme schriftlich mitzuteilen, damit die FMA und die zuständigen Behörden des Aufnahmemitgliedstaates der Verwaltungsgesellschaft eine Entscheidung zu jeder Änderung betreffend Angaben gemäß Abs. 1 treffen können. Änderungen der gemäß Abs. 2 übermittelten Angaben sowie Änderungen des Umfangs der Zulassung der Verwaltungsgesellschaft sowie Einzelheiten in Bezug auf Beschränkungen der Arten von OGAW, für deren Verwaltung die Verwaltungsgesellschaft eine Zulassung erhalten hat, hat die FMA der zuständigen Behörde des Aufnahmemitgliedstaates, falls erforderlich unter Aktualisierung der in der Bescheinigung gemäß Abs. 2 enthaltenen Informationen, mitzuteilen.
+(10) Werden durch die beabsichtigte Änderung der Angaben gemäß Abs. 1 Bestimmungen dieses Bundesgesetzes oder der Richtlinie 2009/65/EG verletzt, so hat die FMA binnen 15 Arbeitstagen nach Eingang der vollständigen Mitteilung gemäß Abs. 9 der Verwaltungsgesellschaft mitzuteilen, dass die beabsichtigte Änderung nicht durchgeführt werden darf. Die FMA hat die zuständigen Behörden des Aufnahmemitgliedstaates der Verwaltungsgesellschaft entsprechend zu informieren. Führt die Verwaltungsgesellschaft die Änderung der Angaben gemäß Abs. 1 trotzdem durch, so hat die FMA den zuständigen Behörden des Aufnahmemitgliedstaates der Verwaltungsgesellschaft sämtliche gemäß § 148 Abs. 5 getroffenen Maßnahmen zur Kenntnis zu bringen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40130787","since":"2011-09-01"} -->
@@ -948,13 +949,18 @@ Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten und keine Nacht
 (3) Überträgt die Depotbank nicht binnen sechs Monaten nach Beendigung der Verwaltung durch die Verwaltungsgesellschaft die Verwaltung an eine andere Verwaltungsgesellschaft, so hat sie den OGAW abzuwickeln. § 63 Abs. 1 bis 3 ist sinngemäß anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40216219","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 63","id":"NOR40239675","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Abwicklung eines OGAW**
 § 63. (1) Endet gemäß § 60 Abs. 1 oder 2 das Recht der Verwaltungsgesellschaft, einen OGAW zu verwalten, so hat die Verwaltungsgesellschaft den OGAW abzuwickeln. Der Beginn der Abwicklung ist gemäß § 136 Abs. 4 zu veröffentlichen und der Meldestelle (§ 23 KMG 2019) anzuzeigen. Vom Tage dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
 (2) Wertpapiere sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des OGAW sowie der nach den Fondsbestimmungen zulässigen Zahlungen an die Verwaltungsgesellschaft und die Depotbank vorzunehmen. Auf Verlangen eines Anteilinhabers ist die Auskehrung von illiquide gewordenen Vermögenswerten zulässig, wenn alle übrigen Anteilinhaber dieser anteiligen Auskehrung ausdrücklich zustimmen.
 (3) Unter Berücksichtigung von Abs. 2 können auch Vorauszahlungen auf die Ausschüttung der bereits in Geld umgesetzten Wertpapiere vorgenommen werden.
 (4) Abs. 1 ist nicht anzuwenden, wenn ein auf bestimmte Laufzeit errichteter OGAW (§ 53 Abs. 3 Z 11) ausläuft; sofern sich ein OGAW durch vollständige Rückgabe aller Anteile (ohne Kündigung) auflöst, ist dies von der Verwaltungsgesellschaft der FMA unverzüglich gemäß § 151 mitzuteilen.
+(5) Wird ein OGAW abgewickelt, so hat die Verwaltungsgesellschaft abweichend von § 49 Abs. 1 einen Abwicklungsbericht zu erstellen. Der Abwicklungsbericht
+- 1. hat den Anforderungen an den Rechenschaftsbericht gemäß § 49 Abs. 2 zu entsprechen,
+- 2. hat zusätzlich die im Zusammenhang mit der Abwicklung relevanten Angaben zu enthalten,
+- 3. ist für jedes Rechnungsjahr sowie auf den Tag, an dem die Abwicklung beendet ist, zu erstellen und
+- 4. ist von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen, § 49 Abs. 5 ist anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40153827","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
@@ -1760,15 +1766,15 @@ zu verlangen. Dieses Recht wird ab dem Zeitpunkt wirksam, zu dem die Anteilinhab
 (5) Die Bestimmungen über die Kontrolle von Unternehmenszusammenschlüssen nach dem Kartellgesetz 2005 – KartG 2005 (BGBl. I Nr. 61/2005) sowie gemäß der Verordnung (EG) Nr. 139/2004 über die Kontrolle von Unternehmenszusammenschlüssen („EG-Fusionskontrollverordnung“) bleiben unberührt.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40204823","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 127","id":"NOR40239676","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Erleichterungen für Fondszusammenlegungen ohne grenzübergreifenden Bezug**
 § 127. (1) Die Verschmelzung (Zusammenlegung) von in Österreich bewilligten OGAW, die nicht gemäß § 139 in einem anderen Mitgliedstaat zum Vertrieb notifiziert sind, richtet sich nach den §§ 114 Abs. 3, 119 sowie 122 bis 126. Die §§ 120 und 125 sowie § 3 Abs. 2 Z 15 lit. c sind nicht anzuwenden. Die FMA darf die Bewilligung nur erteilen, wenn die Interessen aller Anleger hinreichend gewahrt sind.
-(2) Die Verwaltungsgesellschaft des übernehmenden bzw. neu zu bildenden OGAW kann das aus der Vereinigung entstandene Fondsvermögen ab dem Zusammenlegungsstichtag als OGAW aufgrund dieses Bundesgesetzes verwalten, sofern der Zusammenlegungsstichtag unter Einhaltung einer mindestens dreimonatigen Ankündigungsfrist veröffentlicht wird. In der Veröffentlichung sind die von der Zusammenlegung betroffenen OGAW, der Bewilligungsbescheid der FMA, Angaben über den Anteilumtausch, Angaben über die den zusammengelegten oder den neu gebildeten OGAW verwaltende Verwaltungsgesellschaft, ein allfälliger Depotbankwechsel (§ 61) und die ab dem Zusammenlegungsstichtag geltenden Fondsbestimmungen (§ 53) anzuführen. Bruchteilsanteile können bar abgegolten werden. Die Zusammenlegung eines OGAW mit einem AIF ist nicht zulässig.
+(2) Die Verwaltungsgesellschaft des übernehmenden bzw. neu zu bildenden OGAW kann das aus der Vereinigung entstandene Fondsvermögen ab dem Zusammenlegungsstichtag als OGAW aufgrund dieses Bundesgesetzes verwalten, sofern der Zusammenlegungsstichtag unter Einhaltung einer mindestens dreimonatigen Ankündigungsfrist veröffentlicht wird. Die Veröffentlichung kann unterbleiben, wenn die Verschmelzung sämtlichen Anteilinhabern gemäß § 133 nachweislich mitgeteilt wird. In diesem Fall gelten die Interessen der Anteilinhaber als ausreichend gewahrt und tritt die Verschmelzung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber, in Kraft. In der Veröffentlichung sind die von der Zusammenlegung betroffenen OGAW, der Bewilligungsbescheid der FMA, Angaben über den Anteilumtausch, Angaben über die den zusammengelegten oder den neu gebildeten OGAW verwaltende Verwaltungsgesellschaft, ein allfälliger Depotbankwechsel (§ 61) und die ab dem Zusammenlegungsstichtag geltenden Fondsbestimmungen (§ 53) anzuführen. Bruchteilsanteile können bar abgegolten werden. Die Zusammenlegung eines OGAW mit einem AIF ist nicht zulässig.
 (3) Die Verwaltungsgesellschaft kann die Verwaltung eines OGAW mit Bewilligung der FMA ohne Kündigung nach § 60 Abs. 1 durch Übertragung der zum Fondsvermögen gehörenden Vermögenswerte in einen anderen, von der gleichen oder einer anderen Verwaltungsgesellschaft verwalteten OGAW oder durch Zusammenlegung im Wege der Neubildung beenden. Die Bestimmungen des Abs. 1 sind anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40130877","since":"2011-07-01"} -->
+<!-- {"label":"§ 128","id":"NOR40239677","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **4. Hauptstück**
 **Information der Anleger, Werbung und Vertrieb**
@@ -1789,6 +1795,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 - 2. eine erhöhte Volatilität, falls das Nettovermögen eines OGAW aufgrund der Zusammensetzung seines Portfolios oder der verwendeten Portfoliomanagementtechniken eine erhöhte Volatilität aufweist;
 - 3. die Bewilligung der Fondsbestimmungen durch die FMA im Falle eines OGAW im Sinne des § 76.
 (6) Ein OGAW im Sinne des § 76 hat weiters die Mitgliedstaaten, Gebietskörperschaften oder internationalen Einrichtungen öffentlich-rechtlichen Charakters, in deren Wertpapieren der OGAW mehr als 35 vH seines Sondervermögens anzulegen beabsichtigt oder angelegt hat, anzugeben.
+(7) Abs. 1 und 2 ist von natürlichen und juristischen Personen, die in den Anwendungsbereich gemäß Art. 2 der Verordnung (EU) 2019/1156 fallen, nicht anzuwenden.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40216223","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -1889,19 +1896,21 @@ Diese wesentlichen Elemente muss der Anleger verstehen können, ohne dass hierf�
 (4) Hinsichtlich der genauen Ausgestaltung des KID im Sinne der Abs. 1 bis 3 ist die Verordnung (EU) Nr. 583/2010 maßgeblich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40173470","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 136","id":"NOR40239678","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **4. Abschnitt**
 **Veröffentlichungen und Informationsmodalitäten**
 **Veröffentlichungen**
 § 136. (1) Die Verwaltungsgesellschaft hat für jeden der von ihr verwalteten OGAW folgende Unterlagen zu veröffentlichen:
 - 1. einen Prospekt,
-- 2. einen Rechenschaftsbericht je Rechnungsjahr und
-- 3. einen Halbjahresbericht, der sich auf die ersten sechs Monate des Rechnungsjahres erstreckt.
-(2) Der Rechenschaftsbericht und der Halbjahresbericht sind innerhalb folgender Fristen, gerechnet ab dem Ende des jeweiligen Berichtszeitraums zu veröffentlichen:
-- 1. für den Rechenschaftsbericht vier Monate und
-- 2. für den Halbjahresbericht zwei Monate.
-Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an den in der wesentlichen Anlegerinformation und im Prospekt genannten Stellen oder in anderer, von der FMA durch Verordnung genehmigter Form zugänglich sein.
+- 2. einen Rechenschaftsbericht je Rechnungsjahr,
+- 3. einen Halbjahresbericht, der sich auf die ersten sechs Monate des Rechnungsjahres erstreckt und
+- 4. im Falle der Abwicklung des OGAW den Abwicklungsbericht je Rechnungsjahr und zum Stichtag der Abwicklung.
+(2) Der Rechenschaftsbericht und der Halbjahresbericht sowie der Abwicklungsbericht sind innerhalb folgender Fristen, gerechnet ab dem Ende des jeweiligen Berichtszeitraums zu veröffentlichen:
+- 1. für den Rechenschaftsbericht vier Monate,
+- 2. für den Halbjahresbericht zwei Monate und
+- 3. für den Abwicklungsbericht vier Monate.
+Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an den in der wesentlichen Anlegerinformation und im Prospekt genannten Stellen oder in anderer, von der FMA durch Verordnung genehmigter Form zugänglich sein. Die Abwicklungsberichte müssen der Öffentlichkeit in gleicher Art und Weise wie die Rechenschaftsberichte zugänglich sein.
 (3) Weiters hat der OGAW den Ausgabe-, Verkaufs-, Rücknahme- oder Auszahlungspreis seiner Anteile jedes Mal dann in geeigneter Weise, wenn eine Ausgabe, ein Verkauf, eine Rücknahme oder Auszahlung seiner Anteile stattfindet, zu veröffentlichen, mindestens aber zweimal im Monat. Die FMA kann einem OGAW jedoch gestatten, diese Veröffentlichung nur einmal monatlich vorzunehmen, sofern sich dies nicht nachteilig auf die Interessen der Anteilinhaber auswirkt.
 (4) Durch dieses Bundesgesetz angeordnete Veröffentlichungen können erfolgen:
 - 1. im Amtsblatt zur Wiener Zeitung oder sonst in wenigstens einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder
@@ -1911,19 +1920,19 @@ Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an 
 (5) Im Fall von Veröffentlichungen in elektronischer Form gemäß Abs. 4 Z 3 und 4 mit Ausnahme der nach Abs. 3 zu veröffentlichenden Angaben (Ausgabe- und Rücknahmepreis) muss dem Anleger von der Verwaltungsgesellschaft, vom Anbieter, von der die Zulassung zum Handel beantragenden Person oder von den Finanzintermediären, die die Anteile platzieren oder verkaufen, auf Verlangen eine Papierversion kostenlos zur Verfügung gestellt werden. Im Fall einer Veröffentlichung in Papierform gemäß Abs. 4 Z 2 hat die Verwaltungsgesellschaft auf Verlangen des Anlegers eine elektronische Version gemäß § 133 zu übermitteln.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40216225","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 137","id":"NOR40239679","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Information an die FMA**
 § 137. (1) Ein in Österreich bewilligter OGAW hat der FMA
 - 1. das KID und alle Änderungen desselben,
 - 2. den Prospekt des OGAW und dessen Änderungen und
-- 3. die Rechenschaftsberichte und Halbjahresberichte sowie den Prüfbericht des OGAW
+- 3. die Rechenschaftsberichte, Halbjahresberichte und im Falle der Abwicklung die Abwicklungsberichte sowie den Prüfbericht des OGAW
 zu übermitteln. Die in Z 1 und 2 genannten Unterlagen sind der FMA im Wege der Meldestelle (§ 23 KMG 2019) gemäß § 129 Abs. 2 zu übermitteln. Auf Ersuchen der zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft hat der OGAW die Unterlagen gemäß Z 1 bis 3 auch diesen Behörden zu Verfügung zu stellen.
 (2) Zusätzlich zu den in Abs. 1 genannten Unterlagen hat der in Österreich bewilligte Feeder-OGAW der FMA den Prospekt, das in § 134 genannte KID einschließlich jeder einschlägigen Änderung sowie die Rechenschaftsberichte und Halbjahresberichte des Master-OGAW innerhalb der Fristen des Abs. 3 in deutscher oder englischer Sprache oder sonst entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übermitteln.
-(3) Der geprüfte Rechenschaftsbericht und der Prüfbericht über den Rechenschaftsbericht sind von der Verwaltungsgesellschaft längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres des OGAW der FMA vorzulegen. Der Halbjahresbericht ist der FMA innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
+(3) Der geprüfte Rechenschaftsbericht und der Prüfbericht über den Rechenschaftsbericht oder im Falle der Abwicklung der Abwicklungsbericht und der Prüfbericht über den Abwicklungsbericht sind von der Verwaltungsgesellschaft längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres des OGAW der FMA vorzulegen. Der Halbjahresbericht ist der FMA innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40130887","since":"2011-07-01"} -->
+<!-- {"label":"§ 138","id":"NOR40239680","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Zeitpunkt und Art der Bereitstellung von Prospekt, KID und Rechenschaftsberichten für die Anleger**
 § 138. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet und den sie direkt oder über eine andere natürliche oder juristische Person, die in ihrem Namen und unter ihrer vollen und unbedingten Haftung handelt, verkauft, den Anlegern rechtzeitig vor der angebotenen Zeichnung der Anteile des OGAW
@@ -1939,13 +1948,13 @@ kostenlos in Papierform oder auf einem anderen dauerhaften Datenträger (Verordn
 - 1. das Kundeninformationsdokument stets in aktueller Fassung sowie
 - 2. den Prospekt stets in aktueller Fassung
 zur Verfügung zu stellen.
-(4) Die Rechenschaftsberichte und die Halbjahresberichte sind dem Anleger in der im Prospekt und im KID beschriebenen Form zur Verfügung zu stellen.
-(5) Unbeschadet der Pflichten gemäß Abs. 2 bis 4 ist den Anteilinhabern auf Anfrage und kostenlos eine Papierfassung des Kundeninformationsdokuments in aktueller Fassung, des Prospektes, der Rechenschaftsberichte und Halbjahresberichts, und im Falle eines Master-Feeder-OGAW weiters des Prospektes sowie des Rechenschaftsberichtes und Halbjahresberichts des Master-OGAW durch den Feeder-OGAW, zur Verfügung zu stellen.
+(4) Die Rechenschaftsberichte und die Halbjahresberichte sind dem Anleger in der im Prospekt und im KID beschriebenen Form zur Verfügung zu stellen. Im Falle der Abwicklung sind die Abwicklungsberichte dem Anleger in gleicher Art und Weise wie die Rechenschaftsberichte zur Verfügung zu stellen.
+(5) Unbeschadet der Pflichten gemäß Abs. 2 bis 4 ist den Anteilinhabern auf Anfrage und kostenlos eine Papierfassung des Kundeninformationsdokuments in aktueller Fassung, des Prospektes, des Rechenschaftsberichtes und Halbjahresberichts, im Falle der Abwicklung des Abwicklungsberichts und im Falle eines Master-Feeder-OGAW weiters des Prospektes sowie des Rechenschaftsberichtes und Halbjahresberichts, im Falle der Abwicklung des Abwicklungsberichts des Master-OGAW durch den Feeder-OGAW zur Verfügung zu stellen.
 (6) Weiters ist im Falle einer Verschmelzung den Anteilinhabern des übertragenden OGAW eine aktuelle Fassung des Kundeninformationsdokuments des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zur Verfügung zu stellen. Werden aufgrund der vorgeschlagenen Verschmelzung Änderungen am Kundeninformationsdokument für die Anleger des übernehmenden OGAW vorgenommen, so ist das geänderte Kundeninformationsdokument den Anteilinhabern des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zu übermitteln.
 (7) Ein in Österreich bewilligter OGAW hat den Anlegern in Österreich sämtliche Unterlagen und Informationen gemäß diesem Hauptstück jedenfalls in deutscher Sprache zur Verfügung zu stellen. Im Hinblick auf einen in einem anderen Mitgliedstaat bewilligten OGAW gilt § 142.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40130888","since":"2011-07-01"} -->
+<!-- {"label":"§ 139","id":"NOR40239681","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **5. Abschnitt**
 **Vertrieb von OGAW-Anteilen in anderen Mitgliedstaaten als dem Zulassungsstaat des OGAW**
@@ -1960,29 +1969,61 @@ zur Verfügung zu stellen.
   - c) gegebenenfalls des letzten Rechenschaftsberichtes und des anschließenden Halbjahresberichtes
 in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache oder in eine der Amtssprachen des Aufnahmemitgliedstaates des OGAW oder in eine von den zuständigen Behörden des Aufnahmemitgliedstaates akzeptierte Sprache oder in eine in der Finanzwelt gebräuchlichen Sprache und
 - 5. das in § 134 genannte Kundeninformationsdokument in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache oder in eine der Amtssprachen des Aufnahmemitgliedstaates des OGAW oder in eine von den zuständigen Behörden des Aufnahmemitgliedstaates akzeptierte Sprache.
+(1a) Das Anzeigeschreiben gemäß Abs. 1 hat ebenfalls die Angaben zu enthalten, die für die Inrechnungstellung oder die Mitteilung etwaiger geltender behördlicher Gebühren oder Entgelte durch die zuständigen Behörden des Aufnahmemitgliedstaats erforderlich sind, einschließlich der Anschrift, und Angaben zu den Einrichtungen, die für die Ausübung der in Abs. 8 genannten Aufgaben zuständig sind.
 (2) Die FMA hat nach Prüfung der Vollständigkeit der gemäß Abs. 1 übermittelten Angaben und Unterlagen den zuständigen Behörden des Mitgliedstaats, in dem der OGAW seine Anteile vertreiben möchte, spätestens zehn Arbeitstage nach Eingang des Anzeigeschreibens und der vollständigen in Abs. 1 geforderten Unterlagen die vollständigen in Abs. 1 genannten Unterlagen zu übermitteln und eine Bescheinigung gemäß Art. 2 der Verordnung (EU) Nr. 584/2010 beizufügen, dass der OGAW die in der Richtlinie 2009/65/EG festgelegten Bedingungen erfüllt. § 13 Abs. 3 letzter Satz AVG findet dabei keine Anwendung.
 (3) Die FMA hat den OGAW unmittelbar nach dem Versand der Unterlagen darüber zu benachrichtigen. Der OGAW kann seine Anteile ab dem Datum dieser Benachrichtigung im Aufnahmemitgliedstaat auf den Markt bringen.
 (4) Das in Abs. 1 genannte Anzeigeschreiben ist vom Anzeigenden und die in Abs. 2 genannte Bescheinigung ist von der FMA in einer in der internationalen Finanzwelt gebräuchlichen Sprache oder in deutscher Sprache, sofern es sich dabei auch um die Amtssprache des Aufnahmemitgliedstaates handelt, abzufassen.
 (5) Die elektronische Übermittlung und Hinterlegung der in Abs. 1 und 2 genannten Unterlagen ist zulässig und die FMA hat zu diesem Zweck eine e-mail-Adresse gemäß Art. 3 der Verordnung (EU) Nr. 584/2010 bekannt zu geben, an die die Unterlagen und Informationen sowie die Änderungen der Unterlagen und Informationen gemäß Abs. 1, entweder mittels Beschreibung der Änderung oder unter Beifügung einer neuen Fassung in einem allgemein üblichen elektronischen Format, geschickt werden können.
 (6) Die Verwaltungsgesellschaft eines in Österreich bewilligten OGAW hat dafür zu sorgen, dass sämtliche Informationen und Unterlagen gemäß Abs. 1 Z 4 und 5 samt allfälliger Übersetzungen auf einer Internet-Seite, die in dem gemäß Abs. 1 zu übermittelnden Anzeigeschreiben anzugeben ist, für die FMA sowie für die zuständige Behörde des Aufnahmemitgliedstaates elektronisch zugänglich sind, stets auf dem neuesten Stand sind und die zuständige Behörde des Aufnahmemitgliedstaates über jede Änderung an den in Abs. 1 genannten Unterlagen und deren elektronische Verfügbarkeit informiert ist. Jede auf dieser Website zur Verfügung gestellte Unterlage ist dort in einem allgemein üblichen elektronischen Format bereitzustellen.
 (7) Die FMA kann unter Berücksichtigung der Vorgaben von ESMA mittels Verordnung für die Zwecke des Abs. 5 und 6 geeignete elektronische Datenverarbeitungs- und Zentralspeichersysteme vorsehen.
+(8) Der OGAW hat in jedem Mitgliedstaat, in dem er seine Anteile gemäß Abs. 1 zu vertreiben beabsichtigt, Einrichtungen zur Wahrnehmung folgender Aufgaben bereitzustellen:
+- 1. Verarbeitung der Zeichnungs-, Rückkauf- und Rücknahmeaufträge und Leistung weiterer Zahlungen an die Anteilseigner für Anteile des OGAW nach Maßgabe der im OGAW-Prospekt und im Kundeninformationsdokument festgelegten Voraussetzungen;
+- 2. Information der Anleger darüber, wie die unter Z 1 genannten Aufträge erteilt werden können und wie Rückkaufs- und Rücknahmeerlöse ausgezahlt werden;
+- 3. Erleichterung der Handhabung von Informationen und des Zugangs zu Verfahren und Vorkehrungen gemäß § 11 in Bezug auf die Wahrnehmung von Anlegerrechten aus Anlagen in OGAW in dem Mitgliedstaat, in dem der OGAW vertrieben wird;
+- 4. Versorgung der Anleger mit den in Kapitel IX der Richtlinie 2009/65/EG angeführten Angaben und Unterlagen gemäß den Bedingungen nach Art. 94 der Richtlinie 2009/65/EG zur Ansicht und zur Anfertigung von Kopien;
+- 5. Versorgung der Anleger mit relevanten Informationen in Bezug auf die Aufgaben, die die Einrichtungen erfüllen, auf einem dauerhaften Datenträger, und
+- 6. Fungieren als Kontaktstelle für die Kommunikation mit den zuständigen Behörden.
+(9) Der OGAW hat sicherzustellen, dass die Einrichtungen auch zur elektronischen Erfüllung der in Abs. 8 genannten Aufgaben bereitgestellt werden, und zwar:
+- 1. in der Amtssprache oder einer der Amtssprachen des Mitgliedstaats, in dem der OGAW vertrieben wird, oder in einer Sprache, die von den zuständigen Behörden dieses Mitgliedstaats gebilligt wurde;
+- 2. von dem OGAW selbst, von einem Dritten, der den für die wahrzunehmenden Aufgaben geltenden Regelungen und der für die wahrzunehmenden Aufgaben geltenden Aufsicht unterliegt, oder von beiden.
+Für die Zwecke der Z 2 hat – sofern die Aufgaben durch einen Dritten erfüllt werden sollen – die Benennung dieses Dritten in einem schriftlichen Vertrag vereinbart zu werden, in dem festzulegen ist, welche der in Abs. 8 genannten Aufgaben nicht von dem OGAW erfüllt werden sollen und dass der Dritte von dem OGAW alle relevanten Informationen und Unterlagen zu erhalten hat.
+(10) Der OGAW hat der FMA und den zuständigen Behörden des Aufnahmemitgliedstaates jede Änderung der nach Abs. 1 übermittelten Angaben oder einer Änderung der zu vertreibenden Anteilsklassen mindestens einen Monat vor deren Vornahme schriftlich mitzuteilen,
+(11) Werden durch die beabsichtigte Änderung gemäß Abs. 10 Bestimmungen dieses Bundesgesetzes oder der Richtlinie 2009/65/EG verletzt, so hat die FMA binnen 15 Arbeitstagen nach Eingang der vollständigen Mitteilung gemäß Abs. 10 dem OGAW mitzuteilen, dass die beabsichtigte Änderung nicht durchgeführt werden darf. Die FMA hat die zuständigen Behörden des Aufnahmemitgliedstaates des OGAW entsprechend zu informieren. Führt der OGAW die Änderung der Angaben gemäß Abs. 1 trotzdem durch, so hat die FMA den zuständigen Behörden des Aufnahmemitgliedstaates des OGAW sämtliche gemäß § 148 Abs. 5 getroffenen Maßnahmen zur Kenntnis zu bringen.
+
+## § 139a
+<!-- {"label":"§ 139a","id":"NOR40239688","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+
+**Widerruf des Vertriebes von Anteilen eines im Inland bewilligten OGAW in anderen Mitgliedstaaten**
+§ 139a. (1) Der OGAW kann die getroffenen Vorkehrungen für den Vertrieb in Bezug auf Anteile oder Gattungen von Anteilscheinen (§ 46 Abs. 4) in einem Mitgliedstaat, für den eine Anzeige gemäß § 139 Abs. 1 erfolgt ist, widerrufen, sofern alle nachstehend angeführten Voraussetzungen erfüllt sind:
+- 1. Es wird ein Pauschalangebot zum Rückkauf oder zur Rücknahme ohne Gebühren oder Abzüge sämtlicher entsprechender Anteile, die von Anlegern im Aufnahmemitgliedstaat gehalten werden, abgegeben, das für die Dauer von mindestens 30 Arbeitstagen öffentlich zugänglich und individuell direkt oder über Finanzintermediäre an alle Anleger im Aufnahmemitgliedstaat gerichtet ist, deren Identität bekannt ist;
+- 2. die Bekanntmachung der Absicht, die Vorkehrungen für den Vertrieb derartiger Anteile im Aufnahmemitgliedstaat aufzuheben, erfolgt mittels eines allgemein verfügbaren Mediums, einschließlich elektronischer Mittel, das für den Vertrieb von OGAW üblich und für einen typischen OGAW-Anleger geeignet ist;
+- 3. vertragliche Vereinbarungen mit Finanzintermediären oder Vertretern werden mit Wirkung vom Datum des Widerrufs geändert oder beendet, um jedes neue oder weitere unmittelbare oder mittelbare Anbieten oder Platzieren der in der Anzeige gemäß Abs. 3 genannten Anteile zu verhindern.
+Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung dazu, welche Folgen es für die Anleger hat, wenn sie das Angebot zur Rücknahme oder zum Rückkauf ihrer Anteile nicht annehmen.
+(2) Der OGAW hat die in Abs. 1 Z 1 und 2 genannten Informationen in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache oder in eine der Amtssprachen des Aufnahmemitgliedstaates des OGAW oder in eine von den zuständigen Behörden des Aufnahmemitgliedstaates akzeptierte Sprache bereitzustellen. Ab dem in Abs. 1 Z 3 genannten Datum hat der OGAW im Aufnahmemitgliedstaat jedes neue oder weitere unmittelbare oder mittelbare Anbieten oder Platzieren seiner widerrufenen Anteile zu unterlassen.
+(3) Der OGAW hat der FMA den beabsichtigten Widerruf des Vertriebes mit den in Abs. 1 genannten Informationen unverzüglich anzuzeigen.
+(4) Die FMA hat nach Prüfung der Vollständigkeit der gemäß Abs. 3 übermittelten Angaben und Unterlagen den zuständigen Behörden des Aufnahmemitgliedstaates und der ESMA spätestens 15 Arbeitstage nach Eingang des vollständigen Anzeigeschreibens die Anzeige gemäß Abs. 3 zu übermitteln und den OGAW von der Weiterleitung zu benachrichtigen. § 13 Abs. 3 letzter Satz AVG findet dabei keine Anwendung.
+(5) Der OGAW hat den Anlegern, die ihre Investitionen in den OGAW beibehalten, sowie der FMA die Informationen gemäß § 142 Abs. 1 bereitzuhalten. Soferne diese Informationen in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache oder in eine der Amtssprachen des Aufnahmemitgliedstaates des OGAW oder in eine von den zuständigen Behörden des Aufnahmemitgliedstaates akzeptierte Sprache zur Verfügung stehen, kann der OGAW alle elektronischen oder sonstigen Mittel für die Fernkommunikation nutzen, jedoch gegenüber der FMA nur solche, die sie als Weg der Fernkommunikation eröffnet hat.
+(6) Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates Angaben zu jedweder Änderung an den Unterlagen gemäß § 139 Abs. 1 zu übermitteln.
+(7) Die FMA hat im Rahmen der Vollziehung der Abs. 1 bis 6 Aufgaben und Befugnisse gemäß §§ 11 Abs. 4, 38 Abs. 1 und 6, 143 Abs. 1 Z 1 und 2, 157 Abs. 7, 158 Abs. 3 und 162 Abs. 1 und 2, einschließlich der Möglichkeit, die Vorlage von Angaben zu verlangen, die erforderlich sind, um die Einhaltung der für diese OGAW maßgebenden Bestimmungen, für die die FMA verantwortlich ist, zu beaufsichtigen und Maßnahmen im Falle einer Verletzung einer dieser Bestimmungen zu setzen. Unbeschadet sonstiger Überwachungstätigkeiten und Aufsichtsbefugnisse gemäß §§ 11 Abs. 4, 38 Abs. 1, 143 Abs. 1 Z 1 und 2 und Abs. 2 hat die FMA ab dem Datum der Übermittlung gemäß Abs. 6 davon abzusehen, dem betroffenen OGAW vorzuschreiben, dass dieser die Einhaltung der in Art. 5 der Verordnung (EU) 2019/1156 genannten nationalen Rechts- und Verwaltungsvorschriften, die die Vertriebsanforderungen regeln, nachweisen muss.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40173471","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 140","id":"NOR40239682","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Vertrieb von Anteilen von in einem anderen Mitgliedstaat bewilligten OGAW im Inland**
-§ 140. (1) Die Anteile eines von einem anderen Mitgliedstaat bewilligten OGAW dürfen in Österreich vertrieben werden, sobald der FMA die vollständigen Unterlagen und Informationen gemäß § 139 Abs. 1 und die Bescheinigung gemäß § 139 Abs. 2 von der zuständigen Behörde des Herkunftmitgliedstaates des OGAW übermittelt wurden.
+§ 140. (1) Die Anteile eines von einem anderen Mitgliedstaat bewilligten OGAW dürfen in Österreich vertrieben werden, sobald der FMA die vollständigen Unterlagen und Informationen gemäß § 139 Abs. 1 und 1a und die Bescheinigung gemäß § 139 Abs. 2 von der zuständigen Behörde des Herkunftmitgliedstaates des OGAW übermittelt wurden.
 (2) Die OGAW können für die Ausübung ihrer Tätigkeit denselben Verweis auf ihre Rechtsform, beispielsweise „Investmentgesellschaft“ oder „Investmentfonds“, wie in ihrem Herkunftmitgliedstaat verwenden (§ 130).
 (3) Für die Bearbeitung der Anzeige gemäß Abs. 1 ist an die FMA eine Gebühr von 1 100 Euro zu entrichten. Diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 220 Euro. Für die Überwachung der Einhaltung der nach diesem Abschnitt bestehenden Pflichten ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres für jeden zum Stichtag 1. Jänner dieses Jahres zugelassenen Fonds eine jährliche Gebühr von 600 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 200 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 162 Abs. 3.
+(4) Der in einem anderen Mitgliedstaat bewilligte OGAW hat sämtliche Informationen und Unterlagen gemäß § 139 Abs. 1 Z 4 und 5 samt allfälliger Übersetzungen auf einer Internet-Seite für die FMA elektronisch zugänglich zu machen, stets auf dem neuesten Stand zu halten und die FMA über jede Änderung in diesen Unterlagen und deren elektronische Verfügbarkeit zu informieren.
+(5) Der OGAW hat der FMA und den zuständigen Behörden des Herkunftmitgliedstaates jede Änderung der nach § 139 Abs. 1 übermittelten Angaben oder einer Änderung der zu vertreibenden Anteilsklassen mindestens einen Monat vor deren Vornahme schriftlich mitzuteilen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40173472","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 141","id":"NOR40239683","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
-**Vorkehrungen zum Schutz der Anteilinhaber des in einem anderen Mitgliedstaat bewilligten OGAW**
-§ 141. (1) Die in einem anderen Mitgliedstaat bewilligten OGAW haben unter Einhaltung der §§ 55 bis 57 sowie der §§ 128, 132, 133, 136 und 138 die Maßnahmen zu treffen, die erforderlich sind, um sicherzustellen, dass die Anteilinhaber in Österreich in den Genuss der Zahlungen, des Rückkaufs und der Rücknahme der Anteile kommen und die vom OGAW zu liefernden Informationen erhalten. Hierzu hat der OGAW mindestens ein Kreditinstitut, das die Voraussetzungen des § 41 Abs. 1 erster Satz erfüllt, zu benennen.
-(2) Der in einem anderen Mitgliedstaat bewilligte OGAW hat sämtliche Informationen und Unterlagen gemäß § 139 Abs. 1 Z 4 und 5 samt allfälliger Übersetzungen auf einer Internet-Seite für die FMA elektronisch zugänglich zu machen, stets auf dem neuesten Stand zu halten und die FMA über jede Änderung in diesen Unterlagen und deren elektronische Verfügbarkeit zu informieren.
-(3) Im Falle einer Änderung der Informationen über die im Anzeigeschreiben gemäß § 139 Abs. 1 Z 1 mitgeteilten Modalitäten der Vermarktung oder einer Änderung der vertriebenen Anteilsgattungen hat der gemäß § 140 in einem anderen Mitgliedstaat gebilligte OGAW der FMA vor Umsetzung der Änderung diese schriftlich mitzuteilen.
-(4) Der in einem anderen Mitgliedstaat bewilligte OGAW hat die Absicht, den öffentlichen Vertrieb von Anteilen einzustellen, der FMA anzuzeigen und unter Hinweis auf die Rechtsfolgen zu veröffentlichen. Die Verpflichtungen aus dem öffentlichen Vertrieb, die sich aus diesem Bundesgesetz ergeben, enden frühestens drei Monate nach der erfolgten Vertriebseinstellung. Die FMA kann im Interesse der Anteilinhaber eine Verlängerung dieses Zeitraums sowie eine diesbezügliche Veröffentlichung anordnen. § 142 findet weiter Anwendung.
+**Widerruf des Vertriebes von Anteilen von in einem anderen Mitgliedstaat bewilligten OGAW im Inland**
+§ 141. (1) Der Vertrieb von Anteilen eines von einem anderen Mitgliedstaat bewilligten OGAW darf in Österreich widerrufen werden, sobald der FMA die vollständigen Unterlagen und Informationen gemäß § 139a Abs. 1 von der zuständigen Behörde des Herkunftmitgliedstaates des OGAW übermittelt wurden.
+(2) Der OGAW hat den Anlegern, die ihre Investitionen in den OGAW beibehalten, die Informationen gemäß § 142 Abs. 1 bereitzuhalten.
+(3) Die FMA hat im Rahmen der Vollziehung der Abs. 1 und 2 Aufgaben und Befugnisse gemäß §§ 11 Abs. 4, 38 Abs. 1 und 6, 143 Abs. 1 Z 1 und 2, 157 Abs. 7, 158 Abs. 3 und 162 Abs. 1 und 2, einschließlich der Möglichkeit, die Vorlage von Angaben zu verlangen, die erforderlich sind, um die Einhaltung der für diese OGAW maßgebenden Bestimmungen, für die die FMA verantwortlich ist, zu beaufsichtigen und Maßnahmen im Falle einer Verletzung einer dieser Bestimmungen zu setzen.
+(4) Für die Bearbeitung der Anzeige gemäß Abs. 1 ist an die FMA eine Gebühr von 750 Euro zu entrichten. Diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten bis zum zehnten Teilfonds für jeden weiteren Teilfonds um 150 Euro und ab dem elften bis zum 15. Teilfonds für jeden weiteren Teilfonds um 100 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 162 Abs. 3.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40216226","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -2163,7 +2204,7 @@ Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekan
 (2) Die Kommunikation zwischen der FMA und den zuständigen Behörden in anderen Mitgliedstaaten im Zusammenhang mit dem Vertrieb von OGAW-Anteilen gemäß den §§ 139 bis 142 richtet sich nach Art. 3 bis 5 der Verordnung (EU) Nr. 584/2010.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40171488","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 154","id":"NOR40239684","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Berichtspflicht von Abschlussprüfern**
 § 154. (1) Stellt ein Abschlussprüfer, der den Jahresabschluss einer Verwaltungsgesellschaft (§ 5 Abs. 1) oder den Rechenschaftsbericht eines OGAW (§ 49) prüft oder bei dieser oder diesem eine sonstige gesetzlich vorgeschriebene Tätigkeit ausübt, Tatsachen fest, die eine Berichtspflicht gemäß § 273 Abs. 2 und 3 UGB begründen, so hat er unverzüglich, spätestens gleichzeitig, den gemäß § 273 Abs. 3 UGB zu erstattenden Bericht auch der FMA und der Oesterreichischen Nationalbank zu übermitteln.
@@ -2174,28 +2215,18 @@ Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekan
 - 4. wesentliche Bilanzposten oder außerbilanzielle Positionen der Verwaltungsgesellschaft als nicht werthaltig festgestellt werden; oder
 - 5. begründete Zweifel an der Richtigkeit der Unterlagen oder an der Vollständigkeitserklärung der Geschäftsleiter vorliegen; oder
 - 6. zu einer Ablehnung des Bestätigungsvermerks oder der Äußerung von Vorbehalten führen.
-Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränderungen der Risikolage oder der wirtschaftlichen Situation oder nur geringfügige Verletzungen von Vorschriften fest, und sind die Mängel und Verletzungen von Vorschriften kurzfristig behebbar, so muss der Abschlussprüfer der FMA und der Oesterreichischen Nationalbank erst dann berichten, wenn die Verwaltungsgesellschaft nicht binnen einer angemessenen Frist, längstens jedoch binnen drei Monaten, die festgestellten Mängel behoben und dies dem Abschlussprüfer nachgewiesen hat. Zu berichten ist auch dann, wenn die Geschäftsleiter eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen. In Fällen, in denen eine Wirtschaftsprüfungsgesellschaft als Abschlussprüfer bestellt wird, trifft die Berichtspflicht auch die nach § 88 Abs. 7 Wirtschaftstreuhandberufsgesetz – WTBG (BGBl. I Nr. 58/1999) namhaft gemachten natürlichen Personen.
+Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränderungen der Risikolage oder der wirtschaftlichen Situation oder nur geringfügige Verletzungen von Vorschriften fest, und sind die Mängel und Verletzungen von Vorschriften kurzfristig behebbar, so muss der Abschlussprüfer der FMA und der Oesterreichischen Nationalbank erst dann berichten, wenn die Verwaltungsgesellschaft nicht binnen einer angemessenen Frist, längstens jedoch binnen drei Monaten, die festgestellten Mängel behoben und dies dem Abschlussprüfer nachgewiesen hat. Zu berichten ist auch dann, wenn die Geschäftsleiter eine vom Abschlussprüfer geforderte Auskunft innerhalb einer angemessenen Frist nicht ordnungsgemäß erteilen. In Fällen, in denen eine Wirtschaftsprüfungsgesellschaft als Abschlussprüfer bestellt wird, trifft die Berichtspflicht auch die nach § 77 Abs. 9 des Wirtschaftstreuhandberufsgesetzes 2017 – WTBG 2017, BGBl. I Nr. 137/2017, namhaft gemachten natürlichen Personen.
 (3) Der Abschlussprüfer ist auch zur Meldung derartiger Sachverhalte verpflichtet, von denen er in Ausübung einer der vorgenannten Tätigkeiten in einem Unternehmen Kenntnis erlangt, das ein verbundenes Unternehmen (§ 189a Z 8 UGB) zu der in § 5 Abs. 1 genannten Verwaltungsgesellschaft ist, für das er diese Tätigkeit ausübt.
 (4) Der Abschlussprüfer ist bei der Wahrnehmung seiner Aufgaben auch außerhalb von Prüfungsaufträgen des Aufsichtsorgans zur Verständigung des Aufsichtsratsvorsitzenden verpflichtet, wenn eine Berichterstattung an die Geschäftsleiter wegen der Art und Umstände der festgestellten Ordnungswidrigkeiten den Zweck der Beseitigung der Mängel nicht erreichen würde und diese schwerwiegend sind.
 (5) Erstattet der Abschlussprüfer in gutem Glauben einen Bericht nach Abs. 1 bis 4, so gilt dies nicht als Verletzung einer vertraglich oder gesetzlich geregelten Einschränkung der Offenlegungspflicht und zieht für ihn keine Haftung nach sich.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40130904","since":"2011-09-01"} -->
+<!-- {"label":"§ 155","id":"NOR40239685","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Informationen der FMA über relevante Rechtsvorschriften**
 § 155. (1) Die FMA hat auf ihrer Internet-Seite über sämtliche Gesetze und Verordnungen sowie die Mindeststandards und Rundschreiben der FMA, die sich auf die Gründung und die Geschäftstätigkeit eines OGAW beziehen, zu informieren.
-(2) Weiters hat die FMA auf ihrer Internet-Seite über sämtliche Gesetze und Verordnungen, die nicht bereits in Umsetzung oder Vollzug der Verordnungen (EU) Nr. 583/2010 und (EU) Nr. 584/2010 erlassen worden sind und die für die Modalitäten der Vermarktung von Anteilen von in anderen Mitgliedstaaten bewilligten OGAW in Österreich spezifisch relevant sind, zu informieren. Diese Informationen sind in Form einer erläuternden Beschreibung oder einer Kombination aus erläuternder Beschreibung und Verweisen oder Verknüpfungen zu den Quellendokumenten aufzubereiten. Dabei ist insbesondere über Folgendes zu informieren:
-- 1. die Bedeutung des Begriffs „Vermarktung von OGAW-Anteilen“ gemäß dem geltenden Recht;
-- 2. die Anforderungen an Inhalt, Format und Präsentation von Werbung, einschließlich aller obligatorischen Warnungen und Beschränkungen hinsichtlich der Verwendung bestimmter Wörter oder Sätze;
-- 3. unbeschadet der Abschnitte 1 bis 4 des 4. Hauptstückes Einzelheiten aller zusätzlichen Informationen, die den Anlegern bereitgestellt werden müssen;
-- 4. Einzelheiten zu allen Befreiungen von Bestimmungen und Anforderungen an Vermarktungsvereinbarungen, die für bestimmte OGAW, bestimmte Anteilsgattungen oder Teilfonds von OGAW oder bestimmte Anlegerkategorien gelten;
-- 5. Anforderungen an die Berichterstattung oder Übermittlung von Informationen an die FMA und das Verfahren für die Übermittlung aktualisierter Fassungen der erforderlichen Unterlagen;
-- 6. Anforderungen hinsichtlich Gebühren oder anderer Summen, die entweder bei Beginn der Vermarktung oder danach in regelmäßigen Abständen an die FMA oder eine andere Einrichtung des öffentlichen Rechts zu zahlen sind;
-- 7. Anforderungen in Bezug auf die Möglichkeiten, die den Anteilinhabern gemäß § 141 Abs. 1 zur Verfügung stehen müssen;
-- 8. Bedingungen für die Einstellung der Vermarktung von OGAW-Anteilen in Österreich durch einen OGAW, der in einem anderen Mitgliedstaat bewilligt ist;
-- 9. detaillierte Angaben zum Inhalt der Informationen, die in Österreich in Teil B des in Artikel 1 der Verordnung (EG) Nr. 584/2010 genannten Anzeigeschreibens aufgenommen werden müssen;
-- 10. die zu den Zwecken von § 139 Abs. 5 mitgeteilte E-Mail-Adresse.
-(3) Die Informationen gemäß Abs. 1 und 2 sind in deutscher und englischer Sprache vollständig, eindeutig und unmissverständlich bereit zu stellen und stets am neuesten Stand zu halten.
+(Anm.: Abs. 2 aufgehoben durch Art. 3 Z 22, BGBl. I Nr. 198/2021)
+(3) Die Informationen gemäß Abs. 1 sind in deutscher und englischer Sprache vollständig, eindeutig und unmissverständlich bereit zu stellen und stets am neuesten Stand zu halten.
 
 ## § 156
 <!-- {"label":"§ 156","id":"NOR40130905","since":"2011-09-01"} -->
@@ -2524,7 +2555,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40204833","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 190","id":"NOR40239686","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Wer
@@ -2560,7 +2591,8 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
   - e) eine der Anforderungen bezüglich der Bewertung gemäß Art. 29, 30, 31, 32, 33 oder 34 der Verordnung (EU) 2017/1131,
   - f) eine der Anforderungen bezüglich der Meldepflichten gemäß Art. 37 der Verordnung (EU) 2017/1131
 oder gegen die daran anknüpfenden Verpflichtungen gemäß der aufgrund der Verordnung (EU) 2017/1131 erlassenen delegierten Rechtsakte verstößt;
-- 17. die Zulassung von Geldmarktfonds gemäß Art. 4 der Verordnung (EU) 2017/1131 aufgrund falscher Angaben oder durch andere irreguläre Mittel erhalten hat,
+- 17. die Zulassung von Geldmarktfonds gemäß Art. 4 der Verordnung (EU) 2017/1131 aufgrund falscher Angaben oder durch andere irreguläre Mittel erhalten hat;
+- 18. gegen die Anforderungen an Marketing-Anzeigen gemäß Art. 4 der Verordnung (EU) 2019/1156 verstößt;
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2a) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft die Konzessionserteilung nach § 5 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
@@ -2694,35 +2726,57 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40208804","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 196","id":"NOR40239687","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
 (2) Wenn in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, jeweils in der folgenden Fassung anzuwenden:
-- 1. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie 2014/91/EU zur Änderung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Aufgaben der Verwahrstelle, die Vergütungspolitik und Sanktionen, ABl. Nr. L 257 vom 28.08.2014 S. 186, wobei Verweise in Gesetzen oder Verordnungen auf die Richtlinie 85/611/EWG als Verweise auf die Richtlinie 2009/65/EG gelten;
-- 2. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats, ABl. Nr. L 176 vom 27.06.2013, S. 338;
+- 1. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie (EU) 2019/2162, ABl. Nr. L 328 vom 18.12.2019 S. 29, wobei Verweise in Gesetzen oder Verordnungen auf die Richtlinie 85/611/EWG als Verweise auf die Richtlinie 2009/65/EG gelten;
+- 2. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64;
 - 3. Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. Nr. L 176 vom 10.7.2010, S. 42);
-- 4. Richtlinie 2010/44/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. Nr. L 176 vom 10.7.2010, S. 28);
-- 5. Verordnung (EU) Nr. 583/2010 zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf die wesentlichen Informationen für den Anleger und die Bedingungen, die einzuhalten sind, wenn die wesentlichen Informationen für den Anleger oder der Prospekt auf einem anderen dauerhaften Datenträger als Papier oder auf einer Website zur Verfügung gestellt werden (ABl. Nr. L 176 vom 10.7.2010, S. 1);
+- 4. Richtlinie 2010/44/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren, ABl. Nr. L 176 vom 10.07.2010 S. 28, in der Fassung der Berichtigung ABl. Nr. L 179 vom 14.07.2010 S. 16;
+- 5. Verordnung (EU) Nr. 583/2010 zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf die wesentlichen Informationen für den Anleger und die Bedingungen, die einzuhalten sind, wenn die wesentlichen Informationen für den Anleger oder der Prospekt auf einem anderen dauerhaften Datenträger als Papier oder auf einer Website zur Verfügung gestellt werden, ABl. Nr. L 176 vom 10.7.2010 S. 1, in der Fassung der Berichtigung ABl. Nr. L 108 vom 28.04.2011 S. 38;
 - 6. Verordnung (EU) Nr. 584/2010 zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf Form und Inhalt des Standardmodells für das Anzeigeschreiben und die OGAW-Bescheinigung, die Nutzung elektronischer Kommunikationsmittel durch die zuständigen Behörden für die Anzeige und die Verfahren für Überprüfungen vor Ort und Ermittlungen sowie für den Informationsaustausch zwischen den zuständigen Behörden (ABl. Nr. L 176 vom 10.7.2010, S. 16);
-- 7. Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG (ABL Nr. L 145 vom 30.4.2004, S. 1) in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120);
-- 8. Richtlinie 2003/6/EG über Insider-Geschäfte und Marktmanipulation (Marktmissbrauch) (ABl. Nr. L 96 vom 12.4.2003, S. 16) in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120);
-- 9. Verordnung (EU) Nr. 1287/2006 zur Durchführung der Richtlinie 2004/39/EG betreffend Aufzeichnungspflichten für Wertpapierfirmen, die Meldung von Geschäften, die Markttransparenz, die Zulassung von Finanzinstrumenten zum Handel und bestimmte Begriffe im Sinne dieser Richtlinie (ABl. Nr. L 241 vom 2.9.2006, S. 1);
-- 10. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
-- 11. Verordnung (EU) Nr. 1092/2010 vom 24. November 2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken (ABl. Nr. L 331 vom 15.12.2010, S. 1);
+- 7. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Verordnung (EU) 2020/1504, ABl. Nr. L 347 vom 20.10.2020 S. 50;
+(Anm.: Z 8 und 9 aufgehoben durch Art. 3 Z 28, BGBl. I Nr. 198/2021)
+- 10. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Verordnung (EU) 2019/2175, ABl. Nr. L 334 vom 27.12.2019 S. 1;
+- 11. Verordnung (EU) Nr. 1092/2010 vom 24. November 2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S. 1, in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64;
 (Anm.: Z 12 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
-- 13. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
-- 14. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1;
+- 13. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 127 vom 23.05.2018 S. 2;
+(Anm.: Z 14 aufgehoben durch Art. 3 Z 30, BGBl. I Nr. 198/2021)
 (Anm.: Z 15 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
 - 16. Richtlinie 2007/16/EG vom 19. März 2007 zur Durchführung der Richtlinie 85/611/EWG des Rates zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Erläuterung gewisser Definitionen (ABl. Nr. L 79 vom 20.3.2007, S. 11);
-- 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1;
-- 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45;
-- 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1;
-- 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.3.2016 S. 11;
-- 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8;
-- 22. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35.
+- 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, in der Fassung der Verordnung (EU) 2019/2033, ABl. Nr. L 314 vom 05.12.2019 S. 1;
+- 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45, in der Fassung der Richtlinie (EU) 2019/879, ABl. Nr. L 150 vom 07.06.2019 S. 296;
+- 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
+- 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.3.2016 S. 11, in der Fassung der Delegierten Verordnung (EU) 2018/1619, ABl. Nr. L 271 vom 30.10.2018 S. 6;
+- 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Delegierten Verordnung (EU) 2018/990 ABl. Nr. L 177 vom 13.07.2018 S. 1;
+- 22. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35;
+- 23. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 196a
+<!-- {"label":"§ 196a","id":"NOR40239689","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+
+**Umsetzungshinweis**
+§ 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
+- 1. die Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32,
+- 2. die Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft, ABl. Nr. L 176 vom 10.07.2010 S. 42,
+- 3. die Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren, ABl. Nr. L 176 vom 10.07.2010 S. 28 und
+- 4. die Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010 S. 120,
+umgesetzt. Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 135/2013 werden
+- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
+- 2. die Voraussetzungen für das Wirksamwerden der
+  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013 S 1 und
+  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013 S 18,
+geschaffen.
+(3) Mit dem Bundesgesetz BGBl. I Nr. 70/2014 wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
+(4) Mit dem Bundesgesetz BGBl. I Nr. 115/2015 wird die Richtlinie 2014/91/EU zur Änderung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Aufgaben der Verwahrstelle, die Vergütungspolitik und Sanktionen, ABl. Nr. L 257 vom 28.08.2014 S. 186, umgesetzt.
+(5) Das Bundesgesetz BGBl. I Nr. 198/2021 dient
+- 1. der Umsetzung der Richtlinie (EU) 2019/1160 zur Änderung der Richtlinien 2009/65/EG und 2011/61/EU im Hinblick auf den grenzüberschreitenden Vertrieb von Organismen für gemeinsame Anlagen, ABl. Nr. L 188 vom 12.07.2019 S. 106, und
+- 2. dem Wirksamwerden der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40130946","since":"2011-09-01"} -->
@@ -2753,7 +2807,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40216230","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 200","id":"NOR40239891","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
