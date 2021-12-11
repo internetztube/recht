@@ -1834,7 +1834,7 @@ wobei die Stellungnahmen der in Z 1 bis 3 genannten Institutionen schriftlich de
 (3) Die von den Anforderungen des Abs. 1 ausgenommenen Institute sind nicht in die in § 104 Abs. 3 genannte Konsolidierung einzubeziehen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40234692","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 101","id":"NOR40239165","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Berücksichtigung von Verbindlichkeiten bei Abwicklungseinheiten**
 § 101. (1) Verbindlichkeiten dürfen im Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten von Abwicklungseinheiten nur dann enthalten sein, wenn sie die in den Art. 72a, 72b, mit Ausnahme von Abs. 2 lit. d, und 72c der Verordnung (EU) Nr. 575/2013 genannten Voraussetzungen erfüllen.
@@ -1846,9 +1846,10 @@ wobei die Stellungnahmen der in Z 1 bis 3 genannten Institutionen schriftlich de
 (5) Werden Verbindlichkeiten von einem in der Union niedergelassenen Tochterunternehmen, das Teil derselben Abwicklungsgruppe ist wie die Abwicklungseinheit, an einen seiner bestehenden Anteilseigner, der nicht Teil derselben Abwicklungsgruppe ist, begeben, so dürfen diese Verbindlichkeiten im Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten dieser Abwicklungseinheit enthalten sein, wenn sämtliche nachstehenden Voraussetzungen erfüllt sind:
 - 1. Sie werden in Übereinstimmung mit § 105 Abs. 8 Z 1 begeben,
 - 2. die Kontrolle der Abwicklungseinheit über das Tochterunternehmen wird durch die Ausübung der Befugnis zur Herabschreibung oder Umwandlung in Bezug auf diese Verbindlichkeiten gemäß §§ 70, 71 oder 72 nicht beeinträchtigt,
-- 3. sieübersteigen nicht einen Betrag, der sich nach Abzug:
+- 3. sie übersteigen nicht einen Betrag, der sich nach Abzug:
   - a) der Summe der Verbindlichkeiten, die an die Abwicklungseinheit begeben und von dieser erworben werden, entweder direkt oder indirekt über andere Unternehmen derselben Abwicklungsgruppe, und des Betrags der gemäß § 105 Abs. 8 Z 2 begebenen Eigenmittel, von
-  - b) dem Betrag, der gemäß § 105 Abs. 8 Z 1 erforderlich ist, ergibt.
+  - b) dem Betrag, der gemäß § 105 Abs. 8 Z 1 erforderlich ist,
+ergibt.
 (6) Unbeschadet des Mindestbetrags gemäß § 102 Abs. 11 und 12 oder § 103 Abs. 1 Z 1 hat die Abwicklungsbehörde sicherzustellen, dass ein Teil der in § 104 genannten Anforderung in Höhe von 8 vH der gesamten Verbindlichkeiten, einschließlich Eigenmitteln, durch Abwicklungseinheiten, die GSRI sind, oder durch Abwicklungseinheiten, die § 102 Abs. 11 und 12 oder § 102 Abs. 13 und 14 unterliegen, mit Eigenmitteln und mit nachrangigen berücksichtigungsfähigen Instrumenten, oder mit Verbindlichkeiten gemäß Abs. 5 erfüllt wird. Die Abwicklungsbehörde kann zulassen, dass ein Niveau, das unter 8 vH der gesamten Verbindlichkeiten, einschließlich Eigenmitteln, aber über dem Betrag liegt, der sich aus der Anwendung der Formel (1 – X1 / X2) x 8 vH der gesamten Verbindlichkeiten, einschließlich Eigenmitteln, ergibt, durch Abwicklungseinheiten, die GSRI sind, oder durch Abwicklungseinheiten, die § 102 Abs. 11 und 12 oder § 102 Abs. 13 und 14 unterliegen, mit Eigenmitteln und mit nachrangigen berücksichtigungsfähigen Instrumenten, oder mit Verbindlichkeiten gemäß Abs. 9 und 10 erfüllt wird, sofern alle Voraussetzungen nach Art. 72b Abs. 3 der Verordnung (EU) Nr. 575/2013 erfüllt sind, wobei hinsichtlich der gemäß Art. 72b Abs. 3 der Verordnung (EU) Nr. 575/2013 möglichen Reduzierung gilt:
 - 1. X1 = 3,5 vH des gemäß Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013 berechneten Gesamtrisikobetrags und
 - 2. X2 = die Summe aus 18 vH des gemäß Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013 berechneten Gesamtrisikobetrags und dem Betrag der kombinierten Kapitalpufferanforderung.
@@ -3091,7 +3092,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40234705","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 167","id":"NOR40239166","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -3102,6 +3103,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (6) Das Inhaltsverzeichnis zu § 133 (Anm.: richtig: § 131), § 2 Z 49a, § 90 Abs. 1 Z 5 und § 131 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 30. Juni 2018 in Kraft.
 (7) § 97 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt mit 21. Juli 2019 in Kraft.
 (8) § 105c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 1. Jänner 2024 in Kraft.
+(9) § 2 Z 95 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR40234717","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
