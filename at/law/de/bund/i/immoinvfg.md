@@ -174,18 +174,21 @@ zusammen. Als Gewinn gelten auch Ausschüttungen von inländischen Grundstücks-
 (5) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds mit Bewilligung der Finanzmarktaufsichtsbehörde ohne Kündigung nach Abs. 1 auf eine andere Kapitalanlagegesellschaft für Immobilien übertragen. Die Bestimmungen des § 3 Abs. 2 sind sinngemäß anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40043691","since":"2003-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40239629","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
-**Verwaltung durch die Depotbank oder eine andere Kapitalanlagegesellschaft für Immobilien**
-§ 16. (1) Endet das Recht der Kapitalanlagegesellschaft für Immobilien, einen Immobilienfonds zu verwalten, so geht die Verwaltung nach Maßgabe der Fondsbestimmungen auf die Depotbank über.
-(2) Die Depotbank kann im Fall der Kündigung gemäß § 15 Abs. 1 mit Bewilligung der Finanzmarktaufsichtsbehörde die Verwaltung des Immobilienfonds binnen sechs Monaten nach Beendigung der Verwaltung durch die Kapitalanlagegesellschaft für Immobilien einer anderen Kapitalanlagegesellschaft für Immobilien übertragen. Diese Bewilligung ist zu erteilen, wenn die berechtigten Interessen der Anteilinhaber ausreichend gewahrt sind. Die Betrauung der anderen Kapitalanlagegesellschaft für Immobilien ist von dieser zu veröffentlichen. Die Übertragung eines Immobilienspezialfonds auf eine andere Kapitalanlagegesellschaft für Immobilien bedarf keiner Bewilligung der Finanzmarktaufsichtsbehörde.
+**Vorübergehende Verwaltung durch die Depotbank**
+§ 16. (1) Endet gemäß § 15 Abs. 3 das Recht der Kapitalanlagegesellschaft für Immobilien, einen Immobilienfonds zu verwalten, so geht in Bezug auf das Fondsvermögen das Recht auf die Verwaltung auf die Depotbank über.
+(2) Die Depotbank kann mit Bewilligung der FMA die Verwaltung des Immobilienfonds gemäß Abs. 1 binnen sechs Monaten nach Beendigung der Verwaltung durch die Kapitalanlagegesellschaft für Immobilien einer anderen Kapitalanlagegesellschaft für Immobilien übertragen. Diese Bewilligung ist zu erteilen, wenn die berechtigten Interessen der Anteilinhaber ausreichend gewahrt sind. Die Betrauung der anderen Kapitalanlagegesellschaft für Immobilien ist von dieser zu veröffentlichen. Die Übertragung eines Immobilienspezialfonds auf eine andere Kapitalanlagegesellschaft für Immobilien bedarf keiner Bewilligung der FMA.
+(3) Überträgt die Depotbank nicht binnen sechs Monaten nach Beendigung der Verwaltung durch die Kapitalanlagegesellschaft für Immobilien die Verwaltung an eine andere Kapitalanlagegesellschaft für Immobilien, so hat sie den Immobilienfonds abzuwickeln. § 17 Abs. 2 bis 4 ist anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40043692","since":"2003-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40239630","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Abwicklung eines Immobilienfonds**
-§ 17. (1) Überträgt die Depotbank nicht gemäß § 16 Abs. 2 die Verwaltung an eine andere Kapitalanlagegesellschaft für Immobilien, so hat sie den Immobilienfonds abzuwickeln. Der Beginn der Abwicklung ist zu veröffentlichen. Vom Tage dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
+§ 17. (1) Endet gemäß § 15 Abs. 1 oder 2 das Recht der Kapitalanlagegesellschaft für Immobilien, einen Immobilienfonds zu verwalten, so hat die Kapitalanlagegesellschaft für Immobilien den Immobilienfonds abzuwickeln. Der Beginn der Abwicklung ist zu veröffentlichen und der Meldestelle (§ 23 KMG 2019) anzuzeigen. Vom Tag dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
 (2) Die im Immobilienfonds enthaltenen Vermögenswerte sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des Immobilienfonds sowie der nach den Fondsbestimmungen zulässigen Zahlungen an die Kapitalanlagegesellschaft für Immobilien und die Depotbank vorzunehmen.
+(3) Unter Berücksichtigung von Abs. 2 können auch Vorauszahlungen auf die Ausschüttung der bereits in Geld umgesetzten Vermögenswerte vorgenommen werden.
+(4) Sofern sich ein Immobilienfonds durch vollständige Rückgabe aller Anteile (ohne Kündigung) auflöst, ist dies von der Kapitalanlagegesellschaft für Immobilien der FMA unverzüglich mitzuteilen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40043693","since":"2003-09-01"} -->
@@ -376,11 +379,12 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (5) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben die Bestimmungen dieses Bundesgesetzes und die Fondsbestimmungen und die Interessen der Anteilinhaber zu beachten. Die Depotbank haftet gegenüber der Kapitalanlagegesellschaft für Immobilien und den Anteilinhabern für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40216189","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 36","id":"NOR40239631","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Einschränkung der Werbung für Anteilscheine**
 § 36. (1) Die Werbung für Anteilscheine darf nur unter gleichzeitigem Hinweis auf den veröffentlichten Prospekt, auf dessen allfällige Änderungen sowie auf das Veröffentlichungsorgan, das Erscheinungsdatum, das Datum der Mitteilung gemäß § 19 Abs. 1 sowie auf allfällige Abholstellen erfolgen. Weiters ist hinsichtlich Inhalt und Gestaltung von Werbeanzeigen § 4 Abs. 2 bis 4 KMG 2019 anzuwenden.
 (2) Die Werbung für Anteile an Immobilienfonds, in denen auf die vergangene Wertentwicklung des Fonds Bezug genommen wird, hat einen Hinweis zu enthalten, aus welchem hervorgeht, dass die Wertentwicklung der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Entwicklung eines Fonds zulässt.
+(3) Abs. 1 ist von natürlichen und juristischen Personen, die in den Anwendungsbereich gemäß Art. 2 der Verordnung (EU) 2019/1156 fallen, nicht anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40043712","since":"2003-09-01"} -->
@@ -391,11 +395,16 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (3) Die Strafbarkeit nach Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben, sofern sich die Schadensgutmachung auf die gesamte für den Erwerb erforderliche Leistung einschließlich der damit verbundenen Nebenkosten bezieht.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40204800","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40239632","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
-§ 38. (1) Wer entgegen der Bestimmung des § 36 wirbt, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen. Ebenso ist zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft für Immobilien die Hinterlegungsverpflichtung gemäß § 7 Abs. 3, die Anzeigepflichten gemäß § 11 Abs. 1 oder 4 oder § 15 Abs. 2 oder die Vorlagefrist gemäß § 13 Abs. 3 verletzt.
+§ 38. (1) Wer entgegen der Bestimmung des § 36 wirbt, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2) Wer, ohne hiezu berechtigt zu sein, die Bezeichnungen „Immobilien-Kapitalanlagefonds“, „Kapitalanlagefonds für Immobilien“, „Immobilienfonds“, „Immobilieninvestmentfonds“, „Immobilieninvestmentanteilschein“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen oder die Bezeichnung „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen entgegen § 20 führt, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(Anm.: Abs. 3 aufgehoben durch Art. 25 Z 5, BGBl. I Nr. 107/2017)
+(3) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft für Immobilien
+- 1. die Hinterlegungsverpflichtung gemäß § 7 Abs. 3,
+- 2. die Anzeigepflichten gemäß § 11 Abs. 1 oder 4 oder § 15 Abs. 2
+- 3. die Vorlagefrist gemäß § 13 Abs. 3 oder
+- 4. die Anforderungen an Marketing-Anzeigen gemäß Art. 4 der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55,
+verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40043714","since":"2003-09-01"} -->
@@ -463,13 +472,15 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40153755","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 43a","id":"NOR40239635","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Übergangsvorschriften**
-§ 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
+§ 43a. (1) Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
+(2) Auf Immobilienfonds, die zum Stichtag 1. Jänner 2022 von einer Kapitalanlagegesellschaft für Immobilien verwaltet werden, ist § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 ab dem 1. Jänner 2027 anzuwenden. In den Fondsbestimmungen kann ein früheres Inkrafttreten, das jedenfalls nicht vor dem 1. Jänner 2023 liegen darf, unwiderruflich festgelegt werden. Abweichend von § 34 Abs. 3 tritt die diesbezügliche Änderung der Fondsbestimmungen frühestens ein Jahr nach der Veröffentlichung in Kraft.
+(3) Anteilinhaber sind über Änderungen der Fondsbestimmungen im Sinne des Abs. 2 oder des § 11 Abs. 1 unverzüglich gemäß § 19 Abs. 2 bis 4 zu informieren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40216191","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 44","id":"NOR40239634","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -493,6 +504,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (18) § 40 Abs. 1 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 gilt für Geschäftsjahre von den §§ 40 oder 42 ImmoInvFG unterliegenden Gebilden, die nach dem 31. Dezember 2018 beginnen.
 (19) § 34 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
 (20) § 7 Abs. 1 und Abs. 3, § 19 Abs. 1, § 36 Abs. 1 und § 40 Abs. 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
+(21) § 16 samt Überschrift, § 17 Abs. 1, 3 und 4, § 36 Abs. 3, § 38 Abs. 1 und 3 und § 43a in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 tritt mit 1. Jänner 2022 in Kraft. § 1 Abs. 3 und § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit 1. Jänner 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195249","since":"2017-07-27"} -->
