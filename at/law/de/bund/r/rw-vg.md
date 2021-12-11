@@ -13,17 +13,21 @@ language_status: "official"
 # Referenzwerte-Vollzugsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40194856","since":"2018-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40239665","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Zweck dieses Gesetzes**
-§ 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1., in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016, S. 43.
+§ 1. (1) Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1., in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016, S. 43.
+(2) Das Bundesgesetz BGBl. I Nr. 198/2021 dient dem Wirksamwerden
+- 1. der Verordnung (EU) 2019/2089 zur Änderung der Verordnung (EU) 2016/1011 hinsichtlich EU-Referenzwerte für den klimabedingten Wandel, hinsichtlich auf das Übereinkommen von Paris abgestimmter EU-Referenzwerte sowie hinsichtlich nachhaltigkeitsbezogener Offenlegungen für Referenzwerte, ABl. Nr. L 317 vom 09.12.2019 S. 17 und
+- 2. der Verordnung (EU) 2021/168 zur Änderung der Verordnung (EU) 2016/1011 im Hinblick auf die Ausnahme bestimmter Devisenkassakurs-Referenzwerte aus Drittstaaten und die Bestimmung von Ersatz-Referenzwerten für bestimmte eingestellte Referenzwerte und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 49 vom 12.02.2021, S. 6.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40194857","since":"2017-07-18"} -->
+<!-- {"label":"§ 2","id":"NOR40239666","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Zuständige Behörde**
 § 2. (1) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich zuständige Behörde gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den zuständigen Behörden gemäß Art. 40 Abs. 1 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 zu überwachen.
 (2) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) 2016/1011 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) beschlossenen Maßnahmen im Anwendungsbereich der Verordnung (EU) 2016/1011 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
+(3) Die Finanzmarktaufsichtsbehörde (FMA) ist die für Österreich einschlägige Behörde gemäß Art. 23b Abs. 7 der Verordnung (EU) 2016/1011. Sie nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die den betreffenden nationalen Behörden gemäß Art. 23b Abs. 5a und 6 der Verordnung (EU) 2016/1011 zukommenden Aufgaben und Befugnisse wahr.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40194858","since":"2018-01-01"} -->
@@ -42,7 +46,7 @@ language_status: "official"
 - 10. alle erforderlichen Maßnahmen zu ergreifen, damit die Öffentlichkeit ordnungsgemäß über die Bereitstellung eines Referenzwertes informiert wird, unter anderem durch die Richtigstellung vergangener Beiträge zum Referenzwert oder zu den Referenzwert-Werten, einschließlich der Verpflichtung des jeweiligen Administrators oder einer Person, die den Referenzwert veröffentlicht oder verbreitet hat, oder beiden, eine Berichtigung zu veröffentlichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194859","since":"2018-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40239667","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Strafbestimmungen**
 § 4. (1) Wer ohne die nach Art. 34 der Verordnung (EU) 2016/1011 erforderliche Zulassung oder Registrierung als Administrator tätig ist, begeht eine Verwaltungsübertretung und ist von der FMA
@@ -56,6 +60,8 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 4. gegen die Anforderungen in Bezug auf die Methodik und Transparenz der Methodik gemäß Art. 12 und 13 der Verordnung (EU) 2016/1011,
 - 5. gegen die Anforderungen in Bezug auf die Meldung von Verstößen gemäß Art. 14 der Verordnung (EU) 2016/1011,
 - 6. gegen den Verhaltenskodex gemäß Art. 15 der Verordnung (EU) 2016/1011,
+- 6a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011 verstößt,
+(Anm.: Z 6b tritt mit 31.12.2022 in Kraft)
 - 7. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
 - 8. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
 - 9. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
@@ -63,7 +69,8 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 11. gegen die Anforderungen und die Meldepflicht gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011
 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 3 mit Geldstrafe bis zu 100 000 Euro und hinsichtlich der Z 1, 2 und 4 bis 11 mit Geldstrafe bis zu 500 000 Euro oder in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines beaufsichtigten Kontributors gemäß Art. 3 Abs. 1 Nr. 10 der Verordnung (EU) 2016/1011
-- 1. gegen die Verpflichtungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011 oder
+- 1. gegen die Verpflichtungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011,
+- 1a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 der Verordnung (EU) 2016/1011 verstößt oder
 - 2. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 23 Abs. 3 der Verordnung (EU) 2016/1011
 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 500 000 Euro oder bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) eines beaufsichtigten Unternehmens gemäß Art. 3 Abs. 1 Nr. 17 der Verordnung (EU) 2016/1011 gegen die Anforderungen in Bezug auf die Verwendung eines Referenzwertes gemäß Art. 28 Abs. 2 oder Art. 29 der Verordnung (EU) 2016/1011 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 500 000 Euro oder bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
@@ -84,7 +91,7 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 (3) Die nach Abs. 1 Z 2 verfallenen Vermögenswerte fließen dem Bund zu.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40194861","since":"2018-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40239668","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 6. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund der Befugnis zur Vertretung der juristischen Person oder der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder eine Kontrollbefugnis innerhalb der juristischen Person innehaben,
@@ -95,6 +102,8 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 - 5. gegen die Anforderungen in Bezug auf die Meldung von Verstößen gemäß Art. 14 der Verordnung (EU) 2016/1011,
 - 6. gegen den Verhaltenskodex gemäß Art. 15 der Verordnung (EU) 2016/1011,
 - 7. gegen die Anforderungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011,
+- 7a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011,
+(Anm.: Z 7b tritt mit 31.12.2022 in Kraft)
 - 8. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
 - 9. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
 - 10. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
@@ -192,7 +201,8 @@ Bei der Erlassung der Verordnung ist auf Art und Anzahl der von einem Kostenpfli
 § 15. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40194871","since":"2018-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40239669","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Inkrafttreten**
-§ 16. § 2 dieses Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2018 in Kraft.
+§ 16. (1) § 2 dieses Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2018 in Kraft.
+(2) § 1, § 2 Abs. 3, § 4 Abs. 2 Z 6a, § 4 Abs. 3, und § 6 Abs. 1 Z 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 4 Abs. 2 Z 6b und § 6 Abs. 1 Z 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit 31. Dezember 2022 in Kraft.
