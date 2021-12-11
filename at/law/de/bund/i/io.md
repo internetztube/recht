@@ -3269,6 +3269,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (8) § 258a in der Fassung des Restrukturierungs- und Insolvenz-Richtlinie-Umsetzungsgesetzes ist anzuwenden, wenn der Antrag auf Eröffnung eines Insolvenzverfahrens nach dem 31. Juli 2021 bei Gericht einlangt.
 (9) Die Bestimmungen über den Tilgungsplan (§§ 199, 201 Abs. 2, § 216 Abs. 1) treten, soweit davon Verbraucher erfasst sind, mit Ablauf des 16. Juli 2026 außer Kraft; diese Bestimmungen bleiben anwendbar, wenn der Antrag auf Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung mit Tilgungsplan vor dem 17. Juli 2026 bei Gericht eingelangt ist.
 
+## § 284
+<!-- {"label":"§ 284","id":"NOR40239158","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+
+**Inkrafttretens- und Übergangsbestimmung zum BGBl. I Nr. 199/2021**
+§ 284. 95a in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft. Die Bestimmung ist auf Insolvenzverfahren anzuwenden, die nach dem 7. Juli 2022 eröffnet oder wieder aufgenommen (§ 158 Abs. 2) werden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
 
