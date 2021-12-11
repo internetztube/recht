@@ -1217,11 +1217,11 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (2) Der Zahlungsdienstleister hat der FMA jährlich eine aktualisierte und umfassende Bewertung der operationellen und sicherheitsrelevanten Risiken im Zusammenhang mit den erbrachten Zahlungsdiensten zu übermitteln. Die Bewertung hat insbesondere darzulegen, ob Risikominderungsmaßnahmen und Kontrollmechanismen, die zur Beherrschung von Risiken ergriffenen werden, angemessen sind. Die FMA kann festlegen, dass die Aktualisierung der Bewertung in kürzeren Abständen vorgenommen werden muss.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40201229","since":"2018-06-01"} -->
+<!-- {"label":"§ 86","id":"NOR40239809","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
 
 **Meldung von Vorfällen**
 § 86. (1) Im Falle eines schwerwiegenden Betriebs- oder Sicherheitsvorfalls hat ein Zahlungsdienstleister dies der FMA unverzüglich mitzuteilen. Wenn sich der Vorfall auf die finanziellen Interessen seiner Zahlungsdienstnutzer auswirkt oder auswirken könnte, hat der Zahlungsdienstleister unverzüglich seine Zahlungsdienstnutzer über den Vorfall zu benachrichtigen. Die Benachrichtigung hat über alle Maßnahmen aufzuklären, die Zahlungsdienstnutzer ergreifen können, um die negativen Auswirkungen des Vorfalls zu begrenzen.
-(2) Die FMA hat nach Eingang einer Meldung gemäß Abs. 1 unverzüglich die EBA und die EZB über die maßgeblichen Einzelheiten des Vorfalls zu unterrichten. In Zusammenarbeit mit diesen Behörden hat die FMA die Relevanz des Vorfalls für andere maßgebliche Behörden der Union zu prüfen und diese entsprechend zu informieren. Nachdem die FMA die Relevanz des Vorfalls für die maßgeblichen Behörden geprüft hat, unterrichtet sie auch diese entsprechend. Erforderlichenfalls hat die FMA alle für die unmittelbare Sicherheit des Finanzsystems notwendigen Schutzvorkehrungen zu treffen.
+(2) Die FMA hat nach Eingang einer Meldung gemäß Abs. 1 unverzüglich die EBA und die EZB über die maßgeblichen Einzelheiten des Vorfalls zu unterrichten. In Zusammenarbeit mit diesen Behörden hat die FMA die Relevanz des Vorfalls für andere maßgebliche Behörden der Union zu prüfen und diese entsprechend zu informieren. Nachdem die FMA die Relevanz des Vorfalls für die maßgeblichen Behörden, einschließlich der Strafverfolgungsbehörden, geprüft hat, unterrichtet sie auch diese entsprechend. Erforderlichenfalls hat die FMA alle für die unmittelbare Sicherheit des Finanzsystems notwendigen Schutzvorkehrungen zu treffen.
 (3) Zahlungsdienstleister haben der FMA einmal jährlich statistische Daten zu Betrugsfällen in Verbindung mit den unterschiedlichen Zahlungsmitteln vorzulegen. Die FMA hat diese Daten der EBA und der EZB in aggregierter Form zur Verfügung zu stellen.
 
 ## § 87
@@ -1409,7 +1409,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 - 5. gemäß Art. 12 der Verordnung (EU) Nr. 260/2012.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40201242","since":"2018-06-01"} -->
+<!-- {"label":"§ 99","id":"NOR40239810","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
 
 **3. Abschnitt**
 **Straf- und Verfahrensbestimmungen**
@@ -1418,6 +1418,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 (2) Wer Kontoinformationsdienste gemäß § 1 Abs. 2 Z 8 ohne die Eintragung in das Zahlungsinstitutsregister gemäß § 15 erbringt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Wer gegen die Meldeverpflichtung gemäß § 3 Abs. 4 (Schwellenwert begrenztes Netz) verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (4) Wer vertrauliche Tatsachen entgegen § 20 Abs. 5 offenbart oder verwertet, um sich oder einem anderen einen Vermögensnachteil zu verschaffen oder um einem anderen einen Nachteil zuzufügen, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Der Täter ist nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
+(5) Wer als Betreiber eines Zahlungssystems gegen die Bestimmungen des § 5 Abs. 1 oder 2 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40201243","since":"2018-06-01"} -->
@@ -1512,10 +1513,10 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 104. (1) Wer Zahlungsdienste gemäß § 1 Abs. 2 ohne die erforderliche Berechtigung erbringt oder entgegen den Beschränkungen des § 7 Abs. 5 Kredite gewährt oder entgegen § 7 Abs. 4 Einlagen entgegennimmt oder elektronisches Geld ausgibt, hat auf alle mit diesen Geschäften verbundenen Vergütungen, Kosten und Entgelte keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40201248","since":"2018-06-01"} -->
+<!-- {"label":"§ 105","id":"NOR40239811","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
 
 **Veröffentlichung von Verwaltungsübertretungen und Geldstrafen**
-§ 105. (1) Die FMA kann jede rechtskräftig verhängte Geldstrafe wegen eines Verstoßes gemäß den §§ 99 Abs. 2 bis 3 und den §§ 100 bis 102 einschließlich der Identität der sanktionierten Person und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes unverzüglich, nachdem die von der Entscheidung betroffene Person darüber informiert wurde, auf ihrer offiziellen Internetseite bekannt machen.
+§ 105. (1) Die FMA kann jede rechtskräftig verhängte Geldstrafe wegen eines Verstoßes gemäß den §§ 99 Abs. 2 bis 3 und 5 und den §§ 100 bis 102 einschließlich der Identität der sanktionierten Person und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes unverzüglich, nachdem die von der Entscheidung betroffene Person darüber informiert wurde, auf ihrer offiziellen Internetseite bekannt machen.
 (2) Die Bekanntgabe gemäß Abs. 1 kann unterbleiben oder hat auf anonymisierter Basis zu erfolgen, wenn eine Bekanntgabe
 - 1. einer sanktionierten Person unverhältnismäßig wäre,
 - 2. die Stabilität der Finanzmärkte eines Mitgliedstaats oder mehrerer Mitgliedstaaten der Europäischen Union gefährden würde,
@@ -1692,3 +1693,11 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 **Artikel 1**
 **Umsetzungshinweis**
 Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40239813","since":"2021-12-11"} -->
+
+**Artikel 3**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 201/2021 zu den §§ 86, 99 und 105, BGBl. I Nr. 17/2018)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
