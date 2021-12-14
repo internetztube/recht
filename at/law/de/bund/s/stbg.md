@@ -730,7 +730,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40235974","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
+<!-- {"label":"§ 64a","id":"NOR40239034","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -770,6 +770,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (32) Die §§ 9 und 16 Abs. 1 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
 (33) Die §§ 10 Abs. 4 Z 2, 33 Abs. 3, 39a Abs. 8a und 58c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG im Bundesgesetzblatt kundmacht (Anm. 1).
+(34) § 39a Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27 festgelegten Tag in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
