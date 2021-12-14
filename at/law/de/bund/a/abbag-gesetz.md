@@ -100,11 +100,11 @@ language_status: "official"
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40222327","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 6a","id":"NOR40238988","since":"2021-12-14","amended_by":"BGBl. I Nr. 207/2021"} -->
 
 **Tochtergesellschaften**
 § 6a. (1) Auf Tochtergesellschaften, die von der Gesellschaft gemäß § 2 Abs. 2a gegründet werden, sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
-(2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 15 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen.
+(2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 15 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen. Die COFAG hat Forderungen, die ihr von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) oder der Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (ÖHT) gemäß § 1 Abs. 2d Garantiegesetz 1977, BGBl. Nr. 296/1977, oder gemäß § 7 Abs. 2d KMU-Förderungsgesetz, BGBl. Nr. 432/1996, zum Zweck der Betreibung übertragen wurden, im eigenen Namen zu betreiben. Der Erlös aus der Betreibung dieser Forderungen reduziert die Ausstattungsverpflichtung des Bundes.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40223168","since":"2020-05-15"} -->
