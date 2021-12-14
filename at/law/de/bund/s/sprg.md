@@ -749,7 +749,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40189722","since":"2017-01-31","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40239124","since":"2021-12-14","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft, die §§ 11 und 12 treten mit 5. April 2012 in Kraft.
@@ -760,6 +760,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 (6) § 1, § 3 Abs. 5, § 10, § 10a samt Überschrift, § 11 Abs. 5, das 1. Hauptstück des 2. Teils samt Überschrift, die Nummerierungen des 2. bis 8. Hauptstücks des 2. Teils, § 21 Abs. 6, § 29 Abs. 2, 3, 8 und 9, § 30 Abs. 2, 7 und 8, § 33 Abs. 1, § 36 Abs. 2 Z 2a und Abs. 3, die Überschrift des 8. Hauptstücks des 2. Teils, § 42a samt Überschrift, der 3. Abschnitt des 8. Hauptstücks des 2. Teils samt Überschrift, § 44 Abs. 1 und 1a, § 48 Abs. 7, § 49 Abs. 1 und 2a sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzblattes BGBl. I Nr. 136/2015 treten mit 1. April 2016 in Kraft.
 (7) § 31 Abs. 3 sowie § 32 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
 (8) § 44 Abs. 1 Z 1 und § 48 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Jänner 2017 in Kraft. § 23 Abs. 2 Z 1 tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(9) § 3 Abs. 1 Z 2a, § 12a Abs. 1 Z 1a, § 12d Abs. 1 Z 1, § 12h Abs. 1 Z 1 und 1a sowie Abs. 2 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2021 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR40146922","since":"2013-01-12","amended_by":"BGBl. I Nr. 17/2013"} -->
