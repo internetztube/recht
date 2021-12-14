@@ -353,7 +353,7 @@ zu verwenden.
 § 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40226990","since":"2020-11-15","amended_by":"BGBl. I Nr. 117/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40239050","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Inkrafttreten**
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
@@ -365,3 +365,7 @@ zu verwenden.
 (7) § 1 Abs. 2, § 3 Abs. 1 und 3, § 4 Abs. 1, § 5 Abs. 2 und 4, § 6 samt Überschrift und Eintrag im Inhaltsverzeichnis, die Überschriften zu den §§ 22 und 24 samt Einträgen im Inhaltsverzeichnis, § 26, § 33 Abs. 1, 3 und 7 sowie § 43 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (8) § 33 Abs. 6 in der Fassung des BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (9) Die §§ 1 Abs. 1, 3 Abs. 2, die Überschrift zu § 28, die §§ 28 Abs. 2 und 29 Abs. 1 und 2 sowie der Eintrag im Inhaltsverzeichnis zu § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(10) Die §§ 1 Abs. 1 und 1a, 3 Abs. 3 und 4, 33 samt Überschrift, 34, 35 samt Überschrift, 39 samt Überschrift, 40 samt Überschrift, 42, 43 sowie die Einträge im Inhaltsverzeichnis zu den §§ 33, 35, 39 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 79 Abs. 2 der SIS-VO Polizei und Justiz festgelegten Tag in Kraft. Gleichzeitig treten die §§ 36, 37, 38 und 41 samt Überschriften sowie die Einträge im Inhaltsverzeichnis zu den §§ 36, 37, 38 und 41 außer Kraft.(Anm. 1) Der 5a. Teil sowie der Eintrag im Inhaltsverzeichnis zum 5a. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 1 der EES-VO festgelegten Tag in Kraft. (Anm. 2)
+(___________
+Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.
+Anm. 2: Als Zeitpunkt wurde der 12. Oktober 2025 festgelegt, vgl. Durchführungsbeschluss (EU) 2025/1544 der Europäischen Kommission.)
