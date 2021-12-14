@@ -733,7 +733,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40235264","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40239017","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -751,6 +751,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 (13) Die §§ 11 Abs. 2, 28 Abs. 4a, 49 samt Überschrift und Eintrag im Inhaltsverzeichnis, 52, 52a Abs. 4 sowie 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 treten mit 1. Jänner 2021 in Kraft. Die §§ 48, 50 und 51 samt Überschriften und Einträgen im Inhaltsverzeichnis treten mit Ablauf des 31. Dezember 2020 außer Kraft. Wird der in § 2 Abs. 3 Z 2 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019, festgelegte Zeitpunkt mit einer Verordnung gemäß § 2 Abs. 4 BBU-Errichtungsgesetz verschoben, gelten die §§ 11 Abs. 2, 48 bis 51 samt Überschriften und Einträgen im Inhaltsverzeichnis, 52 sowie 52a Abs. 4 bis zu dem in dieser Verordnung festgelegten Zeitpunkt in der Fassung vor dem Bundesgesetz BGBl. I Nr. 53/2019 weiter.
 (14) Die Änderungen der §§ 10 Abs. 3 und 6 sowie 49 Abs. 4 durch die Novelle BGBl. I Nr. 29/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Die Änderungen des § 49 Abs. 4 durch die Novelle BGBl. I Nr. 29/2020 treten mit Ablauf des 31. Dezember 2020 und die Änderungen des § 10 Abs. 3 und 6 durch die Novelle BGBl. I Nr. 29/2020 mit Ablauf des 31. Dezember 2021 außer Kraft.
 (15) Die §§ 19 Abs. 4 sowie 52a Abs. 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit 1. Jänner 2021 in Kraft.
+(16) Die §§ 2 Abs. 2, 27 Abs. 1 Z 14 und der Schlussteil des Abs. 1 sowie 33 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. Die §§ 23 Abs. 6 und 27 Abs. 1 Z 4a und 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten einen Monat nach dem Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40198516","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
