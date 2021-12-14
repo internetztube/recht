@@ -27,9 +27,10 @@ language_status: "official"
 (2) Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hierbei als Organe der zuständigen Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz ist, ein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40233257","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40238964","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Inkrafttreten**
 § 3. (1) Die §§ 1 und 2 treten mit 1. September 2013 in Kraft.
 (2) § 1 Abs. 1 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit 01.01.2020 in Kraft. Die Bestimmung ist in dieser Fassung auf strafbare Handlungen anzuwenden, die nach diesem Zeitpunkt begangen werden.
 (3) § 1 Abs. 1 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft. Die Bestimmung ist in dieser Fassung auf strafbare Handlungen anzuwenden, die nach diesem Zeitpunkt begangen werden.
+(4) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I 202/2021 tritt mit 1. Juli 2022 in Kraft. Die Bestimmung ist in dieser Fassung auf strafbare Handlungen anzuwenden, die nach ihrem Inkrafttreten begangen werden.
