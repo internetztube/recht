@@ -400,7 +400,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 § 31. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaften erforderlich sind. Der Vorsitzende des Aufsichtsrates der Bundestheater-Holding GmbH hat unverzüglich nach Eintritt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 die Wahl der Mitglieder des Publikumsforums gemäß § 16 Abs. 2 durchzuführen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40173365","since":"2015-08-14","amended_by":"BGBl. I Nr. 100/2015"} -->
+<!-- {"label":"§ 31a","id":"NOR40239006","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 § 31a. (1) § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Es treten mit 1. Jänner 2007 § 7 Abs. 2 und 4 sowie mit 1. März 2007 §§ 3, 4, 12, 13, 17, 18 und 32 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, in Kraft.
@@ -409,6 +409,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 (5) § 13 Abs. 3 und 8 sowie § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2012, treten mit 1. September 2014 in Kraft.
 (6) § 3 Abs. 1, 3, 5 und 7, § 7 Abs. 2 und 4, § 12 Abs. 3 und 4, § 13 Abs. 9a, 10a und 12, § 17 Abs. 1, § 18 Abs. 2, § 31a Abs. 5 und § 32 Z 1, 2 und 10 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 32 Z 5 außer Kraft. § 13 Abs. 3 bis 6 in der Fassung des genannten Bundesgesetzes tritt mit 1. September 2014 in Kraft.
 (7) §§ 2 Abs. 4, 3 Abs. 7, 4, 6, 7, 9, 10, 12, 13, 17 und 32 in der Fassung des Bundesgesetzes BGBl I Nr. 100/2015 treten mit 1. September 2015 in Kraft. Mit Wirksamkeit vom 1. September 2015 sind die Aufsichtsräte der Bundestheater-Holding GmbH und von deren Tochtergesellschaften neu zu bestellen. Mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag können alle hierfür erforderlichen Maßnahmen vorgenommen werden.
+(8) § 7 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2022, BGBl. I Nr. 202/2021, tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40173366","since":"2015-09-01","amended_by":"BGBl. I Nr. 100/2015"} -->
