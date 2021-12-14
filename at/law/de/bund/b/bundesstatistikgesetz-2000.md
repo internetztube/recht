@@ -123,7 +123,7 @@ erhoben wurden.
 (4) Soweit die Einsicht in ein Register gemäß § 3 Z 18 an ein berechtigtes Interesse geknüpft ist, ist die Beschaffung von Daten, die Erhebungsmerkmal einer angeordneten statistischen Erhebung sind, oder die Beschaffung von Daten für die Register gemäß § 25a ein derartiges berechtigtes Interesse.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12067239","since":"2000-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40239560","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Stichprobenerhebung, Stichprobengröße**
 § 7. (1) Sofern in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 nichts anderes bestimmt ist, ist durch Verordnung
@@ -131,7 +131,7 @@ erhoben wurden.
 - 2. die Stichprobengröße entsprechend dem Erhebungszweck und unter Bedachtnahme auf landesstatistische Interessen festzulegen.
 (2) Die Teilmasse der nach dem Gegenstand der Erhebung in Frage kommenden statistischen Einheiten ist entsprechend stichprobentheoretischen Grundsätzen auszuwählen, sofern in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 nichts anderes bestimmt ist.
 (3) Um eine möglichst geringe Belastung der Auskunftspflichtigen zu erzielen, ist bei laufend durchzuführenden Erhebungen ein regelmäßiger Austausch der Auskunftspflichtigen in der Stichprobe anzustreben.
-(4) Bei Erhebungen gemäß § 6 Abs. 1 Z 1, 2 oder 3 kann anstelle einer Stichprobenerhebung eine Vollerhebung durchgeführt werden, wenn eine Stichprobenziehung auf Grund des damit verbundenen Aufwandes nicht zweckmäßig ist.
+(4) Bei Erhebungen gemäß „§ 6 Abs. 1 Z 1, 2, 3 oder 4 kann anstelle einer Stichprobenerhebung eine Vollerhebung durchgeführt werden, wenn eine Stichprobenziehung auf Grund des damit verbundenen Aufwandes nicht zweckmäßig ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40202886","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -141,19 +141,19 @@ erhoben wurden.
 (2) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2, die die Erhebung von personenbezogenen Daten vorsehen, ist der Datenschutzrat zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12067241","since":"2000-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40239561","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **2. Abschnitt**
 **Mitwirkungspflichten**
 **Mitwirkungspflichten der Auskunftspflichtigen**
-§ 9. Bei einer Befragung gemäß § 6 Abs. 1 Z 5 oder einer Ermittlung von Daten gemäß § 6 Abs. 1 Z 4 sind die Auskunftspflichtigen zu folgendem verpflichtet:
+§ 9. Bei einer Befragung gemäß § 6 Abs. 1 Z 10 oder einer Ermittlung von Daten gemäß § 6 Abs. 1 Z 4 sind die Auskunftspflichtigen zu folgendem verpflichtet:
 - 1. Zur rechtzeitigen, vollständigen und dem besten Wissen entsprechenden Auskunftserteilung über jene Daten, die Erhebungsmerkmal der angeordneten statistischen Erhebung sind. Der Auskunftspflichtige kann jedoch auch einen Dritten mit der Wahrnehmung dieser Verpflichtung betrauen.
 - 2. Nur wenn dies in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 vorgesehen ist, ist den mit der Durchführung der Erhebung betrauten Organen auf deren Verlangen in dem für die Erhebung erforderlichen Umfang das Betreten von Räumlichkeiten, Anlagen und Grundstücken, die Entnahme von Proben und anderem Untersuchungsmaterial, die Vornahme von Zählungen und Messungen und die Einsichtnahme in die für die Erhebung bedeutsamen Aufzeichnungen zu gestatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40112754","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40239562","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
-**Mitwirkungspflichten der registerführenden Stellen und der Inhaber von Verwaltungs- und Statistikdaten**
+**Mitwirkungspflichten der registerführenden Stellen und der Inhaber der sonstigen Daten**
 § 10. (1) Die Stellen, die öffentliche Register (§ 3 Z 18) führen, sowie die Inhaber von Verwaltungsdaten und Statistikdaten sind verpflichtet, dem betreffenden Organ der Bundesstatistik die Daten zu übermitteln, soweit dies in einer Anordnung gemäß § 4 vorgesehen ist oder Daten für das Register gemäß § 25a benötigt werden. Im Zuge der Übermittlung sind dem Organ der Bundesstatistik auf dessen Verlangen bekanntzugeben:
 - 1. die Merkmalsdefinitionen,
 - 2. auf welche Art die betreffenden Daten angefallen sind und
@@ -165,10 +165,10 @@ erhoben wurden.
 (6) Die Verpflichtung zur Übermittlung von Verwaltungs- und Statistikdaten besteht für die gesetzlichen Interessensvertretungen und für die Oesterreichische Nationalbank nicht, wenn dadurch deren berechtigte Geheimhaltungsinteressen beeinträchtigt werden könnten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12067243","since":"2000-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40239563","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Mitwirkung der Gemeinden bei statistischen Erhebungen**
-§ 11. (1) Die Gemeinden sind zur Mitwirkung bei statistischen Erhebungen gemäß § 6 Abs. 1 Z 4 oder 5 durch die Bundesanstalt „Statistik Österreich“ verpflichtet, wenn es in einer Anordnung gemäß § 4 vorgesehen ist. Die Mitwirkung kann in der Befragung der Auskunftspflichtigen, in der Kontrolle von deren Angaben, in der Zusammenfassung und in der Weitergabe dieser Angaben bestehen. Andere Aufgaben, insbesondere die Auswertung statistischer Erhebungen, dürfen den Gemeinden jedoch nicht übertragen werden.
+§ 11. (1) Die Gemeinden sind zur Mitwirkung bei statistischen Erhebungen gemäß § 6 Abs. 1 Z 5 oder 10 durch die Bundesanstalt „Statistik Österreich“ verpflichtet, wenn es in einer Anordnung gemäß § 4 vorgesehen ist. Die Mitwirkung kann in der Befragung der Auskunftspflichtigen, in der Kontrolle von deren Angaben, in der Zusammenfassung und in der Weitergabe dieser Angaben bestehen. Andere Aufgaben, insbesondere die Auswertung statistischer Erhebungen, dürfen den Gemeinden jedoch nicht übertragen werden.
 (2) Die Gemeinden können im Rahmen ihrer Mitwirkungspflichten gemäß Abs. 1 durch Vertrag geeignete Personen mit Befragungs-, Zählungs- und Kontrollaufgaben beauftragen. Eine solche Beauftragung ist nur zulässig, wenn die Einhaltung des Statistikgeheimnisses und des Datenschutzes sichergestellt ist. Die im Zuge dieses Auftrages zur Kenntnis gelangten Daten darf der Auftragnehmer weder Dritten übermitteln noch für eigene Zwecke verwenden.
 (3) Gemeinden haben das gesamte Erhebungsmaterial direkt der Bundesanstalt „Statistik Österreich“ zu übermitteln. Ist jedoch in der Anordnung gemäß § 4 die Mitwirkung der Bezirkshauptmannschaften vorgesehen (§ 12), so haben anstatt dessen die Gemeinden, ausgenommen jene, denen ein eigenes Statut verliehen wurde (Art. 116 B-VG), das Erhebungsmaterial der Bezirkshauptmannschaft zuzuleiten.
 (4) Die Bundesanstalt hat den Gemeinden die ihnen bei der Mitwirkung an statistischen Erhebungen entstehenden Kosten abzufinden. Die Abfindung ist durch Verordnung in Form eines Pauschalbetrages nach Maßgabe des Umfanges der zu erhebenden Daten und des mit der Erhebung verbundenen Arbeitsaufwandes festzusetzen. Die Zuständigkeit zur Erlassung dieser Verordnung richtet sich nach § 8, wobei zusätzlich das Einvernehmen mit dem Bundesminister für Finanzen herzustellen ist. Wird eine Verordnung gemäß § 4 Abs. 3 oder 4 erlassen, hat die Festsetzung des Pauschalbetrages in dieser Verordnung zu erfolgen.
@@ -187,13 +187,13 @@ erhoben wurden.
 § 13. Zu Gesetzes- und Verordnungsentwürfen von Bundesministern, die Auswirkungen auf Aufgaben der Bundesstatistik haben können, ist der fachliche Rat der Bundesanstalt „Statistik Österreich“ einzuholen; dieser ist kostenlos zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12067246","since":"2000-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40239564","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **3. Abschnitt**
 **Pflichten der Organe der Bundesstatistik**
 **Allgemeine Grundsätze der Erstellung von Statistiken, Erstellung von Erhebungsunterlagen**
 § 14. (1) Organe der Bundesstatistik haben bei der Erfüllung ihrer Aufgaben den Grundsätzen der Objektivität, der Zuverlässigkeit, der Erheblichkeit, der Kostenwirksamkeit und der Transparenz zu folgen und eine möglichst hohe Kohärenz aller Statistiken anzustreben.
-(2) Bei der Erstellung der Unterlagen für Erhebungen gemäß § 6 Abs. 1 Z 5 ist auf eine möglichst geringe Belastung und auf die Besonderheiten der zu Befragenden (zB Branche, Betriebsgröße) Bedacht zu nehmen.
+(2) Bei der Erstellung der Unterlagen für Erhebungen gemäß § 6 Abs. 1 Z 10 ist auf eine möglichst geringe Belastung und auf die Besonderheiten der zu Befragenden (zB Branche, Betriebsgröße) Bedacht zu nehmen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40202887","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -211,11 +211,11 @@ erhoben wurden.
 (5) Die in den Registern gemäß §§ 25 und 25a enthaltenen personenbezogenen und unternehmensbezogenen Daten sind unverzüglich zu löschen, sobald diese für die in diesen Bestimmungen angeführten Zwecke nicht mehr benötigt werden, spätestens jedoch 30 Jahre nach Wegfall der Unternehmenseigenschaft gemäß § 3 Z 20.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40112756","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40239565","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Zulässigkeit der Erhebung und Verwendung von Daten**
 § 16. (1) Organe der Bundesstatistik dürfen, abgesehen von der Bestimmung gemäß Abs. 2 und § 25a Abs. 3, Daten nur entsprechend den Anordnungen gemäß § 4 erheben.
-(2) Liegt eine Anordnung gemäß § 4 für eine Erhebung nicht vor, so ist eine Erhebung nur in Form einer Befragung gemäß § 6 Abs. 1 Z 5 und nur nach Zustimmung der Betroffenen zulässig. Diese sind mit dem Ersuchen um Erteilung der Zustimmung über die Verwendung ihrer Daten sowie über das Recht, die Zustimmung zu verweigern, zu informieren.
+(2) Liegt eine Anordnung gemäß § 4 für eine Erhebung nicht vor, so ist eine Erhebung nur in Form einer Befragung gemäß § 6 Abs. 1 Z 10 und nur nach Zustimmung der Betroffenen zulässig. Diese sind mit dem Ersuchen um Erteilung der Zustimmung über die Verwendung ihrer Daten sowie über das Recht, die Zustimmung zu verweigern, zu informieren.
 (3) Sofern in einem Rechtsakt gemäß § 4 Abs. 1 Z 1 oder Bundesgesetz nichts anderes bestimmt ist, dürfen personenbezogene Daten nur für Zwecke gemäß § 5 Abs. 2 und § 25a Abs. 3 verwendet werden, es sei denn, der Betroffene hat ausdrücklich einer anderen Verwendung zugestimmt.
 
 ## § 17
@@ -374,9 +374,9 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40202891","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40239570","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
-**Sonstige Register**
+**Fachstatistische Register**
 § 26. (1) Die Bundesanstalt darf, allenfalls fachstatistisch gegliedert, die gemäß § 15 Abs. 1 nach Beseitigung der Identitätsdaten mit dem bPK-AS oder einer gemäß § 15 Abs. 2 Z 5 verschlüsselten Unternehmenskennzahl verknüpften Daten in Registern für die Erstellung von Statistiken, Auswertungen, Analysen, Prognosen und statistischen Modellen im Rahmen der Aufgaben gemäß §§ 23 und 29 verwenden. Die Daten sind unverzüglich zu löschen, wenn sie für diese Zwecke nicht mehr benötigt werden.
 (2) Bestimmungen über Register in Rechtsakten gemäß § 4 Abs. 1 Z 1 oder in Bundesgesetzen werden durch Abs. 1 nicht berührt.
 
@@ -521,19 +521,16 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (5) Kommt es zu keinem Einvernehmen gemäß Abs. 4, ist die Auffassung des kaufmännischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind unverzüglich dem Statistik- und dem Wirtschaftsrat mitzuteilen. Im Falle der Wahrnehmung des Dirimierungsrechtes kann der fachliche Leiter innerhalb von drei Tagen den Wirtschaftsrat anrufen. Der Wirtschaftsrat hat innerhalb von drei Wochen zu entscheiden. Der kaufmännische Geschäftsführer hat bis zur Entscheidung des Wirtschaftsrates oder, wenn der Wirtschaftsrat nicht innerhalb der Frist entscheidet, bis zum Ablauf der Frist die Durchführung seiner Entscheidung aufzuschieben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40112765","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40239574","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
-**Arbeitsprogramm, Budget, Vorschaurechnung, erstes Geschäftsführungskonzept**
+**Arbeitsprogramm, Budget, Vorschaurechnung**
 § 39. (1) Die Leitung der Bundesanstalt hat jährlich bis Ende Juni für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget sowie für die darauffolgenden vier Kalenderjahre das Vierjahresarbeitsprogramm und Vierjahresbudget dem Statistikrat vorzulegen.
 (2) Das Jahresarbeitsprogramm und das Vierjahresarbeitsprogramm sind unter Beachtung der Grundsätze gemäß § 24 und gemäß Abs. 3 zu erstellen. Sie haben jedenfalls die in § 23 Abs. 1 angeführten Aufgaben und hinsichtlich der Aufgaben gemäß § 23 Abs. 1 Z 1, 3 und 5 auch die vorgesehenen Methoden und Verfahren zu enthalten.
 (3) Das Jahresbudget sowie das Vierjahresbudget sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Bundesanstalt zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
 (4) Der Statistikrat hat sich innerhalb von vier Wochen zu den gemäß Abs. 1 vorgelegten Arbeitsprogrammen und Budgets gegenüber der Leitung der Bundesanstalt zu äußern.
 (5) Nach Befassung des Statistikrates hat die Leitung der Bundesanstalt bis Ende November die Arbeitsprogramme gemäß Abs. 2 und Budgets gemäß Abs. 3 dem Wirtschaftsrat zur Beschlußfassung vorzulegen. In diesem Zusammenhang hat die Leitung mitzuteilen, aus welchen wichtigen Gründen sie allfällige Empfehlungen des Statistikrates nicht Rechnung getragen hat.
 (6) Die jährliche Vorschaurechnung gemäß § 40 Abs. 1 hat dem genehmigten Arbeits- und Budgetprogramm zu entsprechen.
-(7) Für das erste Geschäftsjahr hat der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen ein provisorisches Jahresarbeitsprogramm und Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Arbeitsprogramme und Budgets gemäß Abs. 8.
-(8) Die erste Leitung der Bundesanstalt hat innerhalb von sechs Monaten ab Bestellung unter sinngemäßer Anwendung der Bestimmungen gemäß Abs. 1 bis 5 das erste Geschäftsführungskonzept zu erstellen, das insbesondere folgendes zu enthalten hat:
-- 1. für das erste Geschäftsjahr und für das darauffolgende Geschäftsjahr die betreffenden Jahresarbeitsprogramme und Jahresbudgets;
-- 2. das Vierjahresarbeitsprogramm und Vierjahresbudget.
+(Anm.: Abs. 7 und 8 aufgehoben durch Art. 1 Z 28, BGBl. I Nr. 205/2021)
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12067272","since":"2000-01-01"} -->
@@ -886,7 +883,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40202895","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 73","id":"NOR40239580","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -906,6 +903,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (9) Das Inhaltsverzeichnis, § 32a samt Überschrift, § 43 und § 55 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft. Im Jahre 2014 beträgt der Pauschalbetrag gemäß § 32 Abs. 5 anstatt 50,391 Millionen Euro 43,391 Millionen Euro.
 (10) Das Inhaltsverzeichnis, § 3 Z 3 und 15, § 4 Abs. 3 Z 8, die Überschrift zu § 5, § 5 Abs. 1, 2 und 6, § 8 Abs. 2, § 15 samt Überschrift, § 17 Abs. 1, 2 und 3, § 24 Z 7, § 25a Abs. 1 und 3, § 26 Abs. 1, § 27 Abs. 2 und 3, § 31 sowie § 68 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2019 in Kraft.
+(12) § 3 Z 3, Z 15 und Z 17a, § 6 Abs. 1 und 3, § 9 Z 3, § 10 Abs. 1 und 5, § 14 Abs. 1, § 16 Abs. 3, § 19 Abs. 2, § 23 Abs. 1 Z 7, 10 und 11, § 23 Abs. 2, § 24 Z 6 und 7, § 25, § 26 Abs. 1 samt Eintrag im Inhaltsverzeichnis, § 31, §§ 31a bis 31d samt Einträgen im Inhaltsverzeichnis, § 32 Abs. 4 Z 2 und Abs. 7, § 38 Abs. 1 und 2, § 39 Abs. 3 samt Eintrag im Inhaltsverzeichnis, § 42 Abs. 1 und 3, § 44 Abs. 2 Z 2 und Abs. 3, 9 und 10, § 47 Abs. 3 und 6, § 48 Abs. 2 Z 2 und Abs. 3, § 53 Abs. 4 Z 5 und Abs. 5, Anlage I Z 4 und 15, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2021 treten mit 1. Jänner 2022 in Kraft. Die Bundesanstalt hat das Austrian Micro Data Center spätestens mit 1. Juli 2022 operativ in Betrieb zu nehmen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
