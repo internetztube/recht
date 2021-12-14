@@ -210,6 +210,12 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 **Anpassung 2021**
 § 19e. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2021 mit dem Faktor 1,035 vorzunehmen.
 
+## § 19f
+<!-- {"label":"§ 19f","id":"NOR40239089","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
+
+**Anpassung 2022**
+§ 19f. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2022 mit dem Faktor 1,030 vorzunehmen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40206250","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
