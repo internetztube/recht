@@ -1423,10 +1423,10 @@ notwendig und verhältnismäßig ist.
 (10) Die Führerscheinbehörden haben der zuständigen Landespolizeidirektion die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40198506","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 106","id":"NOR40239027","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Mitwirkungspflichten**
-§ 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 4., 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+§ 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten den Landespolizeidirektionen, dem Bundesminister für Inneres und den Vertretungsbehörden zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme oder eines Verfahrens nach dem 4., 5. oder 6. Hauptstück benötigen. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40202941","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -1711,7 +1711,7 @@ je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt
 (Anm.: Abs. 35 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40231585","since":"2021-03-26","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 126","id":"NOR40239028","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1739,6 +1739,7 @@ je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt
 (23) Die §§ 52 Abs. 8 zweiter Satz, 55a, 120 Abs. 5, 125 Abs. 31 bis 34 und 127 sowie der Eintrag im Inhaltsverzeichnis zu § 55a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2019 treten mit Ablauf des Tages der Kundmachung in Kraft und nach Ablauf von vier Jahren nach ihrem Inkrafttreten außer Kraft. Eine bis dahin gemäß § 55a Abs. 1 eingetretene und nicht gemäß § 55a Abs. 6 erloschene Hemmung des Laufs der Frist für die freiwillige Ausreise dauert über diesen Zeitpunkt hinaus bis zu dem nach § 55a Abs. 1 oder Abs. 6 maßgeblichen Zeitpunkt fort. Ein bis dahin gemäß § 125 Abs. 31 eingetretener und nicht gemäß § 125 Abs. 32 zweiter Satz erloschener Aufschub der Abschiebung dauert über diesen Zeitpunkt hinaus bis zu dem nach § 125 Abs. 32 maßgeblichen Zeitpunkt fort.
 (24) § 20 Abs. 2 und 7 sowie § 125 Abs. 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. Mit dem Außerkrafttreten des § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 20 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (25) Die §§ 2 Abs. 3, 29 samt Überschrift und 32 Abs. 4 sowie der Eintrag im Inhaltsverzeichnis zu § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft. § 95 samt Überschrift und der Eintrag im Inhaltsverzeichnis zu § 95 treten mit Ablauf des 30. April 2021 außer Kraft.
+(26) Die §§ 2 Abs. 4 Z 25 bis 27, 21 Abs. 2 Z 6 und 98 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. § 106 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40219955","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
