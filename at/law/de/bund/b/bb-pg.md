@@ -1029,7 +1029,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40235237","since":"2021-07-01","amended_by":"BGBl. I Nr. 116/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40239108","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1117,6 +1117,7 @@ der Vollpension nicht überschreiten.
 - 2. § 2a Abs. 3 und § 14 Abs. 2 mit 1. Jänner 2021,
 - 3. § 15 Abs. 1, § 16 Abs. 8b und § 17 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (41) § 16 Abs. 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2021 tritt mit 1. Juli 2021 in Kraft.
+(42) § 37 Abs. 2 sowie § 66 Abs. 3, 5 und 6 treten mit 1. Jänner 2022 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
