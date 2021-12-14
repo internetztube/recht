@@ -5249,6 +5249,12 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 (8) Die Bestimmungen des Fünften Teils (Anfechtung) sind auf Rechtshandlungen nach dem 30. Juni 2021 anzuwenden.
 (9) Die Bestimmungen des Ersten Abschnitts des Sechsten Teils (Vollzugsgebühr und Vergütungen der Gerichtsvollzieher) sind anzuwenden, wenn der Exekutionsantrag oder der Antrag auf Neuvollzug nach dem 30. Juni 2021 bei Gericht einlangt; dessen Zweiter und Dritter Abschnitt sind anzuwenden, wenn die Amtshandlung nach dem 30. Juni 2021 vorgenommen wird.
 
+## § 503
+<!-- {"label":"§ 503","id":"NOR40238966","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+
+**Inkrafttreten und Übergangsbestimmung zur Novelle BGBl. I Nr. 202/2021**
+§ 503. § 382f in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Juli 2022 in Kraft. Ein Auftrag zur Kontaktierung einer Beratungsstelle für Gewaltprävention und zur Teilnahme an einer solchen Beratung kann auch in Verfahren über einstweilige Verfügungen erteilt werden, die vor dem Inkrafttreten eingeleitet worden sind.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
