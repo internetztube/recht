@@ -21,21 +21,28 @@ language_status: "official"
 (3) Die Stiftung gilt mit der Bestellung des ersten Stiftungsrats als errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048168","since":"2003-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40238997","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Stiftungszweck und Aufgaben der Stiftung**
-§ 2. Die Stiftung dient ausschließlich gemeinnützigen Zwecken. Aufgabe der Stiftung ist die Förderung von Forschung, Technologie und Entwicklung in Österreich, insbesondere langfristig verwertbarer, interdisziplinärer Forschungsmaßnahmen.
+§ 2. (1) Die Stiftung dient ausschließlich gemeinnützigen Zwecken. Aufgabe der Stiftung ist die Förderung von Forschung, Technologie und Innovation in Österreich, insbesondere inter- und transdisziplinärer Forschungsmaßnahmen.
+(2) Unter der Bezeichnung „Fonds Zukunft Österreich“ werden jährlich an die Begünstigten Fördermittel zur Finanzierung von Spitzenforschung im Bereich der Grundlagen- und der angewandten Forschung sowie von Technologie- und Innovationsentwicklung ausgeschüttet. Mit den Fördermitteln soll eine oder mehrere der folgenden Zielsetzungen verfolgt werden:
+- 1. Ermöglichung von Pionierforschung und von disruptiven Innovationen,
+- 2. Erreichung oder Erhaltung von Technologieführerschaft in geeigneten Feldern,
+- 3. Festigung und Förderung der Resilienz des österreichischen Innovationssystems,
+- 4. Intensivierung der Kooperation von Wissenschaft, Wirtschaft und Gesellschaft insbesondere auch, um themenoffene und längerfristige Forschungshorizonte zu ermöglichen,
+- 5. Verbreiterung und Vertiefung des Wissenstransfers sowie
+- 6. Umsetzung von EUMissionen und EUPartnerschaften, soweit diese Forschung und deren Transfer nach Österreich betrifft.
+(3) Es können sowohl themenoffene Projekte, Initiativen und Programme als auch solche mit thematischer Schwerpunktsetzung gefördert werden.
+(4) Bei der Mittelvergabe ist insbesondere auf die Erzielung eines größtmöglichen hochqualitativen Forschungsoutputs Bedacht zu nehmen. Die angestrebten und tatsächlich erreichten Outputs sind einem laufenden Monitoring zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194654","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40238998","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Begünstigte**
-§ 3. (1) Die Fördermittel der Stiftung sind nach Maßgabe der Beschlüsse des Stiftungsrats gemäß § 11 Abs. 1 Z 1 an vom Bund getragene Fördereinrichtungen auszuschütten.
-(2) Die Fördermittel gemäß § 4 Abs. 6 des Österreich-Fonds nach Abzug der Länder- und Gemeindeanteile sollen für den Zeitraum seines Bestehens 2016-2020 für die Förderung im Bereich der Grundlagenforschung sowie für Förderung der angewandten Forschung und der Technologie- und Innovationsentwicklung verwendet werden.
-(3) Die Fördermittel gemäß § 4 Abs. 7 sollen für einen Zeitraum von drei Jahren gewährt werden.
+§ 3. Die Fördermittel der Stiftung sind nach Maßgabe der Beschlüsse des Stiftungsrats gemäß § 11 Abs. 1 Z 1 an vom Bund getragene Fördereinrichtungen auszuschütten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194655","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40238999","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Stiftungsvermögen und Fördermittelaufbringung**
 § 4. (1) Die Stiftung hat ein Stiftungskapital von einer Million Euro, welches ertragbringend anzulegen ist. Als Fördermittel sind die Erträgnisse aus dem Stiftungskapital vorbehaltlich des § 13 Abs. 1 und die Dotierungen gemäß Abs. 2 und 3 an die Begünstigten gemäß § 3 auszuschütten.
@@ -48,10 +55,9 @@ zu dotieren.
 (5) Die Oesterreichische Nationalbank wird ermächtigt,
 - 1. Rücklagen des Allgemeinen Reservefonds sowie der freien Reserve in Höhe von 1,5 Milliarden Euro aufzulösen und direkt einem gesonderten Rechnungskreis des bei der Oesterreichischen Nationalbank eingerichteten Fonds zur Förderung der Forschungs- und Lehraufgaben der Wissenschaft zu widmen sowie
 - 2. 75 Millionen Euro jährlich an die Stiftung auszuschütten.
-- 3. Die Oesterreichische Nationalbank ist über Ziffer 1 und 2 hinaus berechtigt, im eigenen Namen der FTE-Nationalstiftung zu Lasten des gemäß § 69 Abs. 3 NBG dem Bund zustehenden 90 vHAnteiles am Reingewinn einen weiteren Betrag zu überweisen, wobei diese Zahlung unter Einrechnung der Ausschüttung gemäß Ziffer 2 den Betrag von 100 Millionen Euro pro Kalenderjahr nicht übersteigen darf. Der Betrag gemäß § 4 Abs. 7 ist auf den Betrag von 100 Millionen Euro anzurechnen.
-(6) Die Stiftung ist mit dem Betrag der Mehreinzahlungen aus dem erhöhten Steuersatz von 55% gemäß § 33 Abs. 1 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in Verbindung mit § 9 Abs. 2 Z 4 des Finanzausgleichsgesetzes 2008 – FAG 2008, BGBl. I Nr. 103/2007, (Österreich-Fonds nach Abzug der Mittel für die Länder und Gemeinden) zu dotieren. Diese Dotierung ist befristet mit dem Zeitraum und jenen Mitteln, für den der erhöhte Steuersatz gemäß § 33 EStG 1988 eingehoben wird bzw. die Mittel aus dem erhöhten Steuersatz zur Verfügung stehen.
-Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinden) ab 2016 entsprechend berücksichtigt.
-(7) Die Stiftung ist mit einem Betrag in Höhe von 100 Millionen Euro aus Einzahlungen aus dem Stabilitätsabgabegesetz, BGBl. I Nr. 111/2010 in der Fassung BGBl. I Nr. 117/2016, zu dotieren. Diese Dotierung ist auf drei Jahre und mit einem Betrag von 33,33 Millionen Euro pro Jahr befristet.
+(Anm.: Z 3 aufgehoben durch Art. 9 Z 3, BGBl. I Nr. 202/2021)
+(6) Die Stiftung ist in den Kalenderjahren 2022 bis 2025 berechtigt, Zusagen (Sonderbewilligungen) zur Ausschüttung von Fördermitteln an Begünstigte gemäß §3 bis zur Höhe von jeweils 140 Millionen Euro jährlich zu tätigen. Die über Abs. 2 hinausgehende dafür erforderliche Dotierung der Stiftung erfolgt gemäß Abs. 3 nach Maßgabe des Bedarfes auf Basis eines aus den Zusagen an die Förderungsnehmer sich ergebenden mit dem Bund abgestimmten Auszahlungsplans und nach Maßgabe der im Bundesfinanzgesetz (UG 45) vorgesehenen Mittel.
+(Anm.: Abs. 7 aufgehoben durch Art. 9 Z 5, BGBl. I Nr. 202/2021)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40048171","since":"2003-12-31"} -->
@@ -84,17 +90,17 @@ Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinde
 (2) Sämtliche Mitglieder des Stiftungsvorstands sind nur gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Stiftung befugt. Ist eine Willenserklärung der Stiftung gegenüber abzugeben, so genügt die Abgabe gegenüber einem Mitglied des Stiftungsvorstands. Die Geschäftsordnung hat zu regeln, wer im Falle der Abwesenheit eines Stiftungsvorstands diesen vertritt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40201790","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40239000","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Stiftungsrat**
-§ 9. (1) Der Stiftungsrat besteht aus sieben Mitgliedern. Je ein Mitglied ist
+§ 9. (1) Der Stiftungsrat besteht aus sieben Mitgliedern, wobei nach Möglichkeit auf eine gendergerechte ausgeglichene Repräsentanz zu achten ist. Je ein Mitglied ist
 - 1. von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung,
 - 2. von der Bundesministerin oder dem Bundesminister für Finanzen,
 - 3. von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie,
 - 4. von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort und
 - 5. von der Oesterreichischen Nationalbank
 jeweils auf die Dauer von fünf Jahren zu bestellen. Eine einmalige Wiederbestellung ist zulässig. Weiters gehören dem Stiftungsrat mit beratender Stimme der Vorsitzende und der stellvertretende Vorsitzende des Rates für Forschung und Technologieentwicklung an.
-(2) Zu Mitgliedern des Stiftungsrats dürfen nur geeignete und zuverlässige Personen bestellt werden. Mitglieder der Geschäftsführung von Fördereinrichtungen, die aus Mitteln der Stiftung begünstigt werden, können nicht Mitglieder des Stiftungsrats sein.
+(2) Zu Mitgliedern des Stiftungsrats dürfen nur geeignete und zuverlässige Personen bestellt werden. Mitglieder der Geschäftsführung von Fördereinrichtungen, die aus Mitteln der Stiftung begünstigt werden, können nicht Mitglieder des Stiftungsrats sein. Dem Stiftungsrat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
 (3) Die Funktion eines Mitglieds des Stiftungsrats endet:
 - 1. mit Ablauf der Funktionsperiode,
 - 2. durch Zurücklegung der Funktion oder
@@ -120,11 +126,11 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 (7) Der Stiftungsrat hat sich eine Geschäftsordnung zu geben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40048177","since":"2003-12-31"} -->
+<!-- {"label":"§ 11","id":"NOR40239001","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Aufgaben des Stiftungsrats**
 § 11. (1) Der Stiftungsrat hat
-- 1. unter Berücksichtigung der Empfehlung des Rates für Forschungs- und Technologieentwicklung, welche auf einer mittelfristigen österreichischen Strategie für den Bereich Forschung und Technologieentwicklung basiert, die Verwendung der Fördermittel der Stiftung zu beschließen,
+- 1. unter Berücksichtigung der Empfehlung des Rates für Forschungs- und Technologieentwicklung betreffend die Förderwürdigkeit, die Verwendung der Fördermittel der Stiftung zu beschließen,
 - 2. die Umsetzung der Beschlüsse zu forschungs- und technologiepolitischen Initiativen und Maßnahmen zu überprüfen und
 - 3. die Tätigkeiten des Stiftungsvorstands zu überwachen. § 95 Abs. 2 und 3 Aktiengesetz 1965 – AktG, BGBl. Nr. 98/1965, ist sinngemäß anzuwenden.
 (2) Der Genehmigung des Stiftungsrats bedürfen:
@@ -197,13 +203,14 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40201796","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40239002","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **In-Kraft-Treten**
 § 20. (1) § 4 Abs. 5 tritt mit 1. Dezember 2003 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 31. Dezember 2003 in Kraft.
 (2) § 4 Abs. 5 Z 3 gilt befristet auf die Dauer von drei Jahren von 2018 bis 2020.
 (3) Überwiesene Beträge gemäß § 4 Abs. 5 Z 3 mindern die gemäß § 72 Abs. 1 des Nationalbankgesetzes 1984 – NBG in der Fassung BGBl I Nr. 159/2015 berechnete Körperschaftsteuerbemessungsgrundlage der Oesterreichische Nationalbank für die Veranlagungszeiträume 2018 bis 2020.
 (4) § 12 sowie die §§ 18 und 19 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(5) §§ 2, 3, 4 Abs. 5 Z 3, Abs. 6 und 7 und § 11 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. Bestehende Förderverträge bleiben hievon unberührt.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40201797","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
