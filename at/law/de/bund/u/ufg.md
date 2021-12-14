@@ -722,7 +722,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40235921","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
+<!-- {"label":"§ 53","id":"NOR40238987","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -755,3 +755,4 @@ mit Ablauf des 31. Dezember 2021 außer Kraft.
 (22) § 6 Abs. 1 Z 2 lit. a, Abs. 1a Z 2 lit. a, Abs. 2, 2a, 2b, 2d, 2e, 2f, 2g und 4, § 7, § 8 Abs. 1 und 3, § 9 Abs. 1 und 3, § 10 Abs. 1, § 11 Abs. 1, Abs. 3 Z 2, 3, 5, 6, 7 und 8, Abs. 5, 7, 8 und 9, § 12 Abs. 1, 4, 5, 8 und 9, § 13 Abs. 1, 5 und 6, § 14, § 16a, § 17 Abs. 1 Z 6, § 17a Z 5 und 6, § 20 Abs. 4, § 21 samt Überschrift, § 22, § 22a Abs. 1, 2 und 3, § 23 Abs. 2, § 25 Abs. 1 Z 3 und Abs. 2, § 28 Abs. 1 Z 1 bis 3 und Abs. 2, § 34 Abs. 1 Z 1 lit. a, d und e sowie Abs. 2, § 37 Abs. 2, § 38, § 39 Abs. 1, 3, 4 und 5, § 43 Abs. 1 und 2, § 45 Z 1 und Z 2 lit. c, § 46 Abs. 1 und 2, § 47, § 48b, § 48c, § 49, die Überschrift zu § 51 sowie § 51 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 6 Abs. 2c, § 22a Abs. 4, § 28 Abs. 3, § 45 Z 2 lit. e und § 50 samt Überschrift außer Kraft.
 (23) § 5 Z 2 und 3, § 6 Abs. 2f, § 6 Abs. 4 und 5, § 11 Abs. 1, § 13 Abs. 5 Z 2, § 23 Abs. 1 und § 49 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (24) § 6 Abs. 2f Z 3, § 23 Abs. 1 Z 4, § 23 Abs. 3, § 24 Abs. 1 Z 1a, § 25 Abs, 1 Z 1a und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(25) § 6 Abs. 2f Z 1a bis 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Jänner 2022 in Kraft.
