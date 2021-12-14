@@ -236,7 +236,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40210080","since":"2018-12-23","amended_by":"BGBl. I Nr. 93/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40239032","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -252,6 +252,9 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (9) § 12a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2016 tritt mit 1. Juni 2016 in Kraft.
 (10) § 12 Abs. 2, § 12a Abs. 2, 3 und 7 sowie § 15 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 12 Abs. 1 und § 12b sowie der Eintrag im Inhaltsverzeichnis zu § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(12) Die §§ 1 Abs. 4a und 5 sowie 15 Abs. 1a treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft.(Anm. 1) Die §§ 1 Abs. 5a und 12a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 1 der Verordnung (EU) 2017/2226 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Außengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, ABl. Nr. L 327 vom 09.12.2017 S. 20, in der Fassung der Verordnung (EU) 2018/1240, ABl. Nr. L 236 vom 19.09.2018 S. 1, festgelegten Tag in Kraft.
+(___________
+Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
