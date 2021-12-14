@@ -586,6 +586,16 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17o. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2021 mit dem Faktor 1,035 vorzunehmen.
 
+## § 17p
+<!-- {"label":"§ 17p","id":"NOR40239085","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
+
+§ 17p. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2022 mit dem Faktor 1,030 (Anm. 1) vorzunehmen.
+(_________________________
+Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058
+gemäß BGBl. II Nr. 402/2023 Anpassungsfaktor für 2024: 1,097
+gemäß BGBl. II Nr. 364/2024 Anpassungsfaktor für 2025: 1,046
+gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
