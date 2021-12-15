@@ -13,11 +13,11 @@ language_status: "official"
 # Beförderung von Personen, die mit übertragbaren Krankheiten behaftet oder solcher Krankheiten verdächtig sind
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221215","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40240004","since":"2021-12-15","amended_by":"BGBl. II Nr. 549/2021"} -->
 
 **A. Beförderung mit der Eisenbahn.**
 **Beförderung von kranken Personen.**
-§ 1. Personen, die an Cholera, COVID-19, Pest oder Pocken (Blattern) erkrankt, sowie Personen, die einer dieser Krankheiten verdächtig sind, sind von der Beförderung mit der Eisenbahn ausgeschlossen.
+§ 1. Personen, die an Cholera, Pest oder Pocken (Blattern) erkrankt, sowie Personen, die einer dieser Krankheiten verdächtig sind, sind von der Beförderung mit der Eisenbahn ausgeschlossen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12130467","since":"1957-09-04"} -->
@@ -116,7 +116,8 @@ language_status: "official"
 § 16. Der Ersatz der den Behörden durch die auf Grund der Bestimmungen dieser Verordnung angeordneten Desinfektionen und Entwesungen entstandenen Kosten richtet sich nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12130482","since":"1957-09-04"} -->
+<!-- {"label":"§ 17","id":"NOR40240005","since":"2021-12-15","amended_by":"BGBl. II Nr. 549/2021"} -->
 
 **F. Schlußbestimmungen.**
-§ 17. Die Verordnung vom 1. Oktober 1928, BGBl. Nr. 250, über die Eisenbahnbeförderung von Personen, die an einer übertragbaren Krankheit leiden, tritt außer Kraft.
+§ 17. (1) Die Verordnung vom 1. Oktober 1928, BGBl. Nr. 250, über die Eisenbahnbeförderung von Personen, die an einer übertragbaren Krankheit leiden, tritt außer Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 549/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
