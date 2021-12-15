@@ -32,11 +32,12 @@ language_status: "official"
 § 3. Die Deckungsstockverzeichnisse haben die in den Anlagen A bis H vorgeschriebenen Mindestangaben zu enthalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40173419","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40239957","since":"2021-12-15","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) Auszüge aus den Deckungsstockverzeichnissen zum Stichtag 31. Dezember 2015 sind der FMA gemäß der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen für die zur Bedeckung der versicherungstechnischen Rückstellungen herangezogenen Vermögenswerte durch Unternehmen der Vertragsversicherung (Verzeichnisverordnung – VerzVVU), BGBl. II Nr. 505/2002, in der Fassung der Verordnung BGBl. II Nr. 272/2011, vorzulegen.
+(3) § 1 sowie die Anlagen A bis H in der Fassung der Verordnung BGBl. II Nr. 540/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40173420","since":"2016-01-01"} -->
