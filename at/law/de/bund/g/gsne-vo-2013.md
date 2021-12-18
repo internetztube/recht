@@ -448,7 +448,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40238387","since":"2021-10-22","amended_by":"BGBl. II Nr. 437/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40240128","since":"2021-12-18","amended_by":"BGBl. II Nr. 557/2021"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -470,6 +470,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (17) § 3 Abs. 1 bis Abs. 7a sowie Abs. 9 bis Abs. 10, § 4 Abs. 1 und Abs. 2, Abs. 5 bis Abs. 7, § 7 Abs. 2, § 8 Abs. 3, § 12 Abs. 4 und Abs. 5 sowie Anlage 1 und Anlage 3, in der Fassung der GSNE-VO 2013 – 2. Novelle 2020, BGBl. II Nr. 254/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
 (18) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 2 Z 1 und 2, § 11 Abs. 3, § 12 Abs. 4 und 5, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der GSNE-VO 2013 – Novelle 2021, BGBl. II Nr. 574/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
 (19) § 3 Abs. 4 Z 4 und 5 sowie § 3 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 437/2021 treten mit dem der Kundmachung folgenden Gastag in Kraft.
+(19) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 1, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 1 und 2, § 13 samt Überschrift, § 14 Abs. 7 Z 1 bis 3, § 16 Abs. 5, § 17 Abs. 2 bis 6 und § 19 Z 1 bis 3, in der Fassung der GSNE-VO 2013 – Novelle 2022, BGBl. II Nr. 557/2021, treten mit Beginn des Gastages 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
