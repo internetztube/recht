@@ -138,6 +138,27 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 - 3. Rettungstechnik,
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40228861","since":"2021-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
+
+**Rettungssanitäter**
+§ 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
+- 1. die selbständige und eigenverantwortliche Versorgung und Betreuung kranker, verletzter und sonstiger hilfsbedürftiger Personen, die medizinisch indizierter Betreuung bedürfen, vor und während des Transports, einschließlich der fachgerechten Aufrechterhaltung und Beendigung liegender Infusionen nach ärztlicher Anordnung sowie der Blutentnahme aus der Kapillare zur Notfalldiagnostik,
+- 2. die Übernahme sowie die Übergabe des Patienten oder der betreuten Person im Zusammenhang mit einem Transport,
+- 3. Hilfestellung bei auftretenden Akutsituationen einschließlich der Verabreichung von Sauerstoff,
+- 3a. Durchführung von Abstrichen aus Nase und Rachen einschließlich Durchführung von Point-of-Care-Covid-19-Antigen-Tests zu diagnostischen Zwecken im Kontext insbesondere einer Pandemie,
+- 3b. Blutentnahme aus der Kapillare zur Bestimmung von Antikörpern im Kontext einer Pandemie,
+- 4. eine qualifizierte Durchführung von lebensrettenden Sofortmaßnahmen sowie
+- 5. die sanitätsdienstliche Durchführung von Sondertransporten.
+(2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 Z 4 sind insbesondere
+- 1. die Beurteilung, Wiederherstellung bzw. Aufrechterhaltung der lebenswichtigen Körperfunktionen,
+- 2. die Defibrillation mit halbautomatischen Geräten,
+- 3. die Herstellung der Transportfähigkeit sowie die sanitätsdienstliche Durchführung des Transports,
+solange und soweit ein zur selbständigen Berufsausübung berechtigter Arzt nicht zur Verfügung steht. Eine unverzügliche Anforderung des Notarztes ist zu veranlassen.
+(3) Rettungssanitäter sind im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) berechtigt, in strukturierten Einrichtungen Impfungen gegen den Erreger SARS-CoV-2 (COVID-19) an Erwachsenen unter folgenden Voraussetzungen durchzuführen:
+- 1. Vor der Aufnahme dieser Tätigkeit hat eine theoretische und praktische Schulung durch den verantwortlichen Arzt der jeweiligen Einrichtung gemäß § 23 Abs. 1 zu erfolgen, der eine Bestätigung über das Vorliegen der erforderlichen Kenntnisse und Fertigkeiten auszustellen hat.
+- 2. Die Durchführung erfolgt auf ärztliche Anordnung und unter ärztlicher Aufsicht.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40027451","since":"2002-07-01"} -->
 
