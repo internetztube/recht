@@ -225,7 +225,7 @@ Die Angaben gemäß Z 1 und gemäß Z 4 müssen durch Nachweise belegt werden, s
 - 5. für den laufenden Geschäftsbetrieb ausreichende Kenntnisse einer Fremdsprache.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40230091","since":"2020-12-24","amended_by":"BGBl. II Nr. 600/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40240283","since":"2021-12-23","amended_by":"BGBl. II Nr. 575/2021"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -239,6 +239,7 @@ Die Angaben gemäß Z 1 und gemäß Z 4 müssen durch Nachweise belegt werden, s
 (5) Die erstmalige Bestellung des Beirats gemäß § 9 hat mit 1. März 2020 zu erfolgen, der bei seinem ersten Zusammentreten eine Geschäftsordnung gemäß § 9 Abs. 6 zu beschließen hat. Bis zur Neubestellung hat der Beirat gemäß § 10 der Reisebürosicherungsverordnung die im § 9 umschriebenen Aufgaben gemäß dem im § 9 festgelegten Verfahren wahrzunehmen.
 (6) § 4 Abs. 1 letzter Satz tritt mit Ablauf des Tages der Kundmachung, jedoch frühestens am 1. Oktober 2018, in Kraft.
 (7) § 7 Abs. 3a, 3b und 5a in der Fassung der Verordnung BGBl. II Nr. 600/2020 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und treten mit Ablauf des 31. Dezember 2021 mit der Maßgabe, dass § 5 für Absicherungen gemäß § 7 Abs. 3a weiter anzuwenden ist, außer Kraft.
+(8) § 7 Abs. 3a und 3b in der Fassung der Verordnung BGBl. II Nr. 575/2021 tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, jedoch frühestens am 1. Jänner 2022, in Kraft. § 7 Abs. 3a und 3b treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40208199","since":"2018-09-29"} -->
