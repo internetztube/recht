@@ -565,13 +565,13 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (6) Die Verständigungen gemäß den Abs. 1 bis 5 haben ausschließlich Informationscharakter.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40015695","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 39","id":"LBG40024320","since":"2021-12-23","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 39**
 **Leistungsbeurteilung für eine Schulstufe**
 (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist.
 (2) Wenn sich bei längerem Fernbleiben des Schülers vom Unterricht und in ähnlichen Ausnahmefällen auf Grund der nach § 37 Abs. 1 gewonnenen Beurteilung eine sichere Beurteilung für die ganze Schulstufe nicht treffen läßt, hat der Lehrer eine Prüfung durchzuführen, von der der Schüler zwei Wochen vorher zu verständigen ist (Feststellungsprüfung).
-(3) Wenn ein Schüler ohne eigenes Verschulden so viel vom Unterricht versäumt, daß die erfolgreiche Ablegung der Prüfung (Abs. 2) nicht zu erwarten ist, ist sie ihm vom Schulleiter auf mindestens acht, höchstens zwölf Wochen - bei lehrgangsmäßigen Berufsschulen höchstens bis zum Beginn des nächsten der Schulstufe entsprechenden Lehrganges im nächsten Schuljahr - zu stunden (Nachtragsprüfung).
+(3) Wenn eine Schülerin oder ein Schüler ohne Verschulden so viel vom Unterricht versäumt, dass die erfolgreiche Ablegung der Prüfung (Abs. 2) nicht zu erwarten ist, ist sie ihr oder ihm von der Schulleitung auf mindestens acht, höchstens zwölf Wochen - bei lehrgangsmäßigen Berufsschulen höchstens bis zum Beginn des nächsten der Schulstufe entsprechenden Lehrganges im nächsten Schuljahr - zu stunden (Nachtragsprüfung). Hat die Schülerin oder der Schüler die Nachtragsprüfung nicht bestanden, ist sie oder er auf Antrag innerhalb von zwei Wochen zu einer Wiederholung der Nachtragsprüfung zuzulassen; der Antrag ist spätestens am dritten Tag nach Ablegung der nicht bestandenen Prüfung zu stellen.
 (4) Wenn ein Schüler an einer Fachschule im praktischen Unterricht mehr als das Achtfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Unterrichtsjahr ohne eigenes Verschulden versäumt, ist ihm Gelegenheiten zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch eine Prüfung nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Ist das Nachholen dieser praktischen Tätigkeit während des Unterrichtsjahres nicht möglich, so hat dies in Form einer vierwöchigen facheinschlägigen Ferialpraxis zu erfolgen; in diesem Fall kann die Prüfung zu Beginn des folgenden Schuljahres abgelegt werden. Bei schuldhaftem Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen der Prüfung ist der Schüler in diesem Pflichtgegenstand für die betreffende Schulstufe nicht zu beurteilen.
 (5) Über den Verlauf einer Feststellungsprüfung, einer Nachtragsprüfung und einer Prüfung gemäß Abs. 4 hat der Lehrer eine schriftliche Aufzeichnung zu führen.
 (6) Frühestens zwei Wochen, spätestens eine Woche vor Ende des Unterrichtsjahres hat eine Klassenkonferenz stattzufinden, die über die Leistungsbeurteilung der Schüler zu beraten hat.
@@ -1403,7 +1403,7 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 4. Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilhabe an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 11.05.2016 S. 21.
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40021094","since":"2019-07-13","amended_by":"LGBl. Nr. 48/2019"} -->
+<!-- {"label":"§ 104","id":"LBG40024321","since":"2021-12-23","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 104**
 **Inkrafttreten**
@@ -1412,3 +1412,5 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 (3) Das Inhaltsverzeichnis, § 39 Abs. 7, § 51 Abs. 4, § 68 Abs. 4, § 69 Abs. 1 und 3, § 70 Abs. 3, §§ 71, 71a, 72 Abs. 1 und § 73 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 6 Abs. 1, § 11 Abs. 4, § 13 Abs. 1 und 3, §§ 13a, 14 Abs. 2, § 19 Abs. 1, § 21 Abs. 4, § 27 Abs. 2, §§ 41a, 42a, 44 Abs. 2, § 45 Abs. 2, § 49 Abs. 6, §§ 52, 53 Abs. 3, § 61 Abs. 6, § 74 Abs. 2, § 79 Abs. 1 bis 3 und § 103a in der Fassung des Gesetzes LGBl. Nr. 37/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Das Inhaltsverzeichnis, § 75 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 48/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 39 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 89/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 11 Abs. 5 lit. a, § 13 Abs. 4, § 18 Abs. 1 lit. a und § 20 Abs. 1 lit. a in der Fassung des Gesetzes LGBl. Nr. 89/2021 treten mit 5. September 2022 klassen- und schulstufenweise aufsteigend in Kraft.
