@@ -27,11 +27,11 @@ gestellt werden. Die Gemeinderatsbeschlüsse haben das Volksbegehren in der Form
 (4) Ein Volksbegehren gemäß Absatz 3 kommt dann zustande, wenn die übereinstimmenden Gemeinderatsbeschlüsse innerhalb von sechs Monaten beim Präsidenten des Landtages einlangen. Ein Volksbegehren gemäß Absatz 3 ist unzulässig, wenn der Gesetzesvorschlag mit negativen finanziellen Auswirkungen auf die Gebarung des Landes verbunden ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005575","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 2","id":"LBG40024247","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 2**
 **Wahlbehörden**
-Bei der Durchführung von Volksbegehren haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden und die Gemeindewahlbehörden (Sprengelwahlbehörden) mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
+Bei der Durchführung von Volksbegehren haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden, die Gemeindewahlbehörden (Sprengelwahlbehörden) und die Sonderwahlbehörden nach § 10 Abs. 1 Z 1 LTWO 1995 mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"LBG40020086","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
@@ -56,12 +56,12 @@ und Antragsteller bevollmächtigten Person unter Angabe des Familien- und Vornam
 (5) Die Begründung des Volksbegehrens samt etwaigen Unterlagen ist dem Antrag anzuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40005577","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 4","id":"LBG40024248","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 4**
 **Antragslisten**
 (1) Die Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 3 Abs. 2) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind laufend zu nummerieren.
-(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, daß die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zum Landtag wahlberechtigt ist (Muster Anlage 2). Die Gemeinden haben solche Bestätigungen auf Verlangen unverzüglich auszustellen. Die Bestätigung ist nur gültig, wenn sie nicht vor dem 1. Jänner des der Antragstellung vorangegangenen Jahres erteilt worden ist.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein, Postausweis und dgl.) nachgewiesen hat, der Antragstext der Bestätigung die Bezeichnung des Volksbegehrens enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen. Die Bestätigung ist nur gültig, wenn sie nicht vor dem 1. Jänner des der Antragstellung vorangegangenen Jahres erteilt worden ist.
 (3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 5
@@ -109,12 +109,13 @@ Das Eintragungsverfahren ist von den Eintragungsbehörden durchzuführen. Die Au
 (2) Die Gemeinden haben die Stimmberechtigten auf Grund der Landes-Wählerevidenz in Stimmlisten einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40005582","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 10","id":"LBG40024249","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 10**
 **Eintragungsorte, Eintragungszeit**
 (1) Die Eintragungsbehörden haben spätestens sechs Wochen vor Beginn der gemäß § 6 festgesetzten Eintragungsfrist, unter Bedachtnahme auf die Anlegung der Landes-Wählerevidenz nach Wahlsprengeln, die Eintragungsorte, in denen sich die Stimmberechtigten in die Eintragungslisten eintragen können, sowie die Eintragungsstunden (Eintragungszeit), während welcher die Eintragungen vorgenommen werden können, auf ortsübliche Weise, jedenfalls aber durch Anschlag an der Amtstafel der Gemeinde und an den Gebäuden der Eintragungsräume, kundzumachen und der Landeswahlbehörde zur Kenntnis zu bringen.
 (2) Die Eintragungsbehörde ist verpflichtet, die öffentliche Auflegung der ihr übermittelten Eintragungslisten zum Zwecke der Eintragung örtlich und zeitlich so einzurichten, daß alle Stimmberechtigten im Bereich der Eintragungsbehörde die Möglichkeit haben, sich innerhalb der Eintragungszeit in die Eintragungslisten einzutragen. Hiebei ist auf die beruflichen Verhältnisse der Stimmberechtigten Rücksicht zu nehmen. An Samstagen, Sonn- oder Feiertagen hat die Eintragungszeit mindestens zwei Stunden zu betragen.
+(3) Stimmberechtigte, denen der Besuch des Eintragungslokals während des Eintragungszeitraumes infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen unmöglich ist, und die im Besitz einer Stimmkarte gemäß § 13 Abs. 2 sind, sind auf Wunsch von der Eintragungsbehörde zu einem von dieser festzulegenden Zeitpunkt innerhalb des Eintragungszeitraumes zum Zweck der Eintragung aufzusuchen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12002548","since":"1982-10-04"} -->
@@ -137,12 +138,12 @@ Das Eintragungsverfahren ist von den Eintragungsbehörden durchzuführen. Die Au
 (2) Während der Eintragungszeit muß in allen Eintragungsräumen der Text des Volksbegehrens zur Einsichtnahme durch die Stimmberechtigten aufliegen. Die hiefür erforderlichen Textausfertigungen hat die Landeswahlbehörde den Gemeinden zur Verfügung zu stellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40005583","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 13","id":"LBG40024250","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 13**
 **Eintragung**
 (1) Jede stimmberechtigte Person hat ihr Stimmrecht grundsätzlich in der Gemeinde auszuüben, in deren Landes-Wählerevidenz sie eingetragen ist.
-(2) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten gelten die Bestimmungen der §§ 33, 34 und 53 LTWO 1995 sinngemäß.
+(2) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten und die Stimmabgabe mittels Stimmkarte gelten die Bestimmungen der §§ 33, 34, 34a, 53 und 54a LTWO 1995 sinngemäß mit der Maßgabe, dass eine Stimmabgabe mittels Briefwahl nicht erfolgen kann, dass Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind (Anlage 4).
 (3) Gültige Eintragungen für ein Volksbegehren können nur auf vorschriftsmäßigen Eintragungslisten (§ 11) gemacht werden.
 (4) Jeder stimmberechtigte Person darf sich nur einmal in die Eintragungslisten eintragen.
 
@@ -230,18 +231,18 @@ Innerhalb einer Woche vom Tag der Verlautbarung (§ 19 Absatz 2) an kann das von
 (2) Die Landesregierung hat das Volksbegehren unverzüglich dem Landtag zur geschäftsordnungsmäßigen Behandlung zu übermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40002111","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 23","id":"LBG40024251","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 23**
 **Strafen**
-Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+Wer in den Antragslisten eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40005590","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"§ 24","id":"LBG40024252","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 24**
-**Fristen und Kostenersatz**
-Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkosten gelten sinngemäß für die Durchführung von Volksbegehren nach diesem Gesetz.
+**Fristen, Notmaßnahmen, Kostenersatz, Gebührenfreiheit**
+Die Bestimmungen der §§ 88 bis 91 LTWO 1995 über Fristen, Notmaßnahmen, Wahlkosten und Gebührenfreiheit gelten sinngemäß für die Durchführung von Volksbegehren nach diesem Gesetz.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"LBG40005591","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
@@ -251,19 +252,19 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40020087","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 25","id":"LBG40024253","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 25**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 (2) § 1 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
 (3) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(4) §§ 2, 4 Abs. 2, § 10 Abs. 3, § 13 Abs. 2, §§ 23 und 24 sowie die Anlagen 1 und 4 in der Fassung des Gesetzes LGBl. Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40011974","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
+<!-- {"label":"Anl. 1","id":"LBG40024254","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **Anlage 1**
-/Dokumente/Landesnormen/LBG40011974/image001.jpg
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"LBG40011975","since":"2005-07-27","amended_by":"LGBl. Nr. 59/2005"} -->
@@ -274,3 +275,8 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 <!-- {"label":"Anl. 3","id":"LBG40011973","since":"1982-10-04"} -->
 
 **Anlage 3**
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40024256","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+
+**Anlage 4**

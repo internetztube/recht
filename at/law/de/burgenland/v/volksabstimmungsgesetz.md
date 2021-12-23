@@ -25,11 +25,11 @@ language_status: "official"
 - 3. überwiegend abgabenrechtliche Vorschriften enthält.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005537","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 2","id":"LBG40024217","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 2**
 **Wahlbehörden**
-Bei der Durchführung von Volksabstimmungen haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden und die Gemeindewahlbehörden (Sprengelwahlbehörden) mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
+Bei der Durchführung von Volksabstimmungen haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden, die Gemeindewahlbehörden (Sprengelwahlbehörden) und die Sonderwahlbehörden nach § 10 Abs. 1 Z 1 LTWO 1995 mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"LBG40020083","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
@@ -59,12 +59,12 @@ Der Beschluß des Landtages auf Durchführung einer Volksabstimmung ist von der 
 (4) Wenn Anträge auf Durchführung einer Volksabstimmung über denselben Gesetzesbeschluß unabhängig voneinander von verschiedenen Bürgerinnen und Bürgern eingebracht werden, sind die Unterschriften sämtlicher Anträge zusammenzuzählen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40005540","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 5","id":"LBG40024218","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 5**
 **Antragslisten**
 (1) Die Bürgerinnen und Bürger haben sich bei Unterzeichnung des Antrages (§ 4 Abs. 1) eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind fortlaufend zu numerieren.
-(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, daß die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Die Gemeinden haben solche Bestätigungen auf Verlangen unverzüglich auszustellen.
+(2) Den Antragslisten ist für jede Antragstellerin und jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass die Antragstellerin oder der Antragsteller in der Landes-Wählerevidenz eingetragen und zur Wahl des Landtages wahlberechtigt ist (Muster Anlage 2). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Landes-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein, Postausweis und dgl.) nachgewiesen hat, der Antragstext der Bestätigung die Angaben über den Antrag auf Volksabstimmung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die eigenhändige Unterschrift der in der Bestätigung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 (3) Jede Antragstellerin oder jeder Antragsteller darf sich nur einmal in den Antragslisten eintragen.
 
 ## § 6
@@ -77,12 +77,12 @@ Der Beschluß des Landtages auf Durchführung einer Volksabstimmung ist von der 
 (3) Die Entscheidung ist von der Landesregierung der bevollmächtigten Person zuzustellen und im Landesamtsblatt kundzumachen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12002569","since":"1982-10-04"} -->
+<!-- {"label":"§ 7","id":"LBG40024219","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **III. Vorbereitung der Volksabstimmung**
 **§ 7**
 **Anordnung der Volksabstimmung**
-(1) Die Landesregierung hat innerhalb von vier Wochen durch Verordnung eine Volksabstimmung anzuordnen, wenn der Landtag die Durchführung einer Volksabstimmung beschlossen oder die Landesregierung entschieden hat, daß eine Volksabstimmung auf Grund eines Antrages gemäß §§ 4 bis 6 durchzuführen ist.
+(1) Die Landesregierung hat innerhalb von zwei Wochen ab Rechtskraft der Entscheidung der Landesregierung gemäß § 6 Abs. 2 durch Verordnung eine Volksabstimmung anzuordnen, wenn der Landtag die Durchführung einer Volksabstimmung beschlossen oder die Landesregierung entschieden hat, daß eine Volksabstimmung auf Grund eines Antrages gemäß §§ 4 bis 6 durchzuführen ist.
 (2) Die Verordnung hat zu enthalten:
 - a) den Tag der Abstimmung, der ein Sonntag oder ein anderer öffentlicher Ruhetag sein muß;
 - b) den Hinweis, daß die Stimmberechtigten bei dieser Abstimmung entscheiden werden, ob der vom Landtag gefaßte Gesetzesbeschluß Gesetzeskraft erlangen soll, sowie den Gesetzesbeschluß mit seinem vollen Wortlaut;
@@ -105,14 +105,14 @@ Wenn die Bundesregierung gegen einen Gesetzesbeschluß des Landtages, der einer 
 (2) Im übrigen ist § 4 sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40005543","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 10","id":"LBG40024220","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 10**
 **Stimmberechtigte Personen**
 (1) Stimmberechtigt sind alle Bürgerinnen und Bürger, die spätestens mit Ablauf des Tages der Volksabstimmung das Wahlrecht zum Landtag besitzen.
 (2) Jede stimmberechtigte Person hat nur eine Stimme und darf in den Stimmlisten (§ 11) nur einmal eingetragen sein.
 (3) Jede stimmberechtigte Person hat das Stimmrecht grundsätzlich in der Gemeinde auszuüben, in deren Stimmlisten sie eingetragen ist.
-(4) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten und die Ausübung des Stimmrechtes mit Stimmkarten gelten die Bestimmungen der §§ 33, 34 und 53 LTWO 1995 sinngemäß.
+(4) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht entweder im Wege der Briefwahl oder mittels Stimmabgabe als Stimmkartenwählerin oder Stimmkartenwähler ausüben. Für die Ausstellung von Stimmkarten und die Ausübung des Stimmrechtes mittels Stimmkarte gelten die Bestimmungen der LTWO 1995 betreffend Ausstellung von Wahlkarten und Ausübung des Wahlrechtes mittels Wahlkarte oder Briefwahlkarte sinngemäß. Die Stimmkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 6 ersichtlichen Aufdrucke zu tragen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40015810","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -132,12 +132,12 @@ Wenn die Bundesregierung gegen einen Gesetzesbeschluß des Landtages, der einer 
 (2) Der Kundmachung ist beizufügen, daß die Einsichtnahme in den Gesetzesbeschluß in einem allgemein zugänglichen Amtsraume jeder stimmberechtigten Person durch zehn Tage während der Amtszeit, an Tagen ohne Amtszeit mindestens zwei Stunden gestattet ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40005546","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 13","id":"LBG40024221","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **IV. Abstimmungsverfahren**
 **§ 13**
 **Sicherung und Leitung der Abstimmung**
-Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 42 bis 54 LTWO 1995 sinngemäß, § 47 jedoch mit der Maßgabe, daß die Abstimmungszeuginnen und Abstimmungszeugen von jeder im Landtag vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
+Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 42 bis 54a sowie 54c LTWO 1995 sinngemäß, § 47 jedoch mit der Maßgabe, daß die Abstimmungszeuginnen und Abstimmungszeugen von jeder im Landtag vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40005547","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
@@ -150,6 +150,14 @@ Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 42 bis 54 LTWO 19
 (4) Die Landeswahlbehörde hat die amtlichen Stimmzettel den Gemeinde- und Sprengelwahlbehörden über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Stimmberechtigten im Bereich der Wahlbehörde zu übermitteln. Eine ausreichende Reserve ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Abstimmungstag zu Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für die Übergeberin oder den Übergeber, die zweite Ausfertigung für die Übernehmerin oder den Übernehmer bestimmt.
 (5) Wer unbefugt amtliche Stimmzettel oder wer mit amtlichen Stimmzetteln gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (6) Der Strafe nach Absatz 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Volksabstimmung bestimmt sind, auf irgendeine Weise kennzeichnet.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"LBG40024228","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+
+**§ 14a**
+**Stimmkuverts**
+(1) Für die Abstimmung sind undurchsichtige Stimmkuverts in einheitlicher Größe, Form und Farbe zu verwenden.
+(2) Wörter, Bemerkungen oder Zeichen dürfen auf den Stimmkuverts nicht angebracht werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40005548","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
@@ -179,12 +187,12 @@ Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 42 bis 54 LTWO 19
 (4) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Bezeichnung des Wortes „ja“ oder „nein“ angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40005550","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 17","id":"LBG40024222","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **V. Feststellung des Stimmenergebnisses**
 **§ 17**
 **Stimmenergebnisse in Gemeinden und Wahlkreisen**
-(1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 16 nicht anders bestimmt ist, die §§ 65 bis 69 LTWO 1995 sinngemäß mit der Maßgabe anzuwenden, daß von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+(1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 16 nicht anders bestimmt ist, die §§ 65 bis 69 LTWO 1995 sinngemäß mit der Maßgabe anzuwenden, daß von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen und im Wege der Briefwahl bei der Wahlbehörde eingelangten Stimmkarten im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
 (2) Werden an einem Abstimmungstag zwei oder mehrere Volksabstimmungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksabstimmung statt. In diesem Falle sind die nach der LTWO 1995 vorgeschriebenen Niederschriften für jede Volksabstimmung getrennt anzulegen.
 
 ## § 18
@@ -232,19 +240,19 @@ Innerhalb einer Woche vom Tag der Kundmachung (§ 20 Absatz 2) an kann die Fests
 Hat die Mehrheit der Stimmberechtigten die im Stimmzettel angeführte Frage mit „ja“ beantwortet, hat die Landeshauptfrau oder der Landeshauptmann die Kundmachung des Gesetzesbeschlusses im Landesgesetzblatt unter Berufung auf das Ergebnis der Volksabstimmung unverzüglich zu veranlassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40015811","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 23","id":"LBG40024223","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **VI. Schlußbestimmungen**
 **§ 23**
 **Strafen**
-Wer in der Antragsliste eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den ordentlichen Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+Wer in den Antragslisten eine andere als seine Unterschrift oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den ordentlichen Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40005553","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"§ 24","id":"LBG40024224","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 24**
-**Fristen und Kostenersatz**
-Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkosten gelten sinngemäß für die Durchführung von Volksabstimmungen nach diesem Gesetz.
+**Fristen, Notmaßnahmen, Kostenersatz, Gebührenfreiheit**
+Die Bestimmungen der §§ 88 bis 91 LTWO 1995 über Fristen, Notmaßnahmen, Wahlkosten und Gebührenfreiheit gelten sinngemäß für die Durchführung von Volksabstimmungen nach diesem Gesetz.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"LBG40005554","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2007"} -->
@@ -254,19 +262,19 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40020082","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 25","id":"LBG40024225","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **§ 25**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 (2) § 11 Abs. 3 und § 23 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(4) §§ 2, 5 Abs. 2, § 7 Abs. 1, § 10 Abs. 4, §§ 13, 14a, 17 Abs. 1, §§ 23 und 24 sowie die Anlagen 1, 3, 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 90/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40011943","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
+<!-- {"label":"Anl. 1","id":"LBG40024226","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **Anlage 1**
-/Dokumente/Landesnormen/LBG40011943/image001.jpg
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"LBG40011951","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
@@ -274,10 +282,9 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40011940","since":"1982-10-04"} -->
+<!-- {"label":"Anl. 3","id":"LBG40024227","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
 
 **Anlage 3**
-/Dokumente/Landesnormen/LBG40011940/image001.jpg
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"LBG40011941","since":"1982-10-04"} -->
@@ -288,3 +295,8 @@ Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese i
 <!-- {"label":"Anl. 5","id":"LBG40011942","since":"1982-10-04"} -->
 
 **Anlage 5**
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"LBG40024230","since":"2021-12-23","amended_by":"LGBl. Nr. 90/2021"} -->
+
+**Anlage 7**
