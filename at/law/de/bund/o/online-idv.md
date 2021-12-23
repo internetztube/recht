@@ -107,8 +107,8 @@ Die Bildschirmkopien haben dabei jedenfalls von einer solchen Qualität zu sein,
 § 8. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40238716","since":"2021-11-03","amended_by":"BGBl. II Nr. 455/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40240260","since":"2021-12-23","amended_by":"BGBl. II Nr. 572/2021"} -->
 
 **In- und Außerkrafttreten**
-§ 9. (1) § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+§ 9. (1) § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (2) § 2 Z 3 und 4, § 4 Abs. 3 Z 2 und Abs. 6 sowie § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 455/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Bis zum 31. Dezember 2022 können Verpflichtete von § 4 Abs. 6 Z 5 in der Fassung der Verordnung BGBl. II Nr. 455/2021 abweichende Biometrische Identifikationsverfahren einsetzen, sofern das Verfahren § 4 Abs. 4 Z 1 bis 5 entspricht.
