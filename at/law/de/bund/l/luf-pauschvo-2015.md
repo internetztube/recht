@@ -161,12 +161,12 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 § 14. Für die Gewinnermittlung der Einkünfte aus land- und forstwirtschaftlichem Nebenerwerb, der Be- und/oder Verarbeitung und aus dem Almausschank gilt § 7 sinngemäß.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40228339","since":"2020-12-12","amended_by":"BGBl. II Nr. 559/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40240275","since":"2021-12-23","amended_by":"BGBl. II Nr. 574/2021"} -->
 
 **4. Abschnitt**
 **Gewinnerhöhende und gewinnmindernde Beträge**
 § 15. (1) Die sich nach den Bestimmungen der §§ 1 bis 7 oder 9 bis 14 ergebende Zwischensumme ist um vereinnahmte Pachtzinse (einschließlich Jagdpacht und Verpachtung von Fischereirechten), um Einkünfte aus Wildabschüssen sowie um Einkünfte aus gemäß § 1 Abs. 4 und 5 nicht erfassten Vorgängen und um Einkünfte aus gemäß §§ 30 Abs. 2 Z 6 und 11 Abs. 4 BewG. 1955 nicht zum Einheitswert gehörenden Wirtschaftsgütern zu erhöhen, sofern diese Einkünfte nicht gemäß § 97 Abs. 1 EStG 1988 als endbesteuert behandelt werden. Der gesonderte Ansatz dieser durch die Pauschalierung nicht erfassten Vorgänge darf in jedem einzelnen Fall zu keinem Verlust führen.
-(2) Der sich nach Zurechnung gemäß Abs. 1 ergebende Betrag ist um den Wert der Ausgedingelasten (Geld- und Sachleistungen), um Beiträge, die an die Sozialversicherungsanstalt der Selbständigen entrichtet wurden, um bezahlte Schuldzinsen und um bezahlte Pachtzinse zu vermindern, wobei der Abzug der bezahlten Pachtzinse 25% des auf die zugepachteten Flächen entfallenden Einheitswertes nicht übersteigen darf. Durch den Abzug dieser gewinnmindernden Beträge darf insgesamt kein Verlust entstehen.
+(2) Der sich nach Zurechnung gemäß Abs. 1 ergebende Betrag ist um den Wert der Ausgedingelasten (Geld- und Sachleistungen), um Beiträge, die an die Sozialversicherungsanstalt der Selbständigen entrichtet wurden, insoweit sie Pflichtbeiträge nach dem BSVG darstellen, um bezahlte Schuldzinsen und um bezahlte Pachtzinse zu vermindern, wobei der Abzug der bezahlten Pachtzinse 25% des auf die zugepachteten Flächen entfallenden Einheitswertes nicht übersteigen darf. Durch den Abzug dieser gewinnmindernden Beträge darf insgesamt kein Verlust entstehen.
 (3) Die aus Sachleistungen bestehenden Ausgedingelasten sind pro Person mit 700 Euro jährlich anzusetzen. Werden die Sachleistungen nachgewiesen oder glaubhaft gemacht, sind sie in der nachgewiesenen (glaubhaft) gemachten Höhe zu berücksichtigen.
 
 ## § 16
@@ -177,7 +177,7 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 § 16. Geht der Steuerpflichtige von der pauschalen Gewinnermittlung auf Grund dieser Verordnung zur Gewinnermittlung nach § 4 Abs. 1 oder zur Gewinnermittlung nach § 4 Abs. 3 EStG 1988 über, so ist eine erneute pauschale Ermittlung der Einkünfte aus Land- und Forstwirtschaft auf Grund dieser oder einer dieser Verordnung nachfolgenden Pauschalierungsverordnung frühestens nach Ablauf von fünf Wirtschaftsjahren zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40228340","since":"2020-12-12","amended_by":"BGBl. II Nr. 559/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40240276","since":"2021-12-23","amended_by":"BGBl. II Nr. 574/2021"} -->
 
 **6. Abschnitt**
 **Zeitlicher Anwendungsbereich**
@@ -185,4 +185,5 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 (2) § 8 ist auf den Wechsel von der pauschalen Gewinnermittlung in Anwendung der LuF-PauschVO 2011, BGBl. II Nr. 471/2010 in der Fassung der Verordnung BGBl. II Nr. 164/2014, zur pauschalen Gewinnermittlung in Anwendung dieser Verordnung entsprechend anzuwenden.
 (3) Die LuF-PauschVO 2011, BGBl. II Nr. 471/2010 in der Fassung der Verordnung BGBl. II Nr. 4/2011, ist auf Veranlagungen für das Kalenderjahr 2015 und die folgenden Kalenderjahre weiterhin anzuwenden, wenn die Anwendungsvorausetzungen gemäß Abs. 1 nicht erfüllt sind.
 (4) § 1 Abs. 2 und Abs. 3, § 2 Abs. 1, § 3, § 6, § 7 Abs. 4, § 9 Abs. 1, § 10, § 13 sowie § 15 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 559/2020 sind erstmalig bei der Veranlagung für das Kalenderjahr 2020 anzuwenden. § 5 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 559/2020 ist erstmalig bei der Veranlagung für das Kalenderjahr 2021 anzuwenden.
-(5) § 1 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 559/2020 ist erstmalig bei der Veranlagung für das Kalenderjahr 2021 anzuwenden. Für die Anwendung des § 1 Abs. 1a ab dem Veranlagungsjahr 2021 ist hinsichtlich der in den Jahren 2018 bis 2020 ausgeführten Umsätze bereits die geänderte Umsatzberechnung anzuwenden. Würde ein Betrieb dadurch aus dem Anwendungsbereich dieser Verordnung ausscheiden, kann der Gewinn bei der Veranlagung 2021 weiter nach den Bestimmungen dieser Verordnung ermittelt werden, wenn die Umsatzgrenze des § 1 Abs. 1a auch nach Hinzurechnung des Wertes des Futters im Jahr 2021 nicht überschritten wird.
+(5) § 1 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 559/2020 ist erstmalig bei der Veranlagung für das Kalenderjahr 2021 anzuwenden. Für die Anwendung des § 1 Abs. 1a ab dem Veranlagungsjahr 2021 ist hinsichtlich der in den Jahren 2018 bis 2020 ausgeführten Umsätze bereits die geänderte Umsatzberechnung anzuwenden. Würde ein Betrieb dadurch aus dem Anwendungsbereich dieser Verordnung ausscheiden, kann der Gewinn bei der Veranlagung 2021 oder 2022 weiter nach den Bestimmungen dieser Verordnung ermittelt werden, wenn die Umsatzgrenze des § 1 Abs. 1a auch nach Hinzurechnung des Wertes des Futters im Jahr 2021 oder 2022 nicht überschritten wird.
+(6) § 15 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 574/2021 ist erstmalig bei der Veranlagung für das Kalenderjahr 2021 anzuwenden.
