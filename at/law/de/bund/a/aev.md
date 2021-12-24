@@ -25,10 +25,10 @@ language_status: "official"
 - 6. für den Geschäftsbereich des Obersten Gerichtshofs das Konto mit der Bezeichnung „OGH/GP“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT360100000005490017.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40209431","since":"2018-12-01","amended_by":"BGBl. II Nr. 284/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40240376","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Eingaben**
-§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, sowie das kontoführende Kreditinstitut oder den Anschriftcode (§ 7 ERV 2005, BGBl. II Nr. 481/2005), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Das Konto ist durch Angabe der IBAN (International Bank Account Number) und bei nicht im Europäischen Wirtschaftsraum angesiedelten ausländischen Kreditinstituten das kontoführende Kreditinstitut durch Angabe des BIC (Business Identifier Code) zu bezeichnen. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
+§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, sowie das kontoführende Kreditinstitut oder den Anschriftcode (§ 8 ERV 2021, BGBl. II Nr. 587/2021), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Das Konto ist durch Angabe der IBAN (International Bank Account Number) und bei nicht im Europäischen Wirtschaftsraum angesiedelten ausländischen Kreditinstituten das kontoführende Kreditinstitut durch Angabe des BIC (Business Identifier Code) zu bezeichnen. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40209432","since":"2018-12-01","amended_by":"BGBl. II Nr. 284/2018"} -->
@@ -71,7 +71,7 @@ language_status: "official"
 (2) Rückzahlungen hat der Rechnungsführer des Gerichtes durchzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40209434","since":"2018-11-20","amended_by":"BGBl. II Nr. 284/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40240377","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Einführungszeitpunkt**
 § 15. (1) Gerichtsgebühren können ab dem 1. Jänner 1990 durch Abbuchung und Einziehung entrichtet werden.
@@ -81,3 +81,4 @@ language_status: "official"
 (5) § 13 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 469/2013 tritt mit 1. Jänner 2014 in Kraft, § 1 samt Überschrift in der Fassung dieser Verordnung mit 1. Februar 2014.
 (6) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 251/2016 tritt mit 1. Jänner 2017 in Kraft.
 (7) §§ 5, 6 Abs. 2 und 12 Z 4 in der Fassung der Verordnung BGBl. II Nr. 284/2018 treten mit 1. Dezember 2018 in Kraft.
+(8) § 5 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
