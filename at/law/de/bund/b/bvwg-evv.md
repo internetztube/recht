@@ -13,7 +13,7 @@ language_status: "official"
 # BVwG-elektronischer-Verkehr-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186185","since":"2016-08-11","amended_by":"BGBl. II Nr. 222/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40240385","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
 § 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können nach Maßgabe technischer Möglichkeiten auf folgende Weise elektronisch eingebracht werden:
@@ -31,7 +31,7 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (6) Hat die Übermittlungsstelle die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies dem Einbringer sofort mitzuteilen sowie das Datum (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln.
 (7) Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind (Tag und Uhrzeit).
 (8) Schriftsätze und Beilagen zu Schriftsätzen sind mit dem Dateninhalt eingebracht, der entsprechend der Schnittstellenbeschreibung an die Bundesrechenzentrum GmbH übergeben wurde.
-(9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 7 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2006, BGBl. II Nr. 481/2005, ist sinngemäß anzuwenden.
+(9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 8 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2021, BGBl. II Nr. 587/2021, ist sinngemäß anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40186186","since":"2016-08-11","amended_by":"BGBl. II Nr. 222/2016"} -->
@@ -63,9 +63,10 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 § 5. Soweit in dieser Verordnung Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40186188","since":"2016-08-11","amended_by":"BGBl. II Nr. 222/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40240386","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft. Ab diesem Zeitpunkt können Schriftsätze und Beilagen zu Schriftsätzen und Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes gemäß § 1 Abs. 1 elektronisch eingebracht bzw. übermittelt werden.
 (2) § 1 Abs. 1 und § 2 Abs. 1 erster Satz in der Fassung der Verordnung BGBl. II Nr. 11/2015 treten mit 1. Februar 2015 in Kraft.
 (3) § 1 Abs. 1, § 2 Abs. 1 bis 3 und § 4 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 222/2016 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
+(4) § 1 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
