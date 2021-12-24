@@ -21,7 +21,7 @@ language_status: "official"
 (4) In den Jahren 2013 und 2014 gehören zu den Auszahlungen gemäß Abs. 1 auch jene für Fachkräftestipendien gemäß § 34b AMSG. Die Auszahlungen für Fachkräftestipendien dürfen jeweils 25 Mio. € in jedem Finanzjahr nicht übersteigen.
 (5) Ab dem Finanzjahr 2014 gehören zu den Auszahlungen gemäß Abs. 1 auch jene für Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind. Die Auszahlungen daraus dürfen für das Finanzjahr 2014 100 Mio. €, für das Finanzjahr 2015 120 Mio. € und für die Finanzjahre 2016 und 2017 jeweils 250 Mio. € nicht übersteigen. Ab dem Finanzjahr 2018 dürfen die Auszahlungen daraus einen Betrag von jeweils 165 Mio. € nicht übersteigen.
 (6) Ab dem Finanzjahr 2021 zählen Auszahlungen für Personen, die beim Arbeitsmarktservice vorgemerkt sind und deren Arbeitslosigkeit im Geschäftsfall 365 Tage überschreitet, bis zu einem Betrag von jeweils 105 Mio. € zu den Auszahlungen gemäß Abs. 1.
-(Anm.: Abs. 7 tritt mit 24.12.2021 in Kraft)
+(7) Im Finanzjahr 2022 zählen Auszahlungen zur Sicherung der Saisonbeschäftigung während der COVID-19-Pamdemie im Rahmen der Saison-Start-Hilfe bis zu einem Betrag von 60 Mio. € sowie Auszahlungen für den Langzeit-Kurzarbeits-Bonus gemäß § 37e AMSG zu den Auszahlungen gemäß Abs. 1.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40142682","since":"2013-01-01"} -->
