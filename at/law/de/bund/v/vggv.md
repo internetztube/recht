@@ -22,11 +22,11 @@ language_status: "official"
 (4) Die Übermittlung der Errichtungserklärung, der Anmeldung zum Firmenbuch und gegebenenfalls der elektronischen Erklärung über die Neugründung (§ 4 Abs. 4 Neugründungs-Förderungsgesetz – NeuFöG, BGBl. I Nr. 106/1999, in der Fassung BGBl. I Nr. 40/2017) an die Justiz erfolgt im elektronischen Rechtsverkehr der Justiz (ERV) gemäß § 89a Gerichtsorganisationsgesetz – GOG, RGBl. Nr. 217/1896, in der Fassung BGBl. I Nr. 52/2017.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40199484","since":"2018-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40240381","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Elektronisches Medium für die Übermittlung von Unterlagen durch Kreditinstitute**
 § 2. (1) Das von den Kreditinstituten für die Übermittlung der Bankbestätigung, der Ausweiskopie und der Musterzeichnung zu verwendende elektronische Medium (§ 9a Abs. 7 GmbHG) ist der ERV.
-(2) Die in Abs. 1 genannten Unterlagen sind vom Kreditinstitut gemäß § 10 Abs. 2 GmbHG als drei getrennte PDF-Anhänge (§ 5 Abs. 1 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2006, BGBl. II Nr. 481/2005, in der Fassung BGBl. II Nr. 503/2012) zu übermitteln. Dabei ist die IBAN des Kontos gemäß § 9a Abs. 6 GmbHG in strukturierter Form als Ordnungsbegriff anzuführen.
+(2) Die in Abs. 1 genannten Unterlagen sind vom Kreditinstitut gemäß § 10 Abs. 2 GmbHG als drei getrennte PDF-Anhänge (§ 5 Abs. 1 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2021, BGBl. II Nr. 587/2021) zu übermitteln. Dabei ist die IBAN des Kontos gemäß § 9a Abs. 6 GmbHG in strukturierter Form als Ordnungsbegriff anzuführen.
 (3) Von der erfolgten Eintragung der GmbH im Firmenbuch ist das Kreditinstitut unter Anführung der IBAN automationsunterstützt im ERV-Rückverkehr zu verständigen.
 
 ## § 3
@@ -45,7 +45,8 @@ language_status: "official"
 (3) Wenn das Gericht dies im Verbesserungsauftrag ausdrücklich anordnet, kann die Verbesserung auch auf andere Weise erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199487","since":"2018-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40240382","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
+(2) § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
