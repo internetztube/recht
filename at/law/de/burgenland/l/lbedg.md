@@ -1989,7 +1989,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40023817","since":"2021-07-10","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 144","id":"LBG40024327","since":"2021-12-24","amended_by":"LGBl. Nr. 93/2021"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2000,6 +2000,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. § 99 Abs. 2, § 127 Abs. 7, § 135 Abs. 2, 5 bis 7, § 136 Abs. 2 sowie die Anlage 2 mit 1. Jänner 2021,
 - 2. § 69 Abs. 4 Z 2, § 72 Abs. 6 Z 1, § 75 Abs. 1, 2 und 3 in der Fassung der Z 3, § 116 Abs. 5 bis 8 sowie § 141 Abs. 1 und 2 mit dem der Kundmachung folgenden Tag,
 - 3. § 75 Abs. 2 in der Fassung der Z 4, § 87 Abs. 5a und 5b mit 1. Jänner 2020.
+(5) § 91 Abs. 11 in der Fassung des Gesetzes LGBl. Nr. 93/2021 tritt rückwirkend mit 1. November 2021 in Kraft. Der 17a. Abschnitt sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 93/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->

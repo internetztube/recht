@@ -2894,7 +2894,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40023859","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 162","id":"LBG40024336","since":"2021-12-24","amended_by":"LGBl. Nr. 93/2021"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2959,6 +2959,7 @@ zum Gegenstand haben.
 - 1. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 133a Abs. 3, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6, § 157i, § 157p Abs. 2 und 2a sowie § 157q mit 1. Jänner 2021,
 - 2. § 107 Abs. 2 in der Fassung der Z 9 mit 1. Jänner 2019,
 - 3. § 62 Abs. 5, § 107 Abs. 1, 2 und 3 in der Fassung der Z 8, § 113 Abs. 4 Z 2, § 116 Abs. 6 Z 1, § 126 Abs. 6, § 127 Abs. 6 sowie § 158 Abs. 2 mit dem der Kundmachung folgenden Tag.
+(21) Das IXa. Hauptstück sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 93/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
