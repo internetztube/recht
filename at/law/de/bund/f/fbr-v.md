@@ -33,13 +33,14 @@ language_status: "official"
 § 3. Nach Entrichtung der Gebühr hat das Gericht die Urkunde in die Datenbank des Firmenbuchs aufzunehmen und den Antragsteller darüber im elektronischen Rechtsverkehr beziehungsweise mit E-Mail zu verständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40085811","since":"2007-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40240383","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
-**Verhältnis zur ERV 2006**
-§ 4. Soweit Anträge nach dieser Verordnung mit E-Mail gestellt und Erledigungen nach dieser Verordnung mit E-Mail übermittelt werden, ist die Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr (ERV 2006), BGBl. II Nr. 481/2005, darauf nicht anzuwenden.
+**Verhältnis zur ERV 2021**
+§ 4. Soweit Anträge nach dieser Verordnung mit E-Mail gestellt und Erledigungen nach dieser Verordnung mit E-Mail übermittelt werden, ist die Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr (ERV 2021), BGBl. II Nr. 481/2005, darauf nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40085812","since":"2007-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40240384","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
 
 **In-Kraft-Treten**
-§ 5. Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
+(2) § 4 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
