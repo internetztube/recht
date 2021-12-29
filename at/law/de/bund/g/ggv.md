@@ -121,11 +121,11 @@ etwa weil außergewöhnliche Verhältnisse vorliegen oder nicht alle Leistungen 
 (2) Sobald sich herausstellt, dass die Eintragungsgebühr bei der Selbstberechnung nicht in richtiger Höhe ermittelt wurde (§ 26 Abs. 4a GGG) oder nicht vollständig entrichtet ist, ist der Fehlbetrag von der Vorschreibungsbehörde nach den Bestimmungen des GEG vorzuschreiben und einzubringen.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40186771","since":"2016-09-14","amended_by":"BGBl. II Nr. 251/2016"} -->
+<!-- {"label":"§ 10c","id":"NOR40240435","since":"2021-12-29","amended_by":"BGBl. II Nr. 595/2021"} -->
 
 **Verständigung über die Entrichtung, Überweisung der Beträge**
 § 10c. (1) Ab dem Vorliegen der technischen und organisatorischen Voraussetzungen hat die Abgabenbehörde die Justiz elektronisch zu verständigen, wenn die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet wurde. Die Verständigung hat jeweils am ersten Arbeitstag des auf den Fälligkeitstag (§ 13 Abs. 1 GrEStG 1987) viertfolgenden Monats zu erfolgen und zu enthalten:
-- 1. Angaben zum Parteienvertreter (Abgabenkontonummer, Name und Adresse);
+- 1. Angaben zum Parteienvertreter (Steuernummer, Name und Adresse);
 - 2. die Abgabenart je Bundesland;
 - 3. den Anmeldungszeitraum;
 - 4. den nicht entrichteten Betrag.
