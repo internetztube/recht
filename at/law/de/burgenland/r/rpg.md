@@ -336,6 +336,13 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (4) Die Gemeinde hat Gemeindebürgerinnen oder Gemeindebürgern nach Maßgabe der Verfügbarkeit Baulandgrundstücke zu einem leistbaren Kaufpreis, der dem gemäß Abs. 5 festgesetzten Quadratmeterpreis entspricht, zu verkaufen.
 (5) Die Landesregierung hat mit Verordnung einen maximalen Quadratmeterpreis für jede Gemeinde festzulegen. Die Landesregierung hat dabei von einem durchschnittlichen Kaufpreis für Grünflächen auszugehen, die aus raumplanungsfachlicher Sicht Umwidmungspotential aufweisen. Dieser Kaufpreis ist jedenfalls im Rahmen der erstmaligen Festlegung durch Gutachten von Sachverständigen für Immobilienbewertung zu ermitteln. Der Bewertungsstichtag darf nicht mehr als sechs Monate vor dem Inkrafttreten der Verordnung liegen. Zum ermittelten Kaufpreis ist ein Aufschlag für durchschnittliche Aufschließungskosten zu berücksichtigen. Im Fall erheblicher Unterschiede innerhalb des Gemeindegebietes können für Teilbereiche unterschiedliche Werte festgelegt werden. Anpassungen können anhand von fachlich geeigneten Indexwerten erfolgen.
 
+## § 24c
+<!-- {"label":"§ 24c","id":"LBG40024324","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
+
+**§ 24c**
+**Nachteilsausgleich durch Maßnahmen der Vertragsraumordnung**
+Zur Erreichung der Ziele der örtlichen Raumordnung kann die Gemeinde bei Vorhaben, die aufgrund erheblicher Auswirkungen auf das Orts- und Landschaftsbild oder in sonstiger Weise den Charakter der Gemeinde oder eines Teiles des Gemeindegebietes erheblich beeinflussen können, insbesondere bei Windkraftanlagen und Photovoltaikanlagen, mit den Inhabern dieser Anlagen Verträge zur Abgeltung der materiellen und immateriellen Nachteile abschließen, die der Gemeinde durch deren Bau und Betrieb erwachsen. Dies gilt nicht für Anlagen, die der Abgabenpflicht nach § 53b unterliegen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40021134","since":"2019-08-01"} -->
 
@@ -897,7 +904,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40023595","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 56","id":"LBG40024322","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -909,10 +916,11 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (6) Flächen, die gemäß § 14 Abs. 3 lit. g des Burgenländischen Raumplanungsgesetzes - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, gewidmet sind, sind an § 33 Abs. 3 Z 7 anzupassen. Sofern eine entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten des vorliegenden Gesetzes durchgeführt wird, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern.
 (7) Soweit im vorliegenden Landesgesetz auf Bestimmungen anderer Landesgesetze verwiesen wird und nicht ausdrücklich eine bestimmte Fassung genannt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (8) Für das bei Inkrafttreten der Novelle LGBl. Nr. 27/2021 gewidmete, aber noch nicht bebaute Bauland gilt § 24 Abs. 2 in der Fassung dieser Novelle mit der Maßgabe, dass binnen drei Jahren ab diesem Zeitpunkt geeignete Maßnahmen zur Mobilisierung zu treffen sind. Die nachträgliche Festlegung einer Befristung gemäß § 24 Abs. 3 ist zulässig.
-(9) § 53b gilt nicht für Anlagen, die vor Inkrafttreten der Novelle LGBl. Nr. 27/2021 rechtskräftig genehmigt wurden. Vereinbarungen über Zahlungen an Gemeinden, die einen gleichartigen wirtschaftlichen Effekt haben wie die Abgabe nach § 53b, sind unzulässig. Vereinbarungen betreffend Anlagen, die nach dem ersten Satz von der Anwendung des § 53b ausgenommen sind, bleiben unberührt.
+(9) § 53b gilt nicht für Anlagen, deren Errichtung vor Inkrafttreten der Novelle LGBl. Nr. 95/2021 rechtskräftig genehmigt wurde oder zu diesem Zeitpunkt Gegenstand eines anhängigen Bewilligungsverfahrens war. Vereinbarungen über Zahlungen an Gemeinden, die einen gleichartigen wirtschaftlichen Effekt haben wie die Abgabe nach § 53b, sind unzulässig. Vereinbarungen betreffend Anlagen, die nach dem ersten Satz von der Anwendung des § 53b ausgenommen sind, bleiben unberührt.
+(10) § 24c ist auf Verträge anzuwenden, die ab dem 1. Jänner 1997 abgeschlossen wurden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40023596","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 57","id":"LBG40024323","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
 
 **§ 57**
 **Umsetzungshinweise**
@@ -920,6 +928,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 - 1. Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkung bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21.07.2001 S. 30;
 - 2. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, in der Fassung der Richtlinie (EU) 2020/367 zur Änderung des Anhangs III der Richtlinie 2002/49/EG im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132;
 - 3. Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1.
+- 4. Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40021167","since":"2019-08-01"} -->
