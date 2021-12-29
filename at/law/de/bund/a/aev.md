@@ -71,7 +71,7 @@ language_status: "official"
 (2) Rückzahlungen hat der Rechnungsführer des Gerichtes durchzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40240377","since":"2021-12-24","amended_by":"BGBl. II Nr. 587/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40240438","since":"2021-12-29","amended_by":"BGBl. II Nr. 595/2021"} -->
 
 **Einführungszeitpunkt**
 § 15. (1) Gerichtsgebühren können ab dem 1. Jänner 1990 durch Abbuchung und Einziehung entrichtet werden.
@@ -82,3 +82,4 @@ language_status: "official"
 (6) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 251/2016 tritt mit 1. Jänner 2017 in Kraft.
 (7) §§ 5, 6 Abs. 2 und 12 Z 4 in der Fassung der Verordnung BGBl. II Nr. 284/2018 treten mit 1. Dezember 2018 in Kraft.
 (8) § 5 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
+(9) § 1, § 13 Abs. 3 und der Anhang in der Fassung der Verordnung BGBl. II Nr. 595/2021 treten mit 1. Jänner 2022 in Kraft. Es bleibt zulässig, im Bereich der Bezirks- und Landesgerichte entstandene Gebühren weiterhin auf das Konto des übergeordneten Oberlandesgerichts gutzuschreiben.
