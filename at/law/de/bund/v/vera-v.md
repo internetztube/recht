@@ -214,13 +214,19 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 
 **Ausnahmen von der Meldung**
 § 14a. (1) Auf verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG sind die §§ 7, 8, 12 und 14 Z 1 nicht anzuwenden, sofern das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG der Meldeverpflichtung gemäß Art. 5 der Verordnung (EU) 2015/534 unterliegt.
-(2) Kreditinstitute, von denen die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen, sind von der Verpflichtung zur Meldung des Vermögensausweises Anlage A1a (§ 1 Abs. 1 Z 1 in Verbindung mit § 2) sowie des Erfolgsausweises Anlage A2 (§ 3 Abs. 1 in Verbindung mit § 4) ausgenommen. Diese Kreditinstitute haben den Vermögensausweis Anlage A1c (§ 1 Abs. 1 Z 3) sowie den Risikoausweis Anlage A3b (§ 5 Abs. 1 Z 1) unter Anwendung der Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 zu melden.
+(2) Kreditinstitute, von denen die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen, sind von der Verpflichtung zur Meldung des Vermögensausweises Anlage A1a (§ 1 Abs. 1 Z 1 in Verbindung mit § 2) sowie des Erfolgsausweises Anlage A2 (§ 3 Abs. 1 in Verbindung mit § 4) ausgenommen. Diese Kreditinstitute haben folgende Meldungen unter Anwendung der Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 zu melden:
+- 1. den Vermögensausweis Anlage A1c (§ 1 Abs. 1 Z 3),
+- 2. den Risikoausweis Anlage A3b (§ 5 Abs. 1 Z 1), sowie,
+- 3. sofern eine Meldeverpflichtung gemäß Art. 7, Art. 13 oder Art. 14 der Verordnung (EU) 2015/534
+  - a) nicht besteht, die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 01.01 bis F 01.03, F 02.00, F 03.00 und F 07.01,
+  - b) besteht, zusätzlich die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 03.00 und F 07.01.
+Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemäß Art. 2 in Verbindung mit Art. 11 Abs. 2 lit. a der Durchführungsverordnung (EU) 2021/451 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen und gemäß den Erläuterungen in Anhang V der Durchführungsverordnung (EU) 2021/451 an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40238261","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Meldungen gemäß der Verordnung (EU) 2015/534**
-§ 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
+§ 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
 (2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG die gemäß Art. 11 Abs. 4 oder 6 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen unverzüglich, spätestens aber zwei Monate nach dem Meldestichtag gemäß der Verordnung (EU) 2015/534 an die Oesterreichische Nationalbank zu übermitteln.
 
 ## § 15
