@@ -13,22 +13,27 @@ language_status: "official"
 # Verpackungsverordnung 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40163963","since":"2015-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40240483","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Ziele**
 § 1. Ziele dieser Verordnung sind
-- 1. die Wiederverwendung von Verpackungen und Vermeidung von Verpackungsabfällen und – sofern diese Abfälle nicht vermeidbar sind – die Vorbereitung zur Wiederverwendung, das Recycling und andere Formen der Verwertung solcher Abfälle, um die zu beseitigende Abfallmasse zu verringern und
-- 2. die Beschränkung der Verwendung von gefährlichen Stoffen in Verpackungen, um einen Beitrag zum Schutz der Gesundheit der Menschen, zur Abwehr von Gefahren für die natürlichen Lebensbedingungen von Tieren oder Pflanzen oder für den Boden und zur umweltgerechten Verwertung und Beseitigung von Verpackungsabfällen zu leisten.
+- 1. die Wiederverwendung von Verpackungen und Vermeidung von Verpackungsabfällen und – sofern diese Abfälle nicht vermeidbar sind – die Vorbereitung zur Wiederverwendung, das Recycling und andere Formen der Verwertung solcher Abfälle, um die zu beseitigende Abfallmasse zu verringern,
+- 2. die Beschränkung der Verwendung von gefährlichen Stoffen in Verpackungen, um einen Beitrag zum Schutz der Gesundheit der Menschen, zur Abwehr von Gefahren für die natürlichen Lebensbedingungen von Tieren oder Pflanzen oder für den Boden und zur umweltgerechten Verwertung und Beseitigung von Verpackungsabfällen zu leisten,
+- 3. im Einklang mit der Abfallhierarchie Maßnahmen zu treffen, um die Erhöhung des Anteils in Verkehr gebrachter wiederverwendbarer Verpackungen und von Systemen zur umweltverträglichen Wiederverwendung von Verpackungen zu fördern, ohne dabei die Lebensmittelhygiene oder die Sicherheit der Verbraucher zu gefährden, und
+- 4. die Auswirkungen bestimmter Kunststoffprodukte auf die Umwelt, insbesondere die Meeresumwelt, und die menschliche Gesundheit zu vermeiden und zu vermindern und den Übergang zu einer Kreislaufwirtschaft mit innovativen und nachhaltigen Geschäftsmodellen, Artikeln und Werkstoffen zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40163964","since":"2015-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40240484","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Geltungsbereich**
 § 2. (1) Diese Verordnung gilt für in Österreich in Verkehr gesetzte Verpackungen und alle Verpackungsabfälle, unabhängig davon, ob sie in der Industrie, im Handel, in der Verwaltung, im Gewerbe, im Dienstleistungsbereich, in Haushalten oder anderswo anfallen und unabhängig von den Materialien, aus denen sie bestehen.
 (2) Im Falle des Fernabsatzes im Sinne des § 5a des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2013, durch einen Versandhändler, der keinen Sitz oder keine Niederlassung in Österreich hat, unterliegen auch die nach Österreich gelieferten Verpackungen und die in weiterer Folge anfallenden Verpackungsabfälle dem Geltungsbereich der Verordnung.
-(3) Diese Verordnung gilt für in Österreich in Verkehr gesetztes Einweggeschirr und -besteck.
+(3) Diese Verordnung gilt für folgende in Österreich in Verkehr gesetzte Produkte:
+- 1. Einweggeschirr und -besteck,
+- 2. Einweg-Kunststoffprodukte gemäß Anhang 6 und
+- 3. Fanggeräte gemäß § 3 Z 27.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40163966","since":"2015-01-01"} -->
@@ -81,42 +86,68 @@ Ein bloßes Transportieren im Auftrag einer anderen Person gilt nicht als Inverk
 - 26. „Sonstige Materialverbunde“ generell dauerhafte, vom Letztverbraucher nicht leicht trennbare Kombinationen (zB verklebt, verleimt, verschweißt, vernietet, verpresst) von zwei oder mehreren unterschiedlichen Packstoffen, wenn der hauptsächlich verwendete Packstoff unter 80 Gewichtsprozent des Materialverbunds beträgt und diese Kombinationen nicht unter die Z 25 fallen; ist ein Packstoff Kunstoff oder ein Packstoff auf biologischer Basis, liegt ein Materialverbund vor, wenn der Kunstoff oder der Packstoff auf biologischer Basis unter 95 Gewichtsprozent des Materialverbunds beträgt. Beidseitig beschichtetes Papier und ein- oder beidseitig mit Paraffin oder Wachs beschichtetes oder imprägniertes Papier gilt jedenfalls als Materialverbund. Kraftpapiersäcke für einen Füllgutinhalt von mindesten 15kg und einem Papieranteil von mindestens 70 Gewichtsprozent gelten nicht als sonstige Materialverbunde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40163967","since":"2015-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40240486","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
-**Anforderungen an Verpackungen**
+**Anforderungen an Verpackungen und Vermeidung von Verpackungsabfällen**
 § 4. (1) Verpackungen sind so herzustellen und in Verkehr zu setzen, dass sie den grundsätzlichen Anforderungen des Anhangs 1 entsprechen.
 (2) Das Inverkehrsetzen von Verpackungen, deren Konzentration 100 Gewichts-ppm an Blei, Kadmium, Quecksilber und Chrom VI in Summe übersteigt, ist, sofern es sich nicht um solche aus Bleikristall handelt, nicht zulässig. Werden Ausnahmen gemäß Art. 11 Abs. 3 der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 365 vom 31.12.1994 S 10, im Amtsblatt der Europäischen Union verlautbart, ergeht darüber eine gesonderte Bekanntmachung im Bundesgesetzblatt, welche die Verbindlichkeit dieser Ausnahmen zur Folge hat.
 (3) Andere Rechtsvorschriften, die Anforderungen an bestimmte Verpackungen stellen oder wonach Verpackungen einer besonderen Behandlung zugeführt werden müssen, bleiben durch diese Verordnung unberührt.
+(4) Primärverpflichtete gemäß § 13g AWG 2002 von verpackten Produkten haben sicherzustellen, dass Verpackungen so hergestellt und in Verkehr gesetzt werden, dass sie den Anforderungen an die Herstellung und Zusammensetzung, die Wiederverwendbarkeit und die Verwertbarkeit gemäß Anhang 1 entsprechen.
+(5) Primärverpflichtete gemäß § 13g AWG 2002 dürfen ab dem 1. Jänner 2030 nur mehr Kunststoffverpackungen in Verkehr setzen, die entweder wiederverwendet werden können oder recyclingfähig sind.
+(6) Primärverpflichtete gemäß § 13g AWG 2002 dürfen ab dem 3. Juli 2024 Einwegkunststoff-Getränkebehälter gemäß Anhang 6 Punkt 1 nur in Verkehr setzen, wenn deren Verschlüsse und Deckel aus Kunststoff während der für das Produkt vorgesehenen Verwendungsdauer an den Behältern befestigt bleiben. Verschlüsse und Deckel mit Kunststoffdichtungen gelten für diesen Zweck nicht als Gegenstände, die aus Kunststoff bestehen.
+(7) Primärverpflichtete gemäß § 13g AWG 2002 haben sicherzustellen, dass sämtliche von ihnen in Österreich in Verkehr gesetzte Getränkeflaschen gemäß Anhang 6 Punkt 3, die hauptsächlich aus Polyethylenterephthalat bestehen („PET-Flaschen“), ab 2025 im Durchschnitt zu mindestens 25% aus recyceltem Kunststoff bestehen. Bezugsbasis sind die im jeweiligen Kalenderjahr in Verkehr gebrachten PET-Flaschen gemäß Anhang 6 Punkt 3.
+(8) Primärverpflichtete gemäß § 13g AWG 2002 haben sicherzustellen, dass sämtliche von ihnen in Österreich in Verkehr gesetzte Einwegkunststoff-Getränkeflaschen gemäß Anhang 6 Punkt 3 ab 2030 im Durchschnitt zu mindestens 30% aus recyceltem Kunststoff bestehen. Bezugsbasis sind die im jeweiligen Kalenderjahr in Verkehr gebrachten Einwegkunststoff-Getränkeflaschen gemäß Anhang 6 Punkt 3.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163968","since":"2015-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40240487","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Recyclingquoten**
-§ 5. (1) Es sind in jedem Kalenderjahr insgesamt folgende Anteile der in Österreich in Verkehr gesetzten Masse der jeweiligen Packstoffe in eine Recyclinganlage nach dem Stand der Technik einzubringen:
-| 1. Papier, Karton, Pappe und Wellpappe | 60% |
-| 2. Glas | 60% |
-| 3. Metalle | 50% |
-| 4. Kunststoffe | 22,5% |
-| 5. Holz | 15% |
-| 6. Getränkeverbundkarton | 25% |
-| 7. sonstige Materialverbunde | 15% |
-Bei der Berechnung der Quote für Kunststoffe darf nur Material eingerechnet werden, das durch Recycling wieder zu Kunststoff wird.
-(2) Verpackungsabfälle, die aus der Europäischen Union ausgeführt werden, dürfen nur dann bei der Berechnung der in Abs. 1 festgelegten Anteile berücksichtigt werden, wenn
+§ 5. (1) Es sind in jedem Kalenderjahr insgesamt zumindest folgende Anteile der in Österreich in Verkehr gesetzten Masse der jeweiligen Packstoffe zu recyceln:
+- 1. Papier, Karton, Pappe und Wellpappe 60%
+- 2. Glas 60%
+- 3. Metalle 50%
+- 4. Kunststoffe 22,5%
+- 5. Holz 15%
+(2) Spätestens ab dem Kalenderjahr 2025 sind in jedem Kalenderjahr zumindest 65 Gewichtsprozent aller in Österreich angefallenen Verpackungsabfälle zu recyceln. Dabei sind zumindest folgende Anteile zu erreichen:
+- 1. Papier, Karton, Pappe und Wellpappe 75%
+- 2. Glas 70%
+- 3. Eisenmetalle 70%
+- 4. Aluminium 50%
+- 5. Kunststoffe 50%
+- 6. Holz 25%
+(3) Spätestens ab dem Kalenderjahr 2030 sind in jedem Kalenderjahr zumindest 70 Gewichtsprozent aller in Österreich angefallenen Verpackungsabfälle zu recyceln. Dabei sind zumindest folgende Anteile zu erreichen:
+- 1. Papier, Karton, Pappe und Wellpappe 85%
+- 2. Glas 75%
+- 3. Eisenmetalle 80%
+- 4. Aluminium 60%
+- 5. Kunststoffe 55%
+- 6. Holz 30%
+(4) Die Zielvorgaben nach Abs. 2 und 3 für ein bestimmtes Jahr können in angepasstem Umfang erreicht werden, indem der durchschnittliche Anteil an zum ersten Mal in Verkehr gebrachten wiederverwendbaren Verkaufsverpackungen, die in den vorangegangenen drei Jahren als Teil eines Systems zur Wiederverwendung von Verpackungen wiederverwendet wurden, berücksichtigt wird. Zur Berechnung des angepassten Umfangs wird Folgendes abgezogen:
+- 1. von den in Abs. 2 und 3 festgelegten Gesamtzielvorgaben der Anteil der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen des jeweiligen Kalenderjahres an allen in Verkehr gebrachten Verkaufsverpackungen dieses Kalenderjahres und
+- 2. von den in Abs. 2 und 3 Z 1 bis 6 festgelegten Zielvorgaben für einzelne Packstoffe der Anteil der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen des jeweiligen Kalenderjahres an allen in Verkehr gebrachten Verkaufsverpackungen dieses Kalenderjahres, die aus dem jeweiligen Packstoff bestehen.
+Zur Berechnung der Höhe des jeweiligen angepassten Umfangs gemäß Z 1 und 2 dürfen nicht mehr als fünf Prozentpunkte eines solchen Anteils berücksichtigt werden.
+(5) Die Masse der Verpackungen aus Holz, die repariert und in der Folge wiederverwendet werden, kann jeweils in die Quoten gemäß Abs. 2 und 3 eingerechnet werden.
+(6) Die im Abs. 1 bis 3 festgelegten Mindestquoten sind unter der Berücksichtigung der Entscheidung 2005/270/EG über die Festlegung der Tabellenformate für die Datenbank gemäß der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 86 vom 05.04.2005 S. 6, geändert durch den Durchführungsbeschluss (EU) 2019/665 zur Änderung der Entscheidung 2005/270/EG, ABl. Nr. L 112 vom 26.04.2019 S. 26, zu berechnen.
+(7) Verpackungsabfälle, die aus der Europäischen Union ausgeführt werden, dürfen nur dann bei der Berechnung der in Abs. 1 bis 3 festgelegten Anteile berücksichtigt werden, wenn
 - 1. der Verpflichtete nachweist, dass die Verwertung, insbesondere das Recycling, unter Bedingungen erfolgt ist, die im Wesentlichen denen entsprechen, die in den einschlägigen unionsrechtlichen Vorschriften vorgesehen sind, und
 - 2. die Ausfuhr entsprechend den unionsrechtlichen Abfallverbringungsvorschriften ordnungsgemäß erfolgt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40163969","since":"2015-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40240488","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
-**Förderung von Mehrwegverpackungen**
-§ 6. (1) Abweichend von § 8, § 10 Abs. 2, 5 und 7 sowie § 11 sind
-- 1. nachweislich bepfandete Packmittel und Paletten, die jeweils zur Wiederverwendung bestimmt sind (Mehrwegverpackungen)
-- 2. Verpackungen, die zur Wiederverwendung bestimmt sind und bei einer Lieferung im direkten Austausch zwischen Lieferanten und Kunden den Besitzer wechseln, ohne dass bei diesem Vorgang ein Pfandbetrag verrechnet wird, und
-- 3. die mit diesen Packmitteln gemeinsam in Verkehr gesetzten Packhilfsmittel, wie Verschlüsse und Etiketten, sofern die Masse dieser Packhilfsmittel insgesamt nicht mehr als 5 Masseprozent der Mehrwegverpackung beträgt,
-nicht von den in diesen Bestimmungen angeführten Verpflichtungen umfasst.
-(2) Mehrwegverpackungen können zur Unterscheidung von Einwegverpackungen mit Kennzeichen für Mehrweg versehen werden.
-(3) Die Massen der in einem Kalenderjahr erstmals befüllten und der als Abfall anfallenden und verwerteten oder zur Verwertung übergebenen Mehrwegverpackungen sind zumindest alle drei Jahre zu erheben. Dies kann durch eine Studie erfolgen.
-(4) Für das Kalenderjahr 2014 ist eine Meldung gemäß § 6 Abs. 2 der Verpackungsverordnung 1996, in der Fassung des BGBl. Nr. 648/1996 in der Fassung BGBl. II Nr. 364/2006, abzugeben.
+**Wiederverwendbare Verpackungen**
+§ 6. (1) Für
+- 1. wiederverwendbare Verpackungen, die nachweislich bepfandet sind, für die eine Kaution hinterlegt wurde oder die bei einer Lieferung im direkten Austausch zwischen Lieferanten und Kunden den Besitzer wechseln, ohne dass bei diesem Vorgang ein Pfandbetrag verrechnet wird, und
+- 2. die mit diesen Verpackungen gemeinsam in Verkehr gesetzten Packhilfsmittel, wie Verschlüsse und Etiketten, sofern die Masse dieser Packhilfsmittel insgesamt nicht mehr als 5 Masseprozent der Verpackungseinheit beträgt,
+gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
+(2) Wiederwendbare Verpackungen können zur Unterscheidung von Einwegverpackungen mit Kennzeichen für Mehrweg versehen werden.
+(3) Primärverpflichtete gemäß § 13g AWG 2002, die ausschließlich wiederverwendbare Verpackungen gemäß Abs. 1 in Verkehr setzen, haben Aufzeichnungen über die Daten gemäß Anhang 3 Punkt 4 zu führen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch, im Wege des Registers gemäß § 22 AWG 2002 spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr zu melden. Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40240506","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Bepfandete Einweggetränkeverpackungen**
+§ 6a. Für bepfandete Einweggetränkeverpackungen aus Kunststoff oder Metall gemäß einer Verordnung nach § 14c AWG 2002 gelten die Verpflichtungen der §§ 8, 16b, 17, 20, 21, 21a und 22 nicht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40163970","since":"2015-01-01"} -->
@@ -136,10 +167,19 @@ nicht von den in diesen Bestimmungen angeführten Verpflichtungen umfasst.
 (4) Ein Wechsel zwischen verschiedenen Sammel- und Verwertungssystemen oder die Änderung der Kriterien der Aufteilung innerhalb einer Tarifkategorie gemäß Abs. 3 ist nur mit Ende eines Kalenderquartals zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40163972","since":"2015-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40240490","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für Haushaltsverpackungen**
 § 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend der gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteile zu erfassen und unter Berücksichtigung des Abs. 5 zu recyclieren sowie, sofern dies nicht unverhältnismäßig ist, thermisch zu verwerten. Sammel- und Verwertungssysteme für Haushaltsverpackungen sind verpflichtet, im Rahmen ihres im Genehmigungsbescheid festgelegten Wirkungsbereiches mit jedem im § 8 genannten Verpflichteten Verträge abzuschließen, sofern dies dieser Verpflichtete wünscht und dies sachlich gerechtfertigt ist.
+(1a) Sammel- und Verwertungssysteme für Haushaltsverpackungen sind verpflichtet, im Rahmen ihres im Genehmigungsbescheid festgelegten Wirkungsbereiches mit jedem im § 8 und § 18a genannten Verpflichteten Verträge abzuschließen, sofern dies dieser Verpflichtete wünscht und dies sachlich gerechtfertigt ist. Mit diesen Verträgen gehen die Verpflichtungen gemäß § 18a Abs. 1 und 3 auf das Sammel- und Verwertungssystem für Haushaltsverpackungen über.
+(1b) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer, sofern sie nicht eine pauschale Lösung gemäß Abs. 2 Z 3 in Anspruch nehmen, zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, erstmals für das Kalenderjahr 2022, zusätzlich zu den Meldungen gemäß Abs. 2 Z 4 folgende Daten an das Sammel- und Verwertungssystem zu melden:
+  - 1. die Massen der erstmals in Verkehr gesetzten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
+  - 2. die Massen der erstmals in Verkehr gesetzten Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
+  - 3. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
+  - 4. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
+  - 5. die Massen der wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
+  - 6. die Massen der wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie mal Umläufe im Kalenderjahr) und
+  - 7. die Massen der in ihrem Unternehmen als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung oder sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6.
 (2) Die Einhebung der Mittel hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben allgemein gültige Tarife je Tarifkategorie vorzusehen und zu veröffentlichen; dabei sind alle Vertragspartner gleich zu behandeln; Rabatte sind nicht zulässig.
 - 2. Die Tarife sind aufgrund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die zu erwartenden Kosten für die im Kalenderjahr getrennt gesammelten sowie für die gemeinsam mit Siedlungsabfällen erfassten Haushaltsverpackungen einer Tarifkategorie einschließlich der diesbezüglichen Kosten der Sortierung und der Verwertung auf die insgesamt in demselben Kalenderjahr in Verkehr gesetzte Masse der entsprechenden Tarifkategorie, hinsichtlich der eine Teilnahme an dem System erfolgt, umgelegt werden.
@@ -150,7 +190,8 @@ nicht von den in diesen Bestimmungen angeführten Verpflichtungen umfasst.
   - c) über € 20 000,-- je Kalendermonat
 an das Sammel- und Verwertungssystem zu melden.
 - 5. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben sicherzustellen, dass Retouren von Haushaltsverpackungen bei der Meldung der Verpackungsmassen durch den Systemteilnehmer gegenverrechnet werden können, sofern diese Verpackungen nachweislich wiederverwendet oder die verpackten Waren oder Güter exportiert wurden. Gleiches gilt für Haushaltsverpackungen, die nachweislich exportiert wurden.
-(3) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben beabsichtigte Tarifänderungen binnen angemessener Frist vor deren Geltung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Anschluss der zu Grunde liegenden Kalkulationsgrundlagen zu melden.
+(2a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ab dem Kalenderjahr 2023 für die jeweiligen Produkte die bundesweit einheitlichen Zuschläge beziehungsweise Mittel für den Kostenersatz für die im § 18a Abs. 1 und 3 genannten Verpflichtungen einzuheben. Die zu tragenden Kosten dürfen die Kosten, die für die kosteneffiziente Bereitstellung der in § 18a Abs. 1 und 3 genannten Leistungen erforderlich sind, nicht übersteigen und sind zwischen den betroffenen Akteuren auf transparente Weise zivilrechtlich festzulegen. Die Kosten von Reinigungsaktionen im Zusammenhang mit Abfällen beschränken sich auf Aktivitäten, die von Behörden oder im Auftrag von Behörden durchgeführt werden. Die Berechnungsmethode ist so auszugestalten, dass die Kosten im Zusammenhang mit der Entsorgung von Abfällen in einer verhältnismäßigen Art und Weise bestimmt werden. Um die Verwaltungskosten so niedrig wie möglich zu halten, können die finanziellen Beiträge zu den Kosten für Reinigungsaktionen durch angemessene, auch mehrjährige, feste Beträge festgelegt werden.
+(3) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben beabsichtigte Tarifänderungen binnen angemessener Frist vor deren Geltung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Anschluss der zu Grunde liegenden Kalkulationsgrundlagen zu melden. Dieser Meldung ist ein Gutachten des Wirtschaftsprüfers über die Einhaltung der Tarifgrundsätze gemäß § 28c Abs. 3 AWG 2002 in Verbindung mit § 9 Abs. 2 und über die Einhaltung des Verbots der Quersubventionierung gemäß § 32 Abs. 3 AWG 2002 anzuschließen.
 (4) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ausreichende Übernahmekapazitäten für Haushaltsverpackungen in jeder Sammelregion zur Verfügung zu stellen und in jedem Kalenderjahr insgesamt zumindest folgende Anteile je Packstoff bezogen auf die Teilnahmemasse aller Sammel- und Verwertungssysteme für Haushaltsverpackungen im Rahmen der getrennten Sammlung zu erfassen:
 | 1. Papier, Karton, Pappe und Wellpappe | 80% |
 | 2. Glas | 80% |
@@ -159,6 +200,17 @@ an das Sammel- und Verwertungssystem zu melden.
 | 5. Getränkeverbundkarton | 50% |
 | 6. sonstige Materialverbunde | 40% |
 Für den Erfassungsanteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
+(4a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben in jedem Kalenderjahr insgesamt zumindest folgende Anteile an Verpackungen bezogen auf die Teilnahmemasse aller Sammel- und Verwertungssysteme für Haushaltsverpackungen im Rahmen der getrennten Sammlung zu erfassen:
+| ab 2022 | ab 2023 | ab 2025 | ab 2030 |
+| Papier, Karton, Pappe und Wellpappe | 80% | 80% | 80% | 85% |
+| Glas | 80% | 80% | 80% | 85% |
+| Eisenmetalle | 50% | 60% | 65% | 75% |
+| Aluminium | 65% | 75% |
+| Kunststoffe | 60% | 75% | 80% | 85% |
+| Getränkeverbundkarton | 50% | 60% | 80% | 80% |
+Für diese Anteile sind Fremdstoffe und Stoffe sowie Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen. Für Eisenmetalle und Aluminium können Massen aus der Rückgewinnung aus der Bodenasche aus der thermischen Verwertung einbezogen werden.
+(4b) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ausreichende Übernahmekapazitäten in jeder Sammelregion für private Haushalte und vergleichbare Anfallstellen zur Verfügung zu stellen und ab dem Kalenderjahr 2023 Haushaltsverpackungen nach den Sammelkategorien gemäß Anhang 5 Punkt 1 getrennt zu sammeln; eine gemeinsame Sammlung von Leichtverpackungen und Metallen ist zulässig. Ab dem Kalenderjahr 2025 sind Leichtverpackungen und Metalle gemeinsam zu sammeln.
+(4c) Abweichend zu Abs. 4b kann eine differenziertere getrennte Sammlung in Altstoffsammelzentren erfolgen.
 (5) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben die getrennt gesammelten und die gemeinsam mit Siedlungsabfällen erfassten und in weiterer Folge aussortierten Verpackungen zu verwerten, wobei in jedem Kalenderjahr zumindest folgende Anteile in eine Recyclinganlage nach dem Stand der Technik einzubringen sind:
 | 1. Papier, Karton, Pappe und Wellpappe | 95% |
 | 2. Glas | 100% |
@@ -167,13 +219,19 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnu
 | 5. Getränkeverbundkarton | 60% |
 | 6. sonstige Materialverbunde | 40% |
 Holz aus der getrennten Sammlung ist zumindest zu 15% in eine Recyclinganlage nach dem Stand der Technik einzubringen. Für den Recyclinganteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen. Sofern in der getrennten Sammlung mehrere Packstoffe gemeinsam gesammelt werden, sind diese unabhängig vom Genehmigungsumfang des Sammel- und Verwertungssystems im Sinne des ersten Satzes zu verwerten, außer der Anteil des jeweiligen in § 3 Z 8 genannten Packstoffes in der getrennten Sammlung liegt unter 1% der Gesamtmasse dieser Sammelfraktion.
+(5a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ab dem Kalenderjahr 2022 die getrennt gesammelten oder sonst übernommenen Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen. Sofern in der getrennten Sammlung mehrere Packstoffe bzw. Verbundverpackungen gemeinsam gesammelt werden, sind diese unabhängig vom Genehmigungsumfang des Sammel- und Verwertungssystems im Sinne des ersten Satzes zu recyceln, außer der Anteil des jeweiligen Packstoffes bzw. der Verbundverpackungen in der getrennten Sammlung liegt unter 1% der Gesamtmasse dieser Sammelfraktion. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben unter Berücksichtigung
+- 1. der Berechnungsmethode des § 5 Abs. 6,
+- 2. der recylierten Massen an bepfandeten Einweggetränkeverpackungen nach einer Verordnung gemäß § 14c AWG 2002 und
+- 3. ihres Marktanteils
+sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an Haushaltsverpackungen, für ganz Österreich erreicht werden. Für Kunststoffverpackungen ist bereits im Jahr 2023 eine Recyclingquote von zumindest 50% und im Jahr 2024 eine Recyclingquote von zumindest 55% der jeweils erfassten Masse gemäß Abs. 4a zu erreichen.
 (6) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres zu übermitteln:
-- 1. einen Nachweis über die jeweils getrennt gesammelten und die gemeinsam mit Restmüll erfassten Verpackungsmassen und über die Verwertungsquoten der jeweiligen Verpackungsmassen, und zwar gesamthaft nach Sammelkategorie, gegliedert nach Tarifkategorien und allfälligen Fehlwurfmassen, die Bezeichnung und Anschrift der Verwertungsbetriebe sowie die im vergangenen Kalenderjahr vom jeweiligen Verwerter übernommene Gesamtmasse sowie die Art der Verwertung, gegliedert in stoffliche, thermische oder sonstige Verwertung; zum Nachweis der Verwertung sind Bestätigungen der Verwertungsbetriebe über die tatsächlich erfolgte Verwertung der übergebenen Massen der Genehmigungsbehörde auf Verlangen vorzulegen;
+- 1. einen Nachweis über die jeweils getrennt gesammelten, die im Rahmen von Reinigungsaktionen der Gemeinden und Gemeindeverbänden übernommenen und die gemeinsam mit Restmüll erfassten Verpackungsmassen und über die Verwertungsquoten der jeweiligen Verpackungsmassen, und zwar gesamthaft nach Sammelkategorie, gegliedert nach Tarifkategorien und allfälligen Fehlwurfmassen, die Bezeichnung und Anschrift der Verwertungsbetriebe sowie die im vergangenen Kalenderjahr vom jeweiligen Verwerter übernommene Gesamtmasse sowie die Art der Verwertung, gegliedert in stoffliche, thermische oder sonstige Verwertung; zum Nachweis der Verwertung sind Bestätigungen der Verwertungsbetriebe über die tatsächlich erfolgte Verwertung der übergebenen Massen der Genehmigungsbehörde auf Verlangen vorzulegen;
+- 1a. einen Nachweis der Qualität der erhobenen und übermittelten Daten gemäß Z 1 und 3 sowie gemäß § 22. Dieser Bericht ist erstmals für das Kalenderjahr 2022 und danach zumindest alle drei Jahre von einem befugten externen Experten zu bestätigen;
 - 2. eine Aufstellung der Vertragsnehmer in elektronischer Form, inklusive Name, Anschrift, Verpackungsmassen, gegliedert nach Tarifkategorien, und ob und in welchem Zeitraum und in welchem Ausmaß eine Teilnahme im Sinne des § 8 erfolgt;
 - 3. die von ihren Teilnehmern gemeldeten jeweils in Österreich im vorangegangenen Kalenderjahr insgesamt in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Haushaltsverpackungen je Tarifkategorie (Teilnahmemassen) und
 - 4. einen Tätigkeitsbericht.
 (7) Weiters haben Sammel- und Verwertungssysteme für Haushaltsverpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
-(8) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben als Voraussetzung für den Betrieb ihres Systems jährlich durch die Meldung gemäß Abs. 6 Z 3, jeweils für das Kalenderjahr bis 10. April des Folgejahres, erstmals drei Jahre nach der Aufnahme ihrer Tätigkeit nachzuweisen, dass in zumindest einer Sammelkategorie ein Marktanteil von mindestens 5% bezogen auf die jährlich insgesamt bei Sammel- und Verwertungssystemen teilnehmenden Massen an Haushaltsverpackungen der jeweiligen Sammelkategorie erreicht wird. Wird dieser Marktanteil auch nach Setzung einer Nachfrist nicht erreicht, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß § 31 Abs. 2 Z 4 lit. b AWG 2002 die Genehmigung für den Betrieb des Sammel- und Verwertungssystems mit Ablauf des laufenden Kalenderquartals zu entziehen.
+(Anm.: Abs. 8 aufgehoben durch Z 22, BGBl. II Nr. 597/2021)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40163973","since":"2015-01-01"} -->
@@ -216,7 +274,7 @@ Holz aus der getrennten Sammlung ist zumindest zu 15% in eine Recyclinganlage na
 Dies gilt jedoch nicht für die von Herstellern oder Importeuren in Verkehr gesetzten gewerblichen Serviceverpackungen, für die von Abpackern erstmals eingesetzten gewerblichen Verpackungen, die keine Serviceverpackungen sind, und für die von Importeuren in Verkehr gesetzten gewerblichen Verpackungen der von ihnen importierten Waren oder Güter. Die Verpflichtungen gemäß § 10 Abs. 1 bleiben für Kleinstabgeber bestehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40163976","since":"2015-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40240493","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für gewerbliche Verpackungen**
 § 13. (1) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben
@@ -235,7 +293,15 @@ entsprechend ihrem Marktanteil sicherzustellen und
   - b) von € 1 500,-- bis zu € 20 000,-- je Kalenderquartal und
   - c) über € 20 000,-- je Kalendermonat
 an das Sammel- und Verwertungssystem zu melden.
-(3) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben beabsichtigte Tarifänderungen binnen angemessener Frist vor deren Geltung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Anschluss der zu Grunde liegenden Kalkulationsgrundlagen zu melden.
+(3) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben beabsichtigte Tarifänderungen binnen angemessener Frist vor deren Geltung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Anschluss der zu Grunde liegenden Kalkulationsgrundlagen zu melden. Sammel- und Verwertungssysteme haben dem jährlichen Geschäftsbericht ein Gutachten des Wirtschaftsprüfers über die Einhaltung der Tarifgrundsätze gemäß § 28c Abs. 3 AWG 2002 in Verbindung mit § 13 Abs. 2 und eine Bestätigung des Wirtschaftsprüfers über die ausreichende finanzielle Sicherstellung gemäß § 29 Abs. 2 Z 8 unter Angabe der Höhe und Art der Sicherstellung beizufügen.
+(3a) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben ihre Systemteilnehmer, sofern sie nicht eine pauschale Lösung gemäß Abs. 2 Z 3 in Anspruch nehmen, zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, erstmals für das Kalenderjahr 2022, zusätzlich zu den Meldungen gemäß Abs. 2 Z 4 folgende Daten an das Sammel- und Verwertungssystem zu melden:
+- 1. die Massen der erstmals in Verkehr gesetzten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2,
+- 2. die Massen der erstmals in Verkehr gesetzten Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2,
+- 3. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2,
+- 4. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2,
+- 5. die Massen der wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
+- 6. die Massen der wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 2 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen mal Umläufe im Kalenderjahr) und
+- 7. die Massen der in ihrem Unternehmen als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6.
 (4) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben ein Verzeichnis jener betrieblichen Anfallstellen und Übergabestellen zu führen, von denen gewerbliche Verpackungsabfälle übernommen werden. Die jeweils übernommenen Verpackungsmassen sind, soweit möglich nach Tarifkategorien gegliedert, laufend aufzuzeichnen. Diese Aufzeichnungen sind zumindest sieben Jahre aufzubewahren und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres sowie jederzeit auf Verlangen vorzulegen.
 (5) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben zumindest folgende Anteile je Packstoff bezogen auf jene Verpackungsmasse, hinsichtlich der eine Teilnahme an diesem System besteht, in jedem Kalenderjahr zu erfassen:
 | 1. Papier, Karton, Pappe und Wellpappe | 90% |
@@ -247,6 +313,7 @@ an das Sammel- und Verwertungssystem zu melden.
 Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
 (6) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres zu übermitteln:
 - 1. einen Nachweis über die jeweiligen Sammelmassen je Tarifkategorie, den jeweiligen Erfassungsgrad und die Verwertungsquote der gesammelten Verpackungsmasse bezogen auf jene Verpackungsmasse, hinsichtlich der eine Teilnahme an diesem System besteht, und zwar gesamthaft nach Tarifkategorien und allfälligen Fehlwurfmassen, die Bezeichnung und Anschrift der Verwertungsbetriebe sowie die im vergangenen Kalenderjahr vom jeweiligen Verwerter übernommene Gesamtmasse sowie die Art der Verwertung, gegliedert in stoffliche, thermische oder sonstige Verwertung; zum Nachweis der Verwertung sind Bestätigungen der Verwertungsbetriebe über die tatsächlich erfolgte Verwertung der übergebenen Massen der Genehmigungsbehörde auf Verlangen vorzulegen;
+- 1a. einen Nachweis der Qualität der erhobenen und übermittelten Daten gemäß Z 1 und 3 sowie gemäß § 22. Dieser Bericht ist erstmals für das Kalenderjahr 2022 und danach zumindest alle drei Jahre von einem befugten externen Experten zu bestätigen;
 - 2. eine Aufstellung der von den jeweiligen betrieblichen Anfallstellen gemäß § 29d Abs. 3 AWG 2002 abgeholten und von den jeweiligen Übergabestellen für die Sammelregionen übernommenen Verpackungsmassen, gegliedert nach Tarifkategorien;
 - 3. eine Aufstellung der Vertragsnehmer in elektronischer Form, inklusive Name, Anschrift, Branche, Verpackungsmassen, gegliedert nach Tarifkategorien, und ob und in welchem Zeitraum und in welchem Ausmaß eine Teilnahme im Sinne des § 10 Abs. 7 erfolgt;
 - 4. die von ihren Teilnehmern gemeldeten jeweils in Österreich im vorangegangenen Kalenderjahr insgesamt in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an gewerblichen Verpackungen je Tarifkategorie (Teilnahmemassen) und
@@ -254,10 +321,10 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die ni
 (7) Weiters haben Sammel- und Verwertungssysteme für gewerbliche Verpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40163977","since":"2015-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40240494","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
-**Recycling von gewerblichen Verpackungen**
-§ 14. Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen sind – soweit dies nicht unverhältnismäßig ist (§ 1 Abs. 2a Z 1 AWG 2002) – verpflichtet, im Falle der Verwertung die gemäß § 10 Abs. 1 zurückgenommenen und die im Betrieb des Unternehmens angefallenen Verpackungen je Packstoff nachweislich in jedem Kalenderjahr zu zumindest folgenden Anteilen bezogen auf die Summe von gewerblichen Verpackungen in eine Recyclinganlage nach dem Stand der Technik einzubringen:
+**Recycling von Verpackungen sonstiger gewerblicher Anfallstellen**
+§ 14. (1) Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen sind – soweit dies nicht unverhältnismäßig ist (§ 1 Abs. 2a Z 1 AWG 2002) – verpflichtet, im Falle der Verwertung die gemäß § 10 Abs. 1 zurückgenommenen und die im Betrieb des Unternehmens angefallenen Verpackungen je Packstoff nachweislich in jedem Kalenderjahr zu zumindest folgenden Anteilen bezogen auf die Summe von gewerblichen Verpackungen in eine Recyclinganlage nach dem Stand der Technik einzubringen:
 | 1. Papier, Karton, Pappe und Wellpappe | 95% |
 | 2. Glas | 100% |
 | 3. Metalle | 100% |
@@ -265,6 +332,7 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die ni
 | 5. Holz | 60% |
 | 6. sonstige Materialverbunde | 40% |
 Keramik ist in eine Recyclinganlage nach dem Stand der Technik einzubringen. Diese Quoten gelten auch für Sammel- und Verwertungssysteme für gewerbliche Verpackungen hinsichtlich der übernommenen Verpackungsabfälle. Für den Recyclinganteil sind Fremdstoffe sowie Stoffe und Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
+(2) Sammel- und Verwertungssysteme von gewerblichen Verpackungen haben ab dem Kalenderjahr 2022 sämtliche von den nicht mit Haushalten vergleichbaren Anfallstellen (sonstige gewerbliche Anfallstellen) übernommene Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen und unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 und ihres Marktanteils sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an gewerblichen Verpackungen, für ganz Österreich erreicht werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40163978","since":"2015-01-01"} -->
@@ -306,12 +374,25 @@ oder
 (2) Abs. 1 gilt auch für Einweggeschirr und –besteck.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40163981","since":"2015-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40240497","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **5. Abschnitt**
-**Einweggeschirr und -besteck**
-**Rücknahmepflicht für Einweggeschirr und besteck**
-§ 18. Hersteller und Importeure von Einweggeschirr und besteck haben für dieses die Bestimmungen über Haushaltsverpackungen einzuhalten.
+**Einweggeschirr und -besteck, Einwegkunststoffprodukte und Fanggeräte**
+**Pflichten für Einweggeschirr und -besteck**
+§ 18. Hersteller und Importeure von Einweggeschirr und -besteck haben für dieses die Bestimmungen über Haushaltsverpackungen einzuhalten.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40240520","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Pflichten und Systemteilnahme für Einwegkunststoffprodukte und Fanggeräte**
+§ 18a. (1) Hersteller gemäß § 12a Abs. 4 und 5 AWG 2002 haben für die von ihnen ab dem 1. Jänner 2023 in Verkehr gesetzten
+- 1. Feuchttücher gemäß Anhang 6 Punkt 2.2.,
+- 2. Luftballons gemäß Anhang 6 Punkt 2.2.,
+- 3. Tabakprodukte gemäß Anhang 6 Punkt 2.3. und
+- 4. Fanggeräte gemäß § 3 Z 27, die Kunststoff enthalten,
+die Kosten von Reinigungsaktionen von Abfällen dieser Produkte und der anschließenden Beförderung und Behandlung und die Kosten der Sensibilisierung und Information der Letztverbraucher gemäß § 20 Abs. 1 zu tragen. Weiters sind die Kosten der Datenerhebung und Übermittlung für die Abfälle der Produkte gemäß Anhang 6 Punkt 2.2. und 2.3. zu tragen. Zusätzlich sind für die Abfälle der Produkte gemäß Anhang 6 Punkt 2.3. die Kosten der gemischten Abfallsammlung in Behältern auf öffentlich zugänglichen Flächen und der anschließenden Beförderung und Behandlung und die Kosten der Errichtung spezifischer Infrastrukturen für die Sammlung dieser Abfälle zu tragen.
+(2) Hersteller gemäß § 12a Abs. 4 und 5 AWG 2002 haben für die Verpflichtungen gemäß Abs. 1 an einem Sammel- und Verwertungssystem teilzunehmen. Die Teilnehmer haben die im § 21a genannten Daten je Kalenderjahr den Sammel- und Verwertungssystemen bis spätestens 15. März des folgenden Kalenderjahres zu melden.
+(3) Primärverpflichtete gemäß § 13g Abs. 1 AWG 2002 haben für Abfälle von Verpackungen gemäß Anhang 6 Punkt 2.1. die Kosten der gemischten Abfallsammlung in Behältern auf öffentlich zugänglichen Flächen (Flächen einer Gemeinde oder einer Körperschaft des öffentlichen Rechts oder öffentliche Verkehrsflächen) und der anschließenden Beförderung und Behandlung, sowie die Kosten von Reinigungsaktionen und der anschließenden Beförderung und Behandlung, und die Kosten der Sensibilisierung und Information der Letztverbraucher gemäß § 20 Abs. 1 im Rahmen der Teilnahme an einem Sammel- und Verwertungssystem zu tragen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40163982","since":"2015-01-01"} -->
@@ -361,6 +442,30 @@ ist nicht zulässig.
 (9) Über die Ergebnisse der Beratungen ist ein Protokoll zu erstellen. Die Protokollführung obliegt dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 (10) Die näheren Bestimmungen über die Geschäftsführung sind in einer durch die Kommission zu beschließenden Geschäftsordnung zu regeln.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40240521","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Meldepflichten für Einwegkunststoffprodukte**
+§ 21a. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, die Masse bestimmter von ihnen im vorangegangenen Kalenderjahr in Österreich in Verkehr gesetzten Einwegkunststoffprodukte an das Sammel- und Verwertungssystem zu melden. Einwegkunststoffprodukte im Sinne des ersten Satzes sind:
+- 1. Getränkebecher gemäß Anhang 6 Punkt 2.1.,
+- 2. Lebensmittelverpackungen gemäß Anhang 6 Punkt 2.1.,
+- 3. aus flexiblem Material hergestellte Säckchen, und Folienverpackungen (Wrappers) gemäß Anhang 6 Punkt 2.1.,
+- 4. Getränkebehälter, gegliedert nach PET-Getränkeflaschen, sonstigen Getränkeflaschen und sonstigen Getränkebehältern gemäß Anhang 6 Punkt 2.1.,
+- 5. Feuchttücher gemäß Anhang 6 Punkt 2.2.,
+- 6. Luftballons gemäß Anhang 6 Punkt 2.2.,
+- 7. Tabakprodukte gemäß Anhang 6 Punkt 2.3. und
+- 8. Fanggeräte gemäß § 3 Z 27.
+Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen.
+(2) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, die Masse des eingesetzten Recyclats an das Sammel- und Verwertungssystem zu melden:
+- 1. die von ihnen im vorangegangenen Kalenderjahr in Verkehr gesetzten Getränkeflaschen gemäß Anhang 6 Punkt 3, die hauptsächlich aus Polyethylenterephthalat bestehen („PET-Flaschen“); diese Meldung hat erstmals für das Kalenderjahr 2023 zu erfolgen;
+- 2. die von ihnen in Verkehr gesetzten Einwegkunststoff-Getränkeflaschen gemäß Anhang 6 Punkt 3; diese Meldung hat erstmals für das Kalenderjahr 2028 zu erfolgen.
+(3) Sammel- und Verwertungssysteme haben die gemäß Abs. 1 und 2 gemeldeten Daten des vorangegangenen Kalenderjahres gegliedert nach Abs. 1 Z 1 bis 8 und Abs. 2 Z 1 und 2 zusammenzufassen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis 10. April des darauffolgenden Jahres zu melden.
+(4) Die Gemeinden (Gemeindeverbände) haben die Massen von Abfällen von Einwegkunststoffprodukten gemäß Anhang 6 Punkt 2., die bei Reinigungsaktionen, in der gemischten Abfallsammlung, in Behältern auf öffentlichen Flächen und in spezifischen Infrastrukturen gesammelt werden, alle fünf Jahre, erstmals spätestens für das Kalenderjahr 2022 zu erheben und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden. Die Gemeinden (Gemeindeverbände) können auch gemeinde- bzw. verbandsübergreifend Daten erheben und sich bei der Erhebung der Daten eines Dritten bedienen.
+(5) Die Daten gemäß Abs. 1 Z 8 sind unter Berücksichtigung
+- 1. des Durchführungsbeschusses (EU) 2021/958 zur Festlegung des Formats für die Übermittlung der Daten und Informationen über die in Verkehr gebrachten Fanggeräte und über den in den Mitgliedstaaten gesammelten Fanggeräte-Abfall sowie des Formats des Qualitätskontrollberichts gemäß Art. 13 Abs. 1 Buchstabe d und Art. 13 Abs. 2 der Richtlinie (EU) 2019/904, ABl. Nr. L 211 vom 15.06.2021 S. 51,
+- 2. des Durchführungsbeschusses (EU) 2021/1752 mit Vorschriften für die Anwendung der Richtlinie (EU) 2019/904 in Bezug auf die Berechnung, die Überprüfung und die Übermittlung von Daten über die getrennte Sammlung zu entsorgender Einweggetränkeflaschen aus Kunststoff, ABl. Nr. L 349 vom 04.10.2021 S. 19,
+zu erheben.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40163985","since":"2015-01-01"} -->
 
@@ -369,21 +474,38 @@ ist nicht zulässig.
 (2) Die Meldungen der Sammel- und Verwertungssysteme gemäß § 29b Abs. 3 und § 29d Abs. 2 und 3 AWG 2002 haben elektronisch über das Register gemäß § 22 AWG 2002 zu erfolgen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erfüllung des § 29b Abs. 4 und § 29d Abs. 4 AWG 2002 die in Anhang 4 genannten Vorgaben einzuhalten.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40240522","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Datenstrukturen der Meldungen**
+§ 22a. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40240523","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Haftung des Wirtschaftsprüfers**
+§ 22b. Die Haftung des Wirtschaftsprüfers für Gutachten gemäß § 9 Abs. 3 und 7a und § 13 Abs. 3 und 8 ist auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 11 des Wirtschaftstreuhandberufsgesetzes 2017, BGBl. I Nr. 137/2017, begrenzt.
+
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40163986","since":"2015-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40240500","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Umsetzung von Unionsrecht**
 § 23. Mit dieser Verordnung werden
 - 1. die Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 365 vom 31.12.1994 S 10,
-- 2. die Richtlinie 2004/12/EG zur Änderung der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 47 vom 18.02.2004 S 26, und
-- 3. die Richtlinie 2013/2/EU zur Änderung von Anhang I der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 37 vom 8.02.2013 S 10
+- 2. die Richtlinie 2004/12/EG zur Änderung der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 47 vom 18.02.2004 S 26,
+- 3. die Richtlinie 2013/2/EU zur Änderung von Anhang I der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 37 vom 8.02.2013 S 10,
+- 4. die Richtlinie (EU) 2018/852 zur Änderung der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 150 vom 14.06.2018 S. 141,
+- 5. die Richtlinie (EU) 2018/851 zur Änderung der Richtlinie 2008/98/EG über Abfälle, ABl. Nr. L 150 vom 14.06.2018 S. 109,
+- 6. der Durchführungsbeschluss (EU) 2019/665 der Kommission zur Änderung der Entscheidung 2005/270/EG über die Festlegung der Tabellenformate für die Datenbank gemäß der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 112 vom 26.04.2019 S. 26, und
+- 7. die Richtlinie (EU) 2019/904 über die Verringerung der Auswirkungen bestimmter Kunststoffprodukte auf die Umwelt, ABl. Nr. L 155 vom 12.06.2019 S. 1,
 umgesetzt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40163987","since":"2015-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40240501","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Notifikation**
-§ 24. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, notifiziert (Notifikationsnummer: 2013/567/A).
+§ 24. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, notifiziert (Notifikationsnummer: 2013/567/A).
+(2) Die Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, mit der die Verpackungsverordnung 2014 geändert wird (Verpackungsverordnungs-Novelle 2021), BGBl. II Nr. 597/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert (Notifikationsnummer: 2021/337/A).
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40163988","since":"2015-01-01"} -->
@@ -394,7 +516,7 @@ umgesetzt.
 (3) Sammel- und Verwertungssysteme haben die Nachweise und Berichte über das Kalenderjahr 2014 gemäß § 11 Abs. 8 und 9 VerpackVO 1996, BGBl. Nr. 648/1996, in der Fassung der Verordnung BGBl. II Nr. 364/2006, an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40163989","since":"2015-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40240502","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 26. (1) Soweit Abs. 2 nicht anderes bestimmt, tritt
@@ -403,16 +525,20 @@ umgesetzt.
 (2) Mit dem der Kundmachung folgenden Tag tritt
 1. § 3 Z 1 und Anhang 2 dieser Verordnung in Kraft und
 2. § 2 Abs. 1 und 1a, § 7 Abs. 1 und die Anlagen 1a und 2 der VerpackVO 1996, BGBl. Nr. 648/1996, in der Fassung der Verordnung BGBl. II Nr. 364/2006, außer Kraft.
+(3) § 1, § 2 Abs. 3, die Überschrift des § 4 und § 4 Abs. 4 bis 8, § 5, § 6 samt Überschrift, § 6a samt Überschrift, § 9 Abs. 1a, 1b, 2a, 3, 4a bis 4c, 5a und 6, § 13 Abs. 3, 3a und 6, § 14 samt Überschrift, der 5. Abschnitt, § 21a samt Überschrift, die §§ 22a und 22b samt Überschriften, § 23, § 24 und die Anhänge 1 und 6 in der Fassung der Verordnung BGBl. II Nr. 597/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt § 9 Abs. 8 außer Kraft.
+(4) § 3 Z 4 bis 6, 8, 9, 13 und 25 bis 30, § 9 Abs. 1, 7 und 7a, § 10 Abs. 5, § 13 Abs. 5, 7 und 8, § 15 Abs. 2 bis 5, der 3a. Abschnitt, § 17 Abs. 1, 1a und 3, § 20 samt Überschrift, § 22 Abs. 2, 4 und 5 und der Anhang 3 in der Fassung der Verordnung BGBl. II Nr. 597/2021 treten mit 1. Jänner 2022 in Kraft. Zugleich treten § 9 Abs. 4 und 5, § 14 Abs. 1 und § 22 Abs. 1 außer Kraft.
+(5) § 7, § 9 Abs. 2, die Überschrift des § 10, § 10 Abs. 1 bis 4 und 8, § 11, § 13 Abs. 2, § 14a samt Überschrift und Anhang 5 in der Fassung der Verordnung BGBl. II Nr. 597/2021 treten mit 1. Jänner 2023 in Kraft. Zugleich treten § 10 Abs. 6 und § 12 samt Überschrift außer Kraft.
+(6) § 10 Abs. 7 tritt mit Ablauf des 31. März 2023 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40163990","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240503","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Anhang 1**
 **Anforderungen an Verpackungen**
 Nach Maßgabe von gemäß Art. 9 und 10 der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle zu erlassenden Normen haben Verpackungen folgenden grundsätzlichen Anforderungen zu genügen. Über diese Normen ergeht jeweils eine gesonderte Bekanntmachung im Bundesgesetzblatt, die deren Verbindlichkeit zur Folge hat:
 **1. Anforderungen an die Herstellung und Zusammensetzung von Verpackungen**
 - – Verpackungen sind so herzustellen, dass das Verpackungsvolumen und -gewicht auf das Mindestmaß begrenzt werden, das zur Erhaltung der erforderlichen Sicherheit und Hygiene des verpackten Produkts und zu dessen Akzeptanz für den Verbraucher angemessen ist.
-- – Verpackungen sind so auszulegen, zu fertigen und zu vertreiben, dass ihre Wiederverwendung oder -verwertung, einschließlich des Recyclings, möglich ist und ihre Umweltauswirkungen bei der Beseitigung von Verpackungsabfällen oder von bei der Verpackungsabfallbewirtschaftung anfallenden Rückständen auf ein Mindestmaß beschränkt sind.
+- – Verpackungen sind so auszulegen, zu fertigen und zu vertreiben, dass ihre Wiederverwendung oder -verwertung, einschließlich des Recyclings, im Einklang mit der Abfallhierachie möglich ist und ihre Umweltauswirkungen bei der Beseitigung von Verpackungsabfällen oder von bei der Verpackungsabfallbewirtschaftung anfallenden Rückständen auf ein Mindestmaß beschränkt sind.
 - – Verpackungen sind so herzustellen, dass schädliche und gefährliche Stoffe und Materialien in Verpackungen oder Verpackungsbestandteilen auf ein Mindestmaß beschränkt sind, was ihr Vorhandensein in Emissionen, Asche oder Sickerwasser betrifft, wenn die Verpackungen oder Rückstände aus der Entsorgung oder Verpackungsabfälle verbrannt oder deponiert werden.
 **2. Anforderungen an die Wiederverwendbarkeit von Verpackungen**
 Nachstehende Anforderungen müssen gleichzeitig erfüllt sein:
@@ -425,9 +551,9 @@ Die Verpackungen müssen so gefertigt sein, dass ein bestimmter Gewichtsprozents
 - b) Verwertung in Form der thermischen Verwertung:
 Verpackungsabfälle, die zum Zweck der thermischen Verwertung aufbereitet werden, müssen eine Mindestverbrennungswärme haben, die auch beim niedrigsten Wert eine optimale Energienutzung ermöglicht.
 - c) Verwertung in Form der biologischen Verwertung:
-Zum Zwecke der biologischen Verwertung aufbereitete Verpackungsabfälle müssen getrennt gesammelt werden und so biologisch abbaubar sein, dass sie den Vorgang der biologischen Verwertung nicht beeinträchtigen.
+Zum Zwecke der biologischen Verwertung aufbereitete Verpackungsabfälle müssen separat sammelbar und so biologisch abbaubar sein, dass der Vorgang der biologischen Verwertung nicht beinträchtigt wird.
 - d) Biologisch abbaubare Verpackungen:
-Biologisch abbaubare Verpackungsabfälle müssen durch physikalische, chemische, wärmetechnische oder biologische Prozesse so zersetzt werden können, dass der Großteil des Endproduktes sich in Kohlendioxid, Biomasse und Wasser aufspaltet.
+Biologisch abbaubare Verpackungsabfälle müssen durch physikalische, chemische, wärmetechnische oder biologische Prozesse so zersetzt werden können, dass sich der Großteil des Endproduktes in Kohlendioxid, Biomasse und Wasser aufspaltet. Oxo-abbaubare Kunststoffverpackungen gelten nicht als biologisch abbaubar.
 **4. Kennzeichnung**
 Verpackungen können zur Identifizierung des Materials mit den folgenden Nummern oder Abkürzungen gekennzeichnet werden. Die Verwendung anderer Nummern und Abkürzungen zur Identifizierung der gleichen Materialien ist nicht zulässig. Bei Abkürzungen sind jeweils Großbuchstaben zu verwenden.
 a) Abkürzungen und Nummern für Kunststoffe
@@ -744,3 +870,48 @@ Der Marktanteil wird jeweils auf zwei Kommastellen errechnet.
 | Holz | Holz gewerblich |
 | Textilien | Textile Faserstoffe gewerblich |
 | Biogene Packstoffe | Biogene Packstoffe gewerblich |
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40240524","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Anhang 6**
+**1. Einwegkunststoffprodukte im Sinne des § 4 Abs. 6 (Produktanforderungen)**
+Getränkebehälter mit einem Fassungsvermögen von bis zu drei Litern, dh. Behältnisse, die zur Aufnahme von Flüssigkeiten verwendet werden, wie Getränkeflaschen, einschließlich ihrer Verschlüsse und Deckel und Verbundgetränkeverpackungen einschließlich ihrer Verschlüsse und Deckel, aber nicht
+  - a) Getränkebehälter aus Glas oder Metall mit Verschlüssen oder Deckeln aus Kunststoff,
+  - b) Getränkebehälter, die für flüssige Lebensmittel für besondere medizinische Zwecke gemäß Artikel 2 Buchstabe g der Verordnung (EU) Nr. 609/2013 über Lebensmittel für Säuglinge und Kleinkinder, Lebensmittel für besondere medizinische Zwecke und Tagesrationen für gewichtskontrollierende Ernährung und zur Aufhebung der Richtlinie 92/52/EWG, der Richtlinien 96/8/EG, 1999/21/EG, 2006/125/EG und 2006/141/EG, der Richtlinie 2009/39/EG sowie der Verordnungen (EG) Nr. 41/2009 und (EG) Nr. 953/2009, ABl. Nr. L 181 vom 29.06.2013 S. 35, bestimmt sind und dafür verwendet werden.
+**2. Einwegkunststoffprodukte im Sinne des § 18a (Erweiterte Herstellerverantwortung)**
+**2.1. Einwegkunststoff-Verpackungen im Sinne des § 18a (Erweiterte Herstellerverantwortung)**
+- 1. Lebensmittelverpackungen, dh. Behältnisse wie Boxen (mit oder ohne Deckel) für Lebensmittel, die
+  - a) dazu bestimmt sind, unmittelbar vor Ort verzehrt oder als Take-away-Gericht mitgenommen zu werden,
+  - b) in der Regel aus der Verpackung heraus verzehrt werden, und
+  - c) ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können,
+einschließlich Verpackungen für Fast Food oder andere Speisen zum unmittelbaren Verzehr, ausgenommen Getränkebehälter, Teller sowie Säckchen und Folienverpackungen (Wrappers) mit Lebensmittelinhalt
+- 2. Aus flexiblem Material hergestellte Säckchen, und Folienverpackungen (Wrappers) mit Lebensmittelinhalt, der dazu bestimmt ist, unmittelbar aus dem Säckchen oder der Folienpackung heraus verzehrt zu werden, und der keiner weiteren Zubereitung bedarf
+- 3. Getränkebehälter mit einem Fassungsvermögen von bis zu drei Litern, dh. Behältnisse, die zur Aufnahme von Flüssigkeiten verwendet werden, wie Getränkeflaschen, einschließlich ihrer Verschlüsse und Deckel und Verbundgetränkeverpackungen einschließlich ihrer Verschlüsse und Deckel, aber nicht Getränkebehälter aus Glas oder Metall mit Verschlüssen oder Deckeln aus Kunststoff
+- 4. Getränkebecher, einschließlich ihrer Verschlüsse und Deckel
+- 5. Leichte Kunststofftragetaschen im Sinne des Artikels 3 Nummer 1c der Richtlinie 94/62/EG.
+**2.2. Sonstige Einwegkunststoffprodukte im Sinne des § 18a (Erweiterte Herstellerverantwortung)**
+- 1. Feuchttücher, dh. getränkte Tücher für Körper- und Haushaltspflege;
+- 2. Luftballons, ausgenommen Ballons für industrielle oder sonstige gewerbliche Verwendungszwecke und Anwendungen, die nicht an Verbraucher abgegeben werden.
+**2.3. Einwegkunststoff-Tabakprodukte im Sinne des § 18a (Erweiterte Herstellerverantwortung)**
+Tabakprodukte mit Filter sowie Filter, die zur Verwendung in Kombination mit Tabakprodukten vertrieben werden
+**3. Einwegkunststoffprodukte im Sinne der § 4 Abs. 7 und 8 (Produktanforderungen)**
+Getränkeflaschen mit einem Fassungsvermögen von bis zu drei Litern, einschließlich ihrer Verschlüsse und Deckel, aber nicht
+  - a) Getränkeflaschen aus Glas oder Metall mit Verschlüssen oder Deckeln aus Kunststoff,
+  - b) Getränkeflaschen, die für flüssige Lebensmittel für besondere medizinische Zwecke gemäß Artikel 2 Buchstabe g der Verordnung (EU) Nr. 609/2013 bestimmt sind und dafür verwendet werden.
+**4. Einwegkunststoffprodukte im Sinne des § 20 (Sensibilisierung)**
+**4.1. Einwegkunststoffprodukte im Sinne des § 20 Abs. 1 (Sensibilisierung)**
+- 1. Lebensmittelverpackungen, dh. Behältnisse wie Boxen (mit oder ohne Deckel) für Lebensmittel, die
+  - a) dazu bestimmt sind, unmittelbar vor Ort verzehrt oder als Take-away-Gericht mitgenommen zu werden,
+  - b) in der Regel aus der Verpackung heraus verzehrt werden und
+  - c) ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können,
+einschließlich Lebensmittelverpackungen für Fast Food oder andere Speisen zum unmittelbaren Verzehr, ausgenommen Getränkebehälter, Teller sowie Säckchen und Folienverpackungen (Wrappers) mit Lebensmittelinhalt;
+- 2. Aus flexiblem Material hergestellte Säckchen und Folienverpackungen (Wrappers) mit Lebensmittelinhalt, der dazu bestimmt ist, unmittelbar aus dem Säckchen oder der Folienpackung heraus verzehrt zu werden, und der keiner weiteren Zubereitung bedarf;
+- 3. Getränkebehälter mit einem Fassungsvermögen von bis zu drei Litern, dh. Behältnisse, die zur Aufnahme von Flüssigkeiten verwendet werden, wie Getränkeflaschen einschließlich ihrer Verschlüsse und Deckel und Verbundgetränkeverpackungen einschließlich ihrer Verschlüsse und Deckel, aber nicht Getränkebehälter aus Glas oder Metall mit Verschlüssen oder Deckeln aus Kunststoff;
+- 4. Getränkebecher einschließlich ihrer Verschlüsse und Deckel;
+- 5. Tabakprodukte mit Filtern sowie Filter, die zur Verwendung in Kombination mit Tabakprodukten vertrieben werden;
+- 6. Feuchttücher, dh. getränkte Tücher für Körper- und Haushaltspflege;
+- 7. Luftballons, ausgenommen Ballons für industrielle oder sonstige gewerbliche Verwendungszwecke und Anwendungen, die nicht an Verbraucher abgegeben werden;
+- 8. Leichte Kunststofftragetaschen im Sinne des Artikels 3 Nummer 1c der Richtlinie 94/62/EG.
+**4.2. Einwegkunststoffprodukte für die Damenhygiene (Damenhygieneprodukte) im Sinne des § 20 Abs. 2 (Sensibilisierung)**
+Hygieneeinlagen (Binden), Tampons und Tamponapplikatoren.
