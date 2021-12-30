@@ -841,7 +841,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40239105","since":"2021-11-26","amended_by":"BGBl. II Nr. 488/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40240525","since":"2021-12-30","amended_by":"BGBl. II Nr. 598/2021"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -850,10 +850,11 @@ zu erfolgen.
 - 2. die Geflügelpest-Biosicherheitsverordnung 2006, BGBl. II Nr. 189/2006, idF BGBl. II Nr. 211/2006.
 (3) § 8 Abs. 2 in der Fassung von BGBl. II Nr. 70/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (4) Die Anlage 1 in der Fassung von BGBl. II Nr. 185/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(4) (Anm.: richtig: (5)) Die Anlage 1 in der Fassung von BGBl. II Nr. 488/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) Die Anlage 1 in der Fassung von BGBl. II Nr. 488/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(6) Die Anlage 1 in der Fassung von BGBl. II Nr. 598/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40239106","since":"2021-11-26","amended_by":"BGBl. II Nr. 488/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240526","since":"2021-12-30","amended_by":"BGBl. II Nr. 598/2021"} -->
 
 **Anlage 1**
 **(zu § 8)**
@@ -1327,7 +1328,8 @@ Salzburg
 Graz
 **Die Bezirke:**
 - 1. Deutschlandsberg
-- 2. Leibnitz
+- 2. Hartberg-Fürstenfeld
+- 3. Leibnitz
 **im Bezirk Graz-Umgebung die Gemeinden:**
 - 1. Feldkirchen bei Graz
 - 2. Gössendorf
@@ -1391,6 +1393,11 @@ Graz
 - 7. St. Margarethen an der Raab
 - 8. Gleisdorf
 - 9. Sankt Ruprecht an der Raab
+- 10. Puch bei Weiz
+- 11. Sinabelkirchen
+- 12. Gersdorf an der Feistritz
+- 13. Ilztal
+- 14. Pischelsdorf am Kulm
 **im Bezirk Murtal die Gemeinden:**
 - 1. Fohnsdorf
 - 2. Kobenz (nur die Katastralgemeinden Kobenz und Raßnitz)
