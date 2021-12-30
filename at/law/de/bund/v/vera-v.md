@@ -62,22 +62,20 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Risikoausweis gemäß § 74 Abs. 1 BWG gemäß der Anlage A3g zu gliedern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40224932","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40238244","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
-§ 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
-(2) Der Risikoausweis gemäß der Anlage A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
-(3) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
-(4) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
-(Anm.: Abs. 5 aufgehoben durch Art. 1 Z 3, BGBl. II Nr. 328)
+§ 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
+(2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+(3) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40224933","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"§ 6a","id":"NOR40238245","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Meldungen zu Fremdkapitalfinanzierungen von Immobilien**
 § 6a. (1) CRR-Kreditinstitute gemäß § 1a Abs. 1 Z 1 BWG mit Sitz im Inland sowie CRR-Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldungen zu privaten Wohnimmobilienfinanzierungen entsprechend der Anlage H halbjährlich auf unkonsolidierter Basis zu übermitteln.
 (2) Für die Zwecke von Meldungen gemäß Abs. 1 sind:
 - 1. Private Wohnimmobilienfinanzierung: Fremdkapitalfinanzierungen von Immobilien gemäß § 2 Z 46 BWG,
-  - a) die für den Bau oder Erwerb von Wohnimmobilien gemäß Art. 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2020/873, ABl. Nr. L 204 vom 26.06.2020 S. 4, bestimmt sind,
+  - a) die für den Bau oder Erwerb von Wohnimmobilien gemäß Art. 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013 bestimmt sind,
   - b) deren Kreditnehmer eine oder mehrere, höchstens aber vier natürliche Personen als Verbraucher gemäß § 1 Abs. 1 Z 2 oder Abs. 3 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, sind, und
   - c) die
     - aa) mit einer Liegenschaft im Inland besichert werden oder
@@ -99,10 +97,10 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (4) Meldestichtage für Meldungen gemäß Abs. 1 sind der 30. Juni für den Berichtszeitraum 1. Jänner bis 30. Juni und der 31. Dezember für den Berichtszeitraum 1. Juli bis 31. Dezember. Meldungen zu den Abschnitten A bis C der Anlage H sind anhand der im jeweiligen Berichtszeitraum neu vergebenen privaten Wohnimmobilienfinanzierungen zu erstatten. Meldungen zu Abschnitt D der Anlage H sind anhand der am jeweiligen Meldestichtag bestehenden privaten Wohnimmobilienfinanzierungen zu erstatten. Die Meldungen sind unverzüglich, spätestens aber bis zum 45. Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40224938","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"§ 6b","id":"NOR40238246","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Meldungen von Plandaten auf unkonsolidierter Ebene**
-§ 6b. (1) Weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82, sowie Kreditinstitute gemäß § 1a Abs. 2 BWG, auf die Teil 3 der Verordnung (EU) Nr. 575/2013 anzuwenden ist und die nicht Teil einer bedeutenden Gruppe gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 sind, haben Plandaten entsprechend folgender Anlagen zu gliedern:
+§ 6b. (1) Weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 sowie Kreditinstitute gemäß § 1a Abs. 2 BWG, auf die Teil 3 der Verordnung (EU) Nr. 575/2013 anzuwenden ist und die nicht Teil einer bedeutenden Gruppe gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 sind, haben Plandaten entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage I1a, sofern die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt hat, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen;
 - 2. Anlage I1b, sofern keine Meldung gemäß Z 1 vorzunehmen ist;
 - 3. Anlage I2b.
@@ -212,14 +210,14 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40238257","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 14a","id":"NOR40238258","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Ausnahmen von der Meldung**
 § 14a. (1) Auf verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG sind die §§ 7, 8, 12 und 14 Z 1 nicht anzuwenden, sofern das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG der Meldeverpflichtung gemäß Art. 5 der Verordnung (EU) 2015/534 unterliegt.
 (2) Kreditinstitute, von denen die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen, sind von der Verpflichtung zur Meldung des Vermögensausweises Anlage A1a (§ 1 Abs. 1 Z 1 in Verbindung mit § 2) sowie des Erfolgsausweises Anlage A2 (§ 3 Abs. 1 in Verbindung mit § 4) ausgenommen. Diese Kreditinstitute haben den Vermögensausweis Anlage A1c (§ 1 Abs. 1 Z 3) sowie den Risikoausweis Anlage A3b (§ 5 Abs. 1 Z 1) unter Anwendung der Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 zu melden.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40238260","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 14b","id":"NOR40238261","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Meldungen gemäß der Verordnung (EU) 2015/534**
 § 14b. (1) Kreditinstitute, die gemäß Art. 6, 7, 13 oder 14 der Verordnung (EU) 2015/534 zur Meldung aufsichtlicher Finanzinformationen verpflichtet sind, haben diese Meldungen nach den Meldestichtagen gemäß der Verordnung (EU) 2015/534 zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen an die Oesterreichische Nationalbank zu übermitteln.
@@ -236,6 +234,18 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 <!-- {"label":"§ 16","id":"NOR40188371","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40238263","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+
+**Verweise**
+§ 16a. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
+- 1. Soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
+- 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Berichtigung ABl. Nr. L 136 vom 21.04.2021 S. 328;
+- 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
+- 5. soweit auf Bestimmungen der Verordnung (EG) Nr. 1606/2002 verwiesen wird, bezieht sich dies auf die Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 11.09.2002 S. 1, in der Fassung der Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
+- 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2021/943, ABl. Nr. L 210 vom 14.06.2021 S. 1.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40238262","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
@@ -434,7 +444,7 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 (Anm.: Anlage I1b als PDF dokumentiert)
 
 ## Anl. 9/2a
-<!-- {"label":"Anl. 9/2a","id":"NOR40224952","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"Anl. 9/2a","id":"NOR40238264","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Anlage I2a**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -444,7 +454,7 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 (Anm.: Anlage I2a als PDF dokumentiert)
 
 ## Anl. 9/2b
-<!-- {"label":"Anl. 9/2b","id":"NOR40224953","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"Anl. 9/2b","id":"NOR40238265","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Anlage I2b**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
