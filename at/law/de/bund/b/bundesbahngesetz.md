@@ -217,10 +217,10 @@ language_status: "official"
 § 45. Der Bundesminister für Verkehr, Innovation und Technologie bzw. die von ihm betraute Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat die Einhaltung der von der ÖBB-Infrastruktur AG gemäß § 42 übernommenen vertraglichen Verpflichtungen zu überwachen und die finanzielle Abwicklung der Zuschussverträge zu besorgen. Die hiezu erforderlichen Voraussetzungen, insbesondere die Vorlage von laufenden Tätigkeitsberichten einschließlich der Planerfüllung hinsichtlich Zeit und Kosten, ist in den Verträgen zu regeln.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40048012","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 46","id":"NOR40241075","since":"2021-12-31","amended_by":"BGBl. I Nr. 231/2021"} -->
 
-**Benützungsentgelte und sonstige Entgelte**
-§ 46. Die für den Zugang zur Schieneninfrastruktur festzulegenden Benützungsentgeltkategorien und Benützungsentgeltsätze und die für die Zurverfügungstellung sonstiger Leistungen festzulegenden Kategorien und Sätze sonstiger Entgelte bedürfen der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie.
+**Ermäßigung, Erlass oder Stundung von Entgelten für das Mindestzugangspaket und für vorgehaltene Fahrwegkapazität**
+§ 46. Zuständig für die Wahrnehmung aller einem Mitgliedstaat aufgrund unionsrechtlicher Rechtsvorschriften zugeordneten Aufgaben im Zusammenhang mit der Ermäßigung, dem Erlass oder der Stundung von Entgelten für das Mindestzugangspaket und für vorgehaltene Fahrwegkapazität ist die Bundesministerin/der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40110035","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
