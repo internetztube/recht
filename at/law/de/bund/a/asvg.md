@@ -1315,7 +1315,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40235424","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40241547","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1361,7 +1361,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
   - a) der MitarbeiterInnenrabatt allen oder bestimmten Gruppen von Dienstnehmer/inne/n eingeräumt wird,
   - b) die kostenlos oder verbilligt bezogenen Waren oder Dienstleistungen von den Dienstnehmer/inne/n weder verkauft noch zur Einkünfteerzielung verwendet und nur in einer solchen Menge gewährt werden, die einen Verkauf oder eine Einkünfteerzielung tatsächlich ausschließen, und
   - c) der MitarbeiterInnenrabatt im Einzelfall 20% nicht übersteigt oder – soweit dies nicht zur Anwendung kommt – der Gesamtbetrag der MitarbeiterInnenrabatte 1 000 Euro im Kalenderjahr nicht übersteigt.
-- 30. Steuerfreie Zulagen und Bonuszahlungen nach § 124b Z. 350 lit. a EStG, BGBl. I Nr. 23/2020;
+- 30. steuerfreie Zulagen und Bonuszahlungen nach § 124b Z 350 lit. a EStG 1988;
 - 31. der Wert der digitalen Arbeitsmittel, die Dienstgeber/innen ihren Dienstnehmer/inne/n für die berufliche Tätigkeit unentgeltlich überlassen, und ein Homeoffice-Pauschale, wenn und soweit dieses nach § 26 Z 9 lit. a EStG 1988 nicht zu den Einkünften aus nichtselbständiger Arbeit gehört.
 (4) Der Dachverband kann, wenn dies zur Wahrung einer einheitlichen Beurteilung der Beitragspflicht bzw. Beitragsfreiheit von Bezügen dient, nach Anhörung der Interessenvertretungen der Dienstnehmer und Dienstgeber feststellen, ob und inwieweit Bezüge im Sinne des Abs. 3 Z 1, 2, 6 oder 11 nicht als Entgelt im Sinne des Abs. 1 gelten. Die Feststellung hat auch das Ausmaß (Höchstausmaß) der Bezüge bzw. Bezugsteile zu enthalten, das nicht als Entgelt im Sinne des Abs. 1 gilt. Derartige Feststellungen sind im Internet zu verlautbaren und für alle Sozialversicherungsträger und Behörden verbindlich. Die Feststellungen sind rückwirkend ab dem Wirksamkeitsbeginn der zugrundeliegenden Regelungen im Sinne des Abs. 3 vorzunehmen.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Arbeitsverdienst der im § 44 Abs. 1 Z. 4 bezeichneten Personen sinngemäß anzuwenden. Die besonderen Lohnzuschläge (Unkostenzuschläge) gelten jedoch bei den Heimarbeitern, soweit sie 10 v. H. des Entgelts nicht übersteigen, bei den den Heimarbeitern arbeitsrechtlich gleichgestellten Personen (Zwischenmeister, Stückmeister), soweit sie 25 v. H. des Entgelts nicht übersteigen, nicht als Entgelt im Sinne der Abs. 1 und 2. Bei den Zwischenmeistern (Stückmeistern) gelten ferner die Beträge, die von diesen Personen an die in ihrem Betrieb beschäftigten Dienstnehmer und Heimarbeiter als Arbeitslohn gezahlt werden, ferner die Dienstgeberanteile am Sozialversicherungsbeitrag (Arbeitslosenversicherungsbeitrag), der Dienstgeberanteil am Wohnbauförderungsbeitrag, der Dienstgeberbeitrag nach den besonderen Vorschriften über den Familienlastenausgleich und der Entgeltfortzahlungsbeitrag nach dem Entgeltfortzahlungsgesetz nicht als Entgelt im Sinne der Abs. 1 und 2. Über das im zweiten Satz bestimmte Ausmaß hinaus werden besondere Lohnzuschläge (Unkostenzuschläge) nur dann als nicht zum Entgelt gehörend anerkannt, wenn und insoweit sich dies auf Grund von Nachweisungen im Einzelfall bei sinngemäßer Anwendung des Abs. 3 als gerechtfertigt erweist.
@@ -1921,12 +1921,12 @@ für 2026: 33 839,36 €)
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die Beiträge können in einer die Aufwendungen voraussichtlich nicht deckenden Höhe festgesetzt werden, wenn eine gesetzliche Verpflichtung zur Leistung des Unterschiedsbetrages zwischen den Aufwendungen und den Beiträgen für die jeweilige Personengruppe besteht. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40231470","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 75a","id":"NOR40241548","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung**
 § 75a. (1) Übersteigen in einem Geschäftsjahr die gesamten Leistungsaufwendungen der Österreichischen Gesundheitskasse für die mit Verordnung nach § 9 in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung und für ihre anspruchsberechtigten Angehörigen die von den Ländern für diese Personen entrichteten Beiträge zur Krankenversicherung, so leistet der Bund den Unterschiedsbetrag zwischen den gesamten Leistungsaufwendungen und den für diese Personen durch die Länder geleisteten Beiträgen.
 (2) Bei der Ermittlung der geleisteten Beiträge nach Abs. 1 sind auch Ersätze für Leistungsaufwendungen (geleistete Regresse), Rezeptgebühren, Kostenbeteiligungen und Beihilfen für nicht abziehbare Vorsteuer zu berücksichtigen.
-(3) Der Bund überweist den Unterschiedsbetrag nach Abs. 1 an die Österreichische Gesundheitskasse. Der der Österreichische Gesundheitskasse nach Abs. 1 gebührende Betrag des Bundes ist monatlich im erforderlichen Ausmaß zu bevorschussen. Die Endabrechnung erfolgt, sobald die Österreichische Gesundheitskasse das endgültige Gebarungsergebnis vorlegt; jedenfalls ist die Endabrechnung jeweils bis zum 31. Oktober des Folgejahres vorzunehmen.
+(3) Der Bund überweist den Unterschiedsbetrag nach Abs. 1 an die Österreichische Gesundheitskasse. Der der Österreichischen Gesundheitskasse nach Abs. 1 gebührende Betrag des Bundes ist monatlich im erforderlichen Ausmaß zu bevorschussen. Die Endabrechnung erfolgt, sobald die Österreichische Gesundheitskasse das endgültige Gebarungsergebnis vorlegt; jedenfalls ist die Endabrechnung jeweils bis zum 31. Oktober des Folgejahres vorzunehmen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40188770","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -11603,7 +11603,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (7) Die Österreichische Gesundheitskasse und die jeweilige Stiftung sind berechtigt und verpflichtet, im Wege einer Kooperationsvereinbarung das Service für die Begünstigten der Stiftung sowie die Versicherten der Österreichischen Gesundheitskasse kostengünstig und versichertenfreundlich sicherzustellen.
 
 ## § 733
-<!-- {"label":"§ 733","id":"NOR40231462","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 733","id":"NOR40241549","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Beitragsrechtliche Erleichterungen für Dienstgeber/innen auf Grund der Coronavirus-Pandemie**
 § 733. (1) Für die mit Betretungsverbot belegten Unternehmungen nach der Verordnung BGBl. II Nr. 96/2020 in der jeweils geltenden Fassung und für die nach § 20 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in Verbindung mit der Verordnung BGBl. II Nr. 74/2020 von Betriebsbeschränkungen oder Schließungen betroffenen Unternehmen sind die Beiträge für die Beitragszeiträume Februar, März und April 2020 verzugszinsenfrei zu stunden.
@@ -11618,15 +11618,16 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (8) Für Beiträge für die Beitragszeiträume Mai bis Dezember 2020 können dem Dienstgeber auf Antrag bis zu drei Monaten Stundungen und bis längstens Dezember 2021 Ratenzahlungen gewährt werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können.
 (8a) Die Beiträge, für die nach Abs. 8 Stundungen und Ratenzahlungen gewährt wurden, sind abweichend von diesen bereits getroffenen Vereinbarungen spätestens am 30. Juni 2021 einzuzahlen. Wird glaubhaft gemacht, dass diese Beiträge teilweise oder zur Gänze wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität zu diesem Zeitpunkt nicht entrichtet werden können, so können für die noch nicht entrichteten Beiträge dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. September 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung. Es steht dem Dienstgeber frei, bislang nach Abs. 8 gewährte Stundungen und Ratenvereinbarungen unverändert aufrecht zu belassen.
 (8b) Für Beiträge für die Beitragszeiträume Jänner bis Mai 2021 können dem Dienstgeber auf Antrag Stundungen bis zum 30. Juni 2021 gewährt werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können. Aus denselben Gründen können für die zu diesem Zeitpunkt noch nicht entrichteten Beiträge für die genannten Beitragszeiträume dem Dienstgeber auf Antrag angemessene Ratenzahlungen bis längstens 30. September 2022 gewährt werden. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
-(8c) Wurden im Zeitraum vom 1. Juli 2021 bis zum 30. September 2022 bereits 40% der ursprünglichen Beitragsschuld beglichen, so können bis längstens 30. Juni 2024 unter folgenden Voraussetzungen Raten gewährt werden:
+(8c) Beiträge für die Beitragszeiträume November und Dezember 2021 sind dem Dienstgeber bis zum 31. Jänner 2022 zu stunden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können. Die Dreitagesfrist nach § 59 Abs. 1 findet Anwendung.
+(8d) Wurden im Zeitraum vom 1. Juli 2021 bis zum 30. September 2022 bereits 40% der ursprünglichen Beitragsschuld beglichen, so können bis längstens 30. Juni 2024 unter folgenden Voraussetzungen Raten gewährt werden:
 - 1. Gegenstand des Antrages auf Ratenzahlung sind Beiträge, für die bereits bis 30. September 2022 ein Ratenzahlungsmodell gewährt worden ist, die aber in diesem Ratenzahlungszeitraum nicht vollständig entrichtet werden konnten.
 - 2. Im Ratenzahlungszeitraum bis 30. September 2022 ist kein Terminverlust eingetreten.
 - 3. Der Antrag ist bis zum 30. September 2022 einzubringen.
 - 4. Der Ratenzahlungszeitraum beträgt längstens 21 Monate.
 - 5. Der Antragsteller hat glaubhaft zu machen, dass er den zum 30. September 2022 verbliebenen Beitragsrückstand zusätzlich zu den zu entrichtenden Beiträgen innerhalb des beantragten Ratenzahlungszeitraumes entrichten kann.
-(9) Beiträge, für die der Dienstgeber auf Grund von Kurzarbeit, Freistellung nach § 735 oder Absonderung nach § 7 des Epidemiegesetzes 1950 einen Anspruch auf Beihilfe, Erstattung oder Vergütung durch den Bund oder das Arbeitsmarktservice hat, sind verzugszinsenfrei bis zum 15. des auf die Beihilfen-, Erstattungs- oder Vergütungsauszahlung zweitfolgenden Kalendermonates einzuzahlen. Die Dreitagesfrist nach § 59 Abs. 1 ist anzuwenden. Die Abs. 7 bis 8c gelten nicht für diese Beiträge.(Anm. 1)
+(9) Beiträge, für die der Dienstgeber auf Grund von Kurzarbeit, Freistellung nach § 735 oder Absonderung nach § 7 des Epidemiegesetzes 1950 einen Anspruch auf Beihilfe, Erstattung oder Vergütung durch den Bund oder das Arbeitsmarktservice hat, sind verzugszinsenfrei bis zum 15. des auf die Beihilfen-, Erstattungs- oder Vergütungsauszahlung zweitfolgenden Kalendermonates einzuzahlen. Die Dreitagesfrist nach § 59 Abs. 1 ist anzuwenden. Die Abs. 7 bis 8d gelten nicht für diese Beiträge.(Anm. 1)
 (10) Die Abs. 7 bis 9 gelten auch für die nach dem BMSVG oder nach den Landarbeitsordnungen, in Vorarlberg nach dem Land- und Forstarbeitsgesetz, zu entrichtenden Beiträge.
-(11) Die während der Stundungs- sowie der Teil- und Ratenzahlungszeiträume nach den Abs. 7 bis 8b geleisteten Zahlungen können weder nach der Insolvenzordnung, RGBl. Nr. 337/1914, noch nach der Anfechtungsordnung, RGBl. Nr. 337/1914, angefochten werden.
+(11) Die während der Stundungs- sowie der Teil- und Ratenzahlungszeiträume nach den Abs. 7 bis 8c geleisteten Zahlungen können weder nach der Insolvenzordnung, RGBl. Nr. 337/1914, noch nach der Anfechtungsordnung, RGBl. Nr. 337/1914, angefochten werden.
 (12) Abweichend von § 13a Abs. 2 IESG schuldet der Insolvenz-Entgelt-Fonds für die Beitragszeiträume Februar 2020 bis Mai 2021 dem zur Beitragseinhebung zuständigen Krankenversicherungsträger Dienstnehmerbeitragsanteile für nach § 733 gestundete Beiträge oder offene Ratenzahlungen, soweit diese bis längstens vier Jahre vor der Eröffnung des Insolvenzverfahrens bzw. vor jenen Zeitpunkten, die dieser nach § 1 Abs. 1 IESG gleichgestellt sind, rückständig sind. Mit Eröffnung eines Insolvenzverfahrens oder Abweisung mangels kostendeckenden Vermögens sind durch Stundung oder Ratenzahlungen noch offene Beiträge sofort zu zahlen. Vom Insolvenz-Entgelt-Fonds können die offenen Beiträge in diesen Fällen auch im Rahmen einer Jahresabrechnung gezahlt werden.
 (13) Für Meldeverstöße nach § 114 Abs. 1 Z 2 bis 6 im Zeitraum von 1. Juni bis zum 31. August 2020 sind keine Säumniszuschläge vorzuschreiben.
 (14) Die Abs. 7 bis 13 sind auch auf den von § 30a B-KUVG erfassten Personenkreis anzuwenden.
@@ -11868,7 +11869,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Dachverband ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 751
-<!-- {"label":"§ 751","id":"NOR40233443","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 751","id":"NOR40241552","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 35/2021**
 § 751. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2021 in Kraft:
@@ -11876,7 +11877,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 - 2. mit 1. April 2021 die §§ 733, 746 Abs. 4 und 750 samt Überschrift;
 - 3. rückwirkend mit 8. Februar 2021 die Überschrift zu § 742 und § 742a samt Überschrift;
 - 4. rückwirkend mit 1. Jänner 2021 § 748 Abs. 1.
-(2) Die §§ 742a und 742b samt Überschriften treten mit 31. August 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(2) Die §§ 742a und 742b samt Überschriften treten mit 31. August 2021 außer Kraft. Dauert die COVID-19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. März 2022 verschieben.
 (3) § 742a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 742b ist auf jene SARS-CoV-2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## § 752
@@ -11951,6 +11952,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) Abweichend von § 299a Abs. 9 sind für das Kalenderjahr 2022 die Beträge nach § 299a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,02546 zu vervielfachen.
 (7) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2021 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 759a
+<!-- {"label":"§ 759a","id":"NOR40241554","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+
+**Einmalzahlung 2022**
+§ 759a. (1) Allen Personen, die im Dezember 2021 Anspruch auf Ausgleichszulage nach § 292 haben, gebührt eine Einmalzahlung in der Höhe von 150 €.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2022 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
 ## § 760
 <!-- {"label":"§ 760","id":"NOR40239414","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
 
@@ -11959,6 +11968,16 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 1. mit dem auf den Tag der Kundmachung folgenden Tag § 750 Abs. 1a und Abs. 2;
 - 2. mit 3. Dezember 2021 § 735 Abs. 2, 2a, 3a bis 3d und 6.
 (2) Eine Verordnung nach § 735 Abs. 3b kann bereits ab dem 3. Dezember 2021 erlassen werden, sie darf jedoch frühestens mit 15. Dezember 2021 in Kraft treten.
+
+## § 761
+<!-- {"label":"§ 761","id":"NOR40241555","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 238/2021**
+§ 761. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 in Kraft:
+- 1. mit 1. Jänner 2022 die §§ 49 Abs. 3 Z 12 und 736 Abs. 9;
+- 2. mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt § 742a samt Überschrift.
+(2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 auf Grund der COVID-19-Krise in den Kalendermonaten November und Dezember 2021 nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, so gelten diese nach § 49 Abs. 3 Z 28 nicht als Entgelt, wenn sie nach § 124b Z 381 EStG 1988 steuerfrei sind.
+(3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2021 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2021 bis 31. Jänner 2022 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
