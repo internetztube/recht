@@ -2518,7 +2518,7 @@ für 2022: 159,00 €)
 gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 150 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
 (3) Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
-(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48 Abs. 3) anzunehmen.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48) anzunehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 83/2009)
 
 ## § 152
@@ -5172,7 +5172,7 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 § 386. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 in Kraft:
 - 1. mit dem auf den Tag der Kundmachung folgenden Tag § 380b samt Überschrift;
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 380 und § 380a samt Überschrift.
-(2) Die §§ 380a und 380b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 31. August 2021 außer Kraft. Dauert die COVID19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(2) Die §§ 380a und 380b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 31. August 2021 außer Kraft. Dauert die COVID19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. März 2022 verschieben.
 (3) § 380a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 380b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## § 387
@@ -5224,6 +5224,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (5) Abweichend von § 150 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2022 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,030 zu vervielfachen.
 (6) Abweichend von § 156a Abs. 9 sind für das Kalenderjahr 2022 die Beträge nach § 156a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,02546 zu vervielfachen.
 (7) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger bis zum 31. Dezember 2021 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen, wenn der Versicherungsträger für die gesetzliche Pension leistungszuständig ist. Auf dieselbe Weise hat der Versicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 392a
+<!-- {"label":"§ 392a","id":"NOR40241513","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+
+**Einmalzahlung 2022**
+§ 392a. (1) Allen Personen, die im Dezember 2021 Anspruch auf Ausgleichszulage nach § 149 haben, gebührt eine Einmalzahlung in der Höhe von 150 €.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2022 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
 
 ## § 393
 <!-- {"label":"§ 393","id":"NOR40241509","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
