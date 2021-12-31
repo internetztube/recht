@@ -606,6 +606,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 86/2021**
 „§ 41. § 1 Abs. 3 Z 1, § 7 Abs. 7 und § 8 Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR40240779","since":"2021-12-31"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 218/2021**
+§ 42. § 1 Abs. 5, § 1a Abs. 4, § 1b Abs. 3, § 4, § 5, § 6 Abs. 3 und 4, § 7 Abs. 1, 2, 4 und 6, § 8 Abs. 2, § 9 Abs. 1, § 10, § 13 Abs. 8, § 13a Abs. 2, 3 und 4, § 13c Abs. 1, § 13f samt Überschrift sowie § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
