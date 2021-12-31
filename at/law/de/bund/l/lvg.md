@@ -20,12 +20,12 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205835","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40241223","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
 **Anwendungsbereich**
-§ 2. (1) Die Bestimmungen dieses Abschnittes gelten, soweit sich aus Abs. 2 und 3 nicht Abweichendes ergibt, für Landesvertragslehrpersonen im Sinne des § 1, deren Dienstverhältnis mit Beginn des Schuljahres 2019/2020 oder danach beginnt.
+§ 2. (1) Die Bestimmungen dieses Abschnittes gelten, soweit sich aus Abs. 2 und 3 nichts Abweichendes ergibt, für Landesvertragslehrpersonen im Sinne des § 1, deren Dienstverhältnis mit Beginn des Schuljahres 2019/2020 oder danach beginnt.
 (Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 164/2015)
 (2) Personen, die während der Schuljahre 2014/2015, 2015/2016, 2016/2017, 2017/2018 oder 2018/2019 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben bei der ersten in den Schuljahren 2015/2016 bis 2018/2019 (Übergangszeitraum) erfolgenden Anstellung das Recht festzulegen, ob auf ihr Dienstverhältnis
 - 1. die Bestimmungen dieses Abschnittes oder
@@ -570,7 +570,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40230379","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40241233","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -649,6 +649,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. Jänner 2021,
 - 4. § 18 Abs. 3 mit 1. Jänner 2021; § 18 Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Vertragsbedienstete im Pädagogischen Dienst anzuwenden, deren Dienstverhältnis nach dem 31. Dezember 2020 begründet wird,
 - 5. § 3a Abs. 1a, § 5 Abs. 12, § 6 Abs. 4 Z 3, die Überschrift zu § 12, § 12 Abs. 9 und 10, § 14 Abs. 2, § 20 Abs. 4 Z 3 lit. a und § 26 Abs. 2 lit. f, lit. h sublit. cc bis sublit. ff, lit. i und lit. l sowie Abs. 3, 4 und 7 sowie der Entfall von § 26 Abs. 5 mit dem der Kundmachung folgenden Tag.
+(32) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
+- 1. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. Jänner 2022,
+- 2. § 3 Abs. 1 mit 1. September 2022,
+- 3. § 2 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40230380","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
