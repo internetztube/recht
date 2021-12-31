@@ -363,13 +363,13 @@ ASVG.
 - 6. Vertragsmodalitäten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40231520","since":"2021-03-25","amended_by":"BGBl. I Nr. 38/2021"} -->
+<!-- {"label":"§ 25c","id":"NOR40241013","since":"2021-12-31","amended_by":"BGBl. I Nr. 223/2021"} -->
 
 **Gewährung der Beihilfen**
 § 25c. (1) Die Gewährung der Beihilfen erfolgt durch den Fonds nach Maßgabe der Richtlinien und vorhandener Mittel. Auf die Gewährung einer Beihilfe besteht kein Rechtsanspruch. Der Fonds kann jederzeit die widmungsgemäße Verwendung der gewährten Beihilfe überprüfen und Auskünfte über die Beihilfenverwendung verlangen.
 (2) Über gewährte Beihilfen kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
 (3) In einem Kalenderjahr dürfen insgesamt Beihilfen bis zu 500 000 Euro gewährt werden, wenn dadurch die Gewährung der Beitragszuschüsse nicht gefährdet wird.
-(3a) Zur Abfederung von Einnahmenausfällen anlässlich des Ausbruchs von COVID-19 kann der Fonds in den Kalenderjahren 2020 und 2021 zusätzlich bis zu 40 Millionen Euro an Beihilfen gewähren. Für die Gewährung dieser Beihilfen sind Richtlinien unter sinngemäßer Anwendung von § 25b zu erlassen. Diese Richtlinien können vorsehen, dass neben Künstlerinnen und Künstlern im Sinne des § 2 Beihilfen auch an Kulturvermittlerinnen und Kulturvermittler aus diesem Grund gewährt werden können. Weiters kann in den Richtlinien auch ein vereinfachtes Entscheidungsverfahren geregelt werden, das neben dem vom Fonds bestimmten Mitglied die Einbindung eines weiteren in den Richtlinien bestimmten Mitglieds vorsieht. Über die Modalitäten der Durchführung dieser Förderungsmaßnahme ist eine Vereinbarung zwischen dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und dem Künstler-Sozialversicherungsfonds als Abwicklungsstelle zu treffen.
+(3a) Zur Abfederung von Einnahmenausfällen anlässlich des Ausbruchs von COVID-19 kann der Fonds in den Kalenderjahren 2020, 2021 und 2022 zusätzlich bis zu 50 Millionen Euro an Beihilfen gewähren. Für die Gewährung dieser Beihilfen sind Richtlinien unter sinngemäßer Anwendung von § 25b zu erlassen. Diese Richtlinien können vorsehen, dass neben Künstlerinnen und Künstlern im Sinne des § 2 Beihilfen auch an Kulturvermittlerinnen und Kulturvermittler aus diesem Grund gewährt werden können. Weiters kann in den Richtlinien auch ein vereinfachtes Entscheidungsverfahren geregelt werden, das neben dem vom Fonds bestimmten Mitglied die Einbindung eines weiteren in den Richtlinien bestimmten Mitglieds vorsieht. Über die Modalitäten der Durchführung dieser Förderungsmaßnahme ist eine Vereinbarung zwischen dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und dem Künstler-Sozialversicherungsfonds als Abwicklungsstelle zu treffen.
 (4) Der Geschäftsführer des Fonds hat dem Kuratorium auf dessen Verlangen, jedenfalls mit der Vorlage des Jahresabschlusses zur Beschlussfassung, über die Gewährung der Beihilfen zu berichten.
 
 ## § 25d
@@ -417,7 +417,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40222708","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40241014","since":"2021-12-31","amended_by":"BGBl. I Nr. 223/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -429,7 +429,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (7) § 20 Abs. 1, § 22a Abs. 2 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2015 tritt mit 1. Jänner 2014 in Kraft und gilt für die Kalenderjahre ab 2014. Abweichend davon gilt § 17 Abs. 8 in dieser Fassung für Zeiträume vor dem 1. Jänner 2014, in denen die Mindesteinkünfte gemäß § 17 Abs. 1 Z 2 in der Fassung zum 31. Dezember 2013 nicht erreicht und die hiefür erhaltenen Zuschüsse dem Fonds noch nicht zurückgezahlt wurden, wobei § 23 Abs. 4 Z 2 in der Fassung zum 31. Dezember 2013 auf diese Fälle anzuwenden ist. Diese Zeiträume und die Zeiträume, für die der Fonds auf Rückzahlung des Zuschusses wegen Nichterreichen der Mindesteinkünfte verzichtet hat, sind den fünf Kalenderjahren gemäß § 17 Abs. 8 anzurechnen.
 (9) § 13 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
-(10) § 13 Abs. 1 Z 4 und 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit Ablauf der Kundmachung in Kraft. § 13 Abs. 1 Z 4 und Z 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit 31.12.2021 außer Kraft, mit der Maßgabe, dass die zuvor in Kraft stehenden Bestimmungen wieder an ihre Stelle treten.
+(10) § 13 Abs. 1 Z 4 und 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit Ablauf der Kundmachung in Kraft. § 13 Abs. 1 Z 4 und Z 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit 30.6.2023 außer Kraft, mit der Maßgabe, dass die zuvor in Kraft stehenden Bestimmungen wieder an ihre Stelle treten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40168068","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
