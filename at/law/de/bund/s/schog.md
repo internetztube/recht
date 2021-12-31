@@ -135,7 +135,7 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237216","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40240041","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -148,7 +148,8 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - g) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
   - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
-  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
+  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986,
+  - dd) in der unterrichtsfreien Zeit (Sommerschule) zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung;
 - h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung – außer wenn an diesem anstelle eines Pflichtgegenstandes teilgenommen wird – keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
@@ -277,6 +278,13 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 - 1. Deutschförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß der Deutschförderkurse höchstens vier Wochenstunden umfasst.
 (6) (Grundsatzbestimmung) Die Abs. 1 bis 3 und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
+
+## § 8i
+<!-- {"label":"§ 8i","id":"NOR40240042","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+
+**Sommerschule**
+§ 8i. (1) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd (Sommerschule), die klassen-, schulstufen- und schulstandortübergreifend erfolgen kann, bedarf abweichend von Abs. 1 Z 3 der Zustimmung der Schulbehörde und des Schulerhalters. Die Schulbehörde darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden. An Bildungsanstalten für Elementarpädagogik kann dieser Förderunterricht auch zur Erfüllung von Praktika gemäß § 20 Abs. 3 und 4 SchUG sowie § 78 SchOG in den Praxiskindergärten, die zu diesem Zweck während des Zeitraumes gemäß § 2 Abs. 9 Schulzeitgesetz 1985 geöffnet werden dürfen, durchgeführt werden.
+(2) (Grundsatzbestimmung) Abs. 1 gilt hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen) und die in Artikel V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Pflichtschulen als Grundsatzbestimmung.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40197613","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1053,7 +1061,7 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (4) In den Lehrplänen (§ 6) der Bildungsanstalt für Elementarpädagogik sind neben den in § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, praktischen, musisch-kreativen, bewegungserziehlichen und rechtskundlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40235368","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 79","id":"NOR40240047","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Sonderformen der Bildungsanstalt für Elementarpädagogik**
 § 79. (1) Als Sonderformen der Bildungsanstalt für Elementarpädagogik können geführt werden:
@@ -1061,6 +1069,7 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 - 1a. Lehrgänge für Früherziehung. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung einer Reife- und Diplomprüfung an einer Bildungsanstalt für Elementarpädagogik, geführt nach dem Lehrplan der Bildungsanstalt für Elementarpädagogik in einer Fassung vor BGBl. II Nr. 204/2016 oder die erfolgreiche Ablegung einer Diplomprüfung an einem Kolleg für Elementarpädagogik, geführt nach dem Lehrplan des Kollegs der Bildungsanstalt für Elementarpädagogik in einer Fassung vor BGBl. II Nr. 239/2017. Der Ausbildungsgang dauert ein Jahr und wird durch eine Diplomprüfung für Früherziehung abgeschlossen. Lehrgänge für Früherziehung können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und in Modulen zu organisieren.
 - 2. Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventinnen und Absolventen von höheren Schulen ergänzend das Bildungsgut einer Bildungsanstalt für Elementarpädagogik zu vermitteln. Voraussetzung für die Aufnahme sind die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule und die erfolgreiche Ablegung einer Eignungsprüfung. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im Wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden. Kollegs sowie Kollegs für Berufstätige sind in Modulen zu organisieren.
 - 3. Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventinnen und Absolventen von höheren Schulen ergänzend das Bildungsgut einer Bildungsanstalt für Elementarpädagogik einschließlich der Qualifikation für Hortpädagogik zu vermitteln. Z 2 findet mit der Maßgabe Anwendung, dass der Ausbildungsgang durch eine Diplomprüfung für Elementarpädagogik (Zusatzausbildung Hortpädagogik) abgeschlossen wird.
+- 4. Aufbaulehrgänge für Elementarpädagogik, welche die Aufgabe haben, in einem sechssemestrigen Bildungsgang Absolventinnen und Absolventen der Fachschule für pädagogische Assistenzberufe ergänzend das Bildungsgut einer Bildungsanstalt für Elementarpädagogik zu vermitteln und sie zur Universitätsreife zu führen.
 (2) Die Lehrpläne der Lehrgänge und der Aufbaulehrgänge haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im Wesentlichen nach den Lehrplänen gemäß § 78 Abs. 4 zu richten, wobei die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die im Hinblick auf die Vorbildung möglichen Einschränkungen vorzunehmen sind. Für die Lehrpläne der Kollegs (Abs. 1 Z 2 und 3) gelten die Bestimmungen des § 78 Abs. 4 mit der Maßgabe, dass der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im Wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
 
 ## § 80
@@ -1112,10 +1121,10 @@ Bundes-Bildungsanstalt für Sozialpädagogik.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
 ## § 128b
-<!-- {"label":"§ 128b","id":"NOR40163195","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 128b","id":"NOR40240049","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Sonstige Drittmittel**
-§ 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
+§ 128b. Andere als durch Schulraumüberlassung (§ 128a) oder für die Unterbringung und Betreuung in öffentlichen Schülerheimen sowie im Betreuungsteil öffentlicher ganztägiger Schulformen (§ 5 Abs. 2 Z 2) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben. Als spezielle Widmung kann die Zustimmung des Kuratoriums gemäß § 65 des Schulunterrichtsgesetzes vorgesehen werden.
 
 ## § 128c
 <!-- {"label":"§ 128c","id":"NOR40230600","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
@@ -1245,7 +1254,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40235371","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 131","id":"NOR40240050","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1430,6 +1439,11 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 2. § 79 Abs. 2 tritt mit 1. September 2021 in Kraft;
 - 3. § 79 Abs. 1 Z 1b tritt mit 1. September 2022 in Kraft;
 - 4. § 10 Abs. 1, 2 und 3, § 21b Abs. 1, § 28 Abs. 1 sowie § 39 Abs. 1 und Abs. 1a treten mit 1. September 2023 in Kraft.
+(46) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten wie folgt in Kraft:
+- 1. § 8 lit. g sublit. cc und dd, § 8i samt Überschrift, § 79 Abs. 1 Z 4 und § 128b treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 21b Abs. 1 Z 1 und 2 sowie § 39 Abs. 1 und 1a treten mit 1. September 2022 in Kraft;
+- 3. (Grundsatzbestimmung) § 8i Abs. 2 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
+(47) (Grundsatzbestimmung hinsichtlich der äußeren Organisation öffentlicher Pflichtschulen) Im Schuljahr 2021/22 ist § 8i anzuwenden, wobei Festlegungen, die zur Vorbereitung der Sommerschule dienen, mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt getroffen werden können.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
