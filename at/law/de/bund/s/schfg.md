@@ -24,7 +24,7 @@ language_status: "official"
 (4) Der 2., 6. und 7. Teil – ausgenommen die §§ 6 Abs. 2 bis 8, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 107, 109 Abs. 7, 122 Abs. 1 und 135 – gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208831","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40240171","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten als
@@ -76,6 +76,7 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 - 45. „Richtlinie 2008/68/EG“: die Richtlinie 2008/68/EG über die Beförderung gefährlicher Güter im Binnenland, ABl. Nr. L 260 vom 30. September 2008, S. 13-59, in der jeweils geltenden Fassung;
 - 46. „Richtlinie (EU) 2016/1629“: die Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 S. 118, in der jeweils geltenden Fassung;
 - 47. „Unionszeugnis“: die von der zuständigen Behörde für ein Binnenschiff ausgestellte Urkunde, die die Einhaltung der Bestimmungen der Richtlinie (EU) 2016/1629 dokumentiert.
+- 48. „Simulator“: ein Fahrsimulator oder Radarsimulator im Sinne des Anhangs III der delegierten Richtlinie (EU) 2020/12.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40104728","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -558,7 +559,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40208842","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40240180","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -593,7 +594,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 21a. als Verfügungsberechtigte oder Verfügungsberechtigter über an einer Havarie beteiligte Fahrzeuge, Schwimmkörper oder Anlagen die Durchführung der Untersuchung mutwillig verzögert (§ 31 Abs. 5);
 - 22. als Verfügungsberechtigter über im Bereich eines öffentlichen Hafens oder einer öffentlichen Lände an einer Wasserstraße gelegene Umschlageinrichtungen, Gerätschaften, Magazine, Lagerplätze und ähnliche Einrichtungen keine Vereinbarungen über deren Benützung für Fahrzeuge oder Schwimmkörper, die in den Hafen einlaufen, abschließt (§ 34 Abs. 3 und 4);
 - 23. die gemäß § 36 Abs. 2 erlassenen Bestimmungen über die Benützung der Treppelwege nicht einhält;
-- 24. gegen Anordnungen von im § 38 Abs. 2, 6 und 7 genannten Organen, Hafenmeistern (§ 40) oder betrauten Personen (§ 41) verstößt.
+- 24. gegen Anordnungen von im § 38 Abs. 2 sowie 6 bis 10 genannten Organen, Hafenmeistern (§ 40) oder betrauten Personen (§ 41) verstößt.
 (3) Wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist abweichend von Abs. 1 mit einer Geldstrafe von 726 Euro bis zu 50 870 Euro zu bestrafen, wer
 - 1. gegen die Vorschriften der auf Grund des § 12 Abs. 1 Z 2 bis 4 erlassenen Verordnungen verstößt,
 - 2. gegen die Vorschriften der auf Grund des § 12 Abs. 1 Z 5 und 6 erlassenen Verordnungen über die Beförderungsart, das Zusammenladen, die Handhabung und Verstauung und das Reinigen und Entgiften verstößt,
@@ -663,16 +664,17 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 6. die Angabe, ob die Anlage eine öffentliche oder eine private Schifffahrtsanlage sein soll.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40155135","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40240181","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Erteilung der Bewilligung**
 § 49. (1) Die Bewilligung ist zu erteilen, wenn bestehende Rechte (Abs. 3) nicht entgegenstehen und Bedacht genommen wurde auf
 - 1. die Erfordernisse der Schifffahrt (Abs. 4),
-- 2. die Erfordernisse des Umweltschutzes, insbesondere der Reinhaltung der Gewässer und der Luft, soweit sie nicht in anderen nach bundesgesetzlichen Bestimmungen vorgeschriebenen Verfahren, insbesondere im Wasserrechtsverfahren, zu berücksichtigen sind,
+- 2. die Erfordernisse des umfassenden Umweltschutzes, insbesondere der Reinhaltung der Gewässer und der Luft, sowie des Artenschutzes, soweit sie nicht in anderen nach bundesgesetzlichen Bestimmungen vorgeschriebenen Verfahren, insbesondere im Wasserrechtsverfahren, zu berücksichtigen sind,
 - 3. öffentliche Interessen (Abs. 5),
 - 4. zwischenstaatliche Vereinbarungen über die Schifffahrt,
-- 5. die Bestimmungen über Bau, Ausgestaltung, Erhaltung, Benützung und Betrieb von Schifffahrtsanlagen (§ 58) sowie
-- 6. die Erfordernisse des Arbeitnehmerschutzes.
+- 5. die Bestimmungen über Bau, Ausgestaltung, Erhaltung, Benützung und Betrieb von Schifffahrtsanlagen (§ 58),
+- 6. die Erfordernisse des Arbeitnehmerschutzes und
+(Anm.: Z 7 tritt mit 17.1.2022 in Kraft)
 (2) Die Behörde kann die Bewilligung zur Erfüllung der Voraussetzungen des Abs. 1 unter entsprechenden Bedingungen, Auflagen und Einschränkungen sowie unter Festsetzung der Verwendungszwecke (Widmung) erteilen.
 (3) Bestehende Rechte anderer Personen als des Bewilligungsinhabers, die der Erteilung der Bewilligung entgegenstehen, sind:
 - 1. auf Grund dieses Teiles erworbene Rechte und
@@ -1086,10 +1088,15 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (5) Bund, Länder, Gemeinden und Gemeindeverbände sowie Personengesellschaften und juristische Personen unter den Voraussetzungen des Abs. 1 Z 2 bzw. 3 sind EWR-Staatsangehörigen gemäß Abs. 2 Z 2 gleichzuhalten.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40064653","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 79","id":"NOR40240184","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Verläßlichkeit**
-§ 79. (1) Als nicht verläßlich ist ein Konzessionswerber insbesondere anzusehen, wenn er von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung nicht getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt.
+§ 79. (1) Als nicht verlässlich ist eine Konzessionswerberin bzw. ein Konzessionswerber insbesondere anzusehen, wenn
+- 1. sie oder er von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung nicht getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt oder
+- 2. gegen sie bzw. ihn bzw. falls sie eine juristische Person oder eine Personengesellschaft ist, auch gegen ihre nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten ein rechtskräftiges Straferkenntnis wegen eines schwerwiegenden oder wiederholten Verstoßes gegen
+  - a) schifffahrtsrechtliche Vorschriften oder
+  - b) zollrechtliche, arbeits- und sozialrechtliche Pflichten, insbesondere gegen die einem Dienstgeber gemäß Allgemeinen Sozialversicherungsgesetz obliegenden Pflichten oder
+  - c) gegen Pflichten aus dem ArbeitnehmerInnenschutzrecht, insbesondere gegen das ArbeitnehemerInnenschutzgesetz erlassen worden ist.
 (2) Der Nachweis der Verläßlichkeit ist insbesondere durch Vorlage einer Strafregisterbescheinigung zu führen. Konzessionswerber, die ihren Wohnsitz oder Sitz erst innerhalb eines Jahres vor Antragstellung in Österreich begründet haben, haben darüber hinaus einen Strafregisterauszug oder sonstige geeignete Bescheinigungen der zuständigen Justiz- oder Verwaltungsbehörden ihres Herkunftsstaates zu erbringen.
 (3) Die in Abs. 2 genannten Nachweise dürfen bei Antragstellung nicht älter als drei Monate sein.
 (4) Die Behörde hat im Falle des Ausschlusses von der Ausübung des Schifffahrtsgewerbes gemäß Abs. 1 die Nachsicht von diesem Ausschluss zu erteilen, wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung des Schifffahrtsgewerbes nicht zu erwarten ist. Die Nachsicht ist nicht zu erteilen, wenn andere Ausschlussgründe vorliegen als jene, für welche die Nachsicht erteilt werden soll.
@@ -1450,7 +1457,7 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 § 107. Fahrzeuge müssen fahrtauglich sein. Jedes Fahrzeug muß in seinen Abmessungen, seiner Bauart, Festigkeit, Schwimmfähigkeit, Stabilität und Manövrierfähigkeit, seiner Einrichtung und Ausrüstung, der Konstruktion und Leistung seiner Antriebsmaschinen sowie der sonstigen mechanischen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, daß es im Hinblick auf den beabsichtigten Verwendungszweck und unter Berücksichtigung der Eigenart, der Verkehrsverhältnisse und der sonstigen Benützung des zu befahrenden Gewässers betriebs- und verkehrssicher ist, die Voraussetzungen des § 16 Abs. 1 Z 1, 3 und 4 unter Bedachtnahme auf die wirtschaftliche Verhältnismäßigkeit dem Stand der Technik entsprechend erfüllt und, sofern Arbeitnehmer an Bord beschäftigt sind, den Erfordernissen des Arbeitnehmerschutzes entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40208851","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 108","id":"NOR40240188","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Untersuchung**
 § 108. (1) Die Untersuchung der Fahrtauglichkeit erfolgt durch die Behörde.
@@ -1464,7 +1471,7 @@ als Sachverständige heranziehen, sofern dies im Interesse der Zweckmäßigkeit,
 - 2. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte sonst hiefür geeignete Einrichtungen oder
 - 3. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
 als Sachverständige heranzuziehen.
-(4) Fahrgastschiffe, Fahrzeuge für die Güterbeförderung und schwimmende Geräte müssen nach den Vorschriften einer anerkannten Klassifikationsgesellschaft gebaut sein.
+(Anm.: Abs. 4 aufgehoben durch Z 25, BGBl. I Nr. 230/2021)
 (5) Die Bestimmungen der Abs. 3 und 4 gelten nur für Fahrzeuge, deren Kiel nach dem 1. Jänner 1990 gelegt wurde.
 (6) Die Kosten für Mühewaltung und Sachaufwand der in Abs. 2 bis 4 bezeichneten Einrichtungen bzw. Personen sind von der bzw. vom Verfügungsberechtigten des Fahrzeuges zu tragen.
 
@@ -1808,80 +1815,33 @@ ist das Erfordernis der persönlichen Verlässlichkeit gemäß § 124 Abs. 2 Z 3
 **8. Teil**
 Schiffsführerschulen
 
-## § 148a
-<!-- {"label":"§ 148a","id":"NOR40155171","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
-
-**Übergangsbestimmung**
-§ 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
-
-## § 149
-<!-- {"label":"§ 149","id":"NOR40222670","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
-
-**9. Teil**
-**Schlußbestimmungen**
-**Inkrafttreten**
-§ 149. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
-(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 61, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(3) Abweichend von Abs. 1 treten der 6. und der 7. Teil mit 1. Juli 1997 in Kraft.
-(4) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft gesetzt werden.
-(5) § 42 Abs. 1 und Abs. 3, § 72 Abs. 1, § 88 Abs. 1, § 97 Abs. 1, § 114 Abs. 1, § 138 Abs. 1 und § 147 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
-(6) § 37, § 49 und § 71 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. In diesem Zeitpunkt anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
-(7) § 31 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005 tritt mit 1. Jänner 2006 in Kraft.
-(8) § 112 Abs. 5 tritt mit 1. Juli 2009 in Kraft.
-(9) § 6 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
-(10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
-(11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(12) § 55 Abs. 2, § 76 Abs. 1 Z 4 sowie § 118 Abs. 1 bis 3 und 5 in der Fassung BGBl. I Nr. 55/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(12a) § 71a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 72 Abs. 2, § 85 Abs. 2 Z 2, § 87a samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 88 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2015 treten mit 28. Mai 2015 in Kraft.
-(13) § 24 Abs. 17 und 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
-(14) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 1, 46 und 47, § 6, § 18 Abs. 5, § 20 Abs. 1, § 21 Abs. 1, § 23 Abs. 2 und 5, § 29 Abs. 3, § 31 Abs. 1, 3a und 5, § 37 Abs. 4, § 38 Abs. 4 und Abs. 8 Z 2, § 40 Abs. 3 Z 2 und 4, § 42 Abs. 2 Z 2a und 21a, § 78 Abs. 1 Z 1, § 100 Abs. 2, § 101 Abs. 1 Z 3, 4, 5 und 6, § 102 Abs.2, 3 sowie 7 bis 9, § 103 Abs. 3 und Abs. 7 Z 1, § 105 Abs. 2 bis 5, § 106 Abs. 1 Z 6 und Abs. 2 Z 4, § 108, § 109 Abs. 1, 2, 2a, 3, 4, 6, 7 und 10, § 110, § 111 Abs. 3 und 4, § 112 Abs. 2, 2a bis 2c und 4, § 113 Abs. 1 lit. e, § 121 Abs. 1, § 124 Abs. 3 und 4, § 129 Abs. 1 Z 4 und 5, § 149 und § 153 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(15) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt rückwirkend am 14. März 2020 in Kraft.
-
-## § 150
-<!-- {"label":"§ 150","id":"NOR40222671","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
-
-**Außerkrafttreten bestehender Rechtsvorschriften**
-§ 150. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
-(2) § 78 Abs. 2 Z 3 und 4, § 101 Abs. 4 sowie § 140 bis § 148 treten mit Ablauf des Tages der Kundmachung von BGBl. I Nr. 180/2013 außer Kraft.
-(3) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 31. Dezember 2020 außer Kraft.
-
-## § 151
-<!-- {"label":"§ 151","id":"NOR12158507","since":"1997-07-01"} -->
-
-**Weitergeltung bestehender Rechtsvorschriften**
-§ 151. Dieses Bundesgesetz bildet die Rechtsgrundlage der auf Grund des Schiffahrtsgesetzes 1990 erlassenen Verordnungen.
-
-## § 152
-<!-- {"label":"§ 152","id":"NOR12158508","since":"1997-07-01"} -->
-
-**Anwendung anderer bundesgesetzlicher Vorschriften**
-§ 152. Die in diesem Bundesgesetz zitierten bundesgesetzlichen Vorschriften sind in ihrer jeweils geltenden Fassung anzuwenden.
-
-## § 152a
-<!-- {"label":"§ 152a","id":"NOR40155172","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 162
+<!-- {"label":"§ 162","id":"NOR40240242","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Umsetzungshinweis**
-§ 152a. Durch die Bestimmungen dieses Bundesgesetzes werden umgesetzt:
-- 1. die Richtlinie 87/540/EWG über den Zugang zum Beruf des Unternehmers im innerstaatlichen und grenzüberschreitenden Binnenschiffsgüterverkehr und über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für diesen Beruf, ABl. Nr. L 322 vom 12.11.1987 S. 20;
+§ 162. Durch die Bestimmungen dieses Bundesgesetzes werden umgesetzt:
+(Anm.: Z 1 aufgehoben durch Z 31, BGBl. I Nr. 230/2021)
 - 2. die Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 3. die Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 164 vom 30.6.1994 S. 15, zuletzt geändert durch Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12;
-- 4. die Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.9.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+(Anm.: Z 4 aufgehoben durch Z 31, BGBl. I Nr. 230/2021)
 - 5. die Richtlinie 2005/44/EG über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft, ABl. Nr. L 255 vom 30.9.2005 S. 152, zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109;
 - 6. die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG des Rates, ABl. Nr. L 389 vom 30.12.2006 S. 1, zuletzt geändert durch Richtlinie 2012/49/EU, ABl. Nr. L 6 vom 10.01.2013 S. 49;
 - 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8.
+(Anm.: Z 8 tritt mit 17.1.2021 in Kraft)
+- 9. die Richtlinie 2021/1233/EU zur Abänderung der Richtlinie 2017/2397/EU bezüglich der Übergangsbestimmungen für die Anerkennung von Zeugnissen von Drittstaaten.
 
-## § 153
-<!-- {"label":"§ 153","id":"NOR40208861","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+## § 163
+<!-- {"label":"§ 163","id":"NOR40241040","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Vollziehung**
-§ 153. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
-(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie, und zwar, soweit Angelegenheiten der Wasserreinhaltung, des Schutzes von Personen vor Lärmbelästigungen und des Schutzes der Luft vor Verunreinigungen berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Nachhaltigkeit und Tourismus, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
+§ 163. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
+(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, und zwar, soweit Angelegenheiten der Wasserreinhaltung berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
 (3) Mit der Vollziehung des 3. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Bundesminister für Verkehr, Innovation und Technologie, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit dem Bundesminister für Justiz, betraut.
-(4) Mit der Vollziehung des 4. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich der übrigen Gewässer die Landesregierungen betraut.
+(4) Mit der Vollziehung des 4. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, hinsichtlich der übrigen Gewässer die Landesregierungen betraut.
 (5) Mit der Vollziehung des 6. Teiles dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, soweit Angelegenheiten der Bedienung und Wartung von Schiffsmaschinen berührt werden, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40155170","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240245","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Anlage 1**
 zu § 1 Abs. 1
@@ -2024,6 +1984,8 @@ Wildmooser See
 Wildsee oder Seefelder See
 - 8. In Vorarlberg:
 Bodensee
+- 9. In Wien:
+Alte Donau
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12158511","since":"1997-07-01"} -->
