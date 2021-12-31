@@ -92,12 +92,13 @@ geben.
 (7) Dieses Bundesgesetz ist auf schulpflichtige außerordentliche Schüler sinngemäß, auf die übrigen außerordentlichen Schüler nur insoweit anzuwenden, als dies darin ausdrücklich bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196936","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40240070","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Aufnahmsverfahren**
 § 5. (1) Für die Aufnahme in die 1. Stufe der einzelnen Schularten (ausgenommen der Volks- und Sonderschule sowie der Berufsschule) hat der zuständige Bundesminister durch Verordnung die näheren Bestimmungen über das Aufnahmsverfahren festzulegen. Für die Aufnahme in Schulen, für die kein Schulsprengel besteht, sind in der Verordnung für alle Aufnahmsbewerber in gleicher Weise geltende Reihungskriterien festzulegen, wobei jedenfalls auf die bisherigen Leistungen, auf die Wohnortnähe sowie auf einen allfälligen Besuch der Schule durch Geschwister Bedacht zu nehmen ist. In der Verordnung ist weiters an Schulen, für die kein Schulsprengel besteht, der Schulleiter zu ermächtigen, im Hinblick auf die Aufgabe der betreffenden Schulart (Form, Fachrichtung) nähere Bestimmungen über die Reihung festzulegen, wobei hinsichtlich der Eignung der Aufnahmsbewerber auch auf eine allfällige schulautonome Profilbildung und auf allenfalls bestehende Schulkooperationen Bedacht zu nehmen ist (schulautonome Reihungskriterien). Die Fristen für die Anmeldung sind so festzulegen, dass das Aufnahmsverfahren, sofern nicht zwingende Gründe (zB die Ablegung von Prüfungen) entgegenstehen, zu Beginn der Hauptferien beendet ist.
 (2) Über die Aufnahme der angemeldeten Aufnahmsbewerber einschließlich jener, die die Voraussetzungen für die Aufnahme als außerordentlicher Schüler erfüllen (§ 4 Abs. 1), hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Die Ablehnung der Aufnahme ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
-(Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 20/2006)
+(3) Schülerinnen und Schüler, die gemäß Abs. 2 für das folgende Schuljahr in eine Schule aufgenommen werden und am letzten Unterrichtstag des laufenden Unterrichtsjahres die Voraussetzungen für die Aufnahme erfüllen, sind ab dem auf den letzten Unterrichtstag des laufenden Unterrichtsjahres folgenden Tag Schülerinnen oder Schüler der aufnehmenden Schule.
+(Anm.: Abs. 4 bis 5 aufgehoben durch BGBl. I Nr. 20/2006)
 (6) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Schüler und dem Privatschulerhalter. Wenn jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen wird, ist der Aufnahmevertrag rechtsunwirksam.
 (7) Für die Aufnahme in die Vorschulstufe und die 1. Stufe der Volksschule sowie die Aufnahme in eine Sonderschule gilt das Schulpflichtgesetz 1985 und das Pflichtschulerhaltungsgesetz des betreffenden Bundeslandes.
 
@@ -173,7 +174,7 @@ geben.
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40235393","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40240071","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Freigegenstände, unverbindliche Übungen und Förderunterricht**
 § 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
@@ -187,6 +188,9 @@ geben.
 (8) Bei Wegfall der Förderungsbedürftigkeit kann sich der Schüler von der weiteren Teilnahme am Förderunterricht abmelden. Sofern nach Feststellung des Lehrers die Förderungsbedürftigkeit noch besteht, bedarf die Abmeldung der Zustimmung des Schulleiters.
 (8a) Die Abs. 1 bis 8 finden auch auf nicht schulpflichtige Schülerinnen und Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, Anwendung.
 (9) Der Schulleiter oder die Schulleiterin kann das Ausmaß für die Teilnahme eines Schülers oder einer Schülerin am Förderunterricht beschränken; hiebei ist auf die Anforderungen des Lehrplanes im Verhältnis zur Belastbarkeit des Schülers oder der Schülerin und auf dessen oder deren Förderungsbedürftigkeit Bedacht zu nehmen.
+(10) Die Anmeldung zur Teilnahme am Förderunterricht gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) kann an jener Schule, an welcher das Kind oder die oder der Jugendliche Schülerin bzw. Schüler ist, oder an jener, die im folgenden Schuljahr besucht werden soll, erfolgen. Schülerinnen und Schülern ist die erforderliche Zeit für die allfällige Ablegung von Wiederholungsprüfungen zu gewähren.
+(11) Der Förderunterricht gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) hat Unterricht in den Pflichtgegenständen zu umfassen und kann durch Bewegungseinheiten und fächerübergreifende Einheiten ergänzt werden. Unterricht, Bewegungseinheiten und fächerübergreifende Einheiten können von Lehrpersonen oder Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson durchgeführt werden.
+(12) Schülerinnen und Schüler, die nicht zur Teilnahme gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) angemeldet sind, sind auf Einladung der Schulleitung oder der mit der Leitung der Sommerschule betrauten Lehrperson zur Teilnahme berechtigt, wenn sie teilnehmende Schülerinnen und Schüler beim Lernprozess unterstützen (Buddy-Schülerinnen und -Schüler). Sie sind auf die Anzahl der Schülerinnen und Schüler für die Eröffnung und Bildung von Gruppen nicht anzurechnen. Diesen Schülerinnen und Schülern ist durch die Schulleitung eine „Buddy-Bestätigung“ auszustellen.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40130084","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
@@ -305,7 +309,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (5) Innerhalb der Vorschulstufe und der ersten drei Schulstufen der Volksschule und der Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und einer Belehrung über die Widerspruchsmöglichkeit bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40213810","since":"2020-09-01","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40240072","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -328,6 +332,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 - 3. als außerordentlicher Schüler mit Fortsetzung der Sprachförderung in Deutschförderklassen gemäß § 8h Abs. 2 des Schulorganisationsgesetzes
 geben.
 (15) Zur Feststellung des Erreichens der erforderlichen Sprachkompetenz ist bei Schülerinnen und Schülern von Deutschförderkursen gemäß § 8h Abs. 3 des Schulorganisationsgesetzes jedenfalls am Ende eines jeden Semesters ein standardisiertes Testverfahren nach Maßgabe des § 18 Abs. 14 durchzuführen.
+(16) Für Schülerinnen und Schüler einer Deutschförderklasse oder eines Deutschförderkurses kann nach Teilnahme am Förderunterricht gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) bis zu zwei Wochen nach Beginn des Schuljahres eine neuerliche Testung des Sprachstandes und Einstufung stattfinden.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40212048","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -860,12 +865,12 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40235401","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40240073","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
 § 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Teilprüfungen sowie der Prüfungsgebiete der Vorprüfung sind auf Grund von begründeten Anträgen der Prüfer von der jeweiligen Prüfungskommission der Vorprüfung (§ 35 Abs. 1 und 3) zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie Beurteilung der Prüfungsgebiete der Vorprüfung).
 (2) Die Leistungen des Prüfungskandidaten bei der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 (einschließlich der Präsentation und Diskussion) sind auf Grund eines begründeten Antrages des Prüfers der abschließenden Arbeit von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen (Beurteilung der abschließenden Arbeit).
-(3) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten im Rahmen der Klausurprüfung sind auf Grund von begründeten Anträgen der Prüfer der Klausurarbeiten von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen, wobei eine positive Beurteilung einer Klausurarbeit jedenfalls als Beurteilung im Prüfungsgebiet der Klausurprüfung gilt. Eine negative Beurteilung einer Klausurarbeit gilt dann als Beurteilung im Prüfungsgebiet, wenn der Prüfungskandidat nicht im selben Prüfungstermin eine zusätzliche mündliche Kompensationsprüfung ablegt (Beurteilungen der Prüfungsgebiete der Klausurprüfung). Bei standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch den zuständigen Bundesminister bestimmt werden, haben die Beurteilungsanträge der Prüfer sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu erfolgen. Der Bundesminister hat für abschließende Prüfungen durch Verordnung zu bestimmen, in welcher Art und in welchem Ausmaß die im entsprechenden Unterrichtsgegenstand oder in den entsprechenden Unterrichtsgegenständen erbrachten Leistungen jener Schulstufe, auf welcher dieser oder diese zuletzt lehrplanmäßig unterrichtet wurden, bei der gesamthaften Beurteilung eines Prüfungsgebiets der schriftlichen Klausurprüfung, einschließlich einer allfälligen Kompensationsprüfung, zu berücksichtigen sind.
+(3) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten im Rahmen der Klausurprüfung sind auf Grund von begründeten Anträgen der Prüfer der Klausurarbeiten von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen, wobei eine positive Beurteilung einer Klausurarbeit jedenfalls als Beurteilung im Prüfungsgebiet der Klausurprüfung gilt. Eine negative Beurteilung einer Klausurarbeit gilt dann als Beurteilung im Prüfungsgebiet, wenn der Prüfungskandidat nicht im selben Prüfungstermin eine zusätzliche mündliche Kompensationsprüfung ablegt (Beurteilungen der Prüfungsgebiete der Klausurprüfung). Bei standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch den zuständigen Bundesminister bestimmt werden, haben die Beurteilungsanträge der Prüfer sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu erfolgen. Der Bundesminister hat für abschließende Prüfungen durch Verordnung zu bestimmen, in welcher Art und in welchem Ausmaß die im entsprechenden Unterrichtsgegenstand oder in den entsprechenden Unterrichtsgegenständen erbrachten Leistungen jener Schulstufe, auf welcher dieser oder diese zuletzt lehrplanmäßig unterrichtet wurden, bei der gesamthaften Beurteilung eines Prüfungsgebiets der schriftlichen, graphischen oder praktischen Klausurprüfung, einschließlich einer allfälligen Kompensationsprüfung, zu berücksichtigen sind.
 (4) Die Leistungen der Prüfungskandidatin oder des Prüfungskandidaten bei den einzelnen Prüfungsgebieten der mündlichen Prüfung der Hauptprüfung sowie von mündlichen Kompensationsprüfungen der Klausurprüfung sind auf Grund von begründeten einvernehmlichen Anträgen der Prüfer oder Prüferinnen bzw. der Prüfer oder Prüferinnen und Beisitzer oder Beisitzerinnen von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen (Beurteilungen der Prüfungsgebiete der mündlichen Prüfung bzw. von mündlichen Kompensationsprüfungen). Bei mündlichen Kompensationsprüfungen zu standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch den zuständigen Bundesminister bestimmt werden, haben die Beurteilungsanträge der Prüfer oder Prüferinnen bzw. der Prüfer oder Prüferinnen und Beisitzer oder Beisitzerinnen sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu erfolgen. Der zuständige Bundesminister hat für abschließende Prüfungen durch Verordnung zu bestimmen, in welcher Art und in welchem Ausmaß, die im entsprechenden Unterrichtsgegenstand oder in den entsprechenden Unterrichtsgegenständen erbrachten Leistungen jener Schulstufe, auf welcher dieser oder diese zuletzt lehrplanmäßig unterrichtet wurden, bei der gesamthaften Beurteilung eines einzelnen Prüfungsgebiets der mündlichen Prüfung zu berücksichtigen sind.
 (5) Sofern im Rahmen einer Vorprüfung Teilprüfungen abgelegt wurden, hat die Prüfungskommission der Vorprüfung auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen die Beurteilung der Leistungen des Prüfungskandidaten in diesen Prüfungsgebieten festzusetzen. Sofern im Rahmen der Klausurprüfung bei negativer Beurteilung einer Klausurarbeit eine zusätzliche mündliche Kompensationsprüfung abgelegt wurde, hat die Prüfungskommission der Hauptprüfung auf Grund der Teilbeurteilung der Klausurarbeit mit „Nicht genügend“ und der Teilbeurteilung der mündlichen Kompensationsprüfung die Beurteilung der Leistungen des Prüfungskandidaten im betreffenden Prüfungsgebiet mit „Befriedigend“, „Genügend“ oder „Nicht genügend“ festzusetzen.
 (6) Die Beurteilungen gemäß Abs. 1 bis 5 haben unter Anwendung des § 18 Abs. 2 bis 4 und 6 unter Ausschluss der Öffentlichkeit zu erfolgen. Auf Grund der gemäß Abs. 1 bis 5 festgesetzten Beurteilungen der Leistungen in den Prüfungsgebieten der Vorprüfung und der Hauptprüfung hat der Vorsitzende der Prüfungskommissionen der Hauptprüfung über die Gesamtbeurteilung der abschließenden Prüfung zu entscheiden. Die abschließende Prüfung ist
@@ -892,12 +897,12 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Gestaltung der Zeugnisformulare zu treffen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40169436","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40240074","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Wiederholung von Teilprüfungen bzw. von Prüfungsgebieten**
 § 40. (1) Wurden Teilprüfungen bzw. Prüfungsgebiete wegen vorgetäuschter Leistungen nicht beurteilt oder mit „Nicht genügend“ beurteilt, so ist der Prüfungskandidat höchstens drei Mal zur Wiederholung dieser Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Hauptprüfung zuzulassen.
 (2) Die Wiederholung der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 hat nach Maßgabe näherer Festlegungen durch Verordnung mit neuer Themenstellung oder in anderer Form zu erfolgen. Die Wiederholung der übrigen Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Klausurprüfung und der mündlichen Prüfung hat in der gleichen Art wie die ursprüngliche Prüfung zu erfolgen.
-(3) Die Wiederholung von Teilprüfungen der Vorprüfung bzw. von Prüfungsgebieten der Hauptprüfung ist innerhalb von drei Jahren, gerechnet vom Zeitpunkt des erstmaligen Antretens, nach den zu diesem Zeitpunkt geltenden Prüfungsvorschriften durchzuführen. Ab diesem Zeitpunkt ist die abschließende Prüfung nach den jeweils geltenden Prüfungsvorschriften durchzuführen, wobei erfolgreich abgelegte Prüfungen vergleichbaren Umfangs und Inhalts nicht zu wiederholen sind.
+(3) Die Wiederholung von Teilprüfungen der Vorprüfung bzw. von nicht standardisierten Prüfungsgebieten der Hauptprüfung ist innerhalb von drei Jahren, gerechnet vom Zeitpunkt des erstmaligen Antretens, nach den zu diesem Zeitpunkt geltenden Prüfungsvorschriften durchzuführen. Bei Verordnung von Lehrplänen sind im Falle von Änderungen in standardisierten Prüfungsgebieten der Klausurprüfung für längstens drei Jahre Übergangsregelungen in der jeweiligen Prüfungsordnung vorzusehen. Ab diesem Zeitpunkt ist die abschließende Prüfung nach den jeweils geltenden Prüfungsvorschriften durchzuführen, wobei erfolgreich abgelegte Prüfungen vergleichbaren Umfangs und Inhalts nicht zu wiederholen sind.
 (4) Der Schulleiter hat auf Antrag des Prüfungskandidaten diesem unter Bedachtnahme auf die gemäß § 36 Abs. 4 festgelegten Termine einen konkreten Prüfungstermin für die Wiederholung der Prüfung zuzuweisen.
 
 ## § 41
@@ -1389,13 +1394,13 @@ Der Schulgemeinschaftsausschuss von Schulen, die an einem Schulcluster beteiligt
 (13) In den Angelegenheiten des Schulclusterbeirates obliegt die Vertretung des Leiters oder der Leiterin des Schulclusters bei dessen oder deren Verhinderung einem von diesem oder dieser namhaft gemachten Bereichsleiter oder einer von diesem oder dieser namhaft gemachten Bereichsleiterin. Bei Verhinderung eines sonstigen Mitgliedes des Schulclusterbeirates erfolgt keine Stellvertretung. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40150922","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40240075","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **14. ABSCHNITT**
 **ERWEITERTE SCHULGEMEINSCHAFT**
 **Berufsbildendes Schulwesen und Wirtschaftsleben**
 § 65. (1) Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirtschaftsleben notwendigen engen Verbindung können als erweiterte Schulgemeinschaft Formen der Zusammenarbeit von der zuständigen Schulbehörde vorgesehen werden.
-(2) Als Formen der Zusammenarbeit im Sinne des Abs. 1 können an den Berufsschulen Schulausschüsse und an den berufsbildenden mittleren und höheren Schulen Kuratorien geschaffen werden, denen außer dem Schulleiter, Vertreter der Lehrer und der Schüler der betreffenden Schule sowie der Erziehungsberechtigten von Schülern dieser Schule, Vertreter des Schulerhalters, der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer und sonstiger interessierter Einrichtungen angehören.
+(2) Als Formen der Zusammenarbeit im Sinne des Abs. 1 können an den Berufsschulen Schulausschüsse und an den berufsbildenden mittleren und höheren Schulen Kuratorien geschaffen werden, denen außer dem Schulleiter, Vertreter der Lehrer und der Schüler der betreffenden Schule sowie der Erziehungsberechtigten von Schülern dieser Schule, Vertreter des Schulerhalters, der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer und sonstiger interessierter Einrichtungen angehören. Die Verwendung von für speziell für Zwecke der Kuratorien gewidmete Mittel bedarf der Zustimmung der Kuratorien.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40169439","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
@@ -1653,6 +1658,12 @@ Prüfungsprotokolle sind unter Beachtung der Zugriffsbeschränkungen und Datensi
 Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 77 Abs. 3 drei Jahre ab dem Jahr, in dem das Protokoll geführt oder die Aufzeichnung stattgefunden hat, aufzubewahren. Protokolle über Beschlüsse mit Wirksamkeit für die Zukunft sind drei Jahre über das Enden der Wirksamkeit des Beschlusses aufzubewahren.
 (4) § 77 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle gemäß Abs. 2 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 3 anzuwenden.
 
+## § 77b
+<!-- {"label":"§ 77b","id":"NOR40240077","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+
+**Verarbeitung von Informationen zur Sommerschule**
+§ 77b. Die Schulleitung und die Lehrperson sowie die Schulbehörden sind berechtigt, personenbezogene Daten von zum Förderunterricht gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) angemeldeten Schülerinnen und Schülern zu verarbeiten, wenn diese für die Organisation oder Durchführung des Unterrichts notwendig sind. Diese Daten der jeweiligen Schülerin oder des jeweiligen Schülers dürfen ausschließlich den Namen der Person, Informationen zur besuchten Schule (insbesondere die Schulkennzahl), zum Wohnort, zur Anreise zur Sommerschule und zu den schulischen Leistungen umfassen. Zu diesem Zweck sind Daten aus den Evidenzen der Schülerinnen und Schüler an das von der Bundesrechenzentrum GmbH (BRZ GmbH) zu führende zentrale IT-System zu übermitteln. Gespeicherte Daten sind spätestens bis zum 31. Dezember jeden Jahres zu löschen.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40196970","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
@@ -1698,7 +1709,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40235405","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 82","id":"NOR40240076","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1842,8 +1853,9 @@ Anwendung.
 - 2. § 14a samt Überschrift, § 17 Abs. 1a, § 18b samt Überschrift, § 22 Abs. 2 lit. l, § 23 Abs. 1a und Abs. 8, § 35 Abs. 2 und 3, § 36 Abs. 4, § 36a Abs. 1, § 38 Abs. 3, § 51 Abs. 2, § 57b Abs. 2 und § 70a samt Überschrift, § 82e Abs. 2 und Abs. 3 und Überschrift des § 82l und § 82l mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft, gleichzeitig tritt § 41a außer Kraft.
 (19) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten wie folgt in Kraft:
 - 1. § 17 Abs. 2, § 22a Abs. 8, § 25 Abs. 10 Z 1 und 2, § 30a Abs. 1, § 35 Abs. 2, § 39 Abs. 2, § 42 Abs. 4, § 82f, § 82k, § 82l samt Überschrift und § 82m samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
-- 2. § 37 Abs. 1a, 2 sowie 3, § 38 Abs. 4 und § 64 Abs. 2 Z 2 treten mit 1. September 2021 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
+- 2. § 37 Abs. 1a, 2 sowie 3, § 38 Abs. 4 und § 64 Abs. 2 Z 2 treten mit 1. September 2021 in Kraft und findet § 38 Abs. 4 abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2021/22 Anwendung, die übrigen Bestimmungen finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
 - 3. § 12 Abs. 2 und § 82e Abs. 7 treten mit 1. September 2021 in Kraft.
+(20) § 5 Abs. 3, § 12 Abs. 10 bis 12, § 18 Abs. 16, § 38 Abs. 3, § 40 Abs. 3, § 65 Abs. 2 und § 77b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 82k samt Überschrift tritt mit 1. Mai 2022 außer Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
