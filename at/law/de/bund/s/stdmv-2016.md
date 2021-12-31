@@ -28,15 +28,15 @@ language_status: "official"
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldeinhalte gemäß § 8 entsprechend der Anlage 1 zu gliedern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220980","since":"2020-02-28","amended_by":"BGBl. II Nr. 39/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40238235","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
 
 **Begriffsbestimmungen**
 § 3. Für die Zwecke dieser Verordnung gelten folgende Begriffsbestimmungen:
 - 1. Atypische stille Beteiligung: eine Beteiligung, bei der sich der Gesellschafter nicht nur am Gewinn und am Verlust, sondern zusätzlich an den stillen Reserven und dem Geschäftswert des Unternehmens beteiligt und er steuerlich als Mitunternehmer behandelt wird;
-- 2. Anteilsrecht: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2019/876, ABl. Nr. L 150 vom 07.06.2019 S. 1, aus Sicht des Beteiligungsunternehmens;
-- 3. Beteiligung: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013;
-- 4. Finanzunternehmen: Unternehmen, welche in Art. 89 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 genannt werden;
-- 5. Nichtfinanzunternehmen: andere Unternehmen, als jene in Art. 89 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 genannten;
+- 2. Anteilsrecht: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 CRR aus Sicht des Beteiligungsunternehmens;
+- 3. Beteiligung: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 CRR;
+- 4. Finanzunternehmen: Unternehmen, welche in Art. 89 Abs. 1 Buchstaben a und b CRR genannt werden;
+- 5. Nichtfinanzunternehmen: andere Unternehmen, als jene in Art. 89 Abs. 1 Buchstaben a und b CRR genannten;
 - 6. Repräsentanz: eine Repräsentanz gemäß § 2 Z 17 BWG;
 - 7. Zweigstelle: eine Betriebsstelle, die ein rechtlich unselbstständiger Teil eines Kreditinstitutes, eines Finanzinstitutes oder einer Wertpapierfirma ist und unmittelbar sämtliche Geschäfte oder einen Teil der Geschäfte betreibt, die mit der Tätigkeit des jeweiligen Kreditinstitutes, Finanzinstitutes oder der Wertpapierfirma verbunden sind.
 
@@ -78,12 +78,12 @@ language_status: "official"
 (2) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40188328","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40238236","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
 
-**Risikoansatz**
-§ 9. (1) Meldungen betreffend den zur Berechnung des Eigenmittelerfordernisses gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 verwendeten Risikoansatz sind gemäß der Anlage 2 zu übermitteln.
+**Risikoansätze**
+§ 9. (1) Kreditinstitute haben die Meldungen betreffend die zur Berechnung des Eigenmittelerfordernisses gemäß Art. 92 CRR verwendeten Risikoansätze gemäß der Anlage 2 zu übermitteln. Übergeordnete Kreditinstitute gemäß § 30 Abs. 5 BWG haben dabei die auf konsolidierter Ebene verwendeten Risikoansätze anzugeben, sofern diese von jenen abweichen, welche auf der Einzelinstitutsebene verwendet werden.
 (2) Die Meldungen gemäß Abs. 1 sind sowohl für das Kreditinstitut als auch seine ausländischen Tochterinstitute zu übermitteln.
-(3) Hat das Kreditinstitut keine Erlaubnis zur Verwendung des auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Art. 143 der Verordnung (EU) Nr. 575/2013), dann sind nur die Meldeinhalte A.1. und B. bis G. der Anlage 2 zu übermitteln.
+(3) Hat das Kreditinstitut keine Erlaubnis zur Verwendung des auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Art. 143 CRR, dann sind nur die Meldeinhalte A.1. und B. bis G. der Anlage 2 zu übermitteln.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40188329","since":"2017-01-01"} -->
@@ -92,6 +92,16 @@ language_status: "official"
 § 10. (1) Meldungen betreffend die Beteiligungen und Anteilsrechte sind gemäß der Anlage 3 zu übermitteln.
 (2) Kreditinstitute haben in der Meldung gemäß Abs. 1 sämtliche direkt und indirekt gehaltene Beteiligungen und Anteilsrechte einzeln auf Basis der OeNB Identnummer anzuführen.
 (3) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40238240","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
+
+**Verweise**
+§ 10a. Für Verweise auf Rechtsakte in dieser Verordnung sowie in den Anlagen dazu gilt Folgendes:
+- 1. Soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
+- 3. soweit auf Bestimmungen der Verordnung (EG) Nr. 1893/2006 verwiesen wird, bezieht sich dies auf die Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1, in der Fassung der Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.7.2019 S. 241;
+- 4. soweit auf Bestimmungen der Delegierten Verordnung (EU) Nr. 153/2013 verwiesen wird, bezieht sich dies auf die Delegierte Verordnung (EU) Nr. 153/2013 zur Ergänzung der Verordnung (EU) Nr. 648/2012 in Bezug auf technische Regulierungsstandards für Anforderungen an zentrale Gegenparteien, ABl. Nr. L 52 vom 23.02.2013 S. 41, in der Fassung der Delegierten Verordnung (EU) 2016/822, ABl. Nr. L 137 vom 26.05.2016 S. 1.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40238237","since":"2021-10-15","amended_by":"BGBl. II Nr. 433/2021"} -->
@@ -105,139 +115,19 @@ language_status: "official"
 (4) § 3 Z 2, 3, 4 und 5, § 9 Abs. 1 samt Überschrift, § 9 Abs. 3, § 10a samt Überschrift sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 433/2021 treten mit 31. Dezember 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40220990","since":"2020-03-30","amended_by":"BGBl. II Nr. 39/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40238238","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
 
 **Anlage 1 zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungsverordnung 2016 – StDMV 2016)**
 **Meldeinhalte zu § 8 StDMV 2016 (Unternehmensdaten)**
-| A. Hauptniederlassung des Meldeverpflichteten |
-| OeNB Identnummer |
-| Firmenbuchnummer/Zusatz |
-| Firmenwortlaut |
-| Sitzadresse: | Straße |
-| Ort |
-| Postleitzahl |
-| Postadresse: | Postfach |
-| Straße |
-| Ort |
-| Postleitzahl |
-| Bundesland |
-| SWIFT-Code |
-| SEPA-Routing BIC |
-| Telefonnummer |
-| Telefax |
-| E-Mail |
-| Homepage |
-| Länder ISO-Code der Heimatlandaufsichtsbehörde |
-| BLZ – IBAN |
-| BLZ – nicht IBAN |
-| BLZ – deaktivieren |
-| ULZ (Unternehmensleitzahl) |
-| LEI (Legal Entity Identifier) |
-| Rechnungslegungsstandard – unkonsolidiert | [1 – UGB; 2 – IFRS] |
-| Rechnungslegungsstandard – konsolidiert | [1 – UGB; 2 – IFRS] |
-| Finanzkonglomerat | [1 – Ja; 2 – Nein] |
-| B. Organwalter/innen und Funktionsträger/innen |
-| OeNB Identnummer |
-| Funktion (gemäß Tabelle „Übersicht Funktionen“) | [Funktionsnummer] |
-| E-Mail (zu den Funktionsnummern 43, 46, 51, 52, 53 und 60 der Tabelle „Übersicht Funktionen“) |
-| C. Mitarbeiter/innen |
-| Stichtag | [Datum] |
-| C.1. Anzahl Mitarbeiter/innen |
-| Männlich | Weiblich | Insgesamt |
-| Vollzeitbeschäftigte |
-| Teilzeitbeschäftigte |
-| Geringfügig Beschäftigte |
-| Insgesamt |
-| – hievon karenziert |
-| C.2. Anzahl Mitarbeiter/innen nach Bundesländern/Ausland Wien |
-| Steiermark |
-| Oberösterreich |
-| Salzburg |
-| Tirol |
-| Kärnten |
-| Vorarlberg |
-| Burgenland |
-| Niederösterreich |
-| Ausland |
-**D. Zweigstellen und Repräsentanzen**
-Die nachfolgenden Informationen sind anzugeben für:
-- i. Inländische nichtprotokollierte Zweigstellen
-- ii. Inländische protokollierte Zweigstellen
-- iii. Ausländische Zweigstellen
-- iv. Ausländische Repräsentanzen
-| OeNB Identnummer |
-| Firmenbuchnummer/Zusatz |
-| Firmenwortlaut |
-| Sitzadresse: | Straße |
-| Ort |
-| Postleitzahl |
-| Postadresse: | Postfach |
-| Straße |
-| Ort |
-| Postleitzahl |
-| Bundesland |
-| SWIFT-Code (Angabe bei Zweigstelle mit Sitz im Inland) |
-| SEPA-Routing BIC |
-| Telefonnummer |
-| Telefax |
-| E-Mail |
-| Homepage |
-| Länder ISO-Code |
-| E. Ausländische Tochterinstitute |
-| E.1. Allgemeine Angaben |
-| OeNB Identnummer |
-| Firmenwortlaut |
-| Rechtsform |
-| Postadresse: | Postfach |
-| Straße |
-| Ort |
-| Postleitzahl |
-| SWIFT-Code |
-| Telefonnummer |
-| Telefax |
-| E-Mail |
-| Homepage |
-| Länder ISO-Code |
-| LEI (Legal Entity Identifier) |
-| NACE gemäß der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241 |
-| Anzahl der Zweigstellen |
-| Anzahl der Mitarbeiter/innen |
-| Rechnungslegungsstandard – unkonsolidiert | [1 – nationaler Rechnungslegungsstandard; 2 – IFRS] |
-| E.2. Organwalter/innen und Funktionsträger/innen ausländischer Tochterinstitute |
-| OeNB Identnummer |
-| Funktion (gemäß Tabelle „Übersicht Funktionen“) | [Funktionsnummer] |
-**Tabelle „Übersicht Funktionen“**
-| Funktionsnummer | Funktionsbezeichnung |
-| 31 | Vorstandsmitglied |
-| 37 | Verwaltungsratsvorsitzende/r bzw. Verwaltungsratspräsident/in |
-| 38 | Verwaltungsrat (Stellvertreter/in des/der Vorsitzenden) |
-| 40 | Verwaltungsratsmitglied/Verwaltungsrat |
-| 43 | Vorstand (Vorsitzende/r) |
-| 46 | Vorstand (Stellvertreter/in des/der Vorsitzenden) |
-| 49 | Obmann/frau (Genossenschaft) |
-| 50 | Obmann/frau-Stellvertreter/in (Genossenschaft) |
-| 51 | Geschäftsleiter/in (Genossenschaft) |
-| 52 | Geschäftsführer/in |
-| 53 | Geschäftsführer/in-Stellvertreter/in |
-| 60 | Ständige/r Vertreter/in von Zweigstellen gemäß § 9 BWG |
-| 62 | Aufsichtsrat (Vorsitzende/r) |
-| 63 | Aufsichtsrat (Stellvertreter/in des/der Aufsichtsratsvorsitzenden) |
-| 65 | Aufsichtsrat (Mitglied, außer Arbeitnehmervertreter/innen) |
-| 144 | Aufsichtsrat (Arbeitnehmervertreter/innen) |
-| 103 | Staatskommissär/in |
-| 104 | Staatskommissär/in-Stellvertreter/in |
-| 109 | Leiter/in der internen Revision |
-| 123 | Abschlussprüfer |
-| 141 | Risk Officer gemäß Art. 3 Abs. 3 der Delegierten Verordnung (EU) Nr. 153/2013 zur Ergänzung der Verordnung (EU) Nr. 648/2012 in Bezug auf technische Regulierungsstandards für Anforderungen an zentrale Gegenparteien, ABl. Nr. L 52 vom 23.02.2013 S. 41, in der Fassung der Delegierten Verordnung (EU) 2016/822 ABl. Nr. L 137 vom 26.05.2016, S. 1 |
-| 142 | Compliance Officer gemäß Art. 3 Abs. 3 der Delegierten Verordnung (EU) Nr. 153/2013 |
-| 143 | Technical Officer gemäß Art. 3 Abs. 3 der Delegierten Verordnung (EU) Nr. 153/2013 |
+(Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40188332","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40238239","since":"2021-12-31","amended_by":"BGBl. II Nr. 433/2021"} -->
 
 **Anlage 2**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungsverordnung 2016 – StDMV 2016)**
-(Anm.: Anlage 2 ist als PDF dokumentiert.)
+**Meldeinhalte zu § 9 StDMV 2016 (Risikoansätze)**
+(Anm.: Anlage 2 als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40220991","since":"2020-03-30","amended_by":"BGBl. II Nr. 39/2020"} -->
