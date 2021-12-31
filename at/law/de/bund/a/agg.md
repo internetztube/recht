@@ -149,10 +149,11 @@ Die indirekt personenbezogenen Daten gemäß Z 2 dürfen nur für Zwecke des lau
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in Angelegenheiten der Kranken- und Unfallversicherungsträger im Einvernehmen mit dem Bundesminister für Gesundheit, betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40210607","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40240731","since":"2021-12-31","amended_by":"BGBl. I Nr. 219/2021"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (2) § 1 Abs. 2, § 3 Abs. 2, § 6 Abs. 8, § 7 Abs. 1 bis 5 und 7, § 8 samt Überschrift, § 9 und § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
 (3) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
 (4) § 3 Abs. 2 Z 9, § 4 Abs. 8, § 5 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(5) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 219/2021 tritt mit 1. Jänner 2022 in Kraft.
