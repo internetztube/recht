@@ -251,7 +251,7 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (2) Der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet (kontrollierte Lieferung im Sinne von § 71 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union EU-JZG) ist zollrechtlich zulässig, sofern er gemäß § 72 EU-JZG von der zuständigen Staatsanwaltschaft nach Rücksprache mit der Zollbehörde bewilligt wird. Darüber hinaus kann von Maßnahmen zur Verhinderung von einzelnen Zollzuwiderhandlungen Abstand genommen werden, wenn anzunehmen ist, dass dadurch strafbare Zollzuwiderhandlungen im Zusammenhang mit der Ein-, Aus- und Durchfuhr aufgeklärt werden können. Voraussetzung ist, dass dadurch keine Gefahr für Leben und Gesundheit Dritter besteht und dabei Vorsorge getroffen wird, dass ein aus der Tat entstehender Schaden zur Gänze abgedeckt wird. Dabei kann die Warensendung abgefangen und derart zur Weiterbeförderung freigegeben werden, dass ihr ursprünglicher Inhalt unangetastet bleibt, entfernt oder ganz oder teilweise ersetzt wird. Voraussetzungen für die Durchführung einer kontrollierten Lieferung im Sinn dieses Absatzes durch Zollbehörden sind, dass ein Auftrag der zuständigen Behörde vorliegt und keine zusätzliche Gefahr für die Erhebung von Abgaben verursacht wird.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40240711","since":"2021-06-03","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 17b","id":"NOR40240607","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Überwachung des grenzüberschreitenden Bargeldverkehrs**
 § 17b. (1) Auf Verlangen der Zollorgane haben natürliche Personen Auskunft zu geben, ob sie Barmittel im Sinne des Artikel 2 Abs. 1 lit. a der Verordnung (EU) 2018/1672 des Europäischen Parlaments und des Rates vom 23. Oktober 2018 über die Überwachung von Barmitteln, die in die Union oder aus der Union verbracht werden, und zur Aufhebung der Verordnung (EG) Nr. 1889/2005 (ABl. Nr. L 284 vom 12.11.2018 S 6-21) im Wert von 10 000 Euro oder mehr in das, durch das oder aus dem Anwendungsgebiet befördern. Die Barmittel sind für eine Kontrolle zur Verfügung zu stellen. Artikel 3 Abs. 2 der Verordnung (EU) 2018/1672 gilt sinngemäß.
@@ -1264,7 +1264,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 § 119q. Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, tätig werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40224233","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 120","id":"NOR40240609","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1294,6 +1294,7 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (1w) § 4 Abs. 2 Z 13 und Z 18, § 6 Abs. 2, § 6a, § 7 Abs. 1, 3 und 4, § 8 Abs. 3, § 10 Abs. 1, § 11 Abs. 1 und 7, § 15 Abs. 1, 3, 5, 6 und 7, § 16 Abs. 3, § 19 Abs. 1 und 2, § 20 Abs. 2 Z 3 und Abs. 5, § 21 Abs. 1 lit. a und Abs. 2, § 23 Abs. 1 Z 4, Abs. 2 und 4, § 24 Abs. 1 und 3, § 25 Abs. 1 und 2, § 26 Abs. 3, § 27 Abs. 3, 4 und 5, § 27a Abs. 1, § 28, § 29 Abs. 1, 3 und 4, § 31 Abs. 1 und 4, § 32 Abs. 2 und 5, § 40 Abs. 2, § 58, § 66, § 67 Abs. 3, § 74 Abs. 4, § 97 Abs. 2, § 98 Abs. 3, § 106 Abs. 2, § 110, § 114 Abs. 2, § 116 Abs. 1 und 2, § 118 Abs. 4, § 119g Abs. 1, § 119j Abs. 1, § 119k Abs. 1 Z 1, § 119l Abs. 1, § 119n und § 119p, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Jänner 2021 in Kraft. § 2b, § 24 Abs. 2, § 39 samt Überschrift, § 43 Abs. 3, § 61 Abs. 3, § 72, § 80 Abs. 2, § 87 Abs. 3, § 88 Abs. 2 und § 116 Abs. 3 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
 (1x) § 110 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
 (1y) § 25 Abs. 3, § 109 Abs. 1 erster Satz und § 110, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 treten mit 1. Jänner 2021 in Kraft.
+(1z) Die §§ 17b und 17c in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 treten mit 3. Juni 2021 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
