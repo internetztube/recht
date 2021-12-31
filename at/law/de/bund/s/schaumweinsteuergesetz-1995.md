@@ -660,6 +660,14 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf 
 (3) § 3 Abs. 1 und 2, § 6 und § 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, sind weiter auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. Juli 2020 entstanden ist. § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 ist weiter auf Zwischenerzeugnisse anzuwenden, für die die Steuerschuld vor dem 1. Juli 2020 entstanden ist.
 (4) Für Beförderungen von Schaumwein nach § 12 Abs. 1 Z 1 und Z 3, die vor dem 1. Juli 2020 begonnen werden, gelten die in § 11a Abs. 1 und 2 genannten Verpflichtungen weiterhin; sie sind gemäß den Bestimmungen dieses Bundesgesetzes in der vor dem Bundesgesetz BGBl. I Nr. 48/2020 geltenden Fassung durchzuführen und zu erledigen.
 
+## § 48k
+<!-- {"label":"§ 48k","id":"NOR40240464","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
+
+§ 48k. (1) Das Schaumweinsteuergesetz 1995, BGBl. Nr. 702/1994, zuletzt geändert durch BGBl. I Nr. 48/2020, tritt mit Ablauf des 31. Dezember 2021 außer Kraft. Es ist jedoch weiterhin anzuwenden auf
+- 1. Zwischenerzeugnisse, für die die Steuerschuld vor diesem Zeitpunkt entstanden ist oder für die in den Fällen der Einfuhr der Zeitpunkt, der für die Anwendung der zolltarifarischen Bestimmungen maßgebend ist, vor diesem Zeitpunkt gelegen ist;
+- 2. Schaumwein oder Wein, die vor diesem Zeitpunkt hergestellt, versandt oder bezogen, eingeführt oder ausgeführt wurden.
+(2) Beförderungen von Schaumwein, Zwischenerzeugnissen oder Wein, die vor diesem Zeitpunkt eröffnet werden, sind nach den Bestimmungen des Schaumweinsteuergesetzes 1995 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2020 durchzuführen und zu erledigen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
