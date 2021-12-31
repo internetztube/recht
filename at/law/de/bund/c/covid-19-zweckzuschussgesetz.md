@@ -96,7 +96,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40238271","since":"2021-10-29","amended_by":"BGBl. I Nr. 187/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40240434","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -117,3 +117,4 @@ Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptb
 - 2. § 1 Abs. 1 Z 6 und § 1c Abs. 1 mit 1. November 2021,
 - 3. § 1a Z 1, § 1b Abs. 3 sowie § 1e Abs. 1 mit dem der Kundmachung folgenden Tag,
 - 4. § 1d Abs. 2 rückwirkend mit 1. Juli 2021.
+(12) § 1f in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 tritt rückwirkend mit 1. Juni 2021 in Kraft.

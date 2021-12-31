@@ -264,7 +264,7 @@ die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Fö
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40223582","since":"2020-06-18","amended_by":"BGBl. I Nr. 49/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40240431","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Inkrafttreten**
-§ 20. § 1a, § 8a und § 8b treten mit 20. Mai 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+§ 20. § 1a, § 8a und § 8b treten mit 20. Mai 2020 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
