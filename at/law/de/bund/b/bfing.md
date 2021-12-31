@@ -143,7 +143,7 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40195163","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40240663","since":"2021-12-31","amended_by":"BGBl. I Nr. 236/2021"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -157,6 +157,8 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 (10) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 (11) Der § 2 Abs. 4a tritt mit 1. August 2018 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Juli 2018 ereignen.
 (12) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
+(13) Die §§ 2c bis 2e in der Fassung des Bundesgesetzes BGBl. I Nr. 236/2021 treten gleichzeitig mit dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX in Kraft.
+(14) Abweichend von § 2c Abs. 2 können Emissionsbedingungen gemäß § 2c Abs. 1 bis zum Ende des auf den Zeitpunkt des Inkrafttretens des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. XX/20XX, folgenden Monats, Umschuldungsklauseln enthalten, die dem Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag), in der Fassung der Kundmachung BGBl. III Nr. 138/2012 entsprechen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195164","since":"2017-07-27"} -->
