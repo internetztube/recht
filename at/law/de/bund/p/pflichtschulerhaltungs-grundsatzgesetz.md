@@ -142,13 +142,14 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (8) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40196863","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40240134","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 § 14. (1) Der Besuch der öffentlichen Pflichtschulen ist für alle Schüler unentgeltlich.
 (2) Von der Schulgeldfreiheit gemäß Abs. 1 sind Beiträge für die Unterbringung, Verpflegung und Betreuung in öffentlichen Schülerheimen sowie im Freizeitbereich öffentlicher ganztägiger Schulformen (§ 8 lit. j sublit. cc des Schulorganisationsgesetzes in der geltenden Fassung) ausgenommen. Die Beiträge dürfen höchstens kostendeckend sein und haben auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
 (3) An Berufsschulen sowie im Betreuungsteil sonstiger Pflichtschulen können Lern- und Arbeitsmittelbeiträge eingehoben werden.
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 (5) Die Abwicklung der mit dem Betrieb der Schule erforderlichen Finanztransaktionen hat nach Maßgabe der landesgesetzlichen Vorschriften zu erfolgen (Verrechnungskonten).
+(6) Für die Einrichtung von Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) ist die Zustimmung des jeweiligen Schulerhalters vorzusehen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40138408","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
@@ -181,7 +182,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40212207","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40240135","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Abschnitt IV.**
 **Gemeinsame Bestimmungen.**
@@ -205,6 +206,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 - 1. § 1 Abs. 1, § 5a, § 8 Abs. 1, § 10, § 12 Abs. 4, § 14 Abs. 5 und § 20a samt Überschrift mit 1. September 2018 und
 - 2. § 11 Abs. 1 und 2, § 12 Abs. 1, 2 und 5 und § 13 Abs. 5 mit 1. Jänner 2019.
 (15) § 1 Abs. 1 und 2, § 3, § 4, § 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b sowie § 16a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen.
+(16) § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
