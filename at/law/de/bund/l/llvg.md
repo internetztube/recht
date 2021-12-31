@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40229596","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40241235","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -59,7 +59,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 - 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
 - 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten.
 (4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(5) Bei einer Verwendung an Berufsschulen und bei einer Verwendung in fachpraktischen Unterrichtsgegenständen an Fachschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1lit. a berufsbegleitend absolviert werden.
+(5) Bei einer Verwendung an Berufsschulen und bei einer Verwendung in fachpraktischen Unterrichtsgegenständen an Fachschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
 (6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LLDG 1985) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
@@ -493,7 +493,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40229605","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
+<!-- {"label":"§ 31","id":"NOR40241243","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -553,7 +553,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 2 Abs. 13, § 3 Abs. 6 sowie § 32 Abs. 1 und 2 mit 29. Jänner 2020,
 - 2. § 19 Abs. 1 und 3, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2021,
 - 3. die Überschrift zu § 12, § 12 Abs. 8 und 9 sowie § 27 Abs. 2 lit. g und j mit dem der Kundmachung folgenden Tag.
-(23) Die §§ 2 Abs. 13, 3 Abs. 5, 3 Abs. 12, 6 Abs. 4, 8 Abs. 14a, 15 Abs. 2 bis 6, 18a Abs. 1, 19 Abs. 1, 23 Abs. 1 und 27 Abs. 2 und die §§ 3a und 17 samt Überschriften in der Fassung BGBl. I Nr. 168/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 6 in der Fassung BGBl. I Nr. 168/2020, tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(24) Die §§ 2 Abs. 13, 3 Abs. 5, 3 Abs. 12, 6 Abs. 4, 8 Abs. 14a, 15 Abs. 2 bis 6, 18a Abs. 1, 19 Abs. 1, 23 Abs. 1 und 27 Abs. 2 und die §§ 3a und 17 samt Überschriften in der Fassung BGBl. I Nr. 168/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. § 15 Abs. 6 in der Fassung BGBl. I Nr. 168/2020, tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(25) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
+- 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2022,
+- 2. § 3 Abs. 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
