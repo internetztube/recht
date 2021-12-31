@@ -699,16 +699,16 @@ Die im SchOG genannten Aufgaben der Schularten sind entsprechend zu berücksicht
 (3) Absolventinnen und Absolventen eines sechssemestrigen Lehramtsstudiums können dieses Lehramtsstudium abweichend von Abs. 1 um ein oder mehrere Unterrichtsfächer, Spezialisierungen, Schwerpunkte, kohärente Fächerbündel oder Fächerbündel (letzteres im Lehramtsstudium Sekundarstufe [Berufsbildung]) gemäß § 38c Abs. 2 erweitern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40237286","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40240165","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Hochschullehrgänge**
 § 39. (1) An den Pädagogischen Hochschulen sind Hochschullehrgänge zur Fort- und Weiterbildung
-- 1. von Lehrerinnen und Lehrern nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zuständigen Bundesministers oder mit deren oder dessen Ermächtigung zur Wahrung der regionalen Erfordernisse nach den inhaltlichen Vorgaben der Bildungsdirektionen sowie
+- 1. von Lehrerinnen und Lehrern sowie
 - 2. in allgemeinen pädagogischen Professionsfeldern der Betreuung von Kindern und Jugendlichen
-einzurichten.
+nach den inhaltlichen Vorgaben der zuständigen Bundesministerin oder des zuständigen Bundesministers oder mit deren oder dessen Ermächtigung zur Wahrung der regionalen Erfordernisse nach den inhaltlichen Vorgaben der Bildungsdirektionen einzurichten.
 (2) Es sind Hochschullehrgänge zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) sowie Hochschullehrgänge zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe) einzurichten, deren Arbeitsaufwand jeweils 60 ECTS-Anrechnungspunkte beträgt.
 (3) Es können Hochschullehrgänge zur wissenschaftlich-berufsfeldbezogenen oder künstlerisch-berufsbezogenen Weiterbildung als außerordentliche Bachelor- oder Masterstudien bedarfsgerecht nach Maßgabe der Schwerpunktsetzungen der zuständigen Bundesministerin oder des zuständigen Bundesministers eingerichtet werden. Diese Hochschullehrgänge sind ordentlichen Bachelor- und Masterstudien gleichwertig und berechtigen zur Zulassung zu ordentlichen Masterstudien und zur Zulassung zu Doktoratsstudien nach Maßgabe der entsprechenden Bestimmungen.
-(3a) Es können nach Maßgabe des Bedarfs Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), Hochschullehrgänge für den Religionsunterricht sowie Hochschullehrgänge für Elementarpädagogik angeboten werden. Die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) können nach Maßgabe des Bedarfs auch als außerordentliche Masterstudien eingerichtet werden.
+(3a) Es können nach Maßgabe des Bedarfs Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), Hochschullehrgänge für den Religionsunterricht, Hochschullehrgänge für Elementarpädagogik sowie Hochschullehrgänge für Inklusive Elementarpädagogik angeboten werden. Die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) können nach Maßgabe des Bedarfs auch als außerordentliche Masterstudien eingerichtet werden.
 (4) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Hochschullehrgänge (insbesondere zur wissenschaftlichen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien ausgerichtet sind. Die Hochschule für Agrar- und Umweltpädagogik Wien kann darüber hinaus auch Hochschullehrgänge in Berufsfeldern gemäß § 38 Abs. 4 einrichten, wenn diese auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien oder auf Berufsfelder des land- und forstwirtschaftlichen Beratungs- und Förderdienstes ausgerichtet sind. Diese Hochschullehrgänge können auch als außerordentliche Bachelor- oder Masterstudien eingerichtet werden. Sie sind ordentlichen Bachelor- und Masterstudien gleichwertig und berechtigen zur Zulassung zu ordentlichen Masterstudien und zur Zulassung zu Doktoratsstudien nach Maßgabe der entsprechenden Bestimmungen.
 (5) Hochschullehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien und während der lehrveranstaltungsfreien Zeit angeboten und zur wirtschaftlichen und organisatorischen Unterstützung in Zusammenarbeit mit anderen Rechtsträgern durchgeführt werden. Abweichend davon ist für Hochschullehrgänge auch eine erweiterte Zusammenarbeit mit einer außerhochschulischen Bildungseinrichtung möglich. In diesem Fall sind Verträge insbesondere über die Festlegung der Leistungen, die die beteiligten Einrichtungen zu erbringen haben, die Durchführung und die Finanzierung zu schließen. Diese Verträge sind ohne Personenbezug sowie ohne Angabe von privaten Finanzierungsquellen und von Betriebs- und Geschäftsgeheimissen auf den Webseiten der beteiligten Einrichtungen zu veröffentlichen.
 (6) Im Curriculum eines Hochschullehrgangs kann eine Höchststudiendauer vorgesehen werden, die mindestens die vorgesehene Studienzeit zuzüglich zwei Semestern umfasst.
@@ -754,7 +754,7 @@ einzurichten.
 (5) Die Studieneingangs- und Orientierungsphase dient der Orientierung über die wesentlichen Studieninhalte und nicht als quantitative Zugangsbeschränkung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40237289","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40240166","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Curricula**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Hochschullehrgänge mit weniger als 30 ECTS-Anrechnungspunkten) und nach Maßgabe der §§ 38c Abs. 4 und 38d Abs. 2 Curricula zu erlassen.
@@ -774,8 +774,9 @@ einzurichten.
 - 2. der Hochschullehrgänge zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik),
 - 3. der Hochschullehrgänge zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe),
 - 4. der Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung),
-- 5. der Hochschullehrgänge für den Religionsunterricht sowie
-- 6. der Hochschullehrgänge für Elementarpädagogik
+- 5. der Hochschullehrgänge für den Religionsunterricht,
+- 6. der Hochschullehrgänge für Elementarpädagogik sowie
+- 7. Hochschullehrgänge für Inklusive Elementarpädagogik
 durch Verordnung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, soweit dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere Qualifikationsziele, Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche sowie nähere Bestimmungen über die Bachelor- und Masterarbeiten vorzusehen, wobei hinsichtlich Z 5 der Grundsatz des § 7 Abs. 3a zu beachten ist.
 (14) Die Erarbeitung, Erstellung und Änderung der Curricula für die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß § 39 Abs. 3a hat abweichend von § 17 Abs. 8 durch eine Arbeitsgruppe bestehend aus höchstens zwölf Mitgliedern mit der jeweils erforderlichen Expertise in Fachdidaktik und Bildungswissenschaften unter Einbeziehung jener Universitäten, mit welchen eine Vereinbarung gemäß § 39b in Lehramtsstudien besteht, zu erfolgen. Höchstens sechs Mitglieder werden vom Rektorat auf Vorschlag des Hochschulkollegiums und höchstens sechs Mitglieder von den Rektoraten auf Vorschlag der Senate einvernehmlich von den beteiligten Universitäten entsendet, wobei auf eine Ausgewogenheit der Geschlechter zu achten ist. Wird dem Hochschulkollegium bis 1. März des Kalenderjahres, in welchem bis 30. Juni ein Curriculum aufgrund rechtlicher Regelungen zu erlassen oder zu ändern ist, kein Curriculum vorgelegt, so geht die Zuständigkeit der Erarbeitung, Erstellung und Änderung der Curricula auf das Hochschulkollegium über.
 
@@ -1062,7 +1063,7 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (6) Die näheren Bestimmungen über die Feststellung der Eignung zu den Bachelorstudien für das Lehramt Sekundarstufe (Berufsbildung) sind durch Verordnung des zuständigen Regierungsmitgliedes sowie nach den Anforderungen der Curricula durch Verordnung des Hochschulkollegiums festzulegen.
 
 ## § 52f
-<!-- {"label":"§ 52f","id":"NOR40237294","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 52f","id":"NOR40240167","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Zulassung zu außerordentlichen Studien**
 § 52f. (1) Die Zulassung zu den außerordentlichen Studien setzt den Nachweis der allfälligen im Curriculum eines Hochschullehrganges geforderten Voraussetzungen voraus.
@@ -1077,9 +1078,10 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (3a) Voraussetzung für die Zulassung zu den Hochschullehrgängen für das Lehramt Sekundarstufe (Allgemeinbildung) gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung und ein aktives Dienstverhältnis als Lehrerin oder Lehrer.
 (3b) Voraussetzung für die Zulassung zum Hochschullehrgang für den Religionsunterricht gemäß § 39 Abs. 3a sind der Abschluss eines Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung und ein aktives Dienstverhältnis als Lehrerin oder Lehrer.
 (3c) Voraussetzung für die Zulassung zum Hochschullehrgang für Elementarpädagogik gemäß § 39 Abs. 3a sind der Abschluss eines fachlich in Frage kommenden Studiums im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung.
+(3d) Voraussetzung für die Zulassung zum Hochschullehrgang Inklusive Elementarpädagogik gemäß § 39a Abs. 3a ist die erfolgreiche Ablegung eines Abschlusses gemäß § 1 Z 1 des Anstellungserfordernisse-Grundsatzgesetzes, BGBl. Nr. 406/1968, in der geltenden Fassung.
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister
 - 1. hat durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend den Hochschullehrgang zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (Hochschullehrgang für Freizeitpädagogik) und den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (Hochschullehrgang für Erzieherinnen und Erzieher für die Lernhilfe) festzulegen;
-- 2. kann durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), den Hochschullehrgang für den Religionsunterricht sowie den Hochschullehrgang für Elementarpädagogik festlegen.
+- 2. kann durch Verordnung weitere Bestimmungen über die Zulassungsvoraussetzungen betreffend die Hochschullehrgänge für das Lehramt Sekundarstufe (Allgemeinbildung), den Hochschullehrgang für den Religionsunterricht, den Hochschullehrgang für Elementarpädagogik sowie den Hochschullehrgang für Inklusive Elementarpädagogik festlegen.
 (5) Nach dem Erlöschen der Zulassung wegen der negativen Beurteilung bei der letzten zulässigen Wiederholung einer Prüfung ist die neuerliche Zulassung für diesen Hochschullehrgang ausgeschlossen.
 
 ## § 52g
@@ -1491,7 +1493,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40237327","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 80","id":"NOR40240168","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1560,6 +1562,7 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 - 5. Studierende, die bis zum 30. September 2023 in Hochschullehrgänge gemäß Z 3 aufgenommen wurden, haben den Hochschullehrgang ab dem 1. Oktober 2023 binnen der dreifachen Dauer der im Curriculum festgelegten Studienzeit oder binnen der allenfalls im Curriculum festgelegten Höchststudiendauer abzuschließen. Für diese Studierenden sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 anzuwenden. Eine Zulassung zu einem Hochschullehrgang gemäß der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 ist nach dem 30. September 2023 nicht mehr zulässig.
 - 6. Studien gemäß § 38a Abs. 1a Z 3 und 3. Abschnitt der Anlage in der Fassung vor BGBl. I Nr. 177/2021 können bis zum 30. September 2021 eingerichtet werden.
 - 7. Am 30. September 2021 bereits eingerichtete Studien gemäß § 38 Abs. 1a Z 3 gemäß der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 können unter folgenden Voraussetzungen weiterhin angeboten werden: Es können Studierende bis zum 30. September 2029 zu diesen Studien zugelassen werden. Ab diesem Zeitpunkt ist das Studium von allen zu diesem Zeitpunkt zu diesen Studien zugelassenen Studierenden in der doppelten vorgesehenen Studienzeit abzuschließen. Für die Studienwerberinnen und Studienwerber hinsichtlich dieses Studiums sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 anzuwenden. Eine Zulassung zu Studien gemäß § 38a Abs. 1a Z 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 177/2021 ist nach dem 30. September 2029 nicht mehr zulässig.
+(22) § 39 Abs. 1 und 3a, § 42 Abs. 13 Z 5 bis 7 sowie § 52f Abs. 3d und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
