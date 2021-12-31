@@ -27,7 +27,7 @@ language_status: "official"
 § 1a. Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, dann ist unter Schulleiter oder Schulleiterin der Leiter oder die Leiterin des Schulclusters zu verstehen, der oder die bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern oder Bereichsleiterinnen der am Schulcluster beteiligten Schulen übertragen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40214465","since":"2020-09-01","amended_by":"BGBl. I Nr. 49/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40240129","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -57,7 +57,8 @@ schulfrei erklären. Bei der Beschlussfassung in den genannten Gremien haben der
 (6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen – ausgenommen die in Abs. 4 Z 2 genannten Tage, der 24. und der 31. Dezember und die letzten drei Tage der Karwoche – abgehalten werden.
 (7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die zuständige Schulbehörde höchstens drei Tage oder der zuständige Bundesminister die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage – ausgenommen die im Abs. 4 Z 2 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche – einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
 (8) An Schulen, an denen der Samstag schulfrei ist, kann der Schulleiter oder die Schulleiterin auf Grund besonderer regionaler oder schulischer Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen zum Schultag erklären. An Schulen, an denen der Samstag ein Schultag ist, kann der Schulleiter oder die Schulleiterin auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären. Diese Entscheidungen bedürfen des Einvernehmens mit dem Klassen- oder Schulforum bzw. dem Schulgemeinschaftsausschuss.
-(Anm.: Abs. 9 und 10 aufgehoben durch BGBl. Nr. 467/1995)
+(9) Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) kann durch die Schulleitung in den letzten beiden Wochen des Schuljahres eingerichtet werden. Der Unterrichtstag darf nicht vor 07.30 Uhr beginnen und hat spätestens um 18.00 Uhr zu enden. § 4 ist anzuwenden.
+(Anm.: Abs. 10 aufgehoben durch BGBl. Nr. 467/1995)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40196927","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -101,7 +102,7 @@ schulfrei erklären. Bei der Beschlussfassung in den genannten Gremien haben der
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40214466","since":"2019-09-01","amended_by":"BGBl. I Nr. 49/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40240130","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
@@ -117,9 +118,9 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 (7) Für die Ausführung der Abs. 1 bis 6 gelten folgende allgemeine Grundsätze:
 - 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 vierter Satz für Bundesschulen durch Verordnung der Schulbehörden schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 vierter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
 - 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
-(8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4und 5 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
+(8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund des Alters oder der Unterrichts- und Erziehungssituation der Schülerinnen und Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit für schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, dass im Fall der Schulfreierklärung die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4 und 5 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
 (9) Auf Grund besonderer regionaler Erfordernisse kann der Schulleiter oder die Schulleiterin im Einvernehmen mit dem Schulforum bzw. dem Schulgemeinschaftsausschuss den Samstag zum Schultag erklären.
-(Anm.: Abs. 10 aufgehoben durch Art. 12 Z 18, BGBl. I Nr. 138/2017)
+(10) Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule) kann in den letzten beiden Wochen des Schuljahres durchgeführt werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40197092","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -132,7 +133,7 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 (5) Die Festlegungen gemäß Abs. 1, 2, 3, 3a und 4 sind vom Schulleiter oder von der Schulleiterin zu treffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40197095","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40240131","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Unterabschnitt B**
 **Grundsätze für Berufsschulen**
@@ -150,7 +151,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (7) Eine Unterrichtsstunde hat 50 Minuten zu dauern. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen. .Aus Gründen der pädagogischen Zweckmäßigkeit oder aus organisatorischen Gründen kann die Unterrichtsstunde in der Dauer von 50 Minuten durch den Schulleiter für einzelne oder alle Unterrichtsgegenstände an einzelnen oder allen Unterrichtstagen unter Beachtung der lehrplanmäßig vorgesehenen Wochenstundenzahl in den einzelnen Unterrichtsgegenständen auch als Unterrichtseinheit mit weniger oder mit mehr als 50 Minuten festgelegt werden.
 (8) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen. Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun (in Ländern mit dem Pflichtgegenstand Religion an den Tagen, an welchen Religion unterrichtet wird, zehn) nicht übersteigen.
 (9) Die Dauer der Haupt-, der Weihnachts-, der Semester-, der Oster- und der Pfingstferien ist so zu bestimmen, daß die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe durch Tage, die nach den Abs. 4 bis 6 schulfrei sind, um nicht mehr als ein Zehntel unterschritten wird. Bei lehrgangsmäßigen Berufsschulen sind Lehrgänge insoweit zu verlängern, als durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten würde.
-(10) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schulzeit angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist; die Einbringung ist jedenfalls anzuordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
+(10) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund der Unterrichts- und Erziehungssituation der Schülerinnen und Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit für schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, dass im Fall der Schulfreierklärung die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung ist jedenfalls anzuordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
 (11) Die Festlegungen gemäß Abs. 7 und 8 sind vom Schulleiter oder von der Schulleiterin zu treffen.
 
 ## § 11
@@ -200,7 +201,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40235661","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 16a","id":"NOR40240132","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -250,6 +251,11 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 5. im Schuljahr 2019/20 kann die zuständige Schulbehörde für die Schulen gemäß § 1 Abs. 1 durch Verordnung die Tage vom 28. Oktober bis einschließlich 31. Oktober für schulfrei erklären (Herbstferien), wobei dies auch nur für einzelne Schulen oder Schularten erfolgen kann. Wird dies festgelegt, sind der Dienstag nach Ostern und der Dienstag nach Pfingsten Schultage und beträgt die Zahl der schulfrei erklärbaren Tage gemäß § 2 Abs. 5 Z 2 drei.
 (15) § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 (16) § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(17) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten wie folgt in Kraft:
+- 1. § 2 Abs. 4 Z 7 und Abs. 7 tritt mit 1. September 2022 in Kraft,
+- 2. (Grundsatzbestimmung) § 8 Abs. 8 und § 10 Abs. 10 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen,
+- 3. § 2 Abs. 9 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 4. (Grundsatzbestimmung) § 8 Abs. 10 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
