@@ -2648,7 +2648,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40234358","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+<!-- {"label":"§ 212","id":"NOR40241215","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2845,6 +2845,9 @@ anzuwenden und
 - 3. § 66 Abs. 1 und 12, § 67, § 68, § 75c Abs. 4 Z 2, § 75f Abs. 1, Abs. 2 in der Fassung des Art. 4 Z 17 und Abs. 3, § 88a Abs. 3, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2021,
 - 4. Artikel IIa samt Überschrift, Artikel III Abs. 2, § 33a samt Überschrift, § 36a Abs. 1 bis 4, § 39, § 46a Abs. 1, § 46b Abs. 1, § 69 Abs. 1, § 72 Abs. 2a, § 76d Abs. 1 Z 1, § 76f samt Überschrift, §§ 76g bis 76i, § 150, § 175 Abs. 2, § 180 Abs. 4 bis 8 sowie der Entfall des § 206 samt Überschrift mit dem der Kundmachung folgenden Tag.
 (75) Die §§ 204 und 204a samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(76) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
+- 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2022,
+- 2. Artikel IIa Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2878,7 +2881,7 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40230438","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"Art. 2a","id":"NOR40241203","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Artikel IIa**
 **Staatsanwältinnen und Staatsanwälte**
@@ -2889,7 +2892,7 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 - 3. der 2. Teil,
 - 4. im 3. Teil § 170b sowie
 - 5. der 6. und 7. Teil.
-(3) Im Sinne des § 1 Abs. 3 Beamtendienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
+(3) Im Sinne des § 1 Abs. 3 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40230439","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
