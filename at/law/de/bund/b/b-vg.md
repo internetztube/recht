@@ -1919,7 +1919,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40235172","since":"2021-07-01","amended_by":"BGBl. I Nr. 107/2021"} -->
+<!-- {"label":"Art. 151","id":"NOR40240530","since":"2021-12-31","amended_by":"BGBl. I Nr. 235/2021"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2056,8 +2056,8 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (64) Art. 30b in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für den Übergang zur neuen Rechtslage gilt:
 - 1. Die bei den Disziplinarkommissionen im Bereich der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bis zum 30. September 2020 anhängig gemachten Disziplinarverfahren sind nach den Bestimmungen des Beamten-Dienstrechtsgesetzes 1979 in der Fassung BGBl. I Nr. 32/2019 fortzuführen.
 - 2. Ab dem 1. Oktober 2020 geht die Zuständigkeit zur Durchführung von Disziplinarverfahren hinsichtlich der Beamten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft auf die Disziplinarkommission gemäß Art. 30b in der Fassung dieses Bundesgesetzes BGBl. I Nr. 57/2019 über.
-(65) Art. 69 Abs. 3 in der Fassung des Art. 19 Z 1 des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Art. 69 Abs. 3 in der Fassung des Art. 19 Z 2 des genannten Bundesgesetzes tritt mit 1. Jänner 2022 in Kraft.
-(66) Art. 117 Abs. 3 in der Fassung des Art. 5 Z 1 des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Art. 117 Abs. 3 in der Fassung des Art. 5 Z 2 des genannten Bundesgesetzes tritt mit 1. Jänner 2022 in Kraft.
+(65) Art. 69 Abs. 3 in der Fassung des Art. 19 Z 1 des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Art. 69 Abs. 3 in der Fassung des Art. 19 Z 2 des genannten Bundesgesetzes tritt mit 1. Juli 2022 in Kraft.
+(66) Art. 117 Abs. 3 in der Fassung des Art. 5 Z 1 des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Art. 117 Abs. 3 in der Fassung des Art. 5 Z 2 des genannten Bundesgesetzes tritt mit 1. Juli 2022 in Kraft.
 (____________________
 Anm. 1: Die Vereinbarung tritt mit 1.1.2020 in Kraft, vgl. BGBl. I Nr. 106/2019.)
 
