@@ -21,13 +21,13 @@ language_status: "official"
 (3) Soweit es für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen ermächtigt, als Sacheinlage die Anteile, die der Bund an Abbaugesellschaften und Rechtsträgern gemäß § 1 Finanzmarktstabilitätsgesetz – FinStaG, BGBl. I Nr. 136/2008, hält oder die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten oder eine Bareinlage in die Gesellschaft einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40221425","since":"2020-03-16","amended_by":"BGBl. I Nr. 12/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40241329","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
 
 **Unternehmensgegenstand**
 § 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in
 - 1. der Verwaltung einschließlich der Verwertung von Anteilen und Vermögensrechten des Bundes und der Gesellschaft an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG, sowie
 - 2. der Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind.
-- 3. der Erbringung von Dienstleistungen und dem Ergreifen von finanziellen Maßnahmen zugunsten von Unternehmen gemäß § 3b Abs. 1, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten dieser Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind.
+- 3. der Erbringung von Dienstleistungen und dem Ergreifen von finanziellen Maßnahmen zugunsten von Unternehmen gemäß § 3b Abs. 1, die zur Erhaltung der Zahlungsfähigkeit, Vermeidung einer insolvenzrechtlichen Überschuldung und Überbrückung von Liquiditätsschwierigkeiten dieser Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind.
 (2) Zu diesem Zweck obliegt der Gesellschaft nach Maßgabe einer gesetzlichen Ermächtigung oder Beauftragung durch den Bundesminister für Finanzen,
 - 1. der Erwerb und die Übernahme von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
 - 2. das Ausüben von Eigentumsrechten sowie das Halten, die Verwaltung und Verwertung von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
@@ -35,7 +35,7 @@ language_status: "official"
 - 4. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
 - 5. das Ergreifen von Maßnahmen, durch die die Abwicklung einer Abbaugesellschaft oder eines Rechtsträgers nach § 1 FinStaG sichergestellt wird. Die Maßnahmen müssen erforderlich sein, um eine beträchtliche Störung im Wirtschaftsleben Österreichs zu beheben, das gesamtwirtschaftliche Gleichgewicht sicherzustellen oder die österreichische Volkswirtschaft zu schützen, und geeignet sein, wesentlich zur Herstellung nachhaltig geordneter Haushalte im Sinne der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Österreichischen Stabilitätspakt 2012 – ÖStP 2012, BGBl. I Nr. 30/2013, beizutragen.
 - 6. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind.
-- 7. die Erbringung von Dienstleistungen und das Ergreifen von finanziellen Maßnahmen zugunsten von Unternehmen gemäß § 3b Abs. 1, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten dieser Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind.
+- 7. die Erbringung von Dienstleistungen und das Ergreifen von finanziellen Maßnahmen zugunsten von Unternehmen gemäß § 3b Abs. 1, die zur Erhaltung der Zahlungsfähigkeit, Vermeidung einer insolvenzrechtlichen Überschuldung und Überbrückung von Liquiditätsschwierigkeiten dieser Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind.
 (2a) Über Auftrag des Bundesministers für Finanzen hat die Gesellschaft eine oder mehrere Tochtergesellschaften zu gründen, deren Stamm- oder Grundkapital zur Gänze im Eigentum der Gesellschaft steht. Der Unternehmensgegenstand dieser Tochtergesellschaften hat ausschließlich die Durchführung von Aufgaben, Dienstleistungen und Maßnahmen zu umfassen, die nach diesem Gesetz der Gesellschaft obliegen und von der Gesellschaft über Auftrag des Bundesministers für Finanzen einer oder mehrerer dieser Tochtergesellschaften übertragen und von diesen durchgeführt oder von diesen für die Gesellschaft erfüllt werden können.
 (3) Die genannten Aufgaben sind in die Satzung der Gesellschaft aufzunehmen. Die Gesellschaft hat diese Aufgaben unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszuüben.
 (4) Abbaugesellschaften gemäß Abs. 1 sind
@@ -61,18 +61,23 @@ language_status: "official"
 (2) Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im Einzelnen vertraglich zu regeln.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40228881","since":"2021-01-08","amended_by":"BGBl. I Nr. 4/2021"} -->
+<!-- {"label":"§ 3b","id":"NOR40241330","since":"2021-12-31"} -->
 
 **Richtlinien zur Gewährung von finanziellen Maßnahmen**
 § 3b. (1) Finanzielle Maßnahmen gemäß § 2 Abs. 2 Z 7 dürfen nur zu Gunsten von Unternehmen gesetzt werden, die ihren Sitz oder eine Betriebsstätte in Österreich haben und ihre wesentliche operative Tätigkeit in Österreich ausüben.
 (2) Auf die Gewährung von finanziellen Maßnahmen besteht kein Rechtsanspruch.
-(3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Vizekanzler unter Beachtung der geltenden Vorgaben des EU-Beihilfenrechtes per Verordnung Richtlinien zu erlassen, die insbesondere nachstehende Regelungen zu enthalten haben:
+(3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Vizekanzler unter Beachtung der geltenden Vorgaben des EU-Beihilfenrechtes per Verordnung Richtlinien zu erlassen, die insbesondere nachstehende Regelungen zu enthalten haben und die auch im Internet zur Abfrage bereit zu halten sind:
 - 1. Festlegung des Kreises der begünstigten Unternehmen,
 - 2. Ausgestaltung und Verwendungszweck der finanziellen Maßnahmen,
 - 3. Höhe der finanziellen Maßnahmen,
 - 4. Laufzeit der finanziellen Maßnahmen,
 - 5. Auskunfts- und Einsichtsrechte des Bundes oder des Bevollmächtigten.
-(4) Der Bundesminister für Finanzen hat dem Budgetausschuss monatlich einen detailliert dargestellten Bericht, in dem sämtliche Maßnahmen zugunsten von Unternehmen gem. § 3b Abs. 1, die zu Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) geboten sind, die nach diesem Bundesgesetz ergriffen wurden, vorzulegen. Der Bericht hat insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
+- 6. Rückforderungen.
+(4) Der Bundesminister für Finanzen hat dem Budgetausschuss monatlich einen detailliert dargestellten Bericht, in dem sämtliche Maßnahmen zugunsten von Unternehmen gem. § 3b Abs. 1, die zu Erhaltung der Zahlungsfähigkeit, Vermeidung einer insolvenzrechtlichen Überschuldung und Überbrückung von Liquiditätsschwierigkeiten im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) geboten sind, die nach diesem Bundesgesetz ergriffen wurden, vorzulegen. Der Bericht hat insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
+(5) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Vizekanzler in den nach Abs. 3 zu erlassenden Richtlinien eine betragliche Grenze für jene Fälle vorzusehen, in denen die Höhe einer bereits ausbezahlten anteiligen finanziellen Maßnahme von Aufwendungen des begünstigten Unternehmens abhängt, die für Zeiträume eines behördlichen Betretungsverbotes getätigt wurden und Bestandszinszahlungen beinhaltet haben. Rückforderungen solcher anteiliger finanzieller Maßnahmen haben insoweit zu erfolgen, als sie die betragliche Grenze überschreiten und das Bestandsobjekt infolge des behördlichen Betretungsverbotes tatsächlich nicht nutzbar war. Die betragliche Grenze beträgt EUR 12.500 pro Kalendermonat und begünstigtem Unternehmen und gilt als bewilligt im Sinne des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2002 idF BGBl. I Nr. 153/2020.
+(6) Rückforderungen von anteiligen finanziellen Maßnahmen nach Abs. 5 bis zur Höhe der betraglichen Grenze haben nur insoweit zu erfolgen, als das begünstigte Unternehmen bezahlte Bestandszinsen nachträglich ganz oder teilweise vom Bestandgeber oder von dritter Seite zurückbekommt.
+(7) Für den Umfang der Auszahlung von finanziellen Maßnahmen und für die Höhe einer allfälligen Rückforderung nach Abs. 5 ist die tatsächliche Nutzbarkeit des Bestandsobjektes in jenen Zeiträumen, in welchen das begünstigte Unternehmen direkt von einem behördlichen Betretungsverbot betroffen war, maßgeblich. Diese tatsächliche Nutzbarkeit kann auch auf der Grundlage des dem Bestandsobjekt zuzurechnenden Umsatzausfalles berechnet werden.
+(8) Die vorstehenden Abs. 5 bis 7 treten mit Ablauf des 31. Dezember 2021 in Kraft. Sofern diese Absätze die Behandlung von Rückforderungen betreffen, sind sie auf jene finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 anzuwenden, die bis zum 31. Dezember 2021 beantragt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40164135","since":"2014-08-01"} -->
@@ -100,11 +105,11 @@ language_status: "official"
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40238988","since":"2021-12-14","amended_by":"BGBl. I Nr. 207/2021"} -->
+<!-- {"label":"§ 6a","id":"NOR40241331","since":"2021-12-31"} -->
 
 **Tochtergesellschaften**
 § 6a. (1) Auf Tochtergesellschaften, die von der Gesellschaft gemäß § 2 Abs. 2a gegründet werden, sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
-(2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 15 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen. Die COFAG hat Forderungen, die ihr von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) oder der Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (ÖHT) gemäß § 1 Abs. 2d Garantiegesetz 1977, BGBl. Nr. 296/1977, oder gemäß § 7 Abs. 2d KMU-Förderungsgesetz, BGBl. Nr. 432/1996, zum Zweck der Betreibung übertragen wurden, im eigenen Namen zu betreiben. Der Erlös aus der Betreibung dieser Forderungen reduziert die Ausstattungsverpflichtung des Bundes.
+(2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 19 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen. Die COFAG hat Forderungen, die ihr von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) oder der Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (ÖHT) gemäß § 1 Abs. 2d Garantiegesetz 1977, BGBl. Nr. 296/1977, oder gemäß § 7 Abs. 2d KMU-Förderungsgesetz, BGBl. Nr. 432/1996, zum Zweck der Betreibung übertragen wurden, im eigenen Namen zu betreiben. Der Erlös aus der Betreibung dieser Forderungen reduziert die Ausstattungsverpflichtung des Bundes.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40223168","since":"2020-05-15"} -->
