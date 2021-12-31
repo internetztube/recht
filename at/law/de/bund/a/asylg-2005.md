@@ -885,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40235265","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
+<!-- {"label":"§ 73","id":"NOR40240961","since":"2021-12-31","amended_by":"BGBl. I Nr. 234/2021"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -909,7 +909,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 145/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 (20) Die §§ 2 Abs. 1 Z 22, 2 Abs. 4, 4a, 7 Abs. 2 und 2a, 15b Abs. 1, 3 und 4, 15c Abs. 1, 17 Abs. 3, 17a, 28 Abs. 2, 35 Abs. 1, 55 Abs. 1 Z 2, 68 Abs. 1, 72 Z 4, 75 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 tritt rückwirkend mit 1. Jänner 2018 in Kraft. Die §§ 50 Abs. 2 und 3, 51 Abs. 3, 51a Abs. 2 und 52 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. Jänner 2019 in Kraft.
 (21) § 29 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 tritt mit 1. Jänner 2021 in Kraft. Wird der in § 2 Abs. 3 Z 2 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019, festgelegte Zeitpunkt mit einer Verordnung gemäß § 2 Abs. 4 BBU-Errichtungsgesetz verschoben, gilt § 29 Abs. 4 und 5 bis zu dem in dieser Verordnung festgelegten Zeitpunkt in der Fassung vor dem Bundesgesetz BGBl. I Nr. 53/2019 weiter.
-(22) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(22) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (23) § 2 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (24) § 58 Abs. 9 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 (24) § 57 Abs. 1 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
