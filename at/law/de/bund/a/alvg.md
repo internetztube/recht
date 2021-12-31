@@ -1033,7 +1033,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40235907","since":"2021-07-28","amended_by":"BGBl. I Nr. 158/2021"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40240909","since":"2021-12-31","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1211,9 +1211,10 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (173) § 12 Abs. 2a und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 treten mit 1. Juli 2021 in Kraft und mit Ende Dezember 2021 außer Kraft.
 (174) § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2021 tritt mit 1. Juli 2021 in Kraft und mit Ende September 2021 außer Kraft. § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2021 ist auf die Bezüge der Notstandshilfe für die Monate Juli bis September 2021 anzuwenden. § 67 ist auf die Bezüge der Monate Juli bis September 2021 nicht anzuwenden.
 (175) § 20 Abs. 7 und § 36c Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2021 treten mit 1. Oktober 2021 in Kraft.
+(176) § 12 Abs. 2a, § 20 Abs. 7, § 41 Abs. 6, § 66 Abs. 3 und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 216/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40240910","since":"2021-12-31","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1232,6 +1233,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (14) Die Verordnung des Bundesministers für Arbeit und Soziales über die Zulassung von Personen, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung, BGBl. Nr. 519/1989, tritt mit Ablauf des 31. Dezember 2008 außer Kraft. Personen, die am 31. Dezember 2008 gemäß dieser Verordnung in der Arbeitslosenversicherung versichert sind, sind ab 1. Jänner 2009 gemäß § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 in der Arbeitslosenversicherung versichert.
 (15) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit dem durch Verordnung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
+(17) § 39a samt Überschrift tritt mit Ende Dezember 2021 außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40235330","since":"2021-10-01","amended_by":"BGBl. I Nr. 121/2021"} -->
