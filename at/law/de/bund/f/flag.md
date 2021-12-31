@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40223012","since":"2020-03-01","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40240732","since":"2021-12-31","amended_by":"BGBl. I Nr. 220/2021"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -41,7 +41,7 @@ language_status: "official"
   - aa) Freiwilligen Sozialjahr nach Abschnitt 2 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
-  - dd) Europäischen Freiwilligendienst nach der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013 S. 50.
+  - dd) Europäischen Solidaritätskorps nach der Verordnung (EU) 2021/888 des Europäischen Parlaments und des Rates vom 20. Mai 2021 zur Aufstellung des Programms für das Europäische Solidaritätskorps und zur Aufhebung der Verordnungen (EU) 2018/1475 und (EU) Nr. 375/2014.
 (2) Anspruch auf Familienbeihilfe für ein im Abs. 1 genanntes Kind hat die Person, zu deren Haushalt das Kind gehört. Eine Person, zu deren Haushalt das Kind nicht gehört, die jedoch die Unterhaltskosten für das Kind überwiegend trägt, hat dann Anspruch auf Familienbeihilfe, wenn keine andere Person nach dem ersten Satz anspruchsberechtigt ist.
 (3) Im Sinne dieses Abschnittes sind Kinder einer Person
 - a) deren Nachkommen,
@@ -105,7 +105,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40226739","since":"2020-04-05","amended_by":"BGBl. I Nr. 109/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40240733","since":"2021-12-31","amended_by":"BGBl. I Nr. 220/2021"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -129,7 +129,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
   - aa) Freiwilligen Sozialjahr nach Abschnitt 2 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
-  - dd) Europäischen Freiwilligendienst nach dem Beschluss Nr. 1719/2006/EG des Europäischen Parlaments und des Rates vom 15. November 2006 über die Einführung des Programms „Jugend in Aktion“ im Zeitraum 2007 – 2013.
+  - dd) Europäischen Solidaritätskorps nach der Verordnung (EU) 2021/888 des Europäischen Parlaments und des Rates vom 20. Mai 2021 zur Aufstellung des Programms für das Europäische Solidaritätskorps und zur Aufhebung der Verordnungen (EU) 2018/1475 und (EU) Nr. 375/2014.
 (3) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) einer Vollwaise führt bis zu einem Betrag von 15.000 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) der Vollwaise in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 19. Lebensjahr vollendet hat, den Betrag von 15.000 €, so verringert sich die Familienbeihilfe, die der Vollwaise nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 15.000 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
@@ -899,7 +899,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt Österreich zuständig; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40217823","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 46a","id":"NOR40240734","since":"2021-12-31","amended_by":"BGBl. I Nr. 220/2021"} -->
 
 **Abschnitt IIIa**
 **IT-Verfahren**
@@ -930,12 +930,14 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - d) und seit wann Krankengeld und Wochengeld bezogen werden, die für die Gewährung von Beihilfen Voraussetzung sind;
 - 2. eine Verknüpfung der in Abs. 1 genannten personenbezogenen Daten mit den Einkommensteuer- und Lohnsteuerdaten (Art, Umfang und Stand der Verfahren, Berechnungs- und Bemessungsgrundlagen sowie sonstige Bescheiddaten) der anspruchsberechtigten Person, des im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder zulässig;
 - 3. auf Anfragen des Finanzamtes Österreich durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen;
-- 4. mit den Bildungseinrichtungen gemäß § 7a Abs. 1 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, über den Datenverbund der Universitäten und Hochschulen (§ 7a des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002) eine automatisierte Datenübermittlung mit dem Finanzamt Österreich als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund der Universitäten und Hochschulen vom Finanzamt Österreich die Versicherungsnummern und die Namen der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu diesen Angaben hat der Datenverbund der Universitäten und Hochschulen dem Finanzamt Österreich zu übermitteln:
-  - a) Bezeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
-  - b) Art und Datum von Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen,
-  - c) Stundenvolumen bzw. ECTS-Anrechnungspunkte abgelegter Prüfungen eines Semesters oder Studienjahres.
+- 4. mit den Bildungseinrichtungen gemäß § 10 Abs. 1 des Bildungsdokumentationsgesetzes 2020 – BilDokG 2020 über den Datenverbund der Universitäten und Hochschulen gemäß § 10 BilDokG 2020 eine automatisierte Datenübermittlung mit dem Finanzamt Österreich als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund der Universitäten und Hochschulen vom Finanzamt Österreich die verschlüsselten bereichsspezifischen Personenkennzeichen des Tätigkeitsbereichs „Bildung und Forschung“ (vbPK-BF gemäß § 9 des EGovernment-Gesetzes – E-GovG) der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu den übermittelten vbPK-BF sind über den Datenverbund der Universitäten und Hochschulen folgende Daten automatisiert zu verarbeiten:
+    - a) die vbPK-BF der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird,
+    - b) Kennzeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
+    - c) Art und Datum von Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen,
+    - d) Semesterstunden bzw. erlangte ECTS-Anrechnungspunkte abgelegter Prüfungen eines Semesters oder Studienjahres.
+Der positive Abschluss des Verfahrens zur Gewährung von Familienbeihilfe ist vom Finanzamt Österreich mittels automatisierter Datenübermittlung des vbPK-BF an den Datenverbund der Universitäten und Hochschulen zu übermitteln und im Datenverbund der Universitäten und Hochschulen zu vermerken. Ändern sich Daten gemäß lit. b) bis d) einer oder eines Studierenden, bei welcher oder welchem die Gewährung der Familienbeihilfe vermerkt ist und die eine Auswirkung auf den Bezug der Familienbeihilfe haben, ist diese Änderung gemeinsam mit dem vbPK-BF mittels automatisierter Datenübermittlung an das Finanzamt Österreich zu übermitteln. Ändert sich der Status hinsichtlich der Gewährung der Familienbeihilfe, hat das Finanzamt Österreich dem Datenverbund der Universitäten und Hochschulen diese Änderung mittels automatisierter Datenübermittlung zu übermitteln und der Vermerk ist im Datenverbund der Universitäten und Hochschulen dahingehend anzupassen bzw. zu löschen.
 (3) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 1 und 3 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Anhörung des Dachverbandes der Sozialversicherungsträger nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(4) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 4 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend nach Anhörung des Bundesministeriums für Wissenschaft und Forschung nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(4) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 4 sind vom Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Frauen, Familie und Integration nach Anhörung des Bundesministeriums für Bildung, Wissenschaft und Forschung sowie der Österreichischen Hochschülerinnen- und Hochschülerschaft nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 
 ## § 46b
 <!-- {"label":"§ 46b","id":"NOR12095448","since":"1993-04-17","amended_by":"BGBl. Nr. 246/1993"} -->
@@ -1189,7 +1191,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40232572","since":"2021-04-14","amended_by":"BGBl. I Nr. 71/2021"} -->
+<!-- {"label":"§ 55","id":"NOR40240735","since":"2021-12-31","amended_by":"BGBl. I Nr. 220/2021"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1274,6 +1276,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (49) § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 Kraft.
 (50) § 39l in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 (51) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass Nachzahlungen an Familienbeihilfe bis spätestens vier Monate nach diesem Tag zu erfolgen haben. § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass die Bereitstellung der Mittel bis spätestens vier Monate nach diesem Tag zu erfolgen hat. § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(52) §§ 2 Abs. 1 lit. d und 6 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit 1. Juni 2022 in Kraft. §§ 2 Abs. 1 lit. l sublit. dd, 6 Abs. 2 lit. k sublit. dd, 46a Abs. 2 Z 4 und 46a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
