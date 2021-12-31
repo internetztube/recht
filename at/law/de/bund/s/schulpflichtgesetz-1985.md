@@ -322,7 +322,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40235382","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 30","id":"NOR40240140","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -401,6 +401,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (28) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten wie folgt in Kraft:
 - 1. § 16 Abs. 1 und Abs. 7 tritt mit 1. September 2021 in Kraft
 - 2. § 28b samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(29) § 11 Abs. 3, 4, 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit 1. Mai 2022 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
