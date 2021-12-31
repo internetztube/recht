@@ -34,16 +34,17 @@ language_status: "official"
 - 7. dauerhafter Datenträger: jedes Medium, das es Anlegern gestattet, Informationen derart zu speichern, dass sie diese in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen können und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216183","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40241045","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 **Anwendungsbereich**
-§ 3. (1) Emittenten sind unbeschadet anderer bundesgesetzlicher Regelungen berechtigt, Wertpapiere oder Veranlagungen nach den Bestimmungen dieses Bundesgesetzes auszugeben, sofern die geplante Emission nicht dazu führen kann, dass
+§ 3. (1) Emittenten sind unbeschadet anderer bundesgesetzlicher Regelungen berechtigt, Wertpapiere oder Veranlagungen nach den Bestimmungen dieses Bundesgesetzes auszugeben, sofern die geplante Emission weder als Schwarmfinanzierungsangebot im Anwendungsbereich der Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1 erfolgt noch dazu führen kann, dass
 - 1. der binnen zwölf Monaten durch die Ausgabe von Wertpapieren oder Veranlagungen nach diesem Bundesgesetz emittierte Gesamtgegenwert zwei Millionen Euro erreicht oder übersteigt, wobei Wertpapiere und Veranlagungen separat zusammenzurechnen sind,
 - 2. der aushaftende Betrag aller durch die Ausgabe von Veranlagungen nach diesem Bundesgesetz entgegengenommenen Gelder über einen Betrachtungszeitraum von sieben Jahren insgesamt den Betrag von fünf Millionen Euro übersteigt, oder
 - 3. der binnen zwölf Monaten durch die Ausgabe von Wertpapieren oder Veranlagungen emittierte Gesamtgegenwert in der Europäischen Union fünf Millionen Euro erreicht oder übersteigt. Dabei sind einzurechnen:
   - a) Angebote nach diesem Bundesgesetz;
   - b) Angebote unter vereinfachtem Prospekt nach § 5 Abs. 3 KMG 2019 sowie Angebote unter vereinfachtem Prospekt nach § 12 Abs. 3 KMG 2019;
-  - c) Angebote von Wertpapieren, die in anderen Mitgliedstaaten der Europäischen Union gemäß Art. 3 Abs. 2 lit. b der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, prospektfrei begeben werden.
+  - c) Angebote von Wertpapieren, die in anderen Mitgliedstaaten der Europäischen Union gemäß Art. 3 Abs. 2 lit. b der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, prospektfrei begeben werden;
+  - d) Schwarmfinanzierungsangebote im Anwendungsbereich der Verordnung (EU) 2020/1503.
 Dies gilt unbeschadet der Anwendung der Z 1 für Wertpapiere.
 (2) Auf eine Emission, für die der Emittent freiwillig einen Prospekt gemäß KMG 2019 oder gemäß Verordnung (EU) 2017/1129 erstellt, ist nicht dieses Bundesgesetz, sondern das KMG 2019 und – im Falle eines Prospekts nach der Verordnung (EU) 2017/1129 – die Verordnung (EU) 2017/1129 anzuwenden.
 (3) Die in § 2 Abs. 3, § 3 Abs. 1 Z 1, 2, 4 und 5 KMG 2019 genannten Ausnahmen von der Prospektpflicht sowie die in Art. 1 Abs. 2 und 4 der Verordnung (EU) 2017/1129 genannten Ausnahmen gelten auch für den Anwendungsbereich dieses Bundesgesetzes.
@@ -66,11 +67,11 @@ Dies gilt unbeschadet der Anwendung der Z 1 für Wertpapiere.
 § 3b. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat im Einvernehmen mit dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz eine Verordnung über die von Emittenten zur Verfügung zu stellenden Informationen zu erlassen. Diese hat ein Informationsblatt zu enthalten, das Art und Reihenfolge der Informationen regelt, die vom Emittenten zur Verfügung zu stellen sind und insbesondere Angaben über den Emittenten, Angaben über die angebotenen Wertpapiere oder Veranlagungen sowie sonstige Angaben, die insbesondere dem Schutz der Anleger dienen, anführt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216184","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40241046","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 **Besondere Anforderungen an den Emittenten**
 § 4. (1) Emittenten haben für ein öffentliches Angebot, das dazu führen kann, dass der binnen zwölf Monaten durch die Ausgabe von Wertpapieren oder Veranlagungen nach diesem Bundesgesetz emittierte Gesamtgegenwert 250 000 Euro übersteigt, die in Z 1 bis 4 genannten Informationen gleichzeitig mit dem Angebot auf ihrer Website auf einem dauerhaften Datenträger zu veröffentlichen, es sei denn, das Angebot erfolgt ausschließlich über eine Internetplattform:
-- 1. die nach Abs. 9 oder nach § 5 Abs. 4 geprüften Informationen gemäß dem Informationsblatt der nach § 3b erlassenen Verordnung. Die Informationen müssen eindeutig, zutreffend und redlich sein und dürfen insbesondere keine möglichen Vorteile des Wertpapiers oder der Veranlagung hervorheben, ohne deutlich auf etwaige damit einhergehende Risiken hinzuweisen. Die Informationen müssen ausreichend und in einer Art und Weise dargestellt sein, dass sie für einen durchschnittlichen Anleger verständlich sind. Wichtige Aussagen oder Warnungen dürfen nicht verschleiert, abgeschwächt oder missverständlich dargestellt werden;
+- 1. die nach Abs. 9 oder nach § 5 Abs. 4 geprüften Informationen gemäß dem Informationsblatt der nach § 3b erlassenen Verordnung. Die Informationen müssen eindeutig, zutreffend und redlich sein und dürfen insbesondere keine möglichen Vorteile des Wertpapiers oder der Veranlagung hervorheben, ohne deutlich und in klarer, einfach verständlicher Sprache auf das Risiko eines teilweisen oder vollständigen Verlusts des investierten Geldes hinzuweisen. Die Informationen müssen ausreichend und in einer Art und Weise dargestellt sein, dass sie für einen durchschnittlichen Anleger verständlich sind. Wichtige Aussagen oder Warnungen dürfen nicht verschleiert, abgeschwächt oder missverständlich dargestellt werden;
 - 2. während des ersten Jahres der Geschäftstätigkeit die Eröffnungsbilanz, danach den aktuellen Jahresabschluss; sofern keine gesetzliche Pflicht zur Aufstellung eines Jahresabschlusses oder einer Eröffnungsbilanz besteht, einen Hinweis darauf;
 - 3. den Geschäftsplan;
 - 4. im Zusammenhang mit den angebotenen Wertpapieren oder Veranlagungen erstellte allgemeine Geschäftsbedingungen oder sonstige für den Anleger geltende Vertragsbedingungen.
@@ -85,10 +86,10 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (9) Sofern keine Prüfung gemäß § 5 Abs. 4 zweiter Satz erfolgt, sind die vom Emittenten gemäß Abs. 1 Z 1 bereitgestellten Informationen von einem Wirtschaftstreuhänder, einem in die Liste einer Rechtsanwaltskammer eingetragenen Rechtsanwalt, einem Notar, einer Wirtschaftskammer, einem Unternehmensberater, einem gewerblichen Vermögensberater oder im Fall von Geschäftsanteilen an einer Genossenschaft vom zuständigen Revisionsverband hinsichtlich ihrer Vollständigkeit, Verständlichkeit und Kohärenz mit den Informationen nach Abs. 1 Z 2 bis 4 zu prüfen. Sofern diese Kriterien erfüllt sind, ist über die erfolgte Prüfung eine Bestätigung auszustellen. Der Prüfer darf keinem Interessenkonflikt unterliegen, insbesondere in Bezug auf Auftragsverhältnisse zum Emittenten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40204664","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40241047","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 **Besondere Anforderungen an Betreiber einer Internetplattform**
-§ 5. (1) Betreiber einer Internetplattform sind zur Vermittlung von Wertpapieren oder Veranlagungen zwischen Anlegern und Emittenten berechtigt, sofern sie im Fall der Anlageberatung oder der Annahme und Übermittlung von Aufträgen, welche Wertpapiere oder Veranlagungen zum Gegenstand haben, die von § 1 Z 7 WAG 2018 erfasst werden, über eine Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 oder Z 3 WAG 2018 oder im Fall der Vermittlung von Veranlagungen über eine Berechtigung nach § 94 Z 75 GewO 1994 verfügen. Betreiber einer Internetplattform dürfen nicht gleichzeitig über eine Konzession nach dem AIFMG, dem Zahlungsdienstegesetz 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, dem Versicherungsaufsichtsgesetz 2016 – VAG 2016, BGBl. I Nr. 34/2015 oder dem E-Geldgesetz 2010, BGBl. I Nr. 107/2010, verfügen. Die Einhaltung der Pflichten der Abs. 2 bis 8 ersetzt nicht die Einhaltung der Vorschriften der GewO 1994, des BWG oder des WAG 2018.
+§ 5. (1) Betreiber einer Internetplattform sind im Zusammenhang mit Emissionen, die in den Anwendungsbereich dieses Bundesgesetzes fallen, zur Vermittlung von Wertpapieren oder Veranlagungen zwischen Anlegern und Emittenten berechtigt, sofern sie im Fall der Anlageberatung oder der Annahme und Übermittlung von Aufträgen, welche Wertpapiere oder Veranlagungen zum Gegenstand haben, die von § 1 Z 7 WAG 2018 erfasst werden, über eine Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 oder Z 3 WAG 2018 oder im Fall der Vermittlung von Veranlagungen über eine Berechtigung nach § 94 Z 75 GewO 1994 verfügen. Betreiber einer Internetplattform dürfen nicht gleichzeitig über eine Konzession nach dem AIFMG, dem Zahlungsdienstegesetz 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, dem Versicherungsaufsichtsgesetz 2016 – VAG 2016, BGBl. I Nr. 34/2015 oder dem E-Geldgesetz 2010, BGBl. I Nr. 107/2010, verfügen. Die Einhaltung der Pflichten der Abs. 2 bis 8 ersetzt nicht die Einhaltung der Vorschriften der GewO 1994, des BWG oder des WAG 2018.
 (2) Betreiber einer Internetplattform haben,
 - 1. sofern auf sie nicht die Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, anwendbar sind, die Bestimmungen über Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung gemäß §§ 365m bis 365z GewO 1994 in Bezug auf Emittenten und Anleger einzuhalten, und
 - 2. die Identitäten der Emittenten, welche ihre Internetplattform nutzen, sowie bei Abschluss eines Vertrages über den Erwerb von Wertpapieren oder Veranlagungen über die Internetplattform des Betreibers, jene des Anlegers, festzustellen.
@@ -101,7 +102,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (5) Betreiber einer Internetplattform dürfen für den Zugang zu den Informationen nach Abs. 3 Z 1 bis 3, den Informationen nach § 4 Abs. 1 Z 1 und 4 und den Aktualisierungen dieser Informationen nach § 4 Abs. 4 weder eine Registrierung, noch die Akzeptanz einer Haftungsbegrenzungsklausel, noch die Entrichtung einer Gebühr verlangen.
 (6) Sonstige für Betreiber einer Internetplattform nach anderen Bundesgesetzen bestehende Informationspflichten bleiben unberührt.
 (7) Betreibern einer Internetplattform ist es untersagt, auf ihrer Internetplattform selbst als Emittent zu agieren. Das Agieren als Anleger auf der eigenen Internetplattform ist nur zulässig, wenn es sich um eine geringfügige Beteiligung handelt, die ausschließlich dazu dient, den Informationsfluss zwischen Emittenten und Anlegern zu erleichtern und darauf ausdrücklich hingewiesen wird.
-(8) Der Plattformbetreiber hat die Anleger in geeigneter Weise darauf hinzuweisen, dass der Erwerb von Wertpapieren oder Veranlagungen mit Risiken verbunden ist und Anleger daher die Risikohinweise im Informationsblatt gemäß § 4 Abs. 1 Z 1 beachten sollten.
+(8) Der Plattformbetreiber hat die Anleger in geeigneter Weise darauf hinzuweisen, dass der Erwerb von Wertpapieren oder Veranlagungen mit dem Risiko eines teilweisen oder vollständigen Verlusts des investierten Geldes verbunden ist und Anleger daher die Risikohinweise im Informationsblatt gemäß § 4 Abs. 1 Z 1 beachten sollten. Vor Kauf eines angebotenen Anlageprodukts hat der Plattformbetreiber sicherzustellen, dass der Anleger bestätigt, folgenden Warnhinweis gelesen zu haben: „Mir ist bewusst, dass es sich bei den vermittelten Kapitalanlagen um keine Sparprodukte handelt und ich das Risiko trage, das angelegte Geld ganz oder teilweise zu verlieren. Ebenso ist mir bewusst, dass die Anlage durch keine Sicherheit geschützt ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40204665","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
@@ -129,7 +130,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (2) Im Übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Digitalisierung und Wirtschaftsstandort betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40216185","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40241048","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des der Kundmachung folgenden Monats in Kraft.
@@ -138,6 +139,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (4) § 1 Abs. 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 (5) § 1, § 2 Z 1 bis 5, §§ 3 bis 6, § 8a und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2018, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (6) § 1 Abs. 1, § 2 Z 1 bis 3, § 3 Abs. 1 Z 3 lit. b, Abs. 2 und 3 und § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
+(7) § 3 Abs. 1, § 4 Abs. 1 Z 1, § 5 Abs. 1 und § 5 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 8a samt Überschrift tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 225/2021 folgenden Tag außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200697","since":"2018-04-25"} -->
