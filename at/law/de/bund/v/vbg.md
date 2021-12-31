@@ -4268,7 +4268,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40235995","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
+<!-- {"label":"§ 100","id":"NOR40241320","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4632,7 +4632,10 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 11. § 4b Abs. 1, § 5c Abs. 6, § 26 Abs. 2 Z 1a, § 29l, § 29o Abs. 8, § 37 Abs. 12, § 37a Abs. 2, § 39 Abs. 14, § 39a Abs. 4 Z 3, die Überschrift zu § 42a, § 42a Abs. 9 und 10, § 43a Abs. 3 und 5, § 48d Abs. 6, § 48e Abs. 7, § 48g Abs. 2 Z 3, die Überschrift zu § 48m, § 48m Abs. 1 und 2, § 90a Abs. 2, § 94b Abs. 8, § 94c Abs. 3 Z 3, § 94d Abs. 1 und 4, der den 6. Unterabschnitt samt Überschrift betreffende Eintrag im Inhaltsverzeichnis und der 6. Unterabschnitt samt Überschrift (§ 94e) sowie der Entfall des § 94d Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
 (95) § 48a Abs. 4 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2025 außer Kraft.
 (96) Der den § 29p betreffende Eintrag im Inhaltsverzeichnis und § 29p samt Überschrift treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2021 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
-(96) § 5c Abs. 1, 2 und 4 bis 7 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(97) § 5c Abs. 1, 2 und 4 bis 7 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(98) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
+- 1. Die den § 29p und den § 95 betreffenden Einträge im Inhaltsverzeichnis, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 29p samt Überschrift, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2022,
+- 2. § 40 Abs. 5 mit 1. September 2022.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
