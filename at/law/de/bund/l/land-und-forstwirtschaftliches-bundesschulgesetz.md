@@ -114,7 +114,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40225200","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 8a","id":"NOR40240136","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Bildung von Schülergruppen**
 § 8a. (1) Der Schulleiter oder die Schulleiterin hat für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehrpersonen sowie auf die gemäß Abs. 3 der Schule zugeteilten Personalressourcen festzulegen,
@@ -127,6 +127,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (2) Die Festlegungen gemäß Abs. 1 sind dem Schulgemeinschaftsausschuss spätestens sechs Wochen vor dem Ende des Unterrichtsjahres, das dem betreffenden Schuljahr vorangeht, zur Kenntnis zu bringen. Wenn der Schulgemeinschaftsausschuss mit der Festlegung des Schulleiters oder der Schulleiterin nicht einverstanden ist, so hat dieser oder diese das Einvernehmen mit dem Schulgemeinschaftsausschuss anzustreben. Kann ein Einvernehmen nicht hergestellt werden, so kann der Schulgemeinschaftsausschuss mit einer Anwesenheit und einer Mehrheit von zumindest zwei Dritteln der stimmberechtigten Mitglieder die Entscheidung des Schulleiters oder der Schulleiterin bis spätestens vier Wochen vor dem Ende des dem betreffenden Schuljahr vorangehenden Unterrichtsjahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Prüfung und Entscheidung vorlegen. Dieser Vorlage kommt keine aufschiebende Wirkung zu. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus sowie weiters im Einvernehmen mit dem zuständigen Zentralausschuss bis zum Ende des genannten Unterrichtsjahres zu entscheiden. Die Entscheidung ist ohne Aufschub dem Schulleiter oder der Schulleiterin bekannt zu geben sowie dem Schulgemeinschaftsausschuss zur Kenntnis zu bringen.
 (3) Den einzelnen Schulen ist ein Rahmen für die einsetzbaren Lehrpersonenwochenstunden zuzuteilen, der sich jedenfalls an der Zahl der Schülerinnen und Schüler, am Bildungsangebot, am sozio-ökonomischen Hintergrund und am Förderbedarf der Schülerinnen und Schüler sowie an deren im Alltag gebrauchten Sprache und an den regionalen Bedürfnissen zu orientieren hat. Für die Bemessung des zur Verfügung zu stellenden Kontingents an Lehrpersonenwochenstunden sind die bestehenden gesetzlichen Grundlagen zu berücksichtigen. Die mit BGBl. I Nr. 138/2017 eingeführten schulautonomen Gestaltungsmöglichkeiten bei der Unterrichtsorganisation, insbesondere die Festlegung der Klassenschüler-, Eröffnungs- und Teilungszahlen, dürfen jedoch zu keiner Änderung dieser Bemessung führen. § 15 in der am 31. August 2018 geltenden Fassung gilt als Grundlage für die Berechnung und Zuweisung der Lehrpersonalressourcen an die Schulen.
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
+(5) Die Bestimmungen über den Förderunterricht in der unterrichtsfreien Zeit gemäß § 8 lit. g sublit. dd des Schulorganisationsgesetzes (Sommerschule), insbesondere § 8i des Schulorganisationsgsetzes, § 77b des Schulunterrichtsgesetzes oder § 2 Abs. 9 des Schulzeitgesetzes, sind sinngemäß anzuwenden.
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR40197247","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -270,10 +271,10 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40182218","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 31b","id":"NOR40240137","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Sonstige Drittmittel**
-§ 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
+§ 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben. Als spezielle Widmung kann die Zustimmung des Kuratoriums gemäß § 65 des Schulunterrichtsgesetzes vorgesehen werden.
 
 ## § 31c
 <!-- {"label":"§ 31c","id":"NOR40230643","since":"2021-01-01","amended_by":"BGBl. I Nr. 19/2021"} -->
@@ -341,7 +342,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40235376","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40240138","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -412,6 +413,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 (17) § 7 Abs. 1, § 16 Abs. 3 und § 17 Abs. 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2020 treten mit 1. September 2021 klassen- und schulstufenweise aufsteigend in Kraft.
 (18) § 31c Abs. 5 und § 31d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
 (19) § 5 Abs. 2, § 7 Z 9 und Z 10, § 21 samt Überschrift, § 40 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(20) § 8a Abs. 5 und § 31b in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
