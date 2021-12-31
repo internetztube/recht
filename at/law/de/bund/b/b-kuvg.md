@@ -459,11 +459,11 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 22,04 €)
 (6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind auf Cent zu runden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40125162","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22a","id":"NOR40241557","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Beitragspflicht während des Präsenz- oder Ausbildungsdienstes**
 § 22a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 2001, BGBl. I Nr. 146, ruht die Beitragspflicht des Versicherten und seines Dienstgebers.
-(2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
+(2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 ASVG geltenden Höhe zu leisten.
 (3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 22b
@@ -3187,13 +3187,13 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 264. Die §§ 257, 258 Abs. 2a und 3, 259 Abs. 3 bis 5 und 263 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40233452","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 265","id":"NOR40241559","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 36/2021**
 § 265. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 in Kraft:
 - 1. mit dem auf den Tag der Kundmachung folgenden Tag § 261b samt Überschrift;
 - 2. rückwirkend mit 8. Februar 2021 die Überschrift zu § 261 und § 261a samt Überschrift.
-(2) Die §§ 261a und 261b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 31. August 2021 außer Kraft. Dauert die COVID19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2021 verschieben.
+(2) Die §§ 261a und 261b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 treten mit 31. August 2021 außer Kraft. Dauert die COVID19-Pandemie über den 31. August 2021 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. März 2022 verschieben.
 (3) § 261a ist auf jene Tests anzuwenden, die ab dem 8. Februar 2021 in den öffentlichen Apotheken durchgeführt wurden. § 261b ist auf jene SARSCoV2-Antigentests zur Eigenanwendung anzuwenden, die ab dem auf den Tag der Kundmachung folgenden Tag abgegeben wurden.
 
 ## § 266
@@ -3239,11 +3239,10 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 271. § 263 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40239426","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
+<!-- {"label":"§ 272","id":"NOR40241560","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
-**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 197/2021**
-§ 272. (1) § 258 Abs. 2, 2a, 3a bis 3d und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2021 tritt mit 3. Dezember 2021 in Kraft.
-(2) Eine Verordnung nach § 258 Abs. 3b kann bereits ab dem 3. Dezember 2021 erlassen werden, sie darf jedoch frühestens mit 15. Dezember 2021 in Kraft treten.
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 238/2021**
+§ 272. § 261a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
