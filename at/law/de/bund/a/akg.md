@@ -545,7 +545,7 @@ Die Geschäftsordnung kann die Wahl von Ersatzmitgliedern vorsehen.
 (4) Abs. 3 zweiter Satz gilt auch im Fall der Anfechtung der Wahl (§ 42).
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40228103","since":"2021-01-29","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 54","id":"NOR40228107","since":"2021-12-31","amended_by":"BGBl. I Nr. 27/2021"} -->
 
 **Zusammensetzung, Aufgaben und Grundsätze der Tätigkeit des Vorstandes**
 § 54. (1) Dem Vorstand gehören einschließlich des Präsidenten und der Vizepräsidenten
@@ -636,19 +636,6 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 - 3. die Aufgaben der Personalkommission (§ 79),
 - 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50,
 - 5. die Beschlussfassung von Organen im Umlaufweg und das dabei einzuhaltende Verfahren, wobei die Beschlussfassung im Umlaufweg der Zustimmung aller Mitglieder bedarf.
-
-## § 60a
-<!-- {"label":"§ 60a","id":"NOR40228106","since":"2021-01-29","amended_by":"BGBl. I Nr. 27/2021"} -->
-
-**Durchführung von Sitzungen der Organe im Falle außergewöhnlicher Verhältnisse**
-§ 60a. (1) Zur Verhinderung der Verbreitung von COVID19 oder von anderen übertragbaren Krankheiten können Sitzungen des Vorstandes der Arbeiterkammer bzw. der Bundesarbeitskammer auch ohne physische Anwesenheit aller oder einzelner Mitglieder durchgeführt werden (virtuelle Sitzungen).
-(2) Die Durchführung virtueller Sitzungen ist zulässig, wenn eine Möglichkeit zur Teilnahme an der Sitzung mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit besteht. Dabei muss es jedem Mitglied möglich sein, sich zu Wort zu melden und - sofern stimmberechtigt - an Abstimmungen teilzunehmen.
-(3) Sofern einzelne Mitglieder nicht über die in Abs. 2 angeführten technischen Mittel zur Teilnahme an der Sitzung verfügen oder diese Mittel nicht verwenden können oder wollen, so ist es ausreichend, wenn diese Mitglieder nur in einer akustischen Zweiweg-Verbindung in Echtzeit mit der Sitzung verbunden sind, die ihnen ermöglicht, in der Sitzung Wortmeldungen abzugeben und an Abstimmungen teilzunehmen. Mitglieder, bei denen keine akustische Zweiweg-Verbindung in Echtzeit besteht, sind den für die Beschlussfähigkeit erforderlichen Mitgliedern nicht zuzuzählen.
-(4) In den Fällen des Abs. 1 kann der Vorstand der Arbeiterkammer bzw. der Bundesarbeitskammer folgende abweichende Maßnahmen zur Durchführung von Sitzungen (Tagungen) der übrigen Organe der Arbeiterkammer bzw. der Bundesarbeitskammer beschließen:
-- 1. die Durchführung von Sitzungen (Tagungen) in einem bestimmten Zeitraum oder im Einzelfall in Form von virtuellen Sitzungen gemäß Abs. 1 bis 3 oder
-- 2. die Verschiebung von Sitzungen (Tagungen) auf einen späteren Zeitpunkt.
-(5) Die Verschiebung von Sitzungen (Tagungen) gemäß Abs. 4 begründet keine Verletzung der §§ 52 Abs. 1, 66, 82 Abs. 1 und 2 sowie § 85 Abs. 2.
-(6) Sofern der Beschluss des Jahresvoranschlages durch die Vollversammlung gemäß § 64 im Weg einer virtuellen Tagung nicht möglich und eine Verschiebung der Tagung nicht tunlich ist, ist der Voranschlag vom Vorstand der Arbeiterkammer unter Wahrung der Frist des § 64 Abs. 2 zu beschließen, der Aufsichtsbehörde zur Genehmigung vorzulegen und der Bundesarbeitskammer zur Kenntnis zu bringen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40114698","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -916,7 +903,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (3) Mitglieder der Hauptversammlung, die auf Grund von Vorschlägen der gleichen wahlwerbenden Gruppen von den Vorständen der Arbeiterkammern bestellt worden sind, bilden für die Dauer der Funktionsperiode der Hauptversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Hauptversammlung bekanntzugeben hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40228104","since":"2021-01-29","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 85","id":"NOR40228108","since":"2021-12-31","amended_by":"BGBl. I Nr. 27/2021"} -->
 
 **Aufgaben des Vorstandes**
 § 85. (1) Dem Vorstand obliegt:
