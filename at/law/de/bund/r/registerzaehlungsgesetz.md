@@ -149,13 +149,14 @@ Zu diesem Zweck haben die Verantwortlichen gemäß Artikel 4 Z 7 der Datenschutz
 § 11. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40240904","since":"2021-10-31","amended_by":"BGBl. I Nr. 233/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40240750","since":"2021-12-31","amended_by":"BGBl. I Nr. 233/2021"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Bundesgesetzes treten außer Kraft:
 - 1. das Volkszählungsgesetz 1980,
 - 2. das Volkszählungsgesetz, BGBl. Nr. 159/1950, mit Ausnahme des § 11 Abs. 1.
+(3) § 1 Abs. 2, § 3, § 4 samt Überschrift, § 5 Abs. 1 und 6 vorletzter Satz, § 6 samt Überschrift, § 7 Abs. 1, § 8, die Abschnittsbezeichnung „2. Abschnitt“, die Paragraphenbezeichnungen der §§ 9 bis 13, § 11, § 13 samt Überschrift sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 233/2021 treten mit 31. Oktober 2021 in Kraft; gleichzeitig tritt der 2. Abschnitt in der bis dahin geltenden Fassung außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40240751","since":"2021-10-31","amended_by":"BGBl. I Nr. 233/2021"} -->
