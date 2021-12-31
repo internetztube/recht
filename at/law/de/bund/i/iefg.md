@@ -293,3 +293,9 @@ language_status: "official"
 
 **Inkrafttreten der Novelle BGBl. I Nr. 32/2018**
 § 32. § 19 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40240763","since":"2021-12-31"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 218/2021**
+§ 33. § 3 Abs. 6, § 7 Abs. 3 und § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.
