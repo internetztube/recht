@@ -1161,13 +1161,13 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes) handelt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40146861","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 80","id":"NOR40241505","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
 
 **Eintritt des Versicherungsfalles**
 § 80. Der Versicherungsfall gilt als eingetreten
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z 1 herbeigeführten Arbeitsunfähigkeit;
-- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem auf Grund eines fach- oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Tätigkeit gefährdet wäre.
 
 ## § 80a
 <!-- {"label":"§ 80a","id":"NOR40178459","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -1552,42 +1552,47 @@ für 2026: 26,87 €)
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40178467","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 102","id":"NOR40241506","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
-§ 102. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
+§ 102. (1) Der Versicherungsfall der Mutterschaft umfaßt den nach seinem Eintritt (§ 80 Z 3) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 (2) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern sind als Pflichtleistungen in sinngemäßer Anwendung des § 91 zu gewähren.
 (3) Heilmittel und Heilbehelfe sind in sinngemäßer Anwendung der Bestimmungen der §§ 92 und 93 zu gewähren.
 (4) Für die Entbindung ist Pflege in einer Krankenanstalt für längstens zehn Tage in sinngemäßer Anwendung der Bestimmungen der §§ 95 bis 98 zu gewähren.
 (5) Betriebshilfe bzw. Wochengeld (§ 102a) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind. Wochengeld gebührt auch weiblichen Personen, die im Zeitraum nach § 102a Abs. 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung oder Anzeige der Unterbrechung der selbständigen Tätigkeit nach § 4 Abs. 1 Z 1 oder 10 von der Pflichtversicherung ausgenommen sind, wenn sie vor dem Ende der Pflichtversicherung mindestens sechs Monate auf Grund einer selbständigen Erwerbstätigkeit in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert waren. Zeiten der vorübergehenden Unterbrechung der Pflichtversicherung auf Grund einer selbständigen Erwerbstätigkeit in dem im § 102a Abs. 1 angeführten Zeitraum gelten als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit im Sinne des § 24 Abs. 2 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I Nr. 103/2001, gleichgestellt, wenn unmittelbar in den letzten sechs Kalendermonaten zuvor eine Erwerbstätigkeit im Sinne des § 24 Abs. 1 Z 2 KBGG tatsächlich ausgeübt wurde und keine Leistungen aus der Arbeitslosenversicherung bezogen wurden.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR40146865","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 102a","id":"NOR40241507","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
 
 **Betriebshilfe (Wochengeld)**
-§ 102a. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird. Weiters gebührt Betriebshilfe für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz.
+§ 102a. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung Betriebshilfe oder Wochengeld nach Maßgabe der Abs. 2 und 3; weiblichen Versicherten nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung, solange bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein fach- oder amtsärztliches Zeugnis nachgewiesen wird.
 (2) Die Leistung der Betriebshilfe im Sinne des Abs. 1 kann nach Maßgabe der Verfügbarkeit entsprechend geschulter und für die Verrichtung der in Betracht kommenden gewerblichen Arbeiten geeigneter Personen erfolgen. Die Tätigkeit des Betriebshelfers ist auf die Verrichtung unaufschiebbarer Arbeitsleistungen im Betrieb beschränkt, die üblicherweise von der Wöchnerin außerhalb des Haushaltes erbracht wurden.
 (3) Wird die Leistung nach Abs. 1 nicht im Wege der Beistellung einer Arbeitskraft durch den Versicherungsträger erbracht, so gebührt anstelle dieser Leistung ein tägliches Wochengeld, solange während des im Abs. 1 genannten Zeitraumes eine geeignete betriebsfremde, soweit eine solche nicht zur Verfügung steht, eine nicht betriebsfremde Hilfe ständig zur Entlastung der Wöchnerin eingesetzt worden ist. Als ständig gilt nur eine Tätigkeit, die
-- a) an mindestens vier Tagen oder im Ausmaß von 20 Stunden in einer Woche oder
-- b) bezogen auf den Zeitraum vor bzw. nach der Entbindung (Abs. 1), jeweils im Durchschnitt an vier Tagen oder im Ausmaß von 20 Stunden in einer Woche
+  - a) an mindestens vier Tagen oder im Ausmaß von 20 Stunden in einer Woche oder
+  - b) bezogen auf Teilzeiträume nach Abs. 5, jeweils im Durchschnitt an vier Tagen oder im Ausmaß von 20 Stunden in einer Woche
 von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Die Voraussetzung des Abs. 3 entfällt, wenn
 - 1. infolge der örtlichen Lage des Betriebes eine Hilfe oder Nachbarschaftshilfe nicht herangezogen werden kann, oder
-- 2. wegen der Art der der Wöchnerin zustehenden Berechtigung zur Ausübung der die Pflichtversicherung begründenden selbständigen Erwerbstätigkeit der Einsatz einer Hilfe zur Entlastung der Wöchnerin nicht zulässig ist.
-(5) Das tägliche Wochengeld nach Abs. 3 beträgt 50 € (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
-(6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat aufgrund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
+- 2. wegen der Art der der Wöchnerin zustehenden Berechtigung zur Ausübung der die Pflichtversicherung begründenden selbständigen Erwerbstätigkeit der Einsatz einer Hilfe zur Entlastung der Wöchnerin nicht zulässig ist, oder
+- 3. die Wöchnerin auf Grund eines frühestens mit Eintritt des Versicherungsfalles der Mutterschaft angezeigten Ruhens oder einer Unterbrechung der selbständigen Tätigkeit nach § 4 Abs. 1 Z 1 oder 10 von der Pflichtversicherung ausgenommen ist.
+(5) Das tägliche Wochengeld nach Abs. 3 beträgt 56,87 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2022, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. Das Wochengeld ist in bis zu drei Teilbeiträgen (nach Ende eines vorzeitigen Anspruchszeitraumes nach § 102a Abs. 1 letzter Satz, nach der Geburt und nach Ende des Anspruchszeitraumes) auszubezahlen. Auf gesonderten Antrag kann eine Auszahlung in kürzeren, vier Wochen nicht unterschreitenden, Intervallen erfolgen. Abgesehen von Fällen des Abs. 4 setzt die Auszahlung eines Teilbetrages die Bestätigung des erfolgten Einsatzes einer Hilfe im Sinne des Abs. 3 während des jeweiligen Teilzeitraumes im Antrag voraus.
+(6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden.
 (Anm.: Abs. 7 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 101/2000)
 (8) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 434/2013 für 2014: 51,20 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 52,07 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 52,69 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 53,11 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 53,96 €
-gemäß BGBl. II Nr. 329/2018, für 2019: 55,04 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 56,03 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 56,87 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
+Anm. 1: gemäß BGBl. II Nr. 576/2020 für 2021: 56,87 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 61,25 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 67,19 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 70,28 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 72,18 €)
+
+## § 102b
+<!-- {"label":"§ 102b","id":"NOR40241508","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
+
+**Zusammentreffen von Ansprüchen auf Wochengeld und Unterstützungsleistung**
+§ 102b. (1) Trifft ein Anspruch auf Wochengeld oder Betriebshilfe nach § 102a mit einem Anspruch auf Unterstützungsleistung nach § 104a zusammen, so gebührt für diesen Zeitraum nur das Wochengeld oder die Betriebshilfe.
+(2) Die Dauer des Anspruches auf Wochengeld oder Betriebshilfe nach § 102a wird auf die Höchstdauer des Anspruches auf Unterstützungsleistung nach § 104a nicht angerechnet.
 
 ## § 102d
 <!-- {"label":"§ 102d","id":"NOR40210905","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2504,7 +2509,7 @@ für 2021: 154,37 €
 für 2022: 159,00 €)
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40114555","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 151","id":"NOR40241510","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 151. (1) Bei Anwendung des § 149 sind Unterhaltsansprüche des Pensionsberechtigten gegen
@@ -5161,7 +5166,7 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 - 2. rückwirkend mit 1. Mai 2020 die §§ 164 Abs. 4 und 164a samt Überschrift.
 
 ## § 386
-<!-- {"label":"§ 386","id":"NOR40233446","since":"2021-06-01","amended_by":"BGBl. I Nr. 85/2021"} -->
+<!-- {"label":"§ 386","id":"NOR40241512","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 36/2021**
 § 386. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2021 in Kraft:
@@ -5219,6 +5224,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (5) Abweichend von § 150 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2022 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,030 zu vervielfachen.
 (6) Abweichend von § 156a Abs. 9 sind für das Kalenderjahr 2022 die Beträge nach § 156a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,02546 zu vervielfachen.
 (7) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger bis zum 31. Dezember 2021 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen, wenn der Versicherungsträger für die gesetzliche Pension leistungszuständig ist. Auf dieselbe Weise hat der Versicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 393
+<!-- {"label":"§ 393","id":"NOR40241509","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 237/2021**
+§ 393. Die §§ 80 Z 3, 102 Abs. 1, 102a Abs. 1 sowie 3 bis 6 und 102b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2021 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
