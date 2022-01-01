@@ -29,13 +29,13 @@ language_status: "official"
 § 2. Die Bundesstatistik umfaßt die Erstellung von Statistiken aller Art, einschließlich der damit zusammenhängenden Analysen, Prognosen und statistischen Modelle, die über die Interessen eines einzelnen Landes hinausgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202883","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40239558","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeuten:
 - 1. Statistik: Quantitative Beschreibung und Beurteilung von Massenerscheinungen;
 - 2. Masse: Summe der statistischen Einheiten, über die eine statistische Untersuchung gemacht wird;
-- 3. Statistische Einheit: Grundbeobachtungseinheit gemäß Art. 3 Z 6 der Verordnung (EG) Nr. 223/2009 über europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, ABl. Nr. L 87 vom 31.3.2009 S. 164.
+- 3. Statistische Einheit: Grundbeobachtungseinheit gemäß Art. 3 Z 6 der Verordnung (EG) Nr. 223/2009 über europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, ABl. Nr. L 87 vom 31.3.2009 S. 164 (im Folgenden kurz: Verordnung (EG) Nr. 223/2009 über europäische Statistiken).
 - 4. Erhebungsmerkmale: Eigenschaften der statistischen Einheiten, die für die Erstellung einer bestimmten Statistik erhoben werden;
 - 5. Erstellung von Statistiken: Gesamtheit der zur Erhebung, Speicherung, Verarbeitung, Aufbereitung, Analyse, Verbreitung und Bereithaltung der statistischen Informationen erforderlichen Tätigkeiten;
 - 6. Verlaufsstatistik: Statistik, bei der bestimmte Daten von statistischen Einheiten zu verschiedenen Zeitpunkten erhoben und so verarbeitet werden, daß zeitliche Veränderungen der Merkmale der Einheit feststellbar sind;
@@ -47,9 +47,10 @@ language_status: "official"
 - 12. Periodizität der statistischen Erhebung: Zeitabstände der Datenerhebung;
 - 13. Auskunftspflichtige: Personen, die für eine statistische Einheit auskunftspflichtig sind;
 - 14. Betroffene: natürliche und juristische Personen, deren Merkmale erhoben werden;
-- 15. Vertrauliche Daten: Daten gemäß Art. 3 Z 7 der Verordnung (EG) Nr. 223/2009 über die Gemeinschaftsstatistiken;
+- 15. Vertrauliche personenbezogene und unternehmensbezogene Daten: personenbezogene und unternehmensbezogene Daten gemäß Art. 3 Z 7 der Verordnung (EG) Nr. 223/2009 über europäischen Statistiken;
 - 16. Statistikdaten: Daten, die im Zuge einer statistischen Erhebung bei einer Einrichtung angefallen sind, die auf Grund eines Rechtsaktes gemäß § 4 Abs. 1 Z 1 oder eines Bundesgesetzes zur Wahrnehmung von statistischen Aufgaben berufen ist;
 - 17. Verwaltungsdaten: Daten, die bei Stellen in Wahrnehmung von bundes- oder landesgesetzlich übertragenen Aufgaben oder in Vollziehung unmittelbar anwendbarer gemeinschaftsrechtlicher Vorschriften angefallen sind;
+- 17a. Verwaltungsregister: Register, in dem angefallene Verwaltungsdaten eines Verwaltungsbereiches in strukturierter Form elektronisch für Verwaltungszwecke verarbeitet werden;
 - 18. Öffentliche Register: Register, die auf Grund bundesgesetzlicher Bestimmungen der öffentlichen Einsicht unterliegen;
 - 19. Organe der Bundesstatistik: die Bundesanstalt „Statistik Österreich“ und jene Bundesdienststellen, die durch einen Rechtsakt gemäß § 4 Abs. 1 Z 1 oder durch Bundesgesetz berufen sind, für Zwecke der Statistik Daten zu erheben und mit diesen Daten Statistiken zu erstellen;
 - 20. Unternehmen: Natürliche Personen (zB freie Dienstnehmer, freiberuflich Tätige), juristische Personen, Personengesellschaften, Personengemeinschaften und Personenvereinigungen
@@ -109,17 +110,23 @@ erhoben wurden.
 (6) Die personenbezogen und unternehmensbezogen erhobenen Daten gelten für die Organe der Bundesstatistik als vertrauliche Daten gemäß § 3 Z 15. Die zur Erfüllung unionsrechtlicher Verpflichtungen Österreichs im Bereich der Statistik notwendigen Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 der Datenschutz-Grundverordnung für einen Entfall der Datenschutz-Folgenabschätzung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124811","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40239559","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Arten statistischer Erhebungen**
-§ 6. (1) Sofern in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 nichts anderes bestimmt ist, können statistische Erhebungen durch Verordnung auf folgende Arten angeordnet werden:
+§ 6. (1) Sofern in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 nichts anderes bestimmt ist, können statistische Erhebungen bei Wahrung der für die jeweilige Statistik erforderlichen Qualitätsstandards, insbesondere der Grundsätze gemäß § 14 Abs. 1 sowie § 24, und unter Wahrung der Grundsätze des Datenschutzes der Datenschutz-Grundverordnung durch Verordnung auf folgende Arten und in nachstehender Rangordnung beginnend mit Z 1 angeordnet werden:
 - 1. Beschaffung von Daten aus öffentlichen Registern (§ 3 Z 18);
-- 2. Beschaffung von Verwaltungsdaten (§ 3 Z 17);
-- 3. Beschaffung von Statistikdaten (§ 3 Z 16);
-- 4. Ermittlung von Daten durch Messen, Wägen und Zählen;
-- 5. Befragung der Auskunftspflichtigen.
+- 2. Beschaffung von Daten aus Verwaltungsregistern (§ 3 Z 17a);
+- 3. Beschaffung von Verwaltungsdaten (§ 3 Z 17);
+- 4. Beschaffung von Statistikdaten (§ 3 Z 16);
+- 5. Ermittlung von Daten durch Messen, Wägen und Zählen;
+- 6. Beschaffung von Daten aus computergestützten Warenwirtschaftssystemen (zB Scannerdaten von Waren);
+- 7. Beschaffung von Daten aus computergestützten Verkehrsüberwachungssystemen und Transportsystemen (zB Verkehrsüberwachungsdaten der ASFINAG);
+- 8. Beschaffung von Satellitendaten wie insbesondere über wirtschaftliche Aktivitäten im Bereich der Land-, Forst- und Wasserwirtschaft, Klima, Umwelt und Landnutzung;
+- 9. Beschaffung von computergestützten Nutzerdaten von Internet, Telekommunikation und Energie;
+- 10. Befragung der Auskunftspflichtigen.
+Verantwortlicher im Sinne des Art. 4 Z 7 der Datenschutz-Grundverordnung für personenbezogene und unternehmensbezogene Daten sind, soweit nicht die einschlägigen materiengesetzlichen Regelungen anderes festlegen: hinsichtlich der Registerdaten gemäß Z 1 und 2 die registerführenden Stellen; hinsichtlich der Verwaltungsdaten (Z 3), Statistikdaten (Z 4) sowie der Daten gemäß Z 6 bis 9 die Inhaber der jeweiligen Daten; hinsichtlich der durch Messen, Wägen und Zählen erhobenen Daten (Z 5) und der durch Befragung erhobenen Daten (Z 10) die Bundesanstalt.
 (2) Durch Verordnung dürfen statistische Erhebungen in der Art der Befragung nur angeordnet werden, wenn die Erreichung des Erhebungszweckes nicht durch eine freiwillige Auskunftserteilung der Betroffenen erwartet werden kann.
-(3) Statistische Erhebungen durch Befragung (Abs. 1 Z 5) dürfen nur in dem Umfang angeordnet werden, in dem die Beschaffung der Daten gemäß Abs. 1 Z 1 bis 3 nicht möglich ist.
+(3) Bei der Anordnung der Art der statistischen Erhebung ist entsprechend der Rangordnung gemäß Abs. 1 vorzugehen, wobei die Art einer höheren Ziffer nur in dem Umfang zulässig ist, als die Beschaffung der Daten in der Art einer niedrigeren Ziffer nicht möglich ist.
 (4) Soweit die Einsicht in ein Register gemäß § 3 Z 18 an ein berechtigtes Interesse geknüpft ist, ist die Beschaffung von Daten, die Erhebungsmerkmal einer angeordneten statistischen Erhebung sind, oder die Beschaffung von Daten für die Register gemäß § 25a ein derartiges berechtigtes Interesse.
 
 ## § 7
@@ -141,7 +148,7 @@ erhoben wurden.
 (2) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2, die die Erhebung von personenbezogenen Daten vorsehen, ist der Datenschutzrat zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40239561","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40239581","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **2. Abschnitt**
 **Mitwirkungspflichten**
@@ -151,7 +158,7 @@ erhoben wurden.
 - 2. Nur wenn dies in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 vorgesehen ist, ist den mit der Durchführung der Erhebung betrauten Organen auf deren Verlangen in dem für die Erhebung erforderlichen Umfang das Betreten von Räumlichkeiten, Anlagen und Grundstücken, die Entnahme von Proben und anderem Untersuchungsmaterial, die Vornahme von Zählungen und Messungen und die Einsichtnahme in die für die Erhebung bedeutsamen Aufzeichnungen zu gestatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40239562","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40239582","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Mitwirkungspflichten der registerführenden Stellen und der Inhaber der sonstigen Daten**
 § 10. (1) Die Stellen, die öffentliche Register (§ 3 Z 18) führen, sowie die Inhaber von Verwaltungsdaten und Statistikdaten sind verpflichtet, dem betreffenden Organ der Bundesstatistik die Daten zu übermitteln, soweit dies in einer Anordnung gemäß § 4 vorgesehen ist oder Daten für das Register gemäß § 25a benötigt werden. Im Zuge der Übermittlung sind dem Organ der Bundesstatistik auf dessen Verlangen bekanntzugeben:
@@ -187,7 +194,7 @@ erhoben wurden.
 § 13. Zu Gesetzes- und Verordnungsentwürfen von Bundesministern, die Auswirkungen auf Aufgaben der Bundesstatistik haben können, ist der fachliche Rat der Bundesanstalt „Statistik Österreich“ einzuholen; dieser ist kostenlos zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40239564","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40239583","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **3. Abschnitt**
 **Pflichten der Organe der Bundesstatistik**
@@ -211,7 +218,7 @@ erhoben wurden.
 (5) Die in den Registern gemäß §§ 25 und 25a enthaltenen personenbezogenen und unternehmensbezogenen Daten sind unverzüglich zu löschen, sobald diese für die in diesen Bestimmungen angeführten Zwecke nicht mehr benötigt werden, spätestens jedoch 30 Jahre nach Wegfall der Unternehmenseigenschaft gemäß § 3 Z 20.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40239565","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40239584","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Zulässigkeit der Erhebung und Verwendung von Daten**
 § 16. (1) Organe der Bundesstatistik dürfen, abgesehen von der Bestimmung gemäß Abs. 2 und § 25a Abs. 3, Daten nur entsprechend den Anordnungen gemäß § 4 erheben.
@@ -234,11 +241,11 @@ erhoben wurden.
 § 18. Soweit auf Grund von staatsvertraglichen Verpflichtungen Ergebnisse von statistischen Erhebungen an internationale Einrichtungen weiterzuleiten sind, hat die Übermittlung im Wege der Bundesanstalt „Statistik Österreich“ zu erfolgen, sofern durch Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 oder durch Staatsvertrag nichts anderes geregelt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40112757","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40239566","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Veröffentlichung von Statistiken**
 § 19. (1) Die Organe der Bundesstatistik sind verpflichtet, angeordnete (§ 4 Abs. 1) und alle anderen Statistiken sowie deren Konzepte, Definitionen und Erläuterungen unverzüglich der Öffentlichkeit auf geeignete Weise zugänglich zu machen, sofern durch Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 oder Staatsvertrag nichts anderes bestimmt ist. Die Bundesregierung kann Ausnahmen von der Veröffentlichung verfügen, sofern dies aus Gründen der Staatssicherheit notwendig ist.
-(2) Die Statistiken sind in solcher Weise zu veröffentlichen, daß ein Rückschluß auf Angaben über bestimmte oder bestimmbare Betroffene ausgeschlossen werden kann, es sei denn, daß der Betroffene an der Geheimhaltung der Angaben kein schutzwürdiges Interesse hat. Kann ein Rückschluß nicht ausgeschlossen werden, so darf nach vorheriger ausdrücklicher schriftlicher Zustimmung des Betroffenen die Veröffentlichung vorgenommen werden.
+(2) Die Statistiken sind in solcher Weise zu veröffentlichen, dass ein Rückschluss auf Angaben über bestimmte oder bestimmbare Betroffene (§ 3 Z 14) ausgeschlossen werden kann. Für Schulen als statistische Einheit ist jedoch abgesehen von den in § 18 Abs. 1 des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, genannten Zwecken jedenfalls ein schutzwürdiges Geheimhaltungsinteresse gegeben. Kann ein Rückschluss nicht ausgeschlossen werden, so darf nach vorheriger Einwilligung des Betroffenen (§ 3 Z 14) im Sinne des Art. 4 Z 11 in Verbindung mit Art. 7 der Datenschutz-Grundverordnung die Veröffentlichung vorgenommen werden. Widerruft der Betroffene seine Einwilligung, ist die Veröffentlichung in der Weise zu ändern, dass ein Rückschluss auf den Betroffenen nicht mehr möglich ist.
 (3) Bei der Veröffentlichung sind insbesondere konkrete Hinweise der Betroffenen über die Möglichkeit von Rückschlüssen auf Angaben, an deren Geheimhaltung ein schutzwürdiges Interesse des Betroffenen besteht, zu berücksichtigen.
 (4) Die Organe der Bundesstatistik sind verpflichtet, ihre Tätigkeitsberichte und Arbeitsprogramme im Bereich der Bundesstatistik unverzüglich der Bundesanstalt „Statistik Österreich“ zur Kenntnis zu bringen.
 
@@ -293,7 +300,7 @@ Die Übermittlung der Daten gemäß Z 2 kann auch gegen Ersatz der jeweils anfal
 (6) Das Geschäftsjahr der Bundesanstalt ist das Kalenderjahr.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12067255","since":"2000-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40239567","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **2. Abschnitt**
 **Aufgaben, Pflichten**
@@ -305,17 +312,19 @@ Die Übermittlung der Daten gemäß Z 2 kann auch gegen Ersatz der jeweils anfal
 - 4. die Übermittlung der Ergebnisse von statistischen Erhebungen gemäß § 18;
 - 5. die klassifikatorische Zuordnung gemäß § 21;
 - 6. die Beratung gemäß § 13;
-- 7. die Mitwirkung in den mit statistischen Angelegenheiten befaßten Gremien und Einrichtungen der Europäischen Union und internationalen Organisationen im Auftrag des sachlich zuständigen Bundesministers;
+- 7. die Mitwirkung in den mit statistischen Angelegenheiten befassten Gremien und Einrichtungen der Europäischen Union und internationalen Organisationen im Auftrag und, soweit nach der Verordnung (EG) Nr. 223/2009 über europäische Statistiken nicht Weisungsfreiheit besteht, entsprechend den Weisungen des sachlich zuständigen Bundesministers, sofern nicht ein Vertreter des zuständigen Bundesministeriums die Aufgaben unmittelbar wahrnimmt; sind für eine bestimmte Angelegenheit mehrere Bundesminister zuständig, ist nach § 5 Abs. 2 des Bundesministeriengesetzes 1986 vorzugehen;
 - 8. die Bereitstellung der Sacherfordernisse und die Führung der Kanzleigeschäfte gemäß § 65 Abs. 1;
-- 9. die Wahrnehmung sonstiger durch Bundesgesetz übertragener Aufgaben.
-(2) Sonstige Statistiken dürfen auf Grund vertraglicher Vereinbarung für den Bund, die Länder, die Gemeinden und sonstige juristische Personen öffentlichen Rechts sowie für Unternehmungen, die durch Bundesgesetz zum Zweck eingerichtet wurden, im Allgemeininteresse liegende Aufgaben nicht gewerblicher Art zu erfüllen, für Organe der Europäischen Union und internationale Organisationen erstellt werden.
+- 9. die Wahrnehmung sonstiger durch Bundesgesetz übertragener Aufgaben;
+- 10. der Betrieb des „Austrian Micro Data Center“ gemäß §§ 31 bis 31c;
+- 11. Hosting Provider für registerführende Stellen gemäß § 31d.
+(2) Die Bundesanstalt darf die Erstellung von Statistiken (§ 3 Z 6) und Supportleistungen Einrichtungen des Bundes und Dritten vertraglich gegen Entgelt anbieten und erbringen; gegenüber Dritten unter Beachtung der Begrenzung gemäß § 10 Abs. 1 Z 1 lit. b des Bundesvergabegesetzes 2018 – BVergG 2018, BGBl. I Nr. 65/2018. Bei der Wahrnehmung dieser Aufgaben sind die Datenschutz-Grundverordnung und das Datenschutzgesetz- DSG, BGBl. I Nr. 165/1999, anzuwenden.
 (3) Die Bundesanstalt ist weiters zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Anstaltszweckes notwendig und nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 (4) Die Bundesanstalt darf eine Vereinbarung gemäß Abs. 2 nur eingehen, wenn hierdurch die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben gemäß Abs. 1 nicht beeinträchtigt wird.
 (5) Die in anderen Bundesgesetzen und Rechtsakten gemäß § 4 Abs. 1 Z 1 enthaltenen Zuständigkeiten in Angelegenheiten der Statistik bleiben unberührt.
 (6) Die Tätigkeiten der Anstalt auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40202889","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40239568","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Besondere Grundsätze bei der Aufgabenwahrnehmung**
 § 24. Die Bundesanstalt hat bei der Wahrnehmung der Aufgaben gemäß § 23 Abs. 1 und 2 neben den Grundsätzen gemäß § 14 Abs. 1 insbesondere noch folgende Grundsätze zu beachten:
@@ -324,31 +333,34 @@ Die Übermittlung der Daten gemäß Z 2 kann auch gegen Ersatz der jeweils anfal
 - 3. laufende Überprüfung der Statistiken auf Qualitätsverbesserungen;
 - 4. Sicherstellung einer möglichst hohen Aktualität der Statistiken;
 - 5. Minimierung der Belastung und ausreichende Information der Betroffenen und Auskunftspflichtigen;
-- 6. Wahrung der Grundsätze der Veröffentlichung gemäß § 30;
-- 7. Geheimhaltung von vertraulichen Daten.
+- 6. Wahrung der Grundsätze der Veröffentlichung gemäß § 30, wobei die Veröffentlichungen, auf welche Art auch immer, objektiv zu erfolgen haben;
+- 7. Geheimhaltung von vertraulichen Daten und Wahrung der Grundsätze des Datenschutzes gemäß Art. 5 der Datenschutz-Grundverordnung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40112759","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40239727","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Unternehmensregister**
 § 25. (1) Die Bundesanstalt hat ein Unternehmensregister mit folgenden Daten als regelmäßig ergänzte, zeitlich geschichtete Datensammlung für Zwecke der Verwaltung sowie des EGovernments des Bundes zu führen und den Einrichtungen der Länder, Gemeinden, Sozialversicherungsträger und der gesetzlichen Interessensvertretungen zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben gemäß Abs. 6 bereit zu stellen:
-- 1. Identifikationsmerkmale der Unternehmen (zB Bezeichnung, Name, Rechtsform, Beginn und Ende der unternehmerischen Tätigkeit und Firmenbuchnummer oder ZVR-Zahl, Gewerberegisternummer, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene);
+- 1. Identifikationsmerkmale der Unternehmen (zB Bezeichnung, Name, Rechtsform, Beginn und Ende der unternehmerischen Tätigkeit und Firmenbuchnummer oder ZVR-Zahl, Gewerberegisternummer, Global Location Number (GLN), Ordnungsnummer im Ergänzungsregister für sonstige Betroffene);
 - 2. Adressmerkmale;
 - 3. ÖNACE-Code für Haupttätigkeiten, soweit dieser gemäß § 21 festgestellt wurde;
 - 4. bei juristischen Personen, Personengesellschaften, Personengemeinschaften und Personenvereinigungen die nach der Satzung vertretungsbefugten Personen mit deren eindeutigen Identitätsmerkmalen gemäß § 2 Z 2 EGovernment-Gesetz, BGBl. I Nr. 7/2004;
 - 5. Datenquellenmerkmale;
 - 6. Kennziffern in den behördlichen Verfahren zur eindeutigen Identifikation der Einheiten des Unternehmensregisters (zB Steuernummer, UID-Nummer, DVR-Nummer);
-- 7. Kennziffer des Unternehmensregisters, die bei der erstmaligen Eintragung des Unternehmens von der Bundesanstalt zuzuordnen ist.
+- 7. Kennziffer des Unternehmensregisters, die bei der erstmaligen Eintragung des Unternehmens von der Bundesanstalt zuzuordnen ist;
+- 8. im Firmenbuch eingetragene Zweigniederlassungen;
+- 9. Verfahrensart von Unternehmensinsolvenzen.
 (2) Der Bundesanstalt sind zur Aufnahme in das Register folgende Daten und deren Änderungen (Berichtigungen, Löschungen) auf elektronischem Wege über eine von der Bundesanstalt definierte Schnittstelle oder im Wege einer von der Bundesanstalt bereitgestellten Online-Applikation unentgeltlich zu übermitteln:
-- 1. die Daten gemäß Abs. 1 Z 1, 2 und allenfalls 4
+- 1. die Daten gemäß Abs. 1 Z 1, 2 und allenfalls 4, 8 und 9
   - a. der Unternehmen, die im Zusammenhang mit der Ausübung der unternehmerischen Tätigkeit aufgrund bundesgesetzlicher Verpflichtung in öffentlich einsehbare Register (zB Firmenbuch, Vereinsregister), in öffentlich einsehbare Listen (zB Ärzteliste der Ärztekammern) oder in das Gewerberegister einzutragen sind, von den zur Eintragung zuständigen Behörden gleichzeitig mit der Eintragung;
   - b. der nicht unter lit. a fallenden Unternehmen von den Finanzbehörden des Bundes unverzüglich nach Kenntnis;
+  - c. die im Vereinsregister geführten Vereine sowie die im Stiftungs- und Fondsregister geführten Stiftungen und Fonds von der/dem Bundesminister/in für Inneres;
 - 2. die Daten gemäß Abs. 1 Z 6 von den für die Durchführung des jeweiligen Verfahrens zuständigen Behörden unverzüglich nach Kenntnis.
-Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 aller im Vereinsregister geführten Vereine der Bundesanstalt zwecks Feststellung der Unternehmereigenschaft gemäß § 3 Z 20 und Übernahme der Daten der Vereine, denen diese Eigenschaft zukommt, in das Unternehmensregister zu übermitteln. Die Daten der Vereine, denen nicht die Unternehmenseigenschaft zukommt, sind von der Bundesanstalt unverzüglich nach dessen Feststellung zu löschen, sofern sie nicht gemäß § 25a in das Register für statistische Einheiten aufzunehmen sind.
 (3) Sofern das Unternehmen bereits im Unternehmensregister eingetragen ist, hat die Übermittlung der Daten gemäß Abs. 2 verknüpft mit der Kennziffer des Unternehmensregisters (Abs. 1) zu erfolgen; im Falle der Rechtsnachfolge mit der Kennziffer des Unternehmens, in dessen Rechte und Pflichten eingetreten wurde, im Falle der Verschmelzung, Spaltung und Umwandlung mit und ohne Gesamtrechtsnachfolge mit den Kennziffern der betroffenen Unternehmen. Bei Unternehmen, die im Firmenbuch eingetragen sind, hat die Übermittlung der Daten anstatt mit der Kennziffer des Unternehmensregisters mit der Firmenbuchnummer zu erfolgen.
 (4) Die Bundesanstalt hat die übermittelten Adressmerkmale vor Aufnahme in die Register auf Schlüssigkeit mit den Adressen im Gebäude- und Wohnungsregister (§ 1 GWR-Gesetz) zu prüfen und gegebenenfalls die Richtigstellung bei der übermittelnden Behörde zu veranlassen.
 (5) Die Bundesanstalt hat die gemäß Abs. 2 übermittelten Daten ohne weitere Prüfung in das Unternehmensregister zu übernehmen. Gelangt die Bundesanstalt bei Wahrnehmung ihrer Aufgaben zur Kenntnis, dass diese Daten nicht mehr den tatsächlichen Gegebenheiten entsprechen könnten, so hat sie die übermittelnde Behörde hiervon zur Überprüfung und allfälliger Richtigstellung zu informieren.
 (6) Die Bundesanstalt hat den Einrichtungen des Bundes, der Länder, Gemeinden, den Sozialversicherungsträgern und gesetzlichen Interessensvertretungen und insbesondere der Einrichtung des Bundes, die für den Betrieb des Unternehmensserviceportals für Zwecke des EGovernments zuständig ist, auf deren Verlangen den Online-Zugriff auf die Daten des Unternehmensregisters gemäß Abs. 1 Z 1 bis 5 und 7 einzuräumen, soweit dies zur Wahrnehmung gesetzlich übertragener Aufgaben erforderlich ist und dies verwaltungsökonomischen Zwecken dient. Auf die Daten gemäß Abs. 1 Z 6 darf nur den für die Durchführung der betreffenden Verfahren zuständigen Behörden und der für den Betrieb des Unternehmensserviceportals zuständigen Einrichtung der Zugriff gewährt werden. Der Online-Zugriff ist unentgeltlich mit Ausnahme der der Bundesanstalt anfallenden Implementierungskosten für die Einrichtung dieses Zugriffes.
+(7) Die Bundesanstalt darf die Daten des Registers für statistische Zwecke nutzen.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40202890","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -374,7 +386,7 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40239570","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40239585","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Fachstatistische Register**
 § 26. (1) Die Bundesanstalt darf, allenfalls fachstatistisch gegliedert, die gemäß § 15 Abs. 1 nach Beseitigung der Identitätsdaten mit dem bPK-AS oder einer gemäß § 15 Abs. 2 Z 5 verschlüsselten Unternehmenskennzahl verknüpften Daten in Registern für die Erstellung von Statistiken, Auswertungen, Analysen, Prognosen und statistischen Modellen im Rahmen der Aufgaben gemäß §§ 23 und 29 verwenden. Die Daten sind unverzüglich zu löschen, wenn sie für diese Zwecke nicht mehr benötigt werden.
@@ -422,15 +434,119 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (5) Bei den Veröffentlichungen gemäß Abs. 1 bis 4 ist § 19 Abs. 2 und 3 zu beachten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40202893","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40239571","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Zugang der Wissenschaft zu Statistikdaten**
-§ 31. (1) Die Bundesanstalt „Statistik Österreich“ kann fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes Zugang zu den nicht personenbezogenen und nicht unternehmensbezogenen statistischen Daten, die gemäß § 30 Abs. 2 nicht veröffentlicht sind, einräumen.
-(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs. 1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen und unternehmensbezogenen Daten mit Mitteln, die vernünftiger Weise angewendet werden können, und eine Abspeicherung von personenbezogenen und unternehmensbezogenen statistischen Daten auf externe Datenträger nicht möglich ist.
-(3) Die Verwendung von personenbezogenen und unternehmensbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
+§ 31. (1) Die Bundesanstalt „Statistik Österreich“ hat fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes nach dem Grundsatz der Kostendeckung Zugang zu den nicht personenbezogenen und nicht unternehmensbezogenen statistischen Daten, die gemäß § 30 Abs. 2 nicht veröffentlicht sind, einzuräumen.
+(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs. 1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen und unternehmensbezogenen Daten mit Mitteln, die vernünftiger Weise angewendet werden können, und eine Abspeicherung von personenbezogenen und unternehmensbezogenen statistischen Daten auf externe Datenträger nicht möglich ist. Die Bundesanstalt hat unter diesen Voraussetzungen wissenschaftlichen Einrichtungen gemäß Abs. 7 und 8 auch Zugang zu Daten gemäß Abs. 3 und 4 zu gewähren.
+(3) Die Bundesanstalt hat bei Vorliegen aller Voraussetzungen gemäß Abs. 7 bis 9 mittels schriftlicher Vereinbarung und gegen einen angemessenen Kostenersatz nach dem Grundsatz der Kostendeckung wissenschaftlichen Einrichtungen gemäß Abs. 7 und 8 auf deren schriftlichen Antrag einen gesicherten Online-Zugang durch Bereitstellen einer virtuellen Desktop-Infrastruktur (VDI) mit einer Zwei-Faktor-Authentifizierung und lückenloser Zugriffs-Protokollierung zu den gemäß Abs. 4 aufbereiteten Daten des Unternehmensregisters (§ 25), des Registers für statistische Einheiten (§ 25a), der fachstatistischen Register gemäß § 26, des Bildungsstandregisters gemäß § 19 des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, sowie des Gebäude- und Wohnungsregisters gemäß § 1 des GWR-Gesetzes, BGBl. I Nr. 9/2004, einzuräumen, soweit dies unter Achtung des Datenminimierungsgrundsatzes nach Art. 5 Abs. 1 lit. c Datenschutz-Gundverordnung im Einzelfall für das Forschungsvorhaben gemäß Abs. 9 erforderlich ist. Die Bundesanstalt hat unverzüglich nach Eingang eines solchen Antrages diesen auf Vollständigkeit zu prüfen und bei Mangelhaftigkeit oder Unvollständigkeit, spätestens innerhalb eines Monats, die antragstellende Einrichtung auf diese Mängel schriftlich aufmerksam zu machen. Die Bundesanstalt hat unverzüglich, spätestens innerhalb eines Monats nach Vorliegen aller Antragsvoraussetzungen, dem Antragsteller ein schriftliches Angebot mit nachvollziehbarer Kostenkalkulation zum Abschluss der Vereinbarung vorzulegen. Nach Ablauf dieser Angebotsfrist hat die antragstellende Einrichtung auf den Ablauf der Angebotsfrist aufmerksam zu machen und der Bundesanstalt eine Nachfrist zur Angebotslegung von einem Monat zu gewähren. Die Einräumung des Zugangs zu diesen Daten stützt sich auf Art. 23 der Verordnung (EG) Nr. 223/2009, ABl. Nr. L 87 vom 31.3.2009, S 164, über europäische Statistiken und auf die Verordnung (EU) Nr. 557/2013 zur Durchführung der Verordnung (EG) Nr. 223/2009 über europäische Statistiken in Bezug auf den Zugang zu vertraulichen Daten für wissenschaftliche Zwecke, ABl. Nr. L 164 vom 18.6.2013, S 16 und erfüllt damit die Voraussetzungen gemäß Art. 35 Abs. 10 der Datenschutz-Grundverordnung für den Entfall der Datenschutz-Folgenabschätzung.
+(4) Die Bundesanstalt hat nach Abschluss der Vereinbarung die Daten der im Abs. 3 angeführten Register für den Online-Zugang gemäß Abs. 3 so aufzubereiten, dass keine Identifizierung der Betroffenen (§ 3 Z 14) durch Namen, Anschrift oder anhand einer öffentlich zugänglichen Identifikationsnummer möglich ist. Die Aufbereitung für wissenschaftliche Einrichtungen, die organisatorisch oder gesellschaftsrechtlich mit einem am Markt tätigen Unternehmen verbunden sind oder von diesem finanziell oder sonst wirtschaftlich oder organisatorisch beherrscht werden oder deren konkrete Forschungsvorhaben von einem am Markt tätigen Unternehmen finanziert werden, darf keine Daten von Unternehmen enthalten, die im selben Marktsegment tätig sind. Der Online-Zugang darf nur bei Vorhandensein einer gesicherten Umgebung für wissenschaftliche Arbeiten unter Ausschluss der Möglichkeit der Abspeicherung von vertraulichen Daten auf externe Datenträger, des anderweitigen technischen Exports vertraulicher Daten und der Hinzufügung von Daten durch die wissenschaftliche Einrichtung gewährt werden. Der Online-Zugang ist unter Berücksichtigung des aufzubereitenden Datenvolumens und der Bereitstellung der Daten aus den Verwaltungsregistern so rasch als möglich einzuräumen. Das Fotografieren, das Abschreiben oder die Anfertigung einer Bildschirmkopie vertraulicher Daten ist unzulässig. Die Bundesanstalt hat auf der Website die technischen Voraussetzungen, über die die wissenschaftliche Einrichtung für die Einrichtung des Online-Zugangs verfügen muss, zu veröffentlichen, wobei die Verarbeitung mittels gängiger am Markt angebotener Statistiksoftwareprodukte zu ermöglichen ist. Die Bundesanstalt hat jedenfalls die Nutzung dieser Statistiksoftwareprodukte durch einen User für das jeweilige Forschungsvorhaben unentgeltlich zu ermöglichen. Die Bereitstellung anderer Statistiksoftwareprodukte hat, soweit dies der Bundesanstalt technisch möglich ist, nach dem Prinzip der Kostendeckung zu erfolgen.
+(5) Die Bundesanstalt kann unter Beachtung von Abs. 4 die Daten gemäß Abs. 3
+- 1. mit weiteren eigenen Statistikdaten anhand des bPK-AS beziehungsweise der verschlüsselten Unternehmenskennzahl verknüpfen und
+- 2. mit externen Datenbeständen verknüpfen, die ihr die wissenschaftliche Einrichtung zur Verfügung stellt,
+soweit dies für das Forschungsvorhaben gemäß Abs. 9 erforderlich ist und für die wissenschaftliche Einrichtung eine Identifizierung der Betroffenen (§ 3 Z 14) im Sinne des Abs. 4 nicht möglich wird, und zu den verknüpften Daten den Zugriff gemäß Abs. 3 einräumen. Die Daten gemäß Z 2 gelten auch als von der Bundesanstalt für Zwecke der Statistik erhobene Daten, soweit sie statistische Einheiten betreffen und dem keine Nutzungsrechte Dritter entgegenstehen. Die Daten gemäß Z 1 und 2 hat die Bundesanstalt für die betreffende wissenschaftliche Einrichtung fünf Jahre für wissenschaftliche Zwecke bereitzuhalten und ihr über entsprechendes Verlangen einen Online-Zugang zu diesen Daten einzuräumen. Die Bereithaltung der Daten ist gegen Kostenersatz zu verlängern. Die Bundesanstalt darf einer anderen wissenschaftlichen Einrichtung einen Zugriff auf die Daten gemäß Z 2 nur mit Zustimmung der dateneinbringenden wissenschaftlichen Einrichtung einräumen.
+(6) Der Zugangsantrag gemäß Abs. 3 hat zu enthalten:
+- 1. alle Nachweise zum Vorliegen der Voraussetzungen gemäß Abs. 7;
+- 2. ein ausführlich beschriebenes Forschungsvorhaben gemäß Abs. 10;
+- 3. die hinreichend, insbesondere nach Einheiten, Merkmalen, Merkmalsausprägungen sowie in räumlicher und zeitlicher Hinsicht spezifizierte Art der Statistikdaten, die für das Forschungsvorhaben unbedingt benötigt werden;
+- 4. die Verpflichtung der wissenschaftlichen Einrichtung, dass die Statistikdaten ausschließlich für das angegebene Forschungsvorhaben verwendet und die Hauptergebnisse des Forschungsvorhabens nach Abschluss des Forschungsvorhabens unentgeltlich über das Internet der Öffentlichkeit zugänglich gemacht werden;
+- 5. die Zusicherung, dass die Daten gemäß Abs. 3 bis 5 nicht veröffentlicht oder Dritten zugänglich gemacht werden und im Ergebnis des Forschungsvorhabens ein Rückschluss auf die Betroffenen (§ 3 Z 14) auch im Wege einer indirekten Identifikation ausgeschlossen ist und dass die Bundesanstalt für sämtliche Ansprüche, die möglicherweise auf Grund der Verletzung dieser Verpflichtung gegen sie erhoben werden sollten, schad-und klaglos gehalten wird;
+- 6. die Zusicherung, dass die Datensicherheitsmaßnahmen der Datenschutz-Grundverordnung und alle datenschutzrechtlichen Vorgaben sowie die Vorgaben gemäß Abs. 7 Z 4 eingehalten werden;
+- 7. die Zusicherung, dass in wissenschaftlichen Publikationen über die Ergebnisse des Forschungsvorhabens die Mitwirkung der Bundesanstalt in der Funktion als „Austrian Micro Data Center“ bei der Datenaufbereitung genannt wird;
+- 8. die Zusicherung, dass nur Personen, die am Forschungsvorhaben der Einrichtung mitwirken, Zugang zu den zur Verfügung gestellten Statistikdaten erhalten, die sich schriftlich zur Einhaltung der Geheimhaltungsverpflichtungen gemäß § 17 verpflichten.
+(7) Wissenschaftliche Einrichtungen, denen ein Online-Zugang eingeräumt werden soll, müssen folgende Voraussetzungen erfüllen:
+- 1. sie betreiben Forschung auf dem Niveau einer Universität oder Hochschule und machen diese der Öffentlichkeit unentgeltlich zugänglich,
+- 2. die wissenschaftliche Einrichtung ist eine Organisation mit Rechtspersönlichkeit mit Schwerpunkt Forschung,
+- 3. sie sind bei der wissenschaftlichen Tätigkeit und bei der Formulierung ihrer wissenschaftlichen Schlussfolgerungen unabhängig und autonom,
+- 4. sie erfüllen die technischen und infrastrukturbezogenen Anforderungen zur Gewährleistung der Datensicherheit, wie insbesondere dass
+  - a. nur Personen, die unmittelbar am Forschungsvorhaben mitwirken und sich schriftlich zur Geheimhaltung gemäß § 17 verpflichtet haben, auf die Daten gemäß Abs. 4 zugreifen dürfen;
+  - b. die Personen gemäß lit. a sich zudem schriftlich dazu verpflichtet haben, die seitens der Bundesanstalt für die Zwei-Faktor-Authentifizierung zugewiesenen persönlichen Zugangsdaten (Passwort und Sicherheitscode) geheim zu halten und nicht weiterzugeben.
+Die Bundesanstalt hat die Namen der wissenschaftlichen Einrichtungen, denen ein Online-Zugang für Forschungsvorhaben eingeräumt wird, auf der Website zu veröffentlichen.
+(8) Folgende wissenschaftliche Einrichtungen erfüllen jedenfalls die Voraussetzungen gemäß Abs. 7 Z 1 bis 3, soweit ihre Tätigkeit im Schwerpunkt Forschung besteht:
+- 1. die Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002,
+- 2. die Privathochschulen und Privatuniversitäten nach dem Privathochschulgesetz (PrivHG), BGBl. I Nr. 77/2020,
+- 3. die Fachhochschulen nach dem Fachhochschulgesetz, BGBl. Nr. 340/1993,
+- 4. die Pädagogischen Hochschulen nach dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006,
+- 5. die AIT Austrian Institute of Technology GmbH,
+- 6. das Institute of Science and Technology – Austria gemäß § 1 des IST-Austria-Gesetzes (ISTAG), BGBl. I Nr. 69/2006,
+- 7. die Österreichische Akademie der Wissenschaften gemäß § 1 des ÖAW-Gesetzes (ÖAWG), BGBl. Nr. 569/1921,
+- 8. die Silicon Austria Labs GmbH gemäß § 1 des Bundesgesetzes über den Beteiligungserwerb an der Si.A. Errichtungs-GmbH und der Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung, BGBl. I Nr. 30/2018,
+- 9. die Ludwig Boltzmann Gesellschaft – Österreichische Vereinigung zur Förderung der wissenschaftlichen Forschung,
+- 10. das Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen (IQS) nach dem IQS-Gesetz, BGBl. I Nr. 50/2019, die Forschungsabteilungen in der öffentlichen Verwaltung und der Oesterreichischen Nationalbank sowie der Budgetdienst des österreichischen Parlaments, soweit das Institut und die jeweiligen Forschungsabteilungen und der Budgetdienst bei der Formulierung ihrer wissenschaftlichen Schlussfolgerungen unabhängig sind,
+- 11. die Joanneum Research Forschungsgesellschaft mbH,
+- 12. das Österreichische Institut für Wirtschaftsforschung (WIFO),
+- 13. das Institut für Höhere Studien – Institute for Advanced Studies (IHS) sowie
+- 14. die Gesundheit Österreich GmbH,
+- 15. der Complexity Science Hub (CSH).
+(9) Einheiten der öffentlichen Verwaltung im Sinne des Abs. 8 Z 10 können durch Erlass des jeweiligen obersten Leitungsorgans als Forschungsabteilung eingerichtet werden. Im Rahmen eines Forschungsvorhabens gem. Abs. 10 sind Personen der Forschungsabteilungen bei der wissenschaftlichen Tätigkeit und bei der Formulierung ihrer wissenschaftlichen Schlussfolgerungen unabhängig, autonom und weisungsfrei. Die Bundesanstalt hat auf ihrer Website eine Liste aller als Forschungsabteilungen eingerichteten Einheiten der öffentlichen Verwaltung zu veröffentlichen. Die zu diesem Zweck notwendigen Informationen werden der Bundesanstalt durch die obersten Leitungsorgane der jeweiligen Einheiten der öffentlichen Verwaltung zur Verfügung gestellt.
+(10) Das Forschungsvorhaben hat hinreichend genaue Angaben zu enthalten über:
+- 1. den rechtmäßigen Zweck des Forschungsvorhabens,
+- 2. die Gründe, warum die Statistikdaten für das Forschungsvorhaben benötigt werden,
+- 3. den wissenschaftlichen Leiter des Forschungsvorhabens und die sonstigen Personen, die am Forschungsvorhaben mitwirken und einen Online-Zugang zu den Statistikdaten erhalten sollen und sich schriftlich zur Einhaltung der Geheimhaltung gemäß § 17 verpflichtet haben; weiters über die Art der Rechtsverhältnisse zwischen diesen Personen einerseits und der wissenschaftlichen Einrichtung andererseits, wobei hier nur ein Dienstvertrag zulässig ist,
+- 4. die gemäß Abs. 6 Z 3 spezifizierten Datenkategorien, zu denen Zugang benötigt wird, und die Methoden ihrer Analyse und
+- 5. die angestrebten Ergebnisse des Forschungsvorhabens.
+(11) Die wissenschaftlichen Einrichtungen sind Verantwortliche im Sinne des Art. 4 Z 7 der Datenschutz-Grundverordnung für die Daten, zu denen Zugang gewährt wird. Der Zugang zu den Statistikdaten muss jedenfalls auf die wissenschaftliche Einrichtung beschränkt bleiben. Die gemäß Abs. 4 aufbereiteten Daten dürfen nicht für Verwaltungszwecke verwendet werden. Statistische Einzeldaten, die nicht vollständig anonymisiert sind, dürfen weder direkt noch indirekt in die Verwaltung und wissenschaftliche Einrichtung zurückfließen. Der Online-Zugang gemäß Abs. 3 ist auch dann zu gewähren, wenn die wissenschaftliche Einrichtung das Forschungsvorhaben im Auftrag eines Dritten durchführt, sofern die Voraussetzungen der Abs. 6 bis 9 eingehalten werden.
+(12) Die näheren Bestimmungen über den Online-Zugang zu den Statistikdaten, insbesondere über zusätzliche auf den Anlass bezogene Datensicherungsmaßnahmen sind in der Vereinbarung gemäß Abs. 3 festzulegen.
+(13) Auf die wissenschaftliche Einrichtung gemäß Abs. 3, den wissenschaftlichen Leiter des Forschungsvorhabens und die sonstigen Personen, die am Forschungsvorhaben gemäß Abs. 9 Z 3 mitwirken, ist § 17 Abs. 3 und 4 anzuwenden. Die Abspeicherung von vertraulichen Daten (§ 3 Z 15) auf externe Datenträger, das Fotografieren, das Abschreiben oder die Anfertigung einer Bildschirmkopie vertraulicher Daten oder die Verwendung vertraulicher Daten für andere als wissenschaftliche Zwecke stellt jedenfalls eine Verletzung des Statistikgeheimnisses gemäß § 17 Abs. 4 dar. Art. 83 der Datenschutz-Grundverordnung bleibt unberührt. Verstöße dagegen oder gegen datenschutzrechtliche Vorgaben gemäß Abs. 6 Z 6 durch die wissenschaftliche Einrichtung oder durch eine am Forschungsvorhaben mitwirkende Person bewirken außerdem, abhängig von der Schwere des Verstoßes, einen gänzlichen oder befristeten Ausschluss vom Datenzugang gemäß Abs. 3. Die Bundesanstalt hat die betroffene Einrichtung schriftlich vom Ausschluss zum Datenzugang unter Bekanntgabe der Dauer des Ausschlusses zu informieren. Die Bundesanstalt hat vom Ausschluss zum Datenzugang abzusehen, wenn die Einrichtung beweisen kann, dass konkrete technische, organisatorische, personelle oder sonstige Maßnahmen getroffen wurden, die geeignet sind, einen nochmaligen Verstoß gegen datenschutzrechtliche Bestimmungen gemäß Abs. 6 Z 6 zu verhindern.
+(14) Beim Kostenersatz gemäß Abs. 1 und 3
+- 1. sind die Kosten der Bundesanstalt für die fachliche Beratung in Bezug auf die notwendigen statistischen Daten und deren Verknüpfung für das konkrete Forschungsvorhaben zu berücksichtigen;
+- 2. dürfen die personellen und technischen Kosten für die Bereitstellung der Infrastruktur für den Fernzugriff nicht in Rechnung gestellt werden.
+Die Bundesanstalt hat auf der Website die Stundensätze für die fachliche Beratung gemäß Z 1, für die Tätigkeit gemäß Abs. 5, die Tarife für die Einräumung eines Online-Zugangs für mehr als einen User und die Einheitstarife für die Nutzung der Rechner der Bundesanstalt für das Forschungsvorhaben zu veröffentlichen.
+(15) Nach Abschluss des Forschungsvorhabens gemäß Abs. 1 und 9 hat die wissenschaftliche Einrichtung die Ergebnisse des Forschungsvorhabens vor Veröffentlichung und Weitergabe an Dritte mit den Auswertungen und der Beschreibung der angewandten Methodik an die Bundesanstalt zu übermitteln. Die Bundesanstalt hat die bei der wissenschaftlichen Einrichtung dauerhaft verbleibenden statistischen Auswertungen und die Ergebnisse des Forschungsvorhabens dahingehend zu prüfen, ob unter Berücksichtigung der gemäß Abs. 5 Z 2 und § 31a Abs. 2 übermittelten Daten ein Rückschluss auf Angaben über bestimmte oder bestimmbare Betroffene (§ 3 Z 14) im Sinne des § 19 Abs. 2 und statistische Einheiten, insbesondere Schulen und Unternehmen, ausgeschlossen werden kann. Andernfalls hat die Bundesanstalt von einer Übermittlung der betreffenden statistischen Auswertungen an die wissenschaftliche Einrichtung und die wissenschaftliche Einrichtung von einer Veröffentlichung der Forschungsergebnisse abzusehen. Die Prüfung durch die Bundesanstalt hat unter Beachtung der Grundsätze der Relevanz und Sparsamkeit stichprobengestützt und unter Anwendung automatisierter Algorithmen zu erfolgen. Weiters hat die Bundesanstalt innerhalb von zwei Wochen nach Einräumen des Online-Zugang auf der Website unter Angabe der betreffenden wissenschaftlichen Einrichtung zu veröffentlichen, für welches Forschungsvorhaben auf welche Arten von Statistikdaten ein Online-Zugang eingeräumt worden ist und den wissenschaftlichen Leiter des Forschungsvorhabens.
+(16) Beabsichtigt die Bundesanstalt einen Antrag auf allgemeinen Online-Zugang (Abs. 7) oder einen Online-Zugang (Abs. 3) abzulehnen oder die wissenschaftliche Einrichtung vom Online-Zugang auszuschließen (Abs. 13), hat sie vor Information des Antragstellers unter Angabe der Gründe hiefür den Statistikrat zu befassen. Zur Wahrnehmung dieser Aufgabe hat der Statistikrat einen Ausschuss aus 5 Mitgliedern des Statistikrates zu bestellen, darunter die/der Vorsitzende und dessen/deren Stellvertreter/in. Der Ausschuss hat innerhalb von zwei Wochen eine begründete Stellungnahme und eine Empfehlung, wie mit dem Antrag weiter vorzugehen ist, abzugeben. Der Ausschuss ist in diesem Zusammenhang berechtigt, vom Antragsteller direkt Informationen und Unterlagen anzufordern, den Antragsteller zu hören und Sachverständige zuzuziehen.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40239586","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
+
+**Mitwirkung beim Zugang wissenschaftlicher Einrichtungen zu Registerdaten gemäß FOG**
+§ 31a. (1) Die Bundesanstalt hat als Auftragsverarbeiter für die in § 2d Abs. 2 Z 3 des Forschungsorganisationsgesetzes – FOG, BGBl. Nr. 341/1981, genannten registerführenden Stellen mitzuwirken und dabei sicherzustellen, dass:
+- 1. bei Einräumung des Online-Zugangs gemäß § 31 Abs. 3 und 4 § 31 sinngemäß mit folgenden Maßgaben angewendet wird:
+  - a) an die Stelle der Voraussetzungen gemäß § 31 Abs. 7 bis 9 treten die Voraussetzungen gemäß § 2d Abs. 1 und 2 FOG;
+  - b) an die Stelle der wissenschaftlichen Einrichtungen gemäß § 31 Abs. 7 und 8 treten die wissenschaftlichen Einrichtungen gemäß § 2b Z 12 FOG;
+  - c) an die Stelle der Statistikdaten treten die in den Verordnungen gemäß § 38b FOG freigegebenen Daten der Register gemäß § 2d Abs. 2 Z 3 FOG („Registerforschungsdaten“);
+  - d) an die Stelle der Erforderlichkeit gemäß § 31 Abs. 9 tritt die Einhaltung der Voraussetzungen gemäß § 2d Abs. 1 und 2 FOG;
+  - e) wissenschaftlichen Einrichtungen gemäß § 2b Z 12 FOG, die organisatorisch oder gesellschaftsrechtlich mit einem am Markt tätigen Unternehmen verbunden sind oder von diesem finanziell oder sonst wirtschaftlich oder organisatorisch beherrscht werden, oder deren konkrete Forschungsvorhaben von einem am Markt tätigen Unternehmen finanziert werden, kein Online-Zugang auf Daten von Unternehmen in den Registern eingeräumt werden darf, die im selben Marktsegment tätig sind;
+- 2. die Datensicherheitsmaßnahmen des § 31 Abs. 4 eingehalten werden;
+- 3. bei Anträgen, die auf eine Verknüpfung
+  - a) mit Registerforschungsdaten (Z 1 lit. c) gerichtet sind, die Voraussetzungen gemäß § 2d Abs. 1 und 2 Z 3 FOG eingehalten werden;
+  - b) mit externen Datenbeständen (§ 31 Abs. 5 Z 2) gerichtet sind, die Voraussetzungen gemäß § 31 Abs. 5 eingehalten werden;
+- 4. Anträge auf das Vorliegen der Voraussetzungen gemäß Z 1 und 3 geprüft werden;
+- 5. Ergebnisse der Prüfung gemäß Z 4 sowie die Angabe, welche Daten des jeweiligen Registers für das Forschungsvorhaben erforderlich sind, an die betreffende registerführende Stelle mitgeteilt werden sowie
+- 6. nach Freigabe des Online-Zugangs durch die registerführende Stelle zu den Daten gemäß Z 5 und Bezahlung durch die Antragstellerin bzw. den Antragsteller der Fernzugriff für die betreffende wissenschaftliche Einrichtung auf diese Daten innerhalb der Frist gemäß Art. 12 Abs. 3 der Datenschutz-Grundverordnung eingeräumt wird.
+(2) Die registerführenden Stellen haben nach Freigabe des Zugangs zu den Daten gemäß Abs. 1 Z 6 diese der Bundesanstalt unter Verwendung des bPK-AS elektronisch zu übermitteln. Die registerführenden Stellen sowie die für die Register zuständigen Bundesministerinnen und Bundesminister dürfen diese Daten jedenfalls auch im Rahmen ihrer gesetzlichen Befugnisse mittels Online-Zugangs verarbeiten. Die registerführenden Stellen (§ 2d Abs. 2 Z 3 FOG) sind Verantwortliche im Sinne des Art. 4 Z 7 der Datenschutz-Grundverordnung.
+(3) § 31 Abs. 13 und 14 sowie § 38b Z 2 FOG sind sinngemäß anzuwenden.
+(4) Soll auf Antrag der wissenschaftlichen Einrichtung gemäß § 2b Z 12 FOG der Zugang zu den Daten der registerführenden Stellen gemäß Abs. 1 nicht im Wege des Online-Zugangs erfolgen, hat die Bundesanstalt unter sinngemäßer Anwendung von § 31 Abs. 1 und 2 den Zugang einzuräumen. Gleiches gilt, wenn im Zuge der Prüfung der Voraussetzungen gemäß § 31 Abs. 4 seitens der Bundesanstalt festgestellt wird, dass bei der wissenschaftlichen Einrichtung keine gesicherte Umgebung für wissenschaftliche Arbeiten unter Ausschluss der Möglichkeit der Abspeicherung von vertraulichen Daten auf externe Datenträger gegeben ist.
+
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR40239587","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
+
+**Verknüpfung von Statistik- und Registerforschungsdaten**
+§ 31b. Bei Anträgen gemäß § 31a Abs. 1, die auf die Verknüpfung von Statistik und Registerforschungsdaten gerichtet sind, sind die Voraussetzungen des § 31 und des § 31a einzuhalten.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40239588","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
+
+**Mitwirkung bei der Berichtslegung gemäß § 2d Abs. 1 Z 7 FOG**
+§ 31c. Die Bundesanstalt hat auf Verlangen zur Verfügung zu stellen:
+- 1. dem/der für Angelegenheiten der Wissenschaft und Forschung zuständigen Bundesminister/in die für die Berichtslegung gemäß § 2d Abs. 1 Z 7 FOG in Bezug auf die Mitwirkung gemäß § 31a und § 31b erforderlichen Informationen und
+- 2. dem/der jeweils für das Register gemäß § 38b FOG zuständigen Bundesminister/in jene Informationen, welche in Bezug auf die Mitwirkung gemäß § 31a und § 31b erforderlich sind.
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR40239589","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
+
+**Hosting-Provider für registerführende Stellen**
+§ 31d. (1) Registerführende Stellen (§ 2d Abs. 2 Z 3 FOG) können die Bundesanstalt gegen Kostenersatz mit dem technischen Betrieb von bestimmten, von ihnen geführten und bundesgesetzlich vorgesehenen Registern gemäß Art. 28 der Datenschutz-Grundverordnung mittels Vereinbarung beauftragen. In diesem Fall gilt für die Bundesanstalt Betriebspflicht. Die registerführenden Stellen sind Verantwortliche im Sinne des Art. 4 Z 7 der Datenschutz-Grundverordnung.
+(2) Unbeschadet der Bestimmung des Abs. 1 kann der/die für das betreffende Register zuständige Bundesminister/Bundesministerin im Einvernehmen mit dem/der Bundeskanzler/Bundeskanzlerin, wenn dies zur Erfüllung von Aufgaben im hoheitlichen Bereich erforderlich oder sonst im öffentlichen Interesse gelegen ist, die Bundesanstalt durch Verordnung mit dem Daten-Hosting gegen Kostenersatz nach dem Grundsatz der Kostendeckung betrauen.
+(3) Registerführende Stellen haben den beabsichtigten Wechsel zur Bundesanstalt mit Wirkung zum 31. Dezember ihrem bisherigen Auftragsverarbeiter schriftlich mitzuteilen. Die Beauftragung der Bundesanstalt darf
+- 1. nur aufgrund einer Vereinbarung gemäß Art. 28 Abs. 3 der Datenschutz-Grundverordnung und
+- 2. frühestens nach Ablauf eines Geschäftsjahres des bisherigen Auftragsverarbeiters nach Wirksamkeit der schriftlichen Mitteilung über den beabsichtigten Wechsel
+erfolgen.
+(4) Die in den gegenständlichen Registern geführten Daten gelten nicht als von der Bundesanstalt erhobene Statistikdaten. Die Verarbeitung dieser Daten durch die Bundesanstalt für andere Zwecke als die des Daten-Hostings ist an die Zustimmung der jeweils registerführenden Stelle gebunden. Eine etwaige Veröffentlichungspflicht entfällt.
+(5) Beim Kostenersatz gemäß Abs. 1 dürfen nur die personellen und technischen Kosten für die Bereitstellung der Infrastruktur in Rechnung gestellt werden.
+(6) Die für die Register gemäß Abs. 1 zuständigen Bundesministerinnen und Bundesminister dürfen die Daten der betreffenden Register jedenfalls im Rahmen ihrer gesetzlichen Befugnisse mittels Online-Zugangs verarbeiten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40201495","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40239572","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Entgeltlichkeit der Leistungen**
 § 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
@@ -441,14 +557,15 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 ersetzt.
 (4) Die Kostenersätze gemäß Abs. 3 haben zu leisten:
 - 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986 zuständige Bundesminister, soweit diese über Abs. 3 Z 1 hinausgehen;
-- 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgabe zuständige Bundesminister;
+- 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 bis 11 der für diese Aufgabe zuständige Bundesminister;
 - 3. für die Aufgaben gemäß Abs. 3 Z 1 der Bundeskanzler.
 (5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2019 jährlich 49,391 Millionen Euro.
 (6) Der Bundeskanzler hat der Bundesanstalt zur Abgeltung des zusätzlichen Aufwandes jährlich einen Pauschalbetrag
 - 1. für die Führung des Unternehmensregisters (§ 25) im Jahr 2014 in der Höhe von 350 000 Euro und
 - 2. für die technische Führung der Informationsverpflichtungsdatenbank (§ 6 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009) im Jahr 2014 in der Höhe von 90 000 Euro
 zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
-(Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 71/2003)
+(7) Die Bundesanstalt hat Anspruch auf einen jährlichen pauschalen Kostenersatz für die Bereitstellung der personellen und technischen Infrastruktur für den Fernzugriff gemäß § 31 Abs. 3 und § 31a ab dem Jahr 2022 in der Höhe von 505.000 Euro; in den Folgejahren zuzüglich einer Valorisierung von 3%. Den Kostenersatz hat der/die für Wissenschaft und Forschung jeweils zuständige Bundesminister/Bundesministerin zu leisten.
+(Anm.: 8 aufgehoben durch BGBl. I Nr. 71/2003)
 (9) Den Bundesministern, die Kostenersätze gemäß Abs. 4 Z 1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
 (10) Für Leistungen gemäß § 23 Abs. 2 und § 29 Abs. 1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das jedenfalls die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
 (11) Eine Finanzierung der Aufgaben gemäß § 23 Abs. 2 durch Mittel aus den Aufgaben gemäß § 23 Abs. 1 ist unzulässig.
@@ -507,11 +624,11 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (4) Der fachliche Leiter und der kaufmännische Geschäftsführer können unbeschadet der Entschädigungsansprüche der Bundesanstalt aus bestehenden Verträgen ihren Rücktritt gegenüber dem Bundeskanzler erklären. Liegt ein wichtiger Grund hierfür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 14 Tagen wirksam. Vom Rücktritt ist der Vorsitzende des Wirtschaftsrates und des Statistikrates zu verständigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12067270","since":"2000-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40239573","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Aufgaben der Leitung**
-§ 38. (1) Dem fachlichen Leiter obliegt die Leitung der Bundesanstalt in fachlichen und hoheitlichen Aufgaben. Soweit er hoheitlich tätig ist, unterliegt er den Weisungen des zuständigen Bundesministers. In allen wissenschaftlich methodischen Fragen ist er bei der Erfüllung der ihm obliegenden Aufgaben weisungsfrei.
-(2) Dem kaufmännischen Geschäftsführer obliegt die betriebswirtschaftliche Leitung der Bundesanstalt und alle übrigen Aufgaben, die nicht dem fachlichen Leiter obliegen. Dabei hat er die Sorgfaltspflichten eines ordentlichen Geschäftsmannes anzuwenden und die kaufmännischen Grundsätze zu beachten.
+§ 38. (1) Dem/Der fachlichen Leiter/Leiterin obliegt die Leitung der Bundesanstalt in fachlichen und hoheitlichen Aufgaben. Soweit er/sie hoheitlich tätig ist, unterliegt er/sie den Weisungen des/der zuständigen Bundesministers/Bundesministerin. In allen wissenschaftlich methodischen Fragen und bei der Erstellung, Entwicklung und Veröffentlichung von Statistiken ist er/sie weisungsfrei und unabhängig. Dem/der fachlichen Leiter/Leiterin sind alle Bediensteten der Bundesanstalt, soweit sie mit fachstatistischen Angelegenheiten betraut sind, fachlich unterstellt und unterliegen dessen/deren fachlichen Weisungen.
+(2) Dem/Der kaufmännischen Geschäftsführer/Geschäftsführerin obliegen die betriebswirtschaftliche Leitung der Bundesanstalt und alle übrigen Aufgaben, die nicht dem/der fachlichen Leiter/Leiterin obliegen. Soweit Bedienstete der Bundesanstalt nicht dem/der fachlichen Leiter/Leiterin unterstellt sind, unterliegen sie den Weisungen des/der kaufmännischen Geschäftsführers/Geschäftsführerin. Der/die kaufmännische Geschäftsführer/Geschäftsführerin hat bei der Wahrnehmung seiner/ihrer Aufgaben die Sorgfaltspflichten eines ordentlichen Unternehmers anzuwenden und die Grundsätze des unternehmerischen Geschäftsverkehrs zu beachten.
 (3) Der kaufmännische Geschäftsführer hat dafür zu sorgen, daß ein Rechnungswesen und ein internes Kontrollsystem geführt werden, die den Anforderungen der Bundesanstalt entsprechen. Im Rechnungswesen sind die gemäß § 23 Abs. 1 und Abs. 2 erbrachten Aufgaben in getrennten Rechnungskreisen darzustellen.
 (4) Das Zusammenwirken des fachlichen Leiters und des kaufmännischen Geschäftsführers ist in einer Geschäftseinteilung festzulegen, die der Genehmigung des Bundeskanzlers bedarf. Dabei ist insbesondere in folgenden Angelegenheiten die Herstellung des Einvernehmens des kaufmännischen Geschäftsführers mit dem fachlichen Leiter vorzusehen:
 - 1. Festlegung und Änderung der inneren Organisation der Bundesanstalt;
@@ -521,7 +638,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (5) Kommt es zu keinem Einvernehmen gemäß Abs. 4, ist die Auffassung des kaufmännischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind unverzüglich dem Statistik- und dem Wirtschaftsrat mitzuteilen. Im Falle der Wahrnehmung des Dirimierungsrechtes kann der fachliche Leiter innerhalb von drei Tagen den Wirtschaftsrat anrufen. Der Wirtschaftsrat hat innerhalb von drei Wochen zu entscheiden. Der kaufmännische Geschäftsführer hat bis zur Entscheidung des Wirtschaftsrates oder, wenn der Wirtschaftsrat nicht innerhalb der Frist entscheidet, bis zum Ablauf der Frist die Durchführung seiner Entscheidung aufzuschieben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40239574","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40239590","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Arbeitsprogramm, Budget, Vorschaurechnung**
 § 39. (1) Die Leitung der Bundesanstalt hat jährlich bis Ende Juni für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget sowie für die darauffolgenden vier Kalenderjahre das Vierjahresarbeitsprogramm und Vierjahresbudget dem Statistikrat vorzulegen.
@@ -546,12 +663,12 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 41. Der kaufmännische Geschäftsführer der Bundesanstalt hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten durch die Geschäftsführung nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrollings gewährleistet.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12067274","since":"2000-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40239575","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Vertretung der Bundesanstalt**
-§ 42. (1) Die Bundesanstalt wird bei der Wahrnehmung der fachstatistischen und der hoheitlichen Aufgaben vom fachlichen Leiter vertreten. Er kann nach Anhörung des kaufmännischen Geschäftsführers geeignete Bedienstete der Bundesanstalt zur selbständigen Behandlung von bestimmten fachstatistischen und hoheitlichen Aufgaben ermächtigen.
+§ 42. (1) Die Bundesanstalt wird bei der Wahrnehmung der fachstatistischen und der hoheitlichen Aufgaben vom fachlichen Leiter vertreten. Er kann nach Anhörung des kaufmännischen Geschäftsführers geeignete Bedienstete der Bundesanstalt zur selbständigen Behandlung von bestimmten fachstatistischen und hoheitlichen Aufgaben ermächtigen. Diese Bediensteten haben für den/die fachliche/n Leiter/Leiterin der Bundesanstalt zu zeichnen.
 (2) In allen übrigen Angelegenheiten wird die Bundesanstalt durch den kaufmännischen Geschäftsführer gerichtlich und außergerichtlich vertreten. Die Bundesanstalt wird durch die von ihm in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Bundesanstalt geschlossen worden ist oder ob die Umstände ergeben, daß es nach dem Willen der Beteiligten für die Bundesanstalt geschlossen werden sollte. Der kaufmännische Geschäftsführer ist mit Zustimmung des Wirtschaftsrates ermächtigt, geeignete Bedienstete für bestimmte Angelegenheiten der Bundesanstalt gemäß § 54 des Handelsgesetzbuches zu bevollmächtigen.
-(3) Der kaufmännische Geschäftsführer wird durch den fachlichen Leiter vertreten; der fachliche Leiter von einem geeigneten Bediensteten der Bundesanstalt, der hierzu vom fachlichen Leiter im Einvernehmen mit dem kaufmännischen Geschäftsführer zu bestellen ist.
+(3) Im Verhinderungsfall wird der/die kaufmännische Geschäftsführer/Geschäftsführerin durch einen von ihm/ihr bestimmten geeigneten Bediensteten der Bundesanstalt und der/die fachliche Leiter/Leiterin durch einen von ihm/ihr bestimmten geeigneten Bediensteten vertreten. Diese Bediensteten haben für den fachlichen Leiter/die fachliche Leiterin der Bundesanstalt bzw. für den kaufmännischen Geschäftsführer/die kaufmännische Geschäftsführerin zu zeichnen.
 (4) Der kaufmännische Geschäftsführer und der fachliche Leiter sind der Bundesanstalt gegenüber verpflichtet, alle Beschränkungen einzuhalten, die in diesem Gesetz oder in einer verbindlichen Anordnung des Wirtschaftsrates für den Umfang ihrer Befugnis, die Bundesanstalt zu vertreten, festgesetzt sind. Bei Abschluß von Verträgen gemäß § 23 Abs. 2 hat der kaufmännische Geschäftsführer im Einvernehmen mit dem fachlichen Leiter vorzugehen. Kommt es zu keiner Einigung, ist die Auffassung des kaufmännischen Geschäftsführers entscheidend. In diesem Fall ist der Wirtschaftsrat hievon zu informieren.
 (5) Der kaufmännische Geschäftsführer und der fachliche Leiter der Bundesanstalt sowie das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Zugleich haben ein neuer kaufmännischer Geschäftsführer und fachlicher Leiter ihre Unterschrift vor dem Gerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen. Ist eine Person als kaufmännischer Geschäftsführer oder als fachlicher Leiter eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
 (6) Gegen dritte Personen hat eine Beschränkung der Vertretungsbefugnis gemäß Abs. 4 jedoch keine rechtliche Wirkung. Dies gilt insbesondere für den Fall, daß die Vertretung sich nur auf gewisse Geschäfte oder Arten von Geschäften erstreckt oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll, oder daß die Zustimmung des Wirtschaftsrates für einzelne Geschäfte gefordert wird.
@@ -565,15 +682,15 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 43. Der Jahresabschluß und der Lagebericht der Bundesanstalt sind unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches zu erstellen und durch einen Abschlußprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen. Der festgestellte Jahresabschluß ist beim Firmenbuch einzureichen. Aufgrund des § 32a findet auf die Anwartschaften dieser Abfertigungen § 198 Abs. 8 Z 4 lit. a in Verbindung mit § 211 UGB keine Anwendung.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40092598","since":"2007-12-05","amended_by":"BGBl. I Nr. 92/2007"} -->
+<!-- {"label":"§ 44","id":"NOR40239576","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Errichtung des Statistikrates**
 § 44. (1) Die Bundesanstalt hat einen Statistikrat.
 (2) Der Statistikrat besteht aus 16 Mitgliedern, die wie folgt bestellt werden:
 - 1. vier Mitglieder werden vom Bundeskanzler bestellt,
-- 2. je ein Mitglied wird von der Bundesministerin/vom Bundesminister für Finanzen, von der Bundesministerin/vom Bundesminister für Wirtschaft und Arbeit, von der Bundesministerin/vom Bundesminister für Gesundheit, Familie und Jugend, von der Bundesministerin/vom Bundesminister für Soziales und Konsumentenschutz und von der Bundesministerin/vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entsandt,
+- 2. je ein Mitglied wird von der Bundesministerin/vom Bundesminister für Finanzen, von dem/der für wirtschaftliche Angelegenheiten zuständigen Bundesminister/in, von dem/der für Angelegenheiten der Arbeit zuständigen Bundesminister/in, von dem/der für Soziales zuständigen Bundesminister/in und von dem/der für Land- und Forstwirtschaft zuständigen Bundesminister/in entsandt,
 - 3. je ein Mitglied wird von der Oesterreichischen Nationalbank, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundeskammer für Arbeiter und Angestellte, des Österreichischen Gemeindebundes, des Österreichischen Städtebundes und von der Landeshauptmännerkonferenz entsandt.
-(3) Die Mitglieder müssen die für die Wahrnehmung der Aufgaben des Statistikrates erforderliche Fachkunde besitzen. Die Mitglieder des Statistikrates werden auf die Funktionsdauer von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Statistikrates. Scheidet ein Mitglied vorzeitig aus, ist der Statistikrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Statistikrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Statistikrat zusammentritt.
+(3) Die Mitglieder müssen die für die Wahrnehmung der Aufgaben des Statistikrates erforderliche fachliche Eignung besitzen und sind in Ausübung dieser Funktion weisungsfrei. Die Mitglieder des Statistikrates werden auf die Funktionsdauer von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Statistikrates, wobei bei der Berechnung der Funktionsdauer von fünf Jahren vom 1. Jänner des Kalenderjahres des ersten Zusammentretens auszugehen ist. Der neu bestellte Statistikrat ist unverzüglich nach Ablauf des 31. Dezember des letzten Kalenderjahres der vorangegangenen Funktionsperiode zur konstituierenden Sitzung einzuberufen, sobald die Hälfte der Mitglieder (darunter die/der Vorsitzende und der/die Stellvertreter/in) bestellt/entsandt sind. Scheidet ein Mitglied vorzeitig aus, ist der Statistikrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Statistikrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Statistikrat zusammentritt.
 (4) Die Mitglieder des Statistikrates können vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abberufen werden, wenn
 - 1. das Mitglied dies beantragt;
 - 2. das Mitglied sich der Vernachlässigung seiner Pflichten schuldig macht;
@@ -582,6 +699,8 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (6) Die Statistikratsmitglieder können nicht zugleich der Leitung der Bundesanstalt angehören oder Bedienstete der Bundesanstalt oder Mitglied des Wirtschaftsrates sein.
 (7) Der Statistikrat gibt sich eine Geschäftsordnung, die vom Bundeskanzler zu genehmigen ist. In der Geschäftsordnung ist die Möglichkeit der Abgabe von Minderheitenvoten vorzusehen.
 (8) Die Mitglieder des Statistikrates haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundeskanzler festzulegen ist.
+(9) Nach Abs. 2 Z 1 und 2 bestellte oder entsandte Mitglieder des Statistikrates dürfen nicht Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sein. Dies gilt auch für Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben
+(10) Bei der Bestellung der Mitglieder des Statistikrates ist nach Möglichkeit auf eine gendergerechte ausgeglichene Repräsentanz zu achten.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12067277","since":"2000-01-01"} -->
@@ -605,7 +724,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (5) Der Statistikrat kann aus seiner Mitte einen oder mehrere Ausschüsse zu dem Zweck bestellen, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40112766","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40239577","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Aufgaben des Statistikrates**
 § 47. (1) Der Statistikrat hat folgende Aufgaben:
@@ -621,25 +740,26 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (2) Der Statistikrat erstattet:
 - 1. den Bericht gemäß Abs. 1 Z 1 an den Bundeskanzler und gleichzeitig an die Bundesminister, den Wirtschaftsrat sowie an die Leitung der Bundesanstalt und
 - 2. die Empfehlungen und Stellungnahmen gemäß Abs. 1 Z 2 und 3 an den Bundeskanzler, den zuständigen Bundesminister, den Wirtschaftsrat sowie an die Leitung der Bundesanstalt.
-(3) Der Statistikrat erstattet außerdem dem Bundeskanzler einen jährlichen Tätigkeitsbericht, der von der Bundesregierung dem Nationalrat vorzulegen ist.
+(3) Der Statistikrat erstattet außerdem dem Bundeskanzler einen jährlichen Tätigkeitsbericht, der von der Bundesregierung dem Nationalrat vorzulegen ist. .Der Tätigkeitsbericht hat alle Empfehlungen des Statistikrats und insbesondere Informationen über die Einhaltung der Wissenschafts- und Datenschutzstandards zu beinhalten. Nach Übermittlung des Tätigkeitsberichtes an den Bundeskanzler ist dieser auf der Website der Bundesanstalt zu veröffentlichen.
 (4) Die in anderen Bundesgesetzen vorgesehenen Regelungen über die Abgabe von Stellungnahmen im Zusammenhang mit der Rechtssetzung der Europäischen Union bleiben durch Abs. 1 Z 3 lit. c unberührt.
 (5) Der Statistikrat hat mit Unterstützung der Geschäftsführung der Bundesanstalt seinen Empfehlungen zu den Arbeitsprogrammen und Statistiken eine Schätzung der voraussichtlich damit verbundenen Mehr- oder Minderkosten anzuschließen.
+(6) Die Leitung der Bundesanstalt hat auf Verlangen des Statistikrates die für die Wahrnehmung der Aufgaben gemäß Abs. 1 bis 5 erforderlichen Informationen zur Verfügung zu stellen und diese erforderlichenfalls zu erläutern. Weiters hat die Bundesanstalt nach Abschluss von Forschungsvorhaben gemäß §§ 31 bis 31b dem Statistikrat über die wesentlichen Ergebnisse, die hiefür herangezogenen Datenarten und die angewandten wissenschaftlichen Methoden bei der Auswertung der Daten zu berichten.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12067280","since":"2000-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40239578","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Errichtung des Wirtschaftsrates**
 § 48. (1) Die Bundesanstalt hat einen Wirtschaftsrat, der aus zwölf Mitgliedern besteht.
 (2) Die Mitglieder des Wirtschaftsrates werden wie folgt bestellt:
 - 1. drei Mitglieder werden vom Bundeskanzler bestellt,
-- 2. je ein Mitglied wird entsandt vom:
-  - a) Bundesminister für Finanzen,
-  - b) Bundesminister für wirtschaftliche Angelegenheiten,
-  - c) Bundesminister für Land- und Forstwirtschaft,
-  - d) Bundesminister für Inneres und
-  - e) Bundesminister für Arbeit, Gesundheit und Soziales.
+- 2. je ein Mitglied wird entsandt:
+  - a) vom/von der Bundesminister/in für Finanzen,
+  - b) vom/von der für wirtschaftliche Angelegenheiten zuständigen Bundesminister/in,
+  - c) vom/von der für Land- und Forstwirtschaft zuständigen Bundesminister/in,
+  - d) vom/von der Bundesminister/in für Inneres und
+  - e) vom/von der für Angelegenheiten der Arbeit zuständigen Bundesminister/in.
 - 3. vier Mitglieder werden gemäß § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandt.
-(3) Die Mitglieder des Wirtschaftsrates gemäß Abs. 2 Z 1 und 2 werden auf die Funktionsdauer von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Wirtschaftsrates. Scheidet ein Mitglied vorzeitig aus, ist der Wirtschaftsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Wirtschaftsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Wirtschaftsrat zusammentritt.
+(3) Die Mitglieder des Wirtschaftsrates gemäß Abs. 2 Z 1 und 2 werden auf die Funktionsdauer von fünf Jahren bestellt (entsandt). Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Wirtschaftsrates, wobei bei der Berechnung der Funktionsdauer von fünf Jahren vom 1. Jänner des Kalenderjahres des ersten Zusammentretens auszugehen ist. Der neu bestellte Wirtschaftsrat ist unverzüglich nach Ablauf des 31. Dezember des letzten Kalenderjahres der vorangegangenen Funktionsperiode zur konstituierenden Sitzung einzuberufen, sobald die Hälfte der Mitglieder (darunter die/der Vorsitzende und der/die Stellvertreter/in) bestellt/entsandt sind. Scheidet ein Mitglied vorzeitig aus, ist der Wirtschaftsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Wirtschaftsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Wirtschaftsrat zusammentritt.
 (4) Die in Abs. 2 Z 1 und 2 angeführten Wirtschaftsratsmitglieder können vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abberufen werden, wenn
 - 1. das Mitglied dies beantragt;
 - 2. das Mitglied sich der Vernachlässigung seiner Pflichten schuldig macht;
@@ -703,7 +823,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 (7) Die Mitglieder des Wirtschaftsrates gemäß § 48 Abs. 2 Z 1 und 2 sind gegenüber dem Bundeskanzler bzw. gegenüber dem entsendenden Bundesminister über die Beschlüsse des Wirtschaftsrates zur Auskunftserteilung verpflichtet.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12067285","since":"2000-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40239579","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **5. Abschnitt**
 **Staatliche Aufsicht**
@@ -721,9 +841,9 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 2. die Entlastung des kaufmännischen Geschäftsführers sowie des Wirtschaftsrates;
 - 3. die Genehmigung der Geschäftsordnung des Wirtschaftsrates;
 - 4. die Bestellung der Abschlußprüfer des Jahresabschlusses;
-- 5. die Genehmigung der Arbeits- und Budgetprogramme (§ 39 Abs. 2 und 3) sowie der Kostenersätze (§ 32);
+- 5. die Genehmigung der Budgets (§ 39 Abs. 2 und 3) sowie der Kostenersätze (§ 32);
 - 6. die Genehmigung der Geschäftseinteilung gemäß § 38 Abs. 4.
-(5) Vor der Genehmigung der Geschäftsordnung des Wirtschaftsrates, der Arbeits- und Budgetprogramme sowie der Kostenersätze hat der Bundeskanzler das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(5) Wird vom Bundeskanzler die Genehmigung des Budgets versagt, hat die Leitung der Bundesanstalt ein entsprechend revidiertes Budget zu erstellen und nach Befassung des Wirtschaftsrates dieses zur Genehmigung dem Bundeskanzler vorzulegen. Vor der Genehmigung der Geschäftsordnung des Wirtschaftsrates, der Budgets sowie der Kostenersätze hat der Bundeskanzler das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12067286","since":"2000-01-01"} -->
@@ -923,14 +1043,14 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 11. im übrigen der Bundeskanzler oder der jeweils zuständige Bundesminister.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12067307","since":"2000-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40239591","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Anlage I**
 **GEGENSTAND**
 - 1. Bevölkerung
 - 2. Bildung
 - 3. Kultur
-- 4. Arbeitsmarkt
+- 4. Arbeitsmarkt und Unternehmen
 - 5. Einkommen, Konsum und Vermögen ausgenommen Finanzvermögen
 - 6. Soziale Wohlfahrt
 - 7. Bauten
@@ -941,7 +1061,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 12. Tourismus
 - 13. Binnenschiffahrt
 - 14. Wasserversorgung und Abwasserbeseitigung
-- 15. Umwelt und Energie
+- 15. Klimaschutz, Umwelt und Energie
 - 16. Gebarungen
 - 17. Steuern und Einheitswerte
 - 18. Gesamtrechnungen
