@@ -343,18 +343,18 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40230367","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40241225","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
 | in der Entlohnungs-stufe | Euro |
-| 1 | 2 821,4 |
-| 2 | 3 211,5 |
-| 3 | 3 602,6 |
-| 4 | 3 993,8 |
-| 5 | 4 385,2 |
-| 6 | 4 776,5 |
-| 7 | 5 018,2 |
+| 1 | 2 908,2 |
+| 2 | 3 309,4 |
+| 3 | 3 711,7 |
+| 4 | 4 114,0 |
+| 5 | 4 516,6 |
+| 6 | 4 919,0 |
+| 7 | 5 167,6 |
 (1a) Einer Landesvertragslehrperson, der eine Freistellung gemäß § 8 Abs. 6a gewährt wird, gebührt für das Schuljahr das Entgelt, das jeweils gemessen nach der Anzahl der Öffnungstage der Schule dem Durchschnitt der während der Dienstleistungszeit der Schule zu erbringenden Unterrichtsverpflichtung und dem Entfall der Dienstleistung während der Freistellung entspricht. § 20b Abs. 1 bis 3 VBG sind sinngemäß anzuwenden.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
@@ -370,7 +370,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40230382","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40241226","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -387,25 +387,26 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson an einer Praxisschule (außerhalb von Blockpraktika) zur Erteilung praxisschulmäßigen Unterrichts im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Vertragslehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag gemäß Abs. 9 in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Schülerberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
-- 1. einer Landesvertragslehrperson in der Induktionsphase 105,1 €,
-- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 139,9 € und
-- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 174,7 €.
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 174,7 €.
-(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 349,4 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 524,2 €.
+- 1. einer Landesvertragslehrperson in der Induktionsphase 108,3 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 144,1 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 179,9 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 179,9 €.
+(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 359,9 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 539,9 €.
 (10a) Einer Vertragslehrperson, die nach § 9 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 5 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40230375","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40241227","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Dienstzulage für Schulcluster-Leitung und Schulleitung**
 § 20. (1) Landesvertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 14 Abs. 1 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
 (2) Die Dienstzulage beträgt
-| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
+| Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur |
+| Kategorie |
 | A | B | C | D |
 | Euro |
-| bis zu 5 Jahre | 697,8 | 1 221,9 | 1 453,6 | 1 686,5 |
-| mehr als 5 Jahre | 814,2 | 1 453,6 | 1 686,5 | 1 919,5 |
+| bis zu 5 Jahre | 718,7 | 1 258,6 | 1 497,2 | 1 737,1 |
+| mehr als 5 Jahre | 838,6 | 1 497,2 | 1 737,1 | 1 977,1 |
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 (4) Landesvertragslehrpersonen, die gemäß § 37a VBG zur Schulleiterin oder zum Schulleiter bestellt worden sind und deren Schulleitungsfunktion gemäß § 43b Abs. 1 VBG geendet hat, gebührt für die ersten sechs Jahre nach Beendigung der Funktion nach Maßgabe der folgenden Bestimmungen eine Dienstzulage in Höhe des im Abs. 2 oder im § 19 Abs. 10 für sie vorgesehenen Betrages:
 - 1. Eine Erhöhung aufgrund der Funktionsdauer findet nicht statt.
@@ -420,7 +421,7 @@ an Dienstleistung entfallen.
   - d) Überstellung in eine andere Entlohnungsgruppe.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40230370","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40241228","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen und Bereichsleitung**
 § 21. (1) Landesvertragslehrpersonen, die mit der Funktion
@@ -428,8 +429,8 @@ an Dienstleistung entfallen.
 - 2. Bereichsleitung an allgemein bildenden Pflichtschulen im Schulcluster
 betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 20 Abs. 4 gebührende Dienstzulage übersteigen.
 (2) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt
-- 1. wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt: 582,3 €,
-- 2. wenn die Minderung der Unterrichtsverpflichtung 24 Wochenstunden beträgt: 697,8 €.
+- 1. wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt: 599,8 €,
+- 2. wenn die Minderung der Unterrichtsverpflichtung 24 Wochenstunden beträgt: 718,7 €.
 (3) Einer Landesvertragslehrperson, die mit der Funktion Bereichsleitung betraut ist, gebührt eine Dienstzulage nach Maßgabe des § 19 Abs. 10.
 
 ## § 21a
@@ -439,42 +440,42 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 § 21a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 17a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 19 Abs. 10 oder § 20 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40230371","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 21b","id":"NOR40241229","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Dienstzulage für die Koordination im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion**
-§ 21b. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 965,1 €.
+§ 21b. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 994,1 €.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40230372","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40241230","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Fächervergütung**
 § 22. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
 - 1. in der Sekundarstufe 1 oder in der Polytechnischen Schule in den Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache verwendet werden (Fächervergütung C) oder
 - 2. in der Berufsschule in den Pflichtgegenständen der Fachgruppe I (allgemein bildender und betriebswirtschaftlicher Unterricht) oder in den Pflichtgegenständen der Fachgruppe II (fachtheoretischer, fachzeichnerischer und computergestützter Unterricht einschließlich entsprechender Übungen im Laboratorium bzw. waren-, verkaufskundlicher und werbetechnischer Unterricht ) verwendet werden (Fächervergütung B).
 (2) Die Vergütung beträgt je gemäß Lehrfächerverteilung regelmäßig zu erbringender Wochenstunde
-- 1. als Fächervergütung C: 27,9 €,
-- 2. als Fächervergütung B: 14,6 €.
+- 1. als Fächervergütung C: 28,7 €,
+- 2. als Fächervergütung B: 15,0 €.
 (3) Für die Zeit der Hauptferien gebührt die Vergütung in dem Ausmaß, das dem Durchschnitt der im Unterrichtsjahr zustehenden Vergütung entspricht.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40230373","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40241231","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 18; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 39,3 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
+(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
 (5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, oder nach dem Väter-Karenzgesetz – VKG, BGBl. Nr. 299/1990, in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
 - 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 18.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40230374","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40241232","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
-§ 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 42,5 € pro Tag.
-(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 209,4 €.
+§ 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 43,8 € pro Tag.
+(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 215,7 €.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40205839","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
