@@ -722,7 +722,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (9) Eine Jagdkarte wird auch dann ungültig, wenn die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind, das Lichtbild fehlt oder die Inhaberin oder den Inhaber nicht mehr einwandfrei erkennen lässt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40018950","since":"2017-05-01"} -->
+<!-- {"label":"§ 62","id":"LBG40023392","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 62**
 **Jagdgastkarten**
@@ -730,10 +730,10 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 - 1. an Jagdgäste, die eine Jagdkarte eines anderen Bundeslandes besitzen, wenn das Bestehen einer Jagdhaftpflichtversicherung nachgewiesen wird,
 - 2. an Staatsangehörige eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die ihren Hauptwohnsitz ausschließlich im Ausland haben, wenn sie im Besitz einer gültigen Jagdkarte eines EU-Mitgliedstaates oder EWR-Vertragsstaates sind, wenn das Bestehen einer Jagdhaftpflichtversicherung nachgewiesen wird,
 - 3. an andere Staatsangehörige, die ihren Wohnsitz ausschließlich im Ausland haben, wenn sie einen Nachweis, der zur Jagdausübung in ihrem Wohnsitzstaat berechtigt, oder wenn sie in den letzten 20 Jahren wenigstens einmal im Besitz einer gültigen Jagdkarte eines Staates waren, in dem vor Ausstellung der ersten Jagdkarte die erfolgreiche Ablegung einer gleichartigen jagdlichen Eignungsprüfung vorgeschrieben ist und eine Bestätigung über eine abgeschlossene Jagdhaftpflichtversicherung, die zumindest den Voraussetzungen des § 61 Abs. 2 entspricht, in beglaubigter Übersetzung erbringen. Als gleichartig ist eine jagdliche Eignungsprüfung anzusehen, wenn sie im Wesentlichen die Prüfungsthemen des § 63 Abs. 4 beinhaltet.
-(2) Jagdgastkarten werden vom Burgenländischen Landesjagdverband auf Antrag der oder des Jagdausübungsberechtigten auf dessen Namen unter Vermerk des Ausstellungstages ausgefolgt. Die oder der Jagdausübungsberechtigte hat darin den Namen sowie den Hauptwohnsitz des Jagdgastes und den Tag der Ausfolgung der Karte an den Jagdgast, bei Jagdgastkarten mit einer Gültigkeitsdauer von 24 Stunden auch die Uhrzeit der Ausfolgung, zu vermerken und vom Jagdgast eigenhändig unterschreiben zu lassen.
+(2) Jagdgastkarten werden von der Bezirksverwaltungsbehörde, in deren Zuständigkeit das Jagdgebiet liegt, auf Antrag der oder des Jagdausübungsberechtigten auf dessen Namen unter Vermerk des Ausstellungstages ausgefolgt. Die oder der Jagdausübungsberechtigte hat darin den Namen sowie den Hauptwohnsitz des Jagdgastes und den Tag der Ausfolgung der Karte an den Jagdgast, bei Jagdgastkarten mit einer Gültigkeitsdauer von 24 Stunden auch die Uhrzeit der Ausfolgung, zu vermerken und vom Jagdgast eigenhändig unterschreiben zu lassen.
 (3) Die Jagdgastkarte hat eine Gültigkeitsdauer von 24 Stunden ab dem Zeitpunkt der Ausstellung durch die Jagdausübungsberechtigte oder den Jagdausübungsberechtigten oder von einem Monat, gerechnet vom Tag der Ausfolgung an den Jagdgast, und gilt für das gesamte Land Burgenland.
 (4) Die oder der Jagdausübungsberechtigte kann Jagdgastkarten in beliebiger Anzahl lösen, er kann aber von den Karten nur während der laufenden Jagdperiode Gebrauch machen.
-(5) Die Abgabe für die Jagdgastkarte fließt dem Burgenländischen Landesjagdverband zu.
+(5) (Anm.: entfallen mit LGBl. Nr. 8/2021)
 (6) Die Bezirksverwaltungsbehörde hat die Ausstellung von Jagdgastkarten für längstens drei Jahre zu verbieten oder bereits ausgestellte Jagdgastkarten ohne Rückersatz der hiefür entrichteten Jagdkartenabgabe einzuziehen, wenn die oder der Jagdausübungsberechtigte wegen Übertretung der Vorschriften dieses Gesetzes bestraft wurde.
 
 ## § 63
@@ -819,7 +819,7 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 (6) Für den Nachweis der Eignung zur Beizjagd gelten die Voraussetzungen des § 61 Abs. 5 und 6 sinngemäß.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40023395","since":"2021-10-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 68","id":"LBG40023464","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **3. Abschnitt**
 **Abgaben und Vordrucke**
@@ -1580,13 +1580,12 @@ Die Organe des Burgenländischen Landesjagdverbandes sind
 (6) Der für eine Funktionsperiode gewählte Vorstand hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
 
 ## § 124
-<!-- {"label":"§ 124","id":"LBG40019012","since":"2017-05-01"} -->
+<!-- {"label":"§ 124","id":"LBG40023412","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 124**
 **Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister)**
 (1) Der Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister) vertritt den Burgenländischen Landesjagdverband nach außen. Er überwacht die Besorgung sämtlicher zum Wirkungsbereich des Burgenländischen Landesjagdverbandes gehörigen Angelegenheiten gemäß den Bestimmungen dieses Gesetzes sowie der Geschäftsordnung; er beruft die Vollversammlung sowie die Sitzungen des Vorstandes, des Ausschusses und die Besprechungen der Bezirksjägermeisterinnen und Bezirksjägermeister und Referentinnen und Referenten ein, führt in ihnen den Vorsitz und beurkundet deren Beschlüsse. Er vollzieht die Beschlüsse der Vollversammlung, des Vorstandes und des Ausschusses. In dringenden Fällen trifft er Entscheidungen nach § 123 Abs. 2 Z 1 und 2 gegen nachträgliche Berichterstattung an den Vorstand.
 (2) Während der Dauer einer zeitweiligen Verhinderung der oder des Verbandsvorsitzenden sind deren oder dessen Funktionen von der Stellvertretung, falls aber auch diese verhindert ist, vom verbleibenden gewählten Vorstandsmitglied, auszuüben. Sollte das verbleibende gewählte Vorstandsmitglied ebenso verhindert sein, tritt an dessen Stelle das Ersatzmitglied.
-(3) Dem Verbandsvorsitz oder einer von ihm ermächtigten Person aus der Landesgeschäftsstelle obliegt die Vorschreibung der Jagdabgabe (§ 166 Abs. 4).
 
 ## § 125
 <!-- {"label":"§ 125","id":"LBG40019013","since":"2017-05-01"} -->
@@ -2074,7 +2073,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werden, stehen bei unverpachteten Eigenjagden der oder dem Eigenjagdberechtigten, im Falle der Verpachtung der Eigenjagd aber der Pächterin oder dem Pächter zu. Bei Genossenschaftsjagden stehen derartige Schadenersatzansprüche der Pächterin oder dem Pächter, wenn aber die Genossenschaftsjagd durch eine Genossenschaftsjagdverwalterin oder einen Genossenschaftsjagdverwalter ausgeübt wird, der Jagdgenossenschaft zu. Solche Ersatzansprüche können nur im ordentlichen Rechtsweg geltend gemacht werden.
 
 ## § 166
-<!-- {"label":"§ 166","id":"LBG40019054","since":"2017-05-01"} -->
+<!-- {"label":"§ 166","id":"LBG40023422","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **XV. Hauptstück**
 **Jagdabgabe**
@@ -2083,7 +2082,7 @@ Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werde
 (1) Die Ausübung des Jagdrechtes unterliegt der Jagdabgabe.
 (2) Die Jagdabgabe ist bei verpachteten Jagden (einschließlich Jagdeinschlüssen) von der Jagdpächterin oder dem Jagdpächter - im Falle der Unterverpachtung gemäß § 52 von der Pächterin oder dem Pächter -, bei nicht verpachteten Eigenjagdgebieten von der oder dem Eigenjagdberechtigten zu entrichten.
 (3) Die Jagdabgabe ist jährlich zu entrichten. Sie beträgt bei verpachteten Jagdgebieten 2% des Jagdwertes (§ 167) des laufenden Jagdjahres. Der Jagdwert von nicht verpachteten Jagden ergibt sich aus der Vervielfachung des für den Bereich des Hegeringes ermittelten durchschnittlichen Jahrespachtbetrages pro Hektar, für verpachtete Genossenschaftsjagdgebiete mit der Hektaranzahl der nicht verpachteten Jagd.
-(4) Die Jagdabgabe ist vom Burgenländischen Landesjagdverband jährlich zum Fälligkeitstermin vorzuschreiben (§ 124 Abs. 3), frühestens nach Bekanntwerden des Jahresdurchschnittsindex des Vorjahres.
+(4) (Anm.: entfallen mit LGBl. Nr. 8/2021)
 (5) Auf das Verfahren zur Vorschreibung, Einhebung und Einbringung der Jagdabgabe sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 77/2016, anzuwenden.
 
 ## § 167
@@ -2096,26 +2095,19 @@ Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werde
 (3) Bei der Regelung des Jagdwertes hat die Umsatzsteuer außer Betracht zu bleiben.
 
 ## § 168
-<!-- {"label":"§ 168","id":"LBG40019056","since":"2017-05-01"} -->
+<!-- {"label":"§ 168","id":"LBG40023417","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 168**
 **Auskunftspflicht**
-Die zur Leistung der Jagdabgabe Verpflichteten haben, dem Burgenländischen Landesjagdverband auf sein Verlangen alle mit der Bemessung der Jagdabgabe zusammenhängenden Auskünfte zu erteilen.
+Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländischen Landesregierung oder einer von ihr ermächtigten Stelle auf Verlangen alle mit der Bemessung der Jagdabgabe zusammenhängenden Auskünfte zu erteilen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"LBG40019057","since":"2017-05-01"} -->
+<!-- {"label":"§ 169","id":"LBG40023418","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 169**
-**Verwendung der Jagdabgabe**
-(1) Der Burgenländische Landesjagdverband hat die aus der Jagdabgabe stammenden Mittel
-- 1. zur Erhaltung und Verbesserung des Lebensraumes des Wildes;
-- 2. für Maßnahmen gegen den Straßentod des Wildes;
-- 3. zur Erhaltung eines gesunden Wildstandes (ausgenommen Wildfütterung);
-- 4. für die jagdliche und forstliche Weiterbildung der Jugend und der Jägerinnen und Jäger
-zu verwenden.
-(2) Die Landesregierung hat durch Verordnung zu regeln, unter welchen Voraussetzungen die Mittel zu den unter Abs. 1 genannten Zwecken verwendet werden dürfen; hiebei ist insbesondere vorzusehen, dass sich die Empfängerin oder der Empfänger von Mitteln an den Kosten für bestimmte Maßnahmen gemäß Abs. 1 zu beteiligen haben.
-(3) Der Burgenländische Landesjagdverband hat der Landesregierung über die Verwendung der Mittel jedwede Auskunft zu erteilen und in die Unterlagen Einsicht zu gewähren.
-(4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
+**Einhebung der Jagdabgabe**
+(1) Das Amt der Burgenländischen Landesregierung oder eine von ihr ermächtigte Stelle hat die Jagdabgabe von den Abgabeschuldnerinnen und Abgabeschuldnern jährlich zum Fälligkeitstermin vorzuschreiben.
+(2) Die Jagdabgabe ist mit Ende März des jeweils laufenden Jagdjahres fällig. Die Kaution gemäß § 47 kann auch für die Jagdabgabe herangezogen werden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"LBG40023484","since":"2021-03-12","amended_by":"LGBl. Nr. 11/2021"} -->
