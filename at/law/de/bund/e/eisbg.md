@@ -2619,15 +2619,17 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 § 124. Ein Triebfahrzeugführer im Sinne dieses Gesetzesteiles ist, wer Inhaber einer gültigen Fahrerlaubnis ist.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40134611","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+<!-- {"label":"§ 125","id":"NOR40228545","since":"2022-01-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Anwendungsbereich**
-§ 125. (1) Eisenbahnen im Sinne dieses Gesetzesteiles sind diejenigen inländischen Hauptbahnen, Nebenbahnen oder Teile derselben, die in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU ausgewiesen sind.
+§ 125. (1) Eisenbahnen im Sinne dieses Gesetzesteiles sind die zum österreichischen Eisenbahnsystem gehörigen Hauptbahnen und vernetzte Nebenbahnen.
 (2) Dieser Gesetzesteil regelt die Berechtigung zum selbständigen Führen und Bedienen von Triebfahrzeugen durch Triebfahrzeugführer auf Eisenbahnen.
-(3) Dieser Gesetzesteil gilt nicht für das selbständige Führen und Bedienen eines Triebfahrzeuges innerhalb bestimmter, vom Eisenbahninfrastrukturunternehmen festgelegter lokaler und funktional getrennter Betriebsbereiche von Eisenbahnen, wenn das selbständige Führen und Bedienen des Triebfahrzeuges eisenbahnbetrieblichen Hilfstätigkeiten oder dem Verkehr von und zu Anschlussbahnen dient.
+(3) Dieser Gesetzesteil gilt nicht für Personen, die ausschließlich Triebfahrzeuge selbständig führen und bedienen:
+- 1. innerhalb bestimmter, vom Eisenbahninfrastrukturunternehmen festgelegter lokaler und funktional getrennter Betriebsbereiche von Eisenbahnen, wenn das selbständige Führen und Bedienen des Triebfahrzeuges eisenbahnbetrieblichen Hilfstätigkeiten oder dem Verkehr von und zu Anschlussbahnen dient; oder
+- 2. auf vernetzten Nebenbahnen, die von Hauptbahnen funktional getrennt sind und die nur für die Personen- und Güterbeförderung im örtlichen Verkehr, Stadt- oder Vorortverkehr bestimmt sind.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40176494","since":"2015-11-27","amended_by":"BGBl. I Nr. 137/2015"} -->
+<!-- {"label":"§ 126","id":"NOR40228550","since":"2022-01-01","amended_by":"BGBl. I Nr. 143/2020"} -->
 
 **Voraussetzungen zum Führen eines Triebfahrzeuges**
 § 126. (1) Ein Triebfahrzeug auf einer Eisenbahn darf nur selbständig führen und bedienen, wer
@@ -2641,7 +2643,7 @@ Auskunft über die im europäischen Fahrzeugeinstellungsregister enthaltenen Dat
 - 4. Fahrten im Zuge der Auslieferung oder Vorführung von neuen Schienenfahrzeugen;
 - 5. Ausbildungs- und Prüffahrten;
 - 6. Fahrten zum Zwecke der Instandhaltung der Eisenbahn.
-(3) Wer Inhaber einer Fahrerlaubnis und einer Bescheinigung ist, in der ein Triebfahrzeug der Klasse B und eine Eisenbahn eingetragen sind, ist auch berechtigt, ein Triebfahrzeug der in seiner Bescheinigung eingetragenen Klasse B auf einer vernetzten Nebenbahn, die nicht in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU ausgewiesen ist, selbständig zu führen und zu bedienen, sofern er über die erforderliche Streckenkenntnis verfügt.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 40, BGBl. I Nr. 143/2020)
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40117204","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
