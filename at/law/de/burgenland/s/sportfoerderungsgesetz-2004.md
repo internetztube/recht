@@ -86,7 +86,7 @@ Weitere fünf Mitglieder sind auf Vorschlag der und entsprechend dem Stärkeverh
 (4) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung des Mitgliedes an seine Stelle tritt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40022366","since":"2020-03-16","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 7","id":"LBG40022443","since":"2022-01-01","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 7**
 **Geschäftsordnung des Landessportbeirates**
@@ -94,8 +94,6 @@ Weitere fünf Mitglieder sind auf Vorschlag der und entsprechend dem Stärkeverh
 (2) Der Landessportbeirat ist beschlussfähig, wenn die oder der Vorsitzende (die Stellvertreterin oder der Stellvertreter [§ 6 Abs. 2]) und mindestens die Hälfte der Mitglieder anwesend sind.
 (3) Zu einem Beschluss des Landessportbeirates ist mehr als die Hälfte der Stimmen der stimmberechtigten Mitglieder erforderlich. Die oder der Vorsitzende stimmt zuletzt ab und gibt bei Stimmengleichheit mit ihrer oder seiner Stimme den Ausschlag.
 (4) Ein Ersatzmitglied ist berechtigt, an einer Sitzung des Beirates teilzunehmen, wenn das Mitglied, zu dessen Vertretung es bestellt ist, selbst an der Sitzung teilnimmt, hat aber in diesem Fall kein Stimmrecht.
-(4a) Sitzungen des Landessportbeirates können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. Dabei gelten die Bestimmungen über die Präsenzsitzungen sinngemäß.
-(4b) In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über die Präsenzsitzungen sinngemäß. Die oder der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Landessportbeirates zu berichten.
 (5) Die Mitglieder des Landessportbeirates erfüllen ihre Aufgaben ehrenamtlich.
 (6) Die Geschäftsstelle des Landessportbeirates ist die nach der Geschäftseinteilung des Amtes der Landesregierung für die Förderung des Sports zuständige Abteilung.
 (7) Der Landessportbeirat kann ergänzende Geschäftsordnungsregelungen beschließen.
