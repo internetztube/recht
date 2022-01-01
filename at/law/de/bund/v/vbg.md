@@ -1987,8 +1987,8 @@ bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochs
 **Lehrvergütung**
 § 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
 (2) Die Vergütung beträgt für jeweils 32 Lehrveranstaltungsstunden, die den Grenzwert gemäß Abs. 1 oder 4 übersteigen,
-- 1. in der Entlohnungsgruppe ph 1: 94,0 €,
-- 2. in den übrigen Entlohnungsgruppen: 47,0 €.
+- 1. in der Entlohnungsgruppe ph 1: 96,8 €,
+- 2. in den übrigen Entlohnungsgruppen: 48,4 €.
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
 (4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
