@@ -1315,7 +1315,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40241547","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40241553","since":"2022-01-01","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -2612,13 +2612,24 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40218685","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2019"} -->
+<!-- {"label":"§ 108h","id":"NOR40228012","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 223 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 223 Abs. 2) in dem in der linken Spalte genannten Kalendermonat des der Anpassung vorangegangenen Kalenderjahres liegt, ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde:
+| Februar | 90% |
+| März | 80% |
+| April | 70% |
+| Mai | 60% |
+| Juni | 50% |
+| Juli | 40% |
+| August | 30% |
+| September | 20% |
+| Oktober | 10% |
+Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangenen Kalenderjahres, so erfolgt die erstmalige Anpassung ab 1. Jänner des dem Stichtag zweitfolgenden Kalenderjahres. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage sowie des Bonus nach § 299a und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage sowie der Bonus nach § 299a nach den hiefür geltenden Vorschriften.
@@ -2776,7 +2787,7 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40190881","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 117","id":"NOR40242769","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
 
 **Leistungen**
 § 117. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -4615,7 +4626,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der versorgungsrechtlichen Vorschriften für Präsenz- oder Ausbildungsdienst Leistende ist.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40218686","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2019"} -->
+<!-- {"label":"§ 236","id":"NOR40228013","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Erfüllung der Wartezeit**
 § 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
@@ -4641,7 +4652,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 4 Z 2 sind auch Ersatzmonate nach § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder nach § 116 Abs. 1 Z 3 GSVG oder nach § 107 Abs. 1 Z 3 BSVG im Ausmaß von höchstens 30 Kalendermonaten zu berücksichtigen.
-(4b) Hat die versicherte Person mindestens 540 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben, so ist eine Verminderung der Leistung nach diesem Bundesgesetz sowie nach dem APG unzulässig; § 261 Abs. 4 dieses Bundesgesetzes sowie die §§ 5 Abs. 2 und 6 Abs. 1 APG sind nicht anzuwenden. Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a dieses Bundesgesetzes oder §§ 3 Abs. 3 Z 4, 116a oder 116b GSVG oder §§ 4a Abs. 1 Z 4, 107a oder 107b BSVG), wenn sie sich nicht mit Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit decken.
+(Anm.: Abs. 4b aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 28/2021)
 (5) Für den Knappschaftssold müssen während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 120 Monate wesentlich bergmännische oder ihnen gleichgestellte Arbeiten (Abs. 6) verrichtet worden sein. Bei Angestellten müssen für die Knappschaftspension während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 30 Monate solche Arbeiten verrichtet worden sein. Als Angestellte sind Personen anzusehen, die, wenn nicht ihre Zugehörigkeit zur knappschaftlichen Pensionsversicherung begründet wäre, nach § 14 zur Pensionsversicherung der Angestellten gehören würden.
 (6) Als wesentlich bergmännische oder ihnen gleichgestellte Arbeiten gelten die in der Anlage 9 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten als nicht unterbrochen,
 - a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
@@ -5096,6 +5107,19 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
+## § 262a
+<!-- {"label":"§ 262a","id":"NOR40228021","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+
+**Frühstarterbonus**
+§ 262a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+(2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
+(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
+Anm. 2: für 2023: 61,86 €
+für 2024: 64,03 €)
+
 ## § 264
 <!-- {"label":"§ 264","id":"NOR40188794","since":"2017-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
@@ -5391,6 +5415,19 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 143,15 €)
 **Kinderzuschüsse.**
 § 286. Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen den Knappschaftssold, und zur Knappschaftsvollrente werden Kinderzuschüsse gewährt. Für sie gilt § 262 entsprechend.
 
+## § 286a
+<!-- {"label":"§ 286a","id":"NOR40228022","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+
+**Frühstarterbonus**
+§ 286a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters, ausgenommen zum Knappschaftssold, und zur Knappschaftsvollpension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+(2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
+(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
+Anm. 2: für 2023: 61,86 €
+für 2024: 64,03 €)
+
 ## § 288
 <!-- {"label":"§ 288","id":"NOR40188796","since":"2017-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
@@ -5422,7 +5459,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40225015","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
+<!-- {"label":"§ 292","id":"NOR40242767","since":"2022-01-01","amended_by":"BGBl. I Nr. 31/2022"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -11023,7 +11060,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 678. Die §§ 8 Abs. 1 Z 2 lit. j, 10 Abs. 6b Z 8 und 9, 14 Abs. 1 Z 13 und 14, 18b Abs. 1a, 31c Abs. 3, 36 Abs. 1 Z 18 und 19, 41 Abs. 4, 44 Abs. 1 Z 18 und 19, 52 Abs. 4 erster Satz sowie Z 5 und 6, 143 Abs. 1, 162 Abs. 3 lit. c und 166 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 679
-<!-- {"label":"§ 679","id":"NOR40232074","since":"2021-04-01","amended_by":"BGBl. I Nr. 68/2021"} -->
+<!-- {"label":"§ 679","id":"NOR40232075","since":"2022-01-01","amended_by":"BGBl. I Nr. 68/2021"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 137/2013**
 § 679. (1) Die §§ 8 Abs. 1 Z 4 und 5, 36 Abs. 1 Z 19 und 20, 44 Abs. 1 Z 19 und 20, 52 Abs. 3a, 138 Abs. 2 lit. g und h sowie 162 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2014 in Kraft.
@@ -11413,7 +11450,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 717b. Die Versicherungsträger haben zum Zweck der zeitgerechten erstmaligen Bildung der Verwaltungskörper nach dem Sozialversicherungs-Organisationsgesetz auf Verlangen der Aufsichtsbehörde innerhalb einer Frist von 14 Tagen dieser die Zahl der pflichtversicherten Dienstnehmer/innen zu einem bestimmten Stichtag in der von der Aufsichtsbehörde geforderten Form zur Verfügung zu stellen.
 
 ## § 718
-<!-- {"label":"§ 718","id":"NOR40210861","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 718","id":"NOR40244919","since":"2022-01-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 100/2018 (89. Novelle)**
 § 718. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 in Kraft:
@@ -11677,7 +11714,7 @@ gemäß BGBl. II Nr. 538/2021 bis zum Ablauf des 31.3.2022
 Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 736
-<!-- {"label":"§ 736","id":"NOR40235427","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+<!-- {"label":"§ 736","id":"NOR40241550","since":"2022-01-01","amended_by":"BGBl. I Nr. 238/2021"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 736. (1) § 733 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020 tritt rückwirkend mit Ablauf des 22. März 2020 außer Kraft.
