@@ -126,7 +126,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40235297","since":"2021-07-01","amended_by":"BGBl. I Nr. 108/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40241359","since":"2022-01-01","amended_by":"BGBl. I Nr. 247/2021"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -142,7 +142,7 @@ Ihm gehören an:
 (11) Im Jahr 2014 ist § 2 Abs. 5 letzter Satz in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, mit der Maßgabe anzuwenden, dass die sich ergebende Gesamtsumme um 1 250 000 Euro zu reduzieren ist.
 (12) § 7 Abs. 5 und 6 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Mai 2014 in Kraft. § 3 Abs. 2 in der Fassung des genannten Bundesgesetzes tritt mit 1. Juli 2014 in Kraft. § 2 Abs. 1, 2, 4 und 5 sowie § 3 Abs. 1 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2015 in Kraft.
 (13) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
-(14) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(14) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
