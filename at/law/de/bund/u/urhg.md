@@ -167,17 +167,13 @@ die Vergütung beträgt insgesamt jedoch höchstens 12.500 EUR.
 (4) Ein Anspruch auf Folgerechtsvergütung steht nicht zu, wenn der Verkäufer das Werk vor weniger als drei Jahren vom Urheber erworben hat und der Verkaufspreis 10.000 EUR nicht übersteigt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
+<!-- {"label":"§ 17","id":"NOR40241389","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Senderecht.**
 § 17. (1) Der Urheber hat das ausschließliche Recht, das Werk durch Rundfunk oder auf eine ähnliche Art zu senden.
 (2) Einer Rundfunksendung steht es gleich, wenn ein Werk von einer im In- oder im Ausland gelegenen Stelle aus der Öffentlichkeit im Inland, ähnlich wie durch Rundfunk, aber mit Hilfe von Leitungen wahrnehmbar gemacht wird.
-(3) Die Übermittlung von Rundfunksendungen
-- 1. durch eine Rundfunkvermittlungsanlage und
-- 2. durch eine Gemeinschaftsantennenanlage,
-  - a) wenn sich die Standorte aller Empfangsanlagen nur auf zusammenhängenden Grundstücken befinden, kein Teil der Anlage einen öffentlichen Weg benützt oder kreuzt und die Antenne vom Standort der am nächsten liegenden Empfangsanlage nicht mehr als 500 m entfernt ist oder
-  - b) wenn an die Anlage nicht mehr als 500 Teilnehmer angeschlossen sind,
-gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollständige und unveränderte Übermittlung von Rundfunksendungen des Österreichischen Rundfunks mit Hilfe von Leitungen im Inland als Teil der ursprünglichen Rundfunksendung.
+(3) Die gleichzeitige, vollständige und unveränderte Übermittlung von Rundfunksendungen des Österreichischen Rundfunks mit Hilfe von Leitungen im Inland gilt als Teil der ursprünglichen Rundfunksendung.
+(4) Übermittelt ein Rundfunkunternehmer ein Werk mittels eines technischen Verfahrens einer Einrichtung, die kein Rundfunkunternehmer ist (Signalverteiler), ohne dass es der Öffentlichkeit während dieser Übermittlung zugänglich wird (Direkteinspeisung), und macht der Signalverteiler das Werk unmittelbar einer Öffentlichkeit wahrnehmbar, so gelten der Rundfunkunternehmer und der Signalverteiler als Teilnehmer an einer einzigen Sendung, an der sie durch ihre jeweiligen Beiträge beteiligt sind und für die sie jeweils die Erlaubnis des Urhebers einholen müssen. Dies gilt nicht, wenn der Rundfunkunternehmer das Werk auch selbst sendet. Das Recht, ein Werk als Signalverteiler unmittelbar einer Öffentlichkeit wahrnehmbar zu machen, kann nur von Verwertungsgesellschaften geltend gemacht werden. §§ 59a und 59b sind anzuwenden.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR12038394","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -194,12 +190,12 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) In den Fällen des Abs. 2 gilt das Betreiben der Erdfunkstation beziehungsweise die Auftragserteilung zur Eingabe im Sinn des Abs. 1 als Sendung im Sinn des § 17 Abs. 1.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40041610","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40241390","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Vortrags-, Aufführungs- und Vorführungsrecht.**
 § 18. (1) Der Urheber hat das ausschließliche Recht, ein Sprachwerk öffentlich vorzutragen oder aufzuführen, ein Werk der im § 2, Z 2, bezeichneten Art, ein Werk der Tonkunst oder ein Filmwerk öffentlich aufzuführen und ein Werk der bildenden Künste durch optische Einrichtung öffentlich vorzuführen.
 (2) Dabei macht es keinen Unterschied, ob der Vortrag oder die Aufführung unmittelbar oder mit Hilfe von Bild- oder Schallträgern vorgenommen wird.
-(3) Zu den öffentlichen Vorträgen, Aufführungen und Vorführungen gehören auch die Benutzung einer Rundfunksendung oder öffentlichen Zurverfügungstellung eines Werkes zu einer öffentlichen Wiedergabe des gesendeten oder der Öffentlichkeit zur Verfügung gestellten Werkes durch Lautsprecher oder durch eine andere technische Einrichtung sowie die auf eine solche Art bewirkte öffentliche Wiedergabe von Vorträgen, Aufführungen oder Vorführungen eines Werkes außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden.
+(3) Zu den öffentlichen Vorträgen, Aufführungen und Vorführungen gehören auch die Benutzung einer Rundfunksendung oder öffentlichen Zurverfügungstellung eines Werkes zu einer öffentlichen Wiedergabe des gesendeten oder der Öffentlichkeit zur Verfügung gestellten Werkes durch Lautsprecher oder durch eine andere technische Einrichtung sowie die auf eine solche Art bewirkte öffentliche Wiedergabe von Vorträgen, Aufführungen oder Vorführungen eines Werkes außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden. Verwertungen, die dem Vortrags-, Aufführungs- oder Vorführungsrecht unterliegen, unterliegen nicht dem Senderecht und umgekehrt. Die durch dieselbe Person innerhalb der von ihr betriebenen Einrichtung erfolgende Zuleitung von Rundfunkprogrammen zum Zweck der öffentlichen Wiedergabe ist Teil der öffentlichen Wiedergabe und unterliegt nicht dem Senderecht. Die letzten beiden Sätze gelten auch für die Rechte von Leistungsschutzberechtigten, unbeschadet der jeweiligen Ausgestaltung der Rechte.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40041611","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
@@ -207,6 +203,24 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 **Zurverfügungstellungsrecht**
 § 18a. (1) Der Urheber hat das ausschließliche Recht, das Werk der Öffentlichkeit drahtgebunden oder drahtlos in einer Weise zur Verfügung zu stellen, dass es Mitgliedern der Öffentlichkeit von Orten und zu Zeiten ihrer Wahl zugänglich ist.
 (2) Wenn sich dieses Gesetz des Ausdrucks „ein Werk der Öffentlichkeit zur Verfügung stellen“ oder „öffentliche Zurverfügungstellung eines Werkes“ bedient, ist darunter nur die dem Urheber nach Abs. 1 vorbehaltene Verwertung zu verstehen.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40241395","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Ergänzende Online-Dienste**
+§ 18b. (1) Wenn ein Rundfunkunternehmer online Fernseh- oder Hörfunkprogramme gleichzeitig oder für einen begrenzten Zeitraum nach der Sendung der Programme oder solche Programme ergänzende Materialien bereitstellt (ergänzender Online-Dienst), finden die einer solchen ergänzenden Sendung oder Zurverfügungstellung zugrundeliegende Verwertungshandlung sowie eine für die Bereitstellung, den Zugang oder die Nutzung der Programme erforderliche Vervielfältigung nur in dem Staat statt, in dem der Rundfunkunternehmer, unter dessen Kontrolle und Verantwortung die Programme oder ergänzenden Materialien bereitgestellt werden, seine Hauptniederlassung hat. Dies gilt jedoch nur für ergänzende Online-Dienste, die eindeutig auf die Sendung der Programme des Rundfunkunternehmers bezogen und ihr untergeordnet sind.
+(2) Abs. 1 gilt
+- 1. für Hörfunkprogramme und
+- 2. Fernsehprogramme, die Nachrichtensendungen oder Sendungen zum aktuellen Geschehen oder von dem Rundfunkunternehmer vollständig finanzierte Eigenproduktionen sind, es sei denn, es handelt sich um Sportveranstaltungen und in solchen enthaltene Werke oder sonstige Schutzgegenstände.
+(3) Bei der Bemessung der Vergütung für einen ergänzenden Online-Dienst sind alle Aspekte des Dienstes, wie seine Eigenschaften, der Zeitraum, in dem die bereitgestellten Programme online verfügbar sind, das Publikum und die bereitgestellten Sprachfassungen, zu berücksichtigen. Dies schließt die Berechnung der Höhe der Vergütung auf der Grundlage der Einnahmen des Rundfunkunternehmers nicht aus.
+(4) Die Abs. 1 bis 3 lassen die Freiheit der Rechteinhaber sowie des Rundfunkunternehmers unberührt, im Einklang mit dem Unionsrecht die Verwertung solcher Rechte vertraglich einzuschränken.
+(5) Die Abs. 1 bis 3 sind nur auf einen ergänzenden Online-Dienst anzuwenden, der unter Kontrolle und Verantwortung eines Rundfunkunternehmers bereitgestellt wird, der seine Hauptniederlassung in einem Mitgliedstaat der Europäischen Union oder Vertragsstaat des Übereinkommens über den Europäischen Wirtschaftsraum hat.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40241396","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Sendung und Zurverfügungstellung durch Anbieter großer Online-Plattformen**
+§ 18c. Unter den Voraussetzungen des § 17 Abs. 1 und 2 und des § 18a nimmt eine Sendung bzw. eine öffentliche Zurverfügungstellung eines Werkes auch vor, wer als Anbieter einer großen Online-Plattform der Öffentlichkeit Zugang zu von seinen Nutzern hochgeladenen urheberrechtlich geschützten Werken verschafft. Er hat deshalb die Erlaubnis der Urheber einzuholen. Anbieter einer großen Online-Plattform ist der Anbieter eines Dienstes der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes 1999 – NotifG 1999, BGBl. I Nr. 183/1999), wenn dieser auf dem Markt für Online-Inhalte eine wichtige Rolle spielt, indem er mit Online-Inhaltediensten wie beispielsweise Audio- und Video-Streamingdiensten um dieselben Zielgruppen konkurriert sowie einer der Hauptzwecke des Dienstes darin besteht, eine große Menge an von seinen Nutzern hochgeladenen Werken zu speichern und der Öffentlichkeit Zugang dazu zu verschaffen, und mit dem Dienst diese Inhalte organisiert und beworben werden, um damit Gewinne zu erzielen. Anbieter von Diensten wie etwa nicht gewinnorientierte Online-Enzyklopädien, nicht gewinnorientierte bildungsbezogene, künstlerische und wissenschaftliche Repositorien, Entwicklungs- und Weitergabeplattformen für quelloffene Software, Anbieter elektronischer Kommunikationsdienste im Sinn des § 4 Z 4 des Telekommunikationsgesetzes 2021 – TKG 2021, BGBl. I Nr. 190/2021, Online-Marktplätze, zwischen Unternehmen erbrachte Cloud-Dienste sowie Cloud-Dienste, die ihren Nutzern das Hochladen von Inhalten für den Eigengebrauch ermöglichen, sind keine Diensteanbieter im Sinn dieser Bestimmung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12024420","since":"1936-07-01"} -->
@@ -253,6 +267,26 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 **5. Werknutzungsbewilligung und Werknutzungsrecht.**
 § 24. (1) Der Urheber kann anderen gestatten, das Werk auf einzelne oder alle nach den §§ 14 bis 18a dem Urheber vorbehaltenen Verwertungsarten zu benutzen (Werknutzungsbewilligung). Auch kann er einem anderen das ausschließliche Recht dazu einräumen (Werknutzungsrecht).
 (2) Eine Werknutzungsbewilligung, die vor Einräumung oder Übertragung eines Werknutzungsrechts erteilt worden ist, bleibt gegenüber dem Werknutzungsberechtigten wirksam, wenn mit dem Inhaber der Werknutzungsbewilligung nichts anderes vereinbart ist.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40241397","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Werknutzungsbewilligung oder Werknutzungsrecht für die Sendung oder die öffentliche Zurverfügungstellung nach § 18c**
+§ 24a. Wurde dem Anbieter einer großen Online-Plattform eine Werknutzungsbewilligung für die Sendung oder die öffentliche Zurverfügungstellung nach § 18c erteilt oder dazu ein Werknutzungsrecht eingeräumt oder übertragen, so ist es auch den Nutzern dieses Dienstes gestattet, über die Online-Plattform die betroffenen Werke im Umfang der erteilten Erlaubnis zu senden oder der Öffentlichkeit zur Verfügung zu stellen, sofern nicht diese Nutzer auf der Grundlage einer gewerblichen Tätigkeit handeln oder mit ihrer Tätigkeit erhebliche Einnahmen erzielen. Eine dem Nutzer erteilte Erlaubnis berechtigt auch den Anbieter des Dienstes zur erlaubten Nutzung.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40241398","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Vertragshilfe für die Zugänglichmachung audiovisueller Werke über Videoabrufdienste**
+§ 24b. Kommt ein Vertrag über die Bewilligung der Zugänglichmachung audiovisueller Werke über Videoabrufdienste nicht zustande, so kann jeder der Beteiligten beim Schlichtungsausschuss (§ 82 VerwGesG 2016, BGBl. I Nr. 27/2016) Vertragshilfe beantragen. Der Schlichtungsausschuss kann den Parteien Vorschläge unterbreiten.
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40241399","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Zweckübertragungsgrundsatz und unbekannte Verwertungsarten**
+§ 24c. (1) Sind in einer Werknutzungsbewilligung oder bei der Einräumung eines Werknutzungsrechts die Verwertungsarten nicht ausdrücklich einzeln bezeichnet, so bestimmt sich nach dem von beiden Vertragspartnern zugrunde gelegten Vertragszweck, auf welche Verwertungsarten sie sich erstreckt. Entsprechendes gilt für die Frage, ob eine Werknutzungsbewilligung erteilt oder ein Werknutzungsrecht eingeräumt wurde, wie weit die Erlaubnis und das eingeräumte Recht reichen und welchen Einschränkungen sie unterliegen. Der Zweckübertragungsgrundsatz kommt bei Werken, die im Rahmen eines arbeitsrechtlichen Verhältnisses geschaffen wurden, sowie bei Werken, die im Verhältnis zum Gesamtwerk einen nachrangigen Beitrag darstellen, nicht zur Anwendung.
+(2) Ein Vertrag, durch den der Urheber für eine bei dessen Abschluss unbekannte Verwertungsart eine Werknutzungsbewilligung erteilt oder ein Werknutzungsrecht einräumt, bedarf der Schriftform. Der Urheber kann diese Werknutzungsbewilligung oder dieses Werknutzungsrecht widerrufen. Das Widerrufsrecht erlischt nach Ablauf von drei Monaten, nachdem der Vertragspartner die Mitteilung über die beabsichtigte Aufnahme der neuen Art der Verwertung an den Urheber unter der ihm zuletzt bekannten Anschrift abgesendet hat. Auf das Widerrufsrecht kann im Voraus nicht verzichtet werden.
+(3) An einem Filmwerk oder an einem zur Herstellung eines Filmwerks benutzten Werk steht das Widerrufsrecht nicht zu. Das Widerrufsrecht besteht weiters nicht, wenn der Urheber einen lediglich nachrangigen Beitrag zu einem Werk, einem Produkt oder einer Dienstleistung erbracht hat, bei Werken, die im Rahmen eines arbeitsrechtlichen Verhältnisses geschaffen wurden, sowie wenn gesondert eine zusätzliche angemessene Vergütung für die unbekannte Verwertungsart vereinbart wurde.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12024426","since":"1936-07-01"} -->
@@ -313,6 +347,18 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (2) Hat sich der Urheber verpflichtet, einem anderen Werknutzungsrechte an allen nicht näher oder nur der Gattung nach bestimmten Werken einzuräumen, die er zeit seines Lebens oder binnen einer fünf Jahre übersteigenden Frist schaffen wird, so kann jeder Teil den Vertrag kündigen, sobald seit dessen Abschluß fünf Jahre abgelaufen sind. Auf das Kündigungsrecht kann im voraus nicht verzichtet werden. Die Kündigungsfrist beträgt drei Monate, wenn keine kürzere Frist vereinbart ist. Durch die Kündigung wird das Vertragsverhältnis nur hinsichtlich der Werke beendet, die zur Zeit des Ablaufs der Kündigungsfrist noch nicht vollendet sind.
 (3) Durch die Vorschrift des Absatzes 2 werden andere Rechte, den Vertrag aufzuheben, nicht berührt.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40241400","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Recht zur anderweitigen Verwertung nach fünfzehn Jahren bei pauschaler Vergütung**
+§ 31a. (1) Hat der Urheber ein Werknutzungsrecht gegen eine pauschale Vergütung eingeräumt, so ist er berechtigt, das Werk nach Ablauf von fünfzehn Jahren anderweitig zu verwerten. Für die verbleibende Dauer der Einräumung des Werknutzungsrechts wird dieses durch eine Werknutzungsbewilligung ersetzt. Die Frist beginnt mit der Einräumung des Werknutzungsrechts oder, wenn das Werk später abgeliefert wird, mit der Ablieferung zu laufen. § 37a zweiter Satz ist entsprechend anzuwenden.
+(2) Frühestens nach Ablauf von fünf Jahren ab Beginn der in Abs. 1 genannten Frist können die Vertragspartner die Ausschließlichkeit auf die gesamte Dauer der Nutzungsrechtseinräumung in schriftlicher Form erstrecken.
+(3) Abs. 1 und 2 sind nicht anzuwenden, wenn
+- 1. der Urheber einen lediglich nachrangigen Beitrag zu einem Werk, einem Produkt oder einer Dienstleistung erbringt; nachrangig ist ein Beitrag insbesondere dann, wenn er den Gesamteindruck eines Werkes oder die Beschaffenheit eines Produktes oder einer Dienstleistung wenig prägt, etwa weil er nicht zum typischen Inhalt eines Werkes, eines Produktes oder einer Dienstleistung gehört,
+- 2. das Werk im Rahmen eines Arbeitsverhältnisses geschaffen wurde,
+- 3. das Werk mit Zustimmung des Urhebers unabhängig von einer Registrierung für eine Marke oder ein sonstiges Kennzeichen, ein Design oder ein Gemeinschaftsgeschmacksmuster bestimmt ist oder
+- 4. das Werk nicht veröffentlicht werden soll.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40120142","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
@@ -359,6 +405,46 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 **Zweitverwertungsrecht von Urhebern wissenschaftlicher Beiträge**
 § 37a. Der Urheber eines wissenschaftlichen Beitrags, der von diesem als Angehörigem des wissenschaftlichen Personals einer mindestens zur Hälfte mit öffentlichen Mitteln finanzierten Forschungseinrichtung geschaffen wurde und in einer periodisch mindestens zweimal jährlich erscheinenden Sammlung erschienen ist, hat auch dann, wenn er dem Verleger oder Herausgeber ein Werknutzungsrecht eingeräumt hat, das Recht, den Beitrag nach Ablauf von zwölf Monaten seit der Erstveröffentlichung in der akzeptierten Manuskriptversion öffentlich zugänglich zu machen, soweit dies keinem gewerblichen Zweck dient. Die Quelle der Erstveröffentlichung ist anzugeben. Eine zum Nachteil des Urhebers abweichende Vereinbarung ist unwirksam.
 
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR40241401","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Va. Abschnitt**
+**Faire Vergütung in Verwertungsverträgen mit Urhebern**
+**Grundsatz der angemessenen und verhältnismäßigen Vergütung**
+§ 37b. (1) Das Urheberrecht schützt den Urheber in seinen geistigen und persönlichen Beziehungen zum Werk und in der Nutzung des Werkes. Es dient zugleich der Sicherung einer angemessenen Vergütung für die Nutzung des Werkes.
+(2) Der Urheber, der einem anderen das ausschließliche Recht eingeräumt hat, das Werk auf einzelne oder alle nach den §§ 14 bis 18a ihm vorbehaltenen Verwertungsarten zu benutzen, oder der eine solche Nutzung gestattet hat, soll dafür eine angemessene und verhältnismäßige Vergütung erhalten. Dies steht der Vereinbarung von pauschalen Vergütungen nicht entgegen, soweit dabei der wirtschaftliche Wert der betroffenen Rechte, der Beitrag des Urhebers zu dem Werk oder der Verbindung mehrerer Werke und die branchenüblichen und redlichen Marktgegebenheiten berücksichtigt werden. Sofern der Urheber nicht bereits anderweitig über seine Rechte verfügt hat, hindert diese Bestimmung ihn nicht daran zu gestatten, das Werk auf einzelne oder alle nach den §§ 14 bis 18a ihm vorbehaltenen Verwertungsarten unentgeltlich zu benutzen.
+(3) Eine Vergütung ist angemessen, wenn sie im Zeitpunkt des Vertragsabschlusses dem entspricht, was im Geschäftsverkehr unter Berücksichtigung aller Umstände für die eingeräumten Nutzungsmöglichkeiten üblicher und redlicher Weise zu leisten ist.
+(4) Entspricht die Vergütung zum Zeitpunkt des Vertragsabschlusses einer Vergütungsregel in einem Kollektivvertrag, so gilt sie für diese Berufsgruppe als angemessen. Dies gilt auch für die Vergütung aufgrund einer Vergütungsregel, auf die sich repräsentative Vereinigungen von Urhebern und Werknutzern geeinigt haben. Regeln in Kollektivverträgen gehen anderen Regeln, insbesondere solchen, auf die sich repräsentative Vereinigungen von Urhebern und Werknutzern geeinigt haben, vor. Eine Vereinigung ist repräsentativ, wenn ihr Wirkungsbereich das gesamte Bundesgebiet umfasst und die Mitgliederzahl der Vereinigung die weitaus überwiegende Mehrheit der Mitglieder der betroffenen Berufsgruppe umfasst. Vereinbarungen über Vergütungsregeln dürfen erst dann getroffen werden, wenn die Repräsentativität einer Vereinigung durch die Aufsichtsbehörde für Verwertungsgesellschaften (§ 83 VerwGesG 2016) rechtskräftig festgestellt wurde. Art. 101 und 102 AEUV sowie § 1 des Kartellgesetzes 2005, BGBl. I Nr. 61/2005, bleiben unberührt.
+(5) Die Aufsichtsbehörde für Verwertungsgesellschaften (§ 83 VerwGesG 2016) hat die Repräsentativität gemäß Abs. 4 auf Antrag und sofern die Voraussetzungen erfüllt werden, festzustellen. Im Antrag ist jedenfalls darzulegen, für welche Berufsgruppe der Antragsteller Vereinbarungen gemäß Abs. 4 abzuschließen beabsichtigt. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, anzuwenden. Vor der Zuerkennung der Repräsentativität sind betroffene Berufsgruppen zu hören. Die Repräsentativität kann jederzeit aus wichtigem Grund aberkannt werden; ein solcher Grund ist es insbesondere, wenn die Anzahl der vertretenen Mitglieder nicht mehr ausreichend repräsentativ ist oder die Vereinigung die ihr obliegenden Verpflichtungen nicht ausreichend wahrnimmt oder gröblich verletzt. Über Beschwerden gegen Bescheide der Aufsichtsbehörde für Verwertungsgesellschaften (§ 83 VerwGesG 2016) entscheidet das Bundesverwaltungsgericht.
+(6) Kommt eine Einigung über gemeinsame Vergütungsregeln nicht zustande, so kann jeder der Beteiligten beim Schlichtungsausschuss (§ 82 VerwGesG 2016) Vertragshilfe beantragen. Der Schlichtungsausschuss kann den Parteien Vorschläge unterbreiten.
+
+## § 37c
+<!-- {"label":"§ 37c","id":"NOR40241402","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Vertragsanpassungsmechanismus**
+§ 37c. (1) Der Urheber hat gegenüber demjenigen, dem er eine Werknutzungsbewilligung erteilt oder ein Werknutzungsrecht eingeräumt hat, Anspruch auf eine zusätzliche, angemessene und faire Vergütung, wenn sich die ursprünglich vereinbarte Vergütung im Vergleich zu sämtlichen späteren einschlägigen Einnahmen aus der Verwertung des Werks als eindeutig unverhältnismäßig niedrig erweist. Wird die Werknutzungsbewilligung oder das Werknutzungsrecht übertragen, haftet der Erwerber dem Urheber nach Maßgabe des vorstehenden Satzes unmittelbar. Die Haftung des Veräußerers entfällt.
+(2) Der Urheber hat keinen Anspruch nach Abs. 1, soweit die Vergütung nach einer Vergütungsregel nach § 37b Abs. 4 oder einem Kollektivvertrag bestimmt worden ist und diese ausdrücklich eine weitere angemessene Vergütung für den Fall des Abs. 1 vorsieht.
+(3) § 34 VerwGesG 2016 bleibt unberührt.
+
+## § 37e
+<!-- {"label":"§ 37e","id":"NOR40241404","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Vermittlung durch den Schlichtungsausschuss**
+§ 37e. In Streitigkeiten zwischen Urhebern, ihren Vertragspartnern oder Dritten über die Ansprüche nach den §§ 37c und 37d kann der Schlichtungsausschuss (§ 82 VerwGesG 2016) als Vermittler angerufen werden. Die Streitteile können sich auch durch repräsentative Vereinigungen (§ 37b Abs. 4) vertreten lassen.
+
+## § 37f
+<!-- {"label":"§ 37f","id":"NOR40241405","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Unabdingbarkeit**
+§ 37f. (1) Auf die Ansprüche nach § 37c und § 37d und die Vermittlung nach § 37e oder eine andere Form der alternativen Streitbeilegung kann im Voraus nicht verzichtet werden. Diese Bestimmungen finden zwingend Anwendung, wenn auf den Nutzungsvertrag mangels einer Rechtswahl österreichisches Recht anzuwenden ist. An die Stelle des von den Parteien gewählten anwendbaren Rechts treten die Ansprüche nach § 37c und § 37d und die Vermittlung nach § 37e, wenn das von den Parteien gewählte Recht nicht das Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Übereinkommens über den Europäischen Wirtschaftsraum ist und alle anderen Elemente des vertragsgegenständlichen Sachverhalts zum Zeitpunkt der Rechtswahl in einem solchen Staat gelegen sind.
+(2) Die Anwartschaft auf den Anspruch nach § 37c unterliegt nicht der Zwangsvollstreckung; eine Verfügung über die Anwartschaft ist unwirksam.
+
+## § 37g
+<!-- {"label":"§ 37g","id":"NOR40241406","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Ausnahme von Computerprogrammen**
+§ 37g. Die §§ 24a, 31a, 37b bis 37f gelten nicht für Urheber von Computerprogrammen im Sinn des § 40a.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40173315","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
 
@@ -381,12 +467,12 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 151/1996)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12024441","since":"1936-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR40241391","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Verwertungsrechte und Werknutzungsrechte.**
 § 40. (1) Die dem Filmhersteller zustehenden Verwertungsrechte sind vererblich und veräußerlich und können ohne Einschränkung in Exekution gezogen werden. Werden sie auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Filmwerkes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Filmhersteller und genießt auch den diesem nach § 38, Absatz 2, zukommenden Schutz.
 (2) Werknutzungsrechte an gewerbsmäßig hergestellten Filmwerken können, wenn mit dem Hersteller nichts anderes vereinbart worden ist, ohne dessen Einwilligung auf einen anderen übertragen werden.
-(3) Die Vorschriften des § 29 gelten für Werknutzungsrechte an gewerbsmäßig hergestellten Filmwerken nicht.
+(3) Die Vorschriften der §§ 29 und 31a gelten für Werknutzungsbewilligungen oder Werknutzungsrechte an gewerbsmäßig hergestellten Filmwerken nicht.
 
 ## § 40a
 <!-- {"label":"§ 40a","id":"NOR12036604","since":"1993-03-01","amended_by":"BGBl. Nr. 93/1993"} -->
@@ -479,7 +565,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 - 4. wenn sie keine eigenständige wirtschaftliche Bedeutung hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40173316","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40241392","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Vervielfältigung zum eigenen und zum privaten Gebrauch**
 § 42. (1) Jedermann darf von einem Werk einzelne Vervielfältigungsstücke auf Papier oder einem ähnlichen Träger zum eigenen Gebrauch herstellen.
@@ -488,7 +574,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (4) Jede natürliche Person darf von einem Werk einzelne Vervielfältigungsstücke auf anderen als den in Abs. 1 genannten Trägern zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke herstellen.
 (5) Eine Vervielfältigung zum eigenen oder privaten Gebrauch liegt vorbehaltlich der Abs. 6 und 7 nicht vor, wenn sie zu dem Zweck vorgenommen wird, das Werk mit Hilfe des Vervielfältigungsstückes der Öffentlichkeit zugänglich zu machen, oder wenn hiefür eine offensichtlich rechtswidrig hergestellte oder öffentlich zugänglich gemachte Vorlage verwendet wird. Zum eigenen oder privaten Gebrauch hergestellte Vervielfältigungsstücke dürfen nicht dazu verwendet werden, das Werk damit der Öffentlichkeit zugänglich zu machen.
 (6) Schulen, Universitäten und andere Bildungseinrichtungen dürfen für Zwecke des Unterrichts beziehungsweise der Lehre in dem dadurch gerechtfertigten Umfang Vervielfältigungsstücke in der für eine bestimmte Schulklasse beziehungsweise Lehrveranstaltung erforderlichen Anzahl herstellen (Vervielfältigung zum eigenen Schulgebrauch) und verbreiten; dies gilt auch für Musiknoten. Auf anderen als den im Abs. 1 genannten Trägern ist dies aber nur zur Verfolgung nicht kommerzieller Zwecke zulässig. Die Befugnis zur Vervielfältigung zum eigenen Schulgebrauch gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind.
-(7) Der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, dürfen Vervielfältigungsstücke zur Aufnahme in ein eigenes Archiv herstellen (Vervielfältigung zum eigenen Gebrauch von Sammlungen), wenn und soweit die Vervielfältigung zu diesem Zweck geboten ist. Dies ist auf anderen als den im Abs. 1 genannten Trägern aber nur dann zulässig, wenn sie damit keinen unmittelbaren oder mittelbaren wirtschaftlichen oder kommerziellen Zweck verfolgen. Unter dieser Einschränkung dürfen sie ferner
+(7) Öffentlich zugängliche Bibliotheken oder Museen, Archive oder im Bereich des Film- oder Tonerbes tätige Einrichtungen (Einrichtungen des Kulturerbes) dürfen Werke, die sich dauerhaft in ihren Sammlungen befinden, unabhängig vom Format oder Medium für den Zweck ihrer Erhaltung vervielfältigen oder vervielfältigen lassen (Vervielfältigung zum eigenen Gebrauch von Einrichtungen des Kulturerbes), wenn und soweit die Vervielfältigung zu diesem Zweck geboten ist. Diese Nutzung kann vertraglich nicht abbedungen werden. Darüber hinaus dürfen der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, Vervielfältigungsstücke zur Aufnahme in ein eigenes Archiv herstellen oder herstellen lassen (Vervielfältigung zum eigenen Gebrauch von Sammlungen), wenn und soweit die Vervielfältigung zu diesem Zweck geboten ist. Dies ist auf anderen als den im Abs. 1 genannten Trägern aber nur dann zulässig, wenn sie damit keinen unmittelbaren oder mittelbaren wirtschaftlichen oder kommerziellen Zweck verfolgen. Unter dieser Einschränkung dürfen sie ferner
 - 1. von eigenen Werkstücken jeweils ein Vervielfältigungsstück herstellen und dieses statt des vervielfältigten Werkstücks unter denselben Voraussetzungen wie jenes ausstellen (§ 16 Abs. 2), verleihen (§ 16a) und nach § 56b benützen;
 - 2. von veröffentlichten, aber nicht erschienenen oder vergriffenen Werken einzelne Vervielfältigungsstücke herstellen und diese ausstellen (§ 16 Abs. 2), nach § 16a verleihen und nach § 56b benützen, solange das Werk nicht erschienen beziehungsweise vergriffen ist.
 (8) Die folgenden Vervielfältigungen sind – unbeschadet des Abs. 6 – jedoch stets nur mit Einwilligung des Berechtigten zulässig:
@@ -577,24 +663,44 @@ in barrierefreier Form zu erteilen.
 § 42e. Werke dürfen vervielfältigt, verbreitet, durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt und zu öffentlichen Vorträgen, Aufführungen und Vorführungen benutzt werden, wenn sie dabei nur zufällig oder beiläufig und ohne Bezug zum eigentlichen Gegenstand der Verwertungshandlung genutzt werden.
 
 ## § 42f
-<!-- {"label":"§ 42f","id":"NOR40173345","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 42f","id":"NOR40241393","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
-**Zitate**
+**Zitate, Karikaturen, Parodien und Pastiches**
 § 42f. (1) Ein veröffentlichtes Werk darf zum Zweck des Zitats vervielfältigt, verbreitet, durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt und zu öffentlichen Vorträgen, Aufführungen und Vorführungen benutzt werden, sofern die Nutzung in ihrem Umfang durch den besonderen Zweck gerechtfertigt ist. Zulässig ist dies insbesondere, wenn
 - 1. einzelne Werke nach ihrem Erscheinen in ein die Hauptsache bildendes wissenschaftliches Werk aufgenommen werden; ein Werk der in § 2 Z 3 bezeichneten Art oder ein Werk der bildenden Künste darf nur zur Erläuterung des Inhaltes aufgenommen werden;
 - 2. veröffentlichte Werke der bildenden Künste bei einem die Hauptsache bildenden wissenschaftlichen oder belehrenden Vortrag bloß zur Erläuterung des Inhaltes öffentlich vorgeführt und die dazu notwendigen Vervielfältigungsstücke hergestellt werden;
 - 3. einzelne Stellen eines veröffentlichten Sprachwerkes in einem selbstständigen neuen Werk angeführt werden;
 - 4. einzelne Stellen eines veröffentlichten Werkes der Tonkunst in einer literarischen Arbeit angeführt werden;
 - 5. einzelne Stellen eines erschienenen Werkes in einem selbstständigen neuen Werk angeführt werden.
-(2) Für die Zwecke dieser Bestimmung ist einem erschienenen Werk ein Werk gleichzuhalten, das mit Zustimmung des Urhebers der Öffentlichkeit in einer Weise zur Verfügung gestellt wurde, dass es für die Allgemeinheit zugänglich ist.
+(2) Ein veröffentlichtes Werk darf überdies für die Nutzung zum Zweck von Karikaturen, Parodien oder Pastiches über eine große Online-Plattform gesendet oder der Öffentlichkeit zur Verfügung gestellt (§ 18c) und für diese Zwecke vervielfältigt werden.
+(3) Für die Zwecke dieser Bestimmung ist einem erschienenen Werk ein Werk gleichzuhalten, das mit Zustimmung des Urhebers der Öffentlichkeit in einer Weise zur Verfügung gestellt wurde, dass es für die Allgemeinheit zugänglich ist.
 
 ## § 42g
-<!-- {"label":"§ 42g","id":"NOR40173346","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 42g","id":"NOR40241394","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
-**Öffentliche Zurverfügungstellung für Unterricht und Lehre**
-§ 42g. (1) Schulen, Universitäten und andere Bildungseinrichtungen dürfen für Zwecke des Unterrichts beziehungsweise der Lehre veröffentlichte Werke zur Veranschaulichung im Unterricht für einen bestimmt abgegrenzten Kreis von Unterrichtsteilnehmern beziehungsweise Lehrveranstaltungsteilnehmern vervielfältigen und der Öffentlichkeit zur Verfügung stellen, soweit dies zu dem jeweiligen Zweck geboten und zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
-(2) Abs. 1 gilt nicht für Werke, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind. Für Filmwerke gilt Abs. 1, wenn seit der Erstaufführung des Filmwerkes entweder im Inland oder in deutscher Sprache oder in einer Sprache einer in Österreich anerkannten Volksgruppe mindestens zwei Jahre vergangen sind.
-(3) Für die Vervielfältigung und die öffentliche Zurverfügungstellung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+**Digitale Nutzungen in Unterricht und Lehre**
+§ 42g. (1) Schulen, Universitäten und andere Bildungseinrichtungen dürfen zur Veranschaulichung des Unterrichts oder der Lehre, insbesondere zu deren Unterstützung, Bereicherung oder Ergänzung, veröffentlichte Werke im Rahmen einer digitalen Nutzung vervielfältigen, verbreiten, durch Rundfunk senden, für eine öffentliche Wiedergabe nach § 18 Abs. 3 benutzen und der Öffentlichkeit zur Verfügung stellen, sowie ein Datenbankwerk öffentlich wiedergeben (§ 40g), wenn
+- 1. dies unter der Verantwortung der Bildungseinrichtung in ihren Räumlichkeiten oder an anderen Orten stattfindet oder
+- 2. in einer gesicherten elektronischen Umgebung stattfindet,
+zu denen oder der nur die Schüler, die Studierenden und das Lehrpersonal der Bildungseinrichtung Zugang haben und soweit dies zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
+(2) Bei Werken, die ihrer Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmt sind und bei Werken der Filmkunst, deren Erstaufführung entweder im Inland oder in deutscher Sprache oder in einer Sprache einer in Österreich anerkannten Volksgruppe vor höchstens zwei Jahren stattgefunden hat, darf die Nutzung geringfügige Auszüge des Werkes von in der Regel bis zu zehn Prozent des Werkes nicht überschreiten. Einzelne Werke der bildenden Künste und Darstellungen der in § 2 Z 3 bezeichneten Art oder sonstige Werke geringen Umfangs und vergriffene Werke dürfen vollständig genutzt werden. Geringfügige Auszüge solcher Werke oder solche Werke und Darstellungen dürfen aber nicht genutzt werden, soweit Bewilligungen für Nutzungen zu angemessenen Bedingungen erlangt werden können. Ein Urheber oder Werknutzungsberechtigter, der die Nutzung für ein Werk ausschließen will, hat allgemeine Bedingungen für die Nutzung seiner Werke über das Internet zugänglich zu machen und sicher zu stellen, dass er auf Anfragen um Nutzungsbewilligungen rasch reagieren kann.
+(3) Die Verwertungshandlung nach Abs. 1 Z 2 findet in dem Mitgliedstaat der Europäischen Union oder Vertragsstaat des Übereinkommens über den Europäischen Wirtschaftsraum statt, in dem die Bildungseinrichtung ihren Sitz hat.
+(4) Für die Nutzung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Ein solcher Anspruch kann nur von Verwertungsgesellschaften geltend gemacht werden.
+(5) Die freie Werknutzung nach Abs. 1 kann vertraglich nicht abbedungen werden.
+
+## § 42h
+<!-- {"label":"§ 42h","id":"NOR40241407","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Text- und DataMining**
+§ 42h. (1) Jedermann darf für eine Forschungseinrichtung (Abs. 3) oder für eine Einrichtung des Kulturerbes (§ 42 Abs. 7) ein Werk vervielfältigen, um damit Texte und Daten in digitaler Form für die wissenschaftliche oder künstlerische Forschung automatisiert auszuwerten und Informationen unter anderem über Muster, Trends und Korrelationen zu gewinnen, wenn er zu dem Werk rechtmäßig Zugang hat. Zu einer solchen Vervielfältigung sind auch einzelne Forscher berechtigt, soweit dies zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
+(2) Eine Vervielfältigung nach Abs. 1 darf unter Wahrung angemessener Sicherheitsvorkehrungen gespeichert und aufbewahrt werden, solange dies durch den Forschungszweck, auch zur Überprüfung wissenschaftlicher Erkenntnisse, gerechtfertigt ist. Jedenfalls angemessen ist eine Sicherheitsvorkehrung, deren Einsatz von repräsentativen Vereinigungen von Rechteinhabern einerseits sowie Forschungseinrichtungen oder Einrichtungen des Kulturerbes andererseits als bewährte Vorgehensweise anerkannt wurde. Eine solche Vervielfältigung darf auch einem bestimmt abgegrenzten Kreis von Personen für deren gemeinsame wissenschaftliche Forschung oder einzelnen Dritten zur Überprüfung der Qualität wissenschaftlicher Forschung zugänglich gemacht werden, soweit dies zur Verfolgung nicht kommerzieller Zwecke gerechtfertigt ist.
+(3) Eine Forschungseinrichtung im Sinn dieser Bestimmung ist eine Einrichtung,
+- 1. deren vorrangiges Ziel die wissenschaftliche oder künstlerische Forschung oder die forschungsgeleitete Lehre ist und
+- 2. die in ihrer Tätigkeit nicht gewinnorientiert ist, alle Gewinne in ihre wissenschaftliche oder künstlerische Forschung reinvestiert oder gewinnorientiert und im Rahmen eines staatlich anerkannten Auftrags im öffentlichen Interesse tätig ist und
+- 3. bei der nicht ein Unternehmen, das einen bestimmenden Einfluss auf die Einrichtung hat, bevorzugten Zugang zu den Ergebnissen der wissenschaftlichen Forschung erhält.
+(4) Abs. 1 bis 3 sind auch dann anzuwenden, wenn die Vervielfältigung im Rahmen einer öffentlich-privaten Partnerschaft erfolgt, an der neben der Forschungseinrichtung oder der Einrichtung des Kulturerbes auch ein auf Gewinn gerichtetes Unternehmen oder ein sonstiger Dritter beteiligt ist.
+(5) Die freie Werknutzung nach Abs. 1 bis 4 kann vertraglich nicht abbedungen werden. Dies steht aber der Anwendung von Maßnahmen nicht entgegen, die die Sicherheit und Integrität der Netze und Datenbanken gewährleisten sollen, in denen die Werke oder sonstigen Schutzgegenstände gespeichert sind, soweit diese Beschränkungen nicht über das für die Verwirklichung dieses Ziels Notwendige hinausgehen. Solche Beschränkungen gelten als angemessen, wenn sie von repräsentativen Vereinigungen von Rechteinhabern einerseits sowie Forschungseinrichtungen oder Einrichtungen des Kulturerbes andererseits als bewährte Vorgehensweise anerkannt wurden.
+(6) Jedermann darf für den eigenen Gebrauch ein Werk vervielfältigen, um damit Texte und Daten in digitaler Form automatisiert auszuwerten und Informationen unter anderem über Muster, Trends und Korrelationen zu gewinnen, wenn er zu dem Werk rechtmäßig Zugang hat. Dies gilt jedoch nicht, wenn die Vervielfältigung ausdrücklich verboten und dieses Verbot in angemessener Weise durch einen Nutzungsvorbehalt, und zwar etwa bei über das Internet öffentlich zugänglich gemachten Werken mit maschinenlesbaren Mitteln, kenntlich gemacht wird. Eine Vervielfältigung nach diesem Absatz darf aufbewahrt werden, solange dies für die Zwecke der Datenauswertung und Informationsgewinnung notwendig ist.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40204805","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
@@ -750,8 +856,28 @@ in barrierefreier Form zu erteilen.
 Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unverzüglich nach deren Erhalt an das Harmonisierungsamt für den Binnenmarkt zur Veröffentlichung in der von diesem geführten Online-Datenbank weiterzuleiten.
 (6) Sobald eine Einrichtung Kenntnis von der Identität und dem Aufenthaltsort einer zur Gestattung der Vervielfältigung und Zurverfügungstellung berechtigten Person erlangt, hat sie jede weitere Nutzung des verwaisten Werks ohne deren Zustimmung unverzüglich einzustellen. Für die vorherige Nutzung hat die Einrichtung auf Verlangen des Berechtigten eine angemessene Vergütung zu leisten. Bei Bemessung der Höhe der Vergütung ist davon auszugehen, dass das Werk in demjenigen Mitgliedstaat der Europäischen Union oder Vertragsstaat des EWR genutzt worden ist, in dem die das Werk nutzende Einrichtung belegen ist. Der Anspruch auf die Vergütung verjährt in zehn Jahren ab der Nutzung des Werks.
 
+## § 56f
+<!-- {"label":"§ 56f","id":"NOR40241408","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Nicht verfügbare Werke**
+§ 56f. (1) Eine Einrichtung des Kulturerbes (§ 42 Abs. 7) darf ein nicht verfügbares Werk aus ihrem Bestand vervielfältigen, senden oder öffentlich zur Verfügung stellen, um es auf einer nicht-kommerziellen Website zugänglich zu machen, wenn diese Rechte nicht von einer Verwertungsgesellschaft gemäß § 25a VerwGes 2016, BGBl. I Nr. 27/2016, wahrgenommen werden und
+- 1. sich das Werk dauerhaft in der Sammlung der Einrichtung befindet,
+- 2. Informationen zum Zweck der Identifizierung des Werkes und ein Hinweis auf das Widerspruchsrecht nach Abs. 3 über das vom Amt der Europäischen Union für geistiges Eigentum eingerichteten Portal nicht verfügbarer Werke seit sechs Monaten zugänglich sind, wobei Vervielfältigungen schon vor Ablauf der Frist vorgenommen werden dürfen, und
+- 3. ein Urheber oder Werknutzungsberechtigter nicht der Nutzung seines Werkes widerspricht.
+(2) Eine Nutzung nach Abs. 1 findet nur in demjenigen Mitgliedstaat der Europäischen Union oder Vertragsstaat des Übereinkommens über den Europäischen Wirtschaftsraum statt, in dem die Einrichtung des Kulturerbes ihren Sitz hat.
+(3) Ein Urheber oder Werknutzungsberechtigter kann jederzeit der Nutzung seines Werkes als nicht verfügbar generell oder in bestimmten Fällen in einer Erklärung an die Einrichtung des Kulturerbes widersprechen. Die Einrichtung des Kulturerbes hat die Nutzung binnen angemessener Frist nach Zugang dieser Erklärung zu beenden.
+(4) Ein Werk gilt als nicht verfügbar, wenn es weder in einer von mehreren Fassungen, wie nachfolgenden Ausgaben literarischer Werke oder verschieden geschnittener Filmfassungen, noch in einer seiner verschiedenen Veröffentlichungsformen, etwa als digitale oder gedruckte Fassung, für die Öffentlichkeit erhältlich ist. Die Verfügbarkeit von Bearbeitungen und Übersetzungen einschließlich audiovisueller Bearbeitungen literarischer Werke steht der Beurteilung eines Werkes als nicht verfügbar nicht entgegen.
+(5) Ein Werk darf als nicht verfügbar genutzt werden, wenn nach Treu und Glauben und nach mit vertretbarem Aufwand betriebenen Erhebungen davon ausgegangen werden kann, dass es auf den üblichen Vertriebswegen für die Öffentlichkeit nicht erhältlich ist.
+(6) Eine Reihe von Werken darf als nicht verfügbar genutzt werden, wenn nach billigem Ermessen davon ausgegangen werden kann, dass alle Werke der Reihe nicht verfügbar sind. Eine solche Reihe darf aber nicht als nicht verfügbar genutzt werden, wenn sie überwiegend aus
+- 1. Werken, die zuerst in einem Drittstaat außerhalb der Europäischen Union und des Übereinkommens über den Europäischen Wirtschaftsraum erschienen sind oder gesendet wurden,
+- 2. Kinofilmen oder sonstigen audiovisuellen Werken, deren Produzenten ihren Hauptsitz oder ihren gewöhnlichen Wohnsitz in einem solchen Drittstaat haben, oder
+- 3. Werken von Drittstaatsangehörigen, für die sich nach den Z 1 und 2 kein Mitgliedstaat oder Drittstaat bestimmen lässt,
+besteht.
+(7) Eine Einrichtung des Kulturerbes, die ein Werk als nicht verfügbar zu nutzen beabsichtigt, hat Informationen zur Identifizierung des Werks, über das Widerspruchsrecht der Urheber und Werknutzungsberechtigten gemäß Abs. 3 und, sobald vorhanden und sofern relevant, über die Nutzungen dem Amt der Europäischen Union für geistiges Eigentum zum Zweck der Aufnahme in das Online-Portal des Amtes rechtzeitig vor der beabsichtigten Nutzung zu übermitteln. Ist zu erwarten, dass die betroffenen Urheber durch andere zumutbare Informationsmaßnahmen besser erreicht werden können, so hat die Einrichtung auch solche Maßnahmen zu ergreifen.
+(8) Für die Vervielfältigung, Sendung und öffentliche Zurverfügungstellung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Ein solcher Anspruch kann nur von Verwertungsgesellschaften geltend gemacht werden.
+
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40173321","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40241409","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Schutz geistiger Interessen bei freien Werknutzungen.**
 § 57. (1) Die Zulässigkeit von Kürzungen, Zusätzen und anderen Änderungen an dem Werke selbst, an dessen Titel oder an der Urheberbezeichnung ist auch bei freien Werknutzungen nach § 21 zu beurteilen. Sinn und Wesen des benutzten Werkes dürfen in keinem Fall enstellt werden.
@@ -760,9 +886,16 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3a) Darüber hinaus ist in den folgenden Fällen die Quelle, einschließlich des Namens des Urhebers, anzugeben, es sei denn, dies erweist sich als unmöglich:
 - 1. wenn Werke ganz oder zum Teil auf Grund des § 42c vervielfältigt werden, es sei denn, sie werden in die Berichterstattung nur beiläufig einbezogen;
 - 2. wenn Werke ganz oder zum Teil auf Grund des § 42f Abs. 1 Z 2, des § 43 oder des § 56a vervielfältigt werden;
-- 3. wenn Stellen eines Werkes nach § 42f auf Schallträgern oder in Laufbildern vervielfältigt werden.
-- 4. wenn ein Werk nach § 56e vervielfältigt wird.
+- 3. wenn Stellen eines Werkes nach § 42f auf Schallträgern oder in Laufbildern vervielfältigt werden;
+- 3a. wenn ein Werk ganz oder zum Teil auf Grund des § 42g vervielfältigt wird;
+- 4. wenn ein Werk nach § 56e oder § 56f vervielfältigt wird.
 (4) Ob und inwieweit bei anderen als den in den Abs. 2, 3 und 3a bezeichneten freien Werknutzungen eine Quellenangabe unterbleiben kann, ist nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen zu beurteilen.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40241425","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Verlegerbeteiligung an gesetzlichen Vergütungsansprüchen**
+§ 57a. Hat ein Urheber einem Verleger ein Recht an einem Werk eingeräumt, so ist der Verleger in Bezug auf dieses Recht an den gesetzlichen Vergütungsansprüchen angemessen zu beteiligen, es sei denn die Parteien haben bei der Einräumung des Rechts die Beteiligung des Verlegers an der Vergütung ausgeschlossen. Der Anspruch des Verlegers kann nur von einer Verwertungsgesellschaft wahrgenommen werden, die Rechte von Urhebern und Verlegern gemeinsam wahrnimmt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12024460","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
@@ -774,23 +907,24 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Bei Anwendung der Vorschriften der Absätze 1 und 2 bleiben Mittel, die zur gleichzeitigen wiederholbaren Wiedergabe von Werken für Gesicht und Gehör bestimmt sind (Bild- und Schallträger), außer Betracht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40173322","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40241410","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **3. Benutzung von Rundfunksendungen.**
-§ 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 1 Verwertungsgesellschaftengesetz 2006) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von einem inländischen Rundfunkunternehmer für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
+§ 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 Abs. 1 VerwGesG 2016) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von einem inländischen Rundfunkunternehmer für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40173323","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 59a","id":"NOR40241411","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
-§ 59a. (1) Das Recht, Rundfunksendungen von Werken einschließlich solcher über Satellit zur gleichzeitigen, vollständigen und unveränderten Weitersendung mit Hilfe von Leitungen zu benutzen, kann nur von Verwertungsgesellschaften geltend gemacht werden; dies gilt jedoch nicht für das Recht, Verletzungen des Urheberrechtes gerichtlich zu verfolgen.
-(2) Rundfunksendungen dürfen zu einer Weitersendung im Sinn des Abs. 1 benutzt werden, wenn der weitersendende Rundfunkunternehmer die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 1 Verwertungsgesellschaftengesetz 2006) erhalten hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
-(3) Die Abs. 1 und 2 gelten jedoch nicht, soweit das Recht zur Weitersendung im Sinn des Abs. 1 dem Rundfunkunternehmer, dessen Sendung weitergesendet wird, zusteht.
+§ 59a. (1) Das Recht, Rundfunksendungen von für den öffentlichen Empfang bestimmten Werken einschließlich solcher über Satellit zur gleichzeitigen, vollständigen und unveränderten Weitersendung zu benutzen, kann unabhängig davon, wie die programmtragenden Signale für die Weitersendung übermittelt werden, nur von Verwertungsgesellschaften geltend gemacht werden. Für das Recht der Weitersendung über einen Internetzugangsdienst im Sinn von Art. 2 Abs. 2 der Verordnung (EU) 2015/2120 vom 25 November 2015 über Maßnahmen zum Zugang zum offenen Internet und zur Änderung der Richtlinie 2002/22/EG über den Universaldienst und Nutzerrechte bei elektronischen Kommunikationsnetzen und -diensten sowie der Verordnung (EU) Nr. 531/2012 über das Roaming in öffentlichen Mobilfunknetzen in der Union, ABl. Nr. L 310 vom 26.11.2015 S. 1, gilt dies nur, wenn die Weitersendung ausschließlich an vertraglich berechtigte Nutzer erfolgt und gegen die unbefugte Nutzung durch Verschlüsselung oder auf eine andere Weise angemessen gesichert ist, die mit der Sicherung von Inhalten vergleichbar ist, die über geordnete Netzwerke wie Kabelnetze oder geschlossene internetprotokollgestützte Netzwerke übertragen werden. Dieser Absatz gilt nicht für das Recht, Verletzungen des Urheberrechtes gerichtlich zu verfolgen.
+(2) Rundfunksendungen dürfen zu einer Weitersendung im Sinn des Abs. 1 benutzt werden, wenn der weitersendende Rundfunkunternehmer die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 Abs. 1 VerwGesG 2016) erhalten hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
+(3) Die Abs. 1 und 2 gelten jedoch nicht, soweit das Recht zur Weitersendung im Sinn des Abs. 1 dem Rundfunkunternehmer, dessen Sendung weitergesendet wird, zusteht. Sie gelten überdies nicht für Rechte an einem Werk, das ausschließlich im Internet gesendet wird.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40074746","since":"2006-07-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 59b","id":"NOR40241412","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
-§ 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei dem Schlichtungsausschuss (§ 36 Verwertungsgesellschaftengesetz 2006) Vertragshilfe beantragen. Der Schlichtungsausschuss kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
-(2) Kommt ein Vertrag über die Bewilligung einer Weitersendung im Sinn des § 59a Abs. 1 nur deshalb nicht zustande, weil die Verwertungsgesellschaft oder der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Verhandlungen darüber nicht nach Treu und Glauben aufgenommen oder sie ohne triftigen Grund be- oder verhindert hat, dann hat der weitersendende Rundfunkunternehmer einen Anspruch auf Erteilung der Bewilligung zu angemessenen Bedingungen.
+§ 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei dem Schlichtungsausschuss (§ 82 VerwGesG 2016) Vertragshilfe beantragen. Der Schlichtungsausschuss kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
+(2) Kommt ein Vertrag über die Bewilligung einer Weitersendung durch Kabel- oder Mikrowellensysteme nur deshalb nicht zustande, weil der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Verhandlungen darüber nicht nach Treu und Glauben aufgenommen oder sie ohne triftigen Grund be- oder verhindert hat, dann hat der weitersendende Rundfunkunternehmer einen Anspruch auf Erteilung der Bewilligung zu angemessenen Bedingungen. Verhandlungen über die Erlaubnis für andere Formen der Weitersendung haben der berechtigte und der weitersendende Rundfunkunternehmer nach Treu und Glauben zu führen, sobald solche Verhandlungen aufgenommen wurden.
+(3) Verweigert der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Bewilligung nur deshalb, weil keine Einigung über die Bemessung des Entgelts erzielt werden kann, dann gilt die Bewilligung als erteilt, wenn der weitersendende Rundfunkunternehmer den nicht strittigen Teil des Entgelts an den berechtigten Rundfunkunternehmer gezahlt und eine Sicherheit in der Höhe des strittigen Teils des Entgelts durch gerichtliche Hinterlegung oder Stellung einer Bankgarantie geleistet hat. Der Urheberrechtssenat kann die Höhe der Sicherheitsleistung auf Antrag des weitersendenden Rundfunkunternehmers angemessen herabsetzen. Über einen solchen Antrag ist unter sinngemäßer Anwendung des § 273 ZPO, RGBl. Nr. 113/1895, ohne förmliches Beweisverfahren möglichst rasch zu entscheiden.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR40173324","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
@@ -859,7 +993,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Die Abs. 1 bis 3 gelten für diejenigen Personen, die bloß in einem Chor oder Orchester oder auf ähnliche Art mitwirken, mit der Maßgabe, dass anstelle des Namens des Verwertungsberechtigten der Name des Chores oder Orchesters anzugeben ist; § 70 gilt sinngemäß.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40173329","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 68","id":"NOR40241413","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Verwertungsrechte**
 § 68. (1) Der ausübende Künstler hat mit den von diesem Bundesgesetz bestimmten Beschränkungen das ausschließliche Recht,
@@ -868,13 +1002,14 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 - 3. seine Darbietung durch Lautsprecher oder durch eine andere technische Einrichtung außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfindet, öffentlich wiederzugeben, es sei denn, dass die Wiedergabe mit Hilfe eines Bild- oder Schallträgers, der mit seiner Einwilligung hergestellt und verbreitet wurde, oder mit Hilfe einer zulässigen Rundfunksendung vorgenommen wird.
 (2) Ohne Einwilligung des ausübenden Künstlers hergestellte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung oder öffentlichen Wiedergabe der Darbietung nicht benutzt werden.
 (3) Unbeschadet des § 67 Abs. 3 erlöschen die Verwertungsrechte der ausübenden Künstler fünfzig Jahre nach der Darbietung, wenn aber vor dem Ablauf dieser Frist eine Aufzeichnung der Darbietung erscheint oder öffentlich wiedergegeben (§§ 17, 18 und 18a) wird, fünfzig Jahre nach dem Erscheinen oder der öffentlichen Wiedergabe, je nach dem, welches Ereignis zuerst stattgefunden hat. Erscheint vor dem Ablauf derselben Frist eine Aufzeichnung der Darbietung auf einem Schallträger oder wird sie auf einem Schallträger öffentlich wiedergegeben, so erlöschen die Verwertungsrechte erst siebzig Jahre nach dem Erscheinen oder der öffentlichen Wiedergabe, je nach dem, welches Ereignis zuerst stattgefunden hat. Die Fristen sind nach § 64 zu berechnen.
-(4) Die §§ 11, 12, 13, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18a, 23, 24, § 25 Abs. 1, 2, 3 und 5, §§ 26, 27, § 28 Abs. 1, §§ 29, 31, 32, 33, 59a und 59b gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
+(4) Die §§ 11, 12, 13, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18a, 18b, 18c, 23, 24, 24a, 24b, 24c, § 25 Abs. 1, 2, 3 und 5, §§ 26, 27, § 28 Abs. 1, §§ 29, 31, 31a, 32, 33, 37b, 37c, 37d, 37e, 37f, 59a und 59b gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40173330","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40241414","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Rechte an Darbietungen für ein Filmwerk**
-§ 69. Die Verwertungsrechte ausübender Künstler, die an den zum Zweck der Herstellung eines gewerbsmäßig hergestellten Filmwerkes oder anderen kinematographischen Erzeugnisses vorgenommenen Darbietungen in Kenntnis dieses Zwecks mitgewirkt haben, stehen dem Inhaber des Unternehmens (Filmhersteller oder Hersteller) zu. Die gesetzlichen Vergütungsansprüche stehen den ausübenden Künstlern und dem Filmhersteller oder Hersteller je zur Hälfte zu, soweit sie nicht unverzichtbar sind.
+§ 69. (1) Die Verwertungsrechte ausübender Künstler, die an den zum Zweck der Herstellung eines gewerbsmäßig hergestellten Filmwerkes oder anderen kinematographischen Erzeugnisses vorgenommenen Darbietungen in Kenntnis dieses Zwecks mitgewirkt haben, stehen dem Inhaber des Unternehmens (Filmhersteller oder Hersteller) zu. Die gesetzlichen Vergütungsansprüche stehen den ausübenden Künstlern und dem Filmhersteller oder Hersteller je zur Hälfte zu, soweit sie nicht unverzichtbar sind.
+(2) Für Darbietungen für ein Filmwerk gelten die §§ 24c, 31a nicht.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40173331","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
@@ -885,15 +1020,15 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) In Ermangelung eines gemeinsamen Vertreters hat das Bezirksgericht Innere Stadt Wien im Verfahren außer Streitsachen einen gemeinsamen Vertreter zu bestellen. Zur Antragstellung ist jeder berechtigt, der ein Interesse an der Verwertung der Darbietung glaubhaft macht.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40204806","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 71","id":"NOR40241415","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Freie Nutzungen**
 § 71. (1) Jede natürliche Person darf eine durch Rundfunk gesendete und der Öffentlichkeit zur Verfügung gestellte Darbietung sowie die mit Hilfe eines Bild- oder Schallträgers bewirkte Wiedergabe einer Darbietung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen, soweit dies zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke geschieht. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a und § 42b Abs. 1 und 3 bis 9 gelten entsprechend.
 (2) Zur Berichterstattung über Tagesereignisse darf eine Darbietung, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar wird, in einem durch den Informationszweck gerechtfertigten Umfang auf Bild- oder Schallträgern festgehalten, durch Rundfunk gesendet, öffentlich wiedergegeben und der Öffentlichkeit zur Verfügung gestellt werden; solche Bild- oder Schallträger dürfen in diesem Umfang vervielfältigt und verbreitet werden. In diesen Fällen ist die Quelle anzugeben, es sei denn, dass sich dies als unmöglich erweist oder die Vorträge und Aufführungen nur beiläufig in die Berichterstattung einbezogen worden sind.
 (3) Die Benutzung einzelner Darbietungen zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den nicht kommerziellen Zweck gerechtfertigten Umfang ist zulässig. In diesen Fällen ist die Quelle anzugeben, es sei denn, dass sich dies als unmöglich erweist. Dasselbe gilt für die Nutzung von Darbietungen zum Zweck des Zitats.
 (4) Darbietungen dürfen durch den Veranstalter auf einem Bild- oder Schallträger festgehalten und mit Hilfe eines solchen Bild- oder Schallträgers oder einer anderen technischen Einrichtung innerhalb des Gebäudes, in dem die Veranstaltung stattfindet, zu dem Zweck wiedergegeben werden, die Veranstaltung in einem anderen Raum wahrnehmbar zu machen.
-(5) Für den Vortrag einer der im § 43 bezeichneten Reden durch den Redner selbst gelten die Vorschriften der §§ 66 bis 70 und 72 nicht.
-(6) Im Übrigen gelten die §§ 41, 41a, 42d, 42e, 42g, § 56 Abs. 1 und 3 sowie die §§ 56a und 56e für die an Darbietungen bestehenden Schutzrechte entsprechend.
+(5) Für den Vortrag einer der im § 43 bezeichneten Reden durch den Redner selbst gelten die Vorschriften der §§ 66 bis 70 und 72 nicht..
+(6) Im Übrigen gelten die §§ 41, 41a, 42d, 42e, 42g, 42h, § 56 Abs. 1 und 3 sowie die §§ 56a, 56e, 56f und § 57 Abs. 3a Z 3a und 4 für die an Darbietungen bestehenden Schutzrechte entsprechend.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40173333","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
@@ -918,16 +1053,16 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40204807","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 74","id":"NOR40241416","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Schutzrecht.**
-§ 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
+§ 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen, es sei denn, das Lichtbild gibt ein Werk der bildenden Künste wieder, für das die Schutzfrist abgelaufen ist. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
 (2) Die dem Hersteller nach Absatz 1 zustehenden Verwertungsrechte sind vererblich und veräußerlich.
 (3) Hat der Hersteller ein Lichtbild mit seinem Namen (Decknamen, Firma) bezeichnet, so sind auch die von anderen hergestellten, zur Verbreitung bestimmten Vervielfältigungsstücke mit einem entsprechenden Hinweis auf den Hersteller zu versehen. Gibt ein derart bezeichnetes Vervielfältigungsstück das Lichtbild mit wesentlichen Änderungen wieder, so ist die Herstellerbezeichnung mit einem entsprechenden Zusatz zu versehen.
 (4) Bei den mit einer Herstellerbezeichnung versehenen Vervielfältigungsstücken darf auch die Gegenstandsbezeichnung von der vom Hersteller angegebenen nur so weit abweichen, als es der Übung des redlichen Verkehrs entspricht.
 (5) Nach dem Tode des Herstellers kommt der ihm durch die Absätze 3 und 4 gewährte Schutz den Personen zu, auf die die Verwertungsrechte übergehen. Werden die Verwertungsrechte auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Lichtbildes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Hersteller und genießt, wenn er als solcher auf den Lichtbildstücken genannt ist, auch Schutz nach den Vorschriften der Absätze 3 und 4.
 (6) Das Schutzrecht an Lichtbildern erlischt fünfzig Jahre nach der Aufnahme, wenn aber das Lichtbild vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(7) Die §§ 5, 7 bis 9, 11 bis 13, § 14 Abs. 2, § 15 Abs. 1, die §§ 16, 16a, 17, 17a, 17b, § 18 Abs. 3, § 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2 bis 6, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 36, 37, 41, 41a, 42, §§ 42a bis 42g, § 54 Abs. 1 Z 3 und Abs. 2, die §§ 56, 56a, 56b und 56e, § 57 Abs. 3a Z 1, 2 und 4 sowie die §§ 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a Abs. 1 Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
+(7) Die §§ 5, 7 bis 9, 11 bis 13, § 14 Abs. 2, § 15 Abs. 1, die §§ 16, 16a, 17, 17a, 17b, § 18 Abs. 3, §§ 18a, 18b, § 18c, § 23 Abs. 2 und 4, §§ 24, 24a, 24b, § 25 Abs. 2 bis 6, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 36, 37, 41, 41a, 42, §§ 42a bis 42h, § 54 Abs. 1 Z 3 und Abs. 2, die §§ 56, 56a, 56b und 56f, § 57 Abs. 3a Z 1, 2, 3a und 4 sowie die §§ 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a Abs. 1 Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 (8) § 38 Abs. 1 gilt für die Rechte zur filmischen Verwertung der bei der Herstellung eines Filmwerkes entstandenen Lichtbilder entsprechend.
 
 ## § 75
@@ -938,7 +1073,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40204808","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 76","id":"NOR40241417","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **2. Schallträger.**
 § 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
@@ -946,20 +1081,20 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich der § 68 Abs. 2 und § 72 Abs. 2 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die ausübenden Künstler haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der ausübenden Künstler können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden. Für den Anspruch für die Sendung und öffentliche Wiedergabe zugunsten von Menschen mit Seh- oder Lesebehinderungen gilt § 42d Abs. 8.
 (4) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 9 und § 56a gelten entsprechend.
 (5) Das Schutzrecht an Schallträgern erlischt 70 Jahre nach dem Erscheinen des Schallträgers. Ist der Schallträger innerhalb von 50 Jahren nach der Aufnahme nicht erschienen, aber rechtmäßig zur öffentlichen Wiedergabe (§§ 17, 18 und 18a) benutzt worden, so erlischt das Schutzrecht 70 Jahre nach dieser. Ist der Schallträger innerhalb dieser Frist weder erschienen noch rechtmäßig zur öffentlichen Wiedergabe benutzt worden, so erlischt das Schutzrecht 50 Jahre nach der Aufnahme. Die Fristen sind nach § 64 zu berechnen.
-(6) Die §§ 5, 7, 8, 9, 11, 12, 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, die §§ 16a, 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 56, 56e, 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(6) Die §§ 5, 7, 8, 9, 11, 12, 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, die §§ 16a, 18a, 18b, § 18c, § 23 Abs. 2 und 4, §§ 24, 24a, 24b, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 42h, 56, 56e, 56f, 57 Abs. 3a Z 1, 3a und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
 (7) Bietet der Hersteller nach Ablauf von fünfzig Jahren nach dem Beginn des Laufs der Schutzfrist den Schallträger nicht in ausreichender Menge zum Verkauf an (§ 9) oder stellt er ihn nicht der Öffentlichkeit zur Verfügung (§ 18a), so hat die im § 66 Abs. 1 bezeichnete Person das unverzichtbare Recht, den Vertrag, mit dem sie ausschließliche Rechte an der Aufzeichnung ihrer Darbietung dem Hersteller eingeräumt hat, vorzeitig zu lösen. Die Auflösung wird wirksam, wenn der Hersteller nicht innerhalb eines Jahres ab dem Zugang der Auflösungserklärung den Schallträger in ausreichender Menge zum Verkauf anbietet und der Öffentlichkeit zur Verfügung stellt. In den Fällen des § 70 ist das Auflösungsrecht durch den gemeinsamen Vertreter wahrzunehmen. Wird der Vertrag nach diesem Absatz aufgelöst, so erlöschen die Rechte des Herstellers am Schallträger.
 (8) Eine im § 66 Abs. 1 bezeichnete Person, die ihre ausschließlichen Rechte dem Hersteller gegen ein pauschales Entgelt eingeräumt hat, hat einen unverzichtbaren Anspruch auf eine zusätzliche, jährlich vom Hersteller zu zahlende Vergütung für jedes vollständige Jahr ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist. Der Hersteller hat für die Vergütung aller betroffenen Personen insgesamt 20% der Einnahmen aus der Vervielfältigung, der Verbreitung und der öffentlichen Zurverfügungstellung des betreffenden Schallträgers bereit zu stellen, die der Hersteller während des Vorjahres erzielt hat. Hersteller, die Schallträger ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist vervielfältigen, verbreiten oder öffentlich zur Verfügung stellen, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung der Vergütung erforderlich sein können. Der Anspruch kann nur von einer Verwertungsgesellschaft geltend gemacht werden.
 (9) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller gegen ein nutzungsabhängiges Entgelt eingeräumt, so darf ein solches Entgelt ab dem 50. Jahr nach dem Beginn des Laufs der Schutzfrist weder durch den Abzug von Vorschüssen noch durch andere vertraglich vereinbarte Abzüge geschmälert werden.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40204809","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 76a","id":"NOR40241418","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **3. Rundfunksendungen**
 § 76a. (1) Wer Töne oder Bilder durch Rundfunk oder auf eine ähnliche Art sendet (§ 17, Rundfunkunternehmer), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die Sendung gleichzeitig über eine andere Sendeanlage zu senden und zu einer öffentlichen Wiedergabe im Sinne des § 18 Abs. 3 an Orten zu benutzen, die der Öffentlichkeit gegen Zahlung eines Eintrittsgeldes zugänglich sind; der Rundfunkunternehmer hat weiter das ausschließliche Recht, die Sendung auf einem Bild- oder Schallträger (insbesondere auch in Form eines Lichtbildes) festzuhalten, diesen zu vervielfältigen, zu verbreiten und zur öffentlichen Zurverfügungstellung zu benutzen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Bild- oder Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden.
 (2) Dem Abs. 1 zuwider vervielfältigte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder zu einer öffentlichen Wiedergabe nicht benutzt werden.
 (3) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine Rundfunksendung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7 und § 42a gelten entsprechend.
 (4) Das Schutzrecht an Rundfunksendungen erlischt fünfzig Jahre nach der Sendung. Die Frist ist nach § 64 zu berechnen.
-(5) Die §§ 5, 7, 8, 9, 11, 12 und 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a und 18a, § 18 Abs. 2, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 56, 56a und 56e, § 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(5) Die §§ 5, 7, 8, 9, 11, 12 und 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 18a, 18b und § 18c, § 18 Abs. 2, § 23 Abs. 2 und 4, §§ 24, 24a, 24b, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 42h, 56, 56a, 56e und 56f, § 57 Abs. 3a Z 1, 3a und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12038423","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -978,7 +1113,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Der Schutz nach diesem Abschnitt berührt nicht die am Inhalt der Datenbank etwa bestehenden Rechte.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40204810","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 76d","id":"NOR40241419","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Schutzrecht**
 § 76d. (1) Wer die Investition im Sinne des § 76c vorgenommen hat (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die ganze Datenbank oder einen nach Art oder Umfang wesentlichen Teil derselben zu vervielfältigen, zu verbreiten, durch Rundfunk zu senden, öffentlich wiederzugeben und der Öffentlichkeit zur Verfügung zu stellen. Diesen Verwertungshandlungen stehen die wiederholte und systematische Vervielfältigung, Verbreitung, Rundfunksendung und öffentliche Wiedergabe von unwesentlichen Teilen der Datenbank gleich, wenn diese Handlungen der normalen Verwertung der Datenbank entgegenstehen oder die berechtigten Interessen des Herstellers der Datenbank unzumutbar beeinträchtigen.
@@ -987,13 +1122,25 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 - 1. für private Zwecke; dies gilt nicht für eine Datenbank, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind;
 - 2. zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den Zweck gerechtfertigten Umfang, wenn dies ohne Erwerbszweck geschieht und die Quelle angegeben wird.
 (4) Das Schutzrecht an Datenbanken erlischt 15 Jahre nach Abschluß der Herstellung der Datenbank, wenn aber die Datenbank vor dem Ablauf dieser Frist veröffentlicht wird, 15 Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(5) Die §§ 8, 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a Abs. 1 und 3, §§ 17, 17a, 17b, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1 und 3 bis 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, § 41 und § 42d gelten entsprechend.
+(5) Die §§ 8, 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a Abs. 1 und 3, §§ 17, 17a, 17b, 18b, § 18c, § 23 Abs. 2 und 4, §§ 24, 24a, 24b, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1 und 3 bis 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, § 41, § 42 Abs. 7 erster und zweiter Satz, §§ 42d, 42g, 42h, 56f und § 57 Abs. 3a Z 3a und 4 gelten entsprechend.
 
 ## § 76e
 <!-- {"label":"§ 76e","id":"NOR12040047","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
 
 **Verträge über die Benutzung einer Datenbank**
 § 76e. Eine vertragliche Vereinbarung, durch die sich der rechtmäßige Benutzer einer veröffentlichten Datenbank gegenüber dem Hersteller verpflichtet, die Vervielfältigung, Verbreitung, Rundfunksendung oder öffentliche Wiedergabe von nach Art und Umfang unwesentlichen Teilen der Datenbank zu unterlassen, ist insoweit unwirksam, als diese Handlungen weder der normalen Verwertung der Datenbank entgegenstehen noch die berechtigten Interessen des Datenbankherstellers unzumutbar beeinträchtigen.
+
+## § 76f
+<!-- {"label":"§ 76f","id":"NOR40241426","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**IIb. Abschnitt**
+**Schutz der Hersteller von Presseveröffentlichungen**
+§ 76f. (1) Wer als Diensteanbieter auf seine Initiative sowie unter seiner redaktionellen Verantwortung und Aufsicht eine Presseveröffentlichung in analoger oder digitaler Form herstellt, hat das ausschließliche Recht, die Presseveröffentlichung im Ganzen oder in Teilen im Rahmen eines Dienstes der Informationsgesellschaft (§ 1 Abs. 1 Z 2 Notifikationsgesetz 1999) für die Online-Nutzung zu vervielfältigen und der Öffentlichkeit zur Verfügung zu stellen.
+(2) Eine Presseveröffentlichung im Sinn dieser Bestimmung ist eine Sammlung vorwiegend literarischer Werke journalistischer Art, die aber auch sonstige Werke oder sonstige Schutzgegenstände enthalten kann und als Einzelausgabe einer unter einem einheitlichen Titel periodisch erscheinenden oder regelmäßig aktualisierten Veröffentlichung, etwa von Zeitungen, Zeitschriften oder Magazinen von allgemeinem oder besonderem Interesse, erscheint und dem Zweck dient, die Öffentlichkeit über Nachrichten oder andere Themen zu informieren. Periodika, die für wissenschaftliche, künstlerische oder akademische Zwecke verlegt werden, etwa Wissenschaftsjournale oder Literaturzeitschriften, sind keine Presseveröffentlichungen im Sinn dieser Bestimmung.
+(3) Das Recht des Herstellers einer Presseveröffentlichung erlischt zwei Jahre nach der Veröffentlichung der Presseveröffentlichung. Die Frist ist nach § 64 zu berechnen.
+(4) Das Recht des Herstellers einer Presseveröffentlichung kann nicht zum Nachteil eines Urhebers oder Leistungsschutzberechtigten geltend gemacht werden, dessen Werk oder Schutzgegenstand in der Presseveröffentlichung enthalten ist. Es lässt das Recht des Urhebers oder Leistungsschutzberechtigten unberührt, sein Werk oder seinen Schutzgegenstand unabhängig von der Presseveröffentlichung zu verwerten, in der sie enthalten sind. Ist ein Werk oder Schutzgegenstand auf der Grundlage einer Nutzungsbewilligung in eine Presseveröffentlichung aufgenommen, so kann das Recht des Herstellers einer Presseveröffentlichung nicht zu dem Zweck geltend gemacht werden, die Nutzung durch andere berechtigte Nutzer zu untersagen. Überdies kann dieses Recht nicht zu dem Zweck geltend gemacht werden, die Nutzung von Werken oder sonstigen Schutzgegenständen, deren Schutzdauer abgelaufen ist, zu untersagen.
+(5) Die in Abs. 1 vorgesehenen Rechte gelten nicht für die private oder nicht-kommerzielle Nutzung von Presseveröffentlichungen durch einzelne Nutzer. Der Schutz besteht darüber hinaus weder für das Setzen von Hyperlinks noch für die Nutzung einzelner Wörter oder sehr kurzer Auszüge, auch wenn sie Bestandteil eines gesetzten Hyperlinks sind. Im Übrigen gelten die für das Vervielfältigungsrecht und das Zurverfügungstellungsrecht geltenden freien Werknutzungen sowie die §§ 8, 9 und 11 bis 13, § 14 Abs. 2, § 15 Abs. 1, § 18a, § 18b, § 18c, § 23 Abs. 2 und 4, §§ 24, 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 57 Abs. 3a Z 3a und 4, § 74 Abs. 2 bis 5 entsprechend.
+(6) Der Urheber ist an einer Vergütung angemessen zu beteiligen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40108953","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
@@ -1080,7 +1227,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40173337","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40241420","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Anspruch auf angemessenes Entgelt.**
 § 86. (1) Wer unbefugt
@@ -1088,8 +1235,9 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 - 2. eine Darbietung auf eine nach dem § 68 dem ausübenden Künstler vorbehaltene Verwertungsart benutzt,
 - 3. eine Darbietung auf eine nach dem § 72 dem Veranstalter vorbehaltene Verwertungsart benutzt,
 - 4. ein Lichtbild oder einen Schallträger auf eine nach den §§ 74 oder 76 dem Hersteller vorbehaltene Verwertungsart benutzt,
-- 5. eine Rundfunksendung auf eine nach § 76a dem Rundfunkunternehmer vorbehaltene Verwertungsart benutzt oder
-- 6. eine Datenbank auf eine nach § 76d dem Hersteller vorbehaltene Verwertungsart benutzt,
+- 5. eine Rundfunksendung auf eine nach § 76a dem Rundfunkunternehmer vorbehaltene Verwertungsart benutzt,
+- 6. eine Datenbank auf eine nach § 76d dem Hersteller vorbehaltene Verwertungsart benutzt oder
+- 7. eine Presseveröffentlichung auf eine nach § 76f dem Hersteller vorbehaltene Verwertungsart benutzt,
 hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung einzuholen gewesen wäre, ein angemessenes Entgelt zu zahlen.
 (2) Auf ein solches Entgelt besteht aber kein Anspruch, wenn eine Rundfunksendung, eine öffentliche Wiedergabe oder eine öffentliche Zurverfügungstellung nur deshalb unzulässig gewesen ist, weil sie mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen worden ist, die nach dem § 50 Abs. 2, § 53 Abs. 2, § 56 Abs. 3, § 56b Abs. 2, § 56c Abs. 3 Z 2, § 56d Abs. 1 Z 2, §§ 68, 72, 74, 76 oder 76a Abs. 2 und 3 dazu nicht verwendet werden durften, und wenn diese Eigenschaft der Bild- oder Schallträger oder Rundfunksendungen ihrem Benutzer ohne sein Verschulden unbekannt gewesen ist.
 (3) Wer einen Pressebericht dem § 79 zuwider benutzt, hat, auch wenn ihn kein Verschulden trifft, dem Nachrichtensammler ein angemessenes Entgelt zu bezahlen.
@@ -1113,7 +1261,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für denjenigen, der nach § 42b Abs. 3 Z 1 von der Haftung ausgenommen ist.
 
 ## § 87b
-<!-- {"label":"§ 87b","id":"NOR40078176","since":"2006-06-22","amended_by":"BGBl. I Nr. 81/2006"} -->
+<!-- {"label":"§ 87b","id":"NOR40241421","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Anspruch auf Auskunft**
 § 87b. (1) Wer im Inland Werkstücke verbreitet, an denen das Verbreitungsrecht durch In-Verkehr-Bringen in einem Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des Europäischen Wirtschaftsraums erloschen ist (§ 16 Abs. 3), hat dem Berechtigten auf Verlangen richtig und vollständig Auskunft über Hersteller, Inhalt, Herkunftsland und Menge der verbreiteten Werkstücke zu geben. Anspruch auf Auskunft hat, wem das Recht, die Werkstücke im Inland zu verbreiten, im Zeitpunkt des Erlöschens zugestanden ist.
@@ -1126,6 +1274,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 - 2. die Mengen der hergestellten, ausgelieferten, erhaltenen oder bestellten Waren und die Preise, die für die Waren oder Dienstleistungen bezahlt wurden.
 (3) Vermittler im Sinn des § 81 Abs. 1a haben dem Verletzten auf dessen schriftliches und ausreichend begründetes Verlangen Auskunft über die Identität des Verletzers (Name und Anschrift) beziehungsweise die zur Feststellung des Verletzers erforderlichen Auskünfte zu geben. In die Begründung sind insbesondere hinreichend konkretisierte Angaben über die den Verdacht der Rechtsverletzung begründenden Tatsachen aufzunehmen. Der Verletzte hat dem Vermittler die angemessenen Kosten der Auskunftserteilung zu ersetzen.
 (4) Vertreter des Kunstmarkts, die an einer dem Folgerecht unterliegenden Veräußerung im Sinn des § 16b Abs. 2 beteiligt waren, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung aus dieser Veräußerung erforderlich sein können. Der Anspruch erlischt, wenn die Auskünfte nicht in einem Zeitraum von drei Jahren nach der Weiterveräußerung verlangt werden.
+(5) Anbieter großer Online-Plattformen im Sinn des § 18c haben Rechteinhabern auf deren Ersuchen angemessene Informationen über vertraglich erlaubte Nutzungen und darüber bereit zu stellen, wie die Maßnahmen, die sie zur Vermeidung nicht erlaubter Nutzungen gesetzt haben, funktionieren. Sie haben ferner ihre Nutzer in ihren Geschäftsbedingungen darüber zu informieren, dass diese Werke und sonstige Schutzgegenstände im Rahmen der im Unionsrecht festgelegten Ausnahmen und Beschränkungen für das Urheberrecht und verwandte Schutzrechte nutzen können.
 
 ## § 87c
 <!-- {"label":"§ 87c","id":"NOR40078177","since":"2006-06-22","amended_by":"BGBl. I Nr. 81/2006"} -->
@@ -1149,6 +1298,35 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 **Haftung mehrerer Verpflichteter.**
 § 89. Soweit derselbe Anspruch auf ein angemessenes Entgelt (§ 86), auf Schadenersatz (§ 87, Absatz 1 bis 3) oder auf Herausgabe des Gewinnes (§ 87, Absatz 4) gegen mehrere Personen begründet ist, haften sie zur ungeteilten Hand.
 
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR40241427","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**„Anspruch auf Schadenersatz gegen den Anbieter einer großen Online-Plattform**
+§ 89a. (1) Ein Anbieter einer großen Online-Plattform hat die Erlaubnis der Urheber und Leistungsschutzberechtigten für Nutzungen im Sinn des § 18c einzuholen. Wenn er unbefugt ein Werk oder einen sonstigen Schutzgegenstand auf eine in § 18c beschriebene Weise sendet oder zur Verfügung stellt, haftet er einem dadurch Geschädigten aus Verschulden, sofern er nicht nachweist, dass er unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit
+- 1. alle Anstrengungen unternommen hat, um die Erlaubnis einzuholen (§ 18c zweiter Satz),
+- 2. nach Maßgabe hoher branchenüblicher Standards für die berufliche Sorgfalt alle Anstrengungen unternommen hat, um sicherzustellen, dass bestimmte Werke und sonstige Schutzgegenstände, zu denen ihm die Rechteinhaber einschlägige und notwendige Informationen bereitgestellt haben, nicht verfügbar sind, und
+- 3. nach Erhalt eines hinreichend begründeten Hinweises eines Rechteinhabers unverzüglich gehandelt hat, um den Zugang zu Werken oder sonstigen Schutzgegenständen zu sperren bzw. die Werke oder sonstigen Schutzgegenstände von seinen Internetseiten zu entfernen, und alle Anstrengungen unternommen hat, um gemäß Z 2 das künftige Hochladen dieser Werke oder sonstigen Schutzgegenstände zu verhindern.
+(2) Bei der Beurteilung der Verhältnismäßigkeit sind die Art, das Publikum und der Umfang der Dienste, die Art der von den Nutzern der Dienste hochgeladenen Werke oder sonstigen Schutzgegenstände, die Verfügbarkeit geeigneter und wirksamer Mittel, die Kosten, die dem Anbieter dieser Dienste hiefür entstehen, sowie die Anliegen der Nutzer (§ 89b) zu berücksichtigen.
+(3) Diensteanbieter, deren Dienste der Öffentlichkeit in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Übereinkommens über den Europäischen Wirtschaftsraum seit weniger als drei Jahren zur Verfügung stehen und deren Jahresumsatz, berechnet nach der Empfehlung der Kommission 2003/361/EG (20) vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.05.2003 S. 36, zehn Millionen Euro nicht übersteigt, haben nur alle Anstrengungen zu unternehmen, um die Erlaubnis einzuholen, und in deren Ermangelung nach Erhalt eines hinreichend begründeten Hinweises von den Rechteinhabern unverzüglich zu handeln, um den Zugang zu den Werken und sonstigen Schutzgegenständen zu sperren bzw. die Werke und sonstigen Schutzgegenstände von ihren Internetseiten zu entfernen. Übersteigt — berechnet auf der Grundlage des vorausgegangenen Kalenderjahrs — die durchschnittliche monatliche Anzahl unterschiedlicher Besucher der Internetseiten derartiger Diensteanbieter die Schwelle von fünf Millionen Nutzern, so müssen sie außerdem den Nachweis erbringen, dass sie unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit alle Anstrengungen unternommen haben, um das künftige Hochladen der gemeldeten Werke und sonstigen Schutzgegenstände, zu denen die Rechteinhaber einschlägige und notwendige Informationen bereitgestellt haben, zu verhindern.
+(4) Auf eine Sendung oder eine Zurverfügungstellung nach § 18c findet § 16 ECommerce-Gesetz keine Anwendung. Darüber hinaus bleibt die Anwendung des § 16 ECommerce-Gesetz auf von § 18c erfasste Diensteanbieter unberührt.
+(5) Die Haftung nach § 87 für Diensteanbieter, deren Hauptzweck es ist, sich an Urheberrechtsverletzungen zu beteiligen oder sie zu erleichtern, bleibt unberührt.
+
+## § 89b
+<!-- {"label":"§ 89b","id":"NOR40241428","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Schutz der Anliegen von Nutzern großer Online-Plattformen**
+§ 89b. (1) Maßnahmen nach § 89a Abs. 1 dürfen nicht bewirken, dass von Nutzern hochgeladene Werke oder sonstige Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, nicht verfügbar sind, und zwar auch dann, wenn die Nutzung eines Werkes oder sonstigen Schutzgegenstandes im Rahmen einer Ausnahme oder Beschränkung erlaubt ist; sie dürfen auch nicht bewirken, dass einzelne Nutzer identifiziert werden, es sei denn, dies erfolgt im Einklang mit der Richtlinie 2002/58/EG vom 12. Juli 2002 über die Verarbeitung personenbezogener Daten und den Schutz der Privatsphäre in der elektronischen Kommunikation (Datenschutzrichtlinie für elektronische Kommunikation), ABl. Nr. L 201 vom 31.07.2002 S. 37, und der Verordnung (EU) 2016/679 vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1. Diensteanbieter sind nicht zu einer allgemeinen Überwachung verpflichtet.
+(2) Anbieter großer Online-Plattformen haben für Nutzer und Nutzerorganisationen angemessene Informationen über die Funktionsweise der Maßnahmen nach § 89a Abs. 1 leicht auffindbar auf ihrer Website und in ihren Geschäftsbedingungen bereitzustellen.
+(3) Maßnahmen nach § 89a Abs. 1 Z 2 dürfen nicht bewirken, dass der Zugang zu einem kleinen Ausschnitt eines Werks oder sonstigen Schutzgegenstands automationsunterstützt gesperrt oder ein solcher Ausschnitt automationsunterstützt entfernt wird. Begehrt ein Rechteinhaber Maßnahmen nach § 89a Abs. 1 Z 2, die gegen die Nutzung eines solchen Ausschnitts gerichtet sind, und stellt er dem Anbieter des Dienstes auch die dafür einschlägigen und notwendigen Informationen bereit, so hat der Anbieter einer großen Online-Plattform solche Nutzungen zu identifizieren und den Rechtinhaber darüber zu informieren, damit dieser vom Anbieter Maßnahmen nach § 89a Abs. 1 Z 3 verlangen kann. Der Anbieter einer großen Online-Plattform kann aber ausnahmsweise automationsunterstützte Maßnahmen auch gegen die Verfügbarkeit kleiner Ausschnitte anwenden, sofern der Rechteinhaber für einen bestimmten Zeitraum ausreichend darlegt, dass ohne solche vorübergehenden Maßnahmen die Gefahr bestünde, dass durch die Nutzung kleiner Ausschnitte die wirtschaftliche Verwertung des Werkes erheblich beeinträchtigt würde, und auf andere Art und Weise Vorsorge dafür getroffen wird, dass erlaubte Nutzungen nicht verhindert werden. Ein kleiner Ausschnitt eines Werks oder sonstigen Schutzgegenstands wird im Sinn dieser Bestimmung genutzt, wenn der Nutzer Werke oder Schutzgegenstände Dritter zu weniger als der Hälfte mit eigenen Inhalten verbindet und die Nutzung dieser Teile 15 Sekunden je eines Films oder Laufbildes, 15 Sekunden einer Tonspur, 160 Zeichen je eines Textes, oder ein Lichtbild oder eine Grafik mit einem Datenvolumen von jeweils 250 Kilobyte nicht übersteigt.
+(4) Bringt der Nutzer vor oder beim Hochladen vor, dass diese Nutzung – insbesondere zu Zwecken der Karikatur, der Parodie, des Pastiches, oder für Zitate zu Zwecken wie der Kritik oder der Rezension – erlaubt ist, so hat der Anbieter einer großen Online-Plattform die betroffenen Inhalte zugänglich zu machen und den Rechtinhaber über die Nutzung zu informieren, damit dieser vom Anbieter Maßnahmen nach § 89a Abs. 1 Z 3 verlangen kann, sofern dieses Vorbringen nicht sofort als missbräuchlich zu erkennen ist. Der Anbieter einer großen Online-Plattform hat den Nutzern für ein solches Vorbringen geeignete Online-Formulare samt Anleitungen anzubieten, mit denen Vorsorge gegen eine missbräuchliche Berufung auf eine solche erlaubte Nutzung getroffen werden soll. In das Online-Formular müssen alle für eine Beurteilung der Zulässigkeit der Nutzung und eines etwaigen Missbrauchs erforderlichen Angaben eingetragen werden können.
+(5) Anbieter großer Online-Plattformen haben ein Beschwerdeverfahren einzurichten, das ihren Nutzern die Möglichkeit gibt, begründet gegen eine unberechtigte Sperre des Zugangs zu den von ihnen hochgeladenen Werken oder sonstigen Schutzgegenständen oder gegen die unberechtigte Entfernung der von ihnen hochgeladenen Werke oder sonstigen Schutzgegenstände wirksam und zügig vorzugehen. Wirksam und zügig im Sinn dieser Bestimmung bedeutet, dass
+- 1. die Nutzer mittels leicht auffindbarer, ständig verfügbarer und einfach handhabbarer Funktionalitäten auf der Online-Plattform ihre Beschwerden einbringen können,
+- 2. Beschwerden unverzüglich zu bearbeiten sind,
+- 3. Stellungnahmen der Beschwerdegegner unverzüglich einzuholen sind und die Nutzer über die Stellungnahmen der Beschwerdegegner unverzüglich informiert werden,
+- 4. Entscheidungen darüber einer von Menschen durchgeführten Überprüfung zu unterziehen sind sowie die Nutzer über das Ergebnis der Überprüfung unverzüglich informiert werden und
+- 5. Verfahren in der Regel innerhalb von zwei Wochen ab Beschwerdeeinbringung abgeschlossen werden können.
+(6) Hat ein Nutzer im Beschwerdeverfahren begründet vorgebracht, dass er ein Werk oder einen sonstigen Schutzgegenstand erlaubterweise hochgeladen hat oder dass dem Beschwerdegegner die behaupteten Rechte nicht zustehen, so ist der Beschwerdegegner zu einer unverzüglichen Stellungnahme aufzufordern. Verlangt dieser weiterhin die Sperre des Zugangs zu dem Werk oder sonstigen Schutzgegenstand oder die Entfernung dieses Werkes oder sonstigen Schutzgegenstandes, so hat er dies in angemessener Weise zu begründen. Nimmt der Beschwerdegegner nicht unverzüglich oder offenbar unzureichend Stellung, so ist das Werk oder der sonstige Schutzgegenstand unbeschadet des Rechtes des Rechteinhabers, gegen den Nutzer gerichtlich vorzugehen, zugänglich zu machen.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12024498","since":"1990-01-01","amended_by":"BGBl. Nr. 601/1988"} -->
 
@@ -1170,7 +1348,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 § 90b. Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts an einem Computerprogramm, der sich technischer Mechanismen zum Schutz dieses Programms bedient, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustands klagen, wenn Mittel in Verkehr gebracht oder zu Erwerbszwecken besessen werden, die allein dazu bestimmt sind, die unerlaubte Beseitigung oder Umgehung dieser technischen Mechanismen zu erleichtern. Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
 
 ## § 90c
-<!-- {"label":"§ 90c","id":"NOR40204811","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 90c","id":"NOR40241422","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Schutz technischer Maßnahmen**
 § 90c. (1) Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts, der sich wirksamer technischer Maßnahmen bedient, um eine Verletzung dieses Rechts zu verhindern oder einzuschränken, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustandes klagen,
@@ -1188,7 +1366,12 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 - 3. die hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Maßnahmen zu ermöglichen oder zu erleichtern.
 (4) Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
 (5) Die Abs. 1 bis 4 gelten nicht mit Beziehung auf Rechte an Computerprogrammen.
-(6) Soweit sich ein Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts technischer Maßnahmen im Sinn des Abs. 1 bedient, ist er verpflichtet, den durch § 42d Abs. 1 bis 9 Begünstigten, soweit sie rechtmäßig Zugang zu dem Werk oder Schutzgegenstand haben, die notwendigen Mittel zur Verfügung zu stellen, dass sie von dieser Bestimmung im erforderlichen Maß Gebrauch machen können.Vereinbarungen zum Ausschluss dieser Verpflichtung sind unwirksam.
+(6) Soweit sich ein Inhaber eines auf dieses Bundesgesetz gegründeten Ausschließungsrechts technischer Maßnahmen im Sinn des Abs. 1 bedient, ist er verpflichtet, den durch eine der nachfolgend genannten Bestimmungen Begünstigten, soweit sie rechtmäßig Zugang zu dem Werk oder Schutzgegenstand haben, die notwendigen Mittel unverzüglich zur Verfügung zu stellen, sodass sie von dieser Begünstigung im erforderlichen Maß Gebrauch machen können:
+- 1. § 42 Abs. 7 (Vervielfältigung zum eigenen Gebrauch von Einrichtungen des Kulturerbes und von Sammlungen),
+- 2. § 42d (Menschen mit Behinderungen),
+- 3. § 42g (Digitale Nutzungen in Unterricht und Lehre) und
+- 4. § 42h (Text- und DataMining).
+Vereinbarungen zum Ausschluss dieser Verpflichtung sind unwirksam.
 (7) Wer gegen das Gebot nach Abs. 6 verstößt, kann vom Begünstigen darauf in Anspruch genommen werden, die zur Verwirklichung der Befugnis benötigten Mittel zur Verfügung zu stellen.
 (8) Zur Erfüllung der Verpflichtungen aus Abs. 6 angewandte technische Maßnahmen, einschließlich der zur Umsetzung freiwilliger Vereinbarungen angewandten Maßnahmen, genießen Rechtsschutz nach den Abs. 1 bis 4.
 
@@ -1310,6 +1493,15 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 - 2. ihren satzungsmäßigen Sitz in einem dieser Staaten hat und deren Tätigkeit eine tatsächliche ständige Verbindung zu der Wirtschaft eines dieser Staaten hat.
 (3) Im übrigen werden Datenbanken nach Maßgabe von Staatsverträgen sowie von Vereinbarungen geschützt, die der Rat der Europäischen Gemeinschaft nach Art. 11 Abs. 3 der Richtlinie 96/9/EG des Europäischen Parlaments und des Rates über den rechtlichen Schutz von Datenbanken (ABl. Nr. L 77 vom 27. März 1996, S 20) schließt.
 
+## § 99d
+<!-- {"label":"§ 99d","id":"NOR40241430","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**4b. Presseveröffentlichungen**
+§ 99d. (1) Presseveröffentlichungen werden nach § 76f geschützt, wenn der Hersteller österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat. § 98 Abs. 2 gilt entsprechend.
+(2) Andere Presseveröffentlichungen werden nach § 76f geschützt, wenn der Hersteller eine juristische Person ist, die nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gegründet worden ist und
+- 1. ihre Hauptverwaltung oder Hauptniederlassung in einem dieser Staaten hat oder
+- 2. ihren satzungsmäßigen Sitz in einem dieser Staaten hat und deren Tätigkeit eine tatsächliche ständige Verbindung zu der Wirtschaft eines dieser Staaten hat.
+
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12024509","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
 
@@ -1401,7 +1593,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40204812","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 115","id":"NOR40241423","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
 § 115. (1) Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
@@ -1423,9 +1615,11 @@ fallen.
 fallen.
 (7) Mit § 42d, § 71 Abs. 6, § 74 Abs. 7, § 76 Abs. 3 und 6, § 76a Abs. 5 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018, wird die Richtlinie (EU) 2017/1564 über bestimmte zulässige Formen der Nutzung bestimmter urheberrechtlich oder durch verwandte Schutzrechte geschützter Werke und sonstiger Schutzgegenstände zugunsten blinder, sehbehinderter oder anderweitig lesebehinderter Personen und zur Änderung der Richtlinie 2001/29/EG zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 242 vom 20.9.2017, S. 6, umgesetzt.
 (8) § 43 Abs. 1 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018, sind Rechtsvorschriften, die überdies in den Anwendungsbereich der Richtlinie 2001/29/EG zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 167 vom 22.6.2001, S. 10, fallen.
+(9) Mit § 17 Abs. 4, §§ 18b, 59a, 59b, § 68 Abs. 4, § 74 Abs. 7, § 76 Abs. 6, § 76a Abs. 5 und § 76d Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 wird die Richtlinie (EU) 2019/789 vom 17. April 2019 mit Vorschriften für die Ausübung von Urheberrechten und verwandten Schutzrechten in Bezug auf bestimmte Online-Übertragungen und die Weiterverbreitung von Fernseh- und Hörfunkprogrammen und zur Änderung der Richtlinie 93/83/EWG ABl. Nr. L 130 vom 17.05.2019 S. 82, umgesetzt.
+(10) Mit §§ 18c, 24a und 24b, §§ 37b bis 37g, § 42 Abs. 7, § 42f Abs. 2, §§ 42g, 42h, 56f, § 57 Abs. 3a, § 57a, § 68 Abs. 4, § 71 Abs. 6, § 74 Abs. 1 und 7, § 76 Abs. 6, § 76a Abs. 5, § 76d Abs. 5, § 76f, § 86 Abs. 1, § 87b Abs. 5, §§ 89a bis 89c, § 90c Abs. 6 und § 99d in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 wird die Richtlinie (EU) 2019/790 vom 17. April 2019 über das Urheberrecht und die verwandten Schutzrechte im digitalen Binnenmarkt und zur Änderung der Richtlinien 96/9/EG und 2001/29/EG ABl. Nr. L 130 vom 17.05.2019 S. 92, umgesetzt.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40204813","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
+<!-- {"label":"§ 116","id":"NOR40241424","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Inkrafttreten von Novellen**
 § 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
@@ -1440,6 +1634,12 @@ fallen.
 (10) Das vom Bundesminister für Justiz geführte Urheberregister ist mit dem Tag des Inkrafttretens dieses Bundesgesetzes abzuschließen und nicht fortzuführen. § 60 Abs. 1 und § 61 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 gelten für alle Werke, deren Schutzdauer am Tag des Inkrafttretens dieses Bundesgesetzes noch nicht abgelaufen ist. Die Schutzfrist von Werken, für die vor dem Inkrafttreten dieses Bundesgesetzes die Eintragung des Urhebers im Amtsblatt zur Wiener Zeitung gemäß § 61c öffentlich bekanntgemacht wurde, ist weiterhin nach § 60 zu bemessen.
 (11) Für die Jahre 2016 bis 2019 sollen die Einnahmen aus der Speichermedienvergütung und der Reprographievergütung insgesamt den Richtwert von 29 Millionen Euro vor Abzug der Rückerstattungen am jährlichen Gesamtaufkommen nicht übersteigen.
 (12) § 42d, § 43 Abs. 1, § 71 Abs. 6, § 74 Abs. 7, § 76 Abs. 3 und 6, § 76a Abs. 5 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018 treten mit 12. Oktober 2018 in Kraft.
+(13) § 17 Abs. 3 und 4, § 18 Abs. 3, die §§ 18b, 18c, 24a, 24b, 24c, 31a, 37b, 37c, 37e, 37f, und 37g, § 40 Abs. 3, § 42 Abs. 7, die §§ 42f, 42g, 42h und 56f, § 57 Abs. 3a, die §§ 59, 59a und 59b, § 68 Abs. 4, § 69, § 71 Abs. 6, § 74 Abs. 1 und Abs. 7, § 76 Abs. 6, § 76a Abs. 5, § 76d Abs. 5, § 76f, § 86 Abs. 1, § 87b Abs. 5, die §§ 89a, 89b Abs. 1 bis 6, § 90c Abs. 6 und § 99d in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. § 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 tritt am 1. Jänner 2022 in Kraft. Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes von § 18c erfassten Diensteanbieter müssen die in § 89b vorgesehenen Verpflichtungen bis zum 1. April 2022, später hinzutretende Diensteanbieter innerhalb von drei Monaten ab der Aufnahme der Tätigkeit umgesetzt haben. § 89b Abs. 7 bis 9 sowie § 89c in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit 1. März 2022 in Kraft.
+(14) Für Direkteinspeisungen im Sinn des § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021, für die Bewilligungen vor dem 7. Juni 2021 erteilt wurden, ist eine allfällige weitere Bewilligung im Sinn des § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 erst nach dem 6. Juni 2025 erforderlich.
+(15) Auf Verträge über ergänzende Online-Dienste, die vor dem 7. Juni 2021 geschlossen wurden, ist § 18b in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 ab dem 7. Juni 2023 anzuwenden.
+(16) Die §§ 24c, 31a, 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 sind auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes abgeschlossen werden. Die §§ 37c, 37d, 37f, 37g, und 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 sind auch auf vor ihrem Inkrafttreten abgeschlossene Verträge mit Beziehung auf darauf gegründete Nutzungshandlungen anzuwenden, die nach dem Inkrafttreten stattfinden. § 37d und, soweit er darauf Bezug nimmt, § 68 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit 7. Juni 2022 in Kraft.
+(17) § 74 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 ist auf Lichtbilder anzuwenden, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch geschützt sind oder danach aufgenommen werden. Für ein Lichtbild, das im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein Werk der bildenden Kunst wiedergibt, für das die Schutzfrist abgelaufen ist, endet der Schutz mit dem Inkrafttreten dieses Bundesgesetzes.
+(18) § 76f in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 ist auf Presseveröffentlichungen, die nach dem 5. Juni 2019 hergestellt werden, in Bezug auf Nutzungshandlungen anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes stattfinden. § 91 ist auf Nutzungshandlungen anzuwenden, die nach dem 31. März 2022 vorgenommen werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
