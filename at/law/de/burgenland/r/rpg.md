@@ -286,7 +286,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (6) Maßnahmen zur Baulandmobilisierung gemäß Abs. 4 können nicht nur im Zeitpunkt der Widmung von Bauland, sondern auch zu einem späteren Zeitpunkt getroffen werden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"LBG40023598","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 24a","id":"LBG40025564","since":"2022-01-01","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 24a**
 **Baulandmobilisierungsabgabe**
@@ -300,9 +300,9 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 6. wenn die Grundstückseigentümerin oder der Grundstückseigentümer mit der Gemeinde gemäß § 24 Abs. 6 nachträglich eine Vereinbarung zur Baulandmobilisierung abschließt,
 - 7. sofern die Grundstückseigentümerin oder der Grundstückseigentümer ein Ansuchen auf Umwidmung in eine geeignete Grünfläche stellt, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht,
 - 8. wenn bereits mit der Bebauung des Baulandgrundstücks begonnen und dies der Baubehörde angezeigt wurde,
-- 9. bei einem Grundstück im ortsüblichen Ausmaß, das für eigene Kinder oder Enkelkinder, welche das 30. Lebensjahr noch nicht vollendet haben, vorgesehen ist, wobei pro Kind und Enkelkind jeweils nur ein Grundstück berücksichtigt werden darf.
-(3) Baulandgrundstücke, die im Zeitpunkt des erstmaligen Entstehens des Abgabenanspruchs unbebaut waren und in der Folge mit Bauwerken bebaut werden, deren Nutzung in Art und Umfang nicht dem Zweck der Widmung entspricht, gelten weiterhin als unbebaut.
-(4) Abgabenschuldnerin oder Abgabenschuldner ist die Eigentümerin oder der Eigentümer der Baulandgrundstücke gemäß Abs. 2, im Fall eines Baurechts jedoch die oder der Baurechtsberechtigte. Steht eine Liegenschaft im Eigentum mehrerer Eigentümerinnen und Eigentümer, ist die Abgabe im Verhältnis des jeweiligen Anteils zu tragen. Von der Abgabe befreit sind Gemeinden im Fall von eigenen Baulandgrundstücken im Gemeindegebiet sowie das Land und Unternehmen mit einer direkten oder indirekten Beteiligung des Landes oder einer Mehrheitsbeteiligung von Gemeinden.
+- 9. bei einem Grundstück bis zu einem Flächenausmaß von 2 300 m2 für Bauland gemäß § 33 Abs. 3 Z 1 bis 3, 6, 8 und 9 sowie bis zu einem Flächenausmaß von 10 000 m² für Bauland gemäß § 33 Abs. 3 Z 4, 5 und 7, das für eigene Kinder oder Enkelkinder, welche das 45. Lebensjahr noch nicht vollendet haben, vorgesehen ist, wobei pro Kind und Enkelkind jeweils nur ein Grundstück berücksichtigt werden darf.
+(3) Als unbebaut im Sinne der Baulandmobilisierungsabgabe gelten Grundstücke oder Baulandgrundstücke, die nicht widmungskonform genutzt werden oder nicht widmungskonform bebaut sind. Als bebaut gelten Grundstücke oder Baulandgrundstücke, die widmungskonform genutzt werden, widmungskonform bebaut sind oder bei denen bereits mit einer widmungskonformen Bebauung begonnen wurde (Bauvorhabensmeldung).
+(4) Abgabenschuldnerin oder Abgabenschuldner ist die Eigentümerin oder der Eigentümer der Baulandgrundstücke gemäß Abs. 2, im Fall eines Baurechts jedoch die oder der Baurechtsberechtigte. Steht eine Liegenschaft im Eigentum mehrerer Eigentümerinnen und Eigentümer, ist die Abgabe im Verhältnis des jeweiligen Anteils zu tragen. Von der Abgabe befreit sind Gemeinden im Fall von eigenen Baulandgrundstücken im Gemeindegebiet, das Land, der Bund sowie alle sonstigen Körperschaften öffentlichen Rechts und Unternehmen mit einer direkten oder indirekten Beteiligung des Landes, des Bundes oder einer Mehrheitsbeteiligung von Gemeinden.
 (5) Bemessungsgrundlagen sind:
 - 1. das Ausmaß, der im Eigentum der Abgabenschuldnerin oder des Abgabenschuldners stehenden und als Bauland gewidmeten, unbebauten Flächen im Sinne des Abs. 2,
 - 2. die Anzahl der vollen Monate im Kalenderjahr, in denen mit einer der Widmung entsprechenden Bebauung noch nicht begonnen worden ist und
@@ -323,7 +323,15 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 4. die errechnete Höhe der Abgabenschuld.
 (9) Erfolgt im Fall des Abs. 2 Z 7 innerhalb von zwei Jahren ab Einlangen des Ansuchens auf Umwidmung in eine geeignete Grünfläche keine rechtswirksame Änderung des Flächenwidmungsplanes, hat die Behörde nachträglich die Abgabe in jener Höhe festzusetzen, in der sie ohne Anwendung der Ausnahme festzusetzen gewesen wäre. Dasselbe gilt, wenn eine Bauführung, die gemäß Abs. 2 Z 8 die Vorschreibung der Baulandmobilisierungsabgabe ausschließt, nicht innerhalb der Frist gemäß § 19 Z 2 des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998, abgeschlossen wird.
 (10) Die Abgabenbehörde ist berechtigt, die in Abs. 8 angeführten Daten zu verarbeiten und zu speichern, soweit dies zur Berechnung der Abgabenhöhe und zur Beurteilung des Vorliegens von Ausnahmen erforderlich ist.
-(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik sowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
+(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik, zur Abfederung der erhöhten Energiekosten sowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
+(12) Grundstücke sind jene Teile einer Katastralgemeinde, die im Grundsteuerkataster oder im Grenzkataster mit einer eigenen Nummer bezeichnet sind. Baulandgrundstücke sind Grundstücke oder Teile davon (Widmungsflächen), die im Flächenwidmungsplan als Bauland ausgewiesen sind und folgende Kriterien aufweisen:
+- 1. Mindestbreite des Grundstücks und der Widmungsfläche von 9 m, es sei denn die offene Bebauungsweise gemäß § 5 Abs. 1 Bgld. BauG ist die einzig zulässige Bebauungsweise, so gilt eine Mindestbreite des Grundstücks und der Widmungsfläche von 15 m;
+- 2. Mindesttiefe des Grundstücks und der Widmungsfläche von 12 m;
+- 3. Mindestgröße des Grundstücks und der Widmungsfläche von 300 m2;
+- 4. Verkehrliche Erschließung.
+(13) Unbebaute Baulandgrundstücke, die unmittelbar an bebaute Grundstücke angrenzen, mit diesem gemeinsam genutzt werden und dieselben Eigentumsverhältnisse aufweisen, bilden in Bezug auf die Baulandmobilisierungsabgabe eine Einheit und gelten daher als ein Baulandgrundstück im Sinne des Gesetzes. Eine gemeinsame Nutzung liegt vor:
+- 1. bei land- und forstwirtschaftlichen Betrieben oder anderen Betriebsstätten und unbebauten Lagerflächen sowie sonstigen betriebsnotwendigen Flächen, die für die Führung des Betriebs erforderlich sind und
+- 2. bei Wohnhäusern und Flächen, die als Garten für das zugehörige Wohngebäude genutzt werden und gemeinsam gepflegt werden, wenn keine Trennung durch Zäune oder Einfriedungen gegeben ist.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"LBG40023599","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
