@@ -19,30 +19,31 @@ language_status: "official"
 § 1. Für Verträge der prämienbegünstigten Zukunftsvorsorge gemäß den §§ 108g bis 108i des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 (PZV), ist eine zusätzliche Rückstellung mindestens in der Höhe gemäß § 5 zu bilden, soweit die der prämienbegünstigten Zukunftsvorsorge zugeordneten Vermögenswerte einen nicht abgesicherten Aktienanteil beinhalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175068","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40238097","since":"2022-01-01","amended_by":"BGBl. II Nr. 407/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Die abgelaufene Vertragsdauer von Vertrag k bis zum aktuellen Bilanzstichtag, zu dem die in dieser Verordnung geregelten Berechnungen durchzuführen sind, wird mit tk bezeichnet.
 (2) Die Mindestbindefrist des Vertrages k wird mit nk bezeichnet. Nach Ablauf der Mindestbindefrist und Weiterbestehen des Vertrages ist nk = tk + 1 zu setzen.
 (3) Der Marktwert des gesamten Portfolios der prämienbegünstigten Zukunftsvorsorge zum Bilanzstichtag, zu dem die zusätzliche Rückstellung zu bilden ist, wird mit W bezeichnet.
 (4) Der Marktwert des nicht abgesicherten Aktienanteils des gesamten Portfolios der prämienbegünstigten Zukunftsvorsorge zum Bilanzstichtag, zu dem die zusätzliche Rückstellung zu bilden ist, wird mit
-/Dokumente/Bundesnormen/NOR40175068/image001.png
+/Dokumente/Bundesnormen/NOR40238097/image001.png
 bezeichnet.
-(5) Zur Bestimmung des Abzinsungsfaktors ist ein Zinssatz von maximal i = 1,75% zulässig.
+(5) Zur Bestimmung des Abzinsungsfaktors ist ein Zinssatz von maximal i = 0,75% zulässig.
 (6) Die j-te Prämieneinzahlung bei Vertrag k wird mit Pj, k bezeichnet.
 (7) Sigma
-/Dokumente/Bundesnormen/NOR40175068/image002.png
+/Dokumente/Bundesnormen/NOR40238097/image002.png
 bezeichnet die Jahres-Volatilität (in Prozent) eines anerkannten Aktien-Index jener Börse, an welcher der größte Anteil des Portfolios im Jahresdurchschnitt des Geschäftsjahres angelegt ist, zu dessen Ende die zusätzliche Rückstellung zu bilden ist. Für die Ermittlung des Jahresdurchschnitts sind die Zeitwerte der Vermögenswerte an den Monatsenden des Geschäftsjahres heranzuziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175069","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40238098","since":"2022-01-01","amended_by":"BGBl. II Nr. 407/2021"} -->
 
 **Berechnung des maximalen Verlustes**
-§ 3. Der maximale Verlust L zum Bilanzstichtag ist das Minimum, also der kleinere Wert von
-/Dokumente/Bundesnormen/NOR40175069/image001.png
+§ 3. (1) Der maximale Verlust L zum Bilanzstichtag ist das Minimum, also der kleinere Wert von
+/Dokumente/Bundesnormen/NOR40238098/image001.png
 und
-/Dokumente/Bundesnormen/NOR40175069/image002.png
-/Dokumente/Bundesnormen/NOR40175069/image003.png
+/Dokumente/Bundesnormen/NOR40238098/image002.png
+/Dokumente/Bundesnormen/NOR40238098/image003.png
+(2) Das für die Berechnung des maximalen Verlusts L verwendete σ entspricht dem Durchschnitt der Jahreswerte der letzten fünf Geschäftsjahre.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40175070","since":"2016-01-01"} -->
