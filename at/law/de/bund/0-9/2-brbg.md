@@ -91,7 +91,8 @@ die vor dem 1. Jänner 2000 kundgemacht wurden und als Bundesrecht in Geltung st
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40206193","since":"2019-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240423","since":"2022-01-01","amended_by":"BGBl. I Nr. 246/2021"} -->
 
 **Anlage**
-(Anm.: Anlage als PDF dokumentiert)
+(Anm.: Anlage als PDF dokumentiert;
+Art. 7, BGBl. I Nr. 246/2021 lautet: „… In der Anlage wird in der Zeile mit der Klassifikationsnummer „27.04.10“ in der letzten Spalte das Datum „31.12.2021“ durch das Datum „31.12.2023“ ersetzt.“)
