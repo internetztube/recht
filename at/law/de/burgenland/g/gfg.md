@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gesundheitsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025366","since":"2021-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
+<!-- {"label":"§ 1","id":"LBG40025381","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **1. Hauptstück**
 **Krankenanstaltenfinanzierung und weitere Aufgaben nach der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens**
@@ -27,7 +27,7 @@ Zur Wahrnehmung der Aufgaben der Krankenanstaltenfinanzierung nach diesem Gesetz
 wird der Burgenländische Gesundheitsfonds („BURGEF“) als Fonds mit eigener Rechtspersönlichkeit weitergeführt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025367","since":"2021-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40025382","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -103,7 +103,7 @@ Organe des Burgenländischen Gesundheitsfonds sind:
 Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsitzenden der Gesundheitsplattform vertreten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40022681","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 9","id":"LBG40025369","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 9**
 **Zusammensetzung der Gesundheitsplattform**
@@ -117,7 +117,7 @@ Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsit
 - 7. ein vom Dachverband der Sozialversicherungsträger entsandtes Mitglied,
 - 8. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied,
 - 9. ein von der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. als Rechtsträger der a.ö. Krankenanstalt Güssing, der a.ö. Ladislaus Batthyány-Strattmann Krankenanstalt Kittsee, der a.ö. Krankenanstalt Oberpullendorf und der a.ö. Krankenanstalt Oberwart entsandtes Mitglied,
-- 10. ein vom Konvent der Barmherzigen Brüder als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied,
+- 10. ein von der Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied,
 - 11. ein von der Ärztekammer für Burgenland entsandtes Mitglied,
 - 12. ein von der Landeszahnärztekammer Burgenland entsandtes Mitglied sowie
 - 13. ein von der Apothekerkammer Landesgeschäftsstelle Burgenland entsandtes Mitglied.
@@ -190,7 +190,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (6) Bei Einschränkungen des Leistungsangebotes ist einvernehmlich vorzugehen. Die bislang maßgebliche Vertragslage ist dabei zu berücksichtigen. Die finanziellen Folgen von plan- und vertragswidrigen Leistungseinschränkungen hat jene Institution zu tragen, die sie verursacht hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40022682","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 12","id":"LBG40025371","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 12**
 **Ausschuss der Gesundheitsplattform**
@@ -200,7 +200,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 3. dem von der Ärztekammer für Burgenland entsandten Mitglied,
 - 4. dem von der Landeszahnärztekammer Burgenland entsandten Mitglied,
 - 5. dem von der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. entsandten Mitglied, sowie
-- 6. dem vom Konvent der Barmherzigen Brüder Eisenstadt entsandten Mitglied.
+- 6. dem von der Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH entsandten Mitglied.
 (2) Im Falle der Verhinderung eines Mitglieds tritt an dessen Stelle das entsprechende für die Gesundheitsplattform namhaft gemachte Ersatzmitglied. Jedes Mitglied des Ausschusses kann sich mittels Vollmacht durch ein anderes Mitglied oder durch eine andere Person der entsendenden Institution für eine bestimmte Sitzung vertreten lassen.
 (3) Aufgabe dieses Ausschusses ist die Behandlung von Anzeigen und Abgabe von Empfehlungen im Zuge von Gründungen von Gruppenpraxen im Sinne des § 52b Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 26/2017, und des § 26a Zahnärztegesetz, BGBl. I Nr. 126/2005, in der Fassung des Gesetzes BGBl. I Nr. 8/2016, an den Landeshauptmann.
 (4) Der Ausschuss ist von der oder dem Vorsitzenden oder bei Verhinderung vom Ersatzmitglied nach Bedarf schriftlich unter Bekanntgabe der Tagesordnung unverzüglich einzuberufen. Die Einberufung hat gegen Nachweis derart zu ergehen, dass sie spätestens drei Tage vor der Sitzung jedem Mitglied zukommt. Das jeweilige Mitglied der Ärztekammer für Burgenland und der Landeszahnärztekammer Burgenland ist je nach Betroffenheit einzuladen. Der Ausschuss ist beschlussfähig, wenn sämtliche betroffene Mitglieder ordnungsgemäß eingeladen wurden, und die oder der Vorsitzende oder das Ersatzmitglied und zumindest die Vertreterin oder der Vertreter der Sozialversicherung und der Ärztekammer für Burgenland oder der Landeszahnärztekammer Burgenland anwesend sind. Zu einem Beschluss ist Einstimmigkeit erforderlich. Über die Sitzungen ist ein Beschlussprotokoll durch die Geschäftsstelle des Burgenländischen Gesundheitsfonds zu führen. § 10 Abs. 7 ist anzuwenden.
@@ -250,11 +250,11 @@ Weiters können der Österreichische Städtebund und die Interessenvertretungen 
 (10) Die Landes-Zielsteuerungskommission kann aus ihrer Mitte Ausschüsse zu dem Zweck, ihre Verhandlungen und Beschlüsse vorzubereiten, bilden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40019785","since":"2017-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40025372","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 15**
 **Aufgaben der Landes-Zielsteuerungskommission**
-(1) In der Landes-Zielsteuerungskommission ist der Entwurf für das vierjährige Landes-Zielsteuerungsübereinkommen zu beschließen. Dieses Übereinkommen bildet die Grundlage und den Rahmen für die Aufgaben gemäß Abs. 2 und 3.
+(1) In der Landes-Zielsteuerungskommission ist der Entwurf für das mehrjährige Landes-Zielsteuerungsübereinkommen zu beschließen. Dieses Übereinkommen bildet die Grundlage und den Rahmen für die Aufgaben gemäß Abs. 2 und 3.
 (2) In der Landes-Zielsteuerungskommission erfolgen zu nachstehenden Punkten Festlegungen (Beschlüsse):
 - 1. Koordination, Abstimmungen und Festlegungen aller aus dem Zielsteuerungsvertrag und dem Landes-Zielsteuerungsübereinkommen resultierenden Aufgaben und Maßnahmen zur Umsetzung,
 - 2. Mitwirkung am bundesweiten Monitoring und Behandlung des Monitoringberichts,
@@ -273,7 +273,7 @@ Weiters können der Österreichische Städtebund und die Interessenvertretungen 
 Der RSG und seine Änderungen sind vom Landeshauptmann nach einvernehmlicher Beschlussfassung in der Landes-Zielsteuerungskommission jedenfalls im Landesgesetzblatt sowie auf der Website der Landesregierung zu veröffentlichen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40022684","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 16","id":"LBG40025373","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 16**
 **Zusammensetzung des Intramuralen Rates**
@@ -281,7 +281,7 @@ Der RSG und seine Änderungen sind vom Landeshauptmann nach einvernehmlicher Bes
 - 1. das für die Angelegenheiten der Krankenanstalten zuständige Mitglied der Landesregierung mit beschließender Stimme,
 - 2. zwei von der Landesregierung entsandte Mitglieder mit jeweils beschließender Stimme,
 - 3. ein von der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. als Rechtsträger der a.ö. Krankenanstalt Güssing, der a.ö. Ladislaus Batthyány-Strattmann Krankenanstalt Kittsee, der a.ö. Krankenanstalt Oberpullendorf und der a.ö. Krankenanstalt Oberwart entsandtes Mitglied mit beratender Stimme,
-- 4. ein vom Konvent der Barmherzigen Brüder als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied mit beratender Stimme,
+- 4. ein von der Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied mit beratender Stimme,
 - 5. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied mit beratender Stimme,
 (2) Das in Abs. 1 Z 1 genannte Mitglied hat die Funktion der oder des Vorsitzenden des Intramuralen Rates inne. Die Landesregierung hat zu bestimmen, welches der in Abs. 1 Z 2 genannten Mitglieder die Funktion der Vorsitzenden-Stellvertreterin oder des Vorsitzenden-Stellvertreters des Intramuralen Rates innehat.
 (3) Für jedes in Abs. 1 Z 2 bis 6 genannte Mitglied kann die entsendungsberechtigte Institution ein Ersatzmitglied namhaft machen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt. Auch kann sich jedes Mitglied, mit Ausnahme der oder des Vorsitzenden, mittels Vollmacht durch ein anderes Mitglied oder eine andere Person für eine bestimmte Sitzung vertreten lassen.
@@ -390,20 +390,20 @@ Wird im Zuge des Monitorings festgestellt, dass die Ziele, die in der Vereinbaru
 - 5. Die Landes-Zielsteuerungskommission hat den von der Bundes-Zielsteuerungskommission genehmigten oder nicht genehmigten Bericht mit entsprechender Kommentierung der Bundes-Zielsteuerungskommission und mit Stellungnahme der jeweils Betroffenen zu veröffentlichen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40019795","since":"2017-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40025375","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 25**
-**Regelungen bei Verstößen gegen die Vereinbarung ZG, den Zielsteuerungsvertrag oder das vierjährige Landes-Zielsteuerungsübereinkommen**
+**Regelungen bei Verstößen gegen die Vereinbarung ZG, den Zielsteuerungsvertrag oder das mehrjährige Landes-Zielsteuerungsübereinkommen**
 (1) Liegt aus Sicht eines Vertragspartners der Zielsteuerung-Gesundheit ein Verstoß gegen die Vereinbarung ZG oder gegen den Zielsteuerungsvertrag vor, so ist dieser Verstoß von diesem Vertragspartner in der Bundes-Zielsteuerungskommission schriftlich und begründet aufzuzeigen. Die aufgezeigten Verstöße sind in der Bundes-Zielsteuerungskommission zu behandeln und es sind bei festgestellten Verstößen durch die Bundes-Zielsteuerungskommission umgehend handlungsleitende Maßnahmen zur Wiederherstellung des vereinbarungs- oder vertragskonformen Zustandes in die Wege zu leiten.
-(2) Liegt aus Sicht einer Kurie der Landes-Zielsteuerungskommission ein Verstoß gegen das vierjährige Landes-Zielsteuerungsübereinkommen vor, so ist dieser Verstoß in der Landes-Zielsteuerungskommission schriftlich und begründet aufzuzeigen. Die aufgezeigten Verstöße sind in der Landes-Zielsteuerungskommission zu behandeln und es sind bei festgestellten Verstößen durch die Landes-Zielsteuerungskommission umgehend handlungsleitende Maßnahmen zur Wiederherstellung des vertragskonformen Zustandes in die Wege zu leiten.
+(2) Liegt aus Sicht einer Kurie der Landes-Zielsteuerungskommission ein Verstoß gegen das mehrjährige Landes-Zielsteuerungsübereinkommen vor, so ist dieser Verstoß in der Landes-Zielsteuerungskommission schriftlich und begründet aufzuzeigen. Die aufgezeigten Verstöße sind in der Landes-Zielsteuerungskommission zu behandeln und es sind bei festgestellten Verstößen durch die Landes-Zielsteuerungskommission umgehend handlungsleitende Maßnahmen zur Wiederherstellung des vertragskonformen Zustandes in die Wege zu leiten.
 (3) Lässt sich innerhalb von zwei Monaten in der Bundes-Zielsteuerungskommission bzw. in der Landes-Zielsteuerungskommission kein Einvernehmen darüber herstellen, ob ein Verstoß vorliegt bzw. über die zu ergreifenden Maßnahmen, kann der den Verstoß Aufzeigende das Schlichtungsverfahren gemäß § 27 einleiten.
-(4) Sofern aus einem im Schlichtungsverfahren festgestellten Verstoß gegen den Zielsteuerungsvertrag oder das vierjährige Landes-Zielsteuerungsübereinkommen Mehrausgaben resultieren, sind diese vom dafür Verantwortlichen zu tragen. Die daraus resultierenden Mehrausgaben sind den finanzzielsteuerungsrelevanten Ausgaben des für den Verstoß Verantwortlichen zuzuschlagen.
+(4) Sofern aus einem im Schlichtungsverfahren festgestellten Verstoß gegen den Zielsteuerungsvertrag oder das mehrjährige Landes-Zielsteuerungsübereinkommen Mehrausgaben resultieren, sind diese vom dafür Verantwortlichen zu tragen. Die daraus resultierenden Mehrausgaben sind den finanzzielsteuerungsrelevanten Ausgaben des für den Verstoß Verantwortlichen zuzuschlagen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40019796","since":"2017-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40025376","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 26**
-**Regelungen bei Nicht-Zustandekommen des Zielsteuerungsvertrages oder des vierjährigen Landes-Zielsteuerungsübereinkommens**
+**Regelungen bei Nicht-Zustandekommen des Zielsteuerungsvertrages oder des mehrjährigen Landes-Zielsteuerungsübereinkommens**
 (1) Liegt bis zum im Artikel 7 der Vereinbarung ZG festgelegten Zeitpunkt kein Landes-Zielsteuerungsübereinkommen vor, kann auf begründeten Antrag der Landes-Zielsteuerungskommission eine angemessene Nachfrist für die Beschlussfassung des Landes-Zielsteuerungsübereinkommens durch den Bund eingeräumt werden. Darüber ist die Bundes-Zielsteuerungskommission zu informieren.
 (2) Wird innerhalb der eingeräumten Frist weiterhin kein Landes-Zielsteuerungsübereinkommen beschlossen, gilt Folgendes:
 - 1. Die Landes-Zielsteuerungskommission hat die Konsens- und Dissens-Punkte festzustellen und der Bundes-Zielsteuerungskommission vorzulegen.
@@ -414,21 +414,21 @@ Wird im Zuge des Monitorings festgestellt, dass die Ziele, die in der Vereinbaru
 - 2. Kommt innerhalb von drei Monaten nach Veröffentlichung kein Zielsteuerungsvertrag zustande, hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister befristet für ein Jahr handlungsleitende Vorgaben im Hinblick auf die bestehenden Dissens-Punkte bzw. auf allenfalls fehlende Punkte festzulegen. Bei finanziellen Auswirkungen ist das Einvernehmen mit der Bundesministerin für Finanzen herzustellen. Bei diesen Festlegungen hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister von den bereits bestehenden Vorarbeiten und von den handlungsleitenden Vorgaben, die geeignet sind die wesentlichen Ziele zu erreichen, auszugehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40022685","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 27","id":"LBG40025377","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 27**
-**Schlichtungsverfahren für Streitigkeiten aus dem Zielsteuerungsvertrag oder dem vierjährigen Landes-Zielsteuerungsübereinkommen im Rahmen der Zielsteuerung-Gesundheit**
-(1) Für Streitigkeiten aus dem Zielsteuerungsvertrag oder den vierjährigen Landes-Zielsteuerungsübereinkommen wird beim für das Gesundheitswesen zuständigen Bundesministerium im Zusammenhang mit der Zielsteuerung-Gesundheit eine Schlichtungsstelle eingerichtet.
+**Schlichtungsverfahren für Streitigkeiten aus dem Zielsteuerungsvertrag oder dem mehrjährigen Landes-Zielsteuerungsübereinkommen im Rahmen der Zielsteuerung-Gesundheit**
+(1) Für Streitigkeiten aus dem Zielsteuerungsvertrag oder den mehrjährigen Landes-Zielsteuerungsübereinkommen wird beim für das Gesundheitswesen zuständigen Bundesministerium im Zusammenhang mit der Zielsteuerung-Gesundheit eine Schlichtungsstelle eingerichtet.
 (2) Der Schlichtungsstelle gehören folgende auf vier Jahre bestellte Mitglieder an:
 - 1. Eine/ein von der Bundes-Zielsteuerungskommission bestellte/bestellter ausgewiesene/ausgewiesener und unabhängige/unabhängiger Gesundheitsexpertin/Gesundheitsexperte als Vorsitzender
 - 2. zwei vom Bund entsendete Mitglieder
 - 3. zwei von den Ländern gemeinsam entsendete Mitglieder
 - 4. zwei vom Dachverband der Sozialversicherungsträger entsendete Mitglieder
-Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlich, wobei allen Mitgliedern je eine Stimme zukommt, bei Entscheidungen über Streitigkeiten aus den vierjährigen Landes-Zielsteuerungsübereinkommen haben die vom Bund entsandten Mitglieder kein Stimmrecht.
+Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlich, wobei allen Mitgliedern je eine Stimme zukommt, bei Entscheidungen über Streitigkeiten aus den mehrjährigen Landes-Zielsteuerungsübereinkommen haben die vom Bund entsandten Mitglieder kein Stimmrecht.
 (3) Wird die Schlichtungsstelle angerufen, hat sie unter Anhörung der Betroffenen in der Sache zu entscheiden und diese Entscheidung durch Veröffentlichung transparent zu machen. Diese Entscheidung ist von den Betroffenen anzuerkennen. Die Schlichtungsstelle hat diese Entscheidung
 - 1. den Betroffenen und
 - 2. der Bundes-Zielsteuerungskommission sowie
-- 3. der jeweils betroffenen Landes-Zielsteuerungskommission bei Streitigkeiten aus dem vierjährigen Landes-Zielsteuerungsübereinkommen
+- 3. der jeweils betroffenen Landes-Zielsteuerungskommission bei Streitigkeiten aus dem mehrjährigen Landes-Zielsteuerungsübereinkommen
 zur Kenntnis zu bringen.
 
 ## § 28
