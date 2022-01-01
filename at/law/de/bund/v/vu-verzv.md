@@ -13,11 +13,13 @@ language_status: "official"
 # Versicherungsunternehmen Verzeichnisverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173416","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40239956","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Allgemeine Anforderungen**
-§ 1. (1) Die in das Deckungsstockverzeichnis gemäß § 249 Abs. 1 VAG 2016 eingetragenen Vermögenswerte sind nach den gesonderten Abteilungen des Deckungsstocks gemäß § 300 Abs. 1 Z 1 bis 8 VAG 2016 zu kennzeichnen.
-(2) Die in das Deckungsstockverzeichnis eingetragenen Vermögenswerte sind nach den in der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015, definierten Vermögenswertspezifikationen (Complementary Identification Codes, CIC) zu kennzeichnen.
+§ 1. (1) Im Deckungsstockverzeichnis muss die Zuordnung der einzelnen dem Deckungsstock gewidmeten Vermögenswerte zum Deckungsstock sowie die Bezeichnung der einzelnen Vermögenswerte gemäß Anlagen A bis H jederzeit eindeutig, unmissverständlich, vollständig, aktuell sowie für einen sachkundigen Dritten nachvollziehbar sein. Rückwirkende Eintragungen und Austragungen im Deckungsstockverzeichnis sind gemäß § 249 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, unzulässig.
+(2) Wird das Deckungsstockverzeichnis mit Hilfe automationsunterstützter Datenverarbeitung geführt, ist unbeschadet des Abs. 1 zu gewährleisten, dass jederzeit ein vollständiger Auszug des aktuellen Deckungsstockverzeichnisses erstellt werden kann und dass Eintragungen und Austragungen im Deckungsstockverzeichnis mit dem Änderungszeitpunkt protokolliert werden.
+(3) Die in das Deckungsstockverzeichnis gemäß § 249 Abs. 1 VAG 2016 eingetragenen Vermögenswerte sind nach den gesonderten Abteilungen des Deckungsstocks gemäß § 300 Abs. 1 Z 1 bis 8 VAG 2016 zu kennzeichnen.
+(4) Die in das Deckungsstockverzeichnis eingetragenen Vermögenswerte sind nach den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 zur Festlegung technischer Durchführungsstandards hinsichtlich der Meldebögen für die Übermittlung von Informationen an die Aufsichtsbehörde gemäß der Richtlinie 2009/138/EG, ABl. Nr. L 347 vom 31.12.2015 S. 1, in der Fassung der Durchführungsverordnung (EU) 2020/657, ABl. Nr. L 155 vom 18.05.2020 S. 1, definierten Vermögenswertspezifikationen (Complementary Identification Codes, CIC) zu kennzeichnen. Bei Vermögenswerten, bei denen die Deckungsstockwidmung von der bilanziellen Darstellung abweicht, ist dieser Umstand im Deckungsstockverzeichnis entsprechend zu vermerken.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40173417","since":"2016-01-01"} -->
@@ -40,11 +42,11 @@ language_status: "official"
 (3) § 1 sowie die Anlagen A bis H in der Fassung der Verordnung BGBl. II Nr. 540/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40173420","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40239958","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage A**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Staatsanleihen“, „Unternehmensanleihen“, „strukturierte Schuldtitel“ und „besicherte Wertpapiere“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Staatsanleihen“, „Unternehmensanleihen“, „strukturierte Schuldtitel“ und „besicherte Wertpapiere“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Vermögenswertes;
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. International Securities Identification Number (ISIN) gemäß ISO 6166, sofern verfügbar;
@@ -87,11 +89,11 @@ language_status: "official"
 - 28. Bezeichnung der Gruppe von Versicherungsverträgen mit einer gemeinsamen Veranlagung, sofern Vermögenswerte der Abteilung gemäß § 300 Abs. 1 Z 5 VAG 2016 gewidmet sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40173421","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40239959","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage B**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Eigenkapitalinstrumente“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Eigenkapitalinstrumente“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Vermögenswertes;
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. International Securities Identification Number (ISIN) gemäß ISO 6166, sofern verfügbar;
@@ -137,11 +139,11 @@ language_status: "official"
 - 31. Wert der Verbindlichkeiten gemäß § 302 Abs. 6 VAG 2016 in Verbindung mit § 199 UGB, die in der Bilanz nicht auf der Passivseite auszuweisen sind, am Ende des Geschäftsjahres in Euro.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40173422","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40239960","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage C**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Investmentfonds“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Investmentfonds“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Vermögenswertes;
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. International Securities Identification Number (ISIN) gemäß ISO 6166, sofern verfügbar;
@@ -181,11 +183,11 @@ language_status: "official"
 - 26. Bezeichnung der Gruppe von Versicherungsverträgen mit einer gemeinsamen Veranlagung, sofern Vermögenswerte der Abteilung gemäß § 300 Abs. 1 Z 5 VAG 2016 gewidmet sind.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40173423","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40239961","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage D**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Barmittel und Einlagen“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Barmittel und Einlagen“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des kontoführenden Kreditinstituts;
 - 2. Bezeichnung des Verwahrungsortes (Länderschlüssel – zweistelliger ISO-Code);
 - 3. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
@@ -209,11 +211,11 @@ language_status: "official"
 - 18. Bezeichnung der Gruppe von Versicherungsverträgen mit einer gemeinsamen Veranlagung, sofern Vermögenswerte der Abteilung gemäß § 300 Abs. 1 Z 5 VAG 2016 gewidmet sind.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40173424","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40239962","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage E**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Hypotheken und Darlehen“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Hypotheken und Darlehen“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Darlehens- oder Kreditschuldners oder als Polizzendarlehen (Summe aller Vorauszahlungen auf Polizzen);
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. Kennung des Darlehens- oder Kreditschuldners mittels Legal Entity Identifier (LEI) gemäß ISO 17442, sofern verfügbar;
@@ -239,11 +241,11 @@ language_status: "official"
 - 20. Bezeichnung der Gruppe von Versicherungsverträgen mit einer gemeinsamen Veranlagung, sofern Vermögenswerte der Abteilung gemäß § 300 Abs. 1 Z 5 VAG 2016 gewidmet.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40173425","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40239963","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage F**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Immobilien“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Immobilien“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Vermögenswertes;
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. Belegenheit des Vermögenswertes (Länderschlüssel – zweistelliger ISO-Code);
@@ -263,19 +265,19 @@ language_status: "official"
 - 17. Bilanzwert der Schulden gemäß § 302 Abs. 6 VAG 2016 am Ende des Geschäftsjahres in Euro.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40173426","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40239964","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage G**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „andere Vermögenswerte“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „andere Vermögenswerte“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 Bei Vermögenswerten dieser Kategorie sind die Mindestangaben der Anlagen A bis F sowie H aufzuzeichnen.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40173427","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40239965","since":"2022-01-01","amended_by":"BGBl. II Nr. 540/2021"} -->
 
 **Anlage H**
 **Zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Führung von Verzeichnissen der dem Deckungsstock gewidmeten Vermögenswerte (Versicherungsunternehmen Verzeichnisverordnung – VU-VerzV)**
-**Mindestangaben zu den Vermögenswertkategorien „Futures“, „Kaufoptionen“, „Verkaufsoptionen“, „Swaps“, „Forwards“ und „Kreditderivate“ gemäß den in der Anlage zu § 1 VU-MV definierten Complementary Identification Codes (CIC)**
+**Mindestangaben zu den Vermögenswertkategorien „Futures“, „Kaufoptionen“, „Verkaufsoptionen“, „Swaps“, „Forwards“ und „Kreditderivate“ gemäß den in Anhang V und VI der Durchführungsverordnung (EU) 2015/2450 definierten Complementary Identification Codes (CIC)**
 - 1. Bezeichnung des Vermögenswertes;
 - 2. CIC gemäß der Anlage zu § 1 der Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die von den Versicherungs- und Rückversicherungsunternehmen der FMA vorzulegenden Meldungen (Versicherungsunternehmen Meldeverordnung – VU-MV), BGBl. II Nr. 217/2015;
 - 3. International Securities Identification Number (ISIN) gemäß ISO 6166, sofern verfügbar;
