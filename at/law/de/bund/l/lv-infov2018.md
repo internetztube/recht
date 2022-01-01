@@ -58,10 +58,11 @@ zu informieren.
 (10) Der Versicherungsnehmer ist durch einen konkreten Verweis, der dem Versicherungsnehmer auf einfache Weise den Zugang zu diesen Angaben ermöglicht, über den zuletzt veröffentlichten Bericht über die Solvabilität und Finanzlage gemäß § 241 VAG 2016 (§ 135c Abs. 1 Z 13 VAG 2016) zu informieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40207651","since":"2018-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40237190","since":"2022-01-01","amended_by":"BGBl. II Nr. 352/2021"} -->
 
 **Modellrechnung**
 § 3. (1) Die Modellrechnung für die kapitalbildende Lebensversicherung gemäß § 135c Abs. 2 VAG 2016 hat gemäß Anlage 2 zu erfolgen und ist auf individualisierter Basis für den jeweiligen Versicherungsnehmer auf Grundlage eines bestimmten Tarifs und konkreter Vertragsdaten zu erstellen. Bei Rentenversicherungen ist nur die Rentenleistung im Rahmen der Modellrechnung gemäß Anlage 2 darzustellen. Die Darstellung des Ablösekapitals kann außerhalb der Modellrechnung erfolgen, wobei das garantierte Ablösekapital der Prämiensumme gegenüber zu stellen ist.
+(1a) Bei Produkten, die eine Kombination aus mehreren Produktkategorien vorsehen, sind für die Zwecke der Darstellung der Informationen gemäß Anlage 1 und Anlage 2 Annahmen über die Änderung des Anteils an der jeweiligen Produktkategorie zu treffen und für die drei Szenarien gemäß § 8 und § 14 zu modellieren. Es ist dabei für das erste Szenario jeweils die höhere, für das zweite Szenario jeweils die mittlere und für das dritte Szenario jeweils die niedrigere Gesamtverzinsung beziehungsweise Wertentwicklung heranzuziehen. Die zugrundeliegenden Annahmen und Mechanismen sowie deren Auswirkungen für den Versicherungsnehmer sind im Zusammenhang mit der Modellrechnung gemäß Anlage 2 zu erläutern. Die Leistung des Versicherers zum Ende der vereinbarten Vertragslaufzeit ist dabei gesondert für die jeweilige Produktkategorie anhand der drei Szenarien gemäß § 8 und § 14 anzugeben.
 (2) Im Zusammenhang mit der Darstellung der Leistungen des Versicherungsunternehmens, der Rückkaufswerte und prämienfreien Leistungen ist die jeweilige Gesamtverzinsung oder die angenommene Wertenwicklung in Prozent anzugeben.
 (3) Die Prämie und die Prämiensumme sind ohne Abzug der Versicherungssteuer anzuführen.
 (4) Die gemäß § 176 Abs. 5 VersVG vorgesehene Aufteilung der rechnungsmäßig einmaligen Abschlusskosten ist bei der Darstellung der Rückkaufswerte im Rahmen der Modellrechnung zu berücksichtigen. Ein allfälliger Abzug gemäß § 176 Abs. 4 VersVG und die Versicherungssteuer sind ebenfalls im Rahmen der Darstellung der Rückkaufswerte zu berücksichtigen.
@@ -76,11 +77,11 @@ zu informieren.
 § 4. Bei der Darstellung von Leistungen des Versicherungsunternehmens, Rückkaufswerten und prämienfreien Leistungen, die nicht garantiert sind, hat sowohl im Rahmen der vorvertraglichen als auch der jährlichen Informationen ein deutlicher Hinweis auf die Unverbindlichkeit zu erfolgen. Dieser Hinweis hat insbesondere Angaben zu enthalten, aus denen hervorgeht, dass die in den künftigen Jahren erzielbare Wertentwicklung nicht vorausgesehen werden kann und die Darstellung daher unverbindlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40207653","since":"2018-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40237191","since":"2022-01-01","amended_by":"BGBl. II Nr. 352/2021"} -->
 
 **Jährliche Informationspflichten**
 § 5. Der Versicherungsnehmer ist im Rahmen der jährlichen Information gemäß § 135d Abs. 1 Z 5 VAG 2016 zu informieren über
-- 1. die Auswirkungen von Abweichungen der aktuellen Werte von den zu Vertragsabschluss in der Modellrechnung prognostizierten Werten in Form von neu berechneten voraussichtlichen Erlebens- und Rentenleistungen unter Berücksichtigung der Vorgaben für die Modellrechnung gemäß § 8 und § 14 und der Angabe des aktuellen Rückkaufswerts; sowie
+- 1. die Auswirkungen von Abweichungen der aktuellen Werte von den zu Vertragsabschluss in der Modellrechnung prognostizierten Werten in Form von neu berechneten voraussichtlichen Erlebens- und Rentenleistungen unter Berücksichtigung der Vorgaben für die Modellrechnung gemäß § 3 Abs. 1a, § 8 und § 14, wobei bei einer Kombination von mehreren Produktkategorien der aktuelle Anteil an der jeweiligen Produktkategorie der Prognose zugrunde zu legen ist, und der Angabe des aktuellen Rückkaufswerts; sowie
 - 2. den allfälligen Einsatz von Absicherungsinstrumenten und darüber, in welchem Umfang Absicherungsinstrumente eingesetzt wurden und welche Konsequenzen damit für den Versicherungsnehmer verbunden sind.
 
 ## § 6
@@ -107,10 +108,10 @@ zu informieren.
 (3) Die Darstellung der Leistungen des Versicherungsunternehmens hat in Form eines Korridors auf Basis des verwendeten Gewinnsystems zu erfolgen, wobei der Gewinnanteilsatz gemäß Abs. 2 den mittleren Wert des Korridors darstellt. Der obere Wert des Korridors darf höchstens einen Prozentpunkt über dem mittleren Wert des Korridors liegen. Der untere Wert des Korridors ist derart zu ermitteln, dass der mittlere Wert des Korridors das arithmetische Mittel aus dem oberen und dem unteren Wert des Korridors darstellt. Der untere Wert des Korridors muss jedoch nicht den garantierten Zins unterschreiten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40207657","since":"2018-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40237192","since":"2022-01-01","amended_by":"BGBl. II Nr. 352/2021"} -->
 
 **Gewinnbeteiligung**
-§ 9. (1) Im Rahmen der Darstellung der Grundsätze für die Berechnung der Gewinnbeteiligung gemäß § 135c Abs. 1 Z 3 VAG 2016 sind die einzelnen Gewinnkomponenten zu benennen und dem Versicherungsnehmer insbesondere im Hinblick auf die Entstehung, Verteilung und Verwendung der Gewinne zu erläutern. Der Versicherungsnehmer ist auch darüber zu informieren, dass eine Minderung der Gewinnbeteiligung in Folge der Dotierung der Zinszusatzrückstellung gemäß § 4 Abs. 3 Z 3 der Lebensversicherung-Gewinnbeteiligungsverordnung (LV-GBV), BGBl. II Nr. 292/2015, geändert durch die Verordnung BGBl. II Nr. 322/2016, möglich ist.
+§ 9. (1) Im Rahmen der Darstellung der Grundsätze für die Berechnung der Gewinnbeteiligung gemäß § 135c Abs. 1 Z 3 VAG 2016 sind die einzelnen Gewinnkomponenten zu benennen und dem Versicherungsnehmer insbesondere im Hinblick auf die Entstehung, Verteilung und Verwendung der Gewinne zu erläutern. Der Versicherungsnehmer ist auch darüber zu informieren, dass eine Minderung der Gewinnbeteiligung in Folge der Dotierung der Zinszusatzrückstellung gemäß § 4 Abs. 3 Z 3 der Lebensversicherung-Gewinnbeteiligungsverordnung (LV-GBV), BGBl. II Nr. 292/2015, in der jeweils geltenden Fassung sowie in Folge der Anrechnung von Überdotierungen und negativer Mindestbemessungsgrundlagen aus früheren Geschäftsjahren gemäß § 4 Abs. 1 Z 17 LV-GBV möglich ist.
 (2) Der Versicherungsnehmer ist über den Abrechnungsverband gemäß § 2 Z 1 LV-GBV, dem sein Vertrag zuzuordnen ist, sowie über den Zeitpunkt, an dem die Gewinne dem Vertrag unwiderruflich zugeteilt werden, zu informieren.
 (3) Auf eine allfällige Gewinnkarenz ist der Versicherungsnehmer hinzuweisen.
 (4) Der Versicherungsnehmer ist über die konkrete Verwendung der der Deckungsrückstellung zugeteilten Gewinnanteile zu informieren; insbesondere darüber, in welcher Form die Gewinnbeteiligung erfolgt und ob die Gewinnbeteiligung zu einer Erhöhung der garantierten Leistung führt oder zur Abbildung einer zusätzlichen Garantieleistung verwendet wird.
