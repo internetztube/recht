@@ -45,14 +45,14 @@ language_status: "official"
 § 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40238242","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40238243","since":"2022-01-01","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 432/2021)
 - 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
-- 4. Anlage A3g, sofern das Kreditinstitut nicht zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt ist; eine Beschwerde im Sinne der Anlage A3g ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
+- 4. Anlage A3g, wobei eine Beschwerde im Sinne der Anlage A3g jede Äußerung der Unzufriedenheit ist, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
   - a) einer Bankdienstleistung gemäß § 1 Abs. 1 BWG, mit Ausnahme der Bankgeschäfte gemäß § 1 Abs. 1 Z 13, Z 13a und Z 21 BWG,
   - b) einer Wertpapierdienstleistung gemäß § 1 Z 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017,
   - d) eines Zahlungsdienstes gemäß § 4 Z 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018,
@@ -210,7 +210,7 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40238258","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 14a","id":"NOR40238259","since":"2022-01-01","amended_by":"BGBl. II Nr. 432/2021"} -->
 
 **Ausnahmen von der Meldung**
 § 14a. (1) Auf verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG sind die §§ 7, 8, 12 und 14 Z 1 nicht anzuwenden, sofern das übergeordnete Kreditinstitut der Kreditinstitutsgruppe gemäß § 30 Abs. 5 BWG der Meldeverpflichtung gemäß Art. 5 der Verordnung (EU) 2015/534 unterliegt.
@@ -221,6 +221,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
   - a) nicht besteht, die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 01.01 bis F 01.03, F 02.00, F 03.00 und F 07.01,
   - b) besteht, zusätzlich die Meldung von Finanzinformationen gemäß Anhang III Teil 1 der Durchführungsverordnung (EU) 2021/451 im Umfang der Meldebögen F 03.00 und F 07.01.
 Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemäß Art. 2 in Verbindung mit Art. 11 Abs. 2 lit. a der Durchführungsverordnung (EU) 2021/451 zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen und gemäß den Erläuterungen in Anhang V der Durchführungsverordnung (EU) 2021/451 an die Oesterreichische Nationalbank zu übermitteln.
+(3) Auf Kreditinstitute, die zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 13, Z 13a oder Z 21 BWG berechtigt sind, ist diese Verordnung nicht anzuwenden.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40238261","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
