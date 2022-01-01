@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40235868","since":"2021-07-28","amended_by":"BGBl. I Nr. 164/2021"} -->
+<!-- {"label":"§ 21b","id":"NOR40241443","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -497,8 +497,8 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (9a) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zum Zweck der Aufrechterhaltung der Betreuung von pflegebedürftigen Personen im Zusammenhang mit der 24Stunden-Betreuung die folgenden personenbezogenen Daten an die jeweils betroffenen Ämter der Landesregierungen und an den Fonds Soziales Wien zu übermitteln:
 - 1. Von den pflegebedürftigen Personen die unter Abs. 7 Z 1 lit. a, b und i angeführten Daten sowie
 - 2. von den Förderwerberinnen und Förderwerbern die unter Abs. 7 Z 2 lit. a und b angeführten Daten.
-Das Bundesamt für Soziales und Behindertenwesen hat bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 31. Dezember 2021.
-(9b) Abs. 9a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+Das Bundesamt für Soziales und Behindertenwesen hat bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 30. Juni 2022.
+(9b) Abs. 9a tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (10) Die Zugriffsberechtigung auf die nach Abs. 7 und 8 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten personenbezogenen Daten, sowie auf die gemäß Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten personenbezogenen Daten wird Bediensteten des Bundesamtes für Soziales und Behindertenwesen sowie, gemäß § 2a Abs. 3 SMSG, BGBl. I Nr. 18/2017, einzelnen Bediensteten des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, zur Erfüllung der mit der Förderabwicklung verbundenen Aufgaben, eingeräumt.
 (11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verarbeiteten personenbezogenen Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
 (Anm.: Abs. 12 aufgehoben durch Art. 33 Z 6, BGBl. I Nr. 32/2018)
@@ -675,7 +675,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40231647","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40241444","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -712,8 +712,8 @@ Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten si
 - 4. Geburtsdatum,
 - 5. Versicherungsnummer und
 - 6. Meldeadresse.
-Die Entscheidungsträger und der Dachverband der Sozialversicherungsträger haben bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks der obgenannten Information nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 31. Dezember 2021.
-(8) Abs. 7 tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+Die Entscheidungsträger und der Dachverband der Sozialversicherungsträger haben bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks der obgenannten Information nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 30. Juni 2022.
+(8) Abs. 7 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40215219","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -949,12 +949,12 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (10) Auf ein Pflegegeld, das Personen zum 31. Dezember 2011 auf Grund landesgesetzlicher Vorschriften zur Vermeidung einer sozialen Härte geleistet wird, sowie auf Anträge in anhängigen Verfahren, die bis zu diesem Zeitpunkt gestellt werden, sind Abs. 1 bis 4 sinngemäß anzuwenden.
 
 ## § 48d
-<!-- {"label":"§ 48d","id":"NOR40189425","since":"2016-12-31","amended_by":"BGBl. I Nr. 116/2016"} -->
+<!-- {"label":"§ 48d","id":"NOR40241445","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2013**
 § 48d. (1) Für Personen gemäß § 3 Z 1 lit. e und g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8, die im Dezember 2013 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 2013 aufrecht ist, ist ein Vorschuss an Pflegegeld zu leisten. Dieser Vorschuss gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 3 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschusszahlung ist in der Höhe des für Dezember 2013 ausbezahlten Pflegegeldes spätestens am 1. Jänner 2014 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen mit Ausnahme des § 12 gelten auch für die Vorschusszahlung. § 21c Abs. 6 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (2) Die Vorschriften des 3b. Abschnittes zur Familienhospizkarenz sind nur dann anzuwenden, wenn die Familienhospizkarenz ab dem 1. Jänner 2014 beginnt.
-(3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 BVG) gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, außer Kraft.
+(3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 B VG) gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, jedoch nicht vor der Kundmachung eines neuen Finanzausgleichsgesetzes, außer Kraft.
 
 ## § 48e
 <!-- {"label":"§ 48e","id":"NOR40162528","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -972,7 +972,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (4) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist anzuwenden, wenn der Antrag auf Zuerkennung des Pflegegeldes ab dem 1. Jänner 2015 einlangt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40235870","since":"2021-07-28","amended_by":"BGBl. I Nr. 164/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40241446","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1016,6 +1016,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (29) § 9a und § 9b in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (30) § 33 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (31) § 21b Abs. 7 Z 1 lit. d und § 33c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(32) § 21b Abs. 9a, § 21b Abs. 9b, § 33 Abs. 7, § 33 Abs. 8 sowie § 48d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 251/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
