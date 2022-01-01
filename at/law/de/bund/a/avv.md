@@ -13,29 +13,29 @@ language_status: "official"
 # Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40228198","since":"2021-01-01","amended_by":"BGBl. II Nr. 541/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40240036","since":"2022-01-01","amended_by":"BGBl. II Nr. 554/2021"} -->
 
-§ 1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 21g Abs. 4 Z 1 GehG in Pauschalbeträgen festzusetzen sind, werden – soweit im Folgenden nichts anderes bestimmt ist – in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 79,24 €.
+§ 1. Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 21g Abs. 4 Z 1 GehG in Pauschalbeträgen festzusetzen sind, werden – soweit im Folgenden nichts anderes bestimmt ist – in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 80,87 €.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40228199","since":"2021-01-01","amended_by":"BGBl. II Nr. 541/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40240037","since":"2022-01-01","amended_by":"BGBl. II Nr. 554/2021"} -->
 
 **Auslandsverwendungszulage**
 § 2. (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
 (3) Der Funktionszuschlag beträgt für Beamte an österreichischen Vertretungsbehörden
-- 1. 1 596,80 € bei einer dauernden dienstlichen Verwendung als
+- 1. 1 629,61 € bei einer dauernden dienstlichen Verwendung als
   - a) Leiter einer Botschaft;
   - b) Leiter einer Ständigen Vertretung bei internationalen Organisationen;
   - c) Leiter der Militärvertretung in Brüssel;
-- 2. 1 406,55 € bei einer dauernden dienstlichen Verwendung als
+- 2. 1 435,45 € bei einer dauernden dienstlichen Verwendung als
   - a) Leiter eines Generalkonsulates;
   - b) Leiter des Kulturforums in Budapest, Istanbul, London, New York, Rom oder Warschau;
   - c) Geschäftsträger e. p.;
-- 3. 1 345,14 € bei einer dauernden dienstlichen Verwendung als
+- 3. 1 372,78 € bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an der Botschaft in Berlin, London, Moskau, Paris oder Washington;
   - b) Erstzugeteilter an der Ständigen Vertretung bei der EU in Brüssel oder bei den Vereinten Nationen in New York oder Genf;
-- 4. 1 106,72 € bei einer dauernden dienstlichen Verwendung als
+- 4. 1 129,46 € bei einer dauernden dienstlichen Verwendung als
   - a) Erstzugeteilter oder Verteidigungsattaché an einer anderen als in Z 3 lit. a genannten Botschaft;
   - b) Erstzugeteilter an einer anderen als in Z 3 lit. b genannten Ständigen Vertretung bei internationalen Organisationen;
   - c) Erstzugeteilter an einem Generalkonsulat;
@@ -43,7 +43,7 @@ language_status: "official"
   - e) Chef des Stabes und Stellvertreter des Leiters der Militärvertretung in Brüssel;
   - f) Militärberater in der Verwendungsgruppe M BO 1, Militärattaché oder leitender Planungsoffizier an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - g) Leiter der Rüstungsabteilung an der Militärvertretung in Brüssel;
-- 5. 966,07 € bei einer dauernden dienstlichen Verwendung als
+- 5. 985,92 € bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler mit der Funktion des Erstzugeteilten an einer Botschaft;
   - b) Spezialattaché in der Verwendungsgruppe A 1 an einer Botschaft, einer Ständigen Vertretung bei internationalen Organisationen oder einem Generalkonsulat;
   - c) Erstzugeteilter am Kulturforum in London, New York oder Rom;
@@ -55,25 +55,25 @@ language_status: "official"
   - i) Leiter der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - j) beigeordneter Verteidigungsattaché an einem anderen als in lit. d genannten Dienstort;
   - k) Planungsoffizier in der Verwendungsgruppe M BO 1 oder Referatsleiter in der Verwendungsgruppe M BO 1 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
-- 6. 817,45 € bei einer dauernden dienstlichen Verwendung als
+- 6. 834,25 € bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 1 an einer Vertretungsbehörde oder einem Kulturforum;
   - b) Planungsoffizier in der Verwendungsgruppe M BO 2 oder Referatsleiter in der Verwendungsgruppe M BO 2 an der Militärvertretung in Brüssel oder an der Militärberatung in Genf oder New York;
   - c) zugeteilter Offizier in der Verwendungsgruppe M BO 1;
-- 7. 759,29 € bei einer dauernden dienstlichen Verwendung als
+- 7. 774,89 € bei einer dauernden dienstlichen Verwendung als
   - a) Kanzler;
   - b) Leiter einer Konsularabteilung;
   - c) Spezialattaché in der Verwendungsgruppe A 2;
   - d) Stellvertreter des Leiters der Verwaltungsabteilung an der Ständigen Vertretung bei der EU in Brüssel;
   - e) Leiter der Verwaltung der Militärvertretung in Brüssel;
   - f) Diplom-Dolmetscher, Diplom-Übersetzer oder selbstständiger Bibliothekar;
-- 8. 646,72 € bei einer dauernden dienstlichen Verwendung als
+- 8. 660,01 € bei einer dauernden dienstlichen Verwendung als
   - a) zugeteilter Beamter in der Verwendungsgruppe A 2;
   - b) zugeteilter Offizier in der Verwendungsgruppe M BO 2;
   - c) Beamter in der Verwendungsgruppe A 3, A 4 oder A 5 mit besonderen Anforderungen im fremdenrechtlichen Bereich im Rahmen der konsularischen Tätigkeit in Abuja, Amman, Ankara, Bangkok, Belgrad, Bern, Bogotá, Bukarest, Islamabad, Istanbul, Jakarta, Kairo, Kiew, Moskau, New Delhi, Peking, Pretoria, Riyadh, Sarajewo, Shanghai, Skopje, Taipei, Teheran, Tirana, Washington oder Zürich;
-- 9. 552,64 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
-- 10. 498,66 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder A 5;
-- 11. 237,24 € bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
-- 12. 202,99 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
+- 9. 564,00 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 3 oder M BUO 1;
+- 10. 508,91 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 4, M BUO 2 oder A 5;
+- 11. 242,12 € bei einer dauernden dienstlichen Verwendung als Kraftfahrer;
+- 12. 207,16 € bei einer dauernden dienstlichen Verwendung als zugeteilter Beamter in der Verwendungsgruppe A 6 oder A 7.
 Für weitere besondere Verwendungen an österreichischen Vertretungsbehörden oder an anderen Dienststellen im Ausland kann ein Funktionszuschlag mit Bedacht auf die in Z 1 bis 12 angeführten Verwendungen im Einzelfall festgesetzt werden.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in
 - 1. Agram, Budapest, Laibach oder Prag: 1 WE;
@@ -163,11 +163,11 @@ Die Z 1, 2 und 6 bis 8 sind auf Kosten für die frühe Förderung in institution
 § 7. Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40228200","since":"2021-01-01","amended_by":"BGBl. II Nr. 541/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40240038","since":"2022-01-01","amended_by":"BGBl. II Nr. 554/2021"} -->
 
 § 8. Der Zuschuss zur Vorbeugung vor Tropenkrankheiten beträgt für jeden Familienangehörigen bei einer Verwendung des Beamten in
-- 1. Abu Dhabi, Abuja, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 31,69 €;
-- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 17,95 €.
+- 1. Abu Dhabi, Abuja, Bagdad, Bangkok, Dakar, Guatemala, Hanoi, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Manila, Maskat, New Delhi, Riyadh, Shanghai oder Taipei monatlich 32,34 €;
+- 2. Addis Abeba, Algier, Amman, Beirut, Bogota, Brasilia, Caracas, Damaskus, Harare, Havanna, Kairo, Kuwait, Lima, Mexiko City, Nairobi, Rabat, Rio de Janeiro, Teheran, Tripolis oder Tunis monatlich 18,32 €.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40103120","since":"2008-12-18","amended_by":"BGBl. II Nr. 476/2008"} -->
