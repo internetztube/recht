@@ -13,7 +13,7 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189262","since":"2017-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40189286","since":"2022-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
 
 **1. Abschnitt**
 **ZIELE**
@@ -24,7 +24,7 @@ language_status: "official"
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189263","since":"2017-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40189287","since":"2022-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
 
 § 2. (1) Die Gewährung einer Förderung soll einen größtmöglichen Effekt für den Umweltschutz sowie bezüglich des Energieeffizienzförderungsprogramms in besonderem Maße für die Zielsetzungen der §§ 4 und 7 des Bundes-Energieeffizienzgesetzes (EEffG), BGBl. I Nr. 72/2014, bewirken. Dabei ist insbesondere nach ökologischer Prioritätensetzung vorzugehen.
 (2) Das öffentliche Interesse am Umweltschutz, die technische Wirksamkeit sowie die betriebswirtschaftliche und volkswirtschaftliche Zweckmäßigkeit der Maßnahme sind zu beachten. Auf die Art und das Ausmaß der voraussichtlichen Auswirkungen der Maßnahme auf die Umwelt, die Verhinderung einer Verlagerung von Umweltbelastungen sowie den Anreiz zur Entwicklung und Verbesserung umweltschonender, rohstoff- und energiesparender Technologien ist Bedacht zu nehmen.
@@ -54,23 +54,19 @@ language_status: "official"
 - 3. Haftungen für Energie-Contracting-Projekte gemäß § 6 Abs. 5 eingegangen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40235916","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40238985","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 1a. für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland (§§ 23ff)
-  - a) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
-  - b) – soweit die Förderungsvergabe im Rahmen des Energieeffizienzförderungsprogramms (§ 23 Abs. 2) erfolgt – aus den Einzahlungen aus Ausgleichsbeträgen gemäß § 21 EEffG;
+- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
 - 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel.
 (1a) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
 - 1. für Zwecke der Wasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland (§§ 23 ff)
-  - a) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
-  - b) – soweit die Förderungsvergabe im Rahmen des Energieeffizienzförderungsprogramms (§ 23 Abs. 2) erfolgt – aus den Einzahlungen aus Ausgleichsbeträgen gemäß § 21 EEffG;
+- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
 - 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel.
@@ -91,17 +87,17 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (2e) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann in den Jahren 2007 bis 2017 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen oder Maßnahmen gemäß § 12 Abs. 9 finanzieren, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht. Davon steht für die Finanzierung von Maßnahmen gemäß § 12 Abs. 9 höchstens ein Barwert von insgesamt 20 Millionen Euro zur Verfügung. In den Jahren 2020 bis 2027 können für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer und unbeschadet des im 3. Nationalen Gewässerbewirtschaftungsplan festzustellenden Finanzierungsbedarfs zur Erreichung der Ziele der Wasserrahmenrichtlinie, Förderungen zugesagt oder Maßnahmen gemäß § 12 Abs. 9 finanziert werden, deren Ausmaß insgesamt jedenfalls dem Barwert von 200 Millionen Euro entsprechen. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können neuerlich zugesagt oder vergeben werden.
 (2f) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann für Zwecke der Umweltförderung im Inland (§§ 23 ff)
 - 1. Förderungen zusagen und Aufträge erteilen, die in den Jahren 2009 bis 2020 jeweils einen Barwert von insgesamt maximal 90,238 Millionen Euro entsprechen; im Jahr 2020 erhöht sich der Betrag um bis zu 20 Millionen Euro, wobei die Förderungen hiezu auch im Jahr 2021 zugesagt werden können; zusätzlich können die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der Bundesminister für Finanzen für die Jahre 2009 und 2010 weitere Zusagerahmen für Förderungen im Rahmen von Konjunkturpaketen festlegen; weiters kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für Zwecke der thermischen Sanierung und für den Umstieg auf klimafreundliche Heizungen mit dem Bundesminister für Finanzen für die Jahre 2011 bis 2020 weitere Zusagerahmen festlegen;
-- 1a. weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 jeweils einem Barwert von maximal 110,238 Millionen Euro entsprechen, wobei Förderungen hiezu auch in den Folgejahren zugesagt und ausbezahlt werden können, sofern das Ansuchen im Jahr 2021 bzw. 2022 gestellt ist;
-- 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 650 Millionen Euro entsprechen;
-- 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen in den Jahren 2021 und 2022 den Ländern insgesamt einen Barwert von maximal 100 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen;
-- 2. in Bezug auf das Energieeffizienzförderungsprogramm, das im Rahmen der Umweltförderung im Inland (§§ 23 ff) abgewickelt wird, im Einvernehmen mit dem Bundesminister für Finanzen in den Jahren 2016 bis 2021 einen jährlichen Zusagerahmen festlegen, zu dessen Lasten die Aufwendungen des Energieeffizienzmonitorings sowie in der Folge, die von ihm zu vergebenden Förderungen und Aufträge, einschließlich deren Abwicklung, abzudecken sind. Soweit für die Bedeckung der Aufwendungen und des Entgeltes der Montoringstelle gemäß § 24 EEffG die Einzahlungen aus Ausgleichszahlungen nicht ausreichen, ist die Bedeckung aus Mitteln des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sicherzustellen. Bei der Vergabe der Förderungen im Rahmen des Energieeffizienzförderungsprogramms ist weiters sicherzustellen, dass aus den Einzahlungen aus Ausgleichsbeträgen der Energielieferanten gemäß § 21 EEffG zumindest 40vH für solche Energieeffizienzmaßnahmen verwendet werden, die bei Haushalten wirksam werden, und zumindest 34vH für Energieeffizienzmaßnahmen im Bereich der erneuerbaren Energien eingesetzt werden;
-- 3. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden.
+- 1a. weitere Förderungen zusagen und Aufträge erteilen, die die im Jahr 2021 einem Barwert von maximal 110,238 Millionen Euro sowie in den Jahren 2022 bis 2025 jeweils einem Barwert von maximal 150,238 Millionen Euro entsprechen entsprechen, wobei Förderungen hiezu auch in den Folgejahren zugesagt und ausbezahlt werden können, sofern das Ansuchen im Jahr des jeweiligen Zusagerahmens gestellt ist;
+- 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 800 Millionen Euro sowie in den Jahren 2023 bis 2025 insgesamt einem Barwert von maximal 1 140 Millionen Euro entsprechen;
+- 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen den Ländern in den Jahren 2021 und 2022 insgesamt einen Barwert von maximal 140 Millionen Euro sowie in den Jahren 2023 bis 2025 insgesamt einen Barwert von maximal 190 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen;
 Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
+(Anm.: Z 2 ist mit 31.12.2021 außer Kraft getreten)
+- 3. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden.
 (2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
 - 1a. Aufträge nach § 17a Z 6 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2e;
-- 2. Aufträge nach § 24 Z 4 und 5, § 24 Abs. 2 sowie § 27a;
+- 2. Aufträge nach § 24 Z 4 und 5 sowie § 27a;
 - 3. Aufträge nach § 30 Z 3 und 4 sowie § 33a;
 - 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d;
 - 5. Aufträge im Zusammenhang mit der internationalen Klimafinanzierung (§§ 48a bis 48c).
@@ -175,7 +171,7 @@ Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch gen
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40223651","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40223650","since":"2022-01-01","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 **Förderungsverfahren**
 § 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch von der Bundesministerin für Landwirtschaft, Regionen und Tourismus, in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
@@ -198,7 +194,7 @@ erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Grü
 Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationalen Gewässerbewirtschaftungsplanes (§ 55c WRG 1959) in Einklang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40226687","since":"2020-10-15","amended_by":"BGBl. I Nr. 114/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40226696","since":"2022-01-01","amended_by":"BGBl. I Nr. 114/2020"} -->
 
 **Richtlinien**
 § 13. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, hat Richtlinien für die Durchführung der Förderungen zu erlassen.
@@ -334,7 +330,7 @@ herzustellen.
 (Anm.: Abs. 4 aufgehoben durch Art. 8 Z 31, BGBl. I Nr. 98/2020)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40235917","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40235923","since":"2022-01-01","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **3. Abschnitt**
 **UMWELTFÖRDERUNG IM INLAND**
@@ -358,7 +354,7 @@ Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielse
 Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Rahmen der Evaluierung gemäß § 14 darzulegen, in welchem Umfang zur Zielerreichung durch diese Förderungen beigetragen wird. Soweit keine für die Zielsetzungen dieser Förderungen angemessenen Beiträge erzielt werden, sind die inhaltlichen Förderbedingungen in geeigneter Weise anzupassen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40235918","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40235924","since":"2022-01-01","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Förderungsgegenstand**
 § 24. (1) Es können gefördert werden
@@ -377,7 +373,7 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
 (2) Im Rahmen der Umweltförderung im Inland können auch Investitionen in Energieeffizienzmaßnahmen (Energieeffizienzförderungsprogramm) gefördert werden, die zu einer Einsparung von Energie oder zu einer Steigerung der Energieeffizienz führen. Gegenstand des Energieeffizienzförderungsprogramms können auch immaterielle Leistungen sein, die im Zusammenhang mit diesen Investitionen notwendig sind oder mit diesen Investitionen im Zusammenhang stehen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40235919","since":"2021-07-28","amended_by":"BGBl. I Nr. 161/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40235925","since":"2022-01-01","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
@@ -417,7 +413,7 @@ Die eingesparte Energiemenge ist durch Messung und/oder Schätzung des Verbrauch
 § 27a. Bei Forschungsvorhaben, die den Zwecken der Umweltförderung im Inland dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40223667","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40223666","since":"2022-01-01","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 **Kommission**
 § 28. (1) Die gemäß § 7 Z 2 (Umweltförderung im Inland) eingerichtete Kommission besteht aus
@@ -722,7 +718,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40238987","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 53","id":"NOR40238986","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
