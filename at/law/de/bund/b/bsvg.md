@@ -2386,7 +2386,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 - t) die SV-Rückerstattung nach § 33 Abs. 8 Z 3 EStG 1988.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 10% des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 7,5% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 141 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 141 Abs. 1 lit. a aa,
 gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2400,12 +2400,18 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 299,95 €
 gemäß BGBl. II Nr. 576/2020 für 2021: 304,45 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 309,93 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 327,91 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 359,72 €
 Anm. 2: für 2020: 232,49 €
 für 2021: 240,16 €
 für 2022: 245,20 €
+für 2023: 252,80 €
+für 2024: 261,65 €
 Anm. 3: für 2020: 62,00 €
 für 2021: 64,00 €
-für 2022: 65,00 €)
+für 2022: 65,00 €
+für 2023: 67,00 €
+für 2024: 69,00 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40216144","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
