@@ -1,0 +1,145 @@
+---
+title: "CRR-Begleitverordnung 2021"
+short: "CRR-BV 2021"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 542/2021"
+source_id: "20011752"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# CRR-Begleitverordnung 2021
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40239970","since":"2022-01-01"} -->
+
+**1. Abschnitt**
+**Bestimmungen zu Eigenmitteln**
+**Anrechnung von Zwischengewinnen und Gewinnen zum Jahresende**
+§ 1. Zwischengewinne oder vor der endgültigen Beschlussfassung ermittelte Jahresgewinne können unter den in Art. 26 Abs. 2 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 genannten Voraussetzungen zum harten Kernkapital gerechnet werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40239971","since":"2022-01-01"} -->
+
+**Vorabgenehmigung für die Rückzahlung von Geschäftsguthaben im Kalenderjahr 2022 aufgrund von gekündigten Genossenschaftsanteilen**
+§ 2. (1) Kreditinstituten gemäß § 1 Abs. 1 BWG in der Rechtsform einer eingetragenen Genossenschaft, die gemäß Art. 6 Abs. 4 Unterabsatz 1 und Abs. 6 der Verordnung (EU) Nr. 1024/2013 nicht der direkten Aufsicht durch die Europäische Zentralbank unterliegen, wird für das Kalenderjahr 2022 aufgrund der Art. 77 und 78 der Verordnung (EU) Nr. 575/2013 in Verbindung mit Art. 32 der Delegierten Verordnung (EU) Nr. 241/2014 vorab die Genehmigung der Rückzahlung von Geschäftsguthaben aufgrund von ab dem 1. Jänner 2020 erfolgten Kündigungen von Geschäftsanteilen, die als Posten des harten Kernkapitals im Sinne des Art. 26 Abs. 1 Buchstabe a oder Art. 484 Abs. 3 der Verordnung (EU) Nr. 575/2013 gelten, bis zu 1 vH des vor der Rückzahlung anrechenbaren harten Kernkapitals erteilt, sofern sämtliche der folgenden Voraussetzungen erfüllt sind:
+- 1. Die harte Kernkapitalquote gemäß Art. 92 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 575/2013 beträgt nach der Rückzahlung mindestens 7 vH;
+- 2. das Kreditinstitut hält nach Durchführung einer der in Art. 77 der Verordnung (EU) Nr. 575/2013 genannten Handlungen jederzeit ausreichend Eigenmittel, um folgende Anforderungen zu erfüllen:
+  - a) die Eigenmittelanforderungen des Art. 92 Abs. 1 Buchstabe c und d der Verordnung (EU) Nr. 575/2013 sowie
+  - b) ein etwaiges über lit. a hinausgehendes zusätzliches Eigenmittelerfordernis, das als Ergebnis des aufsichtlichen Überprüfungsprozesses gemäß § 69 BWG und auf der Grundlage von Art. 104a der Richtlinie 2013/36/EU von der zuständigen Behörde im Einzelfall als erforderlich mitgeteilt wird, sowie
+  - c) die kombinierte Kapitalpuffer-Anforderung gemäß § 22a Abs. 1 BWG, sowie
+  - d) eine etwaige über lit. a bis c hinausgehende Empfehlung für zusätzliche Eigenmittel, die als Ergebnis des aufsichtlichen Überprüfungsprozesses gemäß § 69 BWG, einschließlich der Ergebnisse der durchgeführten Stresstests gemäß Art. 100 der Richtlinie 2013/36/EU, von der zuständigen Behörde gemäß Art. 104b der Richtlinie 2013/36/EU im Einzelfall mitgeteilt wird sowie
+  - e) die gemäß § 100 Abs. 1 BaSAG einzuhaltenden Anforderungen an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten;
+- 3. der geprüfte Jahresabschluss 2020 mit Bericht über den Stand der Geschäftsanteile gemäß § 22 GenG wurde der FMA innerhalb der Frist des § 44 Abs. 1 BWG rechtzeitig und vollständig übermittelt;
+- 4. die Meldung gemäß Art. 430 Abs. 1 Buchstabe a der Verordnung (EU) Nr. 575/2013 zum 30. September wurde gemäß Art. 5 in Verbindung mit Art. 2 und 3 der Durchführungsverordnung (EU) Nr. 2021/451 rechtzeitig und korrekt zum 11. November 2021 erstattet;
+- 5. die Rückzahlung erfüllt bei Vorliegen der Bedingungen gemäß Z 1 und 2 sowie Abs. 2 und 3 im konkreten Einzelfall zugleich die Voraussetzungen gemäß Art. 78 der Verordnung (EU) Nr. 575/2013 und Art. 32 der Delegierten Verordnung (EU) Nr. 241/2014; anderenfalls stellt die FMA das Nichtvorliegen der im ersten Halbsatz genannten Voraussetzungen gegenüber dem betroffenen Kreditinstitut bis zum 31. Dezember 2021 fest.
+Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigung gemäß dieser Bestimmung sonstige gesetzliche Beendigungsgründe, welche die Rückzahlung des Geschäftsguthabens zur Folge haben, gleichzuhalten.
+(2) Der unter Abs. 1 für die Vorabgenehmigung festgelegte Betrag, der 1 vH des vor der Rückzahlung anrechenbaren harten Kernkapitals nicht überschreiten darf, ist wie folgt zu berechnen: Von der Summe der Rückzahlungsbeträge aus sämtlichen gekündigten Geschäftsanteilen des Geschäftsjahres 2020 wird die Summe aller in demselben Geschäftsjahr neu begebenen und eingezahlten Geschäftsanteile, welche die Voraussetzungen gemäß Art. 28 und 29 der Verordnung (EU) Nr. 575/2013 erfüllen, abgezogen. Das Ergebnis ist durch das harte Kernkapital zum Ende des Geschäftsjahres 2020 zuzüglich der Summe aller Rückzahlungsbeträge aus allen Kündigungen dieses Geschäftsjahres zu dividieren. Ergibt die durchgeführte Berechnung für das Geschäftsjahr 2020, dass die Summe der Rückzahlungsbeträge die Summe der in demselben Geschäftsjahr neu begebenen und eingezahlten Geschäftsanteile nicht übersteigt, sind die Voraussetzungen gemäß Abs. 1 Z 1 und 2 nicht anzuwenden.
+(3) Für neu begebene und eingezahlte Geschäftsanteile gemäß Abs. 2 gilt die Erlaubnis zur Einstufung dieser Geschäftsanteile als Instrumente des harten Kernkapitals als erteilt, sofern diese Geschäftsanteile die Voraussetzungen gemäß Art. 28 und 29 der Verordnung (EU) Nr. 575/2013 erfüllen.
+(4) Für Kreditinstitute, deren Eigenmittel den als Anfangskapital geforderten Betrag von fünf Millionen Euro nicht erreichen und gemäß Art. 93 Abs. 2 der Verordnung (EU) Nr. 575/2013 nicht unter den einmal erreichten Höchstbetrag absinken dürfen, wird die Vorabgenehmigung zur Rückzahlung gekündigter Geschäftsanteile unter den Voraussetzungen des Abs. 1 insoweit erteilt, als
+- 1. die gemäß Abs. 2 berechnete Summe der Rückzahlungsbeträge aus gekündigten Geschäftsanteilen des Geschäftsjahres 2020 die Summe der in demselben Geschäftsjahr neu begebenen und eingezahlten Geschäftsanteile, welche die Voraussetzungen gemäß Art. 28 und 29 der Verordnung (EU) Nr. 575/2013 erfüllen, nicht übersteigt oder
+- 2. die Kreditinstitute die Anforderungen gemäß Abs. 1 Z 1 und 2 um jeweils 1 vH übertreffen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40239972","since":"2022-01-01"} -->
+
+**2. Abschnitt**
+**Bestimmungen zu Beteiligungen außerhalb des Finanzsektors**
+**Risikogewicht von 1 250 vH**
+§ 3. Werden die in Art. 89 Abs. 1 oder 2 der Verordnung (EU) Nr. 575/2013 festgelegten Grenzen überschritten, so haben Institute anrechenbare Eigenmittel gemäß Art. 4 Abs. 1 Nr. 71 Buchstabe a der Verordnung (EU) Nr. 575/2013 in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen zu halten. Werden sowohl die Grenze des Art. 89 Abs. 1 als auch des Art. 89 Abs. 2 der Verordnung (EU) Nr. 575/2013 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40239973","since":"2022-01-01"} -->
+
+**3. Abschnitt**
+**Bestimmungen zum Kreditrisiko**
+**Wesentlichkeit einer Verbindlichkeit im Rahmen der Schuldnerausfallqualifikation**
+§ 4. (1) Eine Verbindlichkeit gilt jedenfalls dann als wesentlich im Sinne des Art. 178 Abs. 1 Buchstabe b der Verordnung (EU) Nr. 575/2013, wenn an mehr als 90 aufeinanderfolgenden Tagen
+- 1. die Relation der Summe aller überfälligen Verbindlichkeiten eines Schuldners gegenüber dem Institut, dessen Mutterunternehmen oder dessen Tochterunternehmen zum Gesamtbetrag aller in der Bilanz ausgewiesenen Risikopositionen des Instituts, dessen Mutterunternehmens oder dessen Tochterunternehmen gegenüber diesem Schuldner, mit Ausnahme von Beteiligungsrisikopositionen, 1 vH übersteigt, und
+- 2. die Summe aller überfälligen Verbindlichkeiten eines Schuldners gegenüber dem Institut, dessen Mutterunternehmen oder dessen Tochterunternehmen
+  - a) für Risikopositionen aus dem Mengengeschäft den Betrag von 100 Euro oder
+  - b) für Risikopositionen, die nicht dem Mengengeschäft zuzuordnen sind, den Betrag von 500 Euro
+übersteigt.
+(2) Bei Instituten, die die in Art. 178 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 festgelegte Ausfalldefinition auf einzelne Kreditfazilitäten anwenden, ist Abs. 1 mit der Maßgabe anzuwenden, dass als „Gesamtbetrag aller in der Bilanz ausgewiesenen Risikopositionen des Instituts, dessen Mutterunternehmens oder dessen Tochterunternehmen gegenüber diesem Schuldner, mit Ausnahme von Beteiligungsrisikopositionen“ gemäß Abs. 1 Z 1 sowie als „Summe aller überfälligen Verbindlichkeiten“ gemäß Abs. 1 Z 1 und 2 die Höhe der Verbindlichkeiten des Schuldners aus einer einzigen vom Institut, dessen Mutterunternehmen oder dessen Tochterunternehmen gewährten Kreditfazilität heranzuziehen ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40239974","since":"2022-01-01"} -->
+
+**4. Abschnitt**
+**Bestimmungen zum Marktrisiko**
+**Aufrechnung von Wandelanleihen im Rahmen der Eigenmittelanforderungen für das Positionsrisiko**
+§ 5. Wandelschuldverschreibungen gemäß § 174 Abs. 1 AktG sind als Substanzwertpositionen zu erfassen und können gegen Aktien, in die das Wandlungsrecht besteht, aufgerechnet werden, wenn
+- 1. die Frist bis zu jenem Tag, an dem erstmals in Aktien gewandelt werden kann, geringer als drei Monate ist, oder, wenn bereits eine Wandlung möglich war, die Frist bis zur nächstmöglichen Wandlung geringer als ein Jahr ist, und
+- 2. die Wandelschuldverschreibung mit einer Prämie unter 10 vH gehandelt wird; die Prämie errechnet sich aus dem Marktpreis der Wandelschuldverschreibung abzüglich des Marktpreises der Aktie, in die gewandelt werden kann, ausgedrückt in einem Prozentsatz des Marktpreises der Aktie.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40239975","since":"2022-01-01"} -->
+
+**5. Abschnitt**
+**Konsolidierungsbestimmungen**
+**Anteile an Kreditinstituten, CRR-Kreditinstituten, CRR-Finanzinstituten, Anbietern von Nebendienstleistungen und Vermögensverwaltungsgesellschaften im Sinne der Richtlinie 2002/87/EG**
+§ 6. (1) Für Beteiligungen im Sinne des Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013 an Kreditinstituten, CRR-Kreditinstituten, CRR-Finanzinstituten, Anbietern von Nebendienstleistungen und Vermögensverwaltungsgesellschaften im Sinne der Richtlinie 2002/87/EG, die nach Maßgabe des für die konsolidierte Betrachtung geltenden Rechnungslegungsrahmens gemäß Art. 4 Abs. 1 Nr. 77 der Verordnung (EU) Nr. 575/2013 mittels Äquivalenzmethode in den konsolidierten Abschluss einbezogen werden und nicht nach Art. 18 Abs. 1 bis 4 der Verordnung (EU) Nr. 575/2013 in die Beaufsichtigung auf konsolidierter Basis einzubeziehen sind, ist auch für Zwecke der aufsichtlichen Konsolidierung gemäß Teil 1, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 die Äquivalenzmethode heranzuziehen.
+(2) Aus der Äquivalenzmethode entstehende Unterschiedsbeträge sind entsprechend den Bestimmungen des geltenden Rechnungslegungsrahmens zu behandeln. Der auf den Unterschiedsbetrag entfallende Geschäfts- oder Firmenwert ist gemäß Art. 37 Buchstabe b der Verordnung (EU) Nr. 575/2013 zu behandeln.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40239976","since":"2022-01-01"} -->
+
+§ 7. (1) Hält ein Kreditinstitut mittelbar und unmittelbar Anteilsrechte an anderen Kreditinstituten, CRR-Kreditinstituten oder CRR-Finanzinstituten in Höhe von mehr als 10 vH des Kapitals dieser Institute und sind diese nicht nach Art. 18 Abs. 1 bis 4 der Verordnung (EU) Nr. 575/2013 in die Beaufsichtigung auf konsolidierter Basis einzubeziehen, so kann eine anteilsmäßige Konsolidierung vorgenommen werden; dies gilt auch für Beteiligungen an Kredit- oder Finanzinstituten gemäß § 6.
+(2) Die anteilsmäßige Konsolidierung ist nach Maßgabe der durch den jeweils geltenden Rechnungslegungsrahmen für die Durchführung einer anteilsmäßigen Konsolidierung vorgegebenen Bestimmungen vorzunehmen. Die aufsichtsrechtliche Behandlung etwaiger Unterschiedsbeträge oder Umrechnungsdifferenzen richtet sich nach den allgemeinen Bestimmungen der Verordnung (EU) Nr. 575/2013.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40239977","since":"2022-01-01"} -->
+
+**Anteile an Unternehmen, die keine Kreditinstitute, CRR-Kreditinstitute, CRR-Finanzinstitute, Anbieter von Nebendienstleistungen oder Vermögensverwaltungsgesellschaften im Sinne der Richtlinie 2002/87/EG sind**
+§ 8. (1) Die Bewertung von Anteilsrechten an Unternehmen, die keine Kreditinstitute, CRR-Kreditinstitute, CRR-Finanzinstitute, Anbieter von Nebendienstleistungen oder Vermögensverwaltungsgesellschaften im Sinne der Richtlinie 2002/87/EG sind, richtet sich nach dem für die konsolidierte Betrachtung geltenden Rechnungslegungsrahmen im Sinne des Art. 4 Abs. 1 Nr. 77 der Verordnung (EU) Nr. 575/2013.
+(2) Übt ein Kreditinstitut oder eines der in die aufsichtsrechtliche Konsolidierung dieses Kreditinstitutes einbezogenen Unternehmen einen maßgeblichen Einfluss auf in Abs. 1 genannte Unternehmen aus, so kann es für die an diesen Unternehmen gehaltenen Anteile für Zwecke der aufsichtlichen Konsolidierung gemäß Teil 1, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 einheitlich die Äquivalenzmethode verwenden.
+(3) Aus der Anwendung der Äquivalenzmethode entstehende Unterschiedsbeträge sind entsprechend den Bestimmungen des geltenden Rechnungslegungsrahmens zu behandeln. Der auf den Unterschiedsbetrag entfallende Geschäfts- oder Firmenwert ist gemäß Art. 37 Buchstabe b der Verordnung (EU) Nr. 575/2013 zu behandeln.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40239978","since":"2022-01-01"} -->
+
+**Konsolidierung von horizontalen Unternehmensgruppen**
+§ 9. Sind Institute untereinander durch eine Beziehung im Sinne des Art. 22 Abs. 7 der Richtlinie 2013/34/EU verbunden, ist das Institut mit der höchsten Bilanzsumme mit Sitz im Inland für Zwecke der aufsichtlichen Konsolidierung gemäß Teil 1, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 als Mutterinstitut im Mitgliedstaat zu behandeln.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40239979","since":"2022-01-01"} -->
+
+**6. Abschnitt**
+**Schlussbestimmungen**
+**Verweise**
+§ 10. (1) Für Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
+- 1. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 2. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 3. soweit auf Bestimmungen des Aktiengesetzes – AktG, BGBl. Nr. 98/1965, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021 anzuwenden;
+- 4. soweit auf Bestimmungen des Genossenschaftsgesetzes – GenG, RGBl. Nr. 70/1873, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021 anzuwenden.
+(2) Für Verweise auf europäische Rechtsakte in dieser Verordnung gilt Folgendes:
+- 1. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, verwiesen wird, ist diese in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25, anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, verwiesen wird, ist diese in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82, anzuwenden;
+- 3. soweit auf Bestimmungen der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, verwiesen wird, ist diese in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14, anzuwenden;
+- 4. soweit auf Bestimmungen der Delegierten Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 im Hinblick auf technische Regulierungsstandards für die Eigenmittelanforderungen an Institute, ABl. Nr. L 74 vom 14.03.2014 S. 8, verwiesen wird, ist diese in der Fassung der Delegierten Verordnung (EU) 2020/2176, ABl. Nr. L 433 vom 22.12.2020 S. 27, anzuwenden;
+- 5. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, verwiesen wird, ist diese in der Fassung der Berichtigung ABl. Nr. L 136 vom 21.04.2021 S. 328, anzuwenden;
+- 6. soweit auf Bestimmungen der Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, verwiesen wird, ist diese in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64, anzuwenden;
+- 7. soweit auf Bestimmungen der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, verwiesen wird, ist diese in der Fassung der Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40239980","since":"2022-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 11. Risikopositionen gegenüber Zentralstaaten und Zentralbanken der Mitgliedstaaten, wenn diese auf die Landeswährung eines anderen Mitgliedstaates lauten und refinanziert sind, können bis zu folgenden Obergrenzen nach Berücksichtigung der Wirkung der Kreditrisikominderung gemäß den Art. 399 bis 403 der Verordnung (EU) Nr. 575/2013 gehalten werden:
+- 1. 100 vH des Kernkapitals des Instituts bis zum 31. Dezember 2023;
+- 2. 75 vH des Kernkapitals des Instituts zwischen dem 1. Jänner und dem 31. Dezember 2024;
+- 3. 50 vH des Kernkapitals des Instituts zwischen dem 1. Jänner und dem 31. Dezember 2025.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40239981","since":"2022-01-01"} -->
+
+§ 12. Der in Art. 469 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 genannte Prozentsatz wird hinsichtlich der Posten gemäß Art. 36 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013, die vor dem 1. Jänner 2014 bestanden, ab dem Kalenderjahr 2022 mit 100 vH festgesetzt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40239982","since":"2022-01-01"} -->
+
+**In- und Außerkrafttretensbestimmungen**
+§ 13. (1) Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
+(2) Die CRR-Begleitverordnung, BGBl. II Nr. 425/2013, zuletzt geändert durch die Verordnung BGBl. II Nr. 584/2020, tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
