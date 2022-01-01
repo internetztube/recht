@@ -1018,14 +1018,25 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 
 § 67f. § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2020 tritt mit 1. Jänner 2021 in Kraft.
 
+## § 67g
+<!-- {"label":"§ 67g","id":"NOR40240978","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+
+§ 67g. § 2 Abs. 1 Z 6 und § 3 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 treten mit 6. Jänner 2022 in Kraft.
+
+## § 67h
+<!-- {"label":"§ 67h","id":"NOR40240979","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+
+§ 67h. § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 tritt mit 1. Jänner 2022 in Kraft.
+
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40229074","since":"2020-12-23","amended_by":"BGBl. I Nr. 141/2020"} -->
+<!-- {"label":"§ 68","id":"NOR40240977","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Außer-Kraft-Treten**
 § 68. (1) Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
 (2) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020 tritt mit 31. Dezember 2020 außer Kraft.
 (3) § 2 Abs. 2 Z 7a in der Fassung des Bundesgesetzes 97/2020 (Anm.: BGBl. I Nr. 97/2020) tritt mit 31. August 2021 außer Kraft.
 (4) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2020 tritt mit 31. Dezember 2021 außer Kraft.
+(5) § 75 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 tritt mit 30. Juni 2022 außer Kraft.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40194375","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
@@ -1129,10 +1140,10 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 (3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40236100","since":"2021-07-27","amended_by":"BGBl. I Nr. 138/2021"} -->
+<!-- {"label":"§ 75","id":"NOR40240980","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Sonderregelungen – COVID-19**
-§ 75. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort wird ermächtigt, durch Verordnung eine Hemmung der nachfolgenden Fristen vorzusehen, soweit dies erforderlich ist, Nachteilen aufgrund der COVID19-Pandemie entgegenzuwirken:
+§ 75. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort wird ermächtigt, durch Verordnung eine Hemmung der nachfolgenden Fristen vorzusehen, soweit dies erforderlich ist, Nachteilen aufgrund der COVID-19-Pandemie entgegenzuwirken:
 - 1. die Frist gemäß § 7 Abs. 3 betreffend den Zeitraum, der seit der Ablegung der Fachprüfung vergangen ist,
 - 2. die Frist betreffend die Abhängigkeit der Bestellung von der neuerlichen Ablegung der mündlichen Fachprüfung gemäß § 25 Abs. 3,
 - 3. die Frist betreffend die Neubestellung des Geschäftsführers gemäß § 28 Abs. 4,
@@ -1141,9 +1152,8 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 - 6. die Frist für die persönliche Wiederaufnahme einer Berufstätigkeit gemäß § 41 Abs. 6 Z 3 und § 41 Abs. 8,
 - 7. die Frist betreffend die Bekanntgabe von Änderungen gemäß § 42 und
 - 8. die Frist von sechs Monaten betreffend die Beseitigung eines den Widerruf begründenden Umstands gemäß § 58 Abs. 2.
-(2) Die jährliche Fortbildungsverpflichtung gemäß § 33 Abs. 3 wird für das Kalenderjahr 2021 um die Hälfte reduziert.
-(3) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der Covid19-Krisensituation berechtigt.
-(4) Im Rahmen der Tätigkeiten gemäß Abs. 3 ist die Haftung des Berufsberechtigten auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 10, höchstens jedoch mit der Höhe des erlangten oder erhaltenen Vorteils oder abgewehrten Nachteils begrenzt, soweit nicht aufgrund ausdrücklicher gesetzlich zwingender Bestimmungen andere Haftungsbeschränkungen anzuwenden sind oder eine Haftungsbegrenzung ausdrücklich ausgeschlossen ist.
+(2) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19-Krisensituation berechtigt.
+(3) Im Rahmen der Tätigkeiten gemäß Abs. 3 ist die Haftung des Berufsberechtigten auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 10, höchstens jedoch mit der Höhe des erlangten oder erhaltenen Vorteils oder abgewehrten Nachteils begrenzt, soweit nicht aufgrund ausdrücklicher gesetzlich zwingender Bestimmungen andere Haftungsbeschränkungen anzuwenden sind oder eine Haftungsbegrenzung ausdrücklich ausgeschlossen ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195156","since":"2017-07-27"} -->
