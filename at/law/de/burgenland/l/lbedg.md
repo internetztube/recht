@@ -1278,7 +1278,7 @@ erwächst.
 Bei Unterbrechung des Urlaubes durch eine Dienstreise oder durch Rückberufung an den Dienstort hat die oder der Bedienstete Anspruch auf Ersatz des Mehraufwandes nach den Bestimmungen des § 67 LBBG 2001.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40023811","since":"2021-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 99","id":"LBG40025114","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **§ 99**
 **Fahrtkostenzuschuss**
@@ -1694,7 +1694,7 @@ In die im § 124 Abs. 3 und im § 131 angeführte Gesamtverwendungsdauer sind bi
 (4) Die Erteilung von Privatunterricht an Schülerinnen oder Schüler oder an Studierende des Joseph Haydn-Konservatoriums stellt eine unzulässige Nebenbeschäftigung im Sinne des § 22 Abs. 4 dar.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40023813","since":"2021-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 127","id":"LBG40025116","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **§ 127**
 **Besondere Vergütung für zeitliche Mehrdienstleistungen**
@@ -1799,7 +1799,7 @@ wenn und insoweit dies der Dienstgeber schriftlich genehmigt.
 Auf Bedienstete gemäß § 132 sind anstelle von § 37 (Begriffsbestimmungen), § 38 (Dienstplan), § 39 (Höchstgrenze der Arbeitszeit), § 40 (Ruhepausen), § 41 (Tägliche Ruhezeiten), § 42 (Wochenruhezeit), § 43 (Nachtarbeit), § 44 (Ausnahmen von Arbeitszeitbeschränkungen) und § 46 (Zeitliche Mehrdienstleistungen) die Bestimmungen des Krankenanstalten-Arbeitszeitgesetzes (KA-AZG) anzuwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40023814","since":"2021-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 135","id":"LBG40025118","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **§ 135**
 **Zeitliche Mehrdienstleistungen, Sonn- und Feiertagszulage, Nachtdienstpauschale**
@@ -1837,7 +1837,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 59,60 Euro (Wert 2021) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 
 ## § 136
-<!-- {"label":"§ 136","id":"LBG40023815","since":"2021-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 136","id":"LBG40025119","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **§ 136**
 **Erschwernisvergütung für bestimmte Tätigkeiten der Gesundheitsberufe**
@@ -1887,14 +1887,13 @@ mitzuberücksichtigen.
 Für Organe, die mit Aufgaben der Landesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 17.
 
 ## § 138a
-<!-- {"label":"§ 138a","id":"LBG40023226","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 138a","id":"LBG40024328","since":"2022-01-01","amended_by":"LGBl. Nr. 93/2021"} -->
 
 **17a. Abschnitt**
-**Fristenhemmung durch COVID-19**
+**Verfall von Erholungsurlaub**
 **§ 138a**
-**Fristenhemmung**
-(1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 17. November 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 31. Jänner 2021 gehemmt.
-(2) Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 61 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
+**Urlaubsverfall**
+Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 61 bis 31. Dezember 2021 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2022 ein.
 
 ## § 139
 <!-- {"label":"§ 139","id":"LBG40021886","since":"2020-01-01"} -->
@@ -2008,6 +2007,6 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40023818","since":"2021-01-01","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"Anl. 2","id":"LBG40025122","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **Anlage 2**

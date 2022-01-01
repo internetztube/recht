@@ -750,7 +750,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40023841","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 57","id":"LBG40025060","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -771,7 +771,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 | 12 | 4.050,90 | 2.870,90 | 2.472,00 | 2.328,10 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40023842","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 58","id":"LBG40025061","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -827,7 +827,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40023843","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 62","id":"LBG40025062","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1178,7 +1178,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40023844","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 88","id":"LBG40025063","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1951,7 +1951,7 @@ der Entlohnungsgruppe gb3 die Entlohnungsgruppe kb3.
 (2) § 32 Abs. 2 Gemeindebedienstetengesetz 1971 ist sinngemäß anzuwenden.
 
 ## § 133g
-<!-- {"label":"§ 133g","id":"LBG40023305","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 133g","id":"LBG40025067","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 133g**
 **Monatsentgelt des Entlohnungsschemas Ia**
@@ -1979,7 +1979,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 55 Abs. 2) in den ersten zwei Jahren der Ausbildungsphase in einem um 5% verminderten Ausmaß. Auf die Entlohnungsgruppen bv3 und bv4 ist § 60 Abs. 1 nicht anzuwenden.
 
 ## § 133i
-<!-- {"label":"§ 133i","id":"LBG40023307","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 133i","id":"LBG40025068","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 133i**
 **Monatsentgelt des Entlohnungsschemas IIa**
@@ -2001,7 +2001,7 @@ In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 5
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas IIa vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas IIa versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als ein Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 133j
-<!-- {"label":"§ 133j","id":"LBG40023308","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 133j","id":"LBG40025069","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 133j**
 **Monatsentgelt des Entlohnungsschemas kb**
@@ -2318,7 +2318,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40023851","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 150c","id":"LBG40025071","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2365,7 +2365,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die zwischen dem 1.
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40023852","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 151","id":"LBG40025072","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2407,7 +2407,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40023853","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 151c","id":"LBG40025073","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2448,7 +2448,7 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40023854","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 151e","id":"LBG40025074","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 151e**
 **Dienstzulagen**
@@ -2747,7 +2747,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Auf Dienstverhältnisse, die vor dem 1. Jänner 2017 begründet worden sind, ist § 5 in der bis zum Ablauf des 31. Dezember 2016 geltenden Fassung anzuwenden.
 
 ## § 157k
-<!-- {"label":"§ 157k","id":"LBG40019196","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 157k","id":"LBG40025075","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 157k**
 **Anpassung der Wahrungszulagen für das Jahr 2017**
@@ -2803,14 +2803,13 @@ verbessert und
 (7) Die Bestimmungen des IVa. Hauptstückes betreffend den Erholungsurlaub gelten ab dem der Wirksamkeit der Erklärung gemäß Abs. 2 folgenden 1. Jänner.
 
 ## § 157q
-<!-- {"label":"§ 157q","id":"LBG40023861","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 157q","id":"LBG40024335","since":"2022-01-01","amended_by":"LGBl. Nr. 93/2021"} -->
 
 **IXa. HAUPTSTÜCK**
-**Fristenhemmung durch COVID-19**
+**Verfall von Erholungsurlaub**
 **§ 157q**
-**Fristenhemmung**
-(1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 17. November 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 31. Jänner 2021 gehemmt.
-(2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
+**Urlaubsverfall**
+Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2021 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2022 ein.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40023858","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
