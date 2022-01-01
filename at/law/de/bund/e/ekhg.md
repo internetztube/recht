@@ -171,7 +171,7 @@ für den einzelnen Verletzten begrenzt.
 § 20. Für Klagen, die auf Grund dieses Bundesgesetzes erhoben werden, ist auch das Gericht zuständig, in dessen Sprengel sich der Unfall ereignet hat. Bei diesem Gericht können auch anderweitige aus dem Schadenfall abgeleitete Klageansprüche gegen den Betriebsunternehmer oder den Halter oder einen sonst Ersatzpflichtigen erhoben werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40190478","since":"2017-01-18","amended_by":"BGBl. I Nr. 19/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40241347","since":"2022-01-01","amended_by":"BGBl. I Nr. 245/2021"} -->
 
 **Inkrafttreten.**
 § 21. (1) Dieses Bundesgesetz tritt mit dem ersten Tage des auf die Kundmachung folgenden dritten Monats in Kraft.
@@ -180,6 +180,7 @@ für den einzelnen Verletzten begrenzt.
 (4) Die §§ 15 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 treten mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
 (5) § 15 Abs. 1 und 3 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2011 treten mit 1. Jänner 2012 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 31. Dezember 2011 ereignet haben.
 (6) § 15 Abs. 1 und 3 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2017 treten mit 1. Jänner 2017 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 31. Dezember 2016 ereignet haben.
+(7) § 15 Abs. 1 und 3 und § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 245/2021 treten mit 1. April 2022 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 31. März 2022 ereignet haben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40055775","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
