@@ -186,7 +186,7 @@ language_status: "official"
 <!-- {"label":"§ 20","id":"NOR40223004","since":"2022-01-01","amended_by":"BGBl. I Nr. 30/2020"} -->
 
 **Fortbildung**
-§ 20. Der Mediator hat sich angemessen, zumindest im Ausmaß von fünfzig Stunden innerhalb eines Zeitraums von fünf Jahren, fortzubilden und dies dem Bundesminister für Justiz alle fünf Jahre nachzuweisen. Endet dieser Zeitraum vor dem 1. Jänner 2021, so wird er bis zum 31. Dezember 2021 verlängert.
+§ 20. Der Mediator hat sich angemessen, zumindest im Ausmaß von fünfzig Stunden innerhalb eines Zeitraums von fünf Jahren, fortzubilden und dies dem Bundesminister für Justiz alle fünf Jahre nachzuweisen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40041426","since":"2004-05-01"} -->
