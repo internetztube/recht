@@ -178,7 +178,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40235316","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40240905","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -186,7 +186,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 2. nicht mehr der Pflichtversicherung in der Pensionsversicherung unterliegt oder dieser ausschließlich auf Grund eines Einheitswertes, der kein Einkommen über der Geringfügigkeitsgrenze erwarten lässt, unterliegt oder auf Grund des Weiterbestehens der Pflichtversicherung für den Zeitraum, für den Kündigungsentschädigung gebührt oder eine Ersatzleistung für Urlaubsentgelt oder eine Urlaubsabfindung gewährt wird (§ 16 Abs. 1 lit. k und l), unterliegt und
 - 3. keine neue oder weitere (unselbständige oder selbständige) Erwerbstätigkeit (Beschäftigung) ausübt.
 (2) Ein selbständiger Pecher gilt in der Zeit der saisonmäßigen Erwerbsmöglichkeit, das ist vom dritten Montag im März bis einschließlich dritten Sonntag im November eines jeden Jahres, nicht als arbeitslos. In der übrigen Zeit des Jahres gilt der selbständige Pecher als arbeitslos, wenn er keine andere Beschäftigung gefunden hat.
-(2a) Für in der gewerblichen Wirtschaft selbständig Erwerbstätige, die ihre Erwerbstätigkeit eingestellt haben, schadet die Pflichtversicherung in der Pensionsversicherung in den Monaten März 2020 bis Ende Dezember 2021 nicht.
+(2a) Für selbständig Erwerbstätige, die ihre Erwerbstätigkeit eingestellt haben, schadet die Pflichtversicherung in der Pensionsversicherung in den Monaten März 2020 bis 31. März 2022 nicht.
 (3) Als arbeitslos im Sinne der Abs. 1 und 2 gilt insbesondere nicht:
 - a) wer in einem Dienstverhältnis steht;
 - b) wer selbständig erwerbstätig ist;
@@ -351,7 +351,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40235905","since":"2021-10-01","amended_by":"BGBl. I Nr. 158/2021"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40240906","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -360,7 +360,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
 (5) Abs. 3 ist auf eingetragene Partner(innen) ebenso wie auf Lebensgefährtinnen sinngemäß anzuwenden.
 (6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
-(7) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung im Auftrag des Arbeitsmarktservice, die im Zeitraum ab 1. Oktober 2020 bis spätestens 31. Dezember 2021 begonnen haben und mindestens vier Monate dauern, gebührt zusätzlich zum täglichen Arbeitslosengeld und zum Zusatzbetrag gemäß Abs. 6 ein Bildungsbonus in der Höhe von 4 € täglich. Gebührt kein Zusatzbetrag gemäß Abs. 6, so gebührt auch kein Bildungsbonus. Der Bildungsbonus gebührt abweichend von oben genannten Zeiträumen auch, wenn die Maßnahmen im Auftrag des Arbeitsmarktservice vor dem 1. Oktober 2020 begonnen haben und über den 1. Juli 2021 hinaus andauern.
+(7) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung im Auftrag des Arbeitsmarktservice, die im Zeitraum ab 1. Oktober 2020 bis spätestens 31. Dezember 2022 begonnen haben und mindestens vier Monate dauern, gebührt zusätzlich zum täglichen Arbeitslosengeld und zum Zusatzbetrag gemäß Abs. 6 ein Bildungsbonus in der Höhe von 4 € täglich. Gebührt kein Zusatzbetrag gemäß Abs. 6, so gebührt auch kein Bildungsbonus. Der Bildungsbonus gebührt abweichend von oben genannten Zeiträumen auch, wenn die Maßnahmen im Auftrag des Arbeitsmarktservice vor dem 1. Oktober 2020 begonnen haben und über den 1. Juli 2021 hinaus andauern.
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40210699","since":"2020-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -680,31 +680,6 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (4) Für den Fortbezug von Übergangsgeld nach Altersteilzeit gilt § 19 Abs. 1 mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Übergangsgeld nach Altersteilzeit tritt. Im Übrigen gelten für das Übergangsgeld nach Altersteilzeit die für das Arbeitslosengeld festgelegten Bestimmungen.
 (5) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld nach Altersteilzeit getroffen wurden, sind die für das Arbeitslosengeld getroffenen Regelungen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld nach Altersteilzeit anzuwenden.
 
-## Art. 2 § 39a
-<!-- {"label":"Art. 2 § 39a","id":"NOR40138038","since":"2013-01-01"} -->
-
-**Übergangsgeld**
-§ 39a. (1) Personen, die das frühestmögliche Anfallsalter für die vorzeitige Alterspension gemäß § 253a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 in den Jahren 2004 bis 2010 erfüllen, haben bis zur Erfüllung der Voraussetzungen für eine Alterspension, längstens jedoch bis zum Ablauf des Kalendermonates, in dem das Regelpensionsalter erreicht wird, Anspruch auf ein Übergangsgeld, wenn sie in den letzten fünfzehn Monaten mindestens 52 Wochen arbeitslos im Sinne des § 12 (allenfalls mit Ausnahme des Abs. 3 lit. f) sind und trotz intensiver Bemühungen keine neue Beschäftigung antreten können. Der Zeitraum von 52 Wochen verlängert sich um Zeiträume gemäß § 15 Abs. 3 Z 1. Wenn keine Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit besteht, kann die regionale Geschäftsstelle im Rahmen der Richtlinie des Arbeitsmarktservice (§ 38b AMSG) nach Anhörung des Regionalbeirates festlegen, dass solche Personen sich für eine bestimmte Zeit nicht ständig zur Aufnahme und Ausübung einer Beschäftigung bereithalten (§ 7 Abs. 3 Z 1) müssen. Während dieser Zeit sind § 49 (Kontrollmeldungen) und § 16 Abs. 1 lit. g (Ruhen bei Auslandsaufenthalt) nicht anzuwenden. Die regionale Geschäftsstelle hat für diese Personen nach Anhörung des Regionalbeirates festzulegen, dass sie der Arbeitsvermittlung wieder ständig zur Verfügung stehen müssen, wenn begründete Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt besteht.
-(2) Das Übergangsgeld gebührt in der Höhe des um 25 vH erhöhten Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Familienzuschläge, mindestens jedoch in der Höhe des Arbeitslosengeldes, wenn dieses auf Grund eines Ergänzungsbetrages höher ist.
-(3) Bei der Ermittlung der Anwartschaft für den Anspruch auf Arbeitslosengeld bereits herangezogene Zeiten können für den einem weiteren Anspruch auf Arbeitslosengeld gleich gestellten Anspruch auf Übergangsgeld neuerlich berücksichtigt werden. Die Anwartschaft erfüllt auch, wer in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt war, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt wird.
-(4) § 23 (Bevorschussung von Leistungen aus der Pensionsversicherung) ist mit der Maßgabe anzuwenden, dass das Übergangsgeld an die Stelle des Arbeitslosengeldes tritt.
-(5) Für den Fortbezug von Übergangsgeld gilt § 19 Abs. 1 mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Übergangsgeld tritt. Im Übrigen gelten für das Übergangsgeld die für das Arbeitslosengeld festgelegten Bestimmungen.
-(6) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld getroffen wurden, sind die für das Arbeitslosengeld getroffenen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld anzuwenden.
-(7) Für Personen, die das frühestmögliche Anfallsalter für die vorzeitige Alterspension gemäß § 253a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 erst nach 2010 erfüllen, gelten die Abs. 1 bis 6 ab Erreichung folgenden Mindestalters
-- 1. im Jänner bis April 2011 für Frauen 56 Jahre 9 Monate und für Männer 61 Jahre 9 Monate,
-- 2. im Mai bis August 2011 für Frauen 57 Jahre und für Männer 62 Jahre,
-- 3. im September bis Dezember 2011 für Frauen 57 Jahre 3 Monate und für Männer 62 Jahre 3 Monate,
-- 4. im Jänner bis April 2012 für Frauen 57 Jahre 6 Monate und für Männer 62 Jahre 6 Monate,
-- 5. im Mai bis August 2012 für Frauen 57 Jahre 9 Monate und für Männer 62 Jahre 9 Monate,
-- 6. im September bis Dezember 2012 für Frauen 58 Jahre und für Männer 63 Jahre,
-- 7. im Jänner bis April 2013 für Frauen 58 Jahre 3 Monate und für Männer 63 Jahre 3 Monate,
-- 8. im Mai bis August 2013 für Frauen 58 Jahre 6 Monate und für Männer 63 Jahre 6 Monate,
-- 9. im September bis Dezember 2013 für Frauen 58 Jahre 9 Monate und für Männer 63 Jahre 9 Monate,
-- 10. im Jänner bis April 2014 für Frauen 59 Jahre und für Männer 64 Jahre,
-- 11. im Mai bis August 2014 für Frauen 59 Jahre 3 Monate und für Männer 64 Jahre 3 Monate,
-- 12. im September bis Dezember 2014 für Frauen 59 Jahre 6 Monate und für Männer 64 Jahre 6 Monate,
-- 13. im Jänner bis April 2015 für Frauen 59 Jahre 9 Monate und für Männer 64 Jahre 9 Monate.
-
 ## Art. 2 § 39b
 <!-- {"label":"Art. 2 § 39b","id":"NOR40191791","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
@@ -733,7 +708,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 40a. Während der Teilnahme an einer Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice und während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme sowie während der Teilnahme an einer beruflichen Maßnahme der Rehabilitation gelten Personen, die Arbeitslosengeld, Notstandshilfe oder Umschulungsgeld beziehen, als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c ASVG. Dies gilt ebenso für Personen, die Weiterbildungsgeld oder Bildungsteilzeitgeld beziehen. Abweichend von § 74 Abs. 2 ASVG gilt als Beitragsgrundlage die jeweils bezogene Leistung nach diesem Bundesgesetz. Abweichend von § 74 Abs. 3 Z 2 ASVG werden die Beiträge aus Mitteln der Arbeitslosenversicherung bestritten. Dem Dienstgeber obliegende Meldungen hat jeweils die regionale Geschäftsstelle zu erstatten.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40227779","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40240907","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Leistungen der Krankenversicherung**
 § 41. (1) Das Krankengeld gebührt in der Höhe der zuletzt bezogenen Leistung (gemäß § 6 Abs. 1 Z 1, 2, 3 soweit eine Leistung gemäß § 23 Abs. 1 Z 2 beantragt wurde, 4, 5, 7, 8 und 9) nach diesem Bundesgesetz, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld oder Bildungsteilzeitgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld oder Bildungsteilzeitgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges von Kinderbetreuungsgeld das bezogene Kinderbetreuungsgeld, höchstens jedoch der nach § 162 Abs. 3a Z 2 ASVG maßgebliche Betrag, und für Zeiten des Bezuges einer Leistung nach diesem Bundesgesetz die jeweils bezogene Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
@@ -749,6 +724,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 2. bei Vorliegen von mindestens 62 Bezugstagen in Höhe von 300 Euro,
 - 3. bei Vorliegen von mindestens 77 Bezugstagen in Höhe von 450 Euro.
 § 66 Abs. 1 zweiter bis vierter Satz gelten sinngemäß auch für diese Einmalzahlung. Der Bund hat abweichend von § 42 Abs. 2 dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für die Einmalzahlung aus dem COVID-19 Krisenbewältigungsfonds, eingerichtet mit Bundesgesetzblatt BGBl. I Nr. 12/2020, zu ersetzen.
+(6) Personen, die in den Monaten November bis Dezember 2021 im Anschluss an Arbeitslosengeld oder Notstandshilfe Krankengeld gemäß § 41 für mindestens 32 Tage bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 150 Euro. § 66 Abs. 1 zweiter bis vierter Satz gelten sinngemäß auch für diese Einmalzahlung. Der Bund hat abweichend von § 42 Abs. 2 dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für die Einmalzahlung aus dem COVID-19 Krisenbewältigungsfonds, eingerichtet mit Bundesgesetz BGBl. I Nr. 12/2020, zu ersetzen.
 
 ## Art. 2 § 42
 <!-- {"label":"Art. 2 § 42","id":"NOR40210698","since":"2018-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -900,7 +876,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 4 § 66
-<!-- {"label":"Art. 4 § 66","id":"NOR40227780","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
+<!-- {"label":"Art. 4 § 66","id":"NOR40240908","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Artikel IV**
 **Besondere Regelungen**
@@ -911,6 +887,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 2. bei Vorliegen von mindestens 30 Bezugstagen in Höhe von 300 Euro,
 - 3. bei Vorliegen von mindestens 45 Bezugstagen in Höhe von 450 Euro.
 Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
+(3) Personen, die in den Monaten November bis Dezember 2021 mindestens 30 Tage Arbeitslosengeld oder Notstandshilfe bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 150 Euro. Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung. § 67 ist auf die Einmalzahlung nicht anzuwenden.
 
 ## Art. 5 § 66a
 <!-- {"label":"Art. 5 § 66a","id":"NOR40210717","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1264,14 +1241,14 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (Anm.: Abs. 17 mit Ablauf des 30.9.2021 außer Kraft getreten)
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40235317","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40241063","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (2) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2005 wirksam geworden ist, nicht entgegen. Bei später wirksam gewordenen Altersteilzeitvereinbarungen gilt das nur dann, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (3) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
-(5) Unterbrechungen des Dienstverhältnisses wie auch eine Reduzierung oder Anhebung der verkürzten Normalarbeitszeit von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis längstens 31. Dezember 2021 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Die Einstellung einer Ersatzarbeitskraft ist im genannten Zeitraum nicht verpflichtend. Abweichungen in diesem Zeitraum führen zu keiner Änderung des ursprünglich gewählten Altersteilzeitmodells. Entgegenstehende Bestimmungen der §§ 27, 27a und 28 bleiben außer Betracht. Bei Neuanträgen auf Altersteilzeitgeld bleiben Unterbrechungen oder Reduzierungen der Normalarbeitszeit infolge der COVID-19-Maßnahmen im oben genannten Zeitraum unberücksichtigt; der in § 27 Abs. 2 Z 2 und 3 bestimmte Jahreszeitraum (oder kürzer bei Beschäftigung in einem neuen Betrieb) verlängert sich um den Zeitraum der unterbrochenen oder reduzierten Normalarbeitszeit. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
+(5) Unterbrechungen des Dienstverhältnisses wie auch eine Reduzierung oder Anhebung der verkürzten Normalarbeitszeit von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis längstens 31. März 2022 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Die Einstellung einer Ersatzarbeitskraft ist im genannten Zeitraum nicht verpflichtend. Abweichungen in diesem Zeitraum führen zu keiner Änderung des ursprünglich gewählten Altersteilzeitmodells. Entgegenstehende Bestimmungen der §§ 27, 27a und 28 bleiben außer Betracht. Bei Neuanträgen auf Altersteilzeitgeld bleiben Unterbrechungen oder Reduzierungen der Normalarbeitszeit infolge der COVID-19-Maßnahmen im oben genannten Zeitraum unberücksichtigt; der in § 27 Abs. 2 Z 2 und 3 bestimmte Jahreszeitraum (oder kürzer bei Beschäftigung in einem neuen Betrieb) verlängert sich um den Zeitraum der unterbrochenen oder reduzierten Normalarbeitszeit. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
 
 ## Art. 7 § 83
 <!-- {"label":"Art. 7 § 83","id":"NOR40163672","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
