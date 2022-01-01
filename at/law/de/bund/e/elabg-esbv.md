@@ -20,7 +20,7 @@ language_status: "official"
 (2) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40231377","since":"2021-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40238871","since":"2022-01-01","amended_by":"BGBl. II Nr. 464/2021"} -->
 
 **Begünstigte Elektrizitätserzeuger**
 § 2. (1) Die Befreiung können Einzelelektrizitätserzeuger, Erzeugergemeinschaften und ihre Mitglieder in Anspruch nehmen, die mittels einer Photovoltaikanlage selbst erzeugte elektrische Energie ohne Einspeisung in das öffentliche Netz jährlich bilanziell selbst verbrauchen. Bei Erneuerbare-Energie-Gemeinschaften gemäß Abs. 3 gilt jene Menge an eingespeister Elektrizität, die dem Verbrauch eines Mitglieds jährlich bilanziell zugeordnet werden kann, nicht als Einspeisung in das öffentliche Netz.
@@ -28,7 +28,7 @@ language_status: "official"
 (3) Erzeugergemeinschaften sind
 - 1. Gemeinschaftliche Erzeugungsanlagen nach § 16a des Elektrizitätswirtschafts- und organisationsgesetzes 2010, BGBl. I Nr. 110 (ElWOG 2010) und
 - 2. „Erneuerbare-Energie-Gemeinschaften“ nach Art. 2 Z 16 der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
-(4) Die Befreiung können außerdem Eisenbahnunternehmen für mittels einer Photovoltaikanlage selbst erzeugte elektrische Energie in Anspruch nehmen, die in galvanisch oder transformatorisch verbundene Anlagen, die dem Eisenbahngesetz 1957, BGBl. Nr. 60, unterliegen, eingespeist und innerhalb einer solchen Anlage verbraucht wird.
+(Anm.: Abs. 4 mit Ablauf des 31. Dezember 2021 außer Kraft getreten)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40231378","since":"2021-01-01"} -->
