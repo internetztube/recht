@@ -139,7 +139,7 @@ erfolgt;
 - 13. „Wissenstransfer“: die Bereitstellung von Wissen durch Teile der Gesellschaft an andere Teile der Gesellschaft.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40225113","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 2c","id":"NOR40239600","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Zulässigkeit des Einsatzes bereichsspezifischer Personenkennzeichen**
 § 2c. (1) Die folgenden wissenschaftlichen Einrichtungen sind jedenfalls berechtigt bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen:
@@ -159,8 +159,11 @@ erhalten haben, für die vereinbarte Dauer, mindestens jedoch fünf Jahre ab Zue
 - 11. gemäß § 4a Abs. 3 oder Abs. 4 lit. a oder b des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988, spendenbegünstigte Einrichtungen,
 - 12. die Universität für Weiterbildung Krems gemäß § 1 UWKG,
 - 13. Universitäten nach dem Universitätsgesetz 2002,
-- 14. wissenschaftliche Bibliotheken sowie
-- 15. die Zentralanstalt für Meteorologie und Geodynamik (ZAMG) gemäß § 22.
+- 14. wissenschaftliche Bibliotheken,
+- 15. die Zentralanstalt für Meteorologie und Geodynamik (ZAMG) gemäß § 22,
+- 16. das Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen nach dem IQS-Gesetz, BGBl. I Nr. 50/2019,
+- 17. die Gesundheit Österreich GmbH, nach dem Bundesgesetz über die Gesundheit Österreich GmbH, BGBl. I Nr. 132/2006, sowie
+- 18. öffentliche Stellen (§ 2b Z 8), die gesetzlich mit Aufgaben gemäß Art. 89 DSGVO betraut sind.
 (2) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf begründeten, schriftlichen Antrag mit Bescheid für die Gültigkeitsdauer von maximal fünf Jahren zu bestätigen, dass die antragstellenden wissenschaftlichen Einrichtungen, die nicht in Abs. 1 angeführt sind, Tätigkeiten der Forschung und experimentellen Entwicklung (§ 2b Z 10) durchführen und daher berechtigt sind bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen.
 (3) Der Antrag gemäß Abs. 2 hat jedenfalls zu enthalten:
 - 1. bei wissenschaftlichen Einrichtungen (§ 2b Z 12), die
@@ -189,17 +192,17 @@ sind,
 (7) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat wissenschaftliche Einrichtungen, denen eine Bestätigung gemäß Abs. 2 ausgestellt wurde, mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR40225114","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 2d","id":"NOR40239601","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Grundlegende Bestimmungen zum Schutz personenbezogener Daten**
 § 2d. (1) Für Verarbeitungen nach diesem Abschnitt sind insbesondere folgende angemessene Maßnahmen, wie sie insbesondere in Art. 9 Abs. 2 Buchstabe j sowie Art. 89 Abs. 1 DSGVO vorgesehen sind, einzuhalten:
-- 1. Zugriffe auf personenbezogene Daten, die auf Grundlage dieses Abschnitts automationsunterstützt verarbeitet werden, sind lückenlos zu protokollieren.
+- 1. über Zugriffe auf personenbezogene Daten, die auf Grundlage dieses Abschnitts automationsunterstützt verarbeitet werden, ist Protokoll zu führen, damit tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, im Hinblick auf ihre Zulässigkeit im notwendigen Ausmaß nachvollzogen werden können.
 - 2. Verantwortliche und Auftragsverarbeiter, die personenbezogene Daten auf Grundlage dieses Abschnitts verarbeiten und ihre Mitarbeiterinnen und Mitarbeiter – das sind Arbeitnehmerinnen und Arbeitnehmer (Dienstnehmerinnen und Dienstnehmer) und Personen in einem arbeitnehmerähnlichen (dienstnehmerähnlichen) Verhältnis – haben personenbezogene Daten, die ihnen ausschließlich auf Grundlage dieses Abschnitts anvertraut wurden oder zugänglich geworden sind, unbeschadet sonstiger gesetzlicher Verschwiegenheitspflichten, geheim zu halten, soweit kein rechtlich zulässiger Grund für eine Übermittlung der anvertrauten oder zugänglich gewordenen personenbezogenen Daten besteht (Datengeheimnis).
 - 3. Personenbezogene Daten, die auf Grundlage dieses Abschnitts automationsunterstützt verarbeitet werden, dürfen ausschließlich für Zwecke dieses Bundesgesetzes verarbeitet werden.
 - 4. Natürliche Personen, deren personenbezogene Daten auf Grundlage dieses Abschnitts verarbeitet werden, dürfen keine Nachteile aus der Verarbeitung erleiden, wobei die Verarbeitung in Übereinstimmung mit diesem Abschnitt keinen Nachteil darstellt.
 - 5. Verantwortliche, die Verarbeitungen auf Grundlage des Abs. 2 durchführen, haben
   - a) im Internet öffentlich einsehbar auf die Inanspruchnahme dieser Rechtsgrundlage hinzuweisen,
-  - b) bei Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen die Namensangaben jedenfalls zu löschen,
+  - b) bei Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen die Namensangaben sowie andere Personenkennzeichen gemäß Art. 87 DSGVO abgesehen von den bereichsspezifischen Personenkennzeichen „Forschung“ (bPK-BF-FO) und bereichsspezifischen Personenkennzeichen in verschlüsselter Form (vbPK) jedenfalls zu löschen,
   - c) vor Heranziehung von Registern gemäß Abs. 2 Z 3 jedenfalls einen Datenschutzbeauftragten (Art. 37 DSGVO) zu bestellen,
   - d) die Aufgabenverteilung bei der Verarbeitung der Daten (§ 2b Z 5) zwischen den Organisationseinheiten und zwischen den Mitarbeiterinnen und Mitarbeitern ausdrücklich festzulegen,
   - e) die Verarbeitung von Daten an das Vorliegen gültiger Aufträge der anordnungsbefugten Organisationseinheiten und Mitarbeiter zu binden,
@@ -208,10 +211,17 @@ sind,
   - h) die Zugriffsberechtigung auf Daten (§ 2b Z 5) und Programme und den Schutz der Datenträger vor der Einsicht und Verwendung durch Unbefugte zu regeln,
   - i) die Berechtigung zum Betrieb der Datenverarbeitungsgeräte festzulegen und jedes Gerät durch Vorkehrungen bei den eingesetzten Maschinen oder Programmen gegen die unbefugte Inbetriebnahme abzusichern,
   - j) eine Dokumentation über die nach den lit. d bis i getroffenen Maßnahmen zu führen, um die Kontrolle und Beweissicherung zu erleichtern,
-  - k) ihrem Antrag auf Bereitstellung von Daten gemäß Abs. 2 Z 3 eine von der oder dem Verfügungsbefugten über die Datenbestände aus denen die personenbezogenen Daten ermittelt werden sollen, unterfertigte Erklärung anzuschließen, dass sie oder er dem Verantwortlichen die Datenbestände für die Untersuchung zur Verfügung stellt, wobei anstelle dieser Erklärung auch ein diese Erklärung ersetzender Exekutionstitel (§ 367 Abs. 1 der Exekutionsordnung, RGBl. Nr. 79/1896) vorgelegt werden kann,
-  - l) bei Verarbeitung von gemäß Abs. 2 Z 3 bereitgestellten Daten (§ 2b Z 5) vorzusehen, dass nur die im Antrag genannten natürlichen Personen auf die gemäß Abs. 2 Z 3 bereitgestellten Daten zugreifen dürfen sowie
+  - k) in ihrem Antrag auf Zugang zu Daten gemäß § 2d Abs. 2 Z 3 anzugeben:
+    - aa) die Gründe, warum das Forschungsvorhaben nur mittels des in § 2d Abs. 2 Z 3 vorgesehenen Zugangs durchgeführt werden kann,
+    - bb) die natürlichen Personen, die Zugang zu Daten gemäß § 2d Abs. 2 Z 3 erhalten sollen,
+    - cc) die Datensätze, zu denen Zugang benötigt wird, und die Methoden ihrer Analyse sowie
+    - dd) die angestrebten Ergebnisse des Forschungsvorhabens,
+  - l) bei Verarbeitung von Daten, zu denen gemäß § 2d Abs. 2 Z 3 Zugang gewährt wurde, vorzusehen, dass nur die im Antrag genannten natürlichen Personen auf diese Daten zugreifen dürfen.
   - m) bei Übermittlung von Namensangaben gemäß Abs. 2 Z 3 sind diese nach Erreichung der Zwecke gemäß Art. 89 Abs. 1 DSGVO zu löschen.
-- 6. Die Veröffentlichung von bereichsspezifischen Personenkennzeichen darf unter keinen Umständen erfolgen.
+- 6. Die Veröffentlichung von Personenkennzeichen darf unter keinen Umständen erfolgen.
+- 6a. Bei Gewährung des Zugangs zu Daten (§ 2b Z 5) gemäß Abs. 2 Z 3 haben Verantwortliche, die bundesgesetzlich vorgesehene Register führen
+  - a) die §§ 31a und 31b des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, einzuhalten und
+  - b) andere Personenkennzeichen gemäß Art. 87 DSGVO als bereichsspezifische Personenkennzeichen zu entfernen.
 - 7. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat nach Anhörung
   - a) von Vertreterinnen oder Vertretern, die von den zuständigen Bundesministerinnen und Bundesminister ernannt wurden, wobei jede Bundesministerin oder jeder Bundesminister eine Vertreterin oder einen Vertreter zu ernennen hat, und
   - b) der Mitglieder der Delegiertenversammlung gemäß § 5a Abs. 1 und 2 Z 1 und 2 FTFG
@@ -219,12 +229,12 @@ dem Datenschutzrat (§ 14 DSG) in Abständen von fünf Jahren bis zum 1. Juni de
 - 8. Soweit keine abweichenden Bestimmungen getroffen werden, haben Verarbeitungen nach diesem Abschnitt den Anforderungen des Abs. 2 Z 1 zu entsprechen.
 (2) Zur Erleichterung der Identifikation im Tätigkeitsbereich „Forschung“ (BF-FO) gemäß § 9 Abs. 1 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, sind die §§ 14 und 15 EGovG im privaten Bereich nicht anzuwenden. Stattdessen sind die Bestimmungen des EGovG, die für Verantwortliche des öffentlichen Bereichs gelten, wie insbesondere die §§ 8 bis 13 EGovG, anzuwenden. Für Zwecke dieses Bundesgesetzes dürfen wissenschaftliche Einrichtungen (§ 2b Z 12), insbesondere auf Grundlage des Art. 9 Abs. 2 Buchstabe g, i und j DSGVO, somit
 - 1. sämtliche personenbezogene Daten jedenfalls verarbeiten, insbesondere im Rahmen von Big Data, personalisierter Medizin, biomedizinischer Forschung, Biobanken und der Übermittlung an andere wissenschaftliche Einrichtungen und Auftragsverarbeiter, wenn
-  - a) anstelle des Namens, bereichsspezifische Personenkennzeichen für den Tätigkeitsbereich „Forschung“ (bPK-BF-FO) oder andere eindeutige Identifikatoren zur Zuordnung herangezogen werden oder
+  - a) anstelle des Namens, bereichsspezifische Personenkennzeichen oder andere eindeutige Identifikatoren zur Zuordnung herangezogen werden oder
   - b) die Verarbeitung in pseudonymisierter Form (Art. 4 Nr. 5 DSGVO) erfolgt oder
   - c) Veröffentlichungen
     - aa) nicht oder
-    - bb) nur in anonymisierter oder pseudonymisierter Form oder
-    - cc) ohne Namen, Adressen oder Foto
+    - bb) nur in anonymisierter oder pseudonymisierter Form
+(Anm.: sublit. cc aufgehoben durch BGBl. I Nr. 205/2021)
 erfolgen oder
   - d) die Verarbeitung ausschließlich zum Zweck der Anonymisierung oder Pseudonymisierung erfolgt und keine Offenlegung direkt personenbezogener Daten an Dritte (Art. 4 Nr. 10 DSGVO) damit verbunden ist,
 - 2. die Ausstattung ihrer Daten mit bereichsspezifischen Personenkennzeichen für den Tätigkeitsbereich „Forschung“ (bPK-BF-FO) sowie von verschlüsselten bPK gemäß § 13 Abs. 2 E-GovG innerhalb der in Art. 12 Abs. 3 DSGVO genannten Frist von der Stammzahlenregisterbehörde verlangen, wenn
@@ -232,12 +242,14 @@ erfolgen oder
   - b) die Kosten für die Ausstattung mit bereichsspezifischen Personenkennzeichen ersetzt werden und
   - c) die Antragstellerin oder der Antragsteller zumindest Vorname, Familienname und Geburtsdatum für jeden auszustattenden Datensatz bereitstellt
 sowie
-- 3. von Verantwortlichen, die bundesgesetzlich vorgesehene Register – mit Ausnahme der in den Bereichen der Gerichtsbarkeit sowie der Rechtsanwälte und Notare im Rahmen des jeweiligen gesetzlichen Wirkungsbereichs geführten Register und des Strafregisters – führen, sowie im Falle von ELGA von der ELGA-Ombudsstelle, die Bereitstellung von Daten (§ 2b Z 5) innerhalb der in Art. 12 Abs. 3 DSGVO genannten Frist aus diesen Registern in elektronischer Form verlangen, wobei Namensangaben durch bereichsspezifische Personenkennzeichen „Forschung“ (bPK-BF-FO) zu ersetzen sind, es sei denn die Namensangaben sind zur Erreichung von Zwecken gemäß Art. 89 Abs. 1 DSGVO erforderlich, wenn
-  - a) die Verarbeitung ausschließlich für Zwecke der Lebens- und Sozialwissenschaften erfolgt,
+- 3. von Verantwortlichen, die bundesgesetzlich vorgesehene Register – mit Ausnahme der in den Bereichen der Gerichtsbarkeit sowie der Rechtsanwälte und Notare im Rahmen des jeweiligen gesetzlichen Wirkungsbereichs geführten Register und des Strafregisters – führen, sowie im Falle von ELGA von der ELGA-Ombudsstelle, den Zugang zu Daten (§ 2b Z 5), bei denen keine Identifizierung von betroffenen Personen oder Unternehmen durch Namen, Anschrift oder anhand einer öffentlich zugänglichen Identifikationsnummer möglich ist, innerhalb der in Art. 12 Abs. 3 DSGVO genannten Frist aus diesen Registern in elektronischer Form verlangen, wenn
+  - a) die Verarbeitung
+    - aa) ausschließlich für Zwecke der Lebens- und Sozialwissenschaften erfolgt und
+    - bb) auch einem öffentlichen Interesse dient, insbesondere eine Zielsetzung gemäß Art. 23 Abs. 1 DSGVO erfüllt,
   - b) das Register in einer Verordnung gemäß § 38b angeführt ist,
   - c) die Antragstellerin oder der Antragsteller eine wissenschaftliche Einrichtung gemäß § 2c Abs. 1 ist oder über eine gültige Bestätigung gemäß § 2c Abs. 2 verfügt,
-  - d) die Kosten für die Bereitstellung der Daten (§ 2b Z 5) ersetzt werden und
-  - e) falls ein Abgleich mit vorhandenen Daten beantragt wird, beim Antrag auf Bereitstellung der Daten die entsprechenden bPK gemäß § 13 Abs. 2 E-GovG der betroffenen Personen zur Verfügung gestellt werden.
+  - d) die Kosten für die Gewährung des Zugangs zu Daten (§ 2b Z 5) ersetzt werden und
+  - e) falls ein Abgleich mit vorhandenen Daten beantragt wird, beim Antrag auf Gewährung des Zugangs zu Daten (§ 2b Z 5) die entsprechenden bPK gemäß § 13 Abs. 2 E-GovG der betroffenen Personen zur Verfügung gestellt werden.
 (Anm.: Datenschutz-Folgenabschätzung zu Abs. 2 siehe Anlage 1)
 (3) Im Anwendungsbereich dieses Bundesgesetzes ist die Verarbeitung von Daten (§ 2b Z 5) gemäß Art. 9 Abs. 2 Buchstabe j DSGVO zulässig, wenn die betroffene Person freiwillig, in informierter Weise und unmissverständlich ihren Willen in Form einer Erklärung oder einer sonstigen eindeutigen bestätigenden Handlung bekundet, mit der Verarbeitung der sie betreffenden personenbezogenen Daten einverstanden zu sein, wobei die Angabe eines Zweckes durch die Angabe
 - 1. eines Forschungsbereiches oder
@@ -857,12 +869,16 @@ außer Kraft.
 (6) Zum Zeitpunkt des Inkrafttretens des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, bei der Datenschutzbehörde oder bei den ordentlichen Gerichten zum Datenschutzgesetz anhängige Strafverfahren sind nur fortzuführen, wenn eine Strafbarkeit auch nach dem Datenschutz-Anpassungsgesetz 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, besteht.
 
 ## § 38b
-<!-- {"label":"§ 38b","id":"NOR40201784","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 38b","id":"NOR40239603","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
 
 **Verordnungsermächtigungen**
-§ 38b. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister mit Verordnung
-- 1. jene Register anzuführen, aus denen eine Bereitstellung von Daten (§ 2b Z 5 gemäß § 2d Abs. 2 Z 3 den Zielsetzungen des Art. 23 Abs. 1 Buchstabe a bis j DSGVO nicht zuwiderläuft sowie
-- 2. die für die Bereitstellung von Daten (§ 2b Z 5) gemäß § 2d Abs. 2 Z 3 zu ersetzenden Kosten näher zu regeln.
+§ 38b. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat mit Verordnung
+- 1. jene Register anzuführen, aus denen die Gewährung des Zugangs zu Daten (§ 2b Z 5) gemäß § 2d Abs. 2 Z 3 den Zielsetzungen des Art. 23 Abs. 1 DSGVO nicht zuwiderläuft sowie
+- 2. die für die Gewährung des Zugangs zu Daten (§ 2b Z 5) gemäß § 2d Abs. 2 Z 3 zu ersetzenden Kosten näher zu regeln.“
+(2) Verordnungen gemäß Abs. 1 sind,
+- 1. wenn die Register (Abs. 1 Z 1) von Verantwortlichen (§ 2d Abs. 2 Z 3) geführt werden, die verfassungsgesetzlich weisungsfrei gestellt sind, im Einvernehmen mit diesen,
+- 2. in allen anderen Fällen im Einvernehmen mit der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister
+zu erlassen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40225122","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
