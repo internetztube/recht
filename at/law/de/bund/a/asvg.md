@@ -11725,7 +11725,7 @@ Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Ab
 (6) Die auf Grund des Abs. 5 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 1) hinaus ist ausgeschlossen.
 (7) Abweichend von § 16 Abs. 6 Z 2 schadet rückwirkend ab dem 11. März 2020 die Nichtentrichtung von Beiträgen zur Selbstversicherung in der Krankenversicherung durch Personen nach § 16 Abs. 2 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, dem Bestand dieser Selbstversicherung nicht. Abweichend von § 76 Abs. 1 Z 2 lit. b bleibt für denselben Zeitraum eine Überschreitung der Anspruchsdauer auf Studienbeihilfe für die Studienrichtung um das Sommersemester 2021 außer Betracht.
 (8) Abweichend von den §§ 123 Abs. 4 Z 1 und 252 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
-(9) § 32 APG gilt auch für Zeiträume im Jahr 2021.
+(9) § 32 APG gilt auch für Zeiträume im Jahr 2022.
 (10) Die Rahmenfrist von 240 Kalendermonaten nach § 607 Abs. 14 dieses Bundesgesetzes und nach § 4 Abs. 3 Z 1 APG verlängert sich um die Monate der Kurzarbeit wegen der COVID19Pandemie, wenn diese Monate keine Schwerarbeitsmonate sind.
 (___________
 Anm. 1: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.
