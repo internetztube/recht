@@ -868,12 +868,12 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40017981","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40242802","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
 
 **Leistungen**
 § 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
 - 1. Zur Früherkennung von Krankheiten Vorsorge(Gesunden)untersuchungen (§ 61a);
-- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 62 bis 65), erforderlichenfalls medizinische Hauskrankenpflege (§ 71) oder Anstaltspflege (§§ 66 bis 68);
+- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung einschließlich jener im Rahmen der Hospiz- und Palliativversorgung (§§ 62 bis 65), erforderlichenfalls medizinische Hauskrankenpflege (§ 71) oder Anstaltspflege (§§ 66 bis 68);
 - 3. aus dem Versicherungsfall der Mutterschaft:
   - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 76);
   - b) Heilmittel und Heilbehelfe (§ 77);
@@ -3053,7 +3053,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 254. Die §§ 1 Abs. 1 Z 13, 2 Abs. 1 Z 6, 13 Abs. 2 Z 3, 26a Abs. 2 Z 4 und 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR40211646","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 255","id":"NOR40244933","since":"2022-01-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 100/2018 (43. Novelle)**
 § 255. (1) Es treten in Kraft:
