@@ -184,14 +184,14 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40218728","since":"2021-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 11","id":"NOR40240455","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
 Art. 11. (1) Der Unternehmer ist zur Ausstellung von Rechnungen verpflichtet für:
 - 1. steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1;
 - 2. Lieferungen im Sinne des Art. 2;
 - 3. sonstige Leistungen, die gemäß Art. 3a Abs. 1 im Inland ausgeführt werden;
-- 4. den innergemeinschaftlichen Versandhandel, wenn der Unternehmer die Sonderregelung nach Art. 25a im Inland in Anspruch nimmt oder wenn die Lieferung gemäß Art. 3 Abs. 3 im Inland als ausgeführt gilt und er die Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG in keinem Mitgliedstaat in Anspruch nimmt.
+- 4. den innergemeinschaftlichen Versandhandel, der gemäß Art. 3 Abs. 3 im Inland ausgeführt wird, wenn der Unternehmer weder die Sonderregelung nach Art. 25a im Inland, noch die Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG in einem Mitgliedstaat in Anspruch nimmt.
 In Fällen der Z 1 und 2 ist die Rechnung bis spätestens am fünfzehnten Tag des Kalendermonates, der auf den Kalendermonat folgt, in dem die Lieferung ausgeführt worden ist, unter Hinweis auf die Steuerfreiheit auszustellen. Besteht eine Verpflichtung gemäß Z 3 muss die Steuer gesondert auf der Rechnung ausgewiesen werden.
 (2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
@@ -450,10 +450,10 @@ Fiskalvertreter
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR40218731","since":"2021-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 28","id":"NOR40240457","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Umsatzsteuer-Identifikationsnummer**
-Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, oder innergemeinschaftliche Erwerbe bewirken oder zur Inanspruchnahme der Sonderregelung gemäß § 25b oder Art. 25a eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese benötigen für
+Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, oder innergemeinschaftliche Erwerbe bewirken oder zur Inanspruchnahme der Sonderregelung gemäß § 25b oder Art. 25a eine Umsatzsteuer-Identifikationsnummer zu erteilen. Eine Umsatzsteuer-Identifikationsnummer ist nicht zu erteilen, wenn der Unternehmer nur Lieferungen oder sonstige Leistungen im Inland erbringt, die über eine Sonderregelung gemäß Art. 358 bis 369 der Richtlinie 2006/112/EG, gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG oder gemäß Art. 369l bis 369x der Richtlinie 2006/112/EG in einem anderen Mitgliedstaat erklärt werden. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese benötigen für
   - – innergemeinschaftliche Lieferungen,
   - – innergemeinschaftliche Erwerbe,
   - – im Inland ausgeführte steuerpflichtige sonstige Leistungen, für die sie als Leistungsempfänger die Steuer entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG schulden, oder für
