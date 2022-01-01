@@ -670,7 +670,7 @@ zu bedecken.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40229026","since":"2021-01-01","amended_by":"BGBl. I Nr. 162/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40240738","since":"2022-01-01","amended_by":"BGBl. I Nr. 248/2021"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -697,7 +697,7 @@ zu bedecken.
 - 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft,
 - 22. hinsichtlich § 22 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 mit 1. Jänner 2015 in Kraft.
 in Kraft.
-(1a) § 14 Abs. 2 und § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(1a) § 14 Abs. 2 und § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
 (4) Verordnungen gemäß § 21d in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. Jänner 2002 in Kraft.
