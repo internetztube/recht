@@ -32,9 +32,9 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 63/2016)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185446","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40240267","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
 
-**Zur Anzeige verpflichtete Personen.**
+**Zur Anzeige verpflichtete Personen**
 § 3. (1) Zur Erstattung der Anzeige sind verpflichtet:
 - 1. Der zugezogene Arzt, in Kranken-, Gebär- und sonstigen Humanitätsanstalten der Leiter der Anstalt oder der durch besondere Vorschriften hiezu verpflichtete Vorstand einer Abteilung;
 - 1a. jedes Labor, das den Erreger einer meldepflichtigen Krankheit diagnostiziert;
@@ -421,7 +421,7 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40234228","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40234227","since":"2022-01-01","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
 § 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
@@ -766,16 +766,16 @@ und dadurch ein Verdienstentgang eingetreten ist.
 § 37. Wird als nicht mehr geltend festgestellt. (Übergangsnovelle BGBl. Nr. 269/1925.)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40021260","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 39","id":"NOR40240268","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
 
 **IV. HAUPTSTÜCK.**
 **Strafbestimmungen.**
 **Verletzung einer Anzeige- oder Meldepflicht.**
-§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 2 180 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 218 Euro bis zu 2 180 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Die Strafverfolgung tritt nicht ein, wenn die Anzeige zwar nicht von den zunächst Verpflichteten, jedoch rechtzeitig gemacht worden ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40228852","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40240269","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
 
 **Sonstige Übertretungen.**
 § 40. (1) Wer durch Handlungen oder Unterlassungen
@@ -783,8 +783,8 @@ und dadurch ein Verdienstentgang eingetreten ist.
 - b) den auf Grund der in den §§ 7, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 22, 23 und 24 angeführten Bestimmungen erlassenen behördlichen Geboten oder Verboten oder
 - c) den Geboten oder Verboten, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, zuwiderhandelt oder
 - d) in Verletzung seiner Fürsorgepflichten nicht dafür Sorge trägt, daß die seiner Fürsorge und Obhut unterstellte Person sich einer auf Grund des § 5 Abs. 1 angeordneten ärztlichen Untersuchung sowie Entnahme von Untersuchungsmaterial unterzieht,
-macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 1 450 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
-(2) Wer einen Veranstaltungsort gemäß § 15 entgegen den festgelegten Voraussetzungen oder Auflagen betritt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von bis zu 500 Euro, im Nichteinbringungsfall mit Freiheitsstrafe von bis zu einer Woche, zu bestrafen.
+macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 145 Euro bis zu 1 450 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+(2) Wer einen Veranstaltungsort gemäß § 15 entgegen den festgelegten Voraussetzungen oder Auflagen betritt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 50 Euro bis zu 500 Euro, im Nichteinbringungsfall mit Freiheitsstrafe von bis zu einer Woche, zu bestrafen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12130026","since":"1947-08-22"} -->
@@ -874,7 +874,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40238378","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40240270","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -884,7 +884,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (5) §§ 1 Abs. 1 Z 1 und 2, 4 Abs. 7, 7 Abs. 1 und 1a, 26b samt Überschrift, 36 Abs. 3, 43 Abs. 4, und 51 sowie der Entfall des § 2 Abs. 3 und 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 4 Abs. 1 bis 5, 7 bis 9, 11, 12, 15 und 17, § 4a samt Übersschrift und § 5 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 6 Abs. 2 in der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 23/2020, tritt mit 1. Februar 2020 in Kraft, jedoch ohne Auswirkung auf Verordnungen, die entsprechend seiner früheren Fassung bis zum Ablauf des 4. April 2020 kundgemacht wurden.
-(8) § 3a, § 13 Abs. 5, § 28a Abs. 1a und § 43 Abs. 4a und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 3a tritt mit Ablauf des 31.12.2021 außer Kraft.
+(8) § 3a, § 13 Abs. 5, § 28a Abs. 1a und § 43 Abs. 4a und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 3a tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (9) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Verordnungen, die vor dem 5. April entgegen den Bestimmungen dieses Bundesgesetzes kundgemacht wurden, gelten als den Bestimmungen dieses Bundesgesetzes entsprechend kundgemacht, wenn durch die Kundmachung ein zumindest den Bestimmungen dieses Bundesgesetzes entsprechendes Maß an Publizität erreicht wurde. Dies gilt jedenfalls dann, wenn die Verordnung in einem Gesetzblatt oder in einem Amtsblatt eines Landes kundgemacht wurde.
 (10) Die Änderungen in § 4 Abs. 7, § 4a Abs. 5, § 5 Abs. 4, §§ 5a und § 5b samt Überschriften, § 15, § 27a, die Änderungen in § 28c, § 32 Abs. 6, die Änderungen in § 36, § 43 Abs. 4a, § 45 samt Überschrift, § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) Die §§ 5a, 5b und 46 treten mit Ablauf des 30. Juni 2022 außer Kraft.
@@ -904,6 +904,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (24) § 50 Abs. 20 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (25) § 4e Abs. 1a und § 50 Abs. 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (26) § 4b Abs. 7 Z 4, § 4e Abs. 6, § 4f Abs. 1, § 5a Abs. 1a, § 5c Abs. 1, § 7 Abs. 1a, § 7a samt Überschrift, § 17 Abs. 5, die Überschrift zu § 23, § 24 Abs. 4, § 25 Abs. 5 und § 26a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 7 Abs. 1a zweiter und dritter Satz außer Kraft. Verfahren gemäß § 7 Abs. 1a, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Bezirksgericht anhängig waren, sind gemäß den Bestimmungen des § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 weiterzuführen. Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Landesverwaltungsgericht anhängig waren, sind nach der Rechtslage vor BGBl. I Nr. 183/2021 weiterzuführen. § 5a Abs 3 und § 36 Abs 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit 1. November 2021 in Kraft.
+(27) Die Überschrift zu § 3 sowie die §§ 39, 40 und 50 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 255/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; § 39 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 255/2021 treten mit Ablauf des 30. Juni 2022 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 mit 1. Juli 2022 wieder in Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
