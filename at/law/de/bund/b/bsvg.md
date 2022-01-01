@@ -861,13 +861,24 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 § 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl und die Aufwertungsfaktoren gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; Der durch Verordnung des Bundesministers für soziale Sicherheit und Generationen für den Bereich des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzte Anpassungsfaktor (§ 108 Abs. 5 ASVG) gelten auch für den Bereich dieses Bundesgesetzes. Für die Anpassung der Renten aus der Unfallversicherung gilt § 108g ASVG sinngemäß.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40219066","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40228043","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 46. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 104 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 104 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 104 Abs. 2) in dem in der linken Spalte genannten Kalendermonat des der Anpassung vorangegangenen Kalenderjahres liegt, ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde:
+| Februar | 90% |
+| März | 80% |
+| April | 70% |
+| Mai | 60% |
+| Juni | 50% |
+| Juli | 40% |
+| August | 30% |
+| September | 20% |
+| Oktober | 10% |
+Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangenen Kalenderjahres, so erfolgt die erstmalige Anpassung ab 1. Jänner des dem Stichtag zweitfolgenden Kalenderjahres. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage sowie des Bonus nach § 147a und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage sowie der Bonus nach § 147a nach den hiefür geltenden Vorschriften.
@@ -1163,7 +1174,7 @@ gewährt werden.
 (5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40110711","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 75","id":"NOR40242784","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
 
 **Leistungen**
 § 75. Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
@@ -1825,7 +1836,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40219067","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 111","id":"NOR40228045","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Wartezeit**
 § 111. (1) Der Anspruch auf jede der im § 103 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 110 erfüllt ist.
@@ -1856,7 +1867,7 @@ leistungsunwirksamer Ersatzmonat.
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 Z 2 sind auch Ersatzmonate nach § 107 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 116 Abs. 1 Z 3 GSVG im Ausmaß von höchstens 30 Kalendermonaten zu berücksichtigen.
-(8) Hat die versicherte Person mindestens 540 Beitragsmonate auf Grund einer Erwerbstätigkeit erworben, so ist eine Verminderung der Leistung nach diesem Bundesgesetz sowie nach dem APG unzulässig; § 130 Abs. 4 dieses Bundesgesetzes sowie die §§ 5 Abs. 2 und 6 Abs. 1 APG sind nicht anzuwenden. Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 4a Abs. 1 Z 4, 107a oder 107b dieses Bundesgesetzes oder §§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a ASVG oder §§ 3 Abs. 3 Z 4, 116a oder 116b GSVG), wenn sie sich nicht mit Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit decken.
+(Anm.: Abs. 8 aufgehoben durch Art. 3 Z 3, BGBl. I Nr. 28/2021)
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40006149","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2234,6 +2245,19 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 135. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 119) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
+## § 135a
+<!-- {"label":"§ 135a","id":"NOR40228047","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+
+**Frühstarterbonus**
+§ 135a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension ein Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+(2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
+(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
+Anm. 2: für 2023: 61,86 €
+für 2024: 64,03 €)
+
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40154189","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
@@ -2332,7 +2356,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40225020","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
+<!-- {"label":"§ 140","id":"NOR40241916","since":"2022-01-01","amended_by":"BGBl. I Nr. 12/2022"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2721,7 +2745,7 @@ für 2026: 8 528,18 €)
 (5) Als Dauerrenten (§ 149e) festgestellte Betriebsrenten, die neben dem Bezug einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem ASVG oder der Erwerbsunfähigkeit nach dem GSVG oder der Erwerbsunfähigkeit nach diesem Bundesgesetz – letztere nur soweit sie kausal durch einen Arbeitsunfall oder eine Berufskrankheit herbeigeführt worden ist (§ 149d Abs. 1 Z 2) – oder eines Ruhegenusses wegen Dienstunfähigkeit bezogen werden, fallen spätestens mit dem Monatsersten nach Erreichen des Regelpensionsalters weg. Die Abs. 2 und 3 sind sinngemäß anzuwenden.
 
 ## § 148j
-<!-- {"label":"§ 148j","id":"NOR40088299","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 148j","id":"NOR40241538","since":"2022-01-01","amended_by":"BGBl. I Nr. 237/2021"} -->
 
 **Abfindung von Renten**
 § 148j. (1) Betriebsrenten können mit Zustimmung des/der Versehrten durch Gewährung eines der Hälfte des Wertes der Rente entsprechenden Kapitals ganz oder teilweise abgefunden werden. Nach erfolgter Abfindung wird die Betriebsrente im halben Ausmaß bis zum Wegfall nach § 148i Abs. 1 erster Satz weitergewährt. Bei der Beurteilung einer Schwerversehrtheit (§ 149e Abs. 3) ist das Ausmaß der Betriebsrente zum Zeitpunkt der Abfindung zu berücksichtigen. Bei einem Ausmaß der Betriebsrente von mehr als 25% der Vollrente (§ 149e Abs. 2 Z 1) ist vor Entscheidung über die Abfindung der zuständige Träger der Sozialhilfe anzuhören.
