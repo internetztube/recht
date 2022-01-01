@@ -13,24 +13,29 @@ language_status: "official"
 # Alkoholsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40218907","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40240780","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
+**1. Allgemeines**
 **Teil I**
 **Alkoholsteuer**
-**Steuergebiet, Steuergegenstand, sonstige Begriffsbestimmungen**
+**Steuergebiet, Steuergegenstand, sonstige Begriffsbestimmungen, zuständige Behörde**
 § 1. (1) Alkohol und alkoholhaltige Waren (Erzeugnisse), die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Alkoholsteuer).
 (2) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (3) Im Sinne dieses Bundesgesetzes ist oder sind
-- 1. Systemrichtlinie: Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. EG Nr. L 9 vom 14.1.2009, S. 12), in der jeweils geltenden Fassung;
-- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1), in der jeweils geltenden Fassung;
-- 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EU-Verbrauchsteuergebiet);
-- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EU-Verbrauchsteuergebiet ohne das Steuergebiet;
-- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EU-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Europäischen Union gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
-- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag über die Arbeitsweise der Europäischen Union keine Anwendung findet;
+- 1. Systemrichtlinie: Richtlinie (EU) 2020/262 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung), ABl. Nr. L 58 vom 27.2.2020, S. 4;
+- 2. Zollkodex: Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2019/632 zur Änderung der Verordnung (EU) Nr. 952/2013 zur Verlängerung der vorübergehenden Verwendung anderer als der im Zollkodex der Union vorgesehenen Mittel der elektronischen Datenverarbeitung, ABl. Nr. L 111 vom 25.4.2019 S. 54;
+- 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EUVerbrauchsteuergebiet);
+- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EUVerbrauchsteuergebiet ohne das Steuergebiet;
+- 5. Drittgebiete:
+  - a) die in Art. 4 Abs. 2 der Systemrichtlinie genannten Gebiete und
+  - b) die in Art. 4 Abs. 3 der Systemrichtlinie genannten Gebiete;
+- 6. Drittländer: alle Staaten und Gebiete im Sinne des Art. 3 Z 5 der Systemrichtlinie;
 - 7. Zollgebiet der Europäischen Union: das Gebiet nach Art. 4 des Zollkodex;
-- 8. Ort der Einfuhr:
-  - a) beim Eingang aus Drittländern der Ort, an dem sich der Alkohol bei seiner Überlassung zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex befindet;
-  - b) beim Eingang aus Drittgebieten der Ort, an dem der Alkohol in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
+- 8. Einfuhr: Die Überlassung von Erzeugnissen zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex;
+- 9. Ort der Einfuhr:
+  - a) bei der Einfuhr aus Drittländern und Drittgebieten nach Z 5 lit. b der Ort, an dem sich das Erzeugnis bei seiner Überlassung zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex befindet;
+  - b) beim Eingang aus Drittgebieten nach Z 5 lit. a der Ort, an dem das Erzeugnis in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist;
+- 10. Unrechtmäßiger Eingang: Der Eingang von Erzeugnissen in das Zollgebiet der Union, welche nicht nach Art. 201 des Zollkodex in den zollrechtlich freien Verkehr überführt wurden und für die nach Art. 79 Abs. 1 des Zollkodex eine Einfuhrzollschuld entstanden ist oder entstanden wäre, wenn die Erzeugnisse zollpflichtig gewesen wären.
 (4) Für die Erhebung der Alkoholsteuer ist das Zollamt Österreich zuständig.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 151/2009)
 (6) Alkohol im Sinne des Abs. 1 sind Waren
@@ -38,11 +43,11 @@ language_status: "official"
 - 2. der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 22% vol,
 - 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 24% vol, der als Brennwein in ein Steuerlager zur Verarbeitung aufgenommen wurde.
 (7) Alkoholhaltige Waren im Sinne des Abs. 1 sind andere ethylalkoholhaltige Erzeugnisse als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden und deren Alkoholgehalt höher als 1,2% vol, bei nichtflüssigen als 1% mas ist. Ethylalkoholhaltige Erzeugnisse sind für Zwecke der Besteuerung im Zweifel alkoholhaltige, dem Regelsatz (§ 2 Abs. 1) unterliegende Waren.
-(8) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhanges zur Verordnung (EG) Nr. 3009/95 der Kommission vom 22. Dezember 1995 (ABl. EG Nr. L 319 S. 1) und die dazu erlassenen Rechtsvorschriften.
+(8) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987, S. 1, in der Fassung des Anhangs zur Durchführungsverordnung (EU) 2018/1602 zur Änderung von Anhang I der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 273 vom 31.10.2018, S. 1 und die dazu erlassenen Rechtsvorschriften.
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40161316","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40240781","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Steuersätze**
 § 2. (1) Die Alkoholsteuer beträgt 1 200 Euro je 100 l A (Regelsatz).
@@ -51,6 +56,8 @@ language_status: "official"
 - 2. über Antrag in Verschlussbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
 hergestellt worden ist.
 (3) Die Alkoholsteuer ermäßigt sich auf 90 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der unter Abfindung bis höchstens 100 l A über die Erzeugungsmenge hinaus hergestellt wird.
+(4) Stammt der Alkohol aus einem anderen Mitgliedstaat oder Drittland, ist für die Inanspruchnahme des ermäßigten Steuersatzes nach Abs. 2 Z 2 durch Brennereien mit einer Jahreserzeugung von bis zu 400 l A eine amtliche Bestätigung über die Jahreserzeugung und die rechtliche und wirtschaftliche Unabhängigkeit der jeweiligen ausländischen Brennerei vorzulegen.
+(5) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren betreffend die Steuererhebung für Alkohol nach Abs. 4 sowie die Ausstellung von Bescheinigungen nach Art. 22 Abs. 1 und 2 in Verbindung mit Art. 23a der Richtlinie 92/83/EWG zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke, ABl. Nr. L 316 vom 31.10.1992, S. 21, zuletzt geändert durch die Richtlinie (EU) 2020/1151 zur Änderung der Richtlinie 92/83/EWG zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke, ABl. Nr. L 256 vom 5.8.2020, S. 1 näher zu regeln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40030644","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
@@ -63,11 +70,11 @@ hergestellt worden ist.
 - 2. deren Massegehalt an Alkohol um nicht mehr als 2,4% oder deren Volumenkonzentration an Alkohol um nicht mehr als 3% schwankt, den Alkoholgehalt, der bei Bemessung der Alkoholsteuer zugrunde zu legen ist, durch Verordnung pauschal festsetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178490","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40240782","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Erzeugnisse sind von der Alkoholsteuer befreit, wenn sie gewerblich verwendet werden
-- 1. zur Herstellung von Arzneimitteln im Sinne des Arzneibuchgesetzes, BGBl. Nr. 195/1980, und des Arzneimittelgesetzes, BGBl. Nr. 185/1983, durch dazu nach Arzneimittelrecht Befugte, ausgenommen reine Alkohol-Wasser-Mischungen,
+- 1. zur Herstellung von Arzneimitteln im Sinne des Arzneibuchgesetzes 2012, BGBl. I Nr. 44/2012, und des Arzneimittelgesetzes, BGBl. Nr. 185/1983, durch dazu nach Arzneimittelrecht Befugte,
 - 2. zur Herstellung von Essig,
 - 3. zur Herstellung von Brennwein,
 - 4. vergällt zur Herstellung von Lebensmitteln, die keinen Alkohol mehr enthalten, weil er während des Produktionsprozesses entzogen oder umgewandelt wurde,
@@ -79,19 +86,19 @@ hergestellt worden ist.
 - 8. vergällt zu Heiz- oder Reinigungszwecken oder anderen Zwecken, die nicht der Herstellung von Waren dienen.
 (2) Erzeugnisse sind ebenfalls von der Steuer befreit, wenn sie
 - 1. in Form von vollständig vergälltem Alkohol in den Verkehr gebracht werden,
-- 2. als Probe innerhalb oder außerhalb des Steuerlagers zu den betrieblich erforderlichen Untersuchungen und Prüfungen verbraucht oder für Zwecke der Steuer- oder Gewerbeaufsicht entnommen werden,
+- 2. als Probe innerhalb oder außerhalb des Steuerlagers (§ 19 Abs. 2) zu den betrieblich erforderlichen Untersuchungen und Prüfungen verbraucht oder für Zwecke der Steuer- oder Gewerbeaufsicht entnommen werden,
 - 3. als Probe zu einer Qualitätsprüfung der zuständigen Behörde gestellt oder auf Veranlassung dieser Behörde entnommen werden,
 - 4. als alkoholhaltige Waren in das Steuergebiet verbracht werden, zu deren Herstellung Alkohol nach Abs. 1 steuerfrei verwendet werden kann,
-- 5. als Hausbrand unter Abfindung hergestellt werden.
+- 5. als Hausbrand (§ 70) unter Abfindung aus Obststoffen und Beeren im Sinne des § 58 Abs. 1 Z 1 hergestellt werden und keine entgeltliche Weitergabe an Dritte erfolgt.
 (3) Von der Steuerbefreiung gemäß Abs. 1 Z 6 und 7 ist Alkohol gemäß § 2 Abs. 2 und 3 ausgenommen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
 - 1. zur Sicherung des Steueraufkommens und zur Verminderung von Wettbewerbsverzerrungen auf dem Alkoholmarkt anzuordnen, daß die Steuerfreiheit für solche Arzneimittel versagt wird, die nach ihrer Aufmachung und Beschaffenheit geeignet sind, als Alkohol genossen zu werden,
 - 2. bei wirtschaftlichem Bedürfnis auch die nichtgewerbliche steuerbefreite Verwendung nach Abs. 1 zuzulassen,
-- 3. zur Sicherung des Steueraufkommens und zur Durchführung der Richtlinie 92/83/EWG des Rates vom 19. Oktober 1992 zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke (ABl. EG Nr. L 316 S. 21), insbesondere deren Artikel 27, anzuordnen, daß auch vollständig vergällter Alkohol dem Steueraussetzungsverfahren (§ 19) oder einem anderen Überwachungsverfahren unterstellt wird,
-- 4. im Falle der Einfuhr von Erzeugnissen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
+(Anm.: Z 3 aufgehoben durch Art. 8 Z 4 lit. d, BGBl. I Nr. 227/2021)
+- 4. im Falle der Einfuhr von Erzeugnissen (§ 47) deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
 - 5. die steuerfreie Verbringung von Erzeugnissen aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln unter denen eine steuerfreie Einfuhr nach Z 4 erlaubt ist,
-- 6. den steuerfreien Bezug von Erzeugnissen im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Erzeugnissen unter Steueraussetzung durch nach Art. 12 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 7. zur Durchführung insbesondere von Art. 14 und 41 der Systemrichtlinie Unternehmen auf Flughäfen oder an Bord von Flugzeugen oder Schiffen zu gestatten, Erzeugnisse unversteuert zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
+- 6. den steuerfreien Bezug von Erzeugnissen im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Erzeugnissen unter Steueraussetzung durch nach Art. 11 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
+- 7. zur Durchführung insbesondere von Art. 13 und 49 der Systemrichtlinie Unternehmen auf Flughäfen oder an Bord von Flugzeugen oder Schiffen zu gestatten, Erzeugnisse zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
 - 8. die Alkoholsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
@@ -136,45 +143,56 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (4) Wer für Aromen eine Steuervergütung oder Steuerbefreiung beanspruchen will, ist verpflichtet, bei ihrer Weitergabe die Handelspapiere mit folgender Aufschrift zu kennzeichnen: „Die Aromen dürfen ohne alkoholsteuerrechtliche Nachteile nur zur Herstellung von Lebensmitteln, ausgenommen alkoholhaltige Getränke, verwendet werden.``
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40218911","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40240783","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Steuerschuld**
+**2. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Entstehen der Steuerschuld**
 § 8. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, entsteht die Steuerschuld durch Überführung des Alkohols in den steuerrechtlich freien Verkehr. Alkohol wird in den steuerrechtlich freien Verkehr übergeführt durch:
 - 1. die Wegbringung von Erzeugnissen aus einem Steuerlager, ohne dass sich ein weiteres Steueraussetzungsverfahren (§ 19) oder Austauschverfahren (§ 31 Abs. 4) anschließt, oder durch die Entnahme zum Verbrauch in einem Steuerlager,
 - 2. den Beginn mit der Herstellung von Alkohol unter Abfindung,
 - 3. die Wegbringung von Alkohol aus einem Verwendungsbetrieb,
-- 4. die Herstellung von Alkohol in anderer Weise als nach Z 2 außerhalb des Steuerlagers die als solche als gewerblich gilt,
+- 4. die Herstellung, einschließlich der Verarbeitung, von Alkohol in anderer Weise als nach Z 2 außerhalb eines Steuerlagers die als solche als gewerblich gilt,
+- 4a. die Gewinnung oder Erzeugung von Alkohol im Sinne des § 31 Abs. 1 Z 5 außerhalb eines Steuerlagers,
 - 5. den Entzug des Vergällungsmittels aus einem unversteuerten Erzeugnis außerhalb des Steuerlagers oder das Beifügen von Stoffen, die die Wirkung des Vergällungsmittels beeinträchtigen,
 - 6. den Verbrauch von Brennwein oder die Verwendung zu anderen Zwecken als zur Herstellung von Alkohol,
 - 7. die Herstellung von Alkohol zur Herstellung von Getränken außerhalb des Steuerlagers zu gewerblichen Zwecken, wobei der in dem Erzeugnis enthaltene Alkohol zuvor nicht oder nicht vollständig nach § 2 versteuert wurde. Die Steuer entsteht jedoch nicht, wenn die nichtversteuerte Alkoholmenge aus der Verwendung anderer Erzeugnisse stammt und 1% der Gesamtalkoholmenge nicht übersteigt,
 - 8. die bestimmungswidrige Verwendung von Erzeugnissen, ausgenommen Alkohol zur Verarbeitung in Verwendungsbetrieben, die steuerfrei bezogen wurden, insbesondere die entgeltliche Abgabe an nicht begünstigte Personen,
-- 9. eine Unregelmäßigkeit nach § 46 bei der Beförderung unter Steueraussetzung.
-(2) Werden Erzeugnisse aus einem Drittland unmittelbar in das Steuergebiet eingebracht (Einfuhr) oder befinden sie sich in einem Zollverfahren oder in einer Freizone oder einem Freilager des Steuergebietes, entsteht, ausgenommen in den Fällen des § 48, die Steuerschuld im Zeitpunkt des Entstehens der Zollschuld.
-(3) Die Steuerschuld entsteht nicht, wenn der Alkohol auf Grund seiner Beschaffenheit oder in Folge unvorhersehbarer Ereignisse oder höherer Gewalt vollständig zerstört oder unwiederbringlich verloren gegangen ist. Alkohol gilt dann als vollständig zerstört oder unwiederbringlich verloren gegangen, wenn er als solches nicht mehr genutzt werden kann. Die vollständige Zerstörung sowie der unwiederbringliche Verlust des Alkohols sind dem Zollamt Österreich nachzuweisen.
+- 9. eine Unregelmäßigkeit nach § 46 bei der Beförderung unter Steueraussetzung,
+- 10. die Einfuhr, ohne dass sich am Ort der Einfuhr ein Steueraussetzungsverfahren anschließt,
+- 11. den unrechtmäßigen Eingang in das Steuergebiet, es sei denn eine Einfuhrzollschuld erlischt nach Art. 124 Abs. 1 lit. e, f, g oder k des Zollkodex.
+(2) Die Steuerschuld entsteht nicht, wenn Alkohol unter Steueraussetzung aus dem Steuergebiet oder einem anderen Mitgliedstaat über Drittländer oder Drittgebiete in das Steuergebiet befördert wird.
+(3) Die Steuerschuld entsteht nicht, wenn der Alkohol auf Grund seiner Beschaffenheit oder in Folge unvorhersehbarer Ereignisse oder höherer Gewalt vollständig zerstört oder unwiederbringlich verloren gegangen ist. Alkohol gilt dann als vollständig zerstört oder unwiederbringlich verloren gegangen, wenn er als solches nicht mehr genutzt werden kann. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust des Alkohols sind dem Zollamt Österreich nachzuweisen. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung für Alkoholmengen, die aufgrund ihrer Beschaffenheit während der Beförderung verloren gehen, nähere Regelungen zu treffen.
+(4) Die Steuerschuld entsteht
+- 1. in den Fällen des Abs. 1 Z 1 im Zeitpunkt der Wegbringung oder Entnahme zum Verbrauch;
+- 2. in den Fällen des Abs. 1 Z 2, 4, 4a und 7 im Zeitpunkt der Herstellung;
+- 3. in den Fällen des Abs. 1 Z 3 und 8 im Zeitpunkt der Wegbringung, der Verwendung oder der Feststellung von Fehlmengen;
+- 4. in den Fällen des Abs. 1 Z 5 im Zeitpunkt des Entzugs des Vergällungsmittels oder des Beifügens von Stoffen;
+- 5. in den Fällen des Abs. 1 Z 6 im Zeitpunkt des Verbrauchs oder der Verwendung;
+- 6. in den Fällen des Abs. 1 Z 9 im Zeitpunkt der Unregelmäßigkeit nach § 46;
+- 7. in den Fällen des Abs. 1 Z 10 im Zeitpunkt der Überführung in den zoll- und steuerrechtlich freien Verkehr;
+- 8. in den Fällen des Abs. 1 Z 11 im Zeitpunkt des unrechtmäßigen Eingangs.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115124","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40240784","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Steuerschuldner**
 § 9. (1) Steuerschuldner ist oder sind
 - 1. in den Fällen des § 8 Abs. 1 Z 1 der Inhaber des Steuerlagers, daneben bei einer unrechtmäßigen Wegbringung oder Entnahme die Person, die den Alkohol weggebracht oder entnommen hat oder in deren Namen der Alkohol weggebracht oder entnommen wurde, sowie jede Person, die an der unrechtmäßigen Wegbringung oder Entnahme beteiligt war,
-- 2. in den Fällen des § 8 Abs. 1 Z 2, 4 und 7 derjenige, der den Alkohol herstellt, sowie jede an der Herstellung beteiligte Person,
+- 2. in den Fällen des § 8 Abs. 1 Z 2, 4, 4a und 7 derjenige, der den Alkohol herstellt, sowie jede an der Herstellung beteiligte Person,
 - 3. in den Fällen des § 8 Abs. 1 Z 3 der Inhaber des Verwendungsbetriebes,
 - 4. in den Fällen des § 8 Abs. 1 Z 5 derjenige, der dem Erzeugnis das Vergällungsmittel entzieht oder dessen Wirkung beeinträchtigt oder der Auftraggeber,
 - 5. in den Fällen des § 8 Abs. 1 Z 6 derjenige, der den Brennwein verbraucht oder verwendet,
 - 6. in den Fällen des § 8 Abs. 1 Z 8 derjenige, der die steuerfrei bezogenen Erzeugnisse zu einem nicht begünstigten Zweck abgibt oder verwendet,
 - 7. in den Fällen des § 8 Abs. 1 Z 9 der Steuerlagerinhaber als Versender oder der registrierte Versender (§ 41) und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die den Alkohol aus der Beförderung entnommen hat oder in deren Namen das Erzeugnis entnommen wurde, sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder hätte wissen müssen, dass die Entnahme unrechtmäßig war,
-- 8. in den Fällen des § 8 Abs. 2
-  - a) die Person, die nach den Zollvorschriften verpflichtet ist, den Alkohol anzumelden oder in deren Namen der Alkohol angemeldet wird,
-  - b) jede andere Person, die an einer unrechtmäßigen Einfuhr beteiligt ist.
+- 8. in den Fällen des § 8 Abs. 1 Z 10 die Person, die nach den Zollvorschriften verpflichtet ist, den Alkohol anzumelden oder in deren Namen der Alkohol angemeldet wird, im Falle einer indirekten Vertretung auch die Person, in deren Auftrag die Zollanmeldung abgegeben wird,
+- 9. in den Fällen des § 8 Abs. 1 Z 11 jede Person, die an einem unrechtmäßigen Eingang beteiligt ist.
 (2) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40218912","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40240785","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Anmeldung, Selbstberechnung, Fälligkeit**
-§ 10. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat der Steuerschuldner bis zum 25. eines jeden Kalendermonats beim Zollamt Österreich die Alkoholmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, schriftlich anzumelden. Erzeugnisse, die bis zum Tag der Aufzeichnung (§§ 74 und 76) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
+§ 10. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat der Steuerschuldner bis zum 25. eines jeden Kalendermonats beim Zollamt Österreich die Alkoholmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden (§ 8 Abs. 1 Z 1), schriftlich anzumelden. Erzeugnisse, die bis zum Tag der Aufzeichnung (§§ 74 und 76) aus dem steuerrechtlich freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
 (2) Der Steuerschuldner hat in der Anmeldung von der anzumeldenden Alkoholmenge jene darin enthaltenen Mengen abzuziehen, die unter Steueraussetzung verbracht oder gemäß § 4 Abs. 1 und 2 von der Alkoholsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen aufzugliedern. Von der nach Vornahme dieser Abzüge verbleibenden Alkoholmenge hat der Steuerschuldner die Alkoholsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Alkoholsteuerbeträge abziehen, die gemäß § 5 Abs. 1 oder § 54 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 oder § 54 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt. Der errechnete Steuerbetrag ist bis zum 25. des auf das Entstehen der Steuerschuld zweitfolgenden Kalendermonats beim Zollamt Österreich zu entrichten. Die Verpflichtung des Inhabers eines Steuerlagers zur Anmeldung besteht auch dann, wenn für die anzumeldenden Alkoholmengen keine Steuer zu entrichten ist.
 (3) Entsteht die Steuerschuld nach § 8 Abs. 1 Z 3 bis 8, so hat der Steuerschuldner die Alkoholmengen binnen einer Woche nach Entstehen der Steuerschuld beim Zollamt Österreich schriftlich anzumelden, die auf die anzumeldenden Mengen entfallende Steuer selbst zu berechnen und den errechneten Steuerbetrag zu entrichten.
 (3a) Entsteht die Steuerschuld nach § 8 Abs. 1 Z 1 durch eine unrechtmäßige Wegbringung oder Entnahme oder nach § 8 Abs. 1 Z 9, ist die Steuer unverzüglich beim Zollamt Österreich schriftlich anzumelden und zu entrichten. Wird für Alkohol, der im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass der betreffende Alkohol an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreiem Alkohol oder von Alkohol unter Steueraussetzung berechtigt sind, kann das Zollamt Österreich zur Vermeidung unnötigen Verwaltungsaufwandes die nach § 8 Abs. 1 Z 9 entstandene Steuer auf Antrag nicht erheben.
@@ -183,14 +201,16 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (6) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Steueranmeldung mit Verordnung festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218913","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40240786","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Steuerfreie Verwendung**
+**3. Steuerfreie Verwendung**
 **Freischein, Verwendungsbetrieb**
 § 11. (1) Wer Alkohol zu einem im § 4 Abs. 1 Z 1 bis 5 und 8 angeführten Zweck unversteuert beziehen und außerhalb eines Steuerlagers steuerfrei verwenden will, bedarf einer Bewilligung (Freischein).
 (2) Ein Freischein ist auf Antrag des Inhabers des Betriebes, in dem der Alkohol verwendet werden soll (Verwendungsbetrieb) auszustellen, wenn kein Ausschließungsgrund (Abs. 3) vorliegt.
 (3) Freischeine dürfen nicht ausgestellt werden, wenn die bestimmungsgemäße Verwendung des Alkohols durch Überwachungsmaßnahmen des Zollamtes Österreich nicht gesichert werden kann oder nur durch umfangreiche oder zeitraubende Maßnahmen gesichert werden könnte.
 (4) Der Antrag auf Ausstellung des Freischeins ist beim Zollamt Österreich schriftlich einzubringen. Der Antrag muss alle Angaben über die für die Ausstellung des Freischeins erforderlichen Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine Beschreibung des Verwendungsbetriebes und eine Beschreibung der Lagerung, der Verwendung und des Verbrauches von Alkohol im Betrieb. Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Betriebsinhaber aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
+(5) Abweichend von Abs. 1 bis 4 ist für die Inanspruchnahme der Begünstigung nach § 4 Abs. 1 Z 1 kein Freischein erforderlich, wenn die erstmalige Aufnahme der Herstellung von Arzneimitteln dem Zollamt Österreich vorweg angezeigt wird und solange innerhalb eines Kalenderjahres eine für diesen Zweck unversteuert bezogene Menge von 150 l A nicht überschritten wird.
+(6) Die Anzeige nach Abs. 5 muss Name (Firma) und Anschrift des Beziehers, die Bezeichnung und Anschrift des Betriebes, eine Beschreibung der beabsichtigten Verwendung des Alkohols für die Herstellung von Arzneimitteln und die voraussichtlich verwendete Menge enthalten. Der Bezieher ist verpflichtet, dem Zollamt Österreich jede Änderung der in der Anzeige angegebenen Verhältnisse ohne ungerechtfertigten Aufschub mitzuteilen. Der Alkohol ist unverzüglich in den Betrieb aufzunehmen. Betriebe, die diese Begünstigung in Anspruch nehmen, gelten für die Anwendung von § 38 Abs. 1 Z 2 und § 90 als Verwendungsbetriebe. Sie haben Aufzeichnungen nach §§ 71 Abs. 1 bis 4, 72 und 73 zu führen, wobei das Zollamt Österreich zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne der dort vorgesehenen Angaben verzichten kann. In Fällen, in denen Alkohol zu anderen Zwecken als zur Herstellung von Arzneimitteln verwendet wird, gelten § 8 Abs. 1 Z 3 und § 14 Abs. 5 Z 3 und Z 4 sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40014284","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -244,7 +264,7 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (4) Das Zollamt Österreich kann dem Inhaber eines Freischeins über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeins oder ein Alkohollager abzugeben. Für Alkohol, der im Verwendungsbetrieb untergeht oder unter amtlicher Überwachung vernichtet wird, gilt § 82 sinngemäß. Solcher Alkohol gilt nicht als weggebracht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40222295","since":"2021-01-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40240787","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Vergällung**
 § 17. (1) Alkohol, der für die in § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuss unbrauchbar zu machen (Vergällung).
@@ -267,7 +287,7 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (6) Sind die im Abs. 5 zugelassenen Vergällungsmittel im Einzelfall nach den Anforderungen des Inhabers eines Freischeines ungeeignet, kann das Zollamt Österreich auf schriftlichen Antrag andere Vergällungsmittel mit Bescheid zulassen oder besondere Überwachungsmaßnahmen anordnen, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes nicht entgegenstehen.
 (7) Soll Alkohol aus Mitgliedstaaten oder aus Drittländern bezogen werden, dem ein im Steuergebiet nicht zugelassenes Vergällungsmittel zugesetzt ist, gilt Abs. 6 sinngemäß.
 (8) Es ist verboten, einem vergällten Alkohol das Vergällungsmittel ganz oder teilweise zu entziehen oder dem Alkohol Stoffe beizufügen, die die Wirkung des Vergällungsmittels beeinträchtigen. Wird bei einem wiederholten Einsatz von Alkohol im Produktionsprozeß die Wirkung des Vergällungsmittels gemindert, ist er erneut zu vergällen. Das Zollamt Österreich kann Ausnahmen zulassen, wenn steuerliche Belange nicht beeinträchtigt werden.
-(9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und Ist eine Vergällung nicht möglich, kann das Zollamt Österreich mit Zustimmung des Bundesministers für Finanzen auf Antrag von einer Vergällung absehen.
+(9) Will der Inhaber eines Freischeines Waren herstellen, die keinen Alkohol enthalten und ist eine Vergällung nicht möglich, kann das Zollamt Österreich auf Antrag von einer Vergällung absehen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12053346","since":"1995-01-01"} -->
@@ -276,8 +296,9 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 § 18. Alkoholhaltige Waren gemäß § 4 Abs. 2 Z 4 aus einem Mitgliedstaat, die im Steuergebiet nur aus vergälltem Alkohol gemäß § 4 Abs. 1 hergestellt werden dürfen, gelten aus nach diesem Bundesgesetz vergälltem Alkohol hergestellt. Alkoholhaltige Waren aus Drittländern gelten als aus nach diesem Bundesgesetz vergälltem Alkohol hergestellt, wenn dieser nach den Vorschriften eines Mitgliedstaates oder des Drittlandes vergällt wurde oder wenn auf Grund der Beschaffenheit der Waren ein Mißbrauch nicht zu erwarten ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40115126","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40240788","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
+**4. Steueraussetzungsverfahren**
 **Steuerlager**
 § 19. (1) Die Alkoholsteuer ist ausgesetzt (Steueraussetzungsverfahren) für Erzeugnisse, die
 - 1. sich in einem Steuerlager (Abs. 2) befinden oder
@@ -285,16 +306,16 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind
 - 1. die Verschlußbrennerei (§ 20),
 - 2. das Alkohollager (§ 31),
-soweit für diese dem Steuerlagerinhaber eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worden ist und in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten zugelassen sind.
-(3) Abs. 1 Z 2 gilt nicht für Alkohol gemäß § 2 Abs. 2 Z 2 und vollständig vergällten Alkohol.
+soweit für diese dem Steuerlagerinhaber eine Bewilligung gemäß § 20 Abs. 3 oder 31 Abs. 5 erteilt worden ist und in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
+(3) Abs. 1 Z 2 gilt nicht für vollständig vergällten Alkohol.
 (4) Steuerlagerinhaber sind natürliche oder juristische Personen sowie Personenvereinigungen ohne eigene Rechtspersönlichkeit, die ein Steuerlager betreiben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40218917","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40240789","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Verschlußbrennereien**
 § 20. (1) Verschlußbrennereien im Sinne dieses Bundesgesetzes sind Teile von Betrieben, in welchen auf verschlußsicher eingerichteten Herstellungsanlagen (§ 28) unter Steueraussetzung Alkohol durch Destillation oder andere Verfahren gewonnen, gereinigt und anschließend einer üblichen Lagerbehandlung unterzogen werden kann. Gewinnen von Alkohol ist die Herstellung von Alkohol aus Waren, die nicht Alkohol sind. Reinigen ist das Ausscheiden von Wasser und Gärungsnebenbestandteilen.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist es verboten, Alkohol außerhalb einer Verschlußbrennerei herzustellen. Wurde der ermäßigte Steuersatz gemäß § 2 Abs. 2 Z 2 in Anspruch genommen, ist es für den Inhaber der Verschlussbrennerei verboten, den Alkohol außerhalb des Steuergebietes zu verbringen oder verbringen zu lassen.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist es verboten, Alkohol außerhalb einer Verschlußbrennerei herzustellen.
 (3) Wer Alkohol gewerblich unter Steueraussetzung herstellen will, bedarf einer Bewilligung (Betriebsbewilligung für eine Verschlußbrennerei). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen, kein Ausschließungsgrund (§ 21 Abs. 5) vorliegt und eine verschlußsicher eingerichtete Herstellungsanlage im Betrieb vorhanden ist. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt Österreich auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
 (4) Als Inhaber der Verschlußbrennerei gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Betriebsbewilligung lautet.
 
@@ -337,16 +358,13 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 (2) Der Inhaber der Verschlußbrennerei ist verpflichtet, dem Zollamt Österreich andere als im Abs. 1 bezeichnete Änderungen der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ändern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40218920","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 23","id":"NOR40240790","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Zollamt Österreich den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im Voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
 (2) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung die Herstellung von Alkohol aus einem Gemisch von Alkohol und vergorenen Stoffen bewilligt wurde, hat mindestens eine Woche vor der Aufnahme der Herstellung von Alkohol diese dem Zollamt Österreich schriftlich anzuzeigen. In der Anzeige ist der Zeitpunkt der Aufnahme der Herstellung von Alkohol, die Alkoholmenge und die Menge an vergorenen Stoffen anzugeben. Das Zollamt Österreich kann besondere Überwachungsmaßnahmen anordnen.
-(3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat mindestens eine Woche vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Zollamt Österreich schriftlich anzuzeigen. Das Zollamt Österreich kann besondere Überwachungsmaßnahmen anordnen.
-(4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes. Wird Alkohol auf andere Weise als durch Destillation hergestellt, so hat der Bundesminister für Finanzen unter Berücksichtigung der zum Gewinnen von Alkohol verwendeten Waren und der hiebei angewandten Verfahren, durch Verordnung den Zeitpunkt zu bestimmen, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
-(5) In der Verordnung oder in dem Bescheid werden bestimmt:
-- 1. unter Verwendung der Begriffe der Kombinierten Nomenklatur die Bezeichnung der Waren, aus denen Alkohol hergestellt werden soll,
-- 2. die Beschreibung des Herstellungsverfahrens,
-- 3. der Zeitpunkt, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
+(3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Zollamt Österreich schriftlich anzuzeigen. Das Zollamt Österreich kann besondere Überwachungsmaßnahmen anordnen.
+(4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes.
+(Anm.: Abs. 5 aufgehoben durch Art. 8 Z 16 lit. c, BGBl. I Nr. 227/2021)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40218921","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -355,7 +373,7 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 (2) In der Zeit, während der die Herstellungsanlage nicht verschlußsicher eingerichtet ist, ruht das Recht, die Verschlußbrennerei zu betreiben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40218922","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40240791","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Erlöschen der Betriebsbewilligung**
 § 25. (1) Das Recht, eine Verschlußbrennerei zu betreiben, erlischt
@@ -364,7 +382,7 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 3. durch Einstellung des Betriebes auf Dauer,
 - 4. bei einem Übergang des Betriebes im Erbweg auf den Erben mit dem Eintritt der Rechtskraft des Einantwortungsbeschlusses oder mit der tatsächlichen Übernahme des Betriebes durch den Erben auf Grund eines vorhergehenden Beschlusses über die Besorgung und Benützung der Verlassenschaft, bei einem sonstigen Übergang des Betriebes mit dessen tatsächlicher Übernahme durch eine andere Person oder Personenvereinigung,
 - 5. durch die Eröffnung des Konkurses über das Vermögen des Inhabers der Verschlußbrennerei oder durch die Ablehnung der Eröffnung des Konkurses mangels Masse,
-- 6. wenn die Herstellungsanlage so verändert oder betrieben wird, daß Alkohol in anderer Weise als nach § 28 Abs. 5 zulässig austreten kann, ohne von einem Spirituskontrollmeßapparat erfaßt oder in einem Sammelgefäß aufgenommen zu werden.
+- 6. wenn die Herstellungsanlage so verändert oder betrieben wird, daß Alkohol in anderer Weise als nach § 28 Abs. 5 zulässig austreten kann, ohne von einem Alkoholmengenmessgerät erfaßt oder in einem Sammelgefäß aufgenommen zu werden.
 (2) Die Betriebsbewilligung ist zu widerrufen, wenn
 - 1. nachträglich Tatsachen eingetreten sind, bei deren Vorliegen im Zeitpunkt der Erteilung der Betriebsbewilligung der Antrag abzuweisen gewesen wäre und das Recht, die Verschlußbrennerei zu betreiben, nicht bereits kraft Gesetzes erloschen ist,
 - 2. in der Verschlußbrennerei über einen Zeitraum von mehr als zwei Jahren kein Alkohol gewonnen wurde,
@@ -372,7 +390,7 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 4. den in der Betriebsbewilligung getroffenen Anordnungen nicht entsprochen wird,
 - 5. Tatsachen die Annahme rechtfertigen, daß der Eingang der Steuer für den hergestellten Alkohol gefährdet ist, es sei denn, es wird eine entsprechende Sicherheit geleistet.
 (3) Wenn eine Betriebsbewilligung auf Grund anderer Abgabenvorschriften zurückgenommen oder aufgehoben wird, sind die Bestimmungen über den Widerruf (Abs. 2) sinngemäß anzuwenden. Die Zurücknahme oder Aufhebung einer Betriebsbewilligung darf nicht mit rückwirkender Kraft ausgesprochen werden.
-(4) Alkohol, der sich im Zeitpunkt des Erlöschens des Rechtes zur Führung des Herstellungsbetriebes im Betrieb befindet, gilt als im Zeitpunkt des Erlöschens als in den freien Verkehr entnommen, soweit er nicht binnen zwei Wochen nach dem Erlöschen in ein anderes Steuerlager aufgenommen wird.
+(4) Alkohol, der sich im Zeitpunkt des Erlöschens des Rechtes zur Führung des Herstellungsbetriebes im Betrieb befindet, gilt als im Zeitpunkt des Erlöschens als in den steuerrechtlich freien Verkehr entnommen, soweit er nicht binnen zwei Wochen nach dem Erlöschen in ein anderes Steuerlager aufgenommen wird.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40218923","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -385,43 +403,44 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 § 27. Befinden sich in einer Verschlußbrennerei mehrere voneinander unabhängige verschlußsicher eingerichtete Herstellungsanlagen, so gelten § 25 Abs. 1 Z 1 bis 3, Abs. 2 und § 26 sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40218924","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40240792","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Herstellungsanlage**
-§ 28. (1) Eine Herstellungsanlage umfaßt die Vorrichtungen zum Gewinnen und Reinigen von Alkohol, mindestens einen Spirituskontrollmeßapparat oder ein Sammelgefäß und die Rohrleitungen, die diese Teile verbinden. Als Vorrichtungen zur Herstellung von Alkohol gelten auch Behälter, in denen Alkohol während des Herstellungsverfahrens in einem den Betriebsbedürfnissen entsprechenden Ausmaß aufbewahrt wird.
+§ 28. (1) Eine Herstellungsanlage umfaßt die Vorrichtungen zum Gewinnen und Reinigen von Alkohol, mindestens ein Alkoholmengenmessgerät oder ein Sammelgefäß und die Rohrleitungen, die diese Teile verbinden. Als Vorrichtungen zur Herstellung von Alkohol gelten auch Behälter, in denen Alkohol während des Herstellungsverfahrens in einem den Betriebsbedürfnissen entsprechenden Ausmaß aufbewahrt wird.
 (2) Eine Herstellungsanlage ist verschlußsicher eingerichtet, wenn
-- 1. die Vorrichtungen zum Gewinnen und Reinigen von Alkohol und die Rohrleitungen so beschaffen sind, daß der hergestellte Alkohol, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch einen Spirituskontrollmeßapparat erfaßt oder in ein Sammelgefäß aufgenommen wird und
+- 1. die Vorrichtungen zum Gewinnen und Reinigen von Alkohol und die Rohrleitungen so beschaffen sind, daß der hergestellte Alkohol, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch ein Alkoholmengenmessgerät erfaßt oder in ein Sammelgefäß aufgenommen wird und
 - 2. eine Raum- oder Anlagensicherung vorliegt.
 (3) Raumsicherung ist gegeben, wenn sich die Herstellungsanlage in einem unter amtlichem Verschluß stehenden Raum befindet und der Zutritt oder ein anderer Zugriff als zu ihrer Bedienung erforderlich, ohne Verletzung des Verschlusses oder eine leicht wahrnehmbare Beschädigung des Raumes nicht möglich ist.
 (4) Anlagensicherung ist gegeben, wenn alle Teile der Herstellungsanlage, die ohne erheblichen Aufwand entfernt oder geöffnet werden können, sodaß unmittelbar oder mit Einsatz einfacher Mittel eine Entnahme von Alkohol möglich ist, oder bei denen eine Entnahme von Alkohol leicht verhehlt werden kann, durch amtliche Verschlüsse, die an den Teilen selbst oder an Umschließungen angelegt sind, wirksam gegen eine Veränderung gesichert sind.
-(5) Die verschlußsichere Einrichtung einer Herstellungsanlage wird dadurch nicht berührt, daß wegen technischer Erfordernisse oder auf Grund von Sicherheitsvorkehrungen Alkohol in geringen Mengen austreten kann, wenn alle vertretbaren Vorkehrungen getroffen sind, um ein Austreten oder Auffangen des ausgetretenen Alkohols oder eine Entnahme von Alkohol zu erschweren. Es ist zulässig, zur Entnahme von Alkoholproben Probenmeßhähne einzuschalten.
+(5) Die verschlußsichere Einrichtung einer Herstellungsanlage wird dadurch nicht berührt, daß wegen technischer Erfordernisse oder auf Grund von Sicherheitsvorkehrungen Alkohol in geringen Mengen austreten kann, wenn alle vertretbaren Vorkehrungen getroffen sind, um ein Austreten oder Auffangen des ausgetretenen Alkohols oder eine Entnahme von Alkohol zu erschweren. Es ist zulässig, zur Entnahme von Alkoholproben Probenmesshähne einzuschalten.
 (6) Das Zollamt Österreich kann in Einzelfällen von einer Anlagensicherung gemäß Abs. 4 auf schriftlichen Antrag des Inhabers der Verschlußbrennerei mit Bescheid absehen, soweit Steuerbelange dadurch nicht beeinträchtigt werden und die Herstellungsanlage zur Erprobung, für Unterrichtszwecke oder vorübergehend mit eingeschränkter Anlagensicherung betrieben werden soll.
 (7) Der Bundesminister für Finanzen hat durch Verordnung die Formen des amtlichen Verschlusses und die für Raum- und Anlagensicherung maßgeblichen Erfordernisse zu bestimmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40218925","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 29","id":"NOR40240793","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Spirituskontrollmeßapparate, Probenmeßhähne**
-§ 29. (1) Spirituskontrollmeßapparate sind Meßgeräte zur Bestimmung von Alkoholmengen. Sie sind so auszustatten, daß der Eintritt einer Störung angezeigt wird.
-(2) Probenmeßhähne sind Meßgeräte, die die Anzahl der entnommenen Alkoholproben anzeigen.
-(3) Spirituskontrollmeßapparate und Probenmeßhähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Meßrichtigkeit von Spirituskontrollmeßapparaten und Probenmeßhähnen durch das Zollamt Österreich zu prüfen.
+**Alkoholmengenmessgeräte, Probenmesshähne**
+(1) Alkoholmengenmessgeräte sind Messgeräte zur Bestimmung von Alkoholmengen. Sie sind so auszustatten, dass der Eintritt einer Störung angezeigt wird. Die Funktionalität und Manipulationssicherheit von Alkoholmengenmessgeräten ist mittels eines technischen Gutachtens nachzuweisen. Spirituskontrollmessapparate gelten auch ohne derartige Nachweise als geeignete Alkoholmengenmessgeräte.
+(2) Probenmesshähne sind Messgeräte, die die Anzahl der entnommenen Alkoholproben anzeigen.
+(3) Alkoholmengenmessgeräte und Probenmesshähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Messrichtigkeit von Spirituskontrollmessapparaten und Probenmesshähnen durch das Zollamt Österreich zu prüfen. Andere Alkoholmengenmessgeräte müssen für die Dauer ihrer Verwendung eine gültige Eichung aufweisen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40218926","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 30","id":"NOR40240794","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Sammelgefäße**
 § 30. (1) Sammelgefäße sind Behälter, in welchen der Alkohol bis zur Entnahme zur Alkoholfeststellung aufbewahrt wird.
-(2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Spirituskontrollmeßapparat installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Das Zollamt Österreich kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
+(2) Die Verwendung von Sammelgefäßen ist zu gestatten, wenn nur unter erheblichen Kosten ein Alkoholmengenmessgerät installiert werden kann, sofern die Gefäße die Alkoholmenge fassen, die in der Verschlußbrennerei innerhalb eines Kalendermonats gewonnen werden kann. Das Zollamt Österreich kann die Verwendung von Sammelgefäßen mit kleinerem Rauminhalt zulassen, wenn dies mit dem Umfang des Brennereibetriebes und mit den Grundsätzen einer sparsamen Verwaltung vereinbar ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40218927","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40240795","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Alkohollager**
-§ 31. (1) Alkohollager im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe oder Teile von betrieben, in denen unter Steueraussetzung
+§ 31. (1) Alkohollager im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe oder Teile von Betrieben, in denen unter Steueraussetzung
 - 1. Alkohol zeitlich unbegrenzt gelagert, gereinigt, bearbeitet und vergällt werden kann,
 - 2. Erzeugnisse durch Bearbeiten und Verarbeiten von unvergälltem oder vergälltem Alkohol hergestellt oder verarbeitet werden können,
 - 3. Erzeugnisse zu alkoholischen Getränken verarbeitet werden können, die einer anderen Verbrauchsteuer unterliegen,
-- 4. Erzeugnisse einer üblichen Lagerbehandlung unterzogen, wie umgepackt, umgefüllt oder verkaufsfertig hergerichtet, werden können.
+- 4. Erzeugnisse einer üblichen Lagerbehandlung unterzogen, wie umgepackt, umgefüllt oder verkaufsfertig hergerichtet, werden können,
+- 5. Alkohol nach § 1 Abs. 6 Z 1 auf andere Weise als nach § 20 Abs. 1 gewonnen oder erzeugt werden kann.
 (2) Das Alkohollager kann als Alkoholverschlußlager betrieben werden, wenn
 - 1. das Lager verschlußsicher eingerichtet ist,
 - 2. jährlich mehr als 1 000 l A aus dem Lager weggebracht werden,
@@ -431,16 +450,17 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 1. im Lager überwiegend Alkohol, der in einer Verschlußbrennerei des Inhabers des Alkohollagers gewonnen worden ist, gelagert wird oder
 - 2. der jährliche Lagerumschlag (Zu- und Abgang) voraussichtlich über 1 500 l A liegt oder
 - 3. in dem Alkohollager nicht selbsthergestellter oder abgefüllter Alkohol gelagert werden soll, dessen Lagerdauer über zwei Monate im Jahresdurchschnitt beträgt oder
-- 4. das Alkohollager der unversteuerten Abgabe oder der Erzeugung, Behandlung oder Verarbeitung von Erzeugnissen dient und der jährliche Lagerumschlag voraussichtlich über 500 l A liegt.
+- 4. das Alkohollager der unversteuerten Abgabe oder der Erzeugung, Behandlung oder Verarbeitung von Erzeugnissen dient und der jährliche Lagerumschlag voraussichtlich über 500 l A liegt oder
+- 5. das Alkohollager für die Gewinnung oder Erzeugung von Alkohol nach Abs. 1 Z 5 und zur Lagerung oder Verarbeitung des in diesem Verfahren gewonnenen oder erzeugten Alkohols verwendet wird, der Inhaber des Alkohollagers ein wirtschaftliches Bedürfnis nachweist und Steuerbelange dadurch nicht beeinträchtigt werden.
 (4) Es ist zulässig, nachweislich auf Grund einer Abfindungsanmeldung hergestellten Alkohol in ein Alkohollager aufzunehmen und bei der Aufnahme bis zur Höhe der eingebrachten Alkoholmenge steuerfrei aus dem Alkohollager wegzubringen, wenn
 - 1. der aufgenommene Alkohol im Alkohollager Alkohol aus einer Verschlussbrennerei desselben Inhabers beigesetzt wird und
 - 2. der Anteil des beigesetzten Alkohols 25 Hundertteile nicht übersteigt.
-(5) Wer Erzeugnisse gewerblich unter Steueraussetzung lagern, reinigen, bearbeiten, verarbeiten oder vergällen will, bedarf einer Bewilligung (Lagerbewilligung). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, für offene Alkohollager Sicherheit gemäß § 33 Abs. 2 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und kein Ausschließungsgrund (§ 33 Abs. 5) vorliegt. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt Österreich auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
+(5) Wer Erzeugnisse nach Abs. 1 gewerblich unter Steueraussetzung lagern, reinigen, bearbeiten, verarbeiten, vergällen, gewinnen oder erzeugen will, bedarf einer Bewilligung (Lagerbewilligung). Die Bewilligung ist nur Betriebsinhabern zu erteilen, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen, für offene Alkohollager Sicherheit gemäß § 33 Abs. 2 leisten, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und kein Ausschließungsgrund (§ 33 Abs. 5) vorliegt. Von den Erfordernissen Bücher zu führen und Jahresabschlüsse aufzustellen kann das Zollamt Österreich auf Antrag bei Betrieben absehen, die nicht nach den Vorschriften der Bundesabgabenordnung, BGBl. Nr. 194/1961, zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Steuer nicht gefährdet wird.
 (6) Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen kann das Zollamt Österreich in Einzelfällen, in denen Erzeugnisse ausschließlich verarbeitet werden und der voraussichtliche jährliche Lagerumschlag weniger als 500 l A beträgt, auf Antrag ein offenes Alkohollager zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 (7) Als Inhaber des Alkohollagers gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Lagerbewilligung lautet.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40218928","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 32","id":"NOR40240796","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Errichten von Alkohollagern**
 § 32. (1) Der Antrag auf Erteilung einer Lagerbewilligung ist beim Zollamt Österreich schriftlich einzubringen. Der Antrag hat zu enthalten:
@@ -448,7 +468,14 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 2. den Standort des Lagers und dessen örtliche Begrenzung,
 - 3. die Art des Lagers,
 - 4. die Erklärung über Art und Umfang der Lagerbehandlung im Alkohollager,
-- 5. alle Angaben über die für die Erteilung der Lagerbewilligung geforderten persönlichen und sachlichen Voraussetzungen.
+- 5. alle Angaben über die für die Erteilung der Lagerbewilligung geforderten persönlichen und sachlichen Voraussetzungen,
+- 6. in den Fällen des § 31 Abs. 1 Z 5 zudem, anstelle der Angaben nach Z 4,
+  - a) die Darstellung des Gewinnungs- oder Erzeugungsverfahrens samt den dafür verwendeten Geräten und Vorrichtungen,
+  - b) die nach § 31 Abs. 3 Z 5 erforderlichen Nachweise,
+  - c) unter Verwendung der Begriffe der Kombinierten Nomenklatur die Bezeichnung der Waren, die zur Gewinnung oder Erzeugung von Alkohol verwendet werden sollen,
+  - d) der Zeitpunkt, der als Aufnahme der Gewinnung oder Erzeugung von Alkohol anzusehen ist,
+  - e) die Art und Weise, wie die Grädigkeit und die Menge des gewonnenen oder erzeugten Alkohols gemessen werden sollen,
+  - f) der Zeitpunkt, in dem Alkohol als gewonnen oder erzeugt gelten soll.
 (2) In einem Antrag auf Erteilung einer Bewilligung für ein Lager, in welchem vergällter Alkohol aufgenommen werden soll, sind ferner anzugeben:
 - 1. ob Alkohol vergällt bezogen wird,
 - 2. ob Alkohol im Lager vergällt werden soll,
@@ -471,16 +498,20 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 2. der zum Lagern von Alkohol bestimmte Raum unter amtlichem Verschluß steht und der Zutritt oder ein anderer Zugriff auf dem im Lager befindlichen Alkohol ohne Verletzung des Verschlusses oder eine leicht wahrnehmbare Beschädigung des Raumes nicht möglich ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40218929","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40240797","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 33. (1) Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben.
-(2) Vor Erteilung der Lagerbewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus dem offenen Alkohollager weggebrachte und im Lager zum Verbrauch entnommene Erzeugnisse entfällt. Die Höhe der Sicherheitsleistung ist nach angemessener Zeit zu überprüfen und gegebenenfalls anzupassen. Das Zollamt Österreich kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Alkoholsteuer, die voraussichtlich während eines Kalendermonats für aus dem Alkohollager in den freien Verkehr entnommene Erzeugnisse entsteht, einschränken, wenn dieser Betrag den nach den Bestimmungen des ersten Satzes ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen. Bei Vorliegen dieser Voraussetzungen kann das Zollamt Österreich weiters in Fällen, in denen in einzelnen Kalendermonaten die Höhe der Sicherheit den monatlichen Durchschnittswert eines Kalenderjahres wesentlich überschreitet, auf Antrag zulassen, dass die Sicherheit unter Zugrundelegung dieses Durchschnittswertes bemessen wird.
+(2) Vor Erteilung der Lagerbewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die voraussichtlich auf während eines Kalendermonats aus dem offenen Alkohollager weggebrachte und im Lager zum Verbrauch entnommene Erzeugnisse entfällt. Die Höhe der Sicherheitsleistung ist nach angemessener Zeit zu überprüfen und gegebenenfalls anzupassen. Das Zollamt Österreich kann auf Antrag die Höhe der Sicherheit bis zu einem Betrag in Höhe der Alkoholsteuer, die voraussichtlich während eines Kalendermonats für aus dem Alkohollager in den steuerrechtlich freien Verkehr entnommene Erzeugnisse entsteht, einschränken, wenn dieser Betrag den nach den Bestimmungen des ersten Satzes ermittelten Betrag wesentlich unterschreitet und wenn der zur Leistung der Sicherheit Verpflichtete seinen abgabenrechtlichen Verpflichtungen ordnungsgemäß nachkommt und auch sonst keine Umstände bekannt sind, die auf eine Gefährdung der Einbringlichkeit der Alkoholsteuer hinweisen. Bei Vorliegen dieser Voraussetzungen kann das Zollamt Österreich weiters in Fällen, in denen in einzelnen Kalendermonaten die Höhe der Sicherheit den monatlichen Durchschnittswert eines Kalenderjahres wesentlich überschreitet, auf Antrag zulassen, dass die Sicherheit unter Zugrundelegung dieses Durchschnittswertes bemessen wird.
 (3) In der Lagerbewilligung sind anzugeben:
 - 1. die Art der Lagerbewilligung,
 - 2. der Standort und die örtliche Begrenzung des Lagers,
 - 3. die zulässigen Lagerwaren,
 - 4. das zulässige Reinigen von Alkohol auf jeder Vorrichtung,
-- 5. Art und Umfang der zugelassenen Lagerbehandlung.
+- 5. Art und Umfang der zugelassenen Lagerbehandlung,
+- 6. in den Fällen des § 31 Abs. 1 Z 5
+  - a) Art und Umfang des Gewinnungs- oder Erzeugungsverfahrens,
+  - b) der Zeitpunkt, der als Aufnahme der Gewinnung oder Erzeugung von Alkohol anzusehen ist,
+  - c) der Zeitpunkt, in dem Alkohol als gewonnen oder erzeugt gilt.
 (4) Wird eine Lagerbewilligung für ein Alkoholverschlusslager erteilt, hat das Zollamt Österreich auf Kosten des Antragstellers die Verschlüsse für die Raumsicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind. Das Zollamt Österreich hat als Teil des Befundprotokolls ein Verschlußverzeichnis zu führen, in dem festzuhalten sind:
 - 1. Ort und Anzahl der angelegten Verschlüsse,
 - 2. Tag und Stunde einer jeden Öffnung und Wiederverschließung des Lagers sowie Anzahl und Ort der hiebei abgenommenen und wiederangelegten Verschlüsse.
@@ -489,23 +520,24 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 - 2. im Betrieb Einrichtungen vorhanden sind, die die amtliche Aufsicht erschweren oder verhindern.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40218930","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40240798","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 34. (1) Beantragt der Inhaber des Alkohollagers
 - 1. die örtliche Begrenzung des Alkohollagers zu ändern oder
 - 2. die Beschreibung der Vorrichtungen zum Reinigen von Alkohol, den bei einer Reparatur oder bei einem Umbau geschaffenen Verhältnissen anzupassen oder
 - 3. die Vergällung von Alkohol oder die Vergällung mit einem anderen Vergällungsmittel zuzulassen oder
-- 4. Teile eines Alkohollagers aus der Gewahrsame des Inhabers des Alkohollagers auszuscheiden,
+- 4. Teile eines Alkohollagers aus der Gewahrsame des Inhabers des Alkohollagers auszuscheiden oder
+- 5. ein nach § 31 Abs. 1 Z 5 bewilligtes Verfahren anzupassen,
 gelten die §§ 32 und 33 sinngemäß. Das Zollamt Österreich hat einen die Lagerbewilligung ändernden Bescheid zu erlassen.
-(2) Der Inhaber des Alkohollagers ist verpflichtet, dem Zollamt Österreich jede Änderung der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse, sonstige Veränderungen, insbesondere den Eintritt der Zahlungsunfähigkeit, die Zahlungseinstellung oder die Stellung des Konkurs- oder Vergleichsantrags unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen. § 23 Abs. 1, 3 bis 5 gilt sinngemäß.
+(2) Der Inhaber des Alkohollagers ist verpflichtet, dem Zollamt Österreich jede Änderung der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse ohne ungerechtfertigten Aufschub anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ergänzen.
 (3) Die vorübergehende Nutzung der Räume oder der Vorrichtungen eines Alkohollagers ist nur mit Zustimmung des Zollamts Österreich zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40218931","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 35","id":"NOR40240799","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 35. (1) Während der Zeit des Offenhaltens sind Alkoholverschlußlager durch das Zollamt Österreich zu überwachen.
 (2) Für Erzeugnisse, die in einem Alkoholverschlußlager aufgenommen oder aus dem Lager weggebracht werden, ist eine amtliche Alkoholfeststellung vorzunehmen. Von der Feststellung kann abgesehen werden, wenn die Alkoholmenge bereits amtlich festgestellt worden ist und keine Zweifel bestehen, daß die Angaben über die Alkoholmenge zutreffend sind.
-(3) In ein Alkoholverschlußlager aufgenommene Rückwaren werden von der zum freien Verkehr abgefertigten Alkoholmenge abgesetzt.
+(3) In ein Alkoholverschlußlager aufgenommene Rückwaren werden von der zum steuerrechtlich freien Verkehr abgefertigten Alkoholmenge abgesetzt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40218932","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -524,18 +556,22 @@ gelten die §§ 32 und 33 sinngemäß. Das Zollamt Österreich hat einen die Lag
 § 37. Der Inhaber des Alkohollagers hat vergällten und unvergällten Alkohol, mit verschiedenen Vergällungsmitteln vergällten Alkohol, Alkohol aus landwirtschaftlichen und nichtlandwirtschaftlichen Rohstoffen jeweils getrennt voneinander zu lagern.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40115144","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 37a","id":"NOR40240800","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Verkehr unter Steueraussetzung**
-§ 37a. (1) Beförderungen von Alkohol gelten, soweit in diesem Bundesgesetz keine Ausnahmen vorgesehen sind, nur dann als unter Steueraussetzung durchgeführt, wenn sie mit einem elektronischen Verwaltungsdokument nach Art. 21 der Systemrichtlinie erfolgen und dieses Verwaltungsdokument den in Art. 2 und 3 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 197 vom 29.7.2009, S. 24) genannten Anforderungen entspricht.
-(2) Bei Beförderungen unter Steueraussetzung zu einem der in Art. 12 Abs. 1 der Systemrichtlinie genannten Empfänger ist zusätzlich eine Freistellungsbescheinigung nach Art. 13 der Systemrichtlinie mitzuführen.
-(3) Der Bundesminister für Finanzen wird ermächtigt,
-- 1. durch Verordnung das Verfahren der Beförderung unter Steueraussetzung entsprechend den Art. 21 bis 30 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln;
-- 2. durch Verordnung das Verfahren der Beförderung unter Steueraussetzung abweichend von Abs. 1 zu regeln;
+§ 37a. (1) Beförderungen von Alkohol gelten, soweit in diesem Bundesgesetz keine Ausnahmen vorgesehen sind, nur dann als unter Steueraussetzung durchgeführt, wenn sie mit einem elektronischen Verwaltungsdokument nach Art. 20 der Systemrichtlinie erfolgen und dieses Verwaltungsdokument den in den dazu ergangenen Durchführungsrechtsakten zur Systemrichtlinie genannten Anforderungen entspricht.
+(2) Für jede Beförderung von Alkohol unter Steueraussetzung hat
+- 1. der Inhaber des abgebenden Steuerlagers oder der registrierte Versender einen Entwurf eines elektronischen Verwaltungsdokuments im Sinne des Abs. 1 und
+- 2. der Inhaber des beziehenden Steuerlagers oder der registrierte Empfänger eine elektronische Eingangsmeldung nach Art. 24 der Systemrichtlinie
+an das Zollamt Österreich zu übermitteln.
+(3) Bei Beförderungen unter Steueraussetzung zu einem der in Art. 11 Abs. 1 der Systemrichtlinie genannten Empfänger ist zusätzlich eine Freistellungsbescheinigung nach Art. 12 der Systemrichtlinie mitzuführen.
+(4) Der Bundesminister für Finanzen wird ermächtigt,
+- 1. durch Verordnung das Verfahren der Beförderung unter Steueraussetzung entsprechend den Art. 20 bis 29 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln;
+- 2. durch Verordnung das Verfahren der Beförderung unter Steueraussetzung zur Gewährung von Verfahrensvereinfachungen abweichend von Z 1 zu regeln;
 - 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Alkohol häufig und regelmäßig unter Steueraussetzung zwischen zwei oder mehreren Mitgliedstaaten befördert wird, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40218933","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 38","id":"NOR40240801","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Verkehr unter Steueraussetzung im Steuergebiet**
 § 38. (1) Ein Erzeugnis darf unter Steueraussetzung befördert werden aus Steuerlagern im Steuergebiet oder von registrierten Versendern (§ 41) vom Ort der Einfuhr im Steuergebiet
@@ -544,11 +580,11 @@ gelten die §§ 32 und 33 sinngemäß. Das Zollamt Österreich hat einen die Lag
 - 3. soweit die Voraussetzungen für die Steuerfreiheit nach den internationalen Übereinkommen und zwischenstaatlichen Verträgen vorliegen, zu diplomatischen Missionen, konsularischen Vertretungen oder zu den in internationalen Übereinkommen und Amtssitzabkommen vorgesehenen internationalen Einrichtungen
 im Steuergebiet.
 (2) Das Erzeugnis ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Freischeines in den Verwendungsbetrieb aufzunehmen oder von den im Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn der Alkohol das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex überlassen worden ist und endet mit der Aufnahme oder Übernahme des Alkohols.
-(4) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat eine Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Steuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt Österreich kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Alkohols geleistet wird.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder an einem Ort der Einfuhr in dem Zeitpunkt, in dem das Erzeugnis durch die Zollbehörden im Rahmen der Zollabfertigung einem registrierten Versender überlassen wird. Die Beförderung unter Steueraussetzung endet mit der Aufnahme oder Übernahme des Erzeugnisses.
+(4) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat eine Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den steuerrechtlich freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Steuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt Österreich kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Alkohols geleistet wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40218934","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 39","id":"NOR40240802","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 39. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
@@ -562,16 +598,16 @@ im Steuergebiet.
   - b) in Betriebe von registrierten Empfängern oder
   - c) zu den in § 38 Abs. 1 Z 3 genannten Empfängern in anderen Mitgliedstaaten,
 - 3. durch das Steuergebiet.
-Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) oder der registrierte Versender für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt Österreich, kann auf Antrag zulassen, dass an Stelle des Versenders der Beförderer des Erzeugnisses Sicherheit leistet. Auf die Verbringung von Erzeugnissen unter Steueraussetzung aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet in Steuerlager oder zu den in § 38 Abs. 1 Z 3 genannten Empfängern im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
+Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) oder der registrierte Versender für den Versand eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den steuerrechtlich freien Verkehr im Steuergebiet entstehen würde. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt Österreich, kann auf Antrag zulassen, dass an Stelle des Versenders der Beförderer des Erzeugnisses Sicherheit leistet. Auf die Verbringung von Erzeugnissen unter Steueraussetzung aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet in Steuerlager oder zu den in § 38 Abs. 1 Z 3 genannten Empfängern im Steuergebiet über das Gebiet eines anderen Mitgliedstaates finden die Bestimmungen über das innergemeinschaftliche Steuerversandverfahren Anwendung.
 (2) Das Erzeugnis ist unverzüglich
 - 1. vom Inhaber des abgebenden Steuerlagers oder vom registrierten Versender aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom registrierten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen, sofern Abs. 1 Z 1 lit. c (Direktlieferung) keine Anwendung findet,
 - 3. von den in § 38 Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Alkohols in das Steuerlager oder mit der Übernahme des Alkohols durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch die in § 38 Abs. 1 Z 3 genannten Empfänger.
+(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder an einem Ort der Einfuhr in dem Zeitpunkt, in dem das Erzeugnis durch die Zollbehörden im Rahmen der Zollabfertigung einem registrierten Versender überlassen wird. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Erzeugnisses in das Steuerlager oder mit der Übernahme des Erzeugnisses durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch einen in § 38 Abs. 1 Z 3 genannten Empfänger.
 (4) Mit der Aufnahme des Erzeugnisses in den Betrieb des registrierten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. In den Fällen von Direktlieferungen entsteht die Steuerschuld mit dem Empfang des Alkohols am Ort der Direktlieferung. Steuerschuldner ist der registrierte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2, 3a, 4 und 6 sinngemäß.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40218935","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40240803","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Registrierte Empfänger**
 § 40. (1) Registrierte Empfänger im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, ein Erzeugnis, das aus einem Steuerlager in einem anderen Mitgliedstaat oder von einem registrierten Versender von einem Ort der Einfuhr in einem anderen Mitgliedstaat versandt wird, unter Steueraussetzung zu gewerblichen Zwecken
@@ -579,8 +615,10 @@ Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) oder de
 - 2. im Einzelfall
 zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Die Bewilligung nach Abs. 1 Z 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Alkoholsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Steuer zu leisten, die auf die voraussichtlich während eines Kalendermonats bezogenen Erzeugnisse entfällt. Die Bewilligung nach Abs. 1 Z 2 ist auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum zu beschränken und wird erteilt, wenn eine Sicherheit in Höhe der im Einzelfall entstehenden Steuer geleistet worden ist. Die Voraussetzungen des ersten bis vierten Satzes gelten nicht für Bewilligungen, die Einrichtungen des öffentlichen Rechts erteilt werden, ausgenommen die Beschränkung auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum in den Fällen des Abs. 1 Z 2. Die Voraussetzungen des ersten bis vierten Satzes gelten nicht für die Bewilligung einer Einrichtung des öffentlichen Rechts.
-(3) Der Antrag muss alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Gegenstand und die Anschrift des Betriebes, davon abweichende Anschriften in Fällen von Direktlieferungen, die Art und Menge des Erzeugnisses und die Höhe der voraussichtlich in einem Jahr entstehenden Steuer.
-(4) Der Antrag ist beim Zollamt Österreich schriftlich einzubringen. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
+(3) Der Antrag muss alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Gegenstand und die Anschrift des Betriebes, davon abweichende Anschriften in Fällen von Direktlieferungen, die Art und Menge des Erzeugnisses und die Höhe der voraussichtlich in einem Jahr entstehenden Steuer. In den Fällen des Abs. 1 Z 1 ist zudem eine Beschreibung des Betriebes, insbesondere mit Angaben zu den Betriebsräumlichkeiten im Steuergebiet, anzufügen.
+(4) Der Antrag ist beim Zollamt Österreich schriftlich einzubringen. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß, mit der Maßgabe, dass die Bewilligung zu widerrufen ist, wenn
+- 1. während eines ununterbrochenen Zeitraumes von mehr als zwölf Monaten keine Erzeugnisse bezogen wurden,
+- 2. eine vom Bewilligungsinhaber bestellte Sicherheit, die unzureichend geworden ist, nicht binnen einer vom Zollamt Österreich gesetzten Frist ergänzt oder durch eine neue Sicherheit ersetzt wird.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40218936","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -604,140 +642,196 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 § 44. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 200 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Alkoholsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 39 Abs. 1 Z 2.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40178493","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40240804","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Ausfuhr unter Steueraussetzung**
-§ 45. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Erzeugnis das EU-Verbrauchsteuergebiet verlässt.
-(2) Der Inhaber des Steuerlagers oder der registrierte Versender hat das Erzeugnis unverzüglich auszuführen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Erzeugnis das EU-Verbrauchsteuergebiet verlässt.
+**5. Ausfuhr unter Steueraussetzung**
+§ 45. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet befördert werden
+- 1. zu einem Ort, an dem das Erzeugnis das EUVerbrauchsteuergebiet verlässt,
+- 2. zu einer Ausgangszollstelle, die nach Art. 329 Abs. 5 der Durchführungsverordnung (EU) 2015/2447 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates zur Festlegung des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 558, zugleich Abgangszollstelle für das externe Unionsversandverfahren ist, soweit dies nach Art. 189 Abs. 4 der Delegierten Verordnung (EU) 2015/2446 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 1, vorgesehen ist.
+(2) Der Inhaber des Steuerlagers oder der registrierte Versender hat das Erzeugnis ohne ungerechtfertigten Aufschub auszuführen.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder an einem Ort der Einfuhr in dem Zeitpunkt, in dem das Erzeugnis durch die Zollbehörden im Rahmen der Zollabfertigung einem registrierten Versender überlassen wird. Die Beförderung unter Steueraussetzung endet
+- 1. in den Fällen des Abs. 1 Z 1, wenn das Erzeugnis das EUVerbrauchsteuergebiet verlässt,
+- 2. in den Fällen des Abs. 1 Z 2, wenn das Erzeugnis in das externe Unionsversandverfahren nach Art. 226 des Zollkodex überführt wird.
 (4) Wird das Erzeugnis unmittelbar aus dem Steuergebiet ausgeführt, gilt für die Sicherheitsleistung § 38 Abs. 4 sinngemäß. Wird das Erzeugnis über andere Mitgliedstaaten ausgeführt, gilt § 39 Abs. 1 zweiter bis vierter Satz sinngemäß.
+(5) Wird ein Erzeugnis unter Steueraussetzung in eines der in § 1 Abs. 3 Z 5 lit. a angeführten Drittgebiete verbracht, sind die im Zollkodex vorgesehenen Formalitäten für den Ausgang von Waren aus dem Zollgebiet der Union entsprechend anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40218937","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40240805","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
+**6. Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 46. (1) Als Unregelmäßigkeit gilt ein während der Beförderung von einem Erzeugnis unter Steueraussetzung eintretender Fall, mit Ausnahme der in § 8 Abs. 3 geregelten Fälle, auf Grund dessen die Beförderung oder ein Teil der Beförderung nicht ordnungsgemäß beendet werden kann.
 (2) Treten während einer Beförderung von Alkohol nach den §§ 38, 39 oder 45 im Steuergebiet Unregelmäßigkeiten ein, gilt der Alkohol als dem Verfahren der Steueraussetzung entzogen.
 (3) Wird während der Beförderung unter Steueraussetzung aus einem Steuerlager eines anderen Mitgliedstaates oder von einem Ort der Einfuhr in einem anderen Mitgliedstaat im Steuergebiet festgestellt, dass eine Unregelmäßigkeit eingetreten ist und kann nicht ermittelt werden, wo diese Unregelmäßigkeit eingetreten ist, so gilt sie als im Steuergebiet zum Zeitpunkt der Feststellung eingetreten.
+(3a) Das Zollamt Österreich unterrichtet die zuständigen Behörden des Abgangsmitgliedstaats und erforderlichenfalls anderer Mitgliedstaaten über die in Abs. 2 und 3 genannten Fälle, insbesondere über die Erhebung der Alkoholsteuer.
 (4) Ist ein Erzeugnis unter Steueraussetzung aus dem Steuergebiet an einen anderen Mitgliedstaat versandt worden (§ 39 Abs. 1 Z 2, § 45 Abs. 1) und nicht an seinem Bestimmungsort eingetroffen, ohne dass während der Beförderung eine Unregelmäßigkeit festgestellt worden ist, so gilt die Unregelmäßigkeit nach Abs. 1 als im Steuergebiet zum Zeitpunkt des Beginns der Beförderung eingetreten, es sei denn, der Versender führt innerhalb einer Frist von vier Monaten nach Beginn der Beförderung den Nachweis, dass das Erzeugnis
 - 1. am Bestimmungsort eingetroffen ist und die Beförderung ordnungsgemäß beendet wurde oder
 - 2. auf Grund einer außerhalb des Steuergebiets eingetretenen oder als eingetreten geltenden Unregelmäßigkeit nicht am Bestimmungsort eingetroffen ist.
 (5) Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 39 Abs. 1 und § 45 Abs. 4) keine Kenntnis davon, dass das Erzeugnis nicht an seinem Bestimmungsort eingetroffen ist, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Zollamt Österreich die Möglichkeit, den Nachweis nach Abs. 4 zu führen.
 (6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Erzeugnis nachweislich aus dem EU-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten.
+(7) Wird für ein Erzeugnis, für das die Steuerschuld nach §8 Abs. 1 Z 1 durch eine Entnahme aus dem Steuerlager entstanden ist, weil ein anschließendes Verfahren der Steueraussetzung nicht wirksam eröffnet wurde, nachgewiesen, dass
+- 1. die Entnahme und die Beförderung in der berechtigten Annahme erfolgten, dass das Steueraussetzungsverfahren wirksam eröffnet worden sei,
+- 2. das betreffende Erzeugnis an Personen abgegeben wurde, die zum Bezug von steuerfreien Erzeugnissen oder von Erzeugnissen unter Steueraussetzung berechtigt sind, und von diesen übernommen wurde,
+- 3. die amtliche Aufsicht gewahrt geblieben ist und
+- 4. die Unwirksamkeit des Steueraussetzungsverfahrens nicht vorsätzlich oder grob fahrlässig durch den Steuerschuldner verursacht worden ist,
+kann das Zollamt Österreich auf Antrag des Steuerschuldners oder von Amts wegen zur Vermeidung unnötigen Verwaltungsaufwands die Steuer nicht erheben.
+Der Antrag ist bei sonstigem Verlust des Anspruchs binnen vier Monaten nach Entstehung der Steuerschuld zu stellen. Wird die Unwirksamkeit des Steueraussetzungsverfahrens erst nachträglich durch eine Maßnahme der amtlichen Aufsicht, insbesondere im Rahmen einer Außenprüfung festgestellt, beginnt die Frist mit dieser Feststellung. Soweit dem Antrag vollständig entsprochen wird oder von Amts wegen vollständig auf eine Steuererhebung verzichtet werden soll, kann das Zollamt Österreich von einer bescheidmäßigen Erledigung absehen und den Steuerschuldner formlos informieren.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40178495","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40240806","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**7. Einfuhren aus Drittländern oder Drittgebieten**
-**Einfuhr**
-§ 47. (1) Einfuhr ist
-- 1. der Eingang von einem Erzeugnis aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Erzeugnis befindet sich beim Eingang in das EU-Verbrauchsteuergebiet in der vorübergehenden Verwahrung oder einem zollrechtlichen besonderen Verfahren;
-- 2. die Entnahme von einem Erzeugnis aus einem zollrechtlichen besonderen Verfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches besonderes Verfahren an.
-(2) Zollrechtliche besondere Verfahren sind
-- 1. beim Eingang von Alkohol im zollrechtlichen Status als Nicht-Unionsware aus Drittländern oder Drittgebieten:
-  - a) die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union,
-(Anm.: lit. b aufgehoben durch BGBl. I Nr. 163/2015)
-  - c) die Verfahren in Freizonen nach Titel VII Kapitel 3 Abschnitt 3 des Zollkodex,
-  - d) der Versand, das Zolllager, die aktive Veredelung und die vorübergehende Verwendung;
-- 2. beim Eingang von Alkohol im zollrechtlichen Status als Unionsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union.
-(3) Für die Erhebung der Alkoholsteuer gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sinngemäß die Zollvorschriften.
-(4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung Vorschriften zu Abs. 3 zu erlassen und die Besteuerung abweichend von Abs. 3 zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr erfordern.
+**7. Eingang aus Drittländern oder Drittgebieten**
+§ 47. (1) Wird ein Erzeugnis im Wege einer Einfuhr, eines unrechtmäßigen Eingangs oder eines sonstigen Eingangs in das Steuergebiet verbracht, gelten sinngemäß die Zollvorschriften, soweit in diesem Bundesgesetz nicht anderes bestimmt ist. Beim Eingang von Erzeugnissen aus einem der in § 1 Abs. 3 Z 5 lit. a angeführten Drittgebiete sind die in den zollrechtlichen Vorschriften der Union vorgesehenen Formalitäten für den Eingang von Waren in das Zollgebiet entsprechend anzuwenden. Die Regelungen dieses Bundesgesetzes betreffend die Einfuhr gelten sinngemäß auch für den Eingang.
+(2) Die Bestimmungen der §§ 11 bis 16, 19 bis 46, 48 Abs. 2 bis 4, 49 bis 54 und 71 bis 91 gelten nicht für Erzeugnisse, welche den zollrechtlichen Status einer NichtUnionsware nach Art. 5 Nr. 24 des Zollkodex innehaben.
+(3) Ein Erzeugnis darf nur dann im Anschluss an eine Einfuhr im Steuergebiet im Verfahren unter Steueraussetzung befördert werden, wenn vom Anmelder oder seinem Vertreter im Zuge der Einfuhr folgende Informationen dem Zollamt Österreich mitgeteilt werden:
+- 1. die einmalige Verbrauchsteuernummer gemäß Art. 19 Abs. 2 lit. a der Verordnung (EU) Nr. 389/2012 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der Verbrauchsteuern und zur Aufhebung von Verordnung (EG) Nr. 2073/2004, ABl. Nr. L 121 vom 2.5.2012, S. 1, zuletzt geändert durch ABl. Nr. L 158, 10.6.2013, S. 1, zur Identifizierung des registrierten Versenders der Beförderung;
+- 2. die einmalige Verbrauchsteuernummer gemäß Art. 19 Abs. 2 lit. a der in Z 1 genannten Verordnung zur Identifizierung des Empfängers, an den die Waren versandt werden;
+- 3. auf Anforderung des Zollamtes Österreich ein Nachweis, dass das eingeführte Erzeugnis aus dem Steuergebiet in das Gebiet eines anderen Mitgliedstaats versandt werden soll.
+(4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Besteuerung abweichend von Abs. 1 sowie das Verfahren näher zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr im Steuergebiet erfordern.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40178496","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 48","id":"NOR40240807","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Unregelmäßigkeiten im besonderen Verfahren**
-§ 48. Treten in einem zollrechtlichen besonderen Verfahren, in dem sich Alkohol befindet, Unregelmäßigkeiten ein, gilt Art. 87 des Zollkodex sinngemäß.
+**8. Verbringen außerhalb des Steueraussetzungsverfahrens**
+**Verbringen zu gewerblichen Zwecken**
+§ 48. (1) Ein Erzeugnis befindet sich im steuerrechtlich freien Verkehr, sofern für das Erzeugnis weder die Steuer nach § 19 Abs. 1 ausgesetzt ist noch das Erzeugnis einem Zollverfahren unterliegt, durch das es den Status einer Nicht-Unionsware nach Art. 5 Nr. 24 des Zollkodex erhält.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, erfolgen Beförderungen zu gewerblichen Zwecken außerhalb des Steueraussetzungsverfahrens von Erzeugnissen, die sich im steuerrechtlich freien Verkehr eines Mitgliedstaates befinden, in einen anderen Mitgliedstaat dadurch, dass die Beförderung zwischen einem zertifizierten Versender und einem zertifizierten Empfänger erfolgt und mit einem vereinfachten elektronischen Verwaltungsdokument nach Art. 36 der Systemrichtlinie, das den in den dazu ergangenen Durchführungsrechtsakten genannten Anforderungen entspricht, durchgeführt wird. Diese Regelungen sind auch auf Fälle anwendbar, in denen zertifizierte Empfänger ein außerhalb des Steuergebiets in Empfang genommenes Erzeugnis in das Steuergebiet verbringen oder verbringen lassen.
+(3) Die Beförderung von Erzeugnissen im Verfahren außerhalb des Steueraussetzungsverfahrens beginnt, wenn das Erzeugnis den im vereinfachten elektronischen Verwaltungsdokument bezeichneten Abgangsort verlässt, und endet mit der Übernahme des Erzeugnisses durch den zertifizierten Empfänger oder den Empfänger einer Direktlieferung.
+(4) Der Bundesminister für Finanzen wird ermächtigt,
+- 1. durch Verordnung das Verfahren der Beförderung außerhalb des Steueraussetzungsverfahrens entsprechend den Art. 33 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln;
+- 2. durch Verordnung das Verfahren der Beförderung außerhalb des Steueraussetzungsverfahrens zur Gewährung von Verfahrensvereinfachungen abweichend von Z 1 zu regeln;
+- 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Erzeugnisse häufig und regelmäßig gewerblich außerhalb des Steueraussetzungsverfahrens zwischen zwei oder mehreren Mitgliedstaaten befördert werden, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40218938","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 49","id":"NOR40240808","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Verbringen außerhalb des Steueraussetzungsverfahrens**
-**Bezug zu gewerblichen Zwecken**
-§ 49. (1) Wird ein Erzeugnis aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken bezogen, entsteht die Steuerschuld dadurch, daß der Bezieher
-- 1. das Erzeugnis im Steuergebiet in Empfang nimmt oder
-- 2. das außerhalb des Steuergebietes in Empfang genommene Erzeugnis in das Steuergebiet verbringt oder verbringen läßt.
-Der Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich das Erzeugnis befindet. Der Bezug durch ehe Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
-(2) Wird ein Erzeugnis aus dem freien Verkehr eines anderen Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, dass es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer das Erzeugnis in Gewahrsame hält oder verwendet. Die Steuerschuld entsteht nicht, wenn der im Steuergebiet in Gewahrsame gehaltene Alkohol
-- 1. für einen anderen Mitgliedstaat bestimmt ist und unter zulässiger Verwendung eines Begleitdokuments nach § 50 durch das Steuergebiet befördert wird oder
-- 2. sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht.
-(2a) § 8 Abs. 3 gilt sinngemäß.
-(3) Wer ein Erzeugnis nach Abs. 1 oder nach Abs. 2 erster Satz beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt Österreich vorher anzuzeigen und für die Steuer Sicherheit zu leisten.
-(4) In der Anzeige sind die Art des Erzeugnisses, die voraussichtlich benötigte Menge und der Zweck anzugeben, für den das Erzeugnis bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Erzeugnisse des freien Verkehrs gehandelt, gelagert oder verwendet werden.
-(5) Der Steuerschuldner hat für ein Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich beim Zollamt Österreich eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten.
-(6) Für die Anmeldung und Entrichtung gilt § 10 Abs. 4 und 6 sinngemäß.
+**Zertifizierte Versender und zertifizierte Empfänger**
+§ 49. (1) Zertifizierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 3 die Zertifizierung erteilt worden ist, Erzeugnisse aus dem steuerrechtlich freien Verkehr eines Mitgliedstaates
+- 1. nicht nur gelegentlich oder
+- 2. im Einzelfall
+in einen anderen Mitgliedstaat zu gewerblichen Zwecken an einen zertifizierten Empfänger zu versenden.
+(2) Zertifizierte Empfänger im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 3 die Zertifizierung erteilt worden ist, Erzeugnisse aus dem steuerrechtlich freien Verkehr eines anderen Mitgliedstaates, die ein zertifizierter Versender in diesem Mitgliedstaat zu gewerblichen Zwecken an sie versandt hat,
+- 1. nicht nur gelegentlich oder
+- 2. im Einzelfall
+zu beziehen.
+(3) Eine Zertifizierung nach Abs. 1 und Abs. 2 wird auf Antrag vom Zollamt Österreich für jene Antragsteller erteilt, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und sofern die amtliche Aufsicht gewährleistet ist.
+(4) Der Antrag auf Zertifizierung ist beim Zollamt Österreich schriftlich einzubringen. Er muss alle Angaben über die für die Erteilung der Zertifizierung erforderlichen Voraussetzungen enthalten. Beizufügen sind:
+- 1. in den Fällen des Abs. 1 Z 1 eine Beschreibung des Betriebes und Angaben zu jenen Orten, von denen aus Erzeugnisse voraussichtlich versendet werden und zu den voraussichtlichen zertifizierten Empfängern;
+- 2. in den Fällen des Abs. 1 Z 2, zusätzlich zu den Angaben aus Z 1, die sich im Falle der Beschreibung des Betriebes auf die Art der geschäftlichen Tätigkeit und den Zweck des Versands beschränken können, Angaben über die Menge und den voraussichtlichen Zeitpunkt oder Zeitraum des Versands;
+- 3. in den Fällen des Abs. 2 Z 1 eine Beschreibung des Betriebes, Angaben zu jenen Orten, an denen die Erzeugnisse voraussichtlich bezogen werden und zu den voraussichtlichen zertifizierten Versendern;
+- 4. in den Fällen des Abs. 2 Z 2, zusätzlich zu den Angaben aus Z 3, die sich im Falle der Beschreibung des Betriebes auf die Art der geschäftlichen Tätigkeit und den Zweck des Bezugs beschränken können, Angaben über die Menge und den voraussichtlichen Zeitpunkt oder Zeitraum des Bezugs;
+- 5. in den Fällen des Abs. 2 Angaben über die zu leistende Sicherheit.
+(5) Vor der Erteilung einer Zertifizierung nach Abs. 2 Z 1 ist eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der Alkoholsteuer zu leisten, die die voraussichtlichen Risiken der geplanten Beförderungen während eines Kalendermonats abdeckt.
+Eine Zertifizierung nach Abs. 1 Z 2 ist auf eine bestimmte Menge, einen einzigen Empfänger und einen bestimmten Zeitraum zu beschränken. Eine Zertifizierung nach Abs. 2 Z 2 ist auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum zu beschränken und wird erteilt, wenn eine in allen Mitgliedstaaten gültige Sicherheit in Höhe der im Einzelfall entstehenden Steuer geleistet worden ist.
+Das Zollamt Österreich kann auf Antrag zulassen, dass der zertifizierte Versender oder der Beförderer die Sicherheit leistet.
+(6) Der zertifizierte Versender und der zertifizierte Empfänger sind verpflichtet, dem Zollamt Österreich binnen einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, jede maßgebliche Änderung der Angaben nach Abs. 4 schriftlich anzuzeigen.
+Für das Erlöschen einer Zertifizierung nach Abs. 1 Z 1 oder Abs. 2 Z 1 gilt § 25 sinngemäß, mit der Maßgabe, dass die Zertifizierung erlischt, wenn während eines ununterbrochenen Zeitraumes von mehr als zwölf Monaten keine Erzeugnisse bezogen oder versandt wurden.
+(7) Der Bezug oder der Versand von Erzeugnissen durch eine Einrichtung des öffentlichen Rechts oder eine internationale Einrichtung steht der Beförderung von Erzeugnissen zu gewerblichen Zwecken gleich. Die in Abs. 3 und Abs. 5 genannten Voraussetzungen gelten nicht für Zertifizierungen, die solchen Einrichtungen erteilt werden, ausgenommen die Beschränkung auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum in den Fällen des Abs. 1 Z 2 und Abs. 2 Z 2.
+(8) Auch Steuerlagerinhaber, registrierte Empfänger und registrierte Versender bedürfen für einen Bezug oder einen Versand von Erzeugnissen außerhalb des Steueraussetzungsverfahrens einer Zertifizierung nach Abs. 1 oder Abs. 2. Im Zuge des Zertifizierungsverfahrens für diese Beteiligten ist sicherzustellen, dass es nicht zu einer Vermischung von Erzeugnissen unter Steueraussetzung und Erzeugnissen des steuerrechtlich freien Verkehrs kommt. Dazu getroffene Vorkehrungen sind niederschriftlich festzuhalten.
+(9) Eine Zertifizierung nach Abs. 1 Z 2 oder Abs. 2 Z 2 ist auch für natürliche Personen erforderlich, die Erzeugnisse in den Fällen des § 51 Abs. 3 in das Steuergebiet oder aus dem Steuergebiet verbringen oder verbringen lassen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40218939","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 50","id":"NOR40240809","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Vereinfachtes Begleitdokument**
-§ 50. (1) Wird ein Erzeugnis des freien Verkehrs aus anderen Mitgliedstaaten zu gewerblichen Zwecken in das Steuergebiet verbracht, hat der Beförderer bei der Beförderung die zweite und dritte Ausfertigung des vereinfachten Verwaltungsdokuments oder des entsprechenden Handelsdokuments nach Artikel 2 der Verordnung (EWG) Nr. 3649/92 der Kommission vom 17. Dezember 1992 über ein vereinfachtes Begleitdokument für die Beförderung von verbrauchsteuerpflichtigen Waren, die sich bereits im steuerrechtlich freien Verkehr des Abgangsmitgliedstaates befinden (ABl. EG Nr. L 369 S. 17), mitzuführen.
-(2) Ist bei der Beförderung eine Empfangsbestätigung nach Artikel 4 der im Abs. 1 angeführten Verordnung erforderlich, hat der Anzeigepflichtige (§ 49 Abs. 3) die für den Lieferer bestimmte Ausfertigung des vereinfachten Begleitdokuments mit der vom Abgangsmitgliedstaat vorgesehenen Empfangsbestätigung unverzüglich an den Lieferer zurückzusenden. Das Zollamt Österreich hat auf Antrag die Anmeldung oder Entrichtung der Steuer zu bestätigen.
+**Bezug zu gewerblichen Zwecken**
+§ 50. (1) Wird ein von einem zertifizierten Versender versandtes Erzeugnis aus dem steuerrechtlich freien Verkehr eines anderen Mitgliedstaates zu gewerblichen Zwecken durch einen zertifizierten Empfänger bezogen, entsteht die Steuerschuld dadurch, dass der zertifizierte Empfänger
+- 1. das Erzeugnis im Steuergebiet in Empfang nimmt, oder
+- 2. das außerhalb des Steuergebietes in Empfang genommene Erzeugnis ins Steuergebiet verbringt oder verbringen lässt.
+Im Falle einer Direktlieferung entsteht die Steuerschuld mit dem Empfang des Erzeugnisses am Ort der Direktlieferung. Steuerschuldner ist der zertifizierte Empfänger.
+(2) Wird ein Erzeugnis aus dem steuerrechtlich freien Verkehr eines anderen Mitgliedstaates ohne Einhaltung der in §§ 48 und 49 geregelten Voraussetzungen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, dass es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird, sofern nicht § 53a anzuwenden ist. Steuerschuldner ist, wer das Erzeugnis in Gewahrsame hält oder verwendet, sowie jede andere an dieser Gewahrsame beteiligte Person.
+(3) Der zertifizierte Empfänger hat
+- 1. für die Steuer vor Beginn der Beförderung Sicherheit zu leisten (§ 49 Abs. 5),
+- 2. nach der Beförderung das Erzeugnis unverzüglich zu übernehmen, oder falls zutreffend, nach der Beförderung am Ort der Direktlieferung für eine unverzügliche Übernahme des Erzeugnisses zu sorgen,
+- 3. nach der Übernahme dem Zollamt Österreich eine Eingangsmeldung nach Art. 37 der Systemrichtlinie zu übermitteln.
+(4) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich beim Zollamt Österreich eine Steueranmeldung abzugeben, die Steuer zu berechnen und spätestens am 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 oder nach § 48 nicht eingehalten, ist die Steuer unverzüglich zu entrichten.
+Sollen Erzeugnisse nicht nur gelegentlich bezogen werden, kann das Zollamt Österreich auf Antrag des zertifizierten Empfängers zulassen, dass die Steueranmeldung zusammengefasst für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird. Sofern die Antragstellung im Zuge der Antragstellung nach § 49 Abs. 3 erfolgt, gilt mit der Zertifizierung die Zulassung als erteilt. In anderen Fällen der Antragstellung kann das Zollamt Österreich von einer bescheidmäßigen Erledigung absehen und den Steuerschuldner formlos informieren, wenn dem Antrag stattgegeben wird.
+Der Steuerschuldner kann bei der Selbstberechnung Alkoholsteuerbeträge abziehen, die nach § 4 Abs. 2 Z 2 und 3 von der Alkoholsteuer befreit oder gemäß § 54 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Alkoholsteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 4 und 6 sinngemäß.
+(5) Die Steuerschuld entsteht nicht, wenn das im Steuergebiet in Gewahrsame gehaltene Erzeugnis
+- 1. für einen anderen Mitgliedstaat bestimmt ist und unter Einhaltung des Verfahrens nach § 48 durch das Steuergebiet befördert wird oder
+- 2. sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht.
+(6) § 8 Abs. 3 gilt sinngemäß.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40115137","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 51","id":"NOR40240810","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Verbringen zu privaten Zwecken**
-§ 51. (1) Ein Erzeugnis, das eine natürliche Person für den eigenen Bedarf in einem anderen Mitgliedstaat im freien Verkehr erwirbt und selbst in das Steuergebiet verbringt, ist steuerfrei, wenn dieses für private und nicht für gewerbliche Zwecke bestimmt ist.
-(2) Bei der Beurteilung, ob ein Erzeugnis nach Abs. 1 zu privaten Zwecken oder nach § 49 zu gewerblichen Zwecken bezogen, in Gewahrsame gehalten oder verwendet wird, sind die nachstehenden Umstände zu berücksichtigen:
+§ 51. (1) Ein Erzeugnis, das eine natürliche Person für den eigenen Bedarf in einem anderen Mitgliedstaat im steuerrechtlich freien Verkehr erwirbt und selbst in das Steuergebiet verbringt, ist steuerfrei, wenn dieses für private und nicht für gewerbliche Zwecke bestimmt ist.
+(2) Bei der Beurteilung, ob ein Erzeugnis nach Abs. 1 zu privaten Zwecken oder nach §§ 48 und 50 zu gewerblichen Zwecken bezogen, in Gewahrsame gehalten oder verwendet wird, sind die nachstehenden Umstände zu berücksichtigen:
 - 1. handelsrechtliche Stellung und Gründe des Inhabers für die Gewahrsame am Erzeugnis,
 - 2. Ort, an dem sich das Erzeugnis befindet oder die Art der Beförderung,
 - 3. Unterlagen über das Erzeugnis,
 - 4. Art, Menge und Beschaffenheit des Erzeugnisses.
-(3) Die Steuerschuld für ein Erzeugnis, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Erzeugnis in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des § 49 Abs. 3 bis 6.
-(4) § 8 Abs. 3 gilt sinngemäß.
+(3) Die Steuerschuld für ein Erzeugnis, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Erzeugnis in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen der §§ 48 bis 50, wobei der Bundesminister für Finanzen ermächtigt wird, zur Berücksichtigung der Besonderheiten derartiger Beförderungen Verfahrensvereinfachungen vorzusehen.
+(Anm.: Abs. 4 aufgehoben durch Art. 8 Z 42 lit. d, BGBl. I Nr. 227/2021)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40218940","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 52","id":"NOR40240811","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Versandhandel**
-§ 52. (1) Versandhandel betreibt, wer ein Erzeugnis aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Erzeugnisses an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
-(2) Wird ein Erzeugnis durch einen Versandhändler mit Geschäftssitz in einem anderen Mitgliedstaat in das Steuergebiet geliefert, entsteht die Steuerschuld mit der Auslieferung des Erzeugnisses an die Privatperson im Steuergebiet. Steuerschuldner ist der Versandhändler. Wird das Verfahren nach Abs. 3 nicht eingehalten, wird der Erwerber des Erzeugnisses neben dem Versandhändler Steuerschuldner.
+§ 52. (1) Versandhandel betreibt, wer in Ausübung seiner gewerblichen Tätigkeit ein Erzeugnis aus dem steuerrechtlich freien Verkehr eines Mitgliedstaates an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Erzeugnisses an den Erwerber selbst durchführt oder durch andere durchführen lässt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
+(2) Wird ein Erzeugnis durch einen Versandhändler von einem Abgangsort in einem anderen Mitgliedstaat in das Steuergebiet geliefert, entsteht die Steuerschuld mit der Auslieferung des Erzeugnisses an die Privatperson im Steuergebiet. Steuerschuldner ist der Versandhändler. Wird das Verfahren nach Abs. 3 nicht eingehalten, wird der Erwerber des Erzeugnisses neben dem Versandhändler Steuerschuldner.
 (2a) § 8 Abs. 3 gilt sinngemäß.
 (3) Wer als Versandhändler ein Erzeugnis in das Steuergebiet liefern will, hat jede Lieferung vor der Versendung dem Zollamt Österreich, unter Angabe der für die Versteuerung maßgeblichen Merkmale anzuzeigen und Sicherheit in Höhe der zu erwartenden Steuerbelastung zu leisten. Wird ein Beauftragter zugelassen (Abs. 5), muß die Sicherheit auch dessen Steuerschuld abdecken.
 (4) Der Steuerschuldner hat für ein Erzeugnis, für das die Steuerschuld entstanden ist, unverzüglich beim Zollamt Österreich eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten.
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
 (6) Der Antrag (Abs. 5) ist beim Zollamt Österreich schriftlich einzubringen. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben sind beizufügen. Anzugeben sind der Name oder die Firma, der Geschäftssitz des Versandhändlers und des Beauftragten, Art und Menge des zu liefernden Erzeugnisses sowie die Höhe der voraussichtlich während zweier Kalendermonaten entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
-(7) Soll ein Erzeugnis nicht nur gelegentlich im Versandhandel geliefert werden, kann das Zollamt Österreich auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird. In diesen Fällen ist Sicherheit in Höhe der Steuer zu leisten, die für die voraussichtlich in einem Monat zu liefernde Menge entsteht. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
+(7) Sollen Erzeugnisse nicht nur gelegentlich im Versandhandel geliefert werden, kann das Zollamt Österreich auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, dass die Steueranmeldung zusammengefasst für alle Lieferungen während eines Kalendermonats bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird. In diesen Fällen ist Sicherheit in Höhe der Steuer zu leisten, die für die voraussichtlich während eines Monats zu liefernde Menge entsteht. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
 (8) Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 4 und 6 sinngemäß.
-(9) Wer beabsichtigt, ein Erzeugnis des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies dem Zollamt Österreich schriftlich anzuzeigen. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
+(9) Wer beabsichtigt, ein Erzeugnis des steuerrechtlich freien Verkehrs als Versandhändler aus dem Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies dem Zollamt Österreich schriftlich anzuzeigen. In der Anzeige sind die Art und Menge des Erzeugnisses und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
+(10) Der Bundesminister für Finanzen wird ermächtigt,
+- 1. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen und
+- 2. durch Verordnung ein von Abs. 3 und 4 abweichendes Verfahren zur Umsetzung solcher Vereinbarungen zu regeln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40218941","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 53","id":"NOR40240812","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Verbringen zu gewerblichen Zwecken in andere Mitgliedstaaten oder über das Gebiet anderer Mitgliedstaaten**
-§ 53. (1) Wer ein Erzeugnis des freien Verkehrs zu gewerblichen Zwecken, ausgenommen im Versandhandel, in andere Mitgliedstaaten verbringen will, hat das vereinfachte Begleitdokument (§ 50) auszufertigen. Der Lieferer hat die erste Ausfertigung des Begleitdokuments zu seinen Aufzeichnungen zu nehmen. Der Beförderer hat die zweite und dritte Ausfertigung des Begleitdokuments bei der Beförderung des Erzeugnisses mitzuführen.
-(2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt Österreich schriftlich anzuzeigen.
-(3) Wird ein Erzeugnis des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 50 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt Österreich schriftlich anzuzeigen. Der Empfänger hat den Empfang des Erzeugnisses auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
-(4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
+**Beförderungen zu gewerblichen Zwecken außerhalb des Steueraussetzungsverfahrens in andere Mitgliedstaaten oder über das Gebiet anderer Mitgliedstaaten**
+§ 53. (1) Abgesehen von den Fällen des Versandhandels und soweit in diesem Bundesgesetz nicht anderes bestimmt ist, darf ein Erzeugnis des steuerrechtlich freien Verkehrs zu gewerblichen Zwecken nur von einem zertifizierten Versender in andere Mitgliedstaaten versandt werden. Dieser hat dem Zollamt Österreich vor einer beabsichtigten Beförderung den Entwurf eines vereinfachten elektronischen Verwaltungsdokuments zu übermitteln.
+(2) Wird ein Erzeugnis des steuerrechtlich freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das vereinfachte elektronische Verwaltungsdokument zu verwenden. Der zertifizierte Versender und der zertifizierte Empfänger haben dabei das Verfahren nach § 48 sinngemäß anzuwenden.
+(3) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Beförderungen im Sinne des Abs. 2 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40218942","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 53a","id":"NOR40240813","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Unregelmäßigkeiten während der Beförderung von Erzeugnissen des steuerrechtlich freien Verkehrs anderer Mitgliedstaaten**
-§ 53a. (1) Treten während der Beförderung von Erzeugnissen nach § 49 Abs. 1 und 2 oder nach § 52 Abs. 2 im Steuergebiet Unregelmäßigkeiten ein, entsteht die Steuerschuld. Dies gilt auch, wenn während der Beförderung im Steuergebiet eine Unregelmäßigkeit festgestellt wurde, ohne dass sich der Ort, an dem sie begangen wurde, bestimmen lässt. § 46 Abs. 1 gilt sinngemäß.
-(2) Steuerschuldner ist derjenige, der die Sicherheit nach § 49 Abs. 3 oder nach § 52 Abs. 3 geleistet hat, im Falle des § 49 Abs. 2 die Person, die das Erzeugnis in Besitz hält, und jede Person, die an der Unregelmäßigkeit beteiligt war.
-(3) Der Steuerschuldner hat für das Erzeugnis, für das die Steuerschuld nach Abs. 1 entstanden ist, die Steuer unverzüglich beim Zollamt Österreich schriftlich anzumelden und zu entrichten.
+**Unregelmäßigkeiten im Verkehr außerhalb der Steueraussetzung**
+§ 53a. (1) Treten während einer Beförderung von Erzeugnissen des steuerrechtlich freien Verkehrs anderer Mitgliedstaaten nach § 48 Abs. 2, § 50 Abs. 1, § 51 Abs. 3, § 52 Abs. 2 oder § 53 Abs. 2 im Steuergebiet Unregelmäßigkeiten ein, entsteht die Steuerschuld. Dies gilt auch, wenn während der Beförderung von Erzeugnissen des steuerrechtlich freien Verkehrs anderer Mitgliedstaaten im Steuergebiet eine Unregelmäßigkeit festgestellt wurde, ohne dass sich der Ort, an dem sie begangen wurde, bestimmen lässt.
+(2) Als Unregelmäßigkeit nach Abs. 1 gilt
+- 1. das Fehlen der Zertifizierung einer oder aller an einer Beförderung von Erzeugnissen zu gewerblichen Zwecken außerhalb des Steueraussetzungsverfahrens beteiligten Personen;
+- 2. die Durchführung einer Beförderung von Erzeugnissen des steuerrechtlich freien Verkehrs von einem Mitgliedstaat in einen anderen, ohne das in § 48 Abs. 2 oder § 53 Abs. 2 vorgesehene vereinfachte elektronische Verwaltungsdokument;
+- 3. ein während der Beförderung von Erzeugnissen außerhalb des Steueraussetzungsverfahrens eintretender Fall, mit Ausnahme der in § 8 Abs. 3 geregelten Fälle, auf Grund dessen die Beförderung oder ein Teil der Beförderung nicht ordnungsgemäß beendet werden kann.
+(3) Steuerschuldner ist derjenige, der die Sicherheit nach § 49 Abs. 5 oder nach § 52 Abs. 3 geleistet hat, im Falle des § 50 Abs. 2 die Person, die das Erzeugnis in Besitz hält, und jede Person, die an der Unregelmäßigkeit beteiligt war.
+(4) Der Steuerschuldner hat für Erzeugnisse, für die die Steuerschuld nach Abs. 1 entstanden ist, die Steuer unverzüglich beim Zollamt Österreich schriftlich anzumelden und zu entrichten.
+(5) Wird betreffend einer Beförderung nach Abs. 1 im Steuergebiet festgestellt, dass eine Unregelmäßigkeit eingetreten ist, und kann für diese nicht ermittelt werden, wo sie eingetreten ist, so gilt sie als im Steuergebiet zum Zeitpunkt der Feststellung eingetreten.
+(6) Das Zollamt Österreich unterrichtet die zuständigen Behörden des Abgangsmitgliedstaats und erforderlichenfalls anderer Mitgliedstaaten über die in Abs. 1 genannten Fälle, insbesondere über die Erhebung der Alkoholsteuer.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40218943","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 54","id":"NOR40240814","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen Zwecken in andere Mitgliedstaaten oder Drittländer**
-§ 54. (1) Die Steuer wird auf Antrag erstattet oder vergütet für ein nachweislich versteuertes Erzeugnis, das zu gewerblichen Zwecken (einschließlich Versandhandel)
+§ 54. (1) Die Steuer wird auf Antrag erstattet oder vergütet für ein nachweislich im Steuergebiet versteuertes Erzeugnis, das zu gewerblichen Zwecken (einschließlich Versandhandel)
 - 1. in einen anderen Mitgliedstaat verbracht oder
-- 2. unmittelbar in ein Drittland ausgeführt worden ist.
-(2) Eine Erstattung oder Vergütung wird nicht gewährt für ein Erzeugnis, in dem Alkohol enthalten ist, der unter Abfindung (§ 55) oder in einer Verschlußbrennerei mit einer Jahreserzeugung bis zu 400 l A (§ 20 Abs. 2) hergestellt worden ist.
-(3) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn das Verfahren nach § 52 Abs. 9 oder § 53 eingehalten, die Verbringung dem Zollamt Österreich vorher angezeigt worden ist und der Berechtigte (Abs. 4) in den Fällen des Abs. 1 Z 1 eine amtliche Bestätigung des anderen Mitgliedstaates darüber, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist, oder in den Fällen des Abs. 1 Z 2 einen Nachweis des Ausgangs des Erzeugnisses aus dem Zollgebiet vorlegt. Zur Vermeidung von erheblichen wirtschaftlichen Nachteilen und wenn Steuerbelange dadurch nicht beeinträchtigt werden kann das Zollamt Österreich in Fällen, in denen ein Erzeugnis nicht unmittelbar in ein Drittland ausgeführt werden soll, die Anwendung des Verfahrens nach § 45 dieses Bundesgesetzes jedoch nicht zumutbar ist, zulassen, dass nach Vorliegen eines Nachweises des Ausgangs des Erzeugnisses aus dem Zollgebiet eine Erstattung oder Vergütung nach Abs. 1 Z 2 gewährt wird.
-(3a) Eine Erstattung nach Abs. 1 wird auch gewährt, wenn das Erzeugnis nicht am Bestimmungsort angekommen ist, der Berechtigte (Abs. 3) jedoch aufgrund einer in einem anderen Mitgliedstaat festgestellten Unregelmäßigkeit als Steuerschuldner in Anspruch genommen worden ist und den Nachweis erbringt, dass die Steuer in diesem Mitgliedstaat entrichtet worden ist oder eine amtliche Bestätigung dieses Mitgliedstaates darüber vorlegt, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist. Die Erstattung oder Vergütung wird nur gewährt, wenn das Verfahren nach § 52 Abs. 9 oder § 53 eingehalten und die Verbringung dem Zollamt Österreich vorher angezeigt worden ist.
-(4) Erstattungs- oder vergütungsberechtigt ist derjenige, auf dessen Rechnung das Erzeugnis in den anderen Mitgliedstaat verbracht oder in das Drittland ausgeführt wurde.
-(4a) Wird im Fall des § 53a Abs. 1 zweiter Satz vor Ablauf einer Frist von drei Jahren nach Beginn der Beförderung des Alkohols der Ort der Unregelmäßigkeit festgestellt und liegt dieser in einem anderen Mitgliedstaat, wird die nach § 53a Abs. 3 erhobene Steuer auf Antrag des Steuerschuldners erstattet, wenn er den Nachweis über die Entrichtung der Steuer in diesem Mitgliedstaat oder eine amtliche Bestätigung dieses Mitgliedstaates darüber vorlegt, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist.
-(5) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Für die Anträge gilt § 10 Abs. 6 sinngemäß.
-(Anm.: Abs. 6 aufgehoben durch Art. 8 Z 18 lit. c, BGBl. I Nr. 104/2019)
+- 2. unmittelbar in ein Drittland ausgeführt
+worden ist.
+(2) Eine Erstattung oder Vergütung wird nicht gewährt für ein Erzeugnis, in dem Alkohol enthalten ist, der unter Abfindung (§ 55) hergestellt worden ist.
+(3) Eine Erstattung oder Vergütung nach Abs. 1 wird nur gewährt, wenn
+- 1. im Falle des Abs 1 Z 1
+  - a) das Verfahren nach § 48 Abs. 2 und nach § 53 Abs. 1 eingehalten wurde und dem Zollamt Österreich zusätzlich eine Eingangsmeldung darüber vorgelegt wird oder
+  - b) im Einzelfall dem Zollamt Österreich auf andere Weise nachgewiesen wird, dass das Erzeugnis im anderen Mitgliedstaat ordnungsgemäß steuerlich erfasst wurde oder
+  - c) bei Versendungen im Versandhandel gemäß § 52 dem Zollamt Österreich eine amtliche Bestätigung des anderen Mitgliedstaats darüber vorgelegt wird, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst wurde,
+- 2. im Falle des Abs. 1 Z 2 dem Zollamt Österreich eine Ausgangsbescheinigung gemäß Art. 334 der Durchführungsverordnung (EU) 2015/2447 vorgelegt wird.
+(4) Eine Erstattung nach Abs. 1 wird auch gewährt, wenn das Erzeugnis nicht am Bestimmungsort angekommen ist, der Berechtigte (Abs. 5) jedoch aufgrund einer in einem anderen Mitgliedstaat festgestellten Unregelmäßigkeit als Steuerschuldner in Anspruch genommen worden ist und den Nachweis erbringt, dass die Steuer in diesem Mitgliedstaat entrichtet worden ist oder eine amtliche Bestätigung dieses Mitgliedstaates darüber vorlegt, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist.
+(5) Erstattungs- oder vergütungsberechtigt ist in den Fällen
+- 1. des Abs. 3 Z 1 lit. a der zertifizierte Versender
+- 2. des Abs. 3 Z 1 lit. b derjenige, auf dessen Rechnung das Erzeugnis in den anderen Mitgliedstaat verbracht wurde
+- 3. des Abs. 3 Z 1 lit. c der Versandhändler
+- 4. des Abs. 3 Z 2 derjenige, auf dessen Rechnung das Erzeugnis in ein Drittland ausgeführt wurde.
+(6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verbringung oder die Ausfuhr des Erzeugnisses folgenden Kalenderjahres zu stellen. Für die Anträge gilt § 10 Abs. 6 sinngemäß.
+(7) Wird im Fall des § 53a Abs. 1 zweiter Satz vor Ablauf einer Frist von drei Jahren ab dem Zeitpunkt des Erwerbs des Erzeugnisses der Ort der Unregelmäßigkeit festgestellt und liegt dieser in einem anderen Mitgliedstaat, wird die nach § 53a Abs. 4 erhobene Steuer auf Antrag des Steuerschuldners erstattet, wenn er den Nachweis über die Entrichtung der Steuer in diesem Mitgliedstaat oder eine amtliche Bestätigung dieses Mitgliedstaates darüber vorlegt, dass das Erzeugnis dort ordnungsgemäß steuerlich erfasst worden ist.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40072376","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 55","id":"NOR40240815","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Abfindung**
+**9. Abfindung**
 **Begriff**
 § 55. (1) Bei der Herstellung von Alkohol unter Abfindung werden selbstgewonnene alkoholbildende Stoffe (§ 58) auf einem zugelassenen einfachen Brenngerät (§ 61) verarbeitet. Die Alkoholmenge, die der Steuer unterliegt (Abfindungsmenge), und der Zeitraum, der zum Herstellen der Abfindungsmenge erforderlich ist (Brenndauer), werden pauschal nach Durchschnittswerten bestimmt, die der Bundesminister für Finanzen durch Verordnung festzusetzen hat. Eine von den Bestimmungen des Alkoholsteuergesetzes abweichende Herstellung von Alkohol gilt als gewerbliche Herstellung.
 (2) Die Durchschnittswerte sind
@@ -770,7 +864,7 @@ bestimmt.
 (3) Bei Verletzung der Verkehrsbeschränkungen gilt der gesamte in der zugehörigen Abfindungsanmeldung angemeldete Alkohol als gewerblich hergestellt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12053386","since":"1995-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40240816","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Selbstgewonnene alkoholbildende Stoffe**
 § 58. (1) Selbstgewonnene Stoffe sind:
@@ -779,7 +873,7 @@ bestimmt.
 - 3. Produkte, die bei der Verarbeitung von in Z 1 bezeichneten Früchten durch den Verfügungsberechtigten ohne einem Zusatz von Waren, die die Alkoholausbeute erhöhen können, angefallen sind,
 - 4. Produkte, die bei der Verarbeitung von in Z 1 bezeichneten Früchten durch den Verfügungsberechtigten angefallen sind, soweit sie den Bestimmungen des Weingesetzes 1985, BGBl. Nr. 444, entsprechen,
 - 5. Wein im Sinne des Weingesetzes 1985, der bei der Verarbeitung von Weintrauben der Z 1 durch den Verfügungsberechtigten angefallen ist.
-(2) Die Herstellung von Alkohol unter Abfindung aus Getreide oder Halmrüben ist nur zulässig, wenn diese in einem Bergbauernbetrieb im Sinne des Landwirtschaftsgesetzes 1976, in der Fassung des BGBl. Nr. 299, vom Verfügungsberechtigten geerntet worden sind und ihm nicht genügend andere alkoholbildende Stoffe zur Verfügung stehen.
+(2) Die Herstellung von Alkohol unter Abfindung aus Getreide oder Halmrüben ist nur zulässig, wenn diese vom Verfügungsberechtigten, dessen Betriebssitz im Berggebiet gemäß Art. 32 Abs. 1 lit. a der Verordnung (EU) Nr. 1305/2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005, ABl. Nr. L 347 vom 20.12.2013, S. 487, gelegen ist, geerntet worden sind und ihm nicht genügend andere alkoholbildende Stoffe zur Verfügung stehen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12053387","since":"1995-01-01"} -->
@@ -812,9 +906,9 @@ bestimmt.
 (2) Dem Antrag sind ein Aufriß, eine Beschreibung des einfachen Brenngeräts sowie die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben anzuschließen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40218945","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 61","id":"NOR40240817","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 61. (1) Die Entscheidung über den Antrag auf Zulassung obliegt dem Zollamt Österreich. Das Zollamt Österreich hat den Rauminhalt und den Füllraum der Brennblase des einfachen Brenngeräts auf Kosten des Antragstellers festzustellen. Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
+§ 61. (1) Die Entscheidung über den Antrag auf Zulassung obliegt dem Zollamt Österreich. Sofern sich der Rauminhalt und der Füllraum der Brennblase des einfachen Brenngeräts den Unterlagen nach § 60 Abs. 2 nicht entnehmen lassen oder Zweifel an den Angaben in den Unterlagen bestehen, hat das Zollamt Österreich diese auf Kosten des Antragstellers festzustellen. Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) oder sonst in geeigneter Weise festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
 (2) In dem Bescheid über die Zulassung des Brenngeräts sind
 - 1. der Name oder die Firma und die Anschrift des Eigentümers,
 - 2. der Rauminhalt und der Füllraum der Brennblase,
@@ -824,12 +918,12 @@ bestimmt.
 des einfachen Brenngeräts anzugeben.
 (3) Für Anträge des Eigentümers, eine Änderung des einfachen Brenngeräts oder des Aufbewahrungsortes zuzulassen, gilt Abs. 1 sinngemäß.
 (4) Der Bescheid, mit dem das einfache Brenngerät zugelassen worden ist, erlischt, wenn das einfache Brenngerät in einer Weise verändert wird, daß es den Angaben im Bescheid über seine Zulassung nicht mehr entspricht.
-(5) Der Eigentümer des einfachen Brenngeräts ist verpflichtet, dem Zollamt Österreich jede Änderung der im eingereichten Aufriß, in der eingereichten Beschreibung oder im Befundprotokoll angegebenen Verhältnisse, ausgenommen die vorübergehende Verwendung des einfachen Brenngeräts durch einen Abfindungsberechtigten an einem anderen Ort, innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen. Abs. 1 gilt sinngemäß.
+(5) Der Eigentümer des einfachen Brenngeräts ist verpflichtet, dem Zollamt Österreich jede Änderung der im eingereichten Aufriss, in der eingereichten Beschreibung, in sonstigen Unterlagen gemäß § 60 Abs. 2 oder im Befundprotokoll angegebenen Verhältnisse, ausgenommen die vorübergehende Verwendung des einfachen Brenngeräts durch einen Abfindungsberechtigten an einem anderen Ort, innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen. Abs. 1 gilt sinngemäß.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40218946","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 62","id":"NOR40240818","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 62. (1) Wer Alkohol unter Abfindung herstellen will, hat dies beim Zollamt Österreich zu beantragen (Abfindungsanmeldung). Die Abfindungsanmeldung kann auch auf dem dafür vorgesehenen elektronischen Weg erfolgen.
+§ 62. (1) Wer Alkohol unter Abfindung herstellen will, hat dies beim Zollamt Österreich zu beantragen (Abfindungsanmeldung). Die Abfindungsanmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur elektronischen Übermittlung, kann die Anmeldung auch papiermäßig erfolgen. § 10 Abs. 6 dritter und vierter Satz gelten sinngemäß.
 (2) Die Abfindungsanmeldung hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. die Erklärung, daß der Antragsteller in ausreichendem Maße über selbstgewonnene alkoholbildende Stoffe verfügt,
@@ -892,22 +986,22 @@ Wiederkehrende Daten werden als Grunddaten erfasst und können bei nachfolgenden
 (2) Das Zollamt Österreich hat die Steuer abweichend festzusetzen, soweit die Herstellung von Alkohol infolge höherer Gewalt anders als in der Abfindungsanmeldung vorgesehen erfolgt und dies vom Abfindungsberechtigten dem Zollamt Österreich unverzüglich angezeigt wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40218950","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 69","id":"NOR40240819","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Probebetrieb**
 § 69. (1) Ein Probebetrieb ist die Herstellung von Alkohol auf einem einfachen Brenngerät unter amtlicher Überwachung zur Ermittlung der tatsächlich erzielbaren Alkoholausbeute oder der tatsächlichen Brenndauer,
 - 1. auf Antrag eines Abfindungsberechtigten oder
 - 2. von Amts wegen.
 Die Probebetriebe sind im Rahmen angemeldeter Brennverfahren vorzunehmen.
-(2) Die Auswertung der Ergebnisse der Probebetriebe obliegt dem Bundesministerium für Finanzen.
+(2) Die Auswertung der Ergebnisse der Probebetriebe obliegt dem Zollamt Österreich.
 (3) Der Antrag auf Durchführung eines Probebetriebes ist spätestens mit der Abfindungsanmeldung beim Zollamt Österreich schriftlich einzubringen. Beim Probebetrieb ist Alkohol aus einer hinreichenden Menge des alkoholbildenden Stoffes von durchschnittlicher Beschaffenheit herzustellen. Das Zollamt Österreich hat für einen alkoholbildenden Stoff einen besonderen Ausbeutesatz oder eine besondere Formel für die Ermittlung der Brenndauer festzusetzen, wenn die bei einem Probebetrieb festgestellte Alkoholausbeute von der in der Verordnung festgesetzten um mehr als 20% abweicht oder die festgestellte Brenndauer, die nach der Verordnung vorgesehene, übersteigt. Die mit der Durchführung des Probebetriebs gemäß Abs. 1 Z 1 im Zusammenhang stehenden Kosten hat der Abfindungsberechtigte zu tragen. Das Ergebnis des Probebetriebs gilt für die weitere Verarbeitung alkoholbildender Stoffe einer Ernte.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40218893","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 70","id":"NOR40240820","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Hausbrand**
 § 70. (1) Von dem Alkohol, der im Rahmen eines land- und forstwirtschaftlichen Betriebes in einem Jahr unter Abfindung hergestellt wird, sind als Hausbrand für den abfindungsberechtigten Landwirt (Abs. 2), der am Sitz des land- und forstwirtschaftlichen Betriebes den Wohnsitz hat, der den Mittelpunkt seiner Lebensinteressen darstellt 15 l A, und für jeden Haushaltsangehörigen (Abs. 3), der zu Beginn des Kalenderjahres das 19. Lebensjahr vollendet hat,
-- 1. 6 l A, bis zu einer Höchstmenge von 51 l A, wenn der land- und forstwirtschaftliche Betrieb in den Bundesländern Tirol oder Vorarlberg gelegen ist,
+- 1. 6 l A, bis zu einer Höchstmenge von 50 l A, wenn der land- und forstwirtschaftliche Betrieb in den Bundesländern Tirol oder Vorarlberg gelegen ist,
 - 2. 3 l A, bis zu einer Höchstmenge von 27 l A, wenn der land- und forstwirtschaftliche Betrieb in einem anderen als in Z 1 genannten Bundesland gelegen ist,
 bestimmt.
 (2) Landwirt im Sinne des Abs. 1 ist, wer einen land- und forstwirtschaftlichen Betrieb als selbständige Wirtschaftseinheit allein oder zusammen mit Haushaltsangehörigen bewirtschaftet und daraus seinen und den Lebensunterhalt seiner Familie zumindest zu einem erheblichen Teil bestreitet.
@@ -918,8 +1012,9 @@ bestimmt.
 wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlichen Betriebes im gemeinsamen Haushalt leben und nicht zur Herstellung von Alkohol unter Abfindung zugelassen sind.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40115140","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 71","id":"NOR40240821","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
+**10. Aufzeichnungs- und Anzeigepflichten, Bestandsaufnahme, Alkoholfeststellung**
 **Aufzeichnungspflichten**
 § 71. (1) Der Inhaber eines Freischeines hat Aufzeichnungen zu führen, aus denen hervorgehen muß, welche auf Grund eines Freischeines bezogenen Mengen an Alkohol
 - 1. in den Verwendungsbetrieb aufgenommen,
@@ -928,10 +1023,10 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 151/2009)
 (3) Die Eintragungen in die Aufzeichnungen sind in der Regel am Tag des aufzuzeichnenden Ereignisses vorzunehmen, spätestens jedoch am zweiten darauffolgenden Werktag.
 (4) Die Aufzeichnungen sind so zu führen, daß in dem Betrieb, auf welchen sie sich beziehen, innerhalb einer angemessenen Frist die Eintragungen festgestellt und die dazugehörenden Belege eingesehen werden können.
-(5) Abs. 1 bis 4 gelten für registrierte Empfänger (§ 40 Abs. 1), die Erzeugnisse unter Steueraussetzung aus anderen Mitgliedstaaten empfangen haben, registrierte Versender (§ 41 Abs. 1) sowie Beauftragte (§ 52 Abs. 5), Versandhändler (§ 52 Abs. 1), Bezieher und Inhaber oder Verwender (§ 49 Abs. 1 und 2) sowie Lieferer (§ 53 Abs. 2) sinngemäß.
+(5) Abs. 1 bis 4 gelten für registrierte Empfänger, die Erzeugnisse unter Steueraussetzung aus anderen Mitgliedstaaten empfangen haben, registrierte Versender, zertifizierte Versender und zertifizierte Empfänger, Inhaber oder Verwender (§ 50 Abs. 2), Versandhändler sowie Beauftragte sinngemäß. Diese haben darüber hinaus Aufzeichnungen über jene Vorgänge zu führen, die für die Erhebung der Alkoholsteuer von Bedeutung sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12055423","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 72","id":"NOR40240822","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 72. Aus den in § 71 Abs. 1 bezeichneten Aufzeichnungen muß zu ersehen sein:
 - 1. für in den Betrieb aufgenommenen Alkohol
@@ -939,7 +1034,7 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
   - b) die Alkoholmenge, für die die Steuerbefreiung in Anspruch genommen wurde,
   - c) die Ausstellungsdaten und die Art des Freischeines, der dem Bezug zugrunde gelegen hat,
   - d) Name oder Firma und Anschrift desjenigen, der den Alkohol veräußert hat, wenn ein Erwerb erfolgt ist,
-  - e) wenn das Erzeugnis in das Steuergebiet eingeführt wurde, der Tag der Überführung in den freien Verkehr, die Bezeichnung der Zollstelle, bei der die Überführung stattfand, sowie der Name oder die Firma und die Anschrift des Anmelders;
+  - e) wenn das Erzeugnis in das Steuergebiet eingeführt wurde, der Tag der Überführung in den zoll- und steuerrechtlich freien Verkehr, die Bezeichnung der Zollstelle, bei der die Überführung stattfand, sowie der Name oder die Firma und die Anschrift des Anmelders;
 - 2. für im Betrieb verwendeten Alkohol
   - a) der Tag der Verwendung,
   - b) die verwendete Alkoholmenge, für die die Steuerbefreiung in Anspruch genommen wurde,
@@ -960,9 +1055,9 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 (4) Abs. 1 gilt nicht, wenn auf Freischein bezogenem Alkohol unter amtlicher Überwachung Wein zugesetzt wird.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40218952","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 74","id":"NOR40240823","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 74. (1) Der Inhaber einer Verschlußbrennerei hat für jedes Kalenderjahr ein Betriebsbuch zu führen, in dem unter Angabe des Tages und der Stunde Beginn und Ende jeder Benützung jeder Vorrichtung zur Herstellung von Alkohol unverzüglich und, sofern ein Spirituskontrollmeßapparat vorhanden ist, dessen Anzeige am Beginn des Jahres und unverzüglich nach Beendigung jeder Herstellung von Alkohol, bei kontinuierlicher Alkoholherstellung in regelmäßigen Zeitabständen mindestens einmal täglich aufzuzeichnen sind.
+§ 74. (1) Der Inhaber einer Verschlußbrennerei hat für jedes Kalenderjahr ein Betriebsbuch zu führen, in dem unter Angabe des Tages und der Stunde Beginn und Ende jeder Benützung jeder Vorrichtung zur Herstellung von Alkohol unverzüglich und, sofern ein Alkoholmengenmessgerät vorhanden ist, dessen Anzeige am Beginn des Jahres und unverzüglich nach Beendigung jeder Herstellung von Alkohol, bei kontinuierlicher Alkoholherstellung in regelmäßigen Zeitabständen mindestens einmal täglich aufzuzeichnen sind.
 (2) Das Betriebsbuch ist in dem Betrieb zu führen und aufzubewahren, auf den es sich bezieht. § 71 Abs. 3 und 4 gelten sinngemäß.
 (3) Anstelle des Betriebsbuches kann das Zollamt Österreich andere Aufzeichnungen zulassen, wenn diese den vorgegebenen Inhalten entsprechen.
 
@@ -992,7 +1087,7 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 § 76. Der Inhaber eines Alkohollagers hat für jedes Kalenderjahr ein Betriebsbuch zu führen, in dem unter Angabe des Tages und der Stunde, Beginn und Ende jeder Benützung jeder Vorrichtung zum Reinigen von Alkohol unverzüglich aufzuzeichnen sind. § 74 Abs. 2 und 3 gelten sinngemäß.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12055425","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 77","id":"NOR40240824","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 77. (1) Der Inhaber eines Alkohollagers hat im Betriebsbuch ferner aufzuzeichnen:
 - 1. für Alkohol, der in einem Lager gereinigt, verarbeitet wurde oder untergegangen ist,
@@ -1003,12 +1098,16 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
   - b) die Alkoholmenge,
   - c) den Namen oder die Firma und die Anschrift desjenigen, der die Erzeugnisse geliefert hat,
   - d) den Tag der Verarbeitung oder des Verbrauches,
-  - e) den Tag der Überführung in den freien Verkehr, die Bezeichnung der Zollstelle, bei der die Überführung stattfand, sowie den Namen oder die Firma und die Anschrift des Anmelders, wenn das Erzeugnis in das Steuergebiet eingeführt wurde,
+  - e) den Tag der Überführung in den zoll- und steuerrechtlich freien Verkehr, die Bezeichnung der Zollstelle, bei der die Überführung stattfand, sowie den Namen oder die Firma und die Anschrift des Anmelders, wenn das Erzeugnis in das Steuergebiet eingeführt wurde,
 - 3. für Erzeugnisse, die aus dem Lager weggebracht wurden,
   - a) die Art des Erzeugnisses,
   - b) den Tag der Wegbringung,
   - c) die Alkoholmenge,
-  - d) den Namen oder die Firma und die Anschrift des Erwerbers.
+  - d) den Namen oder die Firma und die Anschrift des Erwerbers,
+- 4. für Alkohol, der im Alkohollager nach § 31 Abs. 1 Z 5 gewonnen oder erzeugt wurde,
+  - a) den Tag der Gewinnung oder Erzeugung, der Verarbeitung oder des Untergangs,
+  - b) die Alkoholmenge,
+  - c) die Art und die Menge der Ausgangsmaterialien, aus denen der Alkohol gewonnen oder erzeugt wurde.
 (2) Wird im Alkohollager Alkohol vergällt, so gilt Abs. 1 Z 2 und 3 sinngemäß.
 
 ## § 78
@@ -1036,19 +1135,25 @@ wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlic
 ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12053407","since":"1995-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR40240825","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Alkoholfeststellung**
 § 79. (1) Eine Alkoholfeststellung ist die Feststellung der in einer Ware enthaltenen Alkoholmenge durch die zuständige Abgabenbehörde.
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist eine Alkoholfeststellung vorzunehmen für Alkohol,
-- 1. der durch einen Spirituskontrollmeßapparat erfaßt oder in einem Sammelgefäß aufgenommen wird,
+- 1. der durch ein Alkoholmengenmessgerät erfaßt oder in einem Sammelgefäß aufgenommen wird,
 - 2. der unter Überwachung der Abgabenbehörde Wein zugesetzt oder vergällt werden soll.
 (3) Wird ein Erzeugnis in einem Verwendungsbetrieb oder ein Steuerlager aufgenommen, so hat der Inhaber des Betriebes für das in den Betrieb aufzunehmende Erzeugnis,
 - 1. wenn das Erzeugnis mit einem Begleitdokument geliefert wurde und keine Zweifel an der Richtigkeit der im Begleitdokument angegebenen Alkoholmenge bestehen, die maßgeblichen Daten anzuerkennen oder
 - 2. eine Feststellung der in dem Erzeugnis enthaltenen Alkoholmenge in geeigneter Weise selbst vorzunehmen oder
 - 3. eine amtliche Alkoholfeststellung zu beantragen und vornehmen zu lassen.
+(3a) Wird Alkohol nach § 31 Abs. 1 Z 5 in einem offenen Alkohollager gewonnen oder erzeugt, so hat der Inhaber des Betriebes für den gewonnenen oder erzeugten Alkohol
+- 1. eine Alkoholfeststellung in geeigneter Weise selbst vorzunehmen oder
+- 2. eine amtliche Alkoholfeststellung zu beantragen und vornehmen zu lassen.
 (4) Die bei der Alkoholfeststellung gemäß Abs. 2 Z 1 festgestellte Alkoholmenge gilt in ein Alkohollager aufgenommen, wenn der Alkohol, der in der Verschlußbrennerei hergestellt worden ist, zur Gänze unmittelbar oder im Anschluß an die Alkoholfeststellung in ein Alkohollager des Inhabers der Brennerei aufgenommen wird.
 (5) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist die Alkoholfeststellung auf Antrag vorzunehmen. Von Amts wegen ist in Verschlußbrennereien, in denen Alkohol hergestellt wird, eine Alkoholfeststellung an einem der letzten fünf Werktage jedes Kalendermonats vorzunehmen, sofern nicht aus betrieblichen Gründen ein anderer Tag zu wählen ist.
+(6) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung im Interesse der Verwaltungsvereinfachung unter Berücksichtigung technischer Entwicklungen amtliche Alkoholfeststellungen abweichend von Abs. 2 und 5 zu regeln, insbesondere vorzusehen, dass das Zollamt Österreich
+- 1. auf Antrag einer Verschlussbrennerei zulassen kann, dass amtliche Alkoholfeststellungen ohne Anwesenheit von Zollorganen im Betrieb im Wege einer automatisierten, für das Zollamt Österreich jederzeit abrufbaren Messung erfolgen, deren Ergebnis im Einzelfall vor Ort im Betrieb von Zollorganen geprüft werden kann,
+- 2. die in der Z 1 genannte Vorgehensweise anordnen kann, sofern die technischen Voraussetzungen dafür vorliegen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40218954","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1077,9 +1182,9 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (3) Der Inhaber des Steuerlagers hat die untergegangenen oder vernichteten Erzeugnisse unverzüglich im Betriebsbuch aufzuzeichnen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40218957","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 83","id":"NOR40240826","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 83. Der Inhaber eines Freischeins oder ein registrierter Empfänger hat auf Verlangen des Zollamts Österreich für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 gilt sinngemäß.
+§ 83. Der Inhaber eines Freischeins hat auf Verlangen des Zollamts Österreich für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 gilt sinngemäß.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40224202","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
@@ -1099,9 +1204,9 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (4) Für den Untergang einer zur Herstellung von Alkohol geeigneten Vorrichtung gelten die Abs. 1 bis 3 sinngemäß.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40218960","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 86","id":"NOR40240827","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Amtliche Aufsicht**
+**11. Amtliche Aufsicht**
 § 86. (1) Der amtlichen Aufsicht unterliegen:
 - 1. Grundstücke, Gebäude, Betriebe und Räume, von denen bekannt oder anzunehmen ist,
   - a) daß sich dort zur Herstellung von Erzeugnissen geeignete Waren, Vorrichtungen oder Teile dieser Vorrichtungen befinden oder
@@ -1140,10 +1245,10 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (3) Den Zollorganen sind Organe der mit der Erhebung der Verbrauchsteuern betrauten Verwaltungen anderer Mitgliedstaaten gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, dass das ausländische Organ in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40218961","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 88","id":"NOR40240828","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 88. (1) Der Inhaber eines der amtlichen Aufsicht unterliegenden Grundstückes, Gebäudes, Betriebes oder Raumes und derjenige, in dessen Gewahrsame sich im § 86 Abs. 1 Z 2 bezeichneten Transportmittel oder Transportbehälter befinden, ist verpflichtet, die Vornahme der zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
-(2) Der Inhaber eines Steuerlagers oder eines Verwendungsbetriebes und der registrierte Empfänger sind verpflichtet, dem Zollamt Österreich unverzüglich Umstände anzuzeigen, die den Verdacht auf innergemeinschaftliche Betrugshandlungen oder Finanzvergehen zulassen.
+§ 88. (1) Der Inhaber eines der amtlichen Aufsicht unterliegenden Grundstückes, Gebäudes, Betriebes oder Raumes und derjenige, in dessen Gewahrsame sich im § 86 Abs. 1 Z 2 bezeichneten Transportmittel oder Transportbehälter befinden, ein zertifizierter Versender oder ein zertifizierter Empfänger ist verpflichtet, die Vornahme der zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen des Zollamtes Österreich ohne jeden Verzug zu ermöglichen, die erforderlichen Hilfsdienste unentgeltlich zu leisten und die nötigen Hilfsmittel unentgeltlich beizustellen.
+(2) Inhaber eines Steuerlagers oder eines Verwendungsbetriebes, registrierte Empfänger, zertifizierte Versender oder zertifizierte Empfänger sind verpflichtet, dem Zollamt Österreich unverzüglich Umstände anzuzeigen, die den Verdacht auf innergemeinschaftliche Betrugshandlungen oder Finanzvergehen zulassen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12053417","since":"1995-01-01"} -->
@@ -1170,153 +1275,40 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 
 § 91. Wer Alkohol entgegen dem Verbot des § 20 Abs. 2 herstellt, begeht ein Finanzvergehen und ist bei Vorsatz mit einer Geldstrafe bis zu 15 000 Euro und bei Fahrlässigkeit mit einer Geldstrafe bis zu 8 000 Euro zu bestrafen. Wer das im ersten Satz bezeichnete Finanzvergehen nach dem 31. Dezember 2000 und vor dem 1. Jänner 2002 begeht, ist bei Vorsatz mit einer Geldstrafe bis zu 200 000 S und bei Fahrlässigkeit mit einer Geldstrafe bis zu 100 000 S zu bestrafen. Handelt der Täter vorsätzlich, so ist daneben nach Maßgabe des § 17 des Finanzstrafgesetzes auf Verfall zu erkennen. Der Verfall umfasst auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
-## § 107
-<!-- {"label":"§ 107","id":"NOR40014357","since":"2001-01-01"} -->
+## § 92
+<!-- {"label":"§ 92","id":"NOR40240851","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-**Teil II**
-**Übergangs- und Schlußbestimmungen**
-§ 107. (1) Für den Teil oder die Teile eines Betriebes, in welchen sich am Tag vor Inkrafttreten dieses Bundesgesetzes eine verschlußsicher eingerichtete Herstellungsanlage befindet, die als Verschlußbrennerei eingerichtet und betrieben wurde, gilt mit Inkrafttreten dieses Bundesgesetzes eine Betriebsbewilligung für eine Verschlußbrennerei (§ 20) als erteilt, wenn
-- 1. sich zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes kein Alkohol in diesen Teilen, ausgenommen der Herstellungsanlage, befindet und
-- 2. der Inhaber der Verschlußbrennerei mit der ersten Steuererklärung
-  - a) beantragt, die örtliche Begrenzung der Verschlußbrennerei zu ändern oder
-  - b) erklärt, daß die örtliche Begrenzung der Verschlußbrennerei unverändert aufrecht bleibt.
-(2) Inhaber der Verschlußbrennerei ist der Brennereibesitzer.
+**12. Übergangs- und Schlussbestimmungen**
+§ 92. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
-## § 108
-<!-- {"label":"§ 108","id":"NOR40014358","since":"2001-01-01"} -->
+## § 93
+<!-- {"label":"§ 93","id":"NOR40240833","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 108. Freischeine, die vor dem 1. Jänner 2001 erlassen wurden, gelten als Freischeine im Sinne der §§ 11 bis 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000.
-
-## § 109
-<!-- {"label":"§ 109","id":"NOR12053437","since":"1995-01-01"} -->
-
-§ 109. (1) Für Betriebe oder Teile von Betrieben, die am Tag vor Inkrafttreten dieses Bundesgesetzes als Branntweineigenlager oder Brennereilager zugelassen waren, gilt mit Inkrafttreten dieses Bundesgesetzes eine Lagerbewilligung für ein Alkohollager als erklärt (§ 31), wenn der Inhaber des Betriebes unverzüglich eine Bestandsaufnahme (§ 80) durchführt.
-(2) Inhaber der Lagerbewilligung ist der Lagerbesitzer.
-(3) Der Inhaber der Lagerbewilligung hat innerhalb von sechs Monaten den Nachweis zu erbringen, daß das Alkohollager die Voraussetzungen für ein Alkoholverschlußlager erfüllt oder eine Lagerbewilligung für ein offenes Alkohollager zu beantragen. Für den Antrag gilt § 31 sinngemäß.
-(4) Erfolgt der Nachweis oder ein Antrag nach Abs. 3 nicht, so gilt die im Alkohollager anläßlich der letzten amtlichen Bestandsaufnahme festgestellte Alkoholmenge als aus dem Lager weggebracht.
-(5) Auf Antrag des Inhabers des Alkohollagers hat
-- 1. das Hauptzollamt die Aufschlagspitzenbeträge,
-- 2. die Verwertungsstelle die Preisspitzenbeträge, welche für Alkohol entrichtet worden sind, der anläßlich der Bestandsaufnahme gemäß Abs. 1 festgestellt wird, zu erstatten. Dem Antrag ist eine Kopie der Bestandsaufnahme anzuschließen.
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12053438","since":"1995-01-01"} -->
-
-§ 110. (1) Brenngeräte, die am Tag vor Inkrafttreten dieses Bundesgesetzes als Brenngeräte einer Abfindungsbrennerei zugelassen waren, gelten mit Inkrafttreten dieses Bundesgesetzes als zugelassene einfache Brenngeräte.
-(2) Aufbewahrungsort ist das Grundstück, welches vor Inkrafttreten dieses Bundesgesetzes als Brennereigrundstück festgestellt war.
-
-## § 111
-<!-- {"label":"§ 111","id":"NOR12055431","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
-
-§ 111. (1) Wer am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt war, Branntwein unter Abfindung herzustellen und Eigentümer eines einfachen Brenngerätes gemäß § 110 ist, auf welchem er vor Inkrafttreten dieses Bundesgesetzes Branntwein unter Abfindung mit einer Erzeugungsgrenze von drei Hektoliter Weingeist hergestellt hat, kann, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt, mit Inkrafttreten dieses Bundesgesetzes, abweichend von der Regelung des § 65 Abs. 1, eine Erzeugungsmenge von 300 l A herstellen, wenn das einfache Brenngerät,
+§ 93. (1) Wer am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt war, Branntwein unter Abfindung herzustellen und Eigentümer eines einfachen Brenngerätes gemäß § 110 ist, auf welchem er vor Inkrafttreten dieses Bundesgesetzes Branntwein unter Abfindung mit einer Erzeugungsgrenze von drei Hektoliter Weingeist hergestellt hat, kann, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt, mit Inkrafttreten dieses Bundesgesetzes, abweichend von der Regelung des § 65 Abs. 1, eine Erzeugungsmenge von 300 l A herstellen, wenn das einfache Brenngerät,
 - 1. ausgenommen in den Fällen einer Reparatur, einer amtlichen Maßnahme oder der Herstellung von Alkohol durch einen Miteigentümer, nicht vom Aufbewahrungsort weggebracht und
 - 2. ausschließlich von dessen Eigentümer zur Herstellung von Alkohol unter Abfindung verwendet wird.
 (2) Soweit in Abs. 1 genannte Abfindungsberechtigte vor Inkrafttreten dieses Bundesgesetzes andere als selbstgewonnene Stoffe verarbeiten durften, bleibt das Recht, alkoholbildende Stoffe zuzukaufen, aufrecht.
 (3) Wer innerhalb von fünf Jahren vor Inkrafttreten dieses Bundesgesetzes Branntwein in anderen Brennereien als Verschlußbrennereien aus Getreide hergestellt hat, kann, abweichend von der Regelung des § 58 Abs. 2, Alkohol unter Abfindung aus Getreide herstellen, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt.
 
-## § 114
-<!-- {"label":"§ 114","id":"NOR12053442","since":"1995-01-01"} -->
+## § 94
+<!-- {"label":"§ 94","id":"NOR40240852","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
-§ 114. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, treten mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft:
-- 1. das Gesetz vom 8. April 1922, dRGBl. I S 405, über das Branntweinmonopol in der Fassung der Gesetze vom 21. Mai 1929, dRGBl. I S 99, und vom 15. April 1930, dRGBl. I S 138, zur Änderung des Gesetzes über das Branntweinmonopol, der Verordnung des Reichspräsidenten vom 18. März 1933, dRGBl. I S 109, über Maßnahmen auf dem Gebiete der Finanzen, der Wirtschaft und der Rechtspflege, der Gesetze vom 18. Mai 1933, dRGBl. I S 273 und vom 13. September 1933, dRGBl. I S 620, zur Änderung des Gesetzes über das Branntweinmonopol, des Gesetzes vom 14. Februar 1934, dRGBl. I S 89, über die Aufhebung des Reichsrates, der Verordnung vom 13. September 1934, dRGBl. I
-S 830, über die Aufhebung von Beiräten, des Gesetzes vom 25. März 1939, dRGBl. I S 604, zur Änderung des Gesetzes über das Branntweinmonopol, der Kriegswirtschaftsordnung vom 4. September 1939, dRGBl. I S 1609 in der Fassung der Verordnung vom 30. Oktober 1941, dRGBl. I S 664, über die Lenkung von Kaufkraft, des Erlasses des Reichsministers der Finanzen vom 7. Jänner 1942, Reichszollblatt S 10, über die vorübergehende Nichterhebung der Branntweinersatzsteuer, der Verordnung vom 7. Dezember 1944, dRGBl. I S 336, zur Änderung des Gesetzes über das Branntweinmonopol, des Behördenüberleitungsgesetzes, StGBl. Nr. 94/1945, der Behörden-Überleitungsgesetznovelle, StGBl. Nr. 236/1945, der Bundesgesetze vom 18. Juli 1951, BGBl. Nr. 179 und vom 6. Dezember 1955, BGBl. Nr. 265, über die Änderung des Branntweinmonopolgesetzes, des Finanzstrafgesetzes, BGBl. Nr. 129/1958, der Bundesabgabenordnung, BGBl. Nr. 194/1961, des Strafrechtsanpassungsgesetzes, BGBl. Nr. 422/1974 und des Finanzausgleichsgesetzes 1979, BGBl. Nr. 673/1978;
-- 2. die Verordnung vom 12. September 1922, Zentralblatt für das Deutsche Reich S 707, über Ausführungsbestimmungen (Grundbestimmungen) zum Gesetz über das Branntweinmonopol vom 8. April 1922 mit den Anlagen Brennereiordnung, Branntwein-Verwertungsordnung, Branntweinersatzsteuerordnung sowie die Verordnung vom 20. März 1923, RMinBl. S 251, mit der die Branntweinzählordnung erlassen wird, in der Fassung des Erlasses des Reichsministers der Finanzen vom 16. Juli 1923, Reichszollblatt S 161, mit dem die Ausführungsbestimmungen zum Gesetz über das Branntweinmonopol abgeändert wurden, der Bekanntmachung vom 31. August 1923, RMinBl. S 925, über Änderung der Ausführungsbestimmungen zum Gesetz über das Branntweinmonopol, der Bekanntmachung vom 28. Juni 1924, RMinBl. S 226, über Änderungen der Ausführungsbestimmungen, der Verordnung vom 20. Oktober 1924, RMinBl. S 350, über die Verwendung von Branntwein zur Herstellung von Franzbranntwein, der Verordnung vom 19. Mai 1925, RMinBl. S 332, vom 7. September 1926, RMinBl. S 923, vom 1. März 1927, RMinBl. S 69, vom 15. November 1927, RMinBl. S 575 und vom 23. April 1928, RMinBl.
-S 269, über vorübergehende Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 26. Juni 1929, RMinBl. S 391, zur Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 5. Oktober 1929, RMinBl. S 633, über vorübergehende Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 10. März 1930, RMinBl. S 63, zur Änderung der Branntwein-Verwertungsordnung, der Verordnung vom 23. April 1930, RMinBl. S 304, über vorübergehende Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 6. Juni 1932, RMinBl. S 330, zur Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 25. April 1933, RMinBl. S 259 und vom 19. September 1933, RMinBl. S 467, über vorübergehende Änderung der Ausführungsbestimmungen zum Branntweinmonopolgesetz, vom 29. September 1934, RMinBl. S 659, der Verordnung vom 16. März 1935, RMinBl. S 117, vom 22. August 1936, RMinBl. S 272 und vom 2. Mai 1938, RMinBl. S 334, über Änderungen der Ausführungsbestimmungen zum Branntweinmonopolgesetz, der Verordnung vom 18. September 1939, RMinBl. S 1447, zur Änderung der Branntwein-Verwertungsordnung, der Verordnung vom 13. Oktober 1939, RMinBl. S 1462, zur Änderung der Branntwein-Verwertungsordnung und der Branntweinersatzsteuerordnung, der Verordnung vom 13. August 1940, RMinBl. S 204, zur Ergänzung der Ausführungsbestimmungen (Grundbestimmungen) zum Gesetz über das Branntweinmonopol, der Verordnung vom 24. September 1940, RMinBl. S 269, zur Änderung der Branntwein-Verwertungsordnung und der Essigsäureordnung, der Verordnung vom 9. Dezember 1940, RMinBl. S 530, zur Änderung der Ausführungsbestimmungen zum Gesetz über das Branntweinmonopol, der Verordnung vom 29. August 1941, RMinBl. S 235, zur Änderung der Ausführungsbestimmungen zum Gesetz über das Branntweinmonopol, der Verordnung vom 29. November 1941, RMinBl.
-S 292 und vom 28. Juli 1943, RMinBl. S 76, zur Änderung der Branntwein-Verwertungsordnung, der Verordnung vom 7. Dezember 1944, RMinBl. S 89 zur Änderung der Brennereiordnung sowie des Abgabeneinhebungsgesetzes, BGBl. Nr. 87/1951, und der Abgabenexekutionsordnung, BGBl. Nr. 1/1952, ausgenommen die Vorschriften, die unter die Regelung des § 70 Abs. 1 des Maß- und Eichgesetzes fallen;
-- 3. die Meßuhrordnung vom 30. Mai 1923, RMinBl. S 482, in der Fassung der Bekanntmachungen vom 15. Mai 1931, Reichszollblatt
-S 160, vom 29. Mai 1935, Reichszollblatt S 249 und vom 22. Juni 1936, Reichszollblatt S 214, über Änderung der Meßuhrordnung;
-- 4. die Bekanntmachung vom 17. November 1933, RMinBl. S 551, über Technische Bestimmungen zu den Ausführungsbestimmungen zum Gesetz über das Branntweinmonopol in der Fassung der Bekanntmachung vom 27. Dezember 1935, RMinBl. S 1, der Berichtigung vom 20. Februar 1936, RMinBl. S 40, der Bekanntmachungen vom 8. März 1937, RZBl. S 133, vom 30. April 1937, RMinBl. S 264, vom 4. Februar 1938, RMinBl. S 49, vom 18. November 1938, RMinBl. S 864, vom 25. Jänner 1940, RMinBl.
-S 23, vom 26. Mai 1941, RMinBl. S 141, und vom 20. April 1943, RZBl. S 81, ausgenommen die Vorschriften, die unter die Regelung des S 70 Abs. 1 des Maß- und Eichgesetzes fallen;
-- 5. die Verordnung vom 20. August 1939, dRGBl. I S 1449, zur Einführung des Gesetzes über das Branntweinmonopol in der Ostmark;
-- 6. alle behördlichen Anordnungen auf dem Gebiet des Branntweinmonopols, die nach dem 30. September 1939 und vor dem 10. April 1945 ergangen sind;
-- 7. § 35a des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, in der Fassung der Behörden-Überleitungsgesetznovelle StGBl. Nr. 236/1945.
-
-## § 115
-<!-- {"label":"§ 115","id":"NOR40218963","since":"2021-01-01"} -->
-
-§ 115. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Bestimmungen anderer Bundesgesetze, auf welche dieses Bundesgesetz verweist, in ihrer jeweils geltenden Fassung anzuwenden.
-(Anm.: Abs. 2 aufgehoben durch Art. 8 Z 29, BGBl. I Nr. 104/2019)
-
-## § 116
-<!-- {"label":"§ 116","id":"NOR12055432","since":"1996-08-21"} -->
-
-§ 116. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag über den Beitritt der Republik Österreich zur Europäischen Union 1) in Kraft. Es ist auf Waren anzuwenden, für die die Steuerschuld nach diesem Zeitpunkt entstanden ist oder für die in den Fällen der Einfuhr der Zeitpunkt des Entstehens der Zollschuld nach diesem Zeitpunkt gelegen ist.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens zu dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
-(3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung zur Erleichterung des Übergangs auf die neuen gesetzlichen Bestimmungen, insbesondere zur Vermeidung von Doppelbesteuerungen, steuerliche Anpassungsmaßnahmen zu treffen.
-(4) §§ 92 bis 106 einschließlich der Überschriften treten mit Ablauf des 31. Dezember 1996 außer Kraft. §§ 91 und 108 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten mit 1. Jänner 1997 in Kraft. §§ 91 und 108 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten mit 31. Dezember 2000 außer Kraft.
-(5) § 1 Abs. 8, § 4 Abs. 3, § 4 Abs. 4 Z 6 und 7, § 8 Abs. 1, § 8 Abs. 2, § 9, § 10, § 11 Abs. 1 und 2, § 13 Abs. 2 Z 3, § 16 Abs. 1 letzter Satz, § 20 Abs. 3, § 25 Abs. 2 Z 5, § 28 Abs. 6, § 29 Abs. 3, § 31 Abs. 5 bis 7, § 33 Abs. 2, § 38 Abs. 2 bis 4, § 39 Abs. 1 und 3 letzter Satz, § 40 Abs. 2, § 41 Abs. 1 erster Satz, § 41 Abs. 3 erster Satz und Abs. 4, § 42 Abs. 2 bis 4, § 43 Abs. 2, § 44, § 45 Abs. 3, § 46 Abs. 3 bis 5, § 48 Abs. 1 letzter Satz, § 48 Abs. 2, § 51 Abs. 3, § 52 Abs. 1 erster Satz, § 52 Abs. 2 erster Satz, § 52 Abs. 3 erster Satz, § 52 Abs. 5 erster Satz, § 52 Abs. 6 erster und vierter Satz, § 52 Abs. 7 bis 9, § 53 einschließlich der Überschrift, § 54 Abs. 3 letzter Satz, § 70 Abs. 1 einschließlich der Überschrift, § 71 Abs. 5, § 72 Z 1 lit. e, § 74 Abs. 2 letzter Satz, § 77 Abs. 1 Z 2 lit. e, § 85 Abs. 1, § 86 Abs. 1 Z 2 und 3, § 86 Abs. 3, § 103 Abs. 1 erster Satz und § 111 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten am 1. September 1996 in Kraft. § 51 Abs. 4 tritt mit Ablauf des 31. August 1996 außer Kraft.
-______________________________________
-1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
-
-## § 116a
-<!-- {"label":"§ 116a","id":"NOR40007948","since":"2000-06-01"} -->
-
-§ 116a. (1) § 2 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist auf Erzeugnisse anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
-(2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Erzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. Juni 2000 entsteht.
-
-## § 116b
-<!-- {"label":"§ 116b","id":"NOR40014360","since":"2000-12-30"} -->
-
-§ 116b. § 10 Abs. 6, §§ 11 bis 16 einschließlich der Überschriften, § 33 Abs. 2 dritter Satz und letzter Satz, § 39 Abs. 3 letzter Satz, § 42 Abs. 5 und 6, § 43 Abs. 3, § 46 Abs. 1 erster Satz, § 46 Abs. 5 letzter Satz, § 46 Abs. 6 erster Satz, § 49 Abs. 5 letzter Satz, § 54 Abs. 3, § 54 Abs. 5 dritter Satz und letzter Satz, § 56 letzter Satz, § 80 einschließlich der Überschrift, § 81 einschließlich der Überschrift, § 83, § 84, § 86 Abs. 2, § 87 Abs. 1 Z 14 und 15, § 87 Abs. 3, § 88, § 91, § 108, § 115, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, die Änderung des Gesetzestitels, der Entfall des Teils II sowie die Neubezeichnung des bisherigen Teils III als „Teil II“ sowie der Entfall des § 17 Abs. 5 Z 2 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 treten am 1. Jänner 2001 in Kraft. § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am 1. Jänner 2002 in Kraft.
-
-## § 116c
-<!-- {"label":"§ 116c","id":"NOR40030668","since":"2002-05-25"} -->
-
-§ 116c. § 3 Abs. 3, § 17 Abs. 6, § 21 Abs. 3 zweiter Satz, § 23 Abs. 4 zweiter Satz, § 29 Abs. 3 zweiter Satz, § 33 Abs. 4, § 69 Abs. 3 dritter Satz, § 85 Abs. 3 und der Entfall des § 90 in der Fassung der BGBl. I Nr. 84/2002 treten am 1. Juli 2002 in Kraft.
-
-## § 116d
-<!-- {"label":"§ 116d","id":"NOR40047854","since":"2003-12-20"} -->
-
-§ 116d. § 30 Abs. 2 in der Fassung des BGBl. I Nr. 124/2003 tritt mit 1. Mai 2004 in Kraft.
-
-## § 116e
-<!-- {"label":"§ 116e","id":"NOR40072383","since":"2005-12-31"} -->
-
-§ 116e. § 10 Abs. 5, § 62 Abs. 1 und 3 sowie § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 treten mit 1. April 2006 in Kraft.
-
-## § 116f
-<!-- {"label":"§ 116f","id":"NOR40101007","since":"2008-08-12"} -->
-
-§ 116f. § 1 Abs. 6 Z 3, § 2 Abs. 2 Z 2, § 10 Abs. 2 und 6, § 20 Abs. 2, § 39 Abs. 3, § 46 Abs. 5 Z 4, 6, und 7, § 49 Abs. 5, § 52 Abs. 8 und § 54 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 122/2008, treten mit 1. Juni 2009 in Kraft. § 5 Abs. 5, § 21 Abs. 1 Z 5, § 46 Abs. 5 zweiter Unterabsatz, treten mit Ablauf des 31. Mai 2009 außer Kraft.
-
-## § 116g
-<!-- {"label":"§ 116g","id":"NOR40115147","since":"2009-12-31"} -->
-
-§ 116g. (1) Soweit in den Abs. 2 bis 10 nicht anderes bestimmt ist, sind
-- 1. die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 mit 1. April 2010 anzuwenden;
-- 2. Beförderungen von Alkohol, die vor dem 1. April 2010 eröffnet werden, gemäß den Bestimmungen dieses Bundesgesetzes in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung durchzuführen und zu erledigen.
-(2) Für Beförderungen unter Steueraussetzung, die nach Ablauf des 31. März 2010 und vor dem 1. Jänner 2011 begonnen werden sind, vorbehaltlich des Abs. 7, die Bestimmungen des § 19, § 20 und § 45, jeweils in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung, weiterhin anzuwenden, es sei denn, die Beförderungen sind mit einem elektronischen Verwaltungsdokument nach Art. 21 der Systemrichtlinie, das den in Art. 2 und 3 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. EG Nr. L 197 vom 29.7.2009, S. 24) genannten Anforderungen entspricht, eröffnet worden.
-(3) Für jede Beförderung von Alkohol unter Steueraussetzung aus einem Steuerlager in ein anderes Steuerlager im Steuergebiet, die nach Ablauf des 31. Jänner 2010 begonnen wird, hat
-- 1. der Versender ein elektronisches Verwaltungsdokument im Sinne des Abs. 2 zu übermitteln;
-- 2. der Inhaber des beziehenden Steuerlagers eine den Anforderungen des Art. 24 der Systemrichtlinie und des Art. 7 der Verordnung (EG) Nr. 684/2009 zur Durchführung der Richtlinie 2008/118/EG in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung entsprechende Eingangsmeldung auf elektronischem Wege zu übermitteln.
-Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technischen Voraussetzungen für die Übermittlung oder den Empfang auf elektronischem Wege fehlen.
-(4) § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 ist auf jede Verbringung von Alkohol aus einem Steuerlager im Steuergebiet in einen Alkoholverwendungsbetrieb, die nach Ablauf des 31. Jänner 2010 begonnen wird, anzuwenden.
-(5) Für jede Beförderung von Alkohol nach § 39 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf des 31. März 2010 begonnen wird, hat der Versender ein elektronisches Verwaltungsdokument im Sinne des Abs. 2 zu übermitteln. Diese Verpflichtung gilt vorbehaltlich des Abs. 7 nicht, wenn die technischen Voraussetzungen zur Übermittlung auf elektronischem Wege fehlen.
-(6) § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 ist auf jede Verbringung von Alkohol von registrierten Versendern vom Ort der Einfuhr im Steuergebiet in einen Alkoholverwendungsbetrieb, die nach Ablauf des 31. März 2010 begonnen wird, anzuwenden.
-(7) Für jede Beförderung von Alkohol nach § 38 Abs. 1 Z 1 oder 3 oder § 39 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf des 30. Juni 2010 begonnen wird, hat der Versender ein elektronisches Verwaltungsdokument im Sinne des Abs. 2 zu übermitteln.
-(8) Für jede Beförderung von Alkohol unter Steueraussetzung aus einem Steuerlager in ein anderes Steuerlager im Steuergebiet, die mit einem elektronischen Verwaltungsdokument im Sinne des Abs. 2 eröffnet wird, entfällt die Verpflichtung zur Ausstellung eines Begleitdokuments nach § 42 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung.
-(9) Berechtigte Empfänger im Sinne des § 40 Abs. 1 Z 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten als registrierte Empfänger im Sinne des § 40 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009.
-(10) Bewilligungen als Beauftragte nach § 41 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten bis zum Ablauf des 30. April 2010. Während dieses Zeitraums bleiben die den Beauftragten betreffenden gesetzlichen Verpflichtungen nach § 41 Abs. 1 und 4, § 55 Abs. 1 und § 71 Abs. 5 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung weiterhin aufrecht.
-
-## § 116h
-<!-- {"label":"§ 116h","id":"NOR40161317","since":"2014-03-01"} -->
-
-§ 116h. (1) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
-(2) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist weiterhin auf Erzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. März 2014 entstanden ist.
-
-## § 116i
-<!-- {"label":"§ 116i","id":"NOR40178498","since":"2015-12-29"} -->
-
-§ 116i. § 1 Abs. 3 Z 2 bis Z 8 sowie Abs. 9, § 4 Abs. 4 Z 4 und Z 8, § 38 Abs. 3, § 39 Abs. 3, § 45 Abs. 1 und Abs. 3, § 46 Abs. 6, § 47 Abs. 1 und Abs. 2, § 48 einschließlich der Überschrift sowie § 86 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
-
-## § 116j
-<!-- {"label":"§ 116j","id":"NOR40230924","since":"2021-01-08"} -->
-
-§ 116j. § 1 Abs. 4, § 5 Abs. 1, § 6 Abs. 1, § 7 Abs. 1, Abs. 2 und Abs. 3, § 8 Abs. 3, § 10 Abs. 1, Abs. 2, Abs. 3, Abs. 3a und Abs. 5, § 11 Abs. 3 und Abs. 4, § 15 Abs. 1 und Abs. 3, § 16 Abs. 4, § 17 Abs. 2, Abs. 3, Abs. 6, Abs. 8 und Abs. 9, § 20 Abs. 3, § 21 Abs. 1, Abs. 3 und Abs. 4, § 22, § 23 Abs. 1, Abs. 2 und Abs. 3, § 24 Abs. 1, § 25 Abs. 2, § 26, § 28 Abs. 6, § 29 Abs. 3, § 30 Abs. 2, § 31 Abs. 5 und Abs. 6, § 32 Abs. 1, § 33 Abs. 1, Abs. 2 und Abs. 4, § 34, § 35 Abs. 1, § 36 Abs. 1, § 38 Abs. 4, § 39 Abs. 1, § 40 Abs. 4, § 41 Abs. 3, § 46 Abs. 5 und Abs. 6, § 49 Abs. 3 und Abs. 5, § 50 Abs. 2, § 52 Abs. 3, Abs. 4, Abs. 6, Abs. 7 und Abs. 9, § 53 Abs. 2 und Abs. 3, § 53a Abs. 3, § 54 Abs. 3 und Abs. 3a, § 60 Abs. 1, § 61 Abs. 1 und Abs. 5, § 62 Abs. 1, § 63, § 64, § 68 Abs. 2, § 69 Abs. 3, § 73 Abs. 1, § 74 Abs. 3, § 78 Abs. 3 und Abs. 5, § 80 Abs. 1, Abs. 2 und Abs. 3, § 81 Abs. 3, § 82 Abs. 1 und Abs. 2, § 83, § 85 Abs. 1, § 86 Abs. 2, § 88 Abs. 2 und § 90 Abs. 1 und Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Jänner 2021 in Kraft. § 41 Abs. 4, § 54 Abs. 6, § 86 Abs. 3 und § 115 Abs. 2 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
-
-## § 116k
-<!-- {"label":"§ 116k","id":"NOR40224204","since":"2021-01-01"} -->
-
-§ 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft.
+§ 94. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung), ABl. Nr. L 58 vom 27.2.2020 S. 4, einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, sowie die Richtlinie (EU) 2020/1151 zur Änderung der Richtlinie 92/83/EWG zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke, ABl. Nr. L 256 vom 5.8.2020, S. 1, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
+(2) Soweit in den Abs. 3 bis 8 nicht anderes bestimmt ist,
+- 1. treten die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 mit 1. Jänner 2022 in Kraft und sind mit 13. Februar 2023 anzuwenden;
+- 2. können Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 bereits von dem seiner Kundmachung folgenden Tag an erlassen werden, dürfen jedoch frühestens mit 1. Jänner 2022 in Kraft gesetzt werden;
+- 3. sind Zertifizierungen nach § 49 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 bereits vor dem 13. Februar 2023 zulässig, um Verzögerungen bei der Anwendung der neuen Verfahren zur Verbringung von Erzeugnissen des steuerrechtlich freien Verkehrs hintanzuhalten.
+(3) Beförderungen von Erzeugnissen des steuerrechtlich freien Verkehrs aus anderen oder in andere Mitgliedstaaten, die vor dem 13. Februar 2023 eröffnet werden, sind bis Ablauf des 31. Dezember 2023 gemäß den Bestimmungen dieses Bundesgesetzes in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung durchzuführen und zu erledigen, es sei denn, die Beförderungen sind mit einem vereinfachten elektronischen Verwaltungsdokument nach Art. 36 der Systemrichtlinie, das den in den dazu ergangenen Durchführungsrechtsakten genannten Anforderungen entspricht, eröffnet worden.
+(4) Für jede Beförderung von Erzeugnissen des steuerrechtlich freien Verkehrs zu gewerblichen Zwecken in einen anderen Mitgliedstaat oder über einen anderen Mitgliedstaat (ausgenommen im Versandhandel nach § 52), die nach Ablauf des 12. Februar 2023 begonnen wird, hat
+- 1. der zertifizierte Versender den Entwurf eines vereinfachten elektronischen Verwaltungsdokuments im Sinne des Abs. 3 zu übermitteln;
+- 2. der zertifizierte Empfänger eine den Anforderungen des Art. 37 der Systemrichtlinie und der dazu ergangenen Durchführungsrechtsakte entsprechende Eingangsmeldung auf elektronischem Wege zu übermitteln.
+Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn die technischen Voraussetzungen für die Übermittlung oder den Empfang dieser Nachrichten auf elektronischem Wege fehlen.
+(5) § 51 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 ist auf Erzeugnisse anzuwenden, die eine natürliche Person nach dem 12. Februar 2023 in das Steuergebiet oder aus dem Steuergebiet verbringt oder verbringen lässt.
+(6) Der Titel, einschließlich der Abschnittsüberschrift vor § 1, § 1 Abs. 8 einschließlich der Überschrift, § 2 Abs. 4 und 5, § 4 Abs. 1 Z 1 und Abs. 2 Z 5, der Entfall von § 4 Abs. 4 Z 3, § 4 Abs. 4 Z 4, § 8 Abs. 1 Z 4 und Z 4a und Abs. 4 Z 1 bis 6 samt der Abschnittsüberschrift, § 9 Abs. 1 Z 2, § 10 Abs. 1 erster und zweiter Satz, § 11 Abs. 5 und 6 samt der Abschnittsüberschrift, § 17 Abs. 9, § 19 Abs. 2 samt der Abschnittsüberschrift, § 19 Abs. 3, § 20 Abs. 2, § 23 Abs. 3, § 25 Abs. 1 Z 6, § 25 Abs. 4, § 28 Abs. 1 und Abs. 2 Z 1, § 29, § 30 Abs. 2, § 31 Abs. 1 Z 4 und 5, Abs. 3 Z 4 und 5 und Abs. 5 erster Satz, § 32 Abs. 1 Z 5 und 6, § 33 Abs. 2 dritter Satz und Abs. 3 Z 6, § 34 Abs. 1 Z 4 und 5 und Abs. 2, § 35 Abs. 3, § 38 Abs. 4 erster Satz, § 39 Abs. 1 zweiter Satz, § 40 Abs. 3 letzter Satz, § 40 Abs. 4 zweiter Satz, § 45 Abs. 2 samt der Abschnittsüberschrift, § 46 Abs. 7 samt der Abschnittsüberschrift, § 51 Abs. 1, § 52 Abs. 1 erster Satz, Abs. 2, Abs. 7, Abs. 9 erster Satz und Abs. 10, § 54 Abs. 2 samt der Überschrift, die Überschrift vor § 55, § 58 Abs. 2, § 61 Abs. 1 zweiter und dritter Satz sowie Abs. 5 erster Satz, § 62 Abs. 1, § 69 Abs. 2, § 70 Abs. 1 Z 1, § 72 Z 1 lit. e, § 74 Abs. 1, § 77 Abs. 1 Z 3 und 4 und Abs. 2 lit. e, § 79 Abs. 2 Z 1, Abs. 3a und 6, § 83, die Überschrift vor § 86, § 92 samt Abschnittsüberschrift und die Neubezeichnung des § 111 als § 93 sowie § 116n Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, sind ab 1. Jänner 2022 anzuwenden.
+(7) § 4 Abs. 4 Z 3, § 23 Abs. 4 zweiter Satz und Abs. 5, die Abschnittsüberschrift „Teil II. Übergangs- und Schlußbestimmungen“, §§ 107 bis 110, §§ 114 bis 116k sowie §§ 116o und 117, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, treten mit Ablauf des 31. Dezember 2021 außer Kraft.
+(8) §§ 1 bis 117 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Erzeugnisse anwendbar, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist
 
 ## § 116l
 <!-- {"label":"§ 116l","id":"NOR40230926","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
@@ -1337,21 +1329,10 @@ zur hygienischen Händedesinfektion und Flächendesinfektion, ausgenommen reine 
 § 116m. Ergänzend zu den Bestimmungen des § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 ist Alkohol, der bei der Herstellung von Desinfektionsmitteln nach § 116l Abs. 2 verwendet wird, mit seiner Verarbeitung zu einem solchen Desinfektionsmittel als hinreichend vergällt anzusehen. Entsprechende Vergällungen dürfen auch ohne Bewilligung des Zollamtes selbst durchgeführt werden.
 
 ## § 116n
-<!-- {"label":"§ 116n","id":"NOR40235508","since":"2021-07-01","amended_by":"BGBl. I Nr. 112/2021"} -->
+<!-- {"label":"§ 116n","id":"NOR40240848","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 § 116n. (1) § 17 Abs. 1 und Abs. 3 erster Satz, § 116l einschließlich der Überschrift und § 116m, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, treten mit 1. März 2020 in Kraft und mit Ausnahme von § 17 Abs. 1 und Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 mit Ablauf des 31. August 2020 außer Kraft. Die Regelungen des § 116l Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sind für vor dem 1. September 2020 entstandene Vergütungsansprüche weiterhin anwendbar.
 (2) § 116l einschließlich der Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 ist auf Erzeugnisse anzuwenden, die nach dem 29. Februar 2020 in den betreffenden Betrieb aufgenommen wurden. § 116m in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 ist auf Erzeugnisse nach dieser Bestimmung anzuwenden, die nach dem 31. Jänner 2020 hergestellt wurden.
 (3) In jenen Fällen, in denen Verwendungsbetriebe nach dem 31. Jänner 2020 und vor dem 15. März 2020 unversteuerten Alkohol zur Herstellung von Desinfektionsmitteln nach § 116l Abs. 2 eingesetzt und erst nach dieser Herstellung einen Antrag nach § 11 Abs. 1 oder § 13 Abs. 1 gestellt haben, kann das Zollamt auf Antrag den Freischein beziehungsweise die Ergänzung des Freischeins rückwirkend, frühestens ab 1. Februar 2020, bewilligen, soweit die bestimmungsgemäße Verwendung glaubhaft gemacht wird und Steuerbelange dadurch nicht beeinträchtigt werden. § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 findet auf solche Fälle Anwendung.
 (4) In jenen Fällen, in denen Verwendungsbetriebe nach dem 31. Jänner 2020 und vor dem 1. April 2020 von ihnen hergestellte Desinfektionsmittel nach § 116l Abs. 2 versteuert abgegeben haben, wird die auf diese Erzeugnisse entfallende Steuer auf Antrag vergütet. § 116l gilt sinngemäß.
-(5) § 116l einschließlich der Überschrift und § 116m, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. § 116l einschließlich der Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf Erzeugnisse anzuwenden, die nach dem 31. August 2020 in den betreffenden Betrieb aufgenommen wurden. § 116l Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf vor dem 1. Jänner 2022 entstandene Vergütungsansprüche weiter anwendbar. § 116m in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf Erzeugnisse nach dieser Bestimmung anzuwenden, die nach dem 31. Dezember 2020 hergestellt werden.
-
-## § 116o
-<!-- {"label":"§ 116o","id":"NOR40224205","since":"2020-08-07"} -->
-
-§ 116o. (1) § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
-(2) § 84 und § 116k, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
-
-## § 117
-<!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
-
-§ 117. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(5) § 116l einschließlich der Überschrift und § 116m, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. § 116l einschließlich der Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf Erzeugnisse anzuwenden, die nach dem 31. August 2020 in den betreffenden Betrieb aufgenommen wurden. § 116l Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf vor dem 1. Juli 2022 entstandene Vergütungsansprüche weiter anwendbar. § 116m in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021 ist auf Erzeugnisse nach dieser Bestimmung anzuwenden, die nach dem 31. Dezember 2020 hergestellt werden.
