@@ -428,7 +428,7 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (3) Der Bürgermeister, die Mitglieder des Gemeindevorstands, die Ortsvorsteher und ein Vertreter jeder Gemeinderatspartei sind berechtigt an den Sitzungen der Ausschüsse, denen sie nicht als Mitglieder angehören, mit beratender Stimme teilzunehmen. Der Obmann hat von jeder Sitzung den Bürgermeister, die Mitglieder des Gemeindevorstands und die Ortsvorsteher zu verständigen. Die Bestimmungen dieses Absatzes gelten nicht für den Prüfungsausschuss (§ 78).
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40023926","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
+<!-- {"label":"§ 35","id":"LBG40023928","since":"2022-01-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **5. Abschnitt**
 **Geschäftsführung**
@@ -437,8 +437,6 @@ Bei Verhinderung oder Erlöschen seines Amts wird der Bürgermeister durch den V
 (1) Der Gemeinderat, der Gemeindevorstand und die Ausschüsse fassen ihre Beschlüsse in Sitzungen und treten hiezu nach Bedarf, der Gemeinderat und der Gemeindevorstand mindestens aber einmal in jedem Vierteljahr zusammen.
 (2) Die folgenden Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Gemeindevorstand und die Ausschüsse. Beim Gemeindevorstand ist hinsichtlich der sinngemäßen Anwendung der §§ 36 Abs. 2, 38 Abs. 2 und 4 sowie 41 Abs. 1 und 2 von der Anzahl der stimmberechtigten Gemeindevorstandsmitglieder auszugehen.
 (3) Die Bestimmungen über die Geschäftsführung des Gemeinderats (5. Abschnitt) gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 15a.
-(4) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) ist bei Zustimmung aller Gemeinderatsparteien die Abhaltung einer Sitzung des Gemeinderats und des Gemeindevorstands im Rahmen von Videokonferenzen möglich. Darauf ist in der Einberufung hinzuweisen. Die Bestimmungen dieses Absatzes sind auf Sitzungen von Ausschüssen nicht anzuwenden.
-(5) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) können Anträge zu Angelegenheiten des Gemeindevorstands oder des Gemeinderats auch schriftlich im Umlaufweg der Beschlussfassung durch den Gemeindevorstand oder Gemeinderat zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder des Gemeindevorstands oder Gemeinderats haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Mitglieder zugestimmt haben. Der Beschlussantrag kann hierbei den Mitgliedern des Gemeindevorstands oder Gemeinderats in jeder technisch möglichen Weise übermittelt werden. Das einzelne Mitglied des Kollegialorgans stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Sitzung des Gemeindevorstands oder Gemeinderats zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen. Die Bestimmungen dieses Absatzes sind auf die Tätigkeit von Ausschüssen nicht anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40018428","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
@@ -882,7 +880,7 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 70 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40023331","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 72","id":"LBG40022535","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 72**
 **Aufnahme von Darlehen**
@@ -892,7 +890,6 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 - 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
 (3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Gemeinde für diesen Zweck einen marktbestimmten Betrieb einrichtet.
 (4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
-(5) Zur Sicherung der Liquidität der Gemeinde können ausnahmsweise auch Darlehen für Ausgaben der laufenden Verwaltung bei bereits vor Beginn der COVID-19-Pandemie bestehenden oder eingegangenen Verbindlichkeiten aufgenommen werden. Vor Aufnahme solcher Darlehen ist der Aufsichtsbehörde eine schriftliche Darstellung der finanziellen Situation der Gemeinde und der Notwendigkeit der Darlehensaufnahme sowie der geplanten Verwendung des Darlehens vorzulegen. Genehmigungsvorbehalte gemäß § 87 bleiben von dieser Bestimmung unberührt. Die Landesregierung kann durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über die Aufnahme, Verwendung und Rückzahlung von Darlehen nach diesem Absatz festlegen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"LBG40021525","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -903,14 +900,13 @@ Das gesamte Vermögen der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre B
 (2) Die Gemeinde darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Gemeinde liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40023333","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 74","id":"LBG40022536","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 74**
 **Kassenkredite**
 (1) Zur rechtzeitigen Leistung von Auszahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres, ausgenommen sind die im Nachweis der Investitionstätigkeit dargestellten Projekte, kann die Gemeinde Kassenkredite (Kassenstärker) aufnehmen.
 (2) Kassenkredite sind aus Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres innerhalb des Haushaltsjahres zurückzuzahlen. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind dafür nicht zu verwenden.
 (3) Die Gesamtsumme der Kassenkredite darf ein Sechstel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind bei der Berechnung der Höhe der Kassenkredite nicht zu berücksichtigen.
-(4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 75
 <!-- {"label":"§ 75","id":"LBG40022537","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->

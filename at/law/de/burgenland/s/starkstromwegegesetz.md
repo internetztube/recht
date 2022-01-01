@@ -106,7 +106,7 @@ Der Inhaber einer Bewilligung zur Errichtung einer elektrischen Leitungsanlage h
 (4) Der Inhaber der Bewilligung zum Betrieb hat die dauernde Außerbetriebnahme einer bewilligten elektrischen Leitungsanlage der Behörde anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40023135","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 10","id":"LBG40022440","since":"2022-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 10**
 **Erlöschen der Bewilligung**
@@ -120,8 +120,6 @@ Der Inhaber einer Bewilligung zur Errichtung einer elektrischen Leitungsanlage h
 (3) Die Fristen nach Abs. 1 und Abs. 2 lit. a können von der Behörde verlängert werden, wenn die Planungs- oder Bauarbeiten dies erfordern und darum vor Fristablauf angesucht wird.
 (4) Den Fall des Erlöschens der Bewilligung zur Errichtung oder zum Betrieb hat die Behörde bescheidmäßig festzustellen.
 (5) Nach Erlöschen der Bewilligung zur Errichtung oder zum Betrieb hat der letzte Inhaber der Bewilligung die elektrische Leitungsanlage über nachweisliche Aufforderung des Grundstückseigentümers umgehend abzutragen und den früheren Zustand nach Möglichkeit wiederherzustellen, es sei denn, daß dies durch privatrechtliche Vereinbarungen über das Belassen der elektrischen Anlagen ausgeschlossen wurde. Hiebei ist mit tunlichster Schonung und Ermöglichung des bestimmungsgemäßen Gebrauches der betroffenen Grundstücke vorzugehen.
-(6) In anhängigen behördlichen Verfahren wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2021 gehemmt.
-(7) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2021 den angesetzten Endtermin 31. Mai 2021 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12001604","since":"1971-03-16"} -->

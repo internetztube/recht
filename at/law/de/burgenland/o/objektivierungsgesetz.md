@@ -100,10 +100,10 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 (3) Die Aufnahmeempfehlung und der Reihungsvorschlags sind zu begründen. Im Reihungsvorschlag ist insbesondere anzugeben, ob für die Reihung fachliche, persönliche oder soziale Kriterien oder Kriterien der Frauenförderung maßgeben waren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40022396","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 9","id":"LBG40022398","since":"2022-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 9**
-(1) Die Sitzungen der Kommission sind von der oder dem Vorsitzenden vorzubereiten, rechtzeitig einzuberufen und zu leiten; den Vorsitz führt die entsendete Richterin oder der entsendete Richter. Die Abhaltung von Sitzungen in Form von Videokonferenzen ist zulässig.
+(1) Die Sitzungen der Kommission sind von der oder dem Vorsitzenden vorzubereiten, rechtzeitig einzuberufen und zu leiten; den Vorsitz führt die entsendete Richterin oder der entsendete Richter.
 (2) Zur Beschlußfähigkeit der Kommission ist die Anwesenheit von mehr als der Hälfte der Mitglieder erforderlich.
 (3) Die Objektivierungskommission hat ihre Beschlüsse einstimmig zu fassen; die oder der Vorsitzende gibt seine Stimme zuletzt ab. Eine Stimmenthaltung ist unzulässig. Kommt ein einstimmiger Beschluß nicht zustande, ist die Stellungnahme des Managements- und Personalberatungsunternehmens oder der Beurteilungskommission an die Landesregierung weiterzuleiten. Den Mitgliedern der Objektivierungskommission steht es frei, eine gesonderte Aufnahmeempfehlung (§ 8) abzugeben.
 (4) Die Aufnahmeempfehlung ist innerhalb von sechs Wochen ab dem Zeitpunkt, in dem die Bewerbungsunterlagen bei der Kommission eingelangt sind, zu erstatten.

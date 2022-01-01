@@ -288,14 +288,6 @@ zu beraten.
 (2) Das Sitzungsprotokoll ist von der oder dem Vorsitzenden und der Schriftführerin oder dem Schriftführer zu unterfertigen.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
-## § 19a
-<!-- {"label":"§ 19a","id":"LBG40022394","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
-
-**§ 19a**
-**Video- oder Telefonkonferenzsitzungen, Umlaufbeschlüsse**
-(1) Sitzungen des Familienbeirats können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. Dabei gelten die Bestimmungen über die Präsenzsitzungen sinngemäß.
-(2) In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über die Präsenzsitzungen sinngemäß. Die oder der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Familienbeirats zu berichten.
-
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40023220","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 

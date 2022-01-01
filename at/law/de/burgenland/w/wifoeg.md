@@ -93,7 +93,7 @@ vorzusehen.
 (4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH der Landesregierung jährlich zu berichten.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"LBG40022447","since":"2021-01-01","amended_by":"LGBl. Nr. 87/2020"} -->
+<!-- {"label":"Art. 1 § 7","id":"LBG40023191","since":"2022-01-01","amended_by":"LGBl. Nr. 87/2020"} -->
 
 **§ 7**
 **Förderkommission**
@@ -114,8 +114,6 @@ vorzusehen.
 - 2. Die Beratung und Erstattung eines Vorschlages zu von der Europäischen Union und/oder vom Bund kofinanzierten Projekten.
 - 3. Die Vorschläge sind der Geschäftsführung der Wirtschaft Burgenland Gesellschaft mit beschränkter Haftung - WiBuG und deren Nachfolgeunternehmen Wirtschaftsagentur Burgenland GmbH zur Information, sowie im Wege des nach der Referatseinteilung zuständigen Regierungsmitglieds der Landesregierung ausschließlich in gebündelter Form je Förderkommissionssitzung zur Entscheidung gemäß § 6 Abs. 3 vorzulegen.
 (9) Die näheren Bestimmungen über die Behandlung der Förderungsfälle und insbesondere die Einberufung und Durchführung der Sitzungen werden in einer Geschäftsordnung, die sich die Förderkommission zu geben hat, getroffen.
-(10) Sitzungen der Förderkommission können in dringenden Fällen auch in Form einer Telefon- oder Videokonferenz durchgeführt werden. Dabei gelten die Bestimmungen über Präsenzsitzungen sinngemäß.
-(11) In dringenden Fällen kann der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über Präsenzsitzungen sinngemäß. Der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung der Förderkommission zu berichten.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"LBG40008329","since":"2008-03-04","amended_by":"LGBl. Nr. 22/2008"} -->

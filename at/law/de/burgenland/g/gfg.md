@@ -23,7 +23,7 @@ language_status: "official"
 **Burgenländischer Gesundheitsfonds**
 Zur Wahrnehmung der Aufgaben der Krankenanstaltenfinanzierung nach diesem Gesetz sowie zur Wahrnehmung weiterer Aufgaben aufgrund
 - 1. der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017, in der Fassung des Gesetzes LGBl. Nr. 106/2022,
-- 2. der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017
+- 2. der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017, in der Fassung des Gesetzes LGBl. Nr. 106/2022,
 wird der Burgenländische Gesundheitsfonds („BURGEF“) als Fonds mit eigener Rechtspersönlichkeit weitergeführt.
 
 ## § 2
@@ -35,8 +35,8 @@ wird der Burgenländische Gesundheitsfonds („BURGEF“) als Fonds mit eigener 
 - 1. öffentliche Krankenanstalten gemäß § 1 Abs. 2 Z 1 und 2 Bgld. KAG 2000 sowie
 - 2. private Krankenanstalten der im § 1 Abs. 2 Z 1 Bgld. KAG 2000 bezeichneten Art, die gemäß § 42 Bgld. KAG 2000 gemeinnützig geführt werden,
 soweit diese Krankenanstalten am 31. Dezember 1996 Zuschüsse des Krankenanstalten-Zusammenarbeitsfonds erhalten haben.
-(2) Vereinbarung OF ist die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017, in der Fassung des Gesetzes LGBl. Nr. 106/2022.
-(3) Vereinbarung ZG ist die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017.
+(2) Vereinbarung OF ist die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, LGBl. Nr. 51/2017, in der Fassung LGBl. Nr. 106/2022.
+(3) Vereinbarung ZG ist die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, LGBl. Nr. 50/2017, in der Fassung LGBl. Nr. 106/2022.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40019773","since":"2017-01-01"} -->

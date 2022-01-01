@@ -88,7 +88,7 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 (4) Auf die Gewährung einer Förderung im Rahmen der Besonderen Seniorenförderung besteht kein Rechtsanspruch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40022370","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 6","id":"LBG40022445","since":"2022-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 6**
 **Einrichtung eines Landes-Seniorenbeirats**
@@ -98,7 +98,6 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 (4) Für jedes Mitglied ist nach den Vorschriften des Abs. 3 ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt.
 (5) Bei Bedarf können vom Beirat weitere Experten und Auskunftspersonen mit beratender Stimme beigezogen werden.
 (6) Vertreter von nicht im Beirat vertretenen Seniorenorganisationen können mit beratender Stimme vom Beirat kooptiert werden, wenn dies der Beirat mit qualifizierter Mehrheit (zwei Drittel) beschließt.
-(6a) Sitzungen des Landes-Seniorenbeirats können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss).
 (7) Die Landesregierung kann ein Mitglied oder Ersatzmitglied abberufen, wenn
 - 1. die Seniorenvereinigung, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, dies verlangt;
 - 2. das Mitglied (Ersatzmitglied) seine Abberufung schriftlich beantragt oder

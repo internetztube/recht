@@ -441,7 +441,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40023931","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
+<!-- {"label":"§ 32","id":"LBG40022542","since":"2022-01-01","amended_by":"LGBl. Nr. 71/2021"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -450,8 +450,6 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (1) Der Gemeinderat, der Stadtsenat und die Ausschüsse fassen ihre Beschlüsse in Sitzungen.
 (2) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Stadtsenat und die Ausschüsse.
 (3) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 7a.
-(4) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) ist bei Zustimmung aller Gemeinderatsparteien die Abhaltung einer Sitzung des Gemeinderats und des Stadtsenats im Rahmen von Videokonferenzen möglich. Darauf ist in der Einberufung hinzuweisen. Die Bestimmungen dieses Absatzes sind auf Sitzungen von Ausschüssen nicht anzuwenden.
-(5) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) können Anträge zu Angelegenheiten des Stadtsenats oder des Gemeinderats auch schriftlich im Umlaufweg der Beschlussfassung durch den Stadtsenat oder Gemeinderat zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder des Stadtsenats oder Gemeinderats haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Mitglieder zugestimmt haben. Der Beschlussantrag kann hierbei den Mitgliedern des Stadtsenats oder Gemeinderats in jeder technisch möglichen Weise übermittelt werden. Das einzelne Mitglied des Kollegialorgans stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Sitzung des Stadtsenats oder Gemeinderats zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen. Die Bestimmungen dieses Absatzes sind auf die Tätigkeit von Ausschüssen nicht anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40018620","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
@@ -895,7 +893,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 67 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40023376","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 69","id":"LBG40022543","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 69**
 **Aufnahme von Darlehen**
@@ -905,7 +903,6 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 - 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
 (3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Stadt für diesen Zweck einen marktbestimmten Betrieb einrichtet.
 (4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
-(5) Zur Sicherung der Liquidität der Gemeinde können ausnahmsweise auch Darlehen für Ausgaben der laufenden Verwaltung bei bereits vor Beginn der COVID-19-Pandemie bestehenden oder eingegangenen Verbindlichkeiten aufgenommen werden. Vor Aufnahme solcher Darlehen ist der Aufsichtsbehörde eine schriftliche Darstellung der finanziellen Situation der Gemeinde und der Notwendigkeit der Darlehensaufnahme sowie der geplanten Verwendung des Darlehens vorzulegen. Genehmigungsvorbehalte gemäß § 84 bleiben von dieser Bestimmung unberührt. Die Landesregierung kann durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über die Aufnahme, Verwendung und Rückzahlung von Darlehen nach diesem Absatz festlegen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"LBG40021572","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -916,14 +913,13 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40023377","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 71","id":"LBG40022544","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 71**
 **Kassenkredite**
 (1) Zur rechtzeitigen Leistung von Auszahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres, ausgenommen sind die im Nachweis der Investitionstätigkeit dargestellten Projekte, kann die Stadt Kassenkredite (Kassenstärker) aufnehmen.
 (2) Kassenkredite sind aus Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres innerhalb des Haushaltsjahres zurückzuzahlen. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind dafür nicht zu verwenden.
 (3) Die Gesamtsumme der Kassenkredite darf ein Sechstel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind bei der Berechnung der Höhe der Kassenkredite nicht zu berücksichtigen.
-(4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 72
 <!-- {"label":"§ 72","id":"LBG40022545","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->

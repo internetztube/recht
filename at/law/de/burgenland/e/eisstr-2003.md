@@ -900,7 +900,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 68 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40023372","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 70","id":"LBG40022539","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 70**
 **Aufnahme von Darlehen**
@@ -910,7 +910,6 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 - 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
 (3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Stadt für diesen Zweck einen marktbestimmten Betrieb einrichtet.
 (4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
-(5) Zur Sicherung der Liquidität der Gemeinde können ausnahmsweise auch Darlehen für Ausgaben der laufenden Verwaltung bei bereits vor Beginn der COVID-19-Pandemie bestehenden oder eingegangenen Verbindlichkeiten aufgenommen werden. Vor Aufnahme solcher Darlehen ist der Aufsichtsbehörde eine schriftliche Darstellung der finanziellen Situation der Gemeinde und der Notwendigkeit der Darlehensaufnahme sowie der geplanten Verwendung des Darlehens vorzulegen. Genehmigungsvorbehalte gemäß § 85 bleiben von dieser Bestimmung unberührt. Die Landesregierung kann durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über die Aufnahme, Verwendung und Rückzahlung von Darlehen nach diesem Absatz festlegen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"LBG40021548","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -921,14 +920,13 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40023373","since":"2021-07-01","amended_by":"LGBl. Nr. 5/2021"} -->
+<!-- {"label":"§ 72","id":"LBG40022540","since":"2022-01-01","amended_by":"LGBl. Nr. 5/2021"} -->
 
 **§ 72**
 **Kassenkredite**
 (1) Zur rechtzeitigen Leistung von Auszahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres, ausgenommen sind die im Nachweis der Investitionstätigkeit dargestellten Projekte, kann die Stadt Kassenkredite (Kassenstärker) aufnehmen.
 (2) Kassenkredite sind aus Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres innerhalb des Haushaltsjahres zurückzuzahlen. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind dafür nicht zu verwenden.
 (3) Die Gesamtsumme der Kassenkredite darf ein Sechstel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind bei der Berechnung der Höhe der Kassenkredite nicht zu berücksichtigen.
-(4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 73
 <!-- {"label":"§ 73","id":"LBG40022541","since":"2021-07-01","amended_by":"LGBl. Nr. 34/2020"} -->

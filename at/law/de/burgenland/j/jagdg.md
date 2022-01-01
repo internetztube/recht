@@ -831,8 +831,6 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 | a) | einen Tag | 18,00 Euro |
 | b) | einen Monat | 34,90 Euro |
 (2) Die Jagdkartenabgabe ist vom Amt der Burgenländischen Landesregierung oder einer von ihr ermächtigten Stelle einzuheben. Zu diesem Zweck hat das Amt der Burgenländischen Landesregierung oder die von ihr ermächtigte Stelle den Inhaberinnen und Inhabern einer gültigen Jagdkarte vor Ablauf des Jagdjahres eine Zahlungserinnerung zuzusenden.
-(3) Der Ertrag der Jagdkartenabgabe gemäß Abs. 1 Z 1 ist vierteljährlich dem Land abzuführen.
-(4) Der Burgenländische Landesjagdverband hat den Bezirksverwaltungsbehörden wöchentlich die Namen der Personen mitzuteilen, die die Jagdkartenabgabe und die Jagdhaftpflichtversicherung bezahlt haben (§ 61 Abs. 1 zweiter Satz).
 
 ## § 69
 <!-- {"label":"§ 69","id":"LBG40018957","since":"2017-05-01"} -->
