@@ -1179,9 +1179,8 @@ gewährt werden.
 **Leistungen**
 § 75. Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
 - 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 81 und 82);
-- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 83 bis 87), erforderlichenfalls medizinische Hauskrankenpflege (§ 94) oder Anstaltspflege (§§ 89 bis 93);
+- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung einschließlich jener im Rahmen der Hospiz- und Palliativversorgung (§§ 83 bis 87), erforderlichenfalls medizinische Hauskrankenpflege (§ 94) oder Anstaltspflege (§§ 89 bis 93);
 - 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 97 und 98).
-(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
 
 ## § 75a
 <!-- {"label":"§ 75a","id":"NOR40006097","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
