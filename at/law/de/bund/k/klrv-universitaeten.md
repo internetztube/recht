@@ -290,7 +290,7 @@ Die Indexanpassung erfolgt unter Heranziehung der jährlich im September durch d
 Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß § 6 Abs. 1 Z 3 der Universität für Weiterbildung Krems und der Medizinischen Universitäten sowie der an Universitäten eingerichteten Medizinischen Fakultäten außer Ansatz.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40227973","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40237990","since":"2022-01-01","amended_by":"BGBl. II Nr. 397/2021"} -->
 
 **Anlage 2**
 **zu § 16 Abs. 2**
@@ -420,11 +420,11 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | Medizinische Universität Graz |
-| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 19 – Humanmedizin (mit Klinikbereich) |
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0913 | Krankenpflege und Geburtshilfe | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 19 – Humanmedizin (mit Klinikbereich) |
+| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | Medizinische Universität Innsbruck |
 | 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
 | 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
@@ -572,7 +572,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0533 | Physik | 11 – Exakte Naturwissenschaften |
 | 0541 | Mathematik | 12 – Mathematik, Statistik |
 | 0542 | Statistik | 12 – Mathematik, Statistik |
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
 | 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
 | 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
 | 0613 | Software- und Applikationsentwicklung und -analyse | 13 – Informations- und Kommunikationstechnologie |
