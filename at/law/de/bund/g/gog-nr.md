@@ -1497,9 +1497,9 @@ Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalra
 § 106. Verlangen eines Drittels der Mitglieder des Immunitätsausschusses auf Einholung einer Entscheidung des Nationalrates im Sinne des § 10 Abs. 3, Verlangen auf Einberufung einer außerordentlichen Tagung gemäß § 46 Abs. 2, Verlangen auf Durchführung einer Volksabstimmung gemäß §§ 84 Abs. 1 oder 85 sowie Anträge und Anfechtungen in Verfahren vor dem Verfassungsgerichtshof nach den Bestimmungen dieser Geschäftsordnung sind schriftlich mit den eigenhändigen Unterschriften der Abgeordneten an den Präsidenten zur weiteren verfassungsmäßigen Behandlung zu richten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40223639","since":"2020-06-09","amended_by":"BGBl. I Nr. 45/2020"} -->
+<!-- {"label":"§ 107","id":"NOR40223641","since":"2022-01-01","amended_by":"BGBl. I Nr. 45/2020"} -->
 
-§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 28b Abs. 1, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeits- und Transparenz-Gesetzes. Bei einem vor dem 15. März 2020 eingesetzten Untersuchungsausschuss, der seine Beweiserhebung noch nicht beendet hat, werden die Monate März bis Mai 2020 nicht in die Fristen gemäß § 53 VO-UA eingerechnet.
+§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 28b Abs. 1, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeits- und Transparenz-Gesetzes.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12008381","since":"1975-10-01"} -->
