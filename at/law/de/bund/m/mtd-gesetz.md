@@ -125,7 +125,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 - 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß Abs. 3 Z 2, 2a oder 3 anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221523","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40241449","since":"2022-01-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1994, BGBl. Nr. 194, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
@@ -506,7 +506,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40231634","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
+<!-- {"label":"§ 36","id":"NOR40241377","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -550,3 +550,4 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 (23) § 12 Abs. 4 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
 (24) Mit 1. Juli 2018 treten § 3 Abs. 1 Z 1 und § 12 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (25) § 3 Abs. 7 und § 4 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
+(26) § 4 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gilt nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) und tritt mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
