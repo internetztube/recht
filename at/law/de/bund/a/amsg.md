@@ -681,6 +681,18 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 § 37d. (1) Aktivierungsbeihilfe kann Arbeitgebern gewährt werden, die im Auftrag des AMS ArbeitnehmerInnen mit dem Zweck der Wiedereingliederung in den Arbeitsmarkt im Rahmen eines Sozialökonomischen Betriebes oder eines Gemeinnützigen Beschäftigungsprojektes gemäß § 9 Abs. 7 AlVG beschäftigen.
 (2) Aktivierungsbeihilfe kann für jede gemäß Abs. 1 beschäftigte Person in der Höhe des durchschnittlichen Arbeitslosengeldes des letzten Kalenderjahres zuzüglich der bei Bezug eines derartigen Arbeitslosengeldes anfallenden Aufwendungen für Kranken-, Pensions- und Unfallversicherung jeweils für längstens ein Jahr gewährt werden.
 
+## § 37e
+<!-- {"label":"§ 37e","id":"NOR40241010","since":"2022-01-01","amended_by":"BGBl. I Nr. 214/2021"} -->
+
+**Langzeit-KUA-Bonus**
+§ 37e. (1) Arbeitnehmer, die
+  - – vom 1. März 2020 bis 30. November 2021 für mindestens zehn Monate und im Dezember 2021 in Kurzarbeit gemäß § 37b beschäftigt waren und
+  - – deren sozialversicherungsrechtliche Beitragsgrundlage im Dezember 2021 die Hälfte der Höchstbeitragsgrundlage gemäß § 45 ASVG nicht übersteigt,
+können im Jahr 2022 zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Pandemie einen einmaligen Langzeit-KUA-Bonus von 500 Euro erhalten.
+(2) Die Einmalzahlung gemäß Abs. 1 gilt als nicht anrechenbare Leistung gemäß § 7 Abs. 5 des Sozialhilfe-Grundsatzgesetzes und führt nicht zu einer Teilversicherung in der Pensionsversicherung gemäß § 8 Abs. 1 Z 2 lit. b ASVG. Sie gilt auch nicht als steuerbares Einkommen und ist bei der Prüfung von Ansprüchen, Beiträgen oder Befreiungen auf Grund anderer Regelungen nicht zu berücksichtigen.
+(3) Die Beantragung, Bewilligung und Auszahlung des Langzeit-KUA-Bonus ist von der Buchhaltungsagentur des Bundes abzuwickeln. Das Arbeitsmarktservice hat dieser die Namen (Vor- und Familienname) und Sozialversicherungsnummern der nach Abs. 1 in Betracht kommenden Personen zu übermitteln und deren Aufwand finanziell abzudecken. Der Bundesminister für Inneres hat der Buchhaltungsagentur ergänzend zu den nach Namen, Geburtsdatum und allenfalls einem weiteren Meldedatum eindeutig bestimmten Antragsberechtigten gemäß Abs. 1 die dazugehörigen Wohnsitzadressen aus dem zentralen Melderegister unentgeltlich zu übermitteln. Die Beantragung des Langzeit-KUA-Bonus ist bis längstens 31. Dezember 2022 zulässig.
+(4) Das Arbeitsmarktservice hat den gesetzlichen Interessenvertretungen der Arbeitnehmer die Namen (Vor- und Familienname) und Sozialversicherungsnummern der nach Abs. 1 in Betracht kommenden Personen zu übermitteln.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053752","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
@@ -1073,11 +1085,10 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12108679","since":"1994-07-01"} -->
+<!-- {"label":"§ 77","id":"NOR40241007","since":"2022-01-01","amended_by":"BGBl. I Nr. 214/2021"} -->
 
 **Vollziehung**
-§ 77. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 41 Abs. 1 und 4, § 42, § 48 Abs. 5 und 6, § 49 Abs. 1, § 61 Abs. 1
-- 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
+§ 77. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 41 Abs. 1 und 4, § 42, § 48 Abs. 5 und 6, § 49 Abs. 1, § 61 Abs. 1 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 37e Abs. 3, § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40241008","since":"2021-12-31","amended_by":"BGBl. I Nr. 214/2021"} -->
@@ -1133,7 +1144,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (46) § 37e samt Überschrift, § 77 und § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40241009","since":"2021-12-31","amended_by":"BGBl. I Nr. 214/2021"} -->
+<!-- {"label":"§ 79","id":"NOR40241011","since":"2022-01-01","amended_by":"BGBl. I Nr. 214/2021"} -->
 
 **Außerkrafttreten**
 § 79. (1) § 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Dezember 2001 außer Kraft; er ist jedoch auf vor diesem Zeitpunkt erworbene Berechtigungen und Verpflichtungen weiter anzuwenden.
@@ -1142,12 +1153,6 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (4) § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 tritt mit Ende Juni 2022 außer Kraft.
 (5) § 37b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 tritt mit Ende Dezember 2021 außer Kraft.
 (6) § 80 samt Überschrift tritt mit Ende Dezember 2021 außer Kraft.
-
-## § 80
-<!-- {"label":"§ 80","id":"NOR40149285","since":"2013-07-01"} -->
-
-**Evaluierung**
-§ 80. Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Inanspruchnahme des mit 1. Juli 2013 eingeführten Fachkräftestipendiums gemäß § 34b im Jahr 2014 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12112688","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
