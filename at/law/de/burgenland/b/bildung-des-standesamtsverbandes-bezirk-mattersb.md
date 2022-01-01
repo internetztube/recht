@@ -13,7 +13,7 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Bezirk Mattersburg und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017636","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40024215","since":"2022-01-01","amended_by":"LGBl. Nr. 91/2021"} -->
 
 **§ 1**
 (1) Die Gemeinden
@@ -30,6 +30,7 @@ Mattersburg,
 Neudörfl,
 Pöttelsdorf,
 Pöttsching,
+Rohrbach bei Mattersburg,
 Schattendorf,
 Sieggraben,
 Sigleß und
@@ -39,7 +40,8 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Mattersburg“ und hat seinen Sitz in Mattersburg.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017637","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40024216","since":"2022-01-01","amended_by":"LGBl. Nr. 91/2021"} -->
 
 **§ 2**
-Diese Verordnung tritt am 1. Jänner 2016 in Kraft.
+(1) Diese Verordnung tritt am 1. Jänner 2016 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 91/2021 tritt mit 1. Jänner 2022 in Kraft.
