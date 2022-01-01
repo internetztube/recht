@@ -105,6 +105,7 @@ language_status: "official"
 - 28. „Grünland“ Grundstücke, die nach dem auf sie anwendbaren Flächenwidmungsplan die Widmung oder Nutzungsart Grünland, Grünfläche, Freiland, Freifläche oder Bauerwartungsfläche aufweisen;
 - 29. „Grünzertifikat für Gas“ ein Dokument, das die Produktion für nicht in das öffentliche Netz eingespeiste erneuerbare Gase nachweist;
 - 30. „Herkunftsnachweis“ ein elektronisches Dokument, das ausschließlich als Nachweis gegenüber einem Endkunden dafür dient, dass ein bestimmter Anteil oder eine bestimmte Menge an Energie aus erneuerbaren Quellen produziert wird;
+- 30a. „Mindest-Reinvestitionsgrad“ die Reinvestition im Verhältnis zur Neuinvestition einer der repowerten Anlage qualitativ gleichwertigen neuen Gesamtanlage (in Prozent);
 - 31. „öffentliches Elektrizitätsnetz“ ein Elektrizitätsnetz mit 50 Hz-Nennfrequenz, zu dem Netzzugang gemäß den landesrechtlichen Ausführungsgesetzen zu § 15 ElWOG 2010 zu gewähren ist;
 - 32. „Referenzmarktpreis“ den für die Bemessung der Höhe der Marktprämie heranzuziehenden Mittelwert der Stundenpreise eines gegebenen Zeitraums in einer Gebotszone in Cent pro kWh;
 - 33. „Referenzmarktwert“ den für die Bemessung der Höhe der Marktprämie heranzuziehenden erzeugungsmengengewichteten Mittelwert der Stundenpreise einer Technologie eines gegebenen Zeitraums in einer Gebotszone in Cent pro kWh;
@@ -150,9 +151,13 @@ language_status: "official"
 <!-- {"label":"§ 7","id":"NOR40242314","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Anpassung der Fördermittel**
-§ 7. (1) Übersteigen die für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 erforderlichen jährlichen finanziellen Mittel im arithmetischen Mittel drei aufeinanderfolgender Kalenderjahre, wobei die Berechnung der erforderlichen finanziellen Mittel für das dritte Jahr jeweils auf einer Prognose nach dem EAGMonitoringbericht gemäß § 90 beruht, den Betrag von einer Milliarde Euro, sind die jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel jeder Technologie und Förderart nach dem 2. Teil dieses Bundesgesetzes bis zum Jahr 2030 in Summe um jenen Prozentsatz zu kürzen, um den das arithmetische Mittel eine Milliarde Euro übersteigt. Die Kürzung ist zu gleichen Teilen auf die Folgejahre bis 2030 zu verteilen. Beim Ausmaß der Kürzung sind Verschiebungen gemäß Abs. 2, § 31 Abs. 3, § 36 Abs. 3, § 41 Abs. 3, § 46 Abs. 4, § 56 Abs. 13, § 56a Abs. 6, § 57 Abs. 7, § 57a Abs. 7 und Kürzungen gemäß Abs. 3 entsprechend zu berücksichtigen.
+§ 7. (1) Übersteigen die für Förderungen nach dem 2. Teil dieses Bundesgesetzes und dem ÖSG 2012 erforderlichen jährlichen finanziellen Mittel im arithmetischen Mittel drei aufeinanderfolgender Kalenderjahre, wobei die Berechnung der erforderlichen finanziellen Mittel für das dritte Jahr jeweils auf einer Prognose nach dem EAGMonitoringbericht gemäß § 90 beruht, den Betrag von einer Milliarde Euro, sind die jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel jeder Technologie und Förderart nach dem 2. Teil dieses Bundesgesetzes bis zum Jahr 2030 in Summe um jenen Prozentsatz zu kürzen, um den das arithmetische Mittel eine Milliarde Euro übersteigt. Die Kürzung ist zu gleichen Teilen auf die Folgejahre bis 2030 zu verteilen. Beim Ausmaß der Kürzung sind Verschiebungen gemäß Abs. 2, § 31 Abs. 3, § 36 Abs. 3, § 41 Abs. 3, § 46 Abs. 4, § 56 Abs. 13, § 56a Abs. 6, § 57 Abs. 7, § 57a Abs. 7 und Kürzungen gemäß Abs. 3 sowie Kürzungen und Verschiebungen gemäß Abs. 3a entsprechend zu berücksichtigen.
 (2) Wird eine Technologie nach diesem Bundesgesetz sowohl über die Gewährung von Marktprämien als auch über die Gewährung von Investitionszuschüssen gefördert, kann das jährliche Ausschreibungs- bzw. Vergabevolumen für diese Technologie im Ausmaß von maximal 30% reduziert werden, wenn die jährlich für Investitionszuschüsse zur Verfügung stehenden Fördermittel derselben Technologie im selben Ausmaß erhöht werden und umgekehrt.
 (3) Wird für eine Technologie der Zielwert gemäß § 4 Abs. 4 erreicht, können für diese Technologie im Folgejahr die im 2. Teil dieses Bundesgesetzes festgelegten jährlichen Ausschreibungsvolumen, Vergabevolumen bzw. Fördermittel reduziert werden.
+(3a) Um wirksame wettbewerbliche Ausschreibungen sicherzustellen, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort ab Veröffentlichung des integrierten Netzinfrastrukturplans gemäß § 94 mit Verordnung das im 2. Teil, 1. Hauptstück, 2. Abschnitt dieses Bundesgesetzes festgelegte jährliche Ausschreibungsvolumen einer Technologie im Ausmaß von höchstens 50% für das jeweilige Folgejahr oder nachfolgende Jahre reduzieren, wenn in dieser Technologie
+- 1. die in einem Gebotstermin insgesamt eingereichte Gebotsmenge kleiner als das Ausschreibungsvolumen des Gebotstermins war und
+- 2. unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90, der Evaluierung gemäß § 91, der Berichte über die Ausschreibungen gemäß § 92, des Entwicklungsstands des integrierten Netzinfrastrukturplans gemäß § 94 und der Ergebnisse der vorangegangenen Gebotstermine dieser Technologie zukünftig eine Unterschreitung des Ausschreibungsvolumens zu erwarten ist.
+Das Ausmaß der Reduktion ist unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90 dem Ausschreibungsvolumen derselben Technologie oder anderer Technologien für das Folgejahr oder nachfolgende Jahre zuzuschlagen. Durch die Reduktion darf die Erreichung der in § 4 festgelegten Ziele nicht gefährdet werden.
 (4) Für die Berechnung der Kürzung und Erhöhung der Ausschreibungs- bzw. Vergabevolumen ist für Betriebsförderungen nach dem 2. Teil, 1. Hauptstück von folgenden durchschnittlichen jährlichen Volllaststunden auszugehen:
 - 1. Anlagen auf Basis von Biomasse 6 850 Volllaststunden;
 - 2. Wasserkraftanlagen bis 1 MW Engpassleistung 4 000 Volllaststunden;
@@ -224,13 +229,27 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 (5) Für neu errichtete Anlagen wird eine Förderung unabhängig davon gewährt, ob ein bestehender Zählpunkt weiterverwendet wird oder nicht.
 (6) Eine Förderung durch Marktprämie ist ausgeschlossen, wenn sie keinen Anreizeffekt nach den beihilferechtlichen Regelungen der Europäischen Union hat oder die Gewährung einer Förderung gegen andere Vorgaben des unionsrechtlichen Beihilferechts verstoßen würde.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40242315","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Berechnung der Marktprämie**
+§ 11. (1) Die Höhe der Marktprämie ist in Cent pro kWh anzugeben und bestimmt sich aus der Differenz zwischen dem jeweils im Rahmen einer Ausschreibung ermittelten oder mit Verordnung zum Zeitpunkt der Antragstellung festgelegten anzulegenden Wert in Cent pro kWh und dem jeweiligen Referenzmarktwert oder Referenzmarktpreis in Cent pro kWh.
+(2) Für Anlagen auf Basis von Biomasse und Biogas wird die Marktprämie für die in einem Kalenderjahr ins öffentliche Elektrizitätsnetz eingespeiste Strommenge auf Basis des Referenzmarktpreises gemäß § 12 desselben Kalenderjahres gewährt.
+(3) Für Windkraftanlagen, Wasserkraftanlagen und Photovoltaikanlagen wird die Marktprämie für die in einem Monat ins öffentliche Elektrizitätsnetz eingespeiste Strommenge auf Basis des Referenzmarktwertes gemäß § 13 desselben Monats gewährt, es sei denn, es kommt Abs. 3a zur Anwendung.
+(3a) Für Windkraftanlagen und Wasserkraftanlagen, die einen Zuschlag im Rahmen einer gemeinsamen Ausschreibung gemäß § 44a erhalten haben, wird die Marktprämie für die in einem Monat ins öffentliche Elektrizitätsnetz eingespeiste Strommenge auf Basis des Referenzmarktpreises gemäß § 12 desselben Monats gewährt.
+(4) Die Berechnung der Marktprämie erfolgt entsprechend der von der Anlage erzeugten und in das öffentliche Elektrizitätsnetz eingespeisten Strommenge, soweit bei der Erzeugung die jeweils im Fördervertrag vereinbarte Engpassleistung nicht überschritten wurde. Im Fall von Überschreitungen der Engpassleistung sind die aus der Leistungsüberschreitung resultierenden Erzeugungsmengen in der Berechnung der Marktprämie nicht zu berücksichtigen. Die Abrechnung erfolgt auf Basis der Differenz zwischen den gemessenen Viertelstundenwerten und der Engpassleistung.
+(5) Ergibt sich bei der Berechnung gemäß Abs. 1 bis 4 ein Wert kleiner null, wird die Marktprämie für Windkraftanlagen mit einer Engpassleistung unter 20 MW, Wasserkraftanlagen mit einer Engpassleistung unter 20 MW, Photovoltaikanlagen mit einer Engpassleistung unter 5 MW sowie Anlagen auf Basis von Biomasse und Biogas mit null festgesetzt.
+(6) Windkraftanlagen mit einer Engpassleistung ab 20 MW, Wasserkraftanlagen mit einer Engpassleistung ab 20 MW und Photovoltaikanlagen mit einer Engpassleistung ab 5 MW haben, sofern der Referenzmarktwert den anzulegenden Wert um mehr als 40% übersteigt, 66% des übersteigenden Teils der EAGFörderabwicklungsstelle rückzuvergüten. Der an die EAGFörderabwicklungsstelle zu leistende Betrag ist bei Auszahlung der Marktprämie gemäß § 14 in Abzug zu bringen.
+(7) Im anzulegenden Wert ist die Umsatzsteuer nicht enthalten.
+(8) Die Netzbetreiber haben der EAGFörderabwicklungsstelle sämtliche für die Berechnung und Auszahlung der Marktprämie erforderlichen Daten, wie insbesondere die in das öffentliche Elektrizitätsnetz eingespeisten Mengen, zur Verfügung zu stellen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40242316","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Referenzmarktpreis**
 § 12. (1) Für die Ermittlung des Referenzmarktpreises ist das Handelsergebnis für den Stundenpreis der einheitlichen Day-Ahead-Marktkopplung für die für Österreich relevante Gebotszone heranzuziehen. Liegt kein Ergebnis der einheitlichen DayAhead-Marktkopplung vor, werden stattdessen die ersatzweise veröffentlichten DayAhead-Stundenpreise desjenigen nominierten Strommarktbetreibers herangezogen, der für den betroffenen Tag den höchsten Handelsumsatz in der für Österreich relevanten Gebotszone ausweist.
-(2) Der Referenzmarktpreis in Cent pro kWh ermittelt sich aus dem arithmetischen Mittelwert aller Stundenpreise gemäß Abs. 1 eines Kalenderjahres.
-(3) Die Regulierungsbehörde hat am Beginn eines jeden Kalenderjahres den Referenzmarktpreis des vergangenen Jahres zu berechnen und zu veröffentlichen.
+(2) Der Referenzmarktpreis in Cent pro kWh ermittelt sich aus dem arithmetischen Mittelwert aller Stundenpreise gemäß Abs. 1 eines Kalenderjahres. Für Windkraftanlagen und Wasserkraftanlagen, die einen Zuschlag im Rahmen einer gemeinsamen Ausschreibung gemäß § 44a erhalten haben, ermittelt sich der Referenzmarktpreis in Cent pro kWh aus dem arithmetischen Mittelwert aller Stundenpreise gemäß Abs. 1 eines Monats.
+(3) Die Regulierungsbehörde hat am Beginn eines jeden Kalenderjahres den Referenzmarktpreis des vergangenen Jahres gemäß § 12 Abs. 2 erster Satz und am Beginn eines jeden Monats den Referenzmarktpreis des vergangenen Monats gemäß § 12 Abs. 2 zweiter Satz zu berechnen und zu veröffentlichen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40236665","since":"2022-01-01"} -->
@@ -240,6 +259,15 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 (2) Der Referenzmarktwert wird gesondert für jede Technologie gemäß § 11 Abs. 3 auf Basis der in einer Stunde aus der jeweiligen Technologie erzeugten Strommenge in kWh berechnet. Dazu sind die gemäß Art. 16 der Verordnung (EU) Nr. 543/2013 über die Übermittlung und die Veröffentlichung von Daten in Strommärkten, ABl. Nr. L 163 vom 15.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2019/943, ABl. Nr. L 158 vom 14.06.2019 S. 54, auf der Informationstransparenzplattform des Europäischen Verbunds der Übertragungsnetzbetreiber („ENTSOStrom“) für die gesamte österreichische Regelzone veröffentlichten Daten zu verwenden. Soweit die nach diesem Absatz benötigten Daten nicht auf der Informationstransparenzplattform verfügbar sind, sind sie von der Regulierungsbehörde anzufordern und für die gesamte Regelzone zu veröffentlichen.
 (3) Für jede Stunde eines Monats wird zunächst der Preis gemäß Abs. 1 mit der Menge des in dieser Stunde aus einer Technologie gemäß Abs. 2 erzeugten Stroms multipliziert. Die Summe dieser Berechnungen wird sodann durch die Menge des im gesamten Monat erzeugten Stroms aus dieser Technologie dividiert.
 (4) Die Regulierungsbehörde hat am Beginn eines jeden Monats für jede Technologie gemäß § 11 Abs. 3 den Referenzmarktwert des vergangenen Monats zu berechnen und zu veröffentlichen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40242317","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Auszahlung der Marktprämie**
+§ 14. (1) Die Auszahlung der Marktprämie erfolgt monatlich durch die EAGFörderabwicklungsstelle. Nähere Bestimmungen hierzu, wie insbesondere zur Rechnungslegung und zu den Zahlungsterminen, sind in den Allgemeinen Förderbedingungen (§ 17) festzulegen.
+(2) Für Anlagen auf Basis von Biomasse und Biogas hat die EAGFörderabwicklungsstelle eine monatliche Akontierung auf Grundlage des gemäß § 12 Abs. 2 erster Satz ermittelten Referenzmarktpreises des jeweils vorangegangenen Kalenderjahres zu leisten. Die Differenz zwischen der Akontierung und der tatsächlich auszubezahlenden Marktprämie ist von der EAGFörderabwicklungsstelle mittels Aufrechnung, Rückforderung oder zusätzlicher Erstattung für ein Kalenderjahr bis zum Ende des ersten Quartals des Folgejahres auszugleichen.
+(3) Für Windkraftanlagen, Wasserkraftanlagen und Photovoltaikanlagen hat die Auszahlung auf Grundlage des gemäß § 13 ermittelten Referenzmarktwertes zu erfolgen, es sei denn, es kommt Abs. 3a zur Anwendung.
+(3a) Für Windkraftanlagen und Wasserkraftanlagen, die einen Zuschlag im Rahmen einer gemeinsamen Ausschreibung gemäß § 44a erhalten haben, hat die Auszahlung auf Grundlage des gemäß § 12 Abs. 2 zweiter Satz ermittelten Referenzmarktpreises zu erfolgen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40236667","since":"2022-01-01"} -->
@@ -267,6 +295,22 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 (3) Die Allgemeinen Förderbedingungen sind von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit Bescheid zu genehmigen. Die Genehmigung ist erforderlichenfalls unter Vorschreibung von Auflagen, Bedingungen und Befristungen zu erteilen.
 (4) Die EAGFörderabwicklungsstelle ist verpflichtet, über Aufforderung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Allgemeinen Förderbedingungen zu ändern oder neu zu erstellen.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40242318","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**2. Abschnitt**
+**Ausschreibungen**
+**1. Unterabschnitt**
+**Allgemeine Ausschreibungsbestimmungen**
+**Höchstpreise**
+§ 18. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der Bundesministerin für Digitalisierung und Wirtschaftsstandort und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung gesondert für jede Technologie Höchstpreise in Cent pro kWh, bis zu denen Gebote in Ausschreibungen beachtet werden, auf Basis eines oder mehrerer Gutachten festzulegen. Für gemeinsame Ausschreibungen von Windkraftanlagen und Wasserkraftanlagen gemäß § 44a ist ein eigener Höchstpreis gemäß § 44d festzulegen.
+(2) Für die Festlegung der Höchstpreise sind folgende Grundsätze anzuwenden:
+- 1. die Höchstpreise haben sich an den Kosten zu orientieren, die für den Betrieb einer kosteneffizienten, dem Stand der Technik entsprechenden Anlage erforderlich sind;
+- 2. die Kosten haben Abschreibungen und eine angemessene Verzinsung von Eigen- und Fremdkapital für die Investition zu umfassen. Dabei ist ein Finanzierungskostensatz anzuwenden, der sich aus einem gewichteten durchschnittlichen Kapitalkostensatz für Eigen- und Fremdkapital unter Zugrundelegung einer Normkapitalstruktur sowie der Ertragsteuer bestimmt. Eine marktgerechte Risikoprämie für das Eigen- und Fremdkapital, die Rahmenbedingungen des Kapitalmarktes sowie ein risikoloser Zinssatz sind zu berücksichtigen;
+- 3. für Anlagen auf Basis von Biomasse darf die Festlegung des Höchstpreises nicht in einer solchen Form erfolgen, dass Biomasse ihrer stofflichen Nutzung entzogen wird bzw. Nahrungs- und Futtermittel ihrem ursprünglichen Verwendungszweck entzogen werden;
+- 4. zwischen neu errichteten und repowerten Anlagen ist zu differenzieren; für Anlagen auf Basis von Biomasse ist eine Differenzierung nach dem Rohstoffeinsatz zulässig.
+(3) Die Höchstpreise sind für jedes Kalenderjahr gesondert zu bestimmen, wobei unterjährige Anpassungen zulässig sind. Bis zum Inkrafttreten einer neuen Verordnung gelten die letztgültigen Höchstpreise weiter.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40236671","since":"2022-01-01"} -->
 
@@ -280,6 +324,21 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 - 6. die Fördervoraussetzungen und sonstigen Bedingungen, die Vorausetzung für die Berücksichtigung von Geboten darstellen.
 (2) Die EAGFörderabwicklungsstelle hat in geeigneter, leicht verständlicher Form allgemeine Hinweise zur Teilnahme an einer Ausschreibung auf ihrer Internetseite zu veröffentlichen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40242319","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Anforderungen an Gebote**
+§ 20. Die Gebote müssen die folgenden Angaben enthalten:
+- 1. Name, Anschrift, Telefonnummer und EMail-Adresse des Bieters; bei Personengesellschaften und juristischen Personen zusätzlich den Sitz, gegebenenfalls die Firmenbuchnummer, Angaben zur Größenklasse des Unternehmens nach Anzahl der Mitarbeiter sowie den Namen einer natürlichen Person, die zur Vertretung für alle Handlungen nach diesem Gesetz bevollmächtigt ist;
+- 2. die erneuerbare Energiequelle, für die das Gebot abgegeben wird;
+- 3. den Standort oder geplanten Standort der Anlage unter Angabe der Katastralgemeinde und Grundstücksnummer;
+- 4. eine Projektbeschreibung mit Angaben und Nachweisen zur Erfüllung der Fördervoraussetzungen und einem Kosten-, Zeit- und Finanzierungsplan;
+- 5. die Gebotsmenge in kW ohne Nachkommastellen;
+- 6. den Gebotswert in Cent pro kWh mit zwei Nachkommastellen;
+- 7. einen Nachweis, dass für die Neuerrichtung, das Repowering, die Revitalisierung oder die Erweiterung der Anlage alle erforderlichen Genehmigungen und Bewilligungen der jeweils zuständigen Behörde erteilt wurden oder als erteilt gelten;
+- 8. einen Nachweis über den Erlag einer allfälligen Sicherheitsleistung gemäß § 22;
+- 9. eine Erklärung zur Bereitstellung von Messdaten in Echtzeit.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40236673","since":"2022-01-01"} -->
 
@@ -291,6 +350,20 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 (5) Bieter dürfen in einer Ausschreibung mehrere Gebote für unterschiedliche Anlagen abgeben. Die Abgabe mehrerer Gebote für ein und dieselbe Anlage ist unzulässig.
 (6) Die Kosten für die Erstellung und Einbringung von Geboten samt aller Vorleistungen und Nachweise trägt der Bieter.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40242320","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Sicherheitsleistung**
+§ 22. (1) Überschreitet die Gebotsmenge eines Gebotes 100 kW, müssen Bieter bei der EAGFörderabwicklungsstelle eine Sicherheitsleistung erlegen, durch die die Zahlung von Pönalen gemäß § 28 gesichert wird.
+(2) Die Sicherheitsleistung gemäß Abs. 1 unterteilt sich in
+- 1. eine Erstsicherheit, die bei Gebotsabgabe zu entrichten ist, und
+- 2. eine Zweitsicherheit, die im Fall eines Zuschlags spätestens am zehnten Werktag nach der öffentlichen Bekanntgabe des Zuschlags zusätzlich zu der Erstsicherheit zu entrichten ist.
+(3) Der Erlag der Sicherheitsleistung hat durch
+- 1. Einzahlung auf ein von der EAGFörderabwicklungsstelle bekanntzugebendes Konto oder
+- 2. Übergabe einer entsprechenden abstrakten Bankgarantie eines Kreditinstitutes gemäß § 1 Abs. 1 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, zugunsten der EAGFörderabwicklungsstelle
+zu erfolgen. Im Fall der Einzahlung auf das Konto der EAGFörderabwicklungsstelle muss der Betrag der Erstsicherheit bis zum Gebotstermin und der Betrag der Zweitsicherheit spätestens bis zum Ablauf des zehnten Werktages nach der öffentlichen Bekanntgabe der Zuschlagserteilung auf dem Konto der EAGFörderabwicklungsstelle gutgeschrieben sein.
+(4) Die Sicherheitsleistung gemäß Abs. 3 Z 1 ist von der EAGFörderabwicklungsstelle zu verwahren, bis die Voraussetzungen zur Rückgabe oder der vollständigen oder teilweisen Einbehaltung vorliegen. Eine Verzinsung zugunsten des Bieters erfolgt nicht.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40236675","since":"2022-01-01"} -->
 
@@ -299,6 +372,21 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 (2) Die EAGFörderabwicklungsstelle hat die zulässigen Gebote nach der Höhe des Gebotswertes, beginnend mit dem niedrigsten Gebotswert, aufsteigend zu reihen. Bei gleichem Gebotswert ist dem Gebot mit der geringeren Gebotsmenge der Vorzug zu geben. Bei gleichem Gebotswert und gleicher Gebotsmenge entscheidet das Los, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht entscheidend. Die Reihung der Gebote ist zu dokumentieren.
 (3) Nach Maßgabe der Reihung gemäß Abs. 2 erteilt die EAGFörderabwicklungsstelle allen zulässigen Geboten so lange einen Zuschlag im Umfang ihres Gebotes, als das Ausschreibungsvolumen nicht überschritten wird. Jenem Gebot, das das Ausschreibungsvolumen erstmals überschreitet, ist in der Ausschreibung noch ein Zuschlag zu erteilen, sofern zumindest 50% des zur Bedeckung des Gebotes erforderlichen Ausschreibungsvolumens noch vorhanden sind. In diesem Fall ist das Ausschreibungsvolumen der nachfolgenden Ausschreibung derselben Technologie entsprechend zu reduzieren. Die Zuschlagserteilung ist ebenfalls zu dokumentieren.
 (4) Bieter, die einen Zuschlag erhalten haben, sind von der EAGFörderabwicklungsstelle ohne Aufschub über die Zuschlagserteilung und den Zuschlagswert zu informieren. Bieter, die nach Abs. 2 und 3 keinen Zuschlag erhalten haben, sind über diesen Umstand zu informieren.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40242321","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Ausschluss von Geboten**
+§ 24. (1) Gebote sind vom Zuschlagsverfahren auszuscheiden, wenn
+- 1. sie verspätet eingelangt sind,
+- 2. die Anforderungen und Formvorgaben nach den §§ 20 und 21 nicht vollständig eingehalten wurden,
+- 3. die für die jeweilige Energiequelle nach § 10 gestellten Anforderungen nicht erfüllt sind,
+- 4. bis zum Gebotstermin die Erstsicherheit nicht oder nicht vollständig erlegt wurde,
+- 5. der Gebotswert den in der Bekanntmachung angegebenen jeweiligen Höchstpreis übersteigt,
+- 6. das Gebot Bedingungen, Befristungen oder sonstige Nebenabreden enthält,
+- 7. mehrere Gebote für ein und dieselbe Anlage eingereicht wurden, oder
+- 8. das dem Gebot zugrundeliegende Projekt bereits einen Zuschlag nach § 23 oder eine Förderung nach dem 3. Abschnitt oder dem 2. Hauptstück erhalten hat.
+(2) Bieter, deren Gebote gemäß Abs. 1 ausgeschieden wurden, sind unter Angabe des Grundes für die Ausscheidung zu informieren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40236677","since":"2022-01-01"} -->
@@ -361,6 +449,14 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 § 30. (1) Die Empfänger einer Marktprämie und die Höhe des für die Berechnung der Marktprämie anzulegenden Wertes für Photovoltaikanlagen werden durch Ausschreibung ermittelt.
 (2) In Ausschreibungen gemäß Abs. 1 sind nur Gebote für Photovoltaikanlagen zulässig, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40242322","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Ausschreibungsvolumen und Gebotstermine**
+§ 31. (1) Das Ausschreibungsvolumen für Photovoltaikanlagen beträgt jährlich mindestens 700 000 kWpeak, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 23 Abs. 3.
+(2) Ausschreibungen für Photovoltaikanlagen sind von der EAGFörderabwicklungsstelle zumindest zweimal jährlich durchzuführen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung die Gebotstermine unter Angabe des für einen Gebotstermin jeweils zur Verfügung stehenden Ausschreibungsvolumens festzulegen.
+(3) Wird das für einen Gebotstermin zur Verfügung stehende Ausschreibungsvolumen nicht ausgeschöpft, ist das nicht ausgeschöpfte Ausschreibungsvolumen dem Ausschreibungsvolumen nachfolgender Gebotstermine desselben Jahres zuzuschlagen, soweit keine Verschiebung des Ausschreibungsvolumens zugunsten der Fördermittel für Investitionszuschüsse oder eine Kürzung des Ausschreibungsvolumens nach § 7 erfolgt.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40236684","since":"2022-01-01"} -->
 
@@ -368,6 +464,21 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 § 32. (1) Die Höhe der Erstsicherheit errechnet sich aus der Gebotsmenge multipliziert mit 5 Euro pro kWpeak.
 (2) Die Höhe der Zweitsicherheit errechnet sich aus der Gebotsmenge multipliziert mit 45 Euro pro kWpeak.
 (3) Die Sicherheitsleistung kann für mehrere Anlagen und für mehrere Gebote gemeinsam erlegt werden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40242323","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Abschlag für Freiflächenanlagen**
+§ 33. (1) Für Photovoltaikanlagen auf einer landwirtschaftlich genutzten Fläche oder einer Fläche im Grünland verringert sich die Höhe des Zuschlagswertes um einen Abschlag von 25%.
+(2) Die Höhe des Abschlags gemäß Abs. 1 kann im Hinblick auf die Erreichung der Ausbauziele für Photovoltaik gemäß § 4 Abs. 4 und im Hinblick auf die Vermeidung der Verdrängung landwirtschaftlicher Flächen oder Grünflächen mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus geändert werden.
+(3) Der Abschlag gemäß Abs. 1 entfällt zur Gänze oder teilweise für Anlagen, die
+- 1. auf einer Agri-PV-Fläche errichtet werden und durch die Errichtung die hauptsächliche landwirtschaftliche Nutzung nicht oder nur geringfügig beeinträchtigt wird, oder
+- 2. auf oder an einem Gebäude oder einer baulichen Anlage, das oder die zu einem anderen Zweck als der Erzeugung von Strom aus Photovoltaikanlagen zumindest 18 Monate vor Antragstellung auf Förderung fertiggestellt wurde, errichtet werden, oder
+- 3. auf einem durch bauliche Eingriffe geschaffenen Wasserkörper errichtet werden, oder
+- 4. auf einer geschlossenen oder genehmigten Deponiefläche oder einer Altlast errichtet werden, oder
+- 5. auf einem Bergbau- oder Infrastrukturstandort errichtet werden, oder
+- 6. auf militärischen Flächen, mit Ausnahme von militärischen Übungsgeländen, errichtet werden.
+(4) Die Höhe des Abschlags für Anlagen gemäß Abs. 3 ist mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus festzulegen. Es sind auch die technischen, ökonomischen und ökologischen Anforderungen festzulegen. Eine Differenzierung zwischen Anlagentypen ist zulässig.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40236685","since":"2022-01-01"} -->
@@ -378,6 +489,23 @@ Lit. bb gilt nicht für Vorhaben, für die zum Zeitpunkt des Inkrafttretens dies
 - 2. bei Photovoltaikanlagen mit einer Engpassleistung von mehr als 100 kWpeak und Erweiterungen von Photovoltaikanlagen um eine Engpassleistung von mehr als 100 kWpeak zwölf Monate
 ab Veröffentlichung des Zuschlags auf der Internetseite der EAG-Förderabwicklungsstelle.
 (2) Die Frist gemäß Abs. 1 Z 1 kann von der EAG-Förderabwicklungsstelle einmal um bis zu drei Monate, die Frist gemäß Abs. 1 Z 2 einmal um bis zu zwölf Monate verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40242324","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**3. Unterabschnitt**
+**Ausschreibung für Anlagen auf Basis von Biomasse**
+**Anwendungsbereich**
+§ 35. (1) Die Empfänger einer Marktprämie und die Höhe des für die Berechnung der Marktprämie anzulegenden Wertes für neu errichtete und repowerte Anlagen auf Basis von Biomasse mit einer Engpassleistung von 0,5 MWel bis 5 MWel sowie neu errichtete und repowerte Anlagen auf Basis von Biomasse mit einer Engpassleistung über 5 MWel für die ersten 5 MWel werden durch Ausschreibung ermittelt.
+(2) In Ausschreibungen gemäß Abs. 1 sind nur Gebote für neu errichtete und repowerte Anlagen auf Basis von Biomasse zulässig, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen. Für repowerte Anlagen auf Basis von Biomasse kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung einen Mindest-Reinvestitionsgrad und ein Minimum an Betriebsjahren als zusätzliche Fördervoraussetzungen festlegen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40242325","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Ausschreibungsvolumen und Gebotstermine**
+§ 36. (1) Das Ausschreibungsvolumen für Anlagen auf Basis von Biomasse beträgt jährlich mindestens 7 500 kW, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 23 Abs. 3.
+(2) Ausschreibungen für Anlagen auf Basis von Biomasse sind von der EAGFörderabwicklungsstelle zumindest einmal jährlich durchzuführen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung die Gebotstermine unter Angabe des für einen Gebotstermin jeweils zur Verfügung stehenden Ausschreibungsvolumens festzulegen.
+(3) Wird das für einen Gebotstermin zur Verfügung stehende Ausschreibungsvolumen nicht ausgeschöpft, ist das nicht ausgeschöpfte Ausschreibungsvolumen dem Ausschreibungsvolumen nachfolgender Gebotstermine desselben Jahres zuzuschlagen, soweit eine Kürzung des Ausschreibungsvolumens nach § 7 nicht erfolgt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40236688","since":"2022-01-01"} -->
@@ -400,6 +528,23 @@ ab Veröffentlichung des Zuschlags auf der Internetseite der EAG-Förderabwicklu
 § 39. (1) Die Frist zur Inbetriebnahme beträgt bei Anlagen auf Basis von Biomasse 36 Monate ab Veröffentlichung des Zuschlags auf der Internetseite der EAGFörderabwicklungsstelle.
 (2) Die Frist gemäß Abs. 1 kann von der EAGFörderabwicklungsstelle einmal um bis zu zwölf Monate verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR40242326","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**4. Unterabschnitt**
+**Ausschreibung für Windkraftanlagen**
+**Anwendungsbereich**
+§ 40. (1) Die Empfänger einer Marktprämie und die Höhe des für die Berechnung der Marktprämie anzulegenden Wertes für Windkraftanlagen werden durch Ausschreibung ermittelt.
+(2) In Ausschreibungen gemäß Abs. 1 sind nur Gebote für Windkraftanlagen zulässig, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40242327","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Ausschreibungsvolumen und Gebotstermine**
+§ 41. (1) Das Ausschreibungsvolumen für Windkraftanlagen beträgt jährlich mindestens 390 000 kW, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 23 Abs. 3. Für den Fall, dass in einem Kalenderjahr Marktprämien für Windkraftanlagen auf Antrag nach den Bestimmungen des 3. Abschnitts gewährt werden, kann eine Ausschreibung nach § 40 Abs. 1 durchgeführt werden, wobei sich das jährliche Ausschreibungsvolumen in diesem Fall auf höchstens 190 000 kW reduziert.
+(2) Ausschreibungen für Windkraftanlagen sind von der EAGFörderabwicklungsstelle zumindest zweimal jährlich durchzuführen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung die Gebotstermine unter Angabe des für einen Gebotstermin jeweils zur Verfügung stehenden Ausschreibungsvolumens festzulegen.
+(3) Wird das für einen Gebotstermin zur Verfügung stehende Ausschreibungsvolumen nicht ausgeschöpft, ist das nicht ausgeschöpfte Ausschreibungsvolumen dem Ausschreibungsvolumen nachfolgender Gebotstermine desselben Jahres zuzuschlagen, soweit keine Verschiebung des Ausschreibungsvolumens zugunsten der Fördermittel für Investitionszuschüsse oder eine Kürzung des Ausschreibungsvolumens nach § 7 erfolgt.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40236693","since":"2022-01-01"} -->
 
@@ -408,12 +553,148 @@ ab Veröffentlichung des Zuschlags auf der Internetseite der EAG-Förderabwicklu
 (2) Die Höhe der Zweitsicherheit errechnet sich aus der Gebotsmenge multipliziert mit 40 Euro pro kW.
 (3) Die Sicherheitsleistung kann für mehrere Anlagen und für mehrere Gebote gemeinsam erlegt werden.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40242328","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Korrektur des Zuschlagswertes**
+§ 43. Auf den Zuschlagswert für Windkraftanlagen kann ein Korrekturfaktor angewendet werden, der die standortbedingten unterschiedlichen Stromerträge einer Windkraftanlage widerspiegelt. Der Korrekturfaktor ist als Auf- oder Abschlag auf den anzulegenden Wert für einen Normstandort durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus festzulegen. Der Normstandort hat den durchschnittlichen Stromertrag einer dem Stand der Technik entsprechenden, in Österreich errichteten Windkraftanlage anhand der Jahreswindgeschwindigkeit, des Höhenprofils und der Rauhigkeitslänge widerzuspiegeln. Im Korrekturfaktor kann auch die Weiterverwendung von bereits vorhandenen Anlageteilen, bereits vorhandener Infrastruktur oder bereits vorhandener Windmessung an einem Standort berücksichtigt werden.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40242353","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Besondere Bestimmungen für kleine Windkraftanlagen und Energiegemeinschaften**
+§ 43a. (1) Abweichend von § 23 Abs. 3 entspricht der Zuschlagswert für alle bezuschlagten Gebote für
+- 1. Windkraftanlagen mit einer Engpassleistung von insgesamt höchstens 20 MW sowie
+- 2. Windkraftanlagen von Erneuerbare-Energie-Gemeinschaften und Bürgerenergiegemeinschaften gemäß § 16b ElWOG 2010
+dem Gebotswert des höchsten noch bezuschlagten Gebots desselben Gebotstermins.
+(2) Um eine Umgehung der Engpassleistung gemäß Abs. 1 Z 1 durch die Aufsplitterung von Anlagen zu vermeiden, wird die Engpassleistung von Windkraftanlagen zusammengezählt, sofern es sich um mehrere gleichartige und in einem räumlichen Zusammenhang stehende Anlagen handelt, die in der Betriebs- und Verfügungsgewalt eines oder mehrerer Unternehmen stehen, welche direkt oder indirekt einer wechselseitigen Kontrolle unterliegen, soweit für diese Anlagen bei demselben Gebotstermin oder einem Gebotstermin innerhalb der letzten 24 Monate bereits ein Gebot eingebracht wurde oder ein Vertrag gemäß § 17 oder gemäß §§ 12 und 13 ÖSG 2012 besteht. Nähere Bestimmungen dazu können in der Verordnung gemäß § 41 Abs. 2 festgelegt werden.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40236695","since":"2022-01-01"} -->
 
 **Frist zur Inbetriebnahme von Windkraftanlagen**
 § 44. (1) Die Frist zur Inbetriebnahme beträgt bei Windkraftanlagen 36 Monate ab Veröffentlichung des Zuschlags auf der Internetseite der EAGFörderabwicklungsstelle.
 (2) Die Frist gemäß Abs. 1 kann von der EAGFörderabwicklungsstelle einmal um bis zu zwölf Monate verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40242354","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**5. Unterabschnitt**
+**Gemeinsame Ausschreibung für Windkraftanlagen und Wasserkraftanlagen**
+**Anwendungsbereich**
+§ 44a. (1) In gemeinsamen Ausschreibungen sind nur Gebote für Windkraftanlagen und Wasserkraftanlagen zulässig, die die allgemeinen Förderungsvoraussetzungen gemäß § 10 erfüllen.
+(2) Sollten bestimmte Anlagenkategorien aufgrund vergleichsweise geringer Gestehungskosten einen unverhältnismäßigen Wettbewerbsvorteil haben, so können diese mit Verordnung der Bundeministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort von den gemeinsamen Ausschreibungen gemäß Abs. 1 ausgeschlossen werden.
+
+## § 44b
+<!-- {"label":"§ 44b","id":"NOR40242355","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Ausschreibungsvolumen und Gebotstermine**
+§ 44b. (1) Das Ausschreibungsvolumen für gemeinsame Ausschreibungen gemäß § 44a beträgt jährlich mindestens 20 000 kW, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 23 Abs. 3.
+(2) Gemeinsame Ausschreibungen für Windkraftanlagen und Wasserkraftanlagen sind von der EAGFörderabwicklungsstelle zumindest einmal jährlich durchzuführen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung die Gebotstermine unter Angabe des für einen Gebotstermin jeweils zur Verfügung stehenden Ausschreibungsvolumens festzulegen.
+
+## § 44c
+<!-- {"label":"§ 44c","id":"NOR40242356","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Sicherheitsleistung**
+§ 44c. (1) Die Höhe der Erstsicherheit errechnet sich aus der Gebotsmenge multipliziert mit
+- 1. 5 Euro pro kW bei Windkraftanlagen;
+- 2. 5 Euro pro kW bei Wasserkraftanlagen.
+(2) Die Höhe der Zweitsicherheit errechnet sich aus der Gebotsmenge multipliziert mit
+- 1. 40 Euro pro kW bei Windkraftanlagen;
+- 2. 40 Euro pro kW bei Wasserkraftanlagen.
+(3) Die Sicherheitsleistung kann für mehrere Anlagen und für mehrere Gebote gemeinsam gelegt werden.
+
+## § 44d
+<!-- {"label":"§ 44d","id":"NOR40242357","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Höchstpreis**
+§ 44d. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der Bundesministerin für Digitalisierung und Wirtschaftsstandort und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für gemeinsame Ausschreibungen gemäß § 44a mit Verordnung gemäß § 18 einen eigenen Höchstpreis in Cent pro kWh auf Basis eines oder mehrerer Gutachten festzulegen. Der Höchstpreis hat sich an den überschneidenden Kostenstrukturen für Windkraftanlagen und Wasserkraftanlagen zu orientieren und kann einen gutachterlich zu ermittelnden Aufschlag auf die zugrundeliegenden Stromgestehungskosten beinhalten.
+
+## § 44e
+<!-- {"label":"§ 44e","id":"NOR40242358","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Korrektur des Zuschlagswertes**
+§ 44e. Für Windkraftanlagen kann ein Korrekturfaktor auf den Zuschlagswert gemäß § 43 angewendet werden.
+
+## § 44f
+<!-- {"label":"§ 44f","id":"NOR40242359","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Frist zur Inbetriebnahme**
+§ 44f. (1) Die Frist zur Inbetriebnahme beträgt bei Windkraftanlagen und Wasserkraftanlagen 36 Monate ab Veröffentlichung des Zuschlags auf der Internetseite der EAGFörderabwicklungsstelle.
+(2) Die Frist gemäß Abs. 1 kann von der EAGFörderabwicklungsstelle
+- 1. bei Windkraftanlagen einmal um bis zu zwölf Monate,
+- 2. bei Wasserkraftanlagen zweimal um bis zu zwölf Monate
+verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40242329","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**3. Abschnitt**
+**Antrag auf Förderung durch Marktprämie**
+**Allgemeine Anforderungen an Förderanträge**
+§ 45. Anträge auf Förderung durch Marktprämie müssen die folgenden Angaben enthalten:
+- 1. Name, Anschrift, Telefonnummer und EMail-Adresse des Förderwerbers; bei Personengesellschaften und juristischen Personen zusätzlich den Sitz, gegebenenfalls die Firmenbuchnummer, Angaben zur Größenklasse des Unternehmens nach Anzahl der Mitarbeiter sowie den Namen einer natürlichen Person, die zur Vertretung für alle Handlungen nach diesem Gesetz bevollmächtigt ist;
+- 2. zum Einsatz kommende Energiequelle und installierte Leistung der Anlage sowie die erwartete Jahreserzeugungsmenge;
+- 3. den Standort oder geplanten Standort der Anlage unter Angabe der Katastralgemeinde und Grundstücksnummer;
+- 4. Projektbeschreibung mit Angaben und Nachweisen zur Erfüllung der Fördervoraussetzungen und einem Kosten-, Zeit- und Finanzierungsplan;
+- 5. Nachweis, dass für die Neuerrichtung, Erweiterung oder Revitalisierung der Anlage alle erforderlichen Genehmigungen und Bewilligungen der jeweils zuständigen Behörde erteilt wurden oder als erteilt gelten.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40242330","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Antragstellung und Vertragsabschluss**
+§ 46. (1) Anträge auf Förderung durch Marktprämie sind bei der EAGFörderabwicklungsstelle über das von der EAGFörderabwicklungsstelle einzurichtende elektronische Antragssystem einzubringen.
+(2) Die Anträge sind nach dem Zeitpunkt ihres Einlangens bei der EAGFörderabwicklungsstelle zu reihen und in der Reihenfolge ihres Einlangens zu behandeln. Unvollständige Anträge sind unter Rangverlust nicht zu berücksichtigen, wobei der Antragsteller von diesem Umstand schriftlich in Kenntnis zu setzen ist.
+(3) Förderungen durch Marktprämie werden nach Maßgabe des zur Verfügung stehenden jährlichen Vergabevolumens gewährt. Jener Antrag, der das jährliche Vergabevolumen erstmals überschreitet, ist noch zu berücksichtigen, sofern noch zumindest 50% des zur Bedeckung des Antrages erforderlichen Vergabevolumens vorhanden sind. In diesem Fall ist das Vergabevolumen des Folgejahres entsprechend zu reduzieren. Anträge, die nicht bedeckt werden können, gelten als zurückgezogen.
+(4) Wird das jährliche Vergabevolumen nicht ausgeschöpft, ist das nicht ausgeschöpfte Vergabevolumen dem Vergabevolumen des Folgejahres zuzuschlagen, soweit keine Verschiebung des Vergabevolumens zugunsten der Fördermittel für Investitionszuschüsse oder eine Kürzung des Vergabevolumens nach § 7 erfolgt. Wird das Vergabevolumen in drei aufeinander folgenden Jahren nicht ausgeschöpft, kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus das nicht ausgeschöpfte Vergabevolumen unter Berücksichtigung der Ergebnisse des EAGMonitoringberichts gemäß § 90 durch Verordnung anderen Technologien und Förderarten zuschlagen.
+(5) Hat die zu fördernde Maßnahme einen Zuschlag nach § 23 oder eine Förderung nach dem 2. Hauptstück erhalten, ist eine Förderung nach diesem Abschnitt ausgeschlossen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40242331","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Festlegung des anzulegenden Wertes**
+§ 47. (1) Für die Berechnung der auf Antrag gewährten Marktprämie ist die Höhe des anzulegenden Wertes in Cent pro kWh durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der Bundesministerin für Digitalisierung und Wirtschaftsstandort und dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
+(2) Der anzulegende Wert ist gesondert für jede Technologie auf Basis eines oder mehrerer Gutachten festzulegen. Sofern nicht anders bestimmt, ist der anzulegende Wert nach folgenden Grundsätzen zu bemessen:
+- 1. der anzulegende Wert hat sich an den Kosten zu orientieren, die für den Betrieb einer kosteneffizienten, dem Stand der Technik entsprechenden Anlage erforderlich sind;
+- 2. die Kosten haben Abschreibungen und eine angemessene Verzinsung von Eigen- und Fremdkapital für die Investition zu umfassen. Dabei ist ein Finanzierungskostensatz anzuwenden, der sich aus einem gewichteten durchschnittlichen Kapitalkostensatz für Eigen- und Fremdkapital unter Zugrundelegung einer Normkapitalstruktur sowie der Ertragsteuer bestimmt. Eine marktgerechte Risikoprämie für das Eigen- und Fremdkapital, die Rahmenbedingungen des Kapitalmarktes sowie ein risikoloser Zinssatz sind zu berücksichtigen;
+- 3. Erlöse aus der Vermarktung von Wärme und von Herkunftsnachweisen gemäß § 83 sind zu berücksichtigen;
+- 4. für Windkraftanlagen hat eine Differenzierung nach den standortbedingten unterschiedlichen Stromerträgen zu erfolgen;
+- 5. für Wasserkraftanlagen ist eine Differenzierung zwischen Neuerrichtung, Neuerrichtung unter Verwendung eines Querbauwerkes, Erweiterung und Revitalisierung sowie nach der Jahresstromproduktion und dem Grad der Revitalisierung der geförderten Anlage zulässig;
+- 6. für Anlagen auf Basis von Biomasse darf die Festlegung nicht in einer solchen Form erfolgen, dass Biomasse ihrer stofflichen Nutzung entzogen wird bzw. Nahrungs- und Futtermittel ihrem ursprünglichen Verwendungszweck entzogen werden;
+- 7. für Anlagen auf Basis von Biomasse ist zwischen neu errichteten und repowerten Anlagen zu differenzieren; eine Differenzierung nach dem Rohstoffeinsatz ist zulässig.
+(3) Der anzulegende Wert ist für jedes Kalenderjahr gesondert zu bestimmen, wobei unterjährige Anpassungen zulässig sind. Bis zum Inkrafttreten einer neuen Verordnung gilt der letztgültige anzulegende Wert weiter.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40242332","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Marktprämie für Windkraftanlagen für das Kalenderjahr 2022**
+§ 48. (1) Windkraftanlagen, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen, können im Kalenderjahr 2022 auf Antrag durch Marktprämie gefördert werden.
+(2) Das Vergabevolumen für Windkraftanlagen für das Kalenderjahr 2022 beträgt 200 000 kW.
+(3) Wird die Windkraftanlage nicht innerhalb von 24 Monaten nach Annahme des Förderantrages in Betrieb genommen, gilt der Antrag auf Förderung durch Marktprämie als zurückgezogen und der Fördervertrag als aufgelöst. Die Frist zur Inbetriebnahme kann von der EAGFörderabwicklungsstelle zweimal um bis zu zwölf Monate verlängert werden, wenn der Antragsteller glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen. Das durch die Auflösung des Vertrages freiwerdende Vergabevolumen ist dem Vergabevolumen im laufenden Kalenderjahr zuzurechnen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40242333","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Marktprämie für Wasserkraftanlagen**
+§ 49. (1) Wasserkraftanlagen, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen, können auf Antrag durch Marktprämie gefördert werden.
+(2) Das Vergabevolumen für Wasserkraftanlagen beträgt jährlich mindestens 90 000 kW, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 46 Abs. 3. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung das in einem Kalenderjahr zur Verfügung stehende Vergabevolumen festzulegen.
+(3) Wird die Wasserkraftanlage nicht innerhalb von 36 Monaten nach Annahme des Förderantrages in Betrieb genommen, gilt der Antrag auf Förderung durch Marktprämie als zurückgezogen und der Fördervertrag als aufgelöst. Die Frist zur Inbetriebnahme kann von der EAG-Förderabwicklungsstelle zweimal um bis zu zwölf Monate verlängert werden, wenn der Antragsteller glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen. Das durch die Auflösung des Vertrages freiwerdende Vergabevolumen ist dem Vergabevolumen im laufenden Kalenderjahr zuzurechnen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40242334","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Marktprämie für Anlagen auf Basis von Biomasse**
+§ 50. (1) Neu errichtete und repowerte Anlagen auf Basis von Biomasse mit einer Engpassleistung unter 0,5 MWel, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen, können auf Antrag durch Marktprämie gefördert werden. Für repowerte Anlagen auf Basis von Biomasse kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung einen Mindest-Reinvestitionsgrad und ein Minimum an Betriebsjahren als zusätzliche Fördervoraussetzungen festlegen.
+(2) Das Vergabevolumen für Anlagen gemäß Abs. 1 beträgt jährlich mindestens 7 500 kW vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 46 Abs. 3. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung das in einem Kalenderjahr zur Verfügung stehende Vergabevolumen festzulegen.
+(3) Wird die Anlage auf Basis von Biomasse nicht innerhalb von 36 Monaten nach Annahme des Förderantrages in Betrieb genommen, gilt der Antrag auf Förderung durch Marktprämie als zurückgezogen und der Fördervertrag als aufgelöst. Die Frist zur Inbetriebnahme kann von der EAGFörderabwicklungsstelle einmal um bis zu zwölf Monate verlängert werden, wenn der Antragsteller glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen. Das durch die Auflösung des Vertrages freiwerdende Vergabevolumen ist dem Vergabevolumen im laufenden Kalenderjahr zuzurechnen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40242335","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
+
+**Marktprämie für Anlagen auf Basis von Biogas**
+§ 51. (1) Neu errichtete Anlagen auf Basis von Biogas, die die allgemeinen Fördervoraussetzungen gemäß § 10 erfüllen, können auf Antrag durch Marktprämie gefördert werden.
+(2) Das Vergabevolumen für Anlagen gemäß Abs. 1 beträgt jährlich mindestens 1 500 kWel, vorbehaltlich allfälliger Kürzungen gemäß § 7 oder § 46 Abs. 3. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Verordnung das in einem Kalenderjahr zur Verfügung stehende Vergabevolumen festzulegen.
+(3) Wird die Anlage auf Basis von Biogas nicht innerhalb von 36 Monaten nach Annahme des Förderantrages in Betrieb genommen, gilt der Antrag auf Förderung durch Marktprämie als zurückgezogen und der Fördervertrag als aufgelöst. Die Frist zur Inbetriebnahme kann von der EAGFörderabwicklungsstelle einmal um bis zu zwölf Monate verlängert werden, wenn der Antragsteller glaubhaft darlegt, dass die Ursachen für die nichtfristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen. Das durch die Auflösung des Vertrages freiwerdende Vergabevolumen ist dem Vergabevolumen im laufenden Kalenderjahr zuzurechnen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40236703","since":"2022-01-01"} -->
