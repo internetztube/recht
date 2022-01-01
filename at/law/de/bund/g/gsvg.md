@@ -1350,7 +1350,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 
 **Leistungen aus dem Versicherungsfall der Krankheit**
 § 90. (1) Der Versicherungsfall der Krankheit umfaßt:
-- a) Krankenbehandlung, das ist ärztliche Hilfe, Versorgung mit Heilmitteln und Heilbehelfen sowie Hilfe bei körperlichen Gebrechen (§§ 91 bis 93);
+- a) Krankenbehandlung einschließlich jener im Rahmen der Hospiz- und Palliativversorgung, das ist ärztliche Hilfe, Versorgung mit Heilmitteln und Heilbehelfen sowie Hilfe bei körperlichen Gebrechen (§§ 91 bis 93);
 (Anm.: lit. b aufgehoben durch BGBl. Nr. 677/1991)
 - c) erforderlichenfalls Anstaltspflege (§§ 95 bis 98) an Stelle der ärztlichen Hilfe, der Versorgung mit Heilmitteln und jener Heilbehelfe, die nach dem Bundesgesetz über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind;
 - d) medizinische Hauskrankenpflege (§ 99).
