@@ -1265,7 +1265,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (7) § 54a und § 54b sind auf vom Österreichischen Rundfunk angebotene audiovisuelle Mediendienste anzuwenden. Eine Verwaltungsübertretung begeht und ist von der Regulierungsbehörde mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung des Österreichischen Rundfunks Inhalte in einem vom Österreichischen Rundfunk angebotenen audiovisuellem Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40235298","since":"2021-07-01","amended_by":"BGBl. I Nr. 108/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40241360","since":"2022-01-01","amended_by":"BGBl. I Nr. 247/2021"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1288,7 +1288,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (17) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2017 tritt am 1. August 2017 in Kraft und findet erstmals auf die diesem Inkrafttreten folgende neue Funktionsperiode des Publikumsrates Anwendung.
 (18) § 4f Abs. 2 Z 23 und § 18 Abs. 4 zweiter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (19) § 20 Abs. 6a und § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
-(20) § 20 Abs. 6a und § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(20) § 20 Abs. 6a und § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (20a) §§ 1a Z 1, 1a, 5, 6, 10 und 11, § 5 Abs. 2, 2a, 2b und 6, § 10, § 10a samt Überschrift, § 12, § 13 Abs. 4, 6, 8 und 8a, § 14 Abs. 6, § 15 Abs. 3, § 16, § 36 Abs. 1, § 38 Abs. 1, § 47 Abs. 1 und § 48 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 findet nur auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben. Der in § 5 Abs. 2 vorgesehene Bericht ist erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
 
 ## § 50
