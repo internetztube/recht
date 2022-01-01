@@ -5163,13 +5163,13 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 931. Wenn der Übernehmer wegen eines von einem Dritten auf die Sache erhobenen Anspruches von der Gewährleistung Gebrauch machen will, so muß er seinem Vormann den Streit verkündigen. Unterläßt er dies, so verliert er zwar noch nicht das Recht der Schadloshaltung, aber sein Vormann kann ihm alle wider den Dritten unausgeführt gebliebenen Einwendungen entgegensetzen und sich dadurch von der Entschädigung in dem Maße befreien, als erkannt wird, daß diese Einwendungen, wenn von ihnen der gehörige Gebrauch gemacht worden wäre, eine andere Entscheidung gegen den Dritten veranlaßt haben würden.
 
 ## § 932
-<!-- {"label":"§ 932","id":"NOR40018130","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 932","id":"NOR40237219","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
 **Rechte aus der Gewährleistung**
-§ 932. (1) Der Übernehmer kann wegen eines Mangels die Verbesserung (Nachbesserung oder Nachtrag des Fehlenden), den Austausch der Sache, eine angemessene Minderung des Entgelts (Preisminderung) oder die Aufhebung des Vertrags (Wandlung) fordern.
+§ 932. (1) Der Übernehmer kann wegen eines Mangels entweder die Verbesserung (Nachbesserung oder Nachtrag des Fehlenden) oder den Austausch der Sache verlangen oder den Preis mindern oder den Vertrag auflösen.
 (2) Zunächst kann der Übernehmer nur die Verbesserung oder den Austausch der Sache verlangen, es sei denn, dass die Verbesserung oder der Austausch unmöglich ist oder für den Übergeber, verglichen mit der anderen Abhilfe, mit einem unverhältnismäßig hohen Aufwand verbunden wäre. Ob dies der Fall ist, richtet sich auch nach dem Wert der mangelfreien Sache, der Schwere des Mangels und den mit der anderen Abhilfe für den Übernehmer verbundenen Unannehmlichkeiten.
-(3) Die Verbesserung oder der Austausch ist in angemessener Frist und mit möglichst geringen Unannehmlichkeiten für den Übernehmer zu bewirken, wobei die Art der Sache und der mit ihr verfolgte Zweck zu berücksichtigen sind.
-(4) Sind sowohl die Verbesserung als auch der Austausch unmöglich oder für den Übergeber mit einem unverhältnismäßig hohen Aufwand verbunden, so hat der Übernehmer das Recht auf Preisminderung oder, sofern es sich nicht um einen geringfügigen Mangel handelt, das Recht auf Wandlung. Dasselbe gilt, wenn der Übergeber die Verbesserung oder den Austausch verweigert oder nicht in angemessener Frist vornimmt, wenn diese Abhilfen für den Übernehmer mit erheblichen Unannehmlichkeiten verbunden wären oder wenn sie ihm aus triftigen, in der Person des Übergebers liegenden Gründen unzumutbar sind.
+(3) Die Verbesserung oder der Austausch ist in angemessener Frist und mit möglichst geringen Unannehmlichkeiten für den Übernehmer zu bewirken, wobei die Art der Sache und der mit ihr verfolgte Zweck zu berücksichtigen sind. Die Kosten der Verbesserung oder des Austausches hat der Übergeber zu tragen.
+(4) Sind sowohl die Verbesserung als auch der Austausch unmöglich oder für den Übergeber mit einem unverhältnismäßig hohen Aufwand verbunden, so hat der Übernehmer das Recht auf Preisminderung oder, sofern es sich nicht um einen geringfügigen Mangel handelt, das Recht auf Auflösung des Vertrags. Dasselbe gilt, wenn der Übergeber die Verbesserung oder den Austausch verweigert oder nicht in angemessener Frist vornimmt, wenn diese Abhilfen für den Übernehmer mit erheblichen Unannehmlichkeiten verbunden wären oder wenn sie ihm aus triftigen, in der Person des Übergebers liegenden Gründen unzumutbar sind.
 
 ## § 932a
 <!-- {"label":"§ 932a","id":"NOR12018658","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -5177,12 +5177,13 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 932a. Während des Rechtsstreites über die Aufhebung des Vertrages wegen eines Viehmangels hat das Gericht auf Antrag einer der Parteien, sobald die Besichtigung nicht mehr erforderlich ist, durch einstweilige Verfügung den gerichtlichen Verkauf des Tieres und die gerichtliche Hinterlegung des Erlöses anzuordnen.
 
 ## § 933
-<!-- {"label":"§ 933","id":"NOR40018131","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 933","id":"NOR40237220","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
-**Verjährung**
-§ 933. (1) Das Recht auf die Gewährleistung muss, wenn es unbewegliche Sachen betrifft, binnen drei Jahren, wenn es bewegliche Sachen betrifft, binnen zwei Jahren gerichtlich geltend gemacht werden. Die Frist beginnt mit dem Tag der Ablieferung der Sache, bei Rechtsmängeln aber erst mit dem Tag, an dem der Mangel dem Übernehmer bekannt wird. Die Parteien können eine Verkürzung oder Verlängerung dieser Frist vereinbaren.
+**Gewährleistungsfrist; Verjährung**
+§ 933. (1) Der Übergeber leistet Gewähr für jeden Mangel, der bei Übergabe der Sache vorliegt und innerhalb von zwei Jahren, bei einer unbeweglichen Sache innerhalb von drei Jahren nach diesem Zeitpunkt hervorkommt. Bei Rechtsmängeln leistet der Übergeber Gewähr, wenn der Mangel bei Übergabe der Sache vorliegt.
 (2) Bei Viehmängeln beträgt die Frist sechs Wochen. Sie beginnt bei Mängeln, für die eine Vermutungsfrist besteht, erst nach deren Ablauf.
-(3) In jedem Fall bleibt dem Übernehmer die Geltendmachung durch Einrede vorbehalten, wenn er innerhalb der Frist dem Übergeber den Mangel anzeigt.
+(3) Die Rechte des Übernehmers aus der Gewährleistung sowie die Ansprüche aus einer Preisminderung oder Vertragsauflösung verjähren drei Monate nach Ablauf der Gewährleistungsfrist. Im Fall von Rechtsmängeln tritt die Verjährung zwei Jahre, bei einer unbeweglichen Sache drei Jahre nach dem Zeitpunkt ein, zu dem der Mangel dem Übernehmer bekannt wird. Wenn der Übernehmer dem Übergeber den Mangel innerhalb der Verjährungsfrist anzeigt, kann er den Mangel zeitlich unbeschränkt durch Einrede gegen die Entgeltforderung des Übergebers geltend machen.
+(4) Die Parteien können eine Verkürzung oder Verlängerung der in Abs. 1 bis 3 vorgesehenen Fristen vereinbaren.
 
 ## § 933a
 <!-- {"label":"§ 933a","id":"NOR40018132","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
@@ -5193,11 +5194,13 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (3) Nach Ablauf von zehn Jahren ab der Übergabe der Sache obliegt für einen Ersatzanspruch wegen der Mangelhaftigkeit selbst und wegen eines durch diese verursachten weiteren Schadens dem Übernehmer der Beweis des Verschuldens des Übergebers.
 
 ## § 933b
-<!-- {"label":"§ 933b","id":"NOR40018133","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 933b","id":"NOR40237221","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
-**Besonderer Rückgriff**
-§ 933b. (1) Hat ein Unternehmer einem Verbraucher Gewähr geleistet, so kann er von seinem Vormann, wenn auch dieser Unternehmer ist, auch nach Ablauf der Fristen des § 933 die Gewährleistung fordern. Dasselbe gilt für frühere Übergeber im Verhältnis zu ihren Vormännern, wenn sie selbst wegen der Gewährleistungsrechte des letzten Käufers ihrem Nachmann Gewähr geleistet haben. Der Anspruch ist mit der Höhe des eigenen Aufwandes beschränkt.
-(2) Ansprüche nach Abs. 1 sind innerhalb von zwei Monaten ab Erfüllung der eigenen Gewährleistungspflicht gerichtlich geltend zu machen. Die Haftung eines Rückgriffspflichtigen verjährt jedenfalls in fünf Jahren nach Erbringung seiner Leistung. Die Frist wird durch eine Streitverkündigung für die Dauer des Rechtsstreits gehemmt.
+**Rückgriff des gewährleistungspflichtigen Übergebers**
+§ 933b. (1) Hat ein Unternehmer einem Verbraucher Gewähr geleistet, so kann er von seinem Vormann, sofern auch dieser Unternehmer ist, auch nach Ablauf der Fristen des § 933 die Gewährleistung fordern. Dasselbe gilt für frühere Übergeber im Verhältnis zu ihren Vormännern, wenn sie selbst wegen der Gewährleistungsrechte des letzten Übernehmers ihrem Nachmann Gewähr geleistet haben. Der Anspruch ist mit den dem Übergeber aus dessen Gewährleistungspflicht entstandenen Nachteilen beschränkt.
+(2) Hat der Übergeber durch Verbesserung oder Austausch Gewähr geleistet, so umfasst sein Anspruch nach Abs. 1 auch den Ersatz des ihm durch die Verbesserung oder den Austausch entstandenen Aufwands, sofern er unverzüglich nach Bekanntgabe des Mangels durch den Übernehmer seinen Vormann zur Herstellung des mangelfreien Zustands aufgefordert hat und der Vormann dieser Aufforderung nicht innerhalb einer angemessenen Frist nachgekommen ist.
+(3) Ansprüche nach Abs. 1 verjähren drei Monate nach Erfüllung der eigenen Gewährleistungspflicht, spätestens aber fünf Jahre, nachdem der Rückgriffspflichtige seine Leistung erbracht hat. Die Verjährung wird durch eine Streitverkündigung für die Dauer des Rechtsstreits gehemmt.
+(4) Eine Vereinbarung, mit der ein Anspruch nach Abs. 1 ausgeschlossen oder beschränkt wird, ist nur verbindlich, wenn sie im Einzelnen ausgehandelt worden ist und den Übergeber unter Berücksichtigung aller Umstände des Falles nicht gröblich benachteiligt.
 
 ## § 934
 <!-- {"label":"§ 934","id":"NOR12018660","since":"1812-01-01"} -->
@@ -8320,7 +8323,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40235361","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
+<!-- {"label":"§ 1503","id":"NOR40237222","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8380,14 +8383,14 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (10) § 1164 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft. Mit Ablauf des 30. Juni 2018 tritt § 1154b Abs. 6 außer Kraft. § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Jänner 2021 ausgesprochen wurden.
 (11) §§ 165, 214, 249, 256 und 588 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (12) § 1320 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Bestimmung ist in dieser Fassung auf schädigende Ereignisse anzuwenden, die nach diesem Zeitpunkt eintreten. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat dem Nationalrat drei Jahre nach dem Inkrafttreten dieser Regelung einen Bericht über deren Auswirkungen vorzulegen.
-(12) Die §§ 1154b Abs. 6 und 1164 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft.
-(13) § 211 Abs. 2 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 1494 Abs. 2 in der Fassung dieses Bundesgesetzes tritt mit 01.01.2020 in Kraft und ist auf alle Schadenersatzansprüche anzuwenden, die zu diesem Zeitpunkt noch nicht verjährt sind.
-(14) § 1155 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, treten rückwirkend mit dem 15. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
-(15) Abweichend von Abs. 10 tritt § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, mit 1. Juli 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. Juni 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Juli 2021 ausgesprochen wurden. Dies gilt auch für die Verlängerung der Kündigungsfristen in den Landarbeitsordnungen der Bundesländer und in Vorarlberg im Land- und Forstarbeitsgesetz, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft sind, soweit in diesen die Änderung der Kündigungsfristen durch das Bundesgesetz BGBl. I Nr. 153/2017 nachvollzogen wurde.
-(16) § 17a, § 20 und § 1328a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. § 20 Abs. 2 und § 1328a Abs. 2 sind auf Fälle anzuwenden, in denen die verletzende Handlung nach dem 31. Dezember 2020 gesetzt wurde.
-(Anm.: Abs. 17 wurde nicht vergeben)
+(13) Die §§ 1154b Abs. 6 und 1164 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft.
+(14) § 211 Abs. 2 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 1494 Abs. 2 in der Fassung dieses Bundesgesetzes tritt mit 01.01.2020 in Kraft und ist auf alle Schadenersatzansprüche anzuwenden, die zu diesem Zeitpunkt noch nicht verjährt sind.
+(15) § 1155 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten rückwirkend mit dem 15. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
+(16) Abweichend von Abs. 10 tritt § 1159 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 mit 1. Juli 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. Juni 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Juli 2021 ausgesprochen wurden. Dies gilt auch für die Verlängerung der Kündigungsfristen in den Landarbeitsordnungen der Bundesländer und in Vorarlberg im Land- und Forstarbeitsgesetz, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft sind, soweit in diesen die Änderung der Kündigungsfristen durch das Bundesgesetz BGBl. I Nr. 153/2017 nachvollzogen wurde.
+(17) § 17a, § 20 und § 1328a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft. § 20 Abs. 2 und § 1328a Abs. 2 sind auf Fälle anzuwenden, in denen die verletzende Handlung nach dem 31. Dezember 2020 gesetzt wurde.
 (18) § 211, § 1214 Abs. 1 und 2, § 1216a Abs. 2 und § 1216b Abs. 2 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, treten mit 1. Juli 2021 in Kraft. § 1212 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 (19) Abweichend von Abs. 15 tritt § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, mit 1. Oktober 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Oktober 2021 ausgesprochen wurden.
+(20) Die §§ 932, 933 samt Überschrift, 933b samt Überschrift und 1503 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2021 treten mit 1. Jänner 2022 in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2021 geschlossen werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

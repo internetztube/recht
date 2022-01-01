@@ -195,35 +195,45 @@ language_status: "official"
 **Gefahrenübergang bei Übersendung der Ware**
 § 7b. Wenn der Unternehmer die Ware übersendet, geht die Gefahr für den Verlust oder die Beschädigung der Ware erst auf den Verbraucher über, sobald die Ware an den Verbraucher oder an einen von diesem bestimmten, vom Beförderer verschiedenen Dritten abgeliefert wird. Hat aber der Verbraucher selbst den Beförderungsvertrag geschlossen, ohne dabei eine vom Unternehmer vorgeschlagene Auswahlmöglichkeit zu nützen, so geht die Gefahr bereits mit der Aushändigung der Ware an den Beförderer über. Mangels anderer Vereinbarung erwirbt der Verbraucher zugleich mit dem Gefahrenübergang das Eigentum an der Ware.
 
+## § 7c
+<!-- {"label":"§ 7c","id":"NOR40237231","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
+
+**Verzug**
+§ 7c. (1) Hat der Unternehmer seine Leistung trotz Fälligkeit nicht erbracht, so kann ihn der Verbraucher zur Leistung innerhalb einer den Umständen angemessenen Nachfrist auffordern. Erbringt der Unternehmer seine Leistung nicht innerhalb dieser Nachfrist, so kann der Verbraucher vom Vertrag zurücktreten.
+(2) Bei einem Fixgeschäft kann der Verbraucher im Fall nicht fristgerechter Leistung sofort vom Vertrag zurücktreten. Ein Fixgeschäft liegt vor, wenn vereinbart wurde oder aus den den Vertragsabschluss begleitenden Umständen eindeutig zu erkennen ist, dass die Leistungserbringung binnen einer bestimmten Frist oder zu einem bestimmten Zeitpunkt für den Verbraucher von wesentlicher Bedeutung ist. Zu einem sofortigen Rücktritt ist der Verbraucher auch berechtigt, wenn der Unternehmer erklärt hat oder aus den Umständen eindeutig zu erkennen ist, dass er die Leistung nicht erbringen wird.
+(3) Tritt der Verbraucher vom Vertrag zurück, so hat ihm der Unternehmer die aufgrund des Vertrags geleisteten Zahlungen unverzüglich zurückzuerstatten.
+
+## § 7d
+<!-- {"label":"§ 7d","id":"NOR40237232","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
+
+**Verzug bei der Bereitstellung digitaler Leistungen**
+§ 7d. (1) Hat der Unternehmer eine digitale Leistung (§ 2 Z 1 bis 3, § 16 VGG) trotz Fälligkeit nicht bereitgestellt, so kann ihn der Verbraucher ohne Fristsetzung zur Bereitstellung auffordern. Stellt der Unternehmer die digitale Leistung nicht unverzüglich nach Aufforderung oder innerhalb einer allenfalls ausdrücklich vereinbarten Nachfrist bereit, so kann der Verbraucher vom Vertrag zurückzutreten. Ein sofortiger Rücktritt ist nach § 7c Abs. 2 möglich.
+(2) Tritt der Verbraucher nach Abs. 1 vom Vertrag zurück, so gelten für die Rückerstattung der vom Verbraucher aufgrund des Vertrags geleisteten Zahlungen sowie für die sonstigen Pflichten der Vertragsparteien die §§ 24 bis 26 des Verbrauchergewährleistungsgesetzes entsprechend.
+(3) Sobald der Verbraucher den Unternehmer vom Unterbleiben der Bereitstellung verständigt hat, können wirksam auch Vereinbarungen getroffen werden, die zum Nachteil des Verbrauchers von den Regelungen der vorstehenden Absätze abweichen.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40018136","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40237224","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
 **Gewährleistung**
 § 8. (1) Ist der Unternehmer zur Verbesserung oder zum Austausch verpflichtet (§ 932 ABGB), so hat er diese Pflicht zu erfüllen
 - 1. an dem Ort, an dem die Sache übergeben worden ist; hat der Unternehmer die Sache vertragsgemäß nach einem im Inland gelegenen Ort befördert oder versendet, so tritt dieser Ort an die Stelle des Übergabsortes; oder wenn es der Verbraucher verlangt
 - 2. an dem Ort, an dem sich die Sache gewöhnlich befindet, sofern dieser Ort im Inland gelegen ist, für den Unternehmer nicht überraschend sein mußte und sofern nach der Art der Sache deren Beförderung zum Unternehmer für den Verbraucher untunlich ist, besonders weil die Sache sperrig, gewichtig oder durch Einbau unbeweglich geworden ist.
-(2) Der Unternehmer kann verlangen, dass ihm der Verbraucher, wenn es für diesen tunlich ist, die Sache übersendet. Der Unternehmer hat jedoch die Gefahr der Übersendung zu tragen.
-(3) Die notwendigen Kosten der Verbesserung oder des Austauschs, insbesondere Versand-, Arbeits- und Materialkosten, hat der Unternehmer zu tragen.
+(2) Der Verbraucher hat dem Unternehmer die mangelhafte Sache zur Durchführung der Verbesserung oder des Austausches zur Verfügung zu stellen. Der Unternehmer kann verlangen, dass ihm der Verbraucher, wenn es für diesen tunlich ist, die Sache übersendet; der Unternehmer hat jedoch die Gefahr der Übersendung zu tragen.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 3, BGBl. I Nr. 175/2021)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40018137","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40237225","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
-§ 9. (1) Gewährleistungsrechte des Verbrauchers (§§ 922 bis 933 ABGB) können vor Kenntnis des Mangels nicht ausgeschlossen oder eingeschränkt werden. Die Vereinbarung einer kürzeren als der gesetzlichen Gewährleistungsfrist ist unwirksam, doch kann bei der Veräußerung gebrauchter beweglicher Sachen die Gewährleistungsfrist auf ein Jahr verkürzt werden, sofern dies im Einzelnen ausgehandelt wird. Bei Kraftfahrzeugen ist eine solche Verkürzung nur dann wirksam, wenn seit dem Tag der ersten Zulassung mehr als ein Jahr verstrichen ist.
-(2) Die §§ 925 bis 927 und 933 Abs. 2 ABGB über Viehmängel sind auf den Erwerb durch Verbraucher nicht anzuwenden.
+§ 9. Gewährleistungsrechte des Verbrauchers können vor Kenntnis des Mangels nicht ausgeschlossen oder eingeschränkt werden; beim Kauf von Waren sowie bei der Bereitstellung digitaler Leistungen ist das Verbrauchergewährleistungsgesetz zu beachten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40018138","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 9a","id":"NOR40237226","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
-§ 9a. War der Unternehmer nach dem Vertrag zur Montage verpflichtet, so haftet er auch für einen dabei durch sein unsachgemäßes Verhalten an der Sache verursachten Mangel. Dasselbe gilt, wenn die Sache zur Montage durch den Verbraucher bestimmt war und die unsachgemäße Montage auf einem Fehler der Montageanleitung beruht.
-
-## § 9b
-<!-- {"label":"§ 9b","id":"NOR40018139","since":"2002-01-01"} -->
-
-**Vertragliche Garantie**
-§ 9b. (1) Verpflichtet sich ein Unternehmer gegenüber einem Verbraucher, für den Fall der Mangelhaftigkeit der Sache diese zu verbessern, auszutauschen, den Kaufpreis zu erstatten oder sonst Abhilfe zu schaffen (Garantie), so hat er auch auf die gesetzliche Gewährleistungspflicht des Übergebers und darauf hinzuweisen, dass sie durch die Garantie nicht eingeschränkt wird. Der Unternehmer ist an die Zusagen in der Garantieerklärung und an den in der Werbung bekannt gemachten Inhalt der Garantie gebunden.
-(2) Die Garantieerklärung hat den Namen und die Anschrift des Garanten sowie in einfacher und verständlicher Form den Inhalt der Garantie, vor allem ihre Dauer und ihre räumliche Geltung, und die sonstigen für ihre Inanspruchnahme nötigen Angaben zu enthalten. Gehen aus der Erklärung die garantierten Eigenschaften nicht hervor, so haftet der Garant dafür, dass die Sache die gewöhnlich vorausgesetzten Eigenschaften hat.
-(3) Die Garantie ist dem Verbraucher auf sein Verlangen schriftlich oder auf einem anderen für ihn verfügbaren dauerhaften Datenträger bekannt zu geben.
-(4) Verstößt der Garant gegen die Abs. 1 bis 3, so berührt dies die Gültigkeit der Garantie nicht. Der Garant haftet überdies dem Verbraucher für den durch den Verstoß verschuldeten Schaden.
+**Vertragliche Garantien**
+§ 9a. (1) Verpflichtet sich ein Unternehmer gegenüber einem Verbraucher, eine Sache zu verbessern, auszutauschen, den Kaufpreis zu erstatten oder sonst Abhilfe zu schaffen, falls sie nicht die in der Garantieerklärung oder in der Werbung angegebenen Eigenschaften aufweist oder nicht die dort genannten Anforderungen erfüllt (Garantie), so ist er an die Zusagen in der Garantieerklärung und an den in der Werbung bekanntgemachten Inhalt der Garantie gebunden. Sind die Zusagen in der Garantieerklärung für den Verbraucher weniger vorteilhaft als die Angaben über die Garantie in der Werbung, so ist die Garantie zu den in der Werbung angegebenen Bedingungen verbindlich, sofern nicht die Werbung noch vor Vertragsabschluss mit der gleichen Wahrnehmbarkeit berichtigt wurde.
+(2) Hat der Hersteller einer Sache dem Verbraucher eine Garantie über die Haltbarkeit der Sache für einen bestimmten Zeitraum gegeben, so hat der Verbraucher während dieses Zeitraums einen unmittelbaren Anspruch gegen den Hersteller auf Verbesserung oder Austausch der Sache.
+(3) Die Garantieerklärung muss dem Verbraucher spätestens bei Übergabe der Sache auf einem dauerhaften Datenträger zur Verfügung gestellt werden. Sie muss klar und verständlich formuliert sein. Sie muss auf die gesetzliche Gewährleistungspflicht des Übergebers und darauf hinweisen, dass diese durch die Garantie nicht eingeschränkt wird. Zudem muss die Garantieerklärung den Namen und die Anschrift des Garanten, die Sache, auf die sich die Garantie bezieht, die Garantiebestimmungen sowie das zur Inanspruchnahme der Garantie einzuhaltende Vorgehen enthalten.
+(4) Ein Verstoß des Garanten gegen Abs. 3 berührt die Verbindlichkeit der Garantie nicht. Der Garant haftet überdies dem Verbraucher für den durch den Verstoß verschuldeten Schaden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12031492","since":"1979-10-01"} -->
@@ -248,15 +258,14 @@ language_status: "official"
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40192488","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
+<!-- {"label":"§ 13a","id":"NOR40237228","since":"2022-01-01","amended_by":"BGBl. I Nr. 175/2021"} -->
 
 **Verbraucherverträge mit Auslandsbezug**
 § 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
 - 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
 - 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung,
-- 3. des Schutzes bei Vertragsabschlüssen im Sinn der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004,
-- 4. der Gewährleistung und der Garantie beim Kauf oder bei der Herstellung beweglicher Sachen im Sinne der §§ 8 bis 9b sowie der §§ 922 bis 924, 928, 932 und 933 ABGB und
-- 5. des Schutzes bei Verbraucherkreditverträgen und anderen Formen der Kreditierung im Sinn der Richtlinie 2008/48/EG
+- 3. des Schutzes bei Vertragsabschlüssen im Sinn der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004, und
+- 4. des Schutzes bei Verbraucherkreditverträgen und anderen Formen der Kreditierung im Sinn der Richtlinie 2008/48/EG
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
 (2) § 6 und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
 
@@ -438,7 +447,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40241055","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 28a","id":"NOR40241056","since":"2022-01-01","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 § 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreiseverträgen und Verträgen über die Vermittlung verbundener Reiseleistungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a) oder dem Gefahrenübergang (§ 7b), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, Schwarmfinanzierungsdienstleistungen, der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG) oder der Online-Streitbeilegung (Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013) Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
@@ -548,7 +557,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40241057","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 41a","id":"NOR40241058","since":"2022-01-01","amended_by":"BGBl. I Nr. 225/2021"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
