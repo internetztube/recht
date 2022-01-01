@@ -563,7 +563,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. Zusammenarbeit mit anderen Einrichtungen, Organisationseinheiten und Berufsgruppen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40221516","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40241365","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -576,9 +576,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (2) Nicht vertrauenswürdig ist jedenfalls,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
-(3) Für die Dauer einer Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diese
-- 1. einen Qualifikationsnachweis gemäß § 28 erbringen oder
-- 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
+(3) Für die Dauer der COVID-19-Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40192707","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -1402,7 +1400,7 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 ist verboten.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40221517","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 85","id":"NOR40241366","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung**
@@ -1412,9 +1410,7 @@ ist verboten.
 - 3. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen,
 - 4. einen Qualifikationsnachweis in dem entsprechenden Pflegeassistenzberuf (§§ 86 bis 88) erbringen und
 - 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz eingetragen sind.
-(2) Für die Dauer einer Pandemie dürfen für Tätigkeiten der Pflegeassistenzberufe auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diese
-- 1. einen Qualifikationsnachweis gemäß § 86 erbringen oder
-- 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 87 ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
+(2) Für die Dauer einer COVID-19-Pandemie dürfen für Tätigkeiten der Pflegeassistenzberufe auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 87 ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40185045","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1810,7 +1806,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40231633","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
+<!-- {"label":"§ 117","id":"NOR40241367","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1884,6 +1880,8 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (31) § 40 Abs. 5 und 6 und § 91 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (32) Mit 1. Juli 2018 treten § 3b Abs. 3 Z 2, § 3c Abs. 2 Z 1, § 27 Abs. 1 Z 1, § 40 Abs. 6 Z 1, § 67 Abs. 2 Z 16, § 85 Z 1 und § 91 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (33) § 3a Abs. 7 und § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sowie § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
+(34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
+(35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
