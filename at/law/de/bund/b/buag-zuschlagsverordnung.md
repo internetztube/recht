@@ -45,11 +45,17 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 3a. (1) Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 2 BUAG zur Bestreitung des Aufwandes für die Zusatzurlaubsregelung für Schichtarbeit gemäß § 4b BUAG einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 2,80fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 (2) Der Arbeitnehmer erwirbt als Anwartschaft 693,43/1000 der in der Anwartschaftsperiode geleisteten Zuschläge (§ 3a Abs. 1).
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40238367","since":"2022-01-01","amended_by":"BGBl. II Nr. 436/2021"} -->
+
+**Zuschlag – Winterfeiertage**
+§ 4. Der Zuschlag zum Lohn, der gemäß § 13k zur Bestreitung des Aufwands für den Sachbereich der Winterfeiertagsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 1,3fache des um 20% erhöhten kollektivvertraglichen Stundenlohns gemäß § 21a Abs. 3 und 4 BUAG.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228679","since":"2021-01-01","amended_by":"BGBl. II Nr. 564/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40238368","since":"2022-01-01","amended_by":"BGBl. II Nr. 436/2021"} -->
 
 **Zuschlag – Abfertigung**
-§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2021/1 bis 2021/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40238369","since":"2021-10-21","amended_by":"BGBl. II Nr. 436/2021"} -->
