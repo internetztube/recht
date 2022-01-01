@@ -76,7 +76,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40023120","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 7","id":"LBG40024582","since":"2022-01-01","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 7**
 **Vollversammlung**
@@ -91,7 +91,14 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (3) Die Vollversammlung ist beschlussfähig, wenn alle Mitglieder des Landesverwaltungsgerichtes, soweit sie nicht von der Entscheidung ausgeschlossen sind, ordnungsgemäß eingeladen worden und wenigstens zwei Drittel der nicht von der Entscheidung ausgeschlossenen Mitglieder anwesend sind. Sie beschließt mit Stimmenmehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme der Präsidentin oder des Präsidenten den Ausschlag. Eine Stimmenthaltung ist unzulässig.
 (4) Die Vollversammlung ist von der Präsidentin bzw. dem Präsidenten nach Bedarf einzuberufen. Eine Einberufung hat auch binnen drei Wochen zu erfolgen, wenn dies von mindestens einem Viertel der Mitglieder unter gleichzeitiger Vorlage eines begründeten, beschlussfähigen Antrags schriftlich verlangt wird. Wenn nicht sämtliche Mitglieder darauf verzichten, sind sie spätestens eine Woche vor der Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu der Vollversammlung einzuladen. Die Mitwirkung in der Vollversammlung ist für die jeweiligen Mitglieder eine Dienstpflicht.
 (5) Die Beratungen und Abstimmungen der Vollversammlung sind nicht öffentlich. Über die Sitzungen der Vollversammlung ist ein Protokoll zu führen. In diesem sind jedenfalls die begründeten Anträge und die gefassten Beschlüsse festzuhalten.
-(6) Eine Beratung und Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Die Präsidentin oder der Präsident hat als Grundlage für die Beschlussfassung einen Beschlussentwurf an die Mitglieder der Vollversammlung zu übermitteln.
+(6) Die Präsidentin oder der Präsident kann die Mitglieder zur Beratung und Beschlussfassung in der Vollversammlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung in Form einer Videokonferenz einladen. In diesem Fall gilt § 7 Abs. 3 bis 5 mit der Maßgabe, dass
+- 1. die per Video zugeschalteten Mitglieder als anwesend gelten und an der Abstimmung in der Weise teilnehmen, dass sie ihre Stimme nach persönlichem Aufruf durch den Vorsitzenden mündlich oder durch Handzeichen abgeben,
+- 2. durch geeignete Maßnahmen sicherzustellen ist, dass den per Video zugeschalteten Mitgliedern die Tagesordnung vollständig vorliegt und
+- 3. im Protokoll die Namen der persönlich anwesenden und der per Video zugeschalteten Mitgliedern entsprechend festzuhalten sind.
+(7) In dringenden Fällen oder bei Verzicht sämtlicher Mitglieder der Vollversammlung auf eine persönliche Anwesenheit und Durchführung einer Videokonferenz kann die Beratung und Beschlussfassung in der Vollversammlung ohne die persönliche Anwesenheit der Mitglieder im Weg eines Umlaufs stattfinden. Hierzu sollen geeignete technische Kommunikationsmittel, insbesondere E-Mails, verwendet werden um die Erklärungen einzuholen. In diesem Fall gilt § 7 Abs. 3 mit der Maßgabe, dass
+- 1. alle an der Abstimmung teilnehmenden Mitglieder als anwesend gelten und die Abstimmung per E-Mail an eine vom Vorsitzenden bestimmte E-Mail-Adresse bis zu einem von diesem bestimmenden Zeitpunkt zu erfolgen hat,
+- 2. durch geeignete Maßnahmen sicherzustellen ist, dass allen Mitgliedern die Tagesordnung vollständig vorliegt und
+- 3. im Protokoll die Namen der an der Abstimmung teilnehmenden Mitgliedern entsprechend festzuhalten sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40021644","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
@@ -375,7 +382,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40023819","since":"2021-01-01","amended_by":"LGBl. Nr. 56/2021"} -->
+<!-- {"label":"§ 24","id":"LBG40025127","since":"2022-01-01","amended_by":"LGBl. Nr. 84/2022"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
