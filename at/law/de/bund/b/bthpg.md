@@ -301,13 +301,25 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40227597","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40239094","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
+Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz folgendermaßen vorzunehmen:
+Ruhebezüge, die ab dem in der linken Spalte genannten Monatsersten des vorangegangenen Kalenderjahres gebühren, sind ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz des Anpassungsfaktors zu vervielfachen
+| 1. Jänner | 100% |
+| 1. Februar | 90% |
+| 1. März | 80% |
+| 1. April | 70% |
+| 1. Mai | 60% |
+| 1. Juni | 50% |
+| 1. Juli | 40% |
+| 1. August | 30% |
+| 1. September | 20% |
+| 1. Oktober | 10% |
+Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen - noch nicht erstmalig angepassten - Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
 (2) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (3) § 667 ASVG ist sinngemäß anzuwenden.
 (4) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung, aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, oder des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001, besteht.
@@ -586,17 +598,17 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (5) Von Bundestheaterbediensteten des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40172009","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40239095","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
 **Parallelrechnung**
 § 19. (1) Abschnitt III gilt nur für Bundestheaterbedienstete, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1976 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
 (2) Dem Bundestheaterbediensteten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 6 bzw. § 18j Abs. 1 entspricht, das sich aus der von ihm bis zum 31. Dezember 2004 erworbenen, für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit ergibt.
-(3) Neben dem Ruhebezug ist für den Bundestheaterbediensteten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
+(3) Neben dem Ruhebezug ist für den Bundestheaterbediensteten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sowie § 262a ASVG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
 (4) Zugerechnete Zeiten (§ 7 Abs. 1 Z 4) sind bei der Anwendung der Abs. 2 und 3 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
-(5) Die Gesamtpension des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
+(5) Die Gesamtpension der oder des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2, der anteiligen Pension nach Abs. 3 und dem Frühstarterbonus nach Abs. 6 zusammen.
+(6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der oder dem Bundestheaterbediensteten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40115939","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
