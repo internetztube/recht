@@ -45,7 +45,7 @@ language_status: "official"
 - 3. Sprengmittel, die am Ort der beabsichtigten Verwendung hergestellt und unverzüglich nach Herstellung geladen werden (In-situ-Produktion).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175902","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40239119","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **2. Abschnitt**
 **Begriffsbestimmungen**
@@ -53,6 +53,7 @@ language_status: "official"
 § 3. (1) Im Sinne dieses Bundesgesetzes ist
 - 1. Sprengmittel: ein Sprengstoff oder ein Zündmittel;
 - 2. Sprengstoff: ein Erzeugnis, das dem Wesen nach dazu bestimmt ist, bei willkürlich auslösbaren chemischen Zustandsänderungen Energie derart frei werden zu lassen, dass feste Körper gesprengt werden können;
+- 2a. Plastiksprengstoff: Sprengstoffe im Sinne des Technischen Anhangs des Übereinkommens über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens, BGBl. III Nr. 135/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008, einschließlich Sprengstoffe in flexiblen oder elastischen Folien;
 - 3. Zündmittel: ein Gegenstand, der seinem Wesen nach zur Zündung eines Sprengstoffes bestimmt ist und explosive Stoffe enthält;
 - 4. Schießmittel: jedes Treibmittel, das dem Wesen nach für den Antrieb von Geschoßen bestimmt ist, insbesondere Schwarzpulver oder ein-, zwei- und dreibasige Pulver wie Nitrozellulosepulver;
 - 5. Mischladegerät: eine Vorrichtung für das Mischen und Laden von chemischen Stoffen zur Herstellung von Sprengstoff an der Verwendungsstelle und zum unverzüglichen Sprengen;
@@ -205,13 +206,14 @@ Bis zur Herstellung des gesetzmäßigen Zustands darf das Schieß- und Sprengmit
 (3) Die erfassten Daten einschließlich der eindeutigen Kennzeichnung (§ 11) sind während eines Zeitraumes von zehn Jahren nach Ablauf des Haltbarkeitsdatums oder, sofern dieses nicht bekannt ist, zehn Jahre nach Überlassung des Schieß- und Sprengmittels aufzubewahren. Die Aufbewahrungspflicht gilt auch für den Fall der Einstellung des Geschäftsbetriebs.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40175908","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 12a","id":"NOR40239120","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **1. Hauptstück**
 **Pflichten der Wirtschaftsakteure**
 **Allgemeine Grundsätze**
 § 12a. (1) Schieß- und Sprengmittel dürfen nur in Verkehr gebracht werden, wenn
 - 1. sie den Sicherheitsanforderungen gemäß Anhang II der Richtlinie 2014/28/EU oder den im Amtsblatt der Europäischen Union veröffentlichten harmonisierten Europäischen Normen entsprechen,
+- 1a. sie den Anforderungen des Technischen Anhangs des Übereinkommens über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens entsprechen, sofern es sich um Plastiksprengstoffe handelt,
 - 2. ihre Konformität im Sinne der Z 1 von einer benannten Stelle nach Durchführung eines Verfahrens gemäß § 12f bescheinigt und für sie eine EU-Konformitätserklärung ausgestellt wurde,
 - 3. sie mit einem CE-Kennzeichen versehen und gemäß § 11 gekennzeichnet sind,
 - 4. sichergestellt ist, dass sie gemäß § 12 zurückverfolgt werden können, und
@@ -242,11 +244,11 @@ Bis zur Herstellung des gesetzmäßigen Zustands darf das Schieß- und Sprengmit
 (2) Die Herstellerpflichten gemäß § 12b Abs. 1 und Abs. 2 dürfen nicht im Auftrag des Bevollmächtigten enthalten sein.
 
 ## § 12d
-<!-- {"label":"§ 12d","id":"NOR40175911","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 12d","id":"NOR40239121","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Pflichten des Importeurs**
 § 12d. (1) Der Importeur darf nur Schieß- und Sprengmittel in Verkehr bringen,
-- 1. die den Anforderungen des § 12a Abs. 1 Z 1 entsprechen,
+- 1. die den Anforderungen des § 12a Abs. 1 Z 1 und Z 1a entsprechen,
 - 2. für die das betreffende Konformitätsbewertungsverfahren vom Hersteller durchgeführt und die technischen Unterlagen sowie die EU-Konformitätserklärung erstellt wurden, und
 - 3. die die Voraussetzungen der § 12a Abs. 1 Z 3 bis 5 erfüllen.
 (2) Der Importeur hat eine Abschrift der EU-Konformitätserklärung gemäß § 12g für die Marktüberwachungsbehörden zehn Jahre ab dem Inverkehrbringen aufzubewahren und der Behörde auf Verlangen Einsicht zu gewähren sowie die technischen Unterlagen gemäß § 12e auf Verlangen der Behörde bereitzustellen. Bei Beendigung seiner Geschäftstätigkeit sind die Aufzeichnungen an die Behörde zu übermitteln.
@@ -280,13 +282,14 @@ Bis zur Herstellung des gesetzmäßigen Zustands darf das Schieß- und Sprengmit
 (3) Im Falle, dass ein Schieß- und Sprengmittel mehreren Rechtsvorschriften der Europäischen Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, unterliegt, ist nur eine EU-Konformitätserklärung für sämtliche EU-Rechtsvorschriften auszustellen. In dieser Erklärung sind die betroffenen Rechtsvorschriften der Union samt ihrer Fundstelle im Amtsblatt anzugeben.
 
 ## § 12h
-<!-- {"label":"§ 12h","id":"NOR40175915","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 12h","id":"NOR40239122","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Pflichten des Händlers**
 § 12h. (1) Der Händler darf nur Schieß- und Sprengmittel bereitstellen, die
-- 1. mit einem CE-Kennzeichen versehen und gemäß § 11 gekennzeichnet und
+- 1. mit einem CE-Kennzeichen versehen und gemäß § 11 gekennzeichnet,
+- 1a. den Anforderungen des Technischen Anhangs des Übereinkommens über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens entsprechen, sofern es sich um Plastiksprengstoffe handelt und
 - 2. mit einer Gebrauchsanleitung und Sicherheitsinformation in deutscher Sprache versehen sind.
-(2) Hat der Händler Grund zur Annahme, dass ein Schieß- und Sprengmittel nicht mehr den § 12a Abs. 1 Z 1, 3, 4 und 5 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, umgehend alle Maßnahmen zu ergreifen, insbesondere das betroffene Schieß- und Sprengmittel zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird; er hat über die ergriffenen Maßnahmen unverzüglich die Behörde sowie den Hersteller oder den Importeur zu informieren.
+(2) Hat der Händler Grund zur Annahme, dass ein Schieß- und Sprengmittel nicht mehr den § 12a Abs. 1 Z 1, 1a, 3, 4 und 5 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, umgehend alle Maßnahmen zu ergreifen, insbesondere das betroffene Schieß- und Sprengmittel zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird; er hat über die ergriffenen Maßnahmen unverzüglich die Behörde sowie den Hersteller oder den Importeur zu informieren.
 (3) Sofern der Händler nicht Verzeichnisse gemäß § 33 zu führen hat, muss er Aufzeichnungen über Erwerb, Bereitstellung, Rückgabe, Verwendung oder Vernichtung von Schieß- und Sprengmitteln nach dem Muster der Anlage H führen. § 33 Abs. 4 und 5 gelten sinngemäß.
 
 ## § 12i
@@ -734,12 +737,12 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 (2) Der Versuch ist strafbar.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40112229","since":"2010-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40239123","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **2. Hauptstück**
 **Schluss- und Übergangsbestimmungen**
 **Sprachliche Gleichbehandlung**
-§ 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf alle Geschlechter in gleicher Weise.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40112230","since":"2010-01-01"} -->
