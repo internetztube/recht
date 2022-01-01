@@ -869,8 +869,13 @@ in allen übrigen Fällen.
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40240918","since":"2022-01-01","amended_by":"BGBl. I Nr. 242/2021"} -->
 
-**Mitwirkung am Selbstmord**
-§ 78. Wer einen anderen dazu verleitet, sich selbst zu töten, oder ihm dazu Hilfe leistet, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+**Mitwirkung an der Selbsttötung**
+§ 78. (1) Wer eine andere Person dazu verleitet, sich selbst zu töten, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer
+- 1. einer minderjährigen Person,
+- 2. einer Person aus einem verwerflichen Beweggrund oder
+- 3. einer Person, die nicht an einer Krankheit im Sinne des § 6 Abs. 3 des Sterbeverfügungsgesetzes (StVfG), BGBl. I Nr. 242/2021, leidet oder die nicht gemäß § 7 StVfG ärztlich aufgeklärt wurde,
+dazu physisch Hilfe leistet, sich selbst zu töten.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40173611","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
