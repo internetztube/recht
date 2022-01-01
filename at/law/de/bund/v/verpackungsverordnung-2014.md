@@ -175,7 +175,7 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 <!-- {"label":"§ 9","id":"NOR40240507","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für Haushaltsverpackungen**
-§ 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend der gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteile zu erfassen und unter Berücksichtigung des Abs. 5 zu recyclieren sowie, sofern dies nicht unverhältnismäßig ist, thermisch zu verwerten. Sammel- und Verwertungssysteme für Haushaltsverpackungen sind verpflichtet, im Rahmen ihres im Genehmigungsbescheid festgelegten Wirkungsbereiches mit jedem im § 8 genannten Verpflichteten Verträge abzuschließen, sofern dies dieser Verpflichtete wünscht und dies sachlich gerechtfertigt ist.
+§ 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend den gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteilen zu erfassen und unter Berücksichtigung des Abs. 5 und des Abs. 5a zu recyclieren. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben auch Verpackungen, die im Rahmen von Reinigungsaktionen von Gemeinden und Gemeindeverbänden nach Sammelkategorien gemäß Anhang 5 Punkt 1 getrennt gesammelt werden, entsprechend ihrem Marktanteil zu übernehmen.
 (1a) Sammel- und Verwertungssysteme für Haushaltsverpackungen sind verpflichtet, im Rahmen ihres im Genehmigungsbescheid festgelegten Wirkungsbereiches mit jedem im § 8 und § 18a genannten Verpflichteten Verträge abzuschließen, sofern dies dieser Verpflichtete wünscht und dies sachlich gerechtfertigt ist. Mit diesen Verträgen gehen die Verpflichtungen gemäß § 18a Abs. 1 und 3 auf das Sammel- und Verwertungssystem für Haushaltsverpackungen über.
 (1b) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer, sofern sie nicht eine pauschale Lösung gemäß Abs. 2 Z 3 in Anspruch nehmen, zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, erstmals für das Kalenderjahr 2022, zusätzlich zu den Meldungen gemäß Abs. 2 Z 4 folgende Daten an das Sammel- und Verwertungssystem zu melden:
   - 1. die Massen der erstmals in Verkehr gesetzten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
@@ -197,14 +197,7 @@ an das Sammel- und Verwertungssystem zu melden.
 - 5. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben sicherzustellen, dass Retouren von Haushaltsverpackungen bei der Meldung der Verpackungsmassen durch den Systemteilnehmer gegenverrechnet werden können, sofern diese Verpackungen nachweislich wiederverwendet oder die verpackten Waren oder Güter exportiert wurden. Gleiches gilt für Haushaltsverpackungen, die nachweislich exportiert wurden.
 (2a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ab dem Kalenderjahr 2023 für die jeweiligen Produkte die bundesweit einheitlichen Zuschläge beziehungsweise Mittel für den Kostenersatz für die im § 18a Abs. 1 und 3 genannten Verpflichtungen einzuheben. Die zu tragenden Kosten dürfen die Kosten, die für die kosteneffiziente Bereitstellung der in § 18a Abs. 1 und 3 genannten Leistungen erforderlich sind, nicht übersteigen und sind zwischen den betroffenen Akteuren auf transparente Weise zivilrechtlich festzulegen. Die Kosten von Reinigungsaktionen im Zusammenhang mit Abfällen beschränken sich auf Aktivitäten, die von Behörden oder im Auftrag von Behörden durchgeführt werden. Die Berechnungsmethode ist so auszugestalten, dass die Kosten im Zusammenhang mit der Entsorgung von Abfällen in einer verhältnismäßigen Art und Weise bestimmt werden. Um die Verwaltungskosten so niedrig wie möglich zu halten, können die finanziellen Beiträge zu den Kosten für Reinigungsaktionen durch angemessene, auch mehrjährige, feste Beträge festgelegt werden.
 (3) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben beabsichtigte Tarifänderungen binnen angemessener Frist vor deren Geltung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Anschluss der zu Grunde liegenden Kalkulationsgrundlagen zu melden. Dieser Meldung ist ein Gutachten des Wirtschaftsprüfers über die Einhaltung der Tarifgrundsätze gemäß § 28c Abs. 3 AWG 2002 in Verbindung mit § 9 Abs. 2 und über die Einhaltung des Verbots der Quersubventionierung gemäß § 32 Abs. 3 AWG 2002 anzuschließen.
-(4) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ausreichende Übernahmekapazitäten für Haushaltsverpackungen in jeder Sammelregion zur Verfügung zu stellen und in jedem Kalenderjahr insgesamt zumindest folgende Anteile je Packstoff bezogen auf die Teilnahmemasse aller Sammel- und Verwertungssysteme für Haushaltsverpackungen im Rahmen der getrennten Sammlung zu erfassen:
-| 1. Papier, Karton, Pappe und Wellpappe | 80% |
-| 2. Glas | 80% |
-| 3. Metalle | 50% |
-| 4. Kunststoffe | 60% |
-| 5. Getränkeverbundkarton | 50% |
-| 6. sonstige Materialverbunde | 40% |
-Für den Erfassungsanteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
+(Anm.: Abs. 4 aufgehoben durch Z 17, BGBl. II Nr. 597/2021)
 (4a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben in jedem Kalenderjahr insgesamt zumindest folgende Anteile an Verpackungen bezogen auf die Teilnahmemasse aller Sammel- und Verwertungssysteme für Haushaltsverpackungen im Rahmen der getrennten Sammlung zu erfassen:
 | ab 2022 | ab 2023 | ab 2025 | ab 2030 |
 | Papier, Karton, Pappe und Wellpappe | 80% | 80% | 80% | 85% |
@@ -216,14 +209,7 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnu
 Für diese Anteile sind Fremdstoffe und Stoffe sowie Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen. Für Eisenmetalle und Aluminium können Massen aus der Rückgewinnung aus der Bodenasche aus der thermischen Verwertung einbezogen werden.
 (4b) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ausreichende Übernahmekapazitäten in jeder Sammelregion für private Haushalte und vergleichbare Anfallstellen zur Verfügung zu stellen und ab dem Kalenderjahr 2023 Haushaltsverpackungen nach den Sammelkategorien gemäß Anhang 5 Punkt 1 getrennt zu sammeln; eine gemeinsame Sammlung von Leichtverpackungen und Metallen ist zulässig. Ab dem Kalenderjahr 2025 sind Leichtverpackungen und Metalle gemeinsam zu sammeln.
 (4c) Abweichend zu Abs. 4b kann eine differenziertere getrennte Sammlung in Altstoffsammelzentren erfolgen.
-(5) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben die getrennt gesammelten und die gemeinsam mit Siedlungsabfällen erfassten und in weiterer Folge aussortierten Verpackungen zu verwerten, wobei in jedem Kalenderjahr zumindest folgende Anteile in eine Recyclinganlage nach dem Stand der Technik einzubringen sind:
-| 1. Papier, Karton, Pappe und Wellpappe | 95% |
-| 2. Glas | 100% |
-| 3. Metalle | 100% |
-| 4. Kunststoffe | 50% |
-| 5. Getränkeverbundkarton | 60% |
-| 6. sonstige Materialverbunde | 40% |
-Holz aus der getrennten Sammlung ist zumindest zu 15% in eine Recyclinganlage nach dem Stand der Technik einzubringen. Für den Recyclinganteil sind Fremdstoffe und Stoffe, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen. Sofern in der getrennten Sammlung mehrere Packstoffe gemeinsam gesammelt werden, sind diese unabhängig vom Genehmigungsumfang des Sammel- und Verwertungssystems im Sinne des ersten Satzes zu verwerten, außer der Anteil des jeweiligen in § 3 Z 8 genannten Packstoffes in der getrennten Sammlung liegt unter 1% der Gesamtmasse dieser Sammelfraktion.
+(Anm.: Abs. 5 aufgehoben durch Z 18, BGBl. II Nr. 597/2021)
 (5a) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ab dem Kalenderjahr 2022 die getrennt gesammelten oder sonst übernommenen Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen. Sofern in der getrennten Sammlung mehrere Packstoffe bzw. Verbundverpackungen gemeinsam gesammelt werden, sind diese unabhängig vom Genehmigungsumfang des Sammel- und Verwertungssystems im Sinne des ersten Satzes zu recyceln, außer der Anteil des jeweiligen Packstoffes bzw. der Verbundverpackungen in der getrennten Sammlung liegt unter 1% der Gesamtmasse dieser Sammelfraktion. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben unter Berücksichtigung
 - 1. der Berechnungsmethode des § 5 Abs. 6,
 - 2. der recylierten Massen an bepfandeten Einweggetränkeverpackungen nach einer Verordnung gemäß § 14c AWG 2002 und
@@ -235,7 +221,12 @@ sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen
 - 2. eine Aufstellung der Vertragsnehmer in elektronischer Form, inklusive Name, Anschrift, Verpackungsmassen, gegliedert nach Tarifkategorien, und ob und in welchem Zeitraum und in welchem Ausmaß eine Teilnahme im Sinne des § 8 erfolgt;
 - 3. die von ihren Teilnehmern gemeldeten jeweils in Österreich im vorangegangenen Kalenderjahr insgesamt in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Haushaltsverpackungen je Tarifkategorie (Teilnahmemassen) und
 - 4. einen Tätigkeitsbericht.
-(7) Weiters haben Sammel- und Verwertungssysteme für Haushaltsverpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
+(7) Weiters haben Sammel- und Verwertungssysteme für Haushaltsverpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht, einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr inklusive Lagebericht und eine Übersicht der Nachkalkulation der im vorangegangenen Kalenderjahr gültigen Tarife, an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu übermitteln. Im Geschäftsbericht sind die Lizenzeinnahmen getrennt nach Geschäftsbereichen gesondert auszuweisen. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden.
+(7a) Sammel- und Verwertungssysteme haben dem jährlichen Geschäftsbericht eine Bestätigung des Wirtschaftsprüfers über
+- 1. die Einhaltung der Tarifgrundsätze gemäß § 28c Abs. 3 AWG 2002 in Verbindung mit § 9 Abs. 2, unter Einbeziehung der Nachkalkulation der im vorangegangenen Kalenderjahr gültigen Tarife,
+- 2. die Einhaltung des Verbots der Quersubventionierung gemäß § 32 Abs. 3 AWG 2002 und
+- 3. die ausreichende finanzielle Sicherstellung gemäß § 29 Abs. 2 Z 8 AWG 2002 unter Angabe der Höhe und Art der Sicherstellung
+beizufügen.
 (Anm.: Abs. 8 aufgehoben durch Z 22, BGBl. II Nr. 597/2021)
 
 ## § 10
@@ -306,13 +297,13 @@ an das Sammel- und Verwertungssystem zu melden.
 - 7. die Massen der in ihrem Unternehmen als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6.
 (4) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben ein Verzeichnis jener betrieblichen Anfallstellen und Übergabestellen zu führen, von denen gewerbliche Verpackungsabfälle übernommen werden. Die jeweils übernommenen Verpackungsmassen sind, soweit möglich nach Tarifkategorien gegliedert, laufend aufzuzeichnen. Diese Aufzeichnungen sind zumindest sieben Jahre aufzubewahren und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres sowie jederzeit auf Verlangen vorzulegen.
 (5) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben zumindest folgende Anteile je Packstoff bezogen auf jene Verpackungsmasse, hinsichtlich der eine Teilnahme an diesem System besteht, in jedem Kalenderjahr zu erfassen:
-| 1. Papier, Karton, Pappe und Wellpappe | 90% |
-| 2. Glas | 90% |
-| 3. Metalle | 60% |
-| 4. Kunststoffe | 85% |
-| 5. Holz | 25% |
-| 6. sonstige Materialverbunde | 40% |
-Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
+| ab 2022 | ab 2025 | ab 2030 |
+| Papier, Karton, Pappe und Wellpappe | 90% | 90% | 90% |
+| Eisenmetalle | 60% | 65% | 75% |
+| Aluminium | 65% | 75% |
+| Kunststoffe | 85% | 85% | 85% |
+| Holz | 25% | 35% | 40% |
+Für diese Anteile sind Fremdstoffe und Stoffe sowie Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
 (6) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres zu übermitteln:
 - 1. einen Nachweis über die jeweiligen Sammelmassen je Tarifkategorie, den jeweiligen Erfassungsgrad und die Verwertungsquote der gesammelten Verpackungsmasse bezogen auf jene Verpackungsmasse, hinsichtlich der eine Teilnahme an diesem System besteht, und zwar gesamthaft nach Tarifkategorien und allfälligen Fehlwurfmassen, die Bezeichnung und Anschrift der Verwertungsbetriebe sowie die im vergangenen Kalenderjahr vom jeweiligen Verwerter übernommene Gesamtmasse sowie die Art der Verwertung, gegliedert in stoffliche, thermische oder sonstige Verwertung; zum Nachweis der Verwertung sind Bestätigungen der Verwertungsbetriebe über die tatsächlich erfolgte Verwertung der übergebenen Massen der Genehmigungsbehörde auf Verlangen vorzulegen;
 - 1a. einen Nachweis der Qualität der erhobenen und übermittelten Daten gemäß Z 1 und 3 sowie gemäß § 22. Dieser Bericht ist erstmals für das Kalenderjahr 2022 und danach zumindest alle drei Jahre von einem befugten externen Experten zu bestätigen;
@@ -320,20 +311,18 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die ni
 - 3. eine Aufstellung der Vertragsnehmer in elektronischer Form, inklusive Name, Anschrift, Branche, Verpackungsmassen, gegliedert nach Tarifkategorien, und ob und in welchem Zeitraum und in welchem Ausmaß eine Teilnahme im Sinne des § 10 Abs. 7 erfolgt;
 - 4. die von ihren Teilnehmern gemeldeten jeweils in Österreich im vorangegangenen Kalenderjahr insgesamt in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an gewerblichen Verpackungen je Tarifkategorie (Teilnahmemassen) und
 - 5. einen Tätigkeitsbericht.
-(7) Weiters haben Sammel- und Verwertungssysteme für gewerbliche Verpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
+(7) Weiters haben Sammel- und Verwertungssysteme für gewerbliche Verpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr inklusive Lagebericht und eine Übersicht der Nachkalkulation der im vorangegangenen Kalenderjahr gültigen Tarife an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu übermitteln. Im Geschäftsbericht sind die Lizenzeinnahmen getrennt nach Geschäftsbereichen gesondert auszuweisen. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden.
+(8) Sammel- und Verwertungssysteme haben dem jährlichen Geschäftsbericht eine Bestätigung des Wirtschaftsprüfers über
+- 1. die Einhaltung der Tarifgrundsätze gemäß § 28c Abs. 3 AWG 2002 in Verbindung mit § 13 Abs. 2, unter Einbeziehung der Nachkalkulation der im vorangegangenen Kalenderjahr gültigen Tarife und
+- 2. die ausreichende finanzielle Sicherstellung gemäß § 29 Abs. 2 Z 8 AWG 2002 unter Angabe der Höhe und Art der Sicherstellung
+beizufügen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40240513","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Recycling von Verpackungen sonstiger gewerblicher Anfallstellen**
-§ 14. (1) Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen sind – soweit dies nicht unverhältnismäßig ist (§ 1 Abs. 2a Z 1 AWG 2002) – verpflichtet, im Falle der Verwertung die gemäß § 10 Abs. 1 zurückgenommenen und die im Betrieb des Unternehmens angefallenen Verpackungen je Packstoff nachweislich in jedem Kalenderjahr zu zumindest folgenden Anteilen bezogen auf die Summe von gewerblichen Verpackungen in eine Recyclinganlage nach dem Stand der Technik einzubringen:
-| 1. Papier, Karton, Pappe und Wellpappe | 95% |
-| 2. Glas | 100% |
-| 3. Metalle | 100% |
-| 4. Kunststoffe | 75% |
-| 5. Holz | 60% |
-| 6. sonstige Materialverbunde | 40% |
-Keramik ist in eine Recyclinganlage nach dem Stand der Technik einzubringen. Diese Quoten gelten auch für Sammel- und Verwertungssysteme für gewerbliche Verpackungen hinsichtlich der übernommenen Verpackungsabfälle. Für den Recyclinganteil sind Fremdstoffe sowie Stoffe und Verpackungen, die nicht dieser Verordnung unterliegen, nicht zu berücksichtigen.
+§ 14.
+(Anm.: Abs. 1 mit Ablauf des 31.12.2021 außer Kraft getreten)
 (2) Sammel- und Verwertungssysteme von gewerblichen Verpackungen haben ab dem Kalenderjahr 2022 sämtliche von den nicht mit Haushalten vergleichbaren Anfallstellen (sonstige gewerbliche Anfallstellen) übernommene Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen und unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 und ihres Marktanteils sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an gewerblichen Verpackungen, für ganz Österreich erreicht werden.
 
 ## § 15
