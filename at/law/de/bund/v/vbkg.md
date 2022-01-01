@@ -251,12 +251,12 @@ betraut.
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40228070","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40228080","since":"2022-01-01","amended_by":"BGBl. I Nr. 57/2021"} -->
 
 **Anhang**
 **1. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 1:**
 - a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
-- b) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 07.07.1999 S. 12, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
+(Anm.: lit. b mit Ablauf des 31.12.2021 außer Kraft getreten)
 - c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1;
 - d) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher und zur Änderung der Richtlinie 90/619/EWG und der Richtlinien 97/7/EG und 98/27/EG, ABl. Nr. L 271 vom 09.10.2002 S. 16, zuletzt geändert durch die Richtlinie (EU) 2015/2366, ABl. Nr. L 337 vom 23.12.2015 S. 35;
 - e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. e (Anm.: richtig lit. f) angeführten Bereiche betrifft;
@@ -267,7 +267,8 @@ betraut.
 - j) Art. 10, 11, 13 bis 18, 21 bis 23, Kapitel 10 sowie die Anhänge I und II der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt geändert durch die Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1;
 - k) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie nicht die in Z 3 lit. f (Anm.: richtig lit. g) angeführten Bereiche betrifft;
 - l) Verordnung (EU) 2017/1128 zur grenzüberschreitenden Portabilität von Online-Inhaltediensten im Binnenmarkt, ABl. Nr. L 168 vom 30.06.2017 S. 1, in der Fassung der Berichtigung ABl. Nr. L. 198 vom 28.07.2017 S. 42;
-(Anm.: lit. m und n treten mit 1.1.2022 in Kraft)
+- m) Richtlinie (EU) 2019/770 über bestimmte Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.05.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 62;
+- n) Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 20.05.2019 S. 28, in der Fassung der Berichtigung ABl. Nr. L 305 vom 26.11.2019 S. 28;
 **2. Verordnungen gemäß § 3 Abs. 1 Z 2:**
 - a) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91, ABl. Nr. L 46 vom 17.02.2004 S. 1, in der Fassung der Berichtigung ABl. Nr. L 119 vom 07.05.2019 S. 202;
 - b) Verordnung (EG) Nr. 1107/2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität, ABl. Nr. L 204 vom 26.07.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 26 vom 26.01.2013 S. 34;
