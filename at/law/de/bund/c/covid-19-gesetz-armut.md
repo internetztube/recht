@@ -77,17 +77,31 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 - 8. Berichtspflichten;
 - 9. Maßnahmen zur Vermeidung von Mehrfachförderungen
 
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40240296","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
+
+**Weitere Mittel zur Bekämpfung COVID-19-bedingter Armutsfolgen**
+§ 5c. (1) Zur Bekämpfung der sozialen und armutsrelevanten Folgen der COVID-19-Pandemie und entsprechender Präventionsarbeit werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zusätzliche Mittel in Höhe von 10 Millionen Euro zur Verfügung gestellt. Aus diesen Mitteln können insbesondere Projekte zur Unterstützung von Kindern und Jugendlichen, zur Vermeidung von Obdachlosigkeit und zur Versorgungssicherheit durchgeführt werden.
+(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden weitere zusätzliche Mittel in Höhe von 22 Millionen Euro bereitgestellt. Damit sollen Haushalte mit Sozialhilfe- oder Mindestsicherungsbezug bei der Bewältigung gestiegener Lebenshaltungskosten, insbesondere beim Heizen, unterstützt werden.
+(3) Als Zuwendung gemäß Abs. 2 werden mindestens 150 Euro pro Haushalt gewährt. Die Unterstützung wird einmalig ausbezahlt und ist nicht rückzahlbar. § 4 gilt sinngemäß. Minderausgaben bei Zuwendungen gemäß Abs. 2 können für Projekte gemäß Abs. 1 verwendet werden.
+
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40240297","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
+
+**Mittel zur Bekämpfung COVID-19-bedingter-Armutsfolgen für Studierende**
+§ 5d. Studierende, die auf Grund eines Bescheides der Studienbeihilfenbehörde für November 2021 Studienbeihilfe oder ein Mobilitätsstipendium beziehen, bekommen von der Studienbeihilfenbehörde zusätzlich zur Studienbeihilfe oder zum Mobilitätsstipendium einen einmaligen Betrag von 150 Euro ausbezahlt, ohne dass es dafür eines eigenen Antrages bedarf.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40235872","since":"2021-07-27","amended_by":"BGBl. I Nr. 145/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40240292","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
 
 **Länder**
-§ 6. Mit der Auszahlung der Zuwendungen gemäß § 1 und § 5a Abs. 1 Z 1 können auch die Länder betraut werden.
+§ 6. Mit der Auszahlung der Zuwendungen gemäß § 1, § 5a Abs. 1 Z 1 und § 5c Abs. 2 können auch die Länder betraut werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40231917","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40240293","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
 
 **Richtlinien des Bundes**
-§ 7. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Richtlinien die näheren Grundsätze über die konkrete Verwendung der Zuwendungen gemäß § 1 und § 5a Abs. 1 Z 1 nach Abstimmung mit den Ländern und im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Die Richtlinien haben insbesondere folgende Punkte zu enthalten:
+§ 7. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Richtlinien die näheren Grundsätze über die konkrete Verwendung der Zuwendungen gemäß § 1, § 5a Abs. 1 Z 1 und § 5c Abs. 2 nach Abstimmung mit den Ländern und im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Die Richtlinien haben insbesondere folgende Punkte zu enthalten:
 - 1. Rechtsgrundlagen, Ziele;
 - 2. den Gegenstand der Zuwendungen;
 - 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer Unterstützung aus Bundesmitteln;
@@ -100,15 +114,16 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 - 10. Dauer.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40228611","since":"2020-12-16"} -->
+<!-- {"label":"§ 8","id":"NOR40240294","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
 
 **Vollziehung**
-§ 8. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+§ 8. Mit der Vollziehung dieses Gesetzes ist – mit Ausnahme des § 5d – der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut. Mit der Vollziehung des § 5d ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40235873","since":"2021-07-27","amended_by":"BGBl. I Nr. 145/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40240295","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 5a, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Die §§ 5b und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(4) Die §§ 5c, 5d, 6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 250/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
