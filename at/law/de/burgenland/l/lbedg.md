@@ -1286,7 +1286,7 @@ Bei Unterbrechung des Urlaubes durch eine Dienstreise oder durch Rückberufung a
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie oder er diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegt.
 Wird die oder der Bedienstete an mehreren Dienststellen dauernd verwendet, so gilt als Dienststelle im Sinne der Z 1 jene Dienststelle, an der die oder der Bedienstete überwiegend verwendet wird.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,41 Euro (Wert 2021) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,45 Euro (Wert 2022) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf das Ruhen des Fahrtkostenzuschusses ist § 91 Abs. 6 sinngemäß anzuwenden. Der Fahrtkostenzuschuss ruht weiters während eines Zeitraums, für den die oder der Bedienstete Anspruch auf Zuteilungsgebühr oder Trennungsgebühr hat oder in dem die Bezüge entfallen.
@@ -1713,7 +1713,7 @@ In die im § 124 Abs. 3 und im § 131 angeführte Gesamtverwendungsdauer sind bi
 abwesend ist, zur Gänze unterbleibt.
 (5) Die Vergütung gemäß Abs. 2 ist abweichend von Abs. 4 Z 1 am Allerseelentag, am Festtag des Landespatrons und am Dienstag nach Pfingsten sowie in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
 (6) In Fällen der Abs. 4 und 5 ist pro Tag ein Fünftel der Vergütung gemäß Abs. 2 einzustellen. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 2 (mit Ausnahme des Abs. 4 Z 4) zur Gänze einzustellen.
-(7) Einer Vertragslehrerin oder einem Vertragslehrer, die oder der außerhalb ihrer oder seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Vertragslehrerin oder eines solchen Vertragslehrers herangezogen wird, gebührt für jede Vertretungsstunde eine Vergütung. Diese Vergütung beträgt 39,30 Euro (Wert 2021). Dieser Betrag erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+(7) Einer Vertragslehrerin oder einem Vertragslehrer, die oder der außerhalb ihrer oder seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Vertragslehrerin oder eines solchen Vertragslehrers herangezogen wird, gebührt für jede Vertretungsstunde eine Vergütung. Diese Vergütung beträgt 40,50 Euro (Wert 2022). Dieser Betrag erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (8) Auf eine Vertragslehrerin oder einen Vertragslehrer, deren oder dessen Lehrverpflichtung nach § 122 in Verbindung mit §§ 48 bis 53 herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nimmt, sind die Abs. 1 bis 7 mit folgenden Abweichungen anzuwenden:
 - 1. Die herabgesetzte Lehrverpflichtung der Vertragslehrerin oder des Vertragslehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen die Vertragslehrerin oder der Vertragslehrer lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsgehalts der Vertragslehrerin oder des Vertragslehrers.
@@ -1807,34 +1807,34 @@ Auf Bedienstete gemäß § 132 sind anstelle von § 37 (Begriffsbestimmungen), �
 (2) Die Abgeltung der im Kalenderquartal gemäß Abs. 1 angefallenen zeitlichen Mehrdienstleistungen erfolgt nach § 92 Abs. 2 bis 4. Bei Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Bediensteten der Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“ gelten folgende pauschale Grundvergütungen (§ 92 Abs. 2) für die Berechnung der Überstundenvergütungen:
 | in der Gehaltsstufe | Grundvergütung der Modellstellen | Grundvergütung der Modellstellen | Grundvergütung der Modellstellen |
 | Fachärztin/Facharzt, Oberärztin/Oberarzt mit Spezialgebiet, Erste/r Oberärztin/Oberarzt | Allgemeinmediziner/in | Ärztin/Arzt in Ausbildung zur/zum Fachärztin/Facharzt bzw. Allgemeinmediziner/in |
-| Euro (Werte 2021) | Euro (Werte 2021) | Euro (Werte 2021) |
-| 1 | 28,40 | 27,40 | 21,30 |
-| 2 | 29,40 | 28,40 | 21,30 |
-| 3 | 30,40 | 29,40 | 21,30 |
-| 4 | 31,40 | 30,40 | 21,30 |
-| 5 | 32,50 | 31,40 | 21,30 |
-| 6 | 33,50 | 32,50 | 21,30 |
-| 7 | 34,50 | 33,50 | - |
-| 8 | 35,50 | 34,50 | - |
-| 9 | 36,50 | 35,50 | - |
-| 10 | 37,50 | 36,50 | - |
-| 11 | 38,60 | 37,50 | - |
-Bei Ärztinnen und Ärzten in Basisausbildung beträgt die Grundvergütung 20,30 Euro (Wert 2021). Die Grundvergütungen erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+| Euro (Werte 2022) | Euro (Werte 2022) | Euro (Werte 2022) |
+| 1 | 29,30 | 28,20 | 22,00 |
+| 2 | 30,30 | 29,30 | 22,00 |
+| 3 | 31,30 | 30,30 | 22,00 |
+| 4 | 32,40 | 31,30 | 22,00 |
+| 5 | 33,50 | 32,40 | 22,00 |
+| 6 | 34,50 | 33,50 | 22,00 |
+| 7 | 35,60 | 34,50 | - |
+| 8 | 36,60 | 35,60 | - |
+| 9 | 37,60 | 36,60 | - |
+| 10 | 38,70 | 37,60 | - |
+| 11 | 39,80 | 38,70 | - |
+Bei Ärztinnen und Ärzten in Basisausbildung beträgt die Grundvergütung 20,90 Euro (Wert 2022). Die Grundvergütungen erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (3) In einer Betriebsvereinbarung kann anstelle des Kalenderquartals für Bedienstetengruppen, für die kein Wechsel- oder Schichtdienstplan gilt, ein kürzerer Abrechnungszeitraum festgelegt werden.
 (4) Zeitliche Mehrleistungen, die im Zusammenhang mit der Teilnahme an Teambesprechungen, Supervisionen oder Fortbildungsveranstaltungen anfallen, sind stets in Freizeit 1 : 1 auszugleichen.
 (5) Bedienstete der Modellfunktionen „Erste Führungsebene Ärztinnen bzw. Ärzte“ und „Ärztliche Leitung“ erhalten folgende pauschale Abgeltungen für zeitliche Mehrdienstleistungen pro Dienst:
 | Zeitliche Mehrdienstleistungen | Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter | Abteilungsleiterinnen bzw. Abteilungsleiter |
-| Euro (Werte 2021) | Euro (Werte 2021) |
-| Für den durchgehenden Dienst von Montag bis Freitag jeweils von 22:00 bis 6:00 Uhr des folgendes Tages | 514,60 | 598,30 |
-| Für den durchgehenden Dienst an Samstagen von 15:00 Uhr bis Sonntag 6:00 Uhr | 825,60 | 957,20 |
-| Für den durchgehenden 24-stündigen Dienst an Sonn- und Feiertagen | 1.028,90 | 1.196,60 |
+| Euro (Werte 2022) | Euro (Werte 2022) |
+| Für den durchgehenden Dienst von Montag bis Freitag jeweils von 22:00 bis 6:00 Uhr des folgendes Tages | 530,50 | 616,80 |
+| Für den durchgehenden Dienst an Samstagen von 15:00 Uhr bis Sonntag 6:00 Uhr | 851,10 | 986,70 |
+| Für den durchgehenden 24-stündigen Dienst an Sonn- und Feiertagen | 1.060,60 | 1.233,50 |
 Die Pauschalbeträge erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (6) Für Bedienstete gemäß § 132, die zu Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt werden, gilt der Dienst an einem Sonn- oder Feiertag als Werktagsdienst. Wird die oder der Bedienstete außerplanmäßig zur Dienstleistung herangezogen, so gilt dieser Dienst als jener gemäß § 93 Abs. 1. Den Werktagsdienst leistenden Bediensteten gebührt für jede Stunde einer solchen Dienstleistung folgende Sonn- und Feiertagszulage:
-| Bedienstetengruppe | Stundensatz Euro (Werte 2021) |
-| Bedienstete der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 7,60 |
-| Sonstige Bedienstete gemäß § 132 Abs. 1 mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 4,10 |
+| Bedienstetengruppe | Stundensatz Euro (Werte 2022) |
+| Bedienstete der Berufsfamilie „Ärztinnen bzw. Ärzte“ mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 7,80 |
+| Sonstige Bedienstete gemäß § 132 Abs. 1 mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 4,20 |
 Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
-(7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 59,60 Euro (Wert 2021) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+(7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 61,40 Euro (Wert 2022) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 
 ## § 136
 <!-- {"label":"§ 136","id":"LBG40025119","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
@@ -1844,7 +1844,7 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (1) Im Gehaltsschema B2 sind die Arbeitsplätze der Berufsfamilien „Pflege“, „Medizinisch-Technischer Dienst/Hebammen“ und „Ärztinnen bzw. Ärzte“ mit folgenden besonderen Erschwernissen verbunden:
 - 1. Umwelteinflüsse wie beispielsweise Umgebungseinflüsse (Geruch, Schmutz, Körperflüssigkeiten, chemische Einflüsse, radioaktive Strahlung, Ansteckungsgefahr, Infektionsgefahr) und/oder
 - 2. körperliche Beanspruchung wie beispielsweise Hand- und Armarbeit im Sitzen, Stehen oder Gehen, Einsatz des ganzen Körpers.
-(2) Den mit einem Arbeitsplatz gemäß Abs. 1 betrauten Bediensteten gebührt zur Abgeltung der mit der Tätigkeit verbundenen besonderen Erschwernisse eine Erschwernisvergütung von monatlich 152,20 Euro (Wert 2021) auf Basis eines Vollzeitbeschäftigungsverhältnisses, die sich im selben Prozentsatz wie der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht. Dieser Betrag ist im Hinblick auf § 79 im Gehalt der Gehaltsbänder der Berufsfamilien gemäß Abs. 1 enthalten.
+(2) Den mit einem Arbeitsplatz gemäß Abs. 1 betrauten Bediensteten gebührt zur Abgeltung der mit der Tätigkeit verbundenen besonderen Erschwernisse eine Erschwernisvergütung von monatlich 156,90 Euro (Wert 2022) auf Basis eines Vollzeitbeschäftigungsverhältnisses, die sich im selben Prozentsatz wie der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht. Dieser Betrag ist im Hinblick auf § 79 im Gehalt der Gehaltsbänder der Berufsfamilien gemäß Abs. 1 enthalten.
 (3) Bei Vorliegen der Voraussetzungen des § 68 Abs. 5 des Einkommensteuergesetzes 1988 erfolgt die steuerliche Behandlung der Vergütung gemäß Abs. 2 dementsprechend.
 
 ## § 137
