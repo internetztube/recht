@@ -13,20 +13,20 @@ language_status: "official"
 # Landes-Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40023652","since":"2021-01-01","amended_by":"LGBl. Nr. 37/2021"} -->
+<!-- {"label":"§ 1","id":"LBG40024755","since":"2022-01-01","amended_by":"LGBl. Nr. 44/2022"} -->
 
 **§ 1**
 **Werteinheiten**
-Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 79,24 Euro.
+Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 80,87 Euro.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40023653","since":"2021-01-01","amended_by":"LGBl. Nr. 37/2021"} -->
+<!-- {"label":"§ 2","id":"LBG40024756","since":"2022-01-01","amended_by":"LGBl. Nr. 44/2022"} -->
 
 **§ 2**
 **Auslandsverwendungszulage**
 (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
-(3) Der Funktionszuschlag beträgt 1 106,72 Euro.
+(3) Der Funktionszuschlag beträgt 1 129,46 Euro.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in Brüssel 3 WE.
 (5) Der Ehegattenzuschlag beträgt
 - 1. für den an den ausländischen Dienstort mit- oder nachübersiedelten Ehegatten: 2,8 WE zuzüglich 35 % des Zuschlages nach Abs. 4;
@@ -127,7 +127,7 @@ Der Ausstattungszuschuss beträgt 35,0 WE zuzüglich 12,3 WE für den Ehegatten 
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40023654","since":"2021-01-01","amended_by":"LGBl. Nr. 37/2021"} -->
+<!-- {"label":"§ 9","id":"LBG40024757","since":"2022-01-01","amended_by":"LGBl. Nr. 44/2022"} -->
 
 **§ 9**
 **In-Kraft-Treten**
@@ -137,6 +137,7 @@ Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulve
 (4) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 18/2019 treten mit 1. Jänner 2019 in Kraft.
 (5) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 45/2020 treten mit 1. Jänner 2020 in Kraft.
 (6) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 37/2021 treten mit 1. Jänner 2021 in Kraft.
+(7) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 44/2022 treten mit 1. Jänner 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012678","since":"2006-04-01"} -->
