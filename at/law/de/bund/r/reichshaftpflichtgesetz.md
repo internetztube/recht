@@ -115,6 +115,11 @@ Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs wo
 
 § 9f. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2017 treten mit 1. Jänner 2017 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2016 ereignet haben.
 
+## § 9g
+<!-- {"label":"§ 9g","id":"NOR40241352","since":"2022-01-01","amended_by":"BGBl. I Nr. 245/2021"} -->
+
+§ 9g. § 7a und § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 245/2021 treten mit 1. April 2022 in Kraft. Die geänderte Bestimmung ist nur auf Schadensereignisse anzuwenden, die sich nach dem 31. März 2022 ereignet haben.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160134","since":"1943-09-01"} -->
 
