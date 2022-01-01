@@ -36,7 +36,7 @@ language_status: "official"
 - 3. Fanggeräte gemäß § 3 Z 27.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163966","since":"2015-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40240485","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -48,28 +48,29 @@ language_status: "official"
   - c) Verpackungskomponenten und Zusatzelemente, die in eine Verpackung integriert sind, gelten als Teil der Verpackung, in die sie integriert sind. Zusatzelemente, die unmittelbar an einem Produkt hängen oder befestigt sind und eine Verpackungsfunktion erfüllen, gelten als Verpackungen, es sei denn, sie sind integraler Teil des Produkts und alle Komponenten sind für den gemeinsamen Verbrauch oder die gemeinsame Behandlung bestimmt.
 - 2. „Packmittel“ Erzeugnisse, die dazu bestimmt sind, Waren oder Güter für Verkehrs-, Lager-, Transport-, Versand- oder Verkaufszwecke zu umschließen oder zusammenzuhalten.
 - 3. „Packhilfsmittel“ Erzeugnisse, die zum Zweck der Verpackung zusammen mit Packmitteln insbesondere zum Verpacken, Verschließen, Versandfertigmachen und zur Kennzeichnung einer Ware oder eines Gutes dienen.
-- 4. „Transportverpackungen“ Verpackungen, die dazu dienen, Waren oder Güter entweder vom Hersteller bis zum Vertreiber oder auf dem Weg über den Vertreiber bis zur Abgabe an den Letztverbraucher vor Schäden zu bewahren, oder die aus Gründen der Sicherheit des Transports verwendet werden.
-- 5. „Verkaufsverpackungen“ Verpackungen, die vom Letztverbraucher oder einem Dritten in dessen Auftrag bis zum Verbrauch oder bis zum Gebrauch der Waren oder Güter, insbesondere als Träger von Gebrauchs- oder gesetzlich vorgeschriebenen Produktinformationen, verwendet werden.
-- 6. „Umverpackungen“ – soweit sie nicht unter Z 4 oder 5 fallen – Verpackungen, die entweder zusätzlich um eine oder mehrere Verkaufsverpackungen angebracht sind oder Waren oder Güter umschließen, sofern sie nicht zB aus hygienischen oder produkttechnischen Gründen oder aus Gründen der Haltbarkeit oder des Schutzes vor Beschädigung oder Verschmutzung für die Abgabe an den Letztverbraucher erforderlich sind.
+- 4. „Verkaufsverpackungen oder Erstverpackungen“ Verpackungen, die dem Letztverbraucher als Verkaufseinheit angeboten werden.
+- 5. „Umverpackungen oder Zweitverpackungen“ – soweit sie nicht unter Z 4 oder 6 fallen – Verpackungen, die
+  - a) eine oder mehrere Verkaufseinheiten enthalten, welche zusammen an den Letztverbraucher abgegeben werden oder nur zur Bestückung der Verkaufsregale dienen, und
+  - b) entfernt werden können, ohne dass dies die Eigenschaften der Ware beeinflusst.
+- 6. „Transportverpackungen oder Drittverpackungen“ Verpackungen, die dazu dienen, die Handhabung und den Transport von mehreren Verkaufseinheiten oder Umverpackungen zu erleichtern, um deren direkte Berührung oder Transportschäden zu vermeiden. Container für den Straßen-, Schienen-, Schiffs- und Lufttransport fallen nicht unter den Begriff der Transportverpackung.
 - 7. „Serviceverpackungen“ Verpackungen wie Tragetaschen, Stanitzel, Säckchen, Flaschen oder ähnliche Umhüllungen, sofern diese Verpackungen in einer technisch einheitlichen Form hergestellt und üblicherweise in oder im Bereich der Abgabestelle an den Letztverbraucher befüllt werden.
-- 8. „Packstoffe“ Erzeugnisse, aus denen unmittelbar Packmittel oder Packhilfsmittel oder Paletten hergestellt werden aus folgenden Materialien:
+- 8. „Packstoffe“ folgende Materialien, aus denen unmittelbar Packmittel oder Packhilfsmittel oder Paletten hergestellt werden:
   - a) Papier, Karton, Pappe und Wellpappe;
   - b) Glas;
-  - c) Holz;
-  - d) Keramik;
-  - e) Metalle;
-  - f) textile Faserstoffe;
-  - g) Kunststoffe;
-  - h) Getränkeverbundkarton gemäß Z 25;
-  - i) sonstige Materialverbunde gemäß Z 26;
-  - j) sonstige Packstoffe, insbesondere auf biologischer Basis.
-- 9. „Wiederverwendung“ eine derselben Zweckbestimmung entsprechende mehrfache Befüllung oder Verwendung von Verpackungen. Bei Verpackungen, die zur Wiederverwendung bestimmt sind, hat die Zahl der Umläufe möglichst jener zu entsprechen, die nach Beschaffenheit der Verpackung technisch möglich sowie produkt- und packmittelspezifisch üblich ist.
+  - c) Eisenmetalle;
+  - d) Aluminium;
+  - e) Kunststoffe gemäß § 2 Abs. 10 Z 2 AWG 2002;
+  - f) Holz;
+  - g) textile Faserstoffe;
+  - h) sonstige Packstoffe auf biologischer Basis;
+  - i) Keramik.
+- 9. „wiederverwendbare Verpackungen“ Verpackungen, die so konzipiert und ausgelegt sind und in Verkehr gebracht werden, dass ihre Beschaffenheit während ihrer Lebensdauer mehrere Umläufe ermöglicht, indem sie an einen Hersteller, insbesondere an einen Abpacker gemäß § 13g Abs. 1 Z 2 AWG 2002, zurückgegeben und ihrer ursprünglichen Zweckbestimmung entsprechend wiederbefüllt oder wiederverwendet werden.
 - 10. „Recycling“ gemäß der Definition des § 2 Abs. 5 Z 7 AWG 2002 zu verstehen.
 - 11. „organische Verwertung“ die aerobe Behandlung (biologische Verwertung) oder die anaerobe Behandlung (Biogaserzeugung) – über Mikroorganismen und unter Kontrolle – der biologisch abbaubaren Bestandteile von Verpackungsabfällen mit Erzeugung von stabilisierten organischen Rückständen oder von Methan.
 - 12. „thermische Verwertung“ die Verwendung von brennbarem Verpackungsabfall zur Energieerzeugung durch direkte Verbrennung mit oder ohne Abfall anderer Art, jedenfalls mit Rückgewinnung der Wärme. Für Verbrennungsanlagen, deren Zweck die Behandlung fester Siedlungsabfälle ist, ist jedenfalls das Effizienzkriterium gemäß dem Verwertungsverfahren R1 im Anhang 2 des AWG 2002 einzuhalten.
 - 13. „Inverkehrsetzen“ entweder
-  - a) der Import von Serviceverpackungen oder von verpackten Waren oder Gütern nach Österreich und im Fall eines Eigenimporteurs gemäß Z 20 der Import von allen Verpackungen oder
-  - b) in allen anderen Fällen die erwerbsmäßige Übergabe einer Verpackung oder von Waren oder Gütern in Verpackungen in Österreich an eine andere Rechtsperson einschließlich des Fernabsatzes gemäß § 2 Abs. 2.
+  - a) der Import von Serviceverpackungen oder von verpackten Waren oder Gütern oder von Einwegkunststoffprodukten gemäß Anhang 6 nach Österreich und im Fall eines Eigenimporteurs gemäß Z 20 der Import von allen Verpackungen oder
+  - b) in allen anderen Fällen die erwerbsmäßige Übergabe einer Verpackung oder von Waren oder Gütern in Verpackungen oder von Einwegkunststoffprodukten gemäß Anhang 6 in Österreich an eine andere Rechtsperson einschließlich des Fernabsatzes gemäß § 2 Abs. 2.
 Ein bloßes Transportieren im Auftrag einer anderen Person gilt nicht als Inverkehrsetzen.
 - 14. „Hersteller von Serviceverpackungen“ jede Person mit Sitz oder Niederlassung in Österreich, die unabhängig von der Vertriebsmethode Serviceverpackungen herstellt und erstmals in Österreich gewerblich in Verkehr setzt.
 - 15. „Importeur von Serviceverpackungen“ jede Person mit Sitz oder Niederlassung in Österreich, die unabhängig von der Vertriebsmethode, einschließlich des Fernabsatzes im Sinne des § 5a KSchG, Serviceverpackungen importiert und erstmals in Österreich gewerblich in Verkehr setzt.
@@ -82,8 +83,12 @@ Ein bloßes Transportieren im Auftrag einer anderen Person gilt nicht als Inverk
 - 22. „Sammelkategorie“ eine Gruppe von Verpackungen aus einem oder mehreren Packstoffen, die im Anhang 5 festgelegt wird.
 - 23. „Tarifkategorie“ eine Gruppe von Verpackungen aus einem oder mehreren Packstoffen, die im Anhang 5 festgelegt wird.
 - 24. „Großanfallstellen“ Betriebsstätten, die im Register gemäß § 16 Abs. 1 eingetragen sind.
-- 25. „Getränkeverbundkarton“ eine geschlossene Verpackung für flüssige oder pastöse Nahrungs- oder Genussmittel, die aus einer dauerhaften, vom Letztverbraucher nicht leicht trennbaren Kombination (zB verklebt, verleimt, verschweißt) von zwei oder mehreren unterschiedlichen Packstoffen besteht, wobei das Trägermaterial Papier, Pappe oder Karton ist. Ein Verschluß gilt als Bestandteil des Getränkeverbundkartons.
-- 26. „Sonstige Materialverbunde“ generell dauerhafte, vom Letztverbraucher nicht leicht trennbare Kombinationen (zB verklebt, verleimt, verschweißt, vernietet, verpresst) von zwei oder mehreren unterschiedlichen Packstoffen, wenn der hauptsächlich verwendete Packstoff unter 80 Gewichtsprozent des Materialverbunds beträgt und diese Kombinationen nicht unter die Z 25 fallen; ist ein Packstoff Kunstoff oder ein Packstoff auf biologischer Basis, liegt ein Materialverbund vor, wenn der Kunstoff oder der Packstoff auf biologischer Basis unter 95 Gewichtsprozent des Materialverbunds beträgt. Beidseitig beschichtetes Papier und ein- oder beidseitig mit Paraffin oder Wachs beschichtetes oder imprägniertes Papier gilt jedenfalls als Materialverbund. Kraftpapiersäcke für einen Füllgutinhalt von mindesten 15kg und einem Papieranteil von mindestens 70 Gewichtsprozent gelten nicht als sonstige Materialverbunde.
+- 25. „Getränkeverbundkarton“ eine geschlossene Verbundverpackung gemäß Z 26 für flüssige oder pastöse Nahrungs- oder Genussmittel, wobei das Trägermaterial Papier, Pappe oder Karton ist. Ein Verschluss gilt als Bestandteil des Getränkeverbundkartons.
+- 26. „Verbundverpackungen“ Verpackungen, die aus zwei oder mehr Schichten aus unterschiedlichen Packstoffen bestehen, die nicht per Hand getrennt werden können und eine feste Einheit bilden, in dieser Beschaffenheit gefüllt, gelagert, befördert und geleert werden, und die beispielsweise aus einem Innenbehältnis und einer Außenumhüllung bestehen.
+- 27. „Fanggerät“ jedes Gerät und jeder Ausrüstungsgegenstand, das bzw. der in der Fischerei oder in der Aquakultur zum Orten, zum Fangen oder zur Aufzucht biologischer Meeresressourcen oder – auf der Meeresoberfläche schwimmend – zum Anlocken und zum Fangen oder zur Aufzucht dieser biologischen Meeresressourcen verwendet wird.
+- 28. „Fanggeräte-Abfall“ jedes unter die Abfalldefinition des § 2 Abs. 1 und 2 AWG 2002 fallende Fanggerät, einschließlich aller separaten Bestandteile, Stoffe oder Werkstoffe, die Teil des Fanggeräts oder daran befestigt waren, als dieses zu Abfall wurde, einschließlich als es zurückgelassen wurde oder verloren ging.
+- 29. „biologisch abbaubarer Kunststoff“ ein Kunststoff, der physikalisch und biologisch zersetzt werden kann, sodass er sich letztlich in Kohlendioxid, Biomasse und Wasser aufspaltet und gemäß dem Stand der Technik durch Kompostierung und anaerobe Zersetzung verwertbar ist.
+- 30. „Tabakprodukte“ Tabakerzeugnisse im Sinne des § 1 Z 1 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes, BGBl. Nr. 435/1995 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2019.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40240486","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -167,7 +172,7 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 (4) Ein Wechsel zwischen verschiedenen Sammel- und Verwertungssystemen oder die Änderung der Kriterien der Aufteilung innerhalb einer Tarifkategorie gemäß Abs. 3 ist nur mit Ende eines Kalenderquartals zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40240490","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40240507","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für Haushaltsverpackungen**
 § 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend der gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteile zu erfassen und unter Berücksichtigung des Abs. 5 zu recyclieren sowie, sofern dies nicht unverhältnismäßig ist, thermisch zu verwerten. Sammel- und Verwertungssysteme für Haushaltsverpackungen sind verpflichtet, im Rahmen ihres im Genehmigungsbescheid festgelegten Wirkungsbereiches mit jedem im § 8 genannten Verpflichteten Verträge abzuschließen, sofern dies dieser Verpflichtete wünscht und dies sachlich gerechtfertigt ist.
@@ -234,7 +239,7 @@ sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen
 (Anm.: Abs. 8 aufgehoben durch Z 22, BGBl. II Nr. 597/2021)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40163973","since":"2015-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40240491","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **3. Abschnitt**
 **Pflichten für gewerbliche Verpackungen**
@@ -243,10 +248,7 @@ sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen
 (2) Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr die in Verkehr gesetzte Masse an gewerblichen Verpackungen (gegliedert nach Packstoffen) dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entsprechend Anhang 3 zu melden. Die diesbezüglichen Aufzeichnungen sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jederzeit auf Verlangen vorzulegen.
 (3) Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 können die Verpflichtungen gemäß Abs. 1 und 2 und § 14 an genehmigte Sammel- und Verwertungssysteme für gewerbliche Verpackungen übertragen. In dem Umfang, in dem die in Abs. 2 genannten Verpflichteten nachweislich an einem Sammel- und Verwertungssystem teilnehmen, gehen die Verpflichtungen auch für die vorgelagerten und nachfolgenden Vertriebsstufen auf den Betreiber dieses Systems über. Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben die nachfolgende Vertriebsstufe oder den Letztverbraucher über die Teilnahme an einem Sammel- und Verwertungssystem für gewerbliche Verpackungen in geeigneter Weise, einschließlich der Angabe des jeweiligen Sammel- und Verwertungssystems und der Tarifkategorie, zumindest jährlich oder bei einer wesentlichen Änderung zu informieren, wie beispielsweise auf Bestell- oder Lieferpapieren.
 (4) Vertreiber von gewerblichen Verpackungen haben die nachfolgende Vertriebsstufe oder den Letztverbraucher über die Teilnahme des Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 in geeigneter Weise, einschließlich der Angabe des jeweiligen Sammel- und Verwertungssystems und der Tarifkategorie, zumindest jährlich oder bei einer wesentlichen Änderung zu informieren, wie beispielsweise auf Bestell- oder Lieferpapieren.
-(5) Hinsichtlich jener gewerblichen Verpackungen, für welche weder eine Ausnahme von der Rücknahmepflicht hinsichtlich bestimmter Verpackungen gemäß Abs. 1 oder den §§ 6 oder 7 vorliegt, noch nachweislich eine Teilnahme an einem dafür genehmigten Sammel- und Verwertungssystem erfolgt, haben die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 und alle nachfolgenden Vertriebsstufen nachweislich
-- 1. Maßnahmen für die Rücknahme der von ihnen in Verkehr gesetzten gewerblichen Verpackungen zu treffen,
-- 2. sämtliche im Kalenderjahr von ihnen in Verkehr gesetzten gewerblichen Verpackungen, die nicht gemäß § 3 Z 9 nachweislich wiederverwendet werden, zurückzunehmen und nach Maßgabe des § 14 zu verwerten; dieser Rücknahme ist auch entsprochen, wenn ein nachfolgender Verpflichteter diese Verpackungen nach Maßgabe des § 14 verwertet und dies dem Primärverpflichteten schriftlich mitgeteilt wird; der Nachweis über die Rücknahme ist gegliedert nach Packstoffen (§ 3 Z 8) jährlich zu führen und ist gemäß § 22 elektronisch über das Register gemäß § 22 AWG 2002 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Einhaltung der im Anhang 3 festgelegten Angaben zu melden,
-- 3. durch geeignete Maßnahmen, wie insbesondere durch einen Vermerk auf der gewerblichen Verpackung, sicherzustellen, dass die Letztverbraucher der gewerblichen Verpackungen über die Rückgabe sowie die entsprechenden Rückgabemöglichkeiten informiert werden.
+(5) Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben für gewerbliche Verpackungen, soweit sie nachweislich an Großanfallstellen geliefert werden und dafür keine Teilnahme an einem Sammel- und Verwertungssystem erfolgt, getrennt nach Großanfallstellen und gegliedert nach Packstoffen und Verbundverpackungen und die jeweilige Masse aufzuzeichnen. Diese Aufzeichnungen sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jederzeit auf Verlangen vorzulegen. Meldungen für das Kalenderjahr 2021 sind gemäß Anhang 3 in der Fassung der Verpackungsverordnung 2014, BGBl. II Nr. 184/2014, abzugeben.
 (6) Abweichend von Abs. 3 kann im Fall, dass die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 nicht an einem Sammel- und Verwertungssystem teilnehmen, auch ein ihm vorgelagerter oder nachfolgender Hersteller, Importeur, Abpacker oder Vertreiber an einem Sammel- und Verwertungssystem teilnehmen. In diesem Fall hat der Teilnehmende dem Primärverpflichteten einen Nachweis in Form einer rechtsverbindlichen Erklärung über die Teilnahme zu übermitteln. Diese rechtsverbindliche Erklärung hat die Angabe des Sammel- und Verwertungssystems, des Zeitraums und die Tarifkategorie sowie das Ausmaß der Beteiligung zu enthalten und ist zumindest jährlich oder bei einer wesentlichen Änderung abzugeben und kann insbesondere auf der jeweiligen Rechnung oder auf dem jeweiligen Lieferschein erfolgen. Abs. 3 gilt sinngemäß. Die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben die an sie übermittelten Nachweise mindestens sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
 (7) Soweit die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 die Rücknahmeverpflichtungen des Abs. 5 Z 2 nicht zu 100% erfüllt haben, haben sie hinsichtlich der Differenzmasse zwischen dem tatsächlich erreichten Rücklauf und 100% der in Verkehr gesetzten gewerblichen Verpackungsmasse binnen drei Monaten nach Ablauf jedes Kalenderjahres rückwirkend gesamthaft an einem dafür genehmigten Sammel- und Verwertungssystem teilzunehmen.
 
@@ -274,7 +276,7 @@ sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen
 Dies gilt jedoch nicht für die von Herstellern oder Importeuren in Verkehr gesetzten gewerblichen Serviceverpackungen, für die von Abpackern erstmals eingesetzten gewerblichen Verpackungen, die keine Serviceverpackungen sind, und für die von Importeuren in Verkehr gesetzten gewerblichen Verpackungen der von ihnen importierten Waren oder Güter. Die Verpflichtungen gemäß § 10 Abs. 1 bleiben für Kleinstabgeber bestehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40240493","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40240511","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für gewerbliche Verpackungen**
 § 13. (1) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben
@@ -321,7 +323,7 @@ Für den Erfassungsanteil sind Fremdstoffe und Stoffe sowie Verpackungen, die ni
 (7) Weiters haben Sammel- und Verwertungssysteme für gewerbliche Verpackungen jährlich bis spätestens 10. September jedes Jahres einen Geschäftsbericht einschließlich des um den Anhang erweiterten Jahresabschlusses über das vorangegangene Kalenderjahr an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Eine Änderung der Eigentümerstruktur oder eine beabsichtigte Änderung der Allgemeinen Geschäftsbedingungen ist unverzüglich dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40240494","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40240513","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Recycling von Verpackungen sonstiger gewerblicher Anfallstellen**
 § 14. (1) Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen sind – soweit dies nicht unverhältnismäßig ist (§ 1 Abs. 2a Z 1 AWG 2002) – verpflichtet, im Falle der Verwertung die gemäß § 10 Abs. 1 zurückgenommenen und die im Betrieb des Unternehmens angefallenen Verpackungen je Packstoff nachweislich in jedem Kalenderjahr zu zumindest folgenden Anteilen bezogen auf die Summe von gewerblichen Verpackungen in eine Recyclinganlage nach dem Stand der Technik einzubringen:
@@ -335,7 +337,7 @@ Keramik ist in eine Recyclinganlage nach dem Stand der Technik einzubringen. Die
 (2) Sammel- und Verwertungssysteme von gewerblichen Verpackungen haben ab dem Kalenderjahr 2022 sämtliche von den nicht mit Haushalten vergleichbaren Anfallstellen (sonstige gewerbliche Anfallstellen) übernommene Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen und unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 und ihres Marktanteils sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an gewerblichen Verpackungen, für ganz Österreich erreicht werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40163978","since":"2015-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40240495","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Großanfallstellen**
 § 15. (1) Inhaber von Betriebsstätten können die Eintragung in das Großanfallstellenregister (§ 14 Abs. 4 AWG 2002) beantragen, sofern zumindest eine der folgenden Mindestmassen an Verpackungen, die im Rahmen und für Zwecke dieses Betriebes anfallen, jeweils im Kalenderjahr überschritten wird:
@@ -345,11 +347,13 @@ Keramik ist in eine Recyclinganlage nach dem Stand der Technik einzubringen. Die
 | Metalle | 100 t |
 | Kunststoffe | 30 t |
 Dem Antrag sind Daten über die zu erwartenden anfallenden Verpackungsmassen, gegliedert nach Packstoffen, für das nächstfolgende Kalenderjahr anzufügen.
-(2) Inhaber von Großanfallstellen haben sicherzustellen, dass
-- 1. eine innerbetriebliche Erfassung und Wiederverwendung oder Verwertung der anfallenden Verpackungen gewährleistet ist und
-- 2. entsprechende Meldungen gemäß Abs. 3 erfolgen.
-Die anfallenden Verpackungen sind im Falle der Verwertung, soweit dies nicht unverhältnismäßig ist (§ 1 Abs. 2 AWG), zu recyceln.
-(3) Inhaber von Großanfallstellen haben spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr die als Abfall angefallenen und verwerteten oder zur Verwertung übergebenen Verpackungen gegliedert nach Packstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß Anhang 3 zu melden.
+(2) Abweichend von § 14a Abs. 2 sind Inhaber von Großanfallstellen verpflichtet
+- 1. die in der Betriebstätte anfallenden Verpackungen zumindest je Sammelkategorie gemäß Anhang 5 Punkt 2 sowie die Glasverpackungen und die Getränkeverbundverpackungen getrennt zu erfassen,
+- 2. die Glasverpackungen sowie die Getränkeverbundkartons in die dafür vorgesehene Haushaltsammlung einzubringen,
+- 3. die anderen getrennt erfassten Verpackungen wiederzuverwenden (§ 3 Z 9) oder zu verwerten (§ 3 Z 10 bis 12), wobei ab dem Kalenderjahr 2022 die recyclingfähigen Verpackungen einer Recyclinganlage zuzuführen sind und nachweislich in jedem Kalenderjahr jeweils zumindest die in § 5 festgelegten Recyclingquoten unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 einzuhalten sind.
+(3) Inhaber von Großanfallstellen haben Aufzeichnungen für die Meldungen gemäß Anhang 3 Punkt 2 zu führen. Diese Aufzeichnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
+(4) Inhaber von Großanfallstellen haben spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr die Daten gemäß Anhang 3 der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Wege des Registers gemäß § 22 AWG 2002 zu melden.
+(5) Inhaber von Großanfallstellen haben für die von ihnen in Verkehr gesetzten Verpackungen an einem Sammel- und Verwertungssystem teilzunehmen. Dies gilt nicht in den Fällen, in denen eine Ausnahme gemäß § 13g Abs. 3 AWG 2002 zutrifft. Für Lieferungen an eine andere Großanfallstelle gilt § 10 Abs. 5.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40163979","since":"2015-01-01"} -->
@@ -358,20 +362,136 @@ Die anfallenden Verpackungen sind im Falle der Verwertung, soweit dies nicht unv
 § 16. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat aufgrund der Meldungen gemäß § 15 Abs. 1 ein Register der Großanfallstellen anzulegen. Dieses Register ist öffentlich zugänglich. Die Rechtswirksamkeit der Eintragung, Änderung oder Streichung tritt jeweils mit Beginn des nächstfolgenden Kalenderquartals ein.
 (2) Stellt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft insbesondere aufgrund von Meldungen gemäß § 15 Abs. 1 und 3 fest, dass die Voraussetzungen für eine Großanfallstelle nicht gegeben sind, so ist diese Großanfallstelle nicht einzutragen oder aus dem Verzeichnis für Großanfallstellen zu streichen. Eine Streichung kann auch auf Antrag erfolgen. Wird die Eintragung als Großanfallstelle verweigert oder gestrichen, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft darüber auf Verlangen des Betroffenen mit Bescheid abzusprechen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40240515","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**3a. Abschnitt**
+**Bevollmächtigte**
+**Bevollmächtigter für ausländische Personen (Verpackung)**
+§ 16a. (1) Personen, die ihren Sitz in einem anderen Mitgliedstaat der Europäischen Union haben, und Verpackungen in Österreich an andere als private Letztverbraucher vertreiben, können einen Bevollmächtigten bestellen. Dieser ist damit für die Erfüllung der Verpflichtungen der Hersteller gemäß § 13g Abs. 1 Z 1 bis 4 AWG 2002 verantwortlich. Diese Möglichkeit besteht für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Verpackungen. Für die Registrierung als Bevollmächtigter müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung wie insbesondere die jeweilige Sammelkategorie,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung der ihn bestellenden Person wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von die Person verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(2) Ein Bevollmächtigter für eine ausländische Person übernimmt sämtliche Verpflichtungen der Primärverpflichten gemäß § 13g Abs. 1 Z 1 bis 4 AWG 2002 für jene Verpackungen, die dieser in Österreich an andere als private Letztverbraucher vertreibt. Den Bevollmächtigten treffen zur Erfüllung seiner Aufgaben insbesondere folgende Verpflichtungen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe
+  - a) der Daten gemäß § 22 Abs. 2 Z 1 bis 3 und 10 AWG 2002,
+  - b) der Steuernummer,
+  - c) der in Verkehr gesetzten Verpackungen, gegliedert nach Haushaltsverpackungen und gewerblichen Verpackungen, jeweils unter Angabe der Sammelkategorie und
+  - d) des jeweiligen Sammel- und Verwertungssystems;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jede ausländische Person an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 3. Information jedes Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 4 AWG 2002 über Art und Umfang einer Bevollmächtigung sowie über allfällige Änderungen derselben und über die jeweils ihn betreffenden Massen an Verpackungen, gegliedert nach Haushaltsverpackungen und gewerblichen Verpackungen jeweils unter Angabe der Sammelkategorie, für die die ausländische Person verantwortlich ist;
+- 4. Übermittlung einer Liste der betroffenen Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 4 AWG 2002 an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 5. die unverzügliche Mitteilung im Wege des Registers gemäß § 22 Abs. 1 AWG 2002, dass eine bevollmächtigende ausländische Person oder der Bevollmächtigte ihre oder seine Tätigkeit eingestellt hat.
+Änderungen der Daten gemäß Z 1, 2 und 4 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(3) Nur bei Vorliegen der Voraussetzungen des Abs. 1 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 1 hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(4) Zur Erfüllung der Verpflichtungen dieser Verordnung kann eine ausländische Person nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Personen kann bereits ab dem 1. Oktober 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40240516","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Bevollmächtigter für ausländische Versandhändler (Verpackung)**
+§ 16b. (1) Versandhändler gemäß § 13g Abs. 1 Z 5 AWG 2002 haben für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Verpackungen einen Bevollmächtigten für ausländische Versandhändler zu bestellen. Dieser ist für die Erfüllung der Verpflichtungen des Versandhändlers für Verpackungen in Österreich verantwortlich. Ein Versandhändler kann jeweils nur einen Bevollmächtigten für ausländische Versandhändler bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden. Fällt die Bevollmächtigung innerhalb eines Kalenderquartales weg, so hat der Versandhändler gemäß § 13g Abs. 1 Z 5 AWG 2002 eine lückenlose Fortsetzung der Erfüllung der Verpflichtungen durch einen neuen Bevollmächtigten sicherzustellen.
+(2) Für die Registrierung als Bevollmächtigter für ausländische Versandhändler müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung wie insbesondere die jeweilige Sammelkategorie,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung der ihn bestellenden Person wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von die Person verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(3) Ein Bevollmächtigter für ausländische Versandhändler übernimmt sämtliche Verpflichtungen des ausländischen Versandhändlers gemäß § 13g Abs. 1 Z 5 AWG 2002 für Verpackungen, die in Österreich an private Letztverbraucher vertrieben werden. Weiters hat ein Bevollmächtigter für ausländische Versandhändler folgende Voraussetzungen zu erfüllen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe
+  - a) der Daten gemäß § 22 Abs. 2 Z 1 bis 3 und 10 AWG 2002,
+  - b) der Steuernummer,
+  - c) der in Verkehr gesetzten Verpackungen, gegliedert nach Haushaltsverpackungen und gewerblichen Verpackungen und unter Angabe der Sammelkategorie und
+  - d) des jeweiligen Sammel- und Verwertungssystems;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jeden Versandhändler an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 3. unverzügliche Mitteilung im Wege des Registers gemäß § 22 Abs. 1 AWG 2002, dass der bevollmächtigende Versandhändler oder der Bevollmächtigte seine Tätigkeit eingestellt hat.
+Änderungen der Daten gemäß Z 1 und 2 sind innerhalb eines Monats an das Register zu übermitteln.
+(4) Nur bei Vorliegen der Voraussetzungen des Abs. 2 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 2 hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Versandhändler kann bereits ab dem 1. Oktober 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 16c
+<!-- {"label":"§ 16c","id":"NOR40240517","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Bevollmächtigter für ausländische Hersteller (Einwegkunststoffprodukte)**
+§ 16c. (1) Hersteller gemäß § 12a Abs. 4 Z 2 AWG 2002 von Feuchttüchern und Luftballons gemäß Anhang 6 Punkt 2.2., von Tabakprodukten gemäß Anhang 6 Punkt 2.3. sowie Hersteller gemäß § 12a Abs. 5 Z 2 AWG 2002 von Fanggeräten gemäß § 3 Z 27, und die ihren Sitz in einem anderen Mitgliedstaat der Europäischen Union haben, können einen Bevollmächtigten bestellen. Dieser ist damit für die Erfüllung der jeweiligen Verpflichtungen der Hersteller verantwortlich. Diese Möglichkeit besteht für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Einwegkunststoffprodukte. Für die Registrierung als Bevollmächtigter müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung des ihn bestellenden Herstellers wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(2) Ein Bevollmächtigter für eine ausländische Person übernimmt sämtliche Verpflichtungen der Hersteller gemäß § 12a Abs. 4 Z 2 oder Abs. 5 Z 2 AWG 2002 für jene Einwegkunststoffprodukte gemäß Abs. 1, die dieser in Österreich an andere als private Letztverbraucher vertreibt. Den Bevollmächtigten treffen zur Erfüllung seiner Aufgaben insbesondere folgende Verpflichtungen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe
+  - a) der Daten gemäß § 22 Abs. 2 Z 1 bis 3 und 10 AWG 2002,
+  - b) der Steuernummer,
+  - c) der in Verkehr gesetzten Einwegkunststoffprodukte gemäß Abs. 1,
+  - d) des jeweiligen Sammel- und Verwertungssystems;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 3. Information jedes betroffenen Herstellers gemäß § 12a Abs. 4 Z 1 und Abs. 5 Z 1 AWG 2002 über Art und Umfang einer Bevollmächtigung sowie über allfällige Änderungen derselben und über die jeweils ihn betreffenden Massen an Einwegkunststoffprodukte gemäß Abs. 1, für die der bevollmächtigende Hersteller verantwortlich ist;
+- 4. Übermittlung einer Liste der betroffenen Hersteller gemäß § 12a Abs. 4 Z 1 und Abs. 5 Z 1 AWG 2002 an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 5. die unverzügliche Mitteilung im Wege des Registers gemäß § 22 Abs. 1 AWG 2002, dass ein bevollmächtigender Hersteller oder der Bevollmächtigte seine Tätigkeit eingestellt hat.
+Änderungen der Daten gemäß Z 1, 2 und 4 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(3) Nur bei Vorliegen der Voraussetzungen des Abs. 1 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 1 oder bei Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(4) Zur Erfüllung der Verpflichtungen dieser Verordnung kann eine ausländische Person nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Hersteller kann bereits ab dem 1. Oktober 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 16d
+<!-- {"label":"§ 16d","id":"NOR40240518","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Bevollmächtigter für ausländische Fernabsatzhändler (Einwegkunststoffprodukte)**
+§ 16d. (1) Hersteller gemäß § 12a Abs. 4 Z 3 AWG 2002 haben für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Feuchttücher und Luftballons gemäß Anhang 6 Punkt 2.2., Tabakprodukte gemäß Anhang 6 Punkt 2.3. sowie Hersteller gemäß § 12a Abs. 5 Z 3 AWG 2002 von Fanggeräten gemäß § 3 Z 27 einen Bevollmächtigten für ausländische Fernabsatzhändler zu bestellen. Dieser ist für die Erfüllung der jeweiligen Verpflichtungen des Herstellers für diese Einwegkunststoffprodukte in Österreich verantwortlich. Ein Hersteller kann jeweils nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden. Fällt die Bevollmächtigung innerhalb eines Kalenderquartales weg, so hat der Hersteller gemäß § 12a Abs. 4 Z 3 und Abs. 5 Z 3 AWG 2002 eine lückenlose Fortsetzung der Erfüllung der Verpflichtungen durch einen neuen Bevollmächtigten sicherzustellen.
+(2) Für die Registrierung als Bevollmächtigter für ausländische Fernabsatzhändler müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Sitz im Inland.
+- 2. Es ist eine inländische Zustelladresse vorhanden.
+- 3. Die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG).
+- 4. Die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, aus der
+  - a) der Umfang der Bevollmächtigung,
+  - b) die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung des ihn bestellenden Herstellers wahrzunehmen, sowie
+  - c) die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden,
+ersichtlich sind.
+(3) Ein Bevollmächtigter für ausländische Fernabsatzhändler übernimmt sämtliche Verpflichtungen des ausländischen Fernabsatzhändlers gemäß § 12a Abs. 4 Z 3 oder Abs. 5 Z 3 AWG 2002 für Einwegkunststoffprodukte gemäß Abs. 1, die in Österreich an Letztverbraucher vertrieben werden. Weiters hat ein Bevollmächtigter für ausländische Fernabsatzhändler folgende Voraussetzungen zu erfüllen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe
+  - a) der Daten gemäß § 22 Abs. 2 Z 1 bis 3 und 10 AWG 2002,
+  - b) der Steuernummer,
+  - c) der in Verkehr gesetzten Einwegkunststoffprodukte gemäß Abs. 1,
+  - d) des jeweiligen Sammel- und Verwertungssystems;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 3. die unverzügliche Mitteilung im Wege des Registers gemäß § 22 Abs. 1 AWG 2002, dass ein bevollmächtigender Hersteller oder der Bevollmächtigte seine Tätigkeit eingestellt hat.
+Änderungen der Daten gemäß Z 1 und 2 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(4) Nur bei Vorliegen der Voraussetzungen des Abs. 2 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 2 oder bei Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten hat die Bundesministerin die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin darüber auf Verlangen mit Bescheid abzusprechen.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Fernabsatzhändler kann bereits ab dem 1. Oktober 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 16e
+<!-- {"label":"§ 16e","id":"NOR40240519","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Bevollmächtigter in einem anderen Mitgliedstaat**
+§ 16e. Sofern in einen anderen Mitgliedstaat der Europäischen Union eine Verpflichtung zur Bestellung eines Bevollmächtigten durch einen ausländischen Exporteur von Verpackungen oder von Feuchttüchern und Luftballons gemäß Anhang 6 Punkt 2.2., von Tabakprodukten gemäß Anhang 6 Punkt 2.3. sowie von Fanggeräten gemäß § 3 Z 27 besteht, hat ein österreichischer Exporteur für die jeweiligen Produkte, die er in diesen Mitgliedstaat der Europäischen Union exportiert, in dem jeweiligen Mitgliedstaat einen Bevollmächtigten zu bestellen.
+
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40163980","since":"2015-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40240496","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **4. Abschnitt**
 **Pflichten der Eigenimporteure**
-§ 17. (1) Eigenimporteure von Haushaltsverpackungen oder von gewerblichen Verpackungen sind verpflichtet, für die von ihnen importierten Verpackungen
-- 1. entweder
-  - a) diese als Abfall anfallenden Verpackungen zu erfassen,
-  - b) im Sinne des § 3 Z 9 wiederzuverwenden oder des § 3 Z 10 in Verbindung mit § 14 oder des § 3 Z 11 und 12 in Anlagen nach dem Stand der Technik nachweislich zu verwerten,
-  - c) Aufzeichnungen gemäß Anhang 3 zu führen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jederzeit auf Verlangen vorzulegen und
-  - d) dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr die Meldung gemäß Anhang 3 elektronisch im Wege des Registers zu übermitteln
-oder
-- 2. an einem diesbezüglichen Sammel- und Verwertungssystem teilzunehmen.
+§ 17. (1) Eigenimporteure von Haushaltsverpackungen oder von gewerblichen Verpackungen sind verpflichtet,
+- 1. die von ihnen eigenimportierten Verpackungen zumindest je Sammelkategorie gemäß Anhang 5 Punkt 2 und die Glasverpackungen sowie Getränkeverbundverpackungen getrennt zu erfassen,
+- 2. entweder
+  - a) die getrennt erfassten Verpackungen wiederzuverwenden (§ 3 Z 9) oder zu verwerten (§ 3 Z 10 bis 12), wobei ab dem Kalenderjahr 2022 die recyclingfähigen Verpackungen einer Recyclinganlage zuzuführen sind und nachweislich in jedem Kalenderjahr jeweils zumindest die in § 5 festgelegten Recyclingquoten unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 einzuhalten sind, oder
+  - b) für die getrennt erfassten Verpackungen an einem diesbezüglichen Sammel- und Verwertungssystem für Verpackungen teilzunehmen.
+Sofern für eigenimportierte Verpackungen keine Teilnahme gemäß Z 2 lit. b erfolgt, sind für diese Verpackungen Aufzeichnungen gemäß Anhang 3 zu führen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jederzeit auf Verlangen vorzulegen. Weiters ist die Meldung gemäß Anhang 3 der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr elektronisch im Wege des Registers zu übermitteln.
+(1a) Ab dem 1. Jänner 2023 haben Eigenimporteure von Einwegkunststoffprodukten gemäß Anhang 6 für diese hinsichtlich der Zuschläge beziehungsweise Mittel für den Kostenersatz für die im § 18a Abs. 1 und 3 genannten Verpflichtungen an einem Sammel- und Verwertungssystem für Haushaltsverpackungen teilzunehmen.
 (2) Abs. 1 gilt auch für Einweggeschirr und –besteck.
+(3) Die Verpflichtungen des Abs. 1 bis 2 entfallen, wenn ein ausländischer Lieferant einen Bevollmächtigten gemäß den §§ 16a und 16c bestellt hat.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40240497","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -409,10 +529,17 @@ ist nicht zulässig.
 (3) Bei Lieferung einer verpackten Ware an einen Letztverbraucher ist auf dessen Verlangen die Transportverpackung unmittelbar nach ihrer Übergabe oder bei einer nächsten Lieferung (Zug um Zug) unentgeltlich zurückzunehmen. Diese Verpflichtung kann nicht an ein Sammel- und Verwertungssystem übertragen werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40163983","since":"2015-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40240498","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
-**Information der Letztverbraucher**
-§ 20. Sammel- und Verwertungssysteme haben die Letztverbraucher über den richtigen Umgang mit Verpackungsabfällen (Vermeidung, Wiederverwendung und getrennte Sammlung), die Rückgabemöglichkeiten für Letztverbraucher, die Zweckmäßigkeit einer ordnungsgemäßen Rückgabe von Verpackungsabfällen und die Verwertungsmöglichkeiten zu informieren. Diesbezügliche inhaltliche Vorgaben des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind in die Vereinbarung mit der Verpackungskoordinierungsstelle aufzunehmen. Die bestehenden Strukturen der kommunalen Abfallberatung sind einzubeziehen.
+**Sensibilisierung durch Information der Letztverbraucher**
+§ 20. (1) Sammel- und Verwertungssysteme haben die Letztverbraucher über den richtigen Umgang mit Verpackungen, Einweggeschirr und besteck, Einwegkunststoffprodukten gemäß Anhang 6 Punkt 4.1. sowie Fangeräten gemäß § 3 Z 27, die Kunststoff enthalten, und deren Abfällen zu informieren. Dazu haben sie sich der Verpackungskoordinierungsstelle zu bedienen. Diese Informationen müssen Folgendes zum Gegenstand haben:
+- 1. Maßnahmen zur Vermeidung von Abfällen einschließlich Anreize zu einem verantwortungsvollen Verbraucherverhalten,
+- 2. Verfügbarkeit von wiederverwendbaren Alternativen und Wiederverwendungssystemen,
+- 3. Möglichkeiten und Zweckmäßigkeit der angemessenen Entsorgung, insbesondere der getrennten Sammlung und der Rückgabemöglichkeiten, und Hinweise über zu vermeidende Entsorgungsmethoden für das betreffende Produkt,
+- 4. Verwertungsmöglichkeiten im Sinne der Ressourcenschonung und
+- 5. negative Auswirkungen der Vermüllung (des Litterings) und einer anderen Entsorgung des betreffenden Produkts auf unsachgemäße Art auf die Umwelt einschließlich der unsachgemäßen Entsorgung über die Kanalisation.
+Diesbezügliche inhaltliche Vorgaben der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sind in die Vereinbarung mit der Verpackungskoordinierungsstelle aufzunehmen. Die bestehenden Strukturen der kommunalen Abfallberatung sind einzubeziehen.
+(2) Hersteller und Importeure von Damenhygieneprodukten gemäß Anhang 6 Punkt 4.2. haben die Letztverbraucher in ihrer Werbung oder auf andere Weise zusätzlich zur Kennzeichnung gemäß § 13p AWG 2002 über die in Abs. 1 Z 3 und 5 genannten Punkte zu informieren.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40163984","since":"2015-01-01"} -->
@@ -467,12 +594,29 @@ Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen.
 zu erheben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40163985","since":"2015-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40240499","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Elektronische Meldungen**
-§ 22. (1) Die in den § 9 Abs. 6 Z 3 und § 13 Abs. 6 Z 4 hinsichtlich der im Kalenderjahr zu meldenden Massen, und die in § 10 Abs. 1, Abs. 2 und Abs. 5 Z 2, § 15 Abs. 3 und § 17 Abs. 1 Z 1 lit. d festgelegten Meldungen haben elektronisch über das Register gemäß § 22 AWG 2002 zu erfolgen. Für diese Meldungen sind die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellten Schnittstellen oder Webformulare zu verwenden.
-(2) Die Meldungen der Sammel- und Verwertungssysteme gemäß § 29b Abs. 3 und § 29d Abs. 2 und 3 AWG 2002 haben elektronisch über das Register gemäß § 22 AWG 2002 zu erfolgen.
+§ 22. (Anm.: Abs. 1 aufgehoben durch Z 46, BGBl. II Nr. 597/2021)
+(2) Die Sammel- und Verwertungssysteme haben die Meldungen gemäß § 13m Abs. 2, § 29b Abs. 3 und § 29d Abs. 2 und 3 AWG 2002 sowie die Meldungen gemäß § 21a Abs. 3 elektronisch im Wege des Registers gemäß § 22 AWG 2002 einzubringen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erfüllung des § 29b Abs. 4 und § 29d Abs. 4 AWG 2002 die in Anhang 4 genannten Vorgaben einzuhalten.
+(4) Die Sammel- und Verwertungssysteme haben für jedes Kalenderjahr bis spätestens 10. April des Folgejahres folgende Daten gesamthaft für ihre Teilnehmer der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch im Wege des Registers gemäß § 22 AWG 2002 zu melden:
+- 1. die Massen der erstmals in Verkehr gesetzten oder zum Eigengebrauch importierten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2,
+- 2. die Massen der erstmals in Verkehr gesetzten oder zum Eigengebrauch importierten Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2,
+- 3. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2,
+- 4. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2,
+- 5. die Massen der wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen mal Umläufe im Kalenderjahr),
+- 6. die Massen der wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen mal Umläufe im Kalenderjahr),
+- 7. die Massen der von ihren Teilnehmern gemeldeten als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs.1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung oder sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6,
+- 8. die Massen der getrennt gesammelten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 und 2,
+- 9. die Massen der gemeinsam mit gemischten Siedlungsabfällen erfassten und anschließend aussortierten Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1, wobei die aus der Bodenasche von Verbrennungsanlagen gewonnene Materialien gesondert anzugeben sind,
+- 10. die im Rahmen von Reinigungsaktionen von den Sammel- und Verwertungssystemen übernommenen Massen der Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 sowie die jeweilige Masse der im Anhang 6 Punkt 2.1. Z 1 bis 4 genannten Einwegkunststoff-Verpackungen,
+- 11. die vom Sammel- und Verwertungssystem dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Tarifkategorien „Getränkeverbundkarton“, „Verbundverpackungen Haushalt, ausgenommen Getränkeverbundkarton“ und „Verbundverpackungen gewerblich“ und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen vom Sammel- und Verwertungssystem beauftragten Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
+Die jeweiligen, diese Meldungen betreffenden Unterlagen und Berechnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
+(5) Die Sammel- und Verwertungssysteme haben die Verpackungskoordinierungsstelle zu beauftragen, zumindest alle drei Jahre Folgendes zu erheben:
+- 1. die Masse der im Vorjahr in Verkehr gesetzten Verbundverpackungen gemäß § 3 Z 26, bei denen der Packstoff, der als Hauptbestandteil verwendet wird, weniger als 95% von der Verpackungseinheit ausmacht,
+- 2. die jeweiligen Anteile der Packstoffe an der Gesamtmasse dieser Verbundverpackungen.
+Die Verpackungskoordinierungsstelle kann sich dabei eines Dritten bedienen. Die Ergebnisse sind zum Zweck der Erfüllung der Berichtspflichten an die Europäische Union bis 31. Mai des Folgejahres, erstmalig bis zum 31. Mai 2022, an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu übermitteln.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40240522","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -661,156 +805,41 @@ Gegenstände, die nicht als Verpackungen gelten
 - – RFID-Tags für die Funkfrequenzkennzeichnung
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40163992","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40240504","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Anhang 3**
-**Meldungen betreffend gewerbliche Verpackungen von Herstellern, Importeuren, Abpackern, Vertreibern, Letztvertreibern, Großanfallstellen und Eigenimporteuren**
-**Allgemeines**
-Die Massen sind packstoffspezifisch nachvollziehbar zu erheben und unter Angabe der Masse in kg aufzuzeichnen.
+**Aufzeichnungen und Meldungen von Betreibern von Großanfallstellen und Eigenimporteuren**
+**1. Allgemeines**
+Die Massen sind nachvollziehbar zu erheben und in Kilogramm (kg) aufzuzeichnen.
 Die Meldungen sind jeweils jährlich unter Angabe des Meldezeitraumes (Kalenderjahr) abzugeben.
 In sämtlichen Meldungen sind nur jene Verpackungen anzugeben, für die nicht an einem Sammel- und Verwertungssystem teilgenommen wird.
-Für alle Tabellen gilt, dass die unterlegten Stellen je nach Bedarf zu wiederholen sind.
-**1. Meldung für Hersteller, Importeure, Abpacker und Vertreiber von gewerblichen Verpackungen (Selbsterfüller)**
-Es besteht eine Meldepflicht gemäß § 10 Abs. 2 und 5.
-Hier einzutragen ist die im vorangegangenen Kalenderjahr in Verkehr gesetzte (an andere Rechtspersonen übergebene) Masse an Verpackungen gegliedert nach Packstoffen.
-Einzutragen ist weiters die zurückgenommene oder von Kunden zurückgelassene (erfasste) Masse an Verpackungen (nicht eingerechnet werden darf jene Verpackungsmasse, die von Lieferanten stammt und die vom Unternehmen selbst ausgepackt wurde und dadurch im Betrieb anfällt). Als erfasst gelten Verpackungen auch, wenn eine nachfolgende Handelsstufe diese Verpackungen nach Maßgabe des § 3 Z 10 in Verbindung mit § 14 oder des § 3 Z 11 und 12 in Anlagen nach dem Stand der Technik verwertet und dies dem im § 10 Abs. 2 genannten Verpflichteten schriftlich mitgeteilt wird.
-Anzugeben ist der Prozentsatz der Rücklaufquote, der sich aus den Angaben der in Verkehr gesetzten sowie der zurückgenommenen Masse ergibt.
-Bezüglich der Komplementärmengen muss innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres eine Teilnahme an einem dafür bestehenden Sammel- und Verwertungssystem erfolgen, das im sachlichen und räumlichen Zusammenhang zu den Anfallstellen Sammel- und Verwertungsleistungen anbietet.
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe, ob rücknahmepflichtiger Lieferant, Sammler oder Verwerter) der Massen an Verpackungen. Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
-| Selbsterfüllermeldung |
-| Hersteller / Importeur / Abpacker / Vertreiber |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Packstoff | nicht lizenzierte in Verkehr gesetzte Verpackungsmasse in kg | zurückgenommene (erfasste) Masse in kg | errechnete Rücklaufquote in Prozent |
-| Papier, Karton, Pappe, Wellpappe |
-| Glas |
-| Keramik |
-| Metalle |
-| Kunststoffe |
-| Textile Faserstoffe |
-| Getränkeverbundkarton |
-| Sonstige Materialverbunde |
-| Holz |
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-| Summe |
-| Verwertungsmassen |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler, Verwerter oder Rücknahmepflichtiger | PLZ | Ort | Staat |
-**2. Meldung für Großanfallstellen**
-Es besteht eine Meldepflicht gemäß § 15 Abs. 3.
-Als Summe einzutragen sind jene Massen an Verpackungen, die aus Lieferungen inländischer Lieferanten stammen und die auf eigene Verantwortung und Rechnung einer Verwertung übergeben werden.
-Hinweis:
-Für die importierten Verpackungen, die im Unternehmen anfallen, ist eine gesonderte Meldung als Eigenimporteur abzugeben.
-Für jene Verpackungen, die aufgrund der Rücknahmepflicht zurückgenommen wurden, ist eine Meldung als Selbsterfüller abzugeben.
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe der Rolle, ob Sammler oder Verwerter) sowie die Massen an Verpackungen. Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen oder zu übermitteln.
-| Großanfallstellen Verwertungsnachweis |
-| Betreiber der Großanfallstelle |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Packstoff | angefallene Masse in kg |
-| Papier, Karton, Pappe, Wellpappe |
-| Glas |
-| Keramik |
-| Metalle |
-| Kunststoffe |
-| Textile Faserstoffe |
-| Getränkeverbundkarton |
-| Sonstige Materialverbunde |
-| Holz |
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-| Summe |
-| Verwertungsmassen |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-**3. Meldung für Eigenimporteure betreffend Verpackungen**
-Es bestehen Meldepflichten gemäß § 17 Abs. 1 Z 1 lit. d.
-Einzutragen ist jene Verpackungsmasse an Verpackungen, die von selbst importierten Produkten stammt. Diese resultiert aus dem Ge- oder Verbrauch dieser Produkte oder aus dem Umstand, dass Verpackungsanteile dieser Produkte vom Unternehmen selbst ausgepackt werden. (Nicht anzugeben ist jene Masse, für die eine Teilnahme an einem Sammel- und Verwertungssystem erfolgt und die einem im Auftrag eines Systems tätigen Sammler oder Verwerter übergeben wird.)
-Einzutragen sind der oder die Übernehmer (genauer Firmenwortlaut und Angabe der Rolle, ob Sammler oder Verwerter) der Massen an Verpackungen. Hinweis: Die diese Angaben belegenden Unterlagen (die jeweiligen Verpackungsmassen gegliedert nach Packstoffen unter Angabe des Übernehmers; Lieferscheine, Übernahmebestätigungen, Rechnungen etc.) sind im Betrieb sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen oder zu übermitteln.
-| Eigenimporteure Verwertungsmassennachweis |
-| Eigenimporteur |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Packstoff | nicht entpflichtete importierte Masse in kg |
-| Papier, Karton, Pappe, Wellpappe |
-| Glas |
-| Keramik |
-| Metalle |
-| Kunststoffe |
-| Textile Faserstoffe |
-| Getränkeverbundkarton |
-| Sonstige Materialverbunde |
-| Holz |
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-| Summe |
-| Verwertungsmassen |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-| Übernehmer | Packstoff | kg |
-| GLN | Name |
-| Rolle* | Straße | Nr. |
-| * Sammler oder Verwerter | PLZ | Ort | Staat |
-**4. Meldung für Lieferanten an Großanfallstellen**
-Es hat eine Darstellung der an Großanfallstellen gelieferten Verpackungen gemäß § 10 Abs. 1 letzter Satz zu erfolgen.
-Soweit nicht eine Teilnahme an einem Sammel- und Verwertungssystem erfolgt, ist in dieser Tabelle die insgesamt an Großanfallstellen gelieferte Masse an Verpackungen gegliedert nach Packstoffen sowie gegliedert nach Großanfallstelle anzugeben.
-| Meldung der Lieferanten an Großanfallstellen |
-| Lieferant der Großanfallstelle |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Packstoff | gesamte an Großanfallstellen gelieferte Masse in kg |
-| Papier, Karton, Pappe, Wellpappe |
-| Glas |
-| Keramik |
-| Metalle |
-| Kunststoffe |
-| Textile Faserstoffe |
-| Getränkeverbundkarton |
-| Sonstige Materialverbunde |
-| Holz |
-| Sonstige Verpackungen, insb. auf biologischer Basis |
-| Summe |
-| Gelieferte Masse je Großanfallstelle |
-| Großanfallstelle | Packstoff | kg |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Großanfallstelle | Packstoff | kg |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
-| Großanfallstelle | Packstoff | kg |
-| GLN | Name |
-| Straße | Nr. |
-| PLZ | Ort | Staat |
+**2. Betreiber einer Großanfallstelle**
+Betreiber einer Großanfallstelle haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch im Wege des Registers gemäß § 22 AWG 2002 zu melden:
+- 1. die Massen der von den Lieferanten übernommenen Verpackungen je Packstoff sowie zusätzlich die Masse der übernommenen Verbundverpackungen;
+- 2. die Massen der von den Lieferanten übernommenen Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der übernommenen Verbundverpackungen;
+- 3. die Massen der in der Betriebsstätte angefallenen Verpackungen je Packstoff sowie zusätzlich die Masse der angefallenen Verbundverpackungen;
+- 4. die Massen der in der Betriebsstätte angefallenen Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der betroffenen Verbundverpackungen;
+- 5. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
+Die jeweiligen, diese Meldungen betreffenden Unterlagen und Berechnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
+Hinweis: Für importierte Verpackungen, die im Unternehmen anfallen, ist eine gesonderte Meldung als Eigenimporteur abzugeben. Als Summe einzutragen sind jene Massen an Verpackungen, die aus Lieferungen inländischer Lieferanten stammen und die auf eigene Verantwortung und Rechnung einer Verwertung übergeben werden.
+**3. Eigenimporteur**
+Eigenimporteure haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch im Wege des Registers gemäß § 22 AWG 2002 zu melden:
+- 1. die Massen der eigenimportierten Verpackungen je Packstoff sowie die Masse der eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der eigenimportierten Verbundverpackungen;
+- 2. die Massen der eigenimportierten Verkaufsverpackungen je Packstoff sowie die Masse der eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der eigenimportierten Verbundverpackungen;
+- 3. die Massen der im Unternehmen angefallenen eigenimportierten Verpackungen je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der angefallenen eigenimportierten Verbundverpackungen;
+- 4. die Massen der als Abfall angefallenen eigenimportierten Verkaufsverpackungen je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die Masse der angefallenen eigenimportierten Verbundverpackungen;
+- 5. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie die Masse der angefallenen eigenimportierten Getränkeverbundkartons sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
+Die jeweiligen, diese Meldungen betreffenden Unterlagen und Berechnungen sind sieben Jahre aufzubewahren und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie auf Verlangen vorzulegen.
+Hinweise: Zu melden sind jene Verpackungsmassen, die von selbst importierten Produkten stammen und aus dem Ge- oder Verbrauch dieser Produkte oder aus dem Umstand, dass Verpackungsanteile dieser Produkte vom Unternehmen selbst ausgepackt werden, resultieren. Nicht anzugeben ist jene Masse, die anderen Rechtspersonen übergeben wird und für die deshalb eine Teilnahme an einem Sammel- und Verwertungssystem erforderlich ist.
+Für Einwegkunststoffprodukte gemäß Anhang 6 besteht ab 1. Jänner 2023 jedenfalls eine Teilnahmepflicht an einem Sammel- und Verwertungssystem für Haushaltsverpackungen vgl. die Verpflichtung gemäß § 17 Abs. 1a in Verbindung mit § 18a.
+4. Primärverpflichtete, die ausschließlich wiederverwendbare Verpackungen gemäß § 6 Abs. 1 in Verkehr setzen
+Primärverpflichtete, die ausschließlich wiederverwendbare Verpackungen gemäß § 6 Abs. 1 in Verkehr setzen, haben für jedes Kalenderjahr bis spätestens Ende März des Folgejahres folgende Daten der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch, im Wege des Registers gemäß § 22 AWG 2002 zu melden:
+- 1. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verpackungen je Packstoff sowie zusätzlich die Masse der erstmals in Verkehr gesetzten wiederverwendbaren Verbundverpackungen,
+- 2. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der erstmals in Verkehr gesetzten wiederverwendbaren Verbundverpackungen,
+- 3. die Massen der wiederverwendbaren Verpackungen je Packstoff sowie zusätzlich die Masse wiederverwendbaren Verbundverpackungen (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
+- 4. die Massen der wiederverwendbaren Verkaufsverpackungen je Packstoff sowie zusätzlich die Masse der betroffenen Verbundverpackungen (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
+- 5. die Massen der in ihrem Unternehmen als Abfall angefallenen wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie zusätzlich die Masse angefallenen wiederverwendbaren Verbundverpackungen,
+- 6. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40163993","since":"2015-01-01"} -->
