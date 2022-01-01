@@ -259,21 +259,21 @@ Der Verwaltungsrat hat auf Vorschlag des Vorstandes eine Richtlinie über die we
 (5) Über die Bestimmungen der Abs. (1) bis (4) hinaus, sind zusätzliche Ausgaben für Beihilfen, Maßnahmen und Beschäftigungsprojekte zur Schaffung und Förderung von Arbeitsplätzen für über 50jährige Arbeitslose insbesondere Langzeitbeschäftigungslose (Zielgruppe der Aktion 20.000) in den Jahren 2019 und 2020 zusammen bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem ALVG zu behandeln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40227685","since":"2020-10-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40238977","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Überweisung an den Insolvenz-Entgelt-Fonds**
 § 14. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als Beitrag zur Erfüllung seiner Verpflichtungen ab dem Jahr 2011 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
 (2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Dachverbandes abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen.
 (3) Die Akontierung der Mittel hat für das Jahr 2011 im Dezember 2011 und ab 2012 jeweils im Oktober des betreffenden Jahres zu erfolgen. Im Jahr 2014 hat im Juni eine Anzahlung auf die in Abs. 2 genannte Akontierung iHv 70 %, ab dem Jahr 2015 im Februar iHv jeweils 40 %, und im Juni iHv 30 % zu erfolgen.
-(4) Die gemäß Abs. 2 und 3 in den Jahren 2020 und 2022 ermittelten Beträge sind im Jahr 2020 um 50 Mio. Euro und im Jahr 2022 um 100 Mio. Euro zu vermindern.
+(4) Im Jahr 2022 entfällt die Überweisung der Mittel nach Abs. 1, 2 und 3.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40210726","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40238978","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Zuführung an die Arbeitsmarktrücklage**
 § 15. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere Mittel im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.
 (2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Dachverbandes abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen.
-(3) Die Akontierung der Mittel hat jeweils im Oktober des laufenden Jahres auf der Grundlage einer Prognose, die von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, ausgeht zu erfolgen.
+(3) Die Akontierung der Mittel hat jeweils im Oktober des laufenden Jahres auf der Grundlage einer Prognose, die von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, ausgeht zu erfolgen. Auf die Akontierung können Anzahlungen bis höchstens 80 vH des dafür im Bundesfinanzgesetz vorgesehenen Voranschlagswertes erfolgen.
 (4) Die gemäß Abs. 2 und 3 für die Jahre 2018 und 2019 ermittelten Beträge sind jeweils um 50 Mio. € zu vermindern.
 
 ## § 16
