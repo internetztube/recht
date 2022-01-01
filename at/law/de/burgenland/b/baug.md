@@ -513,14 +513,6 @@ Eine Nichtigerklärung ist nur zulässig:
 - 1. im Falle des § 20 Abs. 1 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 in der jeweils geltenden Fassung, innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung,
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
-## § 33a
-<!-- {"label":"§ 33a","id":"LBG40023123","since":"2021-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
-
-**§ 33a**
-**Sonderregelungen zur Bekämpfung von COVID-19**
-(1) In anhängigen behördlichen Verfahren der Baubehörden wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2021 gehemmt.
-(2) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2021 den angesetzten Endtermin 31. Mai 2021 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
-
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40020744","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
