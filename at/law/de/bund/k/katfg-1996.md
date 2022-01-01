@@ -125,6 +125,6 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40216921","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40236287","since":"2022-01-01","amended_by":"BGBl. I Nr. 140/2021"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j, k und m ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Mit der Vollziehung des § 3 Z 3 lit. b ist der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j, k und m ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
