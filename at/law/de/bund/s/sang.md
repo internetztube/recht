@@ -139,7 +139,7 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40228861","since":"2021-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40241461","since":"2022-01-01","amended_by":"BGBl. I Nr. 136/2020"} -->
 
 **Rettungssanitäter**
 § 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
@@ -891,7 +891,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40228862","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
+<!-- {"label":"§ 64","id":"NOR40241387","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
@@ -906,6 +906,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 (8) Mit 1. Juli 2018 treten § 16 Abs. 1 Z 1 und § 25 Abs. 7 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (9) § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gilt nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19). Berechtigungen auf Grund dieser Bestimmung bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021. In die Fristen zur Aufrechterhaltung der Berufs- und Tätigkeitsberechtigungen wird der Zeitraum von 22. März 2020 bis 21. März 2021 nicht eingerechnet.
 (10) § 14 Abs. 4 und § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, § 9 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2020 und § 9 Abs. 1 Z 3a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
+(11) § 9 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2020 und § 9 Abs. 1 Z 3a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) und treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
