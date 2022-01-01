@@ -235,12 +235,12 @@ sowie in jeder Sparte
 - 7. die Spartenkonferenz.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40025855","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40240983","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Präsident**
 § 22. Der Präsident ist der gesetzliche Vertreter der Landeskammer. Ihm obliegen folgende Aufgaben:
 - 1. die Leitung der Landeskammer,
-- 2. die Überwachung der Geschäftsführung,
+- 2. die Überwachung der Geschäftsführung und
 - 3. die Beurkundung und Vollziehung der Beschlüsse der Organe der Landeskammer und die Fertigung der von der Landeskammer ausgehenden Schriftstücke grundsätzlichen Inhalts gemeinsam mit dem Direktor oder dessen Stellvertreter.
 
 ## § 23
@@ -708,6 +708,14 @@ Hiezu gehören insbesondere:
 (2) Sowohl über eine Erhöhung als auch über eine Senkung der Grundumlage gemäß § 123 Abs. 3 kann nur dann ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint. Vor der Beschlussfassung über eine Erhöhung der Grundumlage ist die Meinung der grundsätzlich betroffenen Mitglieder der jeweiligen Fachgruppe (im Falle des § 123 Abs. 5 des jeweiligen Fachverbandes) auf geeignete Weise zu erkunden, wenn insgesamt eine Erhöhung des Grundumlagenaufkommens bezweckt ist. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
 (3) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, werden die Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Jedes Mitglied eines Kollegialorgans hat nur eine Stimme, selbst wenn es in mehrfacher Funktion Mitglied dieses Organs ist. Stimmrechtsübertragungen sind jedoch nach Maßgabe des § 62 zulässig.
 (4) Die Beschlüsse der Kammerpräsidien gemäß § 23 und § 35, der Spartenpräsidien, der Fachgruppen- und Fachverbandsausschüsse sowie der Fachvertreter können auch im Umlaufwege gefasst werden. Umlaufbeschlüsse bedürfen der Einstimmigkeit der abgegebenen Stimmen und sind im Protokoll der nächsten Sitzung des Organs anzuführen.
+
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR40240985","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+
+**Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse**
+§ 61a. (1) Ist die Durchführung einer Fachgruppentagung oder eines Wirtschaftsparlaments zur Fassung fristgebundener Beschlüsse aufgrund von rechtlichen Maßnahmen zur Verhinderung der Verbreitung von COVID19 oder weiteren übertragbaren Krankheiten, die auch für Organsitzungen die Einhaltung insbesondere von Abstandsregeln gebieten oder nahelegen, nicht möglich, hat im ersten Fall der jeweilige Fachgruppenausschuss, im zweiten das jeweilige Erweiterte Präsidium die fristgebundenen Zuständigkeiten wahrzunehmen.
+(2) Die Durchführung einer Fachgruppentagung oder eines Wirtschaftsparlaments gilt dann als nicht möglich, wenn diese verglichen mit dem mit ihrer (seiner) Abhaltung durchschnittlich verbundenen Aufwand nur mit einem diesen übersteigenden beträchtlichen organisatorischen, finanziellen oder technischen Aufwand erfolgen könnte. Die Beschlussfassung darüber, ob die Abhaltung von Fachgruppentagungen generell oder in bestimmten Fällen sowie eines Wirtschaftsparlaments aufgrund von rechtlichen Maßnahmen zur Verhinderung der Verbreitung von COVID19 oder weiteren übertragbaren Krankheiten nicht möglich ist, obliegt dem Erweiterten Präsidium der jeweiligen Kammer.
+(3) Ist die Durchführung von Organsitzungen als Präsenzsitzungen aufgrund von rechtlichen Maßnahmen zur Verhinderung der Verbreitung von COVID19 oder weiteren übertragbaren Krankheiten erheblich erschwert und ist deren Abhaltung in der Form einer Videokonferenz unmöglich, weil etwa nicht alle Organmitglieder über die technischen Voraussetzungen dafür verfügen, können die fristgebundenen Beschlüsse über den Voranschlag und dessen Genehmigung (§ 132 Abs. 1), den Rechnungsabschluss und dessen Genehmigung (§ 132 Abs. 6 und 7), den Fachverbandsanteil an der Grundumlage (§ 123 Abs. 2), den Landeskammeranteil an der Grundumlage (§ 123 Abs. 4) und über die Grundumlage (§ 123 Abs. 5) auch als Beschlüsse im Umlaufwege gefasst werden. Diesfalls ist für deren Zustandekommen die einfache Mehrheit der Mitglieder des Organs erforderlich, wenn jedoch für die betreffende Angelegenheit strengere Mehrheitserfordernisse vorgesehen sind, deren Einhaltung. Der Umlaufbeschluss ist im Protokoll der nächsten Sitzung des Organs anzuführen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40193337","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
@@ -1759,7 +1767,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40228096","since":"2021-01-29","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 150","id":"NOR40240984","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1772,6 +1780,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (7) § 72 Abs. 1 und 6 sowie § 74 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 72 Abs. 3 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 (8) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2018, tritt mit 1. Juli 2019 in Kraft.
 (9) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2021, treten mit 31. Dezember 2021 außer Kraft.
+(10) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a (Anm.: gemeint ist wohl samt Überschrift) in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021, treten mit 1. Jänner 2022 in Kraft und mit 30. Juni 2022 außer Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
