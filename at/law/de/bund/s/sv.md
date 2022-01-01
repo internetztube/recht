@@ -603,7 +603,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40240465","since":"2021-12-30","amended_by":"BGBl. II Nr. 596/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40240466","since":"2022-01-01","amended_by":"BGBl. II Nr. 596/2021"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -618,7 +618,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (11) Das vom Bundesministerium für Gesundheit gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 357/2012 aufgelegte Formblatt für die Substitutionsverschreibung behält auch nach Inkrafttreten dieser Verordnung bis zum Ablauf des 31. März 2015 seine Gültigkeit und kann bis zu diesem Zeitpunkt für Verschreibung gemäß § 21 verwendet werden.
 (12) Die Überschrift des § 23a, § 23a Abs. 1 und 3, § 23b, § 23c, § 23e Abs. 2 bis 4 und 6, § 23f Abs. 2, § 23g Abs. 1, 1a, 1b, 1c und 3 in der Fassung der Verordnung BGBl. II Nr. 292/2017 treten mit 01. Jänner 2018 in Kraft. § 23a Abs. 4 bis 6, § 23e Abs. 1 letzter Satz, § 23f Abs. 2 und 4, § 23g Abs. 3 sowie Anhang VI in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des 31. Dezember 2017 außer Kraft. § 8 Abs. 2a, § 23, § 23h Abs. 1, 2 und 3 sowie die Anhänge I, II und IV treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 in Kraft. § 23 Abs. 2 und § 23h Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 außer Kraft.
 (13) Die Anhänge I.1.b., I.2., IV.1., V.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 167/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 31. Dezember 2021 außer Kraft.
+(14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 30. Juni 2022 außer Kraft.
 (15) § 19 Abs. 1 Z 5, § 21 Abs. 6, § 23a Abs. 1, § 23d Abs. 1 Z 2, § 23e Abs. 2 und 5 sowie Abs. 6 Z 1 und die Anhänge I.1.b. und IV.1. treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 215/2020 in Kraft.
 (16) Die §§ 1 Abs. 5, 5 Abs. 1, 7 Abs. 1, 2, 2a, 2b, 2c, 2d und 3, 21 Abs. 7, 23g Abs. 1a Z 1, 23k sowie § 35 Abs. 14 und die Anhänge I.1.b., IV.1. sowie V.1. in der Fassung der Verordnung BGBl. II Nr. 9/2021 treten mit 1. Jänner 2021 in Kraft.
 (17) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 280/2021 tritt mit 1. Juli 2021 in Kraft. Die Anhänge I.1.b., IV.1. sowie V.2. in der Fassung der Verordnung BGBl. II Nr. 280/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.

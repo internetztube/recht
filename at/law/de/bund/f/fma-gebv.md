@@ -70,7 +70,7 @@ language_status: "official"
 - 3. der 2. Teil 2. Abschnitt TP III.C.1., TP III.C.23., TP III.E.1. und TP III.E.25. in der Fassung der Verordnung BGBl. II Nr. 571/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40240287","since":"2021-12-23","amended_by":"BGBl. II Nr. 571/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240288","since":"2022-01-01","amended_by":"BGBl. II Nr. 571/2021"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -198,6 +198,7 @@ language_status: "official"
 | I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 | Pfandbriefgesetz | Euro |
 | I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
+| I.E.2. | Bewilligung eines Programms gedeckter Schuldverschreibungen gemäß § 30 Abs. 1 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021 | 5 750 |
 | Zahlungsdienstegesetz 2018 |
 | I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 8 000 |
 | I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 ZaDiG 2018 | 1 750 |
