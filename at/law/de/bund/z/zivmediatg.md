@@ -183,7 +183,7 @@ language_status: "official"
 (3) Die Versicherer sind verpflichtet, dem Bundesminister für Justiz unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen des Bundesministers für Justiz über solche Umstände Auskunft zu erteilen. Der Mediator hat diesem den Bestand der Haftpflichtversicherung jederzeit nachzuweisen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40223002","since":"2020-03-16","amended_by":"BGBl. I Nr. 30/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40223004","since":"2022-01-01","amended_by":"BGBl. I Nr. 30/2020"} -->
 
 **Fortbildung**
 § 20. Der Mediator hat sich angemessen, zumindest im Ausmaß von fünfzig Stunden innerhalb eines Zeitraums von fünf Jahren, fortzubilden und dies dem Bundesminister für Justiz alle fünf Jahre nachzuweisen. Endet dieser Zeitraum vor dem 1. Jänner 2021, so wird er bis zum 31. Dezember 2021 verlängert.
@@ -288,7 +288,7 @@ language_status: "official"
 - 2. wer den Bestimmungen der §§ 15 Abs. 2, 16, 17, 19, 21 und 27 zuwiderhandelt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40223003","since":"2020-05-06","amended_by":"BGBl. I Nr. 30/2020"} -->
+<!-- {"label":"§ 33","id":"NOR40240417","since":"2022-01-01","amended_by":"BGBl. I Nr. 246/2021"} -->
 
 **IX. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -297,7 +297,7 @@ language_status: "official"
 (3) Der VI. Abschnitt tritt mit 1. Jänner 2004 in Kraft.
 (4) Anträge nach § 11 können ab 1. März 2004 gestellt und bewilligt werden; die Eintragung in die Liste wird erst ab 1. Mai 2004 wirksam.
 (5) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tag der Kundmachung erlassen werden; sie treten frühestens ab dem Tag des In-Kraft-Tretens der jeweils maßgebenden Bestimmung in Kraft.
-(6) § 20 in der Fassung BGBl. I Nr. 30/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Er ist in dieser Fassung auf Fristen anzuwenden, die bis zum Inkrafttreten dieser Bestimmung noch nicht abgelaufen sind.
+(6) § 20 zweiter Satz in der Fassung BGBl. I Nr. 30/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Er ist in dieser Fassung auf Fristen anzuwenden, die bis zum Inkrafttreten dieser Bestimmung noch nicht abgelaufen sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40041439","since":"2004-05-01"} -->
