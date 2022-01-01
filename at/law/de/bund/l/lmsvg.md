@@ -31,7 +31,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz dient ferner der Umsetzung und Durchführung von Rechtsakten der Europäischen Union, die den Geltungsbereich dieses Gesetzes betreffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40192350","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40240853","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Begriffsbestimmungen**
 § 3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
@@ -50,8 +50,7 @@ language_status: "official"
   - d) Gegenstände, die bestimmungsgemäß äußerlich mit dem menschlichen Körper oder den Schleimhäuten in Berührung kommen zu dem ausschließlichen oder überwiegenden Zweck der Körperhygiene, sofern sie nicht kosmetische Mittel oder Medizinprodukte sind;
   - e) Spielzeug für Kinder bis zum vollendeten 14. Lebensjahr.
 - 8. Kosmetische Mittel: Stoffe oder Zubereitungen, die dazu bestimmt sind, äußerlich mit den verschiedenen Teilen des menschlichen Körpers (Haut, Behaarungssystem, Nägel, Lippen und intime Regionen) oder mit den Zähnen und den Schleimhäuten der Mundhöhle in Berührung zu kommen, und zwar zu dem ausschließlichen oder überwiegenden Zweck, diese zu reinigen, zu parfümieren, ihr Aussehen zu verändern oder den Körpergeruch zu beeinflussen oder um sie zu schützen oder in gutem Zustand zu halten.
-- 9. Inverkehrbringen: Inverkehrbringen gemäß Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß für Gebrauchsgegenstände, wobei ein Inverkehrbringen von Spielzeug dann nicht vorliegt, wenn sichergestellt ist, dass das Spielzeug in seiner den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für kosmetische Mittel, wobei ein Inverkehrbringen dann nicht vorliegt, wenn es sich um die Anwendung am Endverbraucher im Rahmen der Berufsausübung handelt. Für Wasser für den menschlichen Gebrauch gilt auch die Abgabe zum Zweck der Gemeinschaftsversorgung als Inverkehrbringen, sofern diese nicht im Rahmen des familiären Verbandes erfolgt.
-Davon abweichend ist als Inverkehrbringen bei ursprünglich auf Grund des Lebensmittelgesetzes 1975 – LMG 1975, BGBl. Nr. 86, erlassenen Verordnungen das Gewinnen, Herstellen, Behandeln, Einführen, Lagern, Verpacken, Bezeichnen, Feilhalten, Ankündigen, Werben, Verkaufen, jedes sonstige Überlassen und das Verwenden für andere zu verstehen, sofern es zu Erwerbszwecken oder für Zwecke der Gemeinschaftsversorgung geschieht. Bei Beurteilung einer Ware ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den lebensmittelrechtlichen Vorschriften gemäß Z 13 nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt. Ein Inverkehrbringen liegt nicht vor, wenn sichergestellt ist, dass die Ware in ihrer den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Die Befugnisse der Aufsichtsorgane gemäß §§ 35, 39 und 41 bleiben davon unberührt.
+- 3. (Anm.: richtig: 9.) Inverkehrbringen: Inverkehrbringen gemäß Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß für Gebrauchsgegenstände, wobei ein Inverkehrbringen von Spielzeug dann nicht vorliegt, wenn sichergestellt ist, dass das Spielzeug in seiner den lebensmittelrechtlichen Vorschriften nicht entsprechenden Beschaffenheit nicht zum Verbraucher gelangt. Art. 3 Z 8 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für kosmetische Mittel, wobei ein Inverkehrbringen dann nicht vorliegt, wenn es sich um die Anwendung am Endverbraucher im Rahmen der Berufsausübung handelt. Für Wasser für den menschlichen Gebrauch gilt auch die Abgabe zum Zweck der Gemeinschaftsversorgung als Inverkehrbringen, sofern diese nicht im Rahmen des familiären Verbandes erfolgt.
 - 10. Unternehmen: Lebensmittelunternehmen gemäß Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 2 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
 Als Lebensmittelunternehmen gelten auch Unternehmen, die Wasser für den menschlichen Gebrauch bereitstellen.
 - 11. Unternehmer: Lebensmittelunternehmer gemäß Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002. Art. 3 Z 3 der Verordnung (EG) Nr. 178/2002 gilt sinngemäß auch für Gebrauchsgegenstände und kosmetische Mittel.
@@ -79,7 +78,7 @@ Im Übrigen gelten die in den unmittelbar anwendbaren, den Geltungsbereich diese
 (6) Verfahren zur Festlegung, Änderung oder Streichung von Rückstandshöchstgehalten bei Lebensmitteln auf Grund der Verordnung (EG) Nr. 396/2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates (ABl. Nr. L 70 vom 16. März 2005) sind von der Agentur durchzuführen. Bei der Wahrnehmung dieser Aufgaben hat die Agentur das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, das Zustellgesetz, BGBl. Nr. 200/1982, und das Verwaltungsvollstreckungsgesetz 1919 – VVG, BGBl. Nr. 53/1991, anzuwenden. Der Bundesminister für Gesundheit ist sachlich in Betracht kommende Oberbehörde und im Instanzenzug übergeordnete Behörde. Die Agentur ist an seine Weisungen gebunden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40192352","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40240854","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **2. Abschnitt**
 **Lebensmittel**
@@ -100,7 +99,7 @@ in Verkehr zu bringen.
 - 1. gesundheitsschädlich, wenn sie geeignet sind, die Gesundheit zu gefährden oder zu schädigen;
 - 2. für den menschlichen Verzehr ungeeignet, wenn die bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist;
 - 3. verfälscht, wenn ihnen wertbestimmende Bestandteile, deren Gehalt vorausgesetzt wird, nicht oder nicht ausreichend hinzugefügt oder ganz oder teilweise entzogen wurden, oder sie durch Zusatz oder Nichtentzug wertvermindernder Stoffe verschlechtert wurden, oder ihnen durch Zusätze oder Manipulationen der Anschein einer besseren Beschaffenheit verliehen oder ihre Minderwertigkeit überdeckt wurde, oder wenn sie nach einer unzulässigen Verfahrensart hergestellt wurden;
-- 4. wertgemindert, wenn sie nach der Herstellung, ohne dass eine weitere Behandlung erfolgt ist, eine erhebliche Minderung an wertbestimmenden Bestandteilen oder ihrer spezifischen, wertbestimmenden Wirkung oder Eigenschaft erfahren haben, soweit sie nicht für den menschlichen Verzehr ungeeignet sind.
+- 4. wertgemindert, wenn sie entweder während der Herstellung oder nach der Herstellung, ohne dass eine weitere Behandlung erfolgt ist, eine erhebliche Minderung an wertbestimmenden Bestandteilen oder ihrer spezifischen, wertbestimmenden Wirkung oder Eigenschaft erfahren haben, soweit sie nicht für den menschlichen Verzehr ungeeignet sind.
 (6) Lebensmittel oder ihre Bestandteile sowie Bestandteile von Gebrauchsgegenständen und kosmetischen Mitteln, die nur nach erfolgter Zulassung in Verkehr gebracht werden dürfen, dürfen zu Forschungs- und Entwicklungszwecken verwendet werden, wenn
 - 1. der Studienleiter oder eine vom ihm beauftragte Person über jedes Experiment oder jede Studie schriftliche Aufzeichnungen führt, in denen die Identität und Herkunft des nicht zugelassenen Lebensmittels, eines Bestandteiles davon oder des nicht zugelassenen Bestandteiles eines Gebrauchsgegenstandes oder kosmetischen Mittels, die gelieferten Mengen sowie Namen und Anschriften der Personen, die die Ware erhalten haben, festgehalten werden, und ferner Unterlagen zusammenstellt, in denen alle verfügbaren Angaben über mögliche Auswirkungen auf die Gesundheit von Menschen enthalten sind, und
 - 2. die Zustimmung der Ethikkommission gemäß § 41 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder gemäß § 30 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, oder einer nach einem Ausführungsgesetz zu § 8c des Krankenanstalten- und Kuranstaltengesetzes, BGBl. Nr. 1/1957, in den Ländern eingerichteten Ethikkommission, vorliegt.
@@ -123,13 +122,13 @@ Die in den Z 1 und 2 genannten Unterlagen sind den Aufsichtsorganen gemäß § 2
 (2) Die Verordnung gemäß Abs. 1 ist aufzuheben, wenn die Gefahr, die Anlass für die angeordneten Ausnahmen war, nicht mehr besteht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40192353","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40240855","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Meldung von Lebensmitteln für spezielle Gruppen**
 § 8. (1) Es ist verboten, Säuglingsanfangsnahrung und Lebensmittel für besondere medizinische Zwecke vor ihrer Meldung beim Bundesministerium für Gesundheit und Frauen in Verkehr zu bringen.
 (2) Mit der Meldung gemäß Abs. 1 ist ein Muster des für das Lebensmittel für spezielle Gruppen verwendeten Etiketts vorzulegen.
 (3) Der Bundesminister für Gesundheit kann mit Verordnung der Agentur die Entgegennahme der Meldungen gemäß Abs. 1 übertragen und im Einvernehmen mit dem Bundesminister für Finanzen kostendeckende Gebühren hierfür festsetzen.
-(4) Eine Meldung gemäß Abs. 1 ist nicht erforderlich für die Zubereitung von Speisen in Krankenanstalten, Kuranstalten und sonstigen Einrichtungen der Gemeinschaftsversorgung sowie in gewerblichen Betrieben zur Verabreichung durch diese Einrichtungen unmittelbar an den Verbraucher, sofern die Zubereitung nach den Vorgaben eines Arztes oder eines Diätassistenten erfolgt oder der diätetische Zweck deutlich deklariert wird.
+(4) Eine Meldung gemäß Abs. 1 ist nicht erforderlich für die Zubereitung von Speisen in Krankenanstalten, Kuranstalten und sonstigen Einrichtungen der Gemeinschaftsversorgung sowie in gewerblichen Betrieben zur Verabreichung durch diese Einrichtungen unmittelbar an den Verbraucher, sofern die Zubereitung nach den Vorgaben eines Arztes oder eines Diätassistenten erfolgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40122276","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
@@ -139,7 +138,7 @@ Die in den Z 1 und 2 genannten Unterlagen sind den Aufsichtsorganen gemäß § 2
 (2) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Zielsetzung und die sonstigen allgemeinen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der Wissenschaft und Technologie nach Anhören der Codexkommission mit Verordnung für Lebensmittel die Behandlung mit ionisierenden Strahlen zuzulassen. Dabei sind das anzuwendende Verfahren sowie die für den Schutz der Verbraucher erforderlichen Vorkehrungen und die Art der Kennzeichnung der Behandlung festzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40203681","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40240856","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **3. Abschnitt**
 **Hygiene im Lebensmittelbereich**
@@ -149,7 +148,7 @@ Die in den Z 1 und 2 genannten Unterlagen sind den Aufsichtsorganen gemäß § 2
 - 2. einer gemäß § 6 erlassenen Verordnung, oder
 - 3. einem gemäß dem Verfahren nach Art. 14 Abs. 3 der Verordnung (EG) Nr. 852/2004 gefassten Beschluss
 vorgeschrieben ist.
-(2) Die Pflicht zur Beantragung der Zulassung gemäß Abs. 1 entfällt für Betriebe, denen vor dem In-Kraft-Treten dieses Bundesgesetzes gemäß der Fischhygieneverordnung, BGBl. II Nr. 260/1997 oder der Eiprodukteverordnung, BGBl. Nr. 527/1996, oder der Milchhygieneverordnung, BGBl. Nr. 897/1993, eine Kontrollnummer oder gemäß dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, eine Veterinärkontrollnummer zugeteilt wurde. Diese Betriebe gelten als zugelassen im Sinne des Art. 4 der Verordnung (EG) Nr. 853/2004 und des Art. 3 der Verordnung (EG) Nr. 854/2004 vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004).
+(2) Die Pflicht zur Beantragung der Zulassung gemäß Abs. 1 entfällt für Betriebe, denen vor dem In-Kraft-Treten dieses Bundesgesetzes gemäß der Fischhygieneverordnung, BGBl. II Nr. 260/1997 oder der Eiprodukteverordnung, BGBl. Nr. 527/1996, oder der Milchhygieneverordnung, BGBl. Nr. 897/1993, eine Kontrollnummer oder gemäß dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, eine Veterinärkontrollnummer zugeteilt wurde. Diese Betriebe gelten als zugelassen im Sinne des Art. 4 der Verordnung (EG) Nr. 853/2004.
 (3) Im Interesse einer zweckmäßigen, raschen, einfachen und kostensparenden Verwaltung sind vom Landeshauptmann bei den Behörden bereits vorhandene geeignete Daten, insbesondere die Daten der bundesländereinheitlichen Datenbank (Amtliches Lebensmittel-, Informations- und Auswertesystem – ALIAS), des land- und forstwirtschaftlichen Betriebsinformationssystems (LFBIS) und des Gewerberegisters, zu nutzen.
 (4) Der Bundesminister für Gesundheit hat zum Zweck der effizienten Durchführung der Kontrolle ein elektronisches Register der gemäß Art. 6 der Verordnung (EG) Nr. 852/2004 eingetragenen und gemäß Abs. 1 und 2 zugelassenen Betriebe einzurichten und zu führen. Der Bundesminister für Gesundheit kann die Bundesanstalt „Statistik Österreich“ beauftragen, für ihn dieses elektronische Register einzurichten und zu führen. Die Bundesanstalt „Statistik Österreich“ kann hierzu das Register gemäß § 25 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, und den ÖNACE-Code heranziehen. Der Landeshauptmann hat für Zwecke des elektronischen Registers die eingetragenen und zugelassenen Betriebe an den Bundesminister für Gesundheit oder die mit der Errichtung und Führung des elektronischen Registers beauftragte Stelle elektronisch zu melden. Die Daten der eingetragenen und zugelassenen Betriebe dieses Registers sind dem Bundesminister für Gesundheit und dem Landeshauptmann zwecks Wahrnehmung ihrer Aufgaben gemäß dieses Bundesgesetzes elektronisch zur Verfügung zu stellen.
 (4a) Für die Führung des Registers ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz Verantwortliche im Sinne des Art. 4 Z 7 und die Bundesanstalt „Statistik Österreich“ Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, und des Datenschutzgesetzes (DSG).
@@ -221,11 +220,11 @@ in Verkehr zu bringen.
 (2) § 5 Abs. 2, 3 und 4 gelten sinngemäß.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40122339","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40240857","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Zulassungsverfahren**
 § 17. (1) Es ist verboten, Stoffe, die bisher nicht für die Herstellung von Gebrauchsgegenständen gemäß § 3 Z 7 lit. a rechtmäßig Verwendung gefunden haben, vor erfolgter Zulassung oder entgegen den Zulassungsbedingungen für diese Zwecke in Verkehr zu bringen.
-(2) Der Bundesminister für Gesundheit hat, wenn das unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und der Technologie mit dem Schutz der Verbraucher vor Gesundheitsschädigung und vor einem nachteiligen Einfluss auf Lebensmittel oder kosmetische Mittel vereinbar ist, und sofern nicht das Antragsverfahren gemäß der Verordnung (EG) Nr. 1935/2004 anzuwenden ist, auf Antrag nicht zugelassene Stoffe im Sinne des Abs. 1 mit Bescheid zuzulassen, Reinheitsanforderungen vorzuschreiben und Bedingungen für ihre Verwendung anzugeben. Der Bescheid ist zu befristen, wobei die Befristung fünf Jahre nicht übersteigen darf. Er ist aufzuheben, wenn die Voraussetzungen für die Zulassung nicht mehr gegeben sind. Mit dem Antrag auf Zulassung hat der Antragsteller alle Unterlagen vorzulegen, die eine Beurteilung des Stoffes und seines Inverkehrbringens ermöglichen.
+(2) Der Bundesminister für Gesundheit hat, wenn das unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und der Technologie mit dem Schutz der Verbraucher vor Gesundheitsschädigung und vor einem nachteiligen Einfluss auf Lebensmittel vereinbar ist, und sofern nicht das Antragsverfahren gemäß der Verordnung (EG) Nr. 1935/2004 anzuwenden ist, auf Antrag nicht zugelassene Stoffe im Sinne des Abs. 1 mit Bescheid zuzulassen, Reinheitsanforderungen vorzuschreiben und Bedingungen für ihre Verwendung anzugeben. Der Bescheid ist zu befristen, wobei die Befristung fünf Jahre nicht übersteigen darf. Er ist aufzuheben, wenn die Voraussetzungen für die Zulassung nicht mehr gegeben sind. Mit dem Antrag auf Zulassung hat der Antragsteller alle Unterlagen vorzulegen, die eine Beurteilung des Stoffes und seines Inverkehrbringens ermöglichen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40163916","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
@@ -284,16 +283,16 @@ in Verkehr zu bringen.
 sicherzustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40122285","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40240858","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **7. Abschnitt**
 **Gebühren**
 **Entrichtung von Gebühren für Antragsverfahren und Meldungen**
 § 23. (1) Wird der Bundesminister für Gesundheit auf Grund dieses Bundesgesetzes auf Antrag oder im Rahmen einer Meldung tätig, so hat derjenige, der diese behördlichen Tätigkeiten in Anspruch nimmt, nach Maßgabe einer Gebührentarifverordnung, die von dem Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen ist, Gebühren nach kostendeckenden Tarifen zu entrichten. Die Kosten für die Bewertung durch die Agentur sind direkt an diese zu entrichten.
-(2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß § 4 Abs. 4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß § 66 an die Agentur zu entrichten.
+(2) Für die Bewertung im Rahmen von Antragsverfahren gemäß § 4 Abs. 4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß § 66 an die Agentur zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40192354","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40240859","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **2. Hauptstück**
 **Amtliche Kontrolle**
@@ -301,14 +300,16 @@ sicherzustellen.
 **Aufsichtsorgane**
 **Allgemeines**
 § 24. (1) Die Kontrolle der Einhaltung der lebensmittelrechtlichen Vorschriften obliegt dem Landeshauptmann. Dem Landeshauptmann obliegt auch die Kontrolle der Einhaltung des Bundesgesetzes über den Verkehr mit Speisesalz, BGBl. Nr. 112/1963.
-(2) Die amtliche Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr. 178/2002, der Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004, berichtigt durch ABl. Nr. L 191 vom 28. Mai 2004) und der Verordnung (EG) Nr. 854/2004 samt Änderungsverordnungen und Durchführungsvorschriften sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
-(3) Der Landeshauptmann hat sich zur Erfüllung seiner Aufgaben besonders geschulter Organe als Aufsichtsorgane zu bedienen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen und deren Bestellung durch einen entsprechenden Bestellungsakt kundzutun ist. Als besonders geschult gelten Aufsichtsorgane, die den Ausbildungserfordernissen gemäß § 29 entsprechen. Für die Schlachttier- und Fleischuntersuchung sowie für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben müssen die Aufsichtsorgane, ausgenommen Personen gemäß Abs. 5, ein Studium der Veterinärmedizin abgeschlossen haben. Sie gelten als amtliche Tierärzte im Sinne der Verordnung (EG) Nr. 854/2004. Die Aufsichtsorgane können auch in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen.
-(4) Wird mit den unter Abs. 3 genannten bestellten amtlichen Tierärzten nicht das Auslangen gefunden, kann der Landeshauptmann Tierärzte, die in keinem Dienstverhältnis zu einer Gebietskörperschaft stehen und die die Ausbildungserfordernisse gemäß § 29 erfüllen, für die Schlachttier- und Fleischuntersuchung, für Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben sowie für die Entnahme von Proben von lebenden Tieren gemäß § 56 als amtliche Tierärzte gemäß § 28 beauftragen. Diese Personen dürfen auch für Hygienekontrollen in anderen zugelassenen Betrieben herangezogen werden, sofern sie die dafür vorgesehenen Ausbildungserfordernisse gemäß § 29 erfüllen.
-(5) Der Landeshauptmann kann zur Unterstützung der amtlichen Tierärzte bei der Schlachttier- und Fleischuntersuchung und den Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben amtliche Fachassistenten heranziehen, die die Ausbildungserfordernisse gemäß § 29 erfüllen. Diese unterliegen in ihrer Tätigkeit nach diesem Bundesgesetz der Fachaufsicht und den fachlichen Weisungen des amtlichen Tierarztes. Der Umfang der Tätigkeit ergibt sich aus Art. 5 Z 4 der Verordnung (EG) Nr. 854/2004. Diese können in einem Dienstverhältnis zu einer Gebietskörperschaft oder in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen, oder gemäß § 28 beauftragt werden.
-(6) Der Landeshauptmann kann unter den in Art. 5 Z 6 der Verordnung (EG) Nr. 854/2004 gegebenen Bedingungen betriebseigene Hilfskräfte dem zuständigen amtlichen Tierarzt auf Antrag des Betriebes zur Hilfestellung für bestimmte Aufgaben zuordnen.
+(2) Die amtliche Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr. 178/2002 und der Verordnung (EU) 2017/625 vom 15. März 2017 über amtliche Kontrollen (ABl. Nr. L 95 vom 7. April 2017) samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
+(3) Der Landeshauptmann hat sich zur Erfüllung seiner Aufgaben besonders geschulter Organe als Aufsichtsorgane zu bedienen, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen und deren Bestellung durch einen entsprechenden Bestellungsakt kundzutun ist. Als besonders geschult gelten Aufsichtsorgane, die den Ausbildungserfordernissen gemäß § 29 entsprechen. Für die Schlachttier- und Fleischuntersuchung sowie für Hygienekontrollen von Schlacht- und Wildbearbeitungsbetrieben müssen die Aufsichtsorgane, ausgenommen Personen gemäß Abs. 5, ein Studium der Veterinärmedizin abgeschlossen haben. Sie gelten als amtliche Tierärzte im Sinne der Verordnung (EU) 2017/625. Die Aufsichtsorgane können auch in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen.
+(4) Wird mit den unter Abs. 3 genannten bestellten amtlichen Tierärzten nicht das Auslangen gefunden, kann der Landeshauptmann Tierärzte, die in keinem Dienstverhältnis zu einer Gebietskörperschaft stehen und die die Ausbildungserfordernisse gemäß § 29 erfüllen, für die Schlachttier- und Fleischuntersuchung, für Hygienekontrollen von Schlacht- und Wildbearbeitungsbetrieben sowie für die Entnahme von Proben von lebenden Tieren gemäß § 56 als amtliche Tierärzte gemäß § 28 beauftragen. Diese Personen dürfen auch für Hygienekontrollen in anderen zugelassenen Betrieben herangezogen werden, sofern sie die dafür vorgesehenen Ausbildungserfordernisse gemäß § 29 erfüllen.
+(5) Der Landeshauptmann kann zur Unterstützung der amtlichen Tierärzte bei der Schlachttier- und Fleischuntersuchung und den Hygienekontrollen von Schlacht- und Wildbearbeitungsbetrieben amtliche Fachassistenten heranziehen, die die Ausbildungserfordernisse gemäß § 29 erfüllen. Diese unterliegen in ihrer Tätigkeit nach diesem Bundesgesetz der Fachaufsicht und den fachlichen Weisungen des amtlichen Tierarztes. Der Umfang der Tätigkeit ergibt sich aus Art. 17 und 18 der Verordnung (EU) 2017/625. Diese können in einem Dienstverhältnis zu einer Gebietskörperschaft oder in einem Dienstverhältnis zu einer juristischen Person, die sich im Eigentum eines Landes oder mehrerer Länder befindet, stehen, oder gemäß § 28 beauftragt werden.
+(6) Der Landeshauptmann kann unter den in Art. 18 der Verordnung (EU) 2017/625 gegebenen Bedingungen betriebseigene Hilfskräfte dem zuständigen amtlichen Tierarzt auf Antrag des Betriebes zur Hilfestellung für bestimmte Aufgaben zuordnen.
 (7) Sämtliche in Abs. 3 bis 6 genannten Personen müssen einen Gesundheitszustand aufweisen, der sicherstellt, dass bei der Tätigkeit mit Lebensmitteln keine Möglichkeit der Übertragung von Krankheitserregern besteht. Der Bundesminister für Gesundheit kann nach Anhören der Codexkommission nähere Bestimmungen in Form von Leitlinien hierfür erlassen.
+(8) Der Landeshauptmann kann für Kontrollen in Zerlegungsbetrieben amtliche Tierärzte oder amtliche Fachassistenten oder andere für diesen Zweck besonders geschulte Personen gemäß Art. 2 Z 5 der Delegierten Verordnung (EU) 2019/624 heranziehen.
+(9) Der Landeshauptmann kann beauftragte amtliche Tierärzte oder beauftragte amtliche Fachassistenten neben Schlacht- und Wildbearbeitungsbetrieben, auch in Zerlegungs- und Fleischverarbeitungsbetrieben sowie in Kühlhäusern, in denen Fleisch gelagert wird, zur Kontrolle heranziehen.
 (8) Der Landeshauptmann kann beauftragte amtliche Tierärzte und beauftragte amtliche Fachassistenten, zusätzlich zu den in Abs. 3 3. Satz genannten Betrieben, auch in Fleischverarbeitungsbetrieben und in Kühlhäusern, in denen Fleisch gelagert wird, zur Kontrolle heranziehen.
-(9) Aufsichtsorgane gemäß Abs. 3 sind zur Führung des Funktionstitels „Lebensmittelinspektor“ oder im Fall des amtlichen Tierarztes zur Führung des Funktionstitels „tierärztlicher Lebensmittelinspektor“ berechtigt. Die Berechtigung zur Führung des Funktionstitels „tierärztlicher Lebensmittelinspektor“ gilt auch für Aufsichtsorgane gemäß Abs. 4.
+(10) Aufsichtsorgane gemäß Abs. 3 sind zur Führung des Funktionstitels „Lebensmittelinspektor“ oder im Fall des amtlichen Tierarztes zur Führung des Funktionstitels „tierärztlicher Lebensmittelinspektor“ berechtigt. Die Berechtigung zur Führung des Funktionstitels „tierärztlicher Lebensmittelinspektor“ gilt auch für Aufsichtsorgane gemäß Abs. 4.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40074119","since":"2006-01-21"} -->
@@ -317,6 +318,15 @@ sicherzustellen.
 § 25. (1) Der Landeshauptmann kann, wenn es Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der amtlichen Kontrolle erfordern, Aufgaben der amtlichen Kontrolle – ausgenommen Schlachttier- und Fleischuntersuchung, Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben sowie Rückstandskontrollen bei lebenden Tieren und Fleisch – mit Verordnung solchen Gemeinden übertragen, die über eigene Aufsichtsorgane im Sinne des § 24 Abs. 3 und – zur Setzung von mit Bescheid zu erlassenden Maßnahmen gemäß § 39 – über andere Bedienstete verfügen. Die Gemeinden sind hinsichtlich der ihnen übertragenen Aufgaben gemäß Art. 119 Abs. 2 B-VG dem Landeshauptmann unterstellt.
 (2) Der Landeshauptmann hat eine nach Abs. 1 vorgenommene Übertragung von Aufgaben zurückzunehmen, wenn die Gemeinde diese Aufgaben nicht erfüllt oder wenn die Voraussetzungen, unter denen die Übertragung erfolgt ist, weggefallen sind.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40240902","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+
+**Aufgaben des Bundesamtes für Verbrauchergesundheit**
+§ 25a. (1) Die amtliche Kontrolle von Sendungen von Lebensmitteln sowie Gebrauchsgegenständen gemäß § 3 Z 7 lit. a beim Eingang in die Europäische Union über österreichisches Staatsgebiet ist vom Bundesamt für Verbrauchergesundheit, welches gemäß § 6c des Gesundheits- und Ernährungssicherheitsgesetzes – GESG, BGBl. I Nr. 63/2002, errichtet wurde, durchzuführen. Dabei ist nach Titel II Kapitel V der Verordnung (EU) 2017/625 samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten vorzugehen. Mit 1. Jänner 2023 ist auch die amtliche Kontrolle von Sendungen von Gebrauchsgegenständen gemäß § 3 Z 7 lit. b bis e sowie von kosmetischen Mitteln bei der Einfuhr in die Europäische Union vom Bundesamt für Verbrauchergesundheit auf der Grundlage der Verordnung (EU) 2019/1020 vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011 (ABl. Nr. L 169 vom 25. Juni 2019) durchzuführen.
+(2) Dem Bundesamt für Verbrauchergesundheit obliegt auch die Ausstellung amtlicher Bescheinigungen für Waren gemäß § 1 Abs. 1 für die freie Handelbarkeit sowie zum Zwecke der Ausfuhr von Warensendungen in Drittländer auf Antrag des Verfügungsberechtigten, wenn für den jeweiligen Staat eine solche vorgesehen ist. Als Grundlage dafür dienen Verkehrsfähigkeitsgutachten, die von der Agentur gemäß § 65 LMSVG, einer Untersuchungsstelle der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hierzu berechtigten Person, stammen. Die Festlegung und Einhebung von Gebühren für diese Tätigkeiten erfolgt gemäß § 6c Abs. 1 Z 5 GESG.
+(3) Waren gemäß § 1 Abs. 1, die über das Internet oder andere Fernabsatzkanäle aus Mitgliedstaaten der EU, EWRVertragsstaaten oder Drittstaaten in Österreich zum Verkauf angeboten werden, unterliegen einem regelmäßigen Monitoring durch das Bundesamt für Verbrauchergesundheit. Die Bestimmungen der §§ 36 und 37 finden sinngemäß Anwendung.
+(4) Das Bundesamt für Verbrauchergesundheit hat den Landeshauptmann unverzüglich zu informieren, wenn im Rahmen seiner Tätigkeiten gemäß § 6c GESG der Zuständigkeitsbereich gemäß § 24 Abs. 1 berührt wird.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40074120","since":"2006-01-21"} -->
 
@@ -324,10 +334,10 @@ sicherzustellen.
 § 26. Die Durchführung der Schlachttier- und Fleischuntersuchung gemäß Abschnitt 4 von Provianttieren, die im Eigentum des österreichischen Bundesheeres stehen und deren Fleisch zur Versorgung von Heeresangehörigen dient, obliegt Tierärzten, die Angehörige des Bundesheeres sind und vom Bundesminister für Landesverteidigung hierfür bestellt wurden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40122287","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40240860","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Sonstige mit Kontrollen befasste Personen**
-§ 27. (1) Für die Schlachttieruntersuchung im Herkunftsbetrieb bei Schweinen, Geflügel, Kaninchen und Farmwild gemäß Anhang I Abschnitt IV der Verordnung (EG) Nr. 854/2004, die Vornahme der Kontrollen in Milcherzeugungsbetrieben gemäß Anhang IV Kapitel I der Verordnung (EG) Nr. 854/2004 sowie die Probenentnahme bei lebenden Tieren zur Untersuchung auf Rückstände gemäß § 56 kann der Landeshauptmann auch Tierärzte, die nicht amtliche Tierärzte sind, mit Bescheid zulassen. Diese gelten als zugelassene Tierärzte gemäß der Verordnung (EG) Nr. 854/2004. Die Bestimmungen über die Befangenheit gemäß § 7 AVG und § 47 des Beamten-Dienstrechtsgesetzes 1979 gelten sinngemäß. Interessenskonflikte mit sonstigen beruflichen Tätigkeiten sind zu berücksichtigen.
+§ 27. (1) Für die Schlachttieruntersuchung im Herkunftsbetrieb, die Vornahme der Kontrollen in Milcherzeugungsbetrieben gemäß Art. 5 der Delegierten Verordnung (EU) 2019/624 sowie die Probenentnahme bei lebenden Tieren zur Untersuchung auf Rückstände kann der Landeshauptmann auch Tierärzte, die nicht amtliche Tierärzte sind, mit Bescheid zulassen. Diese gelten als amtliche Tierärzte gemäß der Verordnung (EU) 2017/625. Die Bestimmungen über die Befangenheit gemäß § 7 AVG und § 47 des Beamtendienstrechtsgesetzes 1979 gelten sinngemäß. Interessenkonflikte mit sonstigen beruflichen Tätigkeiten sind zu berücksichtigen.
 (2) Der Bundesminister für Gesundheit kann mit Verordnung nähere Bestimmungen für die Zulassung der in Abs. 1 genannten Tierärzte, insbesondere betreffend die fachlichen Voraussetzungen, die Unbefangenheit, den Arbeitsumfang, die Arbeitseinteilung und die Dauer der Zulassung festlegen.
 (3) Der Landeshauptmann kann für die Erstuntersuchung von in freier Wildbahn erlegtem Wild gemäß Anhang III Abschnitt IV der Verordnung (EG) Nr. 853/2004 entsprechend ausgebildete Jäger heranziehen.
 
@@ -355,10 +365,10 @@ sicherzustellen.
 - 2. mit Ablauf des Jahres, in dem der amtliche Tierarzt oder der amtliche Fachassistent das 68. Lebensjahr vollendet hat.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40122289","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40240861","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Aus und Weiterbildung**
-§ 29. (1) Der Bundesminister für Gesundheit hat mit Verordnung nähere Vorschriften über die Aus und Weiterbildung von Organen nach § 24 Abs. 3 bis 6 zu erlassen. Die Verordnung hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EG) Nr. 882/2004 die Voraussetzungen für die Zulassung zur Ausbildung, Art und Umfang der Aus und Weiterbildung sowie Umfang der Prüfungsfächer und der Prüfungskommission festzulegen, wobei hinsichtlich der Ausbildung von amtlichen Tierärzten und amtlichen Fachassistenten auf die Bestimmungen des Anhangs I Abschnitt III Kapitel IV der Verordnung (EG) Nr. 854/2004 Bedacht zu nehmen ist. Der Bundesminister für Gesundheit kann dabei für bestimmte Organe den Umfang der Aus und Weiterbildung einschränken, um
+§ 29. (1) Der Bundesminister für Gesundheit hat mit Verordnung nähere Vorschriften über die Aus und Weiterbildung von Organen nach § 24 Abs. 3 bis 6 zu erlassen. Die Verordnung hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EU) 2017/625 die Voraussetzungen für die Zulassung zur Ausbildung, Art und Umfang der Aus und Weiterbildung sowie Umfang der Prüfungsfächer und der Prüfungskommission festzulegen, wobei auf die Bestimmungen des Anhangs II Kapitel I, II und III der Delegierten Verordnung (EU) 2019/624 Bedacht zu nehmen ist. Der Bundesminister für Gesundheit kann dabei für bestimmte Organe den Umfang der Aus und Weiterbildung einschränken, um
 - 1. dem spezifischen Aufgabenbereich von amtlichen Tierärzten und amtlichen Fachassistenten oder dem spezifischen Aufgabenbereich von Amtsärzten im Bereich der amtlichen Kontrolle von Wasser für den menschlichen Gebrauch oder
 - 2. einer nachgewiesenen spezifischen Aus und Weiterbildung Rechnung zu tragen.
 (2) Die beauftragten amtlichen Tierärzte gemäß § 24 Abs. 4 und beauftragten amtlichen Fachassistenten
@@ -366,37 +376,37 @@ sicherzustellen.
 - 2. haben vom Landeshauptmann vorgesehene Weiterbildungsveranstaltungen zu besuchen und jährlich den Nachweis darüber dem Landeshauptmann vorzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40163919","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40240862","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **2. Abschnitt**
 **Durchführung der amtlichen Kontrolle**
-**Integrierter Kontrollplan und Jahresbericht**
-§ 30. (1) Der Bundesminister für Gesundheit hat in Zusammenarbeit mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen nach Maßgabe der jeweiligen Zuständigkeit unter Berücksichtigung der Risikobewertung durch die Agentur und nach Befassung der Länder einen mehrjährigen integrierten Kontrollplan im Sinne der Art. 41 ff. der Verordnung (EG) Nr. 882/2004 zu erstellen, der jährlich aktualisiert wird. Spezifische Vorgaben der Europäischen Union sind hierbei zu berücksichtigen. Der Bundesminister für Gesundheit erstellt jährlich bis zum 30. Juni des Folgejahres einen Bericht über die Durchführung des Kontrollplanes.
-(2) Der Landeshauptmann, die Agentur und die Untersuchungsanstalten der Länder übermitteln dem Bundesminister für Gesundheit die hierfür notwendigen Informationen elektronisch bis 31. März des Folgejahres.
+**Mehrjähriger nationaler Kontrollplan (MNKP) und Jahresbericht**
+§ 30. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in Zusammenarbeit mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus und dem Bundesminister für Finanzen nach Maßgabe der jeweiligen Zuständigkeit unter Berücksichtigung der Risikobewertung durch die Agentur und nach Befassung der Länder einen mehrjährigen nationalen Kontrollplan gemäß Art. 109 ff. der Verordnung (EU) 2017/625 zu erstellen, der jährlich aktualisiert wird. Spezifische Vorgaben der Europäischen Union sind hierbei zu berücksichtigen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz erstellt jährlich bis zum 31. August des Folgejahres einen Bericht über die Durchführung des Kontrollplanes.
+(2) Der Landeshauptmann, das Bundesamt für Verbrauchergesundheit, die Agentur und die Untersuchungsanstalten der Länder übermitteln dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz die hiefür notwendigen Informationen elektronisch bis 31. März des Folgejahres.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40163920","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40240863","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Nationaler Kontrollplan**
-§ 31. (1) Im Rahmen des mehrjährigen integrierten Kontrollplans gemäß § 30 hat der Bundesminister für Gesundheit unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jährlich einen nationalen Kontrollplan für die amtliche Kontrolle von Unternehmen und Waren zu erlassen. Dieser wird nach Befassung der Länder und der Agentur und auf Basis von Risikobewertungen und statistischen Daten sowie unter Berücksichtigung der spezifischen Anforderungen besonderer Warengruppen wie zB Nahrungsergänzungsmittel erstellt. Er ist in seinen Grundzügen der Öffentlichkeit zugänglich zu machen.
+§ 31. (1) Im Rahmen des mehrjährigen nationalen Kontrollplans (MNKP) gemäß § 30 hat der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jährlich einen nationalen Kontrollplan für die amtliche Kontrolle von Unternehmen und Waren zu erlassen. Dieser wird nach Befassung der Länder und der Agentur und auf Basis von Risikobewertungen und statistischen Daten sowie unter Berücksichtigung von Art. 9 Abs. 2 der Verordnung (EU) 2017/625 hinsichtlich betrügerischer und irreführender Praktiken erstellt. Er ist in seinen Grundzügen der Öffentlichkeit zugänglich zu machen.
 (2) Der Landeshauptmann hat für die Durchführung des nationalen Kontrollplans in seinem Bundesland Sorge zu tragen und der Bundesminister für Gesundheit bis zum 31. März des Folgejahres über den Vollzug zu berichten. Der Bericht erfolgt im Umfang eines Berichtsschemas, das vom Bundesminister für Gesundheit erlassen wird.
 (3) Der Landeshauptmann hat im Rahmen des nationalen Kontrollplans gemäß Abs. 1 die ordnungsgemäße Durchführung der Schlachttier- und Fleischuntersuchungen sowie der Hygienekontrollen gemäß §§ 53 bis 55 zu kontrollieren.
 (4) Dem Landeshauptmann sind im Interesse einer zweckmäßigen, raschen, einfachen und kostensparenden Verwaltung die bei Behörden bereits vorhandenen Daten, soweit dies zur Wahrnehmung seiner gesetzlichen Aufgaben erforderlich ist, zur Verfügung zu stellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40192355","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40240864","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Lebensmittelsicherheitsbericht und Notfallplan**
 § 32. (1) Der Bundesminister für Gesundheit legt zur Information der Verbraucher jährlich einen Bericht über die Sicherheit von Lebensmitteln vor, in welchen die Ergebnisse des Vollzugs des nationalen Kontrollplans (Anm. 1) gemäß § 31 Abs. 1 einfließen. Der Bericht ist bis 30. Juni des Folgejahres zu veröffentlichen.
-(2) Der Bundesminister für Gesundheit hat einen Notfallplan im Sinne des Art. 13 der Verordnung (EG) Nr. 882/2004 zu erstellen, der Maßnahmen enthält, die unverzüglich durchzuführen sind, wenn eine Ware ein ernstes Risiko für die Gesundheit des Verbrauchers darstellt. Der Notfallplan hat jedenfalls die beteiligten Behörden, ihre Befugnisse und Zuständigkeiten, die Informationswege der Behörden untereinander sowie gegebenenfalls die Informationswege zwischen Behörden und Unternehmer zu umfassen.
+(2) Der Bundesminister für Gesundheit hat einen Notfallplan im Sinne des Art. 115 der Verordnung (EU) 2017/625 zu erstellen, der Maßnahmen enthält, die unverzüglich durchzuführen sind, wenn eine Ware ein ernstes Risiko für die Gesundheit des Verbrauchers darstellt. Der Notfallplan hat jedenfalls die beteiligten Behörden, ihre Befugnisse und Zuständigkeiten, die Informationswege der Behörden untereinander sowie gegebenenfalls die Informationswege zwischen Behörden und Unternehmer zu umfassen.
 (__________________
 Anm. 1: Z 10 der Novelle BGBl. I Nr. 51/2017 lautet: „In § 32 Abs. 1 erster Satz wird die Wortfolge „Revisions- und Probenplans“ durch die Wortfolge „nationalen Kontrollplans“ ersetzt.“. Die zu ersetzende Wortfolge lautet richtig: „Proben- und Revisionsplans“.)
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40163921","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40240865","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Verbindungsstelle**
-§ 33. (1) Zur Unterstützung einer einheitlichen Vorgangsweise bei der amtlichen Kontrolle sowie zur Gewährleistung der in Art. 34 ff. der Verordnung (EG) Nr. 882/2004 normierten Amtshilfe und Zusammenarbeit im Lebensmittelbereich wird durch den Bundesminister für Gesundheit eine Verbindungsstelle eingerichtet.
+§ 33. (1) Zur Unterstützung einer einheitlichen Vorgangsweise bei der amtlichen Kontrolle sowie zur Gewährleistung der in Art. 102 ff. der Verordnung (EU) 2017/625 normierten Amtshilfe und Zusammenarbeit im Lebensmittelbereich wird durch den Bundesminister für Gesundheit eine Verbindungsstelle eingerichtet.
 (2) Der Bundesminister für Gesundheit kann mit Verordnung nähere Vorschriften über Informations- und Kommunikationswege für die Tätigkeit der Verbindungsstelle erlassen.
 
 ## § 34
@@ -408,26 +418,27 @@ Anm. 1: Z 10 der Novelle BGBl. I Nr. 51/2017 lautet: „In § 32 Abs. 1 erster S
 Anm. 1: Art. 1 Z 20 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 29 Abs. 1 und § 34 wird die Wortfolge „Verordnung (EG) Nr. 882/2004“ durch die Wortfolge „Verordnung (EU) 2017/625“ ersetzt.“. Die Einarbeitung in § 34 ist nicht möglich.)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40163922","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 35","id":"NOR40240866","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Befugnisse und Pflichten der Aufsichtsorgane**
-§ 35. (1) Die Aufsichtsorgane haben gemäß Art. 8 der Verordnung (EG) Nr. 882/2004 im Rahmen der einzurichtenden Qualitätsmanagementsysteme nach schriftlich festgelegten Verfahren vorzugehen. Das Qualitätsmanagementsystem ist im gesamten Bundesgebiet einheitlich zu überprüfen. Über jede amtliche Kontrolle ist ein Bericht im Umfang des Art. 9 Abs. 2 der Verordnung (EG) Nr. 882/2004 zu erstellen. Im Falle einer Beanstandung ist dem Unternehmer eine Ausfertigung des Berichtes zur Verfügung zu stellen. Dieser Bericht kann auch der bei der Kontrolle anwesenden betriebsangehörigen Person ausgehändigt werden.
+§ 35. (1) Die Aufsichtsorgane haben gemäß Art. 12 der Verordnung (EU) 2017/625 im Rahmen der einzurichtenden Qualitätsmanagementsysteme nach schriftlich festgelegten Verfahren vorzugehen. Das Qualitätsmanagementsystem ist im gesamten Bundesgebiet einheitlich zu überprüfen. Über jede amtliche Kontrolle ist ein Bericht im Umfang des Art. 13 Abs. 1 der Verordnung (EU) 2017/625 zu erstellen. Im Falle einer Beanstandung ist dem Unternehmer eine Ausfertigung des Berichtes zur Verfügung zu stellen. Dieser Bericht kann auch der bei der Kontrolle anwesenden betriebsangehörigen Person ausgehändigt werden.
 (2) Die Aufsichtsorgane sind befugt, alle für die amtliche Kontrolle maßgeblichen Nachforschungen anzustellen und dabei insbesondere
 - 1. die entsprechenden Grundstücke, Gebäude und Transportmittel zu betreten,
 - 2. die erforderlichen Auskünfte zu verlangen und Personen zu befragen,
 - 3. Geschäftsunterlagen auf Schrift- und Datenträgern einzusehen und gegebenenfalls davon Kopien oder Ausdrucke anzufertigen oder anfertigen zu lassen,
-- 4. Proben nach den §§ 36, 37, 55 und 56 zu entnehmen und
-- 5. Hilfestellung bei der Durchführung der Untersuchungen und der Kontrolle zu verlangen.
+- 4. Proben nach den §§ 36, 37, 55 und 56 zu entnehmen,
+- 5. Hilfestellung bei der Durchführung der Untersuchungen und der Kontrolle zu verlangen,
+- 6. Fotos anzufertigen.
 (3) Die Kontrolle hat, abgesehen von jener der Transportmittel und bei Gefahr im Verzug, während der Geschäfts- oder Betriebszeit stattzufinden und ist in der Regel ohne Vorankündigung durchzuführen.
 (4) Die Aufsichtsorgane haben bei der amtlichen Kontrolle die Störung des Geschäftsbetriebes und jedes Aufsehen tunlichst zu vermeiden.
 (5) Die Aufsichtsorgane haben eine Ausweisurkunde mit sich zu führen und diese auf Verlangen vorzuweisen.
 (6) Die Durchführung einer Kontrolle kann erzwungen werden, wenn deren Duldung verweigert wird. In diesem Fall haben die Organe des öffentlichen Sicherheitsdienstes den Aufsichtsorganen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (7) Die Aufsichtsorgane können bei der Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften eine Organstrafverfügung gemäß § 50 Abs. 1 VStG erlassen oder gemäß § 50 Abs. 5a VStG vorgehen. Sie können auch von der Erstattung einer Anzeige absehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung unbedeutend sind. Sie können den Beschuldigten in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
 (8) Auf Anforderung durch den Landeshauptmann können Sachverständige der Agentur oder der Untersuchungsanstalten der Länder die Aufsichtsorgane bei der Durchführung von Tätigkeiten im Rahmen dieses Bundesgesetzes unterstützen.
-(9) Sachverständige der Europäischen Kommission und des Bundesministeriums für Gesundheit, nationale Experten aus anderen Mitgliedstaaten, die gemeinsam mit Sachverständigen der Europäischen Kommission tätig werden, sowie Personen in Ausbildung gemäß § 29 dürfen die Aufsichtsorgane bei der Durchführung von Tätigkeiten im Rahmen dieses Bundesgesetzes begleiten. Aufsichtsorgane eines Bundeslandes, die im Rahmen der Überprüfung des gemäß § 35 Abs. 1 eingerichteten Qualitätsmangagementsystems tätig werden, dürfen für diesen Zweck Aufsichtsorgane in anderen Bundesländern bei der Durchführung ihrer Tätigkeiten ebenfalls begleiten. Sachverständigen der Europäischen Kommission stehen überdies die Rechte nach Abs. 2 Z 2 und 3 zu. Amtsorgane einer zuständigen Behörde eines anderen Mitgliedstaates dürfen die Aufsichtsorgane auf Grund von Art. 36 der Verordnung (EG) Nr. 882/2004 begleiten. Diese Personen unterliegen der Amtsverschwiegenheit. Abs. 4 und 5 gelten sinngemäß.
+(9) Sachverständige der Europäischen Kommission und des Bundesministeriums für Gesundheit, nationale Experten aus anderen Mitgliedstaaten, die gemeinsam mit Sachverständigen der Europäischen Kommission tätig werden, sowie Personen in Ausbildung gemäß § 29 dürfen die Aufsichtsorgane bei der Durchführung von Tätigkeiten im Rahmen dieses Bundesgesetzes begleiten. Aufsichtsorgane eines Bundeslandes, die im Rahmen der Überprüfung des gemäß § 35 Abs. 1 eingerichteten Qualitätsmangagementsystems tätig werden, dürfen für diesen Zweck Aufsichtsorgane in anderen Bundesländern bei der Durchführung ihrer Tätigkeiten ebenfalls begleiten. Sachverständigen der Europäischen Kommission stehen überdies die Rechte nach Abs. 2 Z 2 und 3 zu. Amtsorgane einer zuständigen Behörde eines anderen Mitgliedstaates dürfen die Aufsichtsorgane auf Grund von der in Art. 104 Abs. 2 der Verordnung (EU) 2017/625 normierten Amtshilfe und Zusammenarbeit begleiten. Diese Personen unterliegen der Amtsverschwiegenheit. Abs. 4 und 5 gelten sinngemäß.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40163923","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 36","id":"NOR40240867","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Probenahme**
 § 36. (1) Die Aufsichtsorgane können Proben von Waren einschließlich ihrer Werbemittel, Etiketten und Verpackungen entnehmen.
@@ -441,14 +452,15 @@ Anm. 1: Art. 1 Z 20 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 29 Abs. 1 
 (9) Die entnommene amtliche Probe ist der örtlich zuständigen Einrichtung der Agentur oder der örtlich zuständigen Untersuchungsanstalt der Länder zwecks Untersuchung gemäß § 68 Abs. 1 zu übermitteln.
 (10) Für die entnommene amtliche Probe ist auf Verlangen des Unternehmers eine Entschädigung vom Bund zu leisten, sofern der Wert der Probe 150 € – bezogen auf den Einstandspreis der Ware – übersteigt. Die Entschädigung entfällt, wenn auf Grund dieser Probe entweder eine bestimmte Person bestraft, verurteilt oder auf den Verfall der betreffenden Ware erkannt worden ist. Für Gegenproben ist keine Entschädigung zu leisten.
 (11) Der jeweils über die betreffende Gegenprobe verfügungsberechtigte Unternehmer kann auf die Entnahme der ihm zustehenden Gegenprobe verzichten.
-(12) Anlässlich der Probenziehung ist vom Aufsichtsorgan ein Begleitschreiben auszufertigen, welches der amtlichen Probe beizulegen ist. Den Gegenproben ist je eine Kopie oder ein Ausdruck des Begleitschreibens beizulegen. Die nähere Ausgestaltung des Probenbegleitschreibens ist von dem Bundesminister für Gesundheit mit Erlass festzulegen.
+(12) Anlässlich der Probenziehung ist vom Aufsichtsorgan ein Begleitschreiben anzufertigen, welches der amtlichen Probe beizulegen oder elektronisch zu übermitteln ist. Den Gegenproben ist je eine Kopie oder ein Ausdruck des Begleitschreibens beizulegen. Das Begleitschreiben darf dem Unternehmer auch elektronisch übermittelt werden. Die nähere Ausgestaltung des Probenbegleitschreibens ist vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz mit Erlass festzulegen. Im Probenbegleitschreiben werden als personenbezogene Daten Name und Anschrift des Lebensmittelunternehmers sowie gegebenenfalls der Name der bei der Probeziehung anwesenden Personen im Lebensmittelunternehmen angeführt.
 (13) Der Bundesminister für Gesundheit kann, wenn das im Interesse einer wirksamen und zweckmäßigen Kontrolle geboten ist, mit Verordnung hiefür besonders geschulten Aufsichtsorganen bestimmte Vorprüfungen und einfache Untersuchungen, deren Durchführung an Ort und Stelle möglich ist, auftragen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40122297","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40240868","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Monitoring**
-§ 37. Um sich einen Überblick über den Stand der Einhaltung der lebensmittelrechtlichen Vorschriften zu verschaffen, insbesondere um bestimmte Fragestellungen abzuklären, können der Bundesminister für Gesundheit oder der Landeshauptmann Monitoringaktionen (Beobachtungen gemäß Art. 2 Z 8 der Verordnung (EG) Nr. 882/2004) anordnen. Bei Probenahme im Rahmen von Monitoringaktionen ist abweichend von § 36 Abs. 2 nur eine Probe zu entnehmen. Monitoringproben ziehen unmittelbar keine Maßnahmen gemäß § 39 sowie keine Beschlagnahme gemäß § 41 nach sich. Die Aufsichtsorgane sind unverzüglich von der für die Untersuchung zuständigen Stelle über Ergebnisse, die auf den Verdacht eines Verstoßes gegen die lebensmittelrechtlichen Vorschriften schließen lassen, zu informieren.
+§ 37. (1) Um sich einen Überblick über den Stand der Einhaltung der lebensmittelrechtlichen Vorschriften zu verschaffen, insbesondere im Internet, aber auch um bestimmte Fragestellungen abzuklären, können der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz oder der Landeshauptmann Monitoringaktionen (andere amtliche Tätigkeiten gemäß Art. 2 Abs. 2 der Verordnung (EU) Nr. 2017/625) anordnen.
+(2) Bei Probenahme im Rahmen von Monitoringaktionen ist abweichend von § 36 Abs. 2 nur eine Probe zu entnehmen. Bei Monitoringaktionen, die den Internethandel betreffen, ist die Probe zu kaufen. Monitoringproben ziehen unmittelbar keine Maßnahmen gemäß § 39 sowie keine Beschlagnahme gemäß § 41 nach sich. Die Aufsichtsorgane sind unverzüglich von der für die Untersuchung zuständigen Stelle über Ergebnisse, die auf den Verdacht eines Verstoßes gegen die lebensmittelrechtlichen Vorschriften schließen lassen, zu informieren.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40192356","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
@@ -471,11 +483,11 @@ vorzugehen und
 (4) Der Bundesminister für Gesundheit kann mit Verordnung nähere Vorschriften über die von Unternehmern zu treffenden Maßnahmen gemäß Abs. 1 Z 5 lit. a erlassen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40150314","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40240869","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Maßnahmen**
 § 39. (1) Bei Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften hat der Landeshauptmann mit Bescheid, gegebenenfalls unter einer gleichzeitig zu setzenden angemessenen Frist und unter Ausspruch der notwendigen Bedingungen oder Auflagen, die nach Art des Verstoßes und unter Berücksichtigung des Prinzips der Verhältnismäßigkeit erforderlichen Maßnahmen zur Mängelbehebung oder Risikominderung anzuordnen, wie insbesondere:
-- 1. die Einschränkung oder das Verbot des Inverkehrbringens oder der Verwendung;
+- 1. die Einschränkung oder das Verbot des Inverkehrbringens oder der Verwendung, einschließlich der Abschaltung der vom Unternehmer betriebenen oder genutzten Internetseiten;
 - 2. die teilweise oder gänzliche Schließung von Betrieben;
 - 3. die Untersagung oder Einschränkung der Benützung von Räumen und Betriebsmitteln;
 - 4. den Entzug oder die Aussetzung der Zulassung von Betrieben;
@@ -490,19 +502,19 @@ vorzugehen und
 - 13. die Durchführung baulicher, anlagentechnischer und ausstattungsmäßiger Verbesserungen;
 - 14. die unverzügliche Berichtspflicht über die Durchführung der angeordneten Maßnahmen.
 Der Unternehmer hat die Kosten der Maßnahmen zu tragen.
-(2) Das Aufsichtsorgan kann vor der allfälligen Erlassung eines Bescheides gemäß Abs. 1, ausgenommen in den Fällen der Z 1, 2, 3, 4 und 8, den Betrieb schriftlich, allenfalls unter Setzung einer angemessenen Frist, zur Abstellung der wahrgenommenen Verstöße auffordern, sofern der Mangel nicht sofort an Ort und Stelle behoben wird. Diese Aufforderung kann im Fall einer Betriebsrevision der bei der Kontrolle anwesenden betriebsangehörigen Person ausgehändigt werden. Kommt der Unternehmer der Aufforderung nicht oder nicht innerhalb der gesetzten Frist nach, ist ein Bescheid gemäß Abs. 1 zu erlassen.
-(3) Bei Gefahr im Verzug kann das Aufsichtsorgan mit Bescheid zu erlassende Maßnahmen nach vorhergegangener Verständigung des Unternehmers oder einer mit der Betriebsführung beauftragten Person auch ohne vorausgegangenes Verfahren und vor Erlassung eines förmlichen Bescheides an Ort und Stelle anordnen; hierüber ist jedoch binnen einer Woche ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Anordnung als aufgehoben gilt.
+(2) Das Aufsichtsorgan kann vor der allfälligen Erlassung eines Bescheides gemäß Abs. 1, ausgenommen in den Fällen der Z 1, 2, 3, 4 und 8, den Betrieb schriftlich, allenfalls unter Setzung einer angemessenen Frist, zur Abstellung der wahrgenommenen Verstöße auffordern, sofern der Mangel nicht sofort an Ort und Stelle behoben wird. Diese Aufforderung kann im Fall einer Betriebsrevision der bei der Kontrolle anwesenden betriebsangehörigen Person ausgehändigt werden. Kommt der Unternehmer der Aufforderung nicht oder nicht innerhalb der gesetzten Frist nach, ist ein Bescheid gemäß Abs. 1 zu erlassen. Den im Bescheid angeordneten Maßnahmen ist auch dann nachzukommen, wenn ein Wechsel in der Person des Unternehmers eintritt.
+(3) Bei Gefahr im Verzug kann das Aufsichtsorgan mit Bescheid zu erlassende Maßnahmen nach vorhergegangener Verständigung des Unternehmers oder einer mit der Betriebsführung beauftragten Person auch ohne vorausgegangenes Verfahren und vor Erlassung eines förmlichen Bescheides an Ort und Stelle anordnen; hierüber ist jedoch binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Anordnung als aufgehoben gilt.
 (4) Im Falle von lebensmittelbedingten Krankheitsausbrüchen hat der Landeshauptmann bei Mitteilung eines begründeten Verdachts hinsichtlich des möglichen Verursachers
 - 1. durch den Amtsarzt gemäß dem Epidemiegesetz 1950, BGBl. Nr. 186, oder
 - 2. auf Grund eines Berichtes gemäß § 7 Abs. 2 des Zoonosengesetzes, BGBl. I Nr. 128/2005,
 gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40150315","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40240870","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Revision**
-§ 40. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die auf der Grundlage von § 39 erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
+§ 40. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die auf der Grundlage von § 39 erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben. Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz steht gemäß Art. 133 Abs. 8 BVG das Recht zu, gegen Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Revision wegen Rechtswidrigkeit aufgrund einer Verletzung unionsrechtlicher Vorschriften beim Verwaltungsgerichtshof zu erheben.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40095646","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -568,68 +580,52 @@ gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
 § 45. Der Bundesminister für Gesundheit kann unter den Bedingungen des Art. 54 der Verordnung (EG) Nr. 178/2002 mit Verordnung Sofortmaßnahmen in Bezug auf Lebensmittel erlassen, wenn ein Lebensmittel wahrscheinlich ein ernstes Risiko für die Gesundheit von Menschen darstellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40217690","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40240871","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **3. Abschnitt**
-**Verbringen, Einfuhr, Ausfuhr und innergemeinschaftlicher Handel von Waren**
+**Verbringen, Eingang, Einfuhr, Ausfuhr und Handel von Waren innerhalb der Europäischen Union**
 **Mitwirkung der Zollbehörden**
-§ 46. (1) Betrifft die Kontrolle Waren, die der zollamtlichen Kontrolle unterliegen, oder Transportmittel, auf denen sich solche Gegenstände befinden, darf die Kontrolle durch Aufsichtsorgane nur bei einer Zollstelle oder anlässlich einer zollamtlichen Abfertigung vorgenommen werden. In Freizonen oder Freilagern ist die Kontrolle – während sie für Zollamtshandlungen geöffnet sind – jederzeit zulässig.
-(2) Der Bundesminister für Gesundheit kann im Einvernehmen mit dem Bundesminister für Finanzen, wenn dies zur raschen Feststellung der Beschaffenheit von eingeführten Waren oder zur Vereinfachung des Verfahrens bei der Entnahme von Proben solcher Waren geboten ist, mit Verordnung bestimmen, dass dem Zollamt Österreich, soweit es für die genannten Zwecke erforderlich ist, die Befugnisse zukommen, die gemäß § 35 den Aufsichtsorganen zustehen. In der Verordnung sind die Waren auch mit ihrer Nummer der kombinierten Nomenklatur (KN-Code) in der jeweils geltenden Fassung zu bezeichnen.
-(3) Machen Organe bei der zollamtlichen Abfertigung von Waren Wahrnehmungen, die Anlass zu Zweifeln geben, ob die Ware den lebensmittelrechtlichen Vorschriften entspricht, so haben sie ihre Wahrnehmungen unverzüglich dem Landeshauptmann mitzuteilen. Dabei ist nach der Verordnung (EWG) Nr. 339/93 vom 8. Februar 1993 über die Kontrolle der Übereinstimmung von aus Drittländern eingeführten Erzeugnissen mit den geltenden Produktsicherheitsvorschriften (ABl. Nr. L 40 vom 17. Februar 1993) vorzugehen.
+§ 46. Machen Organe bei der zollamtlichen Abfertigung von Waren Wahrnehmungen, die Anlass zu Zweifeln geben, ob die Ware den lebensmittelrechtlichen Vorschriften entspricht, so haben sie ihre Wahrnehmungen unverzüglich dem Landeshauptmann mitzuteilen. Dabei ist nach Art. 76 der Verordnung (EU) 2017/625 vorzugehen und soweit es Gebrauchsgegenstände gemäß § 3 Z 7 lit. b bis e sowie kosmetische Mittel betrifft nach den §§ 25 bis 28 der Verordnung (EU) 2019/1020. Mit 1. Jänner 2023 sind die Wahrnehmungen nicht mehr dem Landeshauptmann, sondern dem Bundesamt für Verbrauchergesundheit mitzuteilen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40163928","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 47","id":"NOR40240872","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
-**Meldung von Warensendungen**
-§ 47. (1) Sind Waren auf Grund von Rechtsakten der Europäischen Kommission einer verstärkten Kontrolle bei der Einfuhr aus Drittstaaten gemäß § 49 Abs. 4 zu unterziehen, so haben die Unternehmer die Zollbehörden und das Bundesministerium für Gesundheit vorab rechtzeitig über Art und Ankunftszeit der Sendung zu verständigen.
-(2) Der Bundesminister für Gesundheit kann im Einvernehmen mit dem Bundesminister für Finanzen die Einzelheiten der Vorabinformation kontrollpflichtiger Sendungen mit Verordnung festlegen.
-(3) Die Kontrolle bei der Einfuhr aus Drittstaaten ist durch vom Bundesminister für Gesundheit bestellte Organe, die für die Grenzkontrolle besonders geschult sind, auszuüben. Die fachliche Aufsicht ist vom Bundesminister für Gesundheit wahrzunehmen. Bei der dienstlichen Tätigkeit haben diese Organe ein Dienstabzeichen sichtbar zu tragen.
+**Kontrolle von Warensendungen**
+§ 47. (1) Die amtliche Kontrolle der Sendungen von Waren durch das Bundesamt für Verbrauchergesundheit gemäß § 25a ist entsprechend den Bestimmungen der §§ 17a bis 17d GESG durchzuführen.
+(2) Ist die Anmeldung von Sendungen beim Eingang in die Europäischen Union in den Rechtsakten der Europäischen Union nicht ausdrücklich festgelegt, hat der Unternehmer die Sendung jedenfalls mindestens einen Werktag vor der Ankunft am Abfertigungsort schriftlich anzumelden. Die Anmeldung muss mindestens den KNCode, die voraussichtliche Ankunftszeit, die Menge der Ware und die Nummer des Beförderungsmittels oder des Containers enthalten.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40217691","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 48","id":"NOR40240874","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
-**Maßnahmen bei der Einfuhr**
-§ 48. (1) Waren sind unter amtliche Aufsicht (amtliche Inverwahrnahme gemäß Art. 2 Z 13 der Verordnung (EG) Nr. 882/2004) der Organe gemäß § 47 Abs. 3 zu stellen bei
-- 1. Verdacht oder Wahrnehmung eines Verstoßes gegen lebensmittelrechtliche Vorschriften oder
-- 2. Zweifel hinsichtlich der Nämlichkeit der Sendung oder ihrer tatsächlichen Bestimmung oder
-- 3. Zweifel hinsichtlich der durch die Bescheinigungen gegebenen Garantien im Zusammenhang mit der Sendung.
-(2) Die Organe gemäß § 47 Abs. 3 leiten die notwendigen Kontrollschritte gemäß Art. 15 und 16 der Verordnung (EG) Nr. 882/2004 ein, gegebenenfalls unter Anordnung von Maßnahmen gemäß Art. 18 ff der Verordnung (EG) Nr. 882/2004, und führen die erforderlichen Probenahmen im Sinne des § 36 durch.
-(3) Wenn Waren aus Drittstaaten auf Grund von Rechtsakten der Europäischen Union nur nach Maßgabe verstärkter Kontrollen in der Europäischen Union in Verkehr gebracht oder nach Kontrollen gemäß der Verordnung (EG) Nr. 1235/2008 vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. Nr. L 334 vom 12. Dezember 2013, in den zollrechtlich freien Verkehr überführt werden dürfen, sind die daraus resultierenden Kosten vom Anmelder im Sinne der zollrechtlichen Vorschriften zu bezahlen. Die Kosten der Untersuchung sind nach Maßgabe eines Tarifs gemäß § 66 zu berechnen und können im Verwaltungsweg eingebracht werden.
-(4) Die aus den verstärkten Kontrollen resultierenden Kosten gemäß Abs. 3 sind anlässlich der Kontrolle von den Organen gemäß § 47 Abs. 3 dem Anmelder mit Bescheid vorzuschreiben. Der Anmelder hat die Kosten bei der Zollstelle, die der Grenzkontrollstelle örtlich zugeordnet ist, zu erlegen; erst dann darf die Sendung von der Zollstelle überlassen werden. Werden die Kosten nicht sogleich bei der Zollstelle erlegt, so darf abweichend davon die Sendung auch dann von der Zollstelle überlassen werden, wenn ein Zahlungsaufschub gemäß Art. 110 der Verordnung (EU) Nr. 952/2013 vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10. Oktober 2013, bewilligt ist. Die Kosten sind vom Zollamt Österreich zu vereinnahmen und zugunsten des Bundesministeriums für Gesundheit zu verrechnen. Wenn die Kosten nicht sogleich bei der Zollstelle erlegt werden, so ist der Bescheid, mit dem die Kosten vorgeschrieben werden, dem Empfänger der Sendung zuzustellen. Der Absender und der Empfänger der Sendung haften als Gesamtschuldner für die Kosten. Für die Vorschreibung, Einhebung und zwangsweise Einbringung sind das AVG und das VVG anzuwenden.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40192359","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
-
-**Einfuhr und innergemeinschaftlicher Handel von Lebensmitteln tierischer Herkunft**
-§ 49. (1) Unbeschadet der Kontrollen gemäß dem II. Abschnitt des Tierseuchengesetzes (TSG), RGBl. Nr. 177/1909, sind Lebensmittel tierischer Herkunft, die aus Drittstaaten nach Österreich eingeführt werden, von Grenztierärzten an den gemäß den Rechtsakten der Europäischen Union zugelassenen veterinärbehördlichen Grenzkontrollstellen zu untersuchen. Der Bundesminister für Gesundheit hat nähere Bestimmungen über die Durchführung der Grenzkontrolle mit Verordnung zu erlassen.
-(2) Führen die Untersuchungen des Grenztierarztes zu dem Ergebnis, dass das Lebensmittel tierischer Herkunft den lebensmittelrechtlichen Vorschriften entspricht und geben die Untersuchungen auch sonst in veterinär- und sanitätspolizeilicher Hinsicht keinen Anlass zu Bedenken, so ist das Lebensmittel zur Einfuhr zuzulassen. Dies ist durch den Grenztierarzt zu bescheinigen.
-(3) Führen die Untersuchungen des Grenztierarztes zu dem Ergebnis, dass das Lebensmittel tierischer Herkunft den lebensmittelrechtlichen Vorschriften nicht entspricht und geben die Untersuchungen auch sonst in veterinär- und sanitätspolizeilicher Hinsicht Anlass zu Bedenken, so hat der Grenztierarzt unbeschadet des § 48 folgende Maßnahmen in Übereinstimmung mit den diesbezüglichen Rechtsakten der Europäischen Union anzuordnen:
-- 1. das Verbot der Einfuhr in das Gebiet der Europäischen Union (EU) oder
-- 2. die Zulassung der Sendung zu einem anderen Zweck als zum menschlichen Genuss, wenn diese Sendung in einen im Sinne der Verordnung (EG) Nr. 1069/2009 zugelassenen oder registrierten und regelmäßig behördlich kontrollierten Betrieb verbracht und dort bestimmungsgemäß behandelt wird, oder
-- 3. die unschädliche Beseitigung.
-(4) Drittstaaten im Sinne des Abs. 1 sind jene Staaten, die nicht Mitglied der EU sind und auch nicht als solche zu behandeln sind.
-(5) Die aus Mitgliedstaaten der EU sowie aus Staaten, die auf Grund entsprechender Abkommen als solche zu behandeln sind, nach Österreich verbrachten Lebensmittel tierischer Herkunft sind durch die Aufsichtsorgane in den Bestimmungsbetrieben regelmäßig zu kontrollieren.
-(6) Wird auf Grund der Kontrolle gemäß Abs. 5 ein Verstoß gegen lebensmittelrechtliche Vorschriften wahrgenommen oder geben die Untersuchungen sonst in veterinär- oder sanitätspolizeilicher Hinsicht Anlass zu Bedenken, so sind folgende Maßnahmen in Übereinstimmung mit den diesbezüglichen Rechtsakten der Europäischen Union anzuordnen:
+**Eingang und Handel innerhalb der Europäischen Union von Lebensmitteln tierischer Herkunft**
+§ 48. (1) Die aus Mitgliedstaaten der Europäischen Union sowie aus Staaten, die auf Grund entsprechender Abkommen als solche zu behandeln sind, nach Österreich verbrachten Lebensmittel tierischer Herkunft sind durch die Aufsichtsorgane in den Bestimmungsbetrieben regelmäßig zu kontrollieren.
+(2) Wird auf Grund der Kontrolle gemäß Abs. 1 ein Verstoß gegen lebensmittelrechtliche Vorschriften wahrgenommen oder geben die Untersuchungen sonst in veterinär- oder sanitätspolizeilicher Hinsicht Anlass zu Bedenken, so sind folgende Maßnahmen in Übereinstimmung mit den diesbezüglichen Rechtsakten der Europäischen Union anzuordnen:
 - 1. die Zulassung der Sendung zu einem anderen Zweck als zum menschlichen Genuss, wenn diese Sendung in einen im Sinne der Verordnung (EG) Nr. 1069/2009 zugelassenen und regelmäßig behördlich kontrollierten Betrieb verbracht und dort bestimmungsgemäß behandelt wird, oder
 - 2. die Rücksendung an den Versenderstaat oder
 - 3. die unschädliche Beseitigung.
 
-## § 50
-<!-- {"label":"§ 50","id":"NOR40163931","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+## § 49
+<!-- {"label":"§ 49","id":"NOR40240875","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
-**Verordnungsermächtigung für die Einfuhr und den innergemeinschaftlichen Handel**
-§ 50. Der Bundesminister für Gesundheit hat mit Verordnung nähere Bestimmungen über die Einfuhr und den innergemeinschaftlichen Handel von Lebensmitteln tierischer Herkunft – einschließlich allenfalls erforderlicher Verbote, Einschränkungen, Ausnahmen und Bedingungen – zu erlassen, wenn und soweit dies nach dem jeweiligen Stand der Wissenschaft und Technologie sowie zum Schutz der Verbraucher vor Gesundheitsschädigung oder aus veterinärhygienischen Gründen erforderlich und soweit dies auf Grund von Rechtsakten der Europäischen Union geboten ist.
+**Verordnungsermächtigung für die Eingang und den Handel innerhalb der Europäischen Union**
+§ 49. Der Bundesminister für Gesundheit hat mit Verordnung nähere Bestimmungen über die Eingang und den Handel innerhalb der Europäischen Union von Lebensmitteln tierischer Herkunft – einschließlich allenfalls erforderlicher Verbote, Einschränkungen, Ausnahmen und Bedingungen – zu erlassen, wenn und soweit dies nach dem jeweiligen Stand der Wissenschaft und Technologie sowie zum Schutz der Verbraucher vor Gesundheitsschädigung oder aus veterinärhygienischen Gründen erforderlich und soweit dies auf Grund von Rechtsakten der Europäischen Union geboten ist.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40240903","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+
+**Ausstellung amtlicher Bescheinigungen für Sendungen von Waren durch den Landeshauptmann zum Zwecke der Ausfuhr**
+§ 50. Unternehmer können beim Landeshauptmann einen Antrag auf Ausstellung amtlicher Bescheinigung für eine Sendung stellen, wenn sie diese Bescheinigung auf Grund der Bestimmungen des Bestimmungslandes für die Ausfuhr von Waren benötigen und eine Prüfung der Sendung vor Ort erforderlich ist. Die Ablehnung der Ausstellung einer Bescheinigung mittels Bescheid erfolgt auf ausdrückliches Verlangen des Antragstellers.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40122309","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 51","id":"NOR40240876","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Ausfuhrberechtigung**
-§ 51. (1) Betriebe können beim Bundesministerium für Gesundheit einen Antrag auf Ausfuhrberechtigung stellen, wenn sie diese Ausfuhrberechtigung auf Grund der Bestimmungen von Drittstaaten für die Ausfuhr von Waren benötigen. Der Bundesminister für Gesundheit hat Betrieben mit Bescheid die Ausfuhrberechtigung zu erteilen, wenn festgestellt wird, dass
+§ 51. (1) Betriebe können beim Bundesamt für Verbrauchergesundheit einen Antrag auf Ausfuhrberechtigung stellen, wenn sie diese Ausfuhrberechtigung auf Grund der Bestimmungen von Drittstaaten für die Ausfuhr von Waren benötigen. Das Bundesamt für Verbrauchergesundheit hat den Betrieb vor Ort zu kontrollieren, ob die Voraussetzungen erfüllt sind. Das Bundesamt für Verbrauchergesundheit hat Betrieben mit Bescheid die Ausfuhrberechtigung zu erteilen, wenn festgestellt wird, dass
 - 1. der Antragsteller über betriebliche Einrichtungen verfügt, die den vom Bestimmungsland gestellten Mindestanforderungen genügen, und
 - 2. die Einhaltung jener Mindestanforderungen des Bestimmungslandes gesichert ist, die sich auf die hygienische Gewinnung und Behandlung von Waren beziehen.
-Der Bundesminister für Gesundheit kann sich für die Erhebungen, die für die Feststellungen gemäß Z 1 und 2 notwendig sind, der Aufsichtsorgane des Landeshauptmannes oder im Fall des § 25 Abs. 1 der Aufsichtsorgane der Gemeinden bedienen. Vom Bestimmungsland entsandte Fachexperten dürfen bei den Erhebungen anwesend sein.
-(2) Die Ausfuhrberechtigung ist durch den Bundesminister für Gesundheit zu entziehen, wenn festgestellt wird, dass die Voraussetzungen für ihre Erteilung nicht mehr vorliegen. Im Fall von Lebensmitteln tierischer Herkunft kann die Entziehung auch auf der Grundlage einer Feststellung durch einen vom Bestimmungsland entsandten Fachexperten getroffen werden.
-(3) Betriebe, denen eine Ausfuhrberechtigung erteilt worden ist, unterliegen der regelmäßigen Kontrolle durch den Bundesminister für Gesundheit. Diese kann sich hiezu der Aufsichtsorgane des Landeshauptmannes oder im Fall des § 25 Abs. 1 der Aufsichtsorgane der Gemeinden bedienen.
+Vom Bestimmungsland entsandte Fachexperten dürfen bei den Erhebungen anwesend sein. Eine Teilnahme von nominierten Fachexperten im Wege der elektronischen Medien ist gleichfalls zulässig.
+(2) Die Ausfuhrberechtigung ist durch das Bundesamt für Verbrauchergesundheit zu entziehen, wenn festgestellt wird, dass die Voraussetzungen für ihre Erteilung nicht mehr vorliegen.
+(3) Betriebe, denen eine Ausfuhrberechtigung erteilt worden ist, unterliegen der regelmäßigen amtlichen Kontrolle durch das Bundesamt für Verbrauchergesundheit im Hinblick auf jene Anforderungen, die für die Ausfuhr in das jeweilige Bestimmungsland wesentlich sind.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40074147","since":"2006-01-21"} -->
@@ -640,13 +636,13 @@ Der Bundesminister für Gesundheit kann sich für die Erhebungen, die für die F
 (3) Die Zustimmung der zuständigen Behörden des Drittstaates bei fehlender Konformität einer Ware (Art. 12 Abs. 1 Unterabsatz 2 der Verordnung (EG) Nr. 178/2002) ist vom Unternehmer einzuholen. Die Ausfuhr oder Wiederausfuhr ist durch die mit der zollamtlichen Ausgangsbestätigung versehene schriftliche Zollausfuhranmeldung nachzuweisen. Der Landeshauptmann ist von der Ausfuhr oder Wiederausfuhr dieser Ware zu informieren.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40163932","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 53","id":"NOR40240877","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **4. Abschnitt**
 **Schlachttier- und Fleischuntersuchung sowie Hygienekontrollen**
 **Untersuchungspflicht**
-§ 53. (1) Die in der Verordnung (EG) Nr. 854/2004 genannten Tierarten sind, wenn deren Fleisch zum Genuss für Menschen verwendet werden soll, vor und nach der Schlachtung oder nach dem Erlegen, Ernten oder Fischen einer amtlichen Untersuchung und Beurteilung entsprechend den Vorgaben der Anhänge I, II und III der Verordnung (EG) Nr. 854/2004 zu unterziehen.
-(2) Der Landeshauptmann hat sich bei der Schlachttier- und Fleischuntersuchung von Säugetieren und Geflügel sowie bei den Kontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben Aufsichtsorganen, die Tierärzte sind, zu bedienen. Zu deren Unterstützung kann der Landeshauptmann amtliche Fachassistenten oder auf Antrag des Betriebes Hilfskräfte gemäß § 24 Abs. 6 heranziehen.
+§ 53. (1) Die in der Durchführungsverordnung (EU) 2019/627 genannten Tierarten sind, wenn deren Fleisch zum Genuss für Menschen verwendet werden soll, vor und nach der Schlachtung oder nach dem Erlegen, Ernten oder Fischen einer amtlichen Untersuchung und Beurteilung entsprechend den Vorgaben der Delegierten Verordnung (EU) 2019/624 und der Durchführungsverordnung (EU) 2019/627 zu unterziehen.
+(2) Der Landeshauptmann hat sich bei der Schlachttier- und Fleischuntersuchung von Säugetieren und Geflügel sowie bei den amtlichen Kontrollen in Schlacht- und Wildbearbeitungsbetrieben Aufsichtsorganen, die Tierärzte sind, zu bedienen. Zu deren Unterstützung kann der Landeshauptmann amtliche Fachassistenten oder auf Antrag des Betriebes Hilfskräfte gemäß § 24 Abs. 6 heranziehen.
 (3) Schlachtungen von Schweinen, Schafen, Ziegen, Geflügel, Kaninchen, Farmwild und Wild aus freier Wildbahn für den Eigenbedarf des Tierhalters gemäß Art. 1 Abs. 3 lit. b der Verordnung (EG) Nr. 853/2004 sind nur dann von der Untersuchungspflicht gemäß Abs. 1 ausgenommen, wenn
 - 1. die Schlachtung
   - a) nicht in gewerblichen oder industriellen Betrieben und
@@ -659,13 +655,13 @@ erfolgt und
 (4) Unbeschadet des Abs. 3 sind Geflügel und Kaninchen von der Untersuchungpflicht ausgenommen, wenn sie für die direkte Abgabe gemäß Art. 1 Abs. 3 lit. d der Verordnung (EG) Nr. 853/2004 geschlachtet werden.
 (5) Unbeschadet des Abs. 3 ist Wild aus freier Wildbahn oder Wildfleisch von der Untersuchungpflicht ausgenommen, wenn es für die direkte Abgabe gemäß Art. 1 Abs. 3 lit. e der Verordnung (EG) Nr. 853/2004 verwendet wird. Diese Tierkörper sind von Jägern gemäß § 27 Abs. 3 zu untersuchen.
 (6) Der Landeshauptmann kann beim Auftreten einer anzeigepflichtigen Tierseuche bis zu deren Erlöschen für das Seuchengebiet anordnen, wenn dies zur raschen Tilgung oder zur Verhinderung der Weiterverbreitung oder auf Grund von Rechtsakten der Europäischen Union erforderlich ist, dass alle für diese Tierseuche empfänglichen Tiere gemäß den Abs. 3 bis 5 bei deren Schlachtung oder nach dem Erlegen der Schlachttier- und Fleischuntersuchung unterliegen.
-(7) Der Bundesminister für Gesundheit hat mit Verordnung nähere Bestimmungen über die Durchführung der Schlachttier- und Fleischuntersuchung und über die Beurteilung des Fleisches der in der Verordnung (EG) Nr. 854/2004 genannten Tierarten sowie über allfällige Ausnahmen von und Ergänzungen zu der Untersuchungspflicht bei anderen als unter Abs. 3 angeführten Tierarten festzulegen, wenn und soweit dies nach dem jeweiligen Stand der Wissenschaft und Technologie aus veterinär- oder sanitätspolizeilichen Gründen erforderlich und mit den diesbezüglichen Rechtsakten der Europäischen Union vereinbar ist. Dabei können Besonderheiten einzelner Tierarten und deren Haltungs- und Vermarktungsformen berücksichtigt werden.
+(7) Der Bundesminister für Gesundheit hat mit Verordnung nähere Bestimmungen über die Durchführung der Schlachttier- und Fleischuntersuchung und über die Beurteilung des Fleisches der in der Durchführungsverordnung (EU) 2019/627 genannten Tierarten sowie über allfällige Ausnahmen von und Ergänzungen zu der Untersuchungspflicht bei anderen als unter Abs. 3 angeführten Tierarten festzulegen, wenn und soweit dies nach dem jeweiligen Stand der Wissenschaft und Technologie aus veterinär- oder sanitätspolizeilichen Gründen erforderlich und mit den diesbezüglichen Rechtsakten der Europäischen Union vereinbar ist. Dabei können Besonderheiten einzelner Tierarten und deren Haltungs- und Vermarktungsformen berücksichtigt werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40074149","since":"2006-01-21"} -->
+<!-- {"label":"§ 54","id":"NOR40240878","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben**
-§ 54. (1) Der amtliche Tierarzt hat in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben entsprechend dem Anhang I der Verordnung (EG) Nr. 854/2004 Kontrollen durchzuführen. Der amtliche Tierarzt kann hiebei von amtlichen Fachassistenten unterstützt werden.
+§ 54. (1) Der amtliche Tierarzt hat in Schlacht- und Wildbearbeitungsbetrieben entsprechend der Durchführungsverordnung (EU) 2019/627 Kontrollen durchzuführen. Der amtliche Tierarzt kann hiebei von amtlichen Fachassistenten unterstützt werden. In Zerlegungsbetrieben sind die Kontrollen entweder von einem amtlichen Tierarzt oder von einem amtlichen Fachassistenten oder von einer besonders geschulten Person gemäß Art. 2 Z 5 der Delegierten Verordnung (EU) 2019/624 durchzuführen.
 (2) Bei Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften hat der amtliche Tierarzt den Landeshauptmann hievon zu unterrichten. Es ist gemäß § 39 vorzugehen. Bei Vorliegen der Voraussetzungen des § 39 Abs. 1 Z 1 hinsichtlich des Verbotes der Verwendung, Z 6 oder 7 hat der amtliche Tierarzt das Fleisch für genussuntauglich zu erklären.
 
 ## § 55
@@ -688,27 +684,18 @@ erfolgt und
 § 56. Zur Sicherung einer wirksamen Kontrolle von Lebensmitteln tierischer Herkunft auf Rückstände ist von dem Bundesminister für Gesundheit die stichprobenweise Entnahme und Untersuchung geeigneter Proben zusätzlich zu den in § 55 Abs. 1 Z 2 genannten Proben auf Rückstände anzuordnen. Solche Proben können sowohl von lebenden Tieren, deren Ausscheidungen und deren Futter einschließlich Wasser als auch von tierischen Primärerzeugnissen und von Fleisch entnommen werden. Sie sind auf Rückstände von Stoffen mit anaboler Wirkung, Tierarzneimitteln sowie anderen Stoffen, welche die menschliche Gesundheit gefährden können, und auf Umweltkontaminanten zu untersuchen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40163933","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 57","id":"NOR40240879","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Verordnungsermächtigung für die Durchführung von Rückstandskontrollen**
-§ 57. (1) Der Bundesminister für Gesundheit hat, soweit dies zur Kontrolle der Anwendung der in § 56 genannten Stoffe notwendig ist, unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes, den anerkannten Stand der Wissenschaft und Technologie und die diesbezüglichen Rechtsakte der Europäischen Union mit Verordnung
+§ 57. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat, soweit dies zur Kontrolle der Anwendung der in § 56 genannten Stoffe notwendig ist, unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes, den anerkannten Stand der Wissenschaft und Technologie und die diesbezüglichen Rechtsakte der Europäischen Union mit Verordnung
 - 1. betriebliche Eigenkontrollen in Tierhaltungsbetrieben, die Tiere zur Lebensmittelproduktion halten, und in Erstverarbeitungsbetrieben von tierischen Primärprodukten und Fleisch, sowie betriebliche Aufzeichnungen und Aufzeichnungen über die Behandlung von Tieren,
-- 2. Bestimmungen über behördliche Kontrollen in Räumlichkeiten und auf Flächen, die der Tierhaltung dienen, und
-- 3. die Art der zu untersuchenden Stoffe, die Probenart und die Untersuchungen von Proben sowie die hierfür notwendigen Aufzeichnungen
-vorzuschreiben und
-- 4. Maßnahmen zur Verhinderung
-  - a) der Abgabe von Tieren, die vorschriftswidrig behandelt worden sind, oder
-  - b) des Inverkehrbringens von tierischen Primärerzeugnissen und Fleisch sowie daraus hergestellten Erstverarbeitungserzeugnissen, die von Tieren gemäß lit. a gewonnen wurden, oder
-  - c) der Abgabe von Tieren oder des Inverkehrbringens von Lebensmitteln tierischer Herkunft mit Rückständen, welche die zulässigen Höchstwerte übersteigen,
-festzulegen.
+- 2. Bestimmungen über amtliche Kontrollen in Räumlichkeiten und auf Flächen, die der Tierhaltung dienen, und
+- 3. die Art der zu untersuchenden Stoffe, die Probenart und die Untersuchungen von Proben sowie die hiefür notwendigen Aufzeichnungen
+vorzuschreiben.
 Hierbei dürfen auch Ergänzungen zu und Ausnahmen von Bestimmungen des § 58 vorgesehen werden.
-(2) Unter einer vorschriftswidrigen Behandlung gemäß Abs. 1 Z 4 lit. a ist
-- 1. die Verwendung von nicht zugelassenen Stoffen oder Erzeugnissen oder
-- 2. die Verwendung von zugelassenen Stoffen oder Erzeugnissen zu anderen als den dafür vorgesehenen Zwecken oder unter anderen als den dafür vorgesehenen Bedingungen
-zu verstehen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40163934","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 58","id":"NOR40240880","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Rückstände bei lebenden Tieren, tierischen Primärerzeugnissen und Fleisch**
 § 58. (1) Werden bei Untersuchungen gemäß § 55 Abs. 1 Z 2 oder § 56 Rückstände festgestellt, so hat der Landeshauptmann, sofern dies unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes oder gemäß den Rechtsakten der Europäischen Union erforderlich ist, die Tiere des betroffenen Bestandes in geeigneter Weise eindeutig zu kennzeichnen und mit Bescheid eine Sperre dieses Tierbestandes zu erlassen.
@@ -719,14 +706,14 @@ zu verstehen.
 - 4. die Dauer der Sperre.
 (3) Beschwerden gegen Bescheide gemäß Abs. 1 haben keine aufschiebende Wirkung.
 (4) Der Landeshauptmann kann die Sperre gemäß Abs. 1 vor deren Ablauf gemäß Abs. 2 Z 4 aufheben, wenn durch zusätzliche Kontrollen nachgewiesen wird, dass die Tiere keine unzulässigen Rückstände mehr enthalten.
-(5) Abs. 4 gilt nicht für Tiere, bei denen Substanzen gemäß Anhang IV der Verordnung (EWG) Nr. 2377/90 vom 26. Juni 1990 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs (ABl. Nr. L 224 vom 18. August 1990) oder Stoffe, deren Anwendung gemäß der Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG (ABl. Nr. L 125 vom 23. Mai 1996) verboten sind, festgestellt wurden.
+(5) Abs. 4 gilt nicht für Tiere, bei denen Substanzen gemäß Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs (ABl. Nr. L 15 vom 20. Jänner 2010) oder Stoffe, deren Anwendung gemäß der Richtlinie 96/22/EG über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ßAgonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG (ABl. Nr. L 125 vom 23. Mai 1996) verboten sind, festgestellt wurden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40150318","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40240881","since":"2022-01-01"} -->
 
 **Vorschriftswidrige Behandlung**
-§ 59. (1) Bei Vorliegen einer vorschriftswidrigen Behandlung gemäß § 57 Abs. 2 sind die betroffenen Tiere zu töten. Die Tötung ist vom Landeshauptmann mit Bescheid anzuordnen.
-(2) Der Landeshauptmann kann von einer Tötungsanordnung gemäß Abs. 1 in Fällen des § 57 Abs. 2 Z 2 Abstand nehmen, wenn durch andere Maßnahmen, insbesondere jene gemäß § 58, eine Gefährdung von Mensch und Tier ausgeschlossen wird.
+§ 59. (1) Bei Vorliegen einer vorschriftswidrigen Behandlung gemäß Art. 2 lit. c der Delegierten Verordnung (EU) 2019/2090 sind die betroffenen Tiere zu töten. Die Tötung ist vom Landeshauptmann mit Bescheid anzuordnen.
+(2) Der Landeshauptmann kann von einer Tötungsanordnung gemäß Abs. 1 in den Fällen des Art. 2 lit. c zweiter Gedankenstrich der Delegierten Verordnung (EU) 2019/2090 Abstand nehmen, wenn durch andere Maßnahmen, insbesondere jene gemäß § 58, eine Gefährdung von Mensch und Tier ausgeschlossen wird.
 (3) Der Bescheid gemäß Abs. 1 hat zumindest folgende Angaben zu enthalten:
 - 1. den Namen des Verfügungsberechtigten über die betroffenen Tiere,
 - 2. die genaue Bezeichnung, die Zahl, die Kennzeichnung und den Standort der betroffenen Tiere und
@@ -754,14 +741,6 @@ zu entrichten haben.
 (3) Die Kosten für die Untersuchung und Begutachtung im Rahmen der in Abs. 1 genannten Kontrolltätigkeit sind gemäß dem Gebührentarif (§ 66) der betreffenden Untersuchungsstelle gemäß §§ 65 oder 72 durch den Unternehmer zu ersetzen. Die Kosten können im Verwaltungsweg eingebracht werden.
 (4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
-## § 61a
-<!-- {"label":"§ 61a","id":"NOR40176711","since":"2016-01-01"} -->
-
-**Einfuhrkontrollen**
-§ 61a. (1) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen die Höhe von Verwaltungsabgaben festzulegen, die Unternehmer auf Grund der behördlichen Tätigkeit gemäß § 48 im Rahmen der amtlichen Kontrolle bei der Einfuhr zu entrichten haben.
-(2) Die Verwaltungsabgaben sind der Sendung anzulasten und von den Organen gemäß § 47 Abs. 3 einzuheben. Sie sind zur Finanzierung der Tätigkeiten dieser Organe zweckgebunden zu verwenden.
-(3) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
-
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40192360","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
 
@@ -769,26 +748,26 @@ zu entrichten haben.
 § 62. Für Tätigkeiten der Agentur in Vollziehung der in § 4 Abs. 6 angeführten hoheitlichen Aufgaben ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Agentur mit Zustimmung des Bundesministers für Gesundheit und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Der Tarif ist in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ gemäß § 6 Abs. 7 GESG kundzumachen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40176713","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40240882","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Ausfuhrberechtigung**
-§ 63. (1) Der Bundesminister für Gesundheit hat mit Verordnung unter Bedachtnahme auf die Rechtsakte der Europäischen Union kostendeckende Gebühren für die Erteilung einer Ausfuhrberechtigung gemäß § 51 Abs. 1 sowie die Höhe von Verwaltungsabgaben für Kontrollen gemäß § 51 Abs. 1 und 3, soweit diese über die normale Kontrolltätigkeit gemäß diesem Bundesgesetz hinausgehen, im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
+§ 63. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Verordnung unter Bedachtnahme auf die Rechtsakte der Europäischen Union kostendeckende Gebühren für die Tätigkeiten des Landeshauptmannes in Zusammenhang mit der Ausstellung von amtlichen Bescheinigungen gemäß § 50 im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung die Höhe von Verwaltungsabgaben für Kontrollen im Hinblick auf die Ausstellung einer Ausfuhrbescheinigung gemäß § 52 Abs. 1 festzulegen.
 (3) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
 (4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40176714","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 64","id":"NOR40240883","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Schlachttier- und Fleischuntersuchung**
-§ 64. (1) Der Unternehmer hat für die Schlachttier- und Fleischuntersuchung der in der Verordnung (EG) Nr. 854/2004 genannten Tierarten und die amtlichen Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben gemäß Abschnitt 4 sowie für die Rückstandskontrollen gemäß Abschnitt 5 dieses Hauptstückes Gebühren zu entrichten.
+§ 64. (1) Der Unternehmer hat für die Schlachttier- und Fleischuntersuchung der in der Durchführungsverordnung (EU) 2019/627 genannten Tierarten und die amtlichen Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben gemäß Abschnitt 4 sowie für die Rückstandskontrollen gemäß Abschnitt 5 dieses Hauptstückes Gebühren zu entrichten.
 (2) Gebühren gemäß Abs. 1 sind Landes(Gemeinde)abgaben. Die Gebühren sind von der in der Sache zuständigen Behörde einzuheben und fließen der Gebietskörperschaft, die den Aufwand dieser Behörde zu tragen hat, oder der in § 24 Abs. 3 genannten juristischen Person für deren Tätigkeit zu.
-(3) (Grundsatzbestimmung) Die Höhe der Gebühren ist, soweit diese nicht gemäß Abs. 4 durch den Bundesminister für Gesundheit festgelegt wird, unter Bedachtnahme auf die Art der Tiere und die Rechtsakte der Europäischen Union unter Beachtung des Kapitels VI und der Anhänge IV und VI der Verordnung (EG) Nr. 882/2004 festzusetzen. Eine direkte Verrechnung zwischen Unternehmer und Aufsichtsorgan ist unzulässig. Die Durchführung der Schlachttier- und Fleischuntersuchung in Betrieben gemäß Abs. 4 kann vom Nachweis der Zahlung eines angemessenen Vorschusses, spätestens am letzten Werktag vor der Untersuchung, abhängig gemacht werden.
+(3) (Grundsatzbestimmung) Die Höhe der Gebühren ist, soweit diese nicht gemäß Abs. 4 durch den Bundesminister für Gesundheit festgelegt wird, unter Bedachtnahme auf die Art der Tiere und die Rechtsakte der Europäischen Union unter Beachtung des Kapitels VI und des Anhangs IV der Verordnung (EU) 2017/625 festzusetzen. Eine direkte Verrechnung zwischen Unternehmer und Aufsichtsorgan ist unzulässig. Die Durchführung der Schlachttier- und Fleischuntersuchung in Betrieben gemäß Abs. 4 kann vom Nachweis der Zahlung eines angemessenen Vorschusses, spätestens am letzten Werktag vor der Untersuchung, abhängig gemacht werden.
 (4) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen, nach Anhörung der Landeshauptmänner, der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich und der Österreichischen Tierärztekammer, für Betriebe, die mehr als 1000 Großvieheinheiten Säugetiere oder 150 000 Stück Geflügel jährlich schlachten oder die jährlich mehr als 250 Tonnen Wildfleisch in Wildbearbeitungsbetrieben bearbeiten, oder Zerlegungsbetriebe, die jährlich mehr als 250 Tonnen Fleisch zerlegen, die Gebühr für
 - 1. routinemäßige Schlachttier- und Fleischuntersuchungen gemäß § 53 Abs. 1,
 - 2. Probenahmen und Untersuchungen gemäß § 55 Abs. 1 Z 1,
 - 3. Hygienekontrollen gemäß § 54,
-- 4. Rückstandskontrollen gemäß § 56 entsprechend dem Kapitel VI und den Anhängen IV und VI der Verordnung (EG) Nr. 882/2004 und
+- 4. Rückstandskontrollen gemäß § 56 entsprechend dem Kapitel VI und dem Anhang IV der Verordnung (EU) 2017/625 und
 - 5. Probenahmen und Untersuchungen der Proben gemäß § 55 Abs. 1 Z 2 unter Berücksichtigung von § 61 Abs. 1 Z 1
 durch Verordnung festzusetzen.
 (5) Die Kosten der in mittelbarer Bundesverwaltung durchzuführenden Untersuchungen und Kontrollen gemäß Abs. 1 und der sich aus den Abschnitten 4 und 5 dieses Hauptstückes ergebenden damit im Zusammenhang stehenden Untersuchungen und Kontrollen sowie die Kosten der Aus- und Weiterbildung gemäß § 29 Abs. 1 und 2 Z 2 der amtlichen Tierärzte und amtlichen Fachassistenten sind vom Land zu tragen.
@@ -806,10 +785,10 @@ durch Verordnung festzusetzen.
 (2) Der Bundesminister für Gesundheit hat mit Verordnung den örtlichen Zuständigkeitsbereich der Institute für Lebensmitteluntersuchung der Agentur zur Übernahme von amtlichen Proben festzulegen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40176715","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 66","id":"NOR40240884","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Gebührentarif**
-§ 66. (1) Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle sind von dem Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen auf Vorschlag der Agentur mit Verordnung Gebühren nach Maßgabe eines Tarifs kostendeckend festzusetzen.
+§ 66. (1) Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Agentur mit Zustimmung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Regelungen über Mahngebühren, Zuschläge, Pauschalierungen sowie die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Der Tarif ist in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ gemäß § 6 Abs. 7 GESG kundzumachen.
 (2) Gebühren gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 67
@@ -820,21 +799,21 @@ durch Verordnung festzusetzen.
 (2) Der Partei sind auf Verlangen auch Befund und Gutachten über amtliche Proben bekanntzugeben, wenn die Untersuchung keinen Anlass zu einer Beanstandung gegeben hat. Der Gebührentarif (§ 66) ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40163939","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 68","id":"NOR40240885","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Untersuchungen**
 § 68. (1) Für die Untersuchung sind geeignete Methoden entsprechend dem Stand der Wissenschaft und Technologie in Übereinstimmung mit den Rechtsvorschriften der Europäischen Union und nationalen Vorschriften anzuwenden.
-(2) Die Labors der Agentur müssen für die Untersuchungen im Rahmen dieses Bundesgesetzes eine Akkreditierung gemäß dem Akkreditierungsgesetz 2012 nachweisen.
+(2) Für die Untersuchungen im Rahmen dieses Bundesgesetzes hat die Agentur eine Akkreditierung gemäß dem Akkreditierungsgesetz 2012 nachzuweisen.
 (3) Der Bundesminister für Gesundheit kann nach dem anerkannten Stand der Wissenschaft und Technologie mit Verordnung Methoden für die Untersuchung vorschreiben.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40192361","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40240886","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Mitteilungspflicht**
-§ 69. Wenn die Agentur bei ihrer Tätigkeit zur begründeten Auffassung gelangt, dass der Verdacht der Verletzung von lebensmittelrechtlichen Vorschriften oder von Vorschriften des EU-Qualitätsregelungen-Durchführungsgesetzes – EU-QuaDG, BGBl. I Nr. 130/2015, gegeben ist, so hat sie das in ihrem Gutachten festzustellen und der jeweils zuständigen Behörde oder dem zuständigen amtlichen Tierarzt unverzüglich Mitteilung zu erstatten.
+§ 69. Wenn die Agentur bei ihrer Tätigkeit zur begründeten Auffassung gelangt, dass der Verdacht der Verletzung von lebensmittelrechtlichen Vorschriften gegeben ist, so hat sie das in ihrem Gutachten festzustellen und der jeweils zuständigen Behörde oder dem zuständigen amtlichen Tierarzt unverzüglich Mitteilung zu erstatten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40122321","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40240887","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Fachliche Qualifikation**
 § 70. (1) In der Agentur dürfen für die Erstattung von Gutachten nur Personen herangezogen werden, die entsprechend der Verordnung gemäß Abs. 4
@@ -843,20 +822,20 @@ durch Verordnung festzusetzen.
 Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (2) Die Personen gemäß Abs. 1 sind verpflichtet, sich entsprechend der Verordnung gemäß Abs. 4 in ihrem Aufgabenbereich regelmäßig weiterzubilden und sich mit dem letzten Stand der einschlägigen Vorschriften vertraut zu machen.
 (3) Die Untersuchung und Befunderstellung im Rahmen der Schlachttier- und Fleischuntersuchung muss unter Aufsicht eines nach Abs. 1 qualifizierten Tierarztes erfolgen. Die Erstellung des Gutachtens auf Grund eines Befundes obliegt dem amtlichen Tierarzt.
-(4) Der Bundesminister für Gesundheit hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EG) Nr. 882/2004 mit Verordnung nähere Vorschriften darüber zu erlassen, welche wissenschaftliche Berufsvorbildung sowie Aus und Weiterbildung die in Abs. 1 genannten Personen zu absolvieren und nachzuweisen haben.
+(4) Der Bundesminister für Gesundheit hat unter Berücksichtigung des Anhangs II Kapitel I der Verordnung (EU) 2017/625 mit Verordnung nähere Vorschriften darüber zu erlassen, welche wissenschaftliche Berufsvorbildung sowie Aus und Weiterbildung die in Abs. 1 genannten Personen zu absolvieren und nachzuweisen haben.
 (5) In der Verordnung nach Abs. 4 ist für die wissenschaftliche Berufsvorbildung jedenfalls zu bestimmen, dass Personen nach Abs. 1 ein Studium einer Universität, das beispielsweise die Fachgebiete Chemie, Biologie, Pharmazie, Medizin, Veterinärmedizin, Lebensmittel- und Biotechnologie oder Ernährungswissenschaften umfasst, oder ein einschlägiges Studium an einer Fachhochschule absolviert haben müssen.
-(6) In der Verordnung nach Abs. 4 ist für die praktische Ausbildung zu bestimmen, dass eine zwei- bis fünfjährige praktische Tätigkeit auf dem Gebiete der Untersuchung von Waren in dafür geeigneten Instituten der Universitäten, in staatlichen und privaten Untersuchungslabors oder Forschungslaboratorien nachzuweisen ist, aus der abgeleitet werden kann, dass Untersuchungen durchgeführt und Gutachten erstattet werden können.
+(6) In der Verordnung nach Abs. 4 ist für die praktische Ausbildung zu bestimmen, dass eine drei- bis fünfjährige praktische Tätigkeit auf dem Gebiete der Untersuchung von Waren in dafür geeigneten Instituten der Universitäten, in staatlichen und privaten Untersuchungslabors oder Forschungslaboratorien nachzuweisen ist, aus der abgeleitet werden kann, dass Untersuchungen durchgeführt und Gutachten erstattet werden können.
 (7) Für andere als in Abs. 1 genannte Personen, die bei der Untersuchung der amtlichen Proben tätig sind, gilt Abs. 2 sinngemäß in Bezug auf das jeweilige Aufgabengebiet.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40122322","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 71","id":"NOR40240888","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Kosten der Untersuchung und Begutachtung**
 § 71. (1) Wird von einer Privatperson bei Verdacht einer nicht den lebensmittelrechtlichen Vorschriften entsprechenden Ware um eine Untersuchung angesucht, hat sie die Kosten der Untersuchung nur dann zu erstatten, wenn die Untersuchung nicht Anlass zu einer Anzeige gegeben hat.
 (2) Im Ermittlungsverfahren nach der StPO hat die Staatsanwaltschaft die vorläufige Auszahlung der Kosten einer auf ihr Verlangen durchgeführten Untersuchung nach dem Gebührentarif (§ 66) aus den Amtsgeldern nach Anhörung des Revisors anzuordnen, wenn dieser nicht binnen 14 Tagen Einwendungen dagegen erhebt. Nach Erhebung von Einwendungen und im gerichtlichen Hauptverfahren sind die Kosten einer auf Verlangen der Staatsanwaltschaft oder des Gerichts durchgeführten Untersuchung vom Gericht nach dem Gebührentarif (§ 66) zu bestimmen und vorläufig aus den Amtsgeldern zu tragen. Im Fall der Verurteilung ist der zum Kostenersatz verpflichteten Partei der Ersatz der Kosten nach Maßgabe der §§ 389 bis 391 StPO aufzutragen.
 (2a) Wurde die Untersuchung weder auf Verlangen der Staatsanwaltschaft noch des Gerichts durchgeführt und wird das Strafverfahren gegen den Angeklagten mit Schuldspruch erledigt, gelten hinsichtlich der Kosten der Untersuchung die Bestimmungen des § 389 StPO. Soweit die Untersuchungskosten vom Verurteilten einbringlich sind, hat das Gericht deren Auszahlung an die untersuchende Stelle zu verfügen.
 (3) Im Verwaltungsstrafverfahren ist im Straferkenntnis der zum Kostenersatz verpflichteten Partei der Ersatz der Kosten an die Agentur oder an die jeweilige Untersuchungsanstalt der Länder vorzuschreiben.
-(4) Die Kosten der Untersuchung sind nach dem Gebührentarif (§ 66) zu berechnen.
+(4) Die Kosten der Untersuchung sind nach dem Gebührentarif (§ 66) zu berechnen. Dabei dürfen nur die Kosten jener Untersuchungsparameter, die zu einer Beanstandung geführt haben, in Rechnung gestellt werden.
 (5) Die von einer Partei zu ersetzenden Kosten der Untersuchung können im Verwaltungsweg eingebracht werden.
 
 ## § 72
@@ -872,7 +851,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (7) Bei Bedarf sind der Agentur Informationen über durchgeführte Untersuchungen zu übermitteln.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40192362","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 73","id":"NOR40240889","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Untersuchung und Begutachtung durch andere Berechtigte**
 § 73. (1) Wer, abgesehen von den in den §§ 65 und 72 geregelten Fällen, entgeltlich Untersuchungen durchführt und Gutachten, wie Verkehrsfähigkeitsgutachten, im Sinne dieses Bundesgesetzes erstattet, bedarf hiezu einer Bewilligung des Bundesministers für Gesundheit.
@@ -880,9 +859,9 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (3) Jede wesentliche Änderung der für die Bewilligung maßgebenden Umstände ist dem Bundesministerium für Gesundheit anzuzeigen.
 (4) Der Bewilligungsinhaber muss in einer im Umfang der erteilten Bewilligung gemäß dem Akkreditierungsgesetz 2012 akkreditierten Konformitätsbewertungsstelle oder in einer Konformitätsbewertungsstelle in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat mit einer dieser gleichzuhaltenden Akkreditierung angestellt oder vertraglich gebunden sein und in Übereinstimmung mit dem Managementsystem der Konformitätsbewertungsstelle arbeiten. Die Konformitätsbewertungsstelle samt Anschrift ist dem Bundesministerium für Gesundheit und Frauen zu melden. Jede wesentliche Änderung der für die Meldung maßgebenden Umstände ist unverzüglich anzuzeigen.
 (5) Der Bundesminister für Gesundheit kann die Untersuchungstätigkeit jederzeit kontrollieren, insbesondere deren tatsächliche Ausübung überprüfen und die der Untersuchungstätigkeit dienenden Einrichtungen besichtigen.
-(6) Gemäß § 73 Abs. 2 autorisierte Personen sind verpflichtet, sich nachweislich in ihrem Aufgabenbereich regelmäßig fortzubilden und sich mit dem letzten Stand der einschlägigen Vorschriften vertraut zu machen.
+(6) Gemäß § 73 Abs. 2 autorisierte Personen sind verpflichtet, sich nachweislich in ihrem Aufgabenbereich regelmäßig weiterzubilden und sich mit dem letzten Stand der einschlägigen Vorschriften vertraut zu machen.
 (7) Die Bewilligung ist zurückzunehmen oder einzuschränken, wenn die Voraussetzungen für ihre Erteilung nicht mehr oder nur noch in eingeschränktem Umfang gegeben sind.
-(8) Gemäß § 73 Abs. 2 autorisierte Personen werden mit ihrem Namen, dem Bewilligungsumfang und dem Labor samt Anschrift in einer vom Bundesministerium für Gesundheit herauszugebenden Liste veröffentlicht.
+(8) Gemäß § 73 Abs. 2 autorisierte Personen werden mit ihrem Namen, dem Bewilligungsumfang und der Konformitätsbewertungsstelle samt Anschrift in einer vom Bundesministerium für Gesundheit herauszugebenden Liste veröffentlicht.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40163941","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
@@ -891,10 +870,10 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 § 74. Labors, die im Rahmen von § 38 Abs. 1 Z 6 das Vorliegen von Zoonosen und Zoonosenerregern untersuchen, haben Isolate unverzüglich, längstens jedoch binnen zwei Tagen, dem gemäß § 75 zuständigen Referenzlabor anonymisiert und unter Hinweis auf die Produktgruppe zu übermitteln. Diese Verpflichtung entfällt, sofern die Isolate bereits auf Veranlassung des Unternehmers gemäß § 38 Abs. 1 Z 6 übermittelt wurden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40122326","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 75","id":"NOR40240890","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Nationale Referenzlabors**
-§ 75. (1) Zum Zweck der Zusammenarbeit mit den Gemeinschaftsreferenzlaboratorien sind gemäß Art. 33 der Verordnung (EG) Nr. 882/2004 nationale Referenzlabors zu benennen, die
+§ 75. (1) Zum Zweck der Zusammenarbeit mit den Referenzlaboratorien der Europäischen Union sind gemäß Art. 100 der Verordnung (EU) 2017/625 nationale Referenzlabors zu benennen, die
 - 1. in ihrem jeweiligen Aufgabengebiet die Tätigkeiten der Agentur, der Untersuchungsanstalten der Länder sowie der gemäß § 73 autorisierten Personen koordinieren;
 - 2. Laborvergleichstests durchführen und im Anschluss an solche Tests für entsprechende Folgemaßnahmen in Zusammenarbeit mit dem Bundesministerium für Gesundheit sorgen;
 - 3. Informationen vom jeweiligen Gemeinschaftsreferenzlabor an das Bundesministerium für Gesundheit, die Agentur, die Untersuchungsanstalten der Länder sowie an die gemäß § 73 autorisierten Personen weiterleiten.
@@ -938,10 +917,10 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (9) Die Anhörung der Codexkommission kann auch im schriftlichen Weg erfolgen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40122329","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 80","id":"NOR40240891","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **FAO/WHO Codex Alimentarius – Kommission (WECO)**
-§ 80. (1) Der Bundesminister für Gesundheit hat zu ihrer Beratung in Fragen des FAO/WHO Codex Alimentarius eine Kommission (WECO) zu bestellen. Der Vorsitzende der WECO und sein Stellvertreter sind aus den Reihen der Mitglieder der Codexkommission zu bestellen.
+§ 80. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat zu seiner Beratung in Fragen des FAO/WHO Codex Alimentarius eine Kommission (WECO) zu bestellen. Der Vorsitzende der WECO und sein Stellvertreter sind aus den Reihen der Mitglieder der Codexkommission zu bestellen.
 (2) Der WECO haben als Mitglieder anzugehören:
 - a) zwei Vertreter des Bundesministeriums für Gesundheit
 - b) ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz
@@ -1022,45 +1001,46 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 § 88. Das Hauptverfahren und das selbständige Verfahren wegen aller nach diesem Bundesgesetz den Bezirksgerichten zur Bestrafung zugewiesenen strafbaren Handlungen stehen dem Bezirksgericht zu, in dessen Sprengel das Amtsgebäude des Landesgerichts gelegen ist, in Wien jedoch dem Bezirksgericht Innere Stadt Wien.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40122330","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 89","id":"NOR40240892","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
-**Informationspflicht**
-§ 89. Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und den Bundesminister für Gesundheit über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren zu verständigen.
+**Informationspflicht und Amtshilfe**
+§ 89. (1) Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zum Zweck der Erfüllung der Berichtspflicht gemäß Art. 113 Abs. 1 lit. c der Verordnung (EU) 2017/625 über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren unter Nennung der jeweiligen Geschäftszahl des Verfahrens und der Art des Verstoßes zu verständigen.
+(2) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 erster und zweiter Satz StPO ermächtigt, den Namen, die Anschrift, die Email-Adresse und die Telefonnummer eines Unternehmens oder eines Unternehmers, soweit diese Daten für die Durchführung eines Verwaltungsverfahrens nach diesem Bundesgesetz erforderlich sind, den zuständigen Verwaltungsbehörden für Zwecke der Durchführung des Verwaltungsverfahrens zu übermitteln.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40192363","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 90","id":"NOR40240893","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
 **Tatbestände**
 § 90. (1) Wer
-- 1. Lebensmittel, die für den menschlichen Verzehr ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
+- 1. Lebensmittel, die für den menschlichen Verzehr ungeeignet oder mit irreführenden Informationen oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
 - 2. Lebensmittel, die wertgemindert oder verfälscht sind, wenn dieser Umstand nicht deutlich und allgemein verständlich kenntlich gemacht ist,
-- 3. Gebrauchsgegenstände, die für den bestimmungsgemäßen Gebrauch ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
-- 4. kosmetische Mittel, deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder die mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben versehen sind, oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
+- 3. Gebrauchsgegenstände, die für den bestimmungsgemäßen Gebrauch ungeeignet oder mit irreführenden Informationen oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
+- 4. kosmetische Mittel, deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder die mit irreführenden Informationen oder verbotenen krankheitsbezogenen Angaben versehen sind, oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
 - 5. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, Lebensmittel derart zu beeinflussen, dass diese für den menschlichen Verzehr ungeeignet oder wertgemindert sind,
 - 6. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, kosmetische Mittel derart zu beeinflussen, dass deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder sie wertgemindert sind,
-in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei vorsätzlichen Verstößen gegen Z 1 und 2, die in Kenntnis der Rechtwidrigkeit des Handelns begangen werden, ist, sofern die Folgen der Übertretung nicht unbedeutend sind, eine Geldstrafe in der Höhe von zumindest 700 Euro, bei Wiederholung von 4000 Euro festzusetzen. Im Fall der Uneinbringlichkeit ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 35 000 Euro, im Wiederholungsfall bis zu 70 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Wer
-- 1. Lebensmittel mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
-- 2. Gebrauchsgegenstände mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
-- 3. kosmetische Mittel mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
-bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei vorsätzlichen Verstößen gegen Z 1, die in Kenntnis der Rechtswidrigkeit des Handelns begangen werden, ist, sofern die Folgen der Übertretung nicht unbedeutend sind, eine Geldstrafe in der Höhe von zumindest 700 Euro, bei Wiederholung von 4000 Euro festzusetzen. Im Fall der Uneinbringlichkeit ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+- 1. Lebensmittel mit irreführenden Informationen oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
+- 2. Gebrauchsgegenstände mit irreführenden Informationen oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
+- 3. kosmetische Mittel mit irreführenden Informationen oder verbotenen krankheitsbezogenen Angaben oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
+bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 35 000 Euro, im Wiederholungsfall bis zu 70 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (3) Wer
 - 1. den in der Anlage genannten unmittelbar anwendbaren Rechtsakten der Europäischen Union samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten oder den näheren Vorschriften zur Durchführung dieser Rechtsakte gemäß § 4 Abs. 3 oder § 15 zuwiderhandelt,
 - 2. den Bestimmungen einer auf Grund der §§ 6, 7 Abs. 1, 9 Abs. 2, 10 Abs. 7 oder 8, der §§ 11, 12, 13, 14, 19, 20, 34, 47 Abs. 2, 53 Abs. 7 oder 57 Abs. 1 erlassenen Verordnung zuwiderhandelt,
 - 3. den Bestimmungen der in den §§ 96 und 97 angeführten Rechtsvorschriften zuwiderhandelt,
 (Anm.: Z 4 aufgehoben durch Z 19, BGBl. I Nr. 51/2017)
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 35 000 Euro, im Wiederholungsfall bis zu 70 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (4) Wer
 - 1. den Bestimmungen der §§ 9 Abs. 1, 10 Abs. 1 oder 17 Abs. 1 zuwiderhandelt,
 - 2. den Verpflichtungen der §§ 21, 22, 36 Abs. 7, 38, 47 Abs. 1 oder 52 zuwiderhandelt,
 - 3. einer Anordnung gemäß den §§ 39, 58 Abs. 1 oder 59 Abs. 1 oder 4 zuwiderhandelt,
-- 4. gegen eine auf Grund von § 50 erlassene nähere Vorschrift verstößt,
+- 4. gegen eine auf Grund von § 49 erlassene nähere Vorschrift verstößt,
 - 5. Anordnungen von Maßnahmen gemäß § 49 Abs. 3 oder 6 nicht Folge leistet,
 - 6. ohne Bewilligung gemäß § 73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des § 73 Abs. 3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
 - 7. der Verpflichtung des § 74 zuwiderhandelt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 35 000 Euro, im Wiederholungsfall bis zu 70 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (5) Wer der Bestimmung des § 8 Abs. 1 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10 000 Euro, im Wiederholungsfall bis zu 20 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (6) Wer
 - 1. sich als beauftragter amtlicher Tierarzt oder amtlicher Fachassistent vorsätzlich oder grob fahrlässig nicht an Weisungen über die Durchführungen der Untersuchungen und Kontrollen hält,
@@ -1072,11 +1052,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (9) Für Bestrafungen wegen Verletzung von Melde-, Mitwirkungs-, und Auskunftspflichten ist in erster Instanz jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel der Melde-, Mitwirkungs- oder Auskunftspflichtige seinen Hauptwohnsitz hat, bei Fehlen eines Hauptwohnsitzes seinen sonstigen Wohnsitz. Trifft die Mitwirkungs- oder Auskunftspflicht juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften oder Unternehmungen, so ist für die örtliche Zuständigkeit deren Sitz maßgebend; bei Fehlen eines Sitzes der Ort, in dem hauptsächlich die Tätigkeit ausgeübt wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40150319","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 91","id":"NOR40240894","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Informationspflicht**
-§ 91. (1) Die Bezirksverwaltungsbehörden haben den Landeshauptmann über den Ausgang der auf Grund dieser Bestimmungen anhängigen Strafverfahren zu verständigen.
-(2) Die Verwaltungsgerichte der Länder haben den Bundesminister für Gesundheit über den Ausgang bei ihnen auf Grund dieser Bestimmungen anhängiger Strafverfahren zu verständigen.
+§ 91. (1) Die Bezirksverwaltungsbehörden haben den Landeshauptmann und die Agentur über den Ausgang der auf Grund dieser Bestimmungen anhängigen Strafverfahren zu verständigen.
+(2) Die Verwaltungsgerichte der Länder haben den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, den Landeshauptmann sowie die Agentur über den Ausgang der bei ihnen auf Grund dieser Bestimmungen anhängigen Strafverfahren zu verständigen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40074189","since":"2006-01-21"} -->
@@ -1093,13 +1073,15 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 93. Die Verantwortlichkeit bestimmt sich nach § 9 VStG.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40150320","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 94","id":"NOR40240895","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Revision**
-§ 94. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
+§ 94. (1) Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
+(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz steht gemäß Art. 133 Abs. 8 BVG das Recht zu, gegen Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Revision wegen Rechtswidrigkeit aufgrund einer Verletzung unionsrechtlicher Vorschriften beim Verwaltungsgerichtshof zu erheben.
+(3) Sofern Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Entscheidungen über den Ersatz der Kosten von Untersuchungen zum Inhalt haben, steht der Agentur gemäß Art. 133 Abs. 8 BVG das Recht zu, Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40217692","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 95","id":"NOR40240896","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1164,6 +1146,14 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 - 3. Verordnung über Stoffe, die diätetischen Lebensmitteln zu besonderen Ernährungszwecken zugefügt werden dürfen und über allgemeine Kennzeichnungsvorschriften für diätetische Lebensmittel (Diät-Rahmenverordnung), BGBl. II Nr. 162/2006.
 (27) Der § 10 Abs. 4a und 4b in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (28) § 46 Abs. 2 und § 48 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(29) § 102 Abs. 2 und 4 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021, außer Kraft.
+(30) Die folgenden Verordnungen treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021, außer Kraft:
+- 1. Verordnung über diätetische Lebensmittel für besondere medizinische Zwecke, BGBl. II Nr. 416/2000;
+- 2. TransFettsäuren-Verordnung, BGBl. II Nr. 267/2009.
+(31) Die Gebührentarifverordnung, BGBl. Nr. 189/1989, tritt mit 1. Jänner 2022 außer Kraft.
+(32) Die Verordnung über Säuglingsanfangsnahrung und Folgenahrung, BGBl. II Nr. 68/2008 in der Fassung der Verordnung BGBl. II Nr. 109/2014, tritt mit 22. Februar 2022 außer Kraft.
+(33) Die §§ 47, 48, 49, 50, 51 und 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 sowie der Entfall des § 61a treten mit 1. Jänner 2022 in Kraft.
+(34) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 tritt mit 22. Februar 2022 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
@@ -1187,15 +1177,16 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (2) Die bisher erfolgten Veröffentlichungen des Österreichischen Lebensmittelbuches (Codex Alimentarius Austriacus) gelten als Verlautbarungen im Sinne des § 76 dieses Bundesgesetzes.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40122334","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 99","id":"NOR40240897","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 § 99. (1) Aufsichtsorgane gemäß § 35 Abs. 2 und 3 LMG 1975 und Amtstierärzte gemäß § 2 Abs. 2 TierÄG gelten als Aufsichtsorgane gemäß § 24 Abs. 3 1. Satz dieses Bundesgesetzes. Amtstierärzte gemäß § 2 Abs. 2 TierÄG, dürfen nicht mit der Schlachttier- und Fleischuntersuchung gemäß § 53 beauftragt werden, wenn sie zu Kontrollen gemäß § 31 Abs. 3 herangezogen werden.
 (2) Tierärzte, die eine Prüfung gemäß § 27 Abs. 2 Z 2 des Fleischuntersuchungsgesetzes erfolgreich abgelegt haben, gelten als Tierärzte im Sinne des § 70 Abs. 3 1. Satz dieses Bundesgesetzes.
 (3) Die gemäß § 4 Abs. 2 des Fleischuntersuchungsgesetzes bestellten Fleischuntersuchungstierärzte gelten für fünf Jahre ab In-Kraft-Treten dieses Bundesgesetzes als beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 dieses Bundesgesetzes für das jeweilige Bundesland. Bescheidmäßige Arbeitseinteilungen und Arbeitsaufgaben sind erforderlichenfalls gemäß § 28 Abs. 2 anzupassen.
 (4) Fleischuntersuchungstierärzte, die zu einer Gemeinde in einem Dienstverhältnis stehen, sind den Tierärzten gemäß § 24 Abs. 3 dieses Bundesgesetzes gleichzuhalten, solange sie Gemeindeangestellte sind.
 (5) Freiberufliche Fleischuntersucher gemäß § 7 des Fleischuntersuchungsgesetzes oder freiberufliche Trichinenuntersucher gemäß § 15 des Fleischuntersuchungsgesetzes gelten für fünf Jahre als amtliche Fachassistenten gemäß § 24 Abs. 5 dieses Bundesgesetzes.
-(6) Bei Gebietskörperschaften angestellte Fleischuntersucher oder angestellte Trichinenuntersucher gelten als Aufsichtsorgane gemäß § 24 Abs. 3, eingeschränkt auf den Tätigkeitsbereich gemäß Art. 5 Z 4 der Verordnung (EG) Nr. 854/2004.
+(6) Bei Gebietskörperschaften angestellte Fleischuntersucher oder angestellte Trichinenuntersucher gelten als Aufsichtsorgane gemäß § 24 Abs. 3, eingeschränkt auf den Tätigkeitsbereich gemäß Art. 17 und 18 der Verordnung (EU) 2017/625.
 (7) Eine weitere Beauftragung der unter Abs. 3 und 5 genannten Personen nach Ablauf der genannten Frist ist von einer Evaluierung abhängig zu machen. Die Evaluierung hat nach Leitlinien, die vom Bundesministerium für Gesundheit in Zusammenarbeit mit den Ländern und unter Einbindung der Österreichischen Tierärztekammer zu erstellen sind, zu erfolgen. Die Leitlinien sind durch den Bundesminister für Gesundheit zu veröffentlichen.
+(8) Die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 256/ 2021 gemäß § 27 Abs. 1 zugelassenen Tierärzte gelten als amtliche Tierärzte gemäß der Verordnung (EU) 2017/625.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40163945","since":"2014-08-12","amended_by":"BGBl. I Nr. 67/2014"} -->
@@ -1212,12 +1203,12 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 § 101. Mit In-Kraft-Treten dieses Bundesgesetzes werden in allen bundesgesetzlichen Regelungen, in denen die Worte „Lebensmittelgesetz 1975“ oder „Fleischuntersuchungsgesetz“ für sich stehen, diese durch die Wortfolge „Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG“ ersetzt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40074199","since":"2006-01-21"} -->
+<!-- {"label":"§ 102","id":"NOR40240898","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 § 102. (1) Soweit in Verordnungen auf Grund des LMG 1975 oder des Fleischuntersuchungsgesetzes auf Bestimmungen des LMG 1975 oder des Fleischuntersuchungsgesetzes verwiesen wird, erhalten diese Verweisungen ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
-(2) Der Begriff des Inverkehrbringens in auf Grund des LMG 1975 erlassenen Verordnungen gilt mit der Maßgabe des § 3 Z 9 2. Absatz.
+(Anm.: Abs. 2 mit Ablauf des 31.12.2021 außer Kraft getreten)
 (3) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen des LMG 1975 oder des Fleischuntersuchungsgesetzes verwiesen wird, erhalten diese Verweisungen ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
-(4) Abweichend von Abs. 3 in Bezug auf Bestimmungen des LMG 1975 gilt der Begriff des Inverkehrbringens sinngemäß mit der Maßgabe des § 3 Z 9 2. Absatz.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2021 außer Kraft getreten)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40192365","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
@@ -1238,21 +1229,18 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 § 105. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40192368","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 106","id":"NOR40240899","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Umsetzungshinweis**
-§ 106. Dieses Bundesgesetz dient der Umsetzung folgender Richtlinien der Europäischen Union:
-- 1. Richtlinie 89/662/EWG vom 11. Dezember 1989 zur Regelung der veterinärrechtlichen Kontrollen im innergemeinschaftlichen Handel im Hinblick auf den gemeinsamen Binnenmarkt (ABl. Nr. L 395 vom 30. Dezember 1989),
-- 2. Richtlinie 96/23/EG vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinie 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996),
-- 3. Richtlinie 97/78/EG vom 18. Dezember 1997 zur Festlegung von Grundregeln für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft eingeführten Erzeugnissen (ABl. Nr. L 24 vom 30. Jänner 1998),
-- 4. Richtlinie 98/83/EG vom 3. November 1998 über die Qualität von Wasser für den menschlichen Gebrauch (ABl. Nr. L 330 vom 5. Dezember 1998),
-- 5. Richtlinie 2002/46/EG vom 10. Juni 2002 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Nahrungsergänzungsmittel (ABl. Nr. L 183 vom 12. Juli 2002),
-- 6. Richtlinie 2004/41/EG vom 21. April 2004 zur Aufhebung bestimmter Richtlinien über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das Inverkehrbringen von bestimmten, zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur Änderung der Richtlinien 89/662/EWG und 92/118/EWG und der Entscheidung 95/408/EG (ABl. Nr. L 157 vom 30. April 2004, berichtigt durch ABl. Nr. L 195 vom 2. Juni 2004),
-- 7. Richtlinie 2006/141/EG über Säuglingsanfangsnahrung und Folgenahrung und zur Änderung der Richtlinie 1999/21/EG (ABl. Nr. L 401 vom 30. Dezember 2006),
-- 8. Richtlinie 2009/48/EG vom 18. Juni 2009 über die Sicherheit von Spielzeug (ABl. Nr. L 170 vom 30. Juni 2009).
+§ 106.Dieses Bundesgesetz dient der Umsetzung folgender Richtlinien der Europäischen Union:
+- 1. Richtlinie 96/23/EG vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinie 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. Nr. L 125 vom 23. Mai 1996),
+- 2. Richtlinie 98/83/EG vom 3. November 1998 über die Qualität von Wasser für den menschlichen Gebrauch (ABl. Nr. L 330 vom 5. Dezember 1998),
+- 3. Richtlinie 2002/46/EG vom 10. Juni 2002 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Nahrungsergänzungsmittel (ABl. Nr. L 183 vom 12. Juli 2002),
+- 4. Richtlinie 2004/41/EG vom 21. April 2004 zur Aufhebung bestimmter Richtlinien über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das Inverkehrbringen von bestimmten, zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur Änderung der Richtlinien 89/662/EWG und 92/118/EWG und der Entscheidung 95/408/EG (ABl. Nr. L 157 vom 30. April 2004, berichtigt durch ABl. Nr. L 195 vom 2. Juni 2004),
+- 5. Richtlinie 2009/48/EG vom 18. Juni 2009 über die Sicherheit von Spielzeug (ABl. Nr. L 170 vom 30. Juni 2009).
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40192369","since":"2017-04-25","amended_by":"BGBl. I Nr. 51/2017"} -->
+<!-- {"label":"§ 107","id":"NOR40240900","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Vollziehung**
 § 107. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -1261,10 +1249,13 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 - 3. der Bundesminister für Landesverteidigung hinsichtlich des § 26;
 - 4. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich des § 30 Abs. 1, soweit diese Bestimmung die Zuständigkeit des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft berührt;
 - 5. die Bundesministerin für Inneres hinsichtlich des § 35 Abs. 6;
-- 6. der Bundesminister für Gesundheit hinsichtlich der §§ 8 Abs. 3, 23 Abs. 1, 46 Abs. 2, 47 Abs. 2, 61 Abs. 1, 62 Abs. 1, 63, 64 Abs. 4 und 66 im Einvernehmen mit dem Bundesminister für Finanzen;
-- 7. der Bundesminister für Finanzen hinsichtlich der §§ 45 Abs. 10 und 64 Abs. 2 und 3 sowie hinsichtlich der §§ 30 und 46 Abs. 3, soweit diese Bestimmungen die Zuständigkeit des Bundesministers für Finanzen berühren;
+- 6. der Bundesminister für Gesundheit hinsichtlich der §§ 8 Abs. 3, 23 Abs. 1, 61 Abs. 1, 62(Anm. 1), 63, 64 Abs. 4 und 66 im Einvernehmen mit dem Bundesminister für Finanzen;
+- 7. der Bundesminister für Finanzen hinsichtlich des § 64 Abs. 2 und 3 sowie hinsichtlich der §§ 30 und 46(Anm. 2), soweit diese Bestimmungen die Zuständigkeit des Bundesministers für Finanzen berühren;
 - 8. die Bundesministerin für Justiz hinsichtlich der §§ 71 Abs. 2 und 81 bis 89;
 - 9. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Gesundheit.
+(_______________________
+Anm. 1: Art. 1 Z 79 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 107 Z 6 entfallen die Ausdrücke „§ 46 Abs. 2“ und „§ 47 Abs. 2“; der Ausdruck „62 Abs. 1“ wird durch den Ausdruck „62“ ersetzt.“. Die Anweisung lautet richtig: „In § 107 Z 6 entfallen die Ausdrücke „46 Abs. 2,“ und „47 Abs. 2,“; der Ausdruck „62 Abs. 1“ wird durch den Ausdruck „62“ ersetzt.“.
+Anm. 2: Art. 1 Z 80 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 107 Z 7 wird die Wortfolge „hinsichtlich der §§ 45 Abs. 10 und 64 Abs. 2 und 3“ durch die Wortfolge „hinsichtlich des § 64 Abs. 2 und 3“ sowie der Ausdruck „§ 46 Abs. 3“ durch den Ausdruck „§ 46“ ersetzt.“. Die Anweisung lautet richtig: „In § 107 Z 7 wird die Wortfolge „hinsichtlich der §§ 45 Abs. 10 und 64 Abs. 2 und 3“ durch die Wortfolge „hinsichtlich des § 64 Abs. 2 und 3“ sowie der Ausdruck „46 Abs. 3“ durch den Ausdruck „46“ ersetzt.“.)
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095650","since":"2007-12-29"} -->
