@@ -167,12 +167,12 @@ language_status: "official"
 (4) Weist die Vollversammlung den Antrag zuständigkeitshalber einem anderen Organ zur weiteren Behandlung zu, so ist dieses verpflichtet, den Erstunterzeichner oder gegebenenfalls den Sprecher des Antrages zu der Sitzung, in der der Antrag behandelt wird, einzuladen. Der Erstunterzeichner oder gegebenenfalls der Sprecher des Antrages kann den Antrag in dieser Sitzung mündlich begründen. Wird der Antrag dem Präsidenten zugewiesen, hat dieser die Pflicht zur Information über die Behandlung des Antrages gegenüber dem Erstunterzeichner oder dem Sprecher des Antrages.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12105788","since":"1992-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40240999","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Petitionsrecht**
 § 16. (1) Mindestens 150 wahlberechtigte kammerzugehörige Arbeitnehmer sind berechtigt, an die Vollversammlung schriftliche Petitionen zu richten. Sie haben diese durch die Erklärung, wahlberechtigt und kammerzugehörig zu sein, und durch eigenhändige Angabe von Name, Adresse und Datum der Unterstützung sowie Unterschrift zu unterstützen.
 (2) Die Vollversammlung ist verpflichtet, eine Petition gemäß Abs. 1 zu behandeln.
-(3) Zur Behandlung der Petitionen kann die Vollversammlung einen Ausschuß einrichten, in dem die Fraktionen (§ 72) nach ihrer Größe vertreten sein müssen.
+(3) Zur Behandlung der Petitionen kann die Vollversammlung einen Ausschuß einrichten, in dem die Fraktionen gemäß § 72 nach ihrer Größe vertreten sein müssen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12105789","since":"1992-01-01"} -->
@@ -545,7 +545,7 @@ Die Geschäftsordnung kann die Wahl von Ersatzmitgliedern vorsehen.
 (4) Abs. 3 zweiter Satz gilt auch im Fall der Anfechtung der Wahl (§ 42).
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40228107","since":"2021-12-31","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 54","id":"NOR40241000","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Zusammensetzung, Aufgaben und Grundsätze der Tätigkeit des Vorstandes**
 § 54. (1) Dem Vorstand gehören einschließlich des Präsidenten und der Vizepräsidenten
@@ -569,7 +569,7 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 - 12. die Genehmigung der Überschreitung von Voranschlagsansätzen sowie die Beschlußfassung im Rahmen des Voranschlagsvollzugs, jeweils nach Maßgabe der Haushaltsordnung,
 - 13. die Beschlußfassung über die finanzielle Unterstützung der wahlwerbenden Gruppen nach Maßgabe des Jahresvoranschlages,
 - 14. die Besorgung sonstiger dem Vorstand durch Bundesgesetz übertragenen Aufgaben,
-(Anm.: Z 15 mit 31.12.2021 außer Kraft getreten)
+- 15. die Beschlussfassung über abweichende Maßnahmen betreffend die Durchführung von Sitzungen im Falle außergewöhnlicher Verhältnisse gemäß § 60a.
 (4) Vorstandssitzungen sind vom Präsidenten tunlichst monatlich schriftlich einzuberufen. Vorstandssitzungen sind außerdem für einen Termin binnen zweier Wochen nach Einlangen eines schriftlichen Verlangens von mindestens einem Viertel der Vorstandsmitglieder einzuberufen. Der Vorstand ist beschlußfähig, wenn nach ordnungsgemäßer Einberufung mindestens die Hälfte aller Mitglieder anwesend ist. Er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen; bei gleichgeteilten Stimmen ist jene Meinung angenommen, für die das vorsitzführende Mitglied des Präsidiums gestimmt hat. Der Direktor hat an den Beratungen des Vorstandes mit beratender Stimme teilzunehmen. Weitere Bedienstete der Arbeiterkammer können den Sitzungen des Vorstandes vom Präsidenten mit beratender Stimme beigezogen werden.
 (5) Der Vorstand kann die Durchführung bestimmter Aufgaben Vorstandsausschüssen übertragen. Jede im Vorstand vertretene Fraktion ist berechtigt, zumindest einen Vertreter in solche Ausschüsse zu entsenden. Angelegenheiten, in denen keine einhellige Auffassung der Ausschußmitglieder erzielt wird, sind dem Vorstand zur Entscheidung vorzulegen.
 (6) Über die Beratungen ist ein Protokoll aufzunehmen, das alle Beschlüsse im Wortlaut und die Ergebnisse von Abstimmungen zu enthalten hat und vom Präsidenten oder gegebenenfalls vom Ausschußvorsitzenden und vom Direktor zu unterfertigen ist. Ausfertigungen des Protokolls sind den Vorstandsmitgliedern oder gegebenenfalls den Ausschußmitgliedern auszufolgen.
@@ -636,6 +636,19 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 - 3. die Aufgaben der Personalkommission (§ 79),
 - 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50,
 - 5. die Beschlussfassung von Organen im Umlaufweg und das dabei einzuhaltende Verfahren, wobei die Beschlussfassung im Umlaufweg der Zustimmung aller Mitglieder bedarf.
+
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR40241003","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+
+**Durchführung von Sitzungen der Organe im Falle außergewöhnlicher Verhältnisse**
+§ 60a. (1) Zur Verhinderung der Verbreitung von COVID19 oder von anderen übertragbaren Krankheiten können Sitzungen des Vorstandes der Arbeiterkammer bzw. der Bundesarbeitskammer auch ohne physische Anwesenheit aller oder einzelner Mitglieder durchgeführt werden (virtuelle Sitzungen).
+(2) Die Durchführung virtueller Sitzungen ist zulässig, wenn eine Möglichkeit zur Teilnahme an der Sitzung mittels einer akustischen und optischen Zweiweg-Verbindung in Echtzeit besteht. Dabei muss es jedem Mitglied möglich sein, sich zu Wort zu melden und – sofern stimmberechtigt – an Abstimmungen teilzunehmen.
+(3) Sofern einzelne Mitglieder nicht über die in Abs. 2 angeführten technischen Mittel zur Teilnahme an der Sitzung verfügen oder diese Mittel nicht verwenden können oder wollen, so ist es ausreichend, wenn diese Mitglieder nur in einer akustischen Zweiweg-Verbindung in Echtzeit mit der Sitzung verbunden sind, die ihnen ermöglicht, in der Sitzung Wortmeldungen abzugeben und an Abstimmungen teilzunehmen. Mitglieder, bei denen keine akustische Zweiweg-Verbindung in Echtzeit besteht, sind den für die Beschlussfähigkeit erforderlichen Mitgliedern nicht zuzuzählen.
+(4) In den Fällen des Abs. 1 kann der Vorstand der Arbeiterkammer bzw. der Bundesarbeitskammer folgende abweichende Maßnahmen zur Durchführung von Sitzungen (Tagungen) der übrigen Organe der Arbeiterkammer bzw. der Bundesarbeitskammer beschließen:
+- 1. die Durchführung von Sitzungen (Tagungen) in einem bestimmten Zeitraum oder im Einzelfall in Form von virtuellen Sitzungen gemäß Abs. 1 bis 3 oder
+- 2. die Verschiebung von Sitzungen (Tagungen) auf einen späteren Zeitpunkt.
+(5) Die Verschiebung von Sitzungen (Tagungen) gemäß Abs. 4 begründet keine Verletzung der §§ 52 Abs. 1, 66, 82 Abs. 1 und 2 sowie § 85 Abs. 2.
+(6) Sofern der Beschluss des Jahresvoranschlages durch die Vollversammlung gemäß § 64 im Weg einer virtuellen Tagung nicht möglich und eine Verschiebung der Tagung nicht tunlich ist, ist der Voranschlag vom Vorstand der Arbeiterkammer unter Wahrung der Frist des § 64 Abs. 2 zu beschließen, der Aufsichtsbehörde zur Genehmigung vorzulegen und der Bundesarbeitskammer zur Kenntnis zu bringen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40114698","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -903,7 +916,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (3) Mitglieder der Hauptversammlung, die auf Grund von Vorschlägen der gleichen wahlwerbenden Gruppen von den Vorständen der Arbeiterkammern bestellt worden sind, bilden für die Dauer der Funktionsperiode der Hauptversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Hauptversammlung bekanntzugeben hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40228108","since":"2021-12-31","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 85","id":"NOR40241001","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Aufgaben des Vorstandes**
 § 85. (1) Dem Vorstand obliegt:
@@ -915,7 +928,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 - 6. die Verhandlung über Kollektivverträge gemäß § 78 und die Vorlage der Vertragsentwürfe an die Hauptversammlung,
 - 7. die Beschlußfassung über Stellungnahmen und Gutachten zu Gesetzes- und Verordnungsentwürfen, wenn dies von mindestens drei Arbeiterkammern verlangt wird,
 - 8. die Beschlußfassung über Maßnahmen gemäß § 9 Abs. 2 Z 3,
-(Anm.: Z 9 mit 31.12.2021 außer Kraft getreten)
+- 9. die Beschlussfassung über abweichende Maßnahmen betreffend die Durchführung von Sitzungen im Falle außergewöhnlicher Verhältnisse gemäß § 60a.
 (2) Der Präsident der Bundesarbeitskammer hat zu den Sitzungen des Vorstandes nach Bedarf, tunlichst monatlich, mindestens jedoch jeden zweiten Monat, einzuberufen. Eine Sitzung ist auch einzuberufen, wenn dies von mindestens fünf Präsidenten oder mindestens neun Vorstandsmitgliedern verlangt wird. Der Präsident der Bundesarbeitskammer leitet die Sitzungen des Vorstandes.
 (3) Der Vorstand ist beschlußfähig, wenn mindestens fünf Präsidenten und vier weitere Vorstandsmitglieder anwesend sind. Beschlüsse werden mit einfacher Mehrheit gefaßt. Bei Stimmengleichheit ist jene Meinung angenommen, für die der Präsident der Bundesarbeitskammer gestimmt hat. Beschlüsse in Angelegenheiten des § 9 Abs. 2 Z 3 mit unmittelbaren finanziellen Auswirkungen für einzelne Arbeiterkammern sind jedoch nur rechtswirksam, wenn die Präsidenten aller Arbeiterkammern diesem Beschluß zugestimmt haben. Durch Beschluß mit Zustimmung aller Präsidenten der Arbeiterkammern kann auch ein bestimmter Prozentsatz der Kammerumlagen für diese Zwecke bestimmt werden. In diesem Fall gelten im beschlossenen Rahmen auch hinsichtlich der unmittelbar für die Arbeiterkammern finanzwirksamen Beschlüsse die einfachen Beschlußerfordernisse (erster bis dritter Satz dieses Absatzes).
 (4) Die Direktoren aller Arbeiterkammern haben an den Beratungen des Vorstandes mit beratender Stimme teilzunehmen. Bezüglich der Teilnahme anderer Bediensteter der Arbeiterkammer gilt § 54 Abs. 4 letzter Satz.
@@ -1037,7 +1050,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40228105","since":"2021-01-29","amended_by":"BGBl. I Nr. 27/2021"} -->
+<!-- {"label":"§ 100","id":"NOR40241002","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1060,6 +1073,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (16) § 17a Abs. 4 und 5, § 33 Abs. 3 und 4, § 34 Abs. 2 und 4, § 45 sowie § 92 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 18 Abs. 5 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 (17) §§ 60 Abs. 2 und 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 99a tritt mit 31. Dezember 2020 außer Kraft.
 (18) § 54 Abs. 3 Ziffer 15, § 60a und § 85 Abs. 1 Ziffer 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2021 treten mit 31. Dezember 2021 außer Kraft.
+(19) § 54 Abs. 3 Z 15, § 60a (Anm.: gemeint ist wohl samt Überschrift) und § 85 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 treten mit 30. Juni 2022 außer Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
