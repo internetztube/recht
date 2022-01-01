@@ -174,7 +174,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 16.200 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216843","since":"2020-01-01","amended_by":"BGBl. I Nr. 75/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40240284","since":"2022-01-01","amended_by":"BGBl. I Nr. 221/2021"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -185,7 +185,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und
 - 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
 (2) Voraussetzung für den Anspruch auf Beihilfe zum pauschalen Kinderbetreuungsgeld für ein Kind ist, dass für dieses Kind ein Anspruch auf Auszahlung des pauschalen Kinderbetreuungsgeldes besteht. Während Verlängerungszeiten nach § 5c Abs. 1 und 2 gebührt keine Beihilfe zum pauschalen Kinderbetreuungsgeld. § 4 Abs. 2 gilt sinngemäß auch für die Beihilfe.
-(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 7 300 Euro übersteigt.
+(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 7.600 Euro übersteigt.
 (4) Auf den Anspruch auf Beihilfe kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. § 2 Abs. 5 und § 4a Abs. 2 gelten sinngemäß.
 
 ## § 10
@@ -240,7 +240,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40216846","since":"2020-01-01","amended_by":"BGBl. I Nr. 75/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40240285","since":"2022-01-01","amended_by":"BGBl. I Nr. 221/2021"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
@@ -248,7 +248,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 § 24. (1) Anspruch auf Kinderbetreuungsgeld nach diesem Abschnitt hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
 - 1. die Anspruchsvoraussetzungen nach § 2 Abs. 1 Z 1, 2, 4 und 5 erfüllt sind,
 - 2. dieser Elternteil in den letzten 182 Kalendertagen unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war sowie in diesem Zeitraum keine Leistungen aus der Arbeitslosenversicherung erhalten hat, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken, und
-- 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) dieses Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 7 300 Euro nicht übersteigt und dieser Elternteil während des Bezuges keine Leistungen aus der Arbeitslosenversicherung erhält.
+- 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) dieses Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 7.600 Euro nicht übersteigt und dieser Elternteil während des Bezuges keine Leistungen aus der Arbeitslosenversicherung erhält.
 (2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen (kranken- und pensionsversicherungspflichtigen) Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 182 Kalendertage andauernden Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 182 Kalendertage andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 (3) Nur bei Erfüllung der nationalen Gleichstellungserfordernisse des Abs. 2 zweiter Satz liegt eine gleichgestellte Situation im Sinne des Art. 68 iVm Art. 1 lit. a der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1372/2013, ABl. Nr. L 346 vom 20.12.2013 S. 27, vor, wobei diese der Ausübung einer Erwerbstätigkeit gleichgestellte Situation für alle Eltern spätestens mit Ablauf des zweiten Lebensjahres eines Kindes endet. Eine Scheinkarenz löst keine österreichische Zuständigkeit aus, dasselbe gilt für Zeiten, in denen mangels Erfüllung der gesetzlichen Voraussetzungen kein gesetzlicher Anspruch auf die österreichische Karenz besteht, etwa bei gleichzeitiger Inanspruchnahme einer in- oder ausländischen Karenzzeit durch den anderen Elternteil.
 
