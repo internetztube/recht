@@ -560,14 +560,26 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40227595","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 37","id":"NOR40239107","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
 (2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
-Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
+Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz folgendermaßen vorzunehmen:
+Ruhebezüge, die ab dem in der linken Spalte genannten Monatsersten des vorangegangenen Kalenderjahres gebühren, sind ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz des Anpassungsfaktors zu vervielfachen
+| 1. Jänner | 100% |
+| 1. Februar | 90% |
+| 1. März | 80% |
+| 1. April | 70% |
+| 1. Mai | 60% |
+| 1. Juni | 50% |
+| 1. Juli | 40% |
+| 1. August | 30% |
+| 1. September | 20% |
+| 1. Oktober | 10% |
+Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen – noch nicht erstmalig angepassten – Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
 (3) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (4) Die in § 711 ASVG für das Kalenderjahr 2018 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2017 nach diesem Bundesgesetz und nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, gebührenden und der Pensionsanpassung zum 1. Jänner 2018 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 711 Abs. 1 Z 2 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 (5) Die in § 717a Abs. 1 und 2 ASVG für das Kalenderjahr 2019 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass kein Gesamtpensionseinkommen zu bilden ist. Bei einer Erhöhung nach § 717a Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
@@ -1178,17 +1190,17 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 § 65b. Das in § 2 Abs. 4 vorgesehene Erfordernis der Zustimmung des Bundesministers für Finanzen entfällt für einen Zeitraum von drei Jahren. Dieser Zeitraum beginnt am Tag des Inkrafttretens der in § 52 Abs. 2a des Bundesbahngesetzes, BGBl. Nr. 825/1992, vorgesehenen Verordnung.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40172019","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 66","id":"NOR40239109","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
 **Parallelrechnung**
 § 66. (1) Abschnitt XIII gilt nur für Beamte, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1976 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
 (2) Dem Beamten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 8 bzw. § 64 Abs. 1 entspricht, das sich aus der vom Beamten bis zum 31. Dezember 2004 erworbenen ruhegenussfähigen Gesamtdienstzeit ergibt.
-(3) Neben dem Ruhebezug ist für die Beamtin oder den Beamten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
+(3) Neben dem Ruhebezug ist für die Beamtin oder den Beamten eine Pension unter Anwendung des APG und der §§ 6 Abs. 3 und 15 Abs. 2 APG in der am 31. Dezember 2013 geltenden Fassung zu bemessen. § 15 und § 16 Abs. 5 APG sowie § 262a ASVG sind dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
 (4) Nach § 9 zugerechnete Zeiten sind bei der Anwendung der Abs. 2 und 3 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
-(5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
+(5) Die Gesamtpension der Beamtin oder des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2, der anteiligen Pension nach Abs. 3 und dem Frühstarterbonus nach Abs. 6 zusammen.
+(6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der Beamtin oder dem Beamten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40146272","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
