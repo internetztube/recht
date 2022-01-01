@@ -349,12 +349,12 @@ begründet ist.
 § 16. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 15a zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12112679","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40240912","since":"2022-01-01","amended_by":"BGBl. I Nr. 213/2021"} -->
 
 **Günstigere Regelungen**
 § 17. Unberührt bleiben:
 - 1. Das Journalistengesetz, StGBl. Nr. 88/1920, sofern es für die Redakteure (Schriftleiter) günstiger ist als dieses Bundesgesetz.
-- 2. Das Schauspielergesetz, BGBl. Nr. 441/1922, sofern es für Bühnenmitglieder günstiger ist als dieses Bundesgesetz.
+- 2. Das Theaterarbeitsgesetz, BGBl. I Nr. 100/2021, sofern es für Bühnenmitglieder günstiger ist als dieses Bundesgesetz.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40029970","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
@@ -369,7 +369,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40240915","since":"2021-11-22","amended_by":"BGBl. I Nr. 213/2021"} -->
+<!-- {"label":"§ 18b","id":"NOR40240917","since":"2022-01-01","amended_by":"BGBl. I Nr. 213/2021"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
 § 18b. (1) Werden Einrichtungen auf Grund behördlicher Maßnahmen teilweise oder vollständig geschlossen, so hat der Arbeitnehmer für die notwendige Betreuung von Kindern bis zum vollendeten 14. Lebensjahr, für die eine Betreuungspflicht besteht, Anspruch auf eine Sonderbetreuungszeit gegen Fortzahlung des Entgelts im Ausmaß von bis zu drei Wochen ab dem Zeitpunkt der behördlichen Schließung von Lehranstalten und Kinderbetreuungseinrichtungen. Der Arbeitnehmer hat den Arbeitgeber unverzüglich nach Bekanntwerden der Schließung zu verständigen und alles Zumutbare zu unternehmen, damit die vereinbarte Arbeitsleistung zustande kommt. Dasselbe gilt,
