@@ -858,13 +858,24 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40218735","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 50","id":"NOR40228035","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+(1a) Die erstmalige Anpassung hat abweichend von Abs. 1 so zu erfolgen, dass Pensionen, deren Stichtag (§ 113 Abs. 2) in dem in der linken Spalte genannten Kalendermonat des der Anpassung vorangegangenen Kalenderjahres liegt, ab 1. Jänner mit dem in der rechten Spalte genannten Prozentsatz jenes Erhöhungsbetrages zu erhöhen sind, der sich aus der Anwendung des Anpassungsfaktors ergeben würde:
+| Februar | 90% |
+| März | 80% |
+| April | 70% |
+| Mai | 60% |
+| Juni | 50% |
+| Juli | 40% |
+| August | 30% |
+| September | 20% |
+| Oktober | 10% |
+Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangenen Kalenderjahres, so erfolgt die erstmalige Anpassung ab 1. Jänner des dem Stichtag zweitfolgenden Kalenderjahres. Für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, ist der Stichtag dieser Leistung maßgebend.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage sowie des Bonus nach § 156a und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage sowie der Bonus nach § 156a nach den hiefür geltenden Vorschriften.
@@ -1335,7 +1346,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 103 Abs. 6 zu ersetzen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40120892","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 90","id":"NOR40242782","since":"2022-01-01","amended_by":"BGBl. I Nr. 29/2022"} -->
 
 **Leistungen aus dem Versicherungsfall der Krankheit**
 § 90. (1) Der Versicherungsfall der Krankheit umfaßt:
@@ -1907,7 +1918,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40218738","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 120","id":"NOR40228109","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
 
 **Wartezeit**
 § 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
@@ -1936,7 +1947,7 @@ leistungsunwirksamer Ersatzmonat.
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 Z 2 sind auch Ersatzmonate nach § 116 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 107 Abs. 1 Z 3 BSVG im Ausmaß von höchstens 30 Kalendermonaten zu berücksichtigen.
-(7) Hat die versicherte Person mindestens 540 Beitragsmonate auf Grund einer Erwerbstätigkeit erworben, so ist eine Verminderung der Leistung nach diesem Bundesgesetz sowie nach dem APG unzulässig; § 139 Abs. 4 dieses Bundesgesetzes sowie die §§ 5 Abs. 2 und 6 Abs. 1 APG sind nicht anzuwenden. Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 3 Abs. 3 Z 4, 116a oder 116b dieses Bundesgesetzes oder §§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a ASVG oder §§ 4a Abs. 1 Z 4, 107a oder 107b BSVG), wenn sie sich nicht mit Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit decken.
+(Anm.: Abs. 7 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 28/2021; Art. 2 Z 3 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 28/2021 lautet: „§ 120 Abs. 7 wird aufgehoben.“. Es ist vermutlich Abs. 7 in der Fassung BGBl. I Nr. 103/2019 gemeint.)
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12098608","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2319,6 +2330,19 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 144. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 128) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
+## § 144a
+<!-- {"label":"§ 144a","id":"NOR40228039","since":"2022-01-01","amended_by":"BGBl. I Nr. 28/2021"} -->
+
+**Frühstarterbonus**
+§ 144a. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Erwerbsunfähigkeitspension gebührt für jeden Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde, ein Frühstarterbonus in der Höhe von 1,00 € (Anm. 1). Der Frühstarterbonus ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung und mit dem Höchstausmaß von 60,00 € (Anm. 2) begrenzt.
+(2) Der Frühstarterbonus gebührt nur dann, wenn der Pensionsleistung insgesamt mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit zugrunde liegen, von denen mindestens 12 vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden.
+(3) An die Stelle der Beträge nach Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 1,03 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1,07 €
+Anm. 2: für 2023: 61,86 €
+für 2024: 64,03 €)
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40178470","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
@@ -2415,7 +2439,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40225017","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
+<!-- {"label":"§ 149","id":"NOR40241912","since":"2022-01-01","amended_by":"BGBl. I Nr. 12/2022"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
