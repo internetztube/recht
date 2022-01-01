@@ -85,11 +85,12 @@ language_status: "official"
 (4) Die Bestimmungen über Sicherungsmaßnahmen gegen unbefugte Entnahme von Suchtmitteln (§ 9) sind auch auf Cannabispflanzen anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40103115","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40240935","since":"2022-01-01","amended_by":"BGBl. I Nr. 242/2021"} -->
 
 **Abgabe durch Apotheken**
 § 7. (1) Apotheken dürfen Suchtmittel nach Maßgabe der das Apotheken- und Arzneimittelwesen regelnden Vorschriften, hinsichtlich der suchtgifthaltigen Arzneimittel auch unter den Beschränkungen der zu diesem Bundesgesetz erlassenen Durchführungsverordnungen, untereinander, gegen Verschreibung an Krankenanstalten, Ärzte, Zahnärzte, Tierärzte und Dentisten für ihren Berufsbedarf sowie an Personen, denen solche Arzneimittel verschrieben wurden, abgeben.
-(2) Auf den Erwerb und Besitz von Suchtmitteln durch Personen, an die sie nach Abs. 1 abgegeben wurden, findet § 6 Abs. 1 keine Anwendung.
+(1a) Apotheken dürfen Präparate gemäß § 3 Z 9 Sterbeverfügungsgesetz (StVfG), BGBl. I Nr. 242/2021 nach Maßgabe des § 11 StVfG abgeben.
+(2) Auf den Erwerb und Besitz von Suchtmitteln durch Personen, an die sie nach Abs. 1 und 1a abgegeben wurden, findet § 6 Abs. 1 keine Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40103116","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
@@ -732,7 +733,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40235434","since":"2021-07-01","amended_by":"BGBl. I Nr. 105/2021"} -->
+<!-- {"label":"§ 47","id":"NOR40240948","since":"2022-01-01","amended_by":"BGBl. I Nr. 254/2021"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -768,14 +769,15 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 49. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40176841","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 50","id":"NOR40240937","since":"2022-01-01","amended_by":"BGBl. I Nr. 242/2021"} -->
 
 § 50. (1) Mit der Vollziehung ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister oder die Bundesministerin für Gesundheit betraut, und zwar
 - 1. hinsichtlich § 6 Abs. 1 Z 1, § 6a Abs. 1 Z 2 und 3 und Abs. 3 sowie § 17 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft,
 - 2. hinsichtlich § 6 Abs. 1 Z 2 im Einvernehmen mit dem/der jeweils als Aufsichtsbehörde in Betracht kommenden Bundesminister/Bundesministerin,
 - 3. hinsichtlich § 6a Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft,
 - 4. hinsichtlich § 10 Abs. 1 Z 1 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Finanzen,
-- 5. hinsichtlich der § 19 Abs. 1 bis 3 und § 21 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres und dem Bundesminister für Finanzen.
+- 5. hinsichtlich der § 19 Abs. 1 bis 3 und § 21 im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres und dem Bundesminister für Finanzen,
+- 6. hinsichtlich § 7 Abs. 1a im Einvernehmen mit der Bundesministerin für Justiz.
 (2) Mit der Vollziehung der übrigen Bestimmungen sind betraut:
 - 1. der Bundesminister oder die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich § 6 Abs. 2, sowie hinsichtlich § 13 Abs. 1, soweit es sich um land- oder forstwirtschaftliche Schulen handelt,
 - 2. der Bundesminister oder die Bundesministerin für Bildung und Frauen hinsichtlich § 13 Abs. 1, soweit es sich nicht um land- oder forstwirtschaftliche Schulen handelt,
