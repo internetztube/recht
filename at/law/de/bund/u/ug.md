@@ -809,6 +809,46 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (3) Zur Leiterin oder zum Leiter des Instituts für Österreichische Geschichtsforschung darf nur eine Person mit einschlägiger Ausbildung und entsprechend hoher fachlicher Qualifikation bestellt werden. Die Leiterin oder der Leiter des Instituts für Österreichische Geschichtsforschung trägt die Funktionsbezeichnung „Direktorin“ oder „Direktor“.
 (4) Das Institut für Österreichische Geschichtsforschung ist in der Leistungsvereinbarung und im Rechnungsabschluss der Universität Wien gesondert auszuweisen.
 
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40232327","since":"2022-01-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+
+**9. Unterabschnitt**
+**Sonderbestimmungen für die Universität für Weiterbildung Krems**
+**Geltungsbereich**
+§ 40b. (1) Die Universität für Weiterbildung Krems gemäß § 6 Abs. 1 Z 22 ist Gesamtrechtsnachfolgerin der Universität gemäß § 2 des Bundesgesetzes über die Universität für Weiterbildung Krems (UWK-Gesetz – UWKG), BGBl. I Nr. 22/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 31/2018.
+(2) Der Wirkungsbereich der Universität für Weiterbildung Krems ergibt sich aus den am 31. Dezember 2021 an dieser Universität eingerichteten Studien und Forschungseinrichtungen.
+(3) Änderungen des Wirkungsbereiches sind nur im Wege der Leistungsvereinbarung gemäß § 13 oder durch Verordnung der Bundesregierung gemäß § 8 zulässig und haben unter Berücksichtigung der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich über die Errichtung und den Betrieb des Universitätszentrums für Weiterbildung (Donau-Universität Krems), BGBl. Nr. 501/1994, Abschnitt V, der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich über den Ausbau des Universitätszentrums für Weiterbildung (Donau-Universität Krems) samt Anlage, BGBl. I Nr. 81/2004, sowie der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich über die weitere Entwicklung der Universität für Weiterbildung Krems, BGBl. I Nr. 9/2019, zu erfolgen.
+
+## § 40c
+<!-- {"label":"§ 40c","id":"NOR40232328","since":"2022-01-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+
+**Aufgaben**
+§ 40c. (1) Die Universität für Weiterbildung Krems ist berufen, der im Zusammenhang mit Weiterbildung stehenden wissenschaftlichen Lehre und Forschung zu dienen.
+(2) Die Universität für Weiterbildung Krems hat im Rahmen dieses Wirkungsbereiches insbesondere folgende Aufgaben zu erfüllen:
+- 1. Entwicklung und Durchführung von Universitätslehrgängen;
+- 2. wissenschaftliche Forschung zur Unterstützung der Lehre in den Universitätslehrgängen;
+- 3. Entwicklung zu einem Kompetenzzentrum für Weiterbildung;
+- 4. Berücksichtigung neuer Lehr- und Lernformen, insbesondere auch der Fernlehre;
+- 5. Weiterentwicklung des Qualitätsmanagementsystems zur Qualitäts- und Leistungssicherung;
+- 6. Heranbildung und Förderung des wissenschaftlichen Nachwuchses, insbesondere durch Doktoratsstudien gemäß § 40d Abs. 1 und 2.
+
+## § 40d
+<!-- {"label":"§ 40d","id":"NOR40232329","since":"2022-01-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+
+**Studien und Organisation**
+§ 40d. (1) Die Universität für Weiterbildung Krems ist berechtigt, Universitätslehrgänge und Doktoratsstudien gemäß Abs. 2 anzubieten.
+(2) Die Einrichtung eines Doktoratsstudiums bedarf einer Studiengangsakkreditierung gemäß den §§ 18 ff und 24 ff des Hochschul-Qualitätssicherungsgesetzes (HS-QSG), BGBl. I Nr. 74/2011.
+(3) Die Bestimmungen dieses Bundesgesetzes über die Bestellung der Mitglieder des Universitätsrates durch die Bundesregierung gelten mit der Maßgabe, dass die Bundesministerin oder der Bundesminister ein Mitglied auf Vorschlag der Niederösterreichischen Landesregierung der Bundesregierung zur Bestellung vorzuschlagen hat.
+
+## § 40e
+<!-- {"label":"§ 40e","id":"NOR40232330","since":"2022-01-01","amended_by":"BGBl. I Nr. 93/2021"} -->
+
+**Finanzierung**
+§ 40e. (1) Die Finanzierung der Universität für Weiterbildung Krems erfolgt gemäß der Vereinbarung zwischen dem Bund und dem Land Niederösterreich über die Errichtung und den Betrieb des Universitätszentrums für Weiterbildung (Donau-Universität Krems) samt Anlage, BGBl. Nr. 501/1994, der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich über den Ausbau des Universitätszentrums für Weiterbildung (Donau-Universität Krems) samt Anlage, BGBl. I Nr. 81/2004, sowie der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich über die weitere Entwicklung der Universität für Weiterbildung Krems, BGBl. I Nr. 9/2019.
+(2) Die §§ 12 und 12a sind auf die Finanzierung der Universität für Weiterbildung Krems gemäß Abs. 1 nicht anzuwenden.
+(3) § 13 ist unter Berücksichtigung der besonderen Aufgabenstellung der Universität für Weiterbildung Krems sinngemäß anzuwenden. § 13 Abs. 2 Z 2 ist mit der Maßgabe anzuwenden, dass eine Gliederung in Teilbeträge gemäß § 12a Abs. 2 Z 1 bis 3 nicht zu erfolgen hat.
+(4) Abweichend von § 56 Abs. 3 ist der Lehrgangsbeitrag für die an der Universität für Weiterbildung Krems angebotenen Universitätslehrgänge kostendeckend festzulegen, wobei die Kostendeckung in der Gesamtheit der angebotenen Universitätslehrgänge an der Universität für Weiterbildung Krems zu erreichen ist. Als Kosten in diesem Sinn gelten die angebotsabhängigen variablen Lehrgangskosten.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40232331","since":"2021-09-01","amended_by":"BGBl. I Nr. 93/2021"} -->
 
