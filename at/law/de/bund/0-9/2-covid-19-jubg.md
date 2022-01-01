@@ -59,13 +59,6 @@ language_status: "official"
 **Überbrückungskredite**
 § 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
 
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40229282","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
-
-**Erleichterter Sanierungsplan**
-§ 11a. (1) Die Zahlungsfristen nach § 141 Abs. 1 erster Satz und nach § 169 Abs. 1 Z 1 lit. a IO betragen jeweils drei Jahre.
-(2) Abs. 1 gilt für Anträge auf Abschluss eines Sanierungsplans, die bis 31. Dezember 2021 eingebracht werden.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40222519","since":"2020-04-05"} -->
 
@@ -73,7 +66,7 @@ language_status: "official"
 § 15. Abweichend von § 24 Unterhaltsvorschussgesetz 1985 (UVG), BGBl. Nr. 451/1985, ist für Entscheidungen über die Gewährung von Vorschüssen nach § 7 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, keine Pauschalgebühr zu entrichten. Soweit vor dem Inkrafttreten dieses Bundesgesetzes in einem Beschluss über die Bewilligung solcher Vorschüsse nach § 13 Abs. 1 Z 6 UVG bereits die Zahlungspflicht für eine Pauschalgebühr ausgesprochen wurde, tritt diese von Gesetzes wegen außer Kraft; bereits bezahlte Beträge sind insoweit zurückzuzahlen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40235191","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40240415","since":"2022-01-01","amended_by":"BGBl. I Nr. 246/2021"} -->
 
 **VII. Hauptstück**
 **Inkrafttreten und Außerkrafttreten**
@@ -84,7 +77,8 @@ language_status: "official"
 (5) § 2 Abs. 1, § 2 Abs. 6, § 9 Abs. 1, § 9 Abs. 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (6) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 tritt mit Ablauf des 31. Jänner 2021 außer Kraft.
 (7) §§ 1, 9, 11a samt Überschrift und § 17 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-(8) §§ 6, 7 und 11 treten mit 30. Juni 2021 außer Kraft. §§ 11a und 15 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
+(8) §§ 6, 7 und 11 treten mit 30. Juni 2021 außer Kraft. §§ 11a tritt mit Ablauf des 31. Dezember 2021 außer Kraft. § 15 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (9) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 tritt am 1. Jänner 2021 in Kraft.
 (10) Für das Außerkrafttreten der §§ 9 und 10 gilt Abs. 1 nicht.
 (11) § 17 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2021 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(12) § 17 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 246/2021 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
