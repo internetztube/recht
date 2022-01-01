@@ -757,18 +757,18 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.619,70 | 2.752,80 | 2.238,00 | 2.093,30 | 2.023,90 |
-| 2 | 3.803,70 | 2.875,00 | 2.295,70 | 2.128,20 | 2.052,20 |
-| 3 | 3.987,70 | 2.997,10 | 2.354,60 | 2.163,20 | 2.080,50 |
-| 4 | 4.171,40 | 3.119,30 | 2.413,40 | 2.198,10 | 2.108,60 |
-| 5 | 4.355,60 | 3.241,50 | 2.472,50 | 2.232,80 | 2.136,90 |
-| 6 | 4.539,40 | 3.363,80 | 2.531,70 | 2.267,70 | 2.165,10 |
-| 7 | 4.723,50 | 3.485,80 | 2.590,60 | 2.302,70 | 2.193,30 |
-| 8 | 4.907,20 | 3.608,10 | 2.649,70 | 2.338,10 | 2.221,80 |
-| 9 | 5.091,10 | 3.730,10 | 2.708,70 | 2.374,00 | 2.249,90 |
-| 10 | 5.275,10 | 3.852,40 | 2.767,60 | 2.409,50 | 2.278,10 |
-| 11 | 5.344,20 | 3.974,40 | 2.826,70 | 2.445,00 | 2.306,40 |
-| 12 | 4.050,90 | 2.870,90 | 2.472,00 | 2.328,10 |
+| 1 | 3.729,30 | 2.837,70 | 2.308,20 | 2.159,40 | 2.088,00 |
+| 2 | 3.918,50 | 2.963,30 | 2.367,50 | 2.195,30 | 2.117,10 |
+| 3 | 4.107,70 | 3.088,90 | 2.428,10 | 2.231,30 | 2.146,20 |
+| 4 | 4.296,70 | 3.214,60 | 2.488,60 | 2.267,10 | 2.175,10 |
+| 5 | 4.486,10 | 3.340,30 | 2.549,40 | 2.302,80 | 2.204,20 |
+| 6 | 4.675,20 | 3.466,10 | 2.610,30 | 2.338,70 | 2.233,20 |
+| 7 | 4.864,50 | 3.591,50 | 2.670,80 | 2.374,70 | 2.262,20 |
+| 8 | 5.053,50 | 3.717,30 | 2.731,60 | 2.411,10 | 2.291,50 |
+| 9 | 5.242,60 | 3.842,80 | 2.792,30 | 2.448,10 | 2.320,40 |
+| 10 | 5.431,80 | 3.968,60 | 2.852,90 | 2.484,60 | 2.349,40 |
+| 11 | 5.502,90 | 4.094,10 | 2.913,70 | 2.521,10 | 2.378,50 |
+| 12 | - | 4.172,80 | 2.959,10 | 2.548,90 | 2.400,90 |
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40025061","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
@@ -778,18 +778,18 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 2.189,50 | 2.100,60 | 2.063,00 | 2.023,90 | 1.982,40 |
-| 2 | 2.241,10 | 2.143,40 | 2.099,00 | 2.052,20 | 1.998,30 |
-| 3 | 2.292,80 | 2.186,30 | 2.135,80 | 2.080,50 | 2.013,80 |
-| 4 | 2.345,50 | 2.229,30 | 2.172,30 | 2.108,60 | 2.029,60 |
-| 5 | 2.398,40 | 2.272,20 | 2.208,70 | 2.136,90 | 2.045,00 |
-| 6 | 2.451,30 | 2.315,10 | 2.245,10 | 2.165,10 | 2.060,80 |
-| 7 | 2.504,30 | 2.359,00 | 2.281,60 | 2.193,30 | 2.076,30 |
-| 8 | 2.557,30 | 2.402,70 | 2.318,40 | 2.221,80 | 2.092,00 |
-| 9 | 2.610,10 | 2.446,70 | 2.355,70 | 2.249,90 | 2.107,60 |
-| 10 | 2.663,00 | 2.490,50 | 2.393,00 | 2.278,10 | 2.123,30 |
-| 11 | 2.715,80 | 2.534,30 | 2.430,20 | 2.306,40 | 2.139,00 |
-| 12 | 2.755,60 | 2.567,10 | 2.458,00 | 2.328,10 | 2.150,60 |
+| 1 | 2.258,30 | 2.166,90 | 2.128,20 | 2.088,00 | 2.045,30 |
+| 2 | 2.311,40 | 2.210,90 | 2.165,20 | 2.117,10 | 2.061,70 |
+| 3 | 2.364,50 | 2.255,00 | 2.203,10 | 2.146,20 | 2.077,60 |
+| 4 | 2.418,70 | 2.299,20 | 2.240,60 | 2.175,10 | 2.093,80 |
+| 5 | 2.473,20 | 2.343,40 | 2.278,00 | 2.204,20 | 2.109,70 |
+| 6 | 2.527,60 | 2.387,50 | 2.315,50 | 2.233,20 | 2.125,90 |
+| 7 | 2.582,10 | 2.432,60 | 2.353,00 | 2.262,20 | 2.141,90 |
+| 8 | 2.636,60 | 2.477,60 | 2.390,90 | 2.291,50 | 2.158,00 |
+| 9 | 2.690,90 | 2.522,80 | 2.429,20 | 2.320,40 | 2.174,10 |
+| 10 | 2.745,30 | 2.567,90 | 2.467,60 | 2.349,40 | 2.190,20 |
+| 11 | 2.799,60 | 2.612,90 | 2.505,90 | 2.378,50 | 2.206,40 |
+| 12 | 2.840,50 | 2.646,70 | 2.534,50 | 2.400,90 | 2.218,30 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -833,10 +833,10 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 513,00 |
-| 2 | von 2001 bis 3500 Einwohner | 626,90 |
-| 3 | von 3501 bis 5000 Einwohner | 740,80 |
-| 4 | über 5000 Einwohner | 854,70 |
+| 1 | bis 2000 Einwohner | 528,40 |
+| 2 | von 2001 bis 3500 Einwohner | 645,70 |
+| 3 | von 3501 bis 5000 Einwohner | 763,00 |
+| 4 | über 5000 Einwohner | 880,30 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
@@ -1187,7 +1187,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (1) Gemeindebediensteten gebührt ein Fahrtkostenzuschuss, wenn
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,41 Euro (Wert 2021) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,45 Euro (Wert 2022) pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
@@ -1958,18 +1958,18 @@ der Entlohnungsgruppe gb3 die Entlohnungsgruppe kb3.
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas Ia beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | bv1 | bv2 | bv3 | bv4 | bv5 |
-| 1 | 3.950,00 | 3.276,00 | 2.500,00 | 2.470,00 | 2.450,00 |
-| 2 | 4.048,30 | 3.374,00 | 2.511,40 | 2.470,00 | 2.450,00 |
-| 3 | 4.146,60 | 3.440,00 | 2.522,80 | 2.470,00 | 2.450,00 |
-| 4 | 4.244,90 | 3.505,00 | 2.534,20 | 2.470,00 | 2.450,00 |
-| 5 | 4.343,20 | 3.571,00 | 2.545,60 | 2.470,00 | 2.450,00 |
-| 6 | 4.441,50 | 3.636,00 | 2.557,00 | 2.470,00 | 2.450,00 |
-| 7 | 4.539,80 | 3.702,00 | 2.568,40 | 2.470,00 | 2.450,00 |
-| 8 | 4.638,10 | 3.767,00 | 2.579,80 | 2.470,00 | 2.450,00 |
-| 9 | 4.736,40 | 3.800,00 | 2.591,20 | 2.470,00 | 2.450,00 |
-| 10 | 4.834,70 | 3.800,00 | 2.602,60 | 2.470,00 | 2.450,00 |
-| 11 | 4.933,00 | 3.800,00 | 2.614,00 | 2.470,00 | 2.450,00 |
-| 12 | 5.031,30 | 3.800,00 | 2.625,40 | 2.470,00 | 2.450,00 |
+| 1 | 4.069,00 | 3.375,80 | 2.577,70 | 2.546,80 | 2.526,20 |
+| 2 | 4.170,10 | 3.476,60 | 2.589,40 | 2.546,80 | 2.526,20 |
+| 3 | 4.271,20 | 3.544,40 | 2.601,10 | 2.546,80 | 2.526,20 |
+| 4 | 4.372,30 | 3.611,30 | 2.612,80 | 2.546,80 | 2.526,20 |
+| 5 | 4.473,40 | 3.679,20 | 2.624,50 | 2.546,80 | 2.526,20 |
+| 6 | 4.574,50 | 3.746,00 | 2.636,30 | 2.546,80 | 2.526,20 |
+| 7 | 4.675,60 | 3.813,90 | 2.648,00 | 2.546,80 | 2.526,20 |
+| 8 | 4.776,70 | 3.880,80 | 2.659,70 | 2.546,80 | 2.526,20 |
+| 9 | 4.877,80 | 3.914,70 | 2.671,40 | 2.546,80 | 2.526,20 |
+| 10 | 4.978,90 | 3.914,70 | 2.683,20 | 2.546,80 | 2.526,20 |
+| 11 | 5.080,00 | 3.914,70 | 2.694,90 | 2.546,80 | 2.526,20 |
+| 12 | 5.181,10 | 3.914,70 | 2.706,60 | 2.546,80 | 2.526,20 |
 
 ## § 133h
 <!-- {"label":"§ 133h","id":"LBG40023306","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
@@ -1986,18 +1986,18 @@ In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 5
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas IIa beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | bh1 | bh2 | bh3 | bh4 | bh5 |
-| 1 | 2.563,00 | 2.477,00 | 2.450,00 | 2.450,00 | 2.450,00 |
-| 2 | 2.639,00 | 2.526,00 | 2.500,00 | 2.500,00 | 2.450,00 |
-| 3 | 2.691,00 | 2.576,00 | 2.550,00 | 2.550,00 | 2.450,00 |
-| 4 | 2.742,00 | 2.625,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 5 | 2.793,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 6 | 2.844,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 7 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 8 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 9 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 10 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 11 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
-| 12 | 2.870,00 | 2.675,00 | 2.600,00 | 2.550,00 | 2.450,00 |
+| 1 | 2.642,40 | 2.554,00 | 2.526,20 | 2.526,20 | 2.526,20 |
+| 2 | 2.720,60 | 2.604,40 | 2.577,70 | 2.577,70 | 2.526,20 |
+| 3 | 2.774,10 | 2.655,80 | 2.629,10 | 2.629,10 | 2.526,20 |
+| 4 | 2.826,50 | 2.706,20 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 5 | 2.879,00 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 6 | 2.931,50 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 7 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 8 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 9 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 10 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 11 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 12 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas IIa vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas IIa versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als ein Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 133j
@@ -2008,18 +2008,18 @@ In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 5
 (1) Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas kb beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | kb1 | kb2 | kb3 |
-| 1 | 2.835,00 | 2.590,00 | 2.470,00 |
-| 2 | 2.894,00 | 2.590,00 | 2.470,00 |
-| 3 | 2.950,00 | 2.605,00 | 2.470,00 |
-| 4 | 3.010,00 | 2.605,00 | 2.470,00 |
-| 5 | 3.066,00 | 2.605,00 | 2.470,00 |
-| 6 | 3.125,00 | 2.620,00 | 2.470,00 |
-| 7 | 3.182,00 | 2.620,00 | 2.470,00 |
-| 8 | 3.240,00 | 2.620,00 | 2.470,00 |
-| 9 | 3.297,00 | 2.635,00 | 2.470,00 |
-| 10 | 3.355,00 | 2.635,00 | 2.470,00 |
-| 11 | 3.414,00 | 2.635,00 | 2.470,00 |
-| 12 | 3.471,00 | 2.650,00 | 2.470,00 |
+| 1 | 2.922,20 | 2.670,20 | 2.546,80 |
+| 2 | 2.982,90 | 2.670,20 | 2.546,80 |
+| 3 | 3.040,50 | 2.685,60 | 2.546,80 |
+| 4 | 3.102,20 | 2.685,60 | 2.546,80 |
+| 5 | 3.159,80 | 2.685,60 | 2.546,80 |
+| 6 | 3.220,50 | 2.701,10 | 2.546,80 |
+| 7 | 3.279,10 | 2.701,10 | 2.546,80 |
+| 8 | 3.338,70 | 2.701,10 | 2.546,80 |
+| 9 | 3.397,40 | 2.716,50 | 2.546,80 |
+| 10 | 3.457,00 | 2.716,50 | 2.546,80 |
+| 11 | 3.517,70 | 2.716,50 | 2.546,80 |
+| 12 | 3.576,30 | 2.731,90 | 2.546,80 |
 (2) Die §§ 150e und 151o sind sinngemäß anzuwenden.
 
 ## § 133k
@@ -2326,25 +2326,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 2.065,30 | 1.861,90 |
-| 2 | 2.101,10 | 1.890,70 |
-| 3 | 2.137,90 | 1.919,40 |
-| 4 | 2.176,60 | 1.948,30 |
-| 5 | 2.262,40 | 1.985,10 |
-| 6 | 2.366,40 | 2.042,30 |
-| 7 | 2.472,00 | 2.114,40 |
-| 8 | 2.576,60 | 2.190,40 |
-| 9 | 2.681,60 | 2.268,60 |
-| 10 | 2.786,50 | 2.349,20 |
-| 11 | 2.921,70 | 2.430,00 |
-| 12 | 3.066,90 | 2.511,00 |
-| 13 | 3.211,90 | 2.593,00 |
-| 14 | 3.356,40 | 2.689,80 |
-| 15 | 3.488,80 | 2.802,30 |
-| 16 | 3.621,10 | 2.914,20 |
-| 17 | 3.763,10 | 3.025,70 |
-| 18 | 3.897,60 | 3.137,50 |
-| 19 | 3.930,60 | 3.193,40 |
+| 1 | 2.130,60 | 1.921,40 |
+| 2 | 2.167,40 | 1.951,00 |
+| 3 | 2.205,20 | 1.980,50 |
+| 4 | 2.245,00 | 2.010,20 |
+| 5 | 2.333,30 | 2.048,10 |
+| 6 | 2.440,20 | 2.106,90 |
+| 7 | 2.548,90 | 2.181,10 |
+| 8 | 2.656,40 | 2.259,20 |
+| 9 | 2.764,40 | 2.339,70 |
+| 10 | 2.872,30 | 2.422,60 |
+| 11 | 3.011,40 | 2.505,70 |
+| 12 | 3.160,70 | 2.589,00 |
+| 13 | 3.309,80 | 2.673,30 |
+| 14 | 3.458,50 | 2.772,90 |
+| 15 | 3.594,60 | 2.888,60 |
+| 16 | 3.730,70 | 3.003,70 |
+| 17 | 3.876,70 | 3.118,30 |
+| 18 | 4.015,10 | 3.233,30 |
+| 19 | 4.049,00 | 3.290,80 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2373,18 +2373,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.588,90 | 2.325,10 |
-| 2 | 2.703,60 | 2.386,60 |
-| 3 | 2.818,50 | 2.448,00 |
-| 4 | 2.933,20 | 2.509,20 |
-| 5 | 3.048,40 | 2.570,60 |
-| 6 | 3.163,10 | 2.632,10 |
-| 7 | 3.278,00 | 2.693,40 |
-| 8 | 3.392,60 | 2.754,90 |
-| 9 | 3.507,50 | 2.816,20 |
-| 10 | 3.622,50 | 2.877,50 |
-| 11 | 3.737,20 | 2.938,90 |
-| 12 | 3.809,00 | 2.984,90 |
+| 1 | 2.669,10 | 2.397,80 |
+| 2 | 2.787,10 | 2.461,00 |
+| 3 | 2.905,20 | 2.524,20 |
+| 4 | 3.023,20 | 2.587,10 |
+| 5 | 3.141,70 | 2.650,30 |
+| 6 | 3.259,60 | 2.713,50 |
+| 7 | 3.377,80 | 2.776,60 |
+| 8 | 3.495,70 | 2.839,80 |
+| 9 | 3.613,90 | 2.902,90 |
+| 10 | 3.732,10 | 2.965,90 |
+| 11 | 3.850,10 | 3.029,10 |
+| 12 | 3.924,00 | 3.076,40 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2415,18 +2415,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 2.093,30 |
-| 2 | 2.128,20 |
-| 3 | 2.163,20 |
-| 4 | 2.198,10 |
-| 5 | 2.232,80 |
-| 6 | 2.267,70 |
-| 7 | 2.302,70 |
-| 8 | 2.338,10 |
-| 9 | 2.374,00 |
-| 10 | 2.409,50 |
-| 11 | 2.445,00 |
-| 12 | 2.472,00 |
+| 1 | 2.159,40 |
+| 2 | 2.195,30 |
+| 3 | 2.231,30 |
+| 4 | 2.267,10 |
+| 5 | 2.302,80 |
+| 6 | 2.338,70 |
+| 7 | 2.374,70 |
+| 8 | 2.411,10 |
+| 9 | 2.448,10 |
+| 10 | 2.484,60 |
+| 11 | 2.521,10 |
+| 12 | 2.548,90 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2452,16 +2452,16 @@ getrennt festzulegen.
 
 **§ 151e**
 **Dienstzulagen**
-(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 88,30 Euro.
+(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 90,90 Euro.
 (2) Bis zur Erbringung des Nachweises der ausreichenden Kenntnisse der betreffenden Volksgruppensprache (§ 1 Abs. 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen)) gebührt die Dienstzulage nach Abs. 1 in der Höhe von 50%.
 (3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 oder gb1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
-- 1. bei mehr als drei Gruppen 273,80 Euro,
-- 2. bei drei Gruppen 203,50 Euro,
-- 3. bei zwei Gruppen 137,50 Euro,
-- 4. bei einer Gruppe 89,00 Euro.
+- 1. bei mehr als drei Gruppen 282,00 Euro,
+- 2. bei drei Gruppen 209,60 Euro,
+- 3. bei zwei Gruppen 141,60 Euro,
+- 4. bei einer Gruppe 91,70 Euro.
 (4) Leitet die pädagogische Fachkraft mehrere Kinderbetreuungseinrichtungen (§ 18 Abs. 2 letzter Satz Bgld. KBBG 2009), so gebührt nur eine Dienstzulage, deren Höhe sich nach der Anzahl der Gruppen in allen geleiteten Kinderbetreuungseinrichtungen richtet.
 (5) Wenn eine pädagogische Fachkraft die Leiterin oder den Leiter der Kinderbetreuungseinrichtung durch mindestens 12 Kalendertage vertritt, so gebührt der Vertreterin oder dem Vertreter eine Dienstzulage (Vertretungszulage) von 1/30 der Leitungszulage pro Tag für die Dauer der tatsächlichen Vertretung.
-(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 225,20 Euro.
+(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 232,00 Euro.
 
 ## § 151f
 <!-- {"label":"§ 151f","id":"LBG40017482","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2750,8 +2750,8 @@ Auf Dienstverhältnisse, die vor dem 1. Jänner 2017 begründet worden sind, ist
 <!-- {"label":"§ 157k","id":"LBG40025075","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 157k**
-**Anpassung der Wahrungszulagen für das Jahr 2017**
-Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2017 um 1,3% und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
+**Anpassung der Wahrungszulagen für das Jahr 2022**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2022 um 2,85% und danach um 6,40 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157l
 <!-- {"label":"§ 157l","id":"LBG40019197","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
