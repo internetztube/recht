@@ -19,14 +19,14 @@ language_status: "official"
 **ZIELE**
 § 1. Ziele dieses Bundesgesetzes sind:
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft);
-- 2. Schutz der Umwelt durch einen effizienten Einsatz von Energie und Ressourcen, durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
+- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
 - 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß den §§ 35 ff und dem 5a. Abschnitt dienen;
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40189287","since":"2022-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
 
-§ 2. (1) Die Gewährung einer Förderung soll einen größtmöglichen Effekt für den Umweltschutz sowie bezüglich des Energieeffizienzförderungsprogramms in besonderem Maße für die Zielsetzungen der §§ 4 und 7 des Bundes-Energieeffizienzgesetzes (EEffG), BGBl. I Nr. 72/2014, bewirken. Dabei ist insbesondere nach ökologischer Prioritätensetzung vorzugehen.
+§ 2. (1) Die Gewährung einer Förderung soll einen größtmöglichen Effekt für den Umweltschutz bewirken. Dabei ist insbesondere nach ökologischer Prioritätensetzung vorzugehen.
 (2) Das öffentliche Interesse am Umweltschutz, die technische Wirksamkeit sowie die betriebswirtschaftliche und volkswirtschaftliche Zweckmäßigkeit der Maßnahme sind zu beachten. Auf die Art und das Ausmaß der voraussichtlichen Auswirkungen der Maßnahme auf die Umwelt, die Verhinderung einer Verlagerung von Umweltbelastungen sowie den Anreiz zur Entwicklung und Verbesserung umweltschonender, rohstoff- und energiesparender Technologien ist Bedacht zu nehmen.
 
 ## § 3
@@ -202,7 +202,7 @@ Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationale
 - 1. Gegenstand der Förderung;
 - 2. förderbare Kosten;
 - 3. persönliche und sachliche Voraussetzungen für das Erlangen einer Förderung;
-- 4. – soweit erforderlich das Verfahren zur Vergabe der Leistungen durch den Förderungsnehmer;
+- 4. – soweit erforderlich – das Verfahren zur Vergabe der Leistungen durch den Förderungsnehmer;
 - 5. Ausmaß und Art der Förderung;
 - 6. Verfahren
   - a) Ansuchen (Art. Inhalt und Ausstattung der Unterlagen)
@@ -335,16 +335,13 @@ herzustellen.
 **3. Abschnitt**
 **UMWELTFÖRDERUNG IM INLAND**
 **Ziele**
-§ 23. (1) Ziele der Umweltförderung im Inland sind
+§ 23. Ziele der Umweltförderung im Inland sind
 - 1. die Verwirklichung von Umweltschutzmaßnahmen, deren Erfolg die gemeinschaftsrechtlich vorgegebenen umweltrelevanten Verpflichtungen erheblich übersteigt (zB Vorzieheffekt);
 - 2. die Sicherstellung einer größtmöglichen Verminderung von Emissionen;
 - 3. die Bedachtnahme auf den Grundsatz „Vermeiden vor Verwerten vor Entsorgen“;
 - 4. den Ausbau und die Dekarbonisierung von Fernwärme- und Fernkältesystemen voranzutreiben und damit – unter Einrechnung von Abwärme im Sinne von § 5 Abs. 1 Z 1 EAG, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2021 – einen Beitrag zur Steigerung des jährlichen Anteils des Einsatzes der erneuerbaren Energieträger in der Fernwärme und –kälte im Ausmaß von mindestens 1,5 vH zu leisten sowie zur Erreichung der Klimaneutralität bis 2040 beizutragen.
 Insgesamt soll damit im Einklang mit der nationalen und unionsrechtlichen Zielsetzung der Klimaneutralität ein Beitrag zur nachhaltigen Dekarbonisierung des Wirtschaftssystems („Transformation der Wirtschaft“) geleistet werden.
-(2) Das im Rahmen der Umweltförderung im Inland abzuwickelnde Energieeffizienzförderungsprogramm zielt insbesondere auf die Zielsetzungen gemäß §§ 4 und 7 EEffG ab. Zu diesem Zwecke sollen die im Energieeffizienzförderungsprogramm zu gewährenden Förderungen bestmöglich auf diese Zielsetzungen für einen effizienten und effektiven Mitteleinsatz ausgerichtet werden. Zudem ist es Ziel des Energieeffizienzförderungsprogramms, dass mit den aus diesen Mitteln geförderten Maßnahmen gemäß § 24 Abs. 2 Energieeffizienzsteigerungen erzielt werden, die insgesamt dem Ausmaß der gemäß den Verpflichtungen gemäß §§ 10 und 11 EEffG nicht umgesetzten Energieeinsparungen entsprechen. Hiebei gilt folgendes:
-- 1. Die Vergabe von Förderungen hat im Rahmen von Jahresprogrammen zu erfolgen, die auf Basis von Förderungsrichtlinien gemäß § 13 Abs. 2 von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie nach vorheriger Befassung der gemäß § 28 Abs. 2 eingerichteten Kommission zu erstellen sind.
-- 2. Bei der Erstellung von Programmen, die konkrete Projekte mit einschlägigen Sozialeinrichtungen und Schuldenberatungsstellen zur Bekämpfung von Energiearmut durch Energieeffizienzmaßnahmen beinhalten, ist darüber hinaus in der Programmerstellung der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zu befassen.
-- 3. Die im Rahmen des Energieeffizienzförderungsprogramms zu vergebenden Förderungen folgen dem allgemeinen Verfahren in der Umweltförderung im Inland.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 21/2017)
 (3) Im Hinblick auf die Zielsetzungen gemäß Abs. 1 Z 4 sind die Förderbedingungen in geeigneter Weise festzulegen, dass
 - 1. die Förderung in Abstimmung mit der Förderung von Fernwärme- oder Fernkältesystemen auf Basis erneuerbarer Energieträger ausgerichtet sowie die Erreichung der langfristigen Zielsetzungen angestrebt wird;
 - 2. unter Berücksichtigung der Versorgungssicherheit bestehende Energieeinsparpotentiale sowie der Potenziale zur Reduktion des Primärenergieträgereinsatzes zur Fernwärme- oder Fernkälteversorgung genutzt werden;
@@ -357,7 +354,7 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
 <!-- {"label":"§ 24","id":"NOR40235924","since":"2022-01-01","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Förderungsgegenstand**
-§ 24. (1) Es können gefördert werden
+§ 24. Es können gefördert werden
 - 1. Investitionen sowie betriebliche Mobilitäts- und Verkehrsmaßnahmen zur Vermeidung oder Verringerung der Umweltbelastungen durch klimarelevante Schadstoffe, insbesondere durch Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase;
 - 1a. Investitionen zum Ausbau von Fernwärmeleitungs- und Fernkälteleitungssystemen einschließlich der damit verbundenen Infrastrukturanlagen und –leitungen, die – unter Einrechnung von industrieller Abwärme – einen Anteil von weniger als 80 vH an Fernwärme oder Fernkälte aus erneuerbaren Energien aufweisen, Kältemaschinen auf Basis erneuerbarer Energieträger oder von Abwärme im Sinne des § 23 Abs. 1 Z 4, wobei bei Kompressionskälteanlagen mindestens 50 vH der bei diesen Anlagen anfallenden Abwärme genutzt und in das Fernwärmenetz eingespeist werden, sowie Gebäudeanschlüsse;
 - 2. unbeschadet Z 1 Investitionen
@@ -370,24 +367,19 @@ Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation u
 - 4. Investitionen für Sofortmaßnahmen, die dringend erforderlich sind, um durch Luftverunreinigungen oder gefährliche Abfälle verursachte Gefahren für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Gefahren Verursachenden aufgetragen oder von diesem unter anderem aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
 - 5. immaterielle Leistungen, das sind Planungs- und Projektvorleistungen, Beratungsleistungen sowie Umweltstudien, die im Zusammenhang mit den in Z 1 bis 3 genannten Maßnahmen notwendig sind oder die im Zusammenhang mit diesen Maßnahmen stehen und im Rahmen von regionalen Programmen abgewickelt werden.
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 98/2013)
-(2) Im Rahmen der Umweltförderung im Inland können auch Investitionen in Energieeffizienzmaßnahmen (Energieeffizienzförderungsprogramm) gefördert werden, die zu einer Einsparung von Energie oder zu einer Steigerung der Energieeffizienz führen. Gegenstand des Energieeffizienzförderungsprogramms können auch immaterielle Leistungen sein, die im Zusammenhang mit diesen Investitionen notwendig sind oder mit diesen Investitionen im Zusammenhang stehen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40235925","since":"2022-01-01","amended_by":"BGBl. I Nr. 161/2021"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
-- 1. durch die zu fördernde Maßnahme eine wesentliche Entlastung der Umwelt insgesamt bzw. bezüglich des Energieeffizienzförderungsprogramms eine Energieeinsparung oder eine Steigerung der Energieeffizienz erfolgt, wobei Raumordnung, Rohstoff- und Energieersparnis sowie mögliche Verlagerungen von Umweltbelastungen zu beachten sind;
+- 1. durch die zu fördernde Maßnahme eine wesentliche Entlastung der Umwelt insgesamt erfolgt, wobei Raumordnung, Rohstoff- und Energieersparnis sowie mögliche Verlagerungen von Umweltbelastungen zu beachten sind;
 - 1a. - soweit eine Investition gemäß § 24 Abs. 1 Z 1a gefördert werden soll –
   - a) das Förderungsansuchen ab dem Inkrafttreten des BGBl. I Nr. 161/2021 bei der Abwicklungsstelle eingereicht wird,
   - b) dem Förderungsansuchen ein Umstellungsplan (Dekarbonisierungspfad) beigelegt ist, aus dem hervorgeht, wie bei bestehenden Verteilnetzen bis 2030 – unter Einrechnung von Abwärme im Sinne des § 23 Abs. 1 Z 4 – ein Anteil von 60 vH und bis 2035 ein Anteil von 80 vH erneuerbarer Energie in der Fernwärme- oder Fernkältebereitstellung erreicht werden soll. Der Umstellungsplan hat jedenfalls Angaben zum Zielzustand des Netzes und zur Mindestreduktion der eingespeisten Wärme aus fossilen Energieträgern und des Primärenergieeinsatzes zu enthalten und
   - c) ab dem Zeitpunkt der Inbetriebnahmen des Investitionsvorhabens im Fernwärme- oder Fernkälteleitungssystem mindestens 50 vH erneuerbare Energien, 50 vH Abwärme, 75 vH Wärme aus Kraft-Wärme-Kopplungsanlagen oder 50 vH einer Kombination dieser Energien zur Versorgung mit Wärme oder Kälte genutzt werden oder durch das Investitionsvorhaben ein Anschluss an ein Fernwärme- oder Fernkälteleitungssystem erfolgt, das diese Kriterien erfüllt;
   - d) durch das Projekt zumindest ein Endverbraucher mit Fernwärme oder Fernkälte versorgt wird, der nicht mit dem Fernwärmeunternehmen konzernmäßig im Sinne des § 189a Z 8 UGB, dRGBl. S 219/1897, in der jeweils geltenden Fassung, verbunden ist;
-- 2. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Regionalstudien, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen oder Unternehmen erstellt werden;
-- 3. – soweit im Rahmen des Energieeffizienzförderungsprogramms eine Förderung vergeben werden soll –
-  - a) keine geltende Vorschrift des Unionsrechts, des nationalen Rechts oder einer Selbstverpflichtung gemäß § 11 EEffG zum Setzen oder Nachweisen dieser konkreten Maßnahme verpflichtet und
-  - b) die geförderten Maßnahmen nicht auf die gesetzlichen Verpflichtungen von Unternehmen gemäß § 10 EEffG oder auf Selbstverpflichtungen gemäß § 11 EEffG angerechnet werden, wobei dieser Umstand durch die Vornahme der Maßnahmendokumentation entsprechend nachzuweisen ist.
-Die eingesparte Energiemenge ist durch Messung und/oder Schätzung des Verbrauchs vor und nach der Umsetzung einer oder mehrerer Energieeffizienzmaßnahmen und bei gleichzeitiger Normalisierung zur Berücksichtigung der den Energieverbrauch beeinflussenden Bedingungen zu ermitteln.
+- 2. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Regionalstudien, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen oder Unternehmen erstellt werden.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2013)
@@ -416,7 +408,7 @@ Die eingesparte Energiemenge ist durch Messung und/oder Schätzung des Verbrauch
 <!-- {"label":"§ 28","id":"NOR40223666","since":"2022-01-01","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 **Kommission**
-§ 28. (1) Die gemäß § 7 Z 2 (Umweltförderung im Inland) eingerichtete Kommission besteht aus
+§ 28. Die gemäß § 7 Z 2 (Umweltförderung im Inland) eingerichtete Kommission besteht aus
 - 1. drei Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
 - 2. zwei Vertretern des Bundesministeriums für Digitalisierung und Wirtschaftsstandort;
 - 3. je einem Vertreter
@@ -428,21 +420,6 @@ Die eingesparte Energiemenge ist durch Messung und/oder Schätzung des Verbrauch
   - c) der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
   - d) des Österreichischen Gewerkschaftsbundes;
 - 5. je einem Vertreter der im Hauptausschuß des Nationalrates vertretenen parlamentarischen Klubs.
-(2) Zur Beratung des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technlogie in Angelegenheiten des Energieeffizienzförderungsprogramms wird eine Kommission eingerichtet. Bezüglich der Aufgaben der Kommission einschließlich der sonstigen Regelungen gelten die Bestimmungen gemäß §§ 7 bis 10 sinngemäß. Diese Kommission besteht aus
-- 1. vier Vertretern des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
-- 2. je einem Vertreter
-  - a) des Bundesministeriums für Finanzen;
-  - b) des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz;
-  - c) des Bundeskanzleramts;
-- 3. je einem Vertreter
-  - a) der Länder;
-  - b) der Bundeskammer der gewerblichen Wirtschaft;
-  - c) der Bundesarbeitskammer;
-  - d) der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
-  - e) des Österreichischen Gewerkschaftsbundes;
-  - f) der Vereinigung der Österreichischen Industrie;
-- 4. je einem Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs.
-(Anm.: Abs. 3 aufgehoben durch Art. 8 Z 37, BGBl. I Nr. 98/2020)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40087631","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -741,10 +718,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (15) § 6 Abs. 2d und § 35 erster und zweiter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (16) Die § 1 Z 3, § 6 Abs. 1 Z 4 und 5, Abs. 1a Z 4 und 5 sowie Abs. 3 Z 4 und 5, § 12 Abs. 8 und der 5a. Abschnitt in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 6 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 51/2015 tritt mit 1. Jänner 2015 in Kraft.
-(18) Die durch das Bundesgesetz BGBl. I Nr. 21/2017 vorgesehenen Änderungen treten mit 1. Jänner 2017 in Kraft und treten mit Ausnahme
-- 1. von § 6 Abs. 2c, 2e und 2f Z 1, Abs. 4, § 8 Abs. 1, § 9 Abs. 1 und 3, § 10 Abs. 1, § 11 Abs. 3 Z 2, 3 und 6 bis 8 sowie Abs. 5 und 7 bis 9, § 12 Abs. 4 und 5, § 17 Abs. 1 Z 4 und 5, § 22, § 22a Abs. 1 bis 3, § 28 Z 1 und 2, § 34 Abs. 1 und 2, § 43 Abs. 2, § 45 Z 2 lit. c, § 48c und § 49 Z 1 lit. b, § 50 sowie § 51 Abs. 2 und
-- 2. der Wortfolge „Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft“ in § 13 Abs. 1, § 13 Abs. 5 Z 2 und in § 14 Abs. 1, 3 und 4
-mit Ablauf des 31. Dezember 2021 außer Kraft.
+(Anm.: Abs. 18 ist mit 31.12.2021 außer Kraft getreten)
 (19) § 14 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 48 samt Überschrift außer Kraft.
 (20) § 6 Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2018 tritt mit 1. Jänner 2018 in Kraft.
 (21) § 6 Abs. 2e und § 51 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.

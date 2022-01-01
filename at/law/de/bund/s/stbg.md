@@ -100,7 +100,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen (§ 5 des Amtssitzgesetzes – ASG, BGBl. I Nr. 54/2021) gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40235969","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40235968","since":"2022-01-01","amended_by":"BGBl. I Nr. 162/2021"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft darf einem Fremden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nur verliehen werden, wenn
@@ -115,7 +115,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 (1a) Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt nicht vor, wenn sie in Strafregisterauskünfte an die Behörde nicht aufgenommen werden darf. Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt vor, wenn sie wegen einer Jugendstraftat erfolgt.
 (1b) Nicht zu vertreten hat der Fremde seinen nicht gesicherten Lebensunterhalt insbesondere dann, wenn dieser auf einer Behinderung oder auf einer dauerhaften schwerwiegenden Krankheit beruht, wobei dies durch ein ärztliches Gutachten nachzuweisen ist.
 (2) Die Staatsbürgerschaft darf einem Fremden nicht verliehen werden, wenn
-- 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 2, 3, 5, 8, 9 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
+- 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 2, 5, 8, 9 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
 - 2. er mehr als einmal wegen einer schwerwiegenden Verwaltungsübertretung mit besonderem Unrechtsgehalt, insbesondere wegen § 99 Abs. 1 bis 2 der Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159, wegen § 37 Abs. 3 oder 4 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997, § 366 Abs. 1 Z 1 i.V.m. Abs. 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, wegen §§ 81 bis 83 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder wegen einer schwerwiegenden Übertretung des Fremdenpolizeigesetzes 2005, des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, des Grenzkontrollgesetzes (GrekoG), BGBl. Nr. 435/1996, oder des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, rechtskräftig bestraft worden ist; § 55 Abs. 1 des Verwaltungsstrafgesetzes (VStG), BGBl. Nr. 52/1991, gilt;
 - 3. gegen ihn ein Verfahren zur Aufenthaltsbeendigung anhängig ist;
 - 4. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
