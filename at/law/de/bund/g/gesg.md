@@ -65,7 +65,7 @@ language_status: "official"
 - 2. auf die berechtigte Verbrauchererwartung hinsichtlich Zusammensetzung, Qualität, Aufmachung, Kennzeichnung und Art des Inverkehrbringens des Lebensmittels Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40227921","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40227922","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Zweites Hauptstück**
 **Einrichtung des Bundesamtes für Ernährungssicherheit, des Bundesamtes für Sicherheit im Gesundheitswesen, Einrichtung des Büros für veterinärbehördliche Zertifizierung und Errichtung der Agentur**
@@ -150,6 +150,37 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz kann Bestimmungen über die Voraussetzungen und Anforderungen an Personen, die als Sachverständige gemäß Abs. 4 tätig sein wollen, mittels Verordnung erlassen.
 (8) Zur Beratung und Sicherstellung der Funktionsfähigkeit des Büros sowie des Meinungsaustausches mit den involvierten Behörden, Bundesministerien, gesetzlichen Interessenvertretungen der Wirtschaftsbeteiligten und interessierten Wirtschaftsbeteiligten ist ein Beirat einzurichten. Den Vorsitz in diesem Beirat führt ein/eine von der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz ernannter Bediensteter/ernannte Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Beirat hat in regelmäßigen Abständen, jedenfalls einmal pro Jahr, zu tagen. Das Büro hat für den Beirat eine Geschäftsordnung zu erstellen und diese auf der Internetseite des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
 
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40227923","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Dritter Abschnitt**
+**Einrichtung des Bundesamtes für Verbrauchergesundheit**
+**Bundesamt für Verbrauchergesundheit**
+§ 6c. (1) Dem Bundesamt für Verbrauchergesundheit obliegt die Vollziehung folgender Aufgaben, die ihm in den jeweiligen Bundesgesetzen zugewiesen sind:
+- 1. Organisation und Durchführung der amtlichen Kontrollen von Sendungen, die beim Eingang in die Europäische Union gemäß Titel II Kapitel V der Verordnung (EU) 2017/625 samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten kontrolliert werden sowie von Tieren und Waren, die aufgrund veterinär- oder lebensmittelrechtlicher Bestimmungen sowie den Bestimmungen nach dem EU-Qualitätsregelungen-Durchführungsgesetz (EU-QuaDG), BGBl. I Nr. 130/2015, beim Eingang in die Europäische Union zu kontrollieren sind, sofern hierfür die Zuständigkeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gegeben ist;
+- 2. Erteilung von Ausfuhrberechtigungen, die aufgrund veterinär- oder lebensmittelrechtlicher Bestimmungen sowie den Bestimmungen nach dem EU-QuaDG, erforderlich sind, sowie die damit zusammenhängenden Kontrollen;
+- 3. Ausstellung amtlicher Bescheinigungen oder amtlicher Attestierungen für Tiere, Waren und Erzeugnisse nach den geltenden veterinärrechtlichen und lebensmittelrechtlichen Bestimmungen über die freie Handelbarkeit sowie zum Zwecke der Ausfuhr von solchen Tier- und Warensendungen in Drittländer auf Antrag des Verfügungsbefugten, wenn für den jeweiligen Staat eine solche vorgesehen ist. Grundlage für die Ausstellung dieser Bescheinigungen oder Attestierungen sind Verkehrsfähigkeitsgutachten, die von der Agentur gemäß § 65 LMSVG, einer Untersuchungsstelle der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hierzu berechtigen Person, stammen;
+- 4. Amtliche Kontrolle von Waren, die dem LMSVG unterliegen und über das Internet oder andere Fernabsatzkanäle aus Vertragsstaaten der EU, EWR-Staaten oder Drittstaaten in Österreich zum Verkauf angeboten werden, einschließlich „mystery shopping“ gemäß Art. 36 der Verordnung (EU) 2017/625 oder Schwerpunktaktionen der Europäischen Kommission und
+- 5. Festlegung und Einhebung sämtlicher mit der Aufgabenerfüllung des Bundesamts für Verbrauchergesundheit in Zusammenhang stehenden Gebühren.
+(2) Das Bundesamt für Verbrauchergesundheit ist eine unmittelbar nachgeordnete Dienststelle des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ist die weisungsberechtigte Oberbehörde.
+(3) Ein Mitglied der Geschäftsführung ist durch Ernennungsbescheid, der vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu erlassen ist, mit der Leitung des Bundesamtes für Verbrauchergesundheit zu betrauen. In dieser Funktion führt dieses Mitglied der Geschäftsführung den Amtstitel „Direktor des Bundesamtes für Verbrauchergesundheit“.
+(4) Das Bundesamt für Verbrauchergesundheit hat sich grundsätzlich, um die Vollziehung der in Abs. 1 angeführten hoheitlichen Aufgaben zu bewirken, aller der Agentur zu Gebote stehenden Mittel zu bedienen, fachlich befähigte Kontrollorgane einzusetzen und ihnen zu diesem Zweck eine entsprechende Ausweisurkunde sowie ein Dienstzeichen auszustellen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann durch Verordnung nähere Vorschriften über die Ausbildung der Kontrollorgane erlassen, wobei jedenfalls die Anforderungen der Verordnung (EU) 2017/625 zu berücksichtigen sind.
+(5) Das Bundesamt für Verbrauchergesundheit hat zur ordnungsgemäßen Wahrnehmung seiner Aufgaben eine Geschäftsordnung und –einteilung zu erlassen.
+(6) Die Kontrollorgane haben sich bei der Ausübung ihrer Tätigkeit durch eine Ausweisurkunde oder ein sichtbar zu tragendes Dienstabzeichen auszuweisen, soweit es sich nicht um die Tätigkeiten gemäß § 6c Abs. 1 Z 4 handelt, die eine verdeckte Probennahme erfordern. Das Bundesamt für Verbrauchergesundheit hat durch Verordnung nähere Regelungen über Form und Gestaltung des Dienstabzeichens oder der Ausweisurkunden zu treffen.
+(7) Verordnungen, Beschlüsse und der Gebührentarif des Bundesamtes für Verbrauchergesundheit sind auf der Internetseite des Bundesamtes für Verbrauchergesundheit einschließlich des Datums der Veröffentlichung allgemein zugänglich kundzumachen.
+(8) Das Bundesamt für Verbrauchergesundheit hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren gemäß den in Abs. 1 angeführten Tätigkeiten, die vor den Bezirksverwaltungsbehörden oder dem Bundesverwaltungsgericht durchgeführt werden. Bescheide, Erkenntnisse und Beschlüsse sind dem Bundesamt für Verbrauchergesundheit zuzustellen. Dem Bundesamt für Verbrauchergesundheit steht das Recht auf Erhebung der Revision an den Verwaltungsgerichtshof zu.
+(9) Sachverständige der Europäischen Kommission und Bedienstete des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Aufgaben begleiten.
+
+## § 6d
+<!-- {"label":"§ 6d","id":"NOR40227924","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Gebührentarif des Bundesamtes für Verbrauchergesundheit**
+§ 6d. (1) Für Tätigkeiten des Bundesamtes für Verbrauchergesundheit anlässlich der Vollziehung der in § 6c Abs. 1 angeführten hoheitlichen Aufgaben sind mit Ausnahme von Gebühren nach § 17d kostendeckende Gebühren nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, wobei insbesondere die Bestimmungen der Verordnung (EU) 2017/625 zu beachten sind. In diesem Tarif können Vorschriften über Mahngebühren, Zuschläge, Pauschalierungen sowie die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Bis zur Erlassung dieses Tarifs bleiben die nach den in § 6c Abs. 1 angeführten Bundesgesetzen jeweils erlassenen Tarife in Geltung.
+(2) Der Gebührentarif bedarf der Zustimmung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt.
+(3) Die Tarife, die bei Beginn eines Abfertigungsverfahrens in Geltung sind, bleiben bis zu dessen Beendigung in Kraft.
+(4) Die Ansätze des Gebührentarifs sind anhand des von der Statistik Austria Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex (VPI 2015) oder des an seine Stelle tretenden Index wertgesichert und sind jährlich, erstmals ab dem 1. Jänner 2022, jeweils mit Wirkung zum 1. Jänner eines jeden Kalenderjahres anzupassen. Die Anpassung erfolgt unter Berücksichtigung der durchschnittlichen Indexveränderung vom November des vorvorigen Jahres bis Oktober des Vorjahres. Ausgangsbasis für die Wertanpassung ist die für den Monat Jänner des Jahres 2020 verlautbarte Indexzahl.
+(5) Sind in Abkommen zwischen der Europäischen Union und Drittstaaten die vorgesehenen Gebühren besonders geregelt, so sind die Bestimmungen des Abkommens anzuwenden.
+
 ## § 6e
 <!-- {"label":"§ 6e","id":"NOR40227925","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
@@ -189,7 +220,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40227927","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40227928","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -273,6 +304,14 @@ Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet
 (7) Die Agentur hat in Erfüllung der Aufgaben gemäß § 8, eines Bundesamtes gemäß §§ 6, 6a und 6c sowie der Büros gemäß § 6b und § 6e personenbezogene Daten, insbesondere im Sinne einer rechtlichen Verpflichtung sowie im öffentlichen Interesse gemäß Art. 6 Abs. 1 lit. c und lit. e der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, so zu verarbeiten, dass diese nicht für andere als die in diesem Bundesgesetz vorgesehenen Zwecke verwendet, gesichert und nicht länger als unbedingt erforderlich gespeichert sowie anschließend gelöscht werden. Die Agentur hat in Erfüllung der Aufgaben des Bundesamtes für Sicherheit im Gesundheitswesen gemäß § 6a personenbezogene Daten besonderer Kategorien, insbesondere im Sinne eines öffentlichen Interesses im Bereich der öffentlichen Gesundheit gemäß Art. 9 Abs. 2 lit. g und lit. i Datenschutz-Grundverordnung, rechtmäßig zu verarbeiten.
 (8) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 7 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 (9) Werden Daten gemäß Abs. 7 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auch auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40227930","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Krisenmanagement und Notfallpläne**
+§ 9a. (1) Die Agentur hat zur Bewältigung von außergewöhnlichen Situationen, wie Krisen oder Notfällen, auf der Grundlage von Notfallplänen, insbesondere gemäß Art. 115 der Verordnung (EU) 2017/625 über amtliche Kontrollen sowie Art. 43 der Verordnung (EU) 2016/429, ABl. L 084 vom 31.3.2016 S. 1, für ausreichende Laborkapazitäten Sorge zu tragen. Zur Gewährleistung dieser Ressourcen hat die Agentur in außergewöhnlichen Situationen entsprechend dokumentierter Verfahrensanweisungen vorzugehen. Bei Erstellung der Notfallpläne im Vollzugsbereich des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Agentur im Rahmen ihrer Möglichkeiten mitzuwirken. Im Vollzugsbereich des § 6 sind die Notfallpläne von der Agentur zu erstellen; bei der Erstellung der Notfallpläne sind die nach der Verordnung (EU) Nr. 2017/625 zuständigen Behörden entsprechend ihres Kompetenzbereichs einzubeziehen.
+(2) Die Agentur hat, insbesondere bei der inhaltlichen Erstellung sowie der technischen Umsetzung, Folgewartung und Evaluierung der allgemeinen und speziellen Notfallpläne, die aufgrund der einschlägigen europäischen Rechtsakte erforderlich sind, mitzuwirken und dafür vor allem die fachliche Beratung, Abwicklung und administrative Unterstützung für das übergeordnete Krisenmanagement zu leisten. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und die Bundesministerin für Landwirtschaft, Regionen und Tourismus können sich im Rahmen der im Notfallplan festgelegten besonderen Aufgabenorganisation der Agentur bedienen.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus durch Verordnung für die Organisation, Durchführung und Abwicklung von außergewöhnlichen Situationen gemäß Abs. 1 nähere Bestimmungen, insbesondere im Hinblick auf die Heranziehung der Agentur im Rahmen der besonderen Aufbauorganisationen gemäß Abs. 2, der Kommunikation und der Stabsarbeit sowie für ergänzende Unterstützungsleistungen der Agentur, festlegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40227931","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
@@ -425,6 +464,25 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (2) Das zum 31. Mai 2002 sich in den Bundesanstalten oder -ämtern gemäß § 18 Abs. 1 oder 2 befindende und im Eigentum des Bundes stehende Zugehör, insbesondere Maschinen, Geräte, Kraftfahrzeuge, Betriebsmittel, Einrichtungen und Tierbestand, sowie die Liegenschaften Katastralgemeinde 14412 Petzenkirchen, Einlagezahl 176, und Katastralgemeinde 14014 Grabenegg, Einlagezahl 153, gehen mit 1. Juni 2002 in das Eigentum der Agentur über. Das in der Bundesanstalt gemäß § 18 Abs. 1a sich befindende und im Eigentum des Bundes stehende Zugehör, insbesondere Maschinen, Geräte, Kraftfahrzeuge, Betriebsmittel, Einrichtungen und Tierbestand, geht mit 1. Jänner 2006 in das Eigentum der Agentur über.
 (3) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die bis 1. Mai 2003 zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Der Wert des übergegangenen Vermögens ist in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Agentur zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die zu den übergegangenen Einrichtungen gehören. Soweit in diesem Bundesgesetz nicht anders geregelt, sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen (§ 6a Abs. 4 des Gesetzes vom 6. März 1906 über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) mit Ausnahme der Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 des Aktiengesetzes 1965, BGBl. Nr. 98, sinngemäß anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 Z 4 des Aktiengesetzes 1965, BGBl. Nr. 98. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40227934","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Drittes Hauptstück**
+**Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625 (Anm. 1)**
+**Zuständige Behörde**
+§ 17a. (1) Das Bundesamt für Verbrauchergesundheit gemäß § 6c ist die zuständige Behörde für amtliche Kontrollen des Waren- und Viehverkehrs mit dem Ausland mit Staaten, die nicht im Anhang I der Verordnung (EU) 2017/625 genannt sind oder aufgrund von Verträgen oder Abkommen wie Staaten im Anhang I der Verordnung (EU) 2017/625 zu behandeln sind, sofern hierfür die Zuständigkeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz gegeben ist. Das Bundesamt für Verbrauchergesundheit ist für die Organisation und Durchführung der Grenzkontrolle verantwortlich.
+(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz obliegt die Zulassung und Benennung der Grenzkontrollstellen gemäß den Art. 59, 61 und 62 der Verordnung (EU) 2017/625.
+(3) Die Führung von Grenzkontrollstellen obliegt dem Bundesamt für Verbrauchergesundheit. Die Zulassung weiterer Kontrollstellen obliegt dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz auf Vorschlag des Bundesamtes für Verbrauchergesundheit.
+(4) Das Bundesamt für Verbrauchergesundheit hat ein Verzeichnis gemäß Art. 60 der Verordnung (EU) 2017/625 über die Grenzkontrollstellen zu führen und diese auf der Internetseite des Bundesamtes für Verbrauchergesundheit zu veröffentlichen.
+(_______________
+Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, lautet: „Das Dritte Hauptstück erhält die Bezeichnung „Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625“…“. Trotz nicht eindeutiger Anweisung wurde diese sinngemäß durchgeführt.)
+
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40227936","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Kontrollorgane**
+§ 17c. Die Grenzkontrollen sind durch besonders geschulte und fachlich befähigte Organe gemäß § 6c Abs. 5, die vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz bestellt worden sind, durchzuführen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40227938","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
@@ -451,7 +509,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40227939","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40240756","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -495,7 +553,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (34) Verordnungen aufgrund dieses Bundesgesetzes dürfen bereits ab Kundmachung dieses Bundesgesetzes vorbereitet und erlassen werden, treten jedoch erst mit dem Zeitpunkt an dem die Grundlage für ihre Erlassung in Kraft tritt, in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40235531","since":"2021-07-01","amended_by":"BGBl. I Nr. 122/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40240757","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Vollzugsklausel**
 § 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
@@ -508,7 +566,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (8) Mit der Vollziehung des § 12 Abs. 4a ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40235532","since":"2021-07-01","amended_by":"BGBl. I Nr. 122/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40240758","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
