@@ -434,7 +434,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 - 2. Verpflichtungen zum Tragen einer mechanischen Mund-Nasen-Schutzvorrichtung,
 - 3. Beschränkung der Teilnehmerzahl,
 - 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln,
-- 5. Nachweis über eine lediglich geringe epidemiologische Gefahr des Teilnehmers und
+(Anm.: Z 5 mit Ablauf des 31.12.2021 außer Kraft getreten)
 - 6. ein Präventionskonzept zur Minimierung des Infektions- sowie des Ausbreitungsrisikos. Ein Präventionskonzept ist eine programmhafte Darstellung von Regelungen zur Verhinderung der Weiterverbreitung einer näher bezeichneten meldepflichtigen Erkrankung im Sinne dieses Bundesgesetzes.
 (3) Voraussetzungen oder Auflagen im Sinne des Abs. 1 dürfen nicht die Verwendung von Contact -Tracing-Technologien umfassen. Dies gilt nicht für die Kontaktdatenerhebung gemäß § 5c.
 (4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, Behinderung, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer allfälligen Zuordnung zu einer Risikogruppe einer meldepflichtigen Erkrankung abstellen.
