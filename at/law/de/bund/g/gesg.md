@@ -477,11 +477,29 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (_______________
 Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, lautet: „Das Dritte Hauptstück erhält die Bezeichnung „Durchführungsbestimmungen zum Eingang von Waren und Tieren gemäß Verordnung (EU) 2017/625“…“. Trotz nicht eindeutiger Anweisung wurde diese sinngemäß durchgeführt.)
 
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40240754","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+
+**Ort der Grenzkontrolle**
+§ 17b. (1) Der Eingang von Sendungen, die gemäß europäischer Bestimmungen an der Außengrenze der Europäischen Union zu kontrollieren sind, ist nur über eine Grenzkontrollstelle oder eine Kontrollstelle zulässig, die gemäß der Verordnung (EU) 2017/625 und den auf Grund dieser Verordnung erlassenen unmittelbar anwendbaren Unionsvorschriften, zugelassen wurde.
+(2) Der Eingang und die Kontrolle von Sendungen von Waren gemäß § 3 Z 7 lit. b bis e LMSVG, gemäß § 3 Z 8 LMSVG und gemäß § 3 Abs. 6 EU-QuaDG in die Europäische Union haben nach Maßgabe der anwendbaren EU-rechtlichen Bestimmungen an einer Grenzkontrollstelle, an einer zugelassenen Kontrollstelle oder am Ort der Überlassung zum zollrechtlich freien Verkehr zu erfolgen.
+
 ## § 17c
 <!-- {"label":"§ 17c","id":"NOR40227936","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Kontrollorgane**
 § 17c. Die Grenzkontrollen sind durch besonders geschulte und fachlich befähigte Organe gemäß § 6c Abs. 5, die vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz bestellt worden sind, durchzuführen.
+
+## § 17d
+<!-- {"label":"§ 17d","id":"NOR40240755","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+
+**Gebühren für die Grenzkontrolle**
+§ 17d. (1) Die Gebühren sind durch das Bundesamt für Verbrauchergesundheit mit Bescheid vorzuschreiben und müssen den Vorschriften der Europäischen Union, insbesondere Anhang IV der Verordnung (EU) 2017/625 entsprechen.
+(2) Die Grenzkontrollgebühr ist dem zum Zeitpunkt der Kontrolle verantwortlichen Unternehmer, dem Anmelder oder der Anmelderin oder, wenn keine Zollanmeldung vorliegt, der Person, die die Verpflichtung nach Art. 135 Abs. 1 Unionszollkodex zu erfüllen hat, mit Bescheid vorzuschreiben. Für die Vorschreibung, Einhebung und zwangsweise Einbringung sind das AVG und das VVG anzuwenden. Der Unternehmer, der Anmelder oder die Anmelderin hat die Gebühren nachweislich an das Bundesamt für Verbrauchergesundheit zu bezahlen.
+(3) Abs. 2 gilt auch für Kontrollen gemäß Kapitel VII der Verordnung (EU) 2018/848, insbesondere Art. 45, die an einem Ort gemäß § 17b Abs. 2 durchgeführt werden.
+(4) Abs. 2 gilt auch für Kontrollgebühren § 48 Abs. 3 des LMSVG, BGBl. I Nr. 13/2006, in Verbindung mit § 2 Abs. 1 der LMSVG-Abgabenverordnung (LMSVG-AbV), BGBl. II Nr. 381/2006.
+(5) Sind Gebühren nicht in den europäischen Bestimmungen geregelt, gelten die Bestimmungen gemäß § 6d.
+(6) Bis zur Erlassung dieses Gebührentarifs bleiben die nach den in § 6c Abs. 1 angeführten Bundesgesetzen jeweils erlassenen Gebühren in Geltung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40227938","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
@@ -527,6 +545,7 @@ Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, laute
 (11) Auf die Dienstnehmer der Agentur sind die Bestimmungen des Bundes-Gleichbehandlungsgesetzes – B-GBG, BGBl. Nr. 100/1993, anzuwenden.
 (12) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung bei der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (13) Die Agentur stellt eine gemeinnützige Körperschaft zur Gesundheitspflege im Sinne des § 8 Z 2 des Kommunalsteuergesetzes 1993 dar.
+(13a) Für Tätigkeiten gemäß den §§ 6 bis 6e, 8, 17a und 17d sind keine Gebühren gemäß dem Gebührengesetz, BGBl. Nr. 267/1957, und keine Bundesverwaltungsabgaben gemäß der Bundesverwaltungsabgabenverordnung, BGBl. Nr. 24/1983 in der Fassung des Bundesgesetzes BGBl. Nr. 181/1983 (DFB) und BGBl. II Nr. 103/2005 (VFB), einzuheben und abzuführen.
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
 (15) Einnahmen aus Tätigkeiten gemäß den §§ 6 bis 6e, 8 und 17a sowie 17d, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß §§ 6a und 8 Abs. 2 Z 13 bis 16 in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Die Geschäftsführung der Agentur hat sicherzustellen, dass Einnahmen nach § 6a ausschließlich zur Finanzierung der in den §§ 6a und 8 Abs. 2 Z 13 bis 16 genannten Aufgaben verwendet werden.
 (16) Die Agentur hat sicherzustellen, dass die Entlohnung ihrer Dienstnehmer nicht von der Anzahl oder dem Ergebnis von oder von den Einnahmen aus Untersuchungen für Privatpersonen gemäß § 45 Lebensmittelgesetz 1975 (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) oder aus vergleichbarer Untersuchungstätigkeit im Veterinärbereich (§ 8 Abs. 2 Z 7) abhängt.
@@ -544,7 +563,8 @@ Anm. 1: Art. 34 Z 43 des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, laute
 (28) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2023 17,175 Millionen Euro.
 (29) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
 (30) Die Änderungen in § 6a Abs. 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2006, die Änderungen in § 12b Abs. 1 und § 19 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
-(Anm.: Abs. 31 und 32 treten mit 1.1.2022 in Kraft)
+(31) Grenzkontrollstellen und Kontrollstellen, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 als Grenzkontrollstellen gemäß anderer gesetzlicher Bestimmungen zugelassen sind, gelten als Grenzkontrollstelle und Kontrollstelle gemäß § 17b Abs. 1 dieses Bundesgesetzes.
+(32) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 bestellte Kontrollorgane gemäß § 6c Abs. 5 gelten als bestellte Kontrollorgane gemäß § 17c Abs. 1 dieses Bundesgesetzes.
 (33) Für die Vorbereitung der Funktionsfähigkeit des Bundesamtes für Verbrauchergesundheit gemäß § 6c dürfen insbesondere die
 - 1. Schaffung räumlicher Voraussetzungen,
 - 2. Einstellung oder Zuteilung von Personal und
@@ -564,6 +584,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (6) Mit der Vollziehung des § 12a Abs. 3 – soweit es die Auskunftspflicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort betrifft – ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut.
 (7) Mit der Vollziehung des § 15a ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 (8) Mit der Vollziehung des § 12 Abs. 4a ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40240758","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
@@ -575,6 +596,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (4) Die §§ 9 Abs. 7 bis 9 und 19 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (5) Sofern im Folgenden nichts anderes bestimmt ist, treten folgende Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt BGBl. I Nr. 135/2020 in Kraft. § 1 Abs. 1, 4 und 5, § 6 Abs. 1 Z 7 und 8, § 6 Abs. 3, § 6e samt der Überschrift der Bezeichnung des Vierten Abschnittes im Zweiten Hauptstück, die Überschrift des Fünften Abschnittes im Zweiten Hauptstück, § 8 Abs. 2 Z 2, 17, 19, 23 und 30, § 8 Abs. 3 Z 4, 5 und 7, § 8 Abs. 3a, 4, § 8a Abs. 1 letzter Satz, § 9 Abs. 3 bis 3c, § 9 Abs. 7, 10 Abs. 1 letzter Satz, 2a, 4, § 11 Abs. 1, 3, 5, § 12 Abs. 1 und 4a, die Überschrift des Vierten Hauptstückes, § 19 Abs. 15, 27 bis 30, 33 und 34 treten in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 mit 1. Jänner 2021 in Kraft. Der Titel dieses Bundesgesetzes, die Überschrift des Titels des Zweiten Hauptstückes, § 6c samt Überschrift und Bezeichnung des Dritten Abschnittes, § 6d samt Überschrift, § 8 Abs. 2 Z 6b, 20, 24 bis 29, Abs. 2b, 7 und 9, § 9a samt Überschrift, §§ 17a bis 17d samt Überschriften, § 19 Abs. 31 und 32 in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 treten mit 1. Jänner 2022 in Kraft.
 (6) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2021 tritt mit 26. Mai 2021 in Kraft.
+(7) § 17b, § 17d Abs. 3 und § 19 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 treten mit 1. Jänner 2022 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
