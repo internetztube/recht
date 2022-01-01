@@ -235,10 +235,10 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (8) Aufenthaltstitel für Kinder, die gemäß § 31 Abs. 4 FPG rechtmäßig aufhältig sind, und Fremde, denen gemäß § 7 Abs. 1 Z 2 AsylG 2005 der Status eines Asylberechtigten rechtskräftig aberkannt wurde und die weiterhin im Bundesgebiet niedergelassen sind, unterliegen nicht der Quotenpflicht. Dies gilt ebenso für Kinder, die im Zeitraum zwischen der Antragstellung der Mutter und der Erteilung des Aufenthaltstitels geboren wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40240956","since":"2021-12-31","amended_by":"BGBl. I Nr. 217/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40240958","since":"2022-01-01","amended_by":"BGBl. I Nr. 217/2021"} -->
 
 **Niederlassungsverordnung**
-§ 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4 und 49 Abs. 1, 2 und 4 sowie die Höchstzahl der Beschäftigungsbewilligungen für befristet beschäftigte Fremde festgelegt werden (Niederlassungsverordnung).
+§ 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4 und 49 Abs. 1, 2 und 4 festgelegt wird (Niederlassungsverordnung).
 (2) In der Niederlassungsverordnung ist getrennt nach Quotenarten die Anzahl der Aufenthaltstitel festzulegen, die
 - 1. Familienangehörigen gemäß § 46 Abs. 1 Z 2,
 - 2. Familienangehörigen von Drittstaatsangehörigen in den Fällen des § 46 Abs. 4,
