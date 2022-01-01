@@ -87,7 +87,7 @@ language_status: "official"
 (3) Eine Waffe führt weiters nicht, wer sie in den Fällen einer Schußwaffe ungeladen in einem geschlossenen Behältnis und lediglich zu dem Zweck, sie von einem Ort zu einem anderen zu bringen, bei sich hat (Transport).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211242","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40239125","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Verlässlichkeit**
 § 8. (1) Ein Mensch ist verlässlich, wenn er voraussichtlich mit Waffen sachgemäß umgehen wird und keine Tatsachen die Annahme rechtfertigen, dass er
@@ -99,13 +99,16 @@ language_status: "official"
 - 2. psychisch krank oder geistesschwach ist oder
 - 3. durch ein körperliches Gebrechen nicht in der Lage ist, mit Waffen sachgemäß umzugehen.
 (3) Als nicht verlässlich gilt ein Mensch im Falle einer Verurteilung
-- 1. wegen einer unter Anwendung oder Androhung von Gewalt begangenen oder mit Gemeingefahr verbundenen vorsätzlichen strafbaren Handlung, wegen eines Angriffes gegen den Staat oder den öffentlichen Frieden oder wegen Zuhälterei, Menschenhandels, Schlepperei oder Tierquälerei zu einer Freiheitsstrafe von mehr als zwei Monaten oder einer Geldstrafe von mehr als 120 Tagessätzen oder
+- 1. wegen § 278b bis § 278g oder § 282a Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, oder wegen anderer unter Anwendung oder Androhung von Gewalt begangenen oder mit Gemeingefahr verbundenen vorsätzlichen strafbaren Handlungen, wegen eines Angriffes gegen den Staat oder den öffentlichen Frieden oder wegen Zuhälterei, Menschenhandels, Schlepperei oder Tierquälerei zu einer Freiheitsstrafe von mehr als zwei Monaten oder einer Geldstrafe von mehr als 120 Tagessätzen oder
 - 2. wegen gewerbsmäßigen, bandenmäßigen oder bewaffneten Schmuggels oder
 - 3. wegen einer durch fahrlässigen Gebrauch von Waffen erfolgten Verletzung oder Gefährdung von Menschen oder
 - 4. wegen einer in Z 1 genannten strafbaren Handlung, sofern er bereits zweimal wegen einer solchen verurteilt worden ist oder
-- 5. wegen Anführung oder Beteiligung an einer terroristischen Vereinigung gemäß § 278b des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
-(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verlässlich sein, wenn das ordentliche Gericht vom Ausspruch der Strafe abgesehen hat (§ 12 des Jugendgerichtsgesetzes 1988 JGG, BGBl. Nr. 599); gleiches gilt, wenn das ordentliche Gericht sich den Ausspruch der Strafe vorbehalten hat (§ 13 JGG) oder die Strafe außer bei Freiheitsstrafen von mehr als sechs Monaten ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
-(5) Weiters gilt ein Mensch als nicht verlässlich, der öfter als zweimal wegen einer im Zustand der Trunkenheit begangenen schwerwiegenden Verwaltungsübertretung bestraft worden ist, sofern keine dieser Bestrafungen getilgt ist.
+- 5. nach dem Verbotsgesetz 1947, StGBl. Nr. 13/1945.
+(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verlässlich sein, wenn das ordentliche Gericht vom Ausspruch der Strafe abgesehen hat (§ 12 des Jugendgerichtsgesetzes 1988 – JGG, BGBl. Nr. 599); gleiches gilt, wenn das ordentliche Gericht sich den Ausspruch der Strafe vorbehalten hat (§ 13 JGG) oder die Strafe – außer bei Freiheitsstrafen von mehr als sechs Monaten – ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
+(5) Weiters gilt ein Mensch als nicht verlässlich, der
+- 1. öfter als zweimal wegen einer im Zustand der Trunkenheit begangenen schwerwiegenden Verwaltungsübertretung oder
+- 2. wegen einer Verwaltungsübertretung nach dem Symbole-Gesetz, BGBl. I Nr. 103/2014, dem Abzeichengesetz 1960, BGBl. Nr. 84/1960, oder nach Art. III Abs. 1 Z 4 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87/2008,
+bestraft wurde, sofern sämtliche dieser Bestrafungen nicht getilgt sind.
 (6) Schließlich gilt ein Mensch als nicht verlässlich, wenn aus Gründen, die in seiner Person liegen, die Feststellung des für die Verlässlichkeit maßgeblichen Sachverhaltes nicht möglich war. Als solcher Grund gilt jedenfalls, wenn der Betroffene sich anlässlich der Überprüfung seiner Verlässlichkeit weigert, der Behörde
 - 1. Waffen, die er nur auf Grund der nach diesem Bundesgesetz ausgestellten Urkunde besitzen darf, samt den zugehörigen Urkunden vorzuweisen;
 - 2. die sichere Verwahrung der in Z 1 genannten Waffen nachzuweisen, obwohl auf Grund bestimmter Tatsachen Zweifel daran bestehen, dass er die Waffen sicher verwahrt.
@@ -138,12 +141,12 @@ language_status: "official"
 (5) Sportliche Zwecke im Sinne des Abs. 2 umfassen auch die Mitgliedschaft in einer traditionellen Schützenvereinigung; eine Bewilligung gemäß Abs. 2 für ein Mitglied einer traditionellen Schützenvereinigung ist auf den in § 35 Abs. 2 Z 3 umschriebenen Umfang beschränkt.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40211236","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 11a","id":"NOR40239126","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Drittstaatsangehörige**
 § 11a. Der Erwerb, der Besitz und das Führen von Waffen und Munition ist verboten:
 - 1. unrechtmäßig im Bundesgebiet aufhältigen Drittstaatsangehörigen,
-- 2. sonstigen Drittstaatsangehörigen, die den Mittelpunkt ihrer Lebensbeziehungen im Bundesgebiet haben und nicht über einen Aufenthaltstitel „Daueraufenthalt – EU“ (§ 8 Abs. 1 Z 7 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005), über eine Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) oder eine Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) verfügen; eine Hauptwohnsitzmeldung gilt dabei jedenfalls als Begründung des Mittelpunkts der Lebensbeziehungen im Bundesgebiet,
+- 2. sonstigen Drittstaatsangehörigen, die den Mittelpunkt ihrer Lebensbeziehungen im Bundesgebiet haben und nicht über einen Aufenthaltstitel „Daueraufenthalt – EU“ (§ 8 Abs. 1 Z 7 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005), über einen Aufenthaltstitel „Artikel 50 EUV“ (§ 8 Abs. 1 Z 13 NAG), über eine Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) oder eine Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) verfügen; eine Hauptwohnsitzmeldung gilt dabei jedenfalls als Begründung des Mittelpunkts der Lebensbeziehungen im Bundesgebiet,
 - 3. Asylwerbern (§ 2 Abs. 1 Z 14 Asylgesetz 2005 – AsylG 2005, BGBl. I Nr. 100/2005).
 
 ## § 11b
@@ -158,14 +161,15 @@ language_status: "official"
 (4) Von der Ausübung des Schießsports mit einer Waffe der Kategorie A ist überdies nur dann auszugehen, wenn ein in einem internationalen Sportschützenverband vertretener österreichischer Sportschützenverband bestätigt, dass eine solche Waffe zur Ausübung einer anerkannten Disziplin des Schießsports erforderlich ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40154790","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40239127","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Waffenverbot**
 § 12. (1) Die Behörde hat einem Menschen den Besitz von Waffen und Munition zu verbieten (Waffenverbot), wenn bestimmte Tatsachen die Annahme rechtfertigen, daß dieser Mensch durch mißbräuchliches Verwenden von Waffen Leben, Gesundheit oder Freiheit von Menschen oder fremdes Eigentum gefährden könnte.
+(1a) Bestimmte Tatsachen im Sinne des Abs. 1 liegen jedenfalls bei einer Verurteilung wegen § 278b bis § 278g oder § 282a StGB vor. Dies gilt auch, wenn diese bereits getilgt ist, sofern auf eine Freiheitsstrafe von mindestens 18 Monaten erkannt wurde.
 (2) Die im Besitz des Menschen, gegen den ein Waffenverbot erlassen wurde, befindlichen
 - 1. Waffen und Munition sowie
 - 2. Urkunden (ausgenommen Jagdkarten), die nach diesem Bundesgesetz zum Erwerb, Besitz, Führen oder zur Einfuhr von Waffen oder Munition berechtigen,
-sind unverzüglich sicherzustellen. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes SPG, BGBl. Nr. 566/1991.
+sind unverzüglich sicherzustellen. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991.
 (3) Eine Beschwerde gegen ein Waffenverbot hat keine aufschiebende Wirkung. Mit dem Eintritt der Rechtskraft des Waffenverbotes gelten
 - 1. die sichergestellten Waffen und Munition als verfallen;
 - 2. die im Abs. 2 Z 2 angeführten Urkunden als entzogen.
@@ -179,10 +183,10 @@ und dieser Eigentümer die Gegenstände besitzen darf.
 (8) Die örtliche Zuständigkeit für die Verhängung eines Waffenverbotes gegen Personen ohne Hauptwohnsitz oder Wohnsitz in Österreich richtet sich nach dem Ort des Vorfalls, der dazu Anlass gibt, ein Verfahren zur Verhängung eines Waffenverbots einzuleiten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40211237","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40239128","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Vorläufiges Waffenverbot**
-§ 13. (1) Die Organe der öffentlichen Aufsicht sind bei Gefahr im Verzug ermächtigt, ein vorläufiges Waffenverbot auszusprechen, wenn sie Grund zur Annahme haben, dass der Betroffene durch missbräuchliches Verwenden von Waffen Leben, Gesundheit oder Freiheit von Menschen oder fremdes Eigentum gefährden könnte. Darüber hinaus sind sie in diesen Fällen ermächtigt,
+§ 13. (1) Die Organe der öffentlichen Aufsicht sind bei Gefahr im Verzug ermächtigt, ein vorläufiges Waffenverbot auszusprechen, wenn sie Grund zur Annahme haben, dass der Betroffene durch missbräuchliches Verwenden von Waffen Leben, Gesundheit oder Freiheit von Menschen oder fremdes Eigentum gefährden könnte. Zudem gilt mit Anordnung eines Betretungs- und Annäherungsverbotes gemäß § 38a SPG ein vorläufiges Waffenverbot als ausgesprochen. Darüber hinaus sind sie in diesen Fällen ermächtigt,
 - 1. Waffen und Munition sowie
 - 2. Urkunden (ausgenommen Jagdkarten), die nach diesem Bundesgesetz zum Erwerb, Besitz, Führen oder zur Einfuhr von Waffen oder Munition berechtigen,
 sicherzustellen. Die Organe haben dem Betroffenen über die Aussprache des vorläufigen Waffenverbots sowie im Falle einer Sicherstellung über diese sofort eine Bestätigung auszustellen.
@@ -284,15 +288,17 @@ kann die Behörde auf Antrag des Arbeitgebers Ausnahmen vom Verbot des Erwerbs u
 (4) Wer zwar in der Europäischen Union einen Wohnsitz, den Hauptwohnsitz aber nicht im Bundesgebiet hat, darf die in dem für ihn ausgestellten Europäischen Feuerwaffenpaß eingetragenen Waffen besitzen, sofern das Mitbringen dieser Waffen von der zuständigen Behörde (§ 38 Abs. 2) bewilligt worden ist oder der Betroffene als Jäger oder Schießsportausübender den Anlaß der Reise nachweist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40237234","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40239135","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Ausstellung von Waffenbesitzkarte und Waffenpaß**
-§ 21. (1) Die Behörde hat verlässlichen EWR-Bürgern, die das 21. Lebensjahr vollendet haben und für den Besitz einer Schusswaffe der Kategorie B eine Rechtfertigung anführen können, auf Antrag eine Waffenbesitzkarte auszustellen. Die Ausstellung einer Waffenbesitzkarte an andere verlässliche Menschen, die das 21. Lebensjahr vollendet haben und für den Besitz einer solchen Waffe eine Rechtfertigung anführen können, liegt im Ermessen der Behörde; ebenso die Ausstellung an Menschen, die das 18. Lebensjahr vollendet haben, sofern sie den Nachweis erbringen, daß der Besitz einer solchen Waffe für die Ausübung ihres Berufes erforderlich ist.
-(2) Die Behörde hat verlässlichen EWR-Bürgern, die das 21. Lebensjahr vollendet haben und bei denen – soweit es sich nicht um Angehörige der in § 22 Abs. 2 Z 2 bis 4 genannten Berufsgruppen handelt – keine Tatsachen die Annahme rechtfertigen, dass sie einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Staatsschutz- und Nachrichtendienst-Gesetz, BGBl. I Nr. 5/2016, begehen werden und einen Bedarf zum Führen von Schusswaffen der Kategorie B nachweisen, einen Waffenpass auszustellen. Die Ausstellung eines Waffenpasses an andere verlässliche Menschen, die das 21. Lebensjahr vollendet haben und bei denen keine Tatsachen die Annahme rechtfertigen, dass sie einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Staatsschutz- und Nachrichtendienst-Gesetz begehen werden, liegt im Ermessen der Behörde.
+§ 21. (1) Die Behörde hat verlässlichen EWR-Bürgern, die das 21. Lebensjahr vollendet haben und bei denen – soweit es sich nicht um Angehörige der in § 22 Abs. 2 Z 2 bis 4 genannten Berufsgruppen handelt – keine Tatsachen die Annahme rechtfertigen, dass sie einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Polizeiliches Staatsschutzgesetz (PStSG), BGBl. I Nr. 5/2016, begehen werden, und die für den Besitz einer Schusswaffe der Kategorie B eine Rechtfertigung anführen können, auf Antrag eine Waffenbesitzkarte auszustellen. Die Ausstellung einer Waffenbesitzkarte an andere verlässliche Menschen, die das 21. Lebensjahr vollendet haben und für den Besitz einer solchen Waffe eine Rechtfertigung anführen können, liegt im Ermessen der Behörde; ebenso die Ausstellung an Menschen, die das 18. Lebensjahr vollendet haben, sofern sie den Nachweis erbringen, daß der Besitz einer solchen Waffe für die Ausübung ihres Berufes erforderlich ist.
+(2) Die Behörde hat verlässlichen EWR-Bürgern, die das 21. Lebensjahr vollendet haben und bei denen – soweit es sich nicht um Angehörige der in § 22 Abs. 2 Z 2 bis 4 genannten Berufsgruppen handelt – keine Tatsachen die Annahme rechtfertigen, dass sie einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Staatsschutz- und Nachrichtendienst-Gesetz, BGBl. I Nr. 5/2016 (Anm. 1), begehen werden und einen Bedarf zum Führen von Schusswaffen der Kategorie B nachweisen, einen Waffenpass auszustellen. Die Ausstellung eines Waffenpasses an andere verlässliche Menschen, die das 21. Lebensjahr vollendet haben und bei denen keine Tatsachen die Annahme rechtfertigen, dass sie einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Staatsschutz- und Nachrichtendienst-Gesetz begehen werden, liegt im Ermessen der Behörde.
 (3) Die Ausstellung von Waffenpässen an verlässliche Menschen, die das 18. Lebensjahr vollendet haben und den Nachweis erbringen, daß sie entweder beruflichen oder als Inhaber einer Jagdkarte jagdlichen Bedarf zum Führen von Schusswaffen der Kategorie B haben, liegt im Ermessen der Behörde. Bezieht sich der Bedarf nur auf Repetierflinten oder halbautomatische Schußwaffen, kann die Behörde die Befugnis zum Führen durch einen Vermerk im Waffenpaß so beschränken, daß der Inhaber bis zur Vollendung des 21. Lebensjahres Faustfeuerwaffen nicht führen darf.
 (4) Wird ein Waffenpaß nur im Hinblick auf die besonderen Gefahren ausgestellt, die bei der Ausübung einer bestimmten Tätigkeit auftreten, so hat die Behörde die Befugnis zum Führen durch einen Vermerk im Waffenpaß so zu beschränken, daß die Befugnis zum Führen erlischt, sobald der Berechtigte diese Tätigkeit künftig nicht mehr ausüben will oder darf. Tritt dies ein, so berechtigt ein solcher Waffenpaß nur mehr zum Besitz der Waffen im bisherigen Umfang; einer gesonderten Rechtfertigung bedarf es hierfür nicht.
 (5) Die Waffenbesitzkarte und der Waffenpass haben Namen, Geburtsdatum und Lichtbild des Antragstellers, die Anzahl der genehmigten Schusswaffen, die Bezeichnung der ausstellenden Behörde, das Datum der Ausstellung, die Unterschrift des Inhabers sowie ein Feld für behördliche Eintragungen zu enthalten und entsprechende Sicherheitsmerkmale aufzuweisen. Die nähere Gestaltung der Waffenbesitzkarte und des Waffenpasses wird durch Verordnung des Bundesministers für Inneres bestimmt.
 (6) Für die drucktechnische und elektronische Einbringung der Daten gemäß Abs. 5 in die Waffenbesitzkarte und den Waffenpass bedienen sich die Behörden eines gemeinsamen Auftragsverarbeiters. Der Bundesminister für Inneres ist ermächtigt, für die Behörden nach Maßgabe der Bestimmungen der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) betreffend die Erzeugung von Waffenbesitzkarten und Waffenpässen eine Vereinbarung mit dem Auftragsverarbeiter abzuschließen. Der Auftragsverarbeiter hat die beim Verarbeitungsvorgang neu entstehenden Daten den Behörden zu übermitteln; diese Daten sowie alle ihm für seine Aufgabe übermittelten Daten hat der Auftragsverarbeiter zu löschen, sobald er diese nicht mehr benötigt, spätestens jedoch nach Ablauf von zwei Monaten nach Versendung der Waffenbesitzkarte oder des Waffenpasses. Der Auftragsverarbeiter hat die Versendung der Waffenbesitzkarte oder des Waffenpasses entsprechend der Zustellverfügung der Behörde für diese zu veranlassen.
+(____________
+Anm. 1: Art. 2 Z 9 der Novelle BGBl. I Nr. 211/2021 lautet: „In § 21 Abs. 2 wird das Zitat „§ 6 Abs. 2 Polizeiliches Staatsschutzgesetz (PStSG), BGBl. I Nr. 5/2016,“ durch das Zitat „§ 6 Abs. 2 PStSG“ ersetzt.“.“ Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40211247","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
@@ -354,7 +360,7 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (2) Über die Ablieferung oder Einziehung solcher Dokumente stellt die Behörde eine Bestätigung aus, die das Dokument hinsichtlich der Berechtigung, Waffen zu besitzen und zu führen, für 14 Tage – gerechnet vom Tag der Anzeige an – ersetzt, im Falle der Einbringung eines Antrages auf Ausstellung eines Ersatzdokumentes jedoch bis zu dessen rechtskräftiger Erledigung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40211254","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40239129","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Überlassen von Schusswaffen der Kategorie B**
 § 28. (1) Schusswaffen der Kategorie B dürfen nur dem Inhaber eines entsprechenden Waffenpasses oder einer entsprechenden Waffenbesitzkarte überlassen werden; einem Menschen, der den Mittelpunkt seiner Lebensbeziehungen zwar in der Europäischen Union aber nicht im Bundesgebiet hat, darüber hinaus nur dann, wenn er hierfür die vorherige Einwilligung des Wohnsitzstaates nachzuweisen vermag. Einer solchen Einwilligung bedarf es nicht, wenn der Erwerber dem Veräußerer eine schriftliche, begründete Erklärung übergibt, wonach er diese Waffen nur im Bundesgebiet zu besitzen beabsichtigt.
@@ -363,8 +369,8 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (3) Wird das für die Veräußerung maßgebliche Rechtsgeschäft mit einem im Bundesgebiet ansässigen Gewerbetreibenden abgeschlossen, so hat nur dieser die Überlassung anzuzeigen und zwar jener Behörde, die den Waffenpaß oder die Waffenbesitzkarte des Zweitbeteiligten ausgestellt hat. Gewerbetreibende, die gemäß § 32 ermächtigt sind, Registrierungen vorzunehmen, haben die Anzeige im Wege des Datenfernverkehrs an die Behörde zu richten.
 (4) Erfolgte die Veräußerung durch Versteigerung, so gilt Abs. 3 mit der Maßgabe, daß die Pflichten des Veräußerers das die Versteigerung durchführende Unternehmen oder Organ treffen.
 (5) Wurde der Behörde eine Meldung gemäß Abs. 2 erstattet und hat der Erwerber den Mittelpunkt seiner Lebensbeziehungen in einem anderen Mitgliedstaat der Europäischen Union, so hat die Behörde diesen Mitgliedstaat von dem Erwerb in Kenntnis zu setzen, es sei denn, es läge eine Erklärung vor, die Waffe nur im Bundesgebiet besitzen zu wollen.
-(6) Menschen mit Hauptwohnsitz in Österreich, die beabsichtigen, Schusswaffen der Kategorie B oder Munition für Faustfeuerwaffen in einem anderen Mitgliedstaat der Europäischen Union zu erwerben, kann die Behörde bei Vorliegen der entsprechenden waffenrechtlichen Bewilligungen auf Antrag die vorherige Einwilligung zum Erwerb dieser Waffen oder Munition erteilen. Die Erteilung der Bewilligung ist durch die Ausstellung einer Bescheinigung mit einer Gültigkeitsdauer bis zu drei Monaten zu beurkunden.
-(7) Wer seinen Besitz an einer Schusswaffe der Kategorie B anders als durch Veräußerung aufgegeben hat, hat dies der Behörde binnen sechs Wochen zu melden und einen Nachweis über den Verbleib dieser Waffe zu erbringen.
+(6) Menschen mit Hauptwohnsitz in Österreich, die beabsichtigen, Schusswaffen der Kategorie B oder Munition für Faustfeuerwaffen in einem anderen Mitgliedstaat der Europäischen Union zu erwerben, kann die Behörde – bei Vorliegen der entsprechenden waffenrechtlichen Bewilligungen – auf Antrag die vorherige Einwilligung zum Erwerb dieser Waffen oder Munition erteilen. Die Erteilung der Bewilligung ist durch die Ausstellung einer Bescheinigung mit einer Gültigkeitsdauer bis zu drei Monaten zu beurkunden.
+(7) Wer seinen Besitz an einer Schusswaffe der Kategorie B aufgegeben hat, hat dies – sofern nicht eine Meldung gemäß Abs. 2, 3 und 4 zu erfolgen hat – der Behörde binnen sechs Wochen zu melden und einen Nachweis über den Verbleib dieser Waffe zu erbringen. Im Falle einer Veräußerung in das Ausland hat die Meldung die Daten gemäß Abs. 2 zu umfassen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40119237","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -765,14 +771,23 @@ zu ermitteln, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich si
 (5) Die Behörde darf personenbezogene Daten aus Anfragen gemäß Abs. 1 nur nach dem Datum geordnet aufbewahren. Sie hat diese Unterlagen drei Jahre nach der Anfrage zu vernichten. Dies gilt auch, wenn die Behörde die Aufzeichnungen automationsunterstützt verarbeitet, wobei die Speicherung der Aufbewahrung und die Vernichtung der Löschung gleichzuhalten ist.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40211519","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 56a","id":"NOR40239131","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Übermittlung personenbezogener Daten**
-§ 56a. Die Behörden haben von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten hinsichtlich
+§ 56a. (1) Die Behörden haben von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten hinsichtlich
 - 1. der erteilten Bewilligungen für die Verbringung von Schusswaffen und Munition gemäß § 37,
 - 2. auf Grund mangelnder Verlässlichkeit nicht erteilter Ausnahmebewilligungen gemäß § 17 Abs. 3 sowie § 18 Abs. 2,
 - 3. auf Grund mangelnder Verlässlichkeit nicht erteilter Bewilligungen zum Erwerb, Besitz und Führen von Schusswaffen der Kategorie B im Sinne des § 21 Abs. 1 bis 3,
 an zuständige Behörden anderer Mitgliedstaaten der Europäischen Union in Erfüllung unionsrechtlicher Verpflichtungen zu übermitteln.
+(2) Kriminalpolizei, Staatsanwaltschaften und Gerichte sind ermächtigt, den Waffenbehörden nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, insbesondere auch durch Ermittlungsmaßnahmen nach dem 4. bis 6. Abschnitt des 8. Hauptstücks, ermittelte personenbezogene Daten zu übermitteln, soweit eine Weiterverarbeitung dieser Daten durch die Waffenbehörden in Verfahren betreffend die Überprüfung der Verlässlichkeit oder die Auferlegung eines Waffenverbotes gemäß § 12 erforderlich ist. Im Rahmen eines Rechtsmittelverfahrens obliegt die Übermittlung dieser Daten an das Landesverwaltungsgericht der jeweiligen Waffenbehörde.
+(3) Die Ermächtigung gemäß Abs. 2 umfasst auch die Übermittlung besonderer Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO. Eine Weiterverarbeitung dieser Daten durch die Waffenbehörden in der Zentralen Informationssammlung (§ 55) ist unzulässig. Zudem dürfen diese Daten nur an andere Waffenbehörden übermittelt werden.
+(4) Eine Übermittlung gemäß Abs. 2 und 3 ist unzulässig, sofern es sich um personenbezogene Daten handelt, die durch eine molekulargenetische Untersuchung gemäß § 124 StPO ermittelt worden sind.
+
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR40239134","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
+
+**Verständigungspflicht der Strafgerichte**
+§ 56b. Das Strafgericht hat der Waffenbehörde Verurteilungen wegen § 278b bis § 278g oder § 282a StGB mitzuteilen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40119262","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -818,10 +833,10 @@ als gemäß § 42b deaktiviert, wenn glaubhaft gemacht werden kann, dass ein Rü
 (22) Für waffenrechtliche Bewilligungen, die auf Grund § 22 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 erteilt worden sind, entfällt die Beschränkung, dass nur Waffen mit Kaliber 9 mm oder darunter geführt werden dürfen.
 
 ## § 58a
-<!-- {"label":"§ 58a","id":"NOR40119269","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 58a","id":"NOR40239132","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 58a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 58a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf alle Geschlechter in gleicher Weise.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40211515","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
