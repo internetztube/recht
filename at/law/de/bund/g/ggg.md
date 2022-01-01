@@ -418,7 +418,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40237155","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40237154","since":"2022-01-01","amended_by":"BGBl. I Nr. 147/2021"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -595,7 +595,7 @@ Minderjährige trifft in allen Instanzen keine Gebührenpflicht.
 1. Der Wert des Verlassenschaftsvermögens ergibt sich aus § 24.
 2. Für die Ermittlung der Pauschalgebühr ist der Wert nachträglich hervorgekommenen Verlassenschaftsvermögens zum Wert des früher maßgeblichen Vermögens hinzuzurechnen.
 2a. Ergeht im Verfahren vor dem Verlassenschaftsgericht auf Grund widersprechender Erbantrittserklärungen eine Entscheidung des Gerichtes über das Erbrecht im Sinne der §§ 161 ff AußStrG, so erhöht sich die Pauschalgebühr nach Tarifpost 8 auf 6 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 116 Euro.
-3. Neben der Pauschalgebühr nach Tarifpost 8 sind keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+3. Neben der Pauschalgebühr nach Tarifpost 08 sind keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
 4. Die Pauschalgebühr umfasst nicht die Gebühren nach Tarifpost 9.
 5. Die Pauschalgebühr ist auch für das Ausfolgungsverfahren nach § 150 AußStrG zu entrichten.
 6. Unterbleibt die Abhandlung (§ 153 AußStrG) oder werden die Aktiven einer überschuldeten Verlassenschaft an Zahlungs statt überlassen (§§ 154, 155 AußStrG), so ist keine Pauschalgebühr zu entrichten.
@@ -924,7 +924,7 @@ Zu Z IV:
 | b) von Lehrgängen | 690 Euro |
 | 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 379 Euro |
 | 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 63 Euro |
-| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 123 Euro pro Kalenderjahr |
+| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 131 Euro pro Kalenderjahr |
 | 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 706 Euro |
 | 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 236 Euro |
 | 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 117 Euro |
