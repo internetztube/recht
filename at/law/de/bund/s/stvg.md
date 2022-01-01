@@ -1524,6 +1524,14 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 144. (1) Vor der Entlassung sind die Strafgefangenen zur Vorbereitung auf das Leben in Freiheit im vermehrten Ausmaß erzieherisch (§ 56) und fürsorgerisch zu betreuen.
 (2) Soweit dies nach den Einrichtungen der Anstalt möglich ist, sind Strafgefangenen, von denen zu erwarten ist, daß sie die Lockerungen nicht mißbrauchen werden, im Entlassungsvollzug eine oder mehrere der im § 126 erwähnten Lockerungen zu gewähren.
 
+## § 144a
+<!-- {"label":"§ 144a","id":"NOR40235961","since":"2022-01-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+
+**Entlassungskonferenz**
+§ 144a. (1) Der Anstaltsleiter kann im Rahmen der Vorbereitung der bedingten Entlassung (§§ 144, 145 Abs. 2) einen Leiter einer Geschäftsstelle für Bewährungshilfe mit der Ausrichtung einer Sozialnetzkonferenz (§ 29e BewHG) betrauen, um die Voraussetzungen einer bedingten Entlassung zu beurteilen und jene Maßnahmen festzulegen, die dazu dienen, den Verurteilten von der Begehung strafbarer Handlungen abzuhalten. Dem Vollzugsgericht und der Staatsanwaltschaft ist Gelegenheit zur Mitwirkung zu geben.
+(2) Eine Entlassungskonferenz ist so rechtzeitig durchzuführen, dass eine Entlassung nach Verbüßung der Hälfte der Freiheitsstrafe, spätestens aber nach zwei Dritteln, möglich wird. Über das Ergebnis einer solchen Konferenz hat die Bewährungshilfe dem Vollzugsgericht, gegebenenfalls mit Empfehlungen für Weisungen zu berichten.
+(3) Entlassungskonferenzen bedürfen der Zustimmung des Verurteilten.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40114292","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
 
@@ -1593,7 +1601,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Ist der Verurteilte aus der Strafhaft in eine Anstalt für gefährliche Rückfallstäter zu überstellen, so ist die Überstellung so zeitig vorzunehmen, daß sich der Verurteilte in dem Zeitpunkt, in dem die Strafzeit endet, schon in der Anstalt für gefährliche Rückfallstäter befindet. Zu diesem Zweck kann die Überstellung bis zu zwei Wochen vor dem Ende der Strafzeit eingeleitet werden. Die im Strafvollzug als Eigengeld, Hausgeld oder Rücklage gutgeschriebenen Geldbeträge sind dem Verurteilten mit dem Tag der Überstellung im Vollzug der Unterbringung in einer Anstalt für gefährliche Rückfallstäter gutzuschreiben. Soweit Ordnungsstrafen im Zeitpunkt der Überstellung noch nicht oder noch nicht zur Gänze vollzogen sind, ist ihr Vollzug unbeschadet des § 116 Abs. 6 in der Anstalt für gefährliche Rückfallstäter durchzuführen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40105167","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 152","id":"NOR40235959","since":"2022-01-01","amended_by":"BGBl. I Nr. 159/2021"} -->
 
 **Sechster Unterabschnitt**
 **Entscheidung über eine bedingte Entlassung**
@@ -1602,6 +1610,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 2. zwei Drittel der zeitlichen Freiheitsstrafe verbüßt haben wird.
 Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12). Das Gericht kann in der Entscheidung aussprechen, dass die bedingte Entlassung erst zu einem späteren, nicht mehr als drei Monate nach der Entscheidung gelegenen Zeitpunkt wirksam wird, wenn das zur Vorbereitung des Strafgefangenen auf das Leben in Freiheit notwendig oder zweckmäßig erscheint. Zu diesem Zweck kann es auch unmittelbar Bewährungshilfe (§ 52 StGB) anordnen.
 (2) Vor jeder Entscheidung über eine bedingte Entlassung hat das Gericht in die Akten über das Strafverfahren und in den Personalakt des Strafgefangenen Einsicht zu nehmen. Wenn eine bedingte Entlassung nicht schon mangels Erfüllung der zeitlichen Voraussetzungen ausgeschlossen ist, hat das Gericht ferner eine Äußerung des Strafgefangenen, des Anstaltsleiters und der Staatsanwaltschaft einzuholen. Der Anstaltsleiter hat in seiner Äußerung insbesondere dazu Stellung zu nehmen, welche Anhaltspunkte sich aus der Person des Strafgefangenen, seiner Aufführung im Vollzug und aus den zu erwartenden äußeren Umständen im Zeitpunkt einer allfälligen Entlassung für die Lebensführung des Verurteilten in Freiheit ergeben. Der Einholung von Äußerungen bedarf es insoweit nicht, als der Strafgefangene, der Anstaltsleiter oder die Staatsanwaltschaft selbst den Entlassungsantrag gestellt und entsprechend begründet haben. Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten ist eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen. Das Gericht hat dem Bundesminister für Inneres zur Vorbeugung und Verhinderung von mit Strafe bedrohter Handlungen gegen die sexuelle Integrität und Selbstbestimmung mittels Analyse (§ 58d Sicherheitspolizeigesetz BGBl. Nr. 566/1991) eine Ausfertigung oder Ablichtung dieser Äußerung zu übersenden.
+(2a) Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung nach dem Verbotsgesetz, wegen staatsfeindlicher Verbindung (§ 246 StGB), staatsfeindlicher Bewegung (§ 247a StGB) oder religiös motivierter extremistischer Verbindung (§ 247b StGB), wegen terroristischer Vereinigung (§ 278b StGB), terroristischer Straftaten (§ 278c StGB), Terrorismusfinanzierung (§ 278d StGB), Ausbildung für terroristische Zwecke (§ 278e StGB), Anleitung zur Begehung einer terroristischen Straftat (§ 278f StGB), Reisen für terroristische Zwecke (§ 278g StGB) oder Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a StGB) oder nach dem fünfundzwanzigsten Abschnitt des Besonderen Teils des StGB Verurteilten hat das Vollzugsgericht eine Fallkonferenz (§ 52b Abs. 3 StGB) einzuberufen. Die Organisationseinheien gemäß § 1 Abs. 3 PStSG und die Koordinationsstelle für Extremismusprävention und Deradikalisierung im Straf- und Maßnahmenvollzug haben daran mitzuwirken.
 (3) Ist die Unterbringung des Strafgefangenen in einer Anstalt für gefährliche Rückfallstäter angeordnet, so ist vor der Entscheidung über eine bedingte Entlassung auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 152a
