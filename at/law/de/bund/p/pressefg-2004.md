@@ -190,7 +190,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40235296","since":"2021-07-01","amended_by":"BGBl. I Nr. 108/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40241358","since":"2022-01-01","amended_by":"BGBl. I Nr. 247/2021"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
 § 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
@@ -204,4 +204,4 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (8a) Die für die auf das Jahr 2019 bezogenen Ansuchen (§ 3 und § 14) vom Bund für die Vertriebsförderung von Tageszeitungen (§ 6) bereitzustellenden Mittel betragen insgesamt 5 244 750 Euro und die für die auf das Jahr 2019 bezogenen Ansuchen für Vertriebsförderung von Wochenzeitungen (§ 7) bereitzustellenden Mittel betragen insgesamt 4 467 750 Euro.
 (9) § 4 Abs. 3 Z 4a und Abschnitt IVa in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (10) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
-(11) § 4 Abs. 3 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(11) § 4 Abs. 3 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
