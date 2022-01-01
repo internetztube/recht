@@ -106,12 +106,13 @@ language_status: "official"
 § 10. Für Versammlungen, die von einem Verein abgehalten werden, gilt das Versammlungsgesetz 1953, BGBl. Nr. 98/1953, mit der Maßgabe, dass die Mitglieder des Vereins als geladene Gäste gemäß § 2 Abs. 1 dieses Gesetzes anzusehen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40154776","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40239112","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **2. Abschnitt**
 **Entstehung des Vereins**
 **Anzeige der Vereinserrichtung**
-§ 11. Die Errichtung eines Vereins (§ 2 Abs. 1) ist der Vereinsbehörde von den Gründern oder den bereits bestellten organschaftlichen Vertretern unter Angabe ihres Namens, ihres Geburtsdatums, ihres Geburtsorts und ihrer für Zustellungen maßgeblichen Anschrift (§ 2 Z 4 Zustellgesetz, BGBl. Nr. 200/1982) mit einem Exemplar der vereinbarten Statuten schriftlich anzuzeigen. Bereits bestellte organschaftliche Vertreter haben zudem ihre Funktion und den Zeitpunkt ihrer Bestellung anzugeben. Sofern bereits vorhanden, ist auch die für Zustellungen maßgebliche Anschrift des Vereins bekannt zu geben.
+§ 11. (1) Die Errichtung eines Vereins (§ 2 Abs. 1) ist der Vereinsbehörde von den Gründern oder den bereits bestellten organschaftlichen Vertretern unter Angabe ihres Namens, ihres Geburtsdatums, ihres Geburtsorts und ihrer für Zustellungen maßgeblichen Anschrift (§ 2 Z 4 Zustellgesetz, BGBl. Nr. 200/1982) mit einem Exemplar der vereinbarten Statuten schriftlich anzuzeigen. Bereits bestellte organschaftliche Vertreter haben zudem ihre Funktion und den Zeitpunkt ihrer Bestellung anzugeben. Sofern bereits vorhanden, ist auch die für Zustellungen maßgebliche Anschrift des Vereins bekannt zu geben.
+(2) Besteht der in den Statuten umschriebene Vereinszweck in der Ausübung eines Kultus, hat die Vereinsbehörde die Statuten unverzüglich an den Bundeskanzler zu übermitteln. Dieser hat zu prüfen, ob die umschriebene Ausübung dieses Kultus einen Eingriff in die inneren Angelegenheiten einer gesetzlich anerkannten Kirche oder Religionsgesellschaft darstellt. Das Ergebnis der Prüfung ist unverzüglich an die Vereinsbehörde zu übermitteln.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40154777","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -139,12 +140,13 @@ language_status: "official"
 (3) Der Verein hat der Vereinsbehörde auch jede Änderung seiner für Zustellungen maßgeblichen Anschrift binnen vier Wochen mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40202717","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40239113","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **3. Abschnitt**
 **Vereinsregister und Datenverarbeitung**
 **Verarbeitung besonderer Kategorien personenbezogener Daten**
-§ 15. Personenbezogene Daten gemäß § 16 Abs. 1 dürfen die Vereinsbehörden im Interesse der Offenlegung der für den Rechtsverkehr bedeutsamen Tatsachen sowie im Interesse der Ausschließlichkeit der Vereinsnamen (§ 4 Abs. 1) auch dann verarbeiten, wenn es sich im Hinblick auf den aus seinem Namen erschließbaren Zweck eines Vereins (§ 4 Abs. 1) um besondere Kategorien personenbezogener Daten im Sinne des Art. 9 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) handelt.
+§ 15. (1) Personenbezogene Daten gemäß § 16 Abs. 1 dürfen die Vereinsbehörden im Interesse der Offenlegung der für den Rechtsverkehr bedeutsamen Tatsachen sowie im Interesse der Ausschließlichkeit der Vereinsnamen (§ 4 Abs. 1) auch dann verarbeiten, wenn es sich im Hinblick auf den aus seinem Namen erschließbaren Zweck eines Vereins (§ 4 Abs. 1) um besondere Kategorien personenbezogener Daten im Sinne des Art. 9 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) handelt.
+(2) Eine Weiterverarbeitung besonderer Kategorien personenbezogener Daten gemäß § 19a durch die Vereinsbehörden ist weder im Lokalen noch im Zentralen Vereinsregister zulässig.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40202718","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -175,7 +177,7 @@ language_status: "official"
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40202719","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40239114","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Erteilung von Auskünften aus dem Lokalen Vereinsregister**
 § 17. (1) Die Vereinsbehörden haben auf Verlangen aus dem Lokalen Vereinsregister jedermann über die in § 16 Abs. 1 Z 1 bis 7, 10 bis 13 und 16 angeführten Daten eines nach
@@ -185,7 +187,7 @@ language_status: "official"
 eindeutig bestimmbaren Vereins (Einzelabfrage) Auskunft zu erteilen, soweit nicht auf Grund einer Auskunftssperre gegenüber Dritten gemäß Abs. 6 vorzugehen ist.
 (2) Auskunft über die in § 16 Abs. 1 Z 8 und 14 angeführten Daten sowie über historische Daten (§ 16 Abs. 2) eines Vereins ist jedermann, soweit nicht auf Grund einer Auskunftssperre gegenüber Dritten gemäß Abs. 6 vorzugehen ist, nur auf ausdrückliches Verlangen und nur bei Glaubhaftmachung eines berechtigten Interesses, an Private überdies nur bei Nachweis ihrer Identität zu erteilen. Dem Verein selbst ist auf sein Verlangen jedenfalls Auskunft zu erteilen; die Bestimmungen der §§ 17 und 17a AVG über die Akteneinsicht bleiben unberührt.
 (3) Die Auskunft ergeht mündlich oder in Form eines Vereinsregisterauszugs. Scheint der gesuchte Verein im Vereinsregister nicht auf, so hat die Antwort zu lauten: „Es liegen über den gesuchten Verein keine Daten für eine Vereinsregisterauskunft vor“.
-(4) Jeder im Vereinsregister eingetragene Verein kann im Fall einer außergewöhnlichen Gefährdung, insbesondere bei Vorliegen besonderer Kategorien personenbezogener Daten (§ 15) bei der Vereinsbehörde beantragen, dass Auskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Die Auskunftssperre kann für die Dauer von höchstens zwei Jahren verfügt oder verlängert werden.
+(4) Jeder im Vereinsregister eingetragene Verein kann im Fall einer außergewöhnlichen Gefährdung, insbesondere bei Vorliegen besonderer Kategorien personenbezogener Daten (§ 15 Abs. 1) bei der Vereinsbehörde beantragen, dass Auskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Die Auskunftssperre kann für die Dauer von höchstens zwei Jahren verfügt oder verlängert werden.
 (5) Die Auskunftssperre ist zu widerrufen, sobald sich herausstellt, dass
 - 1. sich der Antragsteller durch die Auskunftssperre rechtlichen Verpflichtungen entziehen will oder
 - 2. der Grund für die Verfügung der Auskunftssperre weggefallen ist.
@@ -229,6 +231,14 @@ eindeutig bestimmbaren Vereins (Einzelabfrage) Auskunft zu erteilen, soweit nich
 Einer gegen einen solchen Bescheid erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 (6) Nach Maßgabe der technischen Möglichkeiten können Änderungen im ZVR, die sonst auf Grund von Mitteilungen gemäß § 14 Abs. 2 und 3 vorgenommen werden, durch einen vom Verein der Behörde namhaft gemachten organschaftlichen Vertreter unter Verwendung des Elektronischen Identitätsnachweises (E-ID) gemäß den §§ 4 ff des EGovernmentGesetzes (E-GovG), BGBl. I Nr. 10/2004, für die Behörde vorgenommen werden. Auf diese Weise durchgeführte Änderungen sind unverzüglich den lokalen Vereinsregistern zu übermitteln.
 (7) Der Österreichischen Nationalbank sind gegen Ersatz der dafür anfallenden Kosten die Daten aus dem Zentralen Vereinsregister zur Erfüllung ihrer gesetzlich oder unionsrechtlich übertragenen Aufgaben nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr zu übermitteln.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40239118","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
+
+**Übermittlung personenbezogener Daten**
+§ 19a. (1) Kriminalpolizei, Staatsanwaltschaften und Gerichte sind ermächtigt, den Vereinsbehörden nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, insbesondere auch durch Ermittlungsmaßnahmen nach dem 4. bis 6. Abschnitt des 8. Hauptstücks, ermittelte personenbezogene Daten zu übermitteln, soweit eine Weiterverarbeitung dieser Daten durch die Vereinsbehörden in Verfahren betreffend die Vereinserrichtung sowie die behördliche Auflösung eines Vereins erforderlich ist. Im Rahmen eines Rechtsmittelverfahrens obliegt die Übermittlung dieser Daten an das zuständige Landesverwaltungsgericht der jeweiligen Vereinsbehörde.
+(2) Die Ermächtigung gemäß Abs. 1 umfasst auch die Übermittlung besonderer Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO.
+(3) Eine Übermittlung gemäß Abs. 1 und 2 ist unzulässig, sofern es sich um personenbezogene Daten handelt, die durch eine körperliche oder molekulargenetische Untersuchung gemäß den §§ 123 und 124 StPO ermittelt worden sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40029831","since":"2002-07-01"} -->
@@ -386,7 +396,7 @@ Anm. 1: gemäß § 17 Vereinsgesetz-Durchführungsverordnung, BGBl. II Nr. 60/20
 Anm. 2: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR40239117","since":"2022-01-01","amended_by":"BGBl. I Nr. 211/2021"} -->
 
 **Vollziehung**
-§ 34. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich §§ 9 und 10, § 14 Abs. 2 und 3, §§ 15 bis 17 Abs. 7, § 17 Abs. 9, §§ 18 und 19, § 29, § 30 Abs. 5, § 31 der Bundesminister für Inneres, hinsichtlich § 2 Abs. 4, §§ 6 und 7, §§ 23 bis 26 der Bundesminister für Justiz, hinsichtlich § 30 Abs. 4 der Bundesminister für Inneres und der Bundesminister für Finanzen, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Inneres und der Bundesminister für Justiz betraut.
+§ 34. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich §§ 9 und 10, § 14 Abs. 2 und 3, §§ 15 bis 17 Abs. 7, § 17 Abs. 9, §§ 18 und 19, § 29, § 30 Abs. 5, § 31 der Bundesminister für Inneres, hinsichtlich § 2 Abs. 4, §§ 6 und 7, §§ 23 bis 26 der Bundesminister für Justiz, hinsichtlich § 11 Abs. 2 der Bundesminister für Inneres und der Bundeskanzler, hinsichtlich § 30 Abs. 4 der Bundesminister für Inneres und der Bundesminister für Finanzen, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Inneres und der Bundesminister für Justiz betraut.
