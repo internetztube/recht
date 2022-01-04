@@ -704,6 +704,32 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 (4) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 2 lit. f umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
 (5) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 2 lit. g umfasst nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten ein mindestens vier Wochenstunden unterrichtetes Seminar.
 
+## § 45g
+<!-- {"label":"§ 45g","id":"NOR40241528","since":"2022-01-04"} -->
+
+**8c. Unterabschnitt**
+**Abschlussprüfung an der Handelsschule für Berufstätige**
+**Abschlussarbeit**
+§ 45g. Das Prüfungsgebiet „Abschlussarbeit“ umfasst einen Pflichtgegenstand oder mehrere Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“.
+
+## § 45h
+<!-- {"label":"§ 45h","id":"NOR40241529","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
+
+**Klausurprüfung**
+§ 45h. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
+- 2. eine Klausurarbeit im Prüfungsgebiet „Übungsfirma“ (240 Minuten, schriftlich und praktisch).
+(2) Das Prüfungsgebiet „Übungsfirma“ gemäß Abs. 1 Z 2 umfasst den Teilbereich „Übungsfirma“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma“.
+
+## § 45i
+<!-- {"label":"§ 45i","id":"NOR40241530","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
+
+**Mündliche Prüfung**
+§ 45i. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung, ausgehend von einer betriebswirtschaftlichen Problemstellung im Prüfungsgebiet „Betriebswirtschaftliches Kolloquium“, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Englisch einschließlich Wirtschaftssprache“.
+(2) Das Prüfungsgebiet „Betriebswirtschaftliches Kolloquium“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Betriebswirtschaft“, den Pflichtgegenstand „Unternehmensrechnung“ und den Pflichtgegenstand „Business Training, Projektmanagement, Übungsfirma“, ausgenommen den Teilbereich „Übungsfirma“.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40191058","since":"2016-09-01"} -->
 
@@ -979,7 +1005,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40239783","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+<!-- {"label":"§ 65","id":"NOR40241527","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -993,6 +1019,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 1. Das Inhaltsverzeichnis betreffend den 8a. Unterabschnitt des 3. Abschnitts, das Inhaltsverzeichnis betreffend den 8b. Unterabschnitt des 3. Abschnitts, der 8a. Unterabschnitt des 3. Abschnitts sowie der 8b. Unterabschnitt des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2021/22 Anwendung;
 - 2. das Inhaltsverzeichnis betreffend den 7. Unterabschnitt des 3. Abschnitts, die Bezeichnung des 7. Unterabschnitts des 3. Abschnitts sowie § 42 Abs. 1 Z 3 lit. d treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2022/23 Anwendung;
 - 3. das Inhaltsverzeichnis betreffend den 7a. Unterabschnitt des 3. Abschnitts sowie der 7a. Unterabschnitt des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2024/25 Anwendung.
+(5) Das Inhaltsverzeichnis betreffend den 8c. Unterabschnitt des 3. Abschnitts sowie der 8c. Unterabschnitt des 3. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 1/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
