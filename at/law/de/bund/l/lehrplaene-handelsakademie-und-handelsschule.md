@@ -36,10 +36,11 @@ Aufbaulehrgang der Handelsakademie für Berufstätige (Anlage A4.1)
   - b) Kolleg der Handelsakademie für Berufstätige – Kommunikation und Medieninformatik (Anlage A6.2)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40012098","since":"2000-10-04","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40241523","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
 
 § 2. Für die Handelsschulen sowie deren Sonderformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Handelsschule (Anlage B1)
+- 1a. Handelsschule für Berufstätige (Anlage B1B)
 - 2. Zweisemestriger Vorbereitungslehrgang für Berufstätige für den Eintritt in den III. Jahrgang der Handelsakademie für Berufstätige (Anlage B2B)
 
 ## Art. 1 § 3
@@ -48,7 +49,7 @@ Aufbaulehrgang der Handelsakademie für Berufstätige (Anlage A4.1)
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40234934","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40241524","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -97,6 +98,9 @@ in Kraft.
 (14) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 250/2021 treten wie folgt in Kraft:
 - 1. Die Abschnitte IV und VII der Anlage A1, die Abschnitte IV und VII der Anlage A1.1, die Abschnitte IV und VII der Anlage A1.2, die Abschnitte IV und VII der Anlage A1.3 und die Abschnitte IV und VII der Anlage A1.4, die Abschnitte IV und VII der Anlage A3, die Abschnitte IV und VII der Anlage A4 sowie die Abschnitte IV und VII der Anlage B1 treten hinsichtlich des I. Jahrganges bzw. der 1. Klasse mit 1. September 2021 und hinsichtlich der weiteren Jahrgänge bzw. der weiteren Klassen jeweils mit 1. September der Folgejahre jahrgangsweise bzw. klassenweise aufsteigend in Kraft; (Anm. 1)
 - 2. die Abschnitte IV und VII der Anlage A2, die Abschnitte IV und VII der Anlage A2.1, die Abschnitte IV und VII der Anlage A4.1, die Abschnitte IV und VII der Anlage A5, die Abschnitte IV und VII der Anlage A5.1, die Abschnitte IV und VII der Anlage A5.2, die Abschnitte IV und VII der Anlage A6, die Abschnitte IV und VII der Anlage 6.1, die Abschnitte IV und VI der Anlage A6.2, die Abschnitte IV und VII der Anlage B1 sowie die Abschnitte I und V der Anlage B2B treten hinsichtlich des 1. Semesters mit 1. September 2021, hinsichtlich des 2. Semesters mit 1. September 2022 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
+(15) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 1/2022 treten wie folgt in Kraft:
+- 1. Art. I § 2 Z 1a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. Anlage B1B (mit Ausnahme der Lehrpläne für den Religionsunterricht) tritt hinsichtlich der 1. Semester mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 2. Semester mit 1. Februar 2022 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
 (____________________
 Anm. 1: in der Aufzählung fehlen offensichtlich die Abschnitte IV und VII der Anlage A1.5)
 
@@ -34602,6 +34606,13 @@ Wie Abschnitt VI
 Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A.1 bis A.4 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **Freigegenstände und unverbindliche Übungen**
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+## Anl. 2/01b
+<!-- {"label":"Anl. 2/01b","id":"NOR40241525","since":"2022-01-04","amended_by":"BGBl. II Nr. 1/2022"} -->
+
+**Anlage 2/01b**
+**Lehrplan der Handelsschule für Berufstätige**
+(Anm.: Anlage 2/01b als PDF dokumentiert)
 
 ## Anl. 2/02b
 <!-- {"label":"Anl. 2/02b","id":"NOR40234953","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
