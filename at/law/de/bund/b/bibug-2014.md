@@ -26,7 +26,7 @@ language_status: "official"
 - 3. Personalverrechner.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225714","since":"2021-09-01","amended_by":"BGBl. I Nr. 97/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40240975","since":"2022-01-06","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Berechtigungsumfang – Bilanzbuchhalter**
 § 2. (1) Den zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten ist es vorbehalten, folgende Tätigkeiten auszuüben:
@@ -35,7 +35,7 @@ language_status: "official"
 - 3. die Beratung in Angelegenheiten der Arbeitnehmerveranlagung und die Abfassung und Übermittlung der Erklärung zur Arbeitnehmerveranlagung an die Abgabenbehörden des Bundes als Bote auch auf elektronischem Weg unter Ausschluss jeglicher Vertretung,
 - 4. die Vertretung in Abgaben- und Abgabenstrafverfahren für Bundes-, Landes- und Gemeindeabgaben, ausgenommen die Vertretung vor den Abgabenbehörden des Bundes, den Verwaltungsgerichten und dem Verwaltungsgerichtshof, sowie die Vertretung in Angelegenheiten des COVID-19-Förderungsprüfungsgesetzes (CFPG), BGBl. I Nr. 44/2020,
 - 5. die Akteneinsicht auf elektronischem Wege gegenüber den Abgabenbehörden des Bundes, sowie das Stellen von Rückzahlungsanträgen,
-- 6. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Umsatzsteuervoranmeldungen und der Zusammenfassenden Meldungen, sowie die Erklärung zur Verwendung von Gutschriften (§ 214 der Bundesabgabenordnung, BGBl. Nr. 194/1961),
+- 6. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Umsatzsteuervoranmeldungen und der Zusammenfassenden Meldungen, die Vertretung einschließlich der Registrierung, der Beendigung und der Abgabe von Erklärungen in Angelegenheiten der Sonderregelungen in § 25a, § 25b und Art. 25a UStG 1994 (unbeschadet des § 25b Abs. 1 Z 2 bzw. des § 27 Abs. 8 UStG 1994), sowie die Erklärung zur Verwendung von Gutschriften (§ 214 der Bundesabgabenordnung, BGBl. Nr. 194/1961),
 - 7. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Lohnverrechnung und der lohnabhängigen Abgaben, sowie die Vertretung im Rahmen der gemeinsamen Prüfung aller lohnabhängigen Abgaben, jedoch nicht die Vertretung im Rechtsmittelverfahren und
 (Anm.: Z 7a mit Ablauf des 31.8.2021 außer Kraft getreten)
 - 8. die kalkulatorische Buchhaltung (Kalkulation).
@@ -51,7 +51,7 @@ language_status: "official"
 - 9. die Tätigkeit als Mediator, wenn sie in die Liste der Mediatoren nach dem Zivilrechts-Mediations-Gesetz (ZivMediatG), BGBl. I Nr. 29/2003, eingetragen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194351","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40240976","since":"2022-01-06","amended_by":"BGBl. I Nr. 240/2021"} -->
 
 **Berechtigungsumfang – Buchhalter**
 § 3. (1) Den zur selbständigen Ausübung des Berufes Buchhalter Berechtigten ist es unbeschadet der Rechte der Bilanzbuchhalter vorbehalten, folgende Tätigkeiten auszuüben:
@@ -60,7 +60,7 @@ language_status: "official"
 (2) Die zur selbständigen Ausübung des Berufes Buchhalter Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
 - 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
 - 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194,
-- 3. die Vertretung und die Abgabe von Erklärungen in Angelegenheiten der unterjährigen Umsatzsteuervoranmeldungen einschließlich der zusammenfassenden Meldungen und zur Akteneinsicht auf elektronischem Wege,
+- 3. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Umsatzsteuervoranmeldungen und der Zusammenfassenden Meldungen, die Vertretung einschließlich der Registrierung, der Beendigung und der Abgabe von Erklärungen in Angelegenheiten der Sonderregelungen in § 25a, § 25b und Art. 25a UStG 1994 (unbeschadet des § 25b Abs. 1 Z 2 bzw. des § 27 Abs. 8 UStG 1994) und zur Akteneinsicht auf elektronischem Wege,
 - 4. die Vertretung in allen Angelegenheiten der An- und Abmeldung von Registrierkassen und
 - 5. die Beratung und Vertretung in Angelegenheiten des Registers der wirtschaftlichen Eigentümer einschließlich der Meldung des wirtschaftlichen Eigentümers auf der Basis der Angaben ihrer Mandanten und der Feststellung und Überprüfung des wirtschaftlichen Eigentümers im Auftrag ihrer Mandanten.
 
