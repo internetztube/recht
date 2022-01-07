@@ -247,6 +247,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40248525","since":"2022-01-07"} -->
+
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu § 15, BGBl. Nr. 304/1996)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130176","since":"2011-07-28"} -->
 
