@@ -13,7 +13,7 @@ language_status: "official"
 # VwGH-elektronischer-Verkehr-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40220488","since":"2020-01-17","amended_by":"BGBl. II Nr. 12/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40241361","since":"2022-01-08","amended_by":"BGBl. II Nr. 5/2022"} -->
 
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
 § 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können beim Verwaltungsgerichtshof nach Maßgabe technischer Möglichkeiten auf folgende Weise elektronisch eingebracht werden:
@@ -29,14 +29,14 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (6) Hat die Übermittlungsstelle die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies der Einbringerin oder dem Einbringer sofort mitzuteilen sowie das Datum (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln.
 (7) Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind (Tag und Uhrzeit).
 (8) Schriftsätze und Beilagen zu Schriftsätzen sind mit dem Dateninhalt eingebracht, der entsprechend der Schnittstellenbeschreibung an die Bundesrechenzentrum GmbH übergeben wurde.
-(9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode der Einbringerin oder des Einbringers zu enthalten. § 7 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2006, BGBl. II Nr. 481/2005 in der Fassung BGBl. II Nr. 503/2012, ist sinngemäß anzuwenden.
+(9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode der Einbringerin oder des Einbringers zu enthalten. § 8 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr (ERV 2021), BGBl. II Nr. 587/2021, ist sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167506","since":"2015-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40241362","since":"2022-01-08","amended_by":"BGBl. II Nr. 5/2022"} -->
 
 **Elektronische Übermittlung von Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes und von Kopien von Schriftsätzen und Beilagen zu Schriftsätzen**
 § 2. (1) Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen können nach Maßgabe technischer Möglichkeiten unbeschadet sonstiger Möglichkeiten der elektronischen Zustellung nach den Bestimmungen des 3. Abschnittes des ZustG auch durch Anwendung eines Verfahrens im Sinne des § 1 Abs. 1 Z 1 bis 2 elektronisch übermittelt werden.
-(2) Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs übermittelt werden, dient der Anschriftcode zur Bezeichnung der Empfängerin oder des Empfängers. Bedient sich eine Teilnehmerin oder ein Teilnehmer am elektronischen Rechtsverkehr mehrerer Übermittlungsstellen, sind Ausfertigungen von Erledigungen und Kopien von Schriftsätzen und von Beilagen zu Schriftsätzen über jene Übermittlungsstelle elektronisch zu übermitteln, die von der Teilnehmerin oder vom Teilnehmer zuletzt beauftragt wurde. Die Übermittlungsstelle hat der Bundesrechenzentrum GmbH den Zeitpunkt der Beauftragung bekanntzugeben.
+(2) Bei Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs übermittelt werden, dient der Anschriftcode zur Bezeichnung der Empfängerin oder des Empfängers. Bedient sich eine Teilnehmerin oder ein Teilnehmer am elektronischen Rechtsverkehr mehrerer Übermittlungsstellen, sind Ausfertigungen von Erledigungen und Kopien von Schriftsätzen und von Beilagen zu Schriftsätzen über jene Übermittlungsstelle elektronisch zu übermitteln, die von der Teilnehmerin oder vom Teilnehmer zuletzt beauftragt wurde. Die Übermittlungsstelle hat der Bundesrechenzentrum GmbH den Zeitpunkt der Beauftragung bekanntzugeben.
 (3) Die Übermittlungsstelle hat das Datum (Tag und Uhrzeit), an dem die Daten in den elektronischen Verfügungsbereich der Empfängerin oder des Empfängers gelangt sind, zu protokollieren und der Bundesrechenzentrum GmbH zur Weiterleitung an den Verwaltungsgerichtshof zu übermitteln. Das Datum (Tag und Uhrzeit), an dem die Daten von der Empfängerin oder vom Empfänger tatsächlich übernommen wurden, ist ebenfalls zu protokollieren und auf Anfrage dem Verwaltungsgerichtshof bekanntzugeben; dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (4) Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes sind mit der Amtssignatur des Verwaltungsgerichtshofes (§§ 19 und 20 EGovG) zu versehen. Jede Verwendung der Amtssignatur des Verwaltungsgerichtshofes ist automationsunterstützt in einem Protokoll, das den Namen der Anwenderin oder des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 
