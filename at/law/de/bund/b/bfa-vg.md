@@ -310,7 +310,7 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 (4) Die Zustellung der Entscheidung des Bundesverwaltungsgerichtes hat über die Vertretungsbehörde zu erfolgen. § 15 Abs. 4 gilt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40202905","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40239014","since":"2022-01-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **6. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
@@ -330,6 +330,7 @@ notwendig und verhältnismäßig ist.
 - 1. wenn dem Betroffenen die österreichische Staatsbürgerschaft verliehen wird, sobald die Daten nicht mehr für ein Verfahren zur Entziehung eines ihm als Fremdem ausgestellten Dokuments benötigt werden,
 - 2. wenn dem Bundesamt oder dem Bundesverwaltungsgericht der Tod des Betroffenen bekannt wird und seither fünf Jahre verstrichen sind, oder
 - 3. zehn Jahre nach rechtskräftiger Entscheidung eines Verfahrens vor dem Bundesamt oder dem Bundesverwaltungsgericht oder nach Zurückziehung, Einstellung oder Gegenstandslosigkeit eines Antrages. Dies gilt nicht, wenn gegen den Betroffenen ein unbefristetes Einreiseverbot oder ein unbefristetes Aufenthaltsverbot besteht. Endet die Gültigkeit einer zeitlich befristeten aufenthaltsbeendenden Maßnahme nach dem im ersten Satz genannten Zeitpunkt, sind die Daten erst mit Ablauf dieser Gültigkeit zu löschen.
+Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Rechte, die für die Einreise, den Aufenthalt oder die Unzulässigkeit der Abschiebung maßgeblich sind, 20 Jahre nach Erreichen des 80. Lebensjahres des Betroffenen zu löschen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40205474","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
@@ -372,7 +373,7 @@ notwendig und verhältnismäßig ist.
 (7) Für in dem Zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 6.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40202908","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40239015","since":"2022-01-14","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Datenverarbeitung im Rahmen des Zentralen Fremdenregisters**
 § 27. (1) Im Zentralen Fremdenregister dürfen folgende personenbezogene Daten von Fremden gemeinsam verarbeitet werden:
@@ -380,9 +381,11 @@ notwendig und verhältnismäßig ist.
 - 2. Geschlecht,
 - 3. frühere Namen,
 - 4. Geburtsdatum und ort,
+- 4a. Sterbedatum,
 - 5. Wohnanschriften im Bundesgebiet und im Ausland,
 - 6. Staatsangehörigkeit,
 - 7. Namen der Eltern,
+- 7a. Familienstand,
 - 8. Aliasdaten,
 - 9. Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente,
 - 10. allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich Gesundheitsdaten (Art. 9 DSGVO), soweit deren Verarbeitung zur Wahrung lebenswichtiger Interessen anderer notwendig ist,
