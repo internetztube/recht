@@ -65,14 +65,14 @@ language_status: "official"
 (6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 4 zulässig.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40223237","since":"2022-01-01","amended_by":"BGBl. II Nr. 206/2020"} -->
+<!-- {"label":"§ 2b","id":"NOR40241337","since":"2022-01-15","amended_by":"BGBl. II Nr. 13/2022"} -->
 
 **Papillarlinienabdrücke**
 § 2b. (1) Fremde, die einen Aufenthaltstitel beantragen, haben bei der Abnahme der Papillarlinienabdrücke mitzuwirken.
 (2) Es sind die flachen Abdrücke aller Finger der rechten und linken Hand abzunehmen, soweit nicht die Abs. 3 bis 5 zur Anwendung gelangen.
 (3) Stehen der Erfassung der Papillarlinienabdrücke aller Finger beider Hände nicht bloß für einen kurzen Zeitraum oder dauerhaft Hinderungsgründe entgegen, ist der Aufenthaltstitel ohne dieses biometrische Merkmal auszustellen.
 (4) Ist ein Hinderungsgrund gemäß Abs. 3 für die zuständige Behörde nicht offenkundig, hat der Antragsteller diesen auf Verlangen der Behörde durch amtsärztliches Gutachten glaubhaft zu machen.
-(Anm.: Abs. 4a mit Ablauf des 31.12.2021 außer Kraft getreten)
+(4a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Abnahme der Papillarlinienabdrücke absehen und den Aufenthaltstitel ohne dieses biometrische Merkmal ausstellen, sofern kein begründeter Zweifel an der Identität des Fremden besteht.
 (5) Bei Minderjährigen, die das sechste Lebensjahr noch nicht vollendet haben, ist von der Abnahme der Papillarlinien Abstand zu nehmen.
 
 ## § 3
@@ -99,14 +99,14 @@ language_status: "official"
 (2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach Maßgabe der Verordnung (EU) 2019/1157 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben, ABl. Nr. L 188 vom 12.7.2019 S. 67, nach dem Muster der Anlage F auszustellen. §§ 2a und 2b gelten sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40223238","since":"2022-01-01","amended_by":"BGBl. II Nr. 206/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40241338","since":"2022-01-15","amended_by":"BGBl. II Nr. 13/2022"} -->
 
 **3. Abschnitt**
 **Zu § 19 Abs. 3 NAG**
 **Form der Urkunden und Nachweise für Aufenthaltstitel**
 § 6. (1) Die nach den §§ 7 bis 9b sowie nach § 56 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen.
 (2) Die Behörde oder Berufsvertretungsbehörde prüft die vorgelegten, dem Antrag anzuschließenden Kopien auf ihre vollständige Übereinstimmung mit dem Original und bestätigt dies mit einem Vermerk auf der Kopie.
-(Anm.: Abs. 2a mit Ablauf des 31.12.2021 außer Kraft getreten)
+(2a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Vorlage von Urkunden und Nachweisen im Original absehen, sofern kein begründeter Zweifel an deren Echtheit und Richtigkeit besteht.
 (3) Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde oder Berufsvertretungsbehörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
