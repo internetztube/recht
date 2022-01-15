@@ -519,7 +519,7 @@ language_status: "official"
 § 52. Die Ausgabemittel für die Generalprokuratur werden auf Grund einer Bedarfsnachweisung vom Präsidenten des Obersten Gerichtshofes festgesetzt. Das Anweisungsrecht steht dem Leiter der Generalprokuratur zu. Die Auszahlung nimmt der Rechnungsführer des Obersten Gerichtshofes vor.
 
 ## Art. 2 § 53
-<!-- {"label":"Art. 2 § 53","id":"NOR40187587","since":"2016-11-17","amended_by":"BGBl. II Nr. 325/2016"} -->
+<!-- {"label":"Art. 2 § 53","id":"NOR40241335","since":"2022-01-15","amended_by":"BGBl. II Nr. 14/2022"} -->
 
 **Artikel II**
 **Schlußbestimmungen**
@@ -533,3 +533,4 @@ language_status: "official"
 (7) § 30a Abs. 3 in der Fassung der Verordnung der Bundesministerin für Justiz, BGBl. II Nr. 204/2013 tritt mit 1. Juli 2013 in Kraft.
 (8) Die Bestimmungen der §§ 4 Abs. 2, 8 Abs. 1, 8a Abs. 2, 18 Abs. 1 und 2, 19, 23 Abs. 1, 26 sowie 27 Abs. 3 in der Fassung der Verordnung des Bundesministers für Justiz, BGBl. II Nr. 388/2015, treten mit dem der Kundmachung folgenden Tag, die Bestimmungen des § 14 Abs. 3 bis 5 in der Fassung der Verordnung des Bundesministers für Justiz, BGBl. II Nr. 388/2015, mit 1. Jänner 2016 in Kraft.
 (9) Die Bestimmungen der § 4 Abs. 3 und 3a, in der Fassung der Verordnung des Bundesministers für Justiz, BGBl. II Nr. 325/2016, treten mit 1. Jänner 2017 in Kraft.
+(10) § 4 Abs. 3 und 3a in der Fassung der Verordnung BGBl. II Nr. 14/2022 tritt mit 1. Februar 2022 in Kraft.
