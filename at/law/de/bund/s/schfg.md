@@ -13,7 +13,7 @@ language_status: "official"
 # Schifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40208830","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40240170","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -21,10 +21,10 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für öffentliche fließende Gewässer (§ 2 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) sowie für die in der Anlage 1 zu diesem Bundesgesetz angeführten öffentlichen Gewässer und Privatgewässer.
 (2) Dieses Bundesgesetz gilt für sonstige schiffbare Privatgewässer, soweit in den §§ 3 Abs. 2, 45 Abs. 2, 90 Abs. 2, 99 Abs. 2 und 116 Abs. 2 nichts anderes bestimmt ist.
 (3) Der 4. und 7. Teil gelten nach Maßgabe der §§ 74 bzw. 116 Abs. 1 auch für ausländische Binnengewässer.
-(4) Der 2., 6. und 7. Teil – ausgenommen die §§ 6 Abs. 2 bis 8, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 107, 109 Abs. 7, 122 Abs. 1 und 135 – gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
+(4) Vom 2., 6. und 7. Teil gelten nur die §§ 5 Abs. 8, 6 Abs. 2 bis 8, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 42 Abs. 2 Z 3 und 8, 107, 109 Abs. 7, 118, 125 und 154 Abs. 6 für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240171","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40240193","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten als
@@ -97,7 +97,7 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (2) Über die Ausübung der Schifffahrt auf Privatgewässern entscheiden die über diese Gewässer Verfügungsberechtigten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40155128","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40240172","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **2. Hauptstück**
 **Schifffahrtsbetrieb**
@@ -118,7 +118,7 @@ Bei ungenügender Kenntnis des Gewässers ist eine Schiffsführerin bzw. ein Sch
 - 3. Kenntnisse über dem Gewässertyp und seinem Fahrzeug oder Schwimmkörper entsprechende Rettungs- und Bergemaßnahmen,
 - 4. Kenntnisse über die Planung und Durchführung von Touren, sowie
 - 5. über Grundsätze der Gruppenführung und der Einschätzung der Fähigkeiten und Belastbarkeit der Teilnehmer
-verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Touren gilt dies für die Schiffsführerin bzw. den Schiffsführer des Führungsfahrzeugs. Für Lehrpersonen bei der gewerbsmäßigen Schulung von Schiffsführern gelten diese Anforderungen mit Ausnahme der Z 4 und 5.
+verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Touren gilt dies für die Schiffsführerin bzw. den Schiffsführer des Führungsfahrzeugs. Für Lehrpersonen bei der gewerbsmäßigen Schulung von Schiffsführern gelten diese Anforderungen mit Ausnahme der Z 4 und 5. Wird eine Gruppe Auszubildender von mehreren Lehrpersonen betreut, so ist es auf anderen Gewässern als Wasserstraßen zulässig, dass höchstens die Hälfte der Anzahl der Lehrpersonen das 16. Lebensjahr vollendet hat, die restlichen Lehrenden müssen das 18. Lebensjahr vollendet haben.
 (3) Der Schiffsführer hat für die sichere Durchführung des Schiffsbetriebes sowie die Aufrechterhaltung der Ordnung auf seinem Fahrzeug durch Erteilung von Anweisungen zu sorgen und den Dienst der Besatzung einzuteilen. Dabei hat er die Pflichten aller an Bord beschäftigten Personen bei Eintreten besonderer Vorfälle, insbesondere bei einem Brand, bei Leckwerden des Fahrzeuges und bei Ertrinkungsgefahr von Personen, durch Anweisungen zu regeln (Sicherheitsrolle), diese Anweisungen den Beschäftigten zur Kenntnis zu bringen, sie wiederkehrend in ihren Pflichten und im Gebrauch der entsprechenden Ausrüstungsgegenstände zu schulen und die Ausrüstungsgegenstände regelmäßig auf ihre Verwendbarkeit zu überprüfen; sofern Arbeitnehmer an Bord beschäftigt sind, hat er dabei auch die Arbeitnehmerschutzbestimmungen zu beachten.
 (4) Der Schiffsführer hat für die Befolgung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen, soweit sie sein Fahrzeug betreffen, zu sorgen. Läßt er sich zeitweilig durch eine Person mit entsprechendem Befähigungsausweis vertreten, so trifft diese Verpflichtung den Stellvertreter; dem Schiffsführer verbleibt jedoch die Verpflichtung zur Durchführung der Bestimmungen des Abs. 3.
 (5) Die Besatzung hat die Anweisungen des Schiffsführers zu befolgen, die dieser im Rahmen seiner Verpflichtungen gemäß Abs. 3 und 4 erteilt, zur Einhaltung der Vorschriften beizutragen und ihre Aufgaben unter Bedachtnahme auf die Sicherheit der Schifffahrt und von Personen sowie auf die Ordnung an Bord zu erfüllen.
@@ -135,12 +135,12 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 - 6. die Altersgrenzen zur Führung von Fahrzeugen und Schwimmkörpern, sofern sie im 7. Teil nicht bestimmt sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208832","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40240173","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Besondere Sicherungsmaßnahmen gegen Beeinträchtigung der geistigen oder körperlichen Eignung, insbesondere durch Alkohol**
 § 6. (1) Die Mitglieder der diensthabenden Besatzung und sonstige Personen an Bord, die vorübergehend an der Führung eines Fahrzeugs, Schwimmkörpers oder Verbandes beteiligt sind, gelten insbesondere dann nicht als geistig und körperlich geeignet (§ 5 Abs. 2), wenn sie sich in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befinden. Bei einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,25 mg/l oder darüber gilt der Zustand einer Person jedenfalls als von Alkohol beeinträchtigt; abweichend davon gilt der Zustand des Führers eines Fahrzeuges, Schwimmkörpers oder Verbandes der gewerbsmäßigen Schifffahrt bei einem Alkoholgehalt des Blutes von 0,1 g/l (0,1 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,05 mg/l oder darüber als von Alkohol beeinträchtigt.
 (2) Organe gemäß § 38 Abs. 2 sind berechtigt, im Rahmen des Vollzugs von Aufgaben gemäß § 38 Abs. 1 Z 1 in Form von routine- und schwerpunktmäßigen Verkehrskontrollen und im Zuge der Erhebungen nach Havarien den Alkoholgehalt der Atemluft mit einem Alkohol-Vortestgerät zu messen.
-(3) Besonders geschulte, von der Behörde hiezu ermächtigte Organe gemäß § 38 Abs. 2 sind berechtigt, Personen, bei denen die Messung gemäß Abs. 2 den Verdacht eines durch Alkohol beeinträchtigten Zustands ergeben hat, sowie Personen, die verdächtig sind, in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand eine Havarie verursacht zu haben,
+(3) Besonders geschulte, von der Behörde hiezu ermächtigte Organe gemäß § 38 Abs. 2 sind berechtigt, Personen im Rahmen von routine- und schwerpunktmäßigen Verkehrskontrollen, sowie Personen, bei denen die Messung gemäß Abs. 2 den Verdacht eines durch Alkohol beeinträchtigten Zustands ergeben hat, sowie Personen, die verdächtig sind, in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand eine Havarie verursacht zu haben,
 - 1. auf Alkoholgehalt der Atemluft zu untersuchen oder
 - 2. einem im öffentlichen Sanitätsdienst stehenden oder bei einer Landespolzeidirektion tätigen Arzt oder – sofern dieser eine Physikatsprüfung gemäß der Verordnung des Ministers des Innern vom 21. März 1873 betreffend die Prüfung der Ärzte und Tierärzte zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienst bei den politischen Behörden, RGBl. Nr. 37/1873 in der Fassung des Bundesgesetzes BGBl. Nr. 294/1986, abgelegt hat – zum diensthabenden Arzt einer öffentlichen Krankenanstalt zur Durchführung einer Untersuchung hinsichtlich einer Beeinträchtigung der geistigen oder körperlichen Eignung vorzuführen, wenn
   - a) eine Untersuchung gemäß Z 1 aus in der Person der bzw. des zu Untersuchenden gelegenen Gründen nicht möglich war oder
@@ -228,10 +228,10 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 - 4. die Vorschriften über die Tag- und Nachtbezeichnung gelten darüber hinaus nicht für Fahrzeuge, die für den militärischen Einsatz besonders gebaut und ausgerüstet sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12158373","since":"1997-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40240174","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Reinhaltung der Gewässer**
-§ 14. Durch Verordnung sind Maßnahmen vorzuschreiben, durch die eine Verschmutzung der Gewässer, insbesondere durch das Einbringen von wassergefährdenden Stoffen (§ 31a des Wasserrechtsgesetzes 1959), oder eine sonstige Beeinträchtigung der Wassergüte durch Fahrzeuge oder Schwimmkörper und deren Betrieb, einschließlich des Umschlages von Gütern, soweit wie möglich vermieden wird.
+**Beitrag zur Gewässerreinhaltung**
+§ 14. Als Beitrag zur Reinhaltung und zum Schutz der Gewässer sind durch Verordnung Maßnahmen, Unterlassungen oder Verhaltensweisen für den Betrieb und die Wartung von Fahrzeugen und Schwimmkörpern sowie Schifffahrtsanlagen den Transport und Umschlag von Gütern, die Versorgung mit Betriebsstoffen sowie die Sammlung und Übergabe von Abfall und Abwasser vorzuschreiben, durch die eine Verunreinigung der Gewässer soweit wie möglich vermieden wird.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40104740","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -330,7 +330,7 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Anschlag an einer Amtstafel, als Benachrichtigung der Wirtschaftskammer Österreich, der örtlich zuständigen Landeskammern der Wirtschaftskammer Österreich und der Dienststellen der im § 38 Abs. 2 Z 2 genannten Organe sowie als Fahrbefehl.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40203744","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40240175","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Binnenschifffahrts-Informationsdienste**
 § 24. (1) Auf Wasserstraßen hat die Behörde unter den Voraussetzungen des § 16 Abs. 1 Z 1 oder 2 Fahrwasserinformationen bereitzustellen. Diese umfassen Informationen, Hinweise und Empfehlungen hinsichtlich des Verhaltens der Fahrzeuge im Verkehr und beim Stillliegen, über die Beschaffenheit bzw. die Lage des Fahrwassers, der Landungsplätze oder Häfen, über Gefahren und sonstige verkehrswichtige Umstände einschließlich der Wasserstands- und Eisberichte.
@@ -341,7 +341,7 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (6) Die Schiffsführer haben Fahrwasserinformationen im Rahmen der allgemeinen Sorgfaltspflicht (§ 7) zu berücksichtigen.
 (7) Durch Verordnung kann auf Wasserstraßen die Übermittlung von nach nationalen oder internationalen Vorschriften vorgeschriebenen schiffs- und reisebezogenen Meldungen an die zuständigen Behörden in elektronischer Form unter Berücksichtigung der Verordnungen der Kommission über die technischen Spezifikationen für elektronische Meldungen in der Binnenschifffahrt gemäß Artikel 5 der Richtlinie 2005/44/EG vorgeschrieben werden.
 (8) Elektronische Meldungen gemäß Abs. 7 können auch ohne gesetzliche Verpflichtung insbesondere zur Erstellung von taktischen und strategischen Verkehrsinformationen abgegeben werden.
-(9) Elektronische Meldungen gemäß Abs. 7 und 8 können zur Erfüllung der in den nationalen und internationalen Vorschriften festgelegten Ziele zur Verbesserung der Sicherheit der Schifffahrt, zur Erstellung von taktischen und strategischen Verkehrsinformationen sowie zur Rekonstruktion von Unfällen in RIS-Anwendungen bis zum Abschluss der Reise gespeichert werden.
+(9) Elektronische Meldungen gemäß Abs. 7 und 8 können zur Erfüllung der in den nationalen und internationalen Vorschriften festgelegten Ziele zur Verbesserung der Sicherheit der Schifffahrt, zur Erstellung von taktischen und strategischen Verkehrsinformationen sowie zur Rekonstruktion von Unfällen in RIS-Anwendungen bis zu 30 Tage nach Abschluss der Reise gespeichert werden.
 (10) Durch Verordnung kann auf Wasserstraßen die Ausrüstung von Fahrzeugen, ausgenommen Kleinfahrzeuge, zur Abgabe automatisierter schiffsbezogener Identitäts- und Positionsmeldungen unter Berücksichtigung der Verordnungen der Kommission über die technischen Spezifikationen für Schiffsverfolgungs- und -aufspürungssysteme gemäß Artikel 5 der Richtlinie 2005/44/EG und die Abgabe dieser Meldungen zur Erstellung taktischer und strategischer Verkehrsinformationen vorgeschrieben werden, soweit dies im Interesse der Sicherheit der Schifffahrt oder von Personen oder im Interesse der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt gelegen ist.
 (11) Schiffsbezogene Identitäts- und Positionsmeldungen gemäß Abs. 10 können auch ohne gesetzliche Verpflichtung insbesondere zur Erstellung von taktischen und strategischen Verkehrsinformationen abgegeben werden.
 (12) Der Schiffsführer hat für die Eingabe der schiffs- und reisebezogenen Daten bei der Übermittlung von schiffsbezogenen Identitäts- und Positionsmeldungen gemäß Abs. 10 und 11 zu sorgen.
@@ -349,7 +349,7 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (14) Daten gemäß Abs. 7, 8, 10 und 11, die im Zusammenhang mit einer Havarie gemäß § 31 oder mit einer groben Verletzung der schifffahrtsrechtlichen Vorschriften im Sinne des § 129 Abs. 1 Z 2 stehen, können auf Anweisung der Schifffahrtsaufsicht, auf Ersuchen der Unfalluntersuchungsstelle, oder bei Unfällen mit Personenschaden auf Ersuchen der Sicherheits- oder Justizbehörden sowie auf Antrag eines an der Havarie Beteiligten bis zum rechtskräftigen Abschluss von Verwaltungs- oder Gerichtsverfahren gespeichert werden, um als Beweismittel verwendet werden zu können.
 (15) Durch Verordnung sind unter Berücksichtigung der Verordnungen der Kommission gemäß Artikel 5 der Richtlinie 2005/44/EG Bestimmungen für die Zuweisung der einheitlichen Europäischen Schiffsnummer im Rahmen von Binnenschifffahrtinformationsdiensten zu erlassen.
 (16) Die Daten zur Identifizierung von Fahrzeugen mit einer einheitlichen Europäischen Schiffsnummer sind in RIS-Anwendungen bis zur nachweislichen Verschrottung des Fahrzeugs zu speichern.
-(17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch gesetzlich vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Einwilligung der betroffenen Person zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
+(17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Einwilligung des Verfügungsberechtigten des Fahrzeuges zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
 (18) Der Bundesanstalt Statistik Österreich ist zur Erstellung von Binnenschifffahrtsstatistiken Zugang zu den Daten gemäß Abs. 7 bis 16 zu gewähren.
 (19) Jede Weitergabe von Daten gemäß Abs. 10 und 11, die über die Verwendung gemäß Abs. 7 bis 18 hinaus geht, ist nur mit Einwilligung der betroffenen Person gestattet.
 
@@ -362,10 +362,10 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Durch Verordnung sind Form, Aussehen, Anbringung, Aufstellung und Bedeutung der Schifffahrtszeichen und der Zusatzzeichen unter Beachtung zwischenstaatlicher Vereinbarungen zu regeln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40155131","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40240176","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Verpflichtung zur Errichtung und Tragung der Kosten von Schifffahrtszeichen**
-§ 26. (1) Auf Wasserstraßen müssen Brücken, Schleusen, Wehre, Leitungen, die das Gewässer überqueren oder in dieses hineinragen, sonstige Anlagen und Seilfähren durch entsprechende Schifffahrtszeichen bezeichnet werden. Ebenso sind Länden und Häfen zu bezeichnen, ausgenommen Privatländen und Privathäfen, die lediglich dem Sport dienen.
+§ 26. (1) Auf Wasserstraßen müssen Brücken, Schleusen, Wehre, Leitungen, die das Gewässer überqueren oder in dieses hineinragen, sonstige Anlagen und Seilfähren durch entsprechende Schifffahrtszeichen bezeichnet werden. Ebenso sind Länden und Häfen zu bezeichnen, ausgenommen Privatländen und Privathäfen, die lediglich dem Sport dienen, sofern im Zuge der Bewilligung keine Bezeichnung vorgeschrieben wird.
 (2) Auf anderen Gewässern als Wasserstraßen besteht die Pflicht zur Anbringung von Schifffahrtszeichen gemäß Abs. 1 nur dann, wenn dies aus Gründen der Sicherheit der Schifffahrt und von Personen geboten ist.
 (3) Die Kosten der Errichtung, der Erhaltung, des Betriebes, der Änderung und der Entfernung von Schifffahrtszeichen, die der Bezeichnung oder dem Betrieb von Brücken, Schleusen, Wehren, Leitungen, sonstigen Anlagen, Seilfähren, Häfen oder Länden dienen, sind vom Inhaber der schifffahrtsrechtlichen oder wasserrechtlichen Bewilligung zu tragen.
 (4) Die Kosten der Errichtung, der Erhaltung, des Betriebes, der Änderung und der Entfernung von Schifffahrtszeichen, die aus Gründen der Sicherheit und Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs
@@ -414,10 +414,10 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Die über Ufergrundstücke und Schifffahrtsanlagen Verfügungsberechtigten haben das Begehen von Ufergrundstücken, Dämmen und Schifffahrtsanlagen sowie das Befahren von Wegen auf Ufergrundstücken mit Kraftfahrzeugen durch Organe der Schifffahrtsaufsicht oder des öffentlichen Sicherheitsdienstes, der Schifffahrtsbehörde, der Wasserbauverwaltung oder der Zollverwaltung sowie das Landen von Fahrzeugen, die Zwecken dieser Organe dienen, an jeder beliebigen Stelle des Ufers und der Schifffahrtsanlage ohne Anspruch auf Entgelt im zeitlich und räumlich für die Erfüllung ihrer dienstlichen Aufgaben unbedingt notwendigen Ausmaß zu dulden und diesen Organen erforderlichenfalls Ufergrundstücke sowie darauf befindliche Wege, Dämme und Schifffahrtsanlagen zugänglich zu machen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40208838","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40240178","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Havarien**
-§ 31. (1) Ist auf einer Wasserstraße, ausgenommen eine in die Landesvollziehung fallende, ein Fahrzeug oder Schwimmkörper festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage oder einem schwimmenden Schifffahrtszeichen zusammengestoßen, so hat dies der Schiffsführer umgehend, unbeschadet seiner sonstigen Verpflichtungen, dem nächsten erreichbaren Organ der Schifffahrtsaufsicht zu melden; dieses hat bei Vorliegen des Verdachtes einer gerichtlich strafbaren Handlung für die unverzügliche Verständigung der nächsten erreichbaren Sicherheitsdienststelle zu sorgen. Die Meldung kann unterbleiben, wenn nur Sachschaden eingetreten ist, kein Fahrzeug oder Schwimmkörper festgefahren oder gesunken ist, die Gefahr einer Gewässerverunreinigung nicht besteht und nur Fahrzeuge, Schwimmkörper oder Anlagen ein und desselben Verfügungsberechtigten betroffen sind. Eine Meldung an betraute Personen gemäß § 38 Abs. 8 (Schleusenaufsicht) ist der Meldung an ein Organ der Schifffahrtsaufsicht gleichzuhalten.
+§ 31. (1) Ist auf einer Wasserstraße, ausgenommen eine in die Landesvollziehung fallende, ein Fahrzeug oder Schwimmkörper festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage oder einem schwimmenden Schifffahrtszeichen oder dem Ufer zusammengestoßen, so hat dies der Schiffsführer umgehend, unbeschadet seiner sonstigen Verpflichtungen, dem nächsten erreichbaren Organ der Schifffahrtsaufsicht zu melden; dieses hat bei Vorliegen des Verdachtes einer gerichtlich strafbaren Handlung für die unverzügliche Verständigung der nächsten erreichbaren Sicherheitsdienststelle zu sorgen. Die Meldung kann unterbleiben, wenn der Sachschaden nur ein und denselben Verfügungsberechtigten betrifft, kein Fahrzeug oder Schwimmkörper festgefahren oder gesunken ist und die Gefahr einer Gewässerverunreinigung nicht besteht. Eine Meldung an betraute Personen gemäß § 38 Abs. 8 (Schleusenaufsicht) ist der Meldung an ein Organ der Schifffahrtsaufsicht gleichzuhalten.
 (2) Ist ein Fahrzeug oder ein Schwimmkörper auf anderen als den in Abs. 1 genannten Gewässern festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage zusammengestoßen, so hat dies der Schiffsführer, unbeschadet seiner sonstigen Verpflichtungen, der nächsten erreichbaren Sicherheitsdienststelle zu melden. Die Meldung kann unterbleiben, wenn nur Sachschaden eingetreten ist, die Gefahr eine Gewässerverunreinigung nicht besteht und die Beteiligten einander ihren Namen und ihre Anschrift nachgewiesen haben.
 (3) In der Meldung sind alle zur Aufklärung der Havarie erforderlichen Angaben zu machen; insbesondere sind vorzulegen:
 - 1. auf Wasserstraßen eine Skizze des Abschnittes, auf dem sich die Havarie ereignet hat, mit Einzeichnung der Positionen der beteiligten Fahrzeuge;
@@ -559,7 +559,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40240180","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40240190","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -664,7 +664,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 6. die Angabe, ob die Anlage eine öffentliche oder eine private Schifffahrtsanlage sein soll.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40240181","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40240191","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Erteilung der Bewilligung**
 § 49. (1) Die Bewilligung ist zu erteilen, wenn bestehende Rechte (Abs. 3) nicht entgegenstehen und Bedacht genommen wurde auf
@@ -1011,7 +1011,7 @@ werden.
 (3) Das Anbieten einer den Gegenstand eines Schifffahrtsgewerbes bildenden Tätigkeit an einen größeren Kreis von Personen oder bei Ausschreibungen wird der Ausübung des Schifffahrtsgewerbes gleichgehalten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40170379","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
+<!-- {"label":"§ 76","id":"NOR40240182","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Ausnahme**
 § 76. (1) Eine Konzession gemäß § 75 ist nicht erforderlich für
@@ -1042,12 +1042,13 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 4. Dokumentation über die Abstimmung des Betriebs mit den öffentlichen Interessen des Wasserrechts und des Naturschutzes;
 - 5. Bestehen einer Betriebshaftpflichtversicherung.
 Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale berühren, sind der Behörde in gleicher Weise anzuzeigen.
+(3c) Auf Grund der Anzeige eines Schifffahrtsbetriebes gemäß Abs. 3a oder Abs. 3b hat die Behörde zu prüfen, ob die dort jeweils normierten Voraussetzungen für die Ausübung des angezeigten Schifffahrtsbetriebes vorliegen. Liegen diese vor, teilt die Behörde dies dem anzeigenden Schifffahrtsunternehmen formlos mit. Liegen diese bei Anzeige der Aufnahme oder auch später nicht mehr vor, so hat die Behörde dies mit Bescheid festzustellen und die Ausübung des Schifffahrtsbetriebes zu untersagen.
 (4) Die Ausnahme von der Konzessionspflicht gemäß Abs. 1 Z 2 und 5 gilt nur in dem Ausmaß,
 - 1. als dies in zwischenstaatlichen Abkommen vereinbart ist oder
 - 2. – sofern keine zwischenstaatlichen Abkommen bestehen – als der Staat, in dem die ausländischen Schifffahrtsunternehmen ihren Sitz haben, österreichischen Schifffahrtsunternehmen die Schifffahrt ohne Konzession auf seinen Gewässern gestattet.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40104786","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 77","id":"NOR40240183","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **2. Hauptstück**
 **Verfahren**
@@ -1059,7 +1060,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 4. Remork;
 - 5. Fährverkehr;
 - 6. Personenbeförderung im Gelegenheitsverkehr mit Schwimmkörpern;
-- 7. Erbringung sonstiger Leistungen mit Fahrzeugen, wie insbesondere Bugsieren in Häfen, Schleppen von Wasserschifahrern oder Fluggeräten und Eisbrecherdienste.
+- 7. Erbringung sonstiger Leistungen mit Fahrzeugen oder Schwimmkörpern, wie insbesondere Bugsieren in Häfen, Schleppen von Wasserschifahrern oder Fluggeräten und Eisbrecherdienste.
 (2) Die Konzessionen gemäß Abs. 1 können einzeln oder nebeneinander erteilt werden.
 
 ## § 78
@@ -1102,7 +1103,7 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (4) Die Behörde hat im Falle des Ausschlusses von der Ausübung des Schifffahrtsgewerbes gemäß Abs. 1 die Nachsicht von diesem Ausschluss zu erteilen, wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung des Schifffahrtsgewerbes nicht zu erwarten ist. Die Nachsicht ist nicht zu erteilen, wenn andere Ausschlussgründe vorliegen als jene, für welche die Nachsicht erteilt werden soll.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40104788","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 80","id":"NOR40240185","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Fachliche Eignung – Befähigungsnachweis**
 § 80. (1) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) ist erfüllt durch
@@ -1110,8 +1111,8 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 - 2. eine Bescheinigung der in Z 1 genannten Prüfungskommission auf Grund von Hochschul- oder Fachschuldiplomen, die gründliche Kenntnisse aller Sachgebiete der Eignungsprüfung im Sinne des Abs. 4 Z 1 gewährleisten. Werden durch die Hochschul- oder Fachschuldiplome nicht alle Sachgebiete der Prüfung abgedeckt, so ersetzt die Bescheinigung die Prüfung im Sinne der Z 1 nur für jene Sachgebiete, für die auf Grund der Hochschul- oder Fachschuldiplome gründliche Kenntnisse gewährleistet sind;
 - 3. eine Bescheinigung der in Z 1 genannten Prüfungskommission auf Grund des Nachweises einer mindestens dreijährigen, nicht untergeordneten Tätigkeit in einem Schifffahrtsunternehmen. Diese Tätigkeit darf nicht später als fünf Jahre vor dem Zeitpunkt der Vorlage der Bescheinigung beendet und nicht in einem Schifffahrtsunternehmen ausgeübt worden sein, dessen Unternehmensgegenstand eine Tätigkeit gemäß § 78 Abs. 3 Z 1 bis 5 dargestellt hat.
 (2) Folgende Prüfungskommissionen werden eingerichtet:
-- 1. Für Bewerber, deren Wohnsitz oder Sitz in Wien, Niederösterreich oder dem Burgenland liegt, eine Kommission beim Landeshauptmann von Wien,
-- 2. für Bewerber, deren Wohnsitz oder Sitz in Oberösterreich, Salzburg, Tirol, Vorarlberg, der Steiermark oder Kärnten liegt, eine Kommission beim Landeshauptmann von Oberösterreich.
+- 1. Für Bewerber, deren Hauptwohnsitz oder Sitz in Wien, Niederösterreich oder dem Burgenland liegt, eine Kommission beim Landeshauptmann von Wien,
+- 2. für Bewerber, deren Hauptwohnsitz oder Sitz in Oberösterreich, Salzburg, Tirol, Vorarlberg, der Steiermark oder Kärnten liegt, eine Kommission beim Landeshauptmann von Oberösterreich.
 (3) Die Prüfungskommission ist vom Landeshauptmann zu bestellen, in dessen Bereich die Kommission einzurichten ist. Sie besteht aus
 - 1. einem geeigneten Beamten des höheren Dienstes als Vorsitzenden,
 - 2. zwei über Vorschlag der Wirtschaftskammer Österreich, Fachverband der Schifffahrtsunternehmungen, berufenen Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer oder leitender Angestellter ebensolange ohne Unterbrechung tätig sind,
@@ -1146,14 +1147,14 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (5) Die in den Abs. 1, 3 und 4 genannten Nachweise dürfen bei Antragstellung nicht älter als drei Monate sein.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40155140","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 83","id":"NOR40240186","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Bedingungen, Auflagen und Einschränkungen**
 § 83. (1) In der Konzession kann die Anzahl und Art der zu verwendenden Fahrzeuge oder Schwimmkörper sowie die zulässige Zahl der Fahrgäste bzw. die größte Tragfähigkeit jedes Fahrzeuges oder Schwimmkörpers unter Bedachtnahme auf die Interessen der Verkehrspolitik, insbesondere der Schifffahrt, sowie unter Berücksichtigung der Erfordernisse des § 16 Abs. 1 Z 3 bis 6 und 11 festgesetzt werden.
 (2) Die Konzession kann aus den in Abs. 1 angeführten Gründen auch zeitlich, örtlich oder auf einen bestimmten Personenkreis eingeschränkt werden; eine Konzession für Personenbeförderung im Linienverkehr sowie eine Konzession für Fährverkehr kann ferner, wenn es die Herstellung einer Verbindung zu anderen Verkehrsträgern oder das Verkehrsbedürfnis der Uferbewohner erfordern und es dem Konzessionswerber wirtschaftlich zumutbar ist, unter der Auflage erteilt werden, den Betrieb ganzjährig oder während eines bestimmten Zeitraumes des Jahres zu führen.
 (3) Die in der Konzession angeführte Art von Schifffahrt darf nur mit Fahrzeugen oder Schwimmkörpern ausgeübt werden, die in der Verfügungsberechtigung des Konzessionsinhabers stehen, die – sofern sie gemäß § 3 Abs. 3 der Schiffsregisterordnung, dRGBl. I S 1591/1940 in der jeweils geltenden Fassung, eingetragen werden können – in einem österreichischen Schiffsregister eingetragen sind und die – sofern es sich um Motorfahrzeuge oder Fahrzeuge für den Transport gefährlicher Güter handelt – über eine dem Gewässer entsprechende gültige Zulassung eines EWR-Staates verfügen.
 (4) Die Konzession gemäß § 77 Abs. 1 Z 1, 2, 5, 6 oder 7 darf nur ausgeübt werden, wenn der Konzessionsinhaber über die erforderlichen Schifffahrtsanlagen oder Mitbenützungsrechte an Schifffahrtsanlagen bei den vorgesehenen Anlegestellen verfügt.
-(5) In der Konzession ist für die Aufnahme des Schifffahrtsbetriebes eine angemessene Frist von höchstens einem Jahr festzusetzen. Der Konzessionsinhaber hat der Behörde die Aufnahme des Schifffahrtsbetriebes zu melden. Dabei sind die Nachweise über die Erfüllung der in Abs. 3 angeführten Betriebsbedingungen sowie über das Vorhandensein eines Sitzes oder einer nicht nur vorübergehenden geschäftlichen Niederlassung im Inland vorzulegen.
+(5) In der Konzession ist für die Aufnahme des Schifffahrtsbetriebes eine angemessene Frist von höchstens einem Jahr festzusetzen. Eine Person, die über eine Konzession verfügt, hat der Behörde die Aufnahme des Schifffahrtsbetriebes unverzüglich, spätestens jedoch ein Monat nach erfolgter Aufnahme, zu melden. Dabei sind die Nachweise über die Erfüllung der in Abs. 3 und Abs. 4 angeführten Betriebsbedingungen, über die Einhaltung der Anforderungen des Arbeitnehmerschutzes gemäß § 13 der ArbeitnehmerInnenschutzverordnung Verkehr 2017 – AVO Verkehr 2017, BGBl. II Nr. 17/2012 in der jeweils geltenden Fassung, sowie über das Vorhandensein eines Sitzes oder einer nicht nur vorübergehenden geschäftlichen Niederlassung im Inland vorzulegen, soweit diese nicht bereits im Verfahren zur Erteilung der Konzession beigebracht wurden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40104792","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -1336,7 +1337,7 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 § 98. Nach den Bestimmungen des Schiffseichgesetzes, BGBl. Nr. 206/1963, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 ausgestellte Eichscheine gelten als Eichscheine im Sinne dieses Teiles.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40155145","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 99","id":"NOR40240187","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **6. Teil**
 **Schiffszulassung**
@@ -1345,7 +1346,7 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 **Geltungsbereich**
 § 99. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für Fahrzeuge auf den im § 1 Abs. 1 genannten Gewässern.
 (2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
-(3) Die Bestimmungen des § 107 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt oder anderen gewerblichen Zwecken dienen, gelten darüber hinaus die §§ 100, 102 bis 106, 108 Abs. 1, 2 und 6, 109 bis 115.
+(3) Die Bestimmungen des § 107 gelten auch für Schwimmkörper. Für Schwimmkörper, die der gewerbsmäßigen Schifffahrt dienen sowie für Flöße, die anderen gewerblichen Zwecken dienen, gelten darüber hinaus die §§ 100, 102 bis 106, 108 Abs. 1, 2 und 6, 109 bis 115.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40208845","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
@@ -1457,7 +1458,7 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 § 107. Fahrzeuge müssen fahrtauglich sein. Jedes Fahrzeug muß in seinen Abmessungen, seiner Bauart, Festigkeit, Schwimmfähigkeit, Stabilität und Manövrierfähigkeit, seiner Einrichtung und Ausrüstung, der Konstruktion und Leistung seiner Antriebsmaschinen sowie der sonstigen mechanischen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, daß es im Hinblick auf den beabsichtigten Verwendungszweck und unter Berücksichtigung der Eigenart, der Verkehrsverhältnisse und der sonstigen Benützung des zu befahrenden Gewässers betriebs- und verkehrssicher ist, die Voraussetzungen des § 16 Abs. 1 Z 1, 3 und 4 unter Bedachtnahme auf die wirtschaftliche Verhältnismäßigkeit dem Stand der Technik entsprechend erfüllt und, sofern Arbeitnehmer an Bord beschäftigt sind, den Erfordernissen des Arbeitnehmerschutzes entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40240188","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 108","id":"NOR40240192","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Untersuchung**
 § 108. (1) Die Untersuchung der Fahrtauglichkeit erfolgt durch die Behörde.
@@ -1476,7 +1477,7 @@ als Sachverständige heranzuziehen.
 (6) Die Kosten für Mühewaltung und Sachaufwand der in Abs. 2 bis 4 bezeichneten Einrichtungen bzw. Personen sind von der bzw. vom Verfügungsberechtigten des Fahrzeuges zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40208852","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 109","id":"NOR40240189","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Zweck und Art der Untersuchung**
 § 109. (1) Die Untersuchung dient
@@ -1497,7 +1498,7 @@ als Sachverständige heranzuziehen.
 (7) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 107, insbesondere auf Verwendungszweck, Größe und Fahrgastanzahl bzw. Tragfähigkeit der Fahrzeuge sowie auf die Besonderheit der Gewässer Bestimmungen hinsichtlich der Art und Durchführung der Untersuchung der Fahrtauglichkeit von Fahrzeugen zu erlassen, insbesondere über deren Bau, Einrichtung und Ausrüstung, die Stellung der Fahrzeuge zur Untersuchung sowie über die Zeitabstände für Nachuntersuchungen gemäß Abs. 2 Z 2. In dieser Verordnung kann vorgesehen werden, daß die Untersuchung eines Fahrzeuges über Antrag des Verfügungsberechtigten durch die Behörde durchgeführt werden kann, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet.
 (8) Durch Verordnung kann im Interesse der Sicherheit der Schifffahrt die Verwendung bestimmter Schiffbauteile oder Ausrüstungsteile an eine behördliche Bewilligung gebunden werden. Dabei sind im Interesse der Raschheit, Zweckmäßigkeit und Kostenersparnis Erleichterungen für den Fall vorzusehen, daß eine vergleichbare Bewilligung einer zuständigen ausländischen Stelle vorliegt.
 (9) Durch Verordnung können auf Fahrzeuge bezugnehmende ÖNORMEN (Normengesetz 1971) und elektrotechnische Sicherheitsvorschriften (Elektrotechnikgesetz 1992) ganz oder teilweise für verbindlich erklärt werden.
-(10) Der Bundesminister für Verkehr, Innovation und Technologie kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Unionszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür eine Empfehlung des Ausschusses nach Artikel 19 der Richtlinie 2006/87/EG vorliegt.
+(10) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Unionszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür ein Durchführungsrechtsakt nach Art. 25 der Richtlinie 2016/1629/EU vorliegt oder das Fahrtgebiet auf ein geografisch abgegrenztes Gebiet innerhalb Österreichs oder ein Hafengebiet eingeschränkt wird. Die Abweichungen bzw. das Fahrtgebiet, für welches es zugelassen ist, sind im Zeugnis des Fahrzeuges anzugeben.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40208853","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
@@ -1593,230 +1594,534 @@ erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gem�
 § 115. Die nach den bisherigen Rechtsvorschriften ausgestellten Zulassungen gelten als Zulassungen im Sinne dieses Teiles.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40155148","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 116","id":"NOR40240194","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **7. Teil**
-**Schiffsführung**
+**Schiffsführung und Qualifikationen**
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 116. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern auf den im § 1 Abs. 1 genannten Gewässern sowie für die Führung und Bedienung österreichischer Fahrzeuge und Schwimmkörper auf ausländischen Binnengewässern auf Grund zwischenstaatlicher Abkommen oder nach Maßgabe der Gegenseitigkeit.
-(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
+§ 116. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern auf den im § 1 Abs. 1 genannten Gewässern sowie für die Führung und Bedienung österreichischer Fahrzeuge und Schwimmkörper auf ausländischen Binnengewässern auf Grund unionsrechtlicher Rechtsakte, zwischenstaatlicher Abkommen oder nach Maßgabe der Gegenseitigkeit.
+(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für die Führung und Bedienung von Fahrzeugen und Schwimmkörpern, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40155149","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 117","id":"NOR40240195","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Berechtigung zur Schiffsführung**
-§ 117. Zur selbstständigen Führung eines Fahrzeugs oder Schwimmkörpers und zur Ausübung von Tätigkeiten gemäß § 119 Abs. 3 sind Befähigungsausweise erforderlich.
+**Berechtigung zur Schiffsführung und zur Bedienung eines Fahrzeuges**
+§ 117. (1) Zur selbstständigen Führung eines Motorfahrzeuges oder eines motorisierten Schwimmkörpers und zur Ausübung von Tätigkeiten gemäß 2. und 3. Hauptstück sind Befähigungszeugnisse erforderlich.
+(2) Für Mitglieder einer Decksmannschaft, Sachkundige für Flüssigerdgas sowie Sachkundige für die Fahrgastschifffahrt folgender Fahrzeugarten auf Wasserstraßen und dem Inn von der Mündung in die Donau bis zum Kraftwerk Passau-Ingling sind Unionsbefähigungszeugnisse erforderlich:
+- 1. Fahrzeuge mit einer Länge von 20 m oder mehr;
+- 2. Fahrzeuge, deren Produkt aus Länge, Breite und Tiefgang ein Volumen von 100 m3 oder mehr ergibt;
+- 3. Schlepp- und Schubschiffe, die ausgelegt sind zum
+  - a) Schleppen oder Schieben von Fahrzeugen gemäß Z 1 und Z 2,
+  - b) Schleppen oder Schieben von schwimmenden Geräten oder
+  - c) längsseitigen Fortbewegen von Fahrzeugen gemäß Z 1 und Z 2 oder von schwimmenden Geräten;
+- 4. Fahrgastschiffe;
+- 5. Fahrzeuge, für die ein Zulassungszeugnis für die Beförderung gefährlicher Güter gemäß der Schiffstechnikverordnung, BGBl. II Nr. 263/2018 in der jeweils geltenden Fassung, verlangt wird;
+- 6. schwimmende Geräte.
+(3) Die Verpflichtung gemäß Abs. 2 gilt nicht für Personen, die
+- 1. die genannten Gewässer zu Sport- oder Erholungszwecken befahren;
+- 2. am Betrieb nicht frei fahrender Fähren beteiligt sind;
+- 3. am Betrieb von Fahrzeugen beteiligt sind, die von der Schifffahrtsaufsicht, dem Bundesheer, dem öffentlichen Sicherheitsdienst, der Zollverwaltung sowie den Rettungs-, Hilfeleistungs- und Feuerlöschdiensten verwendet werden.
+(4) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2017/2397/EU ausgestelltes Unionsbefähigungszeugnis sowie ein gemäß dieser Richtlinie anerkanntes Befähigungszeugnis eines Drittlandes gelten als Befähigungszeugnisse gemäß Abs. 2.
+(5) Durch Verordnung können über die Anforderungen des Abs. 2 und 3 hinaus für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für Besatzungsmitglieder entsprechende Befähigungszeugnisse vorgeschrieben werden.
+(6) Für Mitglieder einer Decksmannschaft, die auf Gewässern verkehren, die nicht in Abs. 2 genannt sind, ist abweichend von Abs. 2 bis 5 auch der Nachweis einer Befähigung nach dem 3. Hauptstück ausreichend.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40170221","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
+<!-- {"label":"§ 118","id":"NOR40240196","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Ausnahme**
-§ 118. (1) Einen Befähigungsausweis gemäß § 117 benötigen unter den in den Abs. 2 bis 6 genannten Voraussetzungen nicht:
-- 1. ausländische Führerinnen und Führer von Fahrzeugen der gewerbsmäßigen Schifffahrt, die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren;
-- 2. ausländische Führerinnen und Führer von Sportfahrzeugen;
-- 3. Führerinnen und Führer von Sportfahrzeugen, die einen entsprechenden Befähigungsausweis für die selbstständige Führung von Fahrzeugen auf dem Bodensee besitzen und österreichische Binnengewässer, ausgenommen Wasserstraßen, befahren;
-- 4. Führerinnen und Führer von geschleppten und geschobenen Fahrzeugen, insbesondere Schleppsteuerfrauen und -männer, sowie Führerinnen und Führer von Beibooten von Fahrzeugen;
-- 5. Führerinnen und Führer von Motorfahrzeugen mit einer Antriebsleistung von weniger als 4,4 kW;
-- 6. Führerinnen und Führer von Ruderfahrzeugen;
-- 7. Führerinnen und Führer von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 5;
-- 8. Führerinnen und Führer von Segelfahrzeugen;
-- 9. Personen, die Tätigkeiten gemäß § 119 Abs. 3 ausüben und einen entsprechenden ausländischen Befähigungsausweis besitzen.
-(2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist.
-(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Personen, die einen entsprechenden ausländischen Befähigungsausweis oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Zertifikat für Führerinnen und Führer von Sportfahrzeugen besitzen.
-(4) Die Ausnahme gemäß Abs. 1 Z 5 gilt nicht für die Führerinnen und Führer von Motorfahrzeugen, die der gewerbsmäßigen Schifffahrt dienen.
-(5) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbstständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbstständige Führung anderer Fahrzeuge. Bei Verbänden ist die Länge des Schub- bzw. Schleppfahrzeugs maßgebend.
-(6) Abs. 1 bis 4 gelten sinngemäß für die Führung von Schwimmkörpern.
+**Internationales Zertifikat für das Führen von Sportfahrzeugen**
+§ 118. (1) Österreichischen Staatsangehörigen oder Personen mit ordentlichem Wohnsitz im Inland, die über ein im Inland ausgestelltes Befähigungszeugnis für Führerinnen und Führer von Fahrzeugen verfügen, ist über Antrag von der Behörde, die dieses Zeugnis ausgestellt oder anerkannt hat, ein dem Berechtigungsumfang entsprechendes Internationales Zertifikat für die selbstständige Führung von Sportfahrzeugen auszustellen; dieses Zertifikat gilt nicht als Befähigungsausweis für die im § 1 genannten Gewässer.
+(2) Durch Verordnung sind Art, Form und Inhalt des Internationalen Zertifikates gemäß Abs. 1 festzulegen; dabei sind die von internationalen Organisationen geschaffenen Richtlinien für die Ausstellung internationaler Befähigungsausweise zu berücksichtigen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40155151","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 119","id":"NOR40240197","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**2. Hauptstück**
-**Befähigungsausweise**
-**Allgemeine Bestimmungen**
-§ 119. (1) Die Befähigung zur selbstständigen Führung von Fahrzeugen ist durch Ablegung einer Prüfung nachzuweisen. Auf Grund der bestandenen Prüfung ist ein entsprechender Befähigungsausweis auszustellen.
-(2) Durch Verordnung sind Art, Form und Inhalt der Befähigungsausweise unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu regeln. Dabei können für Schiffsführungsaufgaben, die im Hinblick auf die Sicherheit des Fahrzeugs und von Personen eine besondere Qualifikation erfordern, zusätzliche Befähigungsausweise vorgeschrieben werden, insbesondere für die Verwendung von Radar als Navigationsmittel (Radarzeugnis), für die Führung von Fahrgastschiffen und großen Verbänden sowie für die Führung von Fahrzeugen auf Streckenabschnitten, die besondere Kenntnisse erfordern (Streckenzeugnis); weiters ist festzulegen, welche Befähigungsausweise zum Führen der Bezeichnung „Kapitänin“ bzw. „Kapitän“ berechtigen.
-(3) Durch Verordnung können für Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeugs und von Personen eine besondere Qualifikation erfordern, unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für Besatzungsmitglieder entsprechende Befähigungsausweise vorgeschrieben werden; dabei sind insbesondere die Voraussetzungen für die Erteilung sowie Art, Form, Inhalt, Berechtigungsumfang und Ausstellung dieser Befähigungsausweise sowie die dafür erforderliche Schulung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien zu regeln.
-(4) Befähigungsausweise sind bei der Führung eines Fahrzeugs und bei der Ausübung von Tätigkeiten an Bord gemäß Abs. 3 im Original mitzuführen.
+**Ausnahmen**
+§ 119. (1) Ein Befähigungszeugnis gemäß § 117 benötigen unter den in den Abs. 2 bis 3 genannten Voraussetzungen nicht:
+- 1. ausländische Besatzungsmitglieder der gewerbsmäßigen Schifffahrt, die nicht unter § 117 Abs. 2 unter Berücksichtigung von § 117 Abs. 3 fallen und die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren, sofern sie einen entsprechenden ausländischen Befähigungsausweis besitzen, und nur in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist;
+- 2. ausländische Besatzungsmitglieder der gewerbsmäßigen Schifffahrt, die unter § 117 Abs. 2 unter Berücksichtigung von § 117 Abs. 3 fallen und die Wasserstraßen oder den österreichischen Teil des Neusiedlersees befahren, sofern sie einen entsprechenden ausländischen Befähigungsausweis besitzen, der vor dem 18. Jänner 2024 ausgestellt wurde, in dem Ausmaß, wie dies in vor dem 16. Jänner 2018 abgeschlossenen zwischenstaatlichen Abkommen geregelt ist, bis zum 17. Jänner 2032;
+- 3. ausländische Führerinnen und Führer von Sportfahrzeugen, sofern sie einen entsprechenden ausländischen Befähigungsausweis oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Zertifikat für Führerinnen und Führer von Sportfahrzeugen besitzen;
+- 4. Führerinnen und Führer von Sportfahrzeugen, die einen entsprechenden Befähigungsausweis für die selbstständige Führung von Fahrzeugen auf dem Bodensee besitzen und österreichische Binnengewässer, ausgenommen Wasserstraßen, befahren;
+- 5. Führerinnen und Führer von Beibooten von Fahrzeugen soweit sie für Transport-, Rettungs-, Berge- oder Arbeitseinsätze für das Fahrzeug eingesetzt werden;
+- 6. Führerinnen und Führer von Motorfahrzeugen für Sport- oder Erholungszwecke mit einer Antriebsleistung von weniger als 4,4 kW;
+- 7. Besatzungsmitglieder von Fahrzeugen des Bundesheeres nach Maßgabe des Abs. 2;
+- 8. Personen, die Tätigkeiten gemäß § 117 Abs. 5 auf Fahrzeugen, die nicht unter § 117 Abs. 2 fallen, ausüben und einen entsprechenden ausländischen Befähigungsausweis besitzen;
+- 9. Andere Besatzungsmitglieder als die Schiffsführerin bzw. der Schiffsführer auf Sportfahrzeugen.
+(2) Angehörigen des Bundesheeres und der Heeresverwaltung können Befähigungsausweise zur selbstständigen Führung von Fahrzeugen des Bundesheeres mit einer Länge bis zu 30 m auf Grund dessen Dienstvorschriften erteilt werden; diese Berechtigung gilt jedoch nicht für die selbstständige Führung anderer Fahrzeuge. Bei Verbänden ist die Länge des Schub- bzw. Schleppfahrzeuges maßgebend.
+(3) Abs. 1 und Abs. 2 gelten sinngemäß für die Führung von Schwimmkörpern.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40155152","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 120","id":"NOR40240198","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Befähigungsausweise des Bundesheeres**
-§ 120. Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat Inhaberinnen und Inhabern eines Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres über Antrag einen Befähigungsausweis gemäß diesem Teil auszustellen, wenn der Berechtigungsumfang des Befähigungsausweises des Bundesheeres zumindest dem des Befähigungsausweises gemäß diesem Teil entspricht.
+**Allgemeine Bestimmungen**
+§ 120. (1) Für folgende Schiffsführungsaufgaben, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, ist eine zusätzliche Berechtigung vorgeschrieben:
+- 1. das Befahren von Binnenwasserstraßen mit maritimem Charakter gemäß Art. 8 der Richtlinie 2017/2397/EU,
+- 2. das Befahren von Binnenwasserstraßenabschnitten mit besonderen Risiken,
+- 3. die Fahrt unter Radar,
+- 4. das Führen von Fahrzeugen, die mit Flüssigerdgas betrieben werden,
+- 5. das Führen von Großverbänden,
+- 6. die Beförderung von Fahrgästen (nur bei Schiffsführerzeugnissen gemäß dem 3. Hauptstück).
+(2) Durch Verordnung sind die Voraussetzungen für die Erteilung sowie Art, Form und Inhalt der Befähigungszeugnisse sowie die dafür erforderliche Schulung unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Befähigungszeugnisse zu regeln.
+(3) Befähigungszeugnisse sind bei der Führung eines Fahrzeuges und bei der Ausübung von Tätigkeiten an Bord gemäß § 117 Abs. 1 im Original mitzuführen. Abweichend davon können Unionsbefähigungszeugnisse für Schiffsführerinnen bzw. Schiffsführer, Unionsbefähigungszeugnisse für Sachkundige für Flüssigerdgas sowie Unionsbefähigungszeugnisse für Sachkundige für Fahrgastschifffahrt in digitaler Form oder als Ausdruck mitgeführt werden.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40208857","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 121","id":"NOR40240199","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Anerkennung ausländischer Befähigungsausweise**
-§ 121. (1) Zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie von einem EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.09.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, gelten, sofern die Inhaberin bzw. der Inhaber das 21. Lebensjahr vollendet hat, entsprechend dem eingetragenen Berechtigungsumfang als Befähigungsausweis gemäß diesem Teil.
-(2) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Inhaberinnen und Inhabern eines ausländischen, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautenden Ausweises auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Teil auszustellen, wenn die Inhaberin bzw. der Inhaber zum Zeitpunkt des Erwerbs ihren bzw. seinen Hauptwohnsitz gemäß § 1 Abs. 7 Meldegesetz 1991, BGBl. Nr. 9/1992, in dem Staat gehabt hat, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 123 bis § 125 entsprechen.
-(3) Streckenzeugnisse gemäß den Empfehlungen der Donaukommission über Schiffsführerzeugnisse, die österreichische Streckenabschnitte enthalten, und Befähigungsausweise gemäß Abs. 1, deren eingetragener örtlicher Geltungsbereich österreichische Streckenabschnitte enthält, sind Streckenzeugnissen gemäß den auf Grund dieses Teils erlassenen Verordnungen gleichzuhalten.
+**Binnenwasserstraßenabschnitte mit besonderen Risiken**
+§ 121. Folgende Abschnitte der Donau in Österreich gelten als Binnenwasserstraßenabschnitte mit besonderen Risiken gemäß § 2 Z 46 sowie Art. 9 der Richtlinie 2017/2397/EU:
+- 1. Tiefenbach bis Sankt Nikola an der Donau (Stromkm 2081 bis 2074),
+- 2. Melk bis Krems (Stromkm 2036 bis 2001),
+- 3. Wien-Freudenau bis zur Marchmündung (Stromkm 1920 bis 1880).
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40155154","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 122","id":"NOR40240200","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Internationales Zertifikat für Führerinnen und Führer von Sportfahrzeugen**
-§ 122. (1) Inhaberinnen und Inhabern inländischer Befähigungsausweise ist über Antrag von der Behörde, die diesen Ausweis ausgestellt oder anerkannt hat, ein Internationales Zertifikat für die selbstständige Führung von Sportfahrzeugen auszustellen; dieses Zertifikat gilt nicht als Befähigungsausweis für die im § 1 genannten Gewässer.
-(2) Durch Verordnung sind Art, Form und Inhalt des Internationalen Zertifikates gemäß Abs. 1 festzulegen; dabei sind die von internationalen Organisationen geschaffenen Richtlinien für die Aus-stellung internationaler Befähigungsausweise zu berücksichtigen.
+**Allgemeine Auflagen, Bedingungen und Einschränkungen**
+§ 122. (1) Bewerberinnen bzw. Bewerbern, deren körperliche Eignung eingeschränkt ist, kann das Befähigungszeugnis unter Auflagen, Bedingungen oder Befristungen erteilt werden, wenn dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können; Auflagen und Bedingungen sind im Befähigungszeugnis zu vermerken. Tritt nach dem Erwerb des Befähigungszeugnisses eine Beeinträchtigung der körperlichen Eignung ein, können nachträglich Auflagen oder Bedingungen verfügt werden, soweit dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können. Die näheren Bestimmungen über die Anforderungen an die geistige und körperliche Eignung werden durch Verordnung festgelegt.
+(2) Durch Verordnung sind Bestimmungen über die Befristung der Gültigkeit von Befähigungszeugnissen auf ein bestimmtes Lebensalter und den Nachweis einer weiterhin bestehenden geistigen und körperlichen Eignung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu erlassen.
+(3) Besteht Anlass zur Annahme, dass eine Person, die über ein Befähigungszeugnis zur Führung von Fahrzeugen verfügt, geistig oder körperlich nicht mehr voll geeignet ist, kann die Vorlage eines ärztlichen Gutachtens verlangt werden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40155155","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 123","id":"NOR40240201","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Auflagen, Bedingungen und Einschränkungen**
-§ 123. (1) Über Antrag der Bewerberin bzw. des Bewerbers um einen Befähigungsausweis kann dessen Berechtigungsumfang
-- 1. auf bestimmte Fahrzeugarten,
-- 2. auf eine bestimmte Antriebsleistung,
-- 3. auf eine bestimmte Tragfähigkeit,
-- 4. auf eine bestimmte Fahrzeuglänge,
-- 5. auf einzelne Gewässer oder Gewässerteile
-eingeschränkt werden. Durch Verordnung sind die näheren Bestimmungen zur Einschränkung des Berechtigungsumfangs auf Grundlage des jeweiligen Befähigungsausweises zu regeln.
-(2) Bewerberinnen und Bewerbern, deren körperliche Eignung eingeschränkt ist, kann der Befähigungsausweis unter Auflagen, Bedingungen oder Befristungen erteilt werden, wenn dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können; Auflagen und Bedingungen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beeinträchtigung der körperlichen Eignung ein, können nachträglich Auflagen oder Bedingungen verfügt werden, soweit dadurch die mit dem Mangel der Eignung ansonsten verbundenen Gefahren vermieden werden können.
-(3) Durch Verordnung sind Bestimmungen über die Befristung der Gültigkeit von Befähigungsausweisen auf ein bestimmtes Lebensalter der Inhaberin bzw. des Inhabers und den Nachweis einer weiterhin bestehenden geistigen und körperlichen Eignung unter Bedachtnahme auf von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu erlassen.
-(4) Besteht Anlass zur Annahme, dass die Inhaberin bzw. der Inhaber eines Befähigungsausweises zur Führung von Fahrzeugen geistig oder körperlich nicht mehr voll geeignet ist, kann die Vorlage eines ärztlichen Gutachtens verlangt werden.
+**Prüfungsfahrzeug**
+§ 123. (1) Der Bewerber um ein Befähigungszeugnis für Schiffsführerinnen bzw. Schiffsführer gemäß 2. und 3. Hauptstück hat für die Überprüfung seiner Befähigung ein geeignetes Prüfungsfahrzeug samt Schiffsführerin bzw. Schiffsführer und erforderlicher nautischer Besatzung sowie eine geeignete Schifffahrtsanlage bereitzustellen und die damit verbundenen Kosten zu tragen.
+(2) Durch Verordnung sind nähere Bestimmungen über die Anforderungen an Prüfungsfahrzeuge zu erlassen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40208858","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 124","id":"NOR40240202","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**3. Hauptstück**
-**Verfahren**
-**Zulassung zur Prüfung**
-§ 124. (1) Der Antrag auf Zulassung zur Prüfung gemäß § 119 Abs. 1 und 2 ist mit einem Formblatt zu stellen, dessen Art, Form und Inhalt unter Berücksichtigung der Zulassungsvoraussetzungen (Abs. 2) durch Verordnung festzulegen sind.
-(2) Voraussetzungen für die Zulassung zur Prüfung sind
-- 1. ein den Anforderungen an die Schiffsführung entsprechendes Mindestalter;
-- 2. die geistige und körperliche Eignung zur Führung eines Fahrzeugs;
-- 3. die persönliche Verlässlichkeit;
-- 4. die erforderliche Fahrpraxis für die Führung eines Fahrzeugs;
-- 5. die Ausbildung für die Leistung Erster Hilfe bzw. die Unterweisung in lebensrettenden Sofortmaßnahmen gemäß § 3 Abs. 1 Z 5 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997.
-Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Berücksichtigung des angestrebeten Berechtigungsumfanges zu erlassen.
-(3) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Befähigungsausweise, ausgenommen Streckenzeugnisse, nur dann, wenn die Bewerberin bzw. der Bewerber noch keinen Befähigungsausweis besitzt, der unter anderem zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern im selben Umfang berechtigt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
-(4) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Streckenzeugnisse nur dann, wenn die Bewerberin bzw. der Bewerber noch keinen für die betroffenen Streckenabschnitte anerkannten Befähigungsausweis besitzt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
+**Nachprüfung**
+§ 124. Begeht eine Person, die über ein in Österreich ausgestelltes Befähigungszeugnis für Schiffsführerinnen bzw. Schiffsführer verfügt, eine grobe Verletzung schifffahrtsrechtlicher Vorschriften, die auf mangelnde fachliche Befähigung schließen lässt, kann die Behörde eine Nachprüfung verfügen. Die Nachprüfung erstreckt sich auf jene Fachgebiete bzw. Prüfungsteile, die von der Behörde unter Bedachtnahme auf die aufgetretenen Mängel festgesetzt werden.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40155157","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 125","id":"NOR40240203","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Aussetzung der Gültigkeit eines Befähigungszeugnisses**
+§ 125. (1) Die Gültigkeit eines Befähigungszeugnisses ist vorübergehend auszusetzen, wenn dies aus Gründen der Sicherheit oder der öffentlichen Ordnung erforderlich ist. Derartige Gründe liegen insbesondere in den Fällen des § 126 Abs. 1 Z 1, 2 und 5 sowie bei Personen vor, die sich offenbar in einem durch Alkohol oder sonstige Suchtmittel oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befinden, wenn diese ein Fahrzeug führen, in Betrieb nehmen oder in Betrieb zu nehmen versuchen.
+(2) Hat eine Person, die über ein Befähigungszeugnis für Schiffsführerinnen bzw. Schiffsführer verfügt
+- 1. ein Fahrzeug, einen Schwimmkörper oder einen Verband der gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,25 mg/l oder darüber geführt oder
+- 2. ein Fahrzeug, einen Schwimmkörper oder einen Verband der nicht gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,4 mg/l oder darüber geführt oder
+- 3. eine Verwaltungsübertretung gemäß § 42 Abs. 2 Z 2a oder Z 3 begangen,
+ist die Gültigkeit des Befähigungszeugnisses für die Dauer von sechs Monaten, im ersten Wiederholungsfall innerhalb eines Beobachtungszeitraumes von fünf Jahren ab dem ersten Anlassfall für die Dauer von einem Jahr, im zweiten Wiederholungsfall innerhalb eines Beobachtungszeitraumes von fünf Jahren ab dem ersten Anlassfall für die Dauer von zwei Jahren, auszusetzen.
+(3) Wurde einer Person, die über ein Befähigungszeugnis verfügt, ein ihr nach Eisenbahn-, Luftfahrt- oder Kraftfahrrecht ausgestellter Befähigungsausweis wegen Führen eines Fahrzeuges im Sinne dieser Bestimmungen in einem durch Alkohol oder Suchtmittel beeinträchtigten Zustand rechtskräftig entzogen, ist die Gültigkeit des Befähigungszeugnisses für Schiffsführerinnen bzw. Schiffsführer für die Dauer dieser Entziehung auszusetzen.
+(4) Die Organe gemäß § 38 Abs. 2 sind berechtigt, das Befähigungszeugnis einer Person, bei der offensichtlich ein Grund zur Aussetzung oder zur Entziehung der Berechtigung vorliegt, sicherzustellen; dies gilt auch für den Fall des dringenden Verdachts eines betrügerischen Erwerbs des Befähigungszeugnisses. Bei der Sicherstellung ist eine Bescheinigung auszustellen und auszufolgen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Befähigungszeugnisses erforderlichen Schritte enthalten sind.
+(5) Ein von einer österreichischen Behörde ausgestelltes Befähigungszeugnis ist nach dessen Sicherstellung zusammen mit einer ausführlichen Sachverhaltsdarstellung unverzüglich an die ausstellende Behörde zu übermitteln.
+(6) Ein von einer ausländischen Behörde ausgestelltes Befähigungszeugnis ist nach dessen Sicherstellung zusammen mit einer ausführlichen Sachverhaltsdarstellung unverzüglich an die für die Ausstellung eines entsprechenden Befähigungszeugnisses zuständige österreichische Behörde zu übermitteln, sofern in diesem Fall mehrere Behörden in Betracht kämen, ist die Landeshauptfrau bzw. der Landeshauptmann des Bundeslandes in dem der Sachverhalt verwirklicht wurde zuständig..
+(7) Die Behörde gemäß Abs. 5 oder Abs. 6 hat nach Erhalt des sichergestellten Befähigungszeugnisses und der Sachverhaltsdarstellung unverzüglich über die Aussetzung zu entscheiden und gegebenenfalls ein Verfahren zur Entziehung der Berechtigung (§ 126 Abs. 1 und 3) oder zur Aberkennung des Rechtes zur Führung von Fahrzeugen auf österreichischen Gewässern (§ 126 Abs. 4) einzuleiten. Bis zu einer Entscheidung der Behörde gilt die Sicherstellung zugleich als Aussetzung nach Abs. 1; Befähigungszeugnisse, deren Gültigkeit ausgesetzt wurde, bleiben bis zum Ende der Aussetzung bei der Behörde, die die Gültigkeit ausgesetzt hat. Wird weder die Gültigkeit des Befähigungszeugnisses ausgesetzt noch dieses entzogen, so ist die Sicherstellung aufzuheben und ein schriftlich ausgefertigtes Befähigungszeugnis der Inhaberin bzw. dem Inhaber auf Antrag wieder auszufolgen.
+(8) Wird die Gültigkeit eines Unionsbefähigungszeugnisses ausgesetzt, so ist die Aussetzung und deren Aufhebung tagesaktuell im Register gemäß § 138 zu vermerken.
+(9) Abweichend von Abs. 5 und Abs. 6 ist ein Befähigungszeugnis, welches wegen eines außergewöhnlichen Erregungs- oder Ermüdungszustandes sichergestellt wurde, der Inhaberin bzw. dem Inhaber wieder auszufolgen, wenn diese bzw. dieser die volle Herrschaft über ihren bzw. seinen Geist und ihren bzw. seinen Körper vor Ablauf von zwei Tagen, gerechnet vom Tag der Aussetzung, wiedererlangt hat.
+(10) Vor Wiederausfolgung eines sichergestellten oder ausgesetzten Befähigungszeugnisses ist das selbstständige Führen von Fahrzeugen, für die ein Befähigungszeugnis vorgeschrieben ist, nicht zulässig.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR40240204","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Entziehung des Befähigungszeugnisses**
+§ 126. (1) Von österreichischen Behörden ausgestellte Befähigungszeugnisse sind zu entziehen, wenn die Inhaberin bzw. der Inhaber
+- 1. eines der im § 133 angeführten Erfordernisse nicht mehr erfüllt;
+- 2. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
+- 3. sich einer gemäß § 124 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat;
+- 4. ein anderes Befähigungszeugnis mit vergleichbarem Berechtigungsumfang erwirbt, das zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern berechtigt;
+- 5. die Nachweise gemäß § 122 Abs. 3 nicht vorlegt.
+(2) Von einer österreichischen Behörde ausgestellte Befähigungszeugnisse sind von deren Inhaberin bzw. deren Inhaber im Falle der Entziehung des Befähigungszeugnisses nach Zustellung des Entziehungsbescheides unverzüglich der Behörde zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
+(3) Von einer ausländischen Behörde ausgestellte Unionsbefähigungszeugnisse sind im Falle des Vorliegens des Entziehungstatbestandes des Abs. 1 Z 1 samt einer ausführlichen Sachverhaltsdarstellung an die ausstellende ausländische Behörde weiterzuleiten.
+(4) Inhaberinnen und Inhabern ausländischer Befähigungszeugnisse, bei denen es sich nicht um Unionsbefähigungszeugnisse handelt, ist im Falle des Vorliegens des Entziehungstatbestandes des Abs. 1 Z 2 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; im Falle der Aberkennung ist das Befähigungszeugnis samt einer ausführlichen Sachverhaltsdarstellung an die ausstellende ausländische Behörde weiterzuleiten.
+(5) Liegen die Voraussetzungen für eine Entziehung gemäß Abs. 1 oder für die Aberkennung des Rechtes zur Führung von Fahrzeugen auf österreichischen Gewässern gemäß Abs. 4 nicht vor, so hat die Behörde das Befähigungszeugnis, sofern dessen Gültigkeit nicht mehr ausgesetzt ist, folgender Person bzw. Behörde auszufolgen:
+- 1. bei einem von einer österreichischen Behörde ausgestellten Befähigungszeugnis der Inhaberin bzw. dem Inhaber,
+- 2. bei einem von einer ausländischen Behörde ausgestellten Befähigungszeugnis der aussetzenden Behörde.
+(6) Für Inhaberinnen und Inhaber ausländischer Befähigungszeugnisse ist unter den Voraussetzungen und für die Dauer gemäß § 125 Abs. 2 die Bestimmung des Abs. 4 sinngemäß anzuwenden.
+(7) Sobald alle Erfordernisse gemäß § 133 Abs. 2 und § 147 Abs. 2 wieder erfüllt sind, ist ein gemäß Abs. 1 Z 1 oder 5 entzogenes Befähigungszeugnis auf Antrag neu auszustellen.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR40240205","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Schifferdienstbuch und Bordbuch**
+§ 127. (1) Die Berufserfahrung eines Mitgliedes der Decksmannschaft, insbesondere Einzelheiten zu seinen Fahrzeiten und Fahrten, ist im Schifferdienstbuch, die von einem Fahrzeug und seiner Besatzung durchgeführten Fahrten sind im Bordbuch festzuhalten.
+(2) Die näheren Bestimmungen über Form und Inhalt von Schifferdienstbuch und Bordbuch sind unter Bedachtnahme auf unionsrechtliche Rechtsakte und von internationalen Organisationen geschaffenen Richtlinien durch Verordnung festzulegen.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR40240206","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Eintragung und Weiterleitung von Daten in Register und Verzeichnis**
+§ 128. (1) Die erforderlichen Daten gemäß § 138 und § 153 sind möglichst im Wege der Datenfernübertragung zu übermitteln an:
+- 1. die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die Organe gemäß § 38 Abs. 2, die Organe der Schleusenaufsicht, die Organe des öffentlichen Sicherheitsdienstes, die Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, die Bezirkshauptfrau bzw. der Bezirkshauptmann von Bregenz und die via donau – Österreichische Wasserstraßen-Gesellschaft mbH, soweit diese sie für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben benötigen;
+- 2. Behörden anderer Staaten, sofern sich eine solche Verpflichtung aus diesem Bundesgesetz, aus unmittelbar anwendbarem Unionsrecht oder anderen zwischenstaatlichen Abkommen ergibt.
+(2) Die Einholung von Auskünften über in dem Register gemäß § 138, in den Registern anderer EWRStaaten sowie in den Registern von Drittländern und internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 4 der Richtlinie 2017/2397/EU Zugang zum Register gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, gespeicherten Daten sind von der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, den Organen gemäß § 38 Abs. 2, den Organen der Schleusenaufsicht, den Organen des öffentlichen Sicherheitsdienstes, den Landeshauptfrauen bzw. Landeshauptmänner in mittelbarer Bundesverwaltung, und der Bezirkshauptfrau bzw. dem Bezirkshauptmann von Bregenz durchzuführen. Sonstigen Personen oder Stellen kann bei Nachweis des rechtlichen Interesses an der Erteilung einer Auskunft über die in den genannten Registern gespeicherten Daten Auskunft durch die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie erteilt werden. Die Einholung von Auskünften und die Auskunftserteilung sind im Wege der Datenfernverarbeitung über das von der Europäischen Kommission für Zwecke solcher Auskunftserteilungen eingerichtete Informationssystem gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU, in dem die nationalen Register der einzelnen Mitgliedstaaten zusammengeschlossen sind, durchzuführen.
+(3) Bei Nachweis des rechtlichen Interesses an der Erteilung einer Auskunft über die in den Verzeichnissen gemäß §153 gespeicherten Daten erfolgt die Auskunftserteilung durch die verzeichnisführende Behörde.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR40240207","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**2. Hauptstück**
+**Unionsbefähigungszeugnisse**
+**Unionsbefähigungszeugnisse für Mitglieder einer Decksmannschaft**
+§ 129. (1) Durch Verordnung sind Mindestanforderungen für folgende Qualifikationen der Decksmannschaft festzulegen:
+- 1. Schiffsführerin bzw. Schiffsführer;
+- 2. Decksfrau bzw. Decksmann;
+- 3. Leichtmatrosin bzw. Leichtmatrose;
+- 4. Matrosin bzw. Matrose;
+- 5. Bootsfrau bzw. Bootsmann;
+- 6. Steuerfrau bzw. Steuermann.
+(2) Für Mitglieder einer Decksmannschaft mit Ausnahme der Schiffsführerin bzw. des Schiffsführers gilt, dass ihre Unionsbefähigungszeugnisse und die in § 127 genannten Schifferdienstbücher in Form einer einzigen Urkunde auszufertigen sind.
+(3) Durch Verordnung sind Art, Form und Inhalt dieser Unionsbefähigungszeugnisse zu regeln; sie haben der Durchführungsverordnung (EU) Nr. 182/2020 über Muster im Bereich der Berufsqualifikationen in der Binnenschifffahrt, ABl. Nr. L 38 vom 11.02.2020 S. 1, in der jeweils geltenden Fassung, zu entsprechen. Weiters ist durch Verordnung festzulegen, welche Befähigungsausweise zum Führen der Bezeichnung „Kapitänin“ bzw. „Kapitän“ berechtigen.
+(4) Abweichend von Abs. 1 sind Zeugnisse von am Betrieb eines Fahrzeuges beteiligten Personen, mit Ausnahme jener der Schiffsführerinnen bzw. der Schiffsführer, die gemäß des STCWÜbereinkommens (§ 1 Z 5 des Seeschifffahrts-Erfüllungsgesetzes – SSEG, BGBl. Nr. 387/1996) ausgestellt oder anerkannt wurden, auch auf Seeschiffen gültig, die auf Binnenwasserstraßen betrieben werden.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR40240208","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Unionsbefähigungszeugnisse für besondere Tätigkeiten**
+§ 130. (1) Durch Verordnung sind Mindestanforderungen festzulegen
+- 1. für an Bord tätige Personen, die qualifiziert sind, in Notsituationen an Bord eines Fahrgastschiffes Maßnahmen zu ergreifen (Sachkundige für die Fahrgastschifffahrt), und
+- 2. für an Bord tätige Personen, die qualifiziert sind, am Bunkervorgang eines mit Flüssigerdgas betriebenen Fahrzeuges teilzunehmen oder Schiffsführerin bzw. Schiffsführer eines solchen Fahrzeuges zu sein (Sachkundige für Flüssigerdgas).
+(2) Durch Verordnung sind Art, Form und Inhalt dieser Unionsbefähigungszeugnisse zu regeln, sie haben der Durchführungsverordnung (EU) Nr. 182/2020 zu entsprechen.
+(3) Abweichend von Abs. 1 sind Zeugnisse von am Betrieb eines Fahrzeuges beteiligten Personen, mit Ausnahme jener der Schiffsführerinnen bzw. der Schiffsführer, die gemäß dem STCWÜbereinkommen (§ 1 Z 5 SSEG) ausgestellt oder anerkannt wurden, auch auf Seeschiffen gültig, die auf Binnenwasserstraßen betrieben werden.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR40240209","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Medizinische Tauglichkeit und sachverständige Ärztinnen bzw. Ärzte**
+§ 131. (1) Die Mitglieder einer Decksmannschaft haben bei der Beantragung eines Unionsbefähigungszeugnisses ihre medizinische Tauglichkeit durch ein ärztliches Tauglichkeitszeugnis nachzuweisen.
+(2) Die Arbeitgeberin bzw. der Arbeitgeber, die Schiffsführerin bzw. der Schiffsführer und die zuständige Behörde können, wenn objektive Gründe vorliegen, die darauf hindeuten, dass ein Mitglied der Decksmannschaft die Anforderungen an die medizinische Tauglichkeit nicht mehr erfüllt, dieses Mitglied auffordern, seine medizinische Tauglichkeit nach Abs. 1 erneut nachzuweisen.
+(3) Zur Beurteilung der medizinischen Tauglichkeit nach Abs. 1 sind sachverständige Ärztinnen bzw. sachverständige Ärzte auf die Dauer von höchstens fünf Jahren zu bestellen.
+(4) Zu sachverständigen Ärztinnen bzw. sachverständigen Ärzten dürfen nur vertrauenswürdige Personen bestellt werden, die EWRStaatsangehörige sind und die Anforderungskriterien erfüllen.
+(5) Die Bestellung zur sachverständigen Ärztin bzw. zum sachverständigen Arzt ist bei Wegfall eines der in Abs. 4 genannten Anforderungskriterien zu widerrufen.
+(6) Die näheren Bestimmungen über die Kriterien für die medizinische Tauglichkeit, über die Anforderungen an sachverständige Ärztinnen bzw. sachverständige Ärzte sowie über die Kosten für die Untersuchung und die Erstellung des Zeugnisses gemäß Abs. 1 sind durch Verordnung festzulegen.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR40240210","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Zulassung von Ausbildungsprogrammen**
+§ 132. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann unter den Voraussetzungen des Abs. 2 Ausbildungsprogramme mit Bescheid anerkennen, die im Bundesgebiet von öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schulen durchgeführt werden und in deren Rahmen Zeugnisse erworben werden können, die die Erfüllung der für die Ausstellung von Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie Schiffsführerinnen und Schiffsführer und besondere Berechtigungen von Schiffsführerinnen und Schiffsführern erforderlichen Kenntnisse und Fertigkeiten nachweisen.
+(2) Die Voraussetzungen für die Zulassung eines Ausbildungsprogrammes sind durch Verordnung festzulegen.
+(3) Die Bewertung und Sicherung der Qualitätsstandards der Ausbildungsprogramme erfolgt im Rahmen des Qualitätssicherungssystems gemäß § 140.
+(4) Erfüllt ein gemäß Abs. 1 zugelassenes Ausbildungsprogramm nicht mehr die für die Zulassung erforderlichen Voraussetzungen, so ist die erteilte Zulassung mit Bescheid zu widerrufen.
+(5) Die von einem zugelassenen Ausbildungsprogramm über die Erfüllung der erforderlichen Kenntnisse und Fertigkeiten ausgestellten Zeugnisse ersetzen in dem Ausmaß, das sie bescheinigen, Prüfungen nach § 134 Abs. 2.
+(6) Ein nach Abschluss des von einem Mitgliedstaat der Europäischen Union zugelassenen Ausbildungsprogrammes vergebenes Zeugnis gilt als Zeugnis gemäß Abs. 5.
+(7) Die Liste der zugelassenen Ausbildungsprogramme sowie alle Ausbildungsprogramme, deren Zulassung widerrufen oder ausgesetzt wurde, sind der Europäischen Kommission zu notifizieren. In der Liste sind der Name des Ausbildungsprogramms, die Titel der zu vergebenden Zeugnisse, die Einrichtung, die die Zeugnisse vergibt, das Jahr des Inkrafttretens der Zulassung, die entsprechende Qualifikation sowie etwaige besondere Berechtigungen, zu deren Erwerb das betreffende Zeugnis berechtigt, aufzuführen.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR40240211","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Zulassung zur Prüfung**
+§ 133. (1) Der Antrag auf Zulassung zur Prüfung für Schiffsführerinnen bzw. Schiffsführer, Matrosinnen bzw. Matrosen, Steuerleute, Sachkundige für die Fahrgastschifffahrt, Sachkundige für Flüssigerdgas und besondere Berechtigungen für Schiffsführerinnen bzw. Schiffsführer gemäß § 120 Abs. 1 ist mit einem Formblatt zu stellen, dessen Art, Form und Inhalt unter Berücksichtigung der Zulassungsvoraussetzungen durch Verordnung festzulegen sind.
+(2) Die Voraussetzungen für die Zulassung zur Prüfung für Schiffsführerinnen bzw. Schiffsführer, Matrosinnen bzw. Matrosen, Steuerleute, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas umfassen
+- 1. ein den Anforderungen an die Befähigung entsprechendes Mindestalter,
+- 2. die medizinische Tauglichkeit,
+- 3. die erforderliche Fahrpraxis,
+- 4. die Ausbildung für die Leistung Erster Hilfe und
+- 5. die erforderliche Befähigung.
+Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Berücksichtigung des angestrebten Berechtigungsumfanges zu erlassen.
+(3) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Befähigungszeugnisse, ausgenommen Befähigungszeugnisse für Sachkundige, nur dann, wenn die Person, die sich darum bewirbt, noch kein entsprechendes Befähigungszeugnis besitzt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen und danach von der Behörde durch Einsichtnahme in das Register gemäß § 138 zu überprüfen.
+(4) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für die Berechtigung zum Befahren von Binnenwasserstraßenabschnitten mit besonderen Risiken nur dann, wenn die Person, die sich darum bewirbt, noch kein für die betroffenen Binnenwasserstraßenabschnitte anerkanntes Befähigungszeugnis besitzt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR40240212","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Prüfung**
-§ 125. (1) Nach der Überprüfung des Antrags auf Zulassung zur Prüfung sind der Bewerberin bzw. dem Bewerber Ort und Zeit der Prüfung mitzuteilen.
+§ 134. (1) Nach der Überprüfung des Antrags auf Zulassung zur Prüfung sind der Person, die sich um einen Befähigungsausweis bewirbt, Ort und Zeit der Prüfung mitzuteilen.
+(2) Die Prüfung besteht aus theoretischen Teilen und einem praktischen Teil; sie wird in nicht öffentlichen Einzelprüfungen abgenommen. Die Prüfung gilt als bestanden, wenn alle theoretischen Teile und der praktische Teil von der jeweils zuständigen Prüferin bzw. dem jeweils zuständigen Prüfer als bestanden beurteilt werden.
+(3) Die Inhalte der theoretischen und der praktischen Prüfung sowie die Prüfungsmodalitäten sind unter Berücksichtigung der durch internationale Organisationen geschaffenen Richtlinien durch Verordnung festzulegen.
+(4) Zur Beurteilung von Befähigungen können Simulatoren gemäß § 139 eingesetzt werden, die so konstruiert sind, dass sie für die Feststellung der Befähigungen gemäß den durch Verordnung festzulegenden Standards für praktische Prüfungen geeignet sind.
+(5) Personen, die sich um ein Unionsbefähigungszeugnis bewerben und die die praktische Prüfung an einem Simulator erfolgreich absolviert haben ist über Antrag ein Zeugnis über die praktische Prüfung gemäß Anhang III der Durchführungsverordnung (EU) Nr. 182/2020 auszustellen.
+(6) Ein von einer zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union gemäß der Richtlinie 2017/2397/EU und Anhang III der Durchführungsverordnung (EU) Nr. 182/2020 ausgestelltes Zeugnis über eine bestandene praktische Prüfung an einem Simulator ersetzt die praktische Prüfung gemäß Abs. 2.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR40240221","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Prüfungsorgan**
+§ 135. (1) Das Prüfungsorgan zur Überprüfung der für die Ausstellung des Unionsbefähigungszeugnisses für Schiffsführerinnen bzw. Schiffsführer erforderlichen Kenntnisse und Fertigkeiten besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
+(2) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Matrosen können vom Bundesminister bzw. von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit Bescheid anerkannte Berufsschulen, die die Anforderungen gemäß § 132 erfüllen, herangezogen werden. Das Prüfungsorgan für Unionsbefähigungszeugnisse für Matrosen richtet sich in diesen Fällen nach § 22 des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969. Sofern keine mit Bescheid anerkannte Berufsschule herangezogen wird, besteht das Prüfungsorgan aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer.
+(3) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Steuerleute, die noch nicht über die Befähigung als Matrosin bzw. Matrose verfügen, ist das Prüfungsorgan gemäß Abs. 2 heranzuziehen.
+(4) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Ausstellung des Unionsbefähigungszeugnisses für Sachkundige für die Fahrgastschifffahrt und des Unionsbefähigungszeugnisses für Sachkundige für Flüssigerdgas sind sachkundige Prüferinnen bzw. Prüfer heranzuziehen, deren Qualifikation durch Verordnung festgelegt wird.
+(5) Zur Überprüfung der erforderlichen Kenntnisse und Fertigkeiten für die Berechtigung zum Befahren von Binnenwasserstraßenabschnitten mit besonderen Risiken ist eine nautische Prüferin bzw. ein nautischer Prüfer heranzuziehen.
+(6) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
+(7) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest ein Befähigungszeugnis besitzen, das zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
+(8) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Personen, die über ein dem angestrebten Berechtigungsumfang hinsichtlich der Fahrzeuglänge entsprechendes Befähigungszeugnis mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang verfügen, zu bestellen.
+(9) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
+(10) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Die Wiederbestellung ist zulässig.
+(11) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat ein Verzeichnis über die von ihr bzw. ihm bestellten Prüferinnen und Prüfer zu führen.
+(12) Bei schriftlichen oder computergestützten Prüfungen kann die Prüfungsaufsicht durch qualifizierte Aufsichtspersonen erfolgen. Eine qualifizierte Aufsichtsperson ist eine zur Beaufsichtigung von schriftlichen sowie computergestützten Prüfungen durch eine Prüferin bzw. einen Prüfer des jeweiligen Prüfungsorgans eingewiesene und geeignete Person.
+(13) Prüfungsteile, die in Form von Multiple Choice-Tests abgehalten werden, können von qualifizierten Aufsichtspersonen gemäß Abs. 12 ausgewertet werden, sofern der Test von einem Prüfungsorgan nach dieser Bestimmung ausgearbeitet wurde.
+(14) Prüferinnen, Prüfer und qualifizierte Aufsichtspersonen dürfen nicht befangen im Sinne des § 7 des Allgemeinen Verwaltungsverfahrensgesetzes – AVG 1991, BGBl. Nr. 51/1991, sein.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR40240222","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Prüfungstaxen**
+§ 136. (1) Personen, die sich um ein Befähigungszeugnis für Schiffsführerinnen bzw. Schiffsführer, Sachkundige für die Fahrgastschifffahrt und Sachkundige für Flüssigerdgas sowie um eine besondere Berechtigung gemäß § 120 Abs. 1 bewerben, haben entsprechend dem angestrebten Berechtigungsumfang eine Prüfungstaxe zu entrichten; davon gebühren 75 vH den Prüfenden zu gleichen Teilen als Prüfungsentschädigung. Bei Prüfungen für Unionsbefähigungszeugnisse für Schiffsführerinnen bzw. Schiffsführer und besondere Berechtigungen gemäß § 120 Abs. 1 gebühren 75 vH zu gleichen Teilen für die jeweiligen Prüfungsteile als Prüfungsentschädigung den einzelnen Prüfenden.
+(2) Die Prüfungstaxe für die Ablegung der Lehrabschlussprüfung für Matrosinnen bzw. Matrosen, der von der Berufsschule abgenommenen Prüfung zur Matrosin bzw. zum Matrosen für Externisten sowie der von der Berufsschule abgenommenen Prüfung für Steuerleute richtet sich nach § 21 Abs. 4 und § 24 Abs. 1 BAG.
+(3) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungszeugnisses und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR40240223","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Verlängerung der Gültigkeit zeitlich befristeter Unionsbefähigungszeugnisse**
+§ 137. Die Gültigkeit eines befristet ausgestellten Befähigungszeugnisses kann auf Antrag in Form der Ausstellung eines neuen Zeugnisses unter folgenden Voraussetzungen verlängert werden:
+- 1. bei Unionsbefähigungszeugnissen für Mitglieder einer Decksmannschaft und bei besonderen Berechtigungen gemäß § 120 Abs. 1 mit Ausnahme derjenigen gemäß § 120 Abs. 1 Z 4 durch Vorlage des in § 133 Abs. 2 Z 2 genannten Nachweises,
+- 2. bei Unionsbefähigungszeugnissen für Sachkundige für die Fahrgastschifffahrt und für Sachkundige für Flüssigerdgas durch Vorlage der in § 133 Abs. 2 Z 3 und 5 genannten Nachweise.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR40240224","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Register für Unionsbefähigungszeugnisse**
+§ 138. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie führt ein Register der Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, die unter ihrer bzw. seiner Zuständigkeit ausgestellt wurden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden. Der Eintrag im Register stellt das Original dar.
+(2) Bei Unionsbefähigungszeugnissen werden im Register die im Unionsbefähigungszeugnis angeführten Daten, die Zustelladresse für ein schriftlich ausgefertigtes Unionsbefähigungszeugnis, die Kontaktdaten, der Status des Unionsbefähigungszeugnisses, die ausstellende Behörde sowie die Daten für die Nutzerverwaltung mit Zugangsdaten, Kontaktdaten und Berechtigungen der behördlichen Nutzer erfasst.
+(3) Bei Schifferdienstbüchern werden im Register der Name und die Nummer der Person, die über das Schifferdienstbuch verfügt, die Kontaktdaten, die Nummer des Schifferdienstbuches, das Ausstellungsdatum und die ausstellende Behörde erfasst.
+(4) Bei Bordbüchern werden im Register der Name des Fahrzeuges, die Einheitliche Europäische Schiffsnummer (ENINummer), die Nummer des Bordbuchs, das Ausstellungsdatum und die ausstellende Behörde erfasst.
+(5) Den zuständigen Stellen und Behörden der Europäischen Kommission, anderer EWRStaaten sowie von Drittstaaten und Internationalen Organisationen, denen die Europäische Kommission gemäß Art. 25 Abs. 2 lit. b) und Abs. 4 der Richtlinie 2017/2397/EU Zugang zur Datenbank gemäß Art. 25 Abs. 2 der Richtlinie 2017/2397/EU gewährt, ist der jederzeitige Zugriff auf die im Register nach Abs. 1 befindlichen Daten gemäß der in Anhang 1 der Delegierten Verordnung (EU) 473/2020 zur Ergänzung der Richtlinie 2017/2397/EU in Bezug auf die Standards der Datenbanken für Unionsbefähigungszeugnisse, Schifferdienstbücher und Bordbücher, ABl. Nr. L 100 vom 01.04.2020 S. 1, definierten Nutzer- und Zugangsrechte zu gewährleisten.
+(6) Die im Register erfassten und für die schriftliche Ausfertigung von Unionsbefähigungszeugnissen, Schifferdienstbüchern und Bordbüchern erforderlichen Daten können an die mit der schriftlichen Ausfertigung beauftragten Stellen und Behörden übermittelt werden.
+(7) Alle personenbezogenen Daten, die sich in dem in Abs. 1 genannten Register befinden, müssen mit dem 120. Geburtstag der betroffenen Person gelöscht werden.
+(8) Unbeschadet des Abs. 7 sind personenbezogene Daten jedenfalls nach Mitteilung über das Ableben der betroffenen Person oder spätestens 10 Jahre nach Verlust der Gültigkeit einer Berechtigung zu löschen.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR40240225","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Simulatoren**
+§ 139. (1) Die Zulassung für einen Simulator ist zu erteilen, wenn nachgewiesen wird, dass dieser den festgelegten Standards für Simulatoren entspricht. In der Zulassung ist anzugeben, welche Befähigungen am Simulator beurteilt werden dürfen.
+(2) Durch Verordnung sind nähere Bestimmungen zur Ausgestaltung des behördlichen Zulassungsverfahrens sowie der technischen und funktionalen Standards der Simulatoren festzusetzen.
+(3) Die Zulassung eines Simulators ist zu widerrufen, wenn dieser die Anforderungen gemäß Abs. 2 nicht mehr erfüllt.
+(4) Die Liste der zugelassenen Simulatoren ist der Europäischen Kommission zu notifizieren.
+(5) Die von den zuständigen Behörden eines anderen Mitgliedstaates zugelassenen Simulatoren werden anerkannt.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR40240213","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Evaluierung und Qualitätssicherung**
+§ 140. (1) Unabhängige Stellen haben die Tätigkeiten im Zusammenhang mit dem Erwerb und der Beurteilung von Befähigungen sowie mit der Verwaltung von Unionsbefähigungszeugnissen, Schifferdienstbüchern und Bordbüchern bis zum 17. Jänner 2037 und anschließend mindestens alle zehn Jahre zu evaluieren.
+(2) Zur Gewährleistung eines ausreichenden Qualitätsstandards ist eine Strategie für die Qualitätssicherung festzusetzen. Hiefür ist ein System der internen Kontrolle und Dokumentation für die Qualitätssicherungsprüfung vorzusehen.
+(3) Durch Verordnung können nähere Bestimmung zum Evaluierungs- und Qualitätssicherungsverfahren festgelegt werden.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR40240226","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**3. Hauptstück**
+**Sonstige Befähigungsausweise**
+**Arten der Befähigungsausweise**
+§ 141. (1) Durch Verordnung sind Mindestanforderungen für folgende Arten der Befähigungen festzulegen:
+- 1. Kapitänspatent – Seen und Flüsse: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe auf Binnengewässern, ausgenommen Wasserstraßen und dem Inn von der Mündung in die Donau bis zum Kraftwerk Passau-Ingling;
+- 2. Schiffsführerpatent – AT: Berechtigung zur selbständigen Führung von folgenden Fahrzeugen auf Wasserstraßen und sonstigen Binnengewässern:
+  - a) Sportfahrzeuge ohne Längenbeschränkung,
+  - b) nicht frei fahrende Fähren ohne Längenbeschränkung,
+  - c) frei fahrende Fähren, deren Länge, gemessen am Schiffskörper, weniger als 20 m beträgt,
+  - d) schwimmende Geräte, deren Länge weniger als 20 m beträgt,
+  - e) Fahrzeuge des Bundesheeres, des öffentlichen Sicherheitsdienstes, des Katastrophenschutzes, der Schifffahrtsbehörden sowie der Feuerwehr und anderer Notfalldienste;
+- 3. Streckenzeugnis – AT: Berechtigung zum Befahren von österreichischen Binnenwasserstraßenabschnitten mit besonderen Risiken in Verbindung mit Schiffsführerzeugnissen, die keine Unionsbefähigungszeugnisse sind;
+- 4. Schiffsführerpatent – 20 m: Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art, deren Länge weniger als 20 m beträgt und die nicht mehr als 12 Fahrgäste befördern, soweit sie nicht unter § 117 Abs. 2 fallen, auf Wasserstraßen und sonstigen Binnengewässern, sowie von Fahrgastschiffen, deren Länge weniger als 20 m beträgt, auf Binnengewässern, ausgenommen Wasserstraßen;
+- 5. Schiffsführerpatent – 10 m: Berechtigung zur selbständigen Führung von Kleinfahrzeugen mit einer Länge bis zu 10 m, soweit sie nicht unter § 117 Abs. 2 fallen, auf Wasserstraßen und sonstigen Binnengewässern;
+- 6. Decksfrau – AT bzw. Decksmann – AT;
+- 7. Maschinistin bzw. Maschinist.
+(2) Für die Führung von Verbänden ist ein Befähigungsausweis erforderlich, dessen Berechtigungsumfang hinsichtlich der Fahrzeuglänge der Länge des Verbandes entspricht. Abweichend davon ist die Fahrzeuglänge ausschlaggebend bei Verbänden,
+- 1. bei denen zur Wahrnehmung der Aufgaben gemäß § 38 Abs. 1 ein Dienstfahrzeug der Schifffahrtsaufsicht als verbandsführendes Fahrzeug eingesetzt wird, oder
+- 2. wenn es sich beim verbandführenden Fahrzeug um ein Dienstfahrzeug der Feuerwehr mit einer Länge bis zu 10 m bei der Wahrnehmung ihrer Aufgaben gemäß den Feuerwehrgesetzen der Länder handelt und die Verbandslänge weniger als 20 m beträgt. Die Landesfeuerwehrverbände haben die Ausbildung ihrer Schiffsführerinnen bzw. Schiffsführer so zu gestalten, dass eine sichere Führung des Verbandes gewährleistet ist. Nach Absolvierung einer Prüfung ist eine entsprechende Bestätigung auszustellen, die die schiffsführende Feuerwehrfrau bzw. der schiffsführende Feuerwehrmann neben einem Befähigungsausweis nach Abs. 1 und dem Feuerwehrdienstpass mit sich zu führen hat.
+(3) Die Befähigungsausweise gelten auch für die Führung von Schwimmkörpern, die hinsichtlich der Länge, der Antriebsleistung, der Tragfähigkeit, des Fahrtgebiets und des Verwendungszweckes dem jeweiligen Berechtigungsumfang entsprechen. Schifffahrtspolizeiliche Beschränkungen für den Einsatz von Schwimmkörpern bleiben davon unberührt.
+(4) Durch Verordnung sind Art, Form und Inhalt der Befähigungsausweise unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für Schiffsführerzeugnisse zu regeln. Weiters ist festzulegen, welche Befähigungsausweise zum Führen der Bezeichnung „Kapitänin“ bzw. „Kapitän“ berechtigen.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR40240227","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Besondere Qualifikationen**
+§ 142. Durch Verordnung können für folgende Tätigkeiten an Bord, die im Hinblick auf die Sicherheit des Fahrzeuges und von Personen eine besondere Qualifikation erfordern, unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für Besatzungsmitglieder entsprechende Befähigungsausweise vorgeschrieben werden, wobei insbesondere die Voraussetzungen für die Erteilung sowie Art, Form, Inhalt, Berechtigungsumfang und Ausstellung dieser Befähigungsausweise sowie die dafür erforderliche Schulung unter Bedachtnahme auf von internationalen Organisationen geschaffene Richtlinien zu regeln sind:
+- 1. Fahrgastbetreuerin bzw. Fahrgastbetreuer;
+- 2. Fahrgast-Ersthelferin bzw. Fahrgast-Ersthelfer;
+- 3. Atemschutzgeräteträgerin bzw. Atemschutzgeräteträger.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR40240228","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Mitführen von Befähigungsausweisen**
+§ 143. Befähigungsausweise sind bei der Führung eines Fahrzeuges und bei der Ausübung von Tätigkeiten an Bord gemäß § 142 im Original mitzuführen.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR40240229","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Befähigungsausweise des Bundesheeres**
+§ 144. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität,, Innovation und Technologie (Anm. 1) hat Personen, die über einen Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres verfügen, über Antrag einen Befähigungsausweis gemäß diesem Hauptstück auszustellen, wenn der Berechtigungsumfang des Befähigungsausweises des Bundesheeres zumindest dem des Befähigungsausweises gemäß diesem Hauptstück entspricht.
+(______________
+Anm. 1: Art. 2 Z 6 der Novelle, BGBl. I Nr. 86/2025 lautet: „In [...] § 144, [...] wird jeweils die Wortfolge „für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ durch die Wortfolge „für Innovation, Mobilität und Infrastruktur“ ersetzt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR40240230","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Anerkennung ausländischer Befähigungsausweise**
+§ 145. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Staatsangehörigen, die über ausländische, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautende Ausweise verfügen, auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Hauptstück auszustellen, wenn jene zum Zeitpunkt des Erwerbs ihren Hauptwohnsitz gemäß § 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in dem Staat gehabt haben, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 122 sowie § 146 bis § 148 entsprechen.
+(2) Streckenzeugnisse gemäß den Empfehlungen internationaler Organisationen, die österreichische Streckenabschnitte enthalten, und Befähigungsausweise, deren eingetragener örtlicher Geltungsbereich österreichische Streckenabschnitte enthält, sind Streckenzeugnissen gemäß den auf Grund dieses Teils erlassenen Verordnungen gleichzuhalten.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR40240231","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Einschränkungen des Berechtigungsumfanges**
+§ 146. (1) Über Antrag der Person, die sich um einen Befähigungsausweis dieses Hauptstückes bewirbt, kann dessen Berechtigungsumfang eingeschränkt werden
+- 1. auf bestimmte Fahrzeugarten,
+- 2. auf eine bestimmte Fahrzeuglänge,
+- 3. auf einzelne Gewässer oder Gewässerteile oder
+- 4. auf Binnengewässer, ausgenommen Wasserstraßen.
+(2) Durch Verordnung sind die näheren Bestimmungen zur Einschränkung des Berechtigungsumfangs auf Grundlage des jeweiligen Befähigungsausweises zu regeln.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR40240232","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Zulassung zur Prüfung**
+§ 147. (1) Der Antrag auf Zulassung zur Prüfung gemäß § 148 ist mit einem Formblatt zu stellen, dessen Art, Form und Inhalt unter Berücksichtigung der Zulassungsvoraussetzungen durch Verordnung festzulegen ist.
+(2) Voraussetzungen für die Zulassung zur Prüfung sind
+- 1. ein den Anforderungen an die Schiffsführung entsprechendes Mindestalter,
+- 2. die geistige und körperliche Eignung zur Führung eines Fahrzeuges,
+- 3. die erforderliche Fahrpraxis für die Führung eines Fahrzeuges,
+- 4. die Ausbildung für die Leistung Erster Hilfe bzw. die Unterweisung in lebensrettenden Sofortmaßnahmen gemäß § 3 Abs. 1 Z 5 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997
+Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Berücksichtigung des angestrebten Berechtigungsumfanges zu erlassen.
+(3) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Befähigungsausweise, ausgenommen Streckenzeugnisse, nur dann, wenn die Person, die sich um einen Befähigungsausweis bewirbt, noch keinen Befähigungsausweis besitzt, der unter anderem zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern im selben Umfang berechtigt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
+(4) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Streckenzeugnisse nur dann, wenn die Person, die sich um einen Befähigungsausweis bewirbt, noch keinen für die betroffenen Streckenabschnitte anerkannten Befähigungsausweis besitzt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR40240233","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Prüfung**
+§ 148. (1) Nach der Überprüfung des Antrags auf Zulassung zur Prüfung sind der Person, die sich um einen Befähigungsausweis bewirbt, Ort und Zeit der Prüfung mitzuteilen.
 (2) Die Prüfung besteht aus theoretischen Teilen und einem praktischen Teil; sie wird in nicht öffentlichen Einzelprüfungen abgenommen. Die Prüfung gilt als bestanden, wenn alle theoretischen Teile als bestanden beurteilt werden und der praktische Teil von der zuständigen Prüferin bzw. dem zuständigen Prüfer als bestanden beurteilt wird.
 (3) Die Inhalte der theoretischen und der praktischen Prüfung sowie die Prüfungsmodalitäten sind unter Berücksichtigung der durch internationale Organisationen geschaffenen Richtlinien durch Verordnung festzulegen.
 
-## § 126
-<!-- {"label":"§ 126","id":"NOR40155158","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 149
+<!-- {"label":"§ 149","id":"NOR40240234","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Ergänzungsprüfung und Nachprüfung**
-§ 126. (1) Ist die Bewerberin bzw. der Bewerber bereits Inhaberin bzw. Inhaber eines eingeschränkten Befähigungsausweises, kann eine der Erweiterung des Berechtigungsumfangs dieses Ausweises dienende Prüfung auf die entsprechenden Fachgebiete der theoretischen Prüfung oder auf die praktische Prüfung eingeschränkt werden.
-(2) Begeht die Inhaberin bzw. der Inhaber eines Befähigungsnachweises eine grobe Verletzung schifffahrtsrechtlicher Vorschriften, die auf mangelnde fachliche Befähigung schließen lässt, kann die Behörde eine Nachprüfung verfügen. Die Nachprüfung erstreckt sich auf jene Fachgebiete bzw. Prüfungsteile, die von der Behörde unter Bedachtnahme auf die aufgetretenen Mängel festgesetzt werden.
+**Ergänzungsprüfung**
+§ 149. Bewerberinnen bzw. Bewerber welche bereits über einen gemäß § 146 eingeschränkten Befähigungsausweis oder einen Befähigungsausweis, für welchen eine zusätzliche Berechtigung gemäß § 120 Abs. 1 erworben werden soll, verfügen kann eine der Erweiterung des Berechtigungsumfangs dieses Ausweises dienende Prüfung auf die entsprechenden Fachgebiete der theoretischen Prüfung oder auf die praktische Prüfung eingeschränkt werden.
 
-## § 127
-<!-- {"label":"§ 127","id":"NOR40155159","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 150
+<!-- {"label":"§ 150","id":"NOR40240235","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Prüfungsorgan**
-§ 127. (1) Das Prüfungsorgan für Befähigungsausweise, deren Berechtigungsumfang
-- a) die Führung von Fahrzeugen mit einer Länge von mehr als 10 m oder zur Beförderung von mehr als 12 Fahrgästen auf Wasserstraßen
-- b) die Führung von Fahrzeugen mit einer Länge von mehr als 20 m oder zur Beförderung von mehr als 12 Fahrgästen auf anderen Gewässern als Wasserstraßen
-einschließt, besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
-(2) Das Prüfungsorgan für andere Befähigungsausweise gemäß § 119 Abs. 1 und 2 besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer und einer technischen Prüferin bzw. einem technischen Prüfer, von denen eine bzw. einer auch die praktische Prüfung abnimmt.
-(3) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
-(4) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen; reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden.
-(5) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest einen Befähigungsauweis besitzen, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
-(6) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Inhaberinnen und Inhaber eines dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweises mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang zu bestellen.
-(7) Als technische Prüferinnen und Prüfer sowie als Prüferinnen und Prüfer für die praktische Prüfung gemäß Abs. 2 sind Bedienstete zu bestellen, die zumindest einen dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweis besitzen.
-(8) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Eine Wiederbestellung ist zulässig.
-(9) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüferinnen und Prüfer zu führen.
+§ 150. (1) Das Prüfungsorgan für das Kapitänspatent – Seen und Flüsse gemäß § 141 Abs. 1 Z 1 und das Schiffsführerpatent – AT gemäß § 141 Abs. 1 Z 2 besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer, einer technischen Prüferin bzw. einem technischen Prüfer und einer nautischen Prüferin bzw. einem nautischen Prüfer, welche bzw. welcher auch die praktische Prüfung abnimmt.
+(2) Das Prüfungsorgan für das Schiffsführerpatent – 20 m gemäß § 141 Abs. 1 Z 4 und das Schiffsführerpatent – 10 m gemäß § 141 Abs. 1 Z 5 besteht zumindest aus einer rechtskundigen Prüferin bzw. einem rechtskundigen Prüfer und einer technischen Prüferin bzw. einem technischen Prüfer. Die praktische Prüfung ist von einer technischen Prüferin bzw. einem technischen Prüfer, einer rechtlichen Prüferin bzw. einem rechtlichen Prüfer oder von einer nautischen Prüferin bzw. einem nautischen Prüfer abzunehmen.
+(3) Die Prüfung für das Streckenzeugnis – AT gemäß § 141 Abs. 1 Z 3 wird von einer nautischen Prüferin bzw. einem nautischen Prüfer abgenommen.
+(4) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben aus den in ihrem Wirkungsbereich mit Angelegenheiten des Schifffahrtswesens befassten aktiven Bediensteten des rechtskundigen Dienstes und des höheren technischen Dienstes rechtskundige und technische Prüferinnen bzw. Prüfer zu bestellen. Reicht die Anzahl der technischen Prüferinnen und Prüfer des höheren technischen Dienstes nicht aus, dürfen als technische Prüferinnen und Prüfer bei Vorliegen der sonstigen Voraussetzungen auch Bedienstete des gehobenen technischen Dienstes bestellt werden. Reicht die Anzahl der Prüferinnen und Prüfer aus dem öffentlichen Dienst nicht aus, dürfen bei Vorliegen der sonstigen Voraussetzungen qualifizierte Personen, die nicht in einem Dienstverhältnis zur Republik Österreich stehen, als Prüferinnen und Prüfer bestellt werden.
+(5) Als technische Prüferinnen und Prüfer gemäß Abs. 1 sind Bedienstete zu bestellen, die zumindest einen Befähigungsausweis besitzen, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt.
+(6) Als technische Prüferinnen und Prüfer sowie als Prüferinnen und Prüfer für die praktische Prüfung gemäß Abs. 2 sind Bedienstete zu bestellen, die hinsichtlich der Fahrzeuglänge zumindest einen dem angestrebten Berechtigungsumfang entsprechenden Befähigungsausweis besitzen.
+(7) Als nautische Prüferinnen und Prüfer gemäß Abs. 1 sind Personen, die über ein dem angestrebten Berechtigungsumfang entsprechendes Befähigungszeugnis mit einer entsprechenden Erfahrung auf Fahrzeugen gemäß dem angestrebten Berechtigungsumfang verfügen, zu bestellen.
+(8) Die Zuordnung der Prüfungsgegenstände zu den einzelnen Fachprüferinnen und -prüfern ist entsprechend deren Qualifikation durch Verordnung festzulegen.
+(9) Die Bestellung zur Prüferin bzw. zum Prüfer darf höchstens für die Dauer von fünf Jahren erfolgen. Die Wiederbestellung ist zulässig.
+(10) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen bestellten Prüferinnen und Prüfer zu führen.
 
-## § 128
-<!-- {"label":"§ 128","id":"NOR40155160","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 151
+<!-- {"label":"§ 151","id":"NOR40240236","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Prüfungstaxen**
-§ 128. (1) Bewerberinnen und Bewerber haben entsprechend dem angestrebten Befähigungsausweis eine Prüfungstaxe an die Gebietskörperschaft zu entrichten, die den Amtsaufwand der für die Prüfung zuständigen Behörde zu tragen hat; davon gebühren 75 vH den Prüferinnen bzw. Prüfern zu gleichen Teilen als Prüfungsentschädigung.
+§ 151. (1) Personen, die sich um einen Befähigungsausweis bewerben, haben entsprechend dem angestrebten Befähigungsausweis eine Prüfungstaxe an die Gebietskörperschaft zu entrichten, die den Amtsaufwand der für die Prüfung zuständigen Behörde zu tragen hat; davon gebühren 75 vH den Prüfenden zu gleichen Teilen als Prüfungsentschädigung.
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
-## § 129
-<!-- {"label":"§ 129","id":"NOR40208859","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+## § 152
+<!-- {"label":"§ 152","id":"NOR40240237","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**Entziehung des Befähigungsausweises**
-§ 129. (1) Der Befähigungsausweis ist zu entziehen, wenn die Inhaberin bzw. der Inhaber
-- 1. eines der im § 124 Abs. 2 Z 2 und 3 angeführten Erfordernisse nicht mehr erfüllt;
-- 2. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
-- 3. sich einer gemäß § 126 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat;
-- 4. einen anderen Befähigungsausweis mit vergleichbarem Berechtigungsumfang erwirbt, der zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern berechtigt;
-- 5. die Nachweise gemäß § 123 Abs. 4 nicht vorlegt.
-(2) Die Inhaberin bzw. der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des Entziehungsbescheids zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
-(3) Inhaberinnen und Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 2 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
-(4) Hat die Inhaberin bzw. der Inhaber des Befähigungsausweises
-- 1. ein Fahrzeug, einen Schwimmkörper oder einen Verband der gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,25 mg/l geführt oder
-- 2. ein Fahrzeug, einen Schwimmkörper oder einen Verband der nicht gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,8 g/l (0,8 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,4 mg/l geführt,
-ist das Erfordernis der persönlichen Verlässlichkeit gemäß § 124 Abs. 2 Z 3 für die Dauer von sechs Monaten, im ersten Wiederholungsfall für die Dauer von einem Jahr, im zweiten Wiederholungsfall unbefristet nicht mehr erfüllt.
-(5) Für Inhaberinnen und Inhaber ausländischer Befähigungsausweise sind unter den Voraussetzungen und für die Dauer gemäß Abs. 4 die Bestimmungen des Abs. 3 sinngemäß anzuwenden.
-(6) Wurde der Inhaberin bzw. dem Inhaber des Befähigungsausweises ein ihr bzw. ihm nach Eisenbahn-, Luftfahrt- oder Kraftfahrrecht ausgestellter Befähigungsausweis wegen Führens eines Fahrzeugs im Sinne dieser Bestimmungen in einem durch Alkohol beeinträchtigten Zustand rechtskräftig entzogen, ist das Erfordernis der persönlichen Verlässlichkeit gemäß § 124 Abs. 2 Z 3 als für die Dauer dieser Entziehung nicht mehr erfüllt anzunehmen.
-(7) Der gemäß Abs. 1 Z 1 entzogene Befähigungsausweis ist unverzüglich wieder auszuhändigen, sobald alle Erfordernisse gemäß § 124 Abs. 2 erfüllt sind.
+**Verlängerung der Gültigkeit zeitlich befristeter Befähigungsausweise**
+§ 152. (1) Die Gültigkeit eines befristet ausgestellten Befähigungsausweises kann bei rechtzeitig vor Ablauf der Gültigkeit gestelltem Antrag durch Vorlage des in § 147 Abs. 2 Z 2 genannten Nachweises verlängert werden.
+(2) Die Verlängerung der Gültigkeit erfolgt in Form der Ausstellung eines neuen Befähigungsausweises gegen Rückgabe des Befähigungsausweises, dessen Gültigkeit befristet ist.
 
-## § 130
-<!-- {"label":"§ 130","id":"NOR40155162","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
-
-**Vorläufige Abnahme des Befähigungsausweises**
-§ 130. (1) Die Organe gemäß § 38 Abs. 2 sind berechtigt, einer Person, die sich offenbar in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befindet, den Befähigungsausweis vorläufig abzunehmen, wenn sie ein Fahrzeug führt, in Betrieb nimmt oder in Betrieb zu nehmen versucht. Bei der vorläufigen Abnahme ist eine Bescheinigung auszustellen, in der die Gründe für die Abnahme und eine Belehrung über die zur Wiedererlangung des Befähigungsausweises erforderlichen Schritte enthalten sind.
-(2) Ein vorläufig abgenommener Befähigungsausweis ist unverzüglich der Behörde vorzulegen, die für die Entziehung des Befähigungsausweises (§ 129 Abs. 1) bzw. die Aberkennung des Rechtes zur Führung von Fahrzeugen auf österreichischen Gewässern (§ 129 Abs. 3) zuständig ist; wurde der Befähigungsausweis jedoch wegen eines außergewöhnlichen Erregungs- oder Ermüdungszustandes vorläufig abgenommen, ist er der Besitzerin bzw. dem Besitzer wieder auszufolgen, wenn diese bzw. dieser die volle Herrschaft über ihren bzw. seinen Geist und ihren bzw. seinen Körper vor Ablauf von zwei Tagen, gerechnet vom Tag der vorläufigen Abnahme, wieder erlangt hat.
-(3) Die im Abs. 2 angeführte Behörde hat den vorläufig abgenommenen Befähigungsausweis der Besitzerin bzw. dem Besitzer auf Antrag wieder auszufolgen, sofern nicht das Entziehungs- bzw. das Aberkennungsverfahren eingeleitet wird.
-(4) Vor Wiederausfolgung eines vorläufig abgenommenen Befähigungsausweises ist das selbstständige Führen von Fahrzeugen, für die ein Befähigungsausweis vorgeschrieben ist, nicht zulässig.
-
-## § 131
-<!-- {"label":"§ 131","id":"NOR40155163","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 153
+<!-- {"label":"§ 153","id":"NOR40240238","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Verzeichnis**
-§ 131. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse über die von ihnen ausgestellten Befähigungsausweise zu führen.
-(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach der Art der Befähigungsausweise getrennten und jeweils nach den Namen der Inhaberinnen und Inhaber alphabetisch geordneten Aufstellung.
+§ 153. (1) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Landeshauptfrauen bzw. Landeshauptmänner haben Verzeichnisse der Befähigungsausweise, die unter ihrer Zuständigkeit ausgestellt werden, und gegebenenfalls auch der Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden, zu führen.
+(2) In einem Verzeichnis gemäß Abs. 1 werden die im Befähigungsausweis angeführten Daten, die Zustelladresse, die Kontaktdaten, der Status des Befähigungsausweises, die ausstellende Behörde sowie die Daten für die Nutzerverwaltung mit Zugangsdaten, Kontaktdaten und Berechtigungen der behördlichen Nutzer erfasst.
+(3) Daten gemäß Abs. 2, die für die Herstellung eines schriftlich ausgefertigten Ausweises erforderlich sind, können an die mit der schriftlichen Ausfertigung beauftragten Stellen und Behörden übermittelt werden.
+(4) Alle personenbezogenen Daten, die sich in dem in Abs. 1 genannten Verzeichnis befinden, dürfen nicht länger gespeichert werden, als es für die Zwecke erforderlich ist, zu denen die Daten erhoben wurden bzw. zu denen sie weiterverarbeitet werden. Sobald diese Daten für die betreffenden Zwecke nicht mehr benötigt werden, sind sie zu vernichten.
+(5) Unbeschadet des Abs. 4 sind personenbezogene Daten jedenfalls nach Mitteilung über das Ableben der betroffenen Person oder spätestens 10 Jahre nach Verlust der Gültigkeit einer Berechtigung zu löschen.
 
-## § 132
-<!-- {"label":"§ 132","id":"NOR40155164","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 154
+<!-- {"label":"§ 154","id":"NOR40240239","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **4. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 132. (1) Behörden im Sinne dieses Teiles sind
-- 1. die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie für Befähigungsausweise, deren Berechtigungsumfang die Führung von Fahrzeugen mit einer Länge von mehr als 10 m oder zur Beförderung von mehr als 12 Fahrgästen auf Wasserstraßen einschließt sowie für Befähigungsausweise gemäß § 119 Abs. 3, § 120 und § 121 Abs 2;
-- 2. die Landeshauptfrau bzw. der Landeshauptmann von Niederösterreich, von Oberösterreich oder von Wien nach freier Wahl für Befähigungsausweise, deren Berechtigungsumfang die Führung von Fahrzeugen mit einer Länge bis zu 10 m auf Wasserstraßen einschließt;
-- 3. eine Landeshauptfrau bzw. ein Landeshauptmann nach freier Wahl für andere Befähigungsausweise;
+§ 154. (1) Behörden im Sinne dieses Teiles sind
+- 1. die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie für Unionsbefähigungszeugnisse sowie für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 2 und Z 3;
+- 2. die Landeshauptfrau bzw. der Landeshauptmann von Oberösterreich, Niederösterreich oder Wien nach freier Wahl für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 4 und Z 5;
+- 3. eine Landeshauptfrau bzw. ein Landeshauptmann nach freier Wahl für Befähigungszeugnisse gemäß § 141 Abs. 1 Z 1 sowie für gemäß § 146 Abs. 1 Z 4 auf andere Gewässer als Wasserstraßen eingeschränkte Befähigungszeugnisse gemäß § 141 Abs. 1 Z 4 und Z 5;
 - 4. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Für die Erlassung von Verordnungen nach diesem Teil ist die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie zuständig.
-(3) Die Überwachung der Einhaltung der Bestimmungen dieses Teils und der auf Grund dieses Teils erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
+(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist für die Zulassung von Simulatoren gemäß § 139 zur Beurteilung von praktischen Befähigungen zuständig.
+(3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist für die Bestellung sachverständiger Ärzte zur Begutachtung der medizinischen Tauglichkeit von Personen, die sich um ein Unionsbefähigungszeugnis gemäß § 131 Abs. 3 bis Abs. 5 bewerben, zuständig.
+(4) Für die Erlassung von Verordnungen nach diesem Teil ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zuständig.
+(5) Die Überwachung der Einhaltung der Bestimmungen dieses Teils und der auf Grund dieses Teils erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
+(6) Die Eintragung der Kontrollvermerke in Schifferdienstbücher (§ 127 Abs. 1) obliegt den Organen gemäß § 38 Abs. 2.
 
-## § 133
-<!-- {"label":"§ 133","id":"NOR40155165","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 155
+<!-- {"label":"§ 155","id":"NOR40240240","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
 **Strafbestimmungen**
-§ 133. (1) Wer gegen die Vorschriften dieses Teils oder der auf Grund dieses Teils erlassenen Verordnungen verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
+§ 155. (1) Wer gegen die Vorschriften dieses Teils oder der auf Grund dieses Teils erlassenen Verordnungen verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
-- 1. ein Fahrzeug oder einen Schwimmkörper ohne entsprechenden Befähigungsausweis führt oder eine Tätigkeit gemäß § 119 Abs. 3 ohne entsprechenden Befähigungsausweis ausübt (§§ 117, 119 und 130);
-- 2. den Befähigungsausweis beim Führen eines Fahrzeugs nicht im Original mitführt (§ 119 Abs. 4);
-- 3. die Bezeichnung „Kapitänin“ bzw. „Kapitän“ führt, ohne einen entsprechenden Befähigungsausweis zu besitzen (§ 119 Abs. 2);
-- 4. als Inhaberin bzw. Inhaber eines Befähigungsausweises die von der Behörde vorgeschriebenen Einschränkungen nicht einhält (§ 123 Abs. 1);
-- 5. als Inhaberin bzw. Inhaber eines Befähigungsausweises die von der Behörde anlässlich der Erteilung des Befähigungsausweises oder nachträglich erteilten Auflagen oder Bedingungen, die auf Grund einer Beeinträchtigung der körperlichen Eignung erforderlich sind oder geworden sind, nicht einhält (§ 123 Abs. 2).
+- 1. ein Fahrzeug oder einen Schwimmkörper ohne entsprechendes Befähigungszeugnis nach dem 2. oder 3. Hauptstück führt oder eine Tätigkeit für den Betrieb eines Fahrzeuges oder eines Schwimmkörpers ohne entsprechendem Befähigungszeugnis nach dem 2. oder 3. Hauptstück ausübt;
+- 2. das Befähigungszeugnis nach dem 2. oder 3. Hauptstück beim Führen eines Fahrzeuges nicht im Original oder in digitaler Form oder als Ausdruck mitführt (§ 120 Abs. 3) oder eine Tätigkeit als Mitglied einer Decksmannschaft, Sachkundige für Flüssigerdgas, Sachkundige für die Fahrgastschifffahrt oder Maschinistin bzw. Maschinist ohne Mitführen des entsprechenden Befähigungszeugnisses nach dem 2. oder 3. Hauptstück im Original ausübt;
+- 3. die Bezeichnung „Kapitänin“ bzw. „Kapitän“ führt, ohne ein entsprechendes Befähigungszeugnis zu besitzen (§ 129 Abs. 3 und § 141 Abs. 4);
+- 4. als Person, die über ein Befähigungszeugnis verfügt, die von der Behörde verhängten Einschränkungen nicht einhält (§ 146);
+- 5. als Person, die über ein Befähigungszeugnis verfügt, die von der Behörde anlässlich der Erteilung des Befähigungszeugnisses oder nachträglich erteilten Auflagen oder Bedingungen, die auf Grund einer Beeinträchtigung der körperlichen Eignung erforderlich sind oder geworden sind, nicht einhält (§ 122 Abs. 1);
+- 6. als Schiffsführerin bzw. Schiffsführer die nach § 127 ausgestellten Dokumente nicht ordnungsgemäß führt.
 (3) Für die Durchführung eines Verwaltungsstrafverfahrens gegen Personen ohne Zustelladresse im Inland gelten die Bestimmungen des § 43.
 
-## § 134
-<!-- {"label":"§ 134","id":"NOR40155166","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 156
+<!-- {"label":"§ 156","id":"NOR40240241","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Übergangsbestimmungen**
-§ 134. (1) Die auf Grund der Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerverordnung, BGBl. Nr. 134/1932 in der Fassung des Bundesgesetzes BGBl. Nr. 90/1971, ausgestellten Patente sowie die auf Grund des Schiffahrtsgesetzes1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, und die nach den Bestimmungen dieses Teils vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 ausgestellten Befähigungsausweise gelten weiter.
-(2) Die auf Grund früherer Rechtsvorschriften ausgestellten Befähigungsausweise können entsprechend ihrem Berechtigungsumfang über Antrag der Inhaberin bzw. des Inhabers durch Befähigungsausweise gemäß diesem Teil ersetzt werden. Durch Verordnung sind Bestimmungen zu erlassen, welche Befähigungsausweise durch Befähigungsausweise gemäß diesem Teil ersetzt werden können.
-(3) Die gemäß § 121 Abs. 1 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung ausgestellten Bescheinigungen über die Anerkennung eines ausländischen Befähigungsausweises gelten weiter.
-(4) Die Bestimmungen gemäß § 126 und § 129 Abs. 1 gelten sinngemäß auch für Befähigungsausweise, die gemäß Abs. 1 weitergelten.
-(5) Über Antrag kann Inhaberinnen und Inhabern eines vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 ausgestellten Kapitänspatents für Wasserstraßen vorbehaltlich einer bestehenden geografischen Einschränkung ein Streckenzeugnis für die gesamte Donau mit Ausnahme der Seeschifffahrtsstraßen ausgestellt werden.
-(6) Anträge zur Erlangung des Befähigungsausweises gemäß § 123 Abs. 1 Z 2 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung sind von der bis dahin zuständigen Behörde zu erledigen.
-(7) Der Befähigungsausweis gemäß § 123 Abs. 1 Z 7 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung gilt als Nachweis der Voraussetzungen gemäß § 5 Abs. 2d.
+§ 156. (1) Die auf Grund der Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerverordnung, BGBl. Nr. 134/1932 in der Fassung des Bundesgesetzes BGBl. Nr. 90/1971, ausgestellten Patente sowie die auf Grund des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, und die nach den Bestimmungen dieses Teils in der Fassung BGBl. I Nr. 24/2020 und nach früheren Fassungen ausgestellten Befähigungsausweise und die in Schifferdienstbücher eingetragenen Befähigungen gelten weiter.
+(2) Die auf Grund früherer Rechtsvorschriften ausgestellten Befähigungsausweise können entsprechend ihres Berechtigungsumfanges über Antrag der Personen, die über diese verfügen, durch Befähigungsausweise gemäß diesem Teil ersetzt werden. Durch Verordnung sind nähere Bestimmungen über diese Ersetzungen sowie über die Weitergeltung von in Schifferdienstbüchern eingetragenen Befähigungen zu erlassen.
+(3) Die gemäß § 121 Abs. 1 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung ausgestellten Bescheinigungen über die Anerkennung eines ausländischen Befähigungsausweises gelten bis 17. Jänner 2032 weiter.
+(4) Die Bestimmungen der §§ 125, 126 und 149 gelten sinngemäß auch für Befähigungsausweise, die gemäß Abs. 1 weitergelten.
+(5) Der Befähigungsausweis gemäß § 123 Abs. 1 Z 7 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung gilt als Nachweis der Voraussetzungen gemäß § 5 Abs. 2d.
+(6) Abweichend von Abs. 1 gelten zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch die Richtlinie 2013/22/EU, ABl. Nr. L 158 vom 10.06.2013 S. 356, sowie von einem EU- oder EWRStaat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.09.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, entsprechend dem eingetragenen Berechtigungsumfang einschließlich der erworbenen besonderen Berechtigungen für Streckenabschnitte, die Fahrt mit Radar und die Beförderung von Fahrgästen bis längstens 17. Jänner 2032 als Befähigungsausweise gemäß dem 2. Hauptstück dieses Teils.
+(7) Abweichend von Abs. 6 gelten für Besatzungsmitglieder von Fähren die nach früheren Rechtsvorschriften ausgestellten Befähigungsausweise und die in Schifferdienstbücher eingetragenen Befähigungen, die nicht in den Anwendungsbereich der Richtlinie 96/50/EG fallen und vor dem 18. Jänner 2022 ausgestellt wurden, bis längstens 17. Jänner 2042 weiter. Vor Ablauf dieser Frist können die Befähigungsausweise und die in Schifferdienstbücher eingetragenen Befähigungen über Antrag der Personen, die über diese verfügen, durch Befähigungsausweise gemäß diesem Teil ersetzt werden. Durch Verordnung sind nähere Bestimmungen über diese Ersetzungen zu erlassen.
 
-## § 140
-<!-- {"label":"§ 140","id":"NOR40155167","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+## § 157
+<!-- {"label":"§ 157","id":"NOR40240214","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
-**8. Teil**
-Schiffsführerschulen
+**Übergangsbestimmung**
+§ 157. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR40240215","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**9. Teil**
+**Schlußbestimmungen**
+**Inkrafttreten**
+§ 158. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
+(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 61, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(3) Abweichend von Abs. 1 treten der 6. und der 7. Teil mit 1. Juli 1997 in Kraft.
+(4) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft gesetzt werden.
+(5) § 42 Abs. 1 und Abs. 3, § 72 Abs. 1, § 88 Abs. 1, § 97 Abs. 1, § 114 Abs. 1, § 138 Abs. 1 und § 147 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
+(6) § 37, § 49 und § 71 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. In diesem Zeitpunkt anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
+(7) § 31 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005 tritt mit 1. Jänner 2006 in Kraft.
+(8) § 112 Abs. 5 tritt mit 1. Juli 2009 in Kraft.
+(9) § 6 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
+(11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(12) § 55 Abs. 2, § 76 Abs. 1 Z 4 sowie § 118 Abs. 1 bis 3 und 5 in der Fassung BGBl. I Nr. 55/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(12a) § 71a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 72 Abs. 2, § 85 Abs. 2 Z 2, § 87a samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 88 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2015 treten mit 28. Mai 2015 in Kraft.
+(13) § 24 Abs. 17 und 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(14) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 1, 46 und 47, § 6, § 18 Abs. 5, § 20 Abs. 1, § 21 Abs. 1, § 23 Abs. 2 und 5, § 29 Abs. 3, § 31 Abs. 1, 3a und 5, § 37 Abs. 4, § 38 Abs. 4 und Abs. 8 Z 2, § 40 Abs. 3 Z 2 und 4, § 42 Abs. 2 Z 2a und 21a, § 78 Abs. 1 Z 1, § 100 Abs. 2, § 101 Abs. 1 Z 3, 4, 5 und 6, § 102 Abs.2, 3 sowie 7 bis 9, § 103 Abs. 3 und Abs. 7 Z 1, § 105 Abs. 2 bis 5, § 106 Abs. 1 Z 6 und Abs. 2 Z 4, § 108, § 109 Abs. 1, 2, 2a, 3, 4, 6, 7 und 10, § 110, § 111 Abs. 3 und 4, § 112 Abs. 2, 2a bis 2c und 4, § 113 Abs. 1 lit. e, § 121 Abs. 1, § 124 Abs. 3 und 4, § 129 Abs. 1 Z 4 und 5, § 149 und § 153 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(15) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt rückwirkend am 14. März 2020 in Kraft.
+(16) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 11a., Z 15, Z 15a., Z 15b., Z 32, Z 42 bis 47, § 5 Abs. 2d letzter Satz, § 6 Abs. 3, § 14, § 24 Abs. 9 und 17, § 26 Abs. 1 letzter Halbsatz, § 31 Abs. 1, § 42 Abs. 2 Z 3, § 49 Abs. 1 Z 7, § 76 Abs. 3c, § 77 Abs. 1 Z 7, § 80 Abs. 2 Z 1 und 2, § 83 Abs. 3 und 5, § 99 Abs. 3, § 108 Abs. 5 und 6, § 109 Abs. 10, der 7. Teil, § 158 Abs. 16, § 162 Z 8 und § 163 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021 treten mit 17. Jänner 2022 in Kraft.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR40240216","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Außerkrafttreten bestehender Rechtsvorschriften**
+§ 159. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+(2) § 78 Abs. 2 Z 3 und 4, § 101 Abs. 4 sowie § 140 bis § 148 treten mit Ablauf des Tages der Kundmachung von BGBl. I Nr. 180/2013 außer Kraft.
+(3) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 31. Dezember 2020 außer Kraft.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR40240217","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Weitergeltung bestehender Rechtsvorschriften**
+§ 160. Dieses Bundesgesetz bildet die Rechtsgrundlage der auf Grund des Schiffahrtsgesetzes 1990 erlassenen Verordnungen.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR40240218","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
+
+**Anwendung anderer bundesgesetzlicher Vorschriften**
+§ 161. Die in diesem Bundesgesetz zitierten bundesgesetzlichen Vorschriften sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40240242","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 162","id":"NOR40240243","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Umsetzungshinweis**
 § 162. Durch die Bestimmungen dieses Bundesgesetzes werden umgesetzt:
@@ -1831,7 +2136,7 @@ Schiffsführerschulen
 - 9. die Richtlinie 2021/1233/EU zur Abänderung der Richtlinie 2017/2397/EU bezüglich der Übergangsbestimmungen für die Anerkennung von Zeugnissen von Drittstaaten.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40241040","since":"2021-12-31","amended_by":"BGBl. I Nr. 230/2021"} -->
+<!-- {"label":"§ 163","id":"NOR40241222","since":"2022-01-17","amended_by":"BGBl. I Nr. 230/2021"} -->
 
 **Vollziehung**
 § 163. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
