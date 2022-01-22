@@ -841,7 +841,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40240525","since":"2021-12-30","amended_by":"BGBl. II Nr. 598/2021"} -->
+<!-- {"label":"§ 62","id":"NOR40241533","since":"2022-01-22","amended_by":"BGBl. II Nr. 27/2022"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -852,9 +852,10 @@ zu erfolgen.
 (4) Die Anlage 1 in der Fassung von BGBl. II Nr. 185/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (5) Die Anlage 1 in der Fassung von BGBl. II Nr. 488/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (6) Die Anlage 1 in der Fassung von BGBl. II Nr. 598/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) Die Anlage 1 in der Fassung von BGBl. II Nr. 27/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40240526","since":"2021-12-30","amended_by":"BGBl. II Nr. 598/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241534","since":"2022-01-22","amended_by":"BGBl. II Nr. 27/2022"} -->
 
 **Anlage 1**
 **(zu § 8)**
@@ -1079,7 +1080,7 @@ Neudörfl
 - 26. Weißenkirchen in der Wachau
 - 27. Schönberg am Kamp
 - 28. Droß
-**im Bezirk Lilienfeld dieGemeinden:**
+**im Bezirk Lilienfeld die Gemeinden:**
 - 1. Eschenau
 - 2. Lilienfeld
 - 3. St. Veit an der Gölsen
@@ -1194,8 +1195,10 @@ Neudörfl
 **die Bezirke:**
 - 1. Braunau am Inn
 - 2. Ried im Innkreis
-- 3. Schärding
-- 4. Vöcklabruck
+- 3. Rohrbach
+- 4. Schärding
+- 5. Urfahr-Umgebung
+- 6. Vöcklabruck
 **im Bezirk Eferding die Gemeinden:**
 - 1. Alkoven
 - 2. Aschach an der Donau
@@ -1260,13 +1263,6 @@ Neudörfl
 - 8. St. Nikola an der Donau
 - 9. Saxen
 - 10. Waldhausen im Strudengau
-**im Bezirk Rohrbach die Gemeinden:**
-- 1. Hofkirchen im Mühlkreis
-- 2. Kirchberg ob der Donau
-- 3. Niederkappel
-- 4. Pfarrkirchen im Mühlkreis
-- 5. Neustift im Mühlkreis
-- 6. St. Martin im Mühlkreis
 **im Bezirk Steyr-Land die Gemeinden:**
 - 1. Adlwang
 - 2. Bad Hall
@@ -1276,16 +1272,6 @@ Neudörfl
 - 6. St. Ulrich bei Steyr
 - 7. Sierning
 - 8. Waldneukirchen
-**im Bezirk Urfahr-Umgebung die Gemeinden:**
-- 1. Eidenberg
-- 2. Feldkirchen an der Donau
-- 3. Goldwörth
-- 4. Gramastetten
-- 5. Oberneukirchen
-- 6. Ottensheim
-- 7. Puchenau
-- 8. Steyregg
-- 9. Walding
 **im Bezirk Wels-Land die Gemeinden:**
 - 1. Bad Wimsbach-Neydharting
 - 2. Eberstalzell
