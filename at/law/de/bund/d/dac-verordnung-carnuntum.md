@@ -64,7 +64,7 @@ language_status: "official"
 (2) Bei Qualitätsweinen aus Trauben aus dem Weinbaugebiet Carnuntum, die nicht als Carnuntum DAC in Verkehr gebracht werden, dürfen keine näheren geographischen Angaben als das Bundesland verwendet werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40217704","since":"2019-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241669","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Carnuntum DAC**
@@ -73,4 +73,4 @@ Hainburg: Bad Deutsch Altenburg, Hainburg, Wolfsthal
 Höflein: Höflein
 Petronell – Carnuntum: Hollern, Petronell – Carnuntum, Wildungsmauer, Haslau/Donau, Maria Ellend, Regelsbrunn
 Prellenkirchen: Berg, Deutsch Haslau, Hundsheim, Prellenkirchen, Schönabrunn
-Stixneusiedl: Enzersdorf, Karlsdorf, Sarasdorf, Gallbrunn
+Stixneusiedl: Enzersdorf, Karlsdorf, Sarasdorf, Gallbrunn, Stixneusiedl
