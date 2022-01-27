@@ -13,7 +13,7 @@ language_status: "official"
 # Großlagenverordnung 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40209763","since":"2018-11-30","amended_by":"BGBl. II Nr. 299/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40241667","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Großlagen**
 § 1. Für die Weinbauflächen innerhalb der nachfolgend angeführten Weinbaugebiete werden folgende Großlagen festgesetzt:
@@ -52,11 +52,11 @@ language_status: "official"
 (Anm.: Z 3 aufgehoben durch BGBl. II Nr. 299/2018)
 - 4. Weinbaugebiet Vulkanland Steiermark:
   - a) Oststeiermark: politische Bezirke Hartberg-Fürstenfeld und Weiz.
-  - 5. Weinbaugebiet Wien:
+- 5. Weinbaugebiet Wien:
   - a) Bisamberg-Wien: Katastralgemeinden Strebersdorf, Stammersdorf und Groß-Jedlersdorf;
   - b) Kahlenberg: Katastralgemeinden Kahlenbergerdorf und Josefsdorf;
   - c) Nußberg: Katastralgemeinden Nußdorf und Heiligenstadt;
-  - d) Maurerberg: Katastralgemeinden Mauer, Kalksburg und Rodaun;
+  - (d) Maurerberg: Katastralgemeinden Mauer, Kalksburg, Rodaun und Liesing;
   - e) Laaerberg: Katastralgemeinde Oberlaa Stadt.
 
 ## § 2
