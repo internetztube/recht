@@ -20,10 +20,10 @@ language_status: "official"
 - 2. Rotweinrebsorten: Blauburger, Blauer Burgunder (Blauer Spätburgunder, Blauburgunder, Pinot Noir), Blauer Portugieser, Blauer Wildbacher, Blaufränkisch (Frankovka), Cabernet Franc, Cabernet Sauvignon, Merlot, Rathay, Roesler, Rosenmuskateller, St. Laurent, Syrah (Shiraz), Zweigelt (Blauer Zweigelt, Rotburger).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205537","since":"2018-07-24"} -->
+<!-- {"label":"§ 2","id":"NOR40241631","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 § 2. Für die Erzeugung von Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung dürfen zusätzlich zu den in § 8 Abs. 2 des Weingesetzes 2009, BGBl. I Nr. 111/2009 genannten Rebsorten folgende Rebsorten verwendet werden:
-- 1. Weißweinrebsorten: Bronner, Cabernet blanc, Donauriesling, Donauveltliner, Johanniter;
+- 1. Weißweinrebsorten: Bronner, Cabernet blanc, Donauriesling, Donauveltliner und Johanniter; Solaris jedoch ausschließlich für Weine, die aus im Weinbaugebiet Bergland geernteten Trauben hergestellt werden;
 - 2. Rotweinrebsorten: Cabernet Jura, Pinot Nova, Regent.
 
 ## § 3
