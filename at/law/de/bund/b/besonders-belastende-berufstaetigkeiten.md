@@ -25,8 +25,8 @@ language_status: "official"
   - b) Soldaten während eines Auslandseinsatzes nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, sofern der Anteil des Außendienstes im Rahmen des Auslandseinsatzes dem nach lit. a maßgebenden entspricht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076344","since":"2007-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40241627","since":"2022-01-27","amended_by":"BGBl. II Nr. 31/2022"} -->
 
 **In-Kraft-Treten**
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
-(2) § 1 Z 4 tritt mit demjenigen Zeitpunkt außer Kraft, mit dem eine bundesgesetzliche dienstrechtliche Regelung über Tätigkeiten mit erhöhter Gefährdung in Kraft tritt. Gleichzeitig wird der Strichpunkt am Ende der Z 3 durch einen Punkt ersetzt.
+(2) § 1 Z 4 in der Fassung des BGBl. II Nr. 31/2022 tritt am 1. Jänner 2023 in Kraft.
