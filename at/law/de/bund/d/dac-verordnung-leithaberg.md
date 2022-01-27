@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Der politische Bezirk Eisenstadt Umgebung, die Freistädte Eisenstadt und Rust, die politischen Gemeinden Jois und Winden sowie in der Gemeinde Neusiedl am See die Rieden Hausberg, Neuberg, Marthalwald und Landstraße Hutweide bilden das Weinbaugebiet Leithaberg.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230105","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40241668","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 § 2. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe der Bezeichnung „Leithaberg“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein gemäß § 10 des Weingesetzes 1999, sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss ausschließlich aus Trauben bereitet worden sein, die im Weinbaugebiet Leithaberg geerntet wurden.
@@ -32,11 +32,12 @@ language_status: "official"
 - 9. Der Wein muss folgende typische Eigenschaften aufweisen:
   - a. Geschmack: regionstypisch; engmaschig, würzig, elegant, mineralisch, kein bis kaum merkbarer Holzton;
   - b. Geruch: regionstypisches Bukett; fruchtig, würzig und frisch, untergeordnete Primärfrucht.
-- 10. Ausbau und Einreichung zur Erlangung der staatlichen Prüfnummer:
-  - a. roter Leithaberg DAC muss im Holzfass ausgebaut werden; die Einreichung zur Erlangung der staatlichen Prüfnummer darf ab 1. Mai des zweiten auf die Ernte folgenden Jahres erfolgen;
-  - b. weißer Leithaberg DAC darf ab 1. Mai des auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
+10. Ausbau und Einreichung zur Erlangung der staatlichen Prüfnummer:
+  - a) Leithaberg DAC ohne nähere Herkunftsbezeichnung (Orts- und Riedenbezeichnung) darf ab 1. Februar des auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
+  - b) Weißer Leithaberg DAC mit näherer Herkunftsbezeichnung darf ab 1. Mai des auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
+  - c) Roter Leithaberg DAC mit näherer Herkunftsbezeichnung muss im Holzfass ausgebaut werden; er darf ab 1. Mai des zweiten auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
 - 11. Die für einen Wein mit der Bezeichnung „Leithaberg-DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Leithaberg-DAC“ verwendet werden.
-- 12. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer hat ausschließlich im Bundesamt für Weinbau in Eisenstadt zu erfolgen. Alle Koster der amtlichen Kostkommission müssen vom Regionalen Komitee Burgenland hinsichtlich der Beurteilung des typischen Geschmacksprofils von Leithaberg DAC geschult worden sein. Der Wein entspricht in sensorischer Hinsicht, wenn die Frage „Ist das Erzeugnis unter der Bezeichnung „Leithaberg-DAC“ verkehrsfähig?“ von mindestens fünf der sechs Koster mit ja beantwortet wurde. Bei einer ablehnenden Beurteilung des Weines als „Leithaberg-DAC“ mit einem Kostergebnis von 4:2 ist die Probe einer anderen Weinkostkommission nochmals vorzulegen. Für die Inanspruchnahme des mit der Erledigung verbundenen Mehraufwandes hat der Antragsteller ein Entgelt nach Maßgabe des Tarifs gemäß der Verordnung des Bundesministers für Land- und Forstwirtschaft über einen Tarif für die Erteilung der staatlichen Prüfnummer, BGBl. Nr. 514/1988 i.d.g.F., zu entrichten.
+- 12. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer hat ausschließlich im Bundesamt für Weinbau in Eisenstadt zu erfolgen. Alle Koster der amtlichen Kostkommission müssen vom Regionalen Komitee Burgenland hinsichtlich der Beurteilung des typischen Geschmacksprofils von Leithaberg DAC geschult worden sein. Der Wein entspricht in sensorischer Hinsicht, wenn die Frage „Ist das Erzeugnis unter der Bezeichnung „Leithaberg-DAC“ verkehrsfähig?“ von mindestens 4 der 6 Koster mit ja beantwortet wurde. Bei einer ablehnenden Beurteilung des Weines als „Leithaberg-DAC“ mit einem Kostergebnis von 3:3 ist die Probe einer anderen Weinkostkommission nochmals vorzulegen. Für die Inanspruchnahme des mit der Erledigung verbundenen Mehraufwandes hat der Antragsteller ein Entgelt nach Maßgabe des Tarifs gemäß der Verordnung des Bundesministers für Land- und Forstwirtschaft über einen Tarif für die Erteilung der staatlichen Prüfnummer, BGBl. Nr. 514/1988 i.d.g.F., zu entrichten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40108988","since":"2009-07-31"} -->
