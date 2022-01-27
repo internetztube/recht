@@ -32,12 +32,13 @@ language_status: "official"
 § 3. Die Farben der Banderole sind rot-weiß-rot. Sie hat den zugeteilten Kennbuchstaben der ausgebenden Druckerei, das österreichische Staatswappen und die Betriebsnummer zu enthalten, wobei sich das Staatswappen zwischen dem Kennbuchstaben auf linker Seite und der Betriebsnummer auf rechter Seite zu befinden hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098455","since":"2008-05-21"} -->
+<!-- {"label":"§ 4","id":"NOR40241665","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Herstellung und Ausgabe von Banderolen**
 § 4. (1) Betriebe, die beabsichtigen, Banderolen herzustellen und auszugeben, haben dies vor Aufnahme der Tätigkeit beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Zweck der Registrierung und Zuteilung des Kennbuchstabens zu melden.
 (2) Dieser Meldung sind ein Muster der im Betrieb hergestellten Banderolen sowie ein Auszug über die Eintragung im Berufs- oder Handelsregister oder eine gleichwertige Bescheinigung beizulegen, aus denen die Berechtigung des Betriebes hervorgeht, Papierbanderolen oder Flaschenverschlüsse mit integrierten Banderolen herzustellen.
 (3) Ein Verstoß gegen Bestimmungen des Weingesetzes 1999 idgF. hat die Aufhebung der Registrierung zu Folge. Die Bundeskellereiinspektion ist zu einer Nachschau und zu entsprechenden Kontrollen in den betreffenden Betrieben berechtigt.
+(4) Die Liste der registrierten Firmen kann vom Bundesministerium für Landwirtschaft, Regionen und Tourismus veröffentlicht werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40098456","since":"2008-05-21"} -->
