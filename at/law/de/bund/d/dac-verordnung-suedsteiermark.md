@@ -96,15 +96,15 @@ language_status: "official"
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40209749","since":"2018-11-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241672","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Südsteiermark DAC**
 **Kitzeck-Sausal:**
-Im politischen Bezirk Leibnitz die Gemeinden Kitzeck im Sausal, Lang, Lebring-St. Margarethen, St. Andrä-Höch, St. Nikolai im Sausal, Tillmitsch, von der Gemeinde Gleinstätten die Katastralgemeinde Sausal bei Pistorf, von der Gemeinde Heimschuh die Weinbauflächen links der Sulm, von der Gemeinde Leibnitz die Katastralgemeinden Grottenhofen, Kaindorf an der Sulm und Kogelberg
+Im politischen Bezirk Leibnitz die Gemeinden St. Andrä-Höch, St. Nikolai im Sausal, Kitzeck im Sausal mit Ausnahme der Katastralgemeinde Fresing, von der Gemeinde Gleinstätten die Katastralgemeinde Sausal bei Pistorf, von der Gemeinde Heimschuh die Weinbauflächen links der Sulm, von der Gemeinde Leibnitz die Weinbauflächen links der Sulm und rechts der Laßnitz und von den Gemeinden Lang und Tillmitsch die Weinbauflächen rechts der Laßnitz.
 Leitsorten: Sauvignon blanc, Riesling
 **Eichberg:**
-Im politischen Bezirk Leibnitz die Gemeinden: Arnfels mit den Katastralgemeinden Arnfels und Maltschach, Leutschach an der Weinstraße mit den Katastralgemeinden Eichberg-Trautenburg und Kranach, von der Gemeinde St. Johann/Saggautal die Katastralgemeinden Eichberg-Arnfels und St. Johann/Saggautal, von der Gemeinde Großklein die Katastralgemeinden Oberfahrenbach, Nestelberg b. Großklein, Mattelsberg und Nestelbach und von der Gemeinde Heimschuh die Katastralgemeinden Nestelberg b. Heimschuh und Unterfahrenbach
+Im politischen Bezirk Leibnitz die Gemeinden: Arnfels mit den Katastralgemeinden Arnfels und Maltschach, Leutschach an der Weinstraße mit den Katastralgemeinden Eichberg-Trautenburg und Kranach, von der Gemeinde St. Johann/Saggautal die Katastralgemeinden Eichberg-Arnfels und St. Johann/Saggautal, von der Gemeinde Großklein die Katastralgemeinden Oberfahrenbach, Nestelberg b. Großklein, Mattelsberg und Nestelbach und von der Gemeinde Heimschuh die Weinbauflächen rechts der Sulm
 Leitsorten: Sauvignon blanc, Gelber Muskateller
 **Leutschach:**
 Im politischen Bezirk Leibnitz die Gemeinde Leutschach an der Weinstraße mit Ausnahme der Katastralgemeinden Kranach und Eichberg-Trautenburg

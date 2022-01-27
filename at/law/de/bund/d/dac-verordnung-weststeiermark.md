@@ -97,15 +97,15 @@ language_status: "official"
 (3) Mit Inkrafttreten dieser Verordnung tritt die DAC-Verordnung „Schilcherland“, BGBl. II Nr. 273/2017, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40209774","since":"2018-11-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241670","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Weststeiermark DAC**
 **Ligist:**
-Von der Gemeinde Ligist die Katastralgemeinden Ligist, Grabenwarth und Steinberg, von der Gemeinde Krottendorf – Gaisfeld die Katastralgemeinden Krottendorf, Gaisfeld und Gasselberg, von der Gemeinde Söding – St. Johann die Katastralgemeinden Hausdorf, Köppling, Pichling bei Mooskirchen und Moosing und von der Gemeinde Mooskirchen die Katastralgemeinden Stögersdorf, Fluttendorf, Neudorf bei Mooskirchen und Gießenberg
+Von der Gemeinde Ligist die Katastralgemeinden Ligist, Grabenwarth und Steinberg, von der Gemeinde Krottendorf – Gaisfeld die Katastralgemeinden Krottendorf, Gaisfeld und Gasselberg, von der Gemeinde Söding – St. Johann die Katastralgemeinden Hausdorf, Köppling, Neudorf bei St. Johann, Pichling bei Mooskirchen, St. Johann ob Hohenburg und Moosing und von der Gemeinde Mooskirchen die Katastralgemeinden Stögersdorf, Fluttendorf, Neudorf bei Mooskirchen und Gießenberg.
 Leitsorten: Blauer Wildbacher als Schilcher ausgebaut, Sauvignon blanc
 **Stainz:**
-Von der Gemeinde St. Stefan ob Stainz die Katastralgemeinden Greisdorf, Gundersdorf, Grubberg, Steinreib, Lemsitz, St. Stefan, Zirknitz und Pirkhof, von der Gemeinde Stainz die Katastralgemeinden Sierling, Teufenbach, Gamsgebirg, Kothvogl, Stainz, Rassach und Herbersdorf und von der Gemeinde Deutschlandsberg die Katastralgemeinden Vochera am Weinberg, Mitteregg und Hohenfeld
+Von der Gemeinde St. Stefan ob Stainz die Katastralgemeinden Greisdorf, Gundersdorf, Grubberg, Steinreib, Lemsitz, St. Stefan, Zirknitz und Pirkhof, von der Gemeinde Stainz die Katastralgemeinden Sierling, Teufenbach, Gamsgebirg, Kothvogl, Stainz, Rassach, Wald, Neurath und Herbersdorf und von der Gemeinde Deutschlandsberg die Katastralgemeinden Vochera am Weinberg, Mitteregg und Hohenfeld.
 Leitsorten: Blauer Wildbacher als Schilcher ausgebaut, Sauvignon blanc
 **Deutschlandsberg:**
 Von der Gemeinde Deutschlandsberg die Katastralgemeinden Gersdorf, Feldbaum, Müllegg, Sulz, Bösenbach, Unterlaufenegg, Gams, Bergegg, Wildbachdorf, Wildbach, Hinterleiten, Oberlaufenegg, Burgegg u. Warnblick, von der Gemeinde Frauental die Katastralgemeinden Schamberg, Zeierling und Gleinz, von der Gemeinde Schwanberg die Katastralgemeinden Hohlbach, Hollenegg, Trag, Aichegg, Neuberg, Mainsdorf und Schwanberg und von der Gemeinde St. Peter im Sulmtal die Katastralgemeinden Moos und St. Peter im Sulmtal

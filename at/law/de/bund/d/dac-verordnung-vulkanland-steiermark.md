@@ -96,7 +96,7 @@ language_status: "official"
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40230122","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241671","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Vulkanland Steiermark DAC**
@@ -106,6 +106,7 @@ Leitsorten: Sauvignon blanc, Weissburgunder
 **Riegersburg:**
 Die Gemeinden: Loipersdorf, Fürstenfeld, Söchau, Großwilfersdorf, Ilz, Ottendorf a. d. Rittschein, Markt Hartmannsdorf, Riegersburg, Unterlamm und Fehring mit den Katastralgemeinden nördlich der Raab (Tiefenbach, Oedgraben, Stang, Habegg, Hatzendorf, Hohenbrugg, Weinberg, Johnsdorf)
 Leitsorten: Sauvignon blanc, Weissburgunder
+Feldbach mit den Katastralgemeinden nördlich der Raab (Raabau, Gniebing, Auersbach) und Edelsbach bei Feldbach mit der Katastralgemeinde Edelsbach.
 **Kapfenstein:**
 Die Gemeide Kapfenstein und Fehring mit den Katastralgemeinden südlich der Raab (Pertlstein, Höflach, Fehring, Schiefer, Petersdorf I, Petzelsdorf und Burgfeld)
 Leitsorten: Sauvignon blanc, Weissburgunder
@@ -127,5 +128,5 @@ Die Gemeinden: St. Peter am Ottersbach, Mureck, Mettersdorf, Schwarzautal, Jager
 Baumgarten, Unterauersbach, Raning, Aug-Radisch und Trössing westlich des Gnasbaches, Hofstätten, Schrötten (Gem. Deutsch Goritz), Weinburg, Siebing, St. Nikolai ob Draßling (Gem. St. Veit in der Südsteiermark)
 Leitsorten: Sauvignon blanc, Weissburgunder
 **Gleichenberg**
-Die Katastralgemeinden Gnas, Fischa, Maierdorf, Kohlberg II und Obergnas, die Gemeinde Gnas, die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt, die Gemeinde Feldbach, sowie die Katastralgemeinde Perlsdorf der Gemeinde Paldau.
+Die Gemeinde Bad Gleichenberg, die Katastralgemeinden Gnas, Fischa, Hirsdorf, Maierdorf, Kohlberg II und Obergnas (Gemeinde Gnas), die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt (Gemeinde Feldbach), sowie die Katastralgemeinde Perlsdorf (Gemeinde Paldau).
 Leitsorten: Chardonnay und Sauvignon Blanc.

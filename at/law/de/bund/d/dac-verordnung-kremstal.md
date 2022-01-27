@@ -13,7 +13,7 @@ language_status: "official"
 # DAC-Verordnung „Kremstal“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230129","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40241630","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
 
 § 1. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kremstal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss aus Trauben bereitet worden sein, die im Weinbaugebiet Kremstal geerntet wurden.
@@ -21,7 +21,7 @@ language_status: "official"
 - 3. Der Gehalt an unvergorenem Zucker hat der Bezeichnung „trocken“ zu entsprechen.
 - 4. Weine mit der Verkehrsbezeichnung „Kremstal DAC“ haben folgende Gebietscharakteristik aufzuweisen: keine Botrytisdominanz, ausgewogen, und in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
 - 5. Weine mit der Verkehrsbezeichnung „Kremstal DAC Reserve“ haben folgende Gebietscharakteristik aufzuweisen: kräftige Stilistik, ausgeprägten Gebietscharakter, dicht und lang im Abgang; ein zarter Botrytis- und Holzton ist zulässig.
-- 6. Anträge zur Erlangung der staatlichen Prüfnummer für Weine mit der Verkehrsbezeichnung „Kremstal DAC“, „Kremstal DAC“ mit Ortsangabe sowie „Kremstal DAC“ mit Ortsangabe und Riedenbezeichnung dürfen erst ab 1. Jänner des auf die Ernte folgenden Jahres gestellt werden.
+- 6. Anträge zur Erlangung der staatlichen Prüfnummer für Weine mit der Verkehrsbezeichnung „Kremstal DAC“, „Kremstal DAC“ mit Ortsangabe gem. Anhang sowie „Kremstal DAC“ mit Ortsangabe gem. Anhang und Riedenbezeichnung dürfen erst ab 1. Jänner des auf die Ernte folgenden Jahres gestellt werden.
 - 7. Anträge zur Erlangung der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Kremstal DAC Reserve“ dürfen erst ab 1. Juli des auf die Ernte folgenden Jahres gestellt werden.
 - 8. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Kremstal DAC“ hat in der Außenstelle des Bundesamtes für Weinbau in Krems zu erfolgen. Die Anforderungen an Kremstal DAC sämtlicher Kategorien müssen von mindestens vier Verkostern bestätigt werden. Bei einem Kostergebnis von 3:3 ist eine Wiederholung durchzuführen.
 - 9. Die für Wein mit der Verkehrsbezeichnung „Kremstal DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Kremstal DAC“ verwendet werden.
@@ -30,7 +30,7 @@ language_status: "official"
 - 12. Die Angabe einer weiteren Verkehrsbezeichnung, außer „Qualitätswein“, ist unzulässig (insbesondere Verkehrsbezeichnungen wie „Kabinett“ oder „Spätlese“). Die Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ sind auf dem Etikett in unmittelbarem Zusammenhang mit dem Weinbaugebiet Kremstal und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Kremstal“ verwendeten. Die Bezeichnung „Kremstal“ ist auf demEtikett, das nicht sämtliche verpflichtenden Angaben enthalten muss (Vorderetikett, sofern ein Rückenetikett vorhanden ist) anzuführen, allenfalls auch ohne den Zusatz „DAC“.
 - 13. Die Angabe der Weinbauregion und des Weinbaugebietes „Niederösterreich“ sind unzulässig.
 - 14. Die Angabe des Erntejahres ist verpflichtend.
-- 15. Der vorhandene Alkoholgehalt ist am Etikett bei Kremstal DAC und Kremstal DAC mit Ortsangabe mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben.
+- 15. Der vorhandene Alkoholgehalt ist am Etikett bei Kremstal DAC und Kremstal DAC mit Ortsangabe gem. Anhang mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe gem. Anhang und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben.
 - 16. Die Verwendung der Zusatzbezeichnung „Reserve“ ist unter folgenden Bedingungen möglich: die Bezeichnung „Reserve“ ist auf dem Etikett in unmittelbarem Zusammenhang mit „Kremstal“ und in Schriftzeichen anzugeben, die gleich groß oder kleiner sind als die für die Angabe „Kremstal“ verwendeten; die Bezeichnung „Kremstal Reserve“ ist auf dem Vorderetikett anzuführen; allenfalls auch ohne den Zusatz „DAC“.
 
 ## § 2
@@ -62,3 +62,27 @@ language_status: "official"
 <!-- {"label":"§ 7","id":"NOR40198129","since":"2017-10-12"} -->
 
 § 7. Die DAC-Verordnung „Kremstal“, BGBl. II Nr. 322/2010, wird aufgehoben.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40241629","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+
+**Anhang**
+Ortsangaben im Weinbaugebiet Kremstal DAC:
+Krems:
+Die Katastralgemeinden Krems, Angern, Thallern, Hollenburg, Landersdorf, Gneixendorf, Rehberg und Egelsee
+Stein:
+Die Katastralgemeinde Stein
+Rohrendorf:
+Die politische Gemeinde Rohrendorf (Ober- und Unterrohrendorf)
+Gedersdorf:
+Die politische Gemeinde Gedersdorf (Gedersdorf und Brunn im Felde)
+Stratzing:
+Die politischen Gemeinden Stratzing und Droß
+Senftenberg:
+Die politische Gemeinde Senftenberg mit den Katastralgemeinden Senftenberg, Imbach und Priel
+Furth:
+Die politische Gemeinde Furth mit den Katastatralgemeinden Furth, Oberfucha, Palt, Steinaweg und Aigen
+Höbenbach:
+Die Katastralgemeinden Höbenbach, Eggendorf, Paudorf, Meidling und Hörfahrt
+Krustetten:
+Die Katastralgemeinden Krustetten und Tiefenfucha.
