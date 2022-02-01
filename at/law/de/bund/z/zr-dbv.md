@@ -129,6 +129,14 @@ durch die Ermöglichung von Einzelabfragen öffentlich zugänglich zu machen.
 § 11. (1) Für jede Rufnummer hat der jeweilige Kommunikationsdienstebetreiber den zugehörigen Kommunikationsnetzbetreiber einzutragen und dafür zu sorgen, dass dieser Eintrag vom Kommunikationsnetzbetreiber bestätigt wird. Alternativ kann der Kommunikationsdienstebetreiber einen durch den Kommunikationsnetzbetreiber gemäß Abs. 2 erfolgten Eintrag bestätigen.
 (2) Kommunikationsnetzbetreiber können sich als Kommunikationsnetzbetreiber einer Rufnummer eintragen, sofern dies vom Kommunikationsdienstebetreiber gemäß Abs. 1 bestätigt wird.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40227988","since":"2022-02-01"} -->
+
+**Anzeige der Nutzung von Rufnummern**
+§ 12. (1) Kommunikationsdienstebetreiber sind verpflichtet, mit Stichtag 31.3. jeden Jahres den Nutzungsstatus jeder Rufnummer, für die sie als Kommunikationsdienstebetreiber erfasst sind, binnen 14 Tagen einzutragen oder den Nutzungsstatus laufend aktuell zu halten.
+(2) Kommunikationsdienstebetreiber sind verpflichtet, in den Rufnummernbereichen gemäß §§ 80 und 86 KEM-V 2009 für jene Rufnummern, für die sie als Kommunikationsdienstebetreiber erfasst sind, Name und Anschrift des Dienstleisters tagesaktuell zu halten.
+(3) Im Zusammenhang mit der Rufnummernzuteilung gemäß § 65 Abs. 3 TKG 2003 und im Rahmen von Aufsichtsverfahren gemäß § 91 Abs. 1 TKG 2003 kann die RTR-GmbH von Datenbanknutzern verlangen, den Status für die im Verfahren relevanten Rufnummern einzutragen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40227990","since":"2020-12-01"} -->
 
