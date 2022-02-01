@@ -31,7 +31,7 @@ language_status: "official"
   - f) des Beginns der Speicherverpflichtung von ELGA-Gesundheitsdiensteanbietern (§§ 21 und 21a).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40213310","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40241807","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
@@ -64,7 +64,8 @@ angegeben werden dürfen,
     - aa) tatsächliche Werte oder
     - bb) Gründe, weshalb keine tatsächlichen Werte angegeben werden können,
 angegeben werden dürfen,
-  - f) „Konformitätskriterium [C]“ jene Felder bezeichnet werden, deren zulässige Verwendung von weiteren, in der Folge angegebenen Voraussetzungen, abhängig ist.
+  - f) „Konformitätskriterium [C]“ jene Felder bezeichnet werden, deren zulässige Verwendung von weiteren, in der Folge angegebenen Voraussetzungen, abhängig ist,
+  - g) „Konformitätskriterium [F]“ jene Felder bezeichnet werden, für die ein fixer Wert vorgegeben ist.
 - 3a. „Sicherheitstoken“: pseudonymisierte Datenstrukturen im Sinne des Art. 4 Z 5 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, die die korrekte Authentifizierung
   - a) bei der Zuweisung (§ 14 Abs. 2 Z 1 lit. b GTelG 2012) oder
   - b) innerhalb eines bestimmten Zeitraumes ohne neuerliche Identitätsprüfung gemäß § 18 Abs. 4 GTelG 2012 (§ 18 Abs. 6 GTelG 2012)
@@ -77,6 +78,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 - 6. „Widerruf“: Willenserklärung gemäß § 15 Abs. 4 GTelG 2012, mit der ein Widerspruch (§ 2 Z 5) rückgängig gemacht wird, ungeachtet dessen, ob sie
   - a) schriftlich vor der Widerspruchstelle oder elektronisch im Wege des Zugangsportals eingebracht wurde und
   - b) sich auf den gesamten Widerspruch oder einen Teil des Widerspruchs (§ 2 Z 5) bezieht.
+- 7. „Kardinalität“: Anzahl der Elemente eines bestimmten Typs, die angegeben werden können oder müssen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40199712","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
@@ -280,21 +282,26 @@ zu erfassen.
 (4) Aktualisierungen der Liste nicht verschreibungspflichtiger Arzneimittel sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen. Aktualisierte Listen dürfen ab dem Tag ihrer Veröffentlichung verwendet werden, spätestens sechs Monate nach ihrer Veröffentlichung müssen sie verwendet werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40176234","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40241808","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
 
 **Implementierungsleitfäden**
 § 16. (1) Inhalt, Struktur, Format und Codierung von ELGA-Gesundheitsdaten (§ 2 Z 9 lit. a und b GTelG 2012) sind in den folgenden Implementierungsleitfäden festgelegt:
-- 1. Allgemeiner CDA-Implementierungsleitfaden (Version 2.06),
+- 1. Allgemeiner CDA-Implementierungsleitfaden (Version 3),
 - 2. Implementierungsleitfaden Entlassungsbrief Ärztlich (Version 2.06),
 - 3. Implementierungsleitfaden Entlassungsbrief Pflege (Version 2.06),
 - 4. Implementierungsleitfaden Laborbefund (Version 2.06),
 - 5. Implementierungsleitfaden Befund bildgebender Diagnostik (Version 2.06),
-- 6. Implementierungsleitfaden XDS Metadaten (Version 2.06),
-- 7. Implementierungsleitfaden E-Medikation (Version 2.06) sowie
-- 8. Implementierungsleitfaden Pflegesituationsbericht (Version 2.06).
-(2) Medizinische Dokumente und Medikationsdaten haben alle Felder zu enthalten, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) „Required“ (R) bezeichnet sind. Die eingehaltene ELGA-Interoperabilitätsstufe ergibt sich aus der tatsächlichen Verwendung von Feldern, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ (M) und „Required“ (R) bezeichnet sind.
+- 6. Implementierungsleitfaden XDS Metadaten (Version 3),
+- 7. Implementierungsleitfaden E-Medikation (Version 2.06),
+- 8. Implementierungsleitfaden Pflegesituationsbericht (Version 2.06),
+- 9. Implementierungsleitfaden Ambulanzbefund (Version 1) sowie
+- 10. Implementierungsleitfaden Telemonitoring-Episodenbericht (Version 1).
+(2) Medizinische Dokumente und Medikationsdaten haben alle Felder zu enthalten, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] bezeichnet sind und für die eine minimale Kardinalität von 1 angegeben ist. Die eingehaltene ELGA-Interoperabilitätsstufe ergibt sich aus der tatsächlichen Verwendung von Feldern, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] bezeichnet sind.
 (3) Die Implementierungsleitfäden gemäß Abs. 1, deren Prüfsummen sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen.
-(4) Aktualisierungen, die Konformitätskriterien „Mandatory“ (M) und „Required“ (R) betreffen („Hauptversionen“) sind im Rahmen dieser Verordnung kundzumachen. Andere Aktualisierungen („Nebenversionen“) dürfen auch ohne Änderung dieser Verordnung unter www.gesundheit.gv.at veröffentlicht und verwendet werden. Hauptversionen und erstmalig in die Verordnung aufgenommene Implementierungsleitfäden dürfen mit Inkrafttreten dieser Verordnung verwendet werden, spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden, sofern dies gemäß Abs. 2 erforderlich ist.
+(4) Aktualisierungen, welche die Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] betreffen und für die eine minimale Kardinalität von 1 angegeben ist („Hauptversionen“), sind im Rahmen dieser Verordnung kundzumachen. Andere Aktualisierungen („Nebenversionen“) dürfen auch ohne Änderung dieser Verordnung unter www.gesundheit.gv.at veröffentlicht und verwendet werden.
+(5) Implementierungsleitfäden gemäß Abs. 1 Z 1 bis 8 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden. Spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden. Implementierungsleitfäden gemäß Abs. 1 Z 9 und 10 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden.
+(6) Nach der Veröffentlichung einer Hauptversion darf die dieser Hauptversion vorangegangene Hauptversion während der Übergangsfrist gemäß Abs. 5 weiterverwendet werden.
+(7) Die Verwendung der Implementierungsleitfäden gemäß Abs. 1 Z 9 und 10 ist innerhalb eines Jahres ab Inkrafttreten dieser Verordnung von der ELGA GmbH zu evaluieren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40213318","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
@@ -549,7 +556,7 @@ gültig sein.
 Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpflichtungserklärung gemäß Z 2 nach Ablauf der einjährigen Frist in einem aufrechten Vertragsverhältnis zu einem Träger der Krankenversicherung stehen, gilt die Speicherpflicht nach Abs. 1 ab Ende der einjährigen Frist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40213326","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40241809","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -558,13 +565,15 @@ Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpf
 (1a) § 2 Z 2a, 3a, 3b und 6, § 4 Abs. 6 und 8, § 11 Abs. 3, § 13 Abs. 1 Z 3 und 4 sowie Abs 1a bis 1c, § 16, § 17 Abs. 3, die §§ 17a bis 17k samt Überschriften, § 18 Abs. 5, § 19, § 21 Abs. 1a und 8, § 23 sowie die Anlage, in der Fassung der ELGA-Verordnungsnovelle 2015, BGBl. II Nr. 373/2015, treten mit 27. November 2015 in Kraft.
 (1b) § 3 Abs. 1, § 8 Abs. 1 und 3, § 18 Abs. 5, § 21 Abs. 8, die Überschrift des § 21, § 21a sowie die Anlagen, in der Fassung der ELGA-Verordnungsnovelle 2017, BGBl. II Nr. 380/2017, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (1c) § 1 Z 2 lit. d bis f, § 2 Z 1, 3a und 4, § 5 Abs. 2, § 6 Abs. 1, § 8 Abs. 2 Z 4 und Abs. 3, § 9 Abs. 1, § 10 Abs. 1, § 12 Abs. 2, § 14 Abs. 1 Z 1, 2, 4 und 5, § 17 Abs. 3, § 17c Abs. 3, § 17f Abs. 2 und 3, § 17g Abs. 1, § 17j Abs. 1 Z 2, Abs. 2 und 4, § 20, § 21 Abs. 1 und 2 sowie § 21a Abs. 2, in der Fassung der ELGA-Verordnungsnovelle 2018, BGBl. II Nr. 54/2019, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(1d) § 2 Z 3 lit. f und g sowie Z 7, § 16 Abs. 1 Z 1 und 6 bis 10, Abs. 2 und 4 bis 7 sowie § 23 in der Fassung der Verordnung BGBl. II Nr. 35/2022 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40176240","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40241810","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
 
 **Hinweis zur Notifikation**
-§ 23. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter den Notifikationsnummern 2014/629/A und 2015/414/A, notifiziert.
+§ 23. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter den Notifikationsnummern 2014/629/A und 2015/414/A, notifiziert.
+(2) Die Verordnung BGBl. II Nr. 35/2022 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2021/0678/A).
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40199717","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
