@@ -1242,16 +1242,6 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 § 99. (1) Das Wort „Börse“ oder eine entsprechende Wortverbindung im Zusammenhang mit Verkehrsgegenständen im Sinne des § 1 darf öffentlich nicht in einer solchen Weise verwendet werden, dass fälschlich der Eindruck erweckt wird, dass es sich um eine Börse im Sinne dieses Bundesgesetzes handelt.
 (2) Die Bezeichnung „Börsesensal“ darf nur von Personen geführt werden, die nach den Bestimmungen dieses Bundesgesetzes zum Börsesensal bestellt wurden.
 
-## § 100
-<!-- {"label":"§ 100","id":"NOR40195622","since":"2018-01-03"} -->
-
-**Strafzinsen**
-§ 100. (1) Die FMA hat den Börsemitgliedern folgende Zinsen vorzuschreiben:
-- 1. 1 vH des Fehlbetrags, der sich durch Unterschreitung der gemäß § 33 Z 4 im Rahmen des Handels- oder Abwicklungssystems zu stellenden Kaution ergibt, pro Tag, mindestens jedoch 70 Euro;
-- 2. 0,3 vH des Kurswertes jener Wertpapiere, die entgegen den Regeln für die Abwicklung von Börsegeschäften (§ 9 Abs. 3) nicht rechtzeitig in das Abwicklungssystem eingeliefert wurden, pro Tag mindestens jedoch 250 Euro; ab dem sechsten Tag der Nichteinlieferung erhöht sich dieser Hundertsatz auf 0,6 vH pro Tag.
-(2) Das Börseunternehmen und Abwicklungstellen gemäß § 9 Abs. 3 sind verpflichtet, der FMA die nach Abs. 1 maßgeblichen Sachverhalte unaufgefordert, vollständig und unverzüglich bekanntzugeben.
-(3) Die gemäß Abs. 1 vorzuschreibenden Zinsen fließen dem Bund zu.
-
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40195623","since":"2018-01-03"} -->
 
