@@ -120,39 +120,17 @@ der ein im Ausland hergestelltes Arzneimittel in seinem Namen in den inländisch
 (21) „Zwischenprodukt“ ist ein Arzneimittel, das noch eine oder mehrere Herstellungsphasen durchlaufen muss, um zur Bulkware zu werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40143506","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 2a","id":"NOR40241748","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
 **Begriffsbestimmungen betreffend klinische Prüfungen**
-§ 2a. (1) „Klinische Prüfung“ ist eine systematische Untersuchung eines Arzneimittels an einem Prüfungsteilnehmer, die mit dem Ziel durchgeführt wird,
-- 1. Wirkungen von Prüfpräparaten zu erforschen oder nachzuweisen,
-- 2. Nebenwirkungen von Prüfpräparaten festzustellen, oder
-- 3. die Resorption, die Verteilung, den Stoffwechsel und die Ausscheidung von Prüfpräparaten zu untersuchen.
-Dies umfasst klinische Prüfungen, die in einem oder mehreren Prüfzentren in einer oder mehreren Vertragsparteien des Europäischen Wirtschaftsraumes durchgeführt werden. Keine klinische Prüfung ist eine Nicht-interventionelle Studie im Sinne des Abs. 3.
-(2) „Multizentrische klinische Prüfung“ ist eine nach einem einzigen Prüfplan durchgeführte klinische Prüfung, die in mehr als einem Prüfzentrum erfolgt und daher von mehr als einem Prüfer vorgenommen wird, wobei die Prüfzentren sich in einer einzigen oder in mehreren Vertragsparteien des Europäischen Wirtschaftsraumes oder in Vertragsparteien und Drittländern befinden können.
-(3) „Nicht-interventionelle Studie“ ist eine systematische Untersuchung zugelassener Arzneispezialitäten an Patienten, sofern
-- 1. die Arzneispezialität ausschließlich unter den in der Zulassung oder Registrierung genannten Bedingungen verwendet wird,
-- 2. die Nicht-interventionelle Studie keine zusätzlichen diagnostischen oder therapeutischen Maßnahmen notwendig macht und keine zusätzlichen Belastungen des Patienten mit sich bringt, und
-- 3. die Anwendung einer bestimmten Behandlungsstrategie nicht im Voraus in einem Prüfplan festgelegt wird, sie der medizinischen Praxis entspricht und die Entscheidung zur Verordnung der Arzneispezialität klar von der Entscheidung getrennt ist, einen Patienten in die Studie einzubeziehen.
-Zur Analyse der gesammelten Daten werden epidemiologische Methoden angewendet. Nicht-interventionelle Studien sind entsprechend dem Stand der Wissenschaften zu planen und durchzuführen.
-(4) „Abschlussbericht“ ist eine vollständige und eingehende Darstellung der klinischen Prüfung nach deren Beendigung.
-(5) „Audit“ ist der Vergleich der Rohdaten mit den hiezu gehörigen Niederschriften in den Prüfbögen mit dem Ziel festzustellen, ob die Rohdaten korrekt berichtet wurden und die Durchführung der klinischen Prüfung in Übereinstimmung mit dem Prüfplan und den Standard Operating Procedures (SOPs) vorgenommen wurde. Ein Audit muss entweder durch eine interne Einheit des Sponsors, die jedoch unabhängig von jener Einheit tätig wird, die verantwortlich für die klinische Forschung ist, oder durch eine externe wissenschaftliche Einrichtung durchgeführt werden.
-(6) „Ethikkommission“ ist ein unabhängiges Gremium, das sich aus Angehörigen von Gesundheitsberufen und in nichtmedizinischen Bereichen tätigen Personen zusammensetzt und dessen Aufgabe es ist, den Schutz der Rechte, die Sicherheit und das Wohlergehen der Prüfungsteilnehmer zu sichern und diesbezüglich Vertrauen der Öffentlichkeit zu schaffen.
-(7) „Inspektion“ ist eine durch das Bundesamt für Sicherheit im Gesundheitswesen oder durch einen von ihm beauftragten Sachverständigen oder durch eine ausländische Gesundheitsbehörde durchgeführte Überprüfung von Unterlagen, Einrichtungen, Aufzeichnungen, Qualitätssicherungssystemen und allen sonstigen Ressourcen, die nach Ansicht des Bundesamtes für Sicherheit im Gesundheitswesen oder einer ausländischen Gesundheitsbehörde im Zusammenhang mit der klinischen Prüfung stehen. Diese können sich in dem Prüfzentrum, in den Einrichtungen des Sponsors oder des Auftragsforschungsinstituts oder in sonstigen Einrichtungen (zB in Labors, bei Ethikkommissionen), die nach Ansicht des Bundesamtes für Sicherheit im Gesundheitswesen oder einer ausländischen Gesundheitsbehörde zu inspizieren sind, befinden.
-(8) „Monitor“ ist eine Person, die vom Sponsor oder einem Auftragsforschungsinstitut angestellt oder beauftragt und für die Überwachung und den Bericht über den Fortgang der Studie und die Überprüfung der Daten verantwortlich ist.
-(9) „Ordnungsgemäßer Genehmigungsantrag und ordnungsgemäßer Änderungsantrag“ ist ein Genehmigungs- oder Änderungsantrag, der den allgemein anerkannten wissenschaftlichen Grundsätzen und Anforderungen entspricht. Diese allgemein anerkannten wissenschaftlichen Grundsätze und Anforderungen finden sich in den gemäß Art. 9 der Richtlinie 2001/20/EG von der Kommission erlassenen ausführlichen Anleitungen zur Antragstellung.
-(10) „Prüfbogen“ ist ein Dokument, das entsprechend dem Prüfplan Daten und andere Informationen über jeden einzelnen in die klinische Prüfung einbezogenen Prüfungsteilnehmer enthält.
-(11) „Prüfer“ ist ein zur selbständigen Berufsausübung in Österreich berechtigter Arzt oder Zahnarzt, der für die Durchführung der klinischen Prüfung in einem Prüfzentrum verantwortlich ist. Wird eine Prüfung in einem Prüfzentrum von einem Team vorgenommen, so ist der Prüfer der verantwortliche Leiter des Teams.
-(12) „Prüferinformation“ ist eine Zusammenstellung der für die Untersuchungen mit Prüfpräparaten am Menschen relevanten klinischen und nichtklinischen Daten über die betreffenden Präparate.
-(13) „Prüfplan“ ist die Gesamtheit der Unterlagen, in denen Zielsetzungen, Planung, Methodik, statistische Überlegungen und Organisation einer Prüfung beschrieben sind. Der Begriff „Prüfplan“ bezieht sich auf den Prüfplan an sich sowie auf seine nachfolgenden Fassungen und Änderungen.
-(14) „Prüfpräparat“ ist eine pharmazeutische Form eines Wirkstoffes oder Placebos, die in einer klinischen Prüfung getestet oder als Referenzsubstanz verwendet wird; ferner eine zugelassene Arzneispezialität, wenn sie in einer anderen als der zugelassenen Form verwendet oder bereitgestellt oder für ein nicht zugelassenes Anwendungsgebiet eingesetzt oder zum Erhalt zusätzlicher Informationen über die zugelassene Form verwendet wird.
-(15) „Prüfungsteilnehmer“ (gesunder Proband oder Patient) ist eine Person, die entweder als Empfänger des Prüfpräparates oder als Mitglied einer Kontrollgruppe an einer klinischen Prüfung teilnimmt.
-(16) „Sponsor“ ist jede physische oder juristische Person, die die Verantwortung für die Planung, die Einleitung, die Betreuung und die Finanzierung einer klinischen Prüfung übernimmt. Der Sponsor oder sein Bevollmächtigter müssen in einer Vertragspartei des Europäischen Wirtschaftsraumes niedergelassen sein. Der Prüfer hat die Pflichten und die Verantwortung des Sponsors zusätzlich zu übernehmen, wenn er eine klinische Prüfung unabhängig vom Hersteller des Arzneimittels und in voller Eigenverantwortung durchführt.
-(17) „Standard Operating Procedures (SOPs)“ sind standardisierte, eingehende, schriftliche Verfahrensvorschriften des Sponsors für alle Aktivitäten, die im Zusammenhang mit der klinischen Prüfung notwendig sind.
-(18) „Unerwünschtes Ereignis“ ist jedes schädliche Vorkommnis, das einem Prüfungsteilnehmer widerfährt und das nicht unbedingt in kausalem Zusammenhang mit der klinischen Prüfung steht.
-(19) „Nebenwirkung“ ist jede schädliche und unbeabsichtigte Reaktion auf ein Prüfpräparat.
-(20) „Schwerwiegendes unerwünschtes Ereignis oder schwerwiegende Nebenwirkung“ ist ein unerwünschtes Ereignis oder eine Nebenwirkung, das bzw. die unabhängig von der Dosis tödlich oder lebensbedrohend ist, eine stationäre Behandlung oder deren Verlängerung erforderlich macht, zu einer bleibenden oder schwerwiegenden Behinderung oder Invalidität führt oder eine kongenitale Anomalie oder ein Geburtsfehler ist.
-(21) „Unerwartete Nebenwirkung“ ist eine Nebenwirkung, die nach Art oder Schweregrad auf Grund der vorliegenden Produktinformation nicht zu erwarten ist.
-(22) „Pädiatrisches Prüfkonzept“ ist ein Forschungs- und Entwicklungsprogramm, durch das sichergestellt werden soll, dass die Daten erarbeitet werden, die zur Festlegung der Voraussetzungen erforderlich sind, unter denen ein Arzneimittel zur Behandlung in der pädiatrischen Bevölkerungsgruppe zugelassen werden kann. Die pädiatrische Bevölkerungsgruppe umfasst Personen von der Geburt bis zur Vollendung des 18. Lebensjahrs.
+§ 2a. Ergänzend zu den Begriffsbestimmungen der Verordnung (EU) Nr. 536/2014 über klinische Prüfungen mit Humanarzneimitteln und zur Aufhebung der Richtlinie 2001/20/EG, ABl. Nr. L 158 vom 27.05.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 311 vom 17.11.2016 S. 25, gelten folgende Begriffsbestimmungen:
+- 1. „EUPortal“ ist das gemäß Art. 80 der Verordnung (EU) Nr. 536/2014 bei der Europäischen Arzneimittelagentur eingerichtete und unterhaltene Portal für die Übermittlung von Daten und Informationen im Zusammenhang mit klinischen Prüfungen gemäß der Verordnung (EU) Nr. 536/2014.
+- 2. „Lokale Ethikkommission“ ist die für eine Prüfstelle zuständige Ethikkommission, die nicht die beurteilende Ethikkommission ist.
+- 3. „Gesetzliche Vertretung“ bestimmt sich nach § 1034 ABGB, JGS Nr. 946/1811.
+- 4. „Prüfstelle“ ist eine Einrichtung, in der oder von der aus Maßnahmen der klinischen Prüfung unter der Aufsicht des Prüfers durchgeführt werden und die verantwortlich für die Einhaltung der im klinischen Prüfplan vorgesehenen Maßnahmen, inklusive Probennahme, ist.
+- 5. „Audit“ ist eine systematische und unabhängige Überprüfung der mit der klinischen Prüfung in Zusammenhang stehenden Aktivitäten und Dokumente zur Feststellung, ob die überprüften studienbezogenen Aktivitäten gemäß dem Prüfplan, den Standardarbeitsanweisungen (Standard Operating Procedures – SOPs) des Sponsors, der Guten Klinischen Praxis (GCP) gemäß Art. 2 Z 30 der Verordnung (EU) Nr. 536/2014 sowie den geltenden gesetzlichen Bestimmungen durchgeführt wurden und ob die Daten gemäß diesen Anforderungen dokumentiert, ausgewertet und korrekt berichtet wurden. Ein Audit muss entweder durch eine interne Einheit des Sponsors, die jedoch unabhängig von jener Einheit tätig wird, die verantwortlich für die Durchführung der klinischen Prüfung ist, oder durch eine externe wissenschaftliche Einrichtung durchgeführt werden.
+- 6. „Monitoring“ ist die durch den Sponsor oder in dessen Auftrag erfolgende Überwachung der Durchführung der klinischen Prüfung im Hinblick auf die Rechte, die Sicherheit, das Wohlergehen und die körperliche Integrität der Prüfungsteilnehmer, die Verlässlichkeit und Belastbarkeit der erhobenen Daten sowie die Durchführung der klinischen Prüfung gemäß den Anforderungen der Verordnung (EU) Nr. 536/2014.
+- 7. „Akademische klinische Prüfung“ ist eine klinische Prüfung, bei der der Prüfer, eine Prüfstelle, eine Universität oder ein Träger einer öffentlichen Krankenanstalt die Aufgaben des Sponsors übernimmt.“
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR40153258","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
@@ -1037,368 +1015,249 @@ unter einer fortlaufenden Nummer (Zulassungs- oder Registernummer) einzutragen. 
 (6) Das Bundesamt für Sicherheit im Gesundheitswesen ist verpflichtet, jedes im Zusammenhang mit jeder beantragten Zulassung und Anmeldung zur Registrierung erstellte Gutachten (Beurteilungsbericht sowie die Stellungnahme zu den in den Zulassung- bzw. Registrierungsunterlagen enthaltenen Ergebnissen der pharmazeutischen, nichtklinischen pharmakologischen und toxikologischen Versuche und die Ergebnisse der klinischen Prüfungen bzw. Versuche, die Beurteilung des Risikomanagement-Systems und der Zusammenfassung des Pharmakovigilanz-Systems und gegebenenfalls der Unbedenklichkeits- und Rückstandsversuche) für jedes beantragte Anwendungsgebiet, nachdem alle aus kommerziellen Gründen im Geheimhaltungsinteresse der Partei liegenden Angaben entfernt worden sind, unverzüglich, spätestens aber drei Monate nach Erlassung des Bescheides im Volltext im Internetportal für Arzneimittel allgemein zugänglich zu veröffentlichen. Mit dem Beurteilungsbericht ist eine allgemein verständliche Zusammenfassung zu veröffentlichen, die insbesondere einen Abschnitt über die Bedingungen der Anwendung enthalten muss. Vor Veröffentlichung ist der Zulassungs- bzw. Registrierungsinhaber zu hören.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40143535","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 28","id":"NOR40241752","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
 **III. ABSCHNITT**
-**Klinische Prüfung**
-**Allgemeine Voraussetzungen**
-§ 28. (1) Klinische Prüfungen dürfen nur durchgeführt werden, wenn
-- 1. sie erwartungsgemäß die Zielsetzungen des § 2a Abs. 1 erfüllen,
-- 2. Angaben über relevante physikalische und chemische Daten oder biologische Eigenschaften sowie über die angewendete Arzneimitteltechnologie vorliegen und
-- 3. aussagefähige Ergebnisse nichtklinischer Prüfungen vorliegen, die entsprechend dem jeweiligen Stand der Wissenschaften durchgeführt wurden.
-(2) Die Planung und Durchführung klinischer Prüfungen hat unter Einhaltung der Vorschriften dieses Bundesgesetzes entsprechend dem Stand der Wissenschaften und nach den Grundsätzen guter klinischer Praxis zu erfolgen. Zur Auslegung der Grundsätze guter klinischer Praxis sind die allgemein anerkannten Grundsätze und Anforderungen heranzuziehen, die in Band 10 der Regelungen der Arzneimittel in der Europäischen Union veröffentlicht sind.
+**Klinische Prüfungen und nichtinterventionelle Studien**
+**Zuständige Behörde**
+§ 28. Zuständige Behörde im Sinne der Verordnung (EU) Nr. 536/2014 ist das Bundesamt für Sicherheit im Gesundheitswesen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40153268","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40241753","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 29. (1) Bei der Planung, Anlage und Durchführung klinischer Prüfungen sind die gesundheitlichen Risken und Belastungen für den Prüfungsteilnehmer so gering wie möglich zu halten.
-(2) Die klinische Prüfung von Arzneimitteln darf nur durchgeführt werden, wenn die Risken, die mit ihr für den Prüfungsteilnehmer verbunden sind, gemessen an der zu erwartenden Bedeutung des Ergebnisses der Prüfung für die Medizin vertretbar sind und die nicht auszuschließende Gefahr einer Beeinträchtigung der Gesundheit des Prüfungsteilnehmers
-- 1. nicht erheblich ist oder
-- 2. überwogen wird von dem von der Anwendung des Arzneimittels zu erwartenden Vorteil für seine Gesundheit.
-(3) Die klinische Prüfung eines Arzneimittels darf an Patienten nur durchgeführt werden, wenn
-- 1. Ergebnisse von klinischen Prüfungen an gesunden Probanden vorliegen, es sei denn, das Prüfpräparat darf gemäß Abs. 2 Z 1 an gesunden Probanden nicht geprüft werden oder die Prüfung am gesunden Probanden läßt kein aussagekräftiges Ergebnis erwarten, und
-- 2. die Anwendung des Arzneimittels nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei dem Patienten, an dem die klinische Prüfung durchgeführt werden soll, die Krankheit oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder ihn vor weiteren Krankheiten zu schützen.
-Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patienten vor, darf ohne Vorliegen der Voraussetzungen der Z 2 eine klinische Prüfung am Patienten auch dann durchgeführt werden, wenn eine bestimmte Erkrankung des Prüfungsteilnehmers Voraussetzung dafür ist, daß ein für die im Prüfplan festgelegte Fragestellung relevantes Ergebnis zu erwarten ist.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 35/2004)
+**Plattform**
+§ 29. (1) Die „Plattform“ ist ein Gremium aller nach § 32 Abs. 1 letzter Satz kundgemachten Ethikkommissionen. Dieses Gremium setzt sich aus zumindest einem Vertreter jeder kundgemachten Ethikkommission zusammen und wählt aus seiner Mitte einen Vorsitzenden, der die Plattform nach außen vertritt.
+(2) Die Mitglieder der Plattform sind in Ausübung dieser Funktion an keine Weisungen gebunden.
+(3) Die Plattform stellt die Ansprechstelle für Belange dar, die die Beurteilung klinischer Prüfungen von Arzneimitteln betreffen und in die Zuständigkeit der Ethikkommissionen fallen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40051361","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 30","id":"NOR40241754","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 30. Die klinische Prüfung von Arzneimitteln darf an gebärfähigen Frauen, mit Ausnahme der Fälle des § 44, nur durchgeführt oder fortgesetzt werden, wenn vor und in ausreichender Wiederholung während der klinischen Prüfung das Nichtvorliegen einer Schwangerschaft festgestellt wird.
+**Zusammenarbeit des Bundesamtes für Sicherheit im Gesundheitswesen und der Plattform**
+§ 30. Das Bundesamt für Sicherheit im Gesundheitswesen und die Plattform legen die Details ihrer Zusammenarbeit in einer Vereinbarung fest. Die Veröffentlichung dieser Vereinbarung erfolgt auf der Homepage des Bundesamtes.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12137124","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
+<!-- {"label":"§ 31","id":"NOR40241755","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Aufgaben, Verantwortlichkeiten und Qualifikation von Sponsor, Monitor und Prüfer**
-§ 31. Der Sponsor hat detaillierte Verfahrensvorschriften (SOPs) zu erarbeiten und für deren Einhaltung Sorge zu tragen.
+**Verfahren zur Genehmigung einer klinischen Prüfung**
+§ 31. (1) Mit einer klinischen Prüfung darf in Österreich nur begonnen werden, wenn das Bundesamt für Sicherheit im Gesundheitswesen die klinische Prüfung nach Art. 8 der Verordnung (EU) Nr. 536/2014 genehmigt hat.
+(2) Das Antragsdossier ist bei multinationalen klinischen Prüfungen in englischer Sprache, bei rein nationalen klinischen Prüfungen in deutscher oder englischer Sprache vorzulegen.
+(3) Dem Antrag ist eine deutschsprachige Version der vorgelegten Zusammenfassung (Synopsis) des Prüfplans gemäß Pkt. D. Z 24 des Anhangs I der Verordnung (EU) Nr. 536/2014, die alle wichtigen Punkte des Prüfplans umfasst, anzuschließen. Die Unterlagen, die für die Prüfungsteilnehmer bestimmt sind, sind jedenfalls in deutscher Sprache vorzulegen.
+(4) Das Antragsdossier wird vom Bundesamt für Sicherheit im Gesundheitswesen validiert. Die nach der Geschäftsverteilung zuständige Ethikkommission kann dazu eine Stellungnahme abgeben.
+(5) In der Begründung der Entscheidung nach Art. 8 der Verordnung (EU) Nr. 536/2014 kann auf englischsprachige Bewertungsberichte Bezug genommen werden.
+(6) Soweit im Rahmen der klinischen Prüfung eine Anwendung von GVO zu therapeutischen Zwecken im Sinne des § 4 Z 24 GTG erfolgt, gelangt zusätzlich § 74 des Gentechnikgesetzes (GTG), BGBl. Nr. 510/1994, zur Anwendung Der Antrag gemäß § 74 GTG ist spätestens gleichzeitig mit der Antragstellung an das Bundesamt für Sicherheit im Gesundheitswesen zu stellen. Die Genehmigung gemäß Abs. 2 kann unter der Bedingung erteilt werden, dass mit der klinischen Prüfung erst begonnen werden darf, wenn die Genehmigung gemäß § 74 GTG vorliegt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40068776","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 32","id":"NOR40241756","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 32. (1) Der Sponsor hat
-- 1. den Prüfer unter Berücksichtigung seiner Eignung und der örtlichen Gegebenheiten und Möglichkeiten der Prüfstelle auszuwählen,
-- 2. sich der Zustimmung des Prüfers zu versichern, die klinische Prüfung gemäß dem Prüfplan und den Bestimmungen dieses Bundesgesetzes durchzuführen,
-- 3. den Prüfplan zu beurteilen und gegebenenfalls durch seine Unterschrift zu bestätigen sowie bei allfälligen Änderungen im Sinne des § 37a vorzugehen,
-- 4. den Prüfer über nichtklinische und gegebenenfalls vorhandene klinische Daten und Ergebnisse auch in schriftlicher Form zu informieren, wobei die Pflicht zur unverzüglichen Information auch hinsichtlich jeder relevanten neuen Information, die während des Verlaufs der klinischen Prüfung verfügbar wird, besteht,
-- 5. vor Beginn der klinischen Prüfung einen ordnungsgemäßen Antrag auf Genehmigung der klinischen Prüfung gemäß § 40 Abs. 1 zu stellen, die Ethikkommission zu befassen und die Beendigung der klinischen Prüfung dem Bundesamt für Sicherheit im Gesundheitswesen und der Ethikkommission innerhalb von 90 Tagen, bei vorzeitiger Beendigung innerhalb von 15 Tagen unter eindeutiger Angabe aller Gründe für den Abbruch, zu melden,
-- 6. die Durchführung der klinischen Prüfung an einer Krankenanstalt vor deren Beginn sowie deren Beendigung dem ärztlichen Leiter der Krankenanstalt zu melden,
-- 7. das ausreichend charakterisierte und gekennzeichnete Prüfpräparat, dessen Herstellung nach einer Betriebsordnung gemäß § 62 oder, sofern die Prüfsubstanz nicht in Österreich hergestellt wurde, jedenfalls den international anerkannten Standards entsprechend erfolgt ist, nach Maßgabe des Abs. 3 zur Verfügung zu stellen,
-- 8. dafür zu sorgen, daß fachlich qualifizierte Monitore und erforderlichenfalls unterstützendes Forschungspersonal zur Verfügung stehen,
-- 9. alle unerwünschten Ereignisse gemäß § 41d Abs. 4 zu dokumentieren, zusammen mit dem Prüfer unverzüglich zu bewerten und die jeweils angemessenen Maßnahmen gemäß § 37a Abs. 4 zu treffen, sowie gemäß § 41e mutmaßliche unerwartete schwerwiegende Nebenwirkungen zu melden,
-- 10. die Fertigstellung eines zusammenfassenden Abschlußberichtes der klinischen Prüfung sicherzustellen,
-- 11. unter Bedachtnahme auf Abs. 2 eine Personenschadenversicherung abzuschließen, die alle Schäden abdeckt, die an Leben und Gesundheit des Prüfungsteilnehmers durch die an ihm durchgeführten Maßnahmen der klinischen Prüfung verursacht werden können und für die der Prüfer zu haften hätte, wenn ihn Verschulden (§ 1295 ABGB) träfe, mit Ausnahme von Schäden auf Grund von Veränderungen des Erbmaterials in Zellen der Keimbahn,
-- 12. für den Fall, daß der Sponsor nicht gleichzeitig der Prüfer ist, zu klären, ob der Prüfer eine ausreichende Haftpflicht und Rechtsschutzversicherung hat, erforderlichenfalls dem Prüfer aus der mit der klinischen Prüfung verbundenen Gefahrenerhöhung erwachsende Mehrkosten für eigene Versicherungen angemessen zu ersetzen oder auf eigene Rechnung geeignete Versicherungen zugunsten des Prüfers abzuschließen,
-- 13. mit dem Prüfer über die Verteilung der Verantwortlichkeiten hinsichtlich der Befassung der Ethikkommission, der Datenübermittlung und aufbewahrung, biometrischen Auswertung, Berichterstellung und Veröffentlichungsmodalitäten entsprechende Vereinbarungen zu treffen und
-- 14. dafür zu sorgen, dass dem Prüfungsteilnehmer eine Kontaktstelle zur Verfügung steht, bei welcher der Prüfungsteilnehmer selbständig oder unter Mithilfe des Patientenanwalts weitere Informationen einholen kann, und
-- 15. für die von der Ethikkommission vorzunehmende Beurteilung einen Kostenbeitrag zu entrichten.
-(2) Die Personenschadenversicherung (Abs. 1 Z 11) ist unter Beachtung folgender Grundsätze abzuschließen:
-- 1. Der Sponsor hat Versicherungsnehmer, der Prüfungsteilnehmer selbständig anspruchsberechtigter Versicherter zu sein.
-- 2. Auf den Versicherungsvertrag muß österreichisches Recht anzuwenden sein.
-- 3. Die Versicherungsansprüche müssen in Österreich einklagbar sein.
-- 4. Die Vollstreckbarkeit eines österreichischen Exekutionstitels im Ausland muß erforderlichenfalls gesichert sein.
-- 5. Der Umfang der Versicherung muss in einem angemessenen Verhältnis zu den mit der klinischen Prüfung verbundenen Risken stehen. Näheres kann durch Verordnung des Bundesministers für Gesundheit und Frauen festgelegt werden. Dabei ist insbesondere das sich aus der Zahl der Prüfungsteilnehmer und Prüfstellen, der Art der klinischen Prüfung und der Beschaffenheit der Prüfsubstanz ergebende Risiko zu berücksichtigen.
-(3) Der Sponsor hat dafür zu sorgen, daß weder den Prüfungsteilnehmern noch den österreichischen Sozialversicherungsträgern aus der Bereitstellung des Prüfpräparats (Abs. 1 Z 7) Kosten entstehen, es sei denn, daß
-- 1. es sich bei dem Prüfpräparat um eine in Österreich zugelassene Arzneispezialität handelt,
-- 2. mit deren Einsatz ein primär individueller Nutzen insofern verbunden ist, als sie zur Abwehr einer Lebensbedrohung oder einer schweren gesundheitlichen Schädigung dringend benötigt wird und gegenüber verfügbaren im betreffenden Indikationsbereich zugelassenen Arzneispezialitäten eine wesentliche Steigerung der Erfolgsschancen (Anm.: richtig: Erfolgschancen) ernsthaft erwarten läßt,
-- 3. dem Sozialversicherungsträger Informationen über das Prüfpräparat und die klinische Prüfung zugänglich gemacht worden sind, und
-- 4. dieser auf Grund dieser Unterlagen, nach Beurteilung des Vorliegens der Voraussetzungen der Z 1 bis 3 einem Antrag auf Kostenübernahme zugestimmt hat.
-(4) Der Sponsor kann seine Aufgaben oder Verpflichtungen zur Gänze oder teilweise an externe wissenschaftliche Einrichtungen delegieren.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12137126","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
-
-**Monitor**
-§ 33. Der Monitor hat die Kommunikation zwischen Sponsor und klinischem Prüfer herzustellen. Der Monitor muß jene Qualifikation aufweisen, die ihm eine fachkundige Betreuung der klinischen Prüfung ermöglicht.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40051364","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
-
-§ 34. Der Monitor hat
-- 1. entsprechend der SOP zu arbeiten, den Prüfer vor, während und nach Abschluß der klinischen Prüfung zu besuchen, um die Einhaltung des Prüfplanes zu kontrollieren und sicherzustellen, daß alle Daten korrekt und vollständig erfaßt und festgehalten werden,
-- 2. zu überprüfen, ob die Prüfstelle ausreichend Platz, Einrichtungen, Ausrüstung und Personal aufweist,
-- 3. die Eintragungen in den Prüfbögen mit den Originalbefunden zu vergleichen und den Prüfer über Fehler und Auslassungen zu informieren,
-- 4. zu überprüfen, ob das Personal, das den Prüfer bei der klinischen Prüfung unterstützt, ausreichend über die Einzelheiten der Durchführung der klinischen Prüfung informiert wurde und sich an die festgelegten Anweisungen hält,
-- 5. zu überprüfen, ob die Aufbewahrung, die Aus- und Rückgabe sowie die Dokumentation über die Versorgung der Prüfungsteilnehmer mit dem Prüfpräparat sicher und angemessen ist, und
-- 6. einen schriftlichen Bericht an den Sponsor nach jedem Besuch beim Prüfer sowie über jeden im Zusammenhang mit der klinischen Prüfung wesentlichen Kontakt zu übermitteln.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40068777","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
-
-**Prüfer**
-§ 35. (1) Prüfer darf nur ein Arzt oder Zahnarzt sein, der zur selbständigen Ausübung seines Berufes in Österreich berechtigt ist, und
-- 1. über entsprechende Kenntnisse und Erfahrungen auf dem Gebiet der klinischen Prüfung von Arzneimitteln verfügt,
-- 2. über entsprechende Kenntnisse und Erfahrungen auf dem vorgesehenen Indikationsgebiet und
-- 3. über Kenntnisse auf den einschlägigen Gebieten der nichtklinischen Medizin, insbesondere auch über Biometrie, verfügt.
-(2) Der Nachweis über die genannten Eignungskriterien ist seitens des Prüfers dem Bundesamt für Sicherheit im Gesundheitswesen sowie dem Sponsor zu erbringen. Falls der Prüfer auf einem der Teilgebiete gemäß Abs. 1 Z 3 nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40203734","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
-
-§ 36. Der Prüfer hat
-- 1. sich mit den Eigenschaften des Prüfpräparates eingehend vertraut zu machen,
-- 2. sicherzustellen, dass er ausreichend Zeit aufwenden kann, um die klinische Prüfung durchzuführen und voraussichtlich auch zu beenden oder für einen entsprechenden Ersatz zu sorgen, dass er ausreichend Personal und angemessene Einrichtungen für die gesamte Dauer der klinischen Prüfung zur Verfügung stellen kann und sicherzustellen, dass bei unerwünschten Ereignissen entsprechende Gegenmaßnahmen im Sinne des § 37a Abs. 4 erfolgen können,
-- 3. den Prüfplan zu unterzeichnen und darüber hinaus in schriftlicher Form festzuhalten, daß er den Prüfplan gelesen und zur Kenntnis genommen hat und die klinische Prüfung gemäß dem Prüfplan und den Bestimmungen dieses Bundesgesetzes durchführen wird und dies durch seine Unterschrift zu bestätigen,
-- 4. bei Abänderungen des Prüfplanes im Sinne des § 37a Abs. 4 vorzugehen,
-- 5. die Einwilligung nach Aufklärung vor Einschluß in die klinische Prüfung entsprechend § 38 zu erwirken,
-- 6. allen Mitarbeitern, die in die Durchführung der klinischen Prüfung oder in die Betreuung der Prüfungsteilnehmer eingebunden sind, alle relevanten Informationen zur Verfügung zu stellen,
-- 7. eine sichere und von anderen Arzneimitteln getrennte Aufbewahrung und Handhabung des Prüfpräparates zu gewährleisten, dessen Abgabe oder Anwendung an Prüfungsteilnehmern zu dokumentieren und nicht verwendete Prüfpräparate dem Sponsor zurückzustellen,
-- 8. die Daten korrekt zu verarbeiten, insbesondere zu erheben, zu erfassen und zu übermitteln,
-- 8a. die Daten (Z 8) ehestmöglich zu pseudonymisieren, die Pseudonymisierung zu dokumentieren, die Dokumentation mit äußerster Sorgfalt handzuhaben und sicherzustellen, dass die Zuordnung zu einer spezifischen betroffenen Person ausschließlich unter den im Prüfplan angegebenen Umständen erfolgt,
-- 8b. für den Sponsor die Pflichten nach Art. 13, 15, 16 und 18 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zu erfüllen,
-- 8c. bei Verletzungen des Schutzes personenbezogener Daten den Prüfungsteilnehmer gemäß Art. 34 Datenschutz-Grundverordnung zu benachrichtigen und den Sponsor davon zu informieren,
-- 9. dem Sponsor gemäß § 41d unverzüglich über schwerwiegende unerwünschte Ereignisse zu berichten und die notwendigen Maßnahmen zum Schutz der Prüfungsteilnehmer zu treffen,
-- 10. alle Daten im Zusammenhang mit der klinischen Prüfung zum Zweck eines Audits oder einer Inspektion zugänglich zu machen,
-- 11. die Erstellung des Abschlußberichtes der klinischen Prüfung zu gewährleisten und diesen zu unterzeichnen, und
-- 12. im Falle des Todes eines Prüfungsteilnehmers Vertrauenspersonen über die Teilnahme des Verstorbenen an einer klinischen Prüfung und den Versicherungsschutz nach § 32 Abs. 1 Z 11 zu informieren.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12137130","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
-
-**Planung, Durchführung und Auswertung einer klinischen Prüfung**
-§ 37. (1) Jeder klinischen Prüfung ist ein Prüfplan zu Grunde zu legen, der Auswertbarkeit und Reproduzierbarkeit der Ergebnisse der klinischen Prüfung gewährleistet und alle für die Fragestellung relevanten Kriterien zu enthalten hat.
-(2) Die Möglichkeit der biometrischen Beurteilung muß vor Beginn und während des gesamten Ablaufes einer klinischen Prüfung gegeben sein.
-(3) Der Prüfplan hat insbesondere folgende Punkte zu beinhalten:
-- 1. Definition des zu untersuchenden Zielkriteriums oder der zu untersuchenden Zielkriterien,
-- 2. Beschreibung des Prüfdesigns und der statistisch erforderlichen Fallzahl oder Fallzahlen,
-- 3. Dauer der klinischen Prüfung und Abbruchkriterien,
-- 4. Ein- und Ausschlußkriterien und
-- 5. Kriterien für Begleittherapien.
-(4) Die Art der statistischen Analyse, die angewendet werden soll, muß im Prüfplan ausgeführt sein. Spätere Abweichungen von dieser Planung müssen beschrieben und im Endbericht gerechtfertigt werden.
-(5) Die Planung der statistischen Analyse und ihre Ausführung muß durch einen entsprechend qualifizierten Biometriker oder Statistiker durchgeführt oder bestätigt werden. Die Möglichkeit und die Umstände einer Zwischenauswertung müssen ebenfalls im Prüfplan ausgeführt sein.
-(6) Die statistische Analyse muß Angaben über fehlende, nicht verwertete und fehlerhafte Daten enthalten.
-(7) Jede Publikation einer klinischen Prüfung hat Angaben darüber zu enthalten; wer Sponsor dieser klinischen Prüfung war.
-
-## § 37a
-<!-- {"label":"§ 37a","id":"NOR40107387","since":"2009-07-16"} -->
-
-**Änderungen am Prüfplan**
-§ 37a. (1) Nach dem Beginn der klinischen Prüfung kann der Sponsor am Prüfplan Änderungen vornehmen. Wenn diese Änderungen bedeutsam sind und sich auf die Sicherheit der Prüfungsteilnehmer auswirken oder die Auslegung der wissenschaftlichen Dokumente, auf die die Durchführung der Prüfung gestützt wird, beeinflussen können oder wenn sie unter irgendeinem anderen Gesichtspunkt von Bedeutung sind, hat der Sponsor das Bundesamt für Sicherheit im Gesundheitswesen und die zuständige Ethikkommission über sämtliche Gründe und den Inhalt der Änderungen zu informieren. Handelt es sich bei den bedeutsamen Änderungen um die Aufnahme neuer Prüfzentren, so gilt § 41b Abs. 5 mit der Maßgabe, dass allfällige Einwände der Leitethikkommission spätestens innerhalb von 30 Tagen mitzuteilen sind, sinngemäß.
-(2) Die zuständige Ethikkommission hat auf der Grundlage der in § 41a Abs. 1 angeführten Kriterien und in Übereinstimmung mit § 41b innerhalb von höchstens 35 Tagen ab dem Zeitpunkt des Eingangs des ordnungsgemäßen Änderungsvorschlags eine Stellungnahme abzugeben.
-(3) Gibt die Ethikkommission keine befürwortende Stellungnahme ab oder bestehen aus Sicht des Bundesamts für Sicherheit im Gesundheitswesen andere Einwände gegen die geplanten Änderungen am Prüfplan, so hat das Bundesamt für Sicherheit im Gesundheitswesen die Änderung des Prüfplans für den Fall zu untersagen, dass der Sponsor die Einwände nicht berücksichtigt. Der Änderungsantrag gilt als genehmigt, wenn die Änderung nicht innerhalb von 35 Tagen ab Eingang des ordnungsgemäßen Änderungsantrags untersagt wird.
-(4) Unbeschadet der Abs. 1 bis 3 haben der Sponsor und der Prüfer unter bestimmten Umständen, insbesondere bei jeglichem neuen Umstand betreffend den Ablauf der Prüfung oder die Entwicklung eines Prüfpräparates, der die Sicherheit der Prüfungsteilnehmer beeinträchtigen kann, die dringend gebotenen Sicherheitsmaßnahmen zu ergreifen, um die Prüfungsteilnehmer vor unmittelbarer Gefahr zu schützen. Der Sponsor hat unverzüglich das Bundesamt für Sicherheit im Gesundheitswesen über diese neuen Umstände und die getroffenen Maßnahmen zu unterrichten und dafür zu sorgen, dass gleichzeitig die zuständige Ethikkommission unterrichtet wird.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40051368","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
-
-**Aufklärung und Einwilligung**
-§ 38. (1) Die klinische Prüfung eines Arzneimittels darf, sofern §§ 42, 43 und 43a nichts anderes bestimmen, nur durchgeführt werden, wenn der Prüfungsteilnehmer durch einen Arzt oder Zahnarzt über Wesen, Bedeutung, Tragweite und Risken der klinischen Prüfung aufgeklärt worden ist und der Prüfungsteilnehmer seine Einwilligung hiezu erteilt hat.
-(2) Die Einwilligung im Sinne des Abs. 1 darf jederzeit widerrufen werden. Sind für die Durchführung der klinischen Prüfung mehrere Einwilligungen erforderlich, so darf die klinische Prüfung an diesem Prüfungsteilnehmer nicht fortgesetzt werden, wenn auch nur eine dieser Einwilligungen widerrufen wird.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40204988","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
-
-§ 39. (1) Aufklärung und Information müssen sowohl mündlich als auch schriftlich gegeben werden. Die Information muss klarstellen, dass die Ablehnung, an der klinischen Prüfung teilzunehmen, oder das Ausscheiden aus der klinischen Prüfung zu einem beliebigen Zeitpunkt ohne nachteilige Folgen, insbesondere für die weitere medizinische Versorgung des Prüfungsteilnehmers bleibt.
-(2) Wenn ein Prüfungsteilnehmer nach umfassender Aufklärung in die Teilnahme einwilligt, muss seine Einwilligung in schriftlicher Form festgehalten werden. Die Einwilligung muss datiert und mit der Unterschrift des Prüfungsteilnehmers abgegeben werden. Sofern der Prüfungsteilnehmer dazu nicht in der Lage ist, muss die Einwilligung vor einem Zeugen abgegeben werden, der die Einwilligung durch seine Unterschrift zu bestätigen hat.
-(3) Die Prüfungsteilnehmer sind über den Zweck und den Umfang der Erhebung und Verwendung personenbezogener Daten zu informieren. Dabei sind die Prüfungsteilnehmer insbesondere darauf hinzuweisen, dass Daten
-- 1. durch den Monitor, während eines Audits und während einer Inspektion durch die Behörde geprüft werden können und
-- 2. pseudonymisiert an den Sponsor weitergegeben werden.
-(3a) Mit der Einwilligung zur Teilnahme an der klinischen Prüfung nach Abs. 2 ist auch die ausdrückliche datenschutzrechtliche Einwilligung einzuholen. Der Widerruf der Einwilligung hat keine Auswirkungen auf Tätigkeiten, die auf der Grundlage der Einwilligung nach Aufklärung bereits vor deren Widerruf durchgeführt wurden, oder auf die Verarbeitung der auf dieser Grundlage erhobenen Daten. Das Recht nach Art. 17 und 20 der Datenschutz-Grundverordnung ist ausgeschlossen. Darüber ist im Zuge der Einholung der Einwilligung aufzuklären.
-(3b) Für die Weiterverarbeitung gemäß Art. 9 Abs. 2 lit. j der Datenschutz-Grundverordnung gilt § 2d Abs. 3 des Forschungsorganisationgesetzes, BGBl. I Nr. 131/2015.
-(3c) Die Abs. 3a und 3b gelten sinngemäß auch für Nicht-interventionelle Studien.
-(4) Die Prüfungsteilnehmer, gegebenenfalls die gesetzlichen Vertreter (§ 1034 ABGB), müssen über den Versicherungsschutz im Sinne des § 32 Abs. 1 Z 11 informiert werden.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40107390","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
-
-**Beginn der klinischen Prüfung**
-§ 40. (1) Die Durchführung einer klinischen Prüfung ist nur zulässig, sofern das Bundesamt für Sicherheit im Gesundheitswesen die Durchführung der klinischen Prüfung gemäß Abs. 3 oder 4 nicht untersagt bzw. gemäß Abs. 6 genehmigt hat. Der Sponsor hat vor Beginn der klinischen Prüfung beim Bundesamt für Sicherheit im Gesundheitswesen einen ordnungsgemäßen Genehmigungsantrag zu stellen, alle für die Beurteilung der klinischen Prüfung erforderlichen Unterlagen vorzulegen und die Stellungnahme einer Ethikkommission einzuholen. Die Befassung der Ethikkommission kann nach Wahl des Sponsors vor der Antragstellung an das Bundesamt oder gleichzeitig mit dieser erfolgen.
-(2) Die Prüfung eines Antrags durch das Bundesamt für Sicherheit im Gesundheitswesen hat ohne unnötigen Aufschub, spätestens aber innerhalb von 35 Tagen zu erfolgen. Das Bundesamt für Sicherheit im Gesundheitswesen hat dabei die Ordnungsgemäßheit des Antrags, die grundsätzliche Rechtfertigung und Relevanz des Vorhabens sowie die Anforderungen an die Herstellung der Prüfpräparate zu überprüfen. Äußert sich das Bundesamt für Sicherheit im Gesundheitswesen nicht innerhalb von 35 Tagen, so gilt der Antrag vorbehaltlich des Abs. 4 als genehmigt. Diese Fristen gelten nicht für klinische Prüfungen im Sinne des Abs. 6.
-(3) Das Bundesamt für Sicherheit im Gesundheitswesen hat wenn die in diesem Bundesgesetz genannten Voraussetzungen nicht erfüllt sind die zur Wahrung der Voraussetzungen geeigneten Auflagen oder Bedingungen vorzuschreiben und dafür eine angemessene Frist einzuräumen. Kann auch durch Vorschreibung von Auflagen oder Bedingungen die Einhaltung der Voraussetzungen dieses Bundesgesetzes nicht sichergestellt werden, so hat die Behörde dem Sponsor die Durchführung der klinischen Prüfung mit Bescheid zu untersagen.
-(4) Hat die Ethikkommission im Verfahren gemäß §§ 41a und 41b keine befürwortende Stellungnahme abgegeben, so hat das Bundesamt für Sicherheit im Gesundheitswesen die Durchführung der klinischen Prüfung mit Bescheid zu untersagen, wenn der Sponsor die Einwände der Ethikkommission nicht berücksichtigt. Der Bescheid ist vom Bundesamt für Sicherheit im Gesundheitswesen ohne unnötigen Aufschub, spätestens aber 60 Tage nach Einbringung des Antrags zu erlassen.
-(5) Das Bundesamt für Sicherheit im Gesundheitswesen kann, sofern es Bedenken gegen das ordnungsgemäße Zustandekommen der Stellungnahme der Ethikkommission oder deren Richtigkeit hat, den Arzneimittelbeirat mit der Prüfung des Genehmigungsantrags beauftragen. Sofern dieser die Durchführung der klinischen Prüfung befürwortet, kann von einer Untersagung Abstand genommen werden.
-(6) Die Durchführung einer klinischen Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie und somatische Zelltherapie einschließlich der xenogenen Zelltherapie bedarf einer Genehmigung des Bundesamtes für Sicherheit im Gesundheitswesen.
-(7) Das Bundesamt für Sicherheit im Gesundheitswesen hat über Anträge gemäß Abs. 6 ohne unnötigen Aufschub, spätestens aber innerhalb von 90 Tagen nach Einlangen des Antrages zu entscheiden. In Fällen, in denen ein beratendes Gremium befasst wird, verlängert sich diese Frist um weitere 90 Tage.
-(8) Für eine klinische Prüfung im Zusammenhang mit Arzneimitteln für Gentherapie gelten neben den Bestimmungen dieses Bundesgesetzes die Anforderungen der §§ 74 bis 79 des Gentechnikgesetzes.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40143536","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
-
-**Ethikkommissionen**
-§ 41. (1) Der Landeshauptmann hat hinsichtlich klinischer Prüfungen außerhalb von Krankenanstalten Sorge zu tragen, dass im Bereich seines Bundeslandes eine Ethikkommission zur Wahrnehmung der Aufgaben gemäß § 41a eingerichtet wird und alle notwendigen Maßnahmen ergriffen werden, um dieser Ethikkommission die Arbeit zu ermöglichen. Die Mitglieder der Ethikkommission dürfen im Rahmen dieser Tätigkeit keinen Weisungen unterliegen.
-(2) Die Ethikkommission hat sich in einem ausgewogenen Verhältnis aus Frauen und Männern zusammenzusetzen und mindestens zu bestehen aus:
-- 1. einem Arzt, der im Inland zur selbständigen Berufsausübung berechtigt ist und nicht der Prüfer ist,
-- 2. einem Facharzt, in dessen Sonderfach die jeweilige klinische Prüfung fällt, oder gegebenenfalls einem Zahnarzt, und die nicht Prüfer sind,
-- 3. einem Vertreter des gehobenen Dienstes für Gesundheits- und Krankenpflege,
-- 4. einem Juristen,
-- 5. einem Pharmazeuten,
-- 6. einem Patientenvertreter,
-- 7. einem Vertreter einer repräsentativen Behindertenorganisation sowie einem Vertreter der Senioren, der einer Seniorenorganisation gemäß dem Bundes-Seniorengesetz, BGBl. I Nr. 84/1998, angehört,
-- 8. einer Person, die über biometrische Expertise verfügt und
-- 9. einer weiteren, nicht unter die Z 1 bis 8 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten betraut ist oder sonst über die entsprechende ethische Kompetenz verfügt.
-Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestellen.
-(3) Die Mitglieder der Ethikkommission sowie deren Vertreter haben allfällige Beziehungen zur pharmazeutischen Industrie gegenüber dem Landeshauptmann vollständig offenzulegen. Sie haben sich ihrer Tätigkeit in der Ethikkommission in allen Angelegenheiten zu enthalten, in denen eine Beziehung zur pharmazeutischen Industrie geeignet ist, ihre volle Unbefangenheit in Zweifel zu ziehen.
-(4) Der Landeshauptmann ist berechtigt, vom Sponsor einen Kostenbeitrag entsprechend der erfahrungsgemäß im Durchschnitt erwachsenden Kosten einer Beurteilung im Rahmen einer klinischen Prüfung zu verlangen.
-
-## § 41a
-<!-- {"label":"§ 41a","id":"NOR40107392","since":"2009-07-16"} -->
-
-§ 41a. (1) Die in Ausführung des § 8c des Bundesgesetzes über Krankenanstalten und Kuranstalten nach landesrechtlichen Bestimmungen, die nach universitätsrechtlichen Bestimmungen und die gemäß § 41 eingerichteten Ethikkommissionen haben die in den Abs. 2 bis 7 enthaltenen Regelungen über das Verfahren einzuhalten und in ihrer Stellungnahme insbesondere zu berücksichtigen:
-- 1. die Relevanz der klinischen Prüfung und ihre Planung,
-- 2. die Angemessenheit der durch § 29 vorgeschriebenen Bewertung des erwarteten Nutzens und der erwarteten Risken,
-- 3. den Prüfplan,
-- 4. die Eignung des Prüfers und seiner Mitarbeiter,
-- 5. die Prüferinformation,
-- 6. die Angemessenheit der Einrichtungen,
-- 7. die Angemessenheit und Vollständigkeit der zu erteilenden schriftlichen Auskünfte sowie das Verfahren im Hinblick auf die Einwilligung nach Aufklärung und die Rechtfertigung für die Forschung an Personen, die zur Einwilligung nach Aufklärung nicht in der Lage sind, was die spezifischen Einschränkungen gemäß den §§ 29, 38, 39, 42, 43 und 43a anbelangt,
-- 8. die gemäß § 32 Abs. 1 Z 11 abgeschlossene Personenschadenversicherung, sowie jede Art von Versicherung oder Schadenersatz zur Deckung der Haftung des Prüfers und des Sponsors,
-- 9. die Beträge und die Modalitäten für die etwaige Vergütung oder Entschädigung für Prüfer und Prüfungsteilnehmer und die einschlägigen Elemente jedes zwischen dem Sponsor und dem Prüfzentrum vorgesehenen Vertrages, und
-- 10. die Modalitäten für die Auswahl der Prüfungsteilnehmer.
-(2) Die Ethikkommission hat monatliche Sitzungen in einem für ein Jahr im vorhinein zu veröffentlichenden Zeitplan vorzusehen und für die jeweiligen Sitzungen Stichtage für die Einreichung von Anträgen festzulegen. Die Ethikkommission hat bei der Festlegung der Sitzungstermine und den damit verbundenen Stichtagen für die Einreichung von Anträgen Sorge zu tragen, dass die vorgesehenen Fristen eingehalten werden können.
-(3) Nach Eingang eines Antrags hat die Ethikkommission zu überprüfen, ob ein ordnungsgemäßer Genehmigungsantrag vorliegt und den Sponsor unverzüglich, spätestens aber innerhalb von fünf Werktagen nach Eingang des Antrags, darüber zu informieren.
-(4) Die Ethikkommission hat dem Sponsor Gelegenheit zu geben, im Rahmen der Sitzung zu den in Abs. 1 genannten Beurteilungsfeldern eine Stellungnahme abzugeben.
-(5) Die Ethikkommission hat ihre mit Gründen versehene Stellungnahme dem Sponsor innerhalb von 35 Tagen ab dem Stichtag zu übermitteln. Die Ethikkommission hat dabei darauf zu achten, dass auch die in Abs. 6 genannte Frist eingehalten wird. Dies gilt nicht bei Anträgen im Sinne des § 40 Abs. 6.
-(6) Die Ethikkommission hat dem Sponsor jedenfalls innerhalb von 60 Tagen und dem Bundesamt für Sicherheit im Gesundheitswesen innerhalb von 50 Tagen nach Eingang des ordnungsgemäßen Antrags eine mit Gründen versehene Stellungnahme zu übermitteln. Bei Anträgen im Sinne des § 40 Abs. 6 gelten die Fristen gemäß § 40 Abs. 7.
-(7) Während der Prüfung des Antrages kann die Ethikkommission nur ein einziges Mal zusätzliche Informationen zu den vom Antragsteller bereits vorgelegten Informationen anfordern. Die in den Abs. 5 und 6 vorgesehenen Fristen werden bis zum Eingang der zusätzlichen Information gehemmt.
-
-## § 41b
-<!-- {"label":"§ 41b","id":"NOR40071247","since":"2006-01-02"} -->
-
-**Multizentrische Prüfungen**
-§ 41b. (1) Für multizentrische Prüfungen ist die Stellungnahme einer einzigen österreichischen Ethikkommission ausreichend. Der Sponsor hat dazu eine Ethikkommission zu befassen, die die durch Verordnung des Bundesministers für Gesundheit und Frauen festgelegten besonderen Anforderungen erfüllt. Diese Verordnung hat insbesondere
+**Ethikkommissionen für die Beurteilung klinischer Prüfungen von Arzneimitteln**
+§ 32. (1) Ethikkommissionen für die Beurteilung klinischer Prüfungen von Arzneimitteln haben die durch Verordnung des Bundesministers für Gesundheit und Frauen festgelegten besonderen Anforderungen zu erfüllen. Diese Verordnung hat insbesondere
 - 1. die organisatorischen Rahmenbedingungen,
 - 2. die für die Beurteilung der erforderlichen umfassenden Erfahrung maßgebenden Umstände, und
 - 3. die internen qualitätssichernden Maßnahmen
 zu berücksichtigen.
-(2) Ethikkommissionen, die eine Tätigkeit im Rahmen multizentrischer Prüfungen anstreben, haben dies dem Bundesministerium für Gesundheit und Frauen unter Nachweis der nach Abs. 1 geforderten Voraussetzungen zu melden. Der Bundesminister für Gesundheit und Frauen hat die Ethikkommissionen, die die Voraussetzungen nach Abs. 1 erfüllen, im Amtsblatt zur Wiener Zeitung kundzumachen.
-(3) Der Sponsor hat im Falle einer multizentrischen Prüfung eine aus den nach Abs. 2 kundgemachten Ethikkommissionen auszuwählen, die für eines der Prüfzentren zuständig ist. Ist keine der nach Abs. 2 kundgemachten Ethikkommissionen für eines dieser Prüfzentren zuständig oder lehnt diese die Annahme eines Antrags gemäß Abs. 4 ab, so kann der Sponsor aus den nach Abs. 2 kundgemachten Ethikkommissionen frei wählen.
-(4) Die gewählte Ethikkommission ist im Falle vorübergehender Arbeitsüberlastung berechtigt, die Annahme eines Antrages vorübergehend zu verweigern. Dies ist dem Antragsteller unmittelbar bei der Antragstellung schriftlich mitzuteilen.
-(5) Der Sponsor hat den Ethikkommissionen, die für die in Aussicht genommenen Prüfzentren im Falle einer monozentrischen klinischen Prüfung lokal zuständig wären, alle Unterlagen gleichzeitig mit der Antragstellung bei der nach Abs. 2 kundgemachten Ethikkommission zu übermitteln. Jede lokale Ethikkommission hat die Eignung des Prüfers und seiner Mitarbeiter und die Angemessenheit der Einrichtungen in ihrem Zuständigkeitsbereich zu beurteilen und allfällige Einwände der Leit-Ethikkommission spätestens fünf Tage vor dem Sitzungstermin gemäß § 41a Abs. 2 mitzuteilen. Werden von einer lokalen Ethikkommission hinsichtlich der zu beurteilenden Voraussetzungen bis zu diesem Zeitpunkt keine Einwände erhoben, so kann die Leit-Ethikkommission von einer positiven Beurteilung durch die lokale Ethikkommission ausgehen.
+(2) Ethikkommissionen, die eine Tätigkeit im Rahmen dieses Bundesgesetzes anstreben, haben dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Nachweis der nach Abs. 1 und § 33 geforderten Voraussetzungen zu melden. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Ethikkommissionen, die die Voraussetzungen nach Abs. 1 und § 33 erfüllen, auf der Homepage des Bundesministeriums kundzumachen.
+(3) Ethikkommissionen, die vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz gemäß § 41b Abs. 2 AMG in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 als Leitethikkommissionen kundgemacht wurden und die eine Tätigkeit im Rahmen der Beurteilung klinischer Prüfungen von Arzneimitteln ab dem in § 94j Abs. 1 genannten Zeitpunkt anstreben, haben dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Nachweis der nach § 33 geforderten Anforderungen zu melden. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Ethikkommissionen, die die Voraussetzungen nach § 33 und der Leit-Ethikkommissions-Verordnung, BGBl. II Nr. 2014/2004, in der jeweils geltenden Fassung erfüllen, auf der Homepage des Bundesministeriums kundzumachen.
+(4) Sofern eine kundgemachte Ethikkommission die Anforderungen der LeitEthikkommissions-Verordnung oder des § 33 nicht mehr erfüllt, hat sie dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz mitzuteilen und die Plattform zu informieren.
+(5) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Kundmachung einer Ethikkommission gemäß Abs. 1 letzter Satz zurückzunehmen, wenn bekannt wird, dass die Ethikkommission die Anforderungen der Leit-Ethikkommissions-Verordnung oder des § 33 nicht mehr erfüllt und die Mängel nicht innerhalb einer angemessenen Frist behoben werden. Bis zur endgültigen Entscheidung kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz anordnen, dass die Ethikkommission ihre Tätigkeit einstellt.
+(6) Die Ethikkommission besteht zumindest aus:
+- 1. dem Vorsitzenden,
+- 2. dem Stellvertreter des Vorsitzenden,
+- 3. einem Arzt, der zur selbständigen Ausübung seines Berufes im Inland berechtigt ist,
+- 4. einem Facharzt, in dessen Sonderfach die klinische Prüfung fällt,
+- 5. einem Facharzt für Pharmakologie und Toxikologie oder einer Person mit gleichwertiger pharmakologischer Expertise,
+- 6. einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
+- 7. einem Juristen,
+- 8. einem Pharmazeuten,
+- 9. einem Patientenvertreter im Sinne des § 11e des Krankenanstalten- und Kuranstaltengesetzes (KAKuG), BGBl. Nr. 1/1957,
+- 10. einem Vertreter einer repräsentativen Behindertenorganisation,
+- 11. einem Vertreter der Senioren, der einer Seniorenorganisation, deren Einrichtung dem Bundes-Seniorengesetz, BGBl. I Nr. 84/1998 entspricht, angehört,
+- 12. einer Person, die über biometrische Expertise verfügt, und
+- 13. einer weiteren, nicht unter die Z 3 bis 12 fallenden Person, die mit der Wahrnehmung seelsorgerischer Angelegenheiten betraut ist oder sonst über die erforderliche ethische Kompetenz verfügt.
+Zusätzliche Experten sind, soweit es die Beurteilung einer klinischen Prüfung erfordert, beizuziehen.
+(7) Die Mitglieder der Ethikkommission sind in Ausübung dieser Funktion an keine Weisungen gebunden.
+(8) Für die Mitglieder der Ethikkommission und zusätzliche Experten besteht Verschwiegenheitspflicht, soweit ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheit auferlegt ist.
 
-## § 41c
-<!-- {"label":"§ 41c","id":"NOR40107394","since":"2009-07-16"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40241757","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Aussetzung und Untersagung der klinischen Prüfung**
-§ 41c. (1) Sofern das Bundesamt für Sicherheit im Gesundheitswesen objektive Gründe zu der Annahme hat, dass die Voraussetzungen des Genehmigungsantrages gemäß § 40 Abs. 1 nicht mehr gegeben sind, oder über Informationen verfügt, die hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage der klinischen Prüfung Bedenken hervorrufen, kann es die klinische Prüfung aussetzen oder untersagen. Dies gilt jedenfalls auch dann, wenn eine klinische Prüfung vom Sponsor ohne die Einhaltung der Vorschriften des § 40 durchgeführt wird.
-(2) Vor der Entscheidung gemäß Abs. 1 ist, außer bei Gefahr in Verzug, der Sponsor zu hören und der Prüfer zu informieren. Der Sponsor muss seine Stellungnahme innerhalb einer Woche abgeben.
-(3) Das Bundesamt für Sicherheit im Gesundheitswesen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die betreffende Ethikkommission, die Europäische Agentur zur Beurteilung von Arzneimitteln und die Kommission unter Angabe der Gründe über seine Entscheidung, die klinische Prüfung auszusetzen oder zu untersagen, zu informieren.
-(4) Hat das Bundesamt für Sicherheit im Gesundheitwesen (Anm.: richtig: Gesundheitswesen) objektive Gründe für die Annahme, dass der Sponsor oder der Prüfer oder jeder sonstige an der klinischen Prüfung Beteiligte seine Verpflichtungen nicht mehr erfüllt, so hat es den Betreffenden umgehend zu informieren, ihm Gelegenheit zur Stellungnahme zu geben und ihm sodann einen Aktionsplan mitzuteilen, den er durchführen muss, um Abhilfe zu schaffen. Dies gilt auch dann, wenn die klinische Prüfung schon beendet wurde. Das Bundesamt für Sicherheit im Gesundheitswesen hat die anderen zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, die Ethikkommission und die Kommission unverzüglich über diesen Aktionsplan zu unterrichten.
+**Anforderungen an Ethikkommissionen**
+§ 33. (1) Die Ethikkommissionen haben eine Sachausstattung – insbesondere auch die erforderliche ITAusstattung – und Personalausstattung aufzuweisen, die es ihnen ermöglicht, zu allen Verfahren fristgerechte Abstimmungen und die fristgerechte Erstellung von Stellungnahmen zu gewährleisten und zu diesem Zweck kurzfristige Abstimmungsverfahren durchzuführen.
+(2) Die Ethikkommissionen verwenden die Plattform als ein gemeinsames Datenportal zur elektronischen Kommunikation mit dem EUPortal und dem Bundesamt für Sicherheit im Gesundheitswesen.
+(3) Die Mitglieder der Ethikkommission haben sich ihrer Tätigkeit in der Ethikkommission – unbeschadet des § 7 Abs. 1 Z 1 bis 3 AVG – in allen Angelegenheiten zu enthalten, in denen eine Beziehung zur pharmazeutischen Industrie geeignet ist, ihre volle Unbefangenheit in Zweifel zu ziehen. Dies gilt auch für allenfalls beigezogene Sachverständige.
+(4) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann nach Anhörung des Bundesministeriums für Bildung, Wissenschaft und Forschung und der Plattform weitere Anforderungen an Ethikkommissionen festlegen, soweit dies zur sachgerechten Aufgabenerfüllung erforderlich ist.
 
-## § 41d
-<!-- {"label":"§ 41d","id":"NOR40051375","since":"2004-05-01"} -->
+## § 34
+<!-- {"label":"§ 34","id":"NOR40241758","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Berichte über unerwünschte Ereignisse**
-§ 41d. (1) Der Prüfer hat dem Sponsor unverzüglich Bericht über alle schwerwiegenden unerwünschten Ereignisse zu erstatten, ausgenommen Ereignisse, über die laut Prüfplan oder Prüferinformation nicht unverzüglich berichtet werden muss. Auf die unverzügliche Berichterstattung haben ausführliche schriftliche Berichte zu folgen. Bei der unverzüglichen Berichterstattung und in den Folgeberichten sind die Prüfungsteilnehmer mit einer Codenummer zu benennen.
-(2) Unerwünschte Ereignisse und Anomalien von Laborwerten, die im Prüfplan für die Unbedenklichkeitsbewertungen als entscheidend bezeichnet werden, sind dem Sponsor gemäß den Berichterstattungsanforderungen innerhalb der im Prüfplan angegebenen Fristen mitzuteilen.
-(3) Im Falle des Todes eines Prüfungsteilnehmers hat der Prüfer dem Sponsor alle zusätzlich geforderten Auskünfte zu übermitteln.
-(4) Der Sponsor hat alle unerwünschten Ereignisse ausführlich zu dokumentieren, die ihm von den Prüfern mitgeteilt werden. Diese Aufzeichnungen sind den zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, über deren Anforderung vorzulegen.
+**Aufgaben der Plattform**
+§ 34. Die Plattform hat folgende Aufgaben:
+- 1. Erarbeitung der Vereinbarung gemäß § 30 mit dem Bundesamt für Sicherheit im Gesundheitswesen,
+- 2. Beschlussfassung der Geschäftsordnung der Plattform,
+- 3. Beschlussfassung der gemeinsamen Geschäftsordnung der kundgemachten Ethikkommissionen,
+- 4. Festlegung der Geschäftsverteilung der Anträge,
+- 5. Vertretung der kundgemachten Ethikkommissionen nach außen,
+- 6. Festlegung des Gebührenanteils der Ethikkommissionen für die Beurteilung klinischer Prüfungen (§ 47 Abs. 1),
+- 7. Meldung an das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unter gleichzeitiger Verständigung des Bundesamtes für Sicherheit im Gesundheitswesen, wenn der Plattform bekannt wird, dass eine Ethikkommission die gesetzlichen Anforderungen nicht mehr erfüllt.
 
-## § 41e
-<!-- {"label":"§ 41e","id":"NOR40068782","since":"2006-01-01"} -->
+## § 35
+<!-- {"label":"§ 35","id":"NOR40241759","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Meldungen über schwerwiegende Nebenwirkungen**
-§ 41e. (1) Der Sponsor hat dafür zu sorgen, dass alle wichtigen Informationen über mutmaßliche unerwartete schwerwiegende Nebenwirkungen, die im Rahmen der selben klinischen Prüfung im Inland oder im Ausland aufgetreten sind und die zu einem Todesfall geführt haben oder lebensbedrohlich sind, aufgezeichnet und dem Bundesamt für Sicherheit im Gesundheitswesen und den zuständigen Behörden aller Vertragsparteien des Europäischen Wirtschaftsraumes, in deren Hoheitsgebiet die klinische Prüfung durchgeführt wird, und den betreffenden Ethikkommissionen so rasch wie möglich, auf jeden Fall aber binnen sieben Tagen, nachdem der Sponsor von dem betreffenden Fall Kenntnis erhalten hat, mitgeteilt werden und dass anschließend innerhalb einer erneuten Frist von acht Tagen entsprechende Auskünfte über die weiteren Maßnahmen übermittelt werden.
-(2) Alle anderen mutmaßlichen unerwarteten schwerwiegenden Nebenwirkungen, die im Rahmen der selben klinischen Prüfung im Inland oder Ausland aufgetreten sind, sind den im Abs. 1 genannten Behörden sowie den betreffenden Ethikkommissionen so rasch wie möglich, auf jeden Fall aber binnen 15 Tagen von dem Zeitpunkt an gerechnet, zu dem der Sponsor zuerst davon Kenntnis erhalten hat, mitzuteilen.
-(3) Der Sponsor hat auch den übrigen Prüfern der selben klinischen Prüfung Informationen im Sinne der Abs. 1 und 2 zu geben. Einmal jährlich während der gesamten Dauer der klinischen Prüfung hat der Sponsor den im Abs. 1 genannten Behörden und den betreffenden Ethikkommissionen eine Liste mit allen mutmaßlichen schwerwiegenden Nebenwirkungen, die während der gesamten Prüfungsdauer aufgetreten sind, sowie einen Bericht über die Sicherheit der Prüfungsteilnehmer vorzulegen.
+**Aufgaben der Ethikkommissionen**
+§ 35. (1) Die Ethikkommission beurteilt die in Art. 6 Abs. 1 lit. a, b und e der Verordnung (EU) Nr. 536/2014 genannten Aspekte des Teils I des Antrags sowie Teil II des Antrags (Art. 7 der Verordnung (EU) Nr. 536/2014).
+(2) Für den Fall, dass Österreich als berichterstattender Mitgliedstaat fungiert:
+- 1. beurteilt die Ethikkommission, ob eine minimalinterventionelle klinische Prüfung vorliegt,
+- 2. fordert die Ethikkommission gegebenenfalls zusätzliche Informationen des Sponsors im Wege des Bundesamtes für Sicherheit im Gesundheitswesen an,
+- 3. beurteilt die Ethikkommission zusätzlich angeforderte Informationen des Sponsors zu den in Abs. 1 genannten Aspekten des Teils I des Antrags,
+- 4. erstellt die Ethikkommission einen Entwurf eines Bewertungsberichts hinsichtlich der in Abs. 1 genannten Aspekte des Teils I des Antrags,
+- 5. bewertet die Ethikkommission und nimmt Stellung zu den Kommentaren betroffener Mitgliedstaaten zu den in Abs. 1 genannten Aspekten des Teils I des Antrags,
+- 6. erstellt die Ethikkommission die endgültige Fassung des Bewertungsberichts hinsichtlich der in Abs. 1 genannten Aspekte des Teils I des Antrags,
+- 7. erstellt die Ethikkommission den Bewertungsbericht zu Teil II des Antrags unter Berücksichtigung der gegebenenfalls eingelangten zusätzlich angeforderten Informationen des Sponsors.
+(3) Für den Fall, dass Österreich als betroffener Mitgliedstaat fungiert:
+- 1. beurteilt die Ethikkommission, ob eine minimalinterventionelle klinische Prüfung vorliegt,
+- 2. fordert die Ethikkommission gegebenenfalls zusätzliche Informationen des Sponsors im Wege des Bundesamtes für Sicherheit im Gesundheitswesen an,
+- 3. kommentiert die Ethikkommission die eingelangten zusätzlich angeforderten Informationen des Sponsors zu Teil I des Antrags,
+- 4. kommentiert die Ethikkommission den Entwurf des Bewertungsberichts des berichterstattenden Mitgliedsstaats zu Teil I des Antrags zu den in Abs. 1 genannten Aspekten des Teils I des Antrags,
+- 5. fordert die Ethikkommission gegebenenfalls zusätzliche Informationen des Sponsors zu Teil II des Antrags im Wege des Bundesamts für Sicherheit im Gesundheitswesen an,
+- 6. erstellt die Ethikkommission den Bewertungsbericht zu Teil II des Antrags unter Berücksichtigung der eingelangten zusätzlich angeforderten Informationen des Sponsors.
+(4) Für den Fall, dass sich ein Antrag nur auf Österreich bezieht, gilt Abs. 2 mit der Maßgabe, dass Z 4 und 5 nicht zutreffen.
+(5) Für Verfahren nach Art. 14 der Verordnung (EU) Nr. 536/2014 und zur Genehmigung einer wesentlichen Änderung nach den Art. 15 bis 24 der Verordnung (EU) Nr. 536/2014 gelten die Abs. 1 bis bis 3 sinngemäß.(6) Die Durchführung der Aufgaben der Ethikkommission und das ordnungsgemäße Zustandekommen ihrer Beschlüsse und Stellungnahmen ist in der Geschäftsordnung gemäß § 34 Z 4 unter Beachtung der Vorgaben der Verordnung (EU) Nr. 536/2014 schriftlich festzulegen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40241760","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Stellungnahme der Ethikkommission**
+§ 36. (1) Die abschließende Äußerung der Ethikkommission nach Abschluss der Bewertung muss eine klare Stellungnahme im Sinne einer Zustimmung oder Ablehnung der Vertretbarkeit der Durchführung der klinischen Prüfung sowie eine entsprechende Begründung enthalten.
+(2) Die Stellungnahme hat in Form und Inhalt eine Übernahme in den Bewertungsbericht des Bundesamtes für Sicherheit im Gesundheitswesen zu ermöglichen und muss in der Sprache abgefasst sein, in der der Antragsteller seinen Antrag eingereicht hat.
+(3) Die Ethikkommission ist berechtigt, Sachverständige beizuziehen oder Gutachten und Stellungnahmen von Sachverständigen anzufordern oder lokale Ethikkommissionen um Stellungnahme zu ersuchen.
+(4) Sofern dies zur Einhaltung der in der Verordnung (EU) Nr. 536/2014 vorgesehenen Verfahrensfristen nötig ist, können Beratungen und Abstimmungen auch unter Zuhilfenahme technischer Möglichkeiten wie Telefon- oder Videokonferenzen und im Umlaufweg erfolgen. Näheres ist in der Geschäftsordnung nach § 34 Z 3 festzulegen.
+(5) Die abschließende Stellungnahme der beurteilenden Ethikkommission gilt für alle Prüfstellen in Österreich.
+(6) Das Bundesamt für Sicherheit im Gesundheitswesen hat grundsätzlich die Stellungnahme der Ethikkommission in den Bewertungsbericht zu Teil I aufzunehmen. Inhaltliche Änderungen sind jedoch zulässig, wenn es Bedenken gegen das ordnungsgemäße Zustandekommen des Bewertungsberichts der Ethikkommission oder dessen Richtigkeit hat.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40241761","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Auskunftserteilung und Inspektion**
+§ 37. (1) Die Ethikkommissionen sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen alle Auskünfte zu erteilen und Unterlagen zu übermitteln, die dieses zur Erfüllung seiner Aufgaben nach diesem Abschnitt benötigt.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen ist berechtigt, die Ethikkommissionen mit dem Ziel zu inspizieren, mittels objektiver, unabhängiger Überprüfung festzustellen, ob die Ethikkommissionen ihre Aufgaben nach diesem Bundesgesetz entsprechend dem Stand der Wissenschaft fachgerecht erfüllen. Erforderlichenfalls ist die Beseitigung von Mängeln bescheidmäßig anzuordnen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40241762","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Korrekturmaßnahmen**
+§ 38. (1) Beschwerden gegen Bescheide des Bundesamtes für Sicherheit im Gesundheitswesen in Verfahren nach Art. 77 der Verordnung (EU) Nr. 536/2014 kommt keine aufschiebende Wirkung zu. Wenn das Bundesamt für Sicherheit im Gesundheitswesen dies als erforderlich erachtet, wird die beurteilende Ethikkommission einbezogen.
+(2) Ist die Genehmigung einer klinischen Prüfung zurückgenommen oder ausgesetzt worden oder kommt der Sponsor einer Aufforderung im Sinne des Art. 77 Abs. 1 lit. c der Verordnung (EU) Nr. 536/2014 binnen der gesetzten Frist nicht nach, darf die klinische Prüfung nicht begonnen oder fortgesetzt werden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40241763","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Schutz spezifischer Personengruppen**
+§ 39. (1) Eine klinische Prüfung an einer entscheidungsfähigen minderjährigen Person darf – zusätzlich zu den in Art. 32 der Verordnung (EU) Nr. 536/2014 genannten Anforderungen – nur durchgeführt werden, wenn diese darin eingewilligt hat.
+(2) Eine klinische Prüfung gemäß Art. 31 Abs. 1 lit. g sublit. ii der Verordnung (EU) Nr. 536/2014 darf nur durchgeführt werden, wenn keine Anhaltspunkte dafür bestehen, dass der Prüfungsteilnehmer die Teilnahme an solchen Prüfungen vor Verlust der Entscheidungsfähigkeit abgelehnt hat.
+(3) Eine klinische Prüfung darf an Personen, die einen Präsenzdienst leisten, nicht durchgeführt werden.
+(4) Eine klinische Prüfung darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz, BGBl. Nr. 155/1990, untergebracht sind, nicht durchgeführt werden.
+(5) Wenn ein Tatbestand nach Abs. 3 oder 4 hinsichtlich eines Prüfungsteilnehmers eintritt und die klinische Prüfung daher für diesen Prüfungsteilnehmer zu beenden ist, muss das Prüfpräparat durch den Sponsor weiterhin zur Verfügung gestellt werden, wenn ein sofortiges Absetzen negative gesundheitliche Folgen für den betroffenen Prüfungsteilnehmer zur Folge hätte. Daneben sind auch allenfalls zur Patientensicherheit erforderliche Begleitmaßnahmen sicherzustellen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40241764","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Verschuldensunabhängige Versicherung**
+§ 40. (1) Der Sponsor ist verpflichtet, für Prüfungsteilnehmer eine Personenschadenversicherung abzuschließen, die unabhängig vom Verschulden (§ 1295 ABGB) alle Schäden, die an Leben und Gesundheit des Prüfungsteilnehmers durch die an ihm durchgeführten Maßnahmen der klinischen Prüfung verursacht werden, mit Ausnahme von Schäden auf Grund von Veränderungen des Erbmaterials in Zellen der Keimbahn, abdeckt.
+(2) Die Personenschadenversicherung ist unter Beachtung folgender Grundsätze abzuschließen:
+- 1. Der Sponsor hat Versicherungsnehmer, der Prüfungsteilnehmer selbständig anspruchsberechtigter Versicherter zu sein.
+- 2. Die Versicherung muss bei einem in einem Vertragsstaat des Europäischen Wirtschaftsraums zum Geschäftsbetrieb zugelassenen Versicherer abgeschlossen werden. Die Ansprüche aus dieser Versicherung müssen am Allgemeinen Gerichtsstand des Prüfungsteilnehmers im Sinne des § 66 JN, RGBl. Nr. 111/1895, von diesem einklagbar sein.
+- 3. Der Umfang der Versicherung muss in einem angemessenen Verhältnis zu den mit der klinischen Prüfung verbundenen Risiken stehen. Dabei ist insbesondere das sich aus der Zahl der Prüfungsteilnehmer und Prüfstellen, der Art der klinischen Prüfung und der Beschaffenheit des Prüfpräparats ergebende Risiko zu berücksichtigen.
+(3) Die Prüfungsteilnehmer und gegebenenfalls deren gesetzliche Vertreter müssen über den Versicherungsschutz im Sinne des Abs. 1 informiert werden.
+(4) Der Sponsor hat für den Fall, dass er nicht gleichzeitig der Prüfer ist, zu klären, ob der Prüfer eine ausreichende Haftpflicht- und Rechtsschutzversicherung hat. Erforderlichenfalls sind dem Prüfer aus der mit der klinischen Prüfung verbundenen Gefahrenerhöhung erwachsende Mehrkosten für eigene Versicherungen angemessen zu ersetzen oder auf eigene Rechnung geeignete Versicherungen zugunsten des Prüfers abzuschließen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40241765","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Datenschutz**
+§ 41. (1) Der Prüfungsteilnehmer, oder, falls dieser nicht entscheidungsfähig ist, sein gesetzlicher Vertreter, muss schriftlich und ausdrücklich über Zweck und Umfang der Erhebung und Verarbeitung personenbezogener Daten aufgeklärt werden und in die Datenverarbeitung einwilligen.
+(2) Der Widerruf der Einwilligung hat keine Auswirkungen auf Tätigkeiten, die auf der Grundlage der Einwilligung nach Aufklärung bereits vor dem Widerruf durchgeführt wurden, oder auf die Verarbeitung der auf dieser Grundlage erhobenen Daten. Das Recht nach Art. 17 und 20 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35, ist ausgeschlossen. Darüber ist im Zuge der Einholung der Einwilligung nach Abs. 1 aufzuklären.
+(3) Endet eine klinische Prüfung oder verstirbt ein Prüfungsteilnehmer einer klinischen Prüfung nach Art. 35 der Verordnung (EU) Nr. 536/2014 vor Einholung der Einwilligung nach Aufklärung gemäß Art. 35 Abs. 2, dürfen die bis dahin verarbeiteten Daten und die Ergebnisse einer etwaigen Obduktion dieses Prüfungsteilnehmers für Zwecke dieser klinischen Prüfung verwendet werden.
+(4) Für die Weiterverarbeitung gemäß Art. 9 Abs. 2 lit. j der Datenschutz-Grundverordnung gilt § 2d Abs. 3 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981.
+(5) Die Abs. 1, 2 und 4 gelten auch für nichtinterventionelle Studien.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40051377","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 42","id":"NOR40241766","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Schutz bestimmter Personengruppen**
-§ 42. (1) Die Klinische Prüfung eines Arzneimittels darf an Minderjährigen nur durchgeführt werden, wenn
-- 1. das Arzneimittel, das geprüft wird, zum Erkennen, zur Heilung, Linderung oder Verhütung von Krankheiten bei Minderjährigen bestimmt ist und die klinische Prüfung für die Validierung von Daten, die bei klinischen Prüfungen an Erwachsenen oder mittels anderer Forschungsmethoden gewonnen wurden, unbedingt erforderlich ist,
-- 2. die Anwendung des Arzneimittels, das geprüft wird, nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei dem Minderjährigen, an dem die klinische Prüfung durchgeführt wird, Krankheiten zu erkennen, zu heilen oder zu lindern oder ihn vor Krankheiten zu schützen und der mit der Einbeziehung in die klinische Prüfung verbundene Nutzen für den Prüfungsteilnehmer das Risiko überwiegt,
-- 3. die Einwilligung des Erziehungsberechtigten nach entsprechender Aufklärung nachweislich und schriftlich erteilt wurde,
-- 4. der Minderjährige vor Beginn der klinischen Prüfung durch einen im Umgang mit Minderjährigen erfahrenen Prüfer eine seiner Fähigkeit dies zu begreifen entsprechende Aufklärung erhalten hat,
-- 5. die Einwilligung durch den Minderjährigen, der in der Lage ist, das Wesen, die Bedeutung, die Tragweite und Risken der klinischen Prüfung einzusehen und seinen Willen danach zu bestimmen, nachweislich erteilt wurde, und sichergestellt ist, dass der von einem Minderjährigen ausdrücklich geäußerte Wunsch, nicht an der klinischen Prüfung teilzunehmen oder sie zu irgendeinem Zeitpunkt zu beenden, vom Prüfer berücksichtigt wird,
-- 6. die Einwilligung jederzeit widerrufen werden kann, ohne dass dem Minderjährigen dadurch ein Nachteil entsteht,
-- 7. mit der Teilnahme an der klinischen Prüfung keine Anreize oder finanziellen Vergünstigungen mit Ausnahme einer Aufwandsentschädigung verbunden sind,
-- 8. die klinische Prüfung so geplant ist, dass sie unter Berücksichtigung der Erkrankung und des Entwicklungsstadiums des Minderjährigen mit möglichst wenig Schmerzen, Beschwerden, Angst und anderen vorhersehbaren Risken verbunden ist, wobei überdies die Risikoschwelle als auch der Belastungsgrad eigens definiert und ständig überprüft werden müssen,
-- 9. der Prüfplan von einer Ethikkommission, die über Kenntnisse auf dem Gebiet der Kinder- und Jugendheilkunde verfügt oder die sich in klinischen, ethischen und psychosozialen Fragen auf dem Gebiet der Kinder- und Jugendheilkunde beraten ließ, befürwortet wurde, und
-- 10. im Zweifel die Interessen des Patienten stets über den öffentlichen Interessen und den Interessen der Wissenschaft stehen.
-(2) Abweichend von Abs. 1 Z 2 ist eine klinische Prüfung an Minderjährigen auch dann zulässig, wenn
-- 1. die klinische Prüfung eine wesentliche Erweiterung des wissenschaftlichen Verständnisses des Zustands, der Krankheit oder der Störung des Minderjährigen zum Ziel hat und dadurch entweder dem Patienten oder der Patientengruppe, der der Minderjährige angehört, nützen kann, und
-- 2. die klinische Prüfung für den Minderjährigen nur ein minimales Risiko und eine minimale Belastung mit sich bringt; eine klinische Prüfung weist ein minimales Risiko und eine minimale Belastung auf, wenn zu erwarten ist, dass sie höchstens zu einer geringfügigen und bloß vorübergehenden Beeinträchtigung führen könnte und die Symptome oder Unannehmlichkeiten allenfalls nur vorübergehend auftreten könnten und sehr geringfügig sein werden.
+**Kontaktstelle für Prüfungsteilnehmer**
+§ 42. Der Sponsor hat dafür zu sorgen, dass dem Prüfungsteilnehmer eine Kontaktstelle nach Art. 28 Abs. 1 lit. g der Verordnung (EU) Nr. 536/2014 zur Verfügung steht, bei welcher der Prüfungsteilnehmer selbständig oder unter Mithilfe des Patientenvertreters (§ 11e KAKuG) Informationen einholen kann.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40204989","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40241767","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 43. (1) Die klinische Prüfung an einer volljährigen Person, die infolge einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit zur Vertretung hinsichtlich medizinischer Behandlungen einen gesetzlichen Vertreter (§ 1034 ABGB) hat, darf nur dann durchgeführt werden, wenn
-- 1. das Arzneimittel, das geprüft wird, zu deren Erkennen, Heilung, Linderung oder Verhütung bestimmt ist und die klinische Prüfung für die Bestätigung von Daten, die bei klinischen Prüfungen an zur Einwilligung nach Aufklärung fähigen Personen oder mittels anderer Forschungsmethoden gewonnen wurden, unbedingt erforderlich ist,
-- 2. die Anwendung des Arzneimittels, das geprüft wird, nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der Person, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt ist, diese Krankheit bzw. Beeinträchtigung oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder diese vor weiteren Krankheiten zu schützen, und der mit der Einbeziehung in die klinische Prüfung verbundene Nutzen für den Prüfungsteilnehmer das Risiko überwiegt,
-- 3. die Zustimmung des gesetzlichen Vertreters nach entsprechender Aufklärung nachweislich und schriftlich erteilt wurde; dabei ist der mutmaßliche Wille des Prüfungsteilnehmers zu beachten,
-- 4. die Einwilligung auch durch den Prüfungsteilnehmer nachweislich und schriftlich erteilt wurde, sofern er nach entsprechender Aufklärung in der Lage ist, Wesen, Bedeutung, Tragweite und Risken der klinischen Prüfung einzusehen und seinen Willen danach zu bestimmen,
-- 5. die Einwilligung jederzeit widerrufen werden kann, ohne dass dem Prüfungsteilnehmer dadurch ein Nachteil entsteht,
-- 6. der Prüfungsteilnehmer je nach seiner Fähigkeit, dies zu begreifen, Informationen hinsichtlich der Prüfung, der Risken und des Nutzens erhalten hat,
-- 7. mit der Teilnahme an der klinischen Prüfung keine Anreize oder finanziellen Vergünstigungen mit Ausnahme einer Aufwandsentschädigung verbunden sind,
-- 8. die klinische Prüfung so geplant ist, dass sie unter Berücksichtigung der Erkrankung und des Entwicklungsstadiums mit möglichst wenig Schmerzen, Beschwerden, Angst und anderen vorhersehbaren Risken verbunden ist; sowohl die Risikoschwelle als auch der Belastungsgrad müssen eigens definiert und ständig überprüft werden,
-- 9. der Prüfplan von einer Ethikkommission, die über Kenntnisse auf dem Gebiet der betreffenden Krankheit und in Bezug auf die betroffene Patientengruppe verfügt oder sich in klinischen, ethischen und psychosozialen Fragen auf dem Gebiet der betreffenden Erkrankung und in Bezug auf die betroffene Patientengruppe beraten ließ, befürwortet wurde, und
-- 10. im Zweifel die Interessen des Patienten stets über den öffentlichen Interessen und den Interessen der Wissenschaft stehen.
-(2) Hat die in Abs. 1 genannte Person einen gesetzlichen Vertreter für finanzielle Angelegenheiten, dann ist auch dieser umgehend von der Teilnahme des Betroffenen an der klinischen Prüfung und über den damit verbundenen Versicherungsschutz zu informieren.
-(3) Gibt eine nicht entscheidungsfähige Person ihrem Vorsorgebevollmächtigten oder Erwachsenenvertreter oder dem Prüfarzt gegenüber zu erkennen, dass sie die klinische Prüfung oder deren Fortsetzung ablehnt, so hat diese zu unterbleiben, es sei denn, das Wohl der vertretenen Person wäre sonst erheblich gefährdet. Die Zustimmung des gesetzlichen Vertreters bedarf der gerichtlichen Genehmigung.
-
-## § 43a
-<!-- {"label":"§ 43a","id":"NOR40203736","since":"2018-05-25"} -->
-
-§ 43a. (1) Kann eine klinische Prüfung ihrer Art nach nur in Notfallsituationen, in denen in angemessener Zeit keine Einwilligung des gesetzlichen Vertreters eingeholt werden kann, durchgeführt werden, so kann an einer Person, die nicht in der Lage ist einzuwilligen, eine klinische Prüfung dann durchgeführt werden, wenn
-- 1. keine Anhaltspunkte dafür bestehen, dass der Patient die klinische Prüfung abgelehnt hat oder ablehnen würde,
-- 2. derartige Forschungen für die Validierung von Daten, die bei klinischen Prüfungen an zur Einwilligung nach Aufklärung fähigen Personen oder mittels anderer Forschungsmethoden gewonnen wurden, unbedingt erforderlich sind und nur in Notfallsituationen durchgeführt werden können,
-- 3. das Arzneimittel, das geprüft wird, zum Erkennen, zur Heilung, Linderung oder Verhütung von Krankheiten in einer Notfallsituation bestimmt ist,
-- 4. die Anwendung des Arzneimittels, das geprüft wird, nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei dem Notfallpatienten eine Krankheit oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder diesen vor weiteren Krankheiten zu schützen und der mit der Einbeziehung in die klinische Prüfung verbundene Nutzen für den Prüfungsteilnehmer das Risiko überwiegt,
-- 5. die Vornahme der Prüfung und der Prüfplan von einer Ethikkommission, die über Kenntnisse auf dem Gebiet der betreffenden Krankheit, in Bezug auf die Notfallsituation und die betroffene Patientengruppe verfügt oder die sich in klinischen und ethischen Fragen auf dem Gebiet der betreffenden Erkrankung, in Bezug auf die Notfallsituation und die betroffene Patientengruppe beraten ließ, ausdrücklich für die Durchführung klinischer Prüfungen in Notfallsituationen an Personen, die nicht in der Lage sind, persönlich einzuwilligen, gebilligt wurde, und
-- 6. im Zweifel die Interessen des Patienten stets über den öffentlichen Interessen und den Interessen der Wissenschaft stehen.
-(2) An dem Prüfzentrum, an dem eine klinischen Prüfung in Notfallsituationen an Personen, die nicht in der Lage sind, einzuwilligen, durchgeführt wird, ist die Öffentlichkeit in geeigneter Weise über diesen Umstand zu informieren.
-(3) Erlangt der Patient die Einwilligungsfähigkeit, so ist er unverzüglich darüber zu informieren, dass eine klinische Prüfung in einer Notfallsituation an ihm durchgeführt wurde oder wird. Er ist im Sinne der §§ 38 und 39 aufzuklären. Eine Fortführung der klinischen Prüfung ist nur zulässig, wenn die Einwilligung nach Aufklärung erteilt wird. Die weitere Verarbeitung der bis dahin erhobenen personenbezogenen Daten bedarf der ausdrücklichen datenschutzrechtlichen Einwilligung.
-(4) Sobald die Einwilligung durch den gesetzlichen Vertreter eingeholt werden kann, ist eine Fortführung der klinischen Prüfung nur unter den Voraussetzungen des § 42 oder § 43 zulässig.
-(5) Verstirbt der Prüfungsteilnehmer vor dem in Abs. 3 und 4 genannten Zeitpunkt, dürfen die bis dahin verarbeiteten Daten für Zwecke dieser klinischen Prüfung verwendet werden.
+**Prüfer**
+§ 43. (1) Der Prüfer muss ein in Österreich zur selbständigen Berufsausübung berechtigter Arzt bzw. Zahnarzt sein.
+(2) Er muss
+- 1. über entsprechende Kenntnisse und Erfahrungen auf dem Gebiet der klinischen Prüfung von Arzneimitteln,
+- 2. über entsprechende Kenntnisse und Erfahrungen auf dem vorgesehenen Indikationsgebiet und
+- 3. über Kenntnisse auf den einschlägigen Gebieten der nichtklinischen Medizin, insbesondere auch über Biometrie
+verfügen.
+(3) Der Nachweis über die genannten Eignungskriterien ist seitens des Prüfers der beurteilenden Ethikkommission sowie dem Sponsor zu erbringen. Falls der Prüfer auf einem der Teilgebiete gemäß Abs. 2 Z 3 nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
+(4) Zusätzlich zu den Aufgaben gemäß der Verordnung (EU) Nr. 536/2014 hat der Prüfer
+- 1. die Daten korrekt zu verarbeiten, insbesondere zu erheben, zu erfassen und zu übermitteln,
+- 2. die Daten (Z 1) ehestmöglich zu pseudonymisieren, die Pseudonymisierung zu dokumentieren, die Dokumentation mit äußerster Sorgfalt handzuhaben und sicherzustellen, dass die Zuordnung zu einer spezifischen betroffenen Person ausschließlich unter den im Prüfplan angegebenen Umständen erfolgt,
+- 3. für den Sponsor die Pflichten nach Art. 13, 15, 16 und 18 der Datenschutz-Grundverordnung zu erfüllen, und
+- 4. bei Verletzungen des Schutzes personenbezogener Daten den Prüfungsteilnehmer gemäß Art. 34 Datenschutz-Grundverordnung zu benachrichtigen und den Sponsor davon zu informieren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12137137","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
+<!-- {"label":"§ 44","id":"NOR40241768","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 44. (1) Die klinische Prüfung eines Arzneimittels darf an einer Schwangeren nur durchgeführt werden, wenn
-- 1. das Arzneimittel, das geprüft wird, zum Erkennen, zur Heilung, Linderung oder Verhütung von Krankheiten bei Schwangeren oder ungeborenen Kindern bestimmt ist,
-- 2. die Anwendung des Arzneimittels nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der Schwangeren, an der die klinische Prüfung durchgeführt wird, oder bei ihrem ungeborenen Kind Krankheiten oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder diese vor Krankheiten zu schützen,
-- 3. nach den Erkenntnissen der medizinischen Wissenschaft die Durchführung der klinischen Prüfung voraussichtlich keine Risken für das ungeborene Kind mit sich bringt und
-- 4. die klinische Prüfung nach den Erkenntnissen der medizinischen Wissenschaft nur an Schwangeren ausreichende Prüfungsergebnisse erwarten läßt.
-(2) Abs. 1 gilt sinngemäß für klinische Prüfungen von Arzneimitteln, die dazu bestimmt sind, den Eintritt einer Schwangerschaft zu ermöglichen.
+**Sponsor**
+§ 44. Der Sponsor hat die Durchführung einer klinischen Prüfung an einer Krankenanstalt vor deren Beginn sowie deren Beendigung dem ärztlichen Leiter der Krankenanstalt zu melden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40051380","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40241769","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-§ 45. (1) Die klinische Prüfung eines Arzneimittels darf an Personen, die einen Präsenz- oder Ausbildungsdienst leisten, nicht durchgeführt werden.
-(2) Die klinische Prüfung eines Arzneimittels darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz untergebracht sind, nicht durchgeführt werden.
+**Kennzeichnung des Prüfpräparats**
+§ 45. (1) Prüf- und Hilfspräparate für klinische Prüfungen müssen in deutscher Sprache gekennzeichnet sein, sofern eine Abweichung nicht fachlich gerechtfertigt werden kann.
+(2) Angaben, die zusätzlich in einer anderen Sprache wiedergegeben werden, müssen in allen Sprachversionen inhaltsgleich sein.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40203737","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 46","id":"NOR40241770","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Umgang mit Daten**
-§ 46. (1) Von Seiten des Sponsors, Monitors und Prüfers sind geeignete Maßnahmen für eine sorgfältige und vertrauliche Handhabung aller im Rahmen einer klinischen Prüfung anfallenden Daten zu setzen.
-(2) Der Prüfplan, die Dokumentation, die zwischen Prüfer und Sponsor getroffenen Vereinbarungen und alle anderen Dokumente, die im Zusammenhang mit der klinischen Prüfung erstellt wurden, müssen durch den Sponsor für einen Zeitraum von 15 Jahren nach Abschluß oder Abbruch der klinischen Prüfung aufbewahrt werden.
-(3) Der Prüfer hat dafür Sorge zu tragen, dass die Unterlagen betreffend die Pseudonymisierung für einen Zeitraum von 15 Jahren nach Abschluss oder Abbruch der klinischen Prüfung aufbewahrt werden.
-(4) Unbeschadet der Aufbewahrungspflicht gemäß Abs. 2 muß der Abschlußbericht durch den Sponsor oder späteren Zulassungsinhaber, 5 Jahre länger aufbewahrt werden als die Arzneispezialität in Österreich zugelassen ist.
-(4a) Im Hinblick auf die in den Abs. 2 bis 4 genannten Fristen ist das Recht gemäß Art. 17 Datenschutz-Grundverordnung ausgeschlossen.
-(5) Alle für die klinische Prüfung relevanten Daten und Dokumente müssen auf Anforderung dem Bundesamt für Sicherheit im Gesundheitswesen verfügbar gemacht werden. Die Übermittlung personenbezogener Daten ist grundsätzlich nur in pseudonymisierter Form zulässig. Eine Übermittlung direkt personenbezogener Daten eines Prüfungsteilnehmers ist nur zulässig, wenn dies im konkreten Einzelfall zum Schutz des Lebens oder der Gesundheit eines Prüfungsteilnehmers unbedingt erforderlich ist.
-
-## § 46a
-<!-- {"label":"§ 46a","id":"NOR12133218","since":"1989-01-01"} -->
-
-§ 46a. Die klinische Prüfung eines Arzneimittels darf an Wehrpflichtigen, die einen Präsenzdienst leisten, nicht durchgeführt werden.
+**Kosten des Prüfpräparats**
+§ 46. (1) Der Sponsor hat die Kosten aus der Bereitstellung der Prüfpräparate zu tragen, sofern nicht gemäß Abs. 2 einer Kostenübernahme zugestimmt wurde. Bei akademischen klinischen Prüfungen können die Kosten – unbeschadet des Abs. 2 – auch von Dritten getragen werden.
+(2) Wenn
+- 1. es sich bei dem Prüfpräparat um eine in Österreich zugelassene Arzneispezialität handelt, und
+- 2. mit deren Einsatz ein primär individueller Nutzen insofern verbunden ist, als sie zur Abwehr einer Lebensbedrohung oder einer schweren gesundheitlichen Schädigung dringend benötigt wird und gegenüber verfügbaren im betreffenden Indikationsbereich zugelassenen Arzneispezialitäten eine wesentliche Steigerung der Erfolgschancen ernsthaft erwarten lässt, und
+- 3. dem Dachverband der Sozialversicherungsträger Informationen über das Prüfpräparat und die klinische Prüfung zugänglich gemacht worden sind,
+kann dieser auf Grund der vorgelegten Unterlagen einem Ansuchen auf Kostenübernahme zuzustimmen, wenn die Voraussetzungen nach Z 1 und 2 vorliegen.
+(3) Dem Prüfungsteilnehmer dürfen durch die Teilnahme an einer klinischen Prüfung jedenfalls keine Kosten erwachsen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40107404","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40241771","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Qualitätskontrolle und Qualitätssicherung**
-§ 47. (1) Um das Ziel einer im Interesse aller Beteiligten optimal durchgeführten klinischen Prüfung zu erreichen, hat der Sponsor sich in einer Weise zu organisieren, daß die technischen, administrativen und ethischen Faktoren, welche die Qualität der klinischen Prüfung beeinflussen, beherrscht werden. Alle Lenkungsmaßnahmen müssen auf die Verhütung unzulänglicher Qualität abzielen. Verantwortung und Befugnis hinsichtlich jeder qualitätswirksamen Tätigkeit sind klar festzulegen. Der Sponsor hat ein adäquates System der Qualitätssicherung in Kraft zu setzen und anzuwenden.
-(2) Ein Qualitätssicherungssystem im Sinne des Abs. 1 besteht aus der Aufbauorganisation, der Zuteilung von Verantwortlichkeiten, den vorgesehenen Verfahrensschritten, der Dokumentation und den Mitteln für die Verwirklichung des Qualitätsmanagements.
-(3) Alle Beobachtungen und Befunde haben vollständig nachvollziehbar zu sein. Dadurch ist insbesondere sicherzustellen, daß die dargestellten Schlußfolgerungen sich korrekt aus den Rohdaten ableiten lassen. Die Überprüfungsmethoden müssen im einzelnen dargestellt und begründet sein.
-(4) Eine Qualitätskontrolle muß für jeden Schritt des Umgangs mit den Daten vorgesehen werden, um sicherzustellen, daß die Daten verläßlich sind und daß sie korrekt verarbeitet wurden.
-(5) Ein vom Sponsor veranlaßtes Audit hat durch Stellen zu erfolgen, die unabhängig von den für die klinische Prüfung verantwortlichen sind.
-(6) Darüber hinaus sind alle in § 2a Abs. 7 zweiter Satz genannten Einrichtungen sowie jede Art von Daten für eine Inspektion jederzeit zugänglich zu machen. Prüfzentren einschließlich Laboratorien sowie jede Art von Daten sind auch für ein Audit jederzeit zugänglich zu machen.
-(7) Ziel einer Inspektion ist es, mittels objektiver, unabhängiger Überprüfung festzustellen, ob der in diesem Bundesgesetz vorgeschriebene Standard hinsichtlich der Planung, Durchführung und Auswertung klinischer Prüfungen eingehalten wird. Ziel einer Inspektion einer Ethikkommission kann es weiters sein, mittels objektiver, unabhängiger Überprüfung festzustellen, ob die Ethikkommission ihre Aufgaben nach diesem Bundesgesetz entsprechend dem Stand der Wissenschaft fachgerecht erfüllt.
-(7a) Wird bei einer Inspektion festgestellt, dass eine klinische Prüfung entgegen den Vorschriften dieses Bundesgesetzes durchgeführt wird, oder entstehen Bedenken hinsichtlich der Unbedenklichkeit oder wissenschaftlichen Grundlagen der klinischen Prüfung und wird dadurch das Leben oder die Gesundheit von Prüfungsteilnehmern gefährdet, so kann das Bundesamt für Sicherheit im Gesundheitswesen Maßnahmen im Sinne des § 41c Abs. 1 auch ohne vorangegangenes Verfahren oder vor Erlassen eines Bescheides treffen; hierüber ist jedoch innerhalb von zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt.
-(8) Entstehen dem Bundesamt für Sicherheit im Gesundheitswesen anläßlich der Inspektion einer klinischen Prüfung Barauslagen, so sind diese dem Sponsor in Rechnung zu stellen, es sei denn, der Prüfer nimmt im Sinne des § 2a Abs. 16 die Aufgaben des Sponsors wahr.
-
-## § 47a
-<!-- {"label":"§ 47a","id":"NOR40107484","since":"2009-07-16"} -->
-
-§ 47a. Ethikkommissionen sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen alle Auskünfte zu erteilen und Unterlagen zu übermitteln, die dieses zur Erfüllung seiner Aufgaben nach diesem Abschnitt benötigt.
+**Gebühren**
+§ 47. (1) Für die Verfahren nach Kapitel II der Verordnung (EU) Nr. 536/2014 hat der Sponsor jeweils eine Gebühr zu entrichten, die sowohl die entsprechend den erfahrungsgemäß im Durchschnitt hierbei erwachsenden Kosten des Bundesamtes für Sicherheit im Gesundheitswesen abdeckt, als auch einen Beitrag zu den Kosten der Ethikkommissionen beinhaltet. Für akademische klinische Prüfungen können abweichend von § 6a Abs. 6 des Gesundheits- und Ernährungssicherheitsgesetzes (GESG), BGBl. I Nr. 63/2002, auch geringere als kostendeckende Gebühren festgesetzt werden.
+(2) Die Gebühren sind durch Verordnung des Bundesamtes für Sicherheit im Gesundheitswesen in Abstimmung mit der Plattform in einem Tarif (§ 57 AVG) festzulegen. § 6a Abs. 8 des Gesundheits- und Ernährungssicherheitsgesetzes, BGBl. I Nr. 63/2002, ist anzuwenden.
+(3) Der Gebührentarif bedarf der Zustimmung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz und des Bundesministers für Finanzen. Sofern auch Ethikkommissionen betroffen sind, die nach dem Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, eingerichtet sind, bedarf der Gebührentarif auch der Zustimmung des Bundesministers für Bildung, Wissenschaft und Forschung. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Vorlage kein schriftlicher Widerspruch erfolgt.
+(4) In diesem Tarif sind auch Vorschriften über die Einhebung der Gebühren zu treffen. Werden die Gebühren nicht entrichtet, sind sie mit Bescheid durch das Bundesamt für Sicherheit im Gesundheitswesen vorzuschreiben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40145544","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
+<!-- {"label":"§ 48","id":"NOR40241772","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
-**Verordnungsermächtigung**
-§ 48. (1) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung nähere Bestimmungen über die Voraussetzungen und die Durchführung der klinischen Prüfung und der nichtklinischen Prüfung von Arzneimitteln zu erlassen.
-(2) Der Bundesminister für Gesundheit hat unbeschadet des Tierversuchsgesetzes 2012, BGBl. I Nr. 114/2012, unter Bedachtnahme auf die Richtlinie 81/852/EWG nähere Bestimmungen über die klinische Erprobung am Tier zu erlassen.
-(3) Der Bundesminister für Gesundheit hat, sofern dies aus Gründen der Arzneimittelsicherheit, zur Einhaltung internationaler wissenschaftlicher Standards oder gemeinschaftsrechtlicher Verpflichtungen oder zur Überprüfung der Einhaltung der Bestimmungen des V. Abschnitts erforderlich ist, durch Verordnung Regelungen über die Durchführung von Nicht-interventionellen Studien, eine Meldepflicht für Nicht-interventionelle Studien, die zur Meldung Verpflichteten, den Umfang der Meldepflicht sowie über die Führung eines Registers für Nicht-interventionelle Studien einschließlich eines allenfalls öffentlich zugänglichen Teils dieses Registers zu erlassen.
+**Sanktionen**
+§ 48. Wird eine klinische Prüfung ohne Genehmigung (§ 31 Abs. 2) durchgeführt, dürfen die gewonnenen Daten nicht entgeltlich oder unentgeltlich an Dritte weitergegeben und nicht im Rahmen eines Zulassungsverfahrens verwendet werden. Bereits erfolgte Publikationen müssen mit einem Hinweis auf die Unrechtmäßigkeit der Datenerhebung versehen werden.
+
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40241790","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Nichtinterventionelle Studien und Kombinationsstudien**
+§ 48a. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat, sofern dies aus Gründen der Arzneimittelsicherheit, zur Einhaltung internationaler wissenschaftlicher Standards oder gemeinschaftsrechtlicher Verpflichtungen oder zur Überprüfung der Einhaltung der Bestimmungen des V. Abschnitts erforderlich ist, durch Verordnung Regelungen über die Durchführung von nichtinterventionellen Studien, eine Meldepflicht für nichtinterventionelle Studien, die zur Meldung Verpflichteten, den Umfang der Meldepflicht, die Rechtsfolgen einer unterlassenen Meldung sowie über die Führung eines Registers für nichtinterventionelle Studien, einschließlich eines allenfalls öffentlich zugänglichen Teils dieses Registers, zu erlassen.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen ist berechtigt, Inspektionen im Zusammenhang mit der Durchführung nichtinterventioneller Studien durchzuführen und dabei in Unterlagen, Einrichtungen, Aufzeichnungen, Qualitätssicherungssysteme und alle sonstigen Ressourcen, die nach Ansicht des Bundesamtes für Sicherheit im Gesundheitswesen im Zusammenhang mit der nichtinterventionellen Studie stehen, Einsicht zu nehmen. Diese können sich bei den teilnehmenden Ärzten, Zahnärzten oder Apotheken, in den Einrichtungen des Auftraggebers oder eines Auftragsforschungsinstituts oder in sonstigen Einrichtungen befinden.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann durch Verordnung nähere Regelungen zur Durchführung von klinischen Prüfungen erlassen, die sowohl die Definition der klinischen Prüfung eines Arzneimittels gemäß diesem Bundesgesetz erfüllen als auch die Definition der klinischen Prüfung eines Medizinprodukts gemäß der Verordnung (EU) Nr. 2017/745 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG, ABl. Nr. L 117 vom 05.05.2017 S. 1, in der Fassung der der Berichtigung ABl. Nr. L 241 vom 08.07.2021 S 7, und/oder der Leistungsstudie eines Invitro Diagnostikums gemäß der Verordnung (EU) Nr. 2017/746 über Invitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU, ABl. Nr. L 117 vom 5.5.2017 S. 176, in der Fassung der Berichtigung ABl. Nr. L 233 vom 01.07.2021 S. 9, sofern dies auf Grund der Besonderheit dieser Kombinationsstudien erforderlich ist.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR40241791","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+**Verordnungsermächtigungen**
+§ 48b. (1) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung nähere Bestimmungen hinsichtlich der in den Art. 52 bis 54 der Verordnung (EU) Nr. 536/2014 vorgesehenen Verfahren festzulegen.
+(2) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung nähere Bestimmungen über die Voraussetzungen und die Durchführung von nichtklinischen Prüfungen von Arzneimitteln zu erlassen.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat unbeschadet des Tierversuchsgesetzes 2012, BGBl. I Nr. 114/2012, unter Bedachtnahme auf die Richtlinie 2001/82/EG bzw. die Verordnung (EU) Nr. 2019/6 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG, ABl. Nr. L 4/2019 S. 43, in der Fassung der Berichtigung ABl. Nr. L 326 vom 8.10.2020 S. 15, nähere Bestimmungen über die Durchführung klinischer Versuche mit Tierarzneimitteln zu erlassen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40107406","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
@@ -2521,13 +2380,13 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 - 2. die weitere Ausübung ihrer Tätigkeit als Pharmareferent dem Bundesministerium für Gesundheit und Umweltschutz binnen sechs Monaten nach Inkrafttreten dieses Bundesgesetzes melden.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40143561","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 94a","id":"NOR40241806","since":"2022-02-01","amended_by":"BGBl. I Nr. 8/2022"} -->
 
 § 94a. (1) Für Arzneispezialitäten, die vor Inkrafttreten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 107/1994 zugelassen wurden, müssen bis zur ersten Vorlage gemäß § 19a die Kennzeichnung sowie die Gebrauchs- und Fachinformation an die Vorschriften dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen angeglichen werden.
 (2) Für Arzneispezialitäten, die vor Inkrafttreten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 107/1994 zugelassen wurden, sind die Unterlagen gemäß § 19a nicht drei bis sechs Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungsbescheides vorzulegen. Für diese Arzneispezialitäten kann der Bundesminister für Gesundheit und Frauen die Vorlage jederzeit durch Bescheid anordnen, wenn es nicht als gesichert erscheint, dass die in den Zulassungsunterlagen enthaltenen Nachweise der Qualität, Wirksamkeit und Unbedenklichkeit dem letzten Stand der wissenschaftlichen Erkenntnisse entsprechen.
 (3) Klinische Prüfungen, die vor Inkrafttreten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 107/1994 begonnen wurden, dürfen entsprechend der Rechtslage vor Inkrafttreten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 107/1994 fortgesetzt werden.
 (4) Für Arzneispezialitäten, die vor Inkrafttreten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 zugelassen wurden, muß bis zur ersten Vorlage gemäß § 19a die Fachinformation an die Vorschriften des § 10 in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 und der gemäß § 10 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 erlassenen Verordnung angeglichen werden.
-(5) Klinische Prüfungen, die vor In-Kraft-Treten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2004 begonnen wurden, dürfen entsprechend der Rechtslage vor In-Kraft-Treten des Arzneimittelgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2004 fortgesetzt werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 8/2022)
 (6) Stoffe oder Zubereitungen aus Stoffen im Sinne des § 1 Abs. 3 Z 8, sofern diese im Voraus stets in gleicher Zusammensetzung hergestellt und unter der gleichen Bezeichnung in einer zur Abgabe im Kleinverkauf bestimmten Form in Verkehr gebracht werden, die gemäß § 11b in der Fassung des Bundesgesetzes BGBl. Nr. 748/1988 gemeldet wurden, dürfen bis zum Ablauf des 31. Dezember 2013 weiter im Inland abgegeben oder für die Abgabe im Inland bereitgehalten werden, es sei denn, § 3, der sinngemäß für diese Produkte gilt, steht dem entgegen.
 
 ## § 94b
