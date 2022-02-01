@@ -69,7 +69,7 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (3) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40238245","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 6a","id":"NOR40241811","since":"2022-02-01","amended_by":"BGBl. II Nr. 36/2022"} -->
 
 **Meldungen zu Fremdkapitalfinanzierungen von Immobilien**
 § 6a. (1) CRR-Kreditinstitute gemäß § 1a Abs. 1 Z 1 BWG mit Sitz im Inland sowie CRR-Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldungen zu privaten Wohnimmobilienfinanzierungen entsprechend der Anlage H halbjährlich auf unkonsolidierter Basis zu übermitteln.
@@ -83,9 +83,9 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 - 2. Junger Kreditnehmer: ein Kreditnehmer, welcher zum Zeitpunkt der Kreditvergabe sein 35. Lebensjahr noch nicht vollendet hat;
 - 3. Vermietung: die dauerhafte entgeltliche Überlassung einer Wohnimmobilie gemäß Art. 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013;
 - 4. Eigenbedarf: jede Nutzung einer Wohnimmobilie gemäß Artikel 4 Abs. 1 Nr. 75 der Verordnung (EU) Nr. 575/2013 außer einer Nutzung zur Vermietung gemäß Z 3;
-- 5. Beleihungsquote: die Beleihungsquote gemäß § 22b Abs. 2 Z 1 BWG;
-- 6. Schuldenquote: die Schuldenquote gemäß § 22b Abs. 2 Z 2 BWG;
-- 7. Schuldendienstquote: die Schuldendienstquote gemäß § 22b Abs. 2 Z 3 BWG;
+- 5. Beleihungsquote: die Beleihungsquote gemäß § 23h Abs. 2 Z 1 BWG;
+- 6. Schuldenquote: die Schuldenquote gemäß § 23h Abs. 2 Z 2 BWG;
+- 7. Schuldendienstquote: die Schuldendienstquote gemäß § 23h Abs. 2 Z 3 BWG;
 - 8. Eigenfinanzierungsanteil: der Quotient aus den Gesamtinvestitionskosten nach Abzug des Kreditvolumens, das zur Finanzierung der Gesamtinvestitionskosten gewährt wurde, und den Gesamtinvestitionskosten für den Bau oder Erwerb der Immobilien, für die die Fremdkapitalfinanzierung gewährt wurde;
 - 9. Leveragequote: der Quotient aus dem Kreditvolumen und der Summe der Marktwerte der als Sicherheit dienenden Immobilien, wobei von den Marktwerten der als Sicherheit dienenden Immobilien die auf diesen lastenden Vorlasten abgezogen werden;
 - 10. Anfänglich zins-/tilgungsfrei: Fremdkapitalfinanzierungen, für die eine zins- oder tilgungsfreie Periode von mindestens 12 Monaten vereinbart wurde, in der der Kreditnehmer keine Zins- oder Tilgungszahlungen zu leisten hat. Die zins-/tilgungsfreie Periode beginnt
@@ -243,19 +243,19 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40238263","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 16a","id":"NOR40241814","since":"2022-02-01","amended_by":"BGBl. II Nr. 36/2022"} -->
 
 **Verweise**
 § 16a. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
+- 1. Soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 anzuwenden;
 - 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25;
-- 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Berichtigung ABl. Nr. L 136 vom 21.04.2021 S. 328;
+- 3. soweit auf Bestimmungen der Durchführungsverordnung (EU) 2021/451 verwiesen wird, bezieht sich dies auf die Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, in der Fassung der Berichtigung ABl. Nr. L 410 vom 18.11.2021 S. 201;
 - 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
 - 5. soweit auf Bestimmungen der Verordnung (EG) Nr. 1606/2002 verwiesen wird, bezieht sich dies auf die Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 11.09.2002 S. 1, in der Fassung der Verordnung (EG) Nr. 297/2008, ABl. Nr. L 97 vom 09.04.2008 S. 62;
 - 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2021/943, ABl. Nr. L 210 vom 14.06.2021 S. 1.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40238262","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40241813","since":"2022-02-01","amended_by":"BGBl. II Nr. 36/2022"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -276,9 +276,10 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 (16) § 2, § 4, § 5 Abs. 1 Z 5, § 6, § 10b und § 11 Abs. 3 sowie die Anlage A1a und die Anlage G1 in der Fassung der Verordnung BGBl. II Nr. 277/2017 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2017 anzuwenden.
 (17) Die Anlagen A1a, A3f und F3f in der Fassung der Verordnung BGBl. II Nr. 111/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 6a samt Überschrift sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 14/2019 treten mit 1. Jänner 2020 in Kraft. Meldungen gemäß § 6a Abs. 1 sind erstmals zum Meldestichtag 30. Juni 2020 zu erstatten.
-(19) § 5 Abs. 1 Z 4 und die Anlage A3g in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2021 anzuwenden. § 6a Abs. 2 Z 1 lit. a, § 6b samt Überschrift, § 10b, § 10c samt Überschrift, § 11, § 15 Abs. 1 sowie die Anlagen A1a, A3b, B1, B3b und C3b, D1, D3b und E3b, G1, I1a, I1b, I2a, I2b und I3 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden. § 5 Abs. 1 Z 5 und § 6 Abs. 5 treten mit Ablauf des 30. Dezember 2020 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Dezember 2020 anzuwenden. § 6c samt Überschrift und § 10d samt Überschrift sowie die Anlagen J1 und J2 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft, mit Ablauf des 11. Februar 2022 außer Kraft und sind erstmals auf Meldungen anzuwenden, die spätestens bis zum 11. August 2020 zu übermitteln sind sowie letztmalig auf Meldungen anzuwenden, die spätestens bis zum 11. Februar 2022 zu übermitteln sind. Die Übermittlung der Meldungen gemäß §§ 6c und 10d für den Übermittlungstermin 11. August 2020 kann bis zum 18. August 2020 erfolgen.
+(19) § 5 Abs. 1 Z 4 und die Anlage A3g in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2021 anzuwenden. § 6a Abs. 2 Z 1 lit. a, § 6b samt Überschrift, § 10b, § 10c samt Überschrift, § 11, § 15 Abs. 1 sowie die Anlagen A1a, A3b, B1, B3b und C3b, D1, D3b und E3b, G1, I1a, I1b, I2a, I2b und I3 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden. § 5 Abs. 1 Z 5 und § 6 Abs. 5 treten mit Ablauf des 30. Dezember 2020 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Dezember 2020 anzuwenden. § 6c samt Überschrift und § 10d samt Überschrift sowie die Anlagen J1 und J2 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind erstmals auf Meldungen anzuwenden, die spätestens bis zum 11. August 2020 zu übermitteln sind. Die Übermittlung der Meldungen gemäß §§ 6c und 10d für den Übermittlungstermin 11. August 2020 kann bis zum 18. August 2020 erfolgen.
 (20) § 5 Abs. 1 Z 4 und § 14a Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 102/2021 treten mit 1. Jänner 2022 in Kraft und sind erstmals auf Meldungen anwendbar, deren Meldestichtage nach dem 31. Dezember 2021 liegt.
 (21) § 5 Abs. 1 Z 2 und die Anlage A3c treten mit Ablauf des 30. September 2021 außer Kraft und sind letztmals auf Meldungen anwendbar, deren Meldestichtag vor dem 1. Oktober 2021 liegt. § 6, § 6a Abs. 2 Z 1 lit. a, § 6b Abs. 1, § 14a Abs. 2 letzter Satz (Anm. 1), § 14b Abs. 1, § 16a samt Überschrift sowie die Anlagen I2a und I2b in der Fassung der Verordnung BGBl. II Nr. 432/2021 treten mit 30. Dezember 2021 in Kraft. § 5 Abs. 1 Z 3, § 7 Abs. 1, § 9 Abs. 1 und 2, § 10 Abs. 1, § 10a, § 10b Abs. 1, § 10b Abs. 1 Z 1, § 10c Abs. 1 und 2, § 10d Abs. 1, § 11a, § 12 Abs. 1, § 13 Abs. 1 und 2, § 14a Abs. 1, § 14b Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 432/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(22) § 6a Abs. 2 Z 5, 6 und 7, § 16a Z 1 und 3 sowie § 17 Abs. 19 in der Fassung der Verordnung BGBl. II Nr. 36/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (__________________
 Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 
