@@ -440,7 +440,7 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (4) Wird eine stationäre oder teilstationäre Einrichtung ohne die erforderliche Bewilligung betrieben, hat die Aufsichtsbehörde unverzüglich die Verbringung der dort betreuten Kinder und Jugendlichen zu veranlassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40024152","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 23","id":"LBG40024484","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
 
 **6. Abschnitt**
 **Pflege- und Betreuungsverhältnisse**
@@ -454,6 +454,11 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (6) Für die Vermittlung von Pflegeplätzen und für Beratungshilfen darf kein Entgelt eingehoben und angenommen werden.
 (7) Werbung in den Medien für die Vermittlung bestimmter beschriebener Kinder ist verboten.
 (8) Die Landesregierung kann durch Verordnung die Mindestanforderungen hinsichtlich der Eignungskriterien für Pflegepersonen und Krisenpflegepersonen, möglicher Anstellungsmodalitäten und entsprechender Qualifizierungsmaßnahmen sowie räumlicher, personeller und organisatorischer Voraussetzungen festlegen.
+(9) Nach Maßgabe der im Landesbudget hierfür vorgesehenen Mittel kann zwischen geeigneten Pflegepersonen und der Pflegeservice Burgenland GmbH ein entgeltlicher Vertrag über die volle Erziehung (§ 32 Bgld. KJHG) eines burgenländischen Pflegekindes abgeschlossen werden. Krisenpflegepersonen sind ausschließlich im Rahmen eines Anstellungsvertrags mit der Pflegeservice Burgenland GmbH mit der vollen Erziehung zu betrauen.
+(10) Die Pflegeservice Burgenland GmbH setzt im Rahmen des geschlossenen Anstellungsverhältnisses die von der fallführenden burgenländischen Bezirksverwaltungsbehörde namhaft gemachte Pflegeperson oder Pflegepersonen mit der Ausübung der nicht nur vorübergehenden Pflege und Erziehung eines von dieser Bezirksverwaltungsbehörde bestimmten Pflegekindes oder von Pflegekindern ein.
+(11) Krisenpflegeeltern nehmen im Rahmen des mit der Pflegeservice Burgenland GmbH geschlossenen Anstellungsverhältnisses Pflegekinder für den Zeitraum der Gefährdungsabklärung zur vorübergehenden Ausübung der Pflege und Erziehung auf.
+(12) Neben der Pflegeaufsicht über die Pflegeverhältnisse (§ 23c) der Bezirksverwaltungsbehörde als Kinder- und Jugendhilfeträger hat die Landesregierung gegenüber der Pflegeservice Burgenland GmbH in Bezug auf die Anstellungsverhältnisse von Pflegepersonen und Krisenpflegepersonen ein Aufsichts- sowie ein Weisungsrecht.
+(13) Das Land hat der Pflegeservice Burgenland GmbH die Aufwendungen für die aus den Anstellungsverhältnissen von Pflegepersonen und Krisenpflegepersonen unter Einrechnung allfällig geleisteter Vorschüsse in dem Ausmaß abzudecken, in dem diese die Erträge der Gesellschaft übersteigen.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"LBG40024166","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -482,16 +487,16 @@ Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so ha
 (3) Außergewöhnliche Umstände, die das Pflegekind oder das Krisenpflegekind betreffen, vor allem jede Änderung seines gewöhnlichen Aufenthaltes, sind von den Pflegepersonen und Krisenpflegepersonen unverzüglich dem Kinder- und Jugendhilfeträger mitzuteilen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40024153","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 24","id":"LBG40024485","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
 
 **§ 24**
 **Pflegekindergeld**
 (1) Die Bezirksverwaltungsbehörde als Kinder- und Jugendhilfeträger gewährt Pflegepersonen die im Rahmen der vollen Erziehung (§ 32) ein Pflegekind betreuen, zur Abgeltung des mit der Pflege und Erziehung verbundenen Aufwandes ein pauschaliertes Pflegekindergeld.
-(2) Das Pflegekindergeld entspricht dem Richtsatz für Alleinstehende nach der Burgenländischen Richtsatzverordnung, LGBl. Nr. 16/2011, in der Fassung der Verordnung LGBl. Nr. 1/2021. Für Jugendliche ab dem 14. Lebensjahr ist im Hinblick auf den altersgemäß steigenden Betreuungsaufwand ein monatlicher Zuschlag von 10% des bestehenden Pflegekindergeldes zu leisten.
+(2) Die Landesregierung hat durch Verordnung die Höhe des Pflegekindergeldes festzulegen. Die Höhe des Pflegekindergeldes ist so festzusetzen (Richtsätze), dass für Jugendliche ab dem 14. Lebensjahr im Hinblick auf den altersgemäß steigenden Betreuungsaufwand ein monatlicher Zuschlag von 10% zum Pflegekindergeld zu leisten ist.
 (3) Im Einzelfall ist auf Antrag der Pflegeperson ein über den monatlichen Sachaufwand hinausgehender Sonderbedarf für ihr Pflegekind bescheidmäßig zu gewähren, wenn das Wohl des Pflegekindes besondere Betreuungsmaßnahmen oder durch sonstige Bedürfnisse erhöhte Aufwendungen erfordert. Der Sonderbedarf wird vom Kinder- und Jugendhilfeträger erst nach schriftlichem Antrag und vor Inanspruchnahme der Leistung unter Bekanntgabe der voraussichtlichen Kosten genehmigt. Die tatsächliche Inanspruchnahme der Leistung ist dem Kinder- und Jugendhilfeträger vor Gewährung des Sonderbedarfs durch Vorlage der entsprechenden Belege nachzuweisen.
 (4) Die Kosten für eine sozialversicherungsrechtliche Absicherung von Pflegepersonen sollen vom Kinder- und Jugendhilfeträger über deren Antrag übernommen werden, wenn keine anderweitige Möglichkeit zur sozialversicherungsrechtlichen Absicherung besteht.
 (5) Nahen Angehörigen kann im Rahmen der vollen Erziehung unter Berücksichtigung ihrer sozialen Verhältnisse und allfälliger Unterhaltspflichten ein Pflegebeitrag in Höhe des Pflegekindergeldes gewährt werden.
-(6) Die Landesregierung kann durch Verordnung nähere Regelungen über die Höhe, Auszahlung und Aliquotierung des Pflegekindergeldes und des Sonderpflegekindergeldes festlegen.
+(6) Die Landesregierung kann durch Verordnung nähere Regelungen über die Auszahlung und Aliquotierung des Pflegekindergeldes und des Sonderpflegekindergeldes festlegen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40024154","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
@@ -784,7 +789,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40024163","since":"2021-11-25","amended_by":"LGBl. Nr. 78/2021"} -->
+<!-- {"label":"§ 49","id":"LBG40024486","since":"2022-02-03","amended_by":"LGBl. Nr. 7/2022"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -796,6 +801,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (6) Das Inhaltsverzeichnis, § 6 Abs. 3 und 4, § 7 Abs. 4, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1, 1a, 3, 5, 6, 7 und 9, §§ 21, 47 sowie 48 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 4/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; § 43 entfällt rückwirkend mit 1. Jänner 2018.
 (7) § 8a Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (8) Das Inhaltsverzeichnis, die Überschriften der §§ 2, 3, 4 und 21, §§ 1, 3, 4 Z 2a, 8a bis 11, §§ 5, 7 Abs. 2 und 5, § 8 Abs. 1, 2 Z 1 und 2, § 8a Abs. 3, 5 bis 7, § 8b Abs. 1, 2 und 4, § 8c Abs. 1, § 9 Abs. 3, § 10 Abs. 1 bis 4, §§ 11, 11a, 11b, 12 Abs. 1, 3 und 5, §§ 13, 14 Abs. 3, § 15 Abs. 1 und 2 Z 1, 2, 6 und 7, §§ 16, 18, 20, 21 Abs. 2, §§ 23, 23a bis 23c, 24, 25 Abs. 1, § 26 Abs. 1 und 4, § 28 Abs. 5, § 31 Abs. 1 und 2, § 32 Abs. 2, § 33 Abs. 4 und § 35 Abs. 2, § 38 Abs. 1 und § 46 Abs. 1 Z 1 bis 11 in der Fassung des Gesetzes LGBl. Nr. 78/2021 treten mit dem der Kundmachung folgendem Tag in Kraft.
+(9) § 23 Abs. 9, 10, 11, 12 und 13 sowie § 24 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 7/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->
