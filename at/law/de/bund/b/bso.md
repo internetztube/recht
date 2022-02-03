@@ -1009,7 +1009,7 @@ Kategorie D: Segelfahrzeuge.
 (2) Die Anforderungen an die Sprechfunkanlagen nach Abs. 1 und die Nutzung des Frequenzspektrums richten sich nach den nationalen Vorschriften.
 
 ## § 1401
-<!-- {"label":"§ 1401","id":"NOR40158544","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 1401","id":"NOR40241902","since":"2022-02-03","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Abschnitt XIV**
 **ZULASSUNG UND UNTERSUCHUNG VON FAHRZEUGEN**
@@ -1023,7 +1023,8 @@ Kategorie D: Segelfahrzeuge.
 (7) Folgende Fahrzeuge werden nicht zugelassen:
 - 1. Fahrzeuge, die nach ihrer Bau- oder Betriebsart oder nach ihrer Ausstattung überwiegend für Wohnzwecke bestimmt sind (zB Haus- oder Wohnboote),
 - 2. Amphibienfahrzeuge und
-- 3. Fahrzeuge mit Maschinenantrieb mit einer Rumpflänge (EN ISO 8666:2002) von weniger als 2,50 m.
+- 3. Fahrzeuge mit Maschinenantrieb mit einer Rumpflänge (EN ISO 8666:2002) von weniger als 2,50 m und
+- 4. Unterseeboote, ausgenommen für wissenschaftliche oder behördliche Zwecke.
 
 ## § 1402
 <!-- {"label":"§ 1402","id":"NOR40068736","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
