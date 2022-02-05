@@ -12015,6 +12015,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 auf Grund der COVID-19-Krise in den Kalendermonaten November und Dezember 2021 nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, so gelten diese nach § 49 Abs. 3 Z 28 nicht als Entgelt, wenn sie nach § 124b Z 381 EStG 1988 steuerfrei sind.
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2021 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2021 bis 31. Jänner 2022 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 
+## § 764
+<!-- {"label":"§ 764","id":"NOR40242773","since":"2022-02-05"} -->
+
+**Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
+§ 764. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19IG], BGBl. I Nr. 30/2022) hat die Österreichische Gesundheitskasse den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
+(2) Für Schwangere, die nicht nach den Bundesgesetzen krankenversichert oder anspruchsberechtigte Angehörige sind, ist die Österreichische Gesundheitskasse der zuständige Krankenversicherungsträger.
+(3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
