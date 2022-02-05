@@ -13,13 +13,14 @@ language_status: "official"
 # Impfschadengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12131774","since":"1981-01-01","amended_by":"BGBl. Nr. 54/1981"} -->
+<!-- {"label":"§ 1","id":"NOR40241673","since":"2022-02-05","amended_by":"BGBl. I Nr. 5/2022"} -->
 
 § 1. Der Bund hat für Schäden, die durch eine Schutzimpfung auf Grund
-- 1. des bis zum 31. Dezember 1980 geltenden Bundesgesetzes über Schutzimpfungen gegen Pocken (Blattern), BGBl. Nr. 156/1948, oder
-- 2. einer behördlichen Anordnung gemäß § 17 Abs. 3 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder
-- 3. des § 3 des Bundesgesetzes über Ausnahmen von der Impfpflicht gegen Pocken in den Kalenderjahren 1977 und 1978, BGBl. Nr. 167/1977 bzw. des § 3 des Bundesgesetzes über Ausnahmen von der Impfpflicht gegen Pocken in den Kalenderjahren 1979 und 1980, BGBl. Nr. 563/1978, oder
-- 4. des § 5 des Bundesgesetzes über die sanitätspolizeiliche Grenzkontrolle, BGBl. Nr. 15/1975,
+- 1. des Bundesgesetzes über die Impfpflicht gegen COVID-19 (COVID-19-Impfpflichtgesetz – COVID-19-IG), BGBl. I Nr. 4/2022, oder
+- 2. des bis zum 31. Dezember 1980 geltenden Bundesgesetzes über Schutzimpfungen gegen Pocken (Blattern), BGBl. Nr. 156/1948, oder
+- 3. einer behördlichen Anordnung gemäß § 17 Abs. 3 und 4 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder
+- 4. des § 3 des Bundesgesetzes über Ausnahmen von der Impfpflicht gegen Pocken in den Kalenderjahren 1977 und 1978, BGBl. Nr. 167/1977 bzw. des § 3 des Bundesgesetzes über Ausnahmen von der Impfpflicht gegen Pocken in den Kalenderjahren 1979 und 1980, BGBl. Nr. 563/1978, oder
+- 5. des § 5 des Bundesgesetzes über die sanitätspolizeiliche Grenzkontrolle, BGBl. Nr. 15/1975,
 verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu leisten.
 
 ## § 1a
