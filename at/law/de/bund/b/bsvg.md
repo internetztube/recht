@@ -5701,6 +5701,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 2. mit 1. Jänner 2022 § 148j Abs. 2, 3 und 5 sowie die Überschrift zu § 148j.
 (2) Die Verordnung nach § 148j Abs. 3 darf bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 237/2021 folgenden Tag erlassen werden, sie darf jedoch erst mit 1. Jänner 2022 in Kraft treten
 
+## § 390
+<!-- {"label":"§ 390","id":"NOR40242796","since":"2022-02-05"} -->
+
+**Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
+§ 390. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19IG], BGBl. I Nr. 30/2022) hat die Sozialversicherungsanstalt den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
+(2) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
