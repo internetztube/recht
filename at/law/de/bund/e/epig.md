@@ -766,16 +766,16 @@ und dadurch ein Verdienstentgang eingetreten ist.
 § 37. Wird als nicht mehr geltend festgestellt. (Übergangsnovelle BGBl. Nr. 269/1925.)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40240268","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40241685","since":"2022-02-06","amended_by":"BGBl. I Nr. 6/2022"} -->
 
 **IV. HAUPTSTÜCK.**
 **Strafbestimmungen.**
 **Verletzung einer Anzeige- oder Meldepflicht.**
-§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 218 Euro bis zu 2 180 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 218 Euro bis zu 2 180 Euro, im Wiederholungsfall bis zu 4 360 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Die Strafverfolgung tritt nicht ein, wenn die Anzeige zwar nicht von den zunächst Verpflichteten, jedoch rechtzeitig gemacht worden ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40240269","since":"2022-01-01","amended_by":"BGBl. I Nr. 255/2021"} -->
+<!-- {"label":"§ 40","id":"NOR40241686","since":"2022-02-06","amended_by":"BGBl. I Nr. 6/2022"} -->
 
 **Sonstige Übertretungen.**
 § 40. (1) Wer durch Handlungen oder Unterlassungen
@@ -783,8 +783,8 @@ und dadurch ein Verdienstentgang eingetreten ist.
 - b) den auf Grund der in den §§ 7, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 22, 23 und 24 angeführten Bestimmungen erlassenen behördlichen Geboten oder Verboten oder
 - c) den Geboten oder Verboten, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, zuwiderhandelt oder
 - d) in Verletzung seiner Fürsorgepflichten nicht dafür Sorge trägt, daß die seiner Fürsorge und Obhut unterstellte Person sich einer auf Grund des § 5 Abs. 1 angeordneten ärztlichen Untersuchung sowie Entnahme von Untersuchungsmaterial unterzieht,
-macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 145 Euro bis zu 1 450 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
-(2) Wer einen Veranstaltungsort gemäß § 15 entgegen den festgelegten Voraussetzungen oder Auflagen betritt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 50 Euro bis zu 500 Euro, im Nichteinbringungsfall mit Freiheitsstrafe von bis zu einer Woche, zu bestrafen.
+macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 145 Euro bis zu 1 450 Euro, im Wiederholungsfall bis zu 2 900 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+(2) Wer einen Veranstaltungsort gemäß § 15 entgegen den festgelegten Voraussetzungen oder Auflagen betritt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 50 Euro bis zu 500 Euro, im Wiederholungsfall bis zu 1 000 Euro, im Nichteinbringungsfall mit Freiheitsstrafe von bis zu einer Woche, zu bestrafen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12130026","since":"1947-08-22"} -->
