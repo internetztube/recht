@@ -13,27 +13,27 @@ language_status: "official"
 # Gaskennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40217364","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40242101","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Regelungsgegenstand**
-§ 1. Die Verordnung hat den Umfang und die Ausgestaltung einer gemäß § 130 GWG 2011 freiwilligen Gaskennzeichnung durch Versorger sowie einer bei Erreichung der Schwellenwerts des § 130 Abs. 10 verpflichtenden Gaskennzeichnung, welche die Ausweisung der Herkunft sowie, auf freiwilliger Basis, der Umweltauswirkungen umfasst, sowie die Vorgaben für die Ausgestaltung der Nachweise zu den verschiedenen Primärenergieträgern zum Gegenstand. Diese Verordnung regelt ausschließlich die Kennzeichnung der in das öffentliche Gasnetz eingespeisten bzw. daraus entnommenen Gasmengen.
+§ 1. Die Verordnung hat den Umfang und die Ausgestaltung einer gemäß § 130 GWG 2011 verpflichtenden Gaskennzeichnung durch Versorger, welche die Ausweisung der Herkunft sowie der Umweltauswirkungen umfasst, sowie die Vorgaben für die Ausgestaltung der Nachweise zu den verschiedenen Energieträgern zum Gegenstand. Diese Verordnung regelt ausschließlich die Kennzeichnung der in das öffentliche Gasnetz eingespeisten bzw. daraus entnommenen Gasmengen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217365","since":"2020-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40242102","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
 - 1. „Gas“ gemäß den Regeln der Technik in das Erdgasnetz eingespeistes
   - a) Erdgas oder synthetisches Gas auf Basis von Erdgas als Energieträger,
-  - b) erneuerbares Gas gemäß Z 2 oder
-  - c) sonstige Gase gemäß Z 5;
-- 2. „erneuerbare Gase“ erneuerbarer Wasserstoff gemäß Z 3 oder Gas aus biologischer oder thermochemischer Umwandlung, das ausschließlich aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012 hergestellt wurde, oder synthetisches Gas, das auf Basis von erneuerbarem Wasserstoff hergestellt wurde;
-- 3. „erneuerbarer Wasserstoff“ Wasserstoff ausschließlich erzeugt aus Strom aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012 oder aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012;
-- 4. „synthetisches Gas“ Gas, das auf Basis von Wasserstoff hergestellt wurde;
-- 5. „sonstige Gase“ dekarbonisiertes Gas gemäß Z 6 sowie Gas, das weder unter Z 1 lit. a noch unter Z 1 lit. b fällt;
-- 6. „dekarbonisiertes Gas“ Wasserstoff, der aus Gas gemäß Z 1 lit. a erzeugt wurde und bei dessen Erzeugung durch technische Maßnahmen das Entstehen von daraus resultierenden Kohlendioxid-Emissionen, soweit technisch möglich, dauerhaft unterbunden wurde.
+  - b) erneuerbares Gas gemäß § 7 Abs. 1 Z 16b GWG 2011 oder
+  - c) sonstige Gase gemäß Z 2;
+- 2. „sonstige Gase“ dekarbonisiertes Gas gemäß Z 3 sowie Gas, das weder unter Z 1 lit. a noch unter Z 1 lit. b fällt;
+- 3. „dekarbonisiertes Gas“ Wasserstoff, bei dessen Erzeugung durch technische Maßnahmen das Entstehen von daraus resultierenden Kohlendioxid-Emissionen, soweit technisch möglich, dauerhaft unterbunden wurde;
+- 4. „Produktmix“ ein Gasprodukt, welches nur ein Teil der Endverbraucher eines Gasversorgers erhält, dessen Zusammensetzung von den Primärenergieträgeranteilen des Versorgermixes abweicht;
+- 5. „Versorgermix“ die Summe aller Primärenergieträgeranteile eines Gasversorgers.
+(Anm.: Z 6 aufgehoben durch Z 5 BGBl. II Nr. 47/2022)
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 Abs. 1 GWG 2011.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 
@@ -53,38 +53,34 @@ language_status: "official"
 (8) Wird die Gaskennzeichnung in einem Anhang zur Gasrechnung vorgenommen, muss auf dieser jedenfalls in einem entsprechenden Hinweis darauf verwiesen werden, dass sich die Gaskennzeichnung im Anhang befindet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217367","since":"2020-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40242103","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
 **Ausweisung des Versorgermixes**
 § 4. (1) Die Ausweisung der Herkunft des Gases hat in Form einer prozentmäßigen Aufschlüsselung der Energieträgergruppen Erdgas, erneuerbare Gase sowie Sonstige Gase zu erfolgen. Eine weitergehende Ausweisung kann wie folgt erfolgen:
 - 1. Erdgas gemäß den Unterkategorien in Anhang 1 lit. a;
 - 2. erneuerbare Gase gemäß den Unterkategorien in Anhang 1 lit. b;
 - 3. sonstige Gase gemäß den Unterkategorien in Anhang 1 lit. c.
-Die Zusammenfassung von synthetischem Wasserstoff/Methan aus nuklearen Quellen mit Kategogien von erneuerbaren oder fossilen Energieträgern ist unzulässig.
-(2) Kann für einen Anteil oder die Gesamtheit des Versorgermixes kein Nachweis erbracht werden, ist dieser Anteil bzw. der gesamte Versorgermix als Erdgas zu behandeln. Gas, dessen Herkunft durch Entwerten eines Gasnachweises bekannt ist, darf nicht wahlweise als Erdgas ausgewiesen werden.
+Die Zusammenfassung von synthetischem Gas aus nuklearen Quellen mit Kategogien von erneuerbaren oder fossilen Energieträgern ist unzulässig.
+(2) Kann für einen Anteil oder die Gesamtheit des Versorgermixes kein Nachweis erbracht werden, ist dieser Anteil bzw. der gesamte Versorgermix als Erdgas unbekannter Herkunft zu behandeln. Gas, dessen Herkunft durch Entwerten eines Gasnachweises bekannt ist, darf nicht wahlweise als Erdgas ausgewiesen werden.
 (3) Folgende zusätzliche Angaben können im Abschnitt „Gaskennzeichnung“ angeführt werden:
-- 1. Angaben zur Kennzeichnung von Produkten: dem Konsumenten muss dabei eindeutig vermittelt werden, dass es sich hierbei um eine über den Versorgermix hinausgehende Zusatzinformation handelt;
-- 2. Angaben zu den Herkunftsländern der Nachweise: sofern Angaben zu den Herkunftsländern der Nachweise gemacht werden, sind diese anhand einer prozentmäßigen Aufschlüsselung zu untergliedern;
-- 3. Angaben zu den Umweltauswirkungen gemäß § 5, wobei radioaktiver Abfall, sofern er anfällt, jedenfalls verpflichtend in mg/kWh auszuweisen ist;
-- 4. Angaben, wie viel Prozent des Gases gemeinsam mit den dazugehörigen Nachweisen erworben wurden.
+- 1. Angaben zu den Herkunftsländern der Nachweise: sofern Angaben zu den Herkunftsländern der Nachweise gemacht werden, sind diese anhand einer prozentmäßigen Aufschlüsselung zu untergliedern;
+- 2. Angaben, wie viel Prozent des Gases gemeinsam mit den dazugehörigen Nachweisen erworben wurden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217368","since":"2020-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40242104","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
-**Freiwillige zusätzliche Ausweisung der Umweltauswirkungen**
-§ 5. (1) Umweltauswirkungen können in Form von CO2-Emissionen in Gramm je kWh (g/kWh) erfolgen.
+**Ausweisung der Umweltauswirkungen**
+§ 5. (1) Umweltauswirkungen sind in Form von CO2-Emissionen in Gramm je kWh [g/kWh] auszuweisen. Radioaktiver Abfall ist in Milligramm je kWh [mg/kWh] auszuweisen.
 (2) Für den Fall, dass anlagenspezifische Werte vorliegen, die von einer nach dem Akkreditierungsgesetz 2012 für relevante Fachgebiete zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle bestätigt wurden, sind diese für die Ausweisung der Umweltauswirkungen zu verwenden. Die Datenquellen solcher anlagenspezifischen Werte sind anzuführen. Sofern keine anlagenspezifischen Werte vorliegen, sind die von der E-Control veröffentlichten Durchschnittswerte zu verwenden.
-(3) Für Power-to-Gas-Anlagen sind die Umweltauswirkungen der Stromerzeugung auf die Gaserzeugung zu übertragen. Dazu sind die der Stromerzeugung zugrundeliegenden Umweltauswirkungen reduziert um die bei der Gaserzeugung entstehenden Umwandlungsverluste anzuführen und im Strom-Nachweissystem als Energieeinsatz für die Gaserzeugung zu klassifizieren. Die Umwandlungsverluste sind in der Stromkennzeichnung als Endverbrauch zu berücksichtigen.
+(3) Für Power-to-Gas-Anlagen sind die Umweltauswirkungen der Stromerzeugung auf die Gaserzeugung zu übertragen. Dazu sind die der Stromerzeugung zugrundeliegenden Umweltauswirkungen, reduziert um die bei der Gaserzeugung entstehenden Umwandlungsverluste, anzuführen und in der Herkunftsnachweis-Registerdatenbank der Regulierungsbehörde als Energieeinsatz für die Gaserzeugung zu klassifizieren. Die Umwandlungsverluste sind in der Stromkennzeichnung als Endverbrauch zu berücksichtigen.
 (4) Sofern ein (Versorger-/Produkt)Mix zu 100% aus erneuerbaren Gasen besteht, können Versorger statt die Nullwerte für CO2-Emissionen anzuführen, in einem Satz erläutern, dass bei der Erzeugung des vorliegenden Versorger-/Produktmixes keine CO2-Emissionen anfallen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40217369","since":"2020-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40242105","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
-**3. Abschnitt**
-**Nachweise**
-**Verwendung von Gasnachweisen für Gas aus nicht-österreichischer Erzeugung**
-§ 6. (1) Eine Verwendung von nicht-österreichischen Nachweisen für die Gaskennzeichnung in Österreich ist nur dann möglich, wenn in dem Land, in dem die Nachweise gemäß Art. 19 Abs. 7 der Richtlinie 2018/2001/EG ausgestellt wurden, ein Gaskennzeichnungssystem besteht, das elektronisch verfügbar, eindeutig und betrugssicher ist sowie sicherstellt, dass keine Doppelausstellung oder Doppelverwendung von Nachweisen erfolgt.
-(2) Über die Voraussetzung des Abs. 1 hinaus können Nachweise aus Anlagen der Erdgasförderung oder Gaserzeugung mit Standort in einem EWR-Vertragsstaat für die Gaskennzeichnung in Österreich nur verwendet werden, sofern sie zumindest den Anforderungen des Art. 19 Abs. 7 der Richtlinie 2018/2001/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. Nr. L 328 vom 21.12.2018S. 82, sinngemäß entsprechen. Zusätzlich dazu erfordert die Verwendung von Nachweisen aus einem Drittstaat den Abschluss einer Vereinbarung gemäß Art. 19 Abs. 11 der Richtlinie 2018/2001/EG.
+**Ausweisung des Produktmixes**
+§ 6. (1) Gemäß § 130 Abs. 4 GWG 2011 müssen Versorger im Falle einer ergänzenden Produktdifferenzierung neben einem Versorgermix auch noch einen Produktmix anführen.
+(2) Für die Ausweisung des Produktmixes gelten § 3 bis § 5 sinngemäß. Der Produktmix kann mit dem spezifischen Namen des jeweiligen Produktes bezeichnet werden und ist unmittelbar nachgeordnet und um 25% kleiner als der Versorgermix auf Rechnungen und Werbematerialien darzustellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40217370","since":"2020-01-01"} -->
@@ -94,27 +90,13 @@ Die Zusammenfassung von synthetischem Wasserstoff/Methan aus nuklearen Quellen m
 (2) Nachweise müssen durch den Versorger spätestens in dem der Erzeugung der entsprechenden Gaseinheit folgenden Kalenderjahr verwendet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40217371","since":"2020-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40242106","since":"2022-02-08","amended_by":"BGBl. II Nr. 47/2022"} -->
 
-**Registerdatenbank**
-§ 8. (1) Anlagen- und erzeugungsspezifische Stammdaten sind zum Zwecke der Generierung von Nachweisen an die Regulierungsbehörde durch den Anlagenbetreiber zu übermitteln. Auch eine indirekte Übermittlung durch die Datenbank des Bilanzgruppenkoordinators oder sonstige durch den Anlagenbetreiber beauftragte Dritte ist zulässig.
-(2) Dem Wirtschaftsprüfer oder dem gerichtlich zertifizierten Sachverständigen, der die Dokumentation gemäß § 130 Abs. 6 GWG 2011 überprüft, ist zum Zwecke der Nachvollziehbarkeit der entwerteten Nachweise Einblick in die Konten der jeweiligen Versorger in der Registerdatenbank der Regulierungsbehörde zu gewähren.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40217372","since":"2020-01-01"} -->
-
-**Ausstellung, Übertragung und Entwertung von Nachweisen**
-§ 9. (1) Auf Verlangen des Anlagenbetreibers hat der Bilanzgruppenkoordinator, im Namen der Netzbetreiber, an deren Netze Betreiber von Anlagen der Erdgasförderung oder Gaserzeugung angeschlossen sind, der Regulierungsbehörde Daten über die aus diesen Anlagen in das Netz eingespeisten Gasmengen monatlich zu melden. Dies erfolgt durch Eingabe in der automationsunterstützten Datenbank der Regulierungsbehörde. Die Ausstellung, Übertragung und Entwertung von Nachweisen hat mittels der automationsunterstützten Datenverarbeitung durch die Regulierungsbehörde zu erfolgen.
-(2) Der Bilanzgruppenkoordinator im Auftrag der Netzbetreiber, an deren Netze Endkunden angeschlossen sind, hat für den jeweiligen Versorger die von dessen Endkunden aus dem öffentlichen Netz entnommenen Gasmengen an die automationsunterstützte Datenbank der Regulierungsbehörde zu übermitteln.
-(3) Die Versorger haben ihre Systeme soweit umzustellen, dass für eine Kennzeichnung von Gas gegenüber dem Endverbraucher ausschließlich die Nachweisdatenbank der Regulierungsbehörde und daraus generierte Nachweise genutzt werden.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40217373","since":"2020-01-01","amended_by":"BGBl. II Nr. 47/2022"} -->
-
-**4. Abschnitt**
+**3. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§ 10. Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+§ 8. (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+(2) Die Kennzeichnung nach den Bestimmungen der Gaskennzeichnungsverordnungsnovelle 2021, BGBl. II Nr. 47/2022, ist erstmalig im Jahr 2023 für die im Kalenderjahr 2022 gelieferten Gasmengen durchzuführen. Für das Kalenderjahr 2021 kann die Kennzeichnung auf freiwilliger Basis durchgeführt werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40217374","since":"2020-01-01"} -->
