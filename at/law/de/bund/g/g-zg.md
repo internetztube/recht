@@ -588,7 +588,7 @@ zur Kenntnis zu bringen.
 § 40. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40210566","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40241862","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 41. (1) Dieses Gesetz tritt mit 1. Jänner 2017 in Kraft.
@@ -596,6 +596,7 @@ zur Kenntnis zu bringen.
 (3) § 21 Abs. 3 Z 3 sowie Abs. 8 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (4) Werden bis zum 31. Dezember 2021 mehr als 75 Primärversorgungseinheiten errichtet, so bedarf dies eines Einvernehmens zwischen der Landeszielsteuerungs-Kommission und der jeweiligen Landesärztekammer. Für den Zeitraum von 1. Jänner 2022 bis 31. Dezember 2025 ist nach Maßgabe einer abzuschließenden Vereinbarung nach Art. 15a B-VG und den darin enthaltenen Planungsvorgaben ein neuer Zielwert sowie die Möglichkeit bei Einvernehmen zwischen der Landeszielsteuerungs-Kommission und der jeweiligen Landesärztekammer diesen Zielwert zu überschreiten, gesetzlich vorzusehen.
 (5) Die §§ 10 Abs. 3 Z 1, 17 Abs. 3, § 21 Abs. 9, 23 Abs. 3, 29 Abs. 1, 2, 4, und 6 sowie § 38 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(6) Die §§ 9 Abs. 1, § 10 Abs. 1, 2 und 4 Z 1 und 2, § 11, § 13 Abs. 2, § 14 Abs. 2, § 15 Abs. 2, § 16 Abs. 1, 6 und 7, § 34, § 35, die Paragrafenüberschriften zu §§ 36, 37 und 38, § 36 Abs. 2 und 4, § 37 Abs. 1 und 2 sowie § 38 Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2022 treten mit 1. Jänner 2022 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40190730","since":"2017-01-01"} -->
