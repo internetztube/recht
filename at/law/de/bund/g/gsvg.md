@@ -5269,6 +5269,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 237/2021**
 § 393. Die §§ 80 Z 3, 102 Abs. 1, 102a Abs. 1 sowie 3 bis 6 und 102b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2021 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
+## § 394
+<!-- {"label":"§ 394","id":"NOR40241914","since":"2022-02-15","amended_by":"BGBl. I Nr. 12/2022"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl I. Nr. 12/2022**
+§ 394. (1) § 27f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt mit 1. Juli 2022 in Kraft und ist erstmals für das Kalenderjahr 2022 im Rahmen der Beitragsvorschreibung für das dritte Quartal 2022 anzuwenden.
+(2) § 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
+(3) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 149 Abs. 7 von 10% auf 7,5% durch das Bundesgesetz BGBl. I Nr. 12/2022 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 153 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2022, wenn der Antrag auf Ausgleichszulage im Jahr 2022 gestellt wird.
+
 ## § 396
 <!-- {"label":"§ 396","id":"NOR40242789","since":"2022-02-05"} -->
 
