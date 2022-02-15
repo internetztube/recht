@@ -29,11 +29,11 @@ language_status: "official"
 (2) Die Zielerreichung wird vom Bundesministerium für Finanzen anhand der festgelegten Ausgabenhöchstwerte im Vergleich zu den Ergebnissen der Pflegedienstleistungsstatistik des jeweiligen Berichtsjahres überprüft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240440","since":"2021-07-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40241844","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Mittelbereitstellung**
 § 2. (1) Die Mittel des Pflegefonds werden durch einen Vorwegabzug vor der Verteilung der gemeinschaftlichen Bundesabgaben gemäß dem Finanzausgleichsgesetz 2017 (FAG 2017), BGBl. I Nr. 22/2017, aufgebracht.
-(2) Der Pflegefonds wird den Ländern zur teilweisen Abdeckung der Ausgaben im Zusammenhang mit den Maßnahmen gemäß § 3 Abs. 1 und 2 in den Jahren 2011 bis 2021 jährlich einen Zweckzuschuss zur Verfügung stellen, und zwar
+(2) Der Pflegefonds wird den Ländern zur teilweisen Abdeckung der Ausgaben im Zusammenhang mit den Maßnahmen gemäß § 3 Abs. 1 und 2 in den Jahren 2011 bis 2023 jährlich einen Zweckzuschuss zur Verfügung stellen, und zwar
 für das Jahr 2011 in der Höhe von 100 Millionen Euro,
 für das Jahr 2012 in der Höhe von 150 Millionen Euro,
 für das Jahr 2013 in der Höhe von 200 Millionen Euro,
@@ -43,23 +43,25 @@ für das Jahr 2016 in der Höhe von 350 Millionen Euro,
 für das Jahr 2017 in der Höhe von 350 Millionen Euro,
 für das Jahr 2018 in der Höhe von 366 Millionen Euro,
 für das Jahr 2019 in der Höhe von 382 Millionen Euro,
-für das Jahr 2020 in der Höhe von 399 Millionen Euro und
-für das Jahr 2021 in der Höhe von 417 Millionen Euro.
+für das Jahr 2020 in der Höhe von 399 Millionen Euro,
+für das Jahr 2021 in der Höhe von 417 Millionen Euro,
+für das Jahr 2022 in der Höhe von 436 Millionen Euro und
+für das Jahr 2023 in der Höhe von 455,6 Millionen Euro.
 (2a) Für die Erweiterung der Angebote der Hospiz- und Palliativbetreuung werden für die Dauer der Finanzausgleichsperiode 2017 – 2021 zusätzlich 18 Millionen Euro jährlich zweckgebunden zur Verfügung gestellt. Die Mittel hiefür werden zu gleichen Teilen von Bund, Ländern und den Trägern der Sozialversicherung aufgebracht. Voraussetzung für den Zweckzuschuss des Bundes in Höhe von maximal 6 Millionen Euro jährlich ist die Kostenbeteiligung durch die Träger der Sozialversicherung in der selben Höhe sowie die Abrechnung gemäß § 7 Abs. 3 zweiter Satz über die Mehrausgaben von zumindest 18 Millionen Euro jährlich.
 (2b) Im Falle einer Pandemie kann den Ländern nach Maßgabe der aus dem Krisenfonds zur Verfügung stehenden Mitteln als Beitrag für die Finanzierung von außerordentlichen Belastungen und der durch den Wegfall von Betreuungsstrukturen notwendigen Maßnahmen, insbesondere für Ersatzbetreuungseinrichtungen, Clearingstellen sowie außerordentliche Zuwendungen an Betreuungs-, Pflege- und Reinigungspersonal, ein zweckgebundener Zuschuss zur Verfügung gestellt werden. Die Vergabe des Zweckzuschusses erfolgt durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen. § 2 Abs. 1 findet keine Anwendung. Die Auszahlung des Zweckzuschusses kann von weiteren Bedingungen abhängig gemacht werden und zu einem anderen Zeitpunkt als im § 6 festgelegt erfolgen, sofern dies zweckmäßig ist. Der Zuschuss für außerordentliche Zuwendungen an das Betreuungs-, Pflege- und Reinigungspersonal ist betraglich mit durchschnittlich 500 Euro pro Bezieher und Bezieherin einer solchen Zuwendung begrenzt. Die außerordentlichen Zuwendungen sind bis zu einer Höhe von 2 500 Euro pro Bezieher von allen bundesgesetzlichen Abgaben befreit und gelten bis zu dieser Höhe nicht als Entgelt im Sinne des § 49 ASVG.
 (3) Die Verteilung des Zweckzuschusses auf die Länder (Abs. 2, 2a und 2b) erfolgt nach dem gemäß dem FAG 2017 für das jeweilige Kalenderjahr ermittelten Schlüssel der Wohnbevölkerung. Die Länder sind im Sinne des § 13 F-VG 1948 verpflichtet, die Gemeinden mit Mitteln entsprechend dem Verhältnis zu ihren tatsächlich getragenen und nachgewiesenen Nettoausgaben für Pflegedienstleistungen in der Langzeitpflege je Kalenderjahr zu beteilen. Die Länder sind zur transparenten Zurverfügungstellung der an die Gemeinden, Städte, Sozialfonds und Sozialhilfeverbände zu leistenden Zweckzuschüsse bis spätestens zum Ablauf des auf die Auszahlung des Zweckzuschusses an die Länder gemäß § 6 Abs. 1 folgenden Kalendermonates verpflichtet.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40188856","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40241845","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Versorgungsgrad, Richtversorgungsgrad**
 § 2a. (1) Der Versorgungsgrad im Land ergibt sich bis zum Berichtsjahr 2016 aus dem Verhältnis der Anzahl der im Kalenderjahr im Rahmen der Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 2, 3, 4 und 6 betreuten Personen im Land zuzüglich der Personen, denen bzw. deren Angehörigen Zuschüsse zum Zweck der Unterstützung der 24-Stunden-Betreuung gewährt werden, zur Anzahl der Personen mit Anspruch auf Pflegegeld gemäß dem Bundespflegegeldgesetz, BGBl. Nr.110/1993, im Jahresdurchschnitt.
 (2) Der Versorgungsgrad im Land ergibt sich ab dem Berichtsjahr 2017 aus dem Verhältnis der Anzahl der im Kalenderjahr im Rahmen der Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 2, 3, 4, 6 und 7 betreuten Personen im Land zuzüglich der Personen, denen bzw. deren Angehörigen Zuschüsse zum Zweck der Unterstützung der 24-Stunden-Betreuung gewährt werden, zur Anzahl der Personen mit Anspruch auf Pflegegeld gemäß dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993, im Jahresdurchschnitt.
-(3) Der Richtversorgungsgrad ist ein Zielwert und wird für die Jahre 2011 bis 2013 mit 50 vH, für die Jahre 2014 bis 2016 mit 55 vH und für die Jahre 2017 bis 2021 mit 60 vH festgelegt.
+(3) Der Richtversorgungsgrad ist ein Zielwert und wird für die Jahre 2011 bis 2013 mit 50 vH, für die Jahre 2014 bis 2016 mit 55 vH und für die Jahre 2017 bis 2023 mit 60 vH festgelegt.
 (4) Die Ausgestaltung des Betreuungs- bzw. Beratungsangebotes obliegt dem jeweiligen Land und folgt den regionalen Erfordernissen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188857","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40241846","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Widmung des Zweckzuschusses**
 § 3. (1) Der Zweckzuschuss gemäß § 2 Abs. 2 wird für die Sicherung sowie für den Aus- und Aufbau der Betreuungs- und Pflegedienstleistungen der Länder im Bereich der Langzeitpflege zum laufenden Betrieb gewährt und zwar für Angebote
@@ -75,8 +77,8 @@ für das Jahr 2021 in der Höhe von 417 Millionen Euro.
 - 1. Sicherung im Sinne des Abs. 1 fällt die Gesamtheit der Betreuungs- und Pflegedienstleistungen gemäß Abs. 1 und 2, sofern der Versorgungsgrad gemäß § 2a Abs. 1 und ab dem Berichtsjahr 2017 gemäß § 2a Abs. 2 den Richtversorgungsgrad gemäß § 2a Abs. 3 erreicht oder überschreitet;
 - 2. Aus- bzw. Aufbau im Sinne des Abs. 1 fällt die Gesamtheit der Betreuungs- und Pflegedienstleistungen gemäß Abs. 1 und 2, sofern der Versorgungsgrad gemäß § 2a Abs. 1 und ab dem Berichtsjahr 2017 gemäß § 2a Abs. 2 den Richtversorgungsgrad gemäß § 2a Abs. 3 unterschreitet.
 Die gewährten Zweckzuschüsse gemäß § 2 Abs. 2 sind vorrangig für Maßnahmen zu verwenden, die nicht dem stationären Bereich gemäß Abs. 1 Z 2 zuzurechnen sind. Dies trifft bis zum Kalenderjahr 2016 zu, wenn die Versorgung in den Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5 und 6 im Land in den Kalenderjahren 2014 und 2016 über der Versorgung im Kalenderjahr 2011 liegt. Wird die Bedingung der Vorrangigkeit der nichtstationären Versorgung im Kalenderjahr 2016 in Bezug auf die Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5 und 6 nicht erfüllt, kommt § 7 Abs. 6 Z 2 zum Tragen.
-Ab dem Kalenderjahr 2017 trifft dies zu, wenn die Versorgung in den Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5, 6 und 7 im Land in den Kalenderjahren 2019 und 2021 über der Versorgung im Kalenderjahr 2017 liegt.
-Wird die Bedingung der Vorrangigkeit der nichtstationären Versorgung im Kalenderjahr 2021 in Bezug auf die Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5, 6 und 7 nicht erfüllt, kommt § 7 Abs. 7 Z 2 zum Tragen.
+Ab dem Kalenderjahr 2017 trifft dies zu, wenn die Versorgung in den Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5, 6 und 7 im Land in den Kalenderjahren 2019, 2021 und 2023 über der Versorgung im Kalenderjahr 2017 liegt.
+Wird die Bedingung der Vorrangigkeit der nichtstationären Versorgung im Kalenderjahr 2023 in Bezug auf die Betreuungs- und Pflegedienstleistungen gemäß § 3 Abs. 1 Z 1, 3, 4, 5, 6 und 7 nicht erfüllt, kommt § 7 Abs. 7 Z 2 zum Tragen.
 (4) Mobile Dienste im Sinne dieses Bundesgesetzes sind Angebote
 - 1. sozialer Betreuung oder
 - 2. Pflege oder
@@ -113,11 +115,11 @@ Multiprofessionelle Teams können eingesetzt werden.
 (8) Bei der Versorgung von Menschen mit demenziellen Beeinträchtigungen ist auf die Anwendung evidenz-basierter pflegewissenschaftlicher Ergebnisse Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188858","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40241847","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Planung und Berichtswesen**
 § 4. (1) Die den Ländern gemäß § 2 Abs. 2 zufließenden Mittel sind für die in § 3 Abs. 1 und 2 angeführten Aufgaben zu verwenden. Die Verteilung der Mittel des Zweckzuschussanteiles eines Landes auf die Sicherung, den Aus- oder Aufbau der einzelnen Dienstleistungen bis zum Kalenderjahr 2016 gemäß § 3 Abs. 1 Z 1 bis 6 und ab dem Kalenderjahr 2017 gemäß § 3 Abs. 1 Z 1 bis 7 richtet sich primär nach den Erfordernissen sowie den in regionaler Zusammenarbeit mit den Städten, Gemeinden und sonstigen Sozialhilfeträgern zu erstellenden und dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz alljährlich bis 31. Oktober für das Folgejahr, erstmals bis 31. Oktober 2011 für das Jahr 2012, vorzulegenden Sicherungs-, Aus- und Aufbauplänen der Länder.
-(2) Für die Gewährung des Zweckzuschusses sind die Länder verpflichtet, Planungsunterlagen in Entsprechung der Anlage 2, die einen Zeitraum von zumindest fünf Jahren umfassen und die jährlich zu aktualisieren sind, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz für das Berichtsjahr 2018 bis 31. Oktober 2019 und für das Berichtsjahr 2020 bis 31. Oktober 2021, zu übermitteln.
+(2) Für die Gewährung des Zweckzuschusses sind die Länder verpflichtet, Planungsunterlagen in Entsprechung der Anlage 2, die einen Zeitraum von zumindest fünf Jahren umfassen und die jährlich zu aktualisieren sind, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz für das Berichtsjahr 2018 bis 31. Oktober 2019, für das Berichtsjahr 2020 bis 31. Oktober 2021 und für das Berichtsjahr 2022 bis 31. Oktober 2023, zu übermitteln.
 (3) Ab dem Berichtsjahr 2018 haben die Länder jedes zweite Jahr in dem gemäß Art. 12 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen des Bundes und der Länder für pflegebedürftige Personen zu erstellenden Jahresbericht des Arbeitskreises für Pflegevorsorge über die Ergebnisse der in Abs. 2 genannten Planungen, erstmalig im Österreichischen Pflegevorsorgebericht 2018, entsprechend den Vorgaben der Anlage 2 zu berichten.
 
 ## § 5
@@ -145,7 +147,7 @@ Multiprofessionelle Teams können eingesetzt werden.
 (3) Die Auszahlung aus dem Pflegefonds erfolgt durch den Bundesminister/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister/der Bundesministerin für Finanzen. Bei der Auszahlung sind allfällige Rückzahlungsverpflichtungen (§ 7 Abs. 5 bis 7) aufzurechnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40221558","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40241848","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Abrechnung der Zweckzuschüsse**
 § 7. (1) Im Falle der Verwendung des Zweckzuschusses zur Sicherung gemäß § 3 Abs. 3 Z 1 hat das Land die widmungsgemäße Verwendung mittels Erklärung über die Nettoausgaben und die sonstigen Ausgaben im Abrechnungszeitraum zu belegen.
@@ -158,9 +160,9 @@ Multiprofessionelle Teams können eingesetzt werden.
 - 2. die Bedingung der Vorrangigkeit der nichtstationären Versorgung gemäß § 3 Abs. 3 dritter Satz im Jahr 2016 nicht erfüllt ist,
 sind die Zweckzuschussanteile für das Jahr 2016 unverzüglich an den Bund zurück zu erstatten.
 (7) Für den Fall, dass
-- 1. die gemäß § 5 Abs. 2 und 3 zu übermittelnden Daten für das Jahr 2021 nicht bis 30. September 2022 übermittelt worden sind oder
-- 2. die Bedingung der Vorrangigkeit der nichtstationären Versorgung gemäß § 3 Abs. 3 vorletzter Satz im Jahr 2021 nicht erfüllt ist,
-sind die Zweckzuschussanteile für das Jahr 2021 unverzüglich an den Bund zurück zu erstatten.
+- 1. die gemäß § 5 Abs. 2 Z 2 und Abs. 3 zu übermittelnden Daten für das Jahr 2023 nicht bis 30. September 2024 übermittelt worden sind oder
+- 2. die Bedingung der Vorrangigkeit der nichtstationären Versorgung gemäß § 3 Abs. 3 vorletzter Satz im Jahr 2023 nicht erfüllt ist,
+sind die Zweckzuschussanteile für das Jahr 2023 unverzüglich an den Bund zurück zu erstatten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40130498","since":"2011-07-30"} -->
@@ -183,12 +185,13 @@ sind die Zweckzuschussanteile für das Jahr 2021 unverzüglich an den Bund zurü
 (2) Mit der Vollziehung des § 1a dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Finanzen betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40240442","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40241849","since":"2022-02-15","amended_by":"BGBl. I Nr. 9/2022"} -->
 
 **Inkrafttreten**
 § 11. (1) Der Titel sowie die §§ 2 Abs. 2 erster Satz, 2a, 3 Abs. 1 bis 4, 4 erster Satz, 5 Abs. 1 letzter Satz, 6 Abs. 3 letzter Satz und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2013 treten rückwirkend mit 30. Juli 2011 in Kraft.
-„(2) Der Titel sowie § 1 Abs. 1 zweiter und dritter Satz und Abs. 2 Z 1, § 1a samt Überschrift, § 2 samt Überschrift, § 2a samt Überschrift, § 3 Abs. 1 Z 6 und 7, Abs. 3 und Abs. 11, § 3a samt Überschrift, § 4 samt Überschrift, § 5 Abs. 1 zweiter Satz, Abs. 4 erster Satz und Abs. 6 erster Satz, § 6 Abs. 3, § 7 Abs. 1 bis 3 und Abs. 5 bis 7, § 9 samt Überschrift, § 10 samt Überschrift sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2017 treten mit 1. Jänner 2017 in Kraft.
+(2) Der Titel sowie § 1 Abs. 1 zweiter und dritter Satz und Abs. 2 Z 1, § 1a samt Überschrift, § 2 samt Überschrift, § 2a samt Überschrift, § 3 Abs. 1 Z 6 und 7, Abs. 3 und Abs. 11, § 3a samt Überschrift, § 4 samt Überschrift, § 5 Abs. 1 zweiter Satz, Abs. 4 erster Satz und Abs. 6 erster Satz, § 6 Abs. 3, § 7 Abs. 1 bis 3 und Abs. 5 bis 7, § 9 samt Überschrift, § 10 samt Überschrift sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2017 treten mit 1. Jänner 2017 in Kraft.
 (3) § 2 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 tritt rückwirkend mit 1. Juni 2021 in Kraft.
+(3) Der Titel sowie § 2 Abs. 2, § 2a Abs. 3, § 3 Abs. 3 vorletzter und letzter Satz, § 4 Abs. 2 sowie § 7 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2022 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191415","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
