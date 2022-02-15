@@ -708,7 +708,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40219008","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40241742","since":"2022-02-15","amended_by":"BGBl. I Nr. 10/2022"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -768,6 +768,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 33. § 32 Abs. 1 Z 1, § 34 Abs. 2 Z 2, § 36 Abs. 2 sowie § 38 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018, sind erstmals auf Umgründungen anzuwenden, die nach dem 1. Jänner 2019 beschlossen oder vertraglich unterfertigt werden.
 - 34. § 13 Abs. 1 und § 43 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 - 35. § 16 Abs. 1a und § 17 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 sind erstmals auf Einbringungen anzuwenden, die nach dem 31. Dezember 2019 beschlossen oder vertraglich unterfertigt werden.
+- 36. § 9 Abs. 1 Z 3 letzter Teilstrich in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 tritt mit 1. Jänner 2023 in Kraft und ist erstmalig anwendbar für Umwandlungsstichtage nach dem 31. Dezember 2022.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
