@@ -5701,6 +5701,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 2. mit 1. Jänner 2022 § 148j Abs. 2, 3 und 5 sowie die Überschrift zu § 148j.
 (2) Die Verordnung nach § 148j Abs. 3 darf bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 237/2021 folgenden Tag erlassen werden, sie darf jedoch erst mit 1. Jänner 2022 in Kraft treten
 
+## § 388
+<!-- {"label":"§ 388","id":"NOR40241918","since":"2022-02-15","amended_by":"BGBl. I Nr. 12/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 12/2022**
+§ 388. § 24f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt mit 1. Juli 2022 in Kraft und ist erstmals für das Kalenderjahr 2022 im Rahmen der Beitragsvorschreibung für das zweite Quartal 2022 anzuwenden.
+(2) § 140 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
+(3) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 140 Abs. 7 von 10% auf 7,5% durch das Bundesgesetz BGBl. I Nr. 12/2022 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 144 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2022, wenn der Antrag auf Ausgleichszulage im Jahr 2022 gestellt wird.
+
 ## § 390
 <!-- {"label":"§ 390","id":"NOR40242796","since":"2022-02-05"} -->
 
