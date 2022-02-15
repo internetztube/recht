@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40236255","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40241921","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **1. Teil**
 **Grundsätze**
@@ -307,7 +307,7 @@ Die verbleibende Energieeinspeisung pro Viertelstunde, welche nicht den teilnehm
 - 3. der Messwert der Energieeinspeisung in die Hauptleitung pro Viertelstunde am Zählpunkt der gemeinschaftlichen Erzeugungsanlage ist um die Summe der zugeordneten Energie zu vermindern.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40236276","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 16b","id":"NOR40241922","since":"2022-02-15"} -->
 
 **Bürgerenergiegemeinschaften**
 § 16b. (1) Die Bürgerenergiegemeinschaft darf elektrische Energie erzeugen und die eigenerzeugte Energie verbrauchen, speichern oder verkaufen. Weiters darf sie im Bereich der Aggregierung tätig sein und für ihre Mitglieder Energiedienstleistungen, wie etwa Energieeffizienzdienstleistungen oder Ladedienstleistungen für Elektrofahrzeuge, erbringen. Die für die jeweilige Tätigkeit geltenden Bestimmungen sind dabei zu beachten. Die Rechte und Pflichten der teilnehmenden Netzbenutzer, insbesondere die freie Lieferantenwahl, bleiben dadurch unberührt.
@@ -319,6 +319,7 @@ Die verbleibende Energieeinspeisung pro Viertelstunde, welche nicht den teilnehm
 Kontrolle im Sinne dieses Absatzes ist jedenfalls dann gegeben, wenn die für die gewählte Gesellschaftsform vorgesehene satzungsändernde Mehrheit bei den Mitgliedern bzw. Gesellschaftern nach Z 1 bis 3 liegt.
 (4) Anlagen von Bürgerenergiegemeinschaften können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 2. Hauptstücks des 2. Teils EAG gefördert werden. Die Bürgerenergiegemeinschaft hat für jede von ihr betriebene Anlage, gegebenenfalls samt Stromspeicher, jeweils einen Antrag gemäß § 55 EAG in Verbindung mit § 56, § 56a, 57 oder § 57a EAG einzubringen.
 (5) Innerhalb einer Bürgerenergiegemeinschaft erzeugte, jedoch nicht verbrauchte Strommengen aus erneuerbaren Quellen können unter Beachtung der geltenden Voraussetzungen nach den Bestimmungen des 1. Hauptstücks des 2. Teils EAG bis zu einem Ausmaß von maximal 50% der innerhalb einer Bürgerenergiegemeinschaft insgesamt erzeugten Strommenge durch Marktprämie gefördert werden. Die Berechnung der Marktprämie erfolgt auf Basis der von einer Bürgerenergiegemeinschaft vermarkteten und in das öffentliche Elektrizitätsnetz eingespeisten Strommenge. Für die von den Mitgliedern oder Gesellschaftern verbrauchten oder diesen zugeordneten Erzeugungsmengen gebührt keine Marktprämie.
+(6) Die Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, sind auf Bürgerenergiegemeinschaften nicht anzuwenden.
 
 ## § 16c
 <!-- {"label":"§ 16c","id":"NOR40236277","since":"2021-07-28"} -->
@@ -1482,11 +1483,13 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 (9) Die Regulierungsbehörde veröffentlicht jährlich einen Bericht zu den Ergebnissen der Prüfung der Stromkennzeichnungsdokumentationen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40123988","since":"2011-03-03"} -->
+<!-- {"label":"§ 80","id":"NOR40241923","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie**
 § 80. (1) (Grundsatzbestimmung) Versorger haben Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie für Kunden, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird, zu erstellen. Die Allgemeinen Geschäftsbedingungen sowie ihre Änderungen sind der Regulierungsbehörde vor ihrem In-Kraft-Treten in elektronischer Form anzuzeigen und in geeigneter Form zu veröffentlichen.
-(2) Änderungen der Geschäftsbedingungen und der vertraglich vereinbarten Entgelte sind nur nach Maßgabe des Allgemeinen bürgerlichen Gesetzbuchs und des Konsumentenschutzgesetzes zulässig. Solche Änderungen sind dem Kunden schriftlich in einem persönlich an sie gerichteten Schreiben oder auf dessen Wunsch elektronisch mitzuteilen. In diesem Schreiben sind die Änderungen der Allgemeinen Bedingungen nachvollziehbar wiederzugeben. Wird das Vertragsverhältnis für den Fall, dass der Kunde den Änderungen der Geschäftsbedingungen oder der Entgelte widerspricht, beendet, endet das Vertragsverhältnis mit dem nach einer Frist von 3 Monaten folgenden Monatsletzten.
+(2) Änderungen der Geschäftsbedingungen und der vertraglich vereinbarten Entgelte sind dem Kunden schriftlich in einem persönlich an ihn gerichteten Schreiben oder auf dessen Wunsch elektronisch mitzuteilen. In diesem Schreiben sind die Änderungen der Allgemeinen Bedingungen nachvollziehbar wiederzugeben. Gleichzeitig ist der Kunde darauf hinzuweisen, dass er berechtigt ist, die Kündigung des Vertrags binnen vier Wochen ab Zustellung des Schreibens kostenlos und ungeachtet allfälliger vertraglicher Bindungen zu erklären.
+(2a) Änderungen der vertraglich vereinbarten Entgelte von Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern mit unbefristeten Verträgen müssen in einem angemessenen Verhältnis zum für die Änderung maßgebenden Umstand stehen. Bei Änderung oder Wegfall des Umstands für eine Entgelterhöhung hat eine entsprechende Entgeltsenkung zu erfolgen. Verbraucher und Kleinunternehmer müssen über Anlass, Voraussetzung, Umfang und erstmalige Wirksamkeit der Entgeltänderungen auf transparente und verständliche Weise mindestens ein Monat vor erstmaliger Wirksamkeit der Änderungen schriftlich in einem persönlich an sie gerichteten Informationsschreiben oder auf ihren Wunsch elektronisch informiert werden. Gleichzeitig sind Verbraucher und Kleinunternehmer darauf hinzuweisen, dass sie berechtigt sind, die Kündigung des Vertrags binnen vier Wochen ab Zustellung des Schreibens kostenlos und ungeachtet allfälliger vertraglicher Bindungen zu erklären. Versorger haben dabei von der Regulierungsbehörde zur Verfügung gestellte Musterformulierungen zu verwenden.
+(2b) Im Falle einer Kündigung gemäß Abs. 2 oder 2a endet das Vertragsverhältnis zu den bisherigen Vertragsbedingungen bzw. Entgelten mit dem nach einer Frist von drei Monaten folgenden Monatsletzten ab Wirksamkeit der Änderungen, sofern der Kunde bzw. Verbraucher oder Kleinunternehmer nicht zu einem früheren Zeitpunkt einen neuen Lieferanten (Versorger) namhaft macht und von diesem beliefert wird. Der Versorger hat Verbraucher in einem gesonderten Schreiben über das Recht der Inanspruchnahme der Grundversorgung gemäß § 77 transparent und verständlich aufzuklären, wobei in diesem auch die Kontaktdaten der Anlauf- und Beratungsstellen gemäß § 82 Abs. 7 sowie der Schlichtungsstelle der Regulierungsbehörde anzuführen sind. Für das Schreiben sind von der Regulierungsbehörde zur Verfügung gestellte Musterformulierungen zu verwenden.
 (3) (Grundsatzbestimmung) Allgemeine Geschäftsbedingungen oder Vertragsformblätter zwischen Versorgern und Kunden haben zumindest zu enthalten:
 - 1. Name und Anschrift des Versorgers;
 - 2. erbrachte Leistungen und angebotene Qualität sowie den voraussichtlichen Zeitpunkt für den Beginn der Belieferung;
@@ -1495,9 +1498,10 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 5. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung;
 - 6. Hinweis auf die zur Verfügung stehenden Beschwerdemöglichkeiten;
 - 7. die Bedingungen, zu denen eine Belieferung im Sinne des § 77 erfolgt;
-- 8. Modalitäten, zu welchen der Kunde verpflichtet ist, Teilbetragszahlungen zu leisten, wobei eine Zahlung zumindest zehn Mal jährlich jedenfalls anzubieten ist.
+- 8. Modalitäten, zu welchen der Kunde verpflichtet ist, Teilbetragszahlungen zu leisten, wobei eine Zahlung zumindest zehn Mal jährlich jedenfalls anzubieten ist;
+- 9. Modalitäten, zu welchen Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern für den Fall einer aus einer Jahresabrechnung resultierenden Nachzahlung die Möglichkeit einer Ratenzahlung gemäß § 82 Abs. 2a einzuräumen ist.
 (4) (Grundsatzbestimmung) Die Versorger haben ihre Kunden nachweislich vor Abschluss eines Vertrages über die wesentlichen Vertragsinhalte zu informieren. Zu diesem Zweck ist dem Kunden ein Informationsblatt auszuhändigen. Dies gilt auch, wenn der Vertragsabschluss durch einen Vermittler angebahnt wird.
-(5) Durch die Regelungen der Abs. 1 bis 4 bleiben die Bestimmungen des KSchG und des ABGB unberührt.
+(5) Durch die Regelungen der Abs. 1 bis 4 bleiben die Bestimmungen des ABGB unberührt. Vorbehaltlich des Abs. 2a bleiben auch die Bestimmungen des KSchG unberührt.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40154986","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
@@ -1537,7 +1541,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 § 81b. Endverbrauchern ohne Lastprofilzähler, deren Verbrauch nicht mithilfe eines intelligenten Messgeräts gemessen wird, ist eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation mit der Rechnung zu übermitteln. Darüber hinaus hat der Netzbetreiber diesen Endverbrauchern die Möglichkeit einzuräumen, einmal vierteljährlich Zählerstände bekannt zu geben. Der Netzbetreiber ist im Fall der Zählerstandsbekanntgabe verpflichtet, dem Lieferanten unverzüglich, spätestens jedoch binnen zehn Tagen nach Übermittlung durch den Endverbraucher, die Verbrauchsdaten zu senden. Dem Endverbraucher ist innerhalb von zwei Wochen eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation kostenlos auf elektronischem Wege zu übermitteln. § 81a gilt sinngemäß. Auf ausdrücklichen Wunsch des Endverbrauchers ist diese Verbrauchs- und Stromkosteninformation nicht zu übermitteln.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40154987","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40241924","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Abschaltung der Netzverbindung und Information der Kunden**
 § 82. (1) Netzbetreiber haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
@@ -1547,7 +1551,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 4. Art und Weise, wie aktuelle Informationen über alle geltenden Tarife erhältlich sind,
 - 5. Vertragsdauer, Bedingungen für eine Verlängerung und Beendigung der Leistungen und des Vertragsverhältnisses, Rücktrittsrechte,
 - 6. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung,
-- 7. über das Recht auf Versorgung gemäß § 77,
+- 7. über das Recht auf Versorgung gemäß § 77, wobei hierfür eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden ist,
 - 8. etwaige Ausführungen der Europäischen Kommission über die Rechte der Energieverbraucher,
 - 9. Informationen über die Rechte der Endverbraucher gemäß § 81b,
 - 10. Informationen über die Rechte der Endverbraucher gemäß § 84.
@@ -1556,10 +1560,11 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 2. Art und Weise, wie aktuelle Informationen über alle geltenden Preise erhältlich sind,
 - 3. Vertragsdauer, Bedingungen für eine Verlängerung und Beendigung der Leistungen und des Vertragsverhältnisses, Rücktrittsrechte,
 - 4. Informationen über die Rechte der Endverbraucher gemäß § 81b,
-- 5. über das Recht auf Versorgung gemäß § 77,
+- 5. über das Recht auf Versorgung gemäß § 77, wobei hierfür eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden ist,
 - 6. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung,
 - 7. etwaige Ausführungen der Europäischen Kommission über die Rechte der Energieverbraucher.
-(3) Der Netzbetreiber ist in Fällen der Vertragsverletzung, insbesondere bei Zahlungsverzug oder Nichtleistung einer Vorauszahlung oder Sicherheitsleistung, verpflichtet zumindest zweimal inklusive einer jeweils mindestens zweiwöchigen Nachfristsetzung zu mahnen. Die zweite Mahnung hat auch eine Information über die Folge einer Abschaltung des Netzzuganges nach Verstreichen der zweiwöchigen Nachfrist sowie über die damit einhergehenden voraussichtlichen Kosten einer allfälligen Abschaltung zu enthalten. Die letzte Mahnung hat mit eingeschriebenem Brief zu erfolgen. Netzbetreiber haben bei jeder Mahnung im Sinne des ersten Satzes auf die Möglichkeit zur Inanspruchnahme von Beratungsstellen gemäß Abs. 7 hinzuweisen. Wurde der Vertrag zur Belieferung mit elektrischer Energie (Energieliefervertrag) verletzt, so hat der Lieferant dieses Mahnverfahren einzuhalten.
+(2a) Netzbetreiber und Lieferanten haben Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern für den Fall einer aus einer Jahresabrechnung resultierenden Nachzahlung die Möglichkeit einer Ratenzahlung für die Dauer von bis zu 18 Monaten einzuräumen. Die Regulierungsbehörde kann nähere Modalitäten der Ratenzahlung binnen drei Monaten ab Inkrafttreten dieser Bestimmung durch Verordnung festlegen. Die Regulierungsbehörde hat diese Bestimmung zwei Jahre nach Inkrafttreten auf deren soziale Treffsicherheit zu evaluieren.
+(3) Der Netzbetreiber ist in Fällen der Vertragsverletzung, insbesondere bei Zahlungsverzug oder Nichtleistung einer Vorauszahlung oder Sicherheitsleistung, verpflichtet zumindest zweimal inklusive einer jeweils mindestens zweiwöchigen Nachfristsetzung zu mahnen. Die zweite Mahnung hat auch eine Information über die Folge einer Abschaltung des Netzzuganges nach Verstreichen der zweiwöchigen Nachfrist sowie über die damit einhergehenden voraussichtlichen Kosten einer allfälligen Abschaltung zu enthalten. Die letzte Mahnung hat mit eingeschriebenem Brief zu erfolgen. Netzbetreiber haben bei jeder Mahnung im Sinne des ersten Satzes auf die Möglichkeit zur Inanspruchnahme von Beratungsstellen gemäß Abs. 7 sowie auf das Recht auf Versorgung gemäß § 77 hinzuweisen, wobei hierfür eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden ist. Wurde der Vertrag zur Belieferung mit elektrischer Energie (Energieliefervertrag) verletzt, so hat der Lieferant dieses Mahnverfahren einzuhalten.
 (4) Im Falle der Beendigung eines Energieliefervertrages aufgrund ordentlicher Kündigung, Zeitablauf oder Widerspruch gemäß § 80 Abs. 2 ist weder durch Netzbetreiber noch durch Lieferanten ein Mahnverfahren gemäß Abs. 3 durchzuführen. Dies gilt auch bei missbräuchlichem Verhalten des Endverbrauchers, wie etwa Manipulation von Messeinrichtungen.
 (5) Wird eine Sicherheitsleistung oder Vorauszahlung durch den Netzbetreiber oder Lieferanten gefordert, hat jeder Endverbraucher ohne Lastprofilzähler, unbeschadet der ihm gemäß § 77 eingeräumten Rechte, stattdessen das Recht auf Nutzung eines Zählgerätes mit Prepaymentfunktion.
 (6) Netzbetreiber und bisheriger Lieferant haben dem Kunden spätestens sechs Wochen nach Vollziehung des Lieferantenwechsels oder nach Vertragsbeendigung die Rechnung zu legen. Der Netzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Lieferanten zu übermitteln, sofern der bisherige Lieferant auch die Rechnung für die Netznutzung legt.
@@ -1954,7 +1959,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40236274","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 109","id":"NOR40241925","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
@@ -1965,7 +1970,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) § 2 Z 5 und 6 samt Schlussteil, § 10a, § 99 Abs. 1 Z 7 bis Z 16, § 99 Abs. 4 und 5 und § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 48 Abs. 2, § 50 Abs. 4 und § 89 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft
 (5) Das Inhaltsverzeichnis, § 16a, § 18a Abs. 1 und 2 samt Überschrift, § 19 Abs. 3, § 28 Abs. 4, § 64, § 88 Abs. 2 und Abs. 8, § 99 Abs. 2 und § 104 Abs. 1 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich treten § 30 Abs. 1 Z 2 letzter Satz, § 31 Abs. 2 zweiter Satz, § 99 Abs. 3, § 108 samt Überschrift und § 109 Abs. 3 außer Kraft.
 (6) § 92 Abs. 1 tritt am 1. Jänner 2018 in Kraft.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 150/2021)
+(7) § 16b Abs. 6, § 80 Abs. 2 bis 2b, Abs. 3 Z 9 und Abs. 5, § 82 Abs. 1 Z 7, Abs. 2 Z 5, Abs. 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->

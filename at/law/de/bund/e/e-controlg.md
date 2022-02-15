@@ -13,7 +13,7 @@ language_status: "official"
 # Energie-Control-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40236458","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40241919","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Kompetenzgrundlage und Vollziehung; Umsetzung von Unionsrecht**
 § 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
@@ -22,7 +22,7 @@ language_status: "official"
 - 2. die Richtlinie 2009/73/EG über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94, zuletzt geändert durch die Richtlinie (EU) 2019/692, ABl. Nr. L 117 vom 03.05.2019 S. 1;
 - 3. die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts ABl. Nr. L 326 vom 08.12.2011, S. 1;
 - 4. die Verordnung (EU) Nr. 347/2013 des Europäischen Parlaments und des Rates zu Leitlinien für die transeuropäische Energieinfrastruktur und zur Aufhebung der Entscheidung Nr. 1364/2006/EG und zur Änderung der Verordnungen (EG) Nr. 713/2009, (EG) Nr. 714/2009 und (EG) Nr. 715/2009, ABl. Nr. L 115 vom 25.4.2013, S. 39 (TEN-E-VO).
-(Anm.: Z 5 aufgehoben durch Art. 5 Z 3, BGBl. I Nr. 150/2021)
+(Anm.: Z 5 aufgehoben durch Art. 6 Z 3, BGBl. I Nr. 150/2021)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40124033","since":"2011-03-03"} -->
@@ -254,10 +254,10 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (7) Mitglieder der Regulierungskommission, des Vorstandes sowie unmittelbar mit zu beratenden Sachthemen befasste Bedienstete der Regulierungsbehörde sind berechtigt, an den Sitzungen des Regulierungsbeirates ohne Stimmrecht teilzunehmen. Sonstige Experten dürfen nach mehrheitlicher Zustimmung der Beiratsmitglieder beigezogen werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40236471","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40241920","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
 
 **Energiebeirat**
-§ 20. (1) Zur Beratung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der E-Control in allgemeinen und grundsätzlichen Angelegenheiten der Energiepolitik sowie in Angelegenheiten der Förderpolitik und des Ökostroms ein Energiebeirat eingerichtet.
+§ 20. (1) Zur Beratung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und der E-Control in allgemeinen und grundsätzlichen Angelegenheiten der Energiepolitik sowie in Angelegenheiten der Förderpolitik und des Ökostroms wird ein Energiebeirat eingerichtet.
 (2) Dem Beirat obliegen im Sinn des Abs. 1 insbesondere:
 - 1. die Beratung über die Gewährung von Förderungen mittels Investitionszuschüssen gemäß EAG, ÖSG 2012, Wärme- und Kälteleitungsausbaugesetz und KWK-Gesetz;
 - 2. die Begutachtung von Verordnungen, die vom Bundesminister für Wirtschaft, Familie und Jugend auf Grund dieses Bundesgesetzes, des ElWOG 2010, des EAG, des ÖSG 2012, des KWK-Gesetzes und des GWG 2011 erlassen werden.
