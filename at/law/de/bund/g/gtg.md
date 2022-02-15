@@ -1226,10 +1226,10 @@ zuzuziehen.
 § 90. Der Bundesminister für Gesundheit und Frauen hat für jeden wissenschaftlichen Ausschuß einen Bediensteten seines Bundesministeriums zum Vorsitzenden zu bestellen; dieser hat beratende Stimme. Für den Fall der Verhinderung des Vorsitzenden hat der Bundesminister für Gesundheit und Frauen für dessen Vertretung zu sorgen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40070642","since":"2005-11-19","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 91","id":"NOR40241727","since":"2022-02-15","amended_by":"BGBl. I Nr. 8/2022"} -->
 
 **Beschlußfassung in den wissenschaftlichen Ausschüssen über Anmeldungen und Anträge**
-§ 91. (1) Der zuständige wissenschaftliche Ausschuß hat der Behörde im Fall von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt sowie im Fall von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt binnen zehn Tagen ab Befassung durch die Behörde, in den Fällen, wo eine Anhörung stattzufinden hat, binnen zehn Tagen nach Beendigung der Anhörung, und im Fall von Anträgen betreffend genetische Analyse und somatische Gentherapie am Menschen gemäß dem IV. Abschnitt längstens binnen 20 Tagen ab Befassung durch die Behörde ein begründetes Gutachten zu der Anmeldung bzw. zu dem Antrag schriftlich zu übermitteln.
+§ 91. (1) Der zuständige wissenschaftliche Ausschuß hat der Behörde im Fall von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt sowie im Fall von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt binnen zehn Tagen ab Befassung durch die Behörde, in den Fällen, wo eine Anhörung stattzufinden hat, binnen zehn Tagen nach Beendigung der Anhörung, und im Fall von Anträgen betreffend genetische Analyse gemäß dem IV. Abschnitt längstens binnen 20 Tagen ab Befassung durch die Behörde ein begründetes Gutachten zu der Anmeldung bzw. zu dem Antrag schriftlich zu übermitteln.
 (2) Zur Vorbereitung des Gutachtens des wissenschaftlichen Ausschusses erstellen zwei nach den Bestimmungen der Geschäftsordnung ausgewählte Berichterstatter einen Vorschlag für das abzugebende Gutachten. Der wissenschaftliche Ausschuß entscheidet mit einfacher Mehrheit. Die Abstimmung kann auch schriftlich erfolgen; wird auf diese Weise bis vier Tage vor Ablauf der gemäß Abs. 1 genannten Fristen kein Gutachten angenommen, so ist vom Vorsitzenden jedenfalls eine Sitzung einzuberufen.
 (3) Wird innerhalb der in Abs. 1 genannten Fristen ein Gutachten vom wissenschaftlichen Ausschuß nicht angenommen, sind der Vorschlag der Berichterstatter und das Protokoll der Sitzung unverzüglich der Behörde vorzulegen.
 
@@ -1651,6 +1651,13 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 <!-- {"label":"§ 113e","id":"NOR40235136","since":"2021-07-07","amended_by":"BGBl. I Nr. 130/2021"} -->
 
 § 113e. Das Inhaltsverzeichnis, die §§ 37 Abs. 2a, 55 Abs. 2a, 105 Abs. 2, 105a samt Überschrift und 112 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2021 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+
+## § 113f
+<!-- {"label":"§ 113f","id":"NOR40241732","since":"2022-02-15","amended_by":"BGBl. I Nr. 8/2022"} -->
+
+§ 113f. Das Inhaltsverzeichnis sowie die § 2 Abs. 1 Z 6 und Abs. 3, § 3 Z 5, § 4 Z 24, die Überschrift des IV. Abschnitts, § 74 samt Überschrift, § 79 Abs. 1, 4 und 6, § 85 Abs. 1, die Überschrift des § 88, § 88 Abs. 2, § 99 Abs. 1, 4 und 5, § 101 Abs. 1, § 108b samt Überschrift sowie § 109 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I. Nr. 8/2022 treten sechs Monate nach Veröffentlichung der Mitteilung gemäß Art. 82 Abs. 3 der Verordnung (EU) Nr. 536/2014 in Kraft. § 2 Abs. 4, die §§ 75 bis 78a samt Überschriften, § 79 Abs. 3 sowie die Anlagen 3 und 4 treten mit diesem Zeitpunkt außer Kraft.(Anm. 1)
+(____________
+Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
