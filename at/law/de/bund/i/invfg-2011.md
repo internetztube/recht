@@ -2807,7 +2807,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40239891","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 200","id":"NOR40241805","since":"2022-02-15","amended_by":"BGBl. I Nr. 10/2022"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2843,6 +2843,7 @@ geschaffen.
 (28) § 3 Abs. 1, § 63 Abs. 1, § 65 Abs. 1, § 95 Abs. 4, § 115 Abs. 2, § 129 Abs. 2, § 131 Abs. 7, § 137 Abs. 1 und 2, § 142 Abs. 1 Z 3, § 145 Abs. 1 Z 9, Abs. 2 Z 3 lit. d und Abs. 4 und § 186 Abs. 2 Z 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
 (29) Das Inhaltsverzeichnis zu den §§ 139a, 141, und 196a, § 5 Abs. 2 Z 3 und 4 lit. a, § 18 Abs. 1 Z 1 lit. c, § 37 Abs. 10, § 63 Abs. 5, § 127 Abs. 2, § 128 Abs. 7, § 136 Abs. 1 und 2, § 137 Abs. 1 Z 3, und Abs. 3, § 138 Abs. 4 und 5, § 139 Abs. 1a und 8 bis 11, § 139a samt Überschrift, § 140 Abs. 1, 4 und 5, § 141 samt Überschrift, § 154 Abs. 2, § 155 Abs. 3, § 190 Abs. 2 Z 18, § 196 Abs. 2 Z 1, 2, 4, 5, 7, 10 bis 13 und 17 bis 23 und § 196a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 155 Abs. 2 und § 196 Abs. 2 Z 8, 9 und 14 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 (30) § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
+(31) § 186 Abs. 1 und Abs. 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 tritt mit 1. März 2022 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
