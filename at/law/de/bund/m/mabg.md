@@ -53,14 +53,14 @@ nicht berührt.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179762","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40242693","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Umsetzung von Unionsrecht**
 § 3. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
-- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
-- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
+- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.6.2015 S. 27, in der Fassung der Berichtigung ABl. Nr. L 262 vom 12.8.2020 S. 4;
+- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2018/1724, ABl. Nr. L 295 vom 21.11.2018 S. 1, und die Berichtigung ABl. Nr. L 231 vom 6.9.2019 S. 29;
 in österreichisches Recht umgesetzt.
 
 ## § 3a
@@ -735,7 +735,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40204906","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40242697","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
@@ -748,6 +748,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) Das Inhaltsverzeichnis, § 3a samt Überschrift und § 32 Abs. 2a in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 19 Abs. 7 und 8 und § 28 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (8) Mit 1. Juli 2018 treten § 14 Abs. 1 Z 1a, § 19 Abs. 8 Z 1 und § 28 Abs. 1 Z 1, 1a und 2 und Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+(9) Mit 1. Juli 2022 treten der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, 3 und 4, § 3a Abs. 1, § 8 Abs. 1, das 2a. Hauptstück samt Überschrift, § 40a samt Überschrift sowie § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 in Kraft. Die Verordnung auf Grund des § 26h in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 kann bereits ab dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 15/2022 folgenden Tag erlassen werden, sie darf jedoch frühestens mit 1. Juli 2022 in Kraft gesetzt werden.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
