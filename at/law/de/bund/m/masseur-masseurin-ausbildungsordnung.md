@@ -131,6 +131,96 @@ language_status: "official"
 | 8.33 | – | – | Grundkenntnisse der Basis-mobilisation, der Lagerung und des Transfers |
 | 8.34 | – | Kenntnis von Wasseranwendungen (Hydro- und Balneo-anwendungen insbesondere Güsse, Unterwassermassagen) und Bädern sowie deren Wirkung auf den menschlichen Körper |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40221102","since":"2022-03-01"} -->
+
+**Gliederung der Lehrabschlussprüfung**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde und Wirtschaftsrechnen.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40221103","since":"2022-03-01"} -->
+
+**Allgemeine Bestimmungen über die theoretische Prüfung**
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40221104","since":"2022-03-01"} -->
+
+**Fachkunde**
+§ 6. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Berufsspezifische Grundlagen der Anatomie, Physiologie und Pathologie,
+- 2. Veränderungen des Bewegungsapparates sowie Haut-, Gefäß- und Gewebsveränderungen,
+- 3. Indikationen und Kontraindikationen,
+- 4. Manuelle und apparative Massage,
+- 5. Physikalische Anwendungen, Licht- und Thermoanwendungen,
+- 6. Wirkstoffe in der Massage,
+- 7. Packungen und Wickeln.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich acht Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40221105","since":"2022-03-01"} -->
+
+**Wirtschaftsrechnen**
+§ 7. (1) Die Prüfung hat einfache Kalkulationsbeispiele von Behandlungen nach Angabe zu umfassen.
+(2) Das Verwenden von Rechenbehelfen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 30 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 40 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40221106","since":"2022-03-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§ 8. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen.
+(2) Die Prüfarbeit hat nach Angabe vier der nachstehend genannten Bereiche gem. Z 1 bis Z 7 unter Einschluss von Arbeitsplanung und Dokumentation sowie Maßnahmen zur Sicherheit, zum Gesundheitsschutz bei der Arbeit, zum Umweltschutz und zur Qualitätskontrolle zu umfassen, wobei jedenfalls der Bereich Z 1 und Z 7 enthalten sein muss:
+- 1. klassische Teil- oder Ganzkörpermassage
+- 2. manuelle Lymphdrainage
+- 3. Fußreflexzonenmassage
+- 4. Bindegewebsmassage
+- 5. Segmentmassage
+- 6. Akupunkt Meridian Massage
+- 7. physikalische Anwendung oder Licht- oder Thermoanwendung oder apparative Massage
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in vier Stunden ausgeführt werden können.
+(4) Die Prüfung ist nach fünf Stunden zu beenden.
+(5) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. Fachgerechtes Beurteilen des körperlichen Zustandes (Tast- und Sichtbefund) und Abklären aller relevanten Kontraindikationen,
+- 2. Fachgerechte Lagerung und Abdeckung des Modelles,
+- 3. Richtigkeit der Arbeitsausführung,
+- 4. Vor- und Nachbereitung des Arbeitsplatzes,
+- 5. Ergonomisches Arbeiten,
+- 6. Sorgfalt und Hygiene bei der Arbeitsausführung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40221107","since":"2022-03-01"} -->
+
+**Fachgespräch**
+§ 9. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist die berufliche Kompetenz des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Dies hat durch die Führung eines Beratungsgesprächs in möglichst lebendiger Form und mit Gesprächsvorgabe durch Schilderung von praxisrelevanten Situationen oder Problemen zu erfolgen.
+(3) Im Rahmen der Aufgabenstellung sind folgende Bereiche integriert zu überprüfen:
+- – Kundenberatung,
+- – Indikationen und Kontraindikationen,
+- – Massagearten und Wirkungsweisen.
+(4) Zur Beurteilung des Fachgesprächs sind folgende Kriterien heranzuziehen:
+- – Fachkundige anforderungs- und bedarfsbezogene Beratung,
+- – Kundengerechte Kommunikation und kundengerechtes Verhalten,
+- – Richtigkeit,
+- – Effizienz bzw. Wirtschaftlichkeit der vorgeschlagenen Lösungen.
+(5) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40221108","since":"2022-03-01"} -->
+
+**Wiederholungsprüfung**
+§ 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40221109","since":"2020-05-01"} -->
 
