@@ -25,32 +25,32 @@ language_status: "official"
 - 3. die Pflegeassistenz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192700","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40242673","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Allgemeines**
-§ 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+§ 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40179686","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40242674","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
-- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.6.2015 S. 27, in der Fassung der Berichtigung ABl. Nr. L 262 vom 12.8.2020 S. 4;
+- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2018/1724, ABl. Nr. L 295 vom 21.11.2018 S. 1, und die Berichtigung ABl. Nr. L 231 vom 6.9.2019 S. 29;
 in österreichisches Recht umgesetzt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40203711","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 2b","id":"NOR40242675","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Datenverarbeitung**
 § 2b. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
 - 1. der Dokumentation (§ 5),
 - 2. der Honorarabrechnung (§ 6 Abs. 2 Z 3),
-- 3. der Anzeige oder Meldung (§§ 7 und 8),
+- 3. der Anzeige (§ 7),
 - 4. der Auskunftserteilung (§ 9)
 unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
 (2) Organe von Gebietskörperschaften und Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
@@ -1806,7 +1806,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40241367","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
+<!-- {"label":"§ 117","id":"NOR40242678","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1882,6 +1882,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (33) § 3a Abs. 7 und § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sowie § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
 (34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 (35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
+(34) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
