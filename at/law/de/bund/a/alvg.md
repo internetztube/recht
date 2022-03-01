@@ -876,7 +876,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 4 § 66
-<!-- {"label":"Art. 4 § 66","id":"NOR40240908","since":"2022-01-01","amended_by":"BGBl. I Nr. 216/2021"} -->
+<!-- {"label":"Art. 4 § 66","id":"NOR40242715","since":"2022-03-01","amended_by":"BGBl. I Nr. 17/2022"} -->
 
 **Artikel IV**
 **Besondere Regelungen**
@@ -888,6 +888,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 3. bei Vorliegen von mindestens 45 Bezugstagen in Höhe von 450 Euro.
 Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (3) Personen, die in den Monaten November bis Dezember 2021 mindestens 30 Tage Arbeitslosengeld oder Notstandshilfe bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 150 Euro. Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung. § 67 ist auf die Einmalzahlung nicht anzuwenden.
+(4) Personen, die in den Monaten Jänner bis Februar 2022 mindestens 30 Tage eine Geldleistung aus der Arbeitslosenversicherung nach § 6 Abs. 1 Z 1 bis 3 oder Z 9 bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung (Teuerungsausgleich) in Höhe von 150 Euro. Abs. 1 zweiter und dritter Satz gelten auch für diese Einmalzahlung. § 67 ist auf diese Einmalzahlung nicht anzuwenden. Diese Einmalzahlung ist unpfändbar.
 
 ## Art. 5 § 66a
 <!-- {"label":"Art. 5 § 66a","id":"NOR40210717","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
