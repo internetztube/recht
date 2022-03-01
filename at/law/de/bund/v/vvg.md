@@ -125,7 +125,7 @@ einzuleiten.
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40148243","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40242649","since":"2022-03-01","amended_by":"BGBl. I Nr. 14/2022"} -->
 
 **Inkrafttreten**
 § 13. (1) § 7 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
@@ -138,6 +138,7 @@ einzuleiten.
 - 1. § 1 Abs. 2 in der Fassung der Z 3 mit 1. September 2012;
 - 2. § 1a und § 11 Abs. 2 erster Satz mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
 - 3. § 1 Abs. 1, § 1 Abs. 2 in der Fassung der Z 4, § 3 Abs. 2, § 7, § 10 und § 11 Abs. 4 letzter Satz mit 1. Jänner 2014; gleichzeitig tritt § 11 Abs. 2 letzter Satz außer Kraft.
+(8) § 5 Abs. 1 und 3, § 6 Abs. 2, § 10 Abs. 1, § 10a und § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2022 treten mit 1. Jänner 2022 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40132459","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
