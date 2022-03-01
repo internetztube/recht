@@ -642,7 +642,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (3) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40235354","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
+<!-- {"label":"§ 37b","id":"NOR40243177","since":"2022-03-01","amended_by":"BGBl. I Nr. 44/2022"} -->
 
 **Beihilfen bei Kurzarbeit**
 § 37b. (1) Kurzarbeitsbeihilfen können Arbeitgebern gewährt werden, die zur Vermeidung von Arbeitslosigkeit Kurzarbeit für Arbeitnehmer durchführen, wenn
@@ -657,6 +657,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (7) Wirtschaftliche Schwierigkeiten im Zusammenhang mit der Bekämpfung von Epidemien (COVID-19) sind Schwierigkeiten im Sinne des Abs. 1 Z 1. Die Richtlinie gemäß Abs. 4 kann für betroffene Betriebe eine von Abs. 3 abweichende Beihilfenhöhe vorsehen, wobei die Beihilfensumme ab 1. Juli 2021 gegenüber der bis 30. Juni 2021 geltenden Beihilfenhöhe pauschal um 15 Prozent zu vermindern ist.
 (8) Die Nichterfüllung der Voraussetzung eines vollentlohnten Kalendermonats vor Beginn der Kurzarbeit ist kein Rückforderungstatbestand, soweit die Kurzarbeit im Zeitraum vom 1. März bis 31. Mai 2020 begonnen hat.
 (9) Die Richtlinie gemäß Abs. 4 kann für von einer Epidemie besonders betroffene Betriebe bei andauernden wirtschaftlichen Schwierigkeiten weitere Abweichungen hinsichtlich Beihilfenhöhe und maximalem Arbeitszeitausfall treffen. Die Konkretisierung besonders betroffener Betriebe hat in der Richtlinie zu erfolgen. Zur Identifizierung der besonders betroffenen Betriebe hat der Bundesminister für Finanzen dem AMS die Daten betreffend die Umsätze eines Beihilfenwerbers elektronisch zur Verfügung zu stellen.
+(10) Die Dauer der Beihilfengewährung nach Abs. 7 kann unabhängig vom Vorliegen besonderer Umstände nach Abs. 4 bis längstens 31. Mai 2022 verlängert werden.
 
 ## § 37c
 <!-- {"label":"§ 37c","id":"NOR40235357","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
