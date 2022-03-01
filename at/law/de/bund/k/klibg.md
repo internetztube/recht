@@ -1,0 +1,96 @@
+---
+title: "Klimabonusgesetz"
+short: "KliBG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 11/2022"
+source_id: "20011819"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Klimabonusgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40242300","since":"2022-03-01"} -->
+
+**Gegenstand**
+§ 1. Gegenstand dieses Bundesgesetzes ist die Gewährung eines regional differenzierten Klimabonus zur pauschalen Kompensation der finanziellen Mehrbelastungen bei natürlichen Personen, die sich aus der Bepreisung von Treibhausgasemissionen beim Einsatz von Energieträgern außerhalb des EUEmissionshandels gemäß dem Nationalen Emissionszertifikatehandelsgesetz 2022, BGBl. I Nr. 10/2022, ergeben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40242301","since":"2022-03-01"} -->
+
+**Regionaler Klimabonus**
+§ 2. (1) Anspruch auf den regionalen Klimabonus haben natürliche Personen, die im Kalenderjahr, für das der regionale Klimabonus ausbezahlt wird, an zumindest 183 Tagen im Inland (ausgenommen die Gebiete Jungholz und Mittelberg) mit Hauptwohnsitz gemäß Meldegesetz 1991, BGBl. Nr. 9/1992, gemeldet waren.
+(2) Der regionale Klimabonus wird für jede natürliche Person einmal für jedes Kalenderjahr ausbezahlt. Die erstmalige Auszahlung des regionalen Klimabonus erfolgt für das Kalenderjahr 2022.
+(3) Für Personen, für die im Kalenderjahr, für das der regionale Klimabonus ausbezahlt wird, mehr als sechs Monate Familienbeihilfe gemäß § 2 Abs. 1 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967 bezogen wurde und die das 18. Lebensjahr im Jahr, für welches die Auszahlung erfolgt, noch nicht vollendet haben, erfolgt die Auszahlung an jene Person, die die Familienbeihilfe für mehr als sechs Monate gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967 bezieht.
+(4) An Personen, die nicht österreichische Staatsbürger sind, wird der Klimabonus nur dann ausbezahlt, wenn sie sich nach den Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes, BGBl. I Nr. 100/2005, oder nach den Bestimmungen des Asylgesetzes 2005, BGBl. I Nr. 100/2005 rechtmäßig in Österreich aufhalten.
+(5) Wurde der Hauptwohnsitz im Sinne des Abs. 1 nicht entsprechend den Vorgaben des MeldeG oder nur für missbräuchliche Zwecke begründet und wurde dadurch der Klimabonus zu Unrecht oder in falscher Höhe (§ 3) bezogen, hat die betroffene Person die entsprechenden Beträge zurückzuzahlen. Zurückzuzahlende Beträge können auf fällige oder fällig werdende regionale Klimaboni angerechnet werden.
+(6) Beschwerdefälle aus der Gewährung des regionalen Klimabonus sind bei einer unabhängigen Schlichtungsstelle zu klären und beizulegen.
+(7) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die nähere Ausgestaltung der Überprüfung des Vorliegens der Voraussetzungen nach Abs. 1 sowie die Abwicklung des regionalen Klimabonus, insbesondere betreffend Verfahren und Auszahlung sowie den Umgang mit fehlerhaften Auszahlungen sowie die Einrichtung einer Schlichtungsstelle gemäß Abs. 6 mittels Verordnung festzulegen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40242302","since":"2022-03-01"} -->
+
+**Höhe des regionalen Klimabonus**
+§ 3. (1) Der einer Person für das Jahr 2022 auszuzahlende regionale Klimabonus im Sinne des § 1 besteht aus einem Sockelbetrag in Höhe von 100 Euro sowie dem Regionalausgleich gemäß § 4.
+(2) Personen, an die der regionale Klimabonus nach § 2 ausbezahlt wird und die das 18. Lebensjahr im Jahr, für welches die Auszahlung erfolgt, noch nicht vollendet haben, erhalten den regionalen Klimabonus in der Höhe von 50 Prozent des Sockelbetrages sowie in Höhe von 50 Prozent des Regionalausgleichs gemäß § 4 ausbezahlt.
+(3) Menschen mit Behinderungen, die Inhaber eines Parkausweises gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960 sind oder über die Zusatzeintragung „Benützung öffentlicher Verkehrsmittel wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung nicht zumutbar“ im Behindertenpass gemäß §§ 40 ff des Bundesbehindertengesetzes, BGBl. Nr. 283/1990 verfügen, erhalten den Regionalausgleich gemäß § 4 Abs. 1 Z 4. Dabei ist Abs. 2 nicht anzuwenden.
+(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen die Höhe des Sockelbetrages für die Jahre ab 2023 jährlich per Verordnung anzupassen. Die Höhe des Sockelbetrages hat sich dabei an der Entwicklung des Preises für Treibhausgasemissionen gemäß NEHG 2022, an den tatsächlichen Einnahmen des vorangegangenen Jahres sowie an den laufenden und künftigen Einnahmen gemäß NEHG 2022 zu orientieren.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40242303","since":"2022-03-01"} -->
+
+**Regionalausgleich**
+§ 4. (1) Der Regionalausgleich beträgt
+- 1. für Personen mit Hauptwohnsitz der Kategorie 1: 0 Prozent des Sockelbetrags,
+- 2. für Personen mit Hauptwohnsitz der Kategorie 2: 33 Prozent des Sockelbetrags,
+- 3. für Personen mit Hauptwohnsitz der Kategorie 3: 66 Prozent des Sockelbetrags und
+- 4. für Personen mit Hauptwohnsitz der Kategorie 4: 100 Prozent des Sockelbetrags.
+(2) Wechselt eine Person während eines Kalenderjahres ihren Hauptwohnsitz, kommt der Regionalausgleich für jenen Hauptwohnsitz zur Anwendung, an welchem die Person die überwiegenden Kalendertage mit Hauptwohnsitz gemäß MeldeG gemeldet war.
+(3) Die Kategorisierung von Hauptwohnsitzen gemäß Abs. 1 hat auf Grundlage der Anbindung an den öffentlichen Verkehr sowie anhand von nach strukturellen und funktionalen Merkmalen klassifizierten Raumtypen zu erfolgen.
+(4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Kategorisierung der Hauptwohnsitze gemäß Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen die Kategorisierung der Hauptwohnsitze gemäß Abs. 1 zumindest alle fünf Jahre zu überprüfen und die aktuelle Zuordnung mittels Verordnung festzulegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40242304","since":"2022-03-01"} -->
+
+**Datenübermittlung**
+§ 5. (1) Folgende personenbezogene Daten sind, soweit diese den in Z 1 bis 4 genannten Stellen vorliegen, zum Zweck der Abwicklung und Auszahlung des regionalen Klimabonus gemäß § 2 der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unentgeltlich elektronisch zu übermitteln:
+- 1. von den Meldebehörden als gemeinsame Verantwortliche (Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.05.2018 S. 2, für das Zentrale Melderegister (ZMR) im Wege des Bundesministers für Inneres als deren Auftragsverarbeiter (Art. 4 Z 8 DSGVO) für die Meldebehörden zu gemeldeten Personen: der (die) Familienname(n) und der (die) Vorname(n), Geburtsdatum, Daten betreffend den Hauptwohnsitz einer Person sowie die verschlüsselten bereichsspezifische Personenkennzeichen Gesellschaft (vbPKGS), Steuern und Abgaben (vbPKSA), Sozialversicherung (vbPKSV), Verkehr und Technik (vbPKVT), Personenidentität und Bürgerrechte (vbPKZP);
+- 2. vom Bundesminister für Finanzen: zu den gemäß Z 1 übermittelten verschlüsselten bereichsspezifische Personenkennzeichen Steuern und Abgaben (vbPKSA) die dazu gehörigen internationalen Kontonummern (IBAN) und Kennzeichnungen über deren Verwendung im Bundesministerium für Finanzen sowie Daten betreffend die Familienbeihilfe, soweit diese für die Auszahlung des regionalen Klimabonus gemäß § 2 Abs. 3 erforderlich sind;
+- 3. vom Sozialministeriumservice: Daten betreffend den Nachweis der Mobilitätseinschränkung im Sinne des § 3 Abs. 3. Diese sind der (die) Familienname(n) und der (die) Vorname(n), Adresse, Geburtsdatum, Behindertenpass mit der Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel gültig ab“: sowie Behindertenpass mit der Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel gültig bis“.
+- 4. von den Trägern der gesetzlichen Pensionsversicherung: der (die) Familienname(n) und der (die) Vorname(n), Geburtsdatum und die internationale Kontonummer (IBAN) aller Bezieher einer gesetzlichen Pensionsversicherung.
+(2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist berechtigt, die in Abs. 1 angeführten personenbezogenen Daten für die Abwicklung und Auszahlung des regionalen Klimabonus gemäß § 2 zu verarbeiten. Personenbezogene Daten sind spätestens sieben Jahre nach Ablauf des Kalenderjahres, in welchem eine Leistung nach diesem Bundesgesetz zuletzt bezogen wurde, zu löschen.
+(3) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist ermächtigt, das Verfahren für die elektronische Übermittlung im Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie dem Bundesminister für Inneres in der gemäß § 2 Abs. 7 zu erlassenden Verordnung festzulegen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40242305","since":"2022-03-01"} -->
+
+**Eigenes Einkommen**
+§ 6. Der regionale Klimabonus gilt nicht als eigenes Einkommen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40242306","since":"2022-03-01"} -->
+
+**Deckung eines Sonderbedarfs**
+§ 7. (Grundsatzbestimmung) Der regionale Klimabonus dient der Deckung eines Sonderbedarfs, der sich aus der Bepreisung von Treibhausgasemissionen gemäß NEHG 2022 ergibt und gilt als nicht anrechenbare Leistung gemäß § 7 Abs. 5 des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40242307","since":"2022-03-01"} -->
+
+**Verweisung auf andere Rechtsvorschriften**
+§ 8. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40242308","since":"2022-03-01"} -->
+
+**Vollziehung**
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 Abs. 6 und § 4 Abs. 4 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen sowie hinsichtlich des § 5 Abs. 3 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie dem Bundesminister für Inneres betraut. Im Übrigen obliegt die Vollziehung dieses Bundesgesetzes der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40242309","since":"2022-03-01"} -->
+
+**Inkrafttreten**
+§ 10. (1) Dieses Bundesgesetz tritt mit 1. März 2022 in Kraft. Ausführungsbestimmungen zu § 7 sind bis zum 31. August 2022 zu erlassen und in Kraft zu setzen.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Verordnungen dürfen jedoch frühestens mit 1. Juli 2022 zur Anwendung kommen.
