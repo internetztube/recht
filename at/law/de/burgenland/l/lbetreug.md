@@ -20,7 +20,7 @@ language_status: "official"
 Ziel dieses Gesetzes ist die Gewährleistung der vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (§ 2) im Burgenland, soweit diese nicht einen Rechtsanspruch auf derartige Hilfeleistungen nach bundesrechtlichen Vorschriften haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017529","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 2","id":"LBG40025827","since":"2022-03-01","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 2**
 **Zielgruppe**
@@ -28,18 +28,19 @@ Ziel dieses Gesetzes ist die Gewährleistung der vorübergehenden Grundversorgun
 Hilfsbedürftig ist, wer den Lebensbedarf für sich und die mit ihm im gemeinsamen Haushalt lebenden unterhaltsberechtigten Angehörigen nicht oder nicht ausreichend aus eigenen Kräften und Mitteln beschaffen kann und ihn auch nicht oder nicht ausreichend von anderen Personen oder Einrichtungen erhält.
 Schutzbedürftig sind:
 - 1. Fremde, die einen Asylantrag gestellt haben (Asylwerberinnen und Asylwerber), über den noch nicht rechtskräftig und unanfechtbar abgesprochen ist;
-- 2. Fremde mit Aufenthaltsrecht gemäß §§ 8 Asylgesetz 2005 oder 57 Abs. 1 Z 1 und Z 2 Asylgesetz 2005 oder aufgrund einer Verordnung nach § 62 Asylgesetz 2005;
+- 2. Fremde mit Aufenthaltsrecht gemäß §§ 8 Asylgesetz 2005 oder 57 Abs. 1 Z 1 und 2 Asylgesetz 2005 oder aufgrund einer Verordnung nach § 62 Asylgesetz 2005;
 - 3. Fremde ohne Aufenthaltsrecht, die aus rechtlichen oder tatsächlichen Gründen nicht abschiebbar sind;
 - 4. Fremde, die aufgrund der § 4 Abs. 1 bis 4, § 4a Abs. 1 sowie § 5 Abs. 1 und 2 Asylgesetz 2005 nach einer - wenn auch nicht rechtskräftigen - Entscheidung der Asylbehörde entweder in Schubhaft sind oder auf die die Bestimmungen des § 77 Fremdenpolizeigesetz 2005 anzuwenden sind oder deren vorübergehende Grundversorgung bis zur Effektuierung der Außerlandesbringung nach der Entscheidung der Asylbehörde von den Ländern sichergestellt ist;
-- 5. Fremde, denen Asyl in Österreich gewährt wird (Asylberechtigte), während der ersten vier Monate nach Asylgewährung und
-- 6. Fremde, die Opfer von Straftaten im Zusammenhang mit Menschenhandel sind oder waren, auch dann, wenn sie illegal nach Österreich eingereist sind.
+- 5. Fremde, denen Asyl in Österreich gewährt wird (Asylberechtigte), während der ersten vier Monate nach Asylgewährung;
+- 6. Fremde, die Opfer von Straftaten im Zusammenhang mit Menschenhandel sind oder waren, auch dann, wenn sie illegal nach Österreich eingereist sind; und
+- 7. aus der Ukraine vertriebene Drittstaatsangehörige, welche nicht unter die VertriebenenVO fallen, deren Einreise aber gemäß Art. 6 Abs. 5 lit. c der Verordnung (EU) 2016/399 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex), ABl. Nr. L 77 vom 23.03.2016 S. 1, für den Zweck der Durchreise und unmittelbar folgenden Ausreise gestattet wurde.
 (2) Die Unterstützung für Fremde, die angehalten werden, ruht für die Dauer der behördlichen oder gerichtlichen Anhaltung.
 (3) Die Unterstützung wird für die Dauer des Verlassens des Bundesgebietes ausgesetzt. Soweit Österreich zur Rücknahme verpflichtet ist, ist im Falle der Rückkehr die Anspruchsberechtigung neu zu prüfen.
 (4) Staatsangehörige von Mitgliedstaaten der Europäischen Union zählen nicht zur Zielgruppe und sind jedenfalls von der Grundversorgung gemäß § 4 ausgeschlossen.
 (5) Trotz Hilfs- und Schutzbedürftigkeit besteht kein Anspruch auf Grundversorgung für Fremde, die
 - 1. in einer Betreuungseinrichtung des Bundes oder eines anderen Bundeslandes untergebracht sind;
 - 2. nach Maßgabe der Grundversorgungsvereinbarung von der zuständigen Bundesstelle einem anderen Bundesland als dem Burgenland zur Betreuung zugewiesen wurden;
-- 3. Grundversorgungsleistung im Burgenland beantragen, ohne dass die in der Grundversorgungsvereinbarung durch die zuständige Bundesstelle vorgesehene Zuweisung vorgenommen oder abgewartet wurde.
+- 3. eine Grundversorgungsleistung im Burgenland beantragen, ohne dass die in der Grundversorgungsvereinbarung durch die zuständige Bundesstelle vorgesehene Zuweisung vorgenommen oder abgewartet wurde; ausgenommen davon sind Personen, die unter die VertriebenenVO fallen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40007094","since":"2006-09-01"} -->
