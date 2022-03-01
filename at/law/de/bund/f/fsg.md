@@ -38,7 +38,7 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 61/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188559","since":"2017-03-01","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40236369","since":"2022-03-01","amended_by":"BGBl. I Nr. 154/2021"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -85,12 +85,13 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
   - f) Einachszugmaschinen, die mit einem anderen Fahrzeug oder Gerät so verbunden sind, dass sie mit diesem ein einziges Kraftfahrzeug bilden, das nach seiner Eigenmasse und seiner Bauartgeschwindigkeit einer Zugmaschine mit einer Bauartgeschwindigkeit von nicht mehr als 25 km/h entspricht und
   - g) Sonderkraftfahrzeuge.
-(1a) Abweichend von Abs. 1 Z 5 lit. a umfasst die Klasse B auch Kraftwagen, deren höchstzulässige Gesamtmasse mehr als 3500 kg, aber nicht mehr als 4250 kg beträgt, sofern
-- 1. sie elektrisch angetrieben werden,
+(1a) Abweichend von Abs. 1 Z 5 lit. a umfasst die Klasse B auch Kraftwagen, deren höchstzulässige Gesamtmasse mehr als 3 500 kg, aber nicht mehr als 4 250 kg beträgt, sofern
+- 1. es sich um Fahrzeuge mit alternativem Antrieb gemäß § 2 Abs. 1 Z 47 KFG 1967 handelt,
 - 2. sie für den Gütertransport eingesetzt werden,
-- 3. mit diesem Kraftwagen keine Anhänger gezogen werden und
-- 4. der Lenker eine zusätzliche Ausbildung im Ausmaß von fünf Unterrichtseinheiten absolviert hat und der Code 120 in den Führerschein eingetragen ist.
-Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestimmungen über den Inhalt der Ausbildung gemäß Z 4 und die Ausbildungsbestätigung sind vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festzusetzen.
+- 3. mit diesen Kraftwagen keine Anhänger gezogen werden,
+- 4. die 3 500 kg übersteigende Masse ausschließlich auf das zusätzliche Gewicht des Antriebssystems gegenüber dem Antriebssystem von Fahrzeugen mit denselben Abmessungen, die mit herkömmlichen Verbrennungsmotoren mit Fremd- oder Selbstzündung ausgestattet sind, zurückzuführen sind und
+- 5. die Ladekapazität gegenüber diesen Fahrzeugen nicht erhöht ist.
+Der Lenker muss zumindest zwei Jahre ununterbrochen im Besitz der Klasse B sein. Diese Berechtigung gilt nur für den Verkehr in Österreich.
 (2) Das Ziehen eines Anhängers mit Kraftfahrzeugen der nachfolgend genannten Klassen ist in folgendem Umfang gestattet:
 - 1. Klassen AM, A1, A2, A: ein Anhänger gemäß § 104 Abs. 5 KFG 1967;
 - 2. mit einem Zugfahrzeug der Klasse B:
@@ -1208,7 +1209,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 93/2009)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40236372","since":"2021-09-01","amended_by":"BGBl. I Nr. 154/2021"} -->
+<!-- {"label":"§ 41","id":"NOR40236373","since":"2022-03-01","amended_by":"BGBl. I Nr. 154/2021"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
