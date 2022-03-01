@@ -274,7 +274,8 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 - 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
 - 2. Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste;
 - 3. Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
-- 4. Beschwerdestelle nach dem KoPl-G.
+- 4. Beschwerdestelle nach dem KoPl-G;
+- 5. Beschwerdestelle nach § 89b des Urheberrechtsgesetzes.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
 ## § 17a
