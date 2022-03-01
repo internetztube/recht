@@ -278,7 +278,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40234839","since":"2021-07-28","amended_by":"BGBl. I Nr. 168/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40242658","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
@@ -298,6 +298,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (2m) § 1 Abs. 2 Z 10, § 3 Abs. 4 und 4a, § 4 Abs. 1, 1a, 1b, 1c, 4, 4a, 4b, 5 und 6, § 7 Abs. 3, § 7a Abs. 3 Z 3, § 8 Abs. 1, § 8 Abs. 3, § 8 Abs. 4, § 11b sowie § 12 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2014 treten mit 1. Jänner 2015 in Kraft. Mit diesem Zeitpunkt entfällt § 7a Abs. 3 Z 4.
 (2n) § 9 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (2o) § 4 Abs. 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2021 tritt mit 1. Juli 2021 in Kraft.
+(2p) § 1 Abs. 2 Z 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 tritt mit 1. Juli 2022 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit.
