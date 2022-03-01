@@ -191,7 +191,7 @@ zu übermitteln.
 § 11d. In Ausnahme zu den Bestimmungen der §§ 5, 6 und 8a nach diesem Bundesgesetz kann der Bundesminister für Bildung, Wissenschaft und Forschung für das Schuljahr 2019/2020 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine und den Prüfungsvorgang enthalten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40221379","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40242653","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -215,6 +215,7 @@ zu übermitteln.
 - 2. § 5 Abs. 2 und § 6 Abs. 4 treten mit 1. September 2018 in Kraft;
 - 3. § 8 Abs. 3, § 8a Abs. 1, Abs. 4 Z 2 und Abs. 4a sowie § 11 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
 (15) § 11d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) § 1 Abs. 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 tritt mit 1. Juli 2022 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40192077","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
