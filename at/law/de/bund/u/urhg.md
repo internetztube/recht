@@ -1312,7 +1312,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 (5) Die Haftung nach § 87 für Diensteanbieter, deren Hauptzweck es ist, sich an Urheberrechtsverletzungen zu beteiligen oder sie zu erleichtern, bleibt unberührt.
 
 ## § 89b
-<!-- {"label":"§ 89b","id":"NOR40241428","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 89b","id":"NOR40241431","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Schutz der Anliegen von Nutzern großer Online-Plattformen**
 § 89b. (1) Maßnahmen nach § 89a Abs. 1 dürfen nicht bewirken, dass von Nutzern hochgeladene Werke oder sonstige Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, nicht verfügbar sind, und zwar auch dann, wenn die Nutzung eines Werkes oder sonstigen Schutzgegenstandes im Rahmen einer Ausnahme oder Beschränkung erlaubt ist; sie dürfen auch nicht bewirken, dass einzelne Nutzer identifiziert werden, es sei denn, dies erfolgt im Einklang mit der Richtlinie 2002/58/EG vom 12. Juli 2002 über die Verarbeitung personenbezogener Daten und den Schutz der Privatsphäre in der elektronischen Kommunikation (Datenschutzrichtlinie für elektronische Kommunikation), ABl. Nr. L 201 vom 31.07.2002 S. 37, und der Verordnung (EU) 2016/679 vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1. Diensteanbieter sind nicht zu einer allgemeinen Überwachung verpflichtet.
@@ -1326,6 +1326,34 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 - 4. Entscheidungen darüber einer von Menschen durchgeführten Überprüfung zu unterziehen sind sowie die Nutzer über das Ergebnis der Überprüfung unverzüglich informiert werden und
 - 5. Verfahren in der Regel innerhalb von zwei Wochen ab Beschwerdeeinbringung abgeschlossen werden können.
 (6) Hat ein Nutzer im Beschwerdeverfahren begründet vorgebracht, dass er ein Werk oder einen sonstigen Schutzgegenstand erlaubterweise hochgeladen hat oder dass dem Beschwerdegegner die behaupteten Rechte nicht zustehen, so ist der Beschwerdegegner zu einer unverzüglichen Stellungnahme aufzufordern. Verlangt dieser weiterhin die Sperre des Zugangs zu dem Werk oder sonstigen Schutzgegenstand oder die Entfernung dieses Werkes oder sonstigen Schutzgegenstandes, so hat er dies in angemessener Weise zu begründen. Nimmt der Beschwerdegegner nicht unverzüglich oder offenbar unzureichend Stellung, so ist das Werk oder der sonstige Schutzgegenstand unbeschadet des Rechtes des Rechteinhabers, gegen den Nutzer gerichtlich vorzugehen, zugänglich zu machen.
+
+## § 89c
+<!-- {"label":"§ 89c","id":"NOR40241429","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Aufsicht über Anbieter großer Online-Plattformen**
+§ 89c. (1) Aufsichtsbehörde im Sinn dieser Bestimmung ist die gemäß § 1 KOG eingerichtete Kommunikationsbehörde Austria. Ihr obliegt einerseits die Aufsicht über die Einhaltung der Verpflichtungen der Anbieter großer Online-Plattformen nach § 89b Abs. 2, Abs. 4 zweiter Satz und Abs. 5 und andererseits die Aufsicht darüber, dass diese Anbieter keine Maßnahmen anwenden, die systematisch und in einem beträchtlichen Ausmaß bewirken, dass von Nutzern hochgeladene Werke oder sonstige Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, nicht verfügbar sind. Die administrative Unterstützung der KommAustria bei dieser Aufsicht und die Funktion der Beschwerdestelle obliegt der RTRGmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Medien.
+(2) Gelangt die Aufsichtsbehörde aufgrund der Häufigkeit und Art der Beschwerden oder der Ergebnisse bisheriger Aufsichtsverfahren aufgrund eigener vorläufiger Einschätzung zur Auffassung, dass ein Anbieter
+- 1. Maßnahmen anwendet, die systematisch und in einem beträchtlichen Ausmaß bewirken, dass von Nutzern hochgeladene Werke oder sonstige Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, nicht verfügbar sind und zwar auch dann, wenn die Nutzung eines Werkes oder sonstigen Schutzgegenstandes im Rahmen einer Ausnahme oder Beschränkung erlaubt ist, oder
+- 2. seine Verpflichtungen über die Ausgestaltung des Beschwerdeverfahrens nach § 89b Abs. 5 verletzt, oder
+- 3. seiner Verpflichtung über die Bereitstellung von Informationen gemäß § 89b Abs. 2 nicht nachkommt oder
+- 4. das in § 89b Abs. 4 angeführte Online-Formular nicht oder nicht in der in dieser Bestimmung festgelegten Form bereitstellt,
+hat sie ein Aufsichtsverfahren einzuleiten und
+  - a) außer in den Fällen der lit. b dem Anbieter mit Bescheid aufzutragen, den rechtmäßigen Zustand herzustellen und geeignete Vorkehrungen zu treffen, um künftige Rechtsverletzungen zu vermeiden; der Anbieter hat diesem Bescheid binnen der von der Aufsichtsbehörde festgesetzten, längstens vierwöchigen Frist zu entsprechen und darüber der Aufsichtsbehörde zu berichten;
+  - b) in den Fällen, in denen gegen einen Anbieter bereits mehr als einmal ein Bescheid gemäß lit. a ergangen ist, wenn der Anbieter einem Bescheid gemäß lit. a nicht entspricht, in einem Verfahren nach Abs. 4 und 5 eine Geldstrafe zu verhängen.
+(3) Bei ihrer Beurteilung der Angemessenheit und beim Auftrag zu geeigneten Vorkehrungen hat die Aufsichtsbehörde zu berücksichtigen, dass die dem Anbieter abverlangten Maßnahmen wie auch die aufgetragenen Vorkehrungen für die Effizienzsteigerung der Mechanismen zum Schutz der Nutzer unter Berücksichtigung der rechtlichen Interessen der Anbieter geeignet und verhältnismäßig sein müssen.
+(4) Die Aufsichtsbehörde hat nach Maßgabe des Abs. 2 über einen Anbieter je nach Schwere des Verstoßes eine Geldstrafe in der Höhe von bis zu einer Million Euro zu verhängen, wenn dieser
+- 1. Maßnahmen anwendet, die systematisch und in einem beträchtlichen Ausmaß bewirken, dass von Nutzern hochgeladene Werke oder sonstige Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, nicht verfügbar sind, oder
+- 2. dieser kein Beschwerdeverfahren einrichtet oder zwar ein Beschwerdeverfahren einrichtet, dieses aber nicht wirksam und zügig (§ 89b Abs. 5) ausgestaltet ist.
+(5) Bei der Bemessung der Höhe der Geldbuße sind insbesondere folgende Umstände zu berücksichtigen:
+- 1. Finanzkraft des Anbieters einer großen Online-Plattform, wie sie sich beispielweise aus dessen Gesamtumsatz ablesen lässt;
+- 2. Anzahl der registrierten Nutzer der großen Online-Plattform;
+- 3. frühere Verstöße;
+- 4. das Ausmaß und die Dauer der Nachlässigkeit des Anbieters einer großen Online-Plattform bei der Einhaltung der aufgetragenen Verpflichtung;
+- 5. der Beitrag zur Wahrheitsfindung sowie
+- 6. das Ausmaß der getroffenen Vorkehrungen zur Verhinderung eines Verstoßes oder der Anleitung der Mitarbeiter zu rechtstreuem Verhalten.
+(6) Beschwerden gegen Entscheidungen über Geldstrafen und gegen Entscheidungen nach Abs. 2 lit. a kommt abweichend von § 13 Abs. 1 Verwaltungsgerichtsverfahrensgesetz – VwGVG, BGBl. I Nr. 33/2013, keine aufschiebende Wirkung zu. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides für den Beschwerdeführer ein schwerer und nicht wiedergutzumachender Schaden verbunden wäre.
+(7) § 12 Abs. 3 Kommunikationsplattformen-Gesetz BGBl. I Nr. 151/2020 ist mit der Maßgabe anzuwenden, dass die Hälfte der Summe der nach Abs. 4 verhängten Geldstrafen als finanzieller Beitrag zur Erfüllung der Aufgaben der KommAustria und der RTRGmbH nach diesem Bundesgesetz zu überweisen ist.
+(8) Die Aufsichtsbehörde hat im Rahmen des über das Jahr 2023 zu erstellenden Tätigkeitsberichts (§ 19 Abs. 2 KOG) mit Unterstützung der Beschwerdestelle die Effizienz der in § 89b Abs. 2, Abs. 4 zweiter Satz und Abs. 5 vorgesehenen Verhaltenspflichten und die diesbezüglichen Entwicklungen innerhalb der zwei vorangegangen Kalenderjahre zu evaluieren. Dabei ist auch eine Evaluierung über die Verfügbarkeit der von Nutzern hochgeladenen Werke oder sonstigen Schutzgegenstände, bei denen kein Verstoß gegen das Urheberrecht oder verwandte Schutzrechte vorliegt, insbesondere aber dieser Verfügbarkeit entgegenstehende systematische und beträchtliche Beeinträchtigungen anzuschließen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12024498","since":"1990-01-01","amended_by":"BGBl. Nr. 601/1988"} -->
