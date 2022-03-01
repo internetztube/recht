@@ -32,14 +32,14 @@ eingerichtet.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186845","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40242670","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Umsetzung von Unionsrecht**
 § 3. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 95 vom 9.4.2016 S. 20;
 - 2. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
-- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.6.2015 S. 27;
-- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
+- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.6.2015 S. 27, in der Fassung der Berichtigung ABl. Nr. L 262 vom 12.8.2020 S. 4;
+- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2018/1724, ABl. Nr. L 295 vom 21.11.2018 S. 1, und die Berichtigung ABl. Nr. L 231 vom 6.9.2019 S. 29;
 umgesetzt.
 
 ## § 4
@@ -394,7 +394,7 @@ sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krank
 § 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40231529","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40242672","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Inkrafttreten**
 § 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
@@ -406,6 +406,8 @@ sind gleichzeitig mit der Eintragung des in Z 2 genannten Gesundheits- und Krank
 (7) § 10 Abs. 6, § 15 Abs. 8 und § 25 Abs. 1 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (8) Das Inhaltsverzeichnis, § 4 Abs. 3 bis 5, § 6 Abs. 4, § 15 Abs. 3, Abs. 6 Z 1, Abs. 8, 8a und 10, § 23 samt Überschrift und § 29 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) Mit 1. Juli 2021 tritt § 19 Abs. 2 Z 4 außer Kraft. Vor dem 1. Juli 2021 gemäß § 19 in der Fassung vor der Novelle BGBl. I Nr. 49/2021 ausgestellte Berufsausweise behalten bis zum Ablauf ihrer Gültigkeitsdauer ihre Gültigkeit.
+(10) Mit 1. Juli 2022 treten § 1 Abs. 2 Z 3 und § 15 Abs. 1 und Abs. 8a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 in Kraft.
+(11) Für Personen, die vor dem 1. Juli 2022 auf Grund der partiellen Anerkennung in der Spezialisierung Pflege im Operationsbereich gemäß § 30a GuKG in das Gesundheitsberuferegister eingetragen wurden, bleibt die Registrierung gemäß § 18 Abs. 1 erster Satz sowie der Berufsausweis gemäß § 19 bis zum Ablauf ihrer Gültigkeitsdauer gültig. Eine Verlängerung gemäß § 18 Abs. 1 zweiter Satz hat für diese Personen in der Operationstechnischen Assistenz zu erfolgen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->
