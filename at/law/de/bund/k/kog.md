@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40238308","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40241433","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -41,7 +41,8 @@ language_status: "official"
 - 12. Wahrnehmung der Aufgaben nach dem MedKF-TG, BGBl. I Nr. 125/2011,
 - 13. Wahrnehmung der Aufgaben nach dem 9a. Abschnitt des AMDG,
 - 14. Wahrnehmung der Aufgaben nach dem 9b. Abschnitt des AMDG,
-- 15. Wahrnehmung der Aufgaben nach dem Kommunikationsplattformen-Gesetz (KoPl-G), BGBl. I Nr. 151/2020.
+- 15. Wahrnehmung der Aufgaben nach dem Kommunikationsplattformen-Gesetz (KoPl-G), BGBl. I Nr. 151/2020,
+- 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
 - 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
 - 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
@@ -56,7 +57,8 @@ language_status: "official"
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau;
 - 8. die Förderung der Wirksamkeit der Instrumente der Selbstkontrolle;
 - 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten;
-- 10. Sicherstellung effektiver und transparenter Maßnahmen der Diensteanbieter von Kommunikationsplattformen.
+- 10. Sicherstellung effektiver und transparenter Maßnahmen der Diensteanbieter von Kommunikationsplattformen;
+- 11. Sicherstellung des Schutzes der Anliegen von Nutzern großer Online-Plattformen mittels Aufsicht über die Bereitstellung von Informationen und die Einrichtung von Beschwerdeverfahren durch die Anbieter solcher Plattformen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40150507","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
@@ -161,7 +163,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40238309","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40241434","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -203,7 +205,8 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
   - k) Aufgaben nach dem 9a. Abschnitt des AMDG einschließlich der Anwendung gemäß § 48 Abs. 7 ORFG;
   - l) Aufgaben der Regulierungsbehörde nach dem 9b. Abschnitt des AMDG;
   - m) Erlassung von Bescheiden nach § 65 AMDG;
-  - n) Aufgaben der Aufsichtsbehörde nach dem KoPl-G.
+  - n) Aufgaben der Aufsichtsbehörde nach dem KoPl-G;
+  - o) Aufgaben der Aufsicht über Anbieter großer Online-Plattformen nach § 89c des Urheberrechtsgesetzgesetzes.
 - 2. Medienförderung:
   - a) Vertriebsförderung (Abschnitt II PresseFG 2004);
   - b) Regionalförderung (Abschnitt III PresseFG 2004);
@@ -248,7 +251,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40243191","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40243192","since":"2022-03-01","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -316,7 +319,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40238312","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40241436","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
@@ -336,6 +339,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
   - b) Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste (§ 20b);
   - c) Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
   - d) Beschwerdestelle nach dem KoPl-G;
+  - e) Beschwerdestelle nach § 89b des Urheberrechtsgesetzes;
 - 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G);
 - 7. über die Vollziehung des MedKFTG.
 (4) Der Bericht ist dem Bundeskanzler und dem Bundesminister für Verkehr, Innovation und Technologie jährlich bis zum 30. Juni zu übermitteln. Der Bericht ist vom Bundeskanzler, hinsichtlich jener Angelegenheiten, die in die Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie fallen, im Einvernehmen mit diesem, dem Nationalrat vorzulegen. Im Anschluss ist der Bericht durch die RTR-GmbH in geeigneter Weise zu veröffentlichen.
@@ -818,10 +822,11 @@ Förderungen gewährt werden.
 (3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40229163","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40241437","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
 § 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 2 250 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 3 500 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2022 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
+(1a) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 16 entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben nach § 17 Abs. 6a Z 5 entstehenden Aufwandes der RTRGmbH sind die gemäß Abs. 1 aus dem Bundeshaushalt gewährten Mittel heranzuziehen. Abs. 1 dritter Satz über den Bericht zur Verwendung dieser Mittel ist anzuwenden. Auf der Grundlage dieses auf die Tätigkeit nach den §§ 89b und 89c des Urheberrechtsgesetzes bezogenen Berichts ist von der RTRGmbH und der KommAustria die Entwicklung des diesbezüglichen Aufwands in dem vom Bericht erfassten Kalenderjahr zu evaluieren.
 (2) Die Finanzierungsbeiträge sind von der Branche Medien zu leisten. Die Branche Medien umfasst den Österreichischen Rundfunk, die in Österreich niedergelassenen Rundfunkveranstalter und die nach dem AMD-G zur Anzeige verpflichteten Mediendiensteanbieter (Beitragspflichtige).
 (3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei mit Ausnahme des Programmentgelts (§ 31 ORF-G) alle im Inland aus der Veranstaltung von Rundfunk und dem Anbieten eines Mediendienstes erzielten Umsätze für die Berechnung heranzuziehen sind.
 (4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich der Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
