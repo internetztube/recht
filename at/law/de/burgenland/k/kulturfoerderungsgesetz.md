@@ -113,7 +113,7 @@ zu regeln.
 (2) Den Kulturbeiräten gehören mindestens fünf und maximal acht in den im Abs. 1 Z 1 bis 6 genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40022444","since":"2022-01-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 6","id":"LBG40024533","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **§ 6**
 **Amtsdauer, Geschäftsführung**
@@ -131,6 +131,7 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 (8) Das nach der Geschäftsordnung der Landesregierung für kulturelle Angelegenheiten zuständige Mitglied der Landesregierung sowie der nach der Geschäftseinteilung des Amtes der Landesregierung für den jeweiligen Bereich (§ 5 Abs. 1) zuständige Abteilungsvorstand oder ein von diesem bevollmächtigter Bediensteter sind berechtigt, an den Sitzungen der Kulturbeiräte teilzunehmen.
 (9) Das nach der Geschäftsordnung der Landesregierung zuständige Mitglied der Landesregierung sowie die nach der Geschäftseinteilung des Amtes der Landesregierung zuständigen Abteilungsvorstände sind in den Kulturbeiräten nicht stimmberechtigt.
 (10) Die Kulturbeiräte fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder. Stimmenthaltung gilt als Ablehnung.
+(10a) Sitzungen der Kulturbeiräte können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. Dabei gelten die Bestimmungen über die Präsenzsitzungen sinngemäß. In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss).
 (11) Die Kulturbeiräte geben sich ihre Geschäftsordnung mit Beschluss bei Anwesenheit von mindestens drei Viertel der Mitglieder.
 (12) Die Geschäftsstelle der Kulturbeiräte ist die nach der Geschäftseinteilung des Amtes der Landesregierung für die Förderung der Kultur zuständige Abteilung.
 
@@ -142,10 +143,11 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen des vorangegangenen Kalenderjahres herauszugeben. Die Landesregierung hat diesen Bericht dem Landtag umgehend zur Kenntnis zu bringen. Dieser Bericht ist zudem den Kulturbeiräten zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40023146","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 8","id":"LBG40024534","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **§ 8**
 **Inkrafttreten**
 (1) § 1 Abs. 2, 2a und 4, §§ 2, 3 Abs. 1 und 2, § 4 Abs. 1, 2, 4, 5, 6, 7, 8 und 9, § 5 Abs. 1 und 2, § 6 Abs. 2, 4, 7, 8 und 11 und § 7 in der Fassung des Gesetzes LGBl. Nr. 81/2016 treten mit 1. Jänner 2017 in Kraft.
 (2) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (3) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(4) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 13/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.

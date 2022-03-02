@@ -433,14 +433,14 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (12) Juristische Personen sind zur Pachtung eines Genossenschaftsjagdgebietes zuzulassen, wenn sie je eine Person mit der Jagdleitung sowie eine Person mit der Jagdleitungsstellvertretung betrauen, die die Voraussetzungen nach § 34 Abs. 1 und 2 erfüllt und die in allen Belangen der ordentlichen Jagdbetriebsführung vertretungsbefugt ist. Abs. 11 ist sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40018924","since":"2017-05-01"} -->
+<!-- {"label":"§ 36","id":"LBG40024527","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **2. Abschnitt**
 **Verpachtung im Wege des freien Übereinkommens**
 **§ 36**
 **Beschlussfassung durch den Jagdausschuss**
 (1) Eine Genossenschaftsjagd kann im Wege eines freien Übereinkommens verpachtet werden, wenn der Jagdausschuss dies gemäß § 32 Abs. 1 beschließt und eine derartige Verpachtung weder dem Interesse der Land- und Forstwirtschaft noch jenem der Interessen der Jagdgenossenschaft widerspricht.
-(2) Zusätzlich zum Beschluss gemäß § 32 Abs. 1 ist ein Beschluss des Jagdausschusses im vorletzten Halbjahr der laufenden Jagdperiode zu fassen, an wen und zu welchen Pachtbedingungen die Verpachtung erfolgt. Hiefür ist die Anwesenheit von mindestens der Hälfte der Mitglieder des Jagdausschusses und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Der Beschluss hat zumindest den Namen der Pächterin oder des Pächters, die Höhe des Pachtbetrages und die für die Entscheidung maßgebenden Gründe zu enthalten. Der Beschluss ist binnen fünf Werktagen gemeinsam mit dem Beschluss gemäß § 32 Abs. 1 durch vier Wochen an der Amtstafel der Gemeinde anzuschlagen und überdies binnen fünf Werktagen ortsüblich mit dem Beifügen zu verlautbaren, dass ein Widerspruch dagegen von den Mitgliedern der Jagdgenossenschaft binnen vier Wochen, gerechnet vom Tage des Anschlages an der Amtstafel beim Gemeindeamt schriftlich eingebracht oder zu Protokoll gegeben werden kann. Der Widerspruch hat eine Begründung zu enthalten, ob er sich gegen die freie Vergabe oder gegen die Vergabe an diese Pächterin oder diesen Pächter oder gegen die Pachtbedingungen richtet. Der Beschluss des Jagdausschusses tritt außer Kraft und das Genossenschaftsjagdgebiet ist im Wege der öffentlichen Versteigerung zu verpachten, wenn die Widerspruch erhebenden Mitglieder der Jagdgenossenschaft über das Eigentum von mehr als der Hälfte der im Genossenschaftsjagdgebiet gelegenen Grundflächen verfügen. Das Außerkrafttreten des Beschlusses ist gleichfalls an der Amtstafel der Gemeinde und ortsüblich kundzumachen.
+(2) Zusätzlich zum Beschluss gemäß § 32 Abs. 1 ist ein Beschluss des Jagdausschusses in der laufenden Jagdperiode zu fassen, an wen und zu welchen Pachtbedingungen die Verpachtung erfolgt. Hiefür ist die Anwesenheit von mindestens der Hälfte der Mitglieder des Jagdausschusses und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Der Beschluss hat zumindest den Namen der Pächterin oder des Pächters, die Höhe des Pachtbetrages und die für die Entscheidung maßgebenden Gründe zu enthalten. Der Beschluss ist binnen fünf Werktagen gemeinsam mit dem Beschluss gemäß § 32 Abs. 1 durch vier Wochen an der Amtstafel der Gemeinde anzuschlagen und überdies binnen fünf Werktagen ortsüblich mit dem Beifügen zu verlautbaren, dass ein Widerspruch dagegen von den Mitgliedern der Jagdgenossenschaft binnen vier Wochen, gerechnet vom Tage des Anschlages an der Amtstafel beim Gemeindeamt schriftlich eingebracht oder zu Protokoll gegeben werden kann. Der Widerspruch hat eine Begründung zu enthalten, ob er sich gegen die freie Vergabe oder gegen die Vergabe an diese Pächterin oder diesen Pächter oder gegen die Pachtbedingungen richtet. Der Beschluss des Jagdausschusses tritt außer Kraft und das Genossenschaftsjagdgebiet ist im Wege der öffentlichen Versteigerung zu verpachten, wenn die Widerspruch erhebenden Mitglieder der Jagdgenossenschaft über das Eigentum von mehr als der Hälfte der im Genossenschaftsjagdgebiet gelegenen Grundflächen verfügen. Das Außerkrafttreten des Beschlusses ist gleichfalls an der Amtstafel der Gemeinde und ortsüblich kundzumachen.
 (3) Eine Verpachtung im Wege des freien Übereinkommens für die restliche Dauer der Jagdperiode ist auch dann zulässig, wenn das Pachtverhältnis im Laufe der Jagdperiode kraft Gesetzes erloschen ist oder rechtskräftig aufgelöst wurde. Der diesbezügliche Beschluss des Jagdausschusses ist binnen acht Wochen nach Rechtskraft der Entscheidung, mit dem das Erlöschen festgestellt oder das Pachtverhältnis aufgelöst wurde, zu fassen.
 
 ## § 37
@@ -454,14 +454,14 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (4) Der Jagdausschuss kann binnen acht Wochen nach Rechtskraft des Bescheides, mit dem der Beschluss des Jagdausschusses aufgehoben wurde, eine weitere Verpachtung im Wege des freien Übereinkommens vornehmen. Hiebei sind die Abs. 1 bis 3 anzuwenden. Wird auch dieser Beschluss aufgehoben, ist die Jagd öffentlich zu versteigern.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40018926","since":"2017-05-01"} -->
+<!-- {"label":"§ 38","id":"LBG40024530","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **3. Abschnitt**
 **Öffentliche Versteigerung**
 **§ 38**
 **Versteigerungsbedingungen**
 (1) Im Wege der öffentlichen Versteigerung ist die Genossenschaftsjagd an diejenige Person zu verpachten, die das höchste Anbot stellt, wobei jedoch Anbote solcher Bieterinnen und Bieter, die nach den Bestimmungen der §§ 33, 34 und 35 zur Pachtung nicht zugelassen sind, außer Betracht zu bleiben haben.
-(2) Zu diesem Zweck hat der Jagdausschuss im vorletzten Halbjahr der laufenden Jagdperiode die Pachtbedingungen auf Grund des von der Landesregierung vorgeschriebenen Musters zu verwenden. In diesen Bedingungen ist zu bestimmen, dass der bei der Versteigerung erzielte Pachtbetrag sich entsprechend dem Flächenausmaß erhöht oder vermindert, wenn infolge der endgültigen Entscheidung über etwa noch anhängige Beschwerden oder im Sinne sonstiger Bestimmungen dieses Gesetzes oder infolge Änderung der Gemeindegrenzen ein Zuwachs oder Abfall an dem Jagdgebiete eintritt; ferner ist ausdrücklich auf die im § 39 angeführten Verbote hinzuweisen.
+(2) Zu diesem Zweck hat der Jagdausschuss in der laufenden Jagdperiode die Pachtbedingungen auf Grund des von der Landesregierung vorgeschriebenen Musters zu verwenden. In diesen Bedingungen ist zu bestimmen, dass der bei der Versteigerung erzielte Pachtbetrag sich entsprechend dem Flächenausmaß erhöht oder vermindert, wenn infolge der endgültigen Entscheidung über etwa noch anhängige Beschwerden oder im Sinne sonstiger Bestimmungen dieses Gesetzes oder infolge Änderung der Gemeindegrenzen ein Zuwachs oder Abfall an dem Jagdgebiete eintritt; ferner ist ausdrücklich auf die im § 39 angeführten Verbote hinzuweisen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40018927","since":"2017-05-01"} -->
@@ -2108,7 +2108,7 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (2) Die Jagdabgabe ist mit Ende März des jeweils laufenden Jagdjahres fällig. Die Kaution gemäß § 47 kann auch für die Jagdabgabe herangezogen werden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40023484","since":"2021-03-12","amended_by":"LGBl. Nr. 11/2021"} -->
+<!-- {"label":"§ 170","id":"LBG40024528","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2135,9 +2135,10 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (18) §§ 99, 166 Abs. 3, § 167 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 8/2021 treten am 1. Februar 2023 in Kraft; gleichzeitig treten die Änderungen im Inhaltsverzeichnis zu lit. c und § 129 außer Kraft.
 (19) § 10, § 25 Abs. 3, § 44 Abs. 3, § 61 Abs. 1, § 64 Abs. 1 Z 7, § 83 Abs. 1, 2 und 4, § 82 Abs. 6 und § 170 Abs. 3a in der Fassung des Gesetzes LGBl. Nr. 11/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 3 Abs. 9 bis 11 in der Fassung des Gesetzes LGBl. Nr. 11/2021 treten am 1. Jänner 2023 in Kraft.
+(21) § 36 Abs. 2, § 38 Abs. 2 und § 171 Abs. 12 und 13 in der Fassung des Gesetzes LGBl. Nr. 13/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 171 Abs. 13 tritt mit 31. Dezember 2022 außer Kraft.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40023420","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 171","id":"LBG40024529","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
@@ -2152,3 +2153,5 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (9) Ab Inkrafttreten des Gesetzes LGBl. Nr. 63/2018 beim Landesverwaltungsgericht Burgenland anhängige Entschädigungsverfahren sind nach den Vorschriften des Bgld. JagdG 2017, LGBl. Nr. 24/2017, fortzuführen.
 (10) Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, können gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, Beschwerde an das Landesverwaltungsgericht erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 78 Abs. 8 und 9 gelten sinngemäß.
 (11) Die Körperschaft öffentlichen Rechts Burgenländischer Landesjagdverband endet am 31. Dezember 2022. Die Organe des Burgenländischen Landesjagdverbandes haben bis zu diesem Datum sämtliche laufende Geschäfte zu beenden. Bei Geschäften, bei denen eine pönalfreie ordentliche oder außerordentliche Beendigung nicht möglich ist, ist zudem eine aufsichtsbehördliche Bewilligung einzuholen. Darüber hinaus dürfen mit Inkrafttreten dieser Bestimmung keine Rechtsgeschäfte eingegangen werden, die den Burgenländischen Landesjagdverband über den 31. Dezember 2022 hinaus verpflichten. Auf Verlangen sind der Aufsichtsbehörde sämtliche Unterlagen über bestehende Rechtsgeschäfte vorzulegen.
+(12) Von der in § 50 Abs. 4 und 6 vorgesehenen Vierwochenfrist kann bei Vorliegen außergewöhnlicher, länger dauernder Umstände, welche die Durchführung aus Interesse des Schutzes der Gesundheit der Mitglieder erschweren (COVID-19-Pandemie), abgesehen werden und die Auflage der Liste gemäß § 50 Abs. 4 sowie der Beschluss nach § 50 Abs. 6 beim Wegfall des Hinderungsgrundes umgehend nachgeholt werden.
+(13) Von der alljährlichen Einberufung des Landesjagdtages gemäß § 121 Abs. 5 und der Bezirksjagdtage gemäß § 126 Abs. 3 kann auf Grund der anhaltenden COVID-19-Pandemie im Jahr 2022 abgesehen werden. Die Bestellung der Wahlkommission gemäß § 133 Abs. 1, die Wahl der Delegierten und der Bezirksjägermeisterin oder des Bezirksjägermeisters gemäß § 127 Abs. 1 sowie der Organe des Burgenländischen Landesjagdverbandes gemäß § 121 Abs. 2 wird im Jahr 2022 ausgesetzt. Die mit Inkrafttreten dieser Bestimmung bestellten Wahlkommissionsmitglieder, gewählten Delegierten, die gewählten Bezirksjägermeisterinnen und gewählten Bezirksjägermeister sowie die Organe des Burgenländischen Landesjagdverbandes gemäß § 120 haben ihre Funktion bis zum 31. Dezember 2022 wahrzunehmen.
