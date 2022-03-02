@@ -442,7 +442,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40022538","since":"2021-12-01","amended_by":"LGBl. Nr. 71/2021"} -->
+<!-- {"label":"§ 32","id":"LBG40024515","since":"2022-03-02","amended_by":"LGBl. Nr. 14/2022"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -451,6 +451,8 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (1) Der Gemeinderat, der Stadtsenat und die Ausschüsse fassen ihre Beschlüsse in Sitzungen.
 (2) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Stadtsenat und die Ausschüsse.
 (3) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 7a.
+(4) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) ist bei Zustimmung aller Gemeinderatsparteien die Abhaltung einer Sitzung des Gemeinderats und des Stadtsenats im Rahmen von Videokonferenzen möglich. Darauf ist in der Einberufung hinzuweisen. Die Bestimmungen dieses Absatzes sind auf Sitzungen von Ausschüssen nicht anzuwenden.
+(5) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) können Anträge zu Angelegenheiten des Stadtsenats oder des Gemeinderats auch schriftlich im Umlaufweg der Beschlussfassung durch den Stadtsenat oder Gemeinderat zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder des Stadtsenats oder Gemeinderats haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Mitglieder zugestimmt haben. Der Beschlussantrag kann hierbei den Mitgliedern des Stadtsenats oder Gemeinderats in jeder technisch möglichen Weise übermittelt werden. Das einzelne Mitglied des Kollegialorgans stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Sitzung des Stadtsenats oder Gemeinderats zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen. Die Bestimmungen dieses Absatzes sind auf die Tätigkeit von Ausschüssen nicht anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40018564","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
@@ -1209,7 +1211,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen des Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40023930","since":"2021-07-01","amended_by":"LGBl. Nr. 71/2021"} -->
+<!-- {"label":"§ 96","id":"LBG40024516","since":"2022-03-02","amended_by":"LGBl. Nr. 14/2022"} -->
 
 **§ 96**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1223,6 +1225,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (8) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (9) § 32 Abs. 4 und 5 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. § 70 Abs. 5 und § 72 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 5/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (10) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 71/2021 treten mit 1. Juli 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(11) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 14/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->
