@@ -13,12 +13,12 @@ language_status: "official"
 # Burgenländisches Landesbezügegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017225","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 1","id":"LBG40024507","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich**
 **§ 1**
-(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages, dem Amtsführenden Präsidenten des Landesschulrates für Burgenland sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz. Mitglieder des Burgenländischen Landtages, die sich in Karenzurlaub befinden (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 der Geschäftsordnung des Burgenländischen Landtages), haben für diese Zeit keinen Anspruch auf Bezüge und sonstige Leistungen nach diesem Gesetz.
+(1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz. Mitglieder des Burgenländischen Landtages, die sich in Karenzurlaub befinden (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 der Geschäftsordnung des Burgenländischen Landtages), haben für diese Zeit keinen Anspruch auf Bezüge und sonstige Leistungen nach diesem Gesetz.
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
@@ -33,7 +33,7 @@ language_status: "official"
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40017226","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 3","id":"LBG40024508","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **§ 3**
 **Höhe der Bezüge**
@@ -43,11 +43,11 @@ language_status: "official"
 | 3. | ein Mitglied der Landesregierung, das weder Landeshauptmann noch Landeshauptmannstellvertreter ist | 165%, |
 | 4. | den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 135%, |
 | 5. | einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 125%, |
-| 6. | den Amtsführenden Präsidenten des Landesschulrates | 105%, |
+| 6. | den Direktor des Landes-Rechnungshofes | 105%, |
 | 7. | den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 95%, |
 | 8. | den 2. Präsidenten und den 3. Präsidenten des Landtages | 85%, |
 | 9. | einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 85%, |
-| 10. | den Direktor des Landes-Rechnungshofes | 85%, |
+| 10. | (Anm: enfallen mit LGBl. Nr. 12/2022) |
 | 11. | (Anm: entfallen mit LGBl. Nr. 38/2015) |
 | 12. | einen Abgeordneten zum Landtag | 65% |
 | 13. | (Anm: entfallen mit LGBl. Nr. 38/2015) |
@@ -57,11 +57,11 @@ des Ausgangsbetrages nach § 2.
 (4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40017227","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 4","id":"LBG40024509","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **§ 4**
 **Anfall und Einstellung der Bezüge**
-(1) Der Anspruch auf Bezüge beginnt mit dem Tag der Angelobung - beim Amtsführenden Präsidenten des Landesschulrates mit dem Tag der Bestellung - und endet mit dem Tag des Ausscheidens aus der Funktion.
+(1) Der Anspruch auf Bezüge beginnt mit dem Tag der Angelobung und endet mit dem Tag des Ausscheidens aus der Funktion.
 (2) Wird außer im Fall des Abs. 3 die Funktion nicht während des ganzen Monats ausgeübt, gebührt in diesem Monat für jeden Tag der Funktionsausübung nur ein Dreißigstel des Bezuges.
 (3) Scheidet ein Organ durch Tod aus seiner Funktion aus, gebührt der Bezug bis zum Ende des betreffenden Monats.
 
@@ -125,14 +125,14 @@ besteht.
 (6) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Burgenländischen Landtages hat derartige Änderungen anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40017228","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 10","id":"LBG40024510","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **§ 10**
 **Vergütung für Dienstreisen**
 (1) Dienstreisen
 - 1. des Landeshauptmannes, des Landeshauptmannstellvertreters und der Mitglieder der Burgenländischen Landesregierung,
 - 2. der Mitglieder des Burgenländischen Landtages im Auftrag des Präsidenten des Landtages und
-- 3. des Amtsführenden Präsidenten des Landesschulrates sowie des Direktors des Landes-Rechnungshofes
+- 3. des Direktors des Landes-Rechnungshofes
 sind nach den nach den Bestimmungen des 3. Hauptstücks des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, in der für die Landesbeamtinnen und Landesbeamten jeweils geltenden Fassung abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
 (2) Für die im Abs. 1 Z 1 angeführten Organe ist die Nächtigungsgebühr in der Höhe der tatsächlichen Kosten festzusetzen. Diesen Organen gebührt für Reisen im Inland keine Tagesgebühr.
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
@@ -201,12 +201,12 @@ der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruchs auf Bezug ode
 Die gemäß § 12 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40002476","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
+<!-- {"label":"§ 14","id":"LBG40024511","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **5. Abschnitt**
 **Freiwillige Pensionsvorsorge**
 **§ 14**
-(1) Für die Mitglieder der Landesregierung, den Amtsführenden Präsidenten des Landesschulrates ûnd den Direktor des Landes-Rechnungshofes ist ein Betrag von 10 %
+(1) Für die Mitglieder der Landesregierung und den Direktor des Landes-Rechnungshofes ist ein Betrag von 10 %
 - 1. der ihnen nach den §§ 3 und 4 gebührenden Bezüge und
 - 2. der Sonderzahlungen
 in die vom jeweiligen Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu leisten.
@@ -243,7 +243,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40019828","since":"2018-02-01","amended_by":"LGBl. Nr. 14/2018"} -->
+<!-- {"label":"§ 18","id":"LBG40024512","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -260,6 +260,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (9) § 1 Abs. 1, § 4 Abs. 1 und § 10 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 treten mit dem der Kundmachung folgenden Tag in Kraft; § 3 Abs. 1 Z 11 und Z 13 tritt auf Grund des Gesetzes LGBl. Nr. 38/2015 mit dem der Kundmachung folgenden Tag außer Kraft.
 (10) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2018.
 (11) § 17 Z 1 bis 5 und § 18 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 14/2018 treten mit 1. Jänner 2018 in Kraft.
+(12) § 1 Abs. 1, § 3 Abs. 1 Z 6, § 4 Abs. 1, § 10 Abs. 1 und § 14 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 12/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; zugleich entfällt § 3 Abs. 1 Z 10.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->
