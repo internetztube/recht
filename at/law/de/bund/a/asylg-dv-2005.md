@@ -13,24 +13,25 @@ language_status: "official"
 # Asylgesetz-Durchführungsverordnung 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40196720","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40242897","since":"2022-03-12"} -->
 
 **1. Abschnitt**
-**Asylverfahren und Karten für Asylwerber und subsidiär Schutzberechtigte**
+**Asylverfahren und Karten für Asylwerber, subsidiär Schutzberechtigte und Vertriebene**
 **Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden**
 § 1. (1) Das Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs. 2 genannten Sprachen, aufzulegen. Die Berufsvertretungsbehörde hat auf dem Befragungsformular das Datum der Antragstellung zu vermerken.
 (2) Das Befragungsformular ist jedenfalls in Albanisch, Arabisch, Armenisch, Englisch, Farsi, Französisch, Georgisch, Kurdisch, Pashtu, Portugiesisch, Punjabi, Russisch, Serbisch, Somalisch, Spanisch, Türkisch und Urdu bereitzuhalten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 492/2013)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196721","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40242898","since":"2022-03-12","amended_by":"BGBl. II Nr. 93/2022"} -->
 
-**Verfahrenskarte, Aufenthaltsberechtigungskarte, Karte für subsidiär Schutzberechtigte und Karte für Asylberechtigte**
+**Verfahrenskarte, Aufenthaltsberechtigungskarte, Karte für subsidiär Schutzberechtigte, Karte für Asylberechtigte und Aufenthaltsrecht für Vertriebene gemäß § 62 AsylG 2005**
 § 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten eine Kartennummer, die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken.
 (2) Aufenthaltsberechtigungskarten werden als Karten auf Kunststoffbasis nach dem Muster der Anlage C ausgestellt. Die Aufenthaltsberechtigungskarten enthalten neben den in § 51 AsylG 2005 bezeichneten Daten eine Kartennummer.
 (3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten eine Kartennummer.
 (3a) Karten für Asylberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage G ausgestellt. Die Karten für Asylberechtigte enthalten neben den in § 51a AsylG 2005 bezeichneten Daten eine Kartennummer.
 (4) Die Karten gemäß Abs. 1 bis 3a sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3a ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
+(5) Der „Ausweis für Vertriebene“ gemäß § 62 Abs. 4 AsylG 2005 wird als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.6.2002 S. 1, in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und nach dem Muster der Anlage E ausgestellt. Der Ausweis gemäß Satz 1 gilt als Bestätigung über den geduldeten Aufenthalt gemäß § 62 Abs. 1 AsylG 2005. Im Übrigen gelten §§ 3 Abs. 3 und 5 mit der Maßgabe, dass das Lichtbild den Antragsteller zweifelsfrei erkennen lassen muss, jedoch älter als sechs Monate sein darf.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40221031","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
@@ -126,7 +127,7 @@ language_status: "official"
 (4) Aufenthaltstitel gemäß § 3 Abs. 1 können bis zum Ablauf des 9. Juli 2020 auch nach dem Muster der Anlage E in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40221035","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40242899","since":"2022-03-12","amended_by":"BGBl. II Nr. 93/2022"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -139,6 +140,7 @@ language_status: "official"
 (8) Die Promulgationsklausel, § 1 Abs. 1, die Überschrift des § 2, die §§ 3 Abs. 1, 5 Abs. 1, 8 Abs. 2 Z 1 sowie die Anlage A in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 230/2017, treten mit 1. November 2017 in Kraft.
 (9) § 11 Abs. 3 sowie die Anlage F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, treten mit 1. September 2018 in Kraft.
 (10) Die §§ 3 Abs. 1, 5 Abs. 1, 10 und 11 sowie die Anlage E in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(10) Die Überschrift des Abschnitts 1 und § 2 samt Überschrift in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 93/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196726","since":"2017-11-01"} -->
