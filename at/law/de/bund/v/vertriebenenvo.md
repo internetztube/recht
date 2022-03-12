@@ -1,0 +1,49 @@
+---
+title: "Vertriebenen-Verordnung"
+short: "VertriebenenVO"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 92/2022"
+source_id: "20011842"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Vertriebenen-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40242891","since":"2022-03-12"} -->
+
+§ 1. Folgende Personengruppen haben nach ihrer Einreise ein vorübergehendes Aufenthaltsrecht im Bundesgebiet:
+- 1. Staatsangehörige der Ukraine mit Wohnsitz in der Ukraine, die aus dieser aufgrund des bewaffneten Konfliktes ab dem 24. Februar 2022 vertrieben wurden,
+- 2. sonstige Drittstaatsangehörige oder Staatenlose mit einem vor dem 24. Februar 2022 gewährten internationalen Schutzstatus oder vergleichbaren nationalen Schutzstatus jeweils gemäß ukrainischem Recht, die aus der Ukraine aufgrund des bewaffneten Konfliktes ab dem 24. Februar 2022 vertrieben wurden und
+- 3. Familienangehörige gemäß § 2,
+sofern nicht Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Richtlinie 2001/55/EG über Mindestnormen für die Gewährung vorübergehenden Schutzes im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastungen, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten, ABl. L 212 vom 7.8.2001 S. 12, vorliegen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40242892","since":"2022-03-12"} -->
+
+§ 2. Als Familienangehörige gelten
+- 1. Ehegatten und eingetragene Partner der in § 1 Z 1 und 2 angeführten Personen
+- 2. minderjährige ledige Kinder der in § 1 Z 1 und 2 angeführten Personen, von deren Ehegatten oder eingetragenen Partnern sowie
+- 3. sonstige enge Verwandte der in § 1 Z 1 und 2 angeführten Personen, die mit diesen vor der Vertreibung in häuslicher Gemeinschaft gelebt haben und vollständig oder größtenteils von diesen abhängig waren,
+sofern diese vor dem 24. Februar 2022 bereits als Familienangehörige einer in § 1 Z 1 oder 2 angeführten Person in der Ukraine aufhältig waren.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40242893","since":"2022-03-12"} -->
+
+§ 3. (1) Staatsangehörige der Ukraine, die am 24. Februar 2022 über einen gültigen Aufenthaltstitel nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, zuletzt geändert durch BGBl. I Nr. 234/2021, oder gemäß §§ 55 bis 57 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100/2005, zuletzt geändert durch BGBl. I Nr. 234/2021, verfügt haben, der mangels Erfüllung der Erteilungsvoraussetzungen nicht verlängert oder entzogen wurde und die aufgrund des bewaffneten Konfliktes nicht in die Ukraine zurückkehren können, haben nach Ablauf der Gültigkeitsdauer dieses Aufenthaltstitel ebenfalls ein vorübergehendes Aufenthaltsrecht im Bundesgebiet, sofern nicht Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Richtlinie 2001/55/EG vorliegen.
+(2) Staatsangehörige der Ukraine, die am 24. Februar 2022 rechtmäßig im Bundesgebiet aufhältig waren und die aufgrund des bewaffneten Konfliktes nicht in die Ukraine oder in den Staat ihres Wohnsitzes zurückkehren können, haben nach Ablauf ihres visumfreien oder visumpflichtigen Aufenthaltes ebenfalls ein vorübergehendes Aufenthaltsrecht im Bundesgebiet, sofern nicht Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Richtlinie 2001/55/EG vorliegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40242894","since":"2022-03-12"} -->
+
+§ 4. (1) Das vorübergehende Aufenthaltsrecht besteht bis 3. März 2023. Wird dieses nicht gemäß Art. 6 Abs. 1 lit. b der Richtlinie 2001/55/EG beendet, verlängert es sich automatisch um jeweils sechs Monate, längstens jedoch um ein Jahr.
+(2) Ergeht ein Beschluss des Rates gemäß Art. 6 Abs. 1 lit. b oder Abs. 2 der Richtlinie 2001/55/EG, endet das Aufenthaltsrecht zu dem im Beschluss genannten Zeitpunkt.
+(3) Das Aufenthaltsrecht gemäß §§ 1 oder 3 erlischt, wenn der Betreffende das Bundesgebiet nicht bloß kurzfristig verlässt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40242895","since":"2022-03-12"} -->
+
+§ 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
