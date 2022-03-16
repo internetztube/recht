@@ -171,14 +171,17 @@ zu melden.
 (3) Brieftaubenwettbewerbe dürfen dabei außerhalb der in Anlage 1 genannten Gebiete auch grenzüberschreitend innerhalb des Gemeinschaftsgebietes der Europäischen Union gestattet werden, wenn gesichert ist, dass derartige Wettbewerbe nur außerhalb von Hochrisikogebieten gestartet und beendet werden und die Tiere auch keine solchen Gebiete sowie in Anlage 1 genannte Gebiete überqueren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40231317","since":"2021-02-17","amended_by":"BGBl. II Nr. 70/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40242944","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
 
 **Pflichten des Tierhalters in Gebieten mit erhöhtem Geflügelpest-Risiko**
-§ 8. (1) In den in Anlage 1 genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel dauerhaft in Stallungen oder jedenfalls in geschlossenen Haltungsvorrichtungen, die zumindest oben abgedeckt sind, so zu halten, dass der Kontakt zu Wildvögeln und deren Kot bestmöglich hintangehalten wird und zu wildlebenden Wasservögeln jedenfalls ausgeschlossen ist. Brieftauben dürfen in der Umgebung der Schläge zu Übungs- und Trainingszwecken aufgelassen werden, vorausgesetzt, die Tiere werden im Schlag gefüttert und getränkt.
+§ 8. (1) In den in Anlage 1 Teil A genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel dauerhaft in Stallungen oder jedenfalls in geschlossenen Haltungsvorrichtungen, die zumindest oben abgedeckt sind, so zu halten, dass der Kontakt zu Wildvögeln und deren Kot bestmöglich hintangehalten wird und zu wildlebenden Wasservögeln jedenfalls ausgeschlossen ist.
 (2) Ausgenommen von den Anforderungen von Abs. 1 sind Betriebe mit weniger als 350 Tieren, wenn sich diese in Haltungen befinden, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
 - 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
 - 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
-(3) Die Tränkung der Tiere darf nicht mit Wasser aus Sammelbecken für Oberflächenwasser, zu dem Wildvögel Zugang haben, erfolgen.
+(2a) In den in Anlage 1 Teil B genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel in Haltungen zu halten, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
+- 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
+- 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
+(3) Die Tränkung der Tiere in Betrieben gemäß den Abs. 1 – 2a darf nicht mit Wasser aus Sammelbecken für Oberflächenwasser, zu dem Wildvögel Zugang haben, erfolgen. Brieftauben dürfen jedenfalls in der Umgebung der Schläge zu Übungs- und Trainingszwecken aufgelassen werden, vorausgesetzt, die Tiere werden im Schlag gefüttert und getränkt.
 (4) Die Reinigung und Desinfektion der Beförderungsmittel, Ladeplätze und Gerätschaften hat mit besonderer Sorgfalt zu erfolgen.
 (5) Über die Anzeigepflicht gemäß 17 TSG hinausgehend, sind in allen Haltungen von Geflügel oder anderen in Gefangenschaft gehaltenen Vögeln in den in Anlage 1 (Gebiete mit erhöhtem Geflügelpest-Risiko) genannten Gebieten jedenfalls folgende Anzeichen der Behörde zu melden:
 - 1. Abfall der Futter- und Wasseraufnahme von mehr als 20% oder
@@ -841,7 +844,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40241533","since":"2022-01-22","amended_by":"BGBl. II Nr. 27/2022"} -->
+<!-- {"label":"§ 62","id":"NOR40242945","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -853,15 +856,20 @@ zu erfolgen.
 (5) Die Anlage 1 in der Fassung von BGBl. II Nr. 488/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (6) Die Anlage 1 in der Fassung von BGBl. II Nr. 598/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) Die Anlage 1 in der Fassung von BGBl. II Nr. 27/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) Der § 8 sowie die Anlage 1 in der Fassung von BGBl. II Nr. 108/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40241534","since":"2022-01-22","amended_by":"BGBl. II Nr. 27/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40242946","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
 
 **Anlage 1**
 **(zu § 8)**
+**Teil A**
+**Gebiete mit stark erhöhtem Geflügelpest-Risiko**
+(dzt. keine Gebiete)
+**Teil B**
 **Gebiete mit erhöhtem Geflügelpest-Risiko**
 Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
-**A. Burgenland**
+**I. Burgenland**
 **Die Bezirke:**
 - 1. Rust (Stadt)
 - 2. Neusiedl am See
@@ -877,7 +885,7 @@ Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 - 9. Wimpassing an der Leitha
 **im Bezirk Mattersburg die Gemeinde**
 Neudörfl
-**B. Kärnten**
+**II. Kärnten**
 **Der Bezirk:**
 - 1. Klagenfurt (Stadt)
 - 2. Villach (Stadt)
@@ -951,7 +959,7 @@ Neudörfl
 - 4. St. Urban
 - 5. Steindorf am Ossiacher See
 - 6. Steuerberg
-**C. Niederösterreich**
+**III. Niederösterreich**
 **Die Städte:**
 - 1. Krems an der Donau
 - 2. St. Pölten
@@ -1013,7 +1021,7 @@ Neudörfl
 - 11. Marchegg
 - 12. Orth an der Donau
 - 13. Ringelsdorf-Niederabsdorf
-- 14 Weiden an der March
+- 14. Weiden an der March
 **im Bezirk Gmünd die Gemeinden:**
 - 1 Gmünd
 - 2. Großdietmanns
@@ -1187,7 +1195,7 @@ Neudörfl
 - 8. Schwarzenau
 - 9. Waldhausen
 - 10. Zwettl-Niederösterreich
-**D. Oberösterreich**
+**IV. Oberösterreich**
 **Die Städte:**
 - 1. Linz
 - 2. Steyr
@@ -1289,7 +1297,7 @@ Neudörfl
 - 14. Steinhaus
 - 15. Thalheim bei Wels
 - 16. Weißkirchen an der Traun
-**E. Salzburg**
+**V. Salzburg**
 **Die Stadt:**
 Salzburg
 **im Bezirk Salzburg-Umgebung die Gemeinden:**
@@ -1309,7 +1317,7 @@ Salzburg
 - 14. Sankt Georgen bei Salzburg
 - 15. Seeham
 - 16. Wals-Siezenheim
-**F. Steiermark**
+**VI. Steiermark**
 **Die Stadt**
 Graz
 **Die Bezirke:**
@@ -1428,9 +1436,9 @@ Graz
 - 22. Sankt Peter am Ottersbach
 - 23. Sankt Stefan im Rosental
 - 24. Straden
-**G. Tirol**
+**VII. Tirol**
 (dzt. keine Gebiete)
-**H. Vorarlberg**
+**VIII. Vorarlberg**
 **Im Bezirk Bregenz die Gemeinden:**
 - 1. Alberschwende
 - 2. Bildstein
@@ -1462,7 +1470,7 @@ Graz
 - 3. Koblach
 - 4. Mäder
 - 5. Meiningen
-**I. Wien**
+**IX. Wien**
 Das gesamte Bundesland
 
 ## Anl. 2
