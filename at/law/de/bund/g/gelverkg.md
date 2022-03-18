@@ -216,32 +216,34 @@ im Vorhinein bekanntzugeben. Wurde eine Verordnung gem. Abs. 1 erlassen, darf de
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40229017","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 14a","id":"NOR40242617","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Fahrerqualifizierungsnachweis**
 § 14a. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen,
 - 1. die Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
-- 2. Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden, und
-denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+- 2. Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden,
+und
+- 3. denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde,
+haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (2) In Abs. 1 Z 1 und 2 genannte Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben ab dem 10. September 2013 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von:
 - 1. Kraftfahrzeugen, deren höchstzulässige Bauartgeschwindigkeit nicht über 45 km/h liegt;
-- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind;
+- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird;
 - 3. Kraftfahrzeugen, die zum Zweck der technischen Entwicklung, zu Reparatur- oder Wartungszwecken Prüfungen auf der Straße unterzogen werden, sowie Neufahrzeugen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
-- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden;
+- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden, einschließlich Kraftfahrzeugen, die für nichtgewerbliche Transporte für humanitäre Hilfe eingesetzt werden;
 - 5. Kraftfahrzeugen, die beim Fahrunterricht zum Erwerb einer Lenkberechtigung oder der Grundqualifikation eingesetzt werden;
-- 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden.
+- 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden;
+- 7. Kraftfahrzeugen, die vom Wartungspersonal ohne Fahrgäste zu einer Wartungsstätte oder wieder zurück gefahren werden, die sich in der Nähe des nächsten, vom Verkehrsunternehmer genutzten Wartungsstandorts befindet, sofern das Führen des Fahrzeugs nicht die Hauptbeschäftigung des Fahrers darstellt.
 (4) Als Fahrerqualifizierungsnachweise gelten:
-- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG des Rates vom 29.07.1991, ABl. Nr. L 237 vom 24.08.1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29.09.2003, ABl. Nr. L 284, S. 1, oder
-- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
-- 3. eine von der zuständigen Behörde eines Mitgliedstaates ausgestellte Bescheinigung, mit der das Vorliegen der gemäß der Richtlinie 2003/59/EG geforderten Grundqualifikation oder Weiterbildung bestätigt wird.
+- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG oder
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG.
 (5) Für Lenker, die in § 14d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40229018","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 14b","id":"NOR40242618","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Grundqualifikation**
-§ 14b. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
+§ 14b. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
 (2) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen sind zu berufen:
 - 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
@@ -275,7 +277,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40163579","since":"2014-09-01","amended_by":"BGBl. I Nr. 63/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40242619","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
@@ -307,6 +309,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (8) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 18f verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
 (9) Wer als Lenker einen Schülertransport (§ 106 Abs. 10 KFG) durchführt, obwohl der Alkoholgehalt seines Blutes mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt seiner Atemluft mehr als 0,05 mg/l beträgt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 363 Euro bis zu 2180 Euro zu bestrafen, sofern nicht auch ein Verstoß gegen die §§ 37 Abs. 3 Z 3 oder 37a FSG oder gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt.
+(10) Wer als Inhaber einer ermächtigten Ausbildungsstätte seine Pflichten gemäß § 13a der Grundqualifikations- und Weiterbildungsverordnung – Berufskraftfahrer (GWB), BGBl. II Nr. 139/2008, in der jeweils geltenden Fassung, verletzt, begeht eine Verwaltungsübertretung und ist gemäß § 23 Abs. 10 des Güterbeförderungsgesetzes 1995 zu bestrafen.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40073501","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
@@ -349,7 +352,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 17. Über Art. 24 Verordnung (EG) Nr. 1071/09 und Art. 20 Verordnung (EG) Nr. 1073/09 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40147516","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40242620","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Verweisungen**
 § 18. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -358,6 +361,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (4) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/09 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009 S. 51, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/09 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009 S. 88, anzuwenden.
+(7) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie 2020/612/EU, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40229022","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
@@ -466,7 +470,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40229023","since":"2021-01-08","amended_by":"BGBl. I Nr. 13/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40242621","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
@@ -478,11 +482,13 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (7) § 18a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (8) Die §§ 3 Abs. 1 Z 2 und 3, 5 Abs. 2b, 2c, 4, 5a, 7 und 8 Z 1, 5 und 7, 6 Abs. 1 und 2, 10 Abs. 4 und 6, 13 Abs. 3 und 4, 14 Abs. 4, 16 Abs. 2 und 19 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 treten mit 1. Jänner 2021 in Kraft. §§ 14 Abs. 1a und 1b treten mit 1. Jänner 2020 in Kraft. 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (9) § 14 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2021 tritt mit 1. März 2021 in Kraft, § 14 Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2021 tritt mit 1. Juni 2021 in Kraft.
+(10) Die §§ 14a Abs. 1, 3 und 4, 14b Abs. 1, 15 Abs. 10, 18 Abs. 7 und 22 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 14e tritt mit 1. April 2022 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40147518","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40242622","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Bezugnahme auf Richtlinien**
 § 22. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2002/15/EG des europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35;
 - 2. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
+- 3. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018 S. 29.

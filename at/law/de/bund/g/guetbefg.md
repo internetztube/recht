@@ -13,7 +13,7 @@ language_status: "official"
 # Güterbeförderungsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147527","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40242601","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -24,21 +24,22 @@ language_status: "official"
 - 3. die Arbeitszeit von selbstständigen Kraftfahrern bei der gewerbsmäßigen Beförderung von Gütern mit solchen Kraftfahrzeugen.
 Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, gemäß ihrem § 2 Abs. 1 Z 2 nicht anzuwenden ist.
 (2) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 6 Abs. 1 bis 4, § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
-(3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10 und die Bestimmungen der Abschnitte VI bis VIII auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
+(3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10 und die Bestimmungen der Abschnitte VI, VII und X auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
 (4) Als Güter gemäß Abs. 1 gelten körperliche, bewegliche Sachen, auch dann, wenn sie keinen Verkehrswert haben.
 (5) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen die Gewerbeordnung 1994 mit der Maßgabe, dass das Güterbeförderungsgewerbe als reglementiertes Gewerbe gilt, auf das § 95 Abs. 2 der GewO 1994 anzuwenden ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40147528","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40242602","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT II**
 **Besondere Bestimmungen über die Konzession**
 **Konzessionspflicht und Arten der Konzessionen**
 § 2. (1) Die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen darf nur auf Grund einer Konzession ausgeübt werden, sofern dieses Bundesgesetz nichts anderes bestimmt (§ 4).
 (2) Konzessionen dürfen nur für folgende Arten der gewerbsmäßigen Güterbeförderung erteilt werden:
-- 1. für die Beförderung von Gütern mit Kraftfahrzeugen im innerstaatlichen Verkehr (innerstaatlicher Güterverkehr);
-- 2. für die Beförderung von Gütern mit Kraftfahrzeugen im grenzüberschreitenden Verkehr (grenzüberschreitender Güterverkehr).
-(3) Eine Konzession für den grenzüberschreitenden Güterverkehr berechtigt auch zur Ausübung des innerstaatlichen Güterverkehrs. Eine Konzession für den innerstaatlichen Güterverkehr berechtigt zu jeder Beförderung von Gütern mit Kraftfahrzeugen, bei der Ausgangsort und Ziel der Fahrt im Inland liegen.
+- 1. für die Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 1 im innerstaatlichen Verkehr;
+- 2. für die Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 1 im grenzüberschreitenden Verkehr
+- 3. für die Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 3 im grenzüberschreitenden Verkehr.
+(3) Konzessionen für den grenzüberschreitenden Güterverkehr berechtigen auch zur Ausübung des innerstaatlichen Güterverkehrs. Konzessionen für den innerstaatlichen Güterverkehr berechtigen zu jeder gewerbsmäßigen Güterbeförderung, bei der Ausgangsort und Ziel der Fahrt im Inland liegen. Konzessionen für die Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 1 berechtigen auch zur Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 3.
 (4) Wer ein Gewerbe gemäß Abs. 2 ausüben will, hat einen Antrag auf Erteilung einer Konzession bei der Behörde, die für den beabsichtigten Standort zuständig ist, einzubringen. Dem Antrag sind die Belege gemäß § 339 Abs. 3 Z 1 bis 3 GewO 1994 und die Nachweise der Konzessionsvoraussetzungen gemäß § 5 anzuschließen. Die Frist für die Bearbeitung des Antrags auf Erteilung einer Konzession richtet sich nach § 73 Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl.Nr 51, mit der Maßgabe, dass ab dem Zeitpunkt, zu dem alle erforderlichen Belege bei der Behörde eingelangt sind, eine Frist von drei Monaten gemäß Art. 11 Abs. 3 Verordnung (EG) Nr. 1071/09 nicht überschritten werden darf.
 
 ## § 3
@@ -64,7 +65,7 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
   - b) in Ausübung des Schienenersatzverkehrs bei Unterbrechung der Schienenwege, insbesondere im Falle eines Betriebsnotstandes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147531","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40242603","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Artikel 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
@@ -95,12 +96,10 @@ rechtskräftig bestraft wurde.
 - 8. die aus den Prüfungsgebühren zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission sowie
 - 9. die Voraussetzung für die Rückzahlung der Prüfungsgebühr bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe der rückzuzahlenden Prüfungsgebühr festzulegen.
 (7) Die Erteilung der Konzession erfordert neben der Erfüllung der im Abs. 1 angeführten Voraussetzungen
-- 1. bei einer natürlichen Person, dass sie Angehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (EWR-Angehöriger) und als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung in Österreich hat;
+- 1. bei einer natürlichen Person, dass sie Angehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWRAngehöriger) oder langfristig aufenthaltsberechtigter Drittstaatsangehöriger im Sinne der Richtlinie 2003/109/EG ist und als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung in Österreich hat;
 - 2. bei juristischen Personen und Personengesellschaften des Handelsrechts, dass sie ihren Sitz oder eine nicht nur vorübergehende Niederlassung in Österreich haben und die zur gesetzlichen Vertretung berufenen Organe oder geschäftsführungs- und vertretungsbefugten Gesellschafter EWR-Angehörige sind.
-(8) Der Landeshauptmann kann von den in Abs. 7 angeführten Voraussetzungen befreien, wenn hinsichtlich der Ausübung der Gewerbe durch österreichische Staatsangehörige oder österreichische Personengesellschaften oder juristische Personen mit dem Heimatstaat des Antragstellers Gegenseitigkeit besteht.
+(8) Der Landeshauptmann kann von den in Abs. 7 angeführten Voraussetzungen befreien, wenn hinsichtlich der Ausübung der Gewerbe durch österreichische Staatsangehörige oder österreichische Personengesellschaften oder juristische Personen mit dem Heimatstaat des Antragstellers formelle Gegenseitigkeit besteht.
 (9) Die in Abs. 7 und 8 angeführten Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession von der zur Erteilung der Konzession zuständigen Behörde zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt.
-(10) (Anm.: aufgehoben durch BGBl. I Nr. 17/1998)
-(11) (Anm.: aufgehoben durch BGBl. I Nr. 17/1998)
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40147532","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -192,17 +191,16 @@ Eine solche Berechtigung ist jedoch nicht erforderlich, wenn eine anders lautend
 (6) Bei der erstmaligen Vergabe und dem Entzug von Kontingenterlaubnissen sind die gesetzlichen beruflichen Vertretungen zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40073440","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40242604","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 § 9. (1) Der Unternehmer hat dafür zu sorgen, dass die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet mitgeführt werden.
 (2) Der Lenker hat die Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen bei jeder Güterbeförderung über die Grenze während der gesamten Fahrt vollständig ausgefüllt und erforderlichenfalls entwertet im Kraftfahrzeug mitzuführen und den Aufsichtsorganen (§ 21) auf Verlangen auszuhändigen.
-(3) Jeder Unternehmer, der veranlasst, dass eine Fahrt durch Österreich durchgeführt wird, für die gemäß der Verordnung (EG) Nr. 3298/94, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, (Ökopunkteverordnung) Ökopunkte zu entrichten sind, hat dem Fahrer vor Antritt der Fahrt die entsprechende Anzahl von Ökopunkten zu übergeben. Wird ein Umweltdatenträger benützt, hat sich der Unternehmer davon zu überzeugen, dass ausreichend Ökopunkte zur Verfügung stehen und dass der Umweltdatenträger einwandfrei funktioniert. Er hat weiters den Fahrer darüber zu belehren, welche Maßnahmen dieser zur Einhaltung der Ökopunkteverordnung zu treffen hat.
-(4) Die Aufsichtsorgane haben das Mitführen der Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen sowie die ordnungsgemäße Entrichtung der Ökopunkte zu kontrollieren und gegebenenfalls einen entsprechenden Kontrollvermerk anzubringen. Nähere Bestimmungen über die Kontrolle und den Kontrollvermerk sind durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie zu erlassen.
+(Anm.: Abs. 3 aufgehoben durch Z 4, BGBl. I Nr. 18/2022)
+(4) Die Aufsichtsorgane haben das Mitführen der Nachweise über die in § 7 Abs. 1 angeführten Berechtigungen zu kontrollieren. Nähere Bestimmungen über die Kontrolle sind durch Verordnung der Bundesministerin/des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu erlassen.
 (5) Wird die Güterbeförderung ohne die in § 7 Abs. 1 angeführten Berechtigungen durchgeführt oder wird gegen unmittelbar anwendbare Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verstoßen, so haben die Behörden, in deren örtlichen Wirkungsbereich sich das Kraftfahrzeug befindet, oder die ihr zur Verfügung stehenden Organe der Straßenaufsicht sowie an Grenzübergängen die diesen zugeordneten Organe, die Unterbrechung der Beförderung anzuordnen. Solange die Anordnung der Unterbrechung aufrecht ist, darf das Kraftfahrzeug nur nach den Weisungen der Behörde oder deren Organe in Betrieb genommen werden. Bei drohender Zuwiderhandlung gegen die Anordnung der Unterbrechung oder gegen die Weisungen sind die Behörde und deren Organe berechtigt, die Fortsetzung der Güterbeförderung durch angemessene Zwangsmaßnahmen, wie Abnahme der Fahrzeugschlüssel, Absperren der Fahrzeuge, Anlegen von technischen Sperren und Abstellen an einem geeigneten Ort, zu verhindern. Die Zwangsmaßnahmen sind aufzuheben, wenn der Grund für ihre Anordnung weggefallen ist.
 (6) Wird die Anordnung der Unterbrechung der Güterbeförderung nicht aufgehoben, so hat die Behörde die Güterbeförderung mit Bescheid bis zu dem Zeitpunkt zu untersagen, bis das einzuleitende Verfahren abgeschlossen und die verhängte Strafe vollzogen ist oder eine Sicherheit gemäß §§ 37, 37a VStG 1991 geleistet wurde. Bei der Untersagung hat die Behörde auch darüber zu entscheiden, was mit dem Kraftfahrzeug oder dem beförderten Gut nach dem Grundsatz der Verhältnismäßigkeit zu geschehen hat. Ein Rechtsmittel gegen den Untersagungsbescheid hat keine aufschiebende Wirkung.
 (7) Stellt das Grenzzollamt fest, dass die beabsichtigte Güterbeförderung ohne die gemäß § 7 Abs. 1 erforderlichen Berechtigungen durchgeführt wird, so hat es eine Maßnahme nach Abs. 5 zu veranlassen sowie erforderlichenfalls zu veranlassen, dass ein Verfahren gemäß Abs. 6 durchgeführt wird.
 (8) Bei Übertretungen von Abkommen mit Staatengemeinschaften über die grenzüberschreitende Güterbeförderung mit Kraftfahrzeugen, Vereinbarungen gemäß § 8 Abs. 3 sowie einer Verordnung gemäß § 8 Abs. 5 können die erforderliche Bewilligung oder die Kontingenterlaubnis zeitlich oder im Wiederholungsfall auf Dauer entzogen werden. Die §§ 87 und 88 GewO 1994 bleiben hiervon unberührt. Der Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis ist zunächst anzudrohen und mit einer Kürzung der Gesamtanzahl der dem Unternehmer für den in Betracht kommenden Vertragspartner zur Verfügung stehenden Kontingenterlaubnis je nach Schwere der Übertretung für höchstens vier Monate zu verbinden. Dabei ist der Transport in seiner Gesamtheit zu beurteilen. Auch Begehungen im Ausland können zum Entzug der erforderlichen Bewilligung oder der Kontingenterlaubnis führen.
-(9) Der Bundesminister für Verkehr, Innovation und Technologie kann Unternehmen zur Programmierung von Umweltdatenträgern gemäß den Bestimmungen der Verordnung (EG) Nr. 3298/94, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, ermächtigen. Auf die Ermächtigung besteht kein Rechtsanspruch. Für die Programmierung eines Umweltdatenträgers kann ein Kostenbeitrag bis zu 16 Euro eingehoben werden. Mit der Ermächtigung ist auch die Verpflichtung zur Entwertung der Ökopunkte verbunden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40147535","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -279,35 +277,40 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 § 18. Die Bestimmungen der §§ 12 bis 17 finden auf die Beförderung von Postsendungen keine Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40147536","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40242605","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT V**
 **Ausbildung der Lenker**
 **Fahrerqualifizierungsnachweis**
-§ 19. (1) Unbeschadet § 14 GGBG, BGBl. I Nr. 145/1998, haben Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1,
-- 1. die Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
-- 2. Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden, und
-denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erstmals erteilt wurde, einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+§ 19. (1) Unbeschadet des § 14 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, haben Lenker,
+- 1. die Kraftfahrzeuge gemäß § 1 Abs. 1 lenken, für die eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erforderlich ist,
+- 2. die
+  - a) Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
+  - b) Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden,
+und
+- 3. denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde,
+einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (2) In Abs. 1 Z 1 und 2 genannte Lenker, denen vor dem 10. September 2009 eine Lenkberechtigung für die Klassen C1 oder C erstmals erteilt wurde, haben ab dem 10. September 2014 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
 (3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von
 - 1. Kraftfahrzeugen, deren nach den kraftfahrrechtlichen Bestimmungen zulässige Höchstgeschwindigkeit nicht über 45 km/h liegt;
-- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind;
+- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird;
 - 3. Kraftfahrzeugen, die zum Zweck der technischen Entwicklung, zu Reparatur- oder Wartungszwecken Prüfungen auf der Straße unterzogen werden, sowie Neufahrzeugen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
-- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden;
+- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden, einschließlich Kraftfahrzeugen, die für nichtgewerbliche Transporte für humanitäre Hilfe eingesetzt werden;
 - 5. Kraftfahrzeugen, die beim Fahrunterricht zum Erwerb einer Lenkberechtigung oder der Grundqualifikation eingesetzt werden;
 - 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden;
-- 7. Kraftfahrzeugen zur Beförderung von Material oder Ausrüstung, das der Lenker zur Ausübung seines Berufs verwendet, sofern es sich beim Lenken des Fahrzeugs nicht um die Hauptbeschäftigung des Fahrers handelt.
+- 7. Kraftfahrzeugen zur Beförderung von Material, Ausrüstung oder Maschinen, das bzw. die der Lenker zur Ausübung seines Berufs verwendet, sofern es sich beim Lenken des Fahrzeugs nicht um die Hauptbeschäftigung des Fahrers handelt.
 (4) Als Fahrerqualifizierungsnachweise gelten:
-- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG oder
+- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG, oder
 - 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
-- 3. eine von der zuständigen Behörde eines Mitgliedstaates vorgenommene Eintragung auf einer gemäß der Verordnung (EG) Nr. 1072/09 ausgestellten Fahrerbescheinigung.
+- 3. eine von der zuständigen Behörde eines Mitgliedstaates vorgenommene Eintragung des Unionscodes „95“ auf einer gemäß der Verordnung (EG) Nr. 1072/2009 ausgestellten Fahrerbescheinigung.
+Fahrerbescheinigungen, auf denen der Unionscode ‚95‘ nicht vermerkt ist und die gemäß Artikel 5 der Verordnung (EG) Nr. 1072/2009, und insbesondere dessen Abs. 7, vor dem 23. Mai 2020 zum Nachweis der Erfüllung der Ausbildungsanforderungen nach der Richtlinie 2003/59/EG ausgestellt wurden, werden bis zum Ablauf ihrer Gültigkeitsdauer als Fahrerqualifizierungsnachweis anerkannt.
 (5) Für Lenker, die in § 19c genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40081342","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 19a","id":"NOR40242606","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Grundqualifikation**
-§ 19a. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1 oder C, erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht. Der Nachweis der Grundqualifikation einer dieser Klassen gilt als Nachweis der Grundqualifikation für die anderen Klassen.
+§ 19a. (1) Lenker von Kraftfahrzeugen gemäß § 1 Abs. 1, denen nach dem 9. September 2009 eine Lenkberechtigung für die Klassen C1, C1E, C oder CE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht. Der Nachweis der Grundqualifikation einer dieser Klassen gilt als Nachweis der Grundqualifikation für die anderen Klassen.
 (2) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen sind zu berufen:
 - 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
@@ -393,7 +396,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 § 22. Über Art. 24 Verordnung (EG) Nr. 1071/09 und Art. 11 Verordnung (EG) Nr. 1072/09 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40193100","since":"2017-05-23","amended_by":"BGBl. I Nr. 62/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40242607","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT VII**
 **Strafbestimmungen**
@@ -407,7 +410,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 - 7. andere als die in Z 1 bis 6 genannten Gebote oder Verbote dieses Bundesgesetzes oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
 - 8. nicht dafür sorgt, dass die gemäß der Verordnung (EG) Nr. 1072/09 erforderlichen Gemeinschaftslizenzen oder Fahrerbescheinigungen oder Art. 8 Abs. 3 der Verordnung (EG) Nr. 1072/09 entsprechende Belege an den Lenker ausgehändigt, während der Beförderung mitgeführt und auf Verlangen den Aufsichtsorganen ausgehändigt werden;
 - 9. Bestimmungen gemäß der Verordnung (EG) Nr. 1071/09 und der Verordnung (EG) Nr. 1072/09 verletzt;
-- 10. einen von einer nicht gemäß § 9 Abs. 9 ermächtigten Stelle programmierten Umweltdatenträger benützt.
+(1a) Wer als Versender, Spediteur, Auftragnehmer und Unterauftragnehmer eine Güterbeförderung in Auftrag gegeben hat, obwohl er hätte wissen müssen, dass dadurch die Bestimmungen der Kapitel II oder III der Verordnung (EG) Nr. 1072/2009 verletzt werden, begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 7 267 Euro zu ahnden ist.
 (2) Eine Verwaltungsübertretung begeht, die mit einer Geldstrafe bis zu 726 Euro zu ahnden ist, wer als Lenker
 - 1. § 6 Abs. 3 oder 4 zuwiderhandelt;
 - 2. § 9 Abs. 2 zuwiderhandelt;
@@ -415,7 +418,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 - 4. eine gemäß der Verordnung (EG) Nr. 1072/09 erforderliche Gemeinschaftslizenz und Fahrerbescheinigung oder Art. 8 Abs. 3 der Verordnung (EG) Nr. 1072/09 entsprechende Belege nicht mitführt oder auf Verlangen den Aufsichtsorganen nicht aushändigt;
 - 5. sonstige Bestimmungen gemäß der Verordnung (EG) Nr. 1071/09 oder der Verordnung (EG) Nr. 1072/09 oder anderer unmittelbar anwendbarer Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verletzt, sofern dies nicht nach anderen Vorschriften zu bestrafen ist.
 (3) Strafbar nach Abs. 1 Z 3, Z 6 oder Z 8 ist ein Unternehmer auch dann, wenn er die in §§ 7 bis 9 genannten Verpflichtungen oder die in der Verordnung (EG) Nr. 1072/09 normierten Gebote und Verbote im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte. Stellt die Übertretung zugleich einen schwersten Verstoß gemäß Anhang IV der Verordnung (EG) Nr. 1071/09 dar, ist die zuständige Behörde des Niederlassungsmitgliedstaates davon zu verständigen.
-(4) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1 und 2 sowie Z 5 bis 7 hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3 und Z 8 bis 10 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der GewO 1994 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
+(4) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1 und 2 sowie Z 5 bis 7 hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, 8 und 9 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der GewO 1994 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
 (5) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 (6) Von den eingehobenen Strafgeldern fließen 30 vH der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Weitere 70 vH fließen dem Österreichischen Verkehrssicherheitsfonds zu.
 (7) Wurde die Bestellung eines Geschäftsführers nach § 39 der Gewerbeordnung 1994 oder nach anderen Verwaltungsvorschriften genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Strafen gegen ihn zu verhängen. Dies gilt sinngemäß auch für den Fall der Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
@@ -426,11 +429,12 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 - 4. geleistete Nachtarbeit nicht gemäß § 24e Abs. 2 ausgleicht,
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (9) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 24f verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
+(10) Wer als Inhaber einer ermächtigten Ausbildungsstätte seine Pflichten gemäß § 13a der Grundqualifikations- und Weiterbildungsverordnung – Berufskraftfahrer (GWB), BGBl. II Nr. 139/2008, in der jeweils geltenden Fassung, verletzt, begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 2 000 Euro zu ahnden ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40026660","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40242608","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
-§ 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+§ 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 und 9 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40204098","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -511,7 +515,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 § 24f. Jeder selbstständige Kraftfahrer hat Aufzeichnungen über die von ihm geleistete Arbeitszeit zu führen und diese mindestens 2 Jahre lang aufzubewahren. Diese Aufzeichnungen sind der Behörde nach Aufforderung lückenlos und geordnet nach Datum zur Verfügung zu stellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40147540","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40242609","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT X**
 **Schluß- und Übergangsbestimmungen**
@@ -520,11 +524,11 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/09 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009 S. 51, anzuwenden.
 (3) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
 (4) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1072/09 verwiesen wird, ist die Verordnung (EG) Nr. 1072/2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs, ABl. Nr. L 300 vom 14.11.2009 S. 72, anzuwenden.
-(5) Soweit in diesem Bundesgesetz auf die Ökopunkteverordnung verwiesen wird, ist die Verordnung (EG) Nr. 3298/94 über verfahrenstechnische Einzelheiten im Zusammenhang mit dem System von Transitrechten (Ökopunkten) für Lastkraftwagen im Transit durch Österreich, begründet durch Artikel 11 des Protokolls Nr. 9 zur Akte über den Beitritt Norwegens, Österreichs, Finnlands und Schwedens, ABl. Nr. L 341 vom 30.12.1994 S. 20, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, ABl. Nr. L 241 vom 26.09.2000 S. 18, anzuwenden.
-(6) Soweit in diesem Bundesgesetz auf die Richtlinie 91/439/EWG verwiesen wird, ist die Richtlinie 91/439/EWG über den Führerschein, ABl. Nr. L 237 vom 24.08.1991 S. 1, zuletzt geändert durch die Richtlinie 2009/112/EG, ABl. Nr. L 223 vom 26.08.2009 S. 26, anzuwenden.
+(5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/109/EG verwiesen wird, ist die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.1.2004 S. 44, in der Fassung der Richtlinie 2011/51/EU, ABl. Nr. L 132 vom 19.5.2011 S. 1, anzuwenden.
+(6) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie 2020/612/EU, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40147541","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40270544","since":"2022-03-18","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Übergangsbestimmungen**
 § 26. (1) Berechtigungen zur gewerbsmäßigen Beförderung von Gütern im Umfang des § 5 Abs. 1 dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, die auf Grund der bisher in Geltung gestandenen Vorschriften erlangt oder aufrechterhalten worden sind, gelten nach Maßgabe ihres sachlichen Inhaltes und der folgenden Bestimmungen als entsprechende Berechtigungen im Sinne der Bestimmungen dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, und der Gewerbeordnung 1994.
@@ -544,17 +548,17 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 § 27. Mit der Vollziehung ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des § 14 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40147542","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 27a","id":"NOR40242611","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Bezugnahme auf Richtlinien**
 § 27a. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002 S. 35;
-- 2. Richtlinie 84/647/EWG, ABl. Nr. L 335 vom 22. Dezember 1984,
-S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990, S 46,
+- 2. Richtlinie 2006/1/EG über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr, ABl. Nr. L 33 vom 04.02.2006 S. 82;
 - 3. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
+- 4. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018 S. 29.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40217616","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40242612","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Inkrafttreten**
 § 28. (1) § 3 Abs. 3 und § 6 Abs. 1 (Anm.: richtig: idF BGBl. I Nr. 17/1998) treten mit 1. September 1995 in Kraft.
@@ -563,3 +567,4 @@ S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990
 (4) Der Entfall des § 20 Abs. 7, § 20 Abs. 8 und § 21a samt Überschrift jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 24a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (6) § 21 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(7) § 1 Abs. 3, § 5 Abs. 7 Z 1 und 8, § 9 Abs. 4, § 19 Abs. 1, 3 und 4, § 19a Abs. 1, § 23 Abs. 1a, 4 und 10, § 24, § 25 Abs. 5 und 6 und § 27a Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft; gleichzeitig treten § 9 Abs. 3 und 9 und § 23 Abs. 1 Z 10 außer Kraft. § 19d tritt mit 1. April 2022 in Kraft. § 1 Abs. 1 und 2, § 2 Abs. 3a, § 5 Abs. 1 und 1b und § 26 Abs. 10 treten mit 21. Mai 2022 in Kraft. Anträge auf Erteilung einer Konzession für die gewerbsmäßige Beförderung von Gütern gemäß § 1 Abs. 1 Z 3 und Anmeldungen für die Prüfung der fachlichen Eignung (§ 5 Abs. 4) sind bereits ab dem der Kundmachung folgenden Tag zulässig.

@@ -522,7 +522,7 @@ zu betreiben (Betriebspflicht);
 - 2. Anrufsammeltaxis Taxiverkehre, die Fahrgäste nach telefonischer Vorbestellung mit eigens als Anrufsammeltaxi gekennzeichneten Taxis zu festen Abfahrtszeiten von besonders bezeichneten Abfahrtsstellen gegen einen fixen Fahrpreis zu einem gewünschten Fahrziel innerhalb eines vorgegebenen abgegrenzten Betriebsgebietes befördern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40147482","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40242630","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Abschnitt IV**
 **Bestimmungen über die Fahrzeuge**
@@ -532,7 +532,7 @@ zu betreiben (Betriebspflicht);
 - 1. Omnibusse mit Ausnahme von Oberleitungsomnibussen,
 - 2. Omnibusanhänger,
 - 3. Gelenkkraftfahrzeuge,
-- 4. im innerstaatlichen Kraftfahrlinienverkehr sowie im grenzüberschreitenden Kraftfahrlinienverkehr, der innerhalb der Grenzzone betrieben wird, in Ausnahmefällen auch Fahrzeuge des mit Personenkraftwagen betriebenen Mietwagengewerbes auf Grund besonderer Bewilligung durch die Konzessionsbehörde. Als Grenzzone wird ein Gebiet bezeichnet, das einen Radius von jeweils 30 km ab der Grenzübertrittstelle umfasst.
+- 4. im innerstaatlichen Kraftfahrlinienverkehr sowie im grenzüberschreitenden Kraftfahrlinienverkehr, der innerhalb der Grenzzone betrieben wird, in Ausnahmefällen auch Fahrzeuge des Personenbeförderungsgewerbes mit Pkw (Taxi) auf Grund besonderer Bewilligung durch die Konzessionsbehörde. Als Grenzzone wird ein Gebiet bezeichnet, das einen Radius von jeweils 30 km ab der Grenzübertrittstelle umfasst.
 (3) Fahrzeuge nach Abs. 2 Z 1 dürfen zur Gepäcksbeförderung Anhänger mitführen, die den Bestimmungen des KFG 1967 entsprechen.
 (4) Die als Linienfahrzeuge eingesetzten Omnibusse müssen an der Fahrzeugfront mit einer Fahrzielanzeige ausgestattet sein. Falls diese nicht selbstleuchtend ist, muß sie während der Dämmerung, bei Dunkelheit oder Nebel oder, wenn es die Witterung sonst erfordert, mit weißem Licht ausreichend beleuchtet sein, darf jeoch nicht blenden. Im Ortslinienverkehr kann die Aufsichtsbehörde die Ausrüstung der Linienfahrzeuge mit selbstleuchtenden oder beleuchtbaren Linienbezeichnungen zusätzlich anordnen. Nach Maßgabe der technischen Möglichkeit soll das Fahrziel auch auf der rechten Seite des Linienfahrzeuges nach Abs. 2 Z 1 bis 3 angegeben werden.
 
@@ -590,46 +590,45 @@ In Verkehrsverbünden kann diese Meldung auch von den Verkehrsverbundorganisatio
 § 44. Fahrgäste haben bei Benützung der Linienfahrzeuge die behördlich genehmigten Beförderungsbedingungen zu beachten und den sich darauf beziehenden Anordnungen des Unternehmers und der im Fahrdienst tätigen Personen Folge zu leisten, widrigenfalls sie von der Fahrt ausgeschlossen werden können.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40147489","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 44a","id":"NOR40242631","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Abschnitt V**
 **Bestimmungen über die Aus- und Weiterbildung von Fahrzeuglenkern**
 **Fahrerqualifizierungsnachweis**
-§ 44a. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs,
+§ 44a. (1) Lenkerinnen bzw. Lenker von Omnibussen des Kraftfahrlinienverkehrs,
 - 1. die Staatsangehörige eines Mitgliedstaates der Europäischen Union oder
 - 2. Staatsangehörige eines Drittlandes sind und die von einem in einem Mitgliedstaat niedergelassenen Unternehmen beschäftigt oder eingesetzt werden, und
-denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
-(2) In Abs. 1 Z 1 und 2 genannte Lenker von Omnibussen des Kraftfahrlinienverkehrs denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben ab dem 10. September 2013 einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
-(3) Ausgenommen von den Bestimmungen der Abs. 1 und 2 sind Lenker von:
+denen eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erteilt wurde, haben einen von der zuständigen Behörde eines Mitgliedstaates ausgestellten Fahrerqualifizierungsnachweis mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+(2) Ausgenommen von den Bestimmungen des Abs. 1 sind Lenkerinnen bzw. Lenker von:
 - 1. Kraftfahrzeugen, deren höchstzulässige Bauartgeschwindigkeit nicht über 45 km/h liegt;
-- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind;
+- 2. Kraftfahrzeugen, die von den Streitkräften, dem Katastrophenschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften eingesetzt werden oder ihrer Kontrolle unterstellt sind, wenn die Beförderung im Rahmen der diesen Diensten zugewiesenen Aufgaben ausgeführt wird;
 - 3. Kraftfahrzeugen, die zum Zweck der technischen Entwicklung, zu Reparatur- oder Wartungszwecken Prüfungen auf der Straße unterzogen werden, sowie Neufahrzeugen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
-- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden;
-- 5. Kraftfahrzeugen, die beim Fahrunterricht zum Erwerb einer Lenkberechtigung oder der Grundqualifikation eingesetzt werden;
-- 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden.
-(4) Als Fahrerqualifizierungsnachweise gelten:
-- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG des Rates vom 29.07.1991, ABl. Nr. L 237 vom 24.08.1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29.09.2003, ABl. Nr. L 284, S. 1, oder
-- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
-- 3. eine von der zuständigen Behörde eines Mitgliedstaates ausgestellte Bescheinigung, mit der das Vorliegen der gemäß der Richtlinie 2003/59/EG geforderten Grundqualifikation oder Weiterbildung bestätigt wird.
-(5) Für Lenker, die in § 44d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
+- 4. Kraftfahrzeugen, die in Notfällen oder für Rettungsaufgaben eingesetzt werden, einschließlich Fahrzeugen, die für nichtgewerbliche Transporte für humanitäre Hilfe eingesetzt werden;
+- 5. Kraftfahrzeugen, die beim Fahrunterricht zum Erwerb einer Lenkberechtigung oder der Grundqualifikation eingesetzt werden, sofern diese nicht für die gewerbliche Beförderung von Gütern und Personen eingesetzt werden;
+- 6. Kraftfahrzeugen, die im Rahmen der Lehrberufsausbildung zur Berufskraftfahrerin bzw. zum Berufskraftfahrer innerhalb von Österreich eingesetzt werden;
+- 7. Kraftfahrzeugen, für die ein Führerschein der Klassen D oder D1 erforderlich ist und die vom Wartungspersonal ohne Fahrgäste zu einer Wartungsstätte oder wieder zurück gefahren werden, die sich in der Nähe des nächsten, vom Verkehrsunternehmer genutzten Wartungsstandorts befindet, sofern das Führen des Fahrzeugs nicht die Hauptbeschäftigung der Fahrerin bzw. des Fahrers darstellt;
+(3) Als Fahrerqualifizierungsnachweise gelten:
+- 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des harmonisierten Codes „95“ der Union gemäß Anhang I der Richtlinie 2006/126/EG oder
+- 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG.
+(4) Für Lenkerinnen bzw. Lenker, die in § 44d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40147490","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 44b","id":"NOR40242632","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Grundqualifikation**
-§ 44b. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
+§ 44b. (1) Lenkerinnen bzw. Lenker von Omnibussen des Kraftfahrlinienverkehrs, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klassen D1, D1E, D oder DE erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
 (2) Die Prüfungskommissionen sind vom Landeshauptmann bzw. von der Landeshauptfrau zu bestellen. In diese Kommissionen sind zu berufen:
-- 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
+- 1. eine geeignete rechtskundige Bedienstete bzw. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzende bzw. Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
-Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann bzw. die Landeshauptfrau die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
-(3) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat für die Erlangung der Grundqualifikation durch Verordnung festzulegen:
+Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann bzw. die Landeshauptfrau die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist eine bzw. ein gemäß § 8 Verordnung des Bundesministers für Wissenschaft und Verkehr über die Fahrprüfung (Fahrprüfungsverordnung – FSGPV), BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 415/2020, bestellte Fahrprüferin bzw. bestellter Fahrprüfer zu berufen.
+(3) Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat für die Erlangung der Grundqualifikation durch Verordnung festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form und Dauer der Prüfung,
-- 3. die Anforderungen an die Prüfer,
+- 3. die Anforderungen an die Prüferinnen bzw. Prüfer,
 - 4. nähere Bestimmungen über die Anberaumung der Termine,
 - 5. die auszustellenden Bescheinigungen,
 - 6. nähere Bestimmungen über die Wiederholung der Prüfung,
-- 7. der vom Prüfling zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse des Prüflings Bedacht genommen werden kann,
+- 7. der von den Prüflingen zu zahlende, dem besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Kostenbeitrag, wobei auch auf die wirtschaftlichen Verhältnisse der Prüflinge Bedacht genommen werden kann,
 - 8. die aus den Kostenbeiträgen zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission,
 - 9. die Voraussetzung für die Rückzahlung des Kostenbeitrags bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe des rückzuzahlenden Kostenbeitrags und
 - 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
@@ -693,7 +692,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40184992","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40242633","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
@@ -711,6 +710,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 - 3. an Tagen, an denen er Nachtarbeit leistet, die gemäß § 60 Abs. 1 erlaubte Tagesarbeitszeit überschreitet oder
 - 4. geleistete Nachtarbeit nicht gemäß § 60 Abs. 2 ausgleicht,
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
+(11) Wer als Inhaberin bzw. Inhaber einer ermächtigten Ausbildungsstätte ihre bzw. seine Pflichten gemäß § 13a der Grundqualifikations- und Weiterbildungsverordnung – Berufskraftfahrer (GWB), BGBl. II Nr. 139/2008, in der jeweils geltenden Fassung, verletzt, begeht eine Verwaltungsübertretung und ist gemäß § 23 Abs. 10 des Güterbeförderungsgesetzes 1995 zu bestrafen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40184993","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
@@ -722,17 +722,27 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40184994","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
+<!-- {"label":"§ 49","id":"NOR40242634","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Verweisungen**
 § 49. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009, S. 51 anzuwenden.
 (3) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009, S. 88 anzuwenden.
 (4) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S. 91, anzuwenden.
-(5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr, ABl. Nr. L 226 vom 10.09.2003, S. 4, in der Fassung der Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019, S. 241, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1370/2007 verwiesen wird, ist die Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates ABl. Nr. L 315 vom 03.12.2007, S. 1, anzuwenden.
 (8) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 181/2011 verwiesen wird, ist dies die Verordnung (EU) Nr. 181/2011 vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EU) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1, in der jeweils geltenden Fassung.
+(9) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie (EU) 2020/612, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
+
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40242637","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+
+**Bezugnahme auf Richtlinien**
+§ 49a. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35;
+- 2. Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, in der Fassung der Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35;
+- 3. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018, S. 29.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40151200","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
@@ -741,7 +751,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40204074","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 51","id":"NOR40242635","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -750,6 +760,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (4) § 9 Abs. 3, § 33 Abs. 1 sowie § 47 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (5) Der Entfall des § 21 samt Überschrift und die Änderung des § 50 samt Überschrift in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (6) § 4a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(7) Die § 39 Abs. 2, § 44a, § 44b, § 44c, § 44d, § 47 Abs. 11, § 49 Abs. 5 und 9 sowie § 49a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 44e tritt mit 1. April 2022 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40170321","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
