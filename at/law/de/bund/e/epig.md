@@ -252,7 +252,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (5) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40234496","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 5a","id":"NOR40242812","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
 
 **Durchführung von Screeningprogrammen im Rahmen der Bekämpfung von COVID-19**
 § 5a. (1) Der für das Gesundheitswesen zuständige Bundesminister kann, soweit dies zur Beurteilung der bereits gesetzten Bekämpfungsmaßnahmen, zur Planung der weiteren Bekämpfungsstrategie, zum Schutz bestimmter von der Pandemie besonders betroffener Personengruppen oder zur Sicherung der Funktionsfähigkeit des Gesundheitssystems notwendig ist, Screeningprogramme
@@ -261,6 +261,11 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 - 3. zum Screening von bestimmten Bevölkerungsgruppen, bei denen aufgrund des bisherigen Krankheitsverlaufes mit einer Infektion gerechnet werden kann;
 - 4. zum Screening von Berufsgruppen, die auf Grund ihrer Tätigkeit einem erhöhten Risiko einer COVID-19-Infektion ausgesetzt sind;
 durchführen. Dazu werden geeignete Testmethoden für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 oder Antikörpertests zur Bestätigung einer durchgemachten Infektion oder zum Nachweis einer erworbenen Immunität verwendet. Soweit derartige Programme nur ein Bundesland betreffen, kann der Landeshauptmann als datenschutzrechtlicher Verantwortlicher (Art. 4 Z 7 DSGVO) mit Zustimmung des Bundesministers entsprechende Screeningprogramme innerhalb des jeweiligen Bundeslandes durchführen.
+(1a) Der für das Gesundheitswesen zuständige Bundesminister hat im Einvernehmen mit dem Bundesminister für Finanzen unter Berücksichtigung der jeweiligen epidemiologischen Situation, der zu erwartenden positiven Auswirkung auf die Bekämpfung von COVID-19 und der zu erwartenden Effizienz mit Verordnung festzulegen,
+- 1. zu welchen konkreten Zwecken gemäß Abs. 1 Z 1 bis 4,
+- 2. mit welchen Testmethoden und
+- 3. mit welcher Testhäufigkeit
+Screeningprogramme gemäß Abs. 1 auf Kosten des Bundes nach § 36 Abs. 1 lit. a dieses Bundesgesetzes durchgeführt werden dürfen.
 (2) Im Rahmen der Screeningprogramme dürfen folgende Datenkategorien verarbeitet werden:
 - 1. Daten zur Identifikation der an einem Screeningprogramm teilnehmenden Person (Vor- und Zuname, Geschlecht, Geburtsdatum; die Sozialversicherungsnummer, falls verfügbar),
 - 2. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse),
@@ -564,6 +569,27 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (6) Datenschutzrechtlich Verantwortliche gemäß Art. 4 Z 7 DSGVO ist die jeweils zuständige Bezirksverwaltungsbehörde als Gesundheitsbehörde. Die Bundesrechenzentrum GmbH ist hinsichtlich der Übermittlung der gemäß Abs. 3 bekannt gegebenen Daten Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO. Die Verpflichtungen nach § 28 Abs. 3 DSGVO sind einzuhalten. Die bekannt gegebenen Daten sind durch die Bundesrechenzentrum GmbH unmittelbar nach Übermittlung an die zuständige Bezirksverwaltungsbehörde zu löschen. Geeignete Datensicherheitsmaßnahmen gemäß § 32 DSGVO sind vorzusehen.
 (7) Art. 13 und 14, Art. 18 und Art. 21 DSGVO finden gemäß Art. 23 Abs. 1 lit. e DSGVO keine Anwendung.
 
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40242723","since":"2022-03-18"} -->
+
+§ 25b. (1) In einer Anordnung nach § 25 kann geregelt werden, dass die für die Grenzübertrittsstelle und die für den Wohnsitz oder Aufenthalt örtlich zuständige Bezirksverwaltungsbehörde als Gesundheitsbehörde sowie Beförderungsunternehmen, die Personen aus Staaten oder Gebieten mit Vorkommen von COVID-19 in das Bundesgebiet befördern, berechtigt sind, die in Abs. 2 genannten Daten zu kontrollieren.
+(2) Daten gemäß Abs. 1 sind:
+- 1. Daten gemäß § 25a Abs. 2,
+- 2. Nachweis über eine lediglich geringe epidemiologische Gefahr gemäß § 25 Abs. 3 Z 1 lit. b,
+- 3. Staatsbürgerschaft,
+- 4. Wohnsitz oder gewöhnlicher Aufenthalt,
+- 5. Lichtbildausweis gemäß § 5 des Amtssitzgesetzes, BGBl. I Nr. 54/2021, in der jeweils geltenden Fassung,
+- 6. Aufenthaltsberechtigung, Aufenthaltstitel oder Dokumentation des Aufenthaltsrechts nach dem Niederlassungs- und Aufenthaltsgesetz, BGBl. I Nr. 100/2005, in der jeweils geltenden Fassung, oder dem Asylgesetz 2005, BGBl. I Nr. 100/2005, in der jeweils geltenden Fassung, die zum Aufenthalt in Österreich berechtigen,
+- 7. Bestätigung über die Antragstellung gemäß Art. 18 Abs. 1 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft, ABl. L Nr. 29 vom 31.01.2020 S 7 (Austrittsabkommen),
+- 8. Nachweis über die Eigenschaft als Personal diplomatischer Missionen oder konsularischer Vertretungen,
+- 9. Nachweis über ein Anstellungsverhältnis bei einer internationalen Organisation,
+- 10. Nachweis über ein Dienstverhältnis zu einer inländischen Gebietskörperschaft oder einer inländischen Körperschaft öffentlichen Rechts, wobei der Dienstort im Ausland liegt oder die Dienstverrichtung im Ausland erfolgt, soweit die Tätigkeit dieser Körperschaft im Ausland im Interesse der Republik Österreich liegt,
+- 11. Nachweis über die Inanspruchnahme medizinischer Behandlungen,
+- 12. Nachweis über das Vorliegen von Ausnahmen von Verkehrsbeschränkungen gemäß § 25, sofern sie nicht von den Z 3 bis 11 erfasst sind.
+(3) Das jeweilige Beförderungsunternehmen kann verpflichtet werden, sicherzustellen, dass die ihm gemäß Abs. 2 Z 1 bis 11 bekannt gegebenen personenbezogenen Daten an die für die Grenzübertrittsstelle örtlich zuständige Bezirksverwaltungsbehörde übermittelt werden. Diese hat die Daten unverzüglich an die für den Wohnsitz oder Aufenthalt zuständige Bezirksverwaltungsbehörde zu übermitteln. Die Übermittlung hat jeweils unter Einhaltung geeigneter Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO, insbesondere in Form von Verschwiegenheitspflichten, Informationsverpflichtungen sowie Weiterverarbeitungsverboten, zu erfolgen. Bei elektronischer Übermittlung ist das Originalformular nach derselben zu vernichten.
+(4) Das Beförderungsunternehmen bzw. die für die Grenzübertrittsstelle örtlich zuständige Bezirksverwaltungsbehörde hat die bekannt gegebenen Daten spätestens nach Ablauf von 28 Tagen nach Übermittlung an die zuständige Bezirksverwaltungsbehörde zu löschen.
+(5) Hinsichtlich des Zwecks, der Verarbeitung, Speicherung und Löschung der Daten sowie der datenschutzrechtlichen Verantwortlichkeit gilt § 25a Abs. 5 bis 7 sinngemäß, wobei datenschutzrechtlich Verantwortlicher gemäß Art. 4 Z 7 DSGVO das Beförderungsunternehmen in Bezug auf die von diesem erhobenen Daten ist.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12130010","since":"1947-08-22"} -->
 
@@ -739,11 +765,11 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40232017","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 36","id":"NOR40242718","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
 
 **Kostenbestreitung aus dem Bundesschatz.**
 § 36. (1) Aus dem Bundesschatz sind zu bestreiten:
-- a) die Kosten von Screeningprogrammen nach § 5a;
+- a) die Kosten von Screeningprogrammen auf Grund einer Verordnung gemäß § 5a Abs. 1a;
 - b) die Kosten der in staatlichen Untersuchungsanstalten nach § 5 vorgenommenen Untersuchungen;
 - c) die Kosten der Vertilgung von Tieren, durch die Krankheitskeime verbreitet werden können (§ 14);
 - d) die Kosten der Überwachung und Absonderung ansteckungsverdächtiger Personen (§ 17);
@@ -866,15 +892,18 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40232018","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40242720","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
 
 **Sonderbestimmung für die Dauer der Pandemie mit SARS-CoV-2**
 § 49. (1) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges, der aufgrund einer wegen des Auftretens von SARS-CoV-2 ergangenen behördlichen Maßnahme besteht, binnen drei Monaten vom Tag der Aufhebung der behördlichen Maßnahmen bei der Bezirksverwaltungsbehörde, in deren Bereich diese Maßnahmen getroffen wurden, geltend zu machen.
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
 (3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
+(4) Ein bei der örtlich unzuständigen Behörde fristgerecht eingebrachter Antrag auf Vergütung des Verdienstentganges gemäß § 32, der aus einem in der Sphäre der Behörde liegenden Umstand nicht innerhalb der Frist gemäß Abs. 1 und 2 bei der örtlich zuständigen Behörde eingelangt ist (§ 6 Abs. 1 AVG), gilt als rechtzeitig eingebracht.
+(5) Fristgerecht eingebrachte Anträge auf Vergütung des Verdienstentganges gemäß § 32 dürfen während eines anhängigen Verfahrens auch nach Ablauf der Frist gemäß Abs. 1 und 2 zur Geltendmachung von Ansprüchen auf Grundlage einer nach § 32 Abs. 6 erlassenen Verordnung der Höhe nach ausgedehnt werden.
+(6) Der Anspruch auf Vergütung von Sonderzahlungen (13. und 14. Monatsbezug) gemäß § 32 Abs. 3, der sich auf bis 30.09.2021 aufgehobene behördliche Maßnahmen bezieht, kann unbeschadet bereits eingetretener Rechtskraft bis 30.09.2022 geltend gemacht werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40241688","since":"2022-02-05","amended_by":"BGBl. I Nr. 6/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40242722","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -906,6 +935,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (26) § 4b Abs. 7 Z 4, § 4e Abs. 6, § 4f Abs. 1, § 5a Abs. 1a, § 5c Abs. 1, § 7 Abs. 1a, § 7a samt Überschrift, § 17 Abs. 5, die Überschrift zu § 23, § 24 Abs. 4, § 25 Abs. 5 und § 26a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 7 Abs. 1a zweiter und dritter Satz außer Kraft. Verfahren gemäß § 7 Abs. 1a, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Bezirksgericht anhängig waren, sind gemäß den Bestimmungen des § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 weiterzuführen. Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG, die zum Zeitpunkt des Inkrafttretens des § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 bereits vor dem Landesverwaltungsgericht anhängig waren, sind nach der Rechtslage vor BGBl. I Nr. 183/2021 weiterzuführen. § 5a Abs 3 und § 36 Abs 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 treten mit 1. November 2021 in Kraft.
 (27) Die Überschrift zu § 3 sowie die §§ 39, 40 und 50 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 255/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; § 39 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 255/2021 treten mit Ablauf des 30. Juni 2022 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 mit 1. Juli 2022 wieder in Kraft.
 (28) Die §§ 39 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2022 treten mit Ablauf des der Kundmachung folgenden Tages in Kraft, mit Ablauf des 30. Juni 2022 außer Kraft und mit 1. Juli 2022 in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 wieder in Kraft. § 4 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I. Nr. 6/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft, mit Ablauf des 31. Jänner 2024 außer Kraft und mit 1. Februar 2024 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2021 wieder in Kraft.
+(29) § 5a Abs. 1a, § 25b, § 36 Abs. 1 lit. a sowie § 49 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 49 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 ist nur auf Fälle anzuwenden, in denen die Antragstellung vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 21/2022 erfolgt ist.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
