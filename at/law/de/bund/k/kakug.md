@@ -1377,16 +1377,16 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40190605","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 67","id":"NOR40242600","since":"2022-03-18","amended_by":"BGBl. I Nr. 20/2022"} -->
 
-§ 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
+§ 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 BVG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 (2) Mit der Vollziehung
-- 1. der §§ 43 und 44 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft,
-- 2. der §§ 46, 55 und 56 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
+- 1. der §§ 43 und 44 ist der Bundesminister für Bildung, Wissenschaft und Forschung,
+- 2. der §§ 46, 55 und 56 ist der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. der §§ 48 und 50 ist der Bundesminister für Justiz,
-- 4. der §§ 56a bis 59i ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen,
-- 5. der §§ 59j und 64 ist der Bundesminister für Finanzen und
-- 6. ist im übrigen hinsichtlich des zweiten Teiles der Bundesminister für Gesundheit und Frauen
+- 4. der §§ 56a bis 59i mit Ausnahme des § 57a ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 5. der §§ 57a, 59j und 64 ist der Bundesminister für Finanzen, hinsichtlich des § 57a im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, und
+- 6. ist im Übrigen hinsichtlich des zweiten Teiles der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz
 betraut.
 
 ## Art. 1
