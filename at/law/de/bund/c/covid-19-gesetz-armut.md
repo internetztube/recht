@@ -78,18 +78,18 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 - 9. Maßnahmen zur Vermeidung von Mehrfachförderungen
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40240296","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
+<!-- {"label":"§ 5c","id":"NOR40242738","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
 
 **Weitere Mittel zur Bekämpfung COVID-19-bedingter Armutsfolgen**
-§ 5c. (1) Zur Bekämpfung der sozialen und armutsrelevanten Folgen der COVID-19-Pandemie und entsprechender Präventionsarbeit werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zusätzliche Mittel in Höhe von 10 Millionen Euro zur Verfügung gestellt. Aus diesen Mitteln können insbesondere Projekte zur Unterstützung von Kindern und Jugendlichen, zur Vermeidung von Obdachlosigkeit und zur Versorgungssicherheit durchgeführt werden.
-(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden weitere zusätzliche Mittel in Höhe von 22 Millionen Euro bereitgestellt. Damit sollen Haushalte mit Sozialhilfe- oder Mindestsicherungsbezug bei der Bewältigung gestiegener Lebenshaltungskosten, insbesondere beim Heizen, unterstützt werden.
-(3) Als Zuwendung gemäß Abs. 2 werden mindestens 150 Euro pro Haushalt gewährt. Die Unterstützung wird einmalig ausbezahlt und ist nicht rückzahlbar. § 4 gilt sinngemäß. Minderausgaben bei Zuwendungen gemäß Abs. 2 können für Projekte gemäß Abs. 1 verwendet werden.
+§ 5c. (1) Zur Bekämpfung der sozialen und armutsrelevanten Folgen der COVID-19-Pandemie und entsprechender Präventionsarbeit werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Budgetmittel zusätzlich zu den im Bundesfinanzgesetz 2022 in der UG 21 vorgesehenen Budgets in Höhe von 10 Millionen Euro zur Verfügung gestellt. Aus diesen Mitteln können insbesondere Projekte zur Unterstützung von Kindern und Jugendlichen, zur Vermeidung von Obdachlosigkeit und zur Versorgungssicherheit durchgeführt werden.
+(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden weitere Mittel zusätzlich zu den im Bundesfinanzgesetz 2022 in der UG 21 vorgesehenen Budgets in Höhe von 44 Millionen Euro bereitgestellt. Damit sollen Haushalte mit Sozialhilfe- oder Mindestsicherungsbezug bei der Bewältigung gestiegener Lebenshaltungskosten, insbesondere beim Heizen, unterstützt werden.
+(3) Als Zuwendung gemäß Abs. 2 werden 300 Euro pro Haushalt gewährt. § 4 gilt sinngemäß. Minderausgaben bei Zuwendungen gemäß Abs. 2 können für Projekte gemäß Abs. 1 verwendet werden und sind jeweils im Bundesfinanzgesetz für diesen Zweck vorzusehen oder gegebenenfalls aus Rücklagen zu entnehmen.
 
 ## § 5d
-<!-- {"label":"§ 5d","id":"NOR40240297","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
+<!-- {"label":"§ 5d","id":"NOR40242739","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
 
 **Mittel zur Bekämpfung COVID-19-bedingter-Armutsfolgen für Studierende**
-§ 5d. Studierende, die auf Grund eines Bescheides der Studienbeihilfenbehörde für November 2021 Studienbeihilfe oder ein Mobilitätsstipendium beziehen, bekommen von der Studienbeihilfenbehörde zusätzlich zur Studienbeihilfe oder zum Mobilitätsstipendium einen einmaligen Betrag von 150 Euro ausbezahlt, ohne dass es dafür eines eigenen Antrages bedarf.
+§ 5d. Studierende, die auf Grund eines Bescheides der Studienbeihilfenbehörde für November 2021 Studienbeihilfe oder ein Mobilitätsstipendium beziehen, bekommen von der Studienbeihilfenbehörde zusätzlich zur Studienbeihilfe oder zum Mobilitätsstipendium einen Betrag von 300 Euro ausbezahlt, ohne dass es dafür eines eigenen Antrages bedarf.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40240292","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
@@ -120,10 +120,11 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 § 8. Mit der Vollziehung dieses Gesetzes ist – mit Ausnahme des § 5d – der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut. Mit der Vollziehung des § 5d ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40240295","since":"2022-01-01","amended_by":"BGBl. I Nr. 250/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40242740","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 5a, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Die §§ 5b und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (4) Die §§ 5c, 5d, 6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 250/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(5) §§ 5c und 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2022 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
