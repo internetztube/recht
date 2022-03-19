@@ -5283,6 +5283,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 237/2021**
 § 393. Die §§ 80 Z 3, 102 Abs. 1, 102a Abs. 1 sowie 3 bis 6 und 102b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2021 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
+## § 393a
+<!-- {"label":"§ 393a","id":"NOR40242787","since":"2022-03-19"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 238/2021**
+§ 393a. § 380a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
+
 ## § 394
 <!-- {"label":"§ 394","id":"NOR40241914","since":"2022-02-15","amended_by":"BGBl. I Nr. 12/2022"} -->
 
@@ -5303,6 +5309,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
 § 396. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19IG], BGBl. I Nr. 4/2022) hat die Sozialversicherungsanstalt den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
 (2) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
+## § 397
+<!-- {"label":"§ 397","id":"NOR40242790","since":"2022-03-19"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 30/2022**
+§ 397. § 396 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
