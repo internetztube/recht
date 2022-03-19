@@ -12018,8 +12018,9 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 ## § 762
 <!-- {"label":"§ 762","id":"NOR40242768","since":"2022-03-19","amended_by":"BGBl. I Nr. 31/2022"} -->
 
-**Schlussbestimmung zu Artikel 5 des Bundesgesetzes BGBl. I Nr. 15/2022**
-§ 762. Die §§ 4 Abs. 1 Z 5 und 5 Abs. 1 Z 16 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 31/2022**
+§ 762. (1) § 292 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
+(2) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 292 Abs. 8 von 10% auf 7,5% durch das Bundesgesetz BGBl. I Nr. 31/2022 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 296 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2022, wenn der Antrag auf Ausgleichszulage im Jahr 2022 gestellt wird.
 
 ## § 763
 <!-- {"label":"§ 763","id":"NOR40242770","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
