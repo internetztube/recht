@@ -1278,17 +1278,14 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
 - c) bei Sachleistungen, wenn durch die abgeschlossenen vertraglichen Regelungen die Vergütung rückwirkend erhöht wird, für den auf die Erhöhung entfallenden Kostenanteil.
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 113/1986)
-(5) Der Kostenanteil ist – mit Ausnahme des Behandlungsbeitrages – bei Inanspruchnahme der Leistung an den Vertragspartner zu entrichten und in weiterer Folge von diesem mit dem Versicherungsträger gegenzurechnen. Im Falle der Einhebung durch den Versicherungsträger ist der Kostenanteil längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Der Kostenanteil kann, wenn dies der Verwaltungsvereinfachung dient, auch gemeinsam mit den Beiträgen vorgeschrieben werden, in diesem Fall wird er mit den Beiträgen fällig. Im übrigen gelten für die Einhebung des Kostenanteiles die Bestimmungen der §§ 33 Abs. 2 und 36 bis 40, § 33 Abs. 2 jedoch mit der Maßgabe, daß Teilzahlungen zur Gänze vorrangig auf den Rückstand an Kostenanteilen angerechnet werden.
+(5) Der Kostenanteil ist bei Bestehen einer diesbezüglichen Vereinbarung mit den Vertragspartnerinnen und Vertragspartnern von diesen, ansonsten nachträglich vom Versicherungsträger einzuheben. Im Falle der Einhebung durch den Versicherungsträger ist der Kostenanteil längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Der Kostenanteil kann, wenn dies der Verwaltungsvereinfachung dient, auch gemeinsam mit den Beiträgen vorgeschrieben werden, in diesem Fall wird er mit den Beiträgen fällig. Im übrigen gelten für die Einhebung des Kostenanteiles die Bestimmungen der §§ 33 Abs. 2 und 36 bis 40, § 33 Abs. 2 jedoch mit der Maßgabe, daß Teilzahlungen zur Gänze vorrangig auf den Rückstand an Kostenanteilen angerechnet werden.
 (6) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991).
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 (8) Für eine als Krankenbehandlung erbrachte ambulante Tumorbehandlung durch eine punktförmige Bestrahlung des Tumors mit Protonen und/oder Kohlenstoffionen ist ein Kostenzuschuss nach Abs. 1 festzusetzen. Die Höhe des Kostenzuschusses hat sich am Ausmaß der durchschnittlichen Kostentragung von ausländischen gesetzlichen Versicherungsträgern mit Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für diese Behandlung zu orientieren, wenn diese Behandlung im betreffenden Staat ebenfalls ambulant erfolgt.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 9,89 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 10,09 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 10,40 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 10,74 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 10,97 €)
+Anm. 1: gemäß BGBl. II Nr. 590/2021 für 2022: 10,97 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 11,31 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 11,71 €)
 
 ## § 80a
 <!-- {"label":"§ 80a","id":"NOR40061346","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -5691,6 +5688,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 386a. (1) Allen Personen, die im Dezember 2021 Anspruch auf Ausgleichszulage nach § 140 haben, gebührt eine Einmalzahlung in der Höhe von 150 €.
 (2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2022 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
+## § 386b
+<!-- {"label":"§ 386b","id":"NOR40242795","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
+
+**Teuerungsausgleich**
+§ 386b. (1) Allen Personen, die im Februar 2022 Anspruch auf Ausgleichszulage nach § 140 haben, gebührt ein Teuerungsausgleich in der Höhe von 150 €.
+(2) Der Teuerungsausgleich ist kein Pensionsbestandteil, er ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 29. April 2022 auszuzahlen.
+(3) Der Teuerungsausgleich gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Vom Teuerungsausgleich sind keine Beiträge zur Krankenversicherung zu entrichten. Er ist von der Einkommensteuer befreit und unpfändbar
 
 ## § 387
 <!-- {"label":"§ 387","id":"NOR40241539","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
