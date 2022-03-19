@@ -1260,7 +1260,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40196069","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 80","id":"NOR40242793","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1379,7 +1379,7 @@ gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40110717","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 87","id":"NOR40242781","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **Heilbehelfe**
 § 87. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sind über ärztliche Verordnung in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
@@ -5708,6 +5708,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 388. § 24f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt mit 1. Juli 2022 in Kraft und ist erstmals für das Kalenderjahr 2022 im Rahmen der Beitragsvorschreibung für das zweite Quartal 2022 anzuwenden.
 (2) § 140 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
 (3) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 140 Abs. 7 von 10% auf 7,5% durch das Bundesgesetz BGBl. I Nr. 12/2022 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 144 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2022, wenn der Antrag auf Ausgleichszulage im Jahr 2022 gestellt wird.
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR40242785","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 29/2022**
+§ 389. § 75 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR40242796","since":"2022-02-05"} -->
