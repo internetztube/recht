@@ -12057,6 +12057,12 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 (2) Für Schwangere, die nicht nach den Bundesgesetzen krankenversichert oder anspruchsberechtigte Angehörige sind, ist die Österreichische Gesundheitskasse der zuständige Krankenversicherungsträger.
 (3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 765
+<!-- {"label":"§ 765","id":"NOR40242774","since":"2022-03-19"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 30/2022**
+§ 765. § 764 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
+
 ## § 766
 <!-- {"label":"§ 766","id":"NOR40242779","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
