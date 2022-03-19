@@ -1256,7 +1256,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 84. Ist der Pensionist (§ 3 Abs. 1 Z 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40120890","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 85","id":"NOR40242791","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **Art der Leistungserbringung**
 § 85. (1) Die Leistungen der Krankenversicherung nach diesem Bundesgesetz sind Geldleistungen oder Sachleistungen.
@@ -1359,7 +1359,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40178463","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 91","id":"NOR40242792","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **Ärztliche Hilfe**
 § 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 29 der Richtlinie 2005/36/EG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1415,7 +1415,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (10) Die Leistung bestimmt sich im einzelnen im Rahmen der durch Gesetz und Satzung festgesetzten Höchstbeträge nach Maßgabe der bestehenden Verträge mit den entsprechenden Vertragspartnern oder nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40071537","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 94","id":"NOR40242786","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 94. (1) Pflichtleistungen sind
@@ -5276,6 +5276,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 394. (1) § 27f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt mit 1. Juli 2022 in Kraft und ist erstmals für das Kalenderjahr 2022 im Rahmen der Beitragsvorschreibung für das dritte Quartal 2022 anzuwenden.
 (2) § 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
 (3) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 149 Abs. 7 von 10% auf 7,5% durch das Bundesgesetz BGBl. I Nr. 12/2022 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 153 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2022, wenn der Antrag auf Ausgleichszulage im Jahr 2022 gestellt wird.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR40242783","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 29/2022**
+§ 395. § 90 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 396
 <!-- {"label":"§ 396","id":"NOR40242789","since":"2022-02-05"} -->
