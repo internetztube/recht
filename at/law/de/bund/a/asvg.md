@@ -6178,7 +6178,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40211091","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 338","id":"NOR40242775","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Dachverbandes) zu den Angehörigen der Gesundheitsberufe und anderen Vertragspartnerinnen und Vertragspartnern**
@@ -6568,7 +6568,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40211119","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 349","id":"NOR40242776","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Dachverbandes) zu anderen Vertragspartnerinnen und Vertragspartnern**
@@ -6589,7 +6589,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40211121","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 350","id":"NOR40242771","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -12016,10 +12016,16 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2021 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2021 bis 31. Jänner 2022 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 
 ## § 762
-<!-- {"label":"§ 762","id":"NOR40242656","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 762","id":"NOR40242768","since":"2022-03-19","amended_by":"BGBl. I Nr. 31/2022"} -->
 
 **Schlussbestimmung zu Artikel 5 des Bundesgesetzes BGBl. I Nr. 15/2022**
 § 762. Die §§ 4 Abs. 1 Z 5 und 5 Abs. 1 Z 16 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
+
+## § 763
+<!-- {"label":"§ 763","id":"NOR40242770","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 29/2022**
+§ 763. § 117 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 764
 <!-- {"label":"§ 764","id":"NOR40242773","since":"2022-02-05"} -->
