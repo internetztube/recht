@@ -1420,7 +1420,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 **Zahnbehandlung und Zahnersatz**
 § 94. (1) Pflichtleistungen sind
 - 1. Zahnbehandlung, und zwar chirurgische und konservierende Zahnbehandlung sowie Kieferregulierungen, soweit sie zur Verhütung von Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind;
-- 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten.
+- 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten. Hierfür kann die Krankenordnung eine Gebrauchsdauer vorsehen.
 (2) Zahnbehandlung und Zahnersatz sind durch niedergelassene Zahnärzte/Zahnärztinnen, Gruppenpraxen oder Dentisten/Dentistinnen, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
@@ -5262,6 +5262,19 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 392a. (1) Allen Personen, die im Dezember 2021 Anspruch auf Ausgleichszulage nach § 149 haben, gebührt eine Einmalzahlung in der Höhe von 150 €.
 (2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2022 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
+## § 392b
+<!-- {"label":"§ 392b","id":"NOR40242788","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
+
+**Teuerungsausgleich**
+§ 392b. (1) Ein Teuerungsausgleich in der Höhe von 150 € gebührt allen Personen, die im Februar 2022
+- 1. Anspruch auf Ausgleichszulage nach § 149 haben oder
+- 2. eine Unterstützungsleistung nach § 104a beziehen.
+(2) Der Teuerungsausgleich nach Abs. 1 Z 1 ist kein Pensionsbestandteil, er ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 29. April 2022 auszuzahlen.
+(3) Der Teuerungsausgleich nach Abs. 1 Z 2 ist bis längstens 29. April 2022 auszuzahlen.
+(4) Der Teuerungsausgleich gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Vom Teuerungsausgleich sind keine Beiträge zur Krankenversicherung zu entrichten. Er ist von der Einkommensteuer befreit und unpfändbar.
+(5) Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für den Teuerungsausgleich nach Abs. 1 Z 2 zu ersetzen.
+(6) Bei Zusammentreffen mehrerer Ansprüche nach Abs. 1 gebührt der Teuerungsausgleich nur einmal.
 
 ## § 393
 <!-- {"label":"§ 393","id":"NOR40241509","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
