@@ -669,7 +669,7 @@ Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträg
 Erstattung der Pensionsversicherungsbeiträge nach § 70 Abs. 2 bis 4 sowie
 Vergütung für die Mitwirkung an fremden Aufgaben nach § 82.
 (1a) Für Versicherungsverhältnisse nach § 1 Abs. 1 Z 25 bis 28, 31 bis 33, 34 lit. a und b, 35 sowie 37 ist § 41a ASVG so anzuwenden, dass an die Stelle der Österreichischen Gesundheitskasse die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau tritt. Dies gilt auch für Versicherungsverhältnisse von Personen nach § 1 Abs. 1 Z 38 und Abs. 6, sofern diese als DienstnehmerInnen einem im ersten Satz genannten Pflichtversicherungstatbestand unterliegen würden.
-(2) Für die nach § 1 Abs. 1 Z 25 bis 28 und 31 bis 33 und 37 Versicherten sind darüber hinaus die Bestimmung über die Haftung für Beitragsschuldigkeiten nach§ 67 ASVG sowie der Abschnitt VIII des Ersten Teiles des ASVG anzuwenden. Dies gilt auch für die nach § 1 Abs. 1 Z 38 und Abs. 6 Versicherten, sofern sie als Dienstnehmer der Pflichtversicherung nach § 1 Abs. 1 Z 25 bis 28 und 31 bis 33 und 37 unterliegen würden.
+(2) Für die nach § 1 Abs. 1 Z 25 bis 28 sowie 31 bis 33 und 37 Versicherten sind darüber hinaus die Bestimmung über die Haftung für Beitragsschuldigkeiten nach § 67 ASVG, die Bestimmungen über die Haftung bei Beauftragung zur Erbringung von Bauleistungen nach den §§ 67a ff. ASVG sowie der Abschnitt VIII des Ersten Teiles des ASVG anzuwenden. Dies gilt auch für die nach § 1 Abs. 1 Z 38 und Abs. 6 Versicherten, sofern sie als Dienstnehmer der Pflichtversicherung nach § 1 Abs. 1 Z 25 bis 28 und 31 bis 33 und 37 unterliegen würden.
 
 ## § 30b
 <!-- {"label":"§ 30b","id":"NOR40211588","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -3258,6 +3258,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
 § 275. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19-IG], BGBl. I Nr. 4/2022) hat die Sozialversicherungsanstalt den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
 (2) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR40242811","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 32/2022**
+§ 277. § 258 Abs. 2 Z 2 und Abs. 3e in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2022 tritt mit 1. April 2022 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
