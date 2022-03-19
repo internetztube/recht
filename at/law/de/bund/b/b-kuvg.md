@@ -3240,11 +3240,11 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 179/2021**
 § 271. § 263 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
 
-## § 272
-<!-- {"label":"§ 272","id":"NOR40239426","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
+## § 273
+<!-- {"label":"§ 273","id":"NOR40242805","since":"2022-03-19"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 238/2021**
-§ 272. § 261a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
+§ 273. § 261a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR40242803","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
@@ -3258,6 +3258,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
 § 275. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19-IG], BGBl. I Nr. 4/2022) hat die Sozialversicherungsanstalt den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
 (2) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR40242807","since":"2022-03-19"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 30/2022**
+§ 276. § 275 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR40242811","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
