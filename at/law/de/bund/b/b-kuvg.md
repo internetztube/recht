@@ -650,7 +650,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 29,25 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40223609","since":"2020-06-18","amended_by":"BGBl. I Nr. 52/2020"} -->
+<!-- {"label":"§ 30a","id":"NOR40242809","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 bis 30 und 31 bis 33, 37 und 38 sowie Abs. 6**
@@ -787,7 +787,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben nach § 82.
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40050214","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 44","id":"NOR40242804","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
 
 **Aufrechnung**
 § 44. (1) Die Versicherungsanstalt darf auf die von ihr zu erbringenden Geldleistungen aufrechnen:
@@ -3239,10 +3239,16 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 271. § 263 Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2021 tritt rückwirkend mit 1. September 2021 in Kraft.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40241560","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 272","id":"NOR40239426","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 238/2021**
 § 272. § 261a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR40242803","since":"2022-03-19","amended_by":"BGBl. I Nr. 29/2022"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 29/2022**
+§ 274. § 52 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR40242806","since":"2022-02-05"} -->
