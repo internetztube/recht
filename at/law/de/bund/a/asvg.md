@@ -11814,6 +11814,12 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2a) Für die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die Vertragsambulatorien gelten die Abs. 1 und 2 mit der Maßgabe, dass der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zunächst durch Verordnung nähere Bestimmungen über die konkreten Voraussetzungen, insbesondere hinsichtlich der elektronischen Meldung, festzulegen hat. Diese Verordnung darf rückwirkend in Kraft treten.
 (3) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 742c
+<!-- {"label":"§ 742c","id":"NOR40244920","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
+
+**Honorar für die Abgabe von COVID-19-Heilmitteln**
+§ 742c. Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+
 ## § 743
 <!-- {"label":"§ 743","id":"NOR40226703","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
