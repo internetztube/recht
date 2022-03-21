@@ -5567,6 +5567,12 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (2a) Für die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die Vertragsambulatorien gelten die Abs. 1 und 2 mit der Maßgabe, dass der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zunächst durch Verordnung nähere Bestimmungen über die konkreten Voraussetzungen, insbesondere hinsichtlich der elektronischen Meldung, festzulegen hat. Diese Verordnung darf rückwirkend in Kraft treten.
 (3) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
+## § 374c
+<!-- {"label":"§ 374c","id":"NOR40244928","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
+
+**Honorar für die Abgabe von COVID-19-Heilmitteln**
+§ 374c. Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+
 ## § 375
 <!-- {"label":"§ 375","id":"NOR40226694","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
 
