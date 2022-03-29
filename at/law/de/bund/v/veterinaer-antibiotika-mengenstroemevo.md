@@ -30,10 +30,10 @@ language_status: "official"
 - 2. durchführende Stelle: die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40161974","since":"2014-04-15"} -->
+<!-- {"label":"§ 3","id":"NOR40243114","since":"2022-03-29","amended_by":"BGBl. II Nr. 127/2022"} -->
 
 **Datenübermittlung, Tierarzneimitteldatensatz**
-§ 3. (1) Die Daten sind von den hierzu verpflichteten natürlichen und juristischen Personen (§§ 6 und 7) der durchführenden Stelle unter Verwendung eines definierten Datenformats elektronisch zu übermitteln (Meldung). Die durchführende Stelle hat die Meldungen entgegenzunehmen. Eine Weitergabe personenbezogener Daten an Dritte ist, ausgenommen zum Zweck der behördlichen Kontrolle, verboten.
+§ 3. (1) Die Daten sind von den hierzu verpflichteten natürlichen und juristischen Personen (§§ 6 und 7) der durchführenden Stelle unter Verwendung eines definierten Datenformats elektronisch zu übermitteln (Meldung). Als Ort der Durchführung der Meldung ist bei Meldepflichtigen nach § 7 jener Ort anzusehen, an dem der Meldepflichtige die Hausapotheke führt. Die durchführende Stelle hat die Meldungen entgegenzunehmen. Eine Weitergabe personenbezogener Daten an Dritte ist, ausgenommen zum Zweck der behördlichen Kontrolle, verboten.
 (2) Bei Korrekturen der Übermittlung nach Abs. 1 ist die Meldung bis zu dem im § 5 genannten Zeitpunkt erneut zu übersenden. Diesfalls gilt nur die zuletzt eingegangene Meldung, alle für den betroffenen Erfassungszeitraum zuvor gesendeten Meldungen verlieren ihre Gültigkeit.
 (3) Die durchführende Stelle hat für die Meldungen Folgendes elektronisch zur Verfügung zu stellen:
 - 1. die für die Datenübermittlung notwendige Beschreibung des Datenformats (nicht jedoch die Schnittstelle selbst) und
@@ -49,12 +49,12 @@ language_status: "official"
 (2) Der Bericht über die Auswertung der Daten ist von der durchführenden Stelle dem Bundesminister für Gesundheit zu übermitteln. Die Ergebnisse dieses Berichts werden vom Bundesminister für Gesundheit auf der Homepage des Bundesministeriums für Gesundheit veröffentlicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40178860","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40243115","since":"2022-03-29","amended_by":"BGBl. II Nr. 127/2022"} -->
 
 **Fristen und Sanktionen**
 § 5. (1) Die zur Übermittlung verpflichteten natürlichen und juristischen Personen (§§ 6 und 7) haben dafür zu sorgen, dass den in einem Kalenderjahr entstandenen Meldepflichten bis zum 31. März des folgenden Kalenderjahres entsprochen wird und bis zu diesem Zeitpunkt die Meldungen bei der durchführenden Stelle eingelangt sind.
 (2) Wer den Meldepflichten nach Abs. 1 schuldhaft nicht oder nicht zeitgerecht nachkommt, begeht einen Verstoß gegen § 8 Abs. 4 des Tierarzneimittelkontrollgesetzes (TAKG), BGBl. I Nr. 28/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2008, der nach § 13 Abs. 1 Z 10 TAKG zu ahnden ist.
-(3) Verstöße gegen die Meldeverpflichtung gemäß §§ 6 und 7 sind von der durchführenden Stelle an die zuständige Behörde zu melden.
+(3) Verstöße gegen die Meldeverpflichtung gemäß §§ 6 und 7 sind von der durchführenden Stelle an die örtlich zuständige Behörde (Landeshauptfrau/Landeshauptmann) zu melden. Diese hat zur allfälligen Einleitung eines Strafverfahrens die Anzeigen an die für den Sitz der tierärztlichen Hausapotheke zuständige Bezirksverwaltungsbehörde zu übermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40178861","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
@@ -74,7 +74,7 @@ language_status: "official"
 (5) Die Rückübermittlung der Daten aus der Vertriebsmengenerfassung an die EMA hat durch die durchführende Stelle zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40178862","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40243116","since":"2022-03-29","amended_by":"BGBl. II Nr. 127/2022"} -->
 
 **Verpflichtungen hausapothekenführender Tierärztinnen und Tierärzte**
 § 7. (1) Die Überwachung des Verbrauchs von Antibiotika hat unter Verwendung der Daten, die gemäß § 60a Abs. 3 Apothekenbetriebsordnung 2005 – ABO 2005, BGBl. II Nr. 65/2005, zuletzt geändert durch BGBl. II Nr. 83/2014, von den hausapothekenführenden Tierärztinnen und Tierärzten elektronisch aufzuzeichnen sind, zu erfolgen.
@@ -82,9 +82,10 @@ language_status: "official"
 - 1. Rindern, Schafen, Schweinen und Ziegen sowie
 - 2. sonstigen Wiederkäuern, Schwielensohlern, Vögeln, Hausgeflügel, Kaninchen und Tieren der Aquakultur, sofern sie zur Gewinnung von Lebensmitteln oder von anderen zur Anwendung am oder im Menschen dienenden Produkten vorgesehen sind,
 der durchführenden Stelle zur Verfügung zu stellen.
-(3) Der Erfassungszeitraum hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Mengen sind einmal jährlich nach der vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlichten Vorgangsweise zu erfassen und unter Einhaltung der Frist des § 5 Abs. 1 unter Verwendung der in Anhang 3 beschriebenen Datensätze im festgelegten Datenformat elektronisch an die durchführende Stelle zu übermitteln.
-(4) Zur Übermittlung von Meldungen gemäß Abs. 2 können sich Tierärztinnen und Tierärzte anerkannter Meldestellen bedienen. Der Bundesminister für Gesundheit kann derartige Meldestellen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als anerkannte Meldestellen festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht und die Meldestellen die Voraussetzungen des Abs. 5 erfüllen. Tierärztinnen und Tierärzte, die von dieser Möglichkeit Gebrauch machen, müssen sich der Meldestelle gegenüber schriftlich verpflichten, dass alle Meldungen gemäß Abs. 2 – unbeschadet der Bestimmungen des § 9 – über diese Meldestelle gemeldet werden.
-(5) Anerkannte Meldestellen müssen die weiter zu meldenden Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten an die durchführende Stelle gemäß den Vorgaben des Anhang 3 übermittelt werden. Eine Veröffentlichung als anerkannte Meldestelle setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
+(3) Erfolgte im Erfassungszeitraum keine Abgabe von Antibiotika gemäß Abs. 2, hat hierüber im Sinne des Abs. 4 erstmals bis zum 31. Mai 2022 und in den folgenden Jahren bis zum 31. März des darauffolgenden Jahres eine elektronische Abgabe-Leermeldung an die durchführende Stelle zu erfolgen.
+(4) Der Erfassungszeitraum hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Mengen sind einmal jährlich nach der vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlichten Vorgangsweise zu erfassen und unter Einhaltung der Frist des § 5 Abs. 1 unter Verwendung der in Anhang 3 beschriebenen Datensätze im festgelegten Datenformat elektronisch an die durchführende Stelle zu übermitteln. Eine Meldung hat auch dann zu erfolgen, wenn im Erfassungszeitraum keine Antibiotika abgegeben wurden (Abgabe-Leermeldung).
+(5) Zur Übermittlung von Meldungen gemäß Abs. 2 können sich Tierärztinnen und Tierärzte anerkannter Meldestellen bedienen. Der Bundesminister für Gesundheit kann derartige Meldestellen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als anerkannte Meldestellen festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht und die Meldestellen die Voraussetzungen des Abs. 6 erfüllen. Tierärztinnen und Tierärzte, die von dieser Möglichkeit Gebrauch machen, müssen sich der Meldestelle gegenüber schriftlich verpflichten, dass alle Meldungen gemäß Abs. 2 – unbeschadet der Bestimmungen des § 9 – über diese Meldestelle gemeldet werden.
+(6) Anerkannte Meldestellen müssen die weiter zu meldenden Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten an die durchführende Stelle gemäß den Vorgaben des Anhang 3 übermittelt werden. Eine Veröffentlichung als anerkannte Meldestelle setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40161979","since":"2014-04-15"} -->
@@ -108,7 +109,7 @@ der durchführenden Stelle zur Verfügung zu stellen.
 (4) Eine Veröffentlichung als Bündler setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40178864","since":"2016-01-09","amended_by":"BGBl. II Nr. 5/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40243117","since":"2022-03-29","amended_by":"BGBl. II Nr. 127/2022"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -117,6 +118,7 @@ der durchführenden Stelle zur Verfügung zu stellen.
 (2) Die erstmalige Jahresmeldung nach § 6 hat bis zum 31. März 2015 für den Erfassungszeitraum 2014 zu erfolgen.
 (3) Die erstmalige Jahresmeldung nach § 7 hat bis zum 31. März 2016 für den Erfassungszeitraum 2015 zu erfolgen.
 (4) § 5 Abs. 2, § 6 Abs. 1, § 7 Abs. 1 und 2, § 9 Abs. 2, 3 und 3a sowie Anhang 2 in der Fassung BGBl. II Nr. 5/2016 treten mit 1. Jänner 2016 in Kraft.
+(5) Die Änderungen in den § 3 Abs. 1, § 5 Abs. 3 und § 7 Abs. 4 bis 6 sowie § 7 Abs. 3 neu treten mit 29.03.2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40161982","since":"2014-04-15"} -->
