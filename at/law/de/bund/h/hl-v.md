@@ -13,7 +13,7 @@ language_status: "official"
 # Herkunftsländer-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215053","since":"2019-06-06","amended_by":"BGBl. II Nr. 145/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40243299","since":"2022-03-31","amended_by":"BGBl. II Nr. 129/2022"} -->
 
 § 1. Als sichere Herkunftsstaaten gelten
 - 1. Bosnien und Herzegowina;
@@ -29,15 +29,14 @@ language_status: "official"
 - 11. Tunesien;
 - 12. Georgien;
 - 13. Armenien;
-- 14. Ukraine;
-- 15. Benin;
-- 16. Senegal;
-- 17. Namibia;
-- 18. Südkorea;
-- 19. Uruguay.
+- 14. Benin;
+- 15. Senegal;
+- 16. Namibia;
+- 17. Südkorea;
+- 18. Uruguay.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40215054","since":"2019-06-06","amended_by":"BGBl. II Nr. 145/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40243300","since":"2022-03-31","amended_by":"BGBl. II Nr. 129/2022"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
 (2) § 1 Z 7 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 428/2010, tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -47,3 +46,4 @@ language_status: "official"
 (6) § 1 Z 16 und 17 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 130/2018, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 1 Z 18 bis 20 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 113/2019, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (8) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 145/2019, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(9) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 129/2022, tritt mit Ablauf des Tages der Kundmachung in Kraft.
