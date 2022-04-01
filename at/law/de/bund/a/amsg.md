@@ -642,7 +642,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (3) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40243177","since":"2022-03-01","amended_by":"BGBl. I Nr. 44/2022"} -->
+<!-- {"label":"§ 37b","id":"NOR40243178","since":"2022-04-01","amended_by":"BGBl. I Nr. 44/2022"} -->
 
 **Beihilfen bei Kurzarbeit**
 § 37b. (1) Kurzarbeitsbeihilfen können Arbeitgebern gewährt werden, die zur Vermeidung von Arbeitslosigkeit Kurzarbeit für Arbeitnehmer durchführen, wenn
@@ -656,7 +656,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (6) Soweit in der Vereinbarung gemäß Abs. 1 Z 3 ein Mindestnettoentgelt entsprechend einer in der Richtlinie gemäß Abs. 4 gewährleisteten Nettoersatzrate zugesagt wird, erfüllt der Arbeitgeber Vereinbarung und Richtlinie jedenfalls dann, wenn den betroffenen Arbeitnehmern während der Kurzarbeit das verminderte Bruttoentgelt geleistet wird, das für das jeweils vor Kurzarbeit gebührende Bruttoentgelt analog zu den Pauschalsätzen des AMS – auch oberhalb der Höchstbeitragsgrundlage – zu ermitteln ist. Die zu gewährleistende Mindestentgeltgarantie kann sich entweder auf das Gesamtentgelt oder auf die durch die Kurzarbeitsbeihilfe unterstützten Ausfallsstunden beziehen. Sie kann sich auf einzelne Monate oder eine Durchschnittsbetrachtung während des Kurzarbeitszeitraums beziehen. Monatlich ist jedenfalls jenes Mindestbruttoentgelt zu leisten, das sich aus der Kurzarbeits-Mindestbruttoentgelt-Tabelle ergibt. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle hat eine Abstufung der Beträge in Schritten von jeweils fünf Euro zu enthalten. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle ist vom Bundesminister für Arbeit auf der Homepage des Bundesministeriums für Arbeit kundzumachen.
 (7) Wirtschaftliche Schwierigkeiten im Zusammenhang mit der Bekämpfung von Epidemien (COVID-19) sind Schwierigkeiten im Sinne des Abs. 1 Z 1. Die Richtlinie gemäß Abs. 4 kann für betroffene Betriebe eine von Abs. 3 abweichende Beihilfenhöhe vorsehen, wobei die Beihilfensumme ab 1. Juli 2021 gegenüber der bis 30. Juni 2021 geltenden Beihilfenhöhe pauschal um 15 Prozent zu vermindern ist.
 (8) Die Nichterfüllung der Voraussetzung eines vollentlohnten Kalendermonats vor Beginn der Kurzarbeit ist kein Rückforderungstatbestand, soweit die Kurzarbeit im Zeitraum vom 1. März bis 31. Mai 2020 begonnen hat.
-(9) Die Richtlinie gemäß Abs. 4 kann für von einer Epidemie besonders betroffene Betriebe bei andauernden wirtschaftlichen Schwierigkeiten weitere Abweichungen hinsichtlich Beihilfenhöhe und maximalem Arbeitszeitausfall treffen. Die Konkretisierung besonders betroffener Betriebe hat in der Richtlinie zu erfolgen. Zur Identifizierung der besonders betroffenen Betriebe hat der Bundesminister für Finanzen dem AMS die Daten betreffend die Umsätze eines Beihilfenwerbers elektronisch zur Verfügung zu stellen.
+(Anm.: Abs. 9 mit Ablauf des 31.3.2022 außer Kraft getreten)
 (10) Die Dauer der Beihilfengewährung nach Abs. 7 kann unabhängig vom Vorliegen besonderer Umstände nach Abs. 4 bis längstens 31. Mai 2022 verlängert werden.
 
 ## § 37c
