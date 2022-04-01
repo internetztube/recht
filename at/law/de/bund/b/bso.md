@@ -25,7 +25,7 @@ language_status: "official"
 - 4. die Rheinstrecken zwischen Konstanz und der Straßenbrücke Schaffhausen-Feuerthalen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40158523","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40241874","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Begriffsbestimmungen**
 § 0.02. In dieser Verordnung gelten als
@@ -44,12 +44,11 @@ language_status: "official"
 - m) „fahrend“ oder „in Fahrt befindlich“: Fahrzeuge, Schwimmkörper oder schwimmende Anlagen, die weder unmittelbar noch mittelbar vor Anker liegen, am Ufer festgemacht oder festgefahren sind;
 - n) „Nacht“: der Zeitraum zwischen Sonnenuntergang und Sonnenaufgang:
 - o) „Tag“: der Zeitraum zwischen Sonnenaufgang und Sonnenuntergang.
-- p) „S p o r t b o o t – R i c h t l i n i e“: Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 164 vom 30.6.1994, S. 15, zuletzt geändert mit Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008, S. 1;
-- q) „w a s s e r g e f ä h r d e n d e S t o f f e“: Stoffe und Gemische, die
-  - 1. nach Anhang I Teil 4 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008, S. 1, als umweltgefährlich eingestuft werden und mit dem Gefahrenpiktogramm GHS09 sowie dem Gefahrenhinweis H400, H410 oder H411 zu kennzeichnen sind, oder
-  - 2. nach der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.08.1967, S. 1, oder der Richtlinie 1999/45/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. Nr. L 200 vom 30.07.1999, S. 1, als umweltgefährlich eingestuft werden, mit dem Symbol N, der Gefahrenbezeichnung „umweltgefährlich“ und dem Gefahrenhinweis R50 oder R51, auch in Kombination mit dem Gefahrenhinweis R53, zu kennzeichnen sind;
+- „p) „S p o r t b o o t - R i c h t l i n i e“: Richtlinie 2013/53/EU über Sportboote und assermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. Nr. L 354 vom 28.12.2013 S. 90;
+- q) „w a s s e r g e f ä h r d e n d e S t o f f e“: Stoffe und Gemische, die nach Anhang I Teil 4 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1, als umweltgefährlich eingestuft werden und mit dem Gefahrenpiktogramm GHS09 sowie dem Gefahrenhinweis H400, H410 oder H411 zu kennzeichnen sind;
 - r) „g e f ä h r l i c h e G ü t e r“: Stoffe und Gegenstände, deren Beförderung gemäß der Anlage zum Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) samt Verordnung und Erklärung, BGBl. III Nr. 67/2008 in der jeweils geltenden Fassung, und der Anlagen A und B zum Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973 in der jeweils geltenden Fassung, verboten oder nur unter den in diesen Übereinkommen vorgesehenen Bedingungen gestattet ist;
-- s) „Fähre“: Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hiefür verwendet wird.
+- s) „Fähre“: Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hiefür verwendet wird;
+- t) „u n s i c h t i g e s W e t t e r“: Bedingung, bei welcher die Sicht durch Nebel, Dunst, Schneefall, Starkregen oder ähnliche Wetterphänomene eingeschränkt ist.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40057042","since":"1976-04-01"} -->
@@ -73,10 +72,10 @@ language_status: "official"
 (2) Alle übrigen an Bord befindlichen Personen haben die Anweisungen des Schiffsführers zu befolgen, die ihnen vom Schiffsführer im Interesse der Sicherheit der Schiffahrt und der Ordnung an Bord erteilt werden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40057044","since":"1976-04-01"} -->
+<!-- {"label":"§ 103","id":"NOR40241875","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Allgemeine Sorgfaltspflicht**
-§ 1.03. (1) Über die Vorschriften dieser Verordnung hinaus haben die Schiffsführer alle Vorsichtsmaßnahmen zu treffen, welche die allgemeine Sorgfaltspflicht oder die berufliche Übung gebieten, um insbesondere
+§ 1.03. (1) Über die Vorschriften dieser Verordnung hinaus haben die Schiffsführer alle Vorsichtsmaßnahmen zu treffen, welche die allgemeine Sorgfaltspflicht oder die Praxis der Schifffahrt gebieten, um insbesondere
 - a) die Gefährdung oder Belästigung von Menschen,
 - b) Beschädigungen anderer Fahrzeuge oder Schwimmkörper, der Ufer und von Anlagen jeder Art in dem Gewässer und an dessen Ufer,
 - c) Behinderungen der Schiffahrt und der Berufsfischerei,
@@ -99,10 +98,10 @@ zu vermeiden.
 (3) Eine von der zuständigen Behörde festgesetzte zulässige Personenzahl darf nicht überschritten werden. Wenn die Platzverhältnisse es erlauben, dürfen auf Vergnügungsfahrzeugen drei Kinder unter zwölf Jahren als zwei Erwachsene gerechnet werden. Keinesfalls darf ein Fahrzeug so belastet werden, daß seine Sicherheit beeinträchtigt ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40057047","since":"1976-04-01"} -->
+<!-- {"label":"§ 106","id":"NOR40241876","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Urkunden**
-§ 1.06. Wenn für den Betrieb eines Fahrzeuges eine Zulassung oder für die Führung eines Fahrzeuges ein Schifferpatent erforderlich ist, müssen die entsprechenden Urkunden an Bord mitgeführt werden. Die Urkunden sind auf Verlangen den Organen der Behörde vorzulegen.
+§ 1.06. Wenn für den Betrieb eines Fahrzeuges eine Zulassung (§ 14.01.) oder ein Bootsausweis (§ 2.01. Abs. 3) oder für die Führung eines Fahrzeuges ein Schifferpatent (§ 12.02.) oder ein Radarpatent (§ 6.12. Abs. 1 Z 1) erforderlich ist, müssen die entsprechenden Urkunden an Bord mitgeführt werden. Die Urkunden sind auf Verlangen den Organen der Behörde vorzulegen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40057048","since":"1976-04-01"} -->
@@ -118,11 +117,12 @@ zu vermeiden.
 (2) Der Schiffsführer hat die nächsterreichbare Sicherheitsdienststelle zu benachrichtigen, wenn er feststellt, daß ein Schiffahrtszeichen entfernt, verändert, beschädigt, oder unbrauchbar ist.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40057050","since":"1976-04-01"} -->
+<!-- {"label":"§ 109","id":"NOR40241877","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Gewässerverunreinigung**
 § 1.09. (1) Es ist verboten, von Fahrzeugen oder schwimmenden Anlagen aus Stoffe, die das Wasser verunreinigen oder die Eigenschaften des Wassers nachteilig verändern können, in das Gewässer einzubringen oder einzuleiten. Sind derartige Stoffe unbeabsichtigt in das Gewässer gelangt oder drohen sie, in das Gewässer zu gelangen, so muß der Schiffsführer unverzüglich die nächsterreichbare Sicherheitsdienststelle benachrichtigen, sofern er nicht in der Lage ist, die Gefahr oder die Verunreinigung selbst zu beseitigen.
 (2) Wenn ein Schiffsführer oder eine Person, unter deren Obhut eine schwimmende Anlage gestellt ist, Kraftstoff, Öl oder sonstige wassergefährdende Stoffe im Gewässer feststellt, ist unverzüglich die nächsterreichbare Sicherheitsdienststelle zu benachrichtigen.
+(3) Das Betanken von Fahrzeugen mit eingebautem Tank mittels Kanister oder einem anderen Betankungssystem ist nur mit selbstschließenden oder manuell regelbaren Systemen zulässig, die ein Überlaufen oder Verschütten des Treibstoffs verhindern.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40057051","since":"1976-04-01"} -->
@@ -169,16 +169,17 @@ zu vermeiden.
 § 1.16. Die Schiffsführer sowie Personen, unter deren Obhut schwimmende Anlagen gestellt sind, haben den Organen der Behörde, welche die Einhaltung der Vorschriften dieser Verordnung überwachen, die erforderliche Unterstützung zu geben.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40057058","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+<!-- {"label":"§ 201","id":"NOR40241878","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Abschnitt II**
 **KENNZEICHEN DER FAHRZEUGE**
 **Kennzeichen**
 § 2.01. (1) Jedes Fahrzeug muß mit einem von der Behörde zugeteilten Kennzeichen versehen sein, das auf beiden Seiten des Fahrzeuges an gut sichtbarer Stelle anzubringen ist. Ausgenommen hievon sind
 - a) Fahrzeuge, deren Länge, gemessen über alles, unter 2,50 m liegt und die nicht mit Maschinenantrieb ausgestattet sind,
-- b) Segelsurfbretter, Paddelboote und Rennruderboote, die nicht mit Maschinenantrieb ausgestattet sind.
+- b) Segelsurfbretter, Drachensegelbretter, Stand-Up-Paddles, Paddelboote und Rennruderboote, die nicht mit Maschinenantrieb ausgestattet sind.
 Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die Anschrift des Eigentümers oder sonst Verfügungsberechtigten tragen.
 (2) Absatz 1, erster Satz, gilt als erfüllt bei einem Fahrzeug mit amtlichem Kennzeichen, das von einer für andere schiffbare Gewässer zuständigen Behörde eines Vertragsstaates des Übereinkommens über die Schiffahrt auf dem Bodensee erteilt wurde.
+(3) Über die Zuteilung des Kennzeichens für ein nicht zulassungspflichtiges Fahrzeug wird eine Urkunde (Bootsausweis) ausgestellt; § 14.02., ausgenommen lit. f), g), i) und l), und § 14.07. gelten entsprechend.
 
 ## § 202
 <!-- {"label":"§ 202","id":"NOR40057059","since":"1976-04-01"} -->
@@ -187,23 +188,40 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 § 2.02. Die Kennzeichen nach § 2.01 sind in gut lesbaren lateinischen Schriftzeichen und arabischen Ziffern anzubringen. Die Schriftzeichen und die Ziffern müssen mindestens 8 cm hoch sein. Ihre Breite und die Stärke der Striche sind entsprechend der Höhe zu bemessen. Die Schriftzeichen und Ziffern müssen hell auf dunklem Grunde oder dunkel auf hellem Grunde sein.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR40068720","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 301","id":"NOR40241879","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Abschnitt III**
 **SICHTZEICHEN DER FAHRZEUGE**
 **Lichter**
-§ 3.01. (1) Die in dieser Verordnung vorgeschriebenen Lichter müssen ihrer Funktion entsprechend sichtbar sein und ein gleichmäßiges, ununterbrochenes Licht werfen. Die Lichter müssen so angebracht sein, dass sie den Schiffsführer nicht blenden.
-(2) Die Sichtweite muß in dunkler Nacht bei klarer Luft etwa betragen:
-| Art des Lichtes | weiß | rot oder grün |
-| hell | 4 km | 3 km |
-| gewöhnlich | 2 km | 1,5 km |
-(3) In dieser Verordnung gelten als
-- a) „Topplicht“ (Buglicht): ein weißes, helles Licht, das über einen Horizontbogen von 225° sichtbar sein muß, und zwar 112°30’ nach jeder Seite (dh. von vorne bis beiderseits 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf;
-- b) „Seitenlichter“: an Steuerbord ein grünes, helles Licht und an Backbord ein rotes, helles Licht, von denen jedes über einen Horizontbogen von 112°30’ sichtbar sein muß (dh. von vorne bis 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf, wobei sie in gleicher Höhe und in einer Ebene senkrecht zur Längsebene des Fahrzeuges gesetzt werden müssen;
-- c) „Hecklicht“: ein weißes, gewöhnliches Licht oder ein weißes, helles Licht, das über einen Horizontbogen von 135° sichtbar sein muß, und zwar 67°30’ von hinten nach jeder Seite, und nur in diesem Bogen sichtbar sein darf;
-- d) „Weißes Rundumlicht“: ein weißes, von allen Seiten sichtbares (360°), gewöhnliches Licht;
-- e) „Zweifarben-Leuchte“: eine Leuchte, in der die Seitenlichter zusammengefasst sind und die im vorderen Bereich in der Mittellängsebene des Fahrzeuges anzubringen ist;
-- f) „Dreifarben-Leuchte“: eine Leuchte, in der die Seitenlichter sowie das Hecklicht zusammengefasst sind und die am Masttopp anzubringen ist.
+§ 3.01. (1) Die in dieser Verordnung vorgeschriebenen Lichter müssen ihrer Funktion entsprechend sichtbar sein und ein gleichmäßiges, ununterbrochenes Licht werfen. Die Lichter müssen so angebracht sein, dass sie den Schiffsführer nicht blenden und sie dürfen nicht durch feste Aufbauten oder zusätzliche Geräte unter üblichen Betriebsbedingungen verdeckt werden.
+(2) In dieser Verordnung gelten als
+- a) „Topplicht“ (Buglicht): ein weißes, helles Licht, das über einen Horizontbogen von 225° sichtbar sein muss, und zwar 112°30' nach jeder Seite (d.h. von vorne bis beiderseits 22°30' hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf; das Topplicht muss in der Mittellängsebene des Fahrzeuges angebracht sein.
+- b) „Seitenlichter“: an Steuerbord ein grünes, helles Licht und an Backbord ein rotes, helles Licht, von denen jedes über einen Horizontbogen von 112°30' sichtbar sein muss (d.h. von vorne bis 22°30' hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf; die Seitenlichter müssen in gleicher Höhe über der Wasserlinie angebracht sein.
+- c) „Hecklicht“: ein weißes, gewöhnliches Licht oder ein weißes, helles Licht, das über einen Horizontbogen von 135° sichtbar sein muss, und zwar 67°30' von hinten nach jeder Seite, und nur in diesem Bogen sichtbar sein darf; das Hecklicht muss so nahe wie möglich am Heck des Fahrzeuges angebracht sein.
+- d) „Weißes Rundumlicht“: ein weißes, von allen Seiten sichtbares (360°), gewöhnliches Licht; das weiße Rundumlicht muss in der Mittellängsebene des Fahrzeuges angebracht sein.
+- e) „Kombinations-Seitenlicht“: eine Leuchte, in der die Seitenlichter zusammengefasst sind; das Kombinations-Seitenlicht muss in der Mittellängsebene des Fahrzeuges angebracht sein.
+- f) „Dreifarben-Topplicht“: eine Leuchte, in der die Seitenlichter sowie das Hecklicht zusammengefasst sind; das Dreifarben-Topplicht muss am oder so nahe wie möglich am Masttopp angebracht sein.
+Auf Fahrzeugen mit Maschinenantrieb mit einer Rumpflänge von weniger als 12 m darf das Topp- oder das Rundumlicht seitlich aus der Mittellängsebene versetzt angebracht sein, sofern das Anbringen in der Mittellängsebene nicht möglich ist. In diesem Fall muss ein Kombinations-Seitenlicht in der Mittellängsebene des Fahrzeuges oder so nahe wie möglich der Längsebene angebracht sein, in der das seitlich versetzte Topp- oder Rundumlicht montiert ist.
+(3) Die Sichtweite der Lichter hat in dunkler Nacht bei klarer Luft zu betragen:
+- a) weißes helles Licht 4 km (2,2 Seemeilen)
+- b) rotes oder grünes helles Licht 3 km (1,6 Seemeilen)
+- c) weißes gewöhnliches Licht 2 km (1,1 Seemeilen)
+- d) rotes oder grünes gewöhnliches Licht 1,5 km (0,8 Seemeilen)
+(4) Abweichend von Abs. 2 und 3 hat die Sichtweite der Lichter auf Fahrzeugen, die nach dem 31. März 2022 erstmals am Bodensee zugelassen werden, in dunkler Nacht bei klarer Luft zu betragen:
+- a) Auf Fahrzeugen mit einer Rumpflänge von weniger als 12 m:
+  - 1. Seitenlichter oder Kombinations-Seitenlicht 1,85 km (1 Seemeile)
+  - 2. Topplicht, Hecklicht und weißes Rundumlicht 3,7 km (2 Seemeilen)
+  - 3. beim Dreifarben-Topplicht
+      - 1.1. für den Backbord- und Steuerbordsektor 1,85 km (1 Seemeile)
+      - 1.2. für den Hecklichtsektor 3,7 km (2 Seemeilen)
+- b) Auf Fahrzeugen mit einer Rumpflänge von 12 m oder mehr,
+    - aber weniger als 20 m:
+  - 1. Seitenlichter, Kombinations-Seitenlicht, Hecklicht
+    - und alle Sektoren des Dreifarben-Topplichtes 3,7 km (2 Seemeilen)
+  - 2. Topplicht 5,55 km (3 Seemeilen)
+- c) Auf Fahrzeugen mit einer Rumpflänge von 20 m oder mehr:
+  - 1. Seitenlichter und Hecklicht 3,7 km (2 Seemeilen)
+  - 2. Topplicht 9,25 km (5 Seemeilen)
 
 ## § 302
 <!-- {"label":"§ 302","id":"NOR40068721","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
@@ -220,11 +238,12 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 (2) Es ist verboten, Flaggen und Bälle zu gebrauchen, die geeignet sind, die Sichtbarkeit der in dieser Verordnung vorgesehenen Zeichen zu beeinträchtigen oder deren Erkennbarkeit zu erschweren.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40057063","since":"1976-04-01"} -->
+<!-- {"label":"§ 304","id":"NOR40241880","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
-**Ersatzlichter**
-§ 3.04. (1) Wenn in dieser Verordnung vorgeschriebene Lichter ausfallen, müssen unverzüglich Ersatzlichter gesetzt werden. Hiebei kann als Ersatzlicht für ein vorgeschriebenes helles Licht ein gewöhnliches Licht geführt werden. Die Lichter mit der vorgeschriebenen Stärke sind so schnell wie möglich wieder zu setzen.
-(2) Ist bei einem Fahrzeug mit Maschinenantrieb das Setzen von Ersatzlichtern nicht unverzüglich möglich, so muß an Stelle der Ersatzlichter ein von allen Seiten sichtbares weißes gewöhnliches Licht geführt werden.
+**Ersatz und Umrüstung bestehender Lichter**
+§ 3.04. (1) Wenn in dieser Verordnung vorgeschriebene Lichter ausfallen, müssen unverzüglich Ersatzlichter gesetzt werden. Hiebei kann als Ersatzlicht für ein vorgeschriebenes helles Licht ein gewöhnliches Licht geführt werden. Die Lichter mit der gemäß Abs. 3 vorgeschriebenen Stärke sind so schnell wie möglich wieder zu setzen.
+(2) Ist bei einem Fahrzeug mit Maschinenantrieb das Setzen von Ersatzlichtern nicht unverzüglich möglich, so muß an Stelle der Ersatzlichter ein weißes Rundumlicht geführt werden.
+(3) Bei Fahrzeugen, die vor dem 1. April 2022 bereits am Bodensee zugelassen waren und noch nicht über Lichter verfügen, deren Sichtweite den Anforderungen des § 3.01. Abs. 4 entspricht, müssen bei Ausfall eines Lichtes sämtliche Lichter in ihrer Gesamtheit möglichst rasch auf Lichter mit einer Sichtweite umgerüstet werden, die den Anforderungen des § 3.01. Abs. 4 entspricht; eine freiwillige Umrüstung ist bei diesen Fahrzeugen jederzeit möglich.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR40057064","since":"1976-04-01"} -->
@@ -235,31 +254,46 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 - b) blenden und dadurch die Schiffahrt oder den Verkehr an Land gefährden oder behindern.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40068722","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 306","id":"NOR40241881","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Bezeichnung während der Fahrt bei Nacht oder bei unsichtigem Wetter**
 § 3.06. (1) Fahrzeuge mit Maschinenantrieb müssen während der Fahrt bei Nacht und bei unsichtigem Wetter führen:
 - a) Topplicht (Buglicht),
 - b) Seitenlichter und
 - c) Hecklicht.
-(2) Bei Fahrzeugen der Berufsfischer und Vergnügungsfahrzeugen mit Maschinenantrieb können anstelle der hellen Lichter auch gewöhnliche Lichter geführt, die Seitenlichter durch eine Zweifarbenleuchte und Topplicht und Hecklicht durch ein weißes Rundumlicht ersetzt werden.
-(3) Bei Fahrzeugen mit Maschinenantrieb bis 4,4 kW, Fahrzeugen der Berufsfischer am Netz, Vergnügungsfahrzeugen und Fahrzeugen der Berufsfischer mit Zulassungsbeschränkung für die Strecke zwischen Stein am Rhein (Brücke) und Schaffhausen, deren Maschinenleistung nicht mehr als 30 kW beträgt, ist ein weißes Rundumlicht ausreichend.
-(4) Fahrzeuge ohne Maschinenantrieb müssen während der Fahrt bei Nacht und bei unsichtigem Wetter Seitenlichter und ein Hecklicht oder eine Zweifarben-Leuchte und ein Hecklicht oder ein weißes Rundumlicht führen.
-(5) Bei Segelfahrzeugen mit oder ohne Maschinenantrieb können die Seitenlichter und das Hecklicht durch eine Dreifarben-Leuchte ersetzt werden.
+(2) Bei Fahrzeugen der Berufsfischer und Vergnügungsfahrzeugen mit Maschinenantrieb, die vor dem 1. April 2022 bereits am Bodensee zugelassen waren und noch nicht über Lichter verfügen, deren Sichtweite den Anforderungen des § 3.01. Abs. 4 entspricht, können anstelle der hellen Lichter auch gewöhnliche Lichter, anstelle der Seitenlichter ein Kombinations-Seitenlicht und anstelle von Topplicht und Hecklicht ein weißes Rundumlicht geführt werden.
+(3) Ein weißes Rundumlicht ist ausreichend auf
+- a) Fahrzeugen, deren Antriebsleistung nicht mehr als 4,4 kW beträgt,
+- b) Vergnügungsfahrzeugen, deren Rumpflänge 7 m und deren Geschwindigkeit über Grund 13 km/h (7 Knoten) nicht übersteigt, sofern dies in der Zulassungsurkunde eingetragen ist,
+- c) Fahrzeugen der Berufsfischer am Netz und
+- d) Fahrzeugen der Berufsfischer und Vergnügungsfahrzeugen mit Zulassungsbeschränkung auf die Strecke zwischen Stein am Rhein (Brücke) und Schaffhausen, deren Maschinenleistung nicht mehr als 30 kW beträgt.
+(4) Vergnügungsfahrzeuge mit Maschinenantrieb können bei Nacht und bei unsichtigem Wetter führen:
+- a) Seitenlichter, ein Topplicht und ein Hecklicht,
+- b) ein Kombinations-Seitenlicht, ein Topplicht und ein Hecklicht,
+- c) ein Kombinations-Seitenlicht und ein weißes Rundumlicht oder
+- d) Seitenlichter und ein weißes Rundumlicht.
+Segelfahrzeuge mit Maschinenantrieb mit Lichterführung gemäß lit. a) können anstelle der Seitenlichter und des Hecklichtes ein Dreifarben-Topplicht führen.
+(5) Fahrzeuge ohne Maschinenantrieb führen bei Nacht und bei unsichtigem Wetter ein weißes Rundumlicht.
+(6) Segelfahrzeuge, die nur unter Segel fahren, führen bei Nacht und bei unsichtigem Wetter:
+- a) Seitenlichter und ein Hecklicht,
+- b) ein Kombinations-Seitenlicht und ein Hecklicht,
+- c) ein Dreifarben-Topplicht,
+- d) ein weißes Rundumlicht oder
+- e) Seitenlichter, Hecklicht und zwei senkrecht übereinander angebrachte Rundumlichter an der am besten sichtbaren Stelle, das obere rot, das untere grün.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR40068723","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 307","id":"NOR40241882","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Zusätzliche Bezeichnung der Vorrangfahrzeuge während der Fahrt bei Nacht oder bei unsichtigem Wetter**
-§ 3.07. Vorrangfahrzeuge müssen außer den nach § 3.06 vorgeschriebenen Lichtern ein von allen Seiten sichtbares grünes helles Licht an geeigneter Stelle und mindestens 1 m höher als das Topplicht (Buglicht) nach § 3.06 Abs. 1 lit. a führen.
+§ 3.07. Vorrangfahrzeuge müssen außer den nach § 3.06 vorgeschriebenen Lichtern ein grünes helles Rundumlicht an geeigneter Stelle und mindestens 1 m höher als das Topplicht (Buglicht) nach § 3.06 Abs. 1 lit. a führen.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40068724","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 308","id":"NOR40241883","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Bezeichnung der Fahrzeuge und schwimmenden Anlagen beim Stilliegen bei Nacht oder bei unsichtigem Wetter**
-§ 3.08. (1) Wenn Fahrzeuge und schwimmende Anlagen bei Nacht oder bei unsichtigem Wetter stillliegen, müssen sie ein von allen Seiten sichtbares weißes gewöhnliches Licht führen. Soweit es die Sicherheit der Schiffahrt erfordert, müssen schwimmende Geräte und schwimmende Anlagen außerdem so beleuchtet sein, daß ihre Umrisse erkennbar sind.
+§ 3.08. (1) Wenn Fahrzeuge und schwimmende Anlagen bei Nacht oder bei unsichtigem Wetter stillliegen, müssen sie ein weißes Rundumlicht führen. Soweit es die Sicherheit der Schiffahrt erfordert, müssen schwimmende Geräte und schwimmende Anlagen außerdem so beleuchtet sein, daß ihre Umrisse erkennbar sind.
 (2) Abs. 1 gilt nicht für Fahrzeuge und schwimmende Anlagen, die sich an einem behördlich zugelassenen Liegeplatz befinden oder die unmittelbar oder mittelbar am Ufer festgemacht sind.
-(3) Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schiffahrt gefährden können, müssen außer dem nach Abs. 1 vorgeschriebenen Licht mindestens 1m unter diesem ein zweites, von allen Seiten sichtbares weißes gewöhnliches Licht führen. Soweit es die Sicherheit der Schiffahrt erfordert, sind außerdem die Verankerungen einzeln mit weißen Lichtern zu kennzeichnen.
+(3) Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schiffahrt gefährden können, müssen außer dem nach Abs. 1 vorgeschriebenen Licht mindestens 1m unter diesem ein zweites, weißes Rundumlicht führen. Soweit es die Sicherheit der Schiffahrt erfordert, sind außerdem die Verankerungen einzeln mit weißen Lichtern zu kennzeichnen.
 
 ## § 309
 <!-- {"label":"§ 309","id":"NOR40057068","since":"1990-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
@@ -389,14 +423,16 @@ unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen
 (4) Abweichend von Abs. 3 kann der Schiffsführer ausnahmsweise, insbesondere bei Landemanövern, verlangen, daß die Vorbeifahrt Steuerbord an Steuerbord stattfindet, wenn er sich vergewissert hat, daß dies ohne Gefahr möglich ist. In diesem Fall sind zwei kurze Töne zu geben. Das entgegenkommende Fahrzeug hat gleichfalls zwei kurze Töne zu geben und an Steuerbord den erforderlichen Raum zu lassen.
 
 ## § 605
-<!-- {"label":"§ 605","id":"NOR40057082","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+<!-- {"label":"§ 605","id":"NOR40241884","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Ausweichpflichtige Fahrzeuge**
-§ 6.05. Abweichend von § 6.04 und unbeschadet des § 6.03 müssen beim Begegnen und Überholen ausweichen
+§ 6.05. Abweichend von § 6.04. und unbeschadet § 6.03 müssen beim Begegnen und Überholen ausweichen
 - a) den Vorrangfahrzeugen und Schleppverbänden alle anderen Fahrzeuge,
-- b) den Fahrzeugen der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen, alle Fahrzeuge, ausgenommen Vorrangfahrzeuge und Schleppverbände,
-- c) den Segelfahrzeugen alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände und Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen,
-- d) den Ruderbooten Fahrzeuge mit Maschinenantrieb, ausgenommen Vorrangfahrzeuge, Schleppverbände sowie Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10 Abs. 1 führen, sowie Segelfahrzeuge.
+- b) den Güterschiffen alle Fahrzeuge, ausgenommen Vorrangfahrzeuge und Schleppverbände,
+- c) den Fahrzeugen der Berufsfischer, welche den Ball nach § 3.10. Abs. 1 führen, alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände und Güterschiffe,
+- d) den Segelfahrzeugen alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände, Güterschiffe und Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10. Abs. 1 führen,
+- e) den Ruderbooten Fahrzeuge mit Maschinenantrieb, ausgenommen Vorrangfahrzeuge, Schleppverbände, Güterschiffe sowie Fahrzeuge der Berufsfischer, welche den Ball nach § 3.10. Abs. 1 führen,
+- f) Segelsurfbretter und Drachensegelbretter allen anderen Fahrzeugen.
 
 ## § 606
 <!-- {"label":"§ 606","id":"NOR40057083","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
@@ -456,12 +492,12 @@ unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen
 (2) Verfügt das Fahrzeug über einen Radar-Einpersonen-Steuerstand, ist die Anwesenheit einer zweiten Person im Steuerstand (Abs. 1 Z 2) nicht erforderlich.
 
 ## § 613
-<!-- {"label":"§ 613","id":"NOR40158538","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 613","id":"NOR40241885","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Fahrt bei unsichtigem Wetter, Starkwind und Sturm**
-§ 6.13. (1) Bei unsichtigem Wetter (z. B. Nebel, Schneetreiben) dürfen Fahrzeuge, welche die nach § 6.14 vorgeschriebenen Schallzeichen nicht geben können, nicht ausfahren. Befinden sich solche Fahrzeuge beim Eintreten unsichtigen Wetters auf dem Gewässer, so müssen sie die Häfen oder die Nähe des Ufers so rasch aufsuchen, als es die Umstände zulassen.
-((2) Bei unsichtigem Wetter müssen Fahrzeuge, bei denen die Entfernung zwischen Steuerstand und Bug mehr als 15 m beträgt, Radar gemäß § 6.12. benützen. Andere Fahrzeuge müssen ihre Geschwindigkeit entsprechend der verminderten Sicht herabsetzen, es sei denn, sie verwenden Radar gemäß § 6.12.
-(Anm.: Abs. 3 aufgehoben durch BGBl. III Nr. 142/2005)
+§ 6.13. (1) Bei unsichtigem Wetter dürfen Fahrzeuge, welche die nach § 6.14 vorgeschriebenen Schallzeichen nicht geben können, nicht ausfahren. Befinden sich solche Fahrzeuge beim Eintreten unsichtigen Wetters auf dem Gewässer, so müssen sie die Häfen oder die Nähe des Ufers so rasch aufsuchen, als es die Umstände zulassen.
+(2) Bei unsichtigem Wetter müssen Fahrzeuge, bei denen die Entfernung zwischen Steuerstand und Bug mehr als 15 m beträgt, Radar gemäß § 6.12. benützen. Andere Fahrzeuge müssen ihre Geschwindigkeit entsprechend der verminderten Sicht herabsetzen, es sei denn, sie verwenden Radar gemäß § 6.12.
+(3) Der Schiffsführer eines Fahrzeuges, der ein anderes Schiff lediglich durch Radar ortet, muss feststellen, ob sich die Gefahr einer Kollision beider Schiffe ergeben könnte. Ist dies der Fall, so muss er unverzüglich Funkkontakt aufnehmen. Wenn der Sprechfunkkontakt mit dem anderen Fahrzeug nicht aufgenommen werden kann, ist das Schallzeichen gemäß § 4.02. Abs. 1 lit. a) zu geben und sind weitere geeignete Maßnahmen zur Kollisionsverhütung zu treffen.
 (4) Bereits bei Starkwind- und Sturmwarnung (Anlage B lit. H) muss der Schiffsführer die durch die Umstände gebotenen Massnahmen treffen (§§ 1.03. und 1.04.).
 
 ## § 614
@@ -474,16 +510,16 @@ unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen
 (4) Fahrzeuge, die Radar als Navigationshilfe verwenden, können auf die Abgabe der in den Abs. 1 und 2 vorgeschriebenen Schallzeichen verzichten, wenn durch Radarbeobachtung sichergestellt ist, daß die Gefahr eines Zusammenstoßes mit anderen Fahrzeugen ausgeschlossen ist.
 
 ## § 615
-<!-- {"label":"§ 615","id":"NOR40068726","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 615","id":"NOR40241886","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Fahren mit Wasserski oder ähnlichen Geräten**
-§ 6.15. (1) Das Fahren mit Wasserski oder ähnlichen Geräten ist nur bei Tag und klarer Sicht gestattet.
+§ 6.15. (1) Das Fahren mit Wasserski oder ähnlichen Geräten, darunter fallen zB auch Geräte wie Wakesurfbretter, die auf der Heckwelle eines vorausfahrenden Fahrzeuges fahren, ist nur bei Tag und klarer Sicht gestattet.
 (2) In der Uferzone ist das Fahren mit Wasserski oder ähnlichen Geräten verboten. Die Behörde kann Ausnahmen für bestimmte Bereiche (Startgassen) zulassen und dabei auch die zulässige Geschwindigkeit abweichend von § 6.11 Abs. 1 regeln.
-(3) Der Schiffsführer des schleppenden Fahrzeuges muß in Begleitung einer geeigneten Person sein, die das Schleppseil und den Wasserskifahrer zu beobachten hat.
-(4) Das schleppende Fahrzeug und der Wasserskifahrer müssen einen Abstand von mindestens 50 m von anderen Fahrzeugen und von Badenden halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.
-(5) Das gleichzeitige Schleppen von mehr als zwei Wasserskifahrern ist verboten.
+(3) Der Schiffsführer des vorausfahrenden Fahrzeuges muss in Begleitung einer geeigneten Person sein, die das Schleppseil und den Wassersportler beobachtet.
+(4) Das vorausfahrende Fahrzeug und der Wassersportler müssen einen Abstand von mindestens 50 m von anderen Fahrzeugen und von Badenden halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.
+(5) Das gleichzeitige Schleppen von mehr als zwei Wassersportlern ist verboten.
 (6) Das Schleppen von Flugkörpern (Flugdrachen, Drachenfallschirmen und ähnlichen Geräten) ist verboten.
-(7) Das Fahren mit Aqua-Scootern, Jet-Bikes und ähnlichen Schwimmkörpern ist verboten.
+(7) Das Fahren mit Aqua-Scootern und Wassermotorrädern oder ähnlichen Schwimmkörpern jeglicher Antriebsart sowie der Betrieb von Sportgeräten mit Wasserstrahlantrieb, der von einem anderen Fahrzeug oder Schwimmkörper zur Verfügung gestellt wird, ist verboten.
 
 ## § 616
 <!-- {"label":"§ 616","id":"NOR40057093","since":"1976-04-01"} -->
@@ -513,21 +549,24 @@ unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen
 § 8.01. Die Beförderung von wassergefährdenden Stoffen und von gefährlichen Gütern ist verboten.
 
 ## § 802
-<!-- {"label":"§ 802","id":"NOR40158548","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 802","id":"NOR40241887","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Ausnahmen für die Beförderung von gefährlichen Gütern, die zugleich als wassergefährdende Stoffe zu behandeln sind**
 § 8.02. § 8.01. gilt nicht für die Beförderung von wassergefährdenden Stoffen und gefährlichen Gütern
-- 1. gemäß Unterabschnitt 1.1.3.1 lit. a ADN und
-- 2. gemäß Unterabschnitt 1.1.3.3 ADN, wobei der Begriff „Fahrzeug“ (§ 0.02. lit. a) dem dortigen Begriff „Schiff“ gleichgestellt ist.
+- 1. gemäß Unterabschnitt 1.1.3.1 lit. a und 1.1.3.7 ADN, wobei die Bestimmungen auch für Beförderungen durch Fahrgäste und Besatzungsmitglieder anwendbar sind,
+- 2. gemäß Unterabschnitt 1.1.3.3 ADN, wobei der Begriff „Fahrzeug“ (§ 0.02. lit. a) dem dortigen Begriff „Schiff“ gleichgestellt ist oder
+- 3. deren Beförderung gemäß den Sondervorschriften in Abschnitt 3.3.1 ADN nicht den übrigen Vorschriften des ADN unterliegt.
 
 ## § 803
-<!-- {"label":"§ 803","id":"NOR40158549","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 803","id":"NOR40241888","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Ausnahmen für die Beförderung von gefährlichen Gütern, die nicht als wassergefährdende Stoffe zu behandeln sind**
 § 8.03. § 8.01. gilt nicht für die Beförderung von gefährlichen Gütern
-- 1. gemäß Unterabschnitt 1.1.3.1 lit. b, c oder e ADR,
-- 2. gemäß Unterabschnitt 1.1.3.2 lit. a, b, d, e oder f ADR und
+- 1. gemäß Unterabschnitt 1.1.3.1 lit. c oder e ADR,
+- 2. gemäß Unterabschnitt 1.1.3.2 lit. a, d, e oder f ADR,
 - 3. gemäß Unterabschnitt 1.1.3.3 ADR,
+- 4. gemäß Unterabschnitt 1.1.3.7 ADR oder
+- 5. deren Beförderung gemäß den Sondervorschriften in Abschnitt 3.3.1 ADR nicht den übrigen Vorschriften des ADR unterliegt,
 sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beförderung mit Kraftfahrzeugen auf Fähren erfolgt, die für deren Transport zugelassen sind.
 
 ## § 901
@@ -578,11 +617,11 @@ sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beför
 - c) die Strecke von der Linie Landestelle Öningen/oberste Steganlage Eschenz oberhalb der Stiegener Enge bis zur Straßenbrücke Schaffhausen-Feuerthalen.
 
 ## § 1002
-<!-- {"label":"§ 1002","id":"NOR40057101","since":"1976-04-01"} -->
+<!-- {"label":"§ 1002","id":"NOR40241889","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Ausgenommene Vorschriften**
 § 10.02. (1) Auf Strecken nach § 10.01 gilt der Vorrang nach § 6.05 lit. a nur für Fahrgastschiffe.
-(2) Auf den Strecken nach § 10.01 gelten § 6.05 lit. b bis d sowie § 6.11 Abs. 1 und 2 nicht.
+(2) Auf den Strecken nach § 10.01 gelten § 6.05. lit. b) bis f) sowie § 6.11 Abs. 1 und 2 nicht.
 (3) Auf den Strecken nach § 10.01 lit. b und c gilt § 6.07 nicht.
 
 ## § 1003
@@ -624,10 +663,10 @@ sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beför
 (2) Alle Fahrzeuge, die den Rhein überqueren, müssen vom Bug eines zu Tal fahrenden Fahrgastschiffes mit Vorrang im Sinne des § 1.15 mindestens 200 m und vom Bug eines solchen zu Berg fahrenden Fahrgastschiffes mindestens 100 m Abstand halten.
 
 ## § 1008
-<!-- {"label":"§ 1008","id":"NOR40057107","since":"1976-04-01"} -->
+<!-- {"label":"§ 1008","id":"NOR40241890","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Fahren mit Wasserski oder ähnlichen Geräten**
-§ 10.08. Das Fahren mit Wasserski oder ähnlichen Geräten und die Verwendung von Wellenbrettern ist verboten.
+§ 10.08. Das Fahren mit Wasserski oder ähnlichen Geräten, die Verwendung von Wellenbrettern und das Treibenlassen mit nicht lenkbaren Schwimmkörpern ist verboten.
 
 ## § 1009
 <!-- {"label":"§ 1009","id":"NOR40057108","since":"1976-04-01"} -->
@@ -681,13 +720,14 @@ sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beför
 § 11.03. Die Verkehrsvorschriften gelten für Wasserflugzeuge entsprechend, soweit nicht das Luftverkehrsrecht Anwendung findet.
 
 ## § 1104
-<!-- {"label":"§ 1104","id":"NOR40158540","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 1104","id":"NOR40241891","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Bade-, Tauch- und Brückenspringverbot**
 § 11.04. (1) Das Baden und Tauchen ist im Umkreis von 100 m um Hafeneinfahrten und Landestellen der Fahrgastschiffahrt außerhalb öffentlicher Badeplätze verboten, wenn dadurch die Schiffahrt behindert wird.
 (2) Das Tauchen in markierten Fahrwassern ist verboten.
 (3) Es ist verboten, unbefugt an Fahrzeuge heranzuschwimmen oder sich daranzuhängen.
 (4) Das Herunterspringen von Brücken in das Fahrwasser ist bei Annäherung von Fahrzeugen verboten.
+(5) Beim Schwimmen ohne Begleitfahrzeug außerhalb der Uferzone (§ 6.11. Abs. 1) muss ein gut sichtbarer Schwimmkörper mitgeführt werden.
 
 ## § 1105
 <!-- {"label":"§ 1105","id":"NOR40068729","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
@@ -696,10 +736,10 @@ sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beför
 § 11.05. Wettfahrten, Wasserfestlichkeiten und sonstige Veranstaltungen, die zu Ansammlungen von Fahrzeugen oder zu Verkehrsbehinderungen führen können, bedürfen der Genehmigung der Behörde. Die Genehmigung ist zu versagen, wenn von der Veranstaltung wesentliche Beeinträchtigungen der Schifffahrt, der Sicherheit von Personen, des Wassers, der Fischerei oder der Umwelt zu erwarten sind, die nicht durch Auflagen oder Bedingungen verhindert oder ausgeglichen werden können.
 
 ## § 1106
-<!-- {"label":"§ 1106","id":"NOR40057117","since":"1976-04-01"} -->
+<!-- {"label":"§ 1106","id":"NOR40241892","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Genehmigung von Sondertransporten**
-§ 11.06. Die Fortbewegung von Fahrzeugen, welche den Vorschriften dieser Verordnung nicht entsprechen, und von schwimmenden Anlagen (Sondertransporte) bedarf der Genehmigung der Behörde. Die Genehmigung darf nur erteilt werden, wenn hiedurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schiffahrt verursacht werden können, nicht zu erwarten sind.
+§ 11.06. Die Fortbewegung von Fahrzeugen, welche den Vorschriften dieser Verordnung nicht entsprechen, und von schwimmenden Anlagen (Sondertransporte) bedarf der Genehmigung der Behörde. Die Genehmigung ist zu versagen, wenn vom Sondertransport wesentliche Beeinträchtigungen der Schifffahrt, der Sicherheit von Personen, des Wassers, der Fischerei oder der Umwelt zu erwarten sind, die nicht durch Auflagen oder Bedingungen verhindert oder ausgeglichen werden können.
 
 ## § 1201
 <!-- {"label":"§ 1201","id":"NOR40057118","since":"1976-04-01"} -->
@@ -764,11 +804,11 @@ Kategorie D: Segelfahrzeuge.
 (2) Inhaber eines von einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsausweises sind unbeschadet der Bestimmung des § 12.10. Abs. 1 von der Ablegung der praktischen Prüfung (Abs. 1 lit. c) für die Schifferpatente der Kategorien A und D (§ 12.02.) befreit.
 
 ## § 1206
-<!-- {"label":"§ 1206","id":"NOR40057123","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+<!-- {"label":"§ 1206","id":"NOR40241893","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Inhalt des Schifferpatents**
 § 12.06. (1) Das Schifferpatent muß mindestens folgende Angaben enthalten:
-- a) Familien- und Vorname, Lichtbild, Wohnort, Geburtsdatum und Unterschrift des Patentinhabers,
+- a) Familien- und Vorname, Lichtbild, Wohnort und Geburtsdatum des Patentinhabers,
 - b) Geltungsbereich,
 - c) Kategorie,
 - d) Bedingungen und Auflagen.
@@ -788,17 +828,19 @@ Kategorie D: Segelfahrzeuge.
 § 12.08. Das Schifferpatent kann entzogen oder eingeschränkt werden, soweit die nach § 12.03. Abs. 1 lit. b erforderlichen Voraussetzungen nicht mehr gegeben sind. Dies gilt insbesondere, wenn der Inhaber des Schifferpatents unter erheblicher Wirkung geistiger Getränke oder anderer berauschender Mittel am Verkehr teilgenommen oder erheblich gegen die ihm als Schiffsführer obliegenden Pflichten verstoßen hat.
 
 ## § 1209
-<!-- {"label":"§ 1209","id":"NOR40057126","since":"2002-01-01","amended_by":"BGBl. II Nr. 419/2001"} -->
+<!-- {"label":"§ 1209","id":"NOR40241894","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Anerkennung anderer Schifferpatente**
-§ 12.09. Besitzt der Führer eines Vergnügungsfahrzeuges einen in einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsnachweis, der nicht für den Bodensee gilt, oder das Internationale Zertifikat für Führer von Sportfahrzeugen gemäß ECE-Resolution Nr. 40 TRANS/SC.3/147, so werden der Befähigungsnachweis und das Internationale Zertifikat als Schifferpatent im Sinne des § 12.02. für insgesamt 30 Tage innerhalb eines Kalenderjahres anerkannt. Durch eine Bescheinigung der zuständigen Behörde ist nachzuweisen, an welchen Tagen die Anerkennung gilt.
+§ 12.09. (1) Besitzt der Führer eines Vergnügungsfahrzeuges einen in einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsnachweis, der nicht für den Bodensee gilt, oder das Internationale Zertifikat für Führer von Sportfahrzeugen gemäß ECE-Resolution Nr. 40 TRANS/SC.3/147, so werden der Befähigungsnachweis und das Internationale Zertifikat als Schifferpatent im Sinne des § 12.02. für insgesamt 30 Tage innerhalb eines Kalenderjahres anerkannt. Durch eine Bescheinigung der zuständigen Behörde ist nachzuweisen, an welchen Tagen die Anerkennung gilt.
+(2) Unionsbefähigungszeugnisse gemäß Richtlinie (EU) 2017/2397 über die Anerkennung von Berufsqualifikationen in der Binnenschifffahrt und zur Aufhebung der Richtlinien 91/672/EWG und 96/50/EG, ABl. Nr. L 345 vom 27.12.2017 S. 53, werden anerkannt. In Bezug auf die in § 12.10. angeführte Rheinstrecke ist § 12.10. Abs. 3 zu beachten.
 
 ## § 1210
-<!-- {"label":"§ 1210","id":"NOR40057127","since":"1976-04-01"} -->
+<!-- {"label":"§ 1210","id":"NOR40241895","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Schifferpatent für den Rhein**
 § 12.10. (1) Wer die Rheinstrecke zwischen Stein am Rhein (erstes Fahrwasserzeichen unterhalb der Straßenbrücke in Höhe des Hettlerhäuschens) und der Straßenbrücke Schaffhausen-Feuerthalen befahren will, muß in der Schiffsführerprüfung eingehende Kenntnisse des Fahrwassers dieser Strecke nachweisen. Er muß außerdem in der praktischen Schiffsführerprüfung zeigen, daß er sich auf dieser Strecke nautisch richtig verhalten kann. §§ 12.01 bis 12.08 bleiben unberührt; § 12.09 gilt nicht.
 (2) Bewerber um das Schifferpatent der Kategorie B oder C haben über die Vorschrift des Abs. 1 hinaus nachzuweisen, daß sie diese Rheinstrecke zu Berg und zu Tal in den letzten drei Jahren von der Antragstellung mindestens zwanzigmal als Patentwerber am Steuer eines Fahrzeuges befahren haben.
+(3) Inhaber eines Unionsbefähigungszeugnisses gemäß Richtlinie (EU) 2017/2397, die diese Rheinstrecke befahren wollen, müssen die in Abs. 2 geforderte Fahrpraxis nachweisen und eine Ergänzungsprüfung ablegen, mit der sie eingehende Kenntnisse des Fahrwassers dieser Strecke nachweisen. Über die bestandene Prüfung ist eine Bescheinigung auszustellen, mit der dem Inhaber des Unionsbefähigungszeugnisses die Berechtigung zum Befahren der in Abs. 1 angeführten Rheinstrecke bescheinigt wird.
 
 ## § 1301
 <!-- {"label":"§ 1301","id":"NOR40057128","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
@@ -877,35 +919,50 @@ Kategorie D: Segelfahrzeuge.
 § 13.11. Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der Kraftstoff nicht mehr als 2% Öl enthält (Mischungsverhältnis 1 : 50).
 
 ## § 1311a
-<!-- {"label":"§ 1311a","id":"NOR40068732","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1311a","id":"NOR40241896","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Abgasemissionen**
-§ 13.11a. (1) Die Anlage C dieser Verordnung enthält die Abgasvorschriften für Schiffsmotoren.
-(2) Fahrzeuge mit für den Antrieb bestimmten Ottomotoren (Fremdzündungsmotoren) oder Dieselmotoren (Selbstzündungsmotoren) müssen den Bauvorschriften der Anlage C entsprechen.
-(3) Alle Otto- und Dieselmotoren dürfen hinsichtlich der Abgasemissionen von Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Stickoxiden (NOx) die in der Anlage C festgelegten Grenzwerte nicht überschreiten. Dieselmotoren dürfen außerdem hinsichtlich der Abgastrübung die in der Anlage C festgelegten Grenzwerte nicht überschreiten.
-(4) Fahrzeuge, die mit mehreren für den Antrieb bestimmten Otto- oder Dieselmotoren ausgerüstet sind, dürfen die Grenzwerte, bezogen auf die Gesamtleistung aller Motoren, nicht überschreiten.
+§ 13.11a. (1) Die Anlage C dieser Verordnung enthält die Abgasvorschriften für Verbrennungsmotore, die nicht in den Anwendungsbereich von Abs. 7 fallen.
+(2) Fahrzeuge mit Verbrennungsmotore, die nicht unter den Anwendungsbereich von Abs. 7 fallen, müssen den Bauvorschriften der Anlage C entsprechen.
+(3) Alle Verbrennungsmotore dürfen hinsichtlich der Abgasemissionen von Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Stickoxiden (NOx) die in der Anlage C festgelegten Grenzwerte nicht überschreiten. Dieselmotoren dürfen außerdem hinsichtlich der Abgastrübung die in der Anlage C festgelegten Grenzwerte nicht überschreiten.
+(4) Fahrzeuge, die mit mehreren für den Antrieb bestimmten Verbrennungsmotore ausgerüstet sind, dürfen die Grenzwerte, bezogen auf die Gesamtleistung aller Motoren, nicht überschreiten.
 (5) Bei der Zulassung nach § 14.01 ist nachzuweisen, daß die in der Anlage C festgelegten Bauvorschriften und Grenzwerte eingehalten sind. Dieser Nachweis ist durch Vorlage einer von einer zuständigen Behörde nach Anlage C erteilten Abgastypenprüfbescheinigung, mit Bezug auf den einzelnen Motor, in Form einer Bestätigung des Inhabers der Typenprüfbescheinigung zu erbringen. Die Abgastypenprüfbescheinigung wird auf Grund einer Abgasprüfung gemäß Anlage C erteilt. Bau-, Betriebs-, Abgas- und Nachprüfungsvorschriften sowie Prüfgeräte nach anderen Bestimmungen, welche die Abgas- und Verdunstungsemissionen mindestens gleich streng begrenzen bzw. gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
-(6) Typenprüfungen gemäß Richtlinie 1999/96/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit Erdgas oder Flüssiggas betriebenen Fremdzündungsmotoren zum Antrieb von Fahrzeugen und zur Änderung der Richtlinie 88/77/EWG, ABl. Nr. L 044 vom 16.2.2000, S. 1, werden anerkannt. Typenprüfungen für Dieselmotoren gemäß Sportboot-Richtlinie werden unter Berücksichtigung der absoluten Massenemissionen (Anlage C §§ 3.2.2 und 3.3.2) anerkannt. Andere gleichwertige Typenprüfungen werden anerkannt. Wurden bei einem Motor derartige Typenprüfungen bereits durchgeführt, sind die Bestimmungen der diesen Typenprüfungen zu Grunde liegenden Regelungen auf den Antrag, die Markierung des Motors, die Abgastypenprüfbescheinigung und das Verfahren zur Überprüfung der Produktion anzuwenden.
-(7) Bei der Nachuntersuchung, Sonderuntersuchung oder Untersuchung von Amts wegen nach der Anlage C sind Otto- und Dieselmotoren einer äußeren Besichtigung zu unterziehen; bei Ottomotoren sind zusätzlich mit typengeprüften und geeichten Abgasprüfgeräten die in den Abgasen enthaltenen Konzentrationen an Kohlenmonoxid, Kohlenwasserstoffen und Kohlendioxid sowie die Drehzahl zu messen. Die Messung ist bei stillstehendem Fahrzeug mit betriebswarmem Motor im Leerlauf durchzuführen. Die Referenzwerte der Abgastypenprüfbescheinigung dürfen bei der Nachuntersuchung, Sonderuntersuchung oder Untersuchung von Amts wegen nach der Anlage C nicht überschritten werden. Bei Otto- und Dieselmotoren kann die Überprüfung sämtlicher abgasrelevanter Systeme verlangt werden. Wenn abgasrelevante Bauteile plombiert sind und eine Bestätigung über die Durchführung der erforderlichen Wartungsarbeiten vorliegt, kann auf die Prüfung dieser Bauteile verzichtet werden. Das Ergebnis der Untersuchung ist der Behörde schriftlich zu bestätigen.
+(6) Für Fahrzeuge mit für den Antrieb bestimmten Verbrennungsmotoren, die nicht in den Anwendungsbereich von Abs. 7 fallen, werden folgende Typenprüfungen anerkannt:
+- 1. Typenprüfungen gemäß Verordnung (EG) Nr. 595/2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. Nr. L 188 vom 18.6.2009 S. 1, in der Fassung der Verordnung (EU) Nr. 2019/1242, ABl. Nr. L 198 vom 25.7.2019 S. 202;
+- 2. Typenprüfungen für Dieselmotore gemäß Sportboot-Richtlinie unter Berücksichtigung der absoluten Massenemissionen (Anlage C Nr. 3.2.2 und 3.3.2);
+- 3. Typenprüfungen von Motoren der Klasse NRE, IWP und IWA gemäß Art. 4 Abs. 1 Z 1, Z 5 bzw. Z 6 gemäß der Verordnung (EU) Nr. 2016/1628 über die Anforderungen in Bezug auf die Emissionsgrenzwerte für gasförmige Schadstoffe und luftverunreinigende Partikel und die Typgenehmigung für Verbrennungsmotoren für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte, zur Änderung der Verordnungen (EU) Nr. 1024/2012 und (EU) Nr. 167/2013 und zur Änderung und Aufhebung der Richtlinie 97/68/EG, ABl. Nr. L 252 vom 16.9.2016 S. 53, in der Fassung der Verordnung (EU) Nr. 2020/1040, ABl. Nr. L 231 vom 17.7.2020 S. 1, mit einer Nennleistung bis 560 kW;
+- 4. Typenprüfungen von Motoren der Klasse NRE gemäß Art. 4 Abs. 1 Z 1 lit. b) der Verordnung (EU) Nr. 2016/1628 mit einer Nennleistung grösser 560 kW, aus der hervorgeht, dass die spezifischen Grenzwerte für die Schadstoffe CO, HC und NOx sowie die Partikelmasse und die Partikelzahl für Motoren der Unterklasse NRE-v/c-6 nach Anhang II, Tabelle II-1 der Verordnung (EU) Nr. 2016/1628 nicht überschritten werden.
+Wurden bei einem Motor derartige Typenprüfungen bereits durchgeführt, sind die Bestimmungen der diesen Typenprüfungen zu Grunde liegenden Regelungen auf den Antrag, die Markierung des Motors, die Abgastypenprüfbescheinigung und das Verfahren zur Überprüfung der Produktion anzuwenden.
+(7) Auf Fahrzeugen der gewerbsmäßigen Schifffahrt dürfen nur Verbrennungsmotore in Betrieb genommen werden, für die eine der folgenden Abgastypenprüfbescheinigungen oder Typengenehmigungen vorliegt:
+- 1. eine Abgastypenprüfbescheinigung nach Anlage C für Fremd- und Selbstzündungsmotoren, deren Nennleistung weniger als 19 kW beträgt;
+- 2. eine Abgastypenprüfbescheinigung nach Anlage C für Außenbord-Fremd- und -Selbstzündungsmotoren, deren Nennleistung 19 kW oder mehr beträgt;
+- 3. eine Typengenehmigung für Motore der Klasse IWP gemäß Art. 4 Abs. 1 Z 5 der Verordnung (EU) Nr. 2016/1628, die mittelbar oder unmittelbar dem Antrieb des Fahrzeuges dienen und deren Nennleistung 19 kW oder mehr beträgt;
+- 4. eine Typengenehmigung für Motore der Klasse IWA gemäß Art. 4 Abs. 1 Z 6 der Verordnung (EU) Nr. 2016/1628, die dem Antrieb von Generatoren dienen, soweit deren elektrische Energie nicht mittelbar oder unmittelbar dem Antrieb dient und deren Nennleistung 19 kW oder mehr beträgt;
+- 5. eine Typengenehmigung für Motore der Klasse NRE gemäß Art. 4 Abs. 1 Z 1 lit. b) der Verordnung (EU) Nr. 2016/1628, die mittelbar oder unmittelbar dem Antrieb des Fahrzeuges oder dem Antrieb von Generatoren dienen; ihre Nennleistung darf 560 kW nicht übersteigen. Beträgt die Nennleistung des Motors der Klasse NRE mehr als 560 kW, ist zusätzlich zur Typengenehmigung mittels eines Prüfberichtes einer technischen Prüfstelle nachzuweisen, dass die spezifischen Grenzwerte für die Schadstoffe CO, HC und NOx sowie die Partikelmasse und die Partikelzahl für Motoren der Unterklasse NRE-v/c-6 nach Anhang II, Tabelle II-1 der Verordnung (EU) Nr. 2016/1628 nicht überschritten werden;
+- 6. eine Typengenehmigung für Motore der Klasse NRG gemäß Art. 4 Abs. 1 Z 2 der Verordnung (EU) Nr. 2016/1628, die dem Antrieb von Generatoren dienen;
+- 7. eine Typengenehmigung nach der Verordnung (EG) Nr. 595/2009 oder nach der UNECE-Regelung Nummer 49, Änderungsserie 06.
+Werden Motore, für die eine Typengenehmigung gemäß Z 5, 6 oder 7 vorliegt, umgebaut, so ist von einer technischen Prüfstelle oder der Behörde, die die Typengenehmigung ausgestellt hat, zu bestätigen, dass die vorgesehenen Änderungen keinen Einfluss auf die Abgasemissionen des Motors haben und die Gültigkeit der Typengenehmigung nicht erlischt. Diese Bestätigung ist der für die Zulassung zuständigen Behörde vorzulegen.
+Von dieser Bestimmung sind Motore ausgenommen, die am 1. April 2022 in Fahrzeugen der gewerbsmäßigen Schifffahrt nachweislich bereits in Betrieb waren oder beim Schifffahrtsunternehmen einlagerten und der zuständigen Behörde gemeldet waren.
 
 ## § 1311b
-<!-- {"label":"§ 1311b","id":"NOR40057295","since":"1993-01-27","amended_by":"BGBl. Nr. 58/1993"} -->
+<!-- {"label":"§ 1311b","id":"NOR40241897","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Austausch von Motoren**
-§ 13.11b. (1) Fahrzeuge gemäß § 13.11a Abs. 2 dürfen nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 1 der Abgasvorschriften erreichen.
-(2) Mit 1. Jänner 1996 dürfen Fahrzeuge gemäß § 13.11a Abs. 2 nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 2 der Abgasvorschriften erreichen.
+§ 13.11b. Verbrennungsmotore, die nicht in den Anwendungsbereich von § 13.11a. Abs. 7 fallen, dürfen nur durch Motore ersetzt werden, die mindestens die Abgasgrenzwerte der Stufe 2 der Abgasvorschriften erreichen.
 
 ## § 1311c
-<!-- {"label":"§ 1311c","id":"NOR40068733","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1311c","id":"NOR40241898","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
-**Wartung von nicht-abgastypengeprüften Motoren**
-§ 13.11c. Otto- oder Dieselmotoren, die weder die Stufe 1 noch die Stufe 2 der Abgasvorschriften gemäß Anlage C erfüllen, müssen anlässlich der Nachuntersuchung gemäß § 14.04. Abs. 1 einer Wartung unterzogen werden. Die Durchführung der Wartungsarbeiten hat innerhalb der letzten sechs Monate vor der Nachuntersuchung zu erfolgen und ist der Behörde schriftlich nachzuweisen.
+**Wartung von Motoren**
+§ 13.11c. Alle Verbrennungsmotore für Antrieb und Stromerzeugung (Generatoren) müssen anlässlich der Nachuntersuchung gemäß § 14.04. Abs. 1 einer Wartung und Kontrolle aller abgasrelevanten Bauteile unterzogen werden. Die Durchführung dieser Wartung und Kontrolle hat innerhalb der letzten sechs Monate vor der Nachuntersuchung zu erfolgen und ist der Behörde schriftlich zu bestätigen.
 
 ## § 1311d
-<!-- {"label":"§ 1311d","id":"NOR40158550","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 1311d","id":"NOR40241899","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Begrenzung des Partikelausstoßes von Dieselmotoren**
-§ 13.11d. (1) Der Partikelausstoß von Dieselmotoren mit einer Leistung des einzelnen Motors von mehr als 37 kW ist mit geeigneten Mitteln zu begrenzen. Dies gilt nicht für Dieselmotoren, die in Vergnügungsfahrzeugen eingesetzt werden oder in Fahrgastschiffen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind.
+§ 13.11d. (1) Der Partikelausstoß von Dieselmotoren mit einer Leistung des einzelnen Motors von mehr als 37 kW ist mit geeigneten Mitteln zu begrenzen. Dies gilt nicht für Dieselmotore,
+- a) die in Vergnügungsfahrzeugen eingesetzt werden oder in Fahrgastschiffen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind, oder
+- b) die die Grenzwerte des Partikelausstoßes ohne beschränkende Mittel einhalten.
 (2) Als geeignete Mittel zur Begrenzung des Partikelausstoßes gelten:
 - 1. Ein System, für das nach dem Programm der UN/ECE zur Partikelmessung (PMP) in den für Schiffen relevanten Zyklen gemäß EN ISO 8178-4:1996 (Hubkolben-Verbrennungsmotoren – Abgasmessung – Teil 4: Prüfzyklen für verschiedene Motorverwendungen) der Nachweis erbracht wurde, dass der Grenzwert für die Partikelanzahl von 1x1012 kWh-1 für Feststoffpartikel mit einem Durchmesser ab 23 nm eingehalten werden kann,
 - 2. ein Partikelfiltersystem, das der Filterliste der österreichischen Allgemeinen Unfallversicherungsanstalt (AUVA), der deutschen Berufsgenossenschaft der Bauwirtschaft (BG Bau), des Schweizer Bundesamtes für Umwelt oder der Schweizerischen Unfallversicherungsanstalt (SUVA) entspricht oder
@@ -935,11 +992,12 @@ Kategorie D: Segelfahrzeuge.
 § 13.14. Elektrische Anlagen und Flüssiggasanlagen müssen den anerkannten Regeln der Technik entsprechen.
 
 ## § 1315
-<!-- {"label":"§ 1315","id":"NOR40057143","since":"1976-04-01"} -->
+<!-- {"label":"§ 1315","id":"NOR40241900","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Akkumulatoren**
 § 13.15 (1) Akkumulatoren für den Schiffsbetrieb dürfen nur in einer hiefür geeigneten Bauart verwendet werden.
 (2) Die Akkumulatoren müssen so befestigt sein, daß sie sich bei Bewegungen des Fahrzeuges nicht verschieben können. Sie müssen gegen Beschädigung geschützt sein.
+(3) Fahrzeuge mit eingebauten Lithium-Ionen-Akkumulatoren für den Antrieb oder die Stromversorgung müssen mit dem Warnzeichen W012 „Warnung vor gefährlicher elektrischer Spannung“ nach der Norm EN ISO 7010 gekennzeichnet sein. Das Zeichen muss gut sichtbar auf beiden Seiten des Fahrzeuges neben dem Kennzeichen und am Heck angebracht werden.
 
 ## § 1316
 <!-- {"label":"§ 1316","id":"NOR40057299","since":"1976-04-01"} -->
@@ -978,7 +1036,7 @@ Kategorie D: Segelfahrzeuge.
 (7) Die vorgeschriebene Ausrüstung muß stets in gebrauchsfähigem Zustand an Bord sein.
 
 ## § 1320
-<!-- {"label":"§ 1320","id":"NOR40158543","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 1320","id":"NOR40241901","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Rettungsmittel**
 § 13.20. (1) Für Fahrgastschiffe legt die Behörde Art und Anzahl der Rettungsmittel fest.
@@ -986,14 +1044,14 @@ Kategorie D: Segelfahrzeuge.
 (3) Auf folgenden Fahrzeugen muss für jede an Bord befindliche Person mit einem Körpergewicht von 40 kg oder mehr eine Rettungsweste mit Kragen mit mindestens 100 N Auftrieb mitgeführt werden:
 - 1. Vergnügungsfahrzeuge mit Maschinenantrieb,
 - 2. Fahrzeuge der Berufsfischer,
-- 3. Ruderboote, die sich außerhalb der Uferzone (§ 6.11. Abs. 1) aufhalten, ausgenommen Rennruderboote,
+- 3. Ruderboote, die sich außerhalb der Uferzone (§ 6.11. Abs. 1) aufhalten, ausgenommen Rennruderboote, sofern diese von einem Fahrzeug mit Maschinenantrieb begleitet werden,
 - 4. Segelfahrzeuge.
+Rettungswesten, welche EN ISO 12402-4 (Teil 4: Rettungswesten, Stufe 100), EN ISO 12402-3 (Teil 3: Rettungswesten, Stufe 150) oder EN ISO 12402-2 (Teil 2: Rettungswesten, Stufe 275) entsprechen, werden anerkannt, sofern diese den Mindestauftrieb aufweisen, der dem Körpergewicht des Trägers entspricht.
 (4) Für jede an Bord befindliche Person mit einem Körpergewicht von weniger als 40 kg muss auf Fahrzeugen gemäß Abs. 3 eine geeignete Rettungsweste mit Kragen mit entsprechendem Auftrieb vorhanden zu sein.
 (5) Auf Fahrzeugen gemäß Abs. 3, die nicht über ausreichend spritzwasser- oder wetterdicht verschließbaren Stauraum zur Mitführung von Rettungsmitteln gemäß Abs. 3 oder 4 verfügen, müssen die auf dem Fahrzeug befindlichen Personen eine Schwimmhilfe gemäß EN ISO 12402-5:2006 (Teil 5: Schwimmhilfen (Stufe 50) – sicherheitstechnische Anforderungen) mitführen oder tragen. Dies gilt insbesondere für:
-- 1. Drachensegelbretter,
-- 2. Segelsurfbretter,
-- 3. Segeljollen oder Mehrrumpfboote
-- 4. Kanus oder Kajaks.
+- 1. Drachensegelbretter, Segelsurfbretter, Stand-Up-Paddles und ähnliche Geräte,
+- 2. Segeljollen oder Mehrrumpfboote,
+- 3. Kanus oder Kajaks.
 (6) Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelfahrzeugen mit festem Ballast müssen zusätzlich zu den Rettungsmitteln gemäß Abs. 3 und 4 ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und eine schwimmfähigen Wurfleine von mindestens 10 m Länge mitgeführt werden.
 
 ## § 1321
@@ -1009,7 +1067,7 @@ Kategorie D: Segelfahrzeuge.
 (2) Die Anforderungen an die Sprechfunkanlagen nach Abs. 1 und die Nutzung des Frequenzspektrums richten sich nach den nationalen Vorschriften.
 
 ## § 1401
-<!-- {"label":"§ 1401","id":"NOR40241902","since":"2022-02-03","amended_by":"BGBl. II Nr. 40/2022"} -->
+<!-- {"label":"§ 1401","id":"NOR40241907","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Abschnitt XIV**
 **ZULASSUNG UND UNTERSUCHUNG VON FAHRZEUGEN**
@@ -1057,13 +1115,13 @@ Kategorie D: Segelfahrzeuge.
 (3) Die Untersuchung von Fahrzeugen, die dem Geltungsbereich der Sportboot-Richtlinie unterliegen (§ 14.01. Abs. 3), beschränkt sich auf die Einhaltung der Vorschriften der §§ 13.05., 13.10. und 13.11a. Die Behörde kann Angaben im Handbuch für den Eigner als Nachweis dafür anerkennen, dass die Vorschriften der §§ 13.05. und 13.10. erfüllt sind.
 
 ## § 1404
-<!-- {"label":"§ 1404","id":"NOR40068738","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1404","id":"NOR40241903","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Nachuntersuchung, Sonderuntersuchung, Untersuchung von Amts wegen**
 § 14.04. (1) Zugelassene Fahrzeuge sind in Abständen von 3 Jahren zu untersuchen (Nachuntersuchung). Die Behörde kann in besonderen Fällen andere Fristen festsetzen.
 (2) Nach jeder wesentlichen Veränderung oder Instandsetzung, welche die Festigkeit des Schiffskörpers, die in der Zulassungsurkunde angegebenen baulichen Merkmale oder die Stabilität beeinflusst, muß das Fahrzeug erneut untersucht werden (Sonderuntersuchung).
 (3) Ergeben sich Zweifel, ob ein Fahrzeug den Vorschriften entspricht, kann die Behörde von Amts wegen eine Untersuchung anordnen (Untersuchung von Amts wegen).
-(4) Wirkt sich eine wesentliche Veränderung oder Instandsetzung gemäß Abs. 2 auf die Sicherheitsanforderungen der Sportboot-Richtlinie aus oder ergeben sich bei der Untersuchung von Amts wegen gemäß Abs. 3 Anhaltspunkte, dass die Sicherheitsanforderungen der Sportboot-Richtlinie nicht eingehalten sind, kann die Behörde die Vorlage einer neuen Konformitätserklärung nach Anhang XV der Sportboot-Richtlinie verlangen, sofern dies zumutbar ist.
+(4) Wirkt sich eine wesentliche Veränderung oder Instandsetzung gemäß Abs. 2 auf die Sicherheitsanforderungen der Sportboot-Richtlinie aus oder ergeben sich bei der Untersuchung von Amts wegen gemäß Abs. 3 Anhaltspunkte, dass die Sicherheitsanforderungen der Sportboot-Richtlinie nicht eingehalten sind, kann die Behörde die Vorlage einer neuen Konformitätserklärung nach Anhang IV der Sportboot-Richtlinie verlangen, sofern dies zumutbar ist.
 
 ## § 1405
 <!-- {"label":"§ 1405","id":"NOR40057152","since":"1976-04-01"} -->
@@ -1118,7 +1176,7 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 § 16.01. Fahrzeuge, die für hoheitliche Aufgaben oder im gewässerkundlichen Dienst eingesetzt werden, und Fahrzeuge, die Zwecken der Rettung und Hilfeleistung dienen, sind von den Vorschriften der Abschnitte V bis VII, X, XI und XIII bis XV so weit befreit, als es die Erfüllung ihrer Aufgaben unbedingt erfordert. Fahrzeuge des öffentlichen Sicherheitsdienstes, der Zollverwaltung und der Fischereiaufsicht sind darüber hinaus unter den Voraussetzungen des erstens Satzes von den Vorschriften des § 3.06 befreit, soweit die Sicherheit der Schiffahrt dadurch nicht beeinträchtigt wird.
 
 ## § 1602
-<!-- {"label":"§ 1602","id":"NOR40068739","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1602","id":"NOR40241904","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Ausnahmen**
 § 16.02. (1) Die Behörde kann für den Einzelfall Ausnahmen von den Vorschriften der §§ 3.06., 5.02. Abs. 1, 2, 4 und 5, 6.02., 6.11., 6.15., 9.01., 10.03., 10.08., 11.02., 11.04., 12.03. Abs. 1 lit. a, 12.04., 13.03. letzter Satzteil, 13.05., 13.06., 13.10., 13.11., 13.11a., 13.11b., 13.18., 13.19. und 14.08. zulassen, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind.
@@ -1127,6 +1185,7 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 (4) Die Behörde kann Ausnahmen von § 13.20 Abs. 1 zulassen, wenn nach der Bauart des Fahrzeuges eine ausreichende Schwimmfähigkeit bei Havarie gewährleistet ist.
 (5) Die Behörde kann unter den Voraussetzungen des Abs. 1 in bestimmten Uferbereichen die Verwendung von Vergnügungsfahrzeugen, die den Bestimmungen des Abschnittes XIII nicht entsprechen, zB Segelsurfbretter oder Drachensegelbretter, zulassen.
 (6) Die Behörde kann unter den Voraussetzungen des Abs. 1 Ausnahmen vom Verbot des § 8.01. Abs. 1 zulassen. Vor der Erteilung einer derartigen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Bodenseeuferstaates durchgeführt wird.
+(7) Die Behörde kann unter den Voraussetzungen des Abs. 1 in besonders berücksichtigungswürdigen Fällen, wie zB im Leistungs- und Spitzensport beim Segeln, auch amtliche Befähigungsnachweise, die nicht in einem Bodenseeuferstaat ausgestellt wurden, gemäß § 12.09. anerkennen.
 
 ## § 1603
 <!-- {"label":"§ 1603","id":"NOR40158545","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
@@ -1141,7 +1200,7 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 (5) Für die Anschaffung und Inbetriebnahme der Sprechfunkanlage gemäß § 13.21. gilt eine Übergangsfrist von 1 Jahr ab Inkrafttreten der Änderung BGBl. II Nr. 363/2013 der BSO.
 
 ## § 1604
-<!-- {"label":"§ 1604","id":"NOR40158546","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+<!-- {"label":"§ 1604","id":"NOR40241905","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Inkrafttreten**
 § 16.04. (1) Diese Verordnung tritt am 1. April 1976 in Kraft.
@@ -1152,6 +1211,7 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 - d) der § 13.11, zweiter Satz, am 1. April 1981.
 (3) Die mit BGBl. III Nr. 142/2005 kundgemachte Änderung der BSO tritt mit 1. Jänner 2006 in Kraft.
 (4) Die mit BGBl. II Nr. 363/2013 kundgemachte Änderung der BSO tritt mit 1. Jänner 2014 in Kraft.
+(5) Die §§ 0.02. lit. p), q), s) und t), 1.03. Abs. 1, 1.06., 1.09. Abs. 3, 2.01. Abs. 1 lit. b) und Abs. 3, 3.01., 3.04. Überschrift, 3.04. Abs. 1 bis 3, 3.06. Abs. 2 bis 6, 3.07., 3.08. Abs. 1 und 3, 6.05., 6.13. Abs. 1 und 3, 6.15. Abs. 1, 3, 4, 5 und 7, 8.02. Z 1 bis 3, 8.03. Z 1, 2, 4 und 5, 10.02. Abs. 2, 10.08., 12.06. Abs. 1 lit. a), 11.04. Abs. 5, 11.06., 12.06. Abs. 1 lit. a), 12.09., 12.10. Abs. 3, 13.11a. Abs. 1 bis 4, 6 und 7, 13.11b., 13.11c., 13.11d. Abs. 1, 13.15. Abs. 3, 13.20. Abs. 3, 13.20. Abs. 5, 14.01. Abs. 3, 6 und 7 Z 2 und 2a, 14.04. Abs. 4, 16.02. Abs. 7, 16.04. Abs. 5 und Anlage B, Allgemeines, Z 4 und 5 sowie Anlage B Z A.13 in der Fassung der Verordnung BGBl. II Nr. 40/2022 treten mit 1. April 2022 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40057576","since":"1996-05-04"} -->
@@ -1180,7 +1240,7 @@ Die in § 13.20. Abs. 3 und 6 gestellte Anforderung an den Auftrieb der Rettungs
 | -- -- -- zwei kurze Töne, dreimal in der Minute oder anhaltendes Läuten mit einer Glocke | „Nebelsignal der Häfen, Landestellen und Nebelwarnanlagen“ | 4.03 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40068746","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"Anl. 2","id":"NOR40241906","since":"2022-04-01","amended_by":"BGBl. II Nr. 40/2022"} -->
 
 **Anlage B**
 **Schiffahrtzeichen**
@@ -1188,99 +1248,103 @@ Die in § 13.20. Abs. 3 und 6 gestellte Anforderung an den Auftrieb der Rettungs
 - 1. Die Schiffahrtszeichen mit Ausnahme der gelben Bojen nach Buchstabe G sind so zu gestalten, daß ihre projizierte Form derjenigen der Anlage entspricht. Sie sind so zu bemessen, daß ihre kürzeste Seitenlänge bzw. ihr Durchmesser mindestens 0,80 m beträgt.
 - 2. Sofern die Rückseite nicht als Schiffahrtszeichen dargestellt wird, ist sie in weißer Farbe zu halten
 - 3. Die Schiffahrtszeichen können bei Nacht angeleuchtet werden.
+- 4. Gelbe Bojen zur Kennzeichnung der Grenzen von Wasserflächen weisen einen Durchmesser von mindestens 40 cm auf. End- oder Eckbojen müssen einen um 20 cm größeren Durchmesser aufweisen als die übrigen Bojen.
+- 5. Anstelle von gelben Bojen können zur Kennzeichnung der Grenzen von Wasserflächen auch gelbe Bälle mit einem Durchmesser von mindestens 40 cm auf Pfählen verwendet werden.
 **A. Verbotszeichen**
 A.1. Verbot der Durchfahrt oder gesperrte Wasserflächen
 - a) für Fahrzeuge aller Art *)
-/Dokumente/Bundesnormen/NOR40068746/image001.png
+/Dokumente/Bundesnormen/NOR40241906/image001.png
 - b) für Fahrzeuge mit Maschinenantrieb
-/Dokumente/Bundesnormen/NOR40068746/image002.png
+/Dokumente/Bundesnormen/NOR40241906/image002.png
 **A.2. Überholverbot**
-/Dokumente/Bundesnormen/NOR40068746/image003.png
+/Dokumente/Bundesnormen/NOR40241906/image003.png
 **A.3. Verbot des Begegnens und Überholverbot**
-/Dokumente/Bundesnormen/NOR40068746/image004.png
+/Dokumente/Bundesnormen/NOR40241906/image004.png
 **A.4. Liegeverbot**
-/Dokumente/Bundesnormen/NOR40068746/image005.png
+/Dokumente/Bundesnormen/NOR40241906/image005.png
 **A.5. Ankerverbot**
-/Dokumente/Bundesnormen/NOR40068746/image006.png
+/Dokumente/Bundesnormen/NOR40241906/image006.png
 **A.6. Festmacheverbot**
-/Dokumente/Bundesnormen/NOR40068746/image007.png
+/Dokumente/Bundesnormen/NOR40241906/image007.png
 **A.7. Wendeverbot**
-/Dokumente/Bundesnormen/NOR40068746/image008.png
+/Dokumente/Bundesnormen/NOR40241906/image008.png
 **A.8. Verbot, schädlichen Wellenschlag oder Sog zu erzeugen**
-/Dokumente/Bundesnormen/NOR40068746/image009.png
+/Dokumente/Bundesnormen/NOR40241906/image009.png
 **A.9. Verbot, außerhalb der angezeigten Begrenzung zu fahren**
-/Dokumente/Bundesnormen/NOR40068746/image010.png
-/Dokumente/Bundesnormen/NOR40068746/image011.png
+/Dokumente/Bundesnormen/NOR40241906/image010.png
+/Dokumente/Bundesnormen/NOR40241906/image011.png
 **A.10. Verbot des Wasserskifahrens**
-/Dokumente/Bundesnormen/NOR40068746/image012.png
+/Dokumente/Bundesnormen/NOR40241906/image012.png
 **A.11. Verbot des Segelsurfbrettfahrens**
-/Dokumente/Bundesnormen/NOR40068746/image013.png
+/Dokumente/Bundesnormen/NOR40241906/image013.png
 **A.12. Verbot für Segelfahrzeuge**
-/Dokumente/Bundesnormen/NOR40068746/image014.png
+/Dokumente/Bundesnormen/NOR40241906/image014.png
+**A.13. Verbot des Badens**
+/Dokumente/Bundesnormen/NOR40241906/image015.jpg
 **B. Gebotszeichen**
 B.1. Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen
-/Dokumente/Bundesnormen/NOR40068746/image015.png
+/Dokumente/Bundesnormen/NOR40241906/image016.png
 B.2. Gebot, unter bestimmten Umständen anzuhalten
-/Dokumente/Bundesnormen/NOR40068746/image016.png
+/Dokumente/Bundesnormen/NOR40241906/image017.png
 B.3. Gebot, die in km/h angegebene Geschwindigkeit nicht zu überschreiten
-/Dokumente/Bundesnormen/NOR40068746/image017.png
+/Dokumente/Bundesnormen/NOR40241906/image018.png
 B.4. Gebot, ein Schallzeichen zu geben
-/Dokumente/Bundesnormen/NOR40068746/image018.png
+/Dokumente/Bundesnormen/NOR40241906/image019.png
 B.5. Gebot, besondere Vorsicht walten zu lassen
-/Dokumente/Bundesnormen/NOR40068746/image019.png
+/Dokumente/Bundesnormen/NOR40241906/image020.png
 **C. Zeichen für Einschränkungen**
 C.1. Beschränkte Durchfahrtshöhe
-/Dokumente/Bundesnormen/NOR40068746/image020.png
+/Dokumente/Bundesnormen/NOR40241906/image021.png
 C.2. Beschränkte Durchfahrtsbreite
-/Dokumente/Bundesnormen/NOR40068746/image021.png
+/Dokumente/Bundesnormen/NOR40241906/image022.png
 C.3. Das Fahrwasser ist eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich Fahrzeuge vom Ufer entfernt halten sollen
-/Dokumente/Bundesnormen/NOR40068746/image022.png
+/Dokumente/Bundesnormen/NOR40241906/image023.png
 **D. Empfehlende Zeichen**
 D.1. Empfohlene Durchfahrtsöffnung bei Brücken
 - a) für Verkehr in beiden Richtungen
-/Dokumente/Bundesnormen/NOR40068746/image023.png
+/Dokumente/Bundesnormen/NOR40241906/image024.png
 - b) für Verkehr nur in der Richtung, in der die Zeichen sichtbar sind
-/Dokumente/Bundesnormen/NOR40068746/image024.png
+/Dokumente/Bundesnormen/NOR40241906/image025.png
 oder
-/Dokumente/Bundesnormen/NOR40068746/image025.png
+/Dokumente/Bundesnormen/NOR40241906/image026.png
 D.2. Empfehlung, sich auf der mit „grün“ bezeichneten Fahrwasserseite zu halten
-/Dokumente/Bundesnormen/NOR40068746/image026.png
-/Dokumente/Bundesnormen/NOR40068746/image027.png
+/Dokumente/Bundesnormen/NOR40241906/image027.png
+/Dokumente/Bundesnormen/NOR40241906/image028.png
 **E. Hinweiszeichen**
 E.1. Erlaubnis zum Stilliegen
-/Dokumente/Bundesnormen/NOR40068746/image028.png
+/Dokumente/Bundesnormen/NOR40241906/image029.png
 E.2. Erlaubnis zum Ankern
-/Dokumente/Bundesnormen/NOR40068746/image029.png
+/Dokumente/Bundesnormen/NOR40241906/image030.png
 E.3. Ende eines Verbots oder Gebots
-/Dokumente/Bundesnormen/NOR40068746/image030.png
+/Dokumente/Bundesnormen/NOR40241906/image031.png
 E.4. Erlaubnis zum Wasserskifahren
-/Dokumente/Bundesnormen/NOR40068746/image031.png
+/Dokumente/Bundesnormen/NOR40241906/image032.png
 E.5. Erlaubnis zum Segelsurfbrettfahren
-/Dokumente/Bundesnormen/NOR40068746/image032.png
+/Dokumente/Bundesnormen/NOR40241906/image033.png
 E.6. Kennzeichnung der 2 m-Wasserlinie
 Bei 2,5 m am Konstanzer Pegel ist seewärts der markierten Stelle eine Mindestwassertiefe von 2 m.
 Die Zahl auf der Tafel entspricht der in den verschiedenen Bodensee-Schifffahrtskarten eingetragenen Ordnungsnummer.
-/Dokumente/Bundesnormen/NOR40068746/image033.png
+/Dokumente/Bundesnormen/NOR40241906/image034.png
 E.7. Kennzeichen der Untiefen und Schiffahrtshindernisse
-/Dokumente/Bundesnormen/NOR40068746/image034.png
+/Dokumente/Bundesnormen/NOR40241906/image035.png
 E.8. Schiffahrtshindernisse und Absperrungen können auch mit einem weißen Blitz- oder Blinklicht versehen werden.
 **F. Zusätzliche Tafeln, Schilder und Aufschriften**
 Die Hauptzeichen können durch zusätzliche Tafeln, Schilder oder Aufschriften insbesondere wie folgt ergänzt werden:
 - 1. Schilder, welche die Entfernung angeben, nach der die durch das Hauptzeichen angezeigte Vorschrift oder Besonderheit zu beachten ist. Die Schilder werden über dem Hauptzeichen angebracht.
 Beispiel:
 Gebot, eine Geschwindigkeit von 12 km/h nach 1000 m nicht zu überschreiten
-/Dokumente/Bundesnormen/NOR40068746/image035.png
+/Dokumente/Bundesnormen/NOR40241906/image036.png
 - 2. Pfeile, die angeben, in welcher Richtung der Strecke das Hauptzeichen gilt.
 Beispiel:
 Erlaubnis zum Stilliegen
-/Dokumente/Bundesnormen/NOR40068746/image036.png
+/Dokumente/Bundesnormen/NOR40241906/image037.png
 - 3. Schilder, welche ergänzende Erklärungen oder Hinweise geben. Die Schilder werden unter den Hauptzeichen angebracht.
 Beispiel:
 Anhalten zwecks Zollabfertigung
-/Dokumente/Bundesnormen/NOR40068746/image037.png
+/Dokumente/Bundesnormen/NOR40241906/image038.png
 **G. Gelbe Bojen; Kennzeichnung der Grenzen von Wasserflächen, für die besondere Anordnungen bestehen**
 - a) Beispiel:
-/Dokumente/Bundesnormen/NOR40068746/image038.png
+/Dokumente/Bundesnormen/NOR40241906/image039.png
 **H. Starkwind- und Sturmwarnungen**
 H.1. Starkwindwarnung
 Aufleuchten von orangefarbigen Blinklichtern mit zirka 40 orangefarbigen Blitzen pro Minute an den Sturmwarnleuchten. Starkwindwarnungen weisen auf starke Windböen zwischen 25 und 33 Knoten hin (ab Beaufort 6).
