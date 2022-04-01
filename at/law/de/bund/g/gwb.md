@@ -173,7 +173,7 @@ Die Ausbilder müssen den neuesten Stand der Vorschriften und Bestimmungen für 
 - 7. jede Abweichung von den gemäß § 13 Abs. 2 vorgelegten Unterlagen betreffend Lehrmaterial, Unterrichtsmittel und Qualitätssicherungssystem der Behörde zeitgerecht angezeigt wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40239841","since":"2021-12-10","amended_by":"BGBl. II Nr. 531/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40239846","since":"2022-04-01","amended_by":"BGBl. II Nr. 531/2021"} -->
 
 **4.Teil**
 **Nachweise, Übergangs- und Schlussbestimmungen**
@@ -187,6 +187,27 @@ Die Ausbilder müssen den neuesten Stand der Vorschriften und Bestimmungen für 
 - 2. Bescheinigungen gemäß § 12 Abs. 5 vorgelegt werden, mit denen Ausbildungseinheiten über eine Weiterbildung von insgesamt 35 Stunden innerhalb der letzten fünf Jahre nachgewiesen werden oder
 - 3. eine Bescheinigung gemäß § 12 Abs. 6, 7 oder 8 vorgelegt wird.
 (Anm.: Abs. 3 tritt mit 1.4.2022 in Kraft)
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40239847","since":"2022-04-01","amended_by":"BGBl. II Nr. 531/2021"} -->
+
+**Bestellsystem**
+§ 14a. (1) Die Bestellung des Fahrerqualifizierungsnachweises gemäß § 14 Abs. 3 hat auf elektronischem Weg zu erfolgen. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat zu diesem Zweck ein elektronisches Bestellsystem für die Ausstellung des Fahrerqualifizierungsnachweises zur Verfügung zu stellen. Dessen Einrichtung und Betrieb erfolgt durch die Bundesrechenzentrum GmbH (BRZ GmbH). Den Behörden ist ein Zugang zum Bestellsystem über Portal Austria zum Zweck der Datenübermittlung zur Herstellung des Fahrerqualifizierungsnachweises zu ermöglichen. Die Behörde hat die Daten gemäß Abs. 2 im Wege des Bestellsystems an den Hersteller und Versender zu übermitteln. Die Ausweise dürfen nur von einer von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bestimmten Stelle hergestellt und versendet werden.
+(2) Erteilt die Behörde den Auftrag zur Herstellung des Fahrerqualifizierungsnachweises, so hat sie die in Abs. 3 genannten Daten dem Hersteller und Versender zur Verfügung zu stellen. Dieser hat den Ausweis herzustellen und an den Antragsteller zu versenden. Für den Fall der Nichtzustellbarkeit ist als Ersatzadresse die der Behörde anzugeben. Der Hersteller hat die Daten spätestens zwölf Wochen nach der Versendung des Ausweises zu löschen.
+(3) Die Behörde hat folgende, für die Gewährleistung der Identität des Lenkers sowie die für die Ausstellung und Zusendung des Fahrerqualifizierungsnachweises nach dem Muster gemäß Anhang II der Richtlinie 2003/59/EG erforderlichen Daten in mittelbarer Bundesverwaltung eigenverantwortlich zu verarbeiten und wird insoweit als Verantwortlicher gemäß Art. 4 Z 7 der Datenschutz-Grundverordnung tätig:
+- 1. Nachname,
+- 2. Vorname(n),
+- 3. Geburtsdatum und Geburtsort,
+- 4. Anrede,
+- 5. Adresse des Unternehmens, bei dem der Lenker beschäftigt ist,
+- 6. Lichtbild mit einer Höhe zwischen 36 und 45 mm und einer Breite zwischen 28 und 35 mm, das die Identität des Inhabers zweifelsfrei erkennen lässt, in gescannter Form,
+- 7. Unterschrift in gescannter Form,
+- 8. Führerscheinnummer,
+- 9. Seriennummer des Nachweises,
+- 10. Ausstellungsdatum,
+- 11. Ablaufdatum,
+- 12. Bezeichnung der Behörde, die den Nachweis ausstellt,
+- 13. Fahrzeugklassen, für die der Lenker die Grundqualifikations- und Weiterbildungsverpflichtung erfüllt.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40239848","since":"2021-12-10","amended_by":"BGBl. II Nr. 531/2021"} -->
