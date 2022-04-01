@@ -186,7 +186,10 @@ Die Ausbilder müssen den neuesten Stand der Vorschriften und Bestimmungen für 
 - 1. eine Bescheinigung gemäß § 8 Abs. 2 vorgelegt wird oder
 - 2. Bescheinigungen gemäß § 12 Abs. 5 vorgelegt werden, mit denen Ausbildungseinheiten über eine Weiterbildung von insgesamt 35 Stunden innerhalb der letzten fünf Jahre nachgewiesen werden oder
 - 3. eine Bescheinigung gemäß § 12 Abs. 6, 7 oder 8 vorgelegt wird.
-(Anm.: Abs. 3 tritt mit 1.4.2022 in Kraft)
+(3) Für Lenker, die nicht Inhaber eines österreichischen Führerscheins oder Lenker gemäß Abs. 2 sind, hat die Führerscheinbehörde einen Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG auszustellen, wenn
+- 1. eine Bescheinigung gemäß § 8 Abs. 2 vorgelegt wird oder
+- 2. Bescheinigungen gemäß § 12 Abs. 5 vorgelegt werden, mit denen Ausbildungseinheiten über eine Weiterbildung von insgesamt 35 Stunden innerhalb der letzten fünf Jahre nachgewiesen werden oder
+- 3. eine Bescheinigung gemäß § 12 Abs. 6, 7 oder 8 vorgelegt wird.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40239847","since":"2022-04-01","amended_by":"BGBl. II Nr. 531/2021"} -->
