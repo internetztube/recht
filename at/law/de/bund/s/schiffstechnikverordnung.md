@@ -13,51 +13,50 @@ language_status: "official"
 # Schiffstechnikverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40208326","since":"2018-10-07"} -->
+<!-- {"label":"§ 1","id":"NOR40243489","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Örtlicher Geltungsbereich**
-§ 1. (1) Die Bestimmungen dieser Verordnung gelten für Fahrzeuge und Waterbikes auf öffentlichen fließenden Gewässern (§ 2 des Wasserrechtsgesetzes 1959), den in der Anlage 1 zum Schifffahrtsgesetz angeführten öffentlichen Gewässern und Privatgewässern sowie auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
+§ 1. (1) Die Bestimmungen dieser Verordnung gelten für Fahrzeuge und Schwimmkörper auf öffentlichen fließenden Gewässern (§ 2 des Wasserrechtsgesetzes 1959), den in der Anlage 1 zum Schifffahrtsgesetz angeführten öffentlichen Gewässern und Privatgewässern sowie auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 (2) Auf sonstigen schiffbaren Privatgewässern gelten die Bestimmungen dieser Verordnung nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
 (3) Die Gewässer gemäß Abs. 1 und 2 sind Zonen (Anlage 1) zugeordnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218431","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40243490","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Sachlicher Geltungsbereich**
 § 2. (1) Die Bestimmungen dieser Verordnung gelten für Fahrzeuge, für die nach dem Inkrafttreten dieser Verordnung erstmalig eine Zulassung beantragt wird.
 (2) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten hinsichtlich der technischen Anforderungen die Übergangsbestimmungen des § 34 sowie der Anlagen 2 und 3.
-(3) Die Bestimmungen der §§ 15 und 23 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen, gelten die §§ 4 bis 31.
+(3) Die §§ 4, 5, 10, 13, 15, 23 und 28 gelten für sämtliche Schwimmkörper; für Waterbikes gelten darüber hinaus die §§ 6, 7, 8, 12, 14, 20 und 21. Für Flöße, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen, gelten die §§ 4 bis 31.
 (4) Für Fahrzeuge, die für die Fahrt auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach zugelassen werden sollen, gelten nur § 16 Abs. 9 sowie die Anlagen 2 und 3, soweit die Verordnung des Bundesministers für Verkehr über die Schiffahrt auf dem Bodensee (Bodensee-Schifffahrts-Ordnung – BSO), BGBl. Nr. 93/1976 in der geltenden Fassung, keine davon abweichenden konkreten Bestimmungen enthält.
 (5) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits für die Fahrt auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach zugelassen waren, gelten die Bestimmungen dieser Verordnung nicht, es sei denn, sie werden umgebaut oder Teile der Fahrzeuge, Einrichtungen oder Anlagen an Bord werden ersetzt. In diesem Fall sind Abs. 4 sowie die Übergangsbestimmungen der Anlagen 2 und 3 anzuwenden. Die Übergangsbestimmungen des Kapitels 33 der Anlage 2 gelten auch für Fahrzeuge auf dem Bodensee.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40208328","since":"2018-10-07"} -->
+<!-- {"label":"§ 3","id":"NOR40243491","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
-**Begriffsbestimmungen**
-§ 3. Im Sinne dieser Verordnung gelten als:
-(1) Für die Begriffsbestimmungen des internationalen Teils gemäß der Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 vom 16.09.2018 S. 118, siehe Artikel 1.01 der Anlage 2.
-(2) Nationaler Teil
-- 1. „Fahrzeug der Kategorie 1“ ein Fahrzeug, dessen Länge (L) 20 m oder mehr beträgt oder dessen Produkt aus Länge (L), Breite (B) und Tiefgang (T) 100 m³ oder mehr beträgt, oder das zur Beförderung von mehr als 12 Fahrgästen bestimmt ist (Fahrgastschiffe), ein schwimmendes Gerät oder ein Schlepp- oder Schubschiff, das dazu bestimmt ist, solche Fahrzeuge zu schleppen, zu schieben oder beigekoppelt mitzuführen;
-- 2. „Fahrzeug der Kategorie 2“ ein Fahrzeug, dessen Länge (L) weniger als 20 m beträgt und dessen Produkt aus Länge (L), Breite (B) und Tiefgang (T) weniger als 100 m³ beträgt, ausgenommen Fahrzeuge, die zur Beförderung von mehr als 12 Fahrgästen bestimmt sind (Fahrgastschiffe), schwimmende Geräte und Schlepp- und Schubschiffe, die dazu bestimmt sind, andere Fahrzeuge als Fahrzeuge der Kategorie 2 zu schleppen, zu schieben oder beigekoppelt mitzuführen;
-- 3. „Floß“ eine schwimmende Zusammenstellung von Auftriebskörpern, insbesondere von Hölzern;
-- 4. „Antriebsleistung“ die Gesamtleistung der Antriebsmaschinen, bei Außenbordmotoren die Leistung an der Propellerwelle;
-- 5. „Heimatort“ der Registerort; wenn das Fahrzeug nicht im Register eingetragen ist, der Sitz der Zulassungsbehörde;
-- 6. „Waterbike (Personal Watercraft – Wassermotorrad)“: Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantrieb ausgestattet ist und dazu bestimmt ist, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien;
-- 7. „Besatzung“: Personen gemäß § 4 Abs. 1 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004.
-- 8. „Traditionsfloß“ eine schwimmende Zusammenstellung von Baumstämmen, die mit Rudern gesteuert wird, mit Ausnahme eines Notantriebs über keine eigene Triebkraft verfügt, und keine Aufbauten aufweist;
+**Bezugnahmen auf andere Rechtsvorschriften und Begriffsbestimmungen**
+§ 3. (1) Im Sinne dieser Verordnung gelten als:
+- 1. „Sportboot-Richtlinie“: Richtlinie 2013/53/EU über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. Nr. L 354 vom 28.12.2013 S. 90, in der Fassung der Berichtigung ABl. Nr. L 297 vom 13.11.2015 S. 9, innerstaatlich umgesetzt durch die Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft betreffend die Anforderungen an Sportboote und Wassermotorräder (Sportbooteverordnung 2015 – SpBV 2015), BGBl. II Nr. 41/2016 in der jeweils geltenden Fassung;
+- 2. „ADN“: Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) samt Verordnung und Erklärung, BGBl. III Nr. 67/2008 in der jeweils geltenden Fassung;
+- 3. „WVO“: Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend eine Wasserstraßen-Verkehrsordnung (WVO), BGBl. II Nr. 289/2011 in der jeweils geltenden Fassung;
+- 4. „Richtlinie 2016/1629/EU“: Richtlinie 2016/1629/EU zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 vom 16.09.2016 S. 118, zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 1668/2019, ABl. Nr. L 256 vom 07.10.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 181 vom 05.07.2019 S. 123;
+- 5. „ES-TRIN-Standard“: Die gemäß Anhang II der Richtlinie 2016/1629/EU anzuwendenden technischen Vorschriften für Binnenschiffe in der jeweils geltenden Fassung (Anlage 2);
+- 6. „Anerkannte Klassifikationsgesellschaften“: Die aufgrund Art. 21 der Richtlinie 2016/1629/EU von der Europäischen Kommission mittels Durchführungsrechtaktes anerkannten und auf der gemäß Art. 21 Abs. 5 der Richtlinie 2016/1629/EU auf einer Website der Europäischen Kommission veröffentlichten Klassifikationsgesellschaften.
+(2) Für diese Verordnung gelten die Begriffsbestimmungen des Art. 1.01 der Anlage 2.
+(3) Zusätzlich gelten folgende Begriffsbestimmungen:
+- 1. „Fahrzeug der Kategorie 1“: Fahrzeug, dessen Länge (L) 20 m oder mehr beträgt oder dessen Produkt aus Länge (L), Breite (B) und Tiefgang (T) 100 m³ oder mehr beträgt oder das zur Beförderung von mehr als 12 Fahrgästen bestimmt ist (Fahrgastschiff), ein schwimmendes Gerät oder ein Schlepp- oder Schubschiff, das dazu bestimmt ist, solche Fahrzeuge zu schleppen, zu schieben oder beigekoppelt mitzuführen;
+- 2. „Fahrzeug der Kategorie 2“: Fahrzeug, dessen Länge (L) weniger als 20 m beträgt und dessen Produkt aus Länge (L), Breite (B) und Tiefgang (T) weniger als 100 m³ beträgt, ausgenommen Fahrzeuge, die zur Beförderung von mehr als 12 Fahrgästen bestimmt sind (Fahrgastschiffe), schwimmende Geräte und Schlepp- und Schubschiffe, die dazu bestimmt sind, andere Fahrzeuge als Fahrzeuge der Kategorie 2 zu schleppen, zu schieben oder beigekoppelt mitzuführen;
+- 3. „Floß“: schwimmende Zusammenstellung von Auftriebskörpern, insbesondere von Hölzern;
+- 4. „Antriebsleistung“: Leistung der Antriebsmaschinen, bei Außenbordmotoren die Leistung an der Propellerwelle;
+- 5. „Heimatort“: Registerort; wenn das Fahrzeug nicht im Register eingetragen ist, der Sitz der Zulassungsbehörde;
+- 6. „Waterbike (Personal Watercraft – Wassermotorrad)“: Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantrieb ausgestattet ist, und dazu bestimmt ist, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien;
+- 7. „Besatzung“: Personen gemäß § 4 Abs. 1 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004;
+- 8. „Traditionsfloß“: schwimmende Zusammenstellung von Baumstämmen, die mit Rudern gesteuert wird, mit Ausnahme eines Notantriebs über keine eigene Triebkraft verfügt und keine Aufbauten aufweist;
 - 9. „Verfügungsberechtigter“: ein auf Grund eines Rechtstitels zur Benützung einer Sache Berechtigter (zB Eigentümer, Bestandnehmer, Leasingnehmer, Entlehner).
-(3) Zitierte Rechtsvorschriften
-- 1. „Richtlinie 2006/87/EG“ die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG, ABl. Nr. L 389 vom 30.12.2006 S. 1;
-- 2. „Sportboot-Richtlinie“ die Richtlinie 2013/53/EU über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. Nr. L 354 vom 28.12.2013 S. 90, zuletzt berichtigt durch ABl. Nr. L 297 vom 13.11.2015 S. 9, innerstaatlich umgesetzt durch die Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft betreffend die Anforderungen an Sportboote und Wassermotorräder (Sportbooteverordnung 2015 – SpBV 2015), BGBl. II Nr. 41/2016, in der jeweils geltenden Fassung;
-- 3. „ADN“ das Europäische Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) samt Verordnung und Erklärung, BGBl. III Nr. 67/2008, in der jeweils geltenden Fassung;
-- 4. „WVO“ die Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend eine Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 289/2011, in der jeweils geltenden Fassung;
-- 5. „Richtlinie (EU) 2016/1629“: die Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 vom 16.09.2016, S. 118, in der jeweils geltenden Fassung;
-- 6. „ES-TRIN-Standard“: die gemäß Anhang II der Richtlinie (EU) 2016/1629 anzuwendenden technischen Vorschriften für Binnenschiffe in der jeweils geltenden Fassung (Anlage 2).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40208329","since":"2018-10-07"} -->
+<!-- {"label":"§ 4","id":"NOR40243492","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **2. Teil**
 **Zulassung**
@@ -87,6 +86,7 @@ language_status: "official"
 - 3. technische Abweichungen von den Bestimmungen über Bau, Einrichtung und Ausrüstung von Fahrzeugen für die gemäß § 16 durch einen von der Europäischen Kommission gemäß Artikel 25 der Richtlinie (EU) 2016/1629 erlassenen Durchführungsrechtsakt eine Nachsicht erteilt oder die Gleichwertigkeit anerkannt wurde;
 - 4. für Fahrzeuge der gewerbsmäßigen Schifffahrt die unter Berücksichtigung der Betriebsform erforderliche Mindestbesatzung gemäß Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004 in der geltenden Fassung.
 (7) Für Fahrzeuge gemäß Abs. 3 Z 4 und 7 kann, sofern sie den Bestimmungen der Anlage 2 entsprechen, über Antrag des Verfügungsberechtigten ein Unionszeugnis ausgestellt werden.
+(8) Für Schwimmkörper die der gewerbsmäßigen Schifffahrt dienen sowie für Flöße, die anderen gewerblichen Zwecken dienen, gelten die Bestimmungen des Abs. 3 Z 4 und 6 sinngemäß.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40208330","since":"2018-10-07"} -->
@@ -121,14 +121,14 @@ language_status: "official"
   - s) Gaswarneinrichtungen (Anweisung für die Anwendung des Technischen Standards ES-III-I5).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208331","since":"2018-10-07"} -->
+<!-- {"label":"§ 6","id":"NOR40243493","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Gültigkeit der Zulassung**
 § 6. (1) Die Geltungsdauer der Zulassung beträgt höchstens:
 - 1. fünf Jahre für Fahrzeuge, die zur Beförderung von Fahrgästen bestimmt sind, sowie für Fahrzeuge, die der Vermietung oder Schulungszwecken dienen,
 - 2. zehn Jahre für alle anderen Fahrzeuge und für Waterbikes.
-(2) Für Fahrzeuge, die vor der Zulassung bereits in Betrieb gewesen sind, die bereits einmal zugelassen waren oder deren Zulassung verlängert wird, ist die Geltungsdauer der Zulassung von der Behörde im Einzelfall nach dem Ergebnis der Untersuchung entsprechend der voraussichtlichen Dauer der Fahrtauglichkeit festzulegen; sie darf die in Abs. 1 vorgeschriebene Dauer nicht überschreiten.
-(3) Abweichend von Abs. 1 ist die Geltungsdauer der Zulassungsurkunde für CE-gekennzeichnete Sportfahrzeuge mit einer Länge von weniger als 20 m bei der ersten Zulassung mit zehn Jahren, gerechnet vom Baujahr (12. und 13. Stelle der CIN-Nummer gemäß ÖNORM EN 10087:2006), festzulegen, wobei als Baudatum der letzte Tag des durch die 12. Stelle der CIN bezeichneten Monats anzunehmen ist.
+(2) Für Fahrzeuge und Waterbikes, die vor der Zulassung bereits in Betrieb gewesen sind, die bereits einmal zugelassen waren oder deren Zulassung verlängert wird, ist die Geltungsdauer der Zulassung von der Behörde im Einzelfall nach dem Ergebnis der Untersuchung entsprechend der voraussichtlichen Dauer der Fahrtauglichkeit festzulegen; sie darf die in Abs. 1 vorgeschriebene Dauer nicht überschreiten.
+(3) Abweichend von Abs. 1 ist die Geltungsdauer der Zulassungsurkunde für CE-gekennzeichnete Sportfahrzeuge und Waterbikes mit einer Länge von weniger als 20 m bei der ersten Zulassung mit zehn Jahren, gerechnet vom Baujahr (12. und 13. Stelle der CIN-Nummer gemäß ÖNORM EN 10087:2006), festzulegen, wobei als Baudatum der letzte Tag des durch die 12. Stelle der CIN bezeichneten Monats anzunehmen ist.
 (4) Abweichend von Abs. 1 und 2 ist bei jeder Verlängerung der Geltungsdauer der Zulassung von Sportfahrzeugen mit einer Länge von weniger als 20 m sowie von Waterbikes die Geltungsdauer entsprechend dem Erhaltungszustand mit höchstens sieben Jahren festzulegen.
 
 ## § 7
@@ -145,11 +145,11 @@ language_status: "official"
 unverzüglich der Behörde anzuzeigen, die die Zulassungsurkunde ausgestellt hat. Kann der Nachweis der CE-Konformität nicht erbracht werden, ist die Zulassung gemäß § 109 Abs. 5 des Schifffahrtsgesetzes mit Bescheid zu widerrufen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40208333","since":"2018-10-07"} -->
+<!-- {"label":"§ 8","id":"NOR40243494","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Mitführen der Zulassungsurkunde**
 § 8. (1) Die Zulassungsurkunde ist stets im Original an Bord mitzuführen.
-(2) Abweichend von Abs. 1 darf die Zulassungsurkunde für unbemannte Fahrzeuge der gewerbsmäßigen Schifffahrt, für Fahrzeuge der Feuerwehr und für Fahrzeuge, die der Vermietung oder Schulungszwecken dienen und nicht im grenzüberschreitenden Verkehr eingesetzt werden, sowie für Waterbikes durch ein Schild aus Metall oder einem anderen beständigen Material ersetzt werden; in diesen Fällen sind die Originale der Urkunden vom Verfügungsberechtigten aufzubewahren.
+(2) Abweichend von Abs. 1 darf die Zulassungsurkunde für unbemannte Fahrzeuge der gewerbsmäßigen Schifffahrt, für Fahrzeuge der Feuerwehr, für Fahrzeuge der Wasserrettung und für Fahrzeuge, die der Vermietung oder Schulungszwecken dienen und nicht im grenzüberschreitenden Verkehr eingesetzt werden, sowie für Waterbikes durch ein Schild aus Metall oder einem anderen beständigen Material ersetzt werden; in diesen Fällen sind die Originale der Urkunden vom Verfügungsberechtigten aufzubewahren.
 (3) Das Schild gemäß Abs. 2 hat folgende Angaben zu enthalten:
 - 1. bei unbemannten Fahrzeugen der gewerbsmäßigen Schifffahrt:
   - a) Amtliches Kennzeichen des Fahrzeuges;
@@ -158,7 +158,7 @@ unverzüglich der Behörde anzuzeigen, die die Zulassungsurkunde ausgestellt hat
   - d) Bezeichnung der Behörde, die die Zulassungsurkunde ausgestellt hat;
   - e) gegebenenfalls Auflagen und Einschränkungen, unter denen die Zulassung erteilt wurde;
   - f) Ablauf der Gültigkeit der Zulassung;
-- 2. bei Fahrzeugen der Feuerwehr und bei Fahrzeugen, die der Vermietung oder Schulungszwecken dienen und die nicht im grenzüberschreitenden Verkehr eingesetzt werden, die Angaben gemäß Z 1 und darüber hinaus die zugelassene Anzahl von Personen an Bord;
+- 2. bei Fahrzeugen der Feuerwehr, bei Fahrzeugen der Wasserrettung und bei Fahrzeugen, die der Vermietung oder Schulungszwecken dienen und die nicht im grenzüberschreitenden Verkehr eingesetzt werden, die Angaben gemäß Z 1 und darüber hinaus die zugelassene Anzahl von Personen an Bord;
 - 3. bei Waterbikes:
   - a) Amtliches Kennzeichen des Waterbikes,
   - b) Ablauf der Gültigkeit der Zulassung.
@@ -236,7 +236,7 @@ W Landeshauptmann von Wien
 (7) Das Probekennzeichen ist nach Ablauf des Zeitraumes, für den es zugewiesen wurde, unverzüglich zu entfernen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40208340","since":"2018-10-07"} -->
+<!-- {"label":"§ 15","id":"NOR40243495","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **4. Teil**
 **Fahrtauglichkeit – Untersuchung**
@@ -251,7 +251,7 @@ genügen.
 (3) Die Erfordernisse für die Fahrtauglichkeit von Flößen, die der gewerbsmäßigen Schifffahrt oder anderen gewerblichen Zwecken dienen, werden von der Zulassungsbehörde unter Wahrung der Erfordernisse des Abs. 1 und unter Berücksichtigung der für vergleichbare Fahrzeuge geltenden Bestimmungen gemäß Abs. 2 im Einzelfall festgelegt, wobei eine gleichwertige Sicherheit zu vergleichbaren Fahrzeugen sicherzustellen ist.
 (4) Die Erfordernisse für die Fahrtauglichkeit von nicht frei fahrenden Fähren werden von der Behörde unter Wahrung der Erfordernisse des Abs. 1 und unter Berücksichtigung der anwendbaren Bestimmungen des ES-TRIN-Standards im Einzelfall festgelegt.
 (5) Schwimmfähige Konstruktionen, Zusammenstellungen oder Gegenstände mit oder ohne Maschinenantrieb gelten dann nicht als Fahrzeuge, wenn sie auf Grund ihrer besonderen Bauart oder ihres Funktionsprinzips wesentliche, an Fahrzeuge zu stellende Fahrtauglichkeitserfordernisse, insbesondere hinsichtlich der Schwimmfähigkeit, Stabilität oder Manövrierfähigkeit (Abs. 1) nicht erfüllen.
-(6) Die Fahrtauglichkeit von Waterbikes wird durch eine CE-Kennzeichnung gemäß Sportboot-Richtlinie nachgewiesen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 144/2022)
 (7) Abweichend von Abs. 3 gelten für Traditionsflöße nur die Erfordernisse des Abs. 1. Sofern das Sicherheitsniveau gemäß Abs. 3 nicht erfüllt wird, ist die Beförderung von Fahrgästen nur in der Talfahrt („Naufahrt“) zuzulassen. Wenn keine Absturzsicherungen vorhanden sind, ist in der Zulassung die Auflage festzulegen, dass alle Personen an Bord, die sich näher als 1,5 m an absturzgefährdenden Stellen aufhalten können, Rettungswesten tragen müssen. In der Zulassung sind darüber hinaus die Auflagen aufzunehmen, dass Fahrgäste nachweislich zu informieren sind, dass es sich um ein Traditionsfloß handelt, das keine einem Fahrgastschiff vergleichbare Sicherheit gewährleistet, und dass Fahrgäste über das gebotene Verhalten, sowohl im Regelbetrieb als auch bei außergewöhnlichen Ereignissen vorab und nachweislich zu unterrichten sind. Sofern die Abmessungen, die Bauform und die sicherheitsrelevanten Einrichtungen in einer Beilage zur Zulassung ausreichend genau festgelegt werden, behält die Zulassung ihre Gültigkeit, wenn das Traditionsfloß zerlegt und aus neuen Baumstämmen wieder zusammengebaut wird.
 
 ## § 16
@@ -293,20 +293,21 @@ die vor dem 1. Januar 1950 auf Kiel gelegt worden sind und die ausschließlich i
 (2) Fahrzeuge, die über ein Unionszeugnis oder ein gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest verfügen, können von der Behörde jederzeit dahingehend überprüft werden, ob sie den Angaben dieses Zeugnisses entsprechen oder ob sie eine offenkundige Gefahr für die an Bord befindlichen Personen, die Umwelt oder die Schifffahrt darstellt (Zusätzliche Untersuchung – Uferstaatskontrolle)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40208344","since":"2018-10-07"} -->
+<!-- {"label":"§ 19","id":"NOR40243496","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Durchführung der Untersuchungen**
 § 19. (1) Die Untersuchung der Fahrtauglichkeit erfolgt durch die Behörde. Untersuchungen gemäß § 18 Abs. 1 Z 1 bis 3 erfordern einen Antrag des Verfügungsberechtigten.
 (2) Die Behörde kann im Einzelfall zur Untersuchung gemäß Abs. 1 Ziviltechniker für Schiffstechnik bzw. für Maschinenbau (Schiffstechnik), anerkannte Klassifikationsgesellschaften oder vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellte, sonst hiefür geeignete Einrichtungen als Sachverständige heranziehen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit oder Einfachheit gelegen ist.
 (3) Abweichend von Abs. 2 sind für Untersuchungen gemäß § 18 Abs. 1 Z 1 bis 3 und 5 von Fahrzeugen, für die ein Unionszeugnis für den Einsatz auf Wasserstraßen ausgestellt werden soll, sowie von Fahrgastschiffen die genannten Sachverständigen in jedem Fall heranzuziehen. In diesem Fall übernehmen die genannten Sachverständigen die Aufgaben der Untersuchungskommission gemäß § 26.
-(4) Für Fahrzeuge mit einer höchstzulässigen Zahl von 250 oder mehr Fahrgästen und für Fahrzeuge mit Fahrgastkabinen für mehr als 12 Fahrgäste ist bei der Erstuntersuchung gemäß § 18 Abs. 1 Z 1 darüber hinaus der Nachweis der ausreichenden Festigkeit durch eine Bestätigung einer anerkannten Klassifikationsgesellschaft zu erbringen, dass das Fahrzeug nach den Vorschriften dieser Klassifikationsgesellschaft gebaut wurde (Bauschein).
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 144/2022)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40208345","since":"2018-10-07"} -->
+<!-- {"label":"§ 20","id":"NOR40243497","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Erstuntersuchung**
 § 20. (1) Eine Erstuntersuchung ist vor der erstmaligen Zulassung eines neu gebauten Fahrzeuges oder eines bisher noch nie zugelassenen Fahrzeuges oder eines Fahrzeuges, das erstmals in den Geltungsbereich der Richtlinie (EU) 2016/1629 gelangt durchzuführen.
 (2) Abweichend von Abs. 1 ist eine Erstuntersuchung eines Sportfahrzeuges mit einer Länge von weniger als 20 m und einem Produkt aus Länge (L), Breite (B) und Tiefgang (T) von weniger als 100 m³ das über eine der Sportboot-Richtlinie entsprechende CE-Kennzeichnung, die nicht älter als zehn Jahre ist, verfügt, nur durchzuführen, wenn mindestens eine der in Artikel 2.03 Abs. 1 der Anlage 4 angeführten Einrichtungen vorhanden ist und kein Abnahmebefund bzw. Gutachten vorliegt; in diesem Fall beschränkt sich die Untersuchung auf diese Einrichtungen.
+(3) Die Erstuntersuchung von Waterbikes wird durch eine der Sportboot-Richtlinie entsprechende CE-Kennzeichnung ersetzt, die nicht älter als zehn Jahre sein darf. Die Erstuntersuchung eines Waterbikes, das noch nie zugelassen war und dessen CE-Kennzeichnung mindestens zehn Jahre alt ist, beschränkt sich auf die in § 21 Abs. 5 angeführten Punkte.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40208346","since":"2018-10-07"} -->
@@ -319,14 +320,14 @@ die vor dem 1. Januar 1950 auf Kiel gelegt worden sind und die ausschließlich i
 (5) Die wiederkehrende Untersuchung von Sportfahrzeugen und Waterbikes mit CE-Kennzeichnung beschränkt sich auf die Untersuchung der vorgeschriebenen Ausrüstung, eine Sichtkontrolle des Schiffskörpers, der Aufbauten und der Verhefteinrichtungen, soweit dies ohne Zuhilfenahme von Werkzeug möglich ist, sowie eine Funktionskontrolle der Antriebsanlage, der Steuereinrichtung, allfälliger Sicherheitseinrichtungen und der Navigationsbeleuchtung. Die Behörde kann die Durchführung einer Probefahrt verlangen. Ergibt sich bei der wiederkehrenden Untersuchung eines Sportfahrzeuges mit CE-Kennzeichnung der Verdacht, dass das Sportfahrzeug durch Umbauten in einen Zustand gebracht wurde, der nicht mehr mit der ursprünglichen Konformitätserklärung übereinstimmt, ist eine Sonderuntersuchung gemäß § 22 durchzuführen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40208347","since":"2018-10-07"} -->
+<!-- {"label":"§ 22","id":"NOR40243498","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Sonderuntersuchung**
 § 22. (1) Unter den Voraussetzungen des § 18 Abs. 1 Z 3, insbesondere nach wesentlichen Havarien, bei denen der Verdacht gegeben ist, dass sicherheitsrelevante Eigenschaften eines Fahrzeugs (zB Struktur, Schwimmfähigkeit, Dichtheit) beeinträchtigt sein könnten, sowie nach jeder wesentlichen Änderung oder Reparatur, die die Festigkeit des Baus oder die Fahr- oder Manövriereigenschaften eines Fahrzeuges beeinflusst, ist das Fahrzeug einer Sonderuntersuchung zu unterziehen.
 (2) Der Antrag auf Sonderuntersuchung ist vom Verfügungsberechtigten unter Angabe der Gründe bei der Behörde zu stellen.
 (3) Hat die Untersuchung ergeben, dass das Fahrzeug fahrtauglich ist und den Bestimmungen dieser Verordnung entspricht, ist die bestehende Zulassungsurkunde gegebenenfalls zu ändern oder unter Berücksichtigung des § 6 Abs. 2 eine neue Zulassungsurkunde zu erteilen.
 (4) Die Behörde hat im Fall der Änderung oder Neuerteilung eines Unionszeugnisses binnen eines Monats die Behörde, die das Unionszeugnis ausgestellt hat, zu unterrichten und gegebenenfalls das alte Unionszeugnis zurückzustellen.
-(5) Organe der Schifffahrtsaufsicht sind ermächtigt, nach Reparaturen die Wiederherstellung der Fahrtauglichkeit im Unionszeugnis zu bestätigen, wenn dafür ein diesbezügliches Gutachten eines Ingenieurkonsulenten oder Zivilingenieurs für Maschinenbau (Schiffstechnik) oder einer anerkannten Klassifikationsgesellschaft vorliegt.
+(5) Organe der Schifffahrtsaufsicht sind ermächtigt, nach Reparaturen die Wiederherstellung der Fahrtauglichkeit im Unionszeugnis zu bestätigen, wenn dafür ein diesbezügliches Gutachten einer Ziviltechnikerin oder eines Ziviltechnikers für Schiffstechnik oder einer anerkannten Klassifikationsgesellschaft vorliegt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40208348","since":"2018-10-07"} -->
@@ -357,7 +358,7 @@ darstellt.
 (4) Hat die Behörde einem Fahrzeug die Weiterfahrt untersagt oder dem Verfügungsberechtigten die Absicht mitgeteilt, einem Fahrzeug die Weiterfahrt zu untersagen, sofern die festgestellten Mängel nicht innerhalb der von der Behörde gesetzten Frist behoben werden, ist innerhalb von sieben Tagen die Behörde, die das Unionszeugnis bzw. Rheinschiffsattest erteilt oder zuletzt erneuert hat, über die festgestellten Mängel und die getroffenen oder beabsichtigten Maßnahmen zu unterrichten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40208351","since":"2018-10-07"} -->
+<!-- {"label":"§ 26","id":"NOR40243499","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Untersuchungskommission**
 § 26. (1) Die Untersuchung der Fahrtauglichkeit von Fahrzeugen gemäß § 4 Abs. 3 Z 1 erfolgt bei Untersuchungen gemäß § 18 Abs. 1 Z 1 bis 3 und 5 durch die Behörde unter Heranziehung einer Untersuchungskommission.
@@ -368,11 +369,11 @@ darstellt.
 - 4. ein Sachverständiger für Traditionsfahrzeuge bei der Untersuchung von Traditionsfahrzeugen gemäß Kapitel 24 des ES-TRIN-Standards;
 - 5. Sachverständige für besondere Fachgebiete, soweit hier besondere Vorschriften bestehen.
 (3) Als Vorsitzende sind aktive Bedienstete des rechtskundigen Dienstes oder des höheren technischen Dienstes zu bestellen, die im Wirkungsbereich der jeweiligen Gebietskörperschaft mit Angelegenheiten des Schifffahrtswesens betraut sind.
-(4) Als Sachverständige für Schiffstechnik können Ingenieurkonsulenten oder Zivilingenieure für Maschinenbau (Schiffstechnik), anerkannte Klassifikationsgesellschaften oder vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellte, sonst hiefür geeignete Einrichtungen oder Personen herangezogen werden.
+(4) Als Sachverständige für Schiffstechnik können Ziviltechnikerinnen oder Ziviltechniker für Schiffstechnik, anerkannte Klassifikationsgesellschaften oder vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellte, sonst hiefür geeignete Einrichtungen oder Personen herangezogen werden.
 (5) Als Sachverständige für Nautik sind vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellte Inhaber eines Kapitänspatent-Schifferpatentes für die Binnenschifffahrt B mit entsprechender Erfahrung auf Fahrzeugen dieses Berechtigungsumfanges heranzuziehen.
 (6) Auf eine Bestellung zum Sachverständigen nach Abs. 4 und Abs. 5 besteht kein Rechtsanspruch.
 (7) Bei Untersuchungen gemäß § 18 Abs. 1 Z 3 (Sonderuntersuchung) sind nur die Sachverständigen der Fachgebiete bei zu ziehen, die von der Änderung betroffen sind.
-(8) Wird die Untersuchung der Fahrtauglichkeit gemäß § 19 Abs. 3 von einem Ingenieurkonsulenten oder Zivilingenieur für Maschinenbau (Schiffstechnik), einer anerkannte Klassifikationsgesellschaft oder einer vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellten, sonst hiefür geeigneten Einrichtung durchgeführt, sind dem Gutachten über die Fahrtauglichkeit für die Fachgebiete gemäß Abs. 2 Z 3 und 4 Teilgutachten von entsprechenden Sachverständigen anzuschließen, sofern die Fachgebiete nicht vom Berechtigungsumfang der Person oder Einrichtung umfasst sind. Ein Teilgutachten gemäß Abs. 2 Z 3 kann entfallen, wenn die Durchführung und die Ergebnisse von Probefahrten gemäß den Artikeln 5.02 bis 5.10 der Anlage 2 dokumentiert sind oder wenn bei Untersuchungen gemäß § 18 Abs. 1 Z 2 (Wiederkehrende Untersuchung) keine Änderungen festgestellt werden, die die Manövriereigenschaften des Fahrzeuges beeinflussen.
+(8) Wird die Untersuchung der Fahrtauglichkeit gemäß § 19 Abs. 3 von einer Ziviltechnikerin oder einem Ziviltechniker für Schiffstechnik, einer anerkannten Klassifikationsgesellschaft oder einer vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid bestellten, sonst hiefür geeigneten Einrichtung durchgeführt, sind dem Gutachten über die Fahrtauglichkeit für die Fachgebiete gemäß Abs. 2 Z 3 und 4 Teilgutachten von entsprechenden Sachverständigen anzuschließen, sofern die Fachgebiete nicht vom Berechtigungsumfang der Person oder Einrichtung umfasst sind. Ein Teilgutachten gemäß Abs. 2 Z 3 kann entfallen, wenn die Durchführung und die Ergebnisse von Probefahrten gemäß den Artikeln 5.02 bis 5.10 der Anlage 2 dokumentiert sind oder wenn bei Untersuchungen gemäß § 18 Abs. 1 Z 2 (Wiederkehrende Untersuchung) keine Änderungen festgestellt werden, die die Manövriereigenschaften des Fahrzeuges beeinflussen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40208352","since":"2018-10-07"} -->
@@ -413,10 +414,10 @@ verlangen. Dies gilt auch während der Bauphase.
 (2) Kosten der Untersuchung, die über die in Abs. 1 genannten hinausgehen, wie insbesondere die Kosten für Mühewaltung und Sachaufwand der in den §§ 19 Abs. 2 und Abs. 3, 26 Abs. 2 Z 2, 3 und 4 und 26 Abs. 7 genannten Sachverständigen, sind vom Verfügungsberechtigten zu tragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40208356","since":"2018-10-07"} -->
+<!-- {"label":"§ 31","id":"NOR40243500","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Bescheinigung der Fahrtauglichkeit**
-§ 31. Die Behörde kann von der Untersuchung eines Fahrzeuges hinsichtlich der Erfüllung der Bestimmungen dieser Verordnung über Bau, Einrichtung und Ausrüstung von Fahrzeugen in dem Ausmaß absehen, als eine Bescheinigung einer anerkannten Klassifikationsgesellschaft oder eines Ingenieurkonsulenten oder Zivilingenieurs für Maschinenbau (Schiffstechnik) darüber vorliegt, dass das Fahrzeug diesen Bestimmungen entspricht. Die Bescheinigung darf zum Zeitpunkt der Antragstellung nicht älter als sechs Monate sein.
+§ 31. Die Behörde kann von der Untersuchung eines Fahrzeuges hinsichtlich der Erfüllung der Bestimmungen dieser Verordnung über Bau, Einrichtung und Ausrüstung von Fahrzeugen in dem Ausmaß absehen, als eine Bescheinigung einer anerkannten Klassifikationsgesellschaft oder einer Ziviltechnikerin oder eines Ziviltechnikers für Schiffstechnik darüber vorliegt, dass das Fahrzeug diesen Bestimmungen entspricht. Die Bescheinigung darf zum Zeitpunkt der Antragstellung nicht älter als sechs Monate sein.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40208357","since":"2018-10-07"} -->
@@ -425,7 +426,7 @@ verlangen. Dies gilt auch während der Bauphase.
 § 32. Bei der Untersuchung der Fahrtauglichkeit eines Fahrzeuges zur Erlangung eines Unionszeugnisses sind die Anweisungen des technischen Standards gemäß ES-TRIN-Standard (Anlage 2) anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40218436","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40243501","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **5. Teil**
 **Schlussbestimmungen**
@@ -433,9 +434,10 @@ verlangen. Dies gilt auch während der Bauphase.
 § 33. (1) Diese Verordnung tritt mit 7. Oktober 2018 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie betreffend technische Vorschriften für Fahrzeuge auf Binnengewässern (Schiffstechnikverordnung), BGBl. II Nr. 162/2009, zuletzt geändert durch BGBl. II Nr. 58/2016, außer Kraft.
 (3) § 34 Abs. 1, 4 und 5, sowie Anlage 4 Artikel 2.04 lit. b und g sowie Artikel 3.06 Abs. 9 lit. f in der Fassung der Verordnung BGBl. II Nr. 301/2019 treten mit Ablauf des Tages der Kundmachung in Kraft. Anlage 2, Kapitel 11 und Artikel 17.01 der Anlage 3 und Artikel 2.02 lit. dd der Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 301/2019 treten mit 01.01.2020 in Kraft.
+(4) Das Inhaltsverzeichnis, § 1 Abs.1, § 2 Abs. 3, § 3 samt Überschrift, § 6 Abs. 2 und 3, § 8 Abs. 2 und 3 Z 2, § 20 Abs. 3, § 22 Abs. 5, § 26 Abs. 4 und 8, § 31 und Anlage 2 bis 6 in der Fassung der Verordnung BGBl. II Nr. 144/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig treten § 15 Abs. 6, § 19 Abs. 4 und die Anlage 7 außer Kraft.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40218433","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40243502","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Übergangsbestimmungen**
 § 34. (1) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten die Übergangsbestimmungen der Anlagen 2 und 3, wobei die Übergangsbestimmungen des Kapitels 33 der Anlage 2 auch für Fahrzeuge auf sonstigen Gewässern gelten.
@@ -443,7 +445,7 @@ verlangen. Dies gilt auch während der Bauphase.
 (3) Abweichungen gemäß Abs. 2 sind in der Zulassungsurkunde einzutragen.
 (4) Fahrzeuge, Bauteile, Einrichtungen oder Bereiche von Fahrzeugen, die den Bestimmungen der Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Bau, Einrichtung und Ausrüstung von Fahrzeugen, ausgenommen Sportfahrzeuge, auf Binnengewässern (Schiffstechnikverordnung), BGBl.Nr. 450/1993, in der Fassung der Verordnung BGBl. II Nr. 204/2006 in vollem Umfang entsprechen, stellen keine offenkundige Gefahr dar. Dies gilt auch für Abweichungen, die gemäß Anlage 2, einschließlich der Übergangsbestimmungen der Kapitel 32 und 33, zulässig sind.
 (5) Einzelrettungsmittel gemäß Artikel 13.08 und Artikel 19.09 der Anlage 2 müssen spätestens bei der Erteilung eines Unionszeugnisses oder der ersten Verlängerung der Zulassung nach Inkrafttreten dieser Verordnung den Anforderungen der Anlage 2 entsprechen.
-(6) Gemeinschaftszeugnisse und vorläufige Gemeinschaftszeugnisse, die vor dem 6. Oktober 2018 von einer zuständigen Behörde eines Mitgliedstaates der Europäischen Union nach den Bestimmungen der Richtlinie 2006/87/EG ausgestellt wurden, sind bis zu dem eingetragenen Ablaufdatum Unionszeugnissen gleichzuhalten.
+(6) Gemeinschaftszeugnisse und vorläufige Gemeinschaftszeugnisse, die vor dem 6. Oktober 2018 von einer zuständigen Behörde eines Mitgliedstaates der Europäischen Union nach den Bestimmungen der Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG, ABl. Nr. L 389 vom 30.12.2006 S. 1 ausgestellt wurden, sind bis zu dem eingetragenen Ablaufdatum Unionszeugnissen gleichzuhalten.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40208360","since":"2018-10-07"} -->
@@ -545,17 +547,18 @@ Alle nicht in Teil 1 sowie in den Artikeln 1 bis 7 angeführten Gewässer
 Diejenigen Wasserstraßen, für die gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte in der am 6. Oktober 2016 geltenden Fassung ein Schiffsattest auszustellen ist.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40218453","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40243503","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
-**Anlage 2 zu § 2 Abs. 2**
-**Technische Mindestanforderungen für Fahrzeuge der Kategorie 1 (§ 3 Abs. 2 Z 1) auf Gewässern der Zonen 1, 2, 3 und 4 sowie der Zone R**
-(Anm.: Anlage 2 als PDF dokumentiert)
+**Anlage 2 zu § 15 Abs. 2**
+**Technische Mindestanforderungen für Fahrzeuge der Kategorie 1 (§ 3 Abs. 3 Z 1) auf Gewässern der Zonen 1, 2, 3 und 4 sowie der Zone R**
+(Anm.: Anlage 2 als PDF dokumentiert
+Die Novellierungsanweisung Z 19 der Novelle BGBl. II Nr. 144/2022 konnte nicht eingearbeitet werden und lautet: „In der Anlage 2 wird in Art. 2.01 die Wortfolge „ES-TRIN-Standard 2019/1“ durch die Wortfolge „ES-TRIN-Standard 2021/1“ ersetzt.“)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40218435","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40243504","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
-**Anlage 3 zu § 2 Abs. 2**
-**Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 2 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4**
+**Anlage 3 § 15 Abs. 2**
+**Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 3 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4**
 **KAPITEL 1**
 **GELTUNGSBEREICH**
 **Artikel 1.01**
@@ -606,10 +609,10 @@ Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbere
 Artikel 4.01, wobei ein geringerer Sicherheitsabstand in Abhängigkeit vom Einsatzzweck und der Bauart des Fahrzeugs zugelassen werden kann.
 Artikel 4.02 für Fahrzeuge mit Deck
 Artikel 4.04
-Artikel 4.07
+Artikel 4.05
 **Artikel 4.02**
 **Abweichende Festlegung des Sicherheitsabstands**
-Abweichend von Artikel 4.01 kann die Behörde den Sicherheitsabstand auch anhand der Bestimmungen über die Flutungshöhe gemäß EN ISO 12217:2013 (Kleine Wasserfahrzeuge, Stabilitäts- und Auftriebsbewertung) festsetzen, wobei für die Zulassung für die Fahrt auf Wasserstraßen die Kriterien für die Auslegungskategorie C, für die Fahrt auf sonstigen Gewässern die Kriterien für die Auslegungskategorie D anzuwenden sind.
+Abweichend von Artikel 4.01 kann die Behörde den Sicherheitsabstand auch anhand der Bestimmungen über die Flutungshöhe gemäß den Normen ÖNORM EN ISO 12217-1:2018 03 15, ÖNORM EN ISO 12217-2:2018 03 15 und ÖNORM EN ISO 12217-3:2018 03 15 festsetzen, wobei für die Zulassung für die Fahrt auf Wasserstraßen die Kriterien für die Auslegungskategorie C, für die Fahrt auf sonstigen Gewässern die Kriterien für die Auslegungskategorie D anzuwenden sind.
 **KAPITEL 5**
 **MANÖVRIEREIGENSCHAFTEN**
 **Artikel 5.01**
@@ -632,9 +635,7 @@ Artikel 6.08, falls ein Wendegeschwindigkeitsregler vorhanden ist
 - a) bei Schlauchbooten ohne festen Rumpf: 23 kW
 - b) bei Zillen, Schlauchbooten mit festem Rumpf und offenen Sportbooten mit einer Länge von nicht mehr als 7 m: 30 kW
 - c) bei Zillen, Schlauchbooten mit festem Rumpf und offenen Sportbooten mit einer Länge von 7 m und mehr: 41 kW
-**Artikel 6.03**
-**Seilzuglenkung**
-Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, ist eine Seilzuglenkung mit Fernsteuerung nur zulässig, wenn die gesamte Nennleistung der Antriebsmaschinen 41 kW nicht übersteigt.
+**(Anm.: Artikel 6.03 aufgehoben durch BGBl. II Nr. 144/2022)**
 **KAPITEL 7**
 **STEUERHAUS**
 **Artikel 7.01**
@@ -664,7 +665,7 @@ Artikel 8.10 Abs. 2
 **Flüssiggasbetriebene Antriebsmaschinen**
 (1) Die Bestimmungen dieses Artikels gelten für Antriebsmaschinen, die mit handelsüblichem Flüssiggas (LPG bzw. Propan, Butan sowie Gemische dieser Gase) betrieben werden.
 (2) Die Verwendung von flüssiggasbetriebenen Antriebsmaschinen in Fahrzeugen der Kategorie 2, die für die Beförderung von Fahrgästen bestimmt sind, ist verboten.
-(3) Für flüssiggasbetriebene Antriebsmaschinen und die für deren Betrieb notwendigen Behälter- und Leitungsanlagen sind die Bestimmungen des Kapitels 17 des ES-TRIN-Standards mit Ausnahme der folgenden Bestimmungen sinngemäß anzuwenden:
+(3) Für flüssiggasbetriebene Antriebsmaschinen und die für deren Betrieb notwendigen Behälter- und Leitungsanlagen sind Art. 2.02 lit. b der Anlage 2 sowie die Bestimmungen des Kapitels 17 des ES-TRIN-Standards mit Ausnahme der folgenden Bestimmungen sinngemäß anzuwenden:
 - 1. Artikel 17.02 Abs. 2 und 4;
 - 2. Artikel 17.03 Abs. 1;
 - 3. Artikel 17.04 Abs. 1 für Fahrzeuge mit einer Länge von nicht mehr als 10 m, sofern durch andere geeignete Maßnahmen sichergestellt ist, dass sich austretendes Gas nicht im Schiffsrumpf oder im Inneren des Fahrzeuges sammeln kann;
@@ -685,20 +686,22 @@ Artikel 8.10 Abs. 2
 **Artikel 9.01**
 **Anwendung der Vorschriften des ES-TRIN-Standards**
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
-Artikel 9.01 Abs. 1, 2 und 4
+Artikel 9.01 Abs. 1, 2 und 4, wobei abweichend von Art. 9.01 Abs. 4 ein Austauschmotor dann eingebaut werden darf, wenn dieser zusätzlich zu den Mindestanforderungen an Austauschmotore auch die Emissionsanforderungen der Sportboot-Richtlinie an einen leistungsgleichen Motor erfüllt.
 Motoren, die den Bestimmungen der Sportboot-Richtlinie entsprechen, gelten als gleichwertig.
 **KAPITEL 10**
 **ELEKTRISCHE ANLAGEN**
 **Artikel 10.01**
 **Anwendung der Vorschriften des ES-TRIN-Standards**
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
+Artikel 10.03
+Artikel 10.04
 Artikel 10.05
 Artikel 10.06 Abs. 1 und 2
 Artikel 10.07
 Artikel 10.10
-Artikel 10.11, wobei abweichend davon auch die Bestimmungen der EN ISO 10133:2013 angewendet werden können
+Artikel 10.11, wobei abweichend davon auch die Bestimmungen der ÖNORM EN ISO 13297:01.07.2021 angewendet werden können
 Artikel 10.12, Abs. 2 und 4
-Artikel 10.15, wobei abweichend davon auch die Bestimmungen der EN ISO 10133:2013 angewendet werden können
+Artikel 10.15, wobei abweichend davon auch die Bestimmungen der ÖNORM EN ISO 13297:01.07.2021 angewendet werden können
 Artikel 10.16 Abs. 1 und 2
 **KAPITEL 11**
 **SONDERBESTIMMUNGEN FÜR ELEKTRISCHE SCHIFFSANTRIEBE**
@@ -713,20 +716,20 @@ Kapitel 11 vollständig mit Ausnahme von Artikel 11.01 Abs. 1 lit. a.
 **Artikel 13.01**
 **Anwendung der Vorschriften des ES-TRIN-Standards**
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
-Artikel 13.03, wobei für Fahrzeuge mit einer Länge von nicht mehr als 10 m die Füllmasse abweichend von Abs. 2 mindestens 2 kg betragen muss.
+Artikel 13.03, wobei für Fahrzeuge mit einer Länge von nicht mehr als 10 m die Füllmasse abweichend von Abs. 2 mindestens 2 kg betragen muss. Die Untersuchungskommission kann abweichend von Art. 13.03 Abs. 2 für Räume, in denen Brände mit pflanzlichen oder tierischen Ölen und Fetten auftreten können, verlangen, dass alternativ zu den tragbaren Feuerlöschern der Brandklasse F eine oder mehrere geeignete Löschdecken vorgesehen werden.
 Artikel 13.07, ausgenommen, wenn das Fahrzeug so ausreichend manövrierfähig ist, dass eine über Bord gegangene Person in angemessener Zeit erreicht werden kann und an beiden Seiten des Fahrzeugs die Möglichkeit besteht, eine über Bord gegangene Person wieder aufzunehmen.
 Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden sein muss.
 **Artikel 13.02**
 **Ankerausrüstung**
 (1) Fahrzeuge müssen mit für das Fahrzeug und die Gewässer, für die das Fahrzeug zugelassen wird, geigneten Ankern ausgerüstet sein. Die Gesamtmasse P muss mindestens betragen:
 P = k
-/Dokumente/Bundesnormen/NOR40218435/image001.png
+/Dokumente/Bundesnormen/NOR40243504/image001.png
 B
-/Dokumente/Bundesnormen/NOR40218435/image001.png
+/Dokumente/Bundesnormen/NOR40243504/image001.png
 T [kg]
 In dieser Formel bezeichnet
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
-/Dokumente/Bundesnormen/NOR40218435/image002.png
+/Dokumente/Bundesnormen/NOR40243504/image002.png
 - c die Erfahrungszahl nach folgender Tabelle:
 | Erfahrungszahl c |
 | Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind | 30 |
@@ -747,7 +750,7 @@ eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bru
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40218435/image003.png
+/Dokumente/Bundesnormen/NOR40243504/image003.png
 In dieser Formel bezeichnet
 - P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
 Die Bruchkraft der Ankerketten ist den in einem Mitgliedstaat geltenden Normen zu entnehmen.
@@ -793,7 +796,7 @@ Kapitel 16 vollständig, wenn sich Heiz- Koch- und Kühleinrichtungen, die mit B
 **FLÜSSIGGASANLAGEN FÜR HAUSHALTSZWECKE**
 **Artikel 17.01**
 **Anwendung der Vorschriften des ES-TRIN-Standards**
-Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
+Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten Art. 2.02 lit. b der Anlage 2 sowie folgende Bestimmungen des ES-TRIN-Standards:
 Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 **KAPITEL 18**
 **(Ohne Inhalt)**
@@ -812,7 +815,7 @@ Artikel 19.10 soweit anwendbar
 Artikel 19.11, Abs. 3, 4, 6, 7, 15, 17
 Artikel 19.12, Abs. 1 und 9, wobei die Feuerlöschanlage abweichend von Abs. 9 nicht den Bestimmungen des Artikels 13.05 entsprechen muss.
 Artikel 19.13
-Artikel 19.14, wobei kein Abgabeanschluss gemäß der Europäischen Norm EN 1306:1996 vorhanden sein muss.
+Artikel 19.14, wobei kein Abgabeanschluss gemäß der Europäischen Norm EN 1306:2018 vorhanden sein muss.
 Artikel 19.15 Abs. 1, 2 und 7 bis 10
 **Artikel 19.02**
 **Höchstzulässige Personenzahl**
@@ -870,9 +873,9 @@ Kapitel 23 vollständig
 (Anm.: Anhang 1 ÖNORM Z 1020 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40218455","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"Anl. 4","id":"NOR40243505","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
-**Anlage 4 zu § 2 Abs. 2**
+**Anlage 4 zu § 15 Abs. 2**
 **Technische Vorschriften für Sportfahrzeuge auf Gewässern der Zonen 1, 2, 3 und 4**
 **KAPITEL 1**
 **GELTUNGSBEREICH**
@@ -971,7 +974,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 (3) Das Verhältnis Länge zu Breite muss zwischen 1,5 und 3,0 liegen. Bei Rafts für nicht mehr als drei Personen ist auch ein höherer Wert für das Verhältnis Länge zu Breite zulässig.
 (4) Rafts müssen den notwendigen Auftrieb für die zugelassene Anzahl von Personen und Gepäck aufweisen. Der Auftrieb ergibt sich aus dem Volumen aller miteinander fest verbundenen und wasserbenetzten Auftriebskörper bzw. Luftkammern.
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40218455/image001.png
+/Dokumente/Bundesnormen/NOR40243505/image001.png
 In dieser Formel bezeichnet
 - N = die höchstzulässige Nutzlast in kg (gesamte Lademasse einschließlich Personen und Ausrüstung);
 - V = das Volumen der aufgeblasenen Auftriebskörper in m3
@@ -999,7 +1002,7 @@ In dieser Formel bezeichnet
 - d) eine geeignete Festmacherleine;
 - e) eine Luftpumpe oder ein Blasebalg;
 - f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1));
-- g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bansbreite mindestens 20 mm);
+- g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bandbreite mindestens 20 mm);
 - h) drei Karabiner;
 - i) eine Signalpfeife und
 - j) ein Messer mit fester oder feststellbarer Klinge.
@@ -1008,27 +1011,14 @@ In dieser Formel bezeichnet
 (Anm.: Anhang 1 ÖNORM V 5101 als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40208365","since":"2018-10-07"} -->
+<!-- {"label":"Anl. 5","id":"NOR40243506","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Anlage 5 zu § 4**
 (Anm.: Anlage 5 als PDF dokumentiert.
 Die Anlage wurde durch die Kundmachung BGBl. II Nr. 83/2019 wie folgt berichtigt:„In der Anlage 5 lautet es auf Seite 35 statt „BGBl. II Nr. xxx/2018“ richtig „BGBl. II Nr. 263/2018“.“)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40208366","since":"2018-10-07"} -->
+<!-- {"label":"Anl. 6","id":"NOR40243507","since":"2022-04-02","amended_by":"BGBl. II Nr. 144/2022"} -->
 
 **Anlage 6 zu § 5**
 (Anm.: Anlage 6 als PDF dokumentiert)
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40208367","since":"2018-10-07"} -->
-
-**Anlage 7 zu § 3 Z. 97**
-**Liste der anerkannten Klassifikationsgesellschaften**
-Auf der Grundlage der Teile I und II des Anhangs VII der Richtlinie des Europäischen Parlaments und des Rates über die technischen Vorschriften für Binnenschiffe (2006/87/EG) sind die folgenden Klassifikationsgesellschaften gemäß Artikel 10 dieser Richtlinie anerkannt:
-- 1. Bureau Veritas
-- 2. Germanischer Lloyd
-- 3. Lloyd’s Register of Shipping
-- 4. Polski Rejestr Statków S.A. (Polnisches Schiffsregister)
-- 5. RINA s.p.a (Italienisches Schiffsregister)
-- 6. Russisches Seeschifffsregister
