@@ -1025,130 +1025,21 @@ zu erkennen;
 **Meldepflicht systematischer Internalisierer**
 § 83. Kreditinstitute und im Rahmen der Dienstleistungsfreiheit gemäß § 17 oder über eine Zweigstelle gemäß § 19 im Inland tätige Wertpapierfirmen, die die Voraussetzungen eines systematischen Internalisierers im Sinne des § 1 Z 28 WAG 2018 erfüllen, haben diesen Umstand der FMA unverzüglich anzuzeigen. Die FMA hat die Information an die ESMA zu übermitteln.
 
-## § 84
-<!-- {"label":"§ 84","id":"NOR40195606","since":"2018-01-03"} -->
-
-**5. Abschnitt**
-**Datenbereitstellungsdienste**
-**1. Unterabschnitt**
-**Zulassungsverfahren für Datenbereitstellungsdienste**
-**Zulassungspflicht**
-§ 84. (1) Die Erbringung eines genehmigten Veröffentlichungssystems (APA), eines Bereitstellens konsolidierter Datenticker (CTP) oder eines genehmigten Meldemechanismus (ARM) bedarf als übliche berufliche oder gewerbliche Tätigkeit der vorherigen Zulassung durch die FMA, sofern Österreich Herkunftsmitgliedstaat des Datenbereitstellungdienstes ist.
-(2) Abweichend von Abs. 1 ist es Wertpapierfirmen oder Betreibern eines Handelsplatzes, gestattet, die Datenbereitstellungsdienstleistungen eines APA, eines CTP und eines ARM zu erbringen, sofern die FMA vorher festgestellt hat, dass sie den Bestimmungen für Datenbereitstellungdiensten gemäß diesem Bundesgesetz genügen. Derlei Dienstleistungen sind in ihrer Zulassung eingeschlossen.
-(3) Die FMA hat sämtliche Datenbereitstellungsdienste zu registrieren. Das entsprechende Register ist öffentlich zugänglich und hat Informationen über die Dienstleistungen zu enthalten, für die der Datenbereitstellungsdienst zugelassen ist. Es hat regelmäßig aktualisiert zu werden. Jede Zulassung ist von der FMA ESMA mitzuteilen. Hat die FMA eine Zulassung gemäß § 87 entzogen, so hat sie dies für einen Zeitraum von fünf Jahren im Verzeichnis (Register) zu veröffentlichen.
-(4) Die von Datenbereitstellungsdiensten erbrachten Dienstleistungen unterliegen der Beaufsichtigung durch die FMA. Die FMA hat die Datenbereitstellungsdienste regelmäßig auf die Einhaltung dieses Bundesgesetzes hin zu überprüfen. Die FMA hat zu überwachen, ob die Datenbereitstellungsdienste jederzeit die Voraussetzungen für die Erstzulassung nach diesem Bundesgesetz erfüllen.
-(5) Auf den Abschlussprüfer des Datenbereitstellungsdienstes ist § 93 WAG 2018 anzuwenden.
-
-## § 85
-<!-- {"label":"§ 85","id":"NOR40195607","since":"2018-01-03"} -->
-
-**Umfang der Zulassung**
-§ 85. (1) In der Zulassung sind die Datenbereitstellungsdienstleistungen zu nennen, die der Datenbereitstellungsdienst erbringen darf. Ein Datenbereitstellungsdienst, der seine Tätigkeit um zusätzliche Datenbereitstellungsdienstleistungen erweitern will, hat an die FMA einen Antrag auf Ausweitung seiner Zulassung zu stellen.
-(2) Die von der zuständigen Behörde eines anderen EU-Mitgliedstaates erteilte Zulassung ist in Österreich gültig und gestattet einem Datenbereitstellungsdienst, die Dienstleistungen, für die ihm eine Zulassung erteilt wurde, in Österreich zu erbringen.
-
-## § 86
-<!-- {"label":"§ 86","id":"NOR40195608","since":"2018-01-03"} -->
-
-**Verfahren für die Erteilung der Zulassung und die Ablehnung von Anträgen auf Zulassung**
-§ 86. (1) Die FMA erteilt eine Zulassung erst dann, wenn ihr hinreichend nachgewiesen wurde, dass der Antragsteller sämtliche Anforderungen dieses Bundesgesetzes erfüllt.
-(2) Der Datenbereitstellungsdienst hat an die FMA sämtliche Informationen zu übermitteln, einschließlich eines Geschäftsplans, aus dem unter anderem die Art der geplanten Dienstleistungen und der organisatorische Aufbau hervorgehen, die erforderlich sind, damit sich die FMA davon überzeugen kann, dass der Datenbereitstellungsdienst bei der Erstzulassung alle erforderlichen Vorkehrungen getroffen hat, um seinen Verpflichtungen gemäß diesem Bundesgesetz nachzukommen. Die zu übermittelnde Information umfassen auch das Gutachten eines Sachverständigen, wonach der Datenbereitstellungsdienst über alle technischen Vorkehrungen verfügt, um die diesbezüglichen Anforderungen dieses Bundesgesetzes und der delegierten Verordnung (EU) 2017/571 zur Ergänzung der Richtlinie 2014/65/EU durch technische Regulierungsstandards für die Zulassung, die organisatorischen Anforderungen und die Veröffentlichung von Geschäften für Datenbereitstellungsdienste, ABl. Nr. L 87 vom 31.03.2017 S. 126, zu erfüllen.
-(3) Dem Antragsteller ist binnen sechs Monaten nach Einreichung eines vollständigen Antrags mitzuteilen, ob eine Zulassung erteilt wird oder nicht.
-
-## § 87
-<!-- {"label":"§ 87","id":"NOR40195609","since":"2018-01-03"} -->
-
-**Entzug der Zulassung**
-§ 87. (1) Die FMA kann einem Datenbereitstellungsdienst die Zulassung entziehen, wenn dieser nicht binnen zwölf Monaten von der Zulassung Gebrauch macht oder in den sechs vorhergehenden Monaten keine Datenbereitstellungsdienstleistungen erbracht hat.
-(2) Die FMA hat einem Datenbereitstellungsdienst die Zulassung entziehen, wenn
-- 1. dieser ausdrücklich auf die Zulassung verzichtet,
-- 2. die Zulassung aufgrund falscher Angaben oder auf sonstige rechtswidrige Weise erhalten hat,
-- 3. die Voraussetzungen, auf denen die Zulassung beruhte, nicht mehr erfüllt,
-- 4. in schwerwiegender Weise systematisch gegen die Bestimmungen dieses Bundesgesetzes, der Richtlinie 2014/65/EU oder der Verordnung (EU) Nr. 600/2014 verstoßen hat.
-
-## § 88
-<!-- {"label":"§ 88","id":"NOR40195610","since":"2018-01-03"} -->
-
-**Anforderungen an das Leitungsorgan des Datenbereitstellungsdienstes**
-§ 88. (1) Sämtliche Mitglieder des Leitungsorgans eines Datenbereitstellungsdienstes haben zu jeder Zeit ausreichend gut beleumundet zu sein, ausreichende Kenntnisse, Fähigkeiten und Erfahrungen zu besitzen und der Wahrnehmung ihrer Aufgaben ausreichend Zeit zu widmen. Das Leitungsorgan hat kollektiv über die zum Verständnis der Tätigkeiten des Datenbereitstellungsdienstes notwendigen Kenntnisse, Fähigkeiten und Erfahrungen zu verfügen. Jedes Mitglied des Leitungsorgans hat aufrichtig, integer und unvoreingenommen zu handeln, um die Entscheidungen des höheren Managements erforderlichenfalls wirksam in Frage zu stellen und die Entscheidungsfindung, wenn nötig, wirksam zu kontrollieren und zu überwachen.
-(2) Beantragt ein Marktbetreiber die Zulassung für den Betrieb eines APA, eines CTP oder eines ARM und handelt es sich bei den Mitgliedern des Leitungsorgans des APA, des CTP oder des ARM um dieselben Personen wie die Mitglieder des Leitungsorgans des geregelten Marktes, so ist davon auszugehen, dass diese Personen die Anforderungen dieses Absatzes erfüllen.
-(3) Der Datenbereitstellungsdienst hat der FMA sämtliche Mitglieder seines Leitungsorgans und jede Veränderung in dessen Zusammensetzung sowie alle anderen Informationen mitzuteilen, die erforderlich sind, um zu beurteilen, ob das Unternehmen den in Abs. 1 genannten Anforderungen entspricht.
-(4) Das Leitungsorgan eines Datenbereitstellungsdienstes hat die Umsetzung der Unternehmensführungsregelungen, die die wirksame und umsichtige Führung der Organisation sicherstellen und unter anderem eine Aufgabentrennung in der Organisation und die Vorbeugung von Interessenkonflikten vorsehen, auf eine Weise festzulegen und zu überwachen, durch die die Integrität des Markts und die Interessen seiner Kunden gefördert werden.
-(5) Die FMA hat die Zulassung zu verweigern, wenn sie nicht davon überzeugt ist, dass die Person oder die Personen, die die Geschäfte des Datenbereitstellungsdienstes tatsächlich leiten, gut beleumundet sind, oder wenn objektive und nachweisbare Gründe für die Vermutung vorliegen, dass die vorgeschlagenen Veränderungen in der Geschäftsleitung des Dienstes dessen solide und umsichtige Führung sowie die angemessene Berücksichtigung der Kundeninteressen und der Marktintegrität gefährden könnten.
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR40195611","since":"2018-01-03"} -->
-
-**2. Unterabschnitt**
-**Organisatorische Anforderungen**
-**Bedingungen für genehmigte Veröffentlichungsdienste (APA)**
-§ 89. (1) Ein APA hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die nach den Artikeln 20 und 21 der Verordnung (EU) Nr. 600/2014 vorgeschriebenen Informationen zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis veröffentlichen zu können. Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch das APA kostenlos zur Verfügung gestellt zu werden. Das APA hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in einem Format sicherstellt, das die Konsolidierung der Daten mit vergleichbaren Daten aus anderen Quellen gewährleistet.
-(2) Die durch ein APA nach Abs. 1 veröffentlichten Informationen haben zumindest die folgenden Punkte zu umfassen:
-- 1. Kennung des Finanzinstruments,
-- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
-- 3. Volumen des Geschäfts,
-- 4. Zeitpunkt des Geschäfts,
-- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
-- 6. Kurszusatz des Geschäfts,
-- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, den Code „SI“ oder andernfalls den Code „OTC“,
-- 8. sofern anwendbar, einen Hinweis, dass das Geschäft besonderen Bedingungen unterlag.
-(3) Das APA hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte mit seinen Kunden zu vermeiden. Insbesondere hat ein APA, das auch Marktbetreiber oder Wertpapierfirma ist, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
-(4) Das APA hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit der Informationsübermittlungswege zu gewährleisten, das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren und ein Durchsickern noch nicht veröffentlichter Informationen zu verhindern. Das APA hat jederzeit über ausreichende Mittel und über Notfallsysteme zu verfügen, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
-(5) Das APA hat über Systeme zu verfügen, die effektiv imstande sind, Handelsauskünfte auf Vollständigkeit zu prüfen, Lücken und offensichtliche Fehler zu erkennen und bei derlei fehlerhaften Auskünften eine Neuübermittlung anzufordern.
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR40195612","since":"2018-01-03"} -->
-
-**Bedingungen für Anbieter konsolidierter Datenticker (CTP)**
-§ 90. (1) Ein CTP hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die gemäß den Artikeln 6 und 20 der Verordnung (EU) Nr. 600/2014 veröffentlichten Informationen zu erheben, sie zu einem kontinuierlichen elektronischen Datenstrom zu konsolidieren und die Informationen der Öffentlichkeit zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis zur Verfügung zu stellen. Diese Informationen haben zumindest folgende Einzelheiten zu umfassen:
-- 1. Kennung des Finanzinstruments,
-- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
-- 3. Volumen des Geschäfts,
-- 4. Zeitpunkt des Geschäfts,
-- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
-- 6. Kurszusatz des Geschäfts,
-- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, der Code „SI“ oder andernfalls der Code „OTC“,
-- 8. sofern anwendbar, die Tatsache, dass die Anlageentscheidung und Ausführung des Geschäfts durch die Wertpapierfirma auf einem Computeralgorithmus beruhte,
-- 9. sofern anwendbar, ein Hinweis, dass das Geschäft besonderen Bedingungen unterlag,
-- 10. Kennzeichnung bezüglich der Ausnahme, der das Geschäft unterlag, falls für die Pflicht zur Veröffentlichung der Informationen gemäß Artikel 3 Absatz 1 der Verordnung (EU) Nr. 600/2014 eine Ausnahme nach Artikel 4 Absatz 1 Buchstabe a oder b dieser Verordnung gewährt wurde.
-Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP kostenlos zur Verfügung gestellt zu werden. Der CTP hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in einem Format sicherstellt, das für die Marktteilnehmer leicht zugänglich und nutzbar ist.
-(2) Ein CTP hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die gemäß den Artikeln 10 und 21 der Verordnung (EU) Nr. 600/2014 veröffentlichten Informationen zu erheben, sie zu einem kontinuierlichen elektronischen Datenstrom zu konsolidieren und die folgenden Informationen der Öffentlichkeit zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis zur Verfügung zu stellen, wobei zumindest folgende Einzelheiten zur Verfügung zu stellen sind:
-- 1. Kennung oder kennzeichnende Merkmale des Finanzinstruments,
-- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
-- 3. Volumen des Geschäfts,
-- 4. Zeitpunkt des Geschäfts,
-- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
-- 6. Kurszusatz des Geschäfts,
-- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, der Code „SI“ oder andernfalls der Code „OTC“,
-- 8. sofern anwendbar, ein Hinweis, dass das Geschäft besonderen Bedingungen unterlag.
-Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP kostenlos zur Verfügung gestellt zu werden. Der CTP hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in allgemein anerkannten Formaten sicherstellt, die interoperabel und für die Marktteilnehmer leicht zugänglich und nutzbar sind.
-(3) Der CTP hat sicherzustellen, dass die bereitgestellten Daten von allen geregelten Märkten, MTF, OTF und APA und für die in der delegierten Verordnung (EU) 2017/571 festgelegten Finanzinstrumente konsolidiert werden.
-(4) Der CTP hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte zu vermeiden. Insbesondere hat ein Marktbetreiber oder ein APA, der bzw. das auch einen konsolidierten Datenticker anbietet, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
-(5) Der CTP hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit der Informationsübermittlungswege zu gewährleisten und das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren. Der Herkunftsmitgliedstaat verpflichtet den CTP, jederzeit ausreichende Mittel vorzuhalten und Notfallsysteme einzurichten, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR40195613","since":"2018-01-03"} -->
-
-**Bedingungen für genehmigte Meldemechanismen (ARM)**
-§ 91. (1) Ein ARM hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die nach Artikel 26 der Verordnung (EU) Nr. 600/2014 vorgeschriebenen Informationen so schnell wie möglich, spätestens jedoch bei Geschäftsschluss des auf den Geschäftsabschluss folgenden Arbeitstages zu melden. Diese Informationen haben gemäß den Anforderungen des Artikels 26 der Verordnung (EU) Nr. 600/2014 gemeldet zu werden.
-(2) Der ARM hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte mit seinen Kunden zu verhindern. Insbesondere hat ein ARM, der auch Marktbetreiber oder Wertpapierfirma ist, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
-(3) Der ARM hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit und Authentifizierung der Informationsübermittlungswege zu gewährleisten, das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren und ein Durchsickern von Informationen zu verhindern, so dass die Vertraulichkeit der Daten jederzeit gewährleistet ist. Der ARM hat jederzeit ausreichende Ressourcen vorzuhalten und Notfallsysteme einzurichten, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
-(4) Der ARM hat Systeme einzurichten, die effektiv imstande sind, Geschäftsmeldungen auf Vollständigkeit zu prüfen, durch die Wertpapierfirma verschuldete Lücken und offensichtliche Fehler zu erkennen und — sofern solche Fehler oder Lücken auftreten — der Wertpapierfirma genaue Angaben hierzu zu übermitteln sowie bei derlei fehlerhaften Meldungen eine Neuübermittlung anzufordern. Der ARM hat ferner Systeme einzurichten, die den ARM in die Lage versetzen, selbst verschuldete Fehler oder Lücken zu erkennen, diese zu berichtigen und der zuständigen Behörde korrigierte und vollständige Meldungen der Geschäfte zu übermitteln oder gegebenenfalls erneut zu übermitteln.
-
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40234470","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 92","id":"NOR40243386","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **6. Abschnitt**
 **Aufsichtsbefugnisse**
 **1. Unterabschnitt**
 **Aufsicht**
-§ 92. (1) Die Wertpapierbörsen und der dortige Handel sowie die von Börseunternehmen betriebenen MTF und OTF und der dortige Handel unterliegen der Aufsicht der FMA. Die FMA überwacht die Rechtmäßigkeit der Börseorganisation und der Beschlüsse der Organe des Börseunternehmens insbesondere im Wege des gemäß § 98 zu bestellenden Börsekommissärs. Die allgemeinen Warenbörsen und der dortige Handel unterliegen der Aufsicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort. Die Aufsichtsbehörden haben die Einhaltung aller für Börsen geltenden Rechtsvorschriften zu überwachen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Verletzt das Börseunternehmen Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so haben die zuständigen Aufsichtsbehörden unbeschadet der bei Gefahr in Verzug gemäß § 93 Abs. 7 erforderlichen Maßnahmen dem Börseunternehmen unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
+§ 92. (1) Die Wertpapierbörsen und der dortige Handel sowie die von Börseunternehmen betriebenen MTF und OTF und der dortige Handel unterliegen der Aufsicht der FMA. Die FMA überwacht die Rechtmäßigkeit der Börseorganisation und der Beschlüsse der Organe des Börseunternehmens insbesondere im Wege des gemäß § 98 zu bestellenden Börsekommissärs. Die FMA beaufsichtigt die Betreiber von MTF und OTF sowie die von Börseunternehmen betriebenen Datenbereitstellungsdienste, die nach dem aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsakt der Aufsicht der FMA unterliegen. Die allgemeinen Warenbörsen und der dortige Handel unterliegen der Aufsicht der Bundesministerin für Digitalisierung und Wirtschaftsstandort. Die Aufsichtsbehörden haben die Einhaltung aller für Börsen geltenden Rechtsvorschriften zu überwachen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Verletzt das Börseunternehmen Bestimmungen dieses Bundesgesetzes, einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so haben die zuständigen Aufsichtsbehörden unbeschadet der bei Gefahr in Verzug gemäß § 93 Abs. 7 erforderlichen Maßnahmen dem Börseunternehmen unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist.
 (2) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben im Rahmen ihrer Aufsicht gemäß Abs. 1 die Einhaltung der Bestimmungen dieses Bundesgesetzes sowie einer aufgrund dieses Bundesgesetzes erlassenen Verordnung, der Verordnung (EU) Nr. 600/2014 und, soweit anwendbar, der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) Nr. 1031/2010 sowie einer aufgrund einer dieser EU-Verordnungen oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung sowie eines für die Börseaufsicht relevanten technischen Standards im Sinne von Art. 10 bis 15 der Verordnung (EU) Nr. 1095/2010 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionierenden Börsewesen und auf die schutzwürdigen Interessen des anlagesuchenden Publikums Bedacht zu nehmen. Bei Vollziehung der genannten Bestimmungen hat die FMA der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von ESMA beschlossenen Maßnahmen anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 (3) Die FMA hat ein Verzeichnis der inländischen geregelten Märkte zu führen und dieses der Europäischen Kommission, ESMA und den zuständigen Behörden der anderen Mitgliedstaaten zu übermitteln.
 (4) Die FMA kann als zuständige Behörde für den Titel II der Verordnung (EU) Nr. 600/2014 durch Verordnung Ausnahmen von der Vorhandelstransparenz gemäß Art. 4, 9 und Art. 18 Abs. 2 der Verordnung (EU) Nr. 600/2014 sowie Aufschub für die Nachhandelstransparenz gemäß Art. 7, 11, Art. 20 Abs. 2 und Art. 21 Abs. 4 der Verordnung (EU) Nr. 600/2014 gewähren.
 (5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zuständig.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40238337","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 93","id":"NOR40243387","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Überwachungsbefugnisse der FMA**
 § 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die erforderlich sind,
@@ -1161,7 +1052,7 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 - 3. Prüfungen und Ermittlungen vor Ort durch eigene Prüfer oder sonstige Sachverständige durchzuführen;
 - 4. zur Unterbindung von Gesetzesverletzungen und zur dauernden Gewährleistung der Einhaltung der Konzessionsvoraussetzungen Maßnahmen gemäß § 92 Abs. 8 WAG 2018 in Verbindung mit § 70 Abs. 4 BWG zu treffen;
 - 5. Maßnahmen gegen Geschäftsleiter gemäß § 92 Abs. 1 und 8 WAG 2018 sowie gemäß § 70 Abs. 2 und 4 BWG zu treffen;
-- 6. von den Abschlussprüfern geregelter Märkte und Datenbereitstellungsdiensten Auskünfte einzuholen;
+- 6. von den Abschlussprüfern geregelter Märkte Auskünfte einzuholen;
 - 7. die Aussetzung des Handels mit einem Finanzinstrument durch das Börseunternehmen gemäß § 17 Abs. 5 und durch den Betreiber eines MTF oder eines OTF gemäß § 75 Abs. 5 zu verlangen;
 - 8. von jeder Person die Bereitstellung von Informationen, einschließlich aller einschlägigen Unterlagen, über Volumen und Zweck einer mittels eines Warenderivats eingegangenen Position oder offenen Forderung sowie über alle Vermögenswerte oder Verbindlichkeiten am Basismarkt zu verlangen;
 - 9. von jeder Person zu verlangen, dass sie Schritte zur Verringerung der Größe der Position oder offenen Forderung unternimmt;
@@ -1196,10 +1087,10 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 (2) Kostenpflichtige Wertpapierbörsen haben als Ersatz für die Aufwendungen aus der Aufsicht jeweils einen Pauschalbetrag von 300 000 Euro zu leisten, der von der FMA mit Bescheid vorzuschreiben ist und von den Kostenpflichtigen in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Geschäftsjahres zu leisten ist. Die Vorschreibung einer Vorauszahlung gemäß § 19 Abs. 5 FMABG hat zu entfallen. Verbleibt im gemeinsamen Subrechnungskreis Marktinfrastruktur ein Fehlbetrag, so ist dieser gemäß § 19 Abs. 2 FMABG auf die einzelnen Rechnungskreise aufzuteilen; ein Überschuss ist einer Rückstellung zuzuführen, die im nächsten Geschäftsjahr aufzulösen und nur von den Kosten des Subrechnungskreises Marktinfrastruktur abzuziehen ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40203498","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 95","id":"NOR40243388","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Meldung von Verstößen**
-§ 95. (1) Wertpapierfirmen, Marktbetreiber, Datenbereitstellungsdienste, Wertpapier- oder Nebendienstleistungen erbringende oder Anlagetätigkeiten ausübende Kreditinstitute sowie Zweigniederlassungen von Drittlandfirmen haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 oder gegen aufgrund dieser Verordnung oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung oder Bescheide an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
+§ 95. (1) Wertpapierfirmen, Marktbetreiber, Datenbereitstellungsdienste, die nach dem aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsakt der Aufsicht der FMA unterliegen, Wertpapier- oder Nebendienstleistungen erbringende oder Anlagetätigkeiten ausübende Kreditinstitute sowie Zweigniederlassungen von Drittlandfirmen haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 oder gegen aufgrund dieser Verordnung oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung oder Bescheide an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
 (2) Die FMA hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 anzuzeigen.
 (3) Die in Abs. 2 angeführten Mechanismen umfassen zumindest
 - 1. spezielle Verfahren für den Empfang der Meldungen über Verstöße und deren Weiterverfolgung;
@@ -1283,20 +1174,20 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 (2) Die FMA hat bei der Wahrnehmung ihrer Aufsichtsbefugnisse das AVG und bei der Verfolgung von Verwaltungsübertretungen nach diesem Bundesgesetz das VStG anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40203499","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 105","id":"NOR40243389","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Weitere Strafbestimmungen**
 § 105. (1) Wer
-- 1. Datenbereitstellungsdienste gemäß § 84 ohne die erforderliche Berechtigung erbringt oder
+(Anm.: Z 1 aufgehoben durch Art. 3 Z 6, BGBl. I Nr. 36/2022)
 - 2. eine gemäß den §§ 3 und 4 in Verbindung mit § 92 Abs. 1 durch die FMA genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (2) Wer
-- 1. Datenbereitstellungsdienste gemäß § 84 ohne die erforderliche Berechtigung erbringt oder
+(Anm.: Z 1 aufgehoben durch Art. 3 Z 7, BGBl. I Nr. 36/2022)
 - 2. eine gemäß den §§ 3 und 4 in Verbindung mit § 92 Abs. 1 durch die FMA genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
 hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Provisionen, keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40195628","since":"2018-01-03"} -->
+<!-- {"label":"§ 106","id":"NOR40243390","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 § 106. (1) Wer
 - 1. in Bezug auf den Börsehandel gegen eine Überwachungspflicht gemäß § 7 Abs. 1 und 2 oder eine Mitteilungspflicht gemäß § 7 Abs. 4 Satz 1,
@@ -1329,10 +1220,10 @@ hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere P
 - 28. gegen eine Überwachungs- oder Meldeververpflichtung in Bezug auf die Nutzung eines MTF oder OTF gemäß § 80 Abs. 1, 2, 4 und 6,
 - 29. gegen die Anforderungen an die Aussetzung des Handels und an den Ausschluss von Finanzinstrumenten vom Handel an einem MTF oder einem OTF gemäß § 81 Abs. 1 bis 3, 7 und 8,
 - 30. gegen die Anforderungen zur Errichtung eines KMU-Wachstumsmarktes gemäß § 82 Abs. 2,
-- 31. gegen die organisatorischen Anforderungen in Bezug auf das Leitungsorgan eines Datenbereitstellungsdienstes gemäß § 88 Abs. 1 bis 4,
-- 32. gegen die organisatorischen Anforderungen in Bezug auf den Betrieb eines genehmigten Veröffentlichungsdienstes (APA) gemäß § 89,
-- 33. gegen die organisatorischen Anforderungen in Bezug auf den Betrieb eines konsolidierten Datentickers (CTP) gemäß § 90,
-- 34. gegen die organisatorischen Anforderungen in Bezug auf den Betrieb eines genehmigten Meldemechanismus (ARM) gemäß § 91,
+- 31. gegen die organisatorischen Anforderungen in Bezug auf das Leitungsorgan eines Datenbereitstellungsdienstes gemäß Art. 27f der Verordnung (EU) Nr. 600/2014,
+- 32. gegen die organisatorischen Anforderungen in Bezug auf den Betrieb eines genehmigten Veröffentlichungsdienstes (APA) gemäß Art. 27g der Verordnung (EU) Nr. 600/2014,
+(Anm.: Z 33 aufgehoben durch Art. 3 Z 9, BGBl. I Nr. 36/2022)
+- 34. gegen die organisatorischen Anforderungen in Bezug auf den Betrieb eines genehmigten Meldemechanismus (ARM) gemäß Art. 27i der Verordnung (EU) Nr. 600/2014,
 - 35. gegen die Vorhandelstransparenzanforderungen gemäß Art. 3 Abs. 1 und 3 oder Art. 8 Abs. 1, 3 und 4 oder gegen Art. 4 Abs. 3 UAbs. 1 der Verordnung (EU) Nr. 600/2014,
 - 36. gegen die Nachhandelstransparenzanforderungen gemäß Art. 6 oder 10 der Verordnung (EU) Nr. 600/2014,
 - 37. gegen die Genehmigungspflicht in Bezug auf eine spätere Veröffentlichung von Einzelheiten zu Geschäften gemäß Art. 7 Abs. 1 UAbs. 3 Satz 1, Art. 11 Abs. 1 UAbs. 3 Satz 1 oder Art. 11 Abs. 3 UAbs. 3 der Verordnung (EU) Nr. 600/2014,
@@ -2465,7 +2356,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 25 000 Euro zu bestrafen. Eine Bestrafung gemäß der Z 6 hat zu entfallen, sofern von der in § 185 Abs. 1 vorgesehenen Möglichkeit der öffentlichen Erklärung, warum die Entscheidung gefallen ist, eine oder mehrere Anforderungen gemäß den Z 1 oder 2 nicht zu erfüllen, Gebrauch gemacht wurde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40234478","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 190","id":"NOR40243391","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
@@ -2488,7 +2379,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 13. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates, ABl. L 182 vom 26.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, in der Fassung der Berichtigung, ABl. Nr. L 369 vom 24.12.2014 S. 79;
 - 14. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 15.01.2017 S. 1;
 - 15. Richtlinie 2013/50/EU zur Änderung der Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, der Richtlinie 2003/71/EG betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, sowie der Richtlinie 2007/14/EG mit Durchführungsbestimmungen zu bestimmten Vorschriften der Richtlinie 2004/109/EG, ABl. Nr. L 294 vom 06.11.2013 S. 13, in der Fassung der Berichtigung, ABl. Nr. L 14 vom 18.01.2014 S. 35;
-- 16. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 278 vom 27.10.2017 S. 56;
+- 16. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
 - 17. Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1;
 - 18. Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1.
 (5) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
@@ -2504,7 +2395,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 - 10. Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, zuletzt geändert durch die delegierte Verordnung (EU) 2017/610, ABl. Nr. L 86 vom 31.03.2017 S. 3;
 - 11. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 25.01.2017 S. 3;
 - 12. Richtlinie Richtlinie Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2019/2115, ABl. Nr. L 320 vom 11.12.2019 S. 1.
-- 13. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1;
+- 13. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1;
 - 14. Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 349 vom 21.12.2016 S. 5;
 - 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1;
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
@@ -2524,12 +2415,14 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 192. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 192a
-<!-- {"label":"§ 192a","id":"NOR40234480","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 192a","id":"NOR40243392","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Umsetzungshinweis**
 § 192a. (1) Mit dem Bundesgesetz BGBl. I Nr. 107/2017 wird die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 vom 31.03.2017 S. 500 umgesetzt.
 (2) Mit dem Bundesgesetz BGBl. I Nr. 64/2019 wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.05.2017 S. 1 umgesetzt.
 (3) Das Bundesgesetz BGBl. I Nr. 98/2021 dient dem Wirksamwerden der Verordnung (EU) 2019/2115 zur Änderung der Richtlinie 2014/65/EU und der Verordnungen (EU) Nr. 596/2014 und (EU) 2017/1129 zur Förderung der Nutzung von KMU-Wachstumsmärkten, ABl. Nr. L 320 vom 11.12.2019 S. 6.
+(4) Mit dem Bundesgesetz BGBl. I Nr. 36/2022 wird die Richtlinie (EU) 2019/2177 zur Änderung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II), der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, und der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 334 vom 27.12.2019 S. 155 umgesetzt.
+(5) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden der Verordnung (EU) 2019/2175 zur Änderung der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), der Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente, der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers, ABl. Nr. L 334 vom 27.12.2019 S. 1.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40216692","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
@@ -2538,7 +2431,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40238339","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 194","id":"NOR40243393","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2550,6 +2443,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (7) § 164 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (8) § 179 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 3. September 2020 in Kraft.
 (9) § 93 Abs. 10 und § 153 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(10) § 92 Abs. 1, § 93 Abs. 2 Z 6, § 95 Abs. 1, § 106 Abs. 1 Z 31, 32 und 34, § 190 Abs. 4 Z 16 und Abs. 5 Z 13 und § 192a Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Das Inhaltverzeichnis hinsichtlich der Einträge zum 5. Abschnitt des 1. Hauptstücks, der 5 Abschnitt des 1. Hauptstücks, § 105 Abs. 1 Z 1 und Abs. 2 Z 1 und § 106 Abs. 1 Z 33 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
