@@ -37,10 +37,10 @@ language_status: "official"
 - 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40242709","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
+<!-- {"label":"§ 1b","id":"NOR40243162","since":"2022-04-09","amended_by":"BGBl. I Nr. 40/2022"} -->
 
 **Sonderbestimmungen für Impfstellen für bevölkerungsweite Impfaktionen gegen COVID19**
-§ 1b. (1) Der Bund ersetzt den Ländern die zusätzlich entstandenen Aufwendungen für Impfstellen im Zusammenhang mit der unentgeltlichen Verabreichung von Impfungen gegen COVID19. Diese Impfstellen müssen vom Land selbst, in dessen Auftrag oder mit dessen vorherigen Zustimmung eingerichtet werden. Auch wenn eine derartige Impfstelle von einer Gemeinde im Auftrag des Landes oder mit vorheriger Zustimmung des Landes eingerichtet wird, muss der Kostenersatz im Wege des Landes bei der Bundesministerin bzw. bei dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege des Landes ausbezahlt werden.
+§ 1b. (1) Der Bund ersetzt den Ländern die zusätzlich entstandenen Aufwendungen für Impfstellen im Zusammenhang mit der unentgeltlichen Verabreichung von Impfungen gegen COVID19. Diese Impfstellen müssen vom Land selbst, in dessen Auftrag oder mit dessen vorheriger Zustimmung eingerichtet werden. Auch wenn eine derartige Impfstelle von einer Gemeinde im Auftrag des Landes oder mit vorheriger Zustimmung des Landes eingerichtet wird, muss der Kostenersatz im Wege des Landes bei der Bundesministerin bzw. bei dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege des Landes ausbezahlt werden.
 (2) Keinesfalls als Impfstellen im Sinn des Abs. 1 gelten im niedergelassenen Bereich tätige Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie selbständige Ambulatorien, soweit für die dort vorgenommenen Impfungen gegen COVID19 nach sozialversicherungsrechtlichen Bestimmungen ein Anspruch auf ein Honorar gegenüber den Krankenversicherungsträgern geltend gemacht werden kann.
 (3) Der Kostenersatz gemäß Abs. 1 umfasst die bis einschließlich 31. Dezember 2022 tatsächlich angefallenen Kosten, erfolgt unter Anwendung der Bestimmungen des § 1a Z 2 bis 4 auf Impfstellen und umfasst auch die Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden. In den Richtlinien gemäß § 2 können auch Obergrenzen für die Stundensätze für das herangezogene ärztliche, medizinische und nichtmedizinische Personal vorgesehen werden.
 (4) Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
@@ -52,6 +52,14 @@ language_status: "official"
 § 1c. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den bis 31. März 2022 entstandenen Aufwand für die kostenlose Durchführung von Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV 2 (COVID19-Test) ersetzen.
 (2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlosen COVID19Tests von Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, einschließlich deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
+
+## § 1d
+<!-- {"label":"§ 1d","id":"NOR40243164","since":"2022-04-09","amended_by":"BGBl. I Nr. 40/2022"} -->
+
+**Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
+§ 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
+(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
+(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu fünf Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
 
 ## § 1e
 <!-- {"label":"§ 1e","id":"NOR40242710","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
@@ -96,7 +104,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40242714","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40243163","since":"2022-04-09","amended_by":"BGBl. I Nr. 40/2022"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -119,3 +127,5 @@ Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptb
 - 4. § 1d Abs. 2 rückwirkend mit 1. Juli 2021.
 (12) § 1f in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 tritt rückwirkend mit 1. Juni 2021 in Kraft.
 (13) § 1 Abs. 1 Z 1 und 2 sowie Z 4 bis 6, § 1a Z 4, § lb Abs. 1 und 3, § 1e Abs. 1, § 1f Abs. 2 Z 1 und 2, Abs. 3 Z 2, Abs. 4 und 5, § 2 und § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(14) § 1b Abs. 1 und § 1d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2022 treten mit 9. April 2022 in Kraft.
+(15) § 1d samt Überschrift tritt mit Ablauf des 30. Juni 2022 außer Kraft. Verschiebt die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch eine Verordnung nach § 768 ASVG das Außerkrafttreten des § 742b ASVG, so tritt § 1d mit dem in dieser Verordnung für § 742b ASVG genannten Datum für das Außerkrafttreten außer Kraft.
