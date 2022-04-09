@@ -33,13 +33,13 @@ zu schaffen (4. Abschnitt) sowie
 (3) Sofern dieses Bundesgesetz keine besonderen Bestimmungen enthält, bleiben andere Rechtsvorschriften unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40226811","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40243183","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten
 - 1. „Gesundheitsdaten“: Gesundheitsdaten gemäß Art. 4 Z 15 DSGVO.
 - 1a. „Genetische Daten“: Genetische Daten gemäß Art. 4 Z 13 DSGVO.
-- 2. „Gesundheitsdiensteanbieter“ („GDA“): Verantwortlicher oder Auftragsverarbeiter (Art. 4 Z 7 und 8 DSGVO), die regelmäßig in einer Rolle nach der gemäß § 28 Abs. 1 Z 1 erlassenen Verordnung Gesundheitsdaten oder genetische Daten in elektronischer Form zu folgenden Zwecken verarbeiten:
+- 2. „Gesundheitsdiensteanbieter“: Verantwortlicher oder Auftragsverarbeiter (Art. 4 Z 7 und 8 DSGVO), die regelmäßig in einer Rolle nach der gemäß § 28 Abs. 1 Z 1 erlassenen Verordnung Gesundheitsdaten oder genetische Daten in elektronischer Form zu folgenden Zwecken verarbeiten:
   - a) medizinische Behandlung oder Versorgung oder
   - b) pflegerische Betreuung oder
   - c) Verrechnung von Gesundheitsdienstleistungen oder
@@ -63,7 +63,7 @@ zu schaffen (4. Abschnitt) sowie
   - e) Daten aus den Registern gemäß §§ 73 und 73a des Medizinproduktegesetzes (MPG), BGBl. Nr. 657/1996, sowie
   - f) Patientendaten gemäß Art. 14 Abs. 2 lit. b sublit. i der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung („patient summary“),
 wobei Geheimnisse gemäß § 10 Abs. 4 KAKuG, Daten dieser Art, wenn sie von anderen Gesundheitsdiensteanbietern verwendet werden, sowie Aufzeichnungen über Ergebnisse gemäß § 71a Abs. 2 des Gentechnikgesetzes (GTG), BGBl. Nr. 510/1994, keinesfalls ELGA-Gesundheitsdaten sind.
-- 10. „ELGA-Gesundheitsdiensteanbieter“ („ELGA-GDA“) sind die folgenden Gesundheitsdiensteanbieter (Z 2):
+- 10. „ELGA-Gesundheitsdiensteanbieter“ sind die folgenden Gesundheitsdiensteanbieter (Z 2):
   - a) Angehörige des ärztlichen Berufes gemäß § 3 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, auch bei Ausübung des ärztlichen Berufes in der Form einer Zusammenarbeit als selbstständig berufsbefugte Gruppenpraxis, ausgenommen:
     - aa) Ärzte und Ärztinnen, die Aufgaben des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger erfüllen,
     - bb) Ärzte und Ärztinnen, die die Grundlagen von Versicherungsverhältnissen sowie daraus resultierende Ansprüche zu beurteilen haben,
@@ -364,7 +364,7 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 (4) Personen, die für die ELGA-Ombudsstelle tätig werden, dürfen in ELGA-Angelegenheiten auf Verlangen von ELGA-Teilnehmer/inne/n für diese gemäß § 5 Abs. 3 E-GovG vertretungsweise handeln. Die Stammzahlenregisterbehörde hat auf Antrag der für die ELGA-Ombudsstelle tätigen Personen an Stelle der Stammzahl, ein bPK des/der Vertretenen zur Verfügung zu stellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40226816","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40243184","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Überprüfung der Identität von ELGA-Teilnehmer/inne/n**
 § 18. (1) Der Dachverband hat im übertragenen Wirkungsbereich einen Patientenindex einzurichten und zu betreiben. Dieser dient:
@@ -399,7 +399,7 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 erfolgen.
 (5) Im Zuge der Erhebung der Identitätsdaten mittels e-card System (§§ 31a ff ASVG) ist im selben Arbeitsschritt, aber technisch von den Datenflüssen des ELSY (§§ 31a ff ASVG) getrennt, auch ein allfälliger Widerspruch gemäß § 16 Abs. 2 Z 2 zu dokumentieren.
 (6) Die Überprüfung der Identität der ELGA-Teilnehmer/innen (Abs. 4) darf für den Zugriff und die Verarbeitung der ELGA-Gesundheitsdaten zu den in § 14 Abs. 2 genannten Zwecken durch
-- 1. ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. a, b, d und e und die ELGA-Ombudsstelle gemäß § 2 Z 14 nicht länger als 28 Tage und
+- 1. ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. a, b, d und e und die ELGA-Ombudsstelle gemäß § 2 Z 14 nicht länger als 90 Tage und
 - 2. ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. c nicht länger als zwei Stunden
 zurückliegen.
 (7) Abweichend von Abs. 6 kann ein ELGA-Teilnehmer/eine ELGA-Teilnehmerin einem oder mehreren ELGA-Gesundheitsdiensteanbieter des besonderen Vertrauens gemäß § 2 Z 10 lit. a, b, c und e in Verbindung mit § 21 Abs. 2 mit dessen Zustimmung, eine Frist von bis zu 365 Tagen einräumen.
@@ -456,6 +456,18 @@ verarbeitet werden.
 § 20a. (1) Der Dachverband hat im übertragenen Wirkungsbereich als ELGA-Anwendung bis 31. Dezember 2014 ein Informationssystem über verordnete sowie abgegebene Arzneimittel einzurichten („eMedikation“) und ab diesem Zeitpunkt zu betreiben. Das Informationssystem hat ELGA-Teilnehmer/inne/n und ELGA-Gesundheitsdiensteanbietern gemäß § 2 Z 10 unter Wahrung der Teilnehmer/innen/rechte gemäß § 16 eine Übersicht über die für diesen ELGA-Teilnehmer/diese ELGA-Teilnehmerin verordneten sowie abgegebenen Arzneimittel anzubieten. Zu diesem Zweck haben ELGA-Gesundheitsdiensteanbieter entsprechend ihrer in diesem Bundesgesetz festgelegten Verpflichtungen die ELGA-Gesundheitsdaten gemäß § 2 Z 9 lit. b in diesem Informationssystem zu speichern, sofern dies nicht durch die Ausübung von Teilnehmer/innen/rechten ausgeschlossen ist. Die Prüfung von Wechselwirkungen erfolgt in der Eigenverantwortung der ELGA-Gesundheitsdiensteanbieter und ist nicht Gegenstand des Informationssystems.
 (2) Der Betrieb des eMedikationssystems darf nicht in die Erbringung von Leistungen der Behandlung oder Betreuung von ELGA-Teilnehmer/inne/n, insbesondere in die Therapiefreiheit der Ärztinnen und Ärzte, eingreifen.
 (3) Erfolgt die Identifikation des ELGA-Teilnehmers/der ELGA-Teilnehmerin gemäß § 18 Abs. 4 Z 4, ist die Verarbeitung auf die Speicherung der Medikationsdaten eingeschränkt.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40243190","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
+
+**SARSCoV2-Antigentests zur Eigenanwendung**
+§ 20b. (1) Das erhebliche öffentliche Interesse an der Verwendung von ELGA ergibt sich über die in § 13 Abs. 1 genannten Gründen hinaus auch aus der Verwendung im Rahmen der Verhinderung der Ausbreitung des Erregers SarsCoV2 (COVID19), insbesondere aus der kostenlosen Abgabe von Medizinprodukten, wie etwa SARSCoV2-Antigentests zur Eigenanwendung. Für die Verwendung von ELGA zur Verhinderung der Ausbreitung des Erregers SarsCoV2 (COVID19) durch kostenlose Abgabe von SARSCoV2-Antigentests zur Eigenanwendung gelten § 2 Z 9 und Z 10 sowie die Bestimmungen des 4. Abschnitts mit Maßgabe der folgenden Absätze.
+(2) SARSCoV2-Antigentests zur Eigenanwendung gelten als ELGA-Gesundheitsdaten gemäß § 2 Z 9 lit. b.
+(3) Zum Zweck der kostenlosen Abgabe von SARSCoV2-Antigentests zur Eigenanwendung ist von dem ELGA-Gesundheitsdiensteanbieter gemäß Abs. 4 monatlich für die Dauer der Maßnahme eine Verordnung (Abs. 2 in Verbindung mit § 13 Abs. 3 Z 4) für alle bezugsberechtigten Personen (§ 742b Abs. 2 ASVG, § 380b des Gewerblichen Sozialversicherungsgesetz [GSVG], BGBl. Nr. 560/1978, § 374b des Bauern-Sozialversicherungsgesetzes [BSVG], BGBl. Nr. 559/1978, und § 261b des Beamten-Kranken- und Unfallversicherungsgesetzes [B-KUVG]) in ELGA zu speichern. Es besteht kein Behandlungs- oder Betreuungsverhältnis und die Verarbeitung ist auf die Speicherung der ELGA-Gesundheitsdaten gemäß Abs. 2 eingeschränkt. Eine über die Speicherung hinausgehende personenbezogene Verarbeitung der durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten ist unzulässig und stellt einen Verstoß gegen die Grundsätze für die Verarbeitung gemäß dem Art. 9 DSGVO dar. § 16 Abs. 4, § 18 Abs. 4, § 22 sowie § 27 Abs. 14b und 14c finden keine Anwendung.
+(4) Zum Zweck des Abs. 3 gilt der für das Gesundheitswesen zuständige Bundesminister als ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. d. Der Dachverband ist ungeachtet des § 14 Abs. 3 Z 7 zur Speicherung von Verordnungen gemäß Abs. 3 sowie zur Ermittlung der bezugsberechtigten Personen gemäß § 742b Abs. 2 ASVG, § 380b GSVG, § 374b BSVG und § 261b B-KUVG aus den bei ihm verarbeiteten Sozialversicherungsdaten berechtigt. Der Dachverband ist im übertragenen Wirkungsbereich zur Speicherung der Verordnungen gemäß Abs. 3 verpflichtet.
+(5) Die durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten gemäß Abs. 2 dürfen personenbezogen von Apotheken gemäß § 2 Z 10 lit. c zum Zweck der kostenlosen Abgabe an ELGA-Teilnehmer/innen verarbeitet werden. Die Identifikation des ELGA-Teilnehmers/der ELGA-Teilnehmerin hat gemäß § 18 Abs. 4 Z 1 oder § 27 Abs. 14b zu erfolgen.
+(6) § 16 Abs. 3 in Verbindung mit § 25 ist im Rahmen dieser Bestimmung nicht anzuwenden.
+(7) Abweichend von § 20 Abs. 4 Z 2 sind Medikationsdaten gemäß Abs. 2 zwei Monate nach Verordnung automatisch zu löschen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40226801","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
@@ -564,12 +576,12 @@ vorzunehmen.
 - 2. Gesundheitsdiensteanbieter, die keine ELGA-Gesundheitsdiensteanbieter sind, dürfen nicht auf ELGA zugreifen.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40226817","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 24b","id":"NOR40243185","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **2. Unterabschnitt**
-**Elektronischer Impfpass**
-**Ziele des Elektronischen Impfpasses**
-§ 24b. Die Verwendung des Elektronischen Impfpasses erfüllt ein erhebliches öffentliches Interesse gemäß Art. 9 Abs. 2 lit. g bis j DSGVO. Dieses erhebliche öffentliche Interesse ergibt sich insbesondere aus:
+**Elektronischer Impfpass (eImpfpass)**
+**Ziele des eImpfpasses**
+§ 24b. Die Verwendung des eImpfpasses erfüllt ein erhebliches öffentliches Interesse gemäß Art. 9 Abs. 2 lit. g bis j DSGVO. Dieses erhebliche öffentliche Interesse ergibt sich insbesondere aus:
 - 1. der Optimierung der Impfversorgung der Bevölkerung, vor allem durch
   - a) eine einheitliche, flächendeckende und lückenlose digitale Impfdokumentation sowie eine verbesserte, schnellere Verfügbarkeit von Impfinformationen,
   - b) die Steigerung der Prozess- und Ergebnisqualität von Impfungen und die Wirksamkeit von öffentlichen Impfprogrammen,
@@ -582,10 +594,10 @@ vorzunehmen.
 - 3. der Reduktion von Aufwänden für Bürger/innen, Gesundheitsdiensteanbieter und das Gesundheitssystem.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40231441","since":"2021-02-27","amended_by":"BGBl. I Nr. 34/2021"} -->
+<!-- {"label":"§ 24c","id":"NOR40243186","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Zentrales Impfregister**
-§ 24c. (1) Zur Sicherstellung der in § 24b genannten Ziele ist von dem für das Gesundheitswesen zuständigen Bundesminister als Verantwortlichem (Art. 4 Z 7 DSGVO) die eHealthAnwendung Elektronischer Impfpass zu betreiben. Wesentlicher Bestandteil dieser Anwendung ist ein zentrales Impfregister, das der elektronischen Dokumentation aller durchgeführten Impfungen dient. Der für das Gesundheitswesen zuständige Bundesminister kann für Betrieb, Wartung und technische Weiterentwicklung des Elektronischen Impfpasses einen oder mehrere Auftragsverarbeiter (Art. 4 Z 8 DSGVO) heranziehen.
+§ 24c. (1) Zur Sicherstellung der in § 24b genannten Ziele ist von dem für das Gesundheitswesen zuständigen Bundesminister als Verantwortlichem (Art. 4 Z 7 DSGVO) die eHealthAnwendung eImpfpass zu betreiben. Wesentlicher Bestandteil dieser Anwendung ist ein zentrales Impfregister, das der elektronischen Dokumentation aller durchgeführten Impfungen dient. Der für das Gesundheitswesen zuständige Bundesminister kann für Betrieb, Wartung und technische Weiterentwicklung des eImpfpasses einen oder mehrere Auftragsverarbeiter (Art. 4 Z 8 DSGVO) heranziehen.
 (2) Zur Erfüllung der in § 24d Abs. 2 genannten Zwecke sind im zentralen Impfregister ab dem Zeitpunkt gemäß § 28 Abs. 2a Z 2 lit. c und lit. h sublit. aa
 - 1. durch alle Gesundheitsdiensteanbieter gemäß § 2 Z 2, die Impfungen durchführen, das sind die mit Verordnung des Bundesministers für Gesundheit, mit der nähere Regelungen für die Gesundheitstelematik getroffen werden – Gesundheitstelematikverordnung 2013 (GTelV 2013), BGBl. II Nr. 506/2013, Anlage 1 festgelegten Rollen gemäß Teil 1 (Rollen für Personen)
   - – Z 1 (Ärztin/Arzt für Allgemeinmedizin),
@@ -652,11 +664,11 @@ nachzutragen.
 (2) Die Wahrnehmung der in Abs. 1 genannten Rechte steht im Zweifelsfall ab Vollendung des 14. Lebensjahres (mündige Minderjährige) ausschließlich der Bürgerin/dem Bürger zu.
 
 ## § 24f
-<!-- {"label":"§ 24f","id":"NOR40226821","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 24f","id":"NOR40243187","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Nutzung von ELGA-Komponenten**
 § 24f. (1) Die ELGA-Komponenten gemäß § 24 Abs. 3 sind nach Maßgabe der folgenden Absätze zu nutzen.
-(2) Soweit der Patientenindex (§ 18) zur Überprüfung der eindeutigen Identität der Bürger/innen (§ 24d Abs. 1 Z 5, 1. Fall) genutzt wird, gilt die Frist des § 18 Abs. 6 Z 1 für die Fälle gemäß Abs. 4 Z 1 lit. a bis c und Z 4 und die Frist des § 18 Abs. 6 Z 2 für die Fälle gemäß Abs. 4 Z 2.
+(2) Soweit der Patientenindex (§ 18) zur Überprüfung der eindeutigen Identität der Bürger/innen (§ 24d Abs. 1 Z 5, 1. Fall) genutzt wird, gilt eine Frist von 28 Tagen für die Fälle gemäß Abs. 4 Z 1 lit. a bis c und Z 4 und eine Frist von 2 Stunden für die Fälle gemäß Abs. 4 Z 2.
 (3) Der Gesundheitsdiensteanbieterindex (§ 19) dient der Überprüfung der eindeutigen Identität von Gesundheitsdiensteanbietern gemäß § 24d Abs. 1 Z 1.
 (4) Das Berechtigungssystem (§ 21) dient der Verwaltung der spezifischen Zugriffsberechtigungen und Steuerung der Zugriffe. Eine spezifische Zugriffsberechtigung auf die im zentralen Impfregister gespeicherten Daten haben
 - 1. Gesundheitsdiensteanbieter gemäß § 24c Abs. 2 Z 1
@@ -701,7 +713,7 @@ nachzutragen.
 § 25. Wer entgegen § 16 Abs. 3 eine Person im Zugang zur medizinischen Versorgung oder hinsichtlich der Kostentragung schlechter stellt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40242813","since":"2022-03-19","amended_by":"BGBl. I Nr. 25/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40243188","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
@@ -718,11 +730,12 @@ nachzutragen.
 - 3. § 2 Z 11, § 8 Abs. 2, § 9 Abs. 3 Z 2 lit. c, § 15 Abs. 1 Z 1, § 16a Abs. 1, § 18 Abs. 1, 3 und 9, § 27 Abs. 2 Z 2 und 10 Z 4 lit. e, § 28 Abs. 3 in der Fassung der Z 67 des genannten Bundesgesetzes und 5 in der Fassung der Z 70 des genannten Bundesgesetzes mit 01. Jänner 2020.
 (10) § 27 Abs. 12a, 12b, 14a bis 14c sowie 16 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (11) Das Inhaltsverzeichnis, § 7 Abs. 1, § 20a samt Überschrift, § 20b samt Überschrift, § 24c Abs. 4 und 4a, § 27 Abs. 16 und 17, § 28 Abs. 2a Z 2 lit. i bis k und Abs. 5 sowie § 32 in der Fassung des Bundesgesetzes BGBl. I. Nr. 34/2021 (Anm.: BGBl. I Nr. 34/2021) treten mit dem der Kundmachung folgenden Tag in Kraft. Die Speicherung der Verordnungen gemäß § 20b Abs. 3 hat erstmals im März 2021 zu erfolgen. § 20b tritt mit Ablauf des 31. Dezembers 2021 außer Kraft.
+(12) Das Inhaltsverzeichnis (Überschrift zum 2. Unterabschnitt des 5. Abschnitts, § 24b), § 2 Z 2 und Z 10, § 18 Abs. 6 Z 1, § 20b samt Überschrift, die Überschrift zum 2. Unterabschnitt des 5. Abschnitts, § 24b samt Überschrift, § 24c Abs. 1, § 24f Abs. 2, § 27 Abs. 17 und § 28 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 39/2022 (Anm.: BGBl. I Nr. 39/2022) treten mit 09. April 2022 in Kraft. Die Speicherung der Verordnungen gemäß § 20b Abs. 3 hat erstmals im April 2022 zu erfolgen. Der Eintrag im Inhaltsverzeichnis zu § 20b sowie § 20b treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40231443","since":"2021-02-27","amended_by":"BGBl. I Nr. 34/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40243194","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Der für das Gesundheitswesen zuständige Bundesminister hat das Zugangsportal (§ 23), die Widerspruchstellen (§ 28 Abs. 2 Z 7) sowie die ELGA-Ombudsstelle (§ 17) nach Maßgabe der technischen Verfügbarkeit bis 31. Dezember 2013 so zu errichten und zur Verfügung zu stellen, dass die Wahrnehmung der Teilnehmer/innen/rechte gewährleistet ist und zeitgerecht erfolgen kann. Ab diesem Zeitpunkt kann ELGA verwendet werden.
@@ -783,10 +796,10 @@ zu dokumentieren. Die Angaben zur Erreichbarkeit sind laufend aktuell zu halten.
 (14c) Im Fall eines gültigen Widerspruchs gegen die Teilnahme an ELGA gemäß § 15 Abs. 2 und § 16 Abs. 2 Z 2 dürfen Verordnungen (§ 13 Abs. 3) per Fax oder E-Mail an die von der betroffenen oder der von ihr ermächtigten Person bekannt gegebenen Apotheke übermittelt werden.
 (15) Bis zum 30. Juni 2016 ist § 6 nicht auf die Übermittlung von Gesundheitsdaten und genetischen Daten per Funk zum Zwecke der Einsatzorganisation bei Rettungsdiensten anzuwenden.
 (16) Die Abs. 12a und 12b sowie die Abs. 14a bis 14c gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19).
-(17) Verantwortliche (Art. 4 Z 7 DSGVO) für den Pilotbetrieb des Elektronischen Impfpasses ist die ELGA GmbH. Die Verantwortlichkeit des für das Gesundheitswesen zuständigen Bundesministers für die eHealthAnwendung Elektronischer Impfpass sowie eine allfällige Übertragung von Betrieb, Wartung und technischer Weiterentwicklung des Elektronischen Impfpasses auf einen oder mehrere allfällige Auftragsverarbeiter (Art. 4 Z 8 DSGVO) gemäß § 24c Abs. 1 und 3a gelten ab Übergang in den Vollbetrieb (§ 28 Abs. 2a Z 2 lit. c). Die ELGA GmbH hat vor Übergang in den Vollbetrieb für eine reibungslose Portierung von Software (Anwendung) und Daten (Impfregister) zum für das Gesundheitswesen zuständigen Bundesminister zu sorgen. Allfällige Auftragsverarbeiter gemäß § 24c Abs. 1 und Abs. 3a sind im Zuge der Portierung bereits vor Übergang in den Vollbetrieb zur Datenverarbeitung gemäß § 24b ff GTelG 2012 berechtigt, soweit dies zur Sicherstellung eines reibungslosen Beginns des Vollbetriebs erforderlich ist. Die ELGA GmbH und der jeweilige am Piloten teilnehmende Gesundheitsdiensteanbieter sind gemeinsam für die Verarbeitung Verantwortliche im Sinne des Art. 26 DSGVO.
+(17) Verantwortliche (Art. 4 Z 7 DSGVO) für den Pilotbetrieb des eImpfpasses ist die ELGA GmbH. Die Verantwortlichkeit des für das Gesundheitswesen zuständigen Bundesministers für die eHealthAnwendung eImpfpass sowie eine allfällige Übertragung von Betrieb, Wartung und technischer Weiterentwicklung des eImpfpasses auf einen oder mehrere allfällige Auftragsverarbeiter (Art. 4 Z 8 DSGVO) gemäß § 24c Abs. 1 und 3a gelten ab Übergang in den Vollbetrieb (§ 28 Abs. 2a Z 2 lit. c). Die ELGA GmbH hat vor Übergang in den Vollbetrieb für eine reibungslose Portierung von Software (Anwendung) und Daten (Impfregister) zum für das Gesundheitswesen zuständigen Bundesminister zu sorgen. Allfällige Auftragsverarbeiter gemäß § 24c Abs. 1 und Abs. 3a sind im Zuge der Portierung bereits vor Übergang in den Vollbetrieb zur Datenverarbeitung gemäß § 24b ff GTelG 2012 berechtigt, soweit dies zur Sicherstellung eines reibungslosen Beginns des Vollbetriebs erforderlich ist. Die ELGA GmbH und der jeweilige am Piloten teilnehmende Gesundheitsdiensteanbieter sind gemeinsam für die Verarbeitung Verantwortliche im Sinne des Art. 26 DSGVO.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40231444","since":"2021-02-27","amended_by":"BGBl. I Nr. 34/2021"} -->
+<!-- {"label":"§ 28","id":"NOR40243189","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
 
 **Verordnungsermächtigungen und Weisungsrechte**
 § 28. (1) Der für das Gesundheitswesen zuständige Bundesminister hat auf Grundlage dieses Gesetzes mit Verordnung festzulegen:
@@ -827,7 +840,7 @@ in ELGA zu verwenden sind, wobei nach Abschluss eines einheitlichen Standardisie
   - a) die Standards für Inhalt, Struktur, Format und Terminologien gemäß § 27 Abs. 7, 8 und 9, die im Rahmen dieser Anwendung zu verwenden sind, wobei international anerkannte Standards, die wirtschaftliche Vertretbarkeit sowie der Stand der technischen Möglichkeiten hinsichtlich des Detaillierungsgrades der Strukturen bei den jeweiligen Gesundheitsdiensteanbietern zu berücksichtigen sind,
   - b) den jeweiligen Zeitpunkt, ab dem die technisch-organisatorischen Spezifikationen gemäß lit. a jedenfalls anzuwenden sind, sowie
   - c) sofern Auftragsverarbeiter (Art. 4 Z 8 DSGVO) der Gesundheitsdiensteanbieter gemäß § 24a als Verantwortliche (Art. 4 Z 7 DSGVO) tätig werden, die Details dieser Auftragsverarbeitung gemäß Art. 28 Abs. 3 DSGVO, sowie
-- 2. für die eHealth-Anwendung „Elektronischer Impfpass“ (§§ 24b ff)
+- 2. für die eHealth-Anwendung „eImpfpass“ (§§ 24b ff)
   - a) die Standards für Inhalt, Struktur, Format und Terminologien, die für
     - aa) die gemäß § 24c Abs. 2 Z 2 im zentralen Impfregister zu speichernden Angaben und
     - bb) die in der zusammenfassenden Darstellung gemäß § 24d Abs. 2 Z 1 ersichtlichen Daten
