@@ -1025,12 +1025,12 @@ eingesetzt wird.
 (4) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 2 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach § 49 nicht ordnungsgemäß durchlaufen haben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40239616","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 51","id":"NOR40243417","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Werbung**
 § 51. (1) Werbung mit dem Hinweis auf die Befugnisse der FMA nach diesem Gesetz ist untersagt.
 (2) Die Werbung darf nur unter Anwendung des § 128 Abs. 3 InvFG 2011 erfolgen.
-(3) Verstößt der AIFM, sein gesetzlicher Vertreter oder eine mit dem Vertrieb befasste Person gegen Abs. 1 oder 2 oder Art. 4 der Verordnung (EU) 2019/1156 und werden die Verstöße trotz Verwarnung nicht eingestellt, so hat die FMA den weiteren Vertrieb von Anteilen zu untersagen.
+(3) Verstößt der AIFM, sein gesetzlicher Vertreter oder eine mit dem Vertrieb befasste Person gegen Abs. 1 oder 2 oder Art. 4 der Verordnung (EU) 2019/1156 oder Art. 13 der Verordnung (EU) 2019/2088 und werden die Verstöße trotz Verwarnung nicht eingestellt, so hat die FMA den weiteren Vertrieb von Anteilen zu untersagen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40153897","since":"2013-07-22"} -->
@@ -1045,7 +1045,7 @@ eingesetzt wird.
 § 53. Der AIFM und der AIF dürfen dieselben allgemeinen Bezeichnungen verwenden, die sie in dem Staat, in dem sie ihren Sitz haben, berechtigterweise führen. Der AIFM muss jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40177451","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
+<!-- {"label":"§ 54","id":"NOR40243418","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **9.Teil**
 **Zuständige Behörden**
@@ -1058,6 +1058,10 @@ eingesetzt wird.
 - 2. Art. 3 lit. m der Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum und
 - 3. Art. 2 Z 10 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds und
 unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben mit der Registrierung von Verwaltern von Organismen für gemeinsame Anlagen gemäß diesen Verordnungen betraut. Die FMA hat die Einhaltung der Vorschriften dieser Verordnungen durch Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum und Verwalter eines europäischen langfristigen Investmentfonds zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 56 Abs. 2 Z 1, 2, 3, 5, 8, 9 und 11 zu.
+(3) Die FMA hat die Einhaltung
+- 1. der Vorschriften der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor und
+- 2. der Vorschriften der Art. 5, 6 und 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen
+durch AIFM, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum und Verwalter eines europäischen langfristigen Investmentfonds laufend zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 56 Abs. 2 Z 1, 2, 3, 5, 8, 9 und 11 zu.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40153900","since":"2013-07-22"} -->
@@ -1079,7 +1083,7 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 (11) Besteht zwischen den betreffenden zuständigen Behörden keine Einigkeit in Bezug auf eine von einer zuständigen Behörde nach den Abs. 4 bis 10 getroffene Maßnahme, so kann die FMA die Angelegenheit ESMA zur Kenntnis bringen, die im Rahmen der ihr durch Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40204786","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40243419","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Befugnisse und Kosten der FMA**
 § 56. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen oder EU-Verordnungen zugewiesenen Aufgaben gegenüber AIF, gemäß § 4 Abs. 1 konzessionierte oder gemäß § 1 Abs. 5 Z 1 registrierte AIFM, EU-AIFM aus anderen Mitgliedstaaten im Rahmen des § 55, Nicht-EU-AIFM, Dritte im Rahmen des § 18 sowie Verwahrstellen gemäß § 19 die Einhaltung dieses Bundesgesetzes, sowie der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte zu überwachen und alle erforderlichen Maßnahmen zu treffen, um das ordnungsgemäße Funktionieren der Märkte in den Fällen zu gewährleisten, in denen die Tätigkeit eines oder mehrerer AIF am Markt für ein Finanzinstrument das ordnungsgemäße Funktionieren dieses Marktes gefährden könnte.
@@ -1088,11 +1092,27 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 - 2. von jeder mit den Tätigkeiten des AIFM, des Verwalters eines qualifizierten Risikokapitalfonds, des Verwalters eines qualifizierten Fonds für soziales Unternehmertum, des Verwalters eines europäischen langfristigen Investmentfonds oder des AIF in Verbindung stehenden Person Auskünfte zu verlangen und gegebenenfalls eine Person zum Zwecke der Informationserlangung vorzuladen und zu vernehmen,
 - 3. angekündigte und unangekündigte Ermittlungen vor Ort durchzuführen,
 - 4. bereits existierende Aufzeichnungen von Telefongesprächen und Datenübermittlungen zu verlangen,
-- 5. vorzuschreiben, dass Praktiken, die gegen dieses Bundesgesetz, die Richtlinie 2011/61/EU, auf Basis dieser Richtlinie erlassene delegierte Rechtsakte, die Verordnung (EU) Nr. 345/2013, die Verordnung (EU) Nr. 346/2013 oder die Verordnung (EU) 2015/760 verstoßen, unterlassen werden,
+- 5. vorzuschreiben, dass Praktiken, die gegen
+  - a) dieses Bundesgesetz,
+  - b) die Richtlinie 2011/61/EU oder auf Basis dieser Richtlinie erlassene delegierte Rechtsakte,
+  - c) die Verordnung (EU) Nr. 345/2013,
+  - d) die Verordnung (EU) Nr. 346/2013,
+  - e) die Verordnung (EU) 2015/760,
+  - f) die Verordnung (EU) 2019/2088 oder
+  - g) Art. 5, 6 und 7 der Verordnung (EU) 2020/852
+verstoßen, unterlassen werden,
 - 6. bei der zuständigen Staatsanwaltschaft zu beantragen, dass diese bei Gericht einen Antrag auf Sicherstellung gemäß §§ 109 Z 1 und 110 Abs. 1 Z 3 oder Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 Strafprozessordnung 1975 – StPO (BGBl. Nr. 631/1975) stellt,
 - 7. ein vorübergehendes Verbot der Ausübung der Berufstätigkeit zu verhängen,
 - 8. von AIFM, Verwahrstellen, Abschlussprüfern, Verwaltern eines qualifizierten Risikokapitalfonds, Verwaltern eines qualifizierten Fonds für soziales Unternehmertum oder Verwaltern eines europäischen langfristigen Investmentfonds Auskünfte zu verlangen,
-- 9. jegliche Art von Maßnahmen zu ergreifen, um sicherzustellen, dass AIFM, Verwahrstellen, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum oder Verwalter eines europäischen langfristigen Investmentfonds sich weiterhin an die auf sie anwendbaren Anforderungen dieses Bundesgesetzes, der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte, der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 und der Verordnung (EU) 2015/760 halten,
+- 9. jegliche Art von Maßnahmen zu ergreifen, um sicherzustellen, dass AIFM, Verwahrstellen, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum oder Verwalter eines europäischen langfristigen Investmentfonds sich weiterhin an die auf sie anwendbaren Anforderungen
+  - a) dieses Bundesgesetzes,
+  - b) der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte,
+  - c) der Verordnung (EU) Nr. 345/2013,
+  - d) der Verordnung (EU) Nr. 346/2013,
+  - e) der Verordnung (EU) 2015/760,
+  - f) der Verordnung (EU) 2019/2088 und
+  - g) Art. 5, 6 und 7 der Verordnung (EU) 2020/852
+halten,
 - 10. im Interesse der Anteilinhaber oder der Öffentlichkeit die Aussetzung der Ausgabe, Rücknahme oder Auszahlung von Anteilen zu verlangen,
 - 11. die weitere Tätigkeit eines AIFM, eines Verwalters eines qualifizierten Risikokapitalfonds, eines Verwalters eines qualifizierten Fonds für soziales Unternehmertum, eines Verwalters eines europäischen langfristigen Investmentfonds oder einer Verwahrstelle im Inland zu untersagen,
 - 12. Überprüfungen oder Ermittlungen durch Wirtschaftsprüfer oder Sachverständige vornehmen zu lassen.
@@ -1127,7 +1147,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40204789","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 60","id":"NOR40243420","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1147,6 +1167,15 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 9. der FMA nicht unverzüglich die Übertragung von Aufgaben an Dritte gemäß § 18 Abs. 1 Z 1 anzeigt;
 - 10. die Pflichten gemäß § 19 verletzt;
 - 11. gegen die Bestimmungen der §§ 21 bis 23 verstößt;
+- 11a. gegen die Verpflichtung zur Transparenz bei der Berücksichtigung von Nachhaltigkeitsrisiken gemäß Art. 6 Abs. 1 oder 2 der Verordnung (EU) 2019/2088 verstößt;
+- 11b. (Anm.: tritt mit 30.12.2022 in Kraft)
+- 11c. gegen die Verpflichtung zur Transparenz bei der Bewerbung ökologischer oder sozialer Merkmale in vorvertraglichen Informationen gemäß Art. 8 Abs. 1 oder 2 der Verordnung (EU) 2019/2088 verstößt;
+- 11d. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen bei nachhaltigen Investitionen gemäß Art. 9 Abs. 1, 2, 3 oder 4 der Verordnung (EU) 2019/2088 verstößt;
+- 11e. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten
+  - a) bei ökologisch nachhaltigen Investitionen gemäß Art. 5 der Verordnung (EU) 2020/852,
+  - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
+  - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
+verstößt;
 - 12. gegen die Informationspflichten des § 25 verstößt;
 - 13. gegen die Offenlegungspflicht des § 26 verstößt;
 - 14. gegen die Bestimmungen der § 27 und § 28 Abs. 1 verstößt;
@@ -1269,7 +1298,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40239618","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 71","id":"NOR40243421","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1298,11 +1327,13 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98;
 - 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8;
 - 24. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35;
-- 25. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
+- 25. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55;
+- 26. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 27. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40239625","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 71a","id":"NOR40243422","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Umsetzungshinweis**
 § 71a. (1) Mit dem Bundesgesetz BGBl. I Nr. 135/2013 werden
@@ -1317,6 +1348,9 @@ geschaffen.
 (5) Das Bundesgesetz BGBl. I Nr. 198/2021 dient
 - 1. der Umsetzung der Richtlinie (EU) 2019/1160 zur Änderung der Richtlinien 2009/65/EG und 2011/61/EU im Hinblick auf den grenzüberschreitenden Vertrieb von Organismen für gemeinsame Anlagen, ABl. Nr. L 188 vom 12.07.2019 S. 106, und
 - 2. dem Wirksamwerden der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
+(6) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden
+- 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
+- 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40153917","since":"2013-07-22"} -->
@@ -1331,7 +1365,7 @@ geschaffen.
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40239619","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 74","id":"NOR40243423","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1349,6 +1383,8 @@ geschaffen.
 (13) § 35 Abs. 5, § 36 Abs. 5, § 37 Abs. 3, § 40 Abs. 7, § 41 Abs. 3, § 42 Abs. 8, § 43 Abs. 3 und § 45 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 gelten gemäß dem von der Europäischen Kommission nach Art. 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
 (14) § 48 Abs. 8f Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt am ersten Tag des zweitfolgenden Monats nach der Nichtuntersagung durch die Europäische Kommission in Kraft.
 (15) Das Inhaltsverzeichnis zu den §§ 3a, 28a, 33a, 48a und 71a, § 1 Abs. 3 Z 2, § 2 Abs. 1 Z 7 lit. b, Z 14, 20, 29, 30, 33 und 43, § 3a samt Überschrift, § 4 Abs. 4 Z 1 und Abs. 8, § 19 Abs. 3 Z 2, § 28a samt Überschrift, § 29 Abs. 5, § 30 Abs. 6, § 32 Abs. 6, § 33a samt Überschrift, § 47 Abs. 12 und 13, § 48a samt Überschrift, § 49 Abs. 6, § 51 Abs. 2 und 3, § 58, § 71 Abs. 2 Z 1 bis 8, 10, 11, 13, 14, 16 18 bis 21, 24 und 25, § 71a samt Überschrift und lit. h bis j der Anlage 4 zu § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(16) § 51 Abs. 3, § 54 Abs. 3, § 56 Abs. 2 Z 5 und Z 9, § 60 Abs. 2 Z 11a, 11c, 11d und 11e, § 71 Abs. 2 Z 25 bis 27 und § 71a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(17) § 60 Abs. 2 Z 11b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 tritt mit 30. Dezember 2022 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
