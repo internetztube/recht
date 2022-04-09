@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40234554","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40243471","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -63,7 +63,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 6. die Erbringung von Schließfachverwaltungsdiensten;
 - 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018;
 - 8. Die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010, BGBl. I Nr. 107/2010.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Finanztransfergeschäftes sowie zu den in § 7 Abs. 2 Z 2 ZaDiG 2018 genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 63 WAG 2018 berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 5, 7 und 8 (Anm.: ZaDiG 2018) genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG 2018 und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Finanztransfergeschäftes sowie zu den in § 7 Abs. 2 Z 2 ZaDiG 2018 genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 60 und Z 62 WAG 2018 sowie Art. 2 Abs. 1 Nr. 34 und 36 der Verordnung (EU) Nr. 600/2014 berechtigt; zur Erbringung von Datenbereitstellungsdiensten allerdings nur, soweit es sich um Datenbereitstellungsdienste mit begrenzter Bedeutung für den Binnenmarkt nach Maßgabe des aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsaktes handelt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 5, 7 und 8 ZaDiG 2018 genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG 2018 und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erlassen.(Anm. 1)
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
@@ -2068,7 +2068,7 @@ Unbeschadet Z 1 und 2 ist die FMA nicht verpflichtet, aufsichtliche Maßnahmen z
 (6) Entsteht der FMA im Zuge ihrer Aufsichtstätigkeit, insbesondere der Evaluierung der Unternehmensleitung, des Geschäftsmodells oder der Tätigkeiten eines Kreditinstituts der begründete Verdacht, dass im Zusammenhang mit diesem Kreditinstitut Geldwäsche oder Terrorismusfinanzierung stattfinden, stattgefunden haben oder diese Straftaten versucht wurden oder dass ein erhöhtes Risiko hiefür besteht, so hat die FMA diesen Verdacht unverzüglich der EBA mitzuteilen. Im Falle eines potenziell erhöhten Risikos für Geldwäsche oder Terrorismusfinanzierung hat die FMA Kontakt mit der EBA aufzunehmen, um ihre Bewertung unverzüglich zu übermitteln. Die FMA hat gegebenenfalls angemessene Maßnahmen zu ergreifen, um den unrechtmäßigen Zustand abzustellen.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40200735","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 69a","id":"NOR40243473","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Zuordnung der Kosten**
 § 69a. (1) Für die Kosten der Bankenaufsicht, die nicht Kosten nach dem Bundesgesetz über die Sanierung und Abwicklung von Banken (BaSAG) oder Kosten für die Beaufsichtigung von Sicherungseinrichtungen nach dem ESAEG sind, ist im Rechnungskreis 1 (Kosten der Bankenaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG ein Subrechnungskreis zu bilden. Die Zuordnung dieser Kosten innerhalb des einzurichtenden Subrechnungskreises zu den kostenpflichtigen Kreditinstituten und Finanzholdinggesellschaften hat nach den Abs. 2, 3 und 4a zu erfolgen. Kostenpflichtig sind:
@@ -2083,7 +2083,7 @@ Unbeschadet Z 1 und 2 ist die FMA nicht verpflichtet, aufsichtliche Maßnahmen z
 (4) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag von weniger als 2 000 Euro, so sind dem Kreditinstitut 2 000 Euro als Aufsichtskosten vorzuschreiben (Mindestbetrag); der Differenzbetrag zwischen dem rechnerischen Kostenanteil und dem Mindestbetrag ist von der FMA einer Rückstellung zuzuführen, die im nächstfolgenden Jahresabschluss auszuweisen ist.
 (4a) Abweichend von den Abs. 2 und 3 sind Finanzholdinggesellschaften und gemischten Finanzholdinggesellschaften nach Abs. 1 Z 3 1 000 Euro vorzuschreiben.
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
-(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 1 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 1 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
+(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 1,25 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 1,25 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 (8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und § 103j Abs. 2 dieses Bundesgesetzes in Verbindung mit § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 - 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind,
@@ -2592,11 +2592,12 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (Anm.: Abs. 8 und 9 aufgehoben durch Art. 4 Z 48, BGBl. I Nr. 118/2016)
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40234598","since":"2021-06-28","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 79","id":"NOR40243474","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
 (2) Soweit die Übermittlung nicht gemäß § 73a erfolgt, sind alle Anzeigen gemäß den §§ 20 und 73, Unterlagen gemäß § 44 Abs. 1 und 5, Meldungen gemäß den §§ 74 und 73 Abs. 6 sowie Meldungen gemäß Teil 7a der Verordnung (EU) Nr. 575/2013 binnen der dort genannten Fristen auch der Oesterreichischen Nationalbank zu übermitteln.
+(2a) Die Oesterreichische Nationalbank hat die gesetzlich oder unionsrechtlich vorgesehene standardisierte Weiterleitung der in Abs. 2 und der in § 4a BaSAG genannten Meldungen durchzuführen.
 (3) Die Oesterreichische Nationalbank hat eine gemeinsame Datenbank für bankaufsichtliche Analysen zu unterhalten und der FMA den jederzeitigen automationsunterstützten Zugriff auf folgende Daten zu ermöglichen:
 - 1. Daten gemäß Abs. 2;
 - 2. bankaufsichtsrelevante Daten auf Grund von Meldungen gemäß §§ 44 bis 44b Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984;
@@ -3499,6 +3500,11 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
   - c) als Kreditinstitute gemäß § 4 zugelassen waren,
 haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen auf Basis der bereits vorhandenen Informationen einen Beschlussentwurf gemäß Art. 14 Abs. 2 der Verordnung (EU) Nr. 1024/2013 zu erstellen. Bis zum Abschluss des neuerlichen Zulassungsverfahrens gemäß § 4 in Verbindung mit Art. 14 der Verordnung (EU) Nr. 1024/2013 können die betroffenen Unternehmen ihre Tätigkeiten auf Basis ihrer bestehenden Konzession weiter ausüben.
 
+## § 103z
+<!-- {"label":"§ 103z","id":"NOR40243478","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+
+§ 103z. Besitzt ein gemäß § 1 Abs. 3 betriebener Datenbereitstellungsdienst nicht mehr eine lediglich begrenzte Bedeutung nach Maßgabe des aufgrund von Art. 2 Abs. 3 der Verordnung (EU) Nr. 600/2014 erlassenen delegierten Rechtsaktes, so dass die Zuständigkeit auf die ESMA übergeht, so kann die FMA vor dem Zuständigkeitsübergang gegenüber dem Kreditinstitut auf seinen Antrag oder von Amts wegen einen Feststellungsbescheid über seine Berechtigung zur Erbringung von Datenbereitstellungsdiensten gemäß Art. 2 Abs. 1 Nr. 34 und 36 der Verordnung (EU) Nr. 600/2014 erlassen.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3506,7 +3512,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40234610","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 105","id":"NOR40243475","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3529,6 +3535,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (16) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2016/679 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, anzuwenden.
 (17) Soweit in diesem Bundesgesetz auf die Richtlinie 2013/34/EU verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, in der Fassung der Berichtigung, ABL. Nr. L 369 vom 24.12.2014 S. 79, anzuwenden.
 (18) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2017/2402 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35, anzuwenden.
+(19) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 600/2014 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40195819","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -3561,7 +3568,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40239146","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 107","id":"NOR40243476","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3682,6 +3689,8 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (103) § 38 Abs. 2 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 tritt mit 1. März 2021 in Kraft.
 (104) § 3 Abs. 1 Z 10, § 39 Abs. 2d, § 69 Abs. 3, § 74 Abs. 1 und 4, § 79 Abs. 2, § 98 Abs. 5a Z 4 und § 98 Abs. 5a Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 treten mit 28. Juni 2021 in Kraft. § 75 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 1. Juli 2021 in Kraft.
 (105) § 1 Abs. 1 Z 9, § 69 Abs. 1, § 70 Abs. 4 und § 73a in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 treten mit 8. Juli 2022 in Kraft.
+(106) § 1 Abs. 3, § 79 Abs. 2a, § 103z, § 109 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(107) § 69a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3698,10 +3707,11 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40234636","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 109","id":"NOR40243477","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Umsetzungshinweis**
-§ 109. Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/878 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf von der Anwendung ausgenommene Unternehmen, Finanzholdinggesellschaften, gemischte Finanzholdinggesellschaften, Vergütung, Aufsichtsmaßnahmen und -befugnisse und Kapitalerhaltungsmaßnahmen, ABl. Nr. L 150 vom 07.06.2019 S. 253, in der Fassung der Berichtigung ABl. Nr. 212 vom 3.7.2020 S 20, umgesetzt.
+§ 109. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/878 zur Änderung der Richtlinie 2013/36/EU im Hinblick auf von der Anwendung ausgenommene Unternehmen, Finanzholdinggesellschaften, gemischte Finanzholdinggesellschaften, Vergütung, Aufsichtsmaßnahmen und -befugnisse und Kapitalerhaltungsmaßnahmen, ABl. Nr. L 150 vom 07.06.2019 S. 253, in der Fassung der Berichtigung ABl. Nr. 212 vom 3.7.2020 S 20, umgesetzt.
+(2) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden der Verordnung (EU) 2019/2175 zur Änderung der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), der Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente, der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers, ABl. Nr. L 334 vom 27.12.2019 S. 1.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40230831","since":"2021-01-23"} -->
