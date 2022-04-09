@@ -3161,6 +3161,15 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 261b
+<!-- {"label":"§ 261b","id":"NOR40243368","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+
+**SARS-CoV-2-Antigentests zur Eigenanwendung**
+§ 261b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung der Versicherungsanstalt SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
+(2) Bezugsberechtigt sind alle nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(3) Die Versicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 261c
 <!-- {"label":"§ 261c","id":"NOR40244934","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
 
@@ -3270,6 +3279,13 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 32/2022**
 § 277. § 258 Abs. 2 Z 2 und Abs. 3e in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2022 tritt mit 1. April 2022 in Kraft.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR40243370","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 41/2022**
+§ 279. (1) § 261b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
+(2) § 261c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
