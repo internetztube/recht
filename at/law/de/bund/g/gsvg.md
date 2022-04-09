@@ -5133,6 +5133,19 @@ Anm. 2: Art. 2 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 378 Abs. 3 b
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 380b
+<!-- {"label":"§ 380b","id":"NOR40243324","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+
+**SARS-CoV-2-Antigentests zur Eigenanwendung**
+§ 380b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung der Sozialversicherungsanstalt SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
+(2) Bezugsberechtigt sind
+- 1. alle nach diesem Bundesgesetz krankenversicherten Personen,
+- 2. die Personen nach § 5 Abs. 1 Z 1,
+- 3. sowie die anspruchsberechtigten Angehörigen der Personen nach Z 1 und 2.
+An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(3) Die Sozialversicherungsanstalt hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 380c
 <!-- {"label":"§ 380c","id":"NOR40244924","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
 
@@ -5312,6 +5325,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 30/2022**
 § 397. § 396 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
+
+## § 398
+<!-- {"label":"§ 398","id":"NOR40243326","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 41/2022**
+§ 398. (1) § 380b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
+(2) § 380c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
