@@ -6629,7 +6629,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40242777","since":"2022-04-01","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 351c","id":"NOR40243308","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -6643,7 +6643,7 @@ verwendbar sind. Diese Liste samt einer Begründung für die Anführung der Arzn
 (3) Zur Beurteilung eines Antrages nach Abs. 1, insbesondere inwieweit ein wesentlicher therapeutischer Nutzen für Patienten und Patientinnen oder eine wesentliche therapeutische Innovation vorliegt, sind vom Antragsteller pharmakologische, medizinisch-therapeutische und gesundheitsökonomische Unterlagen vorzulegen. Das vertriebsberechtigte Unternehmen ist verpflichtet, bei der Antragstellung auf Aufnahme in den Erstattungskodex mitzuteilen, wann der Patentschutz der in der jeweiligen Arzneispezialität enthaltenen Wirkstoffe in Österreich endet. Die näheren Bestimmungen über das Verfahren zur Aufnahme in den Erstattungskodex und über den Umfang, die Qualität und den Zeitpunkt der Vorlage von Unterlagen, werden in der Verfahrensordnung (§ 351g) geregelt. Abs. 1 letzter Satz ist anzuwenden.
 (4) Bei Arzneispezialitäten, die vornehmlich der Behandlung von Akutkrankheiten dienen, ist nur jene Packungsgröße aufzunehmen, deren Inhalt für die Behandlung des Regelfalles ausreicht. Bei Arzneispezialitäten, die der Behandlung von chronischen Krankheiten dienen, ist eine Packungsgröße zur Anbehandlung oder Erprobung (Kleinpackung) und eine zweite Packungsgröße für die medikamentöse Versorgung für die Dauer eines Monates aufzunehmen.
 (5) Der Dachverband ist berechtigt, das Verfahren über die Aufnahme einer Arzneispezialität in den Erstattungskodex von sich aus unter sinngemäßer Anwendung der Voraussetzungen und Prüfmaßstäbe nach Abs. 1 bis 4 und 7 bis 9 sowie nach § 30b Abs. 1 Z 4 einzuleiten. Das vertriebsberechtigte Unternehmen ist davon zu verständigen.
-(6) Die Preiskommission (§ 9 Abs. 3 des Preisgesetzes 1992, BGBl. Nr. 145/1992) ermittelt für Zwecke der Preisfestsetzung einer Arzneispezialität im Rahmen des roten und gelben Bereiches des Erstattungskodex aus den Preisen in Mitgliedstaaten der Europäischen Union unter Berücksichtigung der in den jeweiligen Mitgliedstaaten gewährten gesetzlichen Rabatte den EU-Durchschnittspreis. Dieser Preis ist von der Preiskommission sechs Monate nach Antragstellung nach Abs. 1 auf Basis der Meldungen der vertriebsberechtigten Unternehmen unter Beiziehung der Gesundheit Österreich GmbH zu ermitteln. Nach der erstmaligen Preisfeststellung hat die Preiskommission nach 18 Monaten sowie nach weiteren 24 Monaten neuerlich einen EU-Durchschnittspreis festzustellen. Darüber hinaus kann die Preiskommission nach weiteren 18 Monaten neuerlich einen EU-Durchschnittspreis feststellen. Die Preiskommission hat den jeweils ermittelten Preis dem Dachverband mitzuteilen. Das Bundesministerium für Gesundheit und Frauen hat die Vorgehensweise der Preiskommission für die Preisermittlung im Internet zu veröffentlichen.
+(6) Die Preiskommission (§ 9 Abs. 3 des Preisgesetzes 1992, BGBl. Nr. 145/1992) ermittelt für Zwecke der Preisfestsetzung einer Arzneispezialität im Rahmen des roten und gelben Bereiches des Erstattungskodex aus den Preisen in Mitgliedstaaten der Europäischen Union unter Berücksichtigung der in den jeweiligen Mitgliedstaaten gewährten gesetzlichen Rabatte den EU-Durchschnittspreis. Dieser Preis ist von der Preiskommission sechs Monate nach Antragstellung nach Abs. 1 auf Basis der Meldungen der vertriebsberechtigten Unternehmen unter Beiziehung der Gesundheit Österreich GmbH zu ermitteln. Nach der erstmaligen Preisfeststellung hat die Preiskommission nach 18 Monaten sowie nach weiteren 24 Monaten neuerlich einen EU-Durchschnittspreis festzustellen. Darüber hinaus kann die Preiskommission nach weiteren 18 Monaten neuerlich einen EU-Durchschnittspreis feststellen. Die Preiskommission hat den jeweils ermittelten Preis dem Dachverband mitzuteilen. Das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Vorgehensweise der Preiskommission für die Preisermittlung im Internet zu veröffentlichen.
 (7) Sonderbestimmungen für den roten Bereich (red box) des Erstattungskodex:
 - 1. Der Preis der Arzneispezialität darf den EU-Durchschnittspreis nicht überschreiten.
 - 2. So lange ein EU-Durchschnittspreis nicht festgestellt wurde, ist vorläufig der vom vertriebsberechtigten Unternehmen gemeldete Preis heranzuziehen. Wird durch die Preiskommission festgestellt, dass der vorläufige österreichische Erstattungspreis über dem ermittelten EU-Durchschnittspreis liegt, so hat das vertriebsberechtigte Unternehmen den Differenzbetrag innerhalb von sechs Monaten ab begründeter Aufforderung an die Sozialversicherungsträger zurückzuzahlen.
@@ -11810,6 +11810,15 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 742b
+<!-- {"label":"§ 742b","id":"NOR40243310","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+
+**SARS-CoV-2-Antigentests zur Eigenanwendung**
+§ 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
+(2) Bezugsberechtigt sind alle nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
+(3) Der Krankenversicherungsträger hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 742c
 <!-- {"label":"§ 742c","id":"NOR40244920","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
 
@@ -12038,6 +12047,12 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 (2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 auf Grund der COVID-19-Krise in den Kalendermonaten November und Dezember 2021 nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, so gelten diese nach § 49 Abs. 3 Z 28 nicht als Entgelt, wenn sie nach § 124b Z 381 EStG 1988 steuerfrei sind.
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2021 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2021 bis 31. Jänner 2022 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 
+## § 761a
+<!-- {"label":"§ 761a","id":"NOR40243312","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+
+**Schlussbestimmung zu Artikel 5 des Bundesgesetzes BGBl. I Nr. 15/2022**
+§ 761a. Die §§ 4 Abs. 1 Z 5 und 5 Abs. 1 Z 16 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
+
 ## § 762
 <!-- {"label":"§ 762","id":"NOR40242768","since":"2022-03-19","amended_by":"BGBl. I Nr. 31/2022"} -->
 
@@ -12071,6 +12086,13 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 32/2022**
 § 766. (1) Die §§ 351c Abs. 9a Z 2, 11, 15 und 16 sowie 735 Abs. 2 Z 2 und Abs. 3e in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2022 treten mit 1. April 2022 in Kraft.
 (2) Sofern die Preise für die vom § 351c Abs. 15 erfassten Arzneispezialitäten bis 1. Oktober 2023 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 31. Dezember 2023 ausgeschlossen.
+
+## § 768
+<!-- {"label":"§ 768","id":"NOR40243313","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 42/2022**
+§ 768. (1) § 742b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
+(2) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
