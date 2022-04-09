@@ -2037,7 +2037,7 @@ Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung 
 (2) Die Häufigkeit der Veröffentlichung der Ausgabe-, Verkaufs- oder Rücknahmepreise für die OGAW-Anteile richtet sich nach den Rechts- und Verwaltungsvorschriften des Herkunftmitgliedstaats des OGAW.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40216227","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 143","id":"NOR40243398","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **5. Hauptstück**
 **Aufsicht und Europäische und Internationale Zusammenarbeit**
@@ -2050,6 +2050,10 @@ Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung 
 - 4. die Einhaltung der §§ 10 bis 35 durch Zweigstellen von Verwaltungsgesellschaften aus anderen Mitgliedstaaten gemäß § 36; und
 - 5. die Einhaltung der §§ 141 und 142 und der dort genannten Bestimmungen durch OGAW gemäß § 140 und durch deren Verwaltungsgesellschaften;
 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Finanzmarkt und die Finanzmarktstabilität Bedacht zu nehmen.
+(1a) Die FMA hat die Einhaltung
+- 1. der Vorschriften der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor und
+- 2. der Vorschriften der Art. 5, 6 und 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen
+durch Verwaltungsgesellschaften mit Sitz im Inland laufend zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß § 147 zu.
 (2) § 23 KMG 2019 betreffend die Aufgaben der Meldestelle gilt auch für den Anwendungsbereich dieses Bundesgesetzes.
 (3) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe des BWG und dieses Bundesgesetzes zusammen.
 (4) Bei der Zusammenarbeit mit anderen Behörden ist § 72 BWG anzuwenden.
@@ -2107,12 +2111,12 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 § 146. Von der FMA oder der Oesterreichischen Nationalbank beauftragte Sachverständige unterliegen der Verschwiegenheitspflicht gemäß § 14 Abs. 2 FMABG.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40195272","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 147","id":"NOR40243399","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Untersuchungen und Prüfungen**
-§ 147. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die zur Wahrnehmung der ihr, unter Bedachtnahme auf § 3 Abs. 8 BWG nach diesem Bundesgesetz gemäß § 143 Abs. 1 zukommenden Aufgaben erforderlich sind.
+§ 147. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die zur Wahrnehmung der ihr, unter Bedachtnahme auf § 3 Abs. 8 BWG nach diesem Bundesgesetz gemäß § 143 Abs. 1 und 1a zukommenden Aufgaben erforderlich sind.
 (2) In Ausübung der Zuständigkeiten gemäß Abs. 1, dem BWG und dem WAG 2018 ist die FMA unbeschadet der ihr auf Grund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse jederzeit ermächtigt,
-- 1. in die Bücher, Schriftstücke und Datenträger der Unternehmen gemäß § 143 Abs. 1 Einsicht zu nehmen und Kopien von ihnen zu erhalten; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 BWG anzuwenden;
+- 1. in die Bücher, Schriftstücke und Datenträger der Unternehmen gemäß § 143 Abs. 1 und 1a Einsicht zu nehmen und Kopien von ihnen zu erhalten; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 BWG anzuwenden;
 - 2. von Verwaltungsgesellschaften und Depotbanken und deren Organen sowie von allen Stellen, an die Dienstleistungen ausgelagert wurden, Auskünfte zu verlangen und gemäß den Verwaltungsverfahrensgesetzen Personen vorzuladen und zu befragen;
 - 3. durch Abschlussprüfer oder sonstige Sachverständige alle erforderlichen Prüfungen durchführen zu lassen, wobei die in § 62 BWG genannten Ausschließungsgründe anzuwenden sind; die Erteilung von Auskünften durch die FMA an die von ihr beauftragten Prüfer ist zulässig, soweit dies zur Erfüllung des Prüfungsauftrages zweckdienlich ist;
 - 4. durch eigene Prüfer, Abschlussprüfer oder sonstige Sachverständige vor Ort Prüfungen durchzuführen;
@@ -2555,7 +2559,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40239686","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 190","id":"NOR40243400","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Wer
@@ -2593,6 +2597,12 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 oder gegen die daran anknüpfenden Verpflichtungen gemäß der aufgrund der Verordnung (EU) 2017/1131 erlassenen delegierten Rechtsakte verstößt;
 - 17. die Zulassung von Geldmarktfonds gemäß Art. 4 der Verordnung (EU) 2017/1131 aufgrund falscher Angaben oder durch andere irreguläre Mittel erhalten hat;
 - 18. gegen die Anforderungen an Marketing-Anzeigen gemäß Art. 4 der Verordnung (EU) 2019/1156 verstößt;
+- 19. in der Werbung für einen OGAW gegen Art. 13 der Verordnung (EU) 2019/2088 verstößt;
+- 20. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten
+  - a) bei ökologisch nachhaltigen Investitionen gemäß Art. 5 der Verordnung (EU) 2020/852,
+  - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
+  - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
+verstößt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2a) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft die Konzessionserteilung nach § 5 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
@@ -2653,10 +2663,10 @@ innehaben, gegen die in § 190 Abs. 1, 2, 2a, 3, 4, jedoch jeweils nicht im Hinb
 Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 
 ## § 190c
-<!-- {"label":"§ 190c","id":"NOR40173494","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 190c","id":"NOR40243401","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verwendung von eingenommenen Geldstrafen**
-§ 190c. Die von der FMA gemäß § 190 Abs. 2a und § 190a verhängten Geldstrafen fließen dem Bund zu.
+§ 190c. Die von der FMA gemäß § 190 Abs. 2 Z 18 bis 20, Abs. 2a und § 190a verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 190d
 <!-- {"label":"§ 190d","id":"NOR40173495","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -2726,7 +2736,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40239687","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 196","id":"NOR40243402","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2752,12 +2762,14 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.3.2016 S. 11, in der Fassung der Delegierten Verordnung (EU) 2018/1619, ABl. Nr. L 271 vom 30.10.2018 S. 6;
 - 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Delegierten Verordnung (EU) 2018/990 ABl. Nr. L 177 vom 13.07.2018 S. 1;
 - 22. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35;
-- 23. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
+- 23. Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55;
+- 24. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 25. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40239689","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 196a","id":"NOR40243403","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Umsetzungshinweis**
 § 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
@@ -2777,6 +2789,9 @@ geschaffen.
 (5) Das Bundesgesetz BGBl. I Nr. 198/2021 dient
 - 1. der Umsetzung der Richtlinie (EU) 2019/1160 zur Änderung der Richtlinien 2009/65/EG und 2011/61/EU im Hinblick auf den grenzüberschreitenden Vertrieb von Organismen für gemeinsame Anlagen, ABl. Nr. L 188 vom 12.07.2019 S. 106, und
 - 2. dem Wirksamwerden der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
+(6) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden
+- 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
+- 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40130946","since":"2011-09-01"} -->
@@ -2807,7 +2822,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40241805","since":"2022-02-15","amended_by":"BGBl. I Nr. 10/2022"} -->
+<!-- {"label":"§ 200","id":"NOR40243404","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2844,6 +2859,7 @@ geschaffen.
 (29) Das Inhaltsverzeichnis zu den §§ 139a, 141, und 196a, § 5 Abs. 2 Z 3 und 4 lit. a, § 18 Abs. 1 Z 1 lit. c, § 37 Abs. 10, § 63 Abs. 5, § 127 Abs. 2, § 128 Abs. 7, § 136 Abs. 1 und 2, § 137 Abs. 1 Z 3, und Abs. 3, § 138 Abs. 4 und 5, § 139 Abs. 1a und 8 bis 11, § 139a samt Überschrift, § 140 Abs. 1, 4 und 5, § 141 samt Überschrift, § 154 Abs. 2, § 155 Abs. 3, § 190 Abs. 2 Z 18, § 196 Abs. 2 Z 1, 2, 4, 5, 7, 10 bis 13 und 17 bis 23 und § 196a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 155 Abs. 2 und § 196 Abs. 2 Z 8, 9 und 14 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 (30) § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (31) § 186 Abs. 1 und Abs. 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 tritt mit 1. März 2022 in Kraft.
+(32) § 143 Abs. 1a, § 147 Abs. 1 und Abs. 2 Z 1, § 190 Abs. 2 Z 19 und 20, § 190c, § 196 Abs. 2 Z 23 bis 25 und § 196a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
