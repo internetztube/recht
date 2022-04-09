@@ -125,7 +125,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 133 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40209123","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40243407","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Eigenmittel**
 § 7. (1) Jede Pensionskasse muss im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit ihrem Risiko entsprechende Eigenmittel halten. Diese haben jederzeit zumindest 1 vH des in der Bilanz der Pensionskasse zum Bilanzstichtag ausgewiesenen Gesamtwertes der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtung zu betragen.
@@ -138,7 +138,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 6. das Ergänzungskapital gemäß Abs. 5.
 Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (2a) Jede Pensionskasse hat zusätzlich zu den in Abs. 1 angeführten Eigenmitteln für die Erfüllung der Verpflichtung gemäß § 12a Abs. 1 Z 2 bis 4 Eigenmittel in Höhe von mindestens 3,3 vH des in der Bilanz der Pensionskasse zum Bilanzstichtag ausgewiesenen Gesamtwertes der den Leistungsberechtigten der Sicherheits-VRG zugeordneten Deckungsrückstellung zu halten.
-(3) Zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 hat jede Pensionskasse zusätzlich zu den in Abs. 1 angeführten Eigenmitteln eine Rücklage (Mindestertragsrücklage) zu bilden, die 3 vH des Gesamtwertes der in der Bilanz der Pensionskasse zum letzten Bilanzstichtag ausgewiesenen Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zu betragen hat. Jene Betragsteile einer Rückstellung, die aus der Mindestertragsrücklage dotiert wurden und nicht für Verpflichtungen aus dem Mindestertrag verwendet werden, sind wieder der Mindestertragsrücklage zuzuführen. Insoweit die Mindestertragsrücklage das gesetzliche Erfordernis nicht überschreitet, darf sie nur für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 herangezogen werden.
+(3) Zur Absicherung der Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 hat jede Pensionskasse zusätzlich zu den in Abs. 1 angeführten Eigenmitteln eine Rücklage (Mindestertragsrücklage) zu bilden, die 3 vH des Gesamtwertes der in der Bilanz der Pensionskasse zum Bilanzstichtag ausgewiesenen Deckungsrückstellung mit Mindestertragsgarantie aller Veranlagungs- und Risikogemeinschaften zu betragen hat. Jene Betragsteile einer Rückstellung, die aus der Mindestertragsrücklage dotiert wurden und nicht für Verpflichtungen aus dem Mindestertrag verwendet werden, sind wieder der Mindestertragsrücklage zuzuführen. Insoweit die Mindestertragsrücklage das gesetzliche Erfordernis nicht überschreitet, darf sie nur für Verpflichtungen aus dem Mindestertrag gemäß § 2 Abs. 2 und 3 herangezogen werden.
 (4) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 5 Millionen Euro zu betragen.
 (5) Ergänzungskapital sind jene eingezahlten Eigenmittel,
 - 1. die vereinbarungsgemäß der Pensionskasse auf mindestens acht Jahre zur Verfügung gestellt werden und die seitens des Gläubigers nicht vor Ablauf dieser Frist gekündigt werden können; seitens der Pensionskasse ist eine vorzeitige Kündigung nur nach Maßgabe der Z 5 zulässig;
@@ -170,7 +170,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (4) Die FMA hat ein Register zu führen, in dem alle Pensionskassen eingetragen sind. Übt die Pensionskasse grenzüberschreitende Tätigkeiten in den Mitgliedstaaten im Wege des freien Dienstleistungsverkehrs oder über eine Zweigstelle aus, sind auch die Mitgliedstaaten, in denen sie tätig ist, einzutragen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40209125","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40243408","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 § 9. Die Konzession ist zu erteilen, wenn
 - 1. weder die Satzung noch der Geschäftsplan Bestimmungen enthalten, welche die Erfüllung der Verpflichtungen der Pensionskasse oder die ordnungsgemäße Verwaltung der Pensionskasse nicht gewährleisten;
@@ -184,7 +184,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 - 7. die Pensionskasse in der Rechtsform einer Aktiengesellschaft betrieben wird;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 126/1998)
 - 9. die Anforderungen des § 11f erfüllt sind;
-(Anm.: Z 10 aufgehoben durch Art. 2 Z 12, BGBl. I Nr. 81/2018)
+- 10. über das Vermögen keines der Mitglieder des Vorstandes beziehungsweise keines anderen Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Mitglied des Vorstandes maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Sanierungsplanes gekommen, der erfüllt wurde;
 - 11. die Mitglieder des Vorstandes auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb der Pensionskasse erforderlichen Eigenschaften und Erfahrungen haben; die fachliche Eignung eines Mitgliedes des Vorstandes setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 2 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung einer
   - a) überbetrieblichen Pensionskasse ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit im Pensionskassen-, Bank- oder Versicherungswesen nachgewiesen wird;
   - b) betrieblichen Pensionskasse ist auch dann anzunehmen, wenn eine leitende Tätigkeit im Personal- oder Finanzbereich oder in ähnlichen Bereichen des Arbeitgebers nachgewiesen wird;
@@ -394,7 +394,7 @@ Der Übertragungsbetrag errechnet sich aus der für den Anwartschaftsberechtigte
 (8) In einer VRG und in einer VRG mit Sub-VG gemäß Abs. 6 können Pensionskassenzusagen sowohl mit als auch ohne Wechselmöglichkeiten gemäß Abs. 7 verwaltet werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40209129","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 12a","id":"NOR40243409","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Veranlagungs- und Risikogemeinschaft mit Garantie**
 § 12a. (1) Die Pensionskasse hat, sofern nicht Abs. 6 angewendet wird, abweichend von § 12 Abs. 2 und 4 eine auf Veranlagungssicherheit und Pensionsstabilität ausgerichtete VRG zu führen (Sicherheits-VRG), die folgende Bedingungen erfüllen muss:
@@ -412,7 +412,7 @@ verwaltet werden.
 Abweichend von § 20 Abs. 2a ist im Rahmen des jeweils von der FMA verordneten höchstzulässigen Prozentsatzes für den Rechnungszins und den rechnungsmäßigen Überschuss der Prozentsatz für den Rechnungszins und den rechnungsmäßigen Überschuss für alle Anwartschafts- und Leistungsberechtigten gleich festzusetzen.
 - 6. Abweichend von § 23 Abs. 1 Z 3a dürfen höchstens 40 vH gemäß § 23 Abs. 1 Z 3a lit. c und insgesamt höchstens 80 vH des der Sicherheits-VRG zugeordneten Vermögens gewidmet werden. Die Pensionskasse hat der FMA unter Anschluss geeigneter Nachweise bis 30. November jedes Geschäftsjahres das Vorhandensein ausreichender Liquiditätsreserven für die Erfüllbarkeit der Pensionsleistungen für die folgenden Geschäftsjahre darzulegen.
 - 7. Die Bildung einer negativen Schwankungsrückstellung gemäß § 24a Abs. 8 ist nicht zulässig.
-- 8. Die Grenze des § 25 Abs. 3 Z 2 ist anzuwenden.
+(Anm.: Z 8 aufgehoben durch Art. 6 Z 3, BGBl. I Nr. 36/2022)
 (2) Der Anwartschaftsberechtigte kann zum Zeitpunkt des Abrufes der Pensionskassenleistung, jedenfalls aber ab dem Jahr, in dem er das 55. Lebensjahr vollendet, bis spätestens zum Zeitpunkt des Abrufes der Pensionskassenleistung nach nachweislicher Information gemäß § 19b gegenüber der Pensionskasse schriftlich den Wechsel in die Sicherheits-VRG erklären. Die Erklärung muss bis 31. Oktober eines Kalenderjahres bei der Pensionskasse eingehen, damit der Wechsel zum 1. Jänner des folgenden Kalenderjahres wirksam wird; abweichend davon kann die Erklärung spätestens mit Abruf der Pensionskassenleistung abgegeben werden, der Wechsel wird dann mit der ersten Pensionsleistung wirksam. Die Erklärung kann auch mit Abruf einer Hinterbliebenenpension nach dem Ableben eines Anwartschaftsberechtigten abgegeben werden, der Wechsel wird dann mit der ersten Pensionsleistung wirksam.
 (3) Bis zum Abruf der Pensionskassenleistung kann der Anwartschaftsberechtigte einer Sicherheits-VRG nach nachweislicher Information gemäß § 19b gegenüber der Pensionskasse schriftlich den Wechsel in jene VRG erklären, in der die Pensionskassenzusage vor dem Wechsel in die Sicherheits-VRG verwaltet wurde. Für Leistungsberechtigte ist ein Wechsel unzulässig.
 (4) Die für den Anwartschaftsberechtigten zum Übertragungsstichtag gebildete Deckungsrückstellung und Schwankungsrückstellung ist wie folgt in die Sicherheits-VRG zu übertragen:
@@ -560,7 +560,7 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 § 18. Die Pensionskasse hat für jeden Anwartschafts- und Leistungsberechtigten ein Konto, aufgeteilt nach Arbeitgeber- und Arbeitnehmerbeiträgen, zu führen. Dieses Konto muss alle wesentlichen Daten für jeden Anwartschafts- und Leistungsberechtigten enthalten und dient der Berechnung der Deckungsrückstellung und der Pensions- und Unverfallbarkeitsbeträge.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40209133","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40243410","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Informationspflichten**
 § 19. (1) Der Arbeitgeber, die Anwartschafts- und die Leistungsberechtigten haben der Pensionskasse sämtliche für die Beiträge, Anwartschaften und Pensionsleistungen und deren Änderung maßgeblichen Umstände in dem im Pensionskassenvertrag festgelegten Ausmaß unverzüglich schriftlich mitzuteilen. Erfolgt diese Mitteilung nicht oder nicht zeitgerecht, so haben sie allfällige Nachteile daraus selbst zu tragen. Einzelheiten sind im Pensionskassenvertrag festzulegen.
@@ -574,7 +574,8 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 - 7. kostenlos auf einem dauerhaften Datenträger oder einer Website oder auf Anfrage kostenlos auf Papier zugänglich gemacht werden.
 (2) Der Arbeitgeber hat potentielle Anwartschaftsberechtigte vor Einbeziehung in die Pensionskassenvorsorge über
 - 1. die Bezeichnung der Pensionskasse oder Einrichtung gemäß § 5 Z 4, den Mitgliedstaat in dem sie zugelassen oder eingetragen ist und die zuständige Aufsichtsbehörde,
-- 2. den Inhalt des Pensionskassenvertrages, insbesondere über die Bestimmungen des Pensionskassenvertrages gemäß § 15 Abs. 3 Z 1, 2, 3, 6, 7, 7a, 8 bis 14 und 17, sowie
+- 2. den Inhalt des Pensionskassenvertrages, insbesondere über die Bestimmungen des Pensionskassenvertrages gemäß § 15 Abs. 3 Z 1, 2, 3, 6, 7, 7a, 8 bis 14 und 17,
+- 2a. die von der Pensionskasse dem Arbeitgeber zur Verfügung gestellten Nachhaltigkeitsinformationen gemäß Art. 6 Abs. 1 der Verordnung (EU) 2019/2088, sowie
 - 3. darüber, wo weitere Informationen erhältlich sind,
 zu informieren. Sofern sie davon betroffen sind, hat der Arbeitgeber die Anwartschaftsberechtigten und die Pensionskasse die Leistungsberechtigten über jede spätere Änderung des Pensionskassenvertrages zu informieren. Die Pensionskassen und der Arbeitgeber haben den Anwartschafts- und Leistungsberechtigten auf deren Verlangen unverzüglich eine Kopie der die jeweilige Zusage betreffenden Teile des Pensionskassenvertrages in Papierform auszufolgen.
 (2a) Die Pensionskasse hat den Anwartschafts- und Leistungsberechtigten folgende allgemeine Informationen zur Verfügung zu stellen:
@@ -992,12 +993,12 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (3) Die Einladungen zur Hauptversammlung sind mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens zwei Wochen vor der Hauptversammlung, im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen. Ist eine Wahl der Vertreter der Anwartschafts- und Leistungsberechtigten in den Aufsichtsrat vorgesehen, ist dies in der Einladung zur Hauptversammlung bekanntzugeben. Darüber hinaus ist der jeweils zuständige Betriebsrat (§ 27 Abs. 5 Z 3) mindestens zwei Wochen vor dem Stichtag gemäß Abs. 1, spätestens aber zwei Wochen vor der Hauptversammlung schriftlich einzuladen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40209141","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40243411","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Jahresabschluß und Rechenschaftsbericht**
 § 30. (1) Das Geschäftsjahr der Pensionskassen und der Veranlagungs- und Risikogemeinschaften ist das Kalenderjahr.
 (2) Für die Rechnungslegung der Pensionskassen gelten die Vorschriften des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, soweit dieses Bundesgesetz nichts anderes bestimmt.
-(3) Neben der Bilanz und der Gewinn- und Verlustrechnung der Pensionskasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen sämtlicher Veranlagungs- und Risikogemeinschaften einer Pensionskasse in zusammengefaßter Form enthalten sind, ist für jede Veranlagungs- und Risikogemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Abschlußprüfer der Pensionskasse zu prüfen.
+(3) Neben der Bilanz und der Gewinn- und Verlustrechnung der Pensionskasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen sämtlicher Veranlagungs- und Risikogemeinschaften einer Pensionskasse in zusammengefaßter Form enthalten sind, ist für jede Veranlagungs- und Risikogemeinschaft zu den finanziellen und den gemäß Art. 11 der Verordnung (EU) 2019/2088 vorgegebenen nicht-finanziellen Informationen ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Abschlußprüfer der Pensionskasse zu prüfen.
 (4) Die FMA hat die Formblätter für die Bilanz und die Gewinn- und Verlustrechnung der Pensionskasse sowie den Rechenschaftsbericht der Veranlagungs- und Risikogemeinschaft durch Verordnung festzulegen. Sie hat dabei die Besonderheiten des Pensionskassengeschäftes, die allgemeinen bilanziellen Grundsätze des UGB und die Interessen der Anwartschafts- und Leistungsberechtigten zu beachten. Die FMA kann dabei die Größe, interne Organisation sowie die Größenordnung, die Art, den Umfang und die Komplexität der Tätigkeiten der Pensionskassen in angemessener Weise berücksichtigen.
 (5) Die Pensionskasse hat den Jahresabschluss und den Rechenschaftsbericht entsprechend der Formblätter gemäß Abs. 4 so rechtzeitig aufzustellen, dass die Vorlagefrist des § 30a Abs. 1 eingehalten wird.
 (6) Der Abschlussprüfer hat diejenigen Teile des Prüfungsberichtes über den Jahresabschluss, die sich in der Bilanz der Pensionskasse auf die Aktiva und Passiva der Vermögensaufstellung der Veranlagungs- und Risikogemeinschaften sowie in der Gewinn- und Verlustrechnung der Pensionskasse auf das Ergebnis der Veranlagungs- und Risikogemeinschaften beziehen, gesondert und aufgeteilt bei den jeweiligen Veranlagungs- und Risikogemeinschaften zu erläutern. Eine gesonderte Erläuterung der die Veranlagungs- und Risikogemeinschaften betreffenden Posten hat im Prüfungsbericht über die Bilanz und die Gewinn- und Verlustrechnung zu unterbleiben.
@@ -1047,13 +1048,18 @@ längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der F
 je geprüfter Pensionskasse. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Abschlussprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40209144","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40243412","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Aufsicht**
 § 33. (1) Die Pensionskassen unterliegen der Aufsicht der FMA.
 (2) Die FMA hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen. Dabei hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen, die Stabilität und Solidität der Pensionskassen und die Interessen der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen.
 (2a) Unbeschadet der Ziele gemäß Abs. 2 hat die FMA bei der Ausübung ihrer Aufgaben in gebührender Weise die möglichen Auswirkungen ihrer Entscheidungen auf die Stabilität des Finanzsystems in allen betroffenen Mitgliedstaaten und insbesondere in Krisensituationen zu berücksichtigen, wobei sie die zum jeweiligen Zeitpunkt verfügbaren Informationen zugrunde zu legen hat.
 (2b) Die Aufsichtstätigkeit der FMA hat vorausschauend und risikobasiert zu sein. Die FMA hat die Aufsichtsbefugnisse rechtzeitig und in einer Weise wahrzunehmen, die der Größenordnung, der Art, dem Umfang und der Komplexität der Tätigkeiten der Pensionskassen angemessen ist. Hiebei ist auf eine angemessene Kombination von standortunabhängigen Tätigkeiten und Prüfungen vor Ort zu achten.
+(2c) Die FMA hat die Einhaltung
+- 1. der Vorschriften der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor und
+- 2. der Vorschriften der Art. 5, 6 und 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen
+durch Pensionskassen laufend zu überwachen. Dazu stehen der FMA unbeschadet der Befugnisse, die ihr in diesen Verordnungen zugewiesen werden, insbesondere die Befugnisse gemäß Abs. 3 zu.
+(2d) Im Anwendungsbereich dieses Bundesgesetzes ist als Finanzprodukt gemäß Art. 2 Nr. 12 Punkt iv der Verordnung (EU) 2019/2088 die Veranlagungs- und Risikogemeinschaft gemäß § 12 Abs. 1, die Sub-VG gemäß § 12 Abs. 6 und die Sicherheits-VRG gemäß § 12a Abs. 1 zu verstehen.
 (3) In ihrem Zuständigkeitsbereich als Pensionskassenaufsichtsbehörde kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse
 - 1. von den Pensionskassen die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung, von Aktiva-Passiva-Untersuchungen und von Prüfungsberichten verlangen, ferner von den Pensionskassen und ihren Organen Auskünfte über alle Geschäftsangelegenheiten fordern und in die Bücher, Schriftstücke und Datenträger der Pensionskassen Einsicht nehmen;
 - 2. von den Abschlussprüfern und von Personen, die eine Schlüsselfunktion gemäß § 21 Abs. 1 ausüben, Auskünfte einholen; weiters kann sie von dem gemäß Abs. 4 Z 2 bestellten Regierungskommissär alle erforderlichen Auskünfte einholen und diesem erteilen;
@@ -1310,7 +1316,7 @@ ___________
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 8/2005)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40209153","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 46a","id":"NOR40243413","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
 - 1. die Anzeige der beabsichtigten Tätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates nach § 11a Abs. 2 und 3 unterlässt;
@@ -1329,10 +1335,15 @@ ___________
 - 14. den Veranlagungsvorschriften des § 25 zuwiderhandelt;
 - 15. der Pflicht zur Veröffentlichung gemäß § 25a Abs. 3 nicht nachkommt;
 - 16. dem Auskunftsbegehren eines beitragleistenden Arbeitgebers, eines Anwartschafts- oder Leistungsberechtigten oder eines zuständigen Betriebsrates gemäß § 30a Abs. 2 auch nach Mahnung nicht nachkommt;
-- 17. die unverzügliche Anzeige von in § 36 Abs. 1 genannten Sachverhalten an die FMA unterlässt oder
-- 18. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
-begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2, 4, 6 bis 8, 10, 12, 13 und 15 bis 17 mit Geldstrafe bis zu 6 000 Euro, hinsichtlich der Z 3, 5, 9, 11 und 14 mit Geldstrafe bis zu 30 000 Euro und hinsichtlich der Z 18 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(2) Wer als Verantwortlicher (§ 9 VStG) in Ausübung einer Schlüsselfunktion gemäß § 21 Abs. 1 die schriftliche Anzeige von in § 21 Abs. 4 genannten Sachverhalten an die FMA unterlässt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+- 17. die unverzügliche Anzeige von in § 36 Abs. 1 genannten Sachverhalten an die FMA unterlässt;
+- 18. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen;
+- 19. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten
+  - a) bei ökologisch nachhaltigen Investitionen gemäß Art. 5 der Verordnung (EU) 2020/852,
+  - b) bei Finanzprodukten, mit denen ökologische Merkmale gemäß Art. 6 der Verordnung (EU) 2020/852 beworben werden oder
+  - c) bei anderen Finanzprodukten gemäß Art. 7 der Verordnung (EU) 2020/852
+verstößt,
+begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2, 4, 6 bis 8, 10, 12, 13 und 15 bis 17 mit Geldstrafe bis zu 6 000 Euro, hinsichtlich der Z 3, 5, 9, 11 und 14 mit Geldstrafe bis zu 30 000 Euro und hinsichtlich der Z 18 und 19 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2) Wer in Ausübung einer Schlüsselfunktion gemäß § 21 Abs. 1 die schriftliche Anzeige von in § 21 Abs. 4 genannten Sachverhalten an die FMA unterlässt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 19 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 3 000 Euro zu bestrafen.
@@ -1493,7 +1504,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 § 49a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 49b
-<!-- {"label":"§ 49b","id":"NOR40209156","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 49b","id":"NOR40243414","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verweise und Verordnungen**
 § 49b. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -1506,8 +1517,21 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 6. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116;
 - 7. Verordnung (EU) Nr. 1094/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 48, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014, S 1;
 - 8. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1;
-- 9. Verordnung (EU) 2018/231 über die statistischen Berichtspflichten der Altersvorsorgeeinrichtungen (EZB/2018/2), ABl. Nr. L 45 vom 17.2.2018 S. 3.
+- 9. Verordnung (EU) 2018/231 über die statistischen Berichtspflichten der Altersvorsorgeeinrichtungen (EZB/2018/2), ABl. Nr. L 45 vom 17.2.2018 S. 3;
+- 10. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 11. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
+
+## § 49c
+<!-- {"label":"§ 49c","id":"NOR40243416","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+
+**Umsetzungshinweis**
+§ 49c. (1) Durch das Bundesgesetz BGBl. Nr. 8/2005 wird die Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 235 vom 23.09.2003, S 10, umgesetzt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 70/2014 wird die Richtlinie 2013/14/EU zur Änderung der Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersvorsorge, der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) und der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds im Hinblick auf übermäßigen Rückgriff auf Ratings, ABl. Nr. L 145 vom 31.05.2013 S. 1, umgesetzt.
+(3) Mit dem Bundesgesetz BGBl. I Nr. 81/2018 wird die Richtlinie (EU) 2016/2341 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. Nr. L 354 vom 23.12.2016 S. 37, umgesetzt.
+(4) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden
+- 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
+- 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40062643","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
@@ -1520,7 +1544,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40209157","since":"2018-12-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 51","id":"NOR40243415","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1566,6 +1590,7 @@ Die Frist für die Übermittlung der Daten betreffend das Geschäftsjahr 2019 be
 (41) § 23 Abs. 1 Z 3a, § 25 Abs. 9, § 30 Abs. 2, § 30a Abs. 3 Z 2, § 31 Abs. 1, 2 und 3 und § 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (42) § 6a Abs. 8, § 19 Abs. 7, § 19b Abs. 1 und § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 45 und § 47a treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (43) § 5 Z 2a und 4 bis 8, § 6 Abs. 1, § 7 Abs. 1, 2a, 6 und 7, § 8 Abs. 2 Z 1 und Abs. 4, § 9 Z 6 und 9, § 11a Abs. 2 Z 2, Abs. 6 und 7, § 11b Abs. 1, 4, 5 und 9, §§ 11c bis 11h samt Überschriften, § 12 Abs. 1, § 12a Abs. 1 Z 5, § 14 Abs. 1 und 2, § 16a Abs. 4b, § 17, Abs. 1a bis 1c, § 19 Abs. 1a, 2, 2a, 3 bis 5b und 6, § 20 Abs. 1, 2a Z 2 und Abs. 3, § 21 samt Überschrift, §§ 21a bis 21e samt Überschriften, § 22a samt Überschrift, § 23 Abs. 1 Z 3, § 24a Abs. 8, § 25, § 25a Abs. 3, § 26 Abs. 1, 1a bis 1c und 4 bis 6, § 30 Abs. 4 und 5, § 30a Abs. 1, 1a und 2, § 33 Abs. 2 bis 2b, 3 und 8, § 33a Abs. 1, 3 Z 1 und 1a und Abs. 5, § 33c Abs. 5, § 33f Abs. 5, § 33g Abs. 1, 2 Z 1 und Abs. 4, §§ 33h und 33i samt Überschriften, § 34, § 35 Abs. 1, § 36, § 36a, § 46a Abs. 1 und 2, § 47, §§ 47a und 47b samt Überschriften, § 49 Abs. 3 und § 49b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2018 treten mit 1. Jänner 2019 in Kraft. § 9 Z 10, § 11a Abs. 8, § 19 Abs. 7, § 20a samt Überschrift, § 25a Abs. 4, § 30a Abs. 4, § 32 samt Überschrift, § 33 Abs. 8a und 8b, die Anlage 1 und 2 zu Artikel I, § 30, sowie die Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Mindeststandards für das Risikomanagement bei Pensionskassen, BGBl. II Nr. 360/2006, zuletzt geändert durch BGBl. II Nr. 145/2015, treten mit Ablauf des 31. Dezember 2018 außer Kraft.
+(44) § 7 Abs. 2, Z 9 Z 10, § 19 Abs. 2 Z 2 und 2a, § 30 Abs. 3, § 33 Abs. 2c und 2d, § 46a Abs. 1, § 49b Abs. 1 Z 9 bis 11 und § 49c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 12a Abs. 1 Z 8 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40209190","since":"2018-12-01"} -->
