@@ -1217,12 +1217,17 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (2) Der Zahlungsdienstleister hat der FMA jährlich eine aktualisierte und umfassende Bewertung der operationellen und sicherheitsrelevanten Risiken im Zusammenhang mit den erbrachten Zahlungsdiensten zu übermitteln. Die Bewertung hat insbesondere darzulegen, ob Risikominderungsmaßnahmen und Kontrollmechanismen, die zur Beherrschung von Risiken ergriffenen werden, angemessen sind. Die FMA kann festlegen, dass die Aktualisierung der Bewertung in kürzeren Abständen vorgenommen werden muss.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40239809","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
+<!-- {"label":"§ 86","id":"NOR40243447","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Meldung von Vorfällen**
 § 86. (1) Im Falle eines schwerwiegenden Betriebs- oder Sicherheitsvorfalls hat ein Zahlungsdienstleister dies der FMA unverzüglich mitzuteilen. Wenn sich der Vorfall auf die finanziellen Interessen seiner Zahlungsdienstnutzer auswirkt oder auswirken könnte, hat der Zahlungsdienstleister unverzüglich seine Zahlungsdienstnutzer über den Vorfall zu benachrichtigen. Die Benachrichtigung hat über alle Maßnahmen aufzuklären, die Zahlungsdienstnutzer ergreifen können, um die negativen Auswirkungen des Vorfalls zu begrenzen.
 (2) Die FMA hat nach Eingang einer Meldung gemäß Abs. 1 unverzüglich die EBA und die EZB über die maßgeblichen Einzelheiten des Vorfalls zu unterrichten. In Zusammenarbeit mit diesen Behörden hat die FMA die Relevanz des Vorfalls für andere maßgebliche Behörden der Union zu prüfen und diese entsprechend zu informieren. Nachdem die FMA die Relevanz des Vorfalls für die maßgeblichen Behörden, einschließlich der Strafverfolgungsbehörden, geprüft hat, unterrichtet sie auch diese entsprechend. Erforderlichenfalls hat die FMA alle für die unmittelbare Sicherheit des Finanzsystems notwendigen Schutzvorkehrungen zu treffen.
-(3) Zahlungsdienstleister haben der FMA einmal jährlich statistische Daten zu Betrugsfällen in Verbindung mit den unterschiedlichen Zahlungsmitteln vorzulegen. Die FMA hat diese Daten der EBA und der EZB in aggregierter Form zur Verfügung zu stellen.
+(3) Zahlungsdienstleister haben der FMA einmal jährlich statistische Daten zu Betrugsfällen in Verbindung mit den unterschiedlichen Zahlungsmitteln vorzulegen. Die FMA hat sicherzustellen, dass diese Daten der EBA und der EZB in aggregierter Form zur Verfügung gestellt werden und kann, soweit die Meldungen dieser Daten gemäß Abs. 4 Z 2 an die Oesterreichische Nationalbank erfolgen, diese mit der Zurverfügungstellung beauftragen.
+(4) Die FMA kann mit Zustimmung des Bundesministers für Finanzen durch Verordnung Inhalt, Gliederung, Meldestichtage und Meldefristen für die Meldungen gemäß Abs. 3 festsetzen. Die FMA kann dabei vorsehen:
+- 1. Ein häufigeres als das jährliche Meldeintervall;
+- 2. die Übermittlung der Meldungen gemäß diesem Absatz ausschließlich an die Oesterreichische Nationalbank, soweit die FMA dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
+(5) Vor Erlassung der in Abs. 4 vorgesehenen Verordnungen ist die Oesterreichische Nationalbank anzuhören.
+(6) Die Meldungen gemäß Abs. 4 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40201230","since":"2019-09-14"} -->
@@ -1238,7 +1243,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (5) Der kontoführende Zahlungsdienstleister hat einem Zahlungsauslösedienstleister und einem Kontoinformationsdienstleister zu gestatten, sich auf die Authentifizierungsverfahren zu stützen, die er dem Zahlungsdienstnutzer gemäß den Abs. 1 und 3 bereitstellt – in Fällen, in denen ein Zahlungsauslösedienstleister beteiligt ist auch jene Authentifizierungsverfahren gemäß Abs. 2.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40203344","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 88","id":"NOR40243448","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **5. Hauptstück**
 **Aufsicht, Strafbestimmungen und sonstige Maßnahmen**
@@ -1254,7 +1259,7 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 (3) Die FMA und die Oesterreichische Nationalbank haben zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammenzuarbeiten. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes für den Bereich der Zahlungsinstitutsaufsicht gelten:
 - 1. an die Stelle des Verweises auf § 73 BWG in § 79 Abs. 2 BWG tritt § 14 dieses Bundesgesetzes;
 - 2. an die Stelle des Verweises auf § 44 BWG in § 79 Abs. 2 BWG tritt § 25 dieses Bundesgesetzes;
-- 3. an die Stelle des Verweises auf § 74 BWG in § 79 Abs. 2 BWG tritt § 26 dieses Bundesgesetzes.
+- 3. an die Stelle des Verweises auf § 74 BWG in § 79 Abs. 2 BWG treten § 26 und § 86 Abs. 4 dieses Bundesgesetzes.
 (4) Bei der Zusammenarbeit mit anderen Behörden ist § 72 BWG anzuwenden.
 (5) Die FMA hat im Internet folgende Informationen zu veröffentlichen und laufend zu aktualisieren:
 - 1. Den Wortlaut der im Bereich der Zahlungsinstitutsaufsicht geltenden Gesetze und Verordnungen;
@@ -1265,7 +1270,7 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 (8) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes, einschließlich der Erlassung und Vollziehung der auf Grundlage dieses Bundesgesetzes sowie der Richtlinie (EU) 2015/2366 erlassenen nationalen und EU-Verordnungen, der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der EBA zu beteiligen sowie Leitlinien, Empfehlungen und andere von der EBA beschlossenen Maßnahmen zu berücksichtigen. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40201232","since":"2018-06-01"} -->
+<!-- {"label":"§ 89","id":"NOR40243449","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Kostenbestimmung**
 § 89. (1) Die Zuordnung der Kosten der Zahlungsdiensteaufsicht innerhalb des Rechnungskreises 1 gemäß § 19 Abs. 1 Z 1 FMABG zu den kostenpflichtigen Zahlungsinstituten hat nach den Abs. 2 und 3 zu erfolgen. Kostenpflichtig sind Zahlungsinstitute gemäß § 4 Z 4 lit. a und Zweigstellen gemäß § 27. Kosten der Zahlungsdiensteaufsicht über Kreditinstitute sind Kosten im Rahmen der Bankenaufsicht.
@@ -1273,7 +1278,7 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 (3) Aus dem Verhältnis der Kostenzahl jedes Zahlungsinstitutes gemäß Abs. 1 zur Summe aller Kostenzahlen ist für jedes Zahlungsinstitut eine Verhältniszahl zu errechnen. Die Aufteilung der im Rechnungskreis 1 nach Abzug allfälliger Erträge gemäß Abs. 5 zu ersetzenden Kosten auf die einzelnen Kostenpflichtigen erfolgt jeweils unter Anwendung ihrer Verhältniszahl.
 (4) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag von weniger als 2 000 Euro, so sind dem Zahlungsinstitut 2 000 Euro als Aufsichtskosten vorzuschreiben (Mindestbetrag); der Differenzbetrag zwischen dem rechnerischen Kostenanteil und dem Mindestbetrag ist von der FMA einer Rückstellung zuzuführen, die im nächstfolgenden Jahresabschluss auszuweisen ist.
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
-(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag in Höhe von mehr als 1 vT seiner Kostenzahl (Abs. 2), so ist dem Zahlungsinstitut ein Betrag von 1 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
+(6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Zahlungsinstitut einen Betrag in Höhe von mehr als 1,25 vT seiner Kostenzahl (Abs. 2), so ist dem Zahlungsinstitut ein Betrag von 1,25 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Zahlungsinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 (8) Zweigstellen gemäß § 27 ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 2 bis 7 sind auf die Kostenbemessung für Zweigstellen nicht anzuwenden, jedoch hat die FMA die den Zweigstellen vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG sind bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind und
@@ -1659,11 +1664,12 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40223075","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
+<!-- {"label":"§ 117a","id":"NOR40243450","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Umsetzungshinweis**
 § 117a. (1) Mit dem Bundesgesetz BGBl. I Nr. 17/2018 wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 (2) Das Bundesgesetz BGBl. I Nr. 39/2020 dient dem Wirksamwerden der Verordnung (EU) 2019/518 zur Änderung der Verordnung (EG) Nr. 924/2009 in Bezug auf Entgelte für grenzüberschreitende Zahlungen in der Union und Entgelte für Währungsumrechnungen, ABl. Nr. L 91 vom 29.03.2019 S. 36.
+(3) Das Bundesgesetz BGBl. I Nr. 201/2021 dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40201261","since":"2018-06-01"} -->
@@ -1675,11 +1681,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40201262","since":"2018-06-01"} -->
+<!-- {"label":"§ 119","id":"NOR40243451","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Inkrafttreten**
 § 119. (1) Dieses Bundesgesetz tritt mit 1. Juni 2018 in Kraft.
 (2) Die §§ 59 bis 61 sowie § 87 treten 18 Monate nach dem Inkrafttreten des delegierten Rechtsaktes in Kraft, den die Europäische Kommission gemäß Art. 98 der Richtlinie (EU) 2015/2366 zu erlassen hat.
+(3) § 86 Abs. 3 bis 6, § 88 Abs. 3 Z 3 und § 117a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 89 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40201263","since":"2018-06-01"} -->
