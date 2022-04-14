@@ -1092,7 +1092,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 77. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 41 Abs. 1 und 4, § 42, § 48 Abs. 5 und 6, § 49 Abs. 1, § 61 Abs. 1 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 37e Abs. 3, § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40241008","since":"2021-12-31","amended_by":"BGBl. I Nr. 214/2021"} -->
+<!-- {"label":"§ 78","id":"NOR40243180","since":"2022-04-14","amended_by":"BGBl. I Nr. 44/2022"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1143,6 +1143,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (44) § 37b Abs. 2, 7 und 9, § 37c Abs. 6 und § 79 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 treten mit 1. Juli 2021 in Kraft.
 (45) § 37b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2021 tritt mit Ende Juni 2022 außer Kraft. § 37b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2020 tritt mit 1. Juli 2022 wieder in Kraft.
 (46) § 37e samt Überschrift, § 77 und § 79 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2021 treten mit 1. Jänner 2022 in Kraft.
+(47) § 37b Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2022 tritt mit 1. März 2022 in Kraft und mit Ablauf des 31. Mai 2022 außer Kraft.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40241011","since":"2022-01-01","amended_by":"BGBl. I Nr. 214/2021"} -->
