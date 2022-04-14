@@ -919,7 +919,7 @@ Förderungen gewährt werden.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40241438","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 44","id":"NOR40243220","since":"2022-04-14","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -958,6 +958,8 @@ entfallen.
 (26) § 9 Abs. 1a, § 10 Abs. 5a, § 28 Abs. 5a und § 32 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. § 45 Abs. 17 tritt am 1. April 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (27) § 2 Abs. 1 Z 4 und 5, § 13 Abs. 3 Z 7 und 8 sowie Abs. 4 Z 1 lit. d, § 17 Abs. 2 und 4, § 17a Abs. 1, § 33a Abs. 4, § 39 Abs. 1, § 40 Abs. 1 und die Absatzbezeichnung des § 44 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt §§ 19 Abs. 3 Z 4 außer Kraft.
 (28) § 2 Abs. 1 Z 16, § 2 Abs. 3 Z 11, § 13 Abs. 4 Z 1 lit. o, § 17 Abs. 6a Z 5, § 19 Abs. 3 Z 5a lit. e und § 35 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit 1. März 2022 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTR-GmbH in Angelegenheiten des ersten Abschnittes des dritten Hauptstückes des Urheberrechtsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
+(29) Die für die Aufnahme der Tätigkeit der RTR-GmbH zur Erfüllung der Aufgaben des 3a. Abschnitts notwendigen organisatorischen und personellen Maßnahmen wie auch die für die Erstellung und Erlassung der Richtlinien nötigen Vorarbeiten können bereits vor In-Kraft-Treten dieser Bestimmungen geleistet werden.
+(30) § 17 Abs. 6, §§ 33a bis 33k samt Überschriften und Überschrift des 3a. Abschnitts, die Umnummerierung des 3a zum 3b Abschnitt samt neuer Bezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2022 treten mit 1. Dezember 2021 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40245624","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
