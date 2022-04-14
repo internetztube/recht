@@ -35,10 +35,10 @@ für jedes Mitglied eines Organs der Stiftung dem Stiftungs- und Fondsregister z
 (4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190536","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40243217","since":"2022-04-14","amended_by":"BGBl. I Nr. 53/2022"} -->
 
 **Zweck und Aufgaben der Stiftung**
-§ 2. Die Stiftung ist gemeinnützig im Sinne der §§ 34 ff der Bundesabgabenordnung, BGBl. Nr. 194/1961. Die Stiftung soll einen Beitrag zur Anhebung des Bildungsniveaus und der Innovationskompetenz aller Altersgruppen in Österreich durch kompetitive Förderung von innovativen Projekten im Bildungs- und Forschungsbereich leisten. Dabei ist den Aspekten
+§ 2. Die Stiftung ist gemeinnützig im Sinne der §§ 34 ff der Bundesabgabenordnung, BGBl. Nr. 194/1961. Die Stiftung soll einen Beitrag zur Anhebung des Bildungsniveaus und der Innovationskompetenz aller Altersgruppen in Österreich insbesondere durch kompetitive oder qualitätsgesicherte Förderung von innovativen Projekten im Bildungs- und Forschungsbereich leisten. Dabei ist den Aspekten
 - 1. der institutionellen Veränderung,
 - 2. der Entwicklungsfähigkeit,
 - 3. der Nachhaltigkeit und Zukunftsorientierung,
@@ -47,14 +47,16 @@ für jedes Mitglied eines Organs der Stiftung dem Stiftungs- und Fondsregister z
 ein besonderer Stellenwert einzuräumen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201589","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40243218","since":"2022-04-14","amended_by":"BGBl. I Nr. 53/2022"} -->
 
 **Zielerreichung**
-§ 3. (1) Zur Erreichung des Stiftungszweckes hat die Stiftung insbesondere
-- 1. Förderungen zu vergeben,
-- 2. jährlich eine Landkarte der Bildungsinnovationen (§ 15) zu erstellen,
-- 3. Gütesiegel für Bildungsinnovationen (§ 16) zu vergeben sowie
-- 4. strategische Studien zur Verbesserung der Effektivität, Effizienz und Wirkungsorientierung durchzuführen.
+§ 3. (1) Zur Erreichung des Stiftungszweckes kann die Stiftung insbesondere
+- 1. Förderungen vergeben,
+- 2. jährlich eine Landkarte der Bildungsinnovationen (§ 15) erstellen,
+- 3. Gütesiegel für Bildungsinnovationen (§ 16) vergeben,
+- 4. strategische Studien zur Verbesserung der Effektivität, Effizienz und Wirkungsorientierung durchführen sowie
+- 5. Innovationspartnerschaften eingehen, in deren Rahmen zweckgewidmete Zuwendungen an die Stiftung für qualitätsgesicherte Förderungen vorgenommen werden.
+(1a) Mittel, die für Zwecke gemäß Abs. 1 Z 5 bereitgestellt werden, unterliegen nicht der Obergrenze gemäß § 1 Abs. 1.
 (2) Das Bildungsniveau und die Innovationskompetenz aller Altersgruppen (§ 2) sollen durch Förderungen in den folgenden Kategorien („Aktionslinien“) angehoben werden:
 - 1. Strategische Forschung zur Weiterentwicklung und Erneuerung des Bildungssystems,
 - 2. Transformation des Bildungssystems insbesondere mit den Schwerpunkten
@@ -211,7 +213,7 @@ besonderer Wert zu legen ist.
 (4) Dem Stiftungsvorstand gebührt eine angemessene Aufwandsentschädigung, deren Höhe unter Berücksichtigung des regelmäßig zu erwartenden Arbeitsanfalls vom Aufsichtsorgan gemäß § 13 Abs. 4 Z 3 lit. e im Ausmaß von bis zu acht 630stel des Jahresbezuges pro Kalendermonat festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202255","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40243219","since":"2022-04-14","amended_by":"BGBl. I Nr. 53/2022"} -->
 
 **Stiftungsrat**
 § 10. (1) Der Stiftungsrat besteht aus sechs Mitgliedern, die von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung jeweils für die Dauer von fünf Jahren zu bestellen sind, wobei
@@ -263,6 +265,7 @@ Im Fall der Z 2 und 3 ist von der zur Bestellung berechtigten Bundesministerin o
 - 7. die Entscheidung über die Aufnahme neuer sowie die Aufhebung oder Abänderung bestehender Kriterien gemäß § 3 Abs. 5 nach Anhörung des wissenschaftlichen Beirates,
 - 8. die Entscheidung in Angelegenheiten von Substiftungen gemäß § 4 Abs. 5 nach Anhörung des wissenschaftlichen Beirates und Zustimmung des Aufsichtsorganes sowie
 - 9. die Beschlussfassung über den Bericht des Stiftungsvorstandes gemäß § 9 Abs. 3 Z 8.
+- 10. das Qualitätssicherungsverfahren bei der Vergabe von Förderungen gemäß § 3 Abs. 1 Z 1, sofern es sich nicht um Ausschreibungen handelt.
 (11) Die oder der Vorsitzende hat die Entscheidungen des Stiftungsrates gemäß Abs. 10 vorzubereiten und kann sich hierzu der OeAD-GmbH bedienen. Die erste Sitzung des Stiftungsrates ist von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung einzuberufen.
 (12) Der Stiftungsrat ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder (Abs. 1), darunter die oder der Vorsitzende oder die Stellvertreterin oder der Stellvertreter, anwesend sind. Ein Mitglied des Stiftungsrates kann sich durch ein anderes Mitglied vertreten lassen.
 (13) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen und wenn kein Mitglied des Stiftungsrates widerspricht, zulässig. Abs. 12 gilt sinngemäß. Umlaufbeschlüsse sind von der oder dem Vorsitzenden bzw. der Stellvertreterin oder dem Stellvertreter schriftlich festzuhalten. Über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Stiftungsrates Bericht zu erstatten.
