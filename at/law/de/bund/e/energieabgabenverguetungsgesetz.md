@@ -32,7 +32,7 @@ language_status: "official"
 (4) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der jeweils geltenden Fassung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218257","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40243167","since":"2022-04-14","amended_by":"BGBl. I Nr. 46/2022"} -->
 
 § 2. (1) Ein Anspruch auf Vergütung besteht nur für Betriebe, deren Schwerpunkt nachweislich in der Herstellung körperlicher Wirtschaftsgüter besteht und soweit sie nicht die in § 1 Abs. 3 genannten Energieträger oder Wärme (Dampf oder Warmwasser), die aus den in § 1 Abs. 3 genannten Energieträgern erzeugt wurde, liefern.
 (2) 1. Über Antrag des Vergütungsberechtigten wird je Kalenderjahr (Wirtschftsjahr (Anm.: richtig: Wirtschaftsjahr)) der Betrag vergütet, der den in § 1 genannten Anteil am Nettoproduktionswert übersteigt. Der Antrag hat die im Betrieb verbrauchte Menge an den in § 1 Abs. 3 genannten Energieträgern und die in § 1 genannten Beträge zu enthalten. Er ist spätestens bis zum Ablauf von fünf Jahren ab Vorliegen der Voraussetzungen für die Vergütung zu stellen. Der Antrag gilt als Steuererklärung. Der Antrag ist mit Bescheid zu erledigen und hat den Vergütungsbetrag in einer Summe auszuweisen.
@@ -44,9 +44,9 @@ language_status: "official"
   - e) für Heizöl leicht, mittel, schwer nach § 1 Abs. 3 Z 4 lit. b 15 €/1000 kg;
   - f) für Flüssiggas nach § 1 Abs. 3 Z 4 lit. c 7,5 €/1000 kg.
 Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 € gutgeschrieben.
-- 3. Betriebe, die im vorangegangenen Kalenderjahr (Wirtschaftsjahr) einen Anspruch auf Energieabgabenvergütung geltend gemacht haben, können nach Ablauf von sechs Monaten nach Beginn des folgenden Kalenderjahres (Wirtschaftsjahres) einen Antrag auf Vergütung von 5 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) stellen. Der entsprechende Betrag wird bei der Vergütung für das gesamte Kalenderjahr (Wirtschaftsjahr) abgezogen.
+- 3. Betriebe, die für das vorangegangene Kalenderjahr (Wirtschaftsjahr) Anspruch auf Energieabgabenvergütung haben, können für das auf dieses folgende Kalenderjahr (Wirtschaftsjahr) einen Antrag auf Vorausvergütung in der Höhe von 5 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) stellen. Für jedes Kalenderjahr (Wirtschaftsjahr) darf nur ein Antrag auf Vorausvergütung eingebracht werden. Der Antrag auf Vorausvergütung darf frühestens gemeinsam mit dem Antrag auf Energieabgabenvergütung für das vorangegangene Kalenderjahr (Wirtschaftsjahr) eingebracht werden und ist mit Bescheid zu erledigen. Die Entscheidung über den Antrag auf Vorausvergütung setzt das Vorliegen eines Bescheids nach Z 1 für das vorangegangene Kalenderjahr (Wirtschaftsjahr) voraus. Der Betrag der Vorausvergütung wird bei der Vergütung für das gesamte Kalenderjahr (Wirtschaftsjahr) abgezogen.
 (3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozess Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus den in § 1 Abs. 3 genannten Energieträgern erfolgt und die verwendete Menge an den in § 1 Abs. 3 genannten Energieträgern vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
-(4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
+(4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer des Vergütungsberechtigten zuständigen Finanzamt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40196817","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -56,7 +56,7 @@ Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 �
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß § 3 Abs. 2 des Erdgasabgabegesetzes, auf Vergütung der Kohleabgabe gemäß § 3 Abs. 2 des Kohleabgabegesetzes oder auf Vergütung der Mineralölsteuer nach dem Mineralölsteuergesetz 1995 besteht oder der Energieträger als Treibstoff verwendet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218258","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40243168","since":"2022-04-14","amended_by":"BGBl. I Nr. 46/2022"} -->
 
 § 4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
 § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 1 und § 3 Z 1 in der Fassung des BGBl. I Nr. 158/2002 ist auf Sachverhalte anzuwenden, die nach dem 31. Dezember 2001 und vor dem 1. Jänner 2003 stattfinden.
@@ -69,6 +69,7 @@ Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00872 €/m3 ve
 Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00717 €/m3 verbrauchtes Erdgas bzw. von 0,0006 €/kWh verbrauchte elektrische Energie nicht vergütet.
 (7) Die §§ 2 und 3, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind vorbehaltlich der Genehmigung durch die Europäische Kommission auf Vergütungsanträge anzuwenden, die sich auf einen Zeitraum nach dem 31. Dezember 2010 beziehen.
 (8) § 1 Abs. 3 Z 2 und § 2 Abs. 2 Z 2 lit. b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, finden ab dem Zeitpunkt Anwendung, zu dem § 2 Abs. 1 Z 1 Erdgasabgabegesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 anwendbar ist. (Anm. 1) Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen. In diesem Fall sind die genannten Bestimmungen am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
+(9) § 2 Abs. 2 Z 3 und § 2 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2022, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2022 ist frühestens auf Anträge auf Vorausvergütung für das Kalenderjahr 2022 und abweichende Wirtschaftsjahre, die im Jahr 2022 beginnen oder enden, anwendbar, wobei für Anträge auf Vorausvergütung für die Kalenderjahre 2022 bis 2023 und abweichende Wirtschaftsjahre, die in diesen Kalenderjahren beginnen oder enden, eine Vorausvergütung in der Höhe von bis zu 25 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) beantragt werden kann. Auf Anträge auf Vorausvergütung, die sich auf vor diesen Zeiträumen gelegene Sachverhalte beziehen, findet § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 weiterhin Anwendung.
 (______________________
 Anm. 1: Der Zeitpunkt der Anwendung von § 1 Abs. 3 Z 2 und § 2 Abs. 2 Z 2 lit. b in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird infolge der Verschiebung der Anwendbarkeit von § 2 Abs. 1 Z 1 Erdgasabgabegesetz verschoben. Die Erdgas betreffenden Regelungen in § 1 Abs. 3 und § 2 Abs. 2 Z 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017, bleiben vorerst anwendbar, (vgl. BGBl. II Nr. 440/2019).)
 
