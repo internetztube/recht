@@ -13,7 +13,7 @@ language_status: "official"
 # Düngemittelverordnung 2004
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40213564","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40243736","since":"2022-04-14","amended_by":"BGBl. II Nr. 155/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -47,7 +47,8 @@ verantwortlich ist;
 - 21. „Charge“: Menge eines Produktes aus gleichem Produktionsprozess;
 - 22. „Partie“: die räumlich zuordenbare Einheit einer Charge, von der angenommen wird, dass sie die gleichen Merkmale besitzt;
 - 23. „Wirtschaftsdünger“: tierische Ausscheidungen, Stallmist, Gülle und Jauche sowie Stroh und ähnliche Reststoffe aus der pflanzlichen Produktion, denen keine Nährstoffe zugesetzt wurden und welche Pflanzennährstoffe enthalten und dazu bestimmt sind, unmittelbar oder mittelbar Pflanzen zugeführt zu werden, um deren Wachstum zu fördern, deren Qualität zu verbessern oder deren Ertrag zu erhöhen;
-- 24. „Kennzeichnung“: Angaben, Abbildungen oder Zeichen, einschließlich Hersteller- oder Handelsmarken, die sich auf Produkte beziehen und auf Verpackungen, Behältnissen, Schriftstücken, Tafeln, Etiketten, Ringen oder Verschlüssen jeglicher Art angebracht sind und Produkte begleiten oder sich auf Produkte beziehen sowie sonstige Informationen, die Produkte betreffen und dem Abnehmer durch sonstiges Begleit- oder Werbematerial schriftlich oder in anderer Form, einschließlich über moderne technologische Mittel zur Verfügung gestellt werden.
+- 24. „Kennzeichnung“: Angaben, Abbildungen oder Zeichen, einschließlich Hersteller- oder Handelsmarken, die sich auf Produkte beziehen und auf Verpackungen, Behältnissen, Schriftstücken, Tafeln, Etiketten, Ringen oder Verschlüssen jeglicher Art angebracht sind und Produkte begleiten oder sich auf Produkte beziehen sowie sonstige Informationen, die Produkte betreffen und dem Abnehmer durch sonstiges Begleit- oder Werbematerial schriftlich oder in anderer Form, einschließlich über moderne technologische Mittel zur Verfügung gestellt werden;
+- 25. „EU-Düngeprodukte“: Düngeprodukte, deren Inverkehrbringen den Anforderungen der Verordnung (EU) 2019/1009 mit Vorschriften für die Bereitstellung von EU-Düngeprodukten auf dem Markt und zur Änderung der Verordnungen (EG) Nr. 1069/2009 und (EG) Nr. 1107/2009 sowie zur Aufhebung der Verordnung (EG) Nr. 2003/2003, ABl. Nr. L 170 vom 25.6.2019 S. 1, unterliegt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40213565","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
@@ -82,6 +83,14 @@ verantwortlich ist;
 - 1. vom Inhalt nicht angegriffen werden und keine gefährlichen Verbindungen entstehen,
 - 2. den Beanspruchungen, denen sie erfahrungsgemäß ausgesetzt sind, zuverlässig standhalten und
 - 3. diesen Anforderungen auch nach wiederholtem Gebrauch entsprechen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40243739","since":"2022-04-14","amended_by":"BGBl. II Nr. 155/2022"} -->
+
+**Werbung**
+§ 4a. (1) Für Düngemittel, die nicht in Verkehr gebracht werden dürfen, darf nicht geworben werden.
+(2) In der Werbung dürfen keine irreführenden Informationen in Form von Texten oder Grafiken enthalten sein, insbesondere hinsichtlich möglicher Risiken für die Gesundheit von Mensch oder Tier oder für die Umwelt.
+(3) In der Werbung dürfen nur solche technischen Aussagen – insbesondere betreffend Inhaltsstoffe, chemische Reaktion, Verwendung, Handhabung oder Lagerung – verwendet werden, die nachweislich zutreffend sind:
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40163844","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
@@ -176,7 +185,7 @@ verantwortlich ist;
 - 3. der Düngemittelgebührentarif, BGBl. II Nr. 35/1999.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40213567","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40243737","since":"2022-04-14","amended_by":"BGBl. II Nr. 155/2022"} -->
 
 **Anlage 1**
 **Typen**
@@ -247,7 +256,7 @@ Gesamtstickstoff, Acetylendiharnstoff, 3-Methylpyrazol, 1H-1,2,4-Triazol, Nitrat
 Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, Ammonsulfatsalpeter, Dicyandiamid, Dimethylpyrazolphosphat (DMPP), Acetylendiharnstoff, 3-Methylpyrazol 1H-1,2,4-Triazol, Calciumcyanamid, Harnstoff, Crotonylidendiharnstoff, Isobutylidendiharnstoff, Formaldehydharnstoff, Oxamid, Calciumsulfat, Calciumcarbonat, Calciumchlorid, Magnesiumcarbonat, Dolomit, Calciumoxid, Magnesiumsulfat sowie sämtliche für den Typ „Mineralischer Spurennährstoffdünger“ erlaubte Ausgangsstoffe.
 **4. Besondere Bestimmungen:**
 - – Bei einem Gehalt von mehr als 1% einer zur Herstellung erlaubten Stickstoffform ist diese ihrem Stickstoffgehalt nach anzugeben.
-- – Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 20%
+- – Höchstgehalt an Ammoniumnitrat-N: 28% bei Abgabe an Landwirte, Gewerbetreibende und sonstige Berechtigte gemäß Nr. 57 Abs. 2 der Entscheidung Nr. 1348/2008/EG, ABl. Nr. L 348 vom 24.12.2008 S. 108; ansonsten ein Höchstgehalt an Ammoniumnitrat-N von 16 %.
 - – Bei kalkammonsalpeter(KAS)-hältigen Düngemitteln beträgt der Mindestgehalt an Calciumcarbonat oder Dolomit 20%, wobei diese Carbonate einen Reinheitsgrad von mindestens 90% aufweisen müssen. Die Mindestgehalte der angegebenen Gehalte an CaO oder CaCO3 gelten auch dann als erreicht, wenn das Düngemittel anstelle eines Teiles basischen CaO einen Teil basischen MgO und anstelle eines Teiles CaCO3 einen Teil MgCO3 enthält.
 - – Biurethöchstgehalt: Gesamt-Stickstoff x 0,03.
 - – Bei flüssigen Stickstoffdüngern ist ein Hinweis über die richtige Anwendung, Lagerung und Sicherheitsbestimmungen zu geben.
@@ -360,7 +369,7 @@ Organische Dünger bestehen aus einem oder mehreren Ausgangsstoffen (organische 
 **a) tierische Ausgangsstoffe:**
 Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Seevogelguano, Fledermausguano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
 **b) pflanzliche Ausgangsstoffe:**
-Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
+Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rinden und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
 **4. Besondere Bestimmungen:**
 - – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
 - – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
@@ -406,15 +415,15 @@ Sämtliche bei organischen und mineralischen Düngemitteln angeführte Ausgangss
 - – Übersteigt der Gehalt an Isobutylidendiharnstoff, Crotonylidendiharnstoff, Oxamid oder Formaldehydharnstoff ein Drittel des Gehaltes an Gesamtstickstoff, ist der Kennzeichnungshinweis „enthält Langzeitstickstoff“ unter Angabe des Gehaltes anzubringen.
 - – Die Herstellung, Aufmachung und Kennzeichnung von Düngemitteln mit tierischen Ausgangsstoffen haben den Anforderungen der Verordnung (EG) Nr. 1069/2009 und der darauf beruhenden Verordnung (EU) Nr. 142/2011, ABl. Nr. L 54 vom 26.02.2011, zu entsprechen. Insbesondere dürfen solche Düngemittel nicht zu Verwechslungen mit Futtermitteln führen und haben entsprechende Hinweise bezüglich ihrer sachgerechten Verwendung zu enthalten; die Anforderungen an die Zumischung von Beistoffen sowie die festgelegten Anwendungsbeschränkungen sind einzuhalten. Herstellungsbetriebe bedürfen einer Registrierung oder Zulassung nach dem Tiermaterialiengesetz, BGBl. I Nr. 141/2003.
 **11. Kultursubstrate**
-**1. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
+1. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:
 | Parameter | Anforderungen |
-| pH-Bereich (CaCl2) | 4 – 7 |
-| Salzgehalt (g/l FM) | 3 |
-| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40213567/image001.png 80% der Kontrolle |
+| pH-Bereich (CaCl2) | 5 – 7,5 |
+| Salzgehalt (g/l FM) | Kultursubstrate für Pflanzen mit geringem und mittlerem Nährbedarf 1,5 Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf 4 |
+| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse ≥ 80% der Kontrolle |
 | Keimrate in % | 100 |
 | Keimverzögerung in Tagen | 0 im Vergleich zur Kontrolle |
-| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40213567/image002.png 3 je Liter |
-| Korngröße in mm | /Dokumente/Bundesnormen/NOR40213567/image002.png 50 |
+| Keimfähige Samen und austriebsfähige Pflanzenteile | ≤ 3 je Liter |
+| Korngröße in mm | Kultursubstrate für Pflanzen mit geringem und mittlerem Nährbedarf 20 Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf und Kultursubstrate für Sonderkulturen 40 |
 pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2O oder K).
 **2. Ausgangsstoffe:**
 Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu und Huminsäure.
@@ -441,7 +450,7 @@ CAT = Calciumchlorid/DTPA-Extrakt zB für die verfügbaren Gehalte von Stickstof
 – Bodenkrümler: Silikatkolloide;
 – Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
 – alle Ausgangsstoffe, die für den Typ organischer Dünger (Z 8) zulässig sind;
-– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
+– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Gesteinsmehl.
 **2. Besondere Bestimmungen:**
 Jene Bestandteile oder Wirkstoffe, durch die der Boden biotisch, chemisch oder physikalisch beeinflusst wird, sind anzugeben.
 Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
@@ -449,15 +458,15 @@ Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pfla
 **1. Typenbestimmende Bestandteile:**
 Jene Bestandteile oder Wirkstoffe, durch die organische Stoffe aufbereitet werden oder die auf die Pflanze einwirken, sind anzugeben.
 **2. Ausgangsstoffe:**
-Pflanzliche Stoffe, insbesondere Extrakte daraus, mit geringem Nährstoffgehalt sowie sonstige homöopathische Zubereitungen; alle für organisch-mineralische Düngemittel erlaubte Ausgangsstoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen, Huminstoffe; Rhizobien zur Beimpfung von Fabaceen (Hülsenfrüchtlern).
-Als Pflanzenhilfsmittel gelten auch Produkte, die in der Bundesrepublik Deutschland als Pflanzenstärkungsmittel in Verkehr gebracht werden dürfen.
+Pflanzliche Stoffe, insbesondere Extrakte mit Wasser oder mit überkritischem CO2, mit geringem Nährstoffgehalt sowie sonstige homöopathische Zubereitungen; alle für organisch-mineralische Düngemittel erlaubte Ausgangsstoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen, Huminstoffe; Rhizobien zur Beimpfung von Fabaceen (Hülsenfrüchtlern).
+Als Pflanzenhilfsmittel gelten auch Produkte, die in der durch das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit der Bundesrepublik Deutschland gemäß § 45 Abs. 3 Pflanzenschutzgesetz (PflSchG) veröffentlichen Liste der Pflanzenstärkungsmittel angeführt sind.
 **3. Besondere Bestimmungen:**
 - – Für Rhizobiumpräparate gelten folgende Mindesterfordernisse:
 mindestens 109 lebensfähige und kulturartspezifische Rhizobien pro Gramm Produkt, maximal 105 kontaminierende Pilze und andere Bakterien pro Gramm Produkt.
 - – Bei der Verwendung von pflanzlichen Stoffen ist die Art der Pflanze anzugeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40213568","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40243738","since":"2022-04-14","amended_by":"BGBl. II Nr. 155/2022"} -->
 
 **Anlage 2**
 **Besondere Anforderungen**
@@ -504,8 +513,10 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 | Campylobacter sp. | nicht nachweisbar in 50g Probe |
 | Listeria monocytogenes | nicht nachweisbar in 50g Probe |
 **4. Fremd- und Ballaststoffe**
-| Glas, Metalle und Kunststoffe 2 mm | 0,4 Mass.-% |
-| Kunststoffe 2 mm | 0,1 Mass.-% |
+| Summe aus Glas, Metall und Kunststoff 2 mm | 0,4 Mass.-% |
+| Kunststoff 2 mm | 0,1 Mass.-% |
+| Metall 2 mm | 0,2 Mass.-% |
+| Glas 2 mm | 0,2 Mass.-% |
 **III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän**
 | Produkt | Gehalt | Kennzeichnung |
 | Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel | Chlorid zwischen 2% und 10% | „minderchloridhältig“ |
@@ -524,6 +535,7 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 - – Produkte, die bestimmungsgemäß mittels Spritz- oder Sprühverfahren ausgebracht werden, sind mit dem Hinweis „Spritz-/Sprühnebel nicht einatmen“ zu kennzeichnen.
 - – Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
 - – Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis „Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!“ gekennzeichnet sind.
+- – Bei Düngemitteln, die elementaren Schwefel enthalten, ist der Sicherheitshinweis: „Darf nicht in Gülle eingerührt werden“ oder ein ähnlicher Hinweis anzugeben.
 V. Verbote
 Folgende Stoffe dürfen in Produkten nicht enthalten sein:
 - 1. Stoffe, die der Gefahrenklasse Keimzell-Mutagenität, (Kategorie 1A, 1B oder 2), der Gefahrenklasse Karzinogenität (Kategorie 1A, 1B oder 2) oder der Gefahrenklasse Reproduktionstoxizität (Kategorie 1A, 1B oder 2) im Sinne der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008 S. 1, zuzuordnen sind;
