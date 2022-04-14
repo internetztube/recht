@@ -23,12 +23,13 @@ language_status: "official"
 (4) Für die Durchführung der Bodenschätzung ist das Finanzamt Österreich zuständig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40143635","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40243295","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
 
 § 2. (1) Die Musterstücke der Bodenschätzung (§ 5) sind in Zeitabschnitten von dreißig Jahren zu überprüfen. Die Überprüfung hat sich darauf zu erstrecken, ob und in welchem Umfang sich das Ertragsverhältnis der Bodenflächen innerhalb des Bundesgebietes zueinander verschoben hat.
 (2) Im Zusammenhang mit der Überprüfung nach Abs. 1 sind auch die Ergebnisse der Bodenschätzung zu überprüfen. Hiebei ist auch zu erheben, inwieweit die den Bodenschätzungsergebnissen zugrunde gelegten Gegebenheiten noch mit der Natur übereinstimmen.
 (3) Ergibt die Überprüfung nach Abs. 2, daß eine wesentliche und nachhaltige Änderung der Ertragsfähigkeit eingetreten ist, so sind die Bodenschätzungsergebnisse dementsprechend abzuändern. Die Ergebnisse der Abänderung sind in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3) zu erfassen.
 (4) Die Abänderung wirkt vom Beginn des der Überprüfung nachfolgenden Kalenderjahres.
+(5) Abweichend von Abs. 1 hat die nächste Überprüfung der Musterstücke der Bodenschätzung nur hinsichtlich der klimatischen Verhältnisse (§ 1 Abs. 2 Z 2) zu erfolgen. Die Musterstücke sind bis spätestens 31. Dezember 2027 neu kundzumachen. Anschließend sind sämtliche nicht als Musterstücke ausgewählte landwirtschaftlich genutzte Bodenflächen unter Zugrundelegung dieser Kundmachung zu ändern und die Ergebnisse der Bodenschätzung nach den Vorschriften des § 11 unter Außerachtlassung des § 11 Abs. 3 so aufzulegen, dass die Auflagefrist spätestens mit 31. Dezember 2028 endet.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12045058","since":"1970-08-07"} -->
@@ -116,7 +117,7 @@ zuzuordnen, dabei sind Nutzungen, die den natürlichen Ertragsbedingungen nicht 
 (5) Das Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft hat zur Unterstützung der Bodenschätzung die digitalen Daten der Bodenkartierung auf Anforderung an den Bundesminister für Finanzen zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12045066","since":"1970-08-07"} -->
+<!-- {"label":"§ 11","id":"NOR40243296","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
 
 § 11. (1) Die Ergebnisse der Bodenschätzung einschließlich der gemäß § 2 Abs. 2 und 3 durchgeführten Überprüfungen und der gemäß § 3 durchgeführten Nachschätzungen sind zur allgemeinen Einsichtnahme aufzulegen.
 (2) Ergebnisse im Sinne des Abs. 1 sind die Feststellungen, die zur Beschreibung und Kennzeichnung der Bodenflächen nach
@@ -124,9 +125,9 @@ zuzuordnen, dabei sind Nutzungen, die den natürlichen Ertragsbedingungen nicht 
 - 2. der Ertragsfähigkeit,
 - 3. der Abgrenzung
 getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3) niedergelegt sind.
-(3) Die Einsichtnahme nach Abs. 1 hat grundsätzlich in den Diensträumen des Finanzamtes zu erfolgen. Die Frist zur Einsichtnahme beträgt einen Monat. Innerhalb dieser Frist hat jedoch an einem Werktag unter Anwesenheit eines zur Auskunftsleistung befähigten Bediensteten der Finanzverwaltung die Einsichtnahme in geeigneten Räumen der betreffenden Gemeinde zu erfolgen, sofern diese Gemeinde nicht mit der Sitzgemeinde des Finanzamtes ident ist. Die Einsichtnahme innerhalb der Gemeinde ist bis auf zwei bzw. drei Tage zu erweitern, wenn die von der Einsichtnahme betroffenen Flächen 500 ha bzw. 1000 ha überschreiten.
-(4) Das Finanzamt hat vor Beginn dieser Frist den Beginn und das Ende sowie den Ort der Einsichtnahme öffentlich bekanntzugeben. Hiebei ist gleichzeitig bekanntzugeben, an welchen Tagen und in welchen Räumen die Einsichtnahme in der Gemeinde stattfindet. Ferner ist hiebei bekanntzugeben, binnen welcher Frist und bei welcher Behörde ein Rechtsmittel gegen die zur Einsicht aufgelegten Ergebnisse eingebracht werden kann. Die öffentliche Bekanntmachung hat durch Anschlag in den Diensträumen des Finanzamtes und der zuständigen Gemeinde zu erfolgen. Überdies ist von der Einsichtnahme die örtlich zuständige gesetzliche berufliche Vertretung der Land- und Forstwirte zu verständigen.
-(5) Abweichend von den Bestimmungen des Abs. 4 ist die öffentliche Bekanntmachung durch Benachrichtigung aller Betroffenen zu ersetzen, wenn die von der Einsichtnahme betroffenen Flächen 50 ha nicht übersteigen. Der Tag der Zustellung der Benachrichtigung gilt dann als Beginn der Einsichtnahmefrist.
+(3) Nach Beendigung der Schätzungsarbeiten sind vor Beginn der Bekanntgabe im Wege des Auflageverfahrens die Ergebnisse der Schätzung den Grundeigentümern öffentlich zu präsentieren und ist diesen Gelegenheit zur Stellungnahme zu geben. Das Finanzamt hat den Ort, die Zeit und den Beginn dieser Präsentation allgemein bekannt zu geben. Überdies sind die betroffene Gemeinde und die örtlich zuständige gesetzliche berufliche Vertretung der Land- und Forstwirte zu verständigen. Die von der Schätzung betroffene Gemeinde ist verpflichtet, dafür geeignete Räumlichkeiten zur Verfügung zu stellen sowie das Finanzamt hinsichtlich der Bekanntgabe von Ort, Zeit und Beginn zu unterstützen.
+(4) Die Auflage hat einen Monat zu dauern und hat in elektronischer Form zu erfolgen. Dazu sind Schätzungsreinbuch und Schätzungsreinkarten in elektronischer Form ersichtlich zu machen oder zur Abfrage bereit zu halten. Die dauerhafte Nachvollziehbarkeit der Kundmachungsdaten in inhaltlicher und zeitlicher Hinsicht ist sicherzustellen. Für jeden Tag, an dem die Erreichbarkeit nicht mindestens 23 Stunden gegeben ist, verlängert sich die Auflagefrist jeweils um einen Tag.
+(5) Der Beginn der Auflagefrist sowie die Webadresse sind vom Finanzamt öffentlich bekannt zu geben.
 (6) Die zur Einsicht aufgelegten Schätzungsergebnisse sind ein gesonderter Feststellungsbescheid im Sinne des § 185 der Bundesabgabenordnung (BGBl. Nr. 194/1961). Die Bekanntgabe dieser Feststellung gilt mit Ablauf des letzten Tages der Frist als erfolgt.
 
 ## § 12
@@ -171,7 +172,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40224276","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40243297","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -188,6 +189,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (9) § 1 Abs. 4, § 4 Abs. 3, § 5 Abs. 4 und § 16a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten am 1. Jänner 2021 in Kraft.
 (10) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (11) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
+(12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2022 ist erstmals für Auflegungen anzuwenden, die nach dem 31. Dezember 2023 erfolgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
