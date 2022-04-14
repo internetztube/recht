@@ -467,12 +467,14 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (4) Verordnungen gemäß Abs. 2 sind in geeigneter Weise, wie etwa mittels Megaphon kundzumachen und treten unmittelbar nach ihrer Verlautbarung in Kraft. Die Sicherheitsbehörde hat dafür zu sorgen, daß die Untersagung des Betretens möglichen Betroffenen zur Kenntnis gelangt. Die Verordnung ist aufzuheben, sobald keine Gefahr mehr besteht, und tritt jedenfalls sechs Stunden nach ihrer Erlassung außer Kraft.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40185355","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 36a","id":"NOR40243226","since":"2022-04-14","amended_by":"BGBl. I Nr. 50/2022"} -->
 
 **Schutzzone**
 § 36a. (1) Die Sicherheitsbehörde kann einen bestimmten Ort, an dem überwiegend minderjährige Menschen in besonderem Ausmaß von auch nicht unmittelbar gegen sie gerichteten strafbaren Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbaren Handlungen nach dem Suchtmittelgesetz bedroht sind mit Verordnung zur Schutzzone erklären. Die Schutzzone umfasst ein Schutzobjekt, insbesondere Schulen, Kindergärten und Kindertagesheime sowie einen genau zu bezeichnenden Bereich im Umkreis von höchstens 150m um dieses Schutzobjekt und ist nach Maßgabe der Erfordernisse eines wirkungsvollen Schutzes festzulegen.
-(2) Verordnungen nach Abs. 1 haben die genaue Bezeichnung der Schutzzone in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf bestimmte Zeiträume einzuschränken, wenn dies die Gewährleistung eines wirksamen Schutzes nicht beeinträchtigt. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls sechs Monate nach ihrem Wirksamwerden außer Kraft.
+(1a) Die Sicherheitsbehörde kann einen bestimmten Ort, an dem auf Grund bestimmter Tatsachen zu befürchten ist, dass es an diesem Ort zu einer Störung der Funktionsfähigkeit der kritischen Infrastruktur des öffentlichen Gesundheitsdienstes (§ 22 Abs. 1 Z 6) kommen wird, mit Verordnung zur Schutzzone erklären. Die Schutzzone umfasst diese kritische Infrastruktur (Schutzobjekt) sowie einen genau zu bezeichnenden Bereich im Umkreis von höchstens 150m um dieses Schutzobjekt und ist nach Maßgabe der Erfordernisse eines wirkungsvollen Schutzes festzulegen.
+(2) Verordnungen nach Abs. 1 und Abs. 1a haben die genaue Bezeichnung der Schutzzone in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf bestimmte Zeiträume einzuschränken, wenn dies die Gewährleistung eines wirksamen Schutzes nicht beeinträchtigt. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls sechs Monate nach ihrem Wirksamwerden außer Kraft.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, anzunehmen ist, dass er im Anwendungsbereich der Verordnung nach Abs. 1 strafbare Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbare Handlungen nach dem Suchtmittelgesetz begehen werde, das Betreten der Schutzzone nach Abs. 1 zu verbieten und ihn gegebenenfalls aus derselben wegzuweisen. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
+(3a) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen anzunehmen ist, dass er durch sein Verhalten im Anwendungsbereich der Verordnung nach Abs. 1a die Funktionsfähigkeit des öffentlichen Gesundheitsdienstes (Abs. 1a) stören werde, das Betreten der Schutzzone nach Abs. 1a zu verbieten und ihn gegebenenfalls aus derselben wegzuweisen. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
 (4) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich zur Kenntnis zu bringen und von dieser binnen 48 Stunden zu überprüfen. Liegen die Voraussetzungen für die Anordnung des Betretungsverbotes nicht mehr vor, so hat die Sicherheitsbehörde dieses dem Betroffenen gegenüber unverzüglich aufzuheben und ihm die Aufhebung mitzuteilen. Das Betretungsverbot endet jedenfalls mit Ablauf des 30. Tages nach seiner Anordnung.
 
 ## § 36b
@@ -1405,7 +1407,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40239010","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 94","id":"NOR40243227","since":"2022-04-14","amended_by":"BGBl. I Nr. 50/2022"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1465,12 +1467,13 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (52) Die §§ 6 Abs. 1, 57 Abs. 1 Z 2, 84 Abs. 1a, 91a Abs. 2, 91b Abs. 2 und 96 Abs. 10, die Bezeichnung des 4. Abschnitts des 2. Hauptstücks des 3. Teils sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten mit 1. Dezember 2021 in Kraft. Gleichzeitig tritt der bisherige 4. Abschnitt des 2. Hauptstücks des 3. Teils außer Kraft.
 (53) § 53 Abs. 3a und 3c sowie § 58e Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (54) Die §§ 24 Abs. 1 Z 4 und 5, 35 Abs. 1 Z 5 lit. a, c und d, 57 Abs. 1 Z 8a und 9 sowie 65 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 79 Abs. 2 der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU, ABl. Nr. L 312 vom 07.12.2018 S. 56, in der Fassung der Verordnung (EU) 2019/818, ABl. Nr. L 135 vom 22.05.2019 S. 85, festgelegten Tag in Kraft.
+(55) § 36a Abs. 1a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Die Änderung des § 36a Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. § 94a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 94a","id":"NOR40243228","since":"2022-04-14","amended_by":"BGBl. I Nr. 50/2022"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 94a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 94a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
