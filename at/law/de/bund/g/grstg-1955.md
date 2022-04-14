@@ -226,12 +226,13 @@ Die Steuermeßzahl beträgt:
   - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 3 650 Euro des Einheitswertes auf 1 vom Tausend.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12042553","since":"1977-06-23","amended_by":"BGBl. Nr. 320/1977"} -->
+<!-- {"label":"§ 20","id":"NOR40243301","since":"2022-04-14","amended_by":"BGBl. I Nr. 45/2022"} -->
 
 **§ 20. Hauptveranlagung.**
 (1) Die Steuermeßbeträge sind im Anschluß an die Hauptfeststellung der Einheitswerte (§ 20 des Bewertungsgesetzes 1955) allgemein festzusetzen (Hauptveranlagung).
 (2) Der Hauptveranlagung ist der Einheitswert zugrunde zu legen, der auf den Hauptfeststellungszeitpunkt (§ 20 Abs. 2 des Bewertungsgesetzes 1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Einheitswertbescheid getroffenen Feststellungen.
 (3) Die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge werden erst mit den im § 20 Abs. 3 erster Satz des Bewertungsgesetzes 1955 genannten Zeitpunkten wirksam. Bis zu diesen Zeitpunkten gilt die bisherige Veranlagung, soweit nicht die Voraussetzungen für die Durchführung von Fortschreibungsveranlagungen oder Nachveranlagungen gemäß §§ 21 und 22 des Grundsteuergesetzes 1955 gegeben sind; beim Vorliegen der erwähnten Voraussetzungen sind Fortschreibungsveranlagungen und Nachveranlagungen der Grundsteuermeßbeträge auch zu den Hauptfeststellungszeitpunkten gemäß Abs. 1 Z 1 durchzuführen.
+(4) Bei der im Anschluss an die Hauptfeststellung gemäß § 20d des Bewertungsgesetzes 1955 durchzuführenden Hauptveranlagung werden die Grundsteuermessbeträge zum Hauptfeststellungszeitpunkt wirksam.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40013785","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
