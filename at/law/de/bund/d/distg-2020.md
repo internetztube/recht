@@ -76,10 +76,10 @@ Der Ermittlung des Orts der Erbringung einer Onlinewerbeleistung anhand der IP-A
 (3) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40218647","since":"2019-10-23"} -->
+<!-- {"label":"§ 8","id":"NOR40243221","since":"2022-04-14","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Schlussbestimmungen**
 § 8. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Der Bundesminister für Finanzen hat in regelmäßigen Abständen, erstmals zum 31. Dezember 2021, die Besteuerung von Onlinewerbeleistungen im Sinne dieses Bundesgesetzes im Hinblick auf ihre Anwendung, die Gleichmäßigkeit der Besteuerung und Vollziehung sowie ihre Auswirkungen auf Unternehmen im Lichte von allfälligen umfassenderen Maßnahmen für die Besteuerung der digitalen Wirtschaft auf EU-Ebene oder OECD-Ebene zu evaluieren.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(4) Aus dem Aufkommen der Digitalsteuer sind jährlich 15 Millionen Euro zur Finanzierung des digitalen Transformationsprozesses österreichischer Medienunternehmen einzusetzen.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 51/2022)
