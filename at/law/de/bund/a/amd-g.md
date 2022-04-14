@@ -985,7 +985,7 @@ Die Maßnahmen müssen objektiv notwendig sein, auf nichtdiskriminierende Weise 
 (5) Die Regulierungsbehörde hat einen audiovisuellen Mediendienst gemäß § 9 Abs. 1 jedenfalls bis zu einer Dauer von fünf Jahren zu untersagen, wenn bei der Anzeige bewusst unrichtige Angaben gemacht wurden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40229217","since":"2021-01-01","amended_by":"BGBl. I Nr. 150/2020"} -->
+<!-- {"label":"§ 64","id":"NOR40243181","since":"2022-04-14"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 64. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 6 000 Euro zu bestrafen, wer
@@ -1012,6 +1012,11 @@ nicht nachkommt.
 - 3. einen anzeigepflichtigen audiovisuellen Mediendienst (§ 9 Abs. 1) entgegen § 9 Abs. 7 oder § 63 Abs. 4 Z 2 oder Abs. 5 anbietet,
 - 4. entgegen einer gemäß § 56 oder § 57 erlassenen Verordnung audiovisuelle Mediendienste weiter verbreitet oder
 - 5. als Betreiber eines Kommunikationsdienstes entgegen einer gemäß § 56 erlassenen Verordnung einen audiovisuellen Mediendienst überträgt.
+(3a) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen unmittelbar anwendbaren Sanktionsmaßnahmen der Europäischen Union
+- 1. als Anbieter eines Kommunikationsdienstes einen audiovisuellen Mediendienst oder ein Radioprogramm überträgt oder dies ermöglicht, erleichtert oder auf andere Weise dazu beiträgt,
+- 2. als Hörfunkveranstalter nach dem PrR-G oder als Mediendiensteanbieter Sendungen, Sendereihen oder Teile von Sendungen von ausländischen Programmen übernimmt oder dies ermöglicht, erleichtert oder auf andere Weise dazu beiträgt,
+- 3. als Video-Sharing-Plattformanbieter Inhalte (Sendungen, Sendungsteile oder nutzergenerierte Videos) ausländischer Mediendiensteanbieter oder Radioveranstalter bereitstellt oder dies ermöglicht, erleichtert oder auf andere Weise dazu beiträgt, oder
+- 4. in sonstiger Weise wissentlich dazu beiträgt, die Umgehung dieser Sanktionsmaßnahmen zu bezwecken oder zu bewirken.
 (4) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen, wer entgegen § 54a Abs. 1 in Verbindung mit Abs. 2 und 3 ohne Zustimmung eines Mediendiensteanbieters Inhalte in einem von diesem angebotenen audiovisuellen Mediendienst zu kommerziellen Zwecken verändert oder überblendet.
 (5) Verwaltungsstrafen gemäß Abs. 1 bis 4 sind durch die Regulierungsbehörde zu verhängen. Die Strafgelder fließen dem Bund zu.
 
@@ -1053,7 +1058,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40238366","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 69","id":"NOR40243182","since":"2022-04-14","amended_by":"BGBl. I Nr. 55/2022"} -->
 
 **In-Kraft-Treten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. August 2001 in Kraft.
@@ -1069,3 +1074,4 @@ nicht nachkommt.
 (11) § 2, § 10 Abs. 7, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 3, § 43 Abs. 3, § 45 Abs. 1 und Abs. 4 und § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
 (12) § 2 Z 2, 3, 4a, 26a, 26b, 27, 28a, 28b, 30, 30a, 32, 34a, 35a, 35b, 37a und 37b, § 2a samt Überschrift, § 3 Abs. 3 bis 6 und 8, § 9 Abs. 1, 2, 4 und 7, § 10 Abs. 7, § 11 Abs. 2 und 6, § 30 Abs. 2 und 3, § 30a samt Überschrift, § 30b samt Überschrift, § 33, § 34 Abs. 1 und 2, § 35 Abs. 1 und 2, § 36 Abs. 1 bis 3, § 38, § 39 samt Überschrift, die Bezeichnung und Überschrift des 8. Abschnitts, § 40 samt Überschrift, § 42, § 44 Abs. 3 und 4, § 45 Abs. 1 und 2, § 47 samt Überschrift, § 52, der 9a. Abschnitt, der 9b. Abschnitt, § 56 samt Überschrift, § 60 samt Überschrift, § 61 Abs. 1, § 62a samt Überschrift, § 64, § 65 samt Überschrift, § 66 sowie § 67 Abs. 5 und 11 in der Fassung der Novelle BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. Gleichzeitig treten die Abschnittsbezeichnung und die Abschnittsüberschrift vor § 39 sowie § 48 samt Überschrift außer Kraft. § 64 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 findet nur auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben. Die in § 30b Abs. 3 und 4, § 39 Abs. 5 und § 40 Abs. 4 vorgesehenen Berichte sind erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
 (13) § 2 Z 42 und 44, § 12 Abs. 3, § 27 Abs. 4, § 27a Abs. 2, 3 und 4, § 27b Abs. 1, 2 und 3, sowie § 27c in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(14) § 64 Abs. 3a tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
