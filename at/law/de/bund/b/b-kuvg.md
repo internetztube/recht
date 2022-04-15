@@ -3280,6 +3280,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 32/2022**
 § 277. § 258 Abs. 2 Z 2 und Abs. 3e in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2022 tritt mit 1. April 2022 in Kraft.
 
+## § 278
+<!-- {"label":"§ 278","id":"NOR40243383","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 60/2022**
+§ 278. Die §§ 1 Abs. 1 Z 18, 38 und 39 sowie Abs. 2 Z 1, 2 Abs. 1 Z 5, 5 Abs. 1 Z 8a, 6 Abs. 1 Z 1, 7a Abs. 2 Z 1, 13 Abs. 1 Z 7 und 8, 19 Abs. 1 Z 7, 26 Abs. 1 Z 4, 30a, 84 Abs. 1, 93 Abs. 3a und 151a Z 1 sowie die Überschriften zu Abschnitt VI des Ersten Teiles und zum 3. Unterabschnitt des Abschnittes II des Zweiten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022 treten mit 1. Jänner 2023 in Kraft.
+
 ## § 279
 <!-- {"label":"§ 279","id":"NOR40243370","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
 
