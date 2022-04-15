@@ -533,7 +533,7 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40213423","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 33a","id":"NOR40243264","since":"2022-04-15","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Inkrafttreten von Novellen**
 § 33a. (1) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
@@ -565,6 +565,7 @@ zu bestrafen.
 (27) § 1 Abs. 2 Z 3 und 5 sowie § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2018 treten mit 1. September 2018 in Kraft.
 (28) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Arbeitnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig. Dies gilt auch für Arbeitnehmer gemäß § 1 Abs. 2.
 (29) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes kann der Arbeitnehmer einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 7a einzuhalten. In diesem Fall hat der Arbeitnehmer den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Arbeitgeber bekannt zu geben.
+(30) § 1 Abs. 2 Z 6 lit. d, § 5 Abs. 3 und 4, § 9 Abs. 4, § 12b Abs. 3, § 13 Abs. 3, § 15 Abs. 1 und 2, § 26 Abs. 2, § 27 Abs. 2 und 5, § 32b Z 8 sowie § 34, in der Fassung BGBl. I Nr. 58/2022, treten mit 1. Juni 2022 in Kraft. Gleichzeitig tritt § 27 Abs. 6 außer Kraft.
 (__________
 Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 33 Abs. 21: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
