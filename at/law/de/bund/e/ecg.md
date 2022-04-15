@@ -288,14 +288,15 @@ zu veröffentlichen.
 (2) Ein Diensteanbieter ist wegen einer Verwaltungsübertretung nach § 26 Abs. 1 nicht zu bestrafen, wenn er den gesetzmäßigen Zustand innerhalb der von der Behörde gesetzten Frist herstellt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40229307","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40243575","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **9. Abschnitt**
 **Vollzugs- und Schlussbestimmungen**
 **In-Kraft-Treten**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
 (2) § 21 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
-(3) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 148/2020 tritt mit 1. Jänner 2021 in Kraft und ist auf vor dem Inkrafttreten dieses Bundesgesetzes anhängig gewordene Streitigkeiten nicht anzuwenden.
+(3) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 148/2020 (Anm.: BGBl. I Nr. 148/2020) tritt mit 1. Jänner 2021 in Kraft und ist auf vor dem Inkrafttreten dieses Bundesgesetzes anhängig gewordene Streitigkeiten nicht anzuwenden.
+(4) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 61/2022 (Anm.: BGBl. I Nr. 61/2022) tritt mit 1. Mai 2022 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40025825","since":"2002-01-01"} -->
