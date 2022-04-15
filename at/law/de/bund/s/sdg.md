@@ -309,6 +309,11 @@ eingetragen werden.
 
 § 16j. § 6 Abs. 3 sowie § 14 Z 1, 5, 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 treten mit 1. Jänner 2021 in Kraft.
 
+## § 16k
+<!-- {"label":"§ 16k","id":"NOR40243606","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+§ 16k. § 3a Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Mai 2022 in Kraft. § 8 samt Überschrift sowie § 14 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Jänner 2023 in Kraft. Auf vor dem 1. Jänner 2023 ausgestellte Ausweiskarten ist § 8 in der bis zu diesem Bundesgesetz geltenden Fassung weiterhin anzuwenden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
