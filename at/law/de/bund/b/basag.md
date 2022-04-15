@@ -3092,7 +3092,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40239166","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 167","id":"NOR40243236","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -3104,6 +3104,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (7) § 97 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt mit 21. Juli 2019 in Kraft.
 (8) § 105c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 1. Jänner 2024 in Kraft.
 (9) § 2 Z 95 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
+(10) § 1 Abs. 4, § 3 Abs. 3, § 65 Abs. 4 und § 164 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 treten mit 12. August 2022 in Kraft.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR40234717","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
