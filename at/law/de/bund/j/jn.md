@@ -1122,11 +1122,15 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40229289","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 123","id":"NOR40243826","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Vierter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
-§ 123. Die §§ 49 und 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft und sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden.
+§ 123. (1) Die §§ 49 und 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft und sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden.
+(2) Für das Inkrafttreten der Zivilverfahrens-Novelle 2022 (ZVN 2022), BGBl. I Nr. 61/2022, gilt Folgendes:
+- 1. Die §§ 7, 8, 10, 15 bis 18 samt Überschrift, 92b samt Überschrift, 92c, 101a samt Überschrift, 109b und 118 in der Fassung der ZVN 2022 treten mit 1. Mai 2022 in Kraft. Die §§ 7, 8, 10, 15 bis 18 samt Überschrift sind auf nach dem 30. April 2022 zu bestellende fachkundige Laienrichter in Handelssachen anzuwenden. §§ 92b und 101a sind in dieser Fassung auf Klagen anzuwenden, die nach dem 30. April 2022 eingebracht werden.
+- 2. Die Verordnung der Bundesregierung vom 26. Juli 1933 über Änderungen der Gerichtsverfassung und des gerichtlichen Verfahrens (Achte Gerichtsentlastungsnovelle), BGBl. Nr. 346/1933, und die Verordnung der Minister der Justiz und des Handels vom 1. Juni 1897 über die Ernennung der fachmännischen Laienrichter aus dem Handelsstande und aus dem Kreise der Schiffahrtskundigen, RGBl. Nr. 129/1897, werden mit Ablauf des 30. April 2022 aufgehoben.
+- 3. Soweit in anderen Bundesgesetzen auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form. Dies gilt nicht für die Verwendung dieses Begriffs in Schluss- und Übergangsbestimmungen sowie in In- und Außerkrafttretensbestimmungen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216585","since":"2019-07-23"} -->

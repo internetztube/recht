@@ -4703,11 +4703,25 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 8 und Abs. 10 und 11 sinngemäß, wobei an die Stelle der die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübenden Landesgerichte die Landesgerichte als Arbeits- und Sozialgerichte treten, an die Stelle des Handelsgerichts Wien das Arbeits- und Sozialgericht Wien; das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen des Arbeits- und Sozialgerichtsgesetzes. Der Oberste Gerichtshof entscheidet durch einen nach den Grundsätzen der §§ 10 ff. ASGG zusammengesetzten Senat.
 
 ## § 619
-<!-- {"label":"§ 619","id":"NOR40229298","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 619","id":"NOR40243680","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Siebenter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
-§ 619. Die §§ 502, 549 und die Änderungen der Abschnittsbezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. Die §§ 502 und 549 sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden. § 502 Abs. 5 Z 5 in der Fassung des Bundesgesetzes 148/2020 tritt mit Ablauf des 31. Dezember 2030 außer Kraft und ist auf Verfahren, in denen die Klage nach dem 31. Dezember 2030 eingebracht wird, nicht mehr anzuwenden.
+§ 619. (1) Die §§ 502, 549 und die Änderungen der Abschnittsbezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. Die §§ 502 und 549 sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden. § 502 Abs. 5 Z 5 in der Fassung des Bundesgesetzes 148/2020 tritt mit Ablauf des 31. Dezember 2030 außer Kraft und ist auf Verfahren, in denen die Klage nach dem 31. Dezember 2030 eingebracht wird, nicht mehr anzuwenden.
+(2) Für das Inkrafttreten der Zivilverfahrens-Novelle 2022 (ZVN 2022), BGBl. I Nr. 61/2022, gilt Folgendes:
+- 1. Die §§ 64, 68, 70, 71, 73b, 75, 82, 84, 85, 180, 183, 207 bis 213, 219, 227, 236, 251, 286, 297, 299, 306, 316, 354, 357, 396, 414, 417, 418, 419, 426, 433a, 437, 460, 499, 502, 540 und 544 samt Überschriften in der Fassung der ZVN 2022 treten mit 1. Mai 2022 in Kraft. Die §§ 80 und 214 bis 217 und 219 Abs. 3 treten mit 30. April 2022 außer Kraft. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 tritt mit Ablauf des 30. April 2032 außer Kraft.
+- 2. Die §§ 1 bis 7 der Kaiserlichen Verordnung vom 14. März 1915 über die Abfassung und Unterfertigung von gerichtlichen Entscheidungen in Zivil- und Strafsachen und von Protokollen bei dauernder Verhinderung des Richters oder des Schriftführers; RGBl. Nr. 372/1915, werden mit Ablauf des 30. April 2022 aufgehoben. Sie sind auf Urteile und Beschlüsse, die vor dem 1. Mai 2022 verkündet werden, weiter anzuwenden.
+- 3. § 64 Abs. 3 letzter Satz ist in der bisher geltenden Fassung weiter anzuwenden, wenn die Gebührenpflicht vor dem 1. Mai 2022 entstanden ist.
+- 4. Die §§ 68 und 71 in der Fassung der ZVN 2022 sind anzuwenden, wenn der Beschluss erster Instanz über die Entziehung oder über die Nachzahlung der Verfahrenshilfe nach dem 30. April 2022 gefasst wird.
+- 5. Die §§ 75, 84 und 85 in der Fassung der ZVN 2022 sind auf Schriftsätze anzuwenden, die nach dem 30. April 2022 bei Gericht angebracht werden.
+- 6. § 82 in der Fassung der ZVN 2022 ist auf Verlangen anzuwenden, die nach dem 30. April 2022 gestellt werden.
+- 7. § 180 in der Fassung der ZVN 2022 ist auf Aufträge anzuwenden, die nach dem 30. April 2022 erteilt, § 183 in der Fassung der ZVN 2022 ist auf Verfügungen anzuwenden, die nach dem 30. April 2022 getroffen werden.
+- 8. Die §§ 207 bis 213 in der Fassung der ZVN 2022 sind auf Protokolle anzuwenden, die nach dem 30. April 2022 aufgenommen werden.
+- 9. Die §§ 396 und 460 in der Fassung der ZVN 2022 sind auf Anträge anzuwenden, die nach dem 30. April 2022 gestellt werden.
+- 10. Die §§ 297, 299, 306, 316, 437, 540 und 544 in der Fassung der ZVN 2022 sind auf Urkunden, Auskunftssachen und Augenscheinsgegenstände anzuwenden, die nach dem 30. April 2022 dem Gericht vorgelegt werden.
+- 11. § 357 in der Fassung der ZVN 2022 ist anzuwenden, wenn der Gutachtensauftrag nach dem 30. April 2022 erteilt wird.
+- 12. Die §§ 414, 417, 418 und 426 in der Fassung der ZVN 2022 sind auf Urteile anzuwenden, die nach dem 30. April 2022 gefällt werden.
+- 13. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 ist auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 und vor dem 1. Mai 2032 eingebracht wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
