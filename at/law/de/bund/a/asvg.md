@@ -12087,6 +12087,12 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 § 766. (1) Die §§ 351c Abs. 9a Z 2, 11, 15 und 16 sowie 735 Abs. 2 Z 2 und Abs. 3e in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2022 treten mit 1. April 2022 in Kraft.
 (2) Sofern die Preise für die vom § 351c Abs. 15 erfassten Arzneispezialitäten bis 1. Oktober 2023 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 31. Dezember 2023 ausgeschlossen.
 
+## § 767
+<!-- {"label":"§ 767","id":"NOR40243304","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 60/2022**
+§ 767. Die §§ 5 Abs. 1 Z 17 bis 19, 7 Z 4 und 53a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022 treten mit 1. Jänner 2023 in Kraft.
+
 ## § 768
 <!-- {"label":"§ 768","id":"NOR40243313","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
 

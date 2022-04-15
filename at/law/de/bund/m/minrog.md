@@ -2319,7 +2319,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (7) Zur Information der Öffentlichkeit über die Lieferkettenpolitik von Unionseinführern ist die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus befugt, die Namen der Unionseinführer, falls deren Importmengen im vorangegangenen Kalenderjahr die im Anhang I der Verordnung (EU) 2017/821 in der jeweils geltenden Fassung festgelegten Mengen erreicht haben, sowie deren Internetadressen auf der Homepage des Bundesministeriums für Landwirtschaft, Regionen und Tourismus zu veröffentlichen. Die Namen und die Internetadressen der Unionseinführer, für die die Verordnung (EU) 2017/821 nicht oder nicht mehr gilt, sind unverzüglich zu löschen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40233270","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 223","id":"NOR40243537","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2373,6 +2373,7 @@ sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfal
 (39) Das Inhaltsverzeichnis, die Überschrift zum XVI. Hauptstück und § 222c Abs. 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (40) § 222c Abs. 2 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2021 tritt am 1. Jänner 2021 in Kraft.
 (41) § 57 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
+(42) § 31, § 38, § 58 Abs. 3, § 59 Abs. 2, § 65 Abs. 3, § 77, § 93 sowie § 190 Abs. 3 in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40172333","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->
