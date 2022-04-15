@@ -970,7 +970,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ erse
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40181313","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 98","id":"NOR40243582","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1008,6 +1008,7 @@ in Kraft. Der IV. Abschnitt des Zweiten Hauptstücks tritt mit Ablauf des 30. Se
 (28) § 49a in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013 tritt mit 16. März 2013 in Kraft. Die genannte Bestimmung ist in der Fassung des Zahlungsverzugsgesetzes auf Forderungen anzuwenden, die ab dem 16. März 2013 entstehen. Auf Forderungen, die vor dem 16. März 2013 entstanden sind, sind die bisherigen Bestimmungen weiter anzuwenden.
 (29) § 67 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 tritt mit 1. Jänner 2014 in Kraft.
 (30) § 50 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
+(31) Die §§ 65 Abs. 1 Z 8, 83 und 89 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft. § 89 Abs. 4 und 5 sind auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 eingebracht wird. § 13 Abs. 3 tritt mit 30. April 2022 außer Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
