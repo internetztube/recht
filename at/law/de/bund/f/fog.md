@@ -139,13 +139,13 @@ erfolgt;
 - 13. „Wissenstransfer“: die Bereitstellung von Wissen durch Teile der Gesellschaft an andere Teile der Gesellschaft.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40239600","since":"2022-01-01","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 2c","id":"NOR40243541","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Zulässigkeit des Einsatzes bereichsspezifischer Personenkennzeichen**
 § 2c. (1) Die folgenden wissenschaftlichen Einrichtungen sind jedenfalls berechtigt bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen:
 - 1. Bundesmuseen nach dem Bundesmuseen-Gesetz 2002, BGBl. I Nr. 14/2002,
 - 2. Fachhochschulen nach dem Fachhochschul-Studiengesetz,
-- 3. die Geologische Bundesanstalt (GBA) gemäß § 18,
+- 3. die GeoSphere Austria gemäß § 1 GSAG,
 - 4. das Institute of Science and Technology – Austria gemäß § 1 ISTAG,
 - 5. natürliche Personen, Personengemeinschaften sowie juristische Personen, die Art89-Mittel
   - a) seitens des Wissenschaftsfonds (§ 2 FTFG) oder
@@ -835,14 +835,14 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (9) Zivilrechtliche Vertragsverhältnisse zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung gemäß § 26 erlöschen mit Ablauf des 31. Dezember 2015. Dies gilt auch für die Vereinbarung zwischen der Universität Wien, dem Institut für Österreichische Geschichtsforschung und dem Bundesminister für Wissenschaft und Forschung vom 24. Februar 2011 über die Sicherung der bestehenden Zusammenarbeit zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40239602","since":"2021-12-14","amended_by":"BGBl. I Nr. 205/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40243543","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
 (2) § 1 Abs. 1 Z 7, § 1 Abs. 2 Z 4, die §§ 8, 10, 13, 18 und 18a, § 22 Abs. 1, § 22 Abs. 2 Z 9, § 22 Abs. 6, § 23, § 26 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2000 treten mit 1. Juli 2000 in Kraft und die §§ 2, 3, § 13 Abs. 4, § 14 und § 21 Abs. 2 mit 1. Juli 2000 außer Kraft.
 (3) § 15 Abs. 2 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 30a tritt mit Ablauf des 31. Dezember 2000 außer Kraft.
-(4) Die Überschrift „Österreichische Nationalbibliothek“, die §§ 28, 29 und 30 in der Fassung des BGBl. I Nr. 14/2002 treten mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4a) Die Überschrift „Österreichische Nationalbibliothek“, die §§ 28, 29 und 30 in der Fassung des BGBl. I Nr. 14/2002 treten mit Ablauf des 31. Dezember 2001 außer Kraft.
 (5) Mit Ablauf des 31. Dezember 2015 treten
 - 1. § 24 samt Überschrift und § 25 sowie
 - 2. die Verordnung des Bundesministers für Wissenschaft und Forschung über die Organisationsstruktur des Österreichischen Archäologischen Instituts, BGBl. II Nr. 38/2008,
@@ -856,6 +856,7 @@ außer Kraft.
 (8) Der 2. Abschnitt samt Überschrift, die §§ 38a und 38b sowie § 39 Z 5 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (9) § 2c Abs. 2, 4 und 7, § 2d Abs. 2 Z 2 lit. c, § 2f Abs. 7, § 2e Abs. 3 Z 2 und Abs. 4, die Überschrift zu § 2g, § 2g Abs. 1, 4, 6 und 7, § 2h Abs. 2, § 2k Abs. 4, § 8 Abs. 1, § 38 Abs. 8 und § 39 Z 1 und 2 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
 (10) § 2c Abs. 1 Z 14 bis 18 § 2d Abs. 1 Z 1, Z 5 lit. b, k und l, Z 6 und 6a, Abs. 2 Z 1 lit. a und lit. c, Z 3 und § 38b in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2021, treten mit 1. Jänner 2022 in Kraft.
+(11) Das Inhaltsverzeichnis, § 2a Z 14a, § 2b Z 2 lit. a, § 31a Abs. 1 Z 2, Abs. 1a, 1b und Abs. 8 bis 11 sowie die Absatzbezeichnung des § 38 Abs. 4a in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten die Einträge zu den §§ 18 bis 23 im Inhaltsverzeichnis, § 2c Abs. 1 Z 15 sowie die §§ 18 bis 23 samt Überschriften mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40201783","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
