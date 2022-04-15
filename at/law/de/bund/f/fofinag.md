@@ -140,10 +140,11 @@ abzuschließen; hiebei ist § 60 Abs. 5 zweiter Satz des Bundeshaushaltsgesetzes
 (5) Die zentralen Einrichtungen haben ein geeignetes Monitoringsystem einzurichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40225048","since":"2020-07-25"} -->
+<!-- {"label":"§ 9","id":"NOR40243365","since":"2022-04-15"} -->
 
 **Inkrafttreten**
-§ 9. Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 3 Abs. 1 Z 1a, 2a und 4, § 10 Abs. 2 Z 2 sowie § 11 Z 1 in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeit tritt § 3 Abs. 1 Z 5 mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40225049","since":"2020-07-25"} -->
