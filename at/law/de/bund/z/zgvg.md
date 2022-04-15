@@ -28,9 +28,9 @@ language_status: "official"
 (3) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) Nr. 648/2012 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und anderen von der ESMA (European Securities and Markets Authority) beschlossene Maßnahmen im Anwendungsbereich der Verordnung (EU) Nr. 648/2012 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171414","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40243273","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
 
-**Aufsicht**
+**Auskunfts- und Ermittlungsbefugnisse der FMA und der Abwicklungsbehörde**
 § 3. (1) Die FMA ist im Rahmen der Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der Verordnung (EU) Nr. 648/2012 durch zentrale Gegenparteien unbeschadet der ihr auf Grund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse jederzeit berechtigt:
 - 1. in die Bücher, Schriftstücke und Datenträger zentraler Gegenparteien Einsicht zu nehmen und Kopien von ihnen zu erhalten;
 - 2. von zentralen Gegenparteien und ihren Organen Auskünfte zu verlangen und gemäß den Verwaltungsverfahrensgesetzen Personen vorzuladen und zu befragen;
@@ -59,7 +59,7 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern der zentralen Gegenpartei die Geschäftsführung ganz oder teilweise untersagen, es sei denn, dass dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen.
 (9) Bescheide in Verfahren gemäß der Verordnung (EU) Nr. 648/2012 gelten mit Hinterlegung bei der FMA ohne vorhergehenden Zustellversuch als im Sinne der Verordnung (EU) Nr. 648/2012 erlassen. Gegenüber den Bescheidadressaten bleiben die an die Zustellung gebundenen Fristen nach den allgemeinen Verwaltungsverfahrensvorschriften und die Regeln des Zustellgesetzes, BGBl. Nr. 200/1982, unberührt.
 (10) Besteht der Verdacht einer Übertretung gemäß § 6 Abs. 1 durch eine finanzielle Gegenpartei, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens der finanziellen Gegenpartei unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist. Im Übrigen gelten die Bestimmungen des § 22d FMABG.
-(11) Die vorstehenden Absätze werden auch im Rahmen der Überwachung und Durchsetzung von Art. 7 Abs. 9 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, durch die FMA als zuständige Behörde gemäß § 2 angewendet.
+(11) Die vorstehenden Absätze werden auch im Rahmen der Überwachung und Durchsetzung von Art. 7 Abs. 9 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, durch die FMA als zuständige Behörde gemäß § 2 angewendet.
 (12) Die FMA hat bei der Wahrnehmung ihrer Aufgaben gegenüber nichtfinanziellen Gegenparteien als zuständige Behörde gemäß Art. 10 Abs. 5 der Verordnung (EU) Nr. 648/2012 die von der nichtfinanziellen Gegenpartei vorzulegende Bescheinigung eines Wirtschaftsprüfers oder einer Wirtschaftsprüfungsgesellschaft als Nachweis gemäß Art. 10 Abs. 2 der Verordnung (EU) Nr. 648/2012 zu Grunde zu legen, es sei denn, dass sie begründete Zweifel an der Richtigkeit oder Vollständigkeit der Bescheinigung oder an der Fachkunde oder Sorgfalt des Wirtschaftsprüfers hat.
 
 ## § 4
@@ -123,11 +123,12 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 648/2012 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 648/2012 über OTCDerivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 321 vom 30.11.2013 S. 6, zuletzt geändert durch die Verordnung (EU) 2019/2099, ABl. Nr. L 322 vom 12.12.2019 S. 1, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40195764","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40243278","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
 
 **Inkrafttreten**
 § 12. (1) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (2) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft und ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen. § 7 Abs. 2 und 3 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(3) Das Inhaltsverzeichnis hinsichtlich des 1. Abschnitts, § 2, des 2. Abschnitts, § 3, des 3. Abschnitts, der §§ 4a bis 4g, des 4. Abschnitts, der §§ 5a, 6a, 7a und 7b, die Überschrift des 1. Abschnitts, § 1, die Überschrift zu § 2, § 2 Abs. 1, 1a und 1b, § 2 Abs. 2 bis 2d und 4, die Überschrift des 2. Abschnitts, § 3 Abs. 1 und 2, der 3. Abschnitt samt Überschrift, die Überschrift des 4. Abschnitts, § 5 Abs. 1 und 3, § 5a samt Überschrift, § 6 Abs. 1, 3 und 4, § 6a samt Überschrift, § 7 Abs. 1, 2, 4 und 5, die §§ 7a und 7b samt Überschriften, sowie § 11 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 treten mit 12. August 2022 in Kraft. § 3 Abs. 8 tritt mit Ablauf des 11. August 2022 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195765","since":"2017-07-27"} -->
