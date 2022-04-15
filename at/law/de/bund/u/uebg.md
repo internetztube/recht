@@ -567,7 +567,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40216775","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 37","id":"NOR40243231","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
 
 **7. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -579,6 +579,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (5) § 1 Z 4 und § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (6) § 1 Z 8, § 7 Z 2 und 10, § 16 Abs. 4 Z 1 lit. b, § 19 Abs. 1, § 27b Abs. 2, § 27c Abs. 1 Z 3 und Abs. 2, §§ 27e bis 27g, die Umnummerierung des 5. zum 6. Teil und des 6. zum 7. Teil sowie § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (7) § 33 Abs. 6 tritt mit Ablauf des 31. Juli 2019 außer Kraft.
+(8) § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 tritt mit 12. August 2022 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
