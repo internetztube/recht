@@ -531,6 +531,23 @@ unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Per
 (1a) Die Rechtsträger sind für die Vollständigkeit und Richtigkeit der Angaben entsprechend dieses Gesetzes verantwortlich.
 (2) Die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten können durch die Landesregierung verarbeitet werden. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
 
+## § 33b
+<!-- {"label":"§ 33b","id":"LBG40024577","since":"2022-04-20","amended_by":"LGBl. Nr. 22/2022"} -->
+
+**§ 33b**
+**Sonderbestimmungen für Krisensituationen**
+Die Landesregierung kann für zeitlich begrenzte Zeiträume zur Verhinderung des Entstehens oder zur Eindämmung oder Bekämpfung von nachteiligen Folgen von Epidemien, Pandemien, terroristischen Bedrohungen, kriegerischen Auseinandersetzungen, außergewöhnlichen Ereignissen oder sonstigen krisenhaften Situationen oder Entwicklungen für alle oder bestimmte Kinderbildungs- und betreuungseinrichtungen mit Verordnung von den Bestimmungen dieses Gesetzes abweichende Regelungen erlassen. Diese können betreffen
+- 1. soweit es zur Aufrechterhaltung der Kinderbildung und -betreuung erforderlich ist, den Bildungsauftrag (§ 1), die Gruppengröße (§ 13), den Personaleinsatz (§ 14), die Öffnungszeiten (§ 17), die örtliche Lage, bauliche Gestaltung und Einrichtung (§ 19), die Aufnahme von Kindern (§ 23), die Aufenthaltsdauer und Besuchspflicht (§ 24) sowie die Mitwirkungspflicht der Eltern (§ 27);
+- 2. soweit eine fristwahrende Anzeige oder Antragstellung, die fristgerechte Bewilligung von Einrichtungen oder die fristgerechte Feststellung des Sprachstandes nicht gewährleistet ist, die Fristen (Beginn, Unterbrechung oder Hemmung des Ablaufs, Ende) betreffend die Anzeige und Genehmigung von Kinderbildungs- und -betreuungseinrichtungen (§§ 20 und 21 Abs. 1) und die Sprachstandsfeststellung (§ 10) sowie
+- 3. die Bestimmungen zu Beiträgen des Landes (§ 31) und der Fristen (Beginn, Unterbrechung oder Hemmung des Ablaufs, Ende) betreffend Beiträge des Landes.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"LBG40024578","since":"2022-04-20","amended_by":"LGBl. Nr. 22/2022"} -->
+
+**§ 33c**
+**Rückwirkung von Verordnungen**
+Verordnungen im Sinne der § 19 Abs. 4 und § 33b können auch rückwirkend in Kraft gesetzt werden.
+
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40021491","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
@@ -553,7 +570,7 @@ unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Per
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40023621","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 35","id":"LBG40024576","since":"2022-04-20","amended_by":"LGBl. Nr. 22/2022"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -581,3 +598,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (20) Das Inhaltsverzeichnis, §§ 1 Abs. 2 und 4, §§ 3a, 10, 24 Abs. 7, §§ 33a, 34 Abs. 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2019 treten mit dem der Kundmachung folgenden Monatsersten und § 24 Abs. 9 tritt mit 1. September 2019 in Kraft.
 (21) Das Inhaltsverzeichnis, § 2 Abs. 1, §§ 3, 3a, 4, 5, 6, 7 und 8 Abs. 1 und 7, §§ 9, 10 Abs. 1, 2, 2a und 5, § 11 Abs. 1 und 3, §§ 12, 13, 14, 16, 17, 19 Abs. 1, 2, 3 und 5, § 20 Abs. 1, 2, 3, 4, 5 und 6, § 21 Abs. 1, 3 und 4, die Überschrift des 3. Abschnittes, § 23 Abs. 1, 2, 3, 4 und 6, § 24 Abs. 1, 2, 3, 5, 6, 9 und 10, § 25 Abs. 1, 2 und 3, § 26 Abs. 2, §§ 27, 28 und 29 Abs. 1 und 3, § 30 Abs. 2 Z 2, Abs. 3 Z 3 und Abs. 4, §§ 31, 32, 33a Abs. 1 Z 7 und Abs. 1a sowie § 34 Abs. 1 Z 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 70/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig treten § 8 Abs. 8 und § 24a außer Kraft.
 (22) § 14a Abs. 13 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(23) Das Inhaltsverzeichnis, §§ 33b und 33c in der Fassung des Gesetzes LGBl. Nr. 22/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
