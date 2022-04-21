@@ -48,26 +48,25 @@ language_status: "official"
 § 5. Die Kommissionsgebühren bilden eine Einnahme des Bundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40158717","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40243838","since":"2022-04-21","amended_by":"BGBl. II Nr. 162/2022"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit Ablauf des Monats ihrer Kundmachung in Kraft.
 (2) In der Fassung der Verordnung BGBl. II Nr. 403/2013 treten in bzw. außer Kraft:
 - 1. die Promulgationsklausel, § 1, § 4 Abs. 2 letzter Satz und Abs. 3, die Überschrift zu § 6 und die Anlage in der Fassung der Z 7 mit 1. Jänner 2014;
 - 2. die Anlage in der Fassung der Z 8 mit Ablauf des 31. Juli 2014.
+(3) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 162/2022 tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 162/2022 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40158718","since":"2014-08-01","amended_by":"BGBl. II Nr. 403/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40243839","since":"2022-04-21","amended_by":"BGBl. II Nr. 162/2022"} -->
 
 **Anlage**
 **Tarif**
 | Behörde | Pauschalbetrag für jede angefangene halbe Stunde und für jedes teilnehmende Amtsorgan in Euro |
 | Bundesministerium | 13,80 |
-| Landesschulrat | 9,40 |
+| Bildungsdirektion | 9,40 |
 | Militärkommando | 9,40 |
-| Postbüro | 9,40 |
 | Fernmeldebüro | 9,40 |
-| Büro für Funkanlagen und Telekommunikationsendeinrichtungen | 9,40 |
 | Landespolizeidirektion |
 | soweit diese im Gebiet einer Gemeinde, für das sie zugleich Sicherheitsbehörde erster Instanz ist, in erster Instanz sachlich zuständig ist | 8,70 |
 | im Übrigen | 10,90 |
