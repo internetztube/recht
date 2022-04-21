@@ -29,14 +29,17 @@ language_status: "official"
 (2) Starkstrom im Sinne dieses Gesetze ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009470","since":"1999-02-20","amended_by":"LGBl. Nr. 6/1999"} -->
+<!-- {"label":"§ 3","id":"LBG40024603","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
 
 **§ 3**
 **Bewilligung elektrischer Leitungsanlagen**
 (1) Unbeschadet der nach anderen Vorschriften erforderlichen Genehmigungen oder Bewilligungen bedürfen die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen der Bewilligung nach den Bestimmungen dieses Gesetzes. Das gleiche gilt für Änderungen oder Erweiterungen elektrischer Leitungsanlagen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1.000 Volt und, unabhängig von der Betriebsspannung,
-- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hiefür keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden;
-- 2. elektrische Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 37 Abs. 3 des Burgenländischen Elektrizitätswesengesetzes 1999, LGBl. Nr. 7/1999 erzeugten Elektrizität dienen.
+(2) Sofern keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden, sind von der Bewilligungspflicht folgende Leitungsanlagen ausgenommen:
+- 1. elektrische Leitungsanlagen bis 45 000 Volt, nicht jedoch Freileitungen über 1 000 Volt;
+- 2. unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen;
+- 3. Kabelauf- und -abführungen sowie dazugehörige Freileitungstragwerke einschließlich jener Freileitungen bis 45 000 Volt, die für die Anbindung eines Freileitungstragwerkes mit Kabelauf- oder -abführungen notwendig sind und ausschließlich dem Zweck der Anbindung dienen.
+(3) Falls bei Leitungsanlagen nach Abs. 2 die Einräumung von Zwangsrechten gemäß §§ 11 oder 18 erforderlich ist, besteht ein Antragsrecht des Projektwerbers auf Einleitung, Durchführung und Entscheidung des Bewilligungsverfahrens.
+(4) Die vom Netzbetreiber evident zu haltende Leitungsdokumentation von bestehenden elektrischen Leitungsanlagen unterliegt den Auskunfts- und Einsichtsrechten nach § 10 Elektrizitätswirtschafts- und -organisationsgesetz 2010 - ElWOG 2020, BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2021.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12001597","since":"1971-03-16"} -->
@@ -79,14 +82,13 @@ language_status: "official"
 (5) Die Behörde kann von der Beibringung einzelner der im Abs. 2 genannten Angaben und Unterlagen absehen, wenn die übrigen Unterlagen zur einwandfreien Beurteilung der geplanten Leitungsanlage ausreichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40020481","since":"2018-12-22","amended_by":"LGBl. Nr. 79/2018"} -->
+<!-- {"label":"§ 7","id":"LBG40024607","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
 
 **§ 7**
 **Bewilligung zur Errichtung und zum Betrieb**
 (1) Die Behörde hat die Bewilligung zur Errichtung und zum Betrieb zu erteilen, wenn die elektrische Leitungsanlage dem öffentlichen Interesse an der Versorgung der Bevölkerung oder eines Teiles derselben mit elektrischer Energie nicht widerspricht. In dieser Bewilligung hat die Behörde durch Auflagen zu bewirken, daß die elektrischen Leitungsanlagen diesen Voraussetzungen entsprechen. Dabei hat eine Abstimmung mit den bereits vorhandenen oder bewilligten anderen Energieversorgungseinrichtungen und mit den Erfordernissen der Landeskultur, des Forstwesens, der Wildbach- und Lawinenverbauung, der Raumplanung, des Natur- und Denkmalschutzes, der Wasserwirtschaft und des Wasserrechtes, des öffentlichen Verkehrs, der sonstigen öffentlichen Versorgung, der Landesverteidigung, der Sicherheit des Luftraumes und des Dienstnehmerschutzes zu erfolgen. Die zur Wahrung dieser Interessen berufenen Behörden und öffentlich-rechtlichen Körperschaften sind, soweit sie betroffen werden, im Ermittlungsverfahren zu hören.
 (2) Die Behörde hat bei Auflagen, deren Einhaltung aus Sicherheitsgründen vor Inbetriebnahme einer Überprüfung bedarf, zunächst nur die Bewilligung zur Errichtung zu erteilen und sich die Erteilung der Bewilligung zum Betriebe vorzubehalten.
-(3) Sind dem vollständigen Antrag auf Errichtung, Änderung oder Erweiterung einer Erdkabelleitung bis 45 000 Volt sämtliche Zustimmungserklärungen der Eigentümer sowie der sonstigen dinglich Berechtigten der vom Vorhaben betroffenen Grundstücke angeschlossen, ist kein Verfahren durchzuführen. In diesem Fall gilt die Bewilligung von Gesetzes wegen als erteilt. Die Behörde hat mittels Feststellungsbescheid den Eintritt dieser Rechtsfolge (Bewilligungsfiktion) ohne unnötigen Aufschub dem Antragsteller, den betroffenen Grundeigentümern und den sonstigen dinglich Berechtigten zu bestätigen.
-(4) In den Verfahren nach den Abs. 1 sind bei allen elektrischen Leitungsanlagen und Abs. 3 bei Erdkabelleitungen bis 45 000 Volt neben den starkstromwegerechtlichen Bestimmungen auch die Genehmigungsvoraussetzungen des Gesetzes vom November 1990 über den Schutz und die Pflege der Natur und Landschaft im Burgenland (Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990) sowie der auf Basis dieses Gesetzes erlassenen Verordnungen anzuwenden (mitanzuwendende Vorschriften), vorausgesetzt, dass dem Ansuchen um Bewilligung auch die nach dem Burgenländischen Naturschutz- und Landschaftspflegegesetz erforderlichen Unterlagen angeschlossen sind. Die Erteilung der Bewilligung gilt im Sinne des Abs. 3 für den Fall, dass die Errichtung, Änderung oder Erweiterung ohne Vorschreibung von Auflagen, Bedingungen oder Befristungen bewilligungsfähig ist, auch als Naturschutzbewilligung. Sind Auflagen, Bedingungen oder Befristungen notwendig oder hat die Versagung einer Bewilligung nach diesem Gesetz zu erfolgen, kommt weder für die starkstromrechtliche Bewilligung noch für die mitanzuwendenden Vorschriften die Bewilligungsfiktion im Sinne des Abs. 3 zur Anwendung.
+(3) In den Verfahren nach den Abs. 1 sind bei allen elektrischen Leitungsanlagen neben den starkstromwegerechtlichen Bestimmungen auch die Genehmigungsvoraussetzungen des Gesetzes vom November 1990 über den Schutz und die Pflege der Natur und Landschaft im Burgenland (Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990) sowie der auf Basis dieses Gesetzes erlassenen Verordnungen anzuwenden (mitanzuwendende Vorschriften), vorausgesetzt, dass dem Ansuchen um Bewilligung auch die nach dem Burgenländischen Naturschutz- und Landschaftspflegegesetz erforderlichen Unterlagen angeschlossen sind. Sind Auflagen, Bedingungen oder Befristungen notwendig oder hat die Versagung einer Bewilligung nach diesem Gesetz zu erfolgen, kommt weder für die starkstromrechtliche Bewilligung noch für die mitanzuwendenden Vorschriften die Bewilligungsfiktion im Sinne des Abs. 3 zur Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12001601","since":"1971-03-16"} -->
@@ -134,7 +136,7 @@ Der Inhaber einer Bewilligung zur Errichtung einer elektrischen Leitungsanlage h
 vorliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12001605","since":"1971-03-16"} -->
+<!-- {"label":"§ 12","id":"LBG40024604","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
 
 **§ 12**
 **Inhalt der Leitungsrechte**
@@ -142,7 +144,7 @@ vorliegen.
 - a) auf Errichtung und Erhaltung sowie auf Betrieb von Leitungsstützpunkten, Schalt- und Umspannanlagen, sonstigen Leitungsobjekten und anderem Zubehör,
 - b) auf Führung und Erhaltung sowie auf Betrieb von Leitungsanlagen im Luftraum oder unter der Erde,
 - c) auf Ausästung, worunter auch die Beseitigung von hinderlichen Baumpflanzungen und das Fällen einzelner Bäume zu verstehen ist, sowie auf Vornahme von Durchschlägen durch Waldungen, wenn sich keine andere wirtschaftliche Möglichkeit der Leitungsführung ergibt und die Erhaltung und forstgemäße Bewirtschaftung des Waldes dadurch nicht gefährdet wird,
-- d) auf den Zugang und die Zufahrt vom öffentlichen Wegenetz zu der auf einem Grundstück ausgeführten Anlage.
+- d) auf den Zugang und die Zufahrt vom öffentlichen Wegenetz.
 (2) Der Inhalt des jeweiligen Leitungsrechtes ist im Bewilligungsbescheid festzulegen.
 
 ## § 13
@@ -223,6 +225,14 @@ Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung 
 - h) Hat zufolge eines Enteignungsbescheides die Übertragung des Eigentums an einem Grundstück für Zwecke einer elektrischen Leitungsanlage stattgefunden, so hat die Behörde über binnen einem Jahr ab Abtragung der elektrischen Leitungsanlage gestellten Antrag des früheren Eigentümers oder seines Rechtsnachfolgers zu dessen Gunsten die Rückübereignung gegen angemessene Entschädigung auszusprechen. Für die Feststellung dieser Entschädigung gelten die Bestimmungen der lit. c.
 - i) Am 31. Dezember 2013 beim ordentlichen Gericht anhängige Entschädigungsverfahren nach den §§ 18 bis 20 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"LBG40024608","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
+
+**§ 20a**
+**Sachverständige und Verfahrenskosten**
+(1) Die Beiziehung von nicht amtlichen Sachverständigen in Verfahren nach diesem Gesetz ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(2) Kosten, die der Behörde bei der Durchführung der Verfahren erwachsen, wie beispielsweise Gebühren oder Honorare für Sachverständige, sind vom Projektwerber zu tragen. Die Behörde kann dem Projektwerber durch Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde direkt zu bezahlen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"LBG12001614","since":"1971-03-16"} -->
 
@@ -258,13 +268,14 @@ Behörde im Sinne dieses Gesetzes ist die Landesregierung. Die Durchführung von
 Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Bestimmungen dieses Gesetzes übertreten hat, von der Behörde zu verhalten, den gesetzmäßigen Zustand binnen angemessener Frist wiederherzustellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12001618","since":"1971-03-16"} -->
+<!-- {"label":"§ 25","id":"LBG40024605","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
 
 **§ 25**
 **Übergangsbestimmungen**
 (1) Nach den bisher geltenden gesetzlichen Bestimmungen rechtmäßig bestehende elektrische Leitungsanlagen werden durch die Bestimmungen dieses Gesetzes nicht berührt.
 (2) Die nach den früheren gesetzlichen Bestimmungen erworbenen Rechte für diese Leitungsanlagen bleiben ebenso wie die damit verbundenen Verpflichtungen aufrecht.
 (3) Am Tage des Inkrafttretens dieses Gesetzes anhängige Verfahren sind nach den bisher geltenden Bestimmungen zu beenden.
+(4) § 3 Abs. 2 bis 4 und § 20a in der Fassung des Gesetzes LGBl. Nr. 23/2022 sind auf im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 23/2022 anhängige Verfahren nicht anzuwenden; diese Verfahren sind nach den bis dahin geltenden Vorschriften zu beenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12001619","since":"1971-03-16"} -->
@@ -274,7 +285,7 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachstehende Bestimmungen des vorläufigen Elektrizitätslandesgesetzes 1961, LGBl. Nr. 4/1962, soweit sie elektrische Leitungsanlagen betreffen, ihre Wirksamkeit: § 1 Abs. 1, § 3, § 9, § 10 Z 2, §§ 11 - 17 sowie §§ 19 - 20.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40023136","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 27","id":"LBG40024606","since":"2022-04-21","amended_by":"LGBl. Nr. 23/2022"} -->
 
 **§ 27**
 **Inkrafttreten**
@@ -282,3 +293,4 @@ Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachst
 (2) § 7 Abs. 3 und 4 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 10 Abs. 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (4) § 10 Abs. 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(5) § 3 Abs. 2, 3 und 4, § 7 Abs. 3 und 4, § 12 Abs. 1 lit. d, § 20a Abs. 1 und 2 und § 25 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 23/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
