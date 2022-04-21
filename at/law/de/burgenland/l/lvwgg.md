@@ -54,13 +54,13 @@ Die Mitglieder des Landesverwaltungsgerichtes haben vor Antritt ihres Amtes die 
 (3) Die Mitglieder des Landesverwaltungsgerichtes dürfen für die Dauer ihrer Bestellung keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte. Ob eine Tätigkeit geeignet ist, derartige Zweifel hervorzurufen, entscheidet die Präsidentin oder der Präsident auf Antrag oder von Amts wegen mit Bescheid. Über Beschwerden gegen diesen Bescheid entscheidet das Bundesverwaltungsgericht durch einen Senat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40016647","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+<!-- {"label":"§ 6","id":"LBG40024581","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **2. Abschnitt**
 **Organe**
 **§ 6**
 **Präsidentin oder Präsident, Leitung**
-(1) Die Präsidentin oder der Präsident leitet das Landesverwaltungsgericht und vertritt dieses nach außen. Sie oder er wird im Verhinderungsfall von der Vizepräsidentin oder dem Vizepräsidenten vertreten; als Verhinderungsfall gilt auch die Befangenheit der Präsidentin oder des Präsidenten. Ist auch die Vizepräsidentin oder der Vizepräsident verhindert, ist zur Vertretung dasjenige Mitglied des Landesverwaltungsgerichtes berufen, das dem Landesverwaltungsgericht unter Berücksichtigung einer allfälligen Dienstzeit als Mitglied des Unabhängigen Verwaltungssenates Burgenland am längsten angehört, bei mehreren gleich lang angehörenden Mitgliedern das Mitglied mit der längsten Dienstzeit zum Land Burgenland. Diese Vertretungsregelungen gelten auch, wenn die Stelle der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten unbesetzt ist.
+(1) Die Präsidentin oder der Präsident leitet das Landesverwaltungsgericht und vertritt dieses nach außen.
 (2) Die Präsidentin oder der Präsident führt alle Angelegenheiten der Justizverwaltung, soweit sie nicht in diesem Landesgesetz anderen Organen ausdrücklich zugewiesen sind. Dazu zählen sämtliche dienstrechtliche Angelegenheiten mit Ausnahme des Vollzugs des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, der §§ 24 und 25 Bgld. LVwGG, der besoldungsrechtlichen Bestimmungen des Burgenländischen Landesvertragsbedienstetengesetzes 2013 und des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 sowie der Erlassung von Verordnungen nach den Dienstrechtsgesetzen. Weiters zählen dazu sämtliche organisatorische bzw. innerdienstliche Angelegenheiten des Landesverwaltungsgerichtes, insbesondere
 - 1. die Leitung des Dienstbetriebs einschließlich der Erlassung einer für den ordnungsgemäßen Geschäftsgang notwendigen Dienstbetriebs- und Kanzleiordnung sowie die Leitung der Geschäftsstelle,
 - 2. die Wahrnehmung der Dienstaufsicht über die Vizepräsidentin oder den Vizepräsidenten, über die sonstigen Mitglieder und über die nichtrichterlichen Bediensteten,
@@ -71,6 +71,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (4) Die Präsidentin oder der Präsident hat unter Berücksichtigung der innerdienstlichen Grundsätze des Amtes der Landesregierung eine zweckmäßige, rasche, einfache und kostensparende Besorgung der Angelegenheiten der Justizverwaltung zu gewährleisten und unter voller Wahrung der Unabhängigkeit der Mitglieder auf eine möglichst einheitliche Rechtsprechung hinzuwirken.
 (5) Mitteilungen, Berichte und Stellungnahmen an die Öffentlichkeit sowie Presseaussendungen und dergleichen im Namen des Landesverwaltungsgerichtes sind der Präsidentin oder dem Präsidenten vorbehalten.
 (6) Die Präsidentin oder der Präsident wird bei ihren oder seinen Aufgaben von der Vizepräsidentin oder vom Vizepräsidenten und erforderlichenfalls von sonstigen Mitgliedern des Landesverwaltungsgerichtes unterstützt. Eine Einbeziehung von den Mitgliedern durch die Präsidentin oder den Präsidenten bedarf - außer im Fall der Vizepräsidentin oder des Vizepräsidenten - der Zustimmung des betroffenen Mitglieds des Landesverwaltungsgerichtes und kann von der Präsidentin oder vom Präsidenten jederzeit widerrufen werden. Bei Besorgung dieser übertragenen Aufgaben der Justizverwaltung sind die damit betrauten Mitglieder des Landesverwaltungsgerichtes an die Weisungen der Präsidentin oder des Präsidenten gebunden.
+(6a) Die Präsidentin oder der Präsident wird im Verhinderungsfall von der Vizepräsidentin oder dem Vizepräsidenten vertreten; als Verhinderungsfall gilt auch die Befangenheit der Präsidentin oder des Präsidenten. Ist auch die Vizepräsidentin oder der Vizepräsident verhindert, ist zur Vertretung dasjenige Mitglied des Landesverwaltungsgerichtes berufen, das die Präsidentin oder der Präsident mit Justizverwaltungsaufgaben nach Abs. 6 betraut hat. Wurde keine Betrauung vorgenommen, ist jenes Mitglied des Landesverwaltungsgerichtes zur Vertretung berufen, das dem Landesverwaltungsgericht unter Berücksichtigung einer allfälligen Dienstzeit als Mitglied des Unabhängigen Verwaltungssenates Burgenland am längsten angehört, bei mehreren gleich lang angehörenden Mitgliedern das Mitglied mit der längsten Dienstzeit zum Land Burgenland. Diese Vertretungsregelungen gelten auch, wenn die Stelle der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten unbesetzt ist.
 (7) Die Präsidentin oder der Präsident hat der Landesregierung alljährlich Vorschläge für einen Stellenplan und für den Sachaufwand des Landesverwaltungsgerichtes samt Erläuterungen zu übermitteln.
 (8) Die Landesregierung hat dem Landesverwaltungsgericht höchstens die im Landesvoranschlag vorgesehene Anzahl des richterlichen und des nichtrichterlichen Personals sowie die dem Landesstandard entsprechenden notwendigen Räume zur Verfügung zu stellen. Der Präsidentin oder dem Präsidenten kommt vor Zuweisung von nichtrichterlichem Personal sowie von Räumen ein Anhörungsrecht zu.
 (9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
@@ -202,7 +203,7 @@ Dem Landesverwaltungsgericht stehen die bei den Dienststellen des Landes tätige
 Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung in Angelegenheiten, die in der Gesetzgebung Landessache sind, binnen sechs Wochen ab Zustellung an die belangte Behörde Revision an den Verwaltungsgerichtshof wegen Rechtswidrigkeit gemäß Art. 133 Abs. 8 B-VG erheben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40021647","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 17","id":"LBG40024583","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 17**
 **Geschäftsverteilung**
@@ -213,12 +214,14 @@ Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung in An
 - 3. die Verteilung der Rechtssachen auf die einzelnen Senate und die Einzelrichterinnen und -richter.
 (3) Die Mitglieder des Landesverwaltungsgerichtes können auch mehreren Senaten angehören.
 (4) Bei der Verteilung der Geschäfte ist auf eine möglichst gleichmäßige Auslastung aller Mitglieder des Landesverwaltungsgerichtes und auf allfällige Wahrnehmung der Aufgaben der Justizverwaltung Bedacht zu nehmen. Weiters ist dafür Sorge zu tragen, dass Zweifel an der Unabhängigkeit und strukturellen Unparteilichkeit des zur Entscheidung berufenen Mitglieds des Landesverwaltungsgerichtes nach Möglichkeit hintangehalten werden, sei es auch, dass diese bloß durch den äußeren Anschein hervorgerufen würden.
+(4a) Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident sollen neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein. Das Ausmaß ihrer Tätigkeit in der Rechtsprechung ist dabei von ihnen so festzulegen, dass dadurch die Wahrung ihrer Justizverwaltungsaufgaben nicht beeinträchtigt wird. Die Übertragung der richterlichen Geschäfte auf die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten bedarf deren oder dessen Zustimmung.
 (5) Sind Senatsmitglieder oder zur Entscheidung berufene Einzelrichterinnen und -richter kurzfristig verhindert, verfügt die Präsidentin oder der Präsident den Eintritt der in der Geschäftsverteilung jeweils vorgesehenen Vertreterinnen und Vertreter, soweit dies für den ordnungsgemäßen Geschäftsgang notwendig ist.
 (6) Die Geschäftsverteilung ist während des Jahres zu ändern, wenn dies
 - 1. auf Grund von Veränderungen im Personalstand - als solche Veränderungen gelten auch Dienstfreistellungen, Karenzierungen und länger dauernde Dienstverhinderungen -,
 - 2. auf Grund von Zuweisung neuer Aufgaben an das Landesverwaltungsgericht oder
 - 3. auf Grund der Überbelastung einzelner Senate oder von Einzelrichterinnen und -richtern
 für einen ordnungsgemäßen Geschäftsgang erforderlich ist.
+(7) Wenn bis zum Beginn des Kalenderjahres keine Geschäftsverteilung erlassen wurde, gilt die bisherige Geschäftsverteilung bis zur Erlassung einer neuen Geschäftsverteilung durch die Vollversammlung weiter.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40014678","since":"2014-01-01"} -->
@@ -230,12 +233,13 @@ für einen ordnungsgemäßen Geschäftsgang erforderlich ist.
 (3) In der Geschäftsordnung dürfen weder Angelegenheiten der Justizverwaltung noch dienstrechtliche Angelegenheiten geregelt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40014679","since":"2014-01-01"} -->
+<!-- {"label":"§ 19","id":"LBG40024584","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 19**
 **Geschäftsstelle und Evidenzstelle**
 (1) Die Präsidentin oder der Präsident des Landesverwaltungsgerichtes hat eine Geschäftsstelle und eine Evidenzstelle einzurichten und zu leiten. Die Präsidentin oder der Präsident kann mit den Aufgaben der Geschäftsstelle und Evidenzstelle qualifizierte nichtrichterliche Bedienstete betrauen.
 (2) Der Geschäftsstelle obliegt die Besorgung der Kanzleigeschäfte des Gerichtes, der Evidenzstelle eine vollständige, allen Mitgliedern des Landesverwaltungsgerichtes zugängliche Dokumentation der Entscheidungen des Landesverwaltungsgerichtes, wobei Entscheidungen von grundsätzlicher Bedeutung auch zu veröffentlichen sind.
+(2a) Bei Veröffentlichungen und bei Übermittlungen nach § 20 Abs. 2 sind personenbezogene Daten in der Entscheidung soweit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten. Die für die Bearbeitung durch das Evidenzbüro notwendigen Anordnungen hat das erkennende Mitglied zu treffen oder der erkennende Senat zu beschließen.
 (3) Das für die Geschäftsstelle und die Evidenzstelle notwendige Personal und die Sacherfordernisse sind vom Amt der Landesregierung zur Verfügung zu stellen.
 (4) Für die vorläufige Berechnung der Gebühren der Zeugen und Beteiligten, deren Bekanntgabe und Auszahlung hat die Präsidentin oder der Präsident eine Bedienstete oder einen Bediensteten oder mehrere Bedienstete als Kostenbeamtinnen bzw. -beamte zu bestimmen.
 
@@ -353,7 +357,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 (5) Die §§ 4, 5, 11, 12, 13 und die Anlage 1 des LBDG 1997 sind nicht anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40021650","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 22","id":"LBG40024585","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 22**
 **Amtsenthebung**
@@ -370,7 +374,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 - 5. es die Voraussetzungen für den Übertritt in den Ruhestand (§ 14 Abs. 1 LBDG 1997) erfüllt,
 - 6. ein Disziplinarerkenntnis auf Entlassung lautet oder
 - 7. über das Mitglied durch drei aufeinanderfolgende Kalenderjahre die Feststellung getroffen worden ist, dass es den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufweist.
-(3) In den Fällen des Abs. 1 kann auch die Landesregierung die Amtsenthebung bei der Vollversammlung beantragen.
+(3) In den Fällen des Abs. 1 kann auch die Landesregierung die Amtsenthebung beim Disziplinargericht beantragen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40014683","since":"2014-01-01"} -->
@@ -509,11 +513,11 @@ Die §§ 39 bis 43 LBDG 1997 sind auf die Mitglieder des Landesverwaltungsgerich
 (4) Die §§ 116 bis 119 LBDG 1997 sind nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40021653","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 33","id":"LBG40024586","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 33**
 **Entscheidungen in Dienstrechtsangelegenheiten**
-(1) Über Beschwerden in dienstrechtlichen Angelegenheiten der Mitglieder des Landesverwaltungsgerichtes und des übrigen Personals - ausgenommen in Angelegenheiten des Disziplinar- und Leistungsfeststellungsrechts - entscheidet das Bundesverwaltungsgericht durch einen Senat. Dienstrechtliche Bescheide sind auch der Landesregierung zuzustellen, die dagegen Beschwerde an das Bundesverwaltungsgericht und gegen die Entscheidung des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof erheben kann.
+(1) Über Beschwerden in dienstrechtlichen Angelegenheiten der Mitglieder des Landesverwaltungsgerichtes und des übrigen Personals - ausgenommen in Angelegenheiten des Leistungsfeststellungsrechts - entscheidet das Bundesverwaltungsgericht durch einen Senat. Dienstrechtliche Bescheide sind auch der Landesregierung zuzustellen, die dagegen Beschwerde an das Bundesverwaltungsgericht und gegen die Entscheidung des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof erheben kann.
 (2) Gegen Entscheidungen des Disziplinargerichtes (§ 32 Abs. 2 Z 2) kann auch die Disziplinaranwältin oder der Disziplinaranwalt Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 34
@@ -574,7 +578,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40023820","since":"2021-07-10","amended_by":"LGBl. Nr. 56/2021"} -->
+<!-- {"label":"§ 39","id":"LBG40024587","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -599,3 +603,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (13) § 24 Abs. 4 und 9 in der Fassung des Gesetzes LGBl. Nr. 64/2020 treten mit 1. Jänner 2020 in Kraft.
 (14) § 7 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (15) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 56/2021 treten mit 1. Jänner 2021 in Kraft.
+(16) § 6 Abs. 1 und 6a, § 17 Abs. 4a und 7, § 19 Abs. 2a, § 22 Abs. 3 und § 33 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 6 und 7, in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit 1. Jänner 2022 in Kraft.
