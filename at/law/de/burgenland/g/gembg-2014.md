@@ -643,11 +643,12 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 - 6. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40016408","since":"2015-01-01"} -->
+<!-- {"label":"§ 49","id":"LBG40024638","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 49**
 **Schutz vor Benachteiligung**
-Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter der Gemeinde als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(1) Die Gemeindebediensteten, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter der Gemeinde als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(2) Bedienstete und Personen in einem Lehrverhältnis gemäß § 1 Abs. 2 Z 1, die entsprechend der Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, im guten Glauben den begründeten Verdacht eines Verstoßes melden oder offenlegen oder mit einer hinweisgebenden Person in Verbindung stehen, dürfen durch die Dienstbehörde als Reaktion auf eine solche Meldung oder Offenlegung nicht benachteiligt werden. In behördlichen und gerichtlichen Verfahren, die sich auf eine erlittene Benachteiligung beziehen und in denen die oder der Bedienstete geltend macht, die Benachteiligung infolge einer Meldung, Offenlegung oder der Verbindung zu einer hinweisgebenden Person erlitten zu haben, wird bis zum Beweis des Gegenteils vermutet, dass die Benachteiligung eine Repressalie für die Meldung oder Offenlegung war. Hinsichtlich der Beweislastumkehr gilt § 19a Abs. 1 und 2 Burgenländisches Landes-Gleichbehandlungsgesetz - Bgld. L-GBG, LGBl. Nr. 59/1997, sinngemäß.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40016409","since":"2015-01-01"} -->
@@ -2861,7 +2862,7 @@ Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40022977","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 160","id":"LBG40024639","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2881,8 +2882,9 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 13. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 068 vom 18.03.2010 S. 13,
 - 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
-- 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
-- 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1.
+- 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
+- 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1,
+- 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
@@ -2893,7 +2895,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40024336","since":"2021-12-24","amended_by":"LGBl. Nr. 93/2021"} -->
+<!-- {"label":"§ 162","id":"LBG40024640","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2959,6 +2961,7 @@ zum Gegenstand haben.
 - 2. § 107 Abs. 2 in der Fassung der Z 9 mit 1. Jänner 2019,
 - 3. § 62 Abs. 5, § 107 Abs. 1, 2 und 3 in der Fassung der Z 8, § 113 Abs. 4 Z 2, § 116 Abs. 6 Z 1, § 126 Abs. 6, § 127 Abs. 6 sowie § 158 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (21) Das IXa. Hauptstück sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 93/2021 treten mit 1. Jänner 2022 in Kraft.
+(22) § 49 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 27/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

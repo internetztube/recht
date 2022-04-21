@@ -712,11 +712,12 @@ Die oder der Bedienstete, der oder dem keine mit Tätigkeiten nach § 1 Abs. 2 d
 Sicherheitsvertrauenspersonen und Bedienstete, die als Präventivfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grund gekündigt oder entlassen werden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40021803","since":"2020-01-01"} -->
+<!-- {"label":"§ 56","id":"LBG40024644","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 56**
 **Schutz bei Meldung von bestimmten strafbaren Handlungen**
-Bedienstete, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung melden, dürfen durch den Dienstgeber als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(1) Bedienstete, die im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung genannten strafbaren Handlung melden, dürfen durch den Dienstgeber als Reaktion auf eine solche Meldung nicht benachteiligt werden.
+(2) Bedienstete sowie Personen in einem Lehrverhältnis gemäß § 2 Abs. 2 Z 2, die entsprechend der Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17, im guten Glauben den begründeten Verdacht eines Verstoßes melden oder offenlegen oder mit einer hinweisgebenden Person in Verbindung stehen, dürfen durch die Dienstbehörde als Reaktion auf eine solche Meldung oder Offenlegung nicht benachteiligt werden. In behördlichen und gerichtlichen Verfahren, die sich auf eine erlittene Benachteiligung beziehen und in denen die oder der Bedienstete geltend macht, die Benachteiligung infolge einer Meldung, Offenlegung oder der Verbindung zu einer hinweisgebenden Person erlitten zu haben, wird bis zum Beweis des Gegenteils vermutet, dass die Benachteiligung eine Repressalie für die Meldung oder Offenlegung war. Hinsichtlich der Beweislastumkehr gilt § 19a Abs. 1 und 2 Burgenländisches Landes-Gleichbehandlungsgesetz - Bgld. L-GBG, LGBl. Nr. 59/1997 sinngemäß.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40021804","since":"2020-01-01"} -->
@@ -1975,7 +1976,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Auf Bedienstete gemäß § 2 Abs. 1, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40021890","since":"2020-01-01"} -->
+<!-- {"label":"§ 143","id":"LBG40024645","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 143**
 **Umsetzungshinweise**
@@ -1992,10 +1993,11 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 10. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
-- 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7.
+- 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7,
+- 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40024327","since":"2021-12-24","amended_by":"LGBl. Nr. 93/2021"} -->
+<!-- {"label":"§ 144","id":"LBG40024646","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2007,6 +2009,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. § 69 Abs. 4 Z 2, § 72 Abs. 6 Z 1, § 75 Abs. 1, 2 und 3 in der Fassung der Z 3, § 116 Abs. 5 bis 8 sowie § 141 Abs. 1 und 2 mit dem der Kundmachung folgenden Tag,
 - 3. § 75 Abs. 2 in der Fassung der Z 4, § 87 Abs. 5a und 5b mit 1. Jänner 2020.
 (5) § 91 Abs. 11 in der Fassung des Gesetzes LGBl. Nr. 93/2021 tritt rückwirkend mit 1. November 2021 in Kraft. Der 17a. Abschnitt sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 93/2021 treten mit 1. Jänner 2022 in Kraft.
+(6) § 56 und § 143 Z 14 in der Fassung des Gesetzes LGBl. Nr. 27/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->
