@@ -96,8 +96,9 @@ Bei einem Defekt des Gerätes sind Lenkprotokolle ersatzweise händisch zu führ
 (2) Geeignete Nachweise, die durch Bescheid oder durch Kenntnisnahme auf Grund von § 8 Abs. 3 FahrtbV zugelassen wurden, treten mit Ablauf des 31. Dezember 2017 außer Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40198936","since":"2018-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40243857","since":"2022-04-27","amended_by":"BGBl. II Nr. 166/2022"} -->
 
 **In- und Außerkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
 (2) Die Fahrtenbuchverordnung – FahrtbV, BGBl. Nr. 461/1975, tritt mit Ablauf des 31. Dezember 2017 außer Kraft. Ihre Vorschriften gelten jedoch weiterhin, wenn Fahrtenbücher gemäß § 6 weiter verwendet werden.
+(3) § 2 Abs. 1 und 2, § 3 Abs. 5, § 4 Abs. 1 und 3 sowie § 5 Abs. 3 bis 5 in der Fassung der Verordnung BGBl. II Nr. 166/2022 treten mit 1. Juni 2022 in Kraft. Die Frist in § 4 Abs. 1 beträgt bis zum Ablauf des 30. Dezember 2024 28 Tage.
