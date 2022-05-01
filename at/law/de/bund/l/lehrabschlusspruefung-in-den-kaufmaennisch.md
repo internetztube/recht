@@ -16,11 +16,35 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40233400","since":"2022-05-01"} -->
 
 § 1. Diese Prüfungsordnung gilt für die Lehrberufe:
-(Anm.: Z 1 tritt mit 1.5.2022 in Kraft)
+- 1. Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin,
 - 2. Assistent/Assistentin in der Sicherheitsverwaltung
-(Anm.: Z 3 bis Z 11 treten mit 1.5.2022 in Kraft)
+- 3. Bankkaufmann/Bankkauffrau,
+- 4. Betriebsdienstleister/Betriebsdienstleisterin,
+- 5. Betriebslogistikkaufmann/Betriebslogistikkauffrau,
+- 6. Buch- und Medienwirtschaft – Buch- und Musikalienhandel,
+- 7. Buch- und Medienwirtschaft – Buch- und Pressegroßhandel,
+- 8. Buch- und Medienwirtschaft – Verlag,
+- 9. Bürokaufmann/Bürokauffrau,
+- 10. Einkäufer/Einkäuferin,
+- 11. E-Commerce-Kaufmann/E-Commerce-Kauffrau,
 - 12. Eventkaufmann/Eventkauffrau,
-(Anm.: Z 13 bis Z 29 treten mit 1.5.2022 in Kraft)
+- 13. Finanzdienstleistungskaufmann/Finanzdienstleistungskauffrau,
+- 14. Finanz- und Rechnungswesenassistenz,
+- 15. Großhandelskaufmann/Großhandelskauffrau,
+- 16. Hotelkaufmann/Hotelkauffrau,
+- 17. Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin,
+- 18. Immobilienkaufmann/Immobilienkauffrau,
+- 19. Industriekaufmann/Industriekauffrau,
+- 20. Kanzleiassistent/Kanzleiassistentin,
+- 21. Mobilitätsservice,
+- 22. Personaldienstleistung,
+- 23. Reisebüroassistent/Reisebüroassistentin,
+- 24. Speditionskaufmann/Speditionskauffrau,
+- 25. Speditionslogistik,
+- 26. Sportadministrator/Sportadministratorin,
+- 27. Steuerassistenz,
+- 28. Versicherungskaufmann/Versicherungskauffrau,
+- 29. Verwaltungsassistent/Verwaltungsassistentin.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40233401","since":"2021-05-01"} -->
@@ -144,8 +168,6 @@ language_status: "official"
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40233440","since":"2022-05-01"} -->
 
-**2. Abschnitt**
-**Geschäftsprozesse und Fachgespräch – Bestimmungen für einzelne Lehrberufe**
 **Assistent/Assistentin in der Sicherheitsverwaltung**
 § 9. (1) Für den Gegenstand Geschäftsprozesse gilt § 6. Im schriftlichen Teil ist von der Prüfungskommission zumindest eine Aufgabe aus jedem der folgenden Bereiche zu stellen: Er/Sie hat
 - 1. im Bereich Sicherheitsverwaltung
