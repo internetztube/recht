@@ -229,6 +229,12 @@ Ein entsprechender Hinweis auf die weitergehenden Sicherheitsmaßnahmen ist in d
 - 1. der Ort, der Tag, die Stunde des Beginns und der Gegenstand des Verfahrens der am jeweiligen Gericht stattfindenden öffentlichen Gerichtsverhandlungen (Tagsatzungen) in bürgerlichen Rechtssachen,
 - 2. der Ort, der Tag, die Stunde des Beginns und der Gegenstand des Verfahrens der am jeweiligen Gericht stattfindenden öffentlichen Verhandlungen in Strafsachen.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40243589","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+**Schriftführer**
+§ 17. Die zur Führung der Protokolle bei Verhandlungen und anderen gerichtlichen Amtshandlungen verwendeten Personen müssen hiezu beeidigt sein.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12016082","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
 
@@ -238,21 +244,12 @@ Ein entsprechender Hinweis auf die weitergehenden Sicherheitsmaßnahmen ist in d
 **§. 18.**
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR12014769","since":"1994-07-01"} -->
+## § 19
+<!-- {"label":"§ 19","id":"NOR40243590","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**Fachmännische Laienrichter.**
-**§. 20.**
-(1) Das Amt eines fachmännischen Laienrichters ist ein Ehrenamt. Zu demselben befähigt ist jeder unbescholtene Inländer, der infolge seines Berufes über eine genaue Kenntnis des Handels-, Schiffahrts- oder Bergbaubetriebes und der dafür geltenden Gesetze und Gewohnheiten verfügt, das dreißigste Lebensjahr vollendet hat und nicht im Genusse seiner bürgerlichen Rechte oder der Verfügung über sein Vermögen durch Gesetz oder richterliche Anordnung beschränkt ist.
-(2) Die fachmännischen Laienrichter aus dem Handelsstand werden nach Einholung von Vorschlägen der zuständigen Wirtschaftskammer und des Personalsenats des betreffenden Gerichtshofes vom Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten jeweils für eine Funktionsperiode von fünf Jahren bestellt. Die Funktionsperiode beginnt mit der Beeidigung, im Fall der Wiederbestellung mit der Verweisung auf den bereits geleisteten Eid. Hat ein fachmännischer Laienrichter an einer Tagsatzung zur mündlichen Streitverhandlung teilgenommen, in der auch Beweise aufgenommen worden sind, so verlängert sich seine Amtszeit für dieses Verfahren bis zu dessen Erledigung in dieser Instanz.
-(3) Das Amt eines fachmännischen Laienrichters anzunehmen, ist niemand verpflichtet.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40204967","since":"2018-08-01"} -->
-
-**§. 21.**
-(1) Die fachmännischen Laienrichter werden vor Antritt ihres Amtes vom Präsidenten des Gerichtshofes, für den sie ernannt wurden, beeidet. Bei Wiederernennung genügt die Verweisung auf den bereits geleisteten Eid.
-(2) Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die volle Handlungsfähigkeit verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der vollen Handlungsfähigkeit, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
+**Vollstreckungsorgane**
+§ 19. (1) Zur Vornahme von Exekutionshandlungen können bei einzelnen Gerichten nach Maßgabe des Bedarfes besondere Vollstreckungsbeamte bestellt werden.
+(2) Bei den Gerichten, für welche solche Vollstreckungsbeamte nicht bestellt sind, erfolgt die Vornahme der den Vollstreckungsorganen zugewiesenen Exekutionshandlungen durch andere durch das Gesetz hiezu berufene Organe.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40095097","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -353,6 +350,19 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 § 31. (1) Der Präsident leitet den Gerichtshof, übt die Dienstaufsicht über das gesamte Personal des Gerichtshofes aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet des § 25 Abs. 1 auch auf die unterstellten Bezirksgerichte.
 (2) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den oder die Vizepräsidenten, erforderlichenfalls auch durch andere Richter unterstützt und vertreten. Für diese Justizverwaltungsaufgaben sind Planstellen des Gerichtshofes im Ausmaß von 2,5 vH (bei den ausschließlich für Strafsachen zuständigen Gerichtshöfen 3 vH) der dem Gerichtshof und den unterstellten Bezirksgerichten zugewiesenen Planstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung), höchstens jedoch 3,5 Planstellen, gebunden. Die Einbeziehung des (der) Vizepräsidenten in die Geschäftseinteilung für Justizverwaltungssachen bedarf nicht seiner (ihrer) Zustimmung. Sowohl der Präsident als auch der (die) Vizepräsident(en) sollen neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein.
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40243591","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+**Liste der fachkundigen Laienrichter in Handelssachen; Mitteilungspflichten**
+§ 31a. (1) Der Präsident des Gerichtshofes, für den fachkundige Laienrichter bestellt sind, hat eine Liste aller fachkundigen Laienrichter in Handelssachen zu führen. Die fachkundigen Laienrichter sind mit ihren Vor- und Familiennamen, ihren Geburtsdaten, den Zeitpunkten ihrer Ernennung, ihren Berufen, Anschriften und nach Möglichkeit ihren E-Mail-Adressen und Fernsprechnummern sowie den Senaten, denen sie zugeordnet sind, zu erfassen. Auch die Leistung des Gelöbnisses ist in der Liste zu vermerken.
+(2) Jedem, der ein rechtliches Interesse an der Kenntnis der fachkundigen Laienrichter glaubhaft macht, ist Einsicht in Listen zu gewähren, die die Angaben nach Abs. 1, jedoch nicht die Anschriften, EMail-Adressen und Telefonnummern der fachkundigen Laienrichter enthalten. Sofern ein rechtliches Interesse nicht ausreichend glaubhaft gemacht wird, ist durch unanfechtbaren Beschluss des listenführenden Präsidenten die Einsichtnahme abzulehnen.
+(3) Die fachkundigen Laienrichter haben dem Präsidenten des Gerichtshofs und dem Vorsitzenden des Senats, dem sie zugeordnet sind, umgehend bekanntzugeben:
+- 1. jeden Umstand, der sie daran hindert, einer Ladung als fachkundiger Laienrichter nachzukommen,
+- 2. jede Änderung der Anschrift,
+- 3. das Eintreten einer länger dauernden Verhinderung an ihrer Amtsausübung,
+- 4. den Eintritt einer Unvereinbarkeit und
+- 5. das Vorliegen eines Umstandes, der bei einem Berufsrichter ein Verwendungshindernis nach § 34 Abs. 2 RStDG darstellt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40235957","since":"2022-01-01","amended_by":"BGBl. I Nr. 159/2021"} -->
@@ -522,15 +532,11 @@ Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocess
 § 48b. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen Ausstattungen und Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit die Speicherung des Wortlauts rechtskräftiger Entscheidungen gemäß § 48a GOG und ihrer Aufbereitung im Sinne des § 14 Abs. 2 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, mittels automationsunterstützter Datenverarbeitung im Rahmen der Entscheidungsdokumentation Justiz JUDOK (§ 15 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) anzuordnen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12012988","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 49","id":"NOR40243583","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Gerichtskanzlei.**
-**§. 49.**
-(1) Die Gerichtskanzlei bei Gerichtshöfen besteht aus dem Vorsteher und der erforderlichen Anzahl von leitenden Beamten (§. 18 der Jurisdictionsnorm), sonstigen Kanzleibeamten und Kanzleigehilfen.
-(2) Die Gerichtskanzlei bei Bezirksgerichten besteht aus Kanzleibeamten und Kanzleigehilfen; nach Maßgabe des Geschäftsumfanges können auch leitende Beamte angestellt werden. Die Geschäftsleitung in der Gerichtskanzlei eines Bezirksgerichtes wird, sofern kein leitender Beamter bestellt ist, von demjenigen Beamten der Gerichtskanzlei ausgeübt, dem sie der Vorsteher des Bezirksgerichtes überträgt.
-(3) Die Übertragung der Geschäftsleitung ist jederzeit widerruflich.
-(4) Durch Verordnung ist festzustellen, wie weit bei einzelnen Gerichten für die Erledigung von Rechnungsarbeiten durch Bestellung von Beamten der Gerichtskanzlei oder von Kanzleigehilfen Vorsorge zu treffen ist, die zum Rechnungsdienste befähigt oder sonst rechnungsverständig sind.
-(5) Soweit die Zwecke des Vorbereitungsdienstes dadurch keine Beeinträchtigung erfahren, können Auscultanten und Rechtspraktikanten, die sich im Vorbereitungsdienste befinden, nach Maßgabe der hiefür zu erlassenden besonderen Vorschriften während ihrer Beschäftigung bei Gerichten auch zu Geschäften der Gerichtskanzlei verwendet werden.
+§ 49. (1) Bei jedem Gericht besteht eine Geschäftsstelle (Gerichtskanzlei). Dieser obliegt die Übernahme der an das Gericht gelangenden Akten, die Ausfertigung der gerichtlichen Entscheidungen und sonstigen Erledigungen, die Bewirkung der Zustellungen und Ladungen und die Verwahrung der gerichtlichen Akten sowie die Vornahme aller anderen ihr durch Gesetz oder Verordnung zugewiesenen Amtshandlungen.
+(2) Die näheren Regelungen über die Organisation der Geschäftsstelle und die dort verwendeten Personen sind durch Verordnung zu treffen. In dieser ist insbesondere auch festzustellen, wie weit bei Gerichten für die Erledigung von Rechnungsarbeiten durch die Bestellung von Bediensteten der Geschäftsstelle Vorsorge zu treffen ist, die zum Rechnungsdienst befähigt oder sonst rechnungsverständig sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12014403","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
@@ -783,6 +789,17 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (2) Alle Schriftstücke, welche dieselbe Rechtssache betreffen, sind in einem Actenhefte (Actenbund) zu sammeln und unter einer und derselben gemeinsamen Bezeichnung zu vereinigen (Acten).
 (3) Wie die Akten in Grundbuchssachen zu bilden sind, wird durch Verordnung bestimmt.
 
+## § 81a
+<!-- {"label":"§ 81a","id":"NOR40243592","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+**Akten in zivilgerichtlichen Verfahren**
+§ 81a. (1) Gerichtsakten in zivilgerichtlichen Verfahren können auf Papier oder digital geführt werden. Für die Anwendungen zur digitalen Aktenführung in der Justiz gelten die Bestimmungen des Web-Zugänglichkeits-Gesetzes.
+(2) Akteninhalt sind alle ein und dieselbe Rechtssache betreffende Protokollaranbringen und Schriftsätze der Parteien oder Dritter samt Beilagen, sonst von den Parteien oder Dritten dem Gericht Vorgelegtes, die vom Gericht gefassten Urteile, Beschlüsse und Verfügungen sowie Vermerke, Protokolle und sonst vom Gericht aufgrund der Verfahrensgesetze zum Akt Genommenes. Nicht Akteninhalt sind Daten, die nur auf Grund der digitalen Aktenführung entstehen, aber nicht aufgrund der Verfahrensvorschriften dokumentiert werden, insbesondere Anmerkungen und Notizen des Entscheidungsorgans, die der Vorbereitung und Entscheidungsfindung und sonst zur Unterstützung der Aktenbearbeitung dienen.
+(3) Werden Akten auf Papier geführt und langen Eingaben bei Gericht in elektronischer Form ein, so sind sie bei Gericht auszudrucken und die Ausdrucke so zu behandeln, als wären die Eingaben in Papierform eingebracht worden. Die elektronische Eingabe ist aufzubewahren. Beilagen, deren Ausdruck nicht möglich oder untunlich ist, sind dem Akt in einem elektronischen Speichermedium anzuschließen.
+(4) Werden Akten digital geführt und langen Eingaben bei Gericht auf Papier ein, so sind sie von der Geschäftsstelle nach dem Stand der Technik in ein elektronisches Dokument zu übertragen. Es ist sicherzustellen, dass das elektronische Dokument mit dem ursprünglichen Schriftsatz oder der Beilage bildlich und inhaltlich übereinstimmt. Liegt das Schriftsatzerfordernis des § 75 Z 3 ZPO nicht vor oder bestehen Zweifel daran, so ist die Eingabe dem Entscheidungsorgan vorzulegen. Alle Eingaben sind, soweit sie nicht auszufolgen sind, aufzubewahren. Beilagen, die auf Papier in Urschrift oder im Original vorgelegt werden oder deren Übertragung in ein elektronisches Dokument nicht möglich oder untunlich ist, sind an die zuständige Geschäftsabteilung zur gesonderten Aufbewahrung weiterzuleiten. Beilagen, die in Abschrift vorgelegt werden, können sechs Monate nach der Übertragung in ein elektronisches Dokument vernichtet werden.
+(5) Werden Akten digital geführt, so sind auf Papier erstellte gerichtliche Erledigungen nach dem Stand der Technik in ein elektronisches Dokument zu übertragen. Die Geschäftsabteilung hat die Übereinstimmung mit der Urschrift und die Unterfertigung durch den Errichter mittels Namenszeichen zu bestätigen. Danach kann die Urschrift vernichtet werden. Als rechtlicher Zeitpunkt der Erstellung der elektronischen Urschrift gilt die Unterschriftsleistung auf der auf Papier erstellten Urschrift.
+(6) Die nähere Vorgangsweise über die Form der Erledigungen, die Anlegung, Führung und Aufbewahrung der Akten ist von der Bundesministerin für Justiz im eJ-Online-Handbuch zu bestimmen.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40233232","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
 
@@ -841,14 +858,14 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im Insolvenzverfahren sind in gleicher Weise wie die Zustellungen in bürgerlichen Rechtsstreitigkeiten, und zwar von amtswegen zu bewirken.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40192192","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
+<!-- {"label":"§ 89","id":"NOR40243585","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Postsendungen, Ablichtungen und telegrafische Eingaben**
 **§. 89.**
 (1) Bei gesetzlichen oder richterlichen Fristen, die in bürgerlichen Rechtssachen einer Partei zur Abgabe von Erklärungen, Anbringung von Anträgen, Überreichung von Schriftsätzen oder zur Vornahme anderer, ein gerichtliches Verfahren betreffenden Handlungen offen stehen, werden die Tage des Postenlaufes in die Frist nicht eingerechnet.
 (2) Anstelle weiterer Ausfertigungen einer Eingabe können Ablichtungen der ersten Ausfertigung angeschlossen werden.
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
-(4) Die Richterin oder der Richter kann die Überprüfung auf das Vorliegen des Schriftsatzerfordernisses des § 75 Z 3 ZPO von Eingaben, die nicht elektronisch eingebracht worden sind, durch allgemeine Weisung an die Geschäftsstelle in deren selbständigen Wirkungskreis übertragen. Das Ergebnis der Überprüfung durch die Geschäftsstelle bindet die Richterin oder den Richter nicht. Liegt das Schriftsatzerfordernis des § 75 Abs. 3 ZPO nicht vor oder hat die Geschäftsstelle Zweifel, so ist die Eingabe der Richterin oder dem Richter vorzulegen.
+(Anm.: Abs. 4 aufgehoben durch Art. 4 Z 8, BGBl. I Nr. 61/2022)
 
 ## § 89a
 <!-- {"label":"§ 89a","id":"NOR40137949","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
@@ -867,14 +884,14 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40227472","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 89c","id":"NOR40243586","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
 - 1. sind die Eingaben mit einer geeigneten elektronischen Signatur zu unterschreiben;
 - 2. kann auch ein anderes sicheres Verfahren, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt, angewandt werden;
 - 3. sind Beilagen zu elektronischen Eingaben in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
-(2a) Nach Maßgabe der technischen Möglichkeiten können Unterschriften insbesondere unter Urschriften gerichtlicher Erledigungen und Protokolle elektronisch geleistet werden.
+(2a) Nach Maßgabe der technischen Möglichkeiten können Unterschriften insbesondere unter Urschriften gerichtlicher Erledigungen und Protokolle elektronisch geleistet werden. Eine Unterschrift ist in Angelegenheiten der Gerichtsbarkeit in zivilgerichtlichen Verfahren mittels handschriftlicher Unterfertigung oder mittels einer qualifizierten elektronischen Signatur (Art. 3 Z 12 eIDAS-VO) zu leisten. Gerichtsinterne Anordnungen bedürfen keiner qualifizierten elektronischen Signatur. Wird eine Unterschrift mittels qualifizierter elektronischer Signatur geleistet, so ist dies auf dem unterzeichneten Dokument auf eine Art und Weise sichtbar zu machen, die es ermöglicht, zu erkennen und zu überprüfen, von wem die Unterschrift stammt.
 (3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach § 89b Abs. 2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine fortgeschrittene elektronische Signatur. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken § 19 Abs. 3 und § 20 E-GovG.
 (4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die qualifizierten elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (5) Nach Maßgabe der technischen Möglichkeiten sind
@@ -929,11 +946,14 @@ zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 89i
-<!-- {"label":"§ 89i","id":"NOR40202955","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 89i","id":"NOR40243587","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Akteneinsicht**
 § 89i. (1) Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
 (2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 51, 57 Abs. 2 und 68 Abs. 1 und 2 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
+(3) Bei digital geführten Akten in zivilgerichtlichen Verfahren ist den Parteien elektronische Einsicht zu ermöglichen. Die Einsicht in Akten des Insolvenzverfahrens setzt voraus, dass die Wirkungen der Eröffnung des Insolvenzverfahrens eingetreten sind.
+(4) Das verfahrensführende Gericht hat auch im Gerichtsgebäude Einsicht mit Hilfe geeigneter technischer Vorrichtungen zu gewähren; die Parteien sind erforderlichenfalls hiebei zu unterstützen. Auf Antrag einer Partei ist ihr Einsicht auch durch Ausdrucke zu gewähren.
+(5) Jedes Bezirksgericht und jedes Justizservicecenter hat im Gerichtsgebäude die für eine selbständige Akteneinsicht erforderlichen technischen Vorrichtungen bereit zu stellen; die Parteien sind erforderlichenfalls hiebei zu unterstützen.
 
 ## § 89j
 <!-- {"label":"§ 89j","id":"NOR40134434","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
@@ -1061,9 +1081,9 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 § 92. Die nach diesem Gesetz dem Außensenat des Oberlandesgerichtes übertragenen Aufgaben hat bis zum 31. Dezember 1995 der Personalsenat des Oberlandesgerichtes wahrzunehmen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12014803","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 93","id":"NOR40243825","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-§ 93. § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 ist auf fachmännische Laienrichter aus dem Handelsstand anzuwenden, die nach dem 30. Juni 1994 bestellt werden.
+§ 93. § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 ist auf fachkundige Laienrichter aus dem Handelsstand anzuwenden, die nach dem 30. Juni 1994 bestellt werden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12014804","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
