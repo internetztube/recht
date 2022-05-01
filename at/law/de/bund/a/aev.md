@@ -51,10 +51,10 @@ language_status: "official"
 - 4. das Gericht, die Geschäftszahl der Eingabe und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40240437","since":"2022-01-01","amended_by":"BGBl. II Nr. 595/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40243961","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Einbringung von Gebühren**
-§ 13. (1) Wenn die Gerichtsgebühren nicht oder nicht vollständig abgebucht und eingezogen werden konnten, hat die BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft hievon die Buchhaltungsagentur des Bundes unter Rückbelastung eines Justizkontos (§ 1) zu verständigen; die Buchhaltungsagentur des Bundes hat dies dem Gericht mitzuteilen, bei dem die Gebührenpflicht begründet wurde.
+§ 13. (1) Wenn die Gerichtsgebühren nicht oder nicht vollständig abgebucht und eingezogen werden konnten, hat die BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft über diesen Umstand im Wege einer automationsunterstützen Schnittstelle zum Zahlungsverkehr des Bundes zu informieren. Die Buchhaltungsagentur des Bundes hat diese Information dem Gericht, bei dem die Gebührenpflicht begründet wurde, mitzuteilen, sofern sie nicht direkt im Wege der an den Zahlungsverkehr des Bundes angebundenen Justiz-Applikationen (insbesondere Justiz Forderungsmanagement) bei diesem Gericht einlangt.
 (2) Liegt die Ursache der unterbliebenen oder unvollständigen Gebührenentrichtung durch Abbuchung und Einziehung im Bereich der Vorschreibungsbehörde (§ 6 GEG, § 209 Abs. 1 Geo.), so hat diese nochmals einen Gebühreneinzug zu veranlassen. In den übrigen Fällen unterbliebener oder unvollständiger Gebührenentrichtung hat die Vorschreibungsbehörde unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen.
 (3) Ist die Nacherhebung einer Gebühr wegen Änderung der Bemessungsgrundlage nach § 7 RATG oder aus Anlass einer Gebührenrevision notwendig, ist die Gebühr zunächst mit Lastschriftanzeige einzufordern und bei Nichtzahlung ein Zahlungsauftrag zu erlassen.
 
