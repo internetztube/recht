@@ -195,12 +195,12 @@ Beschlüsse.
 (6) Bei der Bestimmung der fachkundigen Laienrichter sollen Änderungen der Senatszusammensetzung (§ 412 ZPO) tunlichst vermieden werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12015026","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 13","id":"NOR40243578","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Abstimmung**
 § 13. (1) Im Verfahren erster Instanz haben zuerst die fachkundigen Laienrichter ihre Stimme abzugeben, und zwar der an Lebensjahren ältere vor dem an Lebensjahren jüngeren.
 (2) Im Rechtsmittelverfahren gilt der Abs. 1 mit der Maßgabe, daß vor den fachkundigen Laienrichtern der Berichterstatter seine Stimme abzugeben hat.
-(3) Die fachkundigen Laienrichter haben jedenfalls jenen Teil des Protokolls über die Beratung und Abstimmung zu unterfertigen, der die Grundzüge der Entscheidung enthält.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 61/2022)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12011274","since":"1987-01-01"} -->
@@ -694,7 +694,7 @@ ZPO;
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40137611","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 65","id":"NOR40243579","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
@@ -705,7 +705,7 @@ ZPO;
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Entgelt oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
-- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Kinderbetreuungsgeld und auf Zuschuss zum Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001.
+- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Kinderbetreuungsgeld und auf Beihilfe zum pauschalen Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, sowie auf Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016.
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
@@ -858,10 +858,10 @@ ZPO;
 (5) Ein auf einen Arbeits(Dienst)unfall oder eine Berufskrankheit gestütztes Leistungsbegehren schließt das Eventualbegehren auf Feststellung ein, daß die geltend gemachte Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist, sofern darüber nicht schon abgesprochen worden ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12011343","since":"1987-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40243580","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Klagseinbringung**
-§ 83. Jeder Klage ist eine Ausfertigung des Bescheides des Versicherungsträgers in Ur- oder Abschrift anzuschließen; dies gilt nicht für Sozialrechtssachen nach § 65 Abs. 1 Z 3.
+§ 83. Jeder Klage ist eine Ausfertigung des Bescheides des Versicherungsträgers in Abschrift anzuschließen; dies gilt nicht für Sozialrechtssachen nach § 65 Abs. 1 Z 3.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12011344","since":"1987-01-01"} -->
@@ -900,13 +900,14 @@ ZPO;
 § 88. Beweisaufnahmen, die während der mündlichen Streitverhandlung nicht durchgeführt werden könnten, diese erheblich erschweren oder unverhältnismäßig verzögern würden, sind möglichst schon vorher vom Vorsitzenden anzuordnen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40230171","since":"2022-01-01","amended_by":"BGBl. I Nr. 21/2021"} -->
+<!-- {"label":"§ 89","id":"NOR40243581","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Urteile**
 § 89. (1) Urteile in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1 und 6 bis 8 können auch Leistungen auferlegen, die erst nach Erlassung des Urteils fällig werden.
 (2) Ergibt sich in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 6 oder 8, in der das Klagebegehren auf eine Geldleistung gerichtet und dem Grunde und der Höhe nach bestritten ist, daß das Klagebegehren in einer zahlenmäßig noch nicht bestimmten Höhe gerechtfertigt ist, so kann das Gericht die Rechtsstreitigkeit dadurch erledigen, daß es das Klagebegehren als dem Grunde nach zu Recht bestehend erkennt und dem Versicherungsträger aufträgt, dem Kläger bis zur Erlassung des die Höhe der Leistung festsetzenden Bescheides eine vorläufige Zahlung zu erbringen; deren Ausmaß hat das Gericht unter sinngemäßer Anwendung des § 273 Abs. 1 ZPO festzusetzen; bei Fehlen eines solchen Auftrags ist insoweit das Urteil jederzeit auf Antrag oder von Amts wegen zu ergänzen. Wird danach die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, als die vorläufig festgesetzte, so gilt für seine Pflicht zur Rückzahlung des Mehrbetrages der § 91 Abs. 2 bis 5 sinngemäß.
 (3) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1 der Klage stattgegeben, so hat das Gericht für die vom Beklagten zu erbringenden Leistungen aus der Krankenversicherung eine kürzere als die im § 409 ZPO angeordnete Leistungsfrist nach Billigkeit zu bestimmen.
-(4) Wird in einer Rechtsstreitigkeit über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 die Klage abgewiesen, weil eine Kostenersatzpflicht des Klägers besteht, so ist ihm unter einem der Kostenersatz an den Beklagten aufzuerlegen. Hiebei ist die Leistungsfrist unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Klägers nach Billigkeit zu bestimmen; insoweit kann das Gericht die Zahlung auch in Raten anordnen.
+(4) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 die Klage abgewiesen, weil eine Rückersatzpflicht des Klägers besteht, so ist ihm unter einem der Rückersatz an den Beklagten aufzuerlegen. Das Gericht kann jedoch bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere unter Berücksichtigung der Familien –, Einkommens- und Vermögensverhältnisse des Klägers, die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen anordnen oder die Rü ckersatzpflicht zum Teil oder zur Gänze entfallen lassen.
+(5) Wird in einer Rechtsstreitigkeit über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 die Klage abgewiesen, weil eine Kostenersatzpflicht des Klägers besteht, so ist ihm unter einem der Kostenersatz an den Beklagten aufzuerlegen. Hiebei ist die Leistungsfrist unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Klägers nach Billigkeit zu bestimmen; insoweit kann das Gericht die Zahlung auch in Teilbeträgen anordnen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40124907","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
