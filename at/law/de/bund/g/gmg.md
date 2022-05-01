@@ -525,12 +525,12 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (4) Auf die Akteneinsicht in Rechtsmittelverfahren nach diesem Hauptstück ist § 38 sinngemäß anzuwenden.
 
 ## § 50d
-<!-- {"label":"§ 50d","id":"NOR40152666","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 50d","id":"NOR40243702","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Zusammensetzung der Senate**
-§ 50d. § 8 Abs. 2 JN ist mit der Maßgabe anzuwenden, dass die Stelle des Laienrichters entweder durch fachmännische Laienrichter aus dem Handelsstand oder durch andere Personen mit besonderer Fachkunde, wie insbesondere Mitglieder des Patentamtes, die vom Bundesminister für Justiz auf Vorschlag des Bundesministers für Verkehr, Innovation und Technologie jeweils für eine Funktionsperiode von fünf Jahren bestellt werden, ausgeübt werden kann. Werden Mitglieder des Patentamtes oder sonstige Bundesbedienstete als Laienrichter bestellt, erbringen sie die Tätigkeit als fachmännische Laienrichter als dienstliche Aufgabe und sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Die §§ 19 bis 25 JN sind sinngemäß anzuwenden.
+§ 50d. § 8 Abs. 2 JN ist mit der Maßgabe anzuwenden, dass die Stelle des Laienrichters entweder durch fachkundige Laienrichter aus dem Handelsstand oder durch andere Personen mit besonderer Fachkunde, wie insbesondere Mitglieder des Patentamtes, die vom Bundesminister für Justiz auf Vorschlag des Bundesministers für Verkehr, Innovation und Technologie jeweils für eine Funktionsperiode von fünf Jahren bestellt werden, ausgeübt werden kann. Werden Mitglieder des Patentamtes oder sonstige Bundesbedienstete als Laienrichter bestellt, erbringen sie die Tätigkeit als fachkundige Laienrichter als dienstliche Aufgabe und sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Die §§ 19 bis 25 JN sind sinngemäß anzuwenden.
 (2) Der Oberste Gerichtshof hat bei Rechtsmitteln gegen eine Entscheidung, der eine Entscheidung der Technischen Abteilung oder der Nichtigkeitsabteilung zugrunde liegt, in einem Senat zu entscheiden, der neben drei Richtern zwei Laienrichter nach Abs. 1 umfasst.
-(3) Soweit nichts anderes bestimmt ist, sind die für fachmännische Laienrichter aus dem Handelsstand geltenden Bestimmungen sinngemäß anzuwenden. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen.
+(3) Soweit nichts anderes bestimmt ist, sind die für fachkundige Laienrichter aus dem Handelsstand geltenden Bestimmungen sinngemäß anzuwenden. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40092063","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
