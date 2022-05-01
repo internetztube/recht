@@ -205,7 +205,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40230401","since":"2020-02-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40263107","since":"2022-05-01","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -229,10 +229,12 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung sowie
   - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
 - 9. beim Bundesministerium für Arbeit, Familie und Jugend einer für die Bediensteten der Arbeitsinspektorate,
-- 10. beim Kommando Streitkräfte je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft, der Flieger- und Fliegerabwehrtruppenschule,
-- 11. beim Kommando Streitkräfte einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
-- 12. beim Militärischen Immobilien Management,
-- 13. beim Kommando Streitkräftebasis.
+- 10. beim Bundesministerium für Landesverteidigung bei der Direktion 1
+  - a) je einer für die Bediensteten der Direktionen 1, 3, 6 und 8 und der diesen nachgeordneten Dienststellen im örtlichen Wirkungsbereich eines jeden Militärkommandos,
+  - b) einer für die Bediensteten der Direktion 2 und der dieser nachgeordneten Dienststellen sowie
+  - c) einer für die Bediensteten der Direktion 4 und der dieser nachgeordneten Dienststellen,
+- 11. beim Bundesministerium für Landesverteidigung bei der Direktion 7 einer für die Bediensteten der Direktion 7 und der dieser nachgeordneten Dienststellen.
+(Anm.: Z 12 und 13 aufgehoben durch Art. 2 Z 5, BGBl. I Nr. 118/2024)
 (Anm.: Z 14 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
 (1a) Im Anwendungsbereich des Abs. 1 Z 5 ist jener Fachausschuss zuständig, in dessen Wirkungsbereich die jeweilige Angelegenheit fällt. Sind unterschiedliche Schularten betroffen, die in den Zuständigkeitsbereich verschiedener Fachausschüsse fallen, haben die betroffenen Fachausschüsse einvernehmlich vorzugehen.
 (2) Der Fachausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuss für einzelne Dienstnehmerinnen- oder Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmerinnen oder Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmerinnen- oder Dienstnehmergruppen angehören, für die der Fachausschuss errichtet ist.
@@ -766,6 +768,12 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 
 **Weiterführung der Geschäfte anlässlich der Trennung der Einsatz-Grenz- und Fremdenpolizeilichen Abteilungen (EGFA) bei den Landespolizeidirektionen**
 § 42i. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum 31. März 2019 für die Bediensteten der Einsatz-Grenz- und Fremdenpolizeilichen Abteilungen (EGFA) an den Bundesdienststellen der Landespolizeidirektionen eingerichteten Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht.
+
+## § 42j
+<!-- {"label":"§ 42j","id":"NOR40263116","since":"2022-05-01","amended_by":"BGBl. I Nr. 118/2024"} -->
+
+**Weiterführung der Geschäfte anlässlich der mit 1. Mai 2022 erfolgten Reorganisation des Bundesministeriums für Landesverteidigung**
+§ 42j. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum 30. April 2022 im Bundesministerium für Landesverteidigung eingerichteten Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40216074","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
