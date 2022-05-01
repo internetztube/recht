@@ -59,9 +59,9 @@ language_status: "official"
 § 7. Das Bundesministerium für Finanzen kann die Aussteller verhalten, entweder die nach diesem Bundesgesetz bereinigten Auslandstitel besonders zu kennzeichnen oder gegen neue Schuldverschreibungen umzutauschen oder den Besitzern von Auslandstiteln Zertifikate über die Bereinigung auszustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12042526","since":"1954-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40243707","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-§ 8. (1) Das Handelsgericht Wien verhandelt und entscheidet über Anträge gemäß § 3 in Senaten, die aus einem Vorsitzenden und zwei Beisitzern bestehen. Die Beisitzer werden vom Bundesministerium für Justiz auf Grund von Vorschlägen des Bundesministeriums für Finanzen bestellt. Im übrigen gelten für die Beisitzer die Bestimmungen über die fachmännischen Laienrichter aus dem Handelsstand sinngemäß.
+§ 8. (1) Das Handelsgericht Wien verhandelt und entscheidet über Anträge gemäß § 3 in Senaten, die aus einem Vorsitzenden und zwei Beisitzern bestehen. Die Beisitzer werden vom Bundesministerium für Justiz auf Grund von Vorschlägen des Bundesministeriums für Finanzen bestellt. Im übrigen gelten für die Beisitzer die Bestimmungen über die fachkundigen Laienrichter aus dem Handelsstand sinngemäß.
 (2) Das Handelsgericht Wien verhandelt und entscheidet im Verfahren außer Streitsachen mit folgenden Besonderheiten:
 - a) die Verhandlungen sind öffentlich;
 - b) die Vorschriften der ZPO. über den Beweis sind sinngemäß anzuwenden;
